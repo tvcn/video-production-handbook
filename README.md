@@ -12,22 +12,22 @@
 | 内容站 | 8（主站 + 8 个二级分站） |
 | published | 1012 |
 | 带 `diagram` 字段 | 1012 |
-| 英文结构稿已审校 | 67 |
+| 英文结构稿已审校 | 94 |
 | context 带来源配对 | 0 |
-| 公开来源条目 | 59 |
-| 经验型标记文件 | 304 |
-| 带深读的配对 | 149 |
-| 深读 Markdown | 298 |
+| 公开来源条目 | 61 |
+| 经验型标记文件 | 318 |
+| 带深读的配对 | 150 |
+| 深读 Markdown | 300 |
 | 模板正文逐篇重写 | 506 对 |
 | 主题专属验收 | 506 对 × 3 条 |
 
 当前 1012 / 1012 个文件为 `status: published`；`published` 不是“文件存在”的同义词，而是明确的发布信号。
 `generator/qa-sites.mjs` 与 `generator/qa-links.mjs` 负责结构、归属、canonical、sitemap 与内链检查。
 
-67 个英文结构稿做过中英对照审校（结构、术语与无中文残留；不是第二次母语逐句润色）。
-context 站 0 对在文末列出延伸阅读，具体链接集中在 [`SOURCES.md`](SOURCES.md) 的 59 条来源里。
-另有 304 个文件用 `source_kind: experience` 明确标成经验型内容，不伪造外部引用。
-149 对文章带 `depth: deep` 与 `<!-- DEEP_DIVE_START -->` 深读块，共 298 个中英文文件；深读与站点逐篇对应，不是另一套独立文章。
+94 个英文结构稿做过中英对照审校（结构、术语与无中文残留；不是第二次母语逐句润色）。
+context 站 0 对在文末列出延伸阅读，具体链接集中在 [`SOURCES.md`](SOURCES.md) 的 61 条来源里。
+另有 318 个文件用 `source_kind: experience` 明确标成经验型内容，不伪造外部引用。
+150 对文章带 `depth: deep` 与 `<!-- DEEP_DIVE_START -->` 深读块，共 300 个中英文文件；深读与站点逐篇对应，不是另一套独立文章。
 
 2026-11-22 已把 506 对页面的“怎么做 / Do this”正文逐篇重写，并把每篇 3 条验收改为主题专属；中文与英文、站点与 Markdown 同步，共涉及 1012 个文件。
 
@@ -43,7 +43,7 @@ formats/    片型：19 种片型的模板与拆解
 tools/      工具：器材、选购、排障、计算器
 context/    影像史与素养：历史、法律、平台、媒介素养
 images/
-  diagrams/en/   467 个 SVG，中文 467 / 英文 467；1012 个页面引用
+  diagrams/en/   526 个 SVG，中文 526 / 英文 526；1012 个页面引用
 ```
 
 每个站再按 `zh/`、`en/` 分目录；目录层级保留 `paths/`、`screenplay/`、`history/photography/`
@@ -142,11 +142,11 @@ node generator/qa-links.mjs
 
 This is the bilingual content repository for the TVCN video-knowledge site. It contains
 1012 Markdown files in 506 zh/en pairs, grouped into 8 content sites,
-plus 1012 diagram references backed by 467 SVG files. Every document carries a `diagram` field and a
+plus 1012 diagram references backed by 526 SVG files. Every document carries a `diagram` field and a
 `<!-- DIAGRAM_START -->` figure block. `status` is an explicit publication signal; currently
 1012 of 1012 files are published. The machine-readable index is [`index.json`](index.json); the human-readable table of contents is
-[`INDEX.md`](INDEX.md). 149 pairs carry `depth: deep` and a `<!-- DEEP_DIVE_START -->` block,
-298 files in both languages; the deep dives correspond one-to-one with site articles, not a separate set. Image paths use `/images/diagrams/<lang>/<slug>.<ext>` relative to the
+[`INDEX.md`](INDEX.md). 150 pairs carry `depth: deep` and a `<!-- DEEP_DIVE_START -->` block,
+300 files in both languages; the deep dives correspond one-to-one with site articles, not a separate set. Image paths use `/images/diagrams/<lang>/<slug>.<ext>` relative to the
 content-repo root. If the repository is deployed separately, either mount `images/` at the site root
 or add a `media_base` rewrite in the generator.
 

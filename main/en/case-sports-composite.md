@@ -5,8 +5,8 @@ type: case
 lang: en
 translation_key: main.case.case-sports-composite
 translation_status: source
-title: 'Sports case: follow the run, keep the boundary'
-summary: 'A composite review of a trail-running shoot: follow, weather and wrap boundaries; safety before the shot.'
+title: 'Sports case: unrepeatable moments, telephoto and safety'
+summary: 'Turn unrepeatable sports moments into traceable, degradable and acceptable delivery through fixed positions, a telephoto lens, weather stop lines, separate audio and name checks.'
 slug: case-sports-composite
 aliases:
 - case-sports-composite
@@ -14,45 +14,142 @@ canonical_site: main
 canonical_path: /en/article/case-sports-composite/
 status: published
 diagram: /images/diagrams/en/case-sports-composite.svg
-diagram_alt: 'Diagram: Sports case: follow the run, keep the boundary.'
-diagram_caption: 'Read "Narrow trail; camera cannot run beside the athlete…" and "No running beside the athlete; three fixed positio…": does the limit become an action?'
+diagram_alt: "It cannot be reshot; fix the positions: Start, ridge and turn each carry a job; the long lens only captures identifiable detail; Each clip traces to position, time, name and rights; if safety triggers, withdraw first."
+diagram_caption: "Read the three cards as one path, then check the gates and the closing acceptance line. If any gate fails, repair that stage before moving on. This is an original TVCN teaching diagram, not footage or product testing."
 difficulty: intermediate
 stage: field-note
 format: case-study
 authors:
 - TVCN Editorial
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
 related: [main.case.case-vertical-series-composite, main.case.case-vlog, context.history.16mm]
 sources: []
 source_kind: experience
+test_context: "This anonymised composite teaching review merges and rewrites multiple similar sports-following projects; equipment, crew size, budget, duration and outcomes are teaching assumptions, with no real client data, client quotations or effectiveness statistics."
+known_failures: "Event moments cannot be replayed and weather, spectators and athlete state remain uncontrollable; haze and obstructions affect telephoto images, while wind, wrong names and platform rules create irreversible errors requiring fallback plans."
 ---
-<p>Anonymised composite review: A four-minute trail-running film on an eight-kilometre mountain route; three crew, one stabiliser and one drone. This is not one client&amp;#x27;s real project; it compresses constraints, decisions and failures that recur across field work into one reusable case.</p>
-<p class="media-disclosure" data-case-media-note="1">Case note: an anonymised composite; there are no location photographs. The diagram is structural, not one client record.</p>
-<figure class="article-media case-path"><table><caption>Review path: four gates</caption><thead><tr><th>Stage</th><th>Question to answer</th><th>Failure signal</th></tr></thead><tbody><tr><td>Task</td><td>Can one selling point be proved on screen?</td><td>The point needs voice-over</td></tr><tr><td>Rehearsal</td><td>Can the product action be done right first time?</td><td>The actor waits for a cue</td></tr><tr><td>Shoot</td><td>Does each of six shots answer one question?</td><td>Shots repeat the same information</td></tr><tr><td>Review</td><td>Which step is irreversible?</td><td>Everything is fixed in post</td></tr></tbody></table><figcaption><span>Structural diagram, not a location still; use it to check the review order.</span><span class="mono">TVCN diagram</span></figcaption></figure>
+<p class="media-disclosure"><strong>Anonymised composite teaching review:</strong> this page merges and rewrites multiple similar sports-following projects. People, places, clients and amounts do not correspond to one real project; there are no real client data, client quotations or effectiveness statistics. All equipment, budgets, crew sizes, durations and outcomes are teaching assumptions used to demonstrate executable decisions.</p>
+
 <!-- DIAGRAM_START -->
-<h2>图解</h2>
-<figure>
-  <img src="/images/diagrams/en/case-sports-composite.svg" alt="Diagram: Sports case: follow the run, keep the boundary.">
-  <figcaption>Read &quot;Narrow trail; camera cannot run beside the athlete…&quot; and &quot;No running beside the athlete; three fixed positio…&quot;: does the limit become an action?</figcaption>
+## Diagram
+
+<figure class="article-diagram" data-media-id="case-sports-composite-core">
+  <img src="/images/diagrams/en/case-sports-composite.svg" width="1280" height="720" alt="It cannot be reshot; fix the positions: Start, ridge and turn each carry a job; the long lens only captures identifiable detail; Each clip traces to position, time, name and rights; if safety triggers, withdraw first.">
+  <figcaption>Read the three cards as one path, then check the gates and the closing acceptance line. If any gate fails, repair that stage before moving on. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
+## Task and deliverables
 
+Teaching setup: the three-person field team is safety and main camera, telephoto camera, and sound and producer; one trail runner covers an eight-kilometre route in a three-hour capture window. Equipment is two 4K25 cameras, one 70–200 mm zoom lens, tripod, monopod, directional shotgun microphone, wind muff, independent recorder, radios and spare batteries. There is no run-along or drone work, and the budget is ¥14,000.
 
-<section><h2 id="section-1">Task and limits</h2><p>A composite review of a trail-running shoot: follow, weather and wrap boundaries; safety before the shot.</p><ul><li>Narrow trail; camera cannot run beside the athlete.</li><li>Changeable weather; the drone may be grounded at any time.</li><li>The runner follows a training plan, not the shot.</li></ul></section>
-<section><h2 id="section-2">Schedule</h2><p>05:30 scout, 06:30 start and warm-up, 07:00 three fixed positions for passes, 08:30 summit, 09:00 descend; no night trail.</p><p>The schedule does not fill every hour; it puts the irreversible action where energy and light are most reliable, and leaves pickups only for hooks and continuity.</p></section>
-<section><h2 id="section-3">Budget</h2><p>Total ¥14,000: labour 6,000, gear 4,000, transport and insurance 3,000, post 1,000.</p><p>Protect three things first: the unrepeatable location, sound backup and post retries; gear upgrades come after.</p></section>
-<section><h2 id="section-4">Three decisions</h2><p>No running beside the athlete; three fixed positions at start, ridge and switchback, one pass each.</p><p>Drone only in open sections; ground it above five metres per second; aerial is not the main narrative.</p><p>The runner follows the training plan; the crew calls positions 30 seconds ahead by radio, no stopping, no chasing.</p></section>
-<section><h2 id="section-5">Three failures</h2><p>The first follow run nearly tripped the athlete on a narrow trail; fixed positions replaced it.</p><p>Wind delayed the drone return and a ridge section was lost; a ground camera covered it.</p><p>The runner slowed for the camera and lost rhythm; the crew stopped asking him to accommodate.</p></section>
-<figure class="article-media case-failures" data-case-failure-table="1"><table><caption>Three failures and fixes</caption><thead><tr><th>What went wrong</th><th>Fix used</th></tr></thead><tbody><tr><td>The first follow run nearly tripped the athlete on a narrow trail</td><td>fixed positions replaced it.</td></tr><tr><td>Wind delayed the drone return and a ridge section was lost</td><td>a ground camera covered it.</td></tr><tr><td>The runner slowed for the camera and lost rhythm</td><td>the crew stopped asking him to accommodate.</td></tr></tbody></table><figcaption><span>Structural table, not a location still; the three fixes come from the same composite review.</span><span class="mono">TVCN 图解</span></figcaption></figure>
-<section><h2 id="section-6">Result</h2><p>A four-minute film; the runner completed the plan; aerial is only 20 seconds and ground cameras carry the story. Lesson: safety boundaries belong in the plan, not in on-site improvisation.</p></section>
-<section><h2 id="section-7">Reuse list</h2><ul><li>Use fixed positions on narrow trails; do not run alongside.</li><li>Check wind before launching the drone.</li><li>Do not ask an athlete to change rhythm for a shot.</li><li>Call positions 30 seconds ahead.</li></ul></section>
-<section><h2 id="section-8">Field breakdown</h2><p>Picture: Narrow trail; camera cannot run beside the athlete. This decides where the first camera goes, not the other way round. No running beside the athlete; three fixed positions at start, ridge and switchback, one pass each.</p><p>Sound: Drone only in open sections; ground it above five metres per second; aerial is not the main narrative. Record one clean pass on location and cut picture to it; do not cover the problem with music later.</p><p>Delivery: A four-minute film; the runner completed the plan; aerial is only 20 seconds and ground cameras carry the story. Lesson: safety boundaries belong in the plan, not in on-site improvisation. Check naming, duration and platform specs before handoff, or the content is right and the format still comes back.</p></section><section><h2 id="section-9">Rejected option</h2><p>The faster-looking option was to hand Changeable weather; the drone may be grounded at any time. to the usual pipeline, shoot pretty images first and add story later. It was rejected for a concrete reason: Wind delayed the drone return and a ridge section was lost; a ground camera covered it. The saving was not time; it was the condition that makes the work repeatable.</p></section><section><h2 id="section-10">If we did it again</h2><p>Next time we would start with "Use fixed positions on narrow trails; do not run alongside." and put "The first follow run nearly tripped the athlete on a narrow trail; fixed positions replaced it." into the pre-shoot checklist; the budget would add a review hour before it adds gear. A case becomes a method only when the failure condition moves upstream.</p></section>
+Deliver one four-minute 1080p25 landscape film, a 15-second vertical summary, a three-position coverage table, weather and safety log, sound list, name-verification table, two-copy verification and rejected-shot list. Missing an event section is acceptable; asking the athlete to stop, turn around or change pace is not.
+
+## Constraint table
+
+| Input or condition | Where to confirm it | Common mistake or limit |
+|---|---|---|
+| Passes, finish and weather happen once | Event rules, schedule and on-site lead | Assuming a rerun or asking for a second pass |
+| Camera cannot run beside the athlete | Route scout, width, gradient and exit points | Following on foot and tripping or blocking the athlete |
+| Three positions stay off the course | Approved site map, safety lead and spectator barrier | Extending a tripod into the course or standing inside a bend |
+| A telephoto reduces approach, not obstruction | Test frames, distance, haze and background | Judging by focal length while ignoring bends, crowds and heat shimmer |
+| Weather and visibility have stop lines | Measurements, event safety notice and lead | Staying out too long for one image or entering restricted areas |
+| Wind noise cannot be guessed away | Wind muff, independent recording and headphones | Capturing full wind on camera and covering it with music |
+| Names may duplicate or transliterate differently | Official roster, bib and athlete confirmation | Putting an old name or spectator shout straight into captions |
+| Audio, picture and logs map to each other | Unified slate, timecode and filenames | Guessing which file belongs to which pass after wrap |
+
+## Pre-production decisions
+
+1. **Define three irreplaceable states**: start readiness, ridge effort and direction after the turn. Each position answers one question; other angles are redundancy, not moments to chase.
+2. **Approve safety before composition**: scout exits, barrier distance, crowd density and battery transport. No position may occupy a bend apex, descent landing zone or rescue route. The safety lead can revoke any setup.
+3. **Use the telephoto to reduce intervention**: frame runner and expression at 70–200 mm from an approved distance. Test background separation and shutter at the same time. If framing fails, change position rather than approach the course.
+4. **Record names and rhythm before the race**: ask the athlete to confirm the preferred name, bib spelling and nationality transliteration against the official roster, recording source and confirmation date. Nicknames, abbreviations and translated names are not interchangeable.
+5. **Design sound separately**: use a shotgun for the start signal and footsteps, a wind-protected directional mic for ridge breathing and another position for ambience. Keep microphones out of frame and recorders out of kick paths.
+6. **Set the degradation order**: safety, sound, essential story, then aerial or special angles. Cross a weather stop line and withdraw to the planned safe point; retain ambience and approved interviews instead of waiting for the moment.
+
+## How to do it: the eight-step chain
+
+1. **Confirm permission and name sources**: log event filming permission, athlete-image use and music rights. Keep official roster, bib and athlete confirmation in separate fields.
+2. **Scout and mark three positions**: draw cameras, people, exits and cable routes for start, ridge and turn. Build only after the on-site lead approves each point.
+3. **Test telephoto and sound**: use a staff member to simulate a pass, checking obstruction, focus, shutter and wind; log usable focal length and monitoring result per position.
+4. **Create one slate system**: name files by position, project and take, sync recorder and cameras before rolling, and speak the position and take aloud at every start.
+5. **Record pre-event states first**: cover equipment, laces, breathing, start position and ambience; record name confirmation, coach notes and the crowd before the signal.
+6. **Execute the unrepeatable pass once**: each crew member stays in the approved zone, calls approach by radio, and never stops, chases or asks for a repeat. Retain head and tail around every position.
+7. **Record repeatable post-event material immediately**: capture permitted footsteps, breathing, equipment details, finish ambience and interviews. Mark them as post-event pickups, never live race sync sound.
+8. **Check safety and names before rhythm**: map every shot to position, time, person and source, then arrange the four-minute story. Reject intrusive, obstructed or unidentified key footage.
+
+The order accepts that the event cannot be recreated: preparation moves before the race and on-site work becomes execution. If telephoto tests still fail in step 3, change the position or accept a gap; approaching the course is not the default fix.
+
+## Worked example: three positions, four minutes and capacity
+
+All conditions are teaching assumptions: 4K25, two cameras at 100 Mb/s each, a three-hour window and a 240-second film. The runner's 52-minute time over eight kilometres schedules signals only; it is not a performance statistic.
+
+| Step | Calculation or action | Result |
+|---|---|---|
+| 1 | Start equipment and signal, 20 s; ridge approach and pass, 45 s; turn direction, 30 s | All three irreplaceable states have planned coverage |
+| 2 | Film: start 0–35 s, route 35–95 s, ridge 95–155 s, turn 155–200 s, post-event 200–240 s | 240 seconds total, or four minutes |
+| 3 | Positions about 25, 40 and 30 m from the subject, each test-confirmed; 70–200 mm only inside the approved line | Distance is not inferred from focal length; no run-along coverage |
+| 4 | Expected ridge arrival 06:30; signaler calls approach at 06:29:30, subject to the live call | Prepare 30 seconds early without changing athlete pace |
+| 5 | Two cameras: 100 Mb/s × 10,800 s × 2 ÷ 8 | 270 GB picture; 324 GB with 20% headroom |
+| 6 | Sound at 48 kHz / 24-bit stereo: 10,800 × 192,000 ÷ 8 | About 0.26 GB, plus wild tracks and 20% headroom |
+| 7 | Budget: labour 6,000; gear 4,000; transport and insurance 3,000; post 1,000 yuan | ¥14,000 total; cutting safety staff is not a saving |
+
+The final decision excludes aerial footage from the main story; fixed ground cameras and post-event interviews fill four minutes. If ridge haze makes the athlete unreadable, use route plates, breathing and an interview stating that the pass was not filmed. If only an unofficial transliteration exists and cannot be confirmed, keep the picture but remove the name.
+
+## Decision table
+
+| Situation | First action | Alternative | How to verify |
+|---|---|---|---|
+| Athlete arrives two minutes early | Start early on the live call, never chase | Keep start and post-event material | File includes full approach and pass |
+| Ridge crowd hides the athlete | Stay put and log the gap | Explain direction in a post-event interview | Coverage table says not filmed, not failed |
+| Heat shimmer ruins the telephoto image | Shorten focal length or improve support | Use a farther approved position | Playback resolves expression and bib |
+| Wind makes dialogue unusable | Stop and move to shelter | Keep picture and label it without usable sync sound | Headphone playback is intelligible and wind-free |
+| Weather crosses the stop line | Withdraw to the planned safe point | End the shoot and deliver pre-event material | Safety log records time and decision |
+| Roster and bib disagree | Pause name captions | Use a confirmed form of address or remove the name | Two sources and confirmation remain traceable |
+| Athlete stops to wait for camera | State that no accommodation is needed | Continue with post-event pickups | Race pace was not changed for filming |
+
+## Failures and fixes
+
+| Symptom | Actual cause | Fix |
+|---|---|---|
+| Camera operator trips the runner on a narrow trail | Run-along position was never scouted | Stop following, move to a fixed position and reapprove the exit route |
+| Ridge footage is only backs, making a travel film | Location chasing replaced athlete-state coverage | Add permitted telephoto breathing, footsteps and interview without replaying the pass |
+| Two cameras cannot be ordered by time | They were not synced and the slate relied on memory | Align by signal, applause and live cues, recording any uncertainty |
+| A viewer identifies a wrong name caption | Shouts or an old transliteration became the identity source | Compare roster, bib and athlete confirmation; remove names that remain unresolved |
+| Interview contains only wind | Connections were checked without environmental monitoring | Move to shelter, add wind protection and rerecord; reject unusable audio |
+| Waiting for aerials loses the fixed position | An optional device replaced the irreplaceable task | Start the fixed camera first; special coverage may be absent |
+| Finish ambience is mixed with race breathing | Pickups were not marked by time and source | Separate files and label them; never present pickups as live sync sound |
+
+## Acceptance checklist
+
+- [ ] Position permission, exits, spectator separation and weather stop lines have on-site records.
+- [ ] Crew did not run alongside, enter the course or ask the athlete to change pace.
+- [ ] Start, ridge and turn each have a coverage result: filmed, partial or not filmed.
+- [ ] Telephoto tests and final footage check obstruction, heat shimmer, focus and bib legibility.
+- [ ] Location sound was independently recorded and monitored, with wind, clipping and pickups marked.
+- [ ] Every name maps to the official roster, bib or athlete confirmation; unresolved conflicts have no caption.
+- [ ] The master totals 240 seconds and vertical summary 15 seconds, with correct export specifications.
+- [ ] Two copies verify, and rejected shots, logs, permissions and sound files remain mutually traceable.
+
+## Reusable output
+
+Download and duplicate the [unrepeatable sports moment, telephoto and safety record (Markdown)](../../../assets/templates/case-sports-composite-record.en.md). Enter position permission, weather stop lines and name sources first, then coverage, sound and rejection decisions. Leave unconfirmed cells blank.
+
+| Position | Teaching example | Sound | Coverage decision |
+|---|---|---|---|
+| Ridge | 40 m outside approved line; 200 mm test passed | Breathing wild track | Pass filmed; expression affected by haze |
+| Post-event interview | Sheltered point, 48 kHz / 24 bit | Interview_02 | Clearly marked as post-event pickup |
+
+## Limits
+
+- Three crew, eight kilometres, 52 minutes, three hours, ¥14,000 and four minutes are teaching assumptions, not event averages, equipment standards or success rates.
+- Distances of 25/40/30 m and a 30-second call demonstrate scouting and signalling, not universal safety distances or timing guarantees.
+- Telephoto, wind protection and post repair have limits; unidentified, unlicensed or unsafe material must be rejected rather than concealed in the edit.
+- Final acceptance uses on-site approval, actual picture and sound, official identity records and target devices. This page has no real client data, client quotations or effectiveness statistics.
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note: this page draws on an anonymised composite of 6 个运动跟拍项目的合并复盘，含道路与场地安全评估. Figures are ranges; people, places and clients are withheld; it does not represent one client job and no external laboratory test was run.
+This page is an anonymised composite teaching review that merges and rewrites multiple similar sports-following projects. People, places, clients and amounts do not correspond to one real project, and there are no real client data, client quotations or effectiveness statistics. Equipment, budget, crew size, duration, positions and delivery outcomes are teaching assumptions. It organises unrepeatable moments, fixed positions, telephoto coverage, sound and name verification only; it does not claim course-safety certification, weather-model validation or audience research. The original page has no external source that substantiates these specific methods, so it remains experience with source references removed. Event rules, venue requirements and weather stop lines require on-site project confirmation.
 <!-- SOURCES_END -->
-

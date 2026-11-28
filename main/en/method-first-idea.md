@@ -1,51 +1,138 @@
 ---
-id: main.method.method-first-idea.en
-site: main
-type: template
-lang: en
-translation_key: main.method.method-first-idea
-translation_status: reviewed
-title: You Only Have a Vague Idea
-summary: 'Do not write a script from a vague idea; write three lines: who wants what,
-  what blocks them, what losing costs.'
-slug: method-first-idea
+
+id: "main.method.method-first-idea.en"
+site: "main"
+type: "template"
+lang: "en"
+translation_key: "main.method.method-first-idea"
+translation_status: "reviewed"
+title: "You Only Have a Vague Idea"
+summary: "Turn a vague notion into one filmable goal, one concrete obstacle and one state-changing action. Use a two-minute three-shot test instead of brainstorming for volume."
+slug: "method-first-idea"
 aliases:
 - method-first-idea
-canonical_site: main
-canonical_path: /en/article/method-first-idea/
-status: published
-diagram: /images/diagrams/en/method-first-idea.svg
-diagram_alt: Structure diagram for You Only Have a Vague Idea.
-diagram_caption: Watch “Write three sentences, twenty words or fewer, each” and “Pick
-  the one you can finish in one”; judge whether the symptom can be restated as one
-  observable sentence.
-difficulty: beginner
-stage: field-note
-format: handbook
+canonical_site: "main"
+canonical_path: "/en/article/method-first-idea/"
+status: "published"
+diagram: "/images/diagrams/en/method-first-idea.svg"
+diagram_alt: "First-idea filter map: a vague notion passes concrete-object, visible-obstacle and state-change filters to become one goal sentence, then enters an establish, block and change three-shot test."
+diagram_caption: "Follow the arrows from the vague notion to one goal sentence: each filter removes abstractions and keeps an object, obstacle and action the camera can record. The three shots below must change the same object. Rewrite the sentence rather than adding more concepts. Original TVCN teaching diagram, not an audience test."
+difficulty: "beginner"
+stage: "field-note"
+format: "handbook"
 authors:
 - TVCN Editorial
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
-related: [main.method.method-flat-image, main.method.method-line-flat, context.history.16mm]
-source_kind: experience
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
+related: [main.method.method-no-script, main.method.method-one-location, main.method.method-ending-weak]
+source_kind: "experience"
+test_context: "This page uses an original fictional teaching setup. Characters, goal sentences, props, obstacles, actions and three-shot outcomes are teaching assumptions, with no real project, audience feedback or performance statistics."
+known_failures: "A goal sentence and three-shot test establish that a basic cause can be filmed, not that the character arc or short film is compelling. Editing and sound may also change the test's meaning."
 ---
-<p>Do not write a script yet. Fill one page with three lines: who, what they want, what blocks them. If any line is an abstract noun (“growth,” “warmth,” “connection”), replace it with a filmable action.</p>
 <!-- DIAGRAM_START -->
-<h2>Diagram</h2>
-<figure>
-  <img src="/images/diagrams/en/method-first-idea.svg" alt="Structure diagram for You Only Have a Vague Idea.">
-  <figcaption>Watch “Write three sentences, twenty words or fewer, each” and “Pick the one you can finish in one”; judge whether the symptom can be restated as one observable sentence.</figcaption>
+## Diagram
+
+<figure class="article-diagram" data-media-id="method-first-idea-core">
+  <img src="/images/diagrams/en/method-first-idea.svg" width="1280" height="720" alt="First-idea filter map: a vague notion passes concrete-object, visible-obstacle and state-change filters to become one goal sentence, then enters an establish, block and change three-shot test.">
+  <figcaption>Follow the arrows from the vague notion to one goal sentence: each filter removes abstractions and keeps an object, obstacle and action the camera can record. The three shots below must change the same object. Rewrite the sentence rather than adding more concepts. Original TVCN teaching diagram, not an audience test.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-<section><h2 id="section-1">Turn a vague idea into a 30-second test</h2>
 
-<ol><li>Find three references: one for the person's state, one for the space, one for the light. Do not collect films in the same genre; collect the sources of the feeling.</li><li>Record a 30-second spoken pitch on your phone, unedited. Play it for three uninvolved people and ask what they remember. If they remember different things, the idea is not focused.</li><li>Turn the most-questioned sentence into the first scene. If you cannot write an action, keep asking “what is he doing?”</li></ol>
-<p>Acceptance: within 30 seconds a listener can repeat “who wants what, and what blocks them.” Only then move to a storyboard; do not discuss gear or style first.</p></section><section><h2 id="section-2">On set</h2><p>Write three sentences: who wants what, what blocks them, what they lose. If they join into one logline, start the script.</p></section><section><h2 id="section-3">Do this</h2><p>Write one sentence you can actually shoot: who wants what, what blocks them, and what they lose if they fail. Then compress it into three shots: a person, an action, a result.</p><ol><li>Write three sentences, twenty words or fewer, each with a verb and a concrete object.</li><li>Pick the one you can finish in one room or one street; cut what needs a built set.</li><li>Shoot three tests: a wide for context, a medium for action, a close-up for the result. If they cut together, write scene two.</li></ol></section><section><h2 id="section-4">Avoid</h2><p>Do not start with backstory and world-building; a setting you cannot shoot is not a story.</p></section><section><h2>Boundary</h2><p>This page only covers “You Only Have a Vague Idea”; it does not replace The Image Looks Flat, The Lines Sound Read, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section><section><h2>Alternative</h2><p>If “One sentence names who wants what and what blocks them” is not the main problem, start with “The three test shots cut together without voice-over”; only upgrade after both hold.</p></section><section><h2>60-second test</h2><p>Run one 60-second test against check 1: One sentence names who wants what and what blocks them. If check 2 (The three test shots cut together without voice-over) does not change, do not add gear or budget.</p></section>
-<h2>Check</h2><ul><li>One sentence names who wants what and what blocks them.</li><li>The three test shots cut together without voice-over.</li><li>Unshootable settings are gone; what remains fits one location.</li></ul>
+## Start with the answer
+
+A vague notion does not need to become an outline first. Write one sentence answering “who must make which visible change to what object, by when?” Then add one obstacle that actually stops that outcome and the character’s first action around it. All three parts must survive a filming test. Words such as growth, warmth, connection or fate need to become events a camera can see or a microphone can hear.
+
+The example turns “she wants to hold on to summer” into “Before the rains, Xu Tang must dry Grandmother’s blue cloth; low rain clouds block the drying, so she moves the cloth table to the window.” Goal, obstacle and action fit one location. Do not list twenty ideas to find the answer; reduce this one until three shots can explain it.
+
+## When to use it
+
+| Input or condition | Where to confirm it | Common mistake or limit |
+|---|---|---|
+| You have a mood or image but no event | Spoken retelling and raw keywords | Counting keywords as ideas |
+| You can name one person and situation | Identity, place and time in the raw sentence | Leaving “we” or “people” unspecified |
+| The goal is a visible object or state change | Prop, body position, environment or sound | Writing only “grow” or “feel healed” |
+| The obstacle really blocks the goal | Action chain and available location | Giving the obstacle only a line of narration |
+| The first action can be tested immediately | Two-minute test list | Building backstory and a world first |
+| A few shots can show start and result | Three-shot sketch and target-device playback | Using three shots as three attractive angles |
+| You accept deleting unfilmable material | Revision marks and spoken retelling | Expanding the project to keep every inspiration |
+
+Use this when turning a written notion into images for the first time, with one performer or self-shooting in one location. You need paper, a recording device and someone who can follow instructions. It does not replace character research, genre script development, ensemble work or permitted effects production.
+
+## How to do it
+
+1. **Write the notion unchanged.** Give yourself two minutes and do not polish it. Circle abstractions such as feeling, atmosphere or relationship; they are replacement targets, not requests for more lore.
+2. **Name the person and moment.** Replace “she” with a name or clear identity and “later” with today, before sunset or before the next bell. Pressure helps, but a countdown is not mandatory.
+3. **Choose one object.** Pick the most visible thing: a chair, cup, door or sound. Ideally the same prop can appear in all three shots.
+4. **Write the visible goal.** Use “who must make what change to which object by when?” Another person should be able to repeat it without your extra explanation.
+5. **Add one hard obstacle.** It must really prevent the outcome on location: a taped door, wind taking the paper or someone withholding a key. Do not write “fate blocks them”; state what happens.
+6. **Write the first bypass action.** Follow the verb with an object and path, such as “push the table to the window,” not “strive.” It should start within seconds and leave a result.
+7. **Shoot three shots.** Establish the person, object and distance to the goal; show the obstacle or first failure; show the new state after the action. Add no fourth concept.
+8. **Revise and verify.** Watch muted to test visual causality, then listen without picture to identify the key event. Delete or turn any unclear explanation into an action, then update the goal sentence.
+
+Reducing information before adding shots works because vagueness usually reflects missing cause, not missing coverage. The two-minute test asks only whether the sentence can be seen, not whether it is already a good script.
+
+## Worked example
+
+This is a **fictional worked example, not a completed real short**. Xu Tang is an original character. An old kitchen, blue cloth, small table and operable window form a low-cost teaching setup.
+
+| Step | Calculation or action | Result |
+|---|---|---|
+| 1. Keep the raw notion | “She wants to hold on to summer.” | A person is implied, but “feeling” is not filmable |
+| 2. Replace the object | Substitute Grandmother’s blue cloth and name the person Xu Tang | The cloth becomes the shared object |
+| 3. Add goal and moment | “Xu Tang must dry the blue cloth before the rains.” | Goal: wet to dry; deadline: before rain |
+| 4. Add a real obstacle | Rain clouds lower outside; with no indoor airflow, cloth dripped on a chair | The obstacle prevents drying rather than decorating the mood |
+| 5. Add the bypass action | She wipes the sill, pushes the cloth table to the window and opens a narrow gap | Action changes airflow and drying position |
+| 6. Shoot three shots | Establish wet cloth and Xu Tang; show chair dripping and nearby rain; show cloth by the window no longer dripping | Three comparable states of one object |
+| 7. Reduce to one sentence | “Before the rains, Xu Tang must dry Grandmother’s blue cloth; low clouds block the drying, so she pushes the table to the window.” | One goal, one obstacle and one action are filmable |
+
+“No longer dripping” proves a state change, not dryness, and it does not prove the audience will be moved. If the window cannot open safely, change the obstacle to still indoor air and the action to fanning the cloth away from the chair. If the shots need explanation, keep deleting words instead of adding voice-over.
+
+## Decision table
+
+| Situation | First action | Alternative | How to verify |
+|---|---|---|---|
+| The sentence contains only emotion words | Replace them with a visible object | Substitute a recognisable sound event | With captions hidden, identify the object or event |
+| The person wants two opposite outcomes | Keep the most filmable current goal | Move the second to a later scene | One active verb and one object remain |
+| The obstacle does not affect the goal | Replace it with a person, space or prop condition | Shrink the goal so the obstacle matters | Failure to act makes the goal unreachable |
+| The action is abstract | Write verb + object + path | Reduce it to one reach, push, opening or cover | A performer can execute it and leave evidence |
+| Three shots resemble a lighting demo | Return to one object’s state comparison | Connect them with one continuous sound | Side-by-side states show a difference |
+| Explanation is needed to understand it | Delete the earliest background material | Film the action rather than adding narration | An uninvolved viewer can retell the goal |
+
+## Failures and fixes
+
+| Symptom | Actual cause | Fix |
+|---|---|---|
+| More ideas, still no shooting decision | Quantity is avoiding selection | Circle the earliest sentence; replace only object, obstacle and action |
+| The goal sounds complete but cannot be filmed | It describes inner reward rather than external state | Turn courage into a push, handover or departure |
+| The obstacle is dramatic but irrelevant | It has no causal link to the goal | Draw goal, block and bypass before writing dialogue |
+| Effort is visible but nothing changes | The verb lacks an object or path | Specify what hand, foot or tool touches and what remains |
+| The test is filmable but confusing | Every shot restarts the setup | Establish the object once; later shots change only its state |
+| The test looks good but the task is unclear | Camera and performance obscure cause | Keep the plainest version and remove unrelated decoration |
+
+## Acceptance checklist
+
+- [ ] The goal sentence contains one person, one concrete object and one visible change.
+- [ ] The goal has a moment or situation that defines completion.
+- [ ] The obstacle actually prevents the goal rather than naming an abstract mood.
+- [ ] The first action names a verb, object and path that can be performed.
+- [ ] Three shots establish the goal, obstruction and changed state.
+- [ ] All three use the same object and permit before-and-after comparison.
+- [ ] Muted playback explains basic cause; audio-only playback identifies the key event.
+- [ ] Unfilmable setup is deleted, with no voice-over filling gaps in the sentence.
+
+## Reusable output
+
+Download the [one-goal three-shot record (Markdown)](../../../assets/templates/method-first-idea-record.en.md). Write the raw sentence, then enter person, moment, object, goal, obstacle, action and three states. Keep old and new wording to see whether each revision truly becomes more concrete.
+
+## Limits
+
+- The sentence, two-minute limit and three-shot structure are focusing tools, not the only screenplay format; features still need arc, scene structure and genre constraints.
+- Passing the test establishes minimal filmable cause, not narrative completeness, natural performance or audience appeal.
+- The character, cloth, clouds and drip states are fictional teaching assumptions, with no weather, drying-speed or audience-effect measurement.
+- Final acceptance uses target-device playback and project intent. Professional performance, complex effects or permissions require their own production processes.
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 3 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for “You Only Have a Vague Idea”, not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+This is an original fictional method example, with no real project, audience test, external research or source ID. The original project-count and three-listener claims are not evidence for this revision; people, values and outcomes are teaching assumptions. The method focuses a notion into filmable cause and does not replace full script development.
 <!-- SOURCES_END -->
-

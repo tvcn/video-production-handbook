@@ -14,8 +14,8 @@ canonical_site: tools
 canonical_path: /en/article/deep-ai-toolchain/
 status: published
 diagram: /images/diagrams/en/deep-ai-toolchain.svg
-diagram_alt: 'Diagram: AI toolchain: generation, voice, render.'
-diagram_caption: 'Read "AI Video Tool: Controllability First" and "AI Audio Tool: Rights and Quality": write the condition first, then check whether the failure can be recorded.'
+diagram_alt: 'Decision map for AI toolchain: generation, voice, render: conditions, three gates, same-condition comparison and acceptance.'
+diagram_caption: 'Read from AI Video Tool: Controllability First on the left: set the input with The same prompt keeps the character consistent across three shots, act with Camera motion and duration respond to specific controls, and accept with Failure cases are saved and the boundary is known. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.'
 difficulty: intermediate
 stage: deep-guide
 depth: deep
@@ -23,33 +23,107 @@ deep_minutes: 9
 format: deep-guide
 authors:
 - TVCN Editorial
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
 related: [tools.deep.deep-backup-321, tools.deep.deep-camera-lens-kit, shoot.camera.axis-line]
 sources:
 - S19
 - S20
 source_kind: sourced
 ---
-<p>AI tools are not one-click films; generation, voice, render and human review need a traceable chain. One page of &amp;quot;AI Video Tool: Controllability First&amp;quot; solves one local problem; joining &amp;quot;AI Video Tool: Controllability First&amp;quot;, &amp;quot;AI Audio Tool: Rights and Quality&amp;quot; and &amp;quot;Cloud Render: Cost and Transfer&amp;quot; exposes the real failure: conditions are missing, too many variables move, and the result cannot be reproduced.</p>
+<p>AI tools are not one-click films; generation, voice, render and human review need a traceable chain. This page joins AI Video Tool: Controllability First, AI Audio Tool: Rights and Quality and Cloud Render: Cost and Transfer into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
-<h2>图解</h2>
-<figure>
-  <img src="/images/diagrams/en/deep-ai-toolchain.svg" alt="Diagram: AI toolchain: generation, voice, render.">
-  <figcaption>Read &quot;AI Video Tool: Controllability First&quot; and &quot;AI Audio Tool: Rights and Quality&quot;: write the condition first, then check whether the failure can be recorded.</figcaption>
+## Diagram
+
+<figure class="article-diagram" data-media-id="deep-ai-toolchain-core">
+  <img src="/images/diagrams/en/deep-ai-toolchain.svg" width="1280" height="720" alt="Decision map for AI toolchain: generation, voice, render: conditions, three gates, same-condition comparison and acceptance.">
+  <figcaption>Read from AI Video Tool: Controllability First on the left: set the input with The same prompt keeps the character consistent across three shots, act with Camera motion and duration respond to specific controls, and accept with Failure cases are saved and the boundary is known. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
+## Start with the answer
 
+Task: in one working session, join AI Video Tool: Controllability First, AI Audio Tool: Rights and Quality and Cloud Render: Cost and Transfer into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
 
-<section><h2 id="section-1">Problem</h2><p>The problem is not a lack of methods; each step works alone, but together they fail because the condition was not written, too many variables moved and the result cannot be reproduced.</p><p>The order is condition, judgement, one variable and evidence. A step is complete only when the next person can repeat it.</p></section>
-<section><h2 id="section-2">Judgement</h2><ul><li>First gate in &quot;AI Video Tool: Controllability First&quot;: The same prompt keeps the character consistent across three shots.</li><li>Second gate in &quot;AI Audio Tool: Rights and Quality&quot;: Camera motion and duration respond to specific controls.</li><li>Third gate in &quot;Cloud Render: Cost and Transfer&quot;: Failure cases are saved and the boundary is known.</li></ul><p>If one gate fails, return to its single page; do not hide an unsolved point inside a longer chain.</p></section>
-<section><h2 id="section-3">Method</h2><ol><li>Write the condition first: turn &quot;Use one prompt to test character consistency, camera control, and duration.&quot; from &quot;AI Video Tool: Controllability First&quot; into three rows: material, environment, acceptance.</li><li>Run one minimal action: follow &quot;AI Video Tool: Controllability First&quot; for 30 seconds and do not add the second page yet.</li><li>Attach the second page: Pay only after all three pass..</li><li>Use the third page as a control: Save the failure cases too..</li><li>Change one variable at a time; write the other conditions down instead of remembering them.</li><li>Film the failure too: put failure and success side by side to see which step cannot be skipped.</li><li>Ask the next person to reproduce from the record; if they cannot, the record is not finished.</li></ol></section>
-<section><h2 id="section-4">Field test</h2><p>A reproducible test, not a client case: take 30 seconds of material, make version A using &quot;The same prompt keeps the character consistent across three shots…&quot; from &quot;AI Video Tool: Controllability First&quot;, then version B using &quot;Camera motion and duration respond to specific controls.&quot; from &quot;AI Audio Tool: Rights and Quality&quot;; only one variable may differ. Put them side by side and record what breaks first in &quot;Cloud Render: Cost and Transfer&quot;: condition, action or acceptance. If it works on the first try, add one real constraint and run it again.</p></section>
-<section><h2 id="section-5">Failure table</h2><div class="table-scroll"><table class="data-table"><thead><tr><th>Symptom</th><th>Cause</th><th>Replacement action</th></tr></thead><tbody><tr><td>Do not be fooled by demo reels; they show success, not character …</td><td>Condition was not written</td><td>Return to page one and rewrite the three rows</td></tr><tr><td>Do not judge timbre alone; a personal-use license still blocks co…</td><td>Condition was not written</td><td>Return to page one and rewrite the three rows</td></tr><tr><td>Do not look at price per frame alone; uploading 10 GB can take lo…</td><td>Condition was not written</td><td>Return to page one and rewrite the three rows</td></tr></tbody></table></div></section>
-<section><h2 id="section-6">Acceptance</h2><ul><li>The same prompt keeps the character consistent across three shots.</li><li>Camera motion and duration respond to specific controls.</li><li>Failure cases are saved and the boundary is known.</li><li>Sibilance, pauses, and tails are assessed on a thirty-second line.</li><li>Commercial license and clone scope have written terms.</li><li>Output clears the current project without extra licensing.</li><li>A 10 GB upload is timed.</li><li>Local and cloud costs are compared over 100 frames.</li><li>Upload time is compared with render time and a conclusion is stated.</li><li>The condition from AI Video Tool: Controllability First fits on one line and can be repeated by someone else.</li></ul></section>
-<section><h2 id="section-7">Alternatives</h2><ul><li>For a single-point problem in "AI Video Tool: Controllability First", go back to <a href="https://tools.tvcn.org/en/article/ai-video-tool/">AI Video Tool: Controllability First</a>; do not use the whole chain.</li><li>To compare two actions, read <a href="https://tools.tvcn.org/en/article/ai-audio-tool/">AI Audio Tool: Rights and Quality</a> and leave the third page alone.</li><li>For acceptance only, use <a href="https://tools.tvcn.org/en/article/cloud-render/">Cloud Render: Cost and Transfer</a> as a self-test sheet.</li></ul></section>
+Conclusion: set the input with The same prompt keeps the character consistent across three shots, run one minimal action with Camera motion and duration respond to specific controls, and judge hand-off with Failure cases are saved and the boundary is known. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Input for AI Video Tool: Controllability First | Single page, material list and on-site record | Do not be fooled by demo reels; they show success, not character … |
+| Intermediate result of AI Audio Tool: Rights and Quality | Single page, sample or project file | Do not judge timbre alone; a personal-use license still blocks co… |
+| Hand-off gate of Cloud Render: Cost and Transfer | Single page and a third review | Do not look at price per frame alone; uploading 10 GB can take lo… |
+| Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
+| Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
+
+This page is for creators who know the three single pages and need to join them inside a fixed time. It is not a substitute for formal training and does not present one tool workflow as the only answer.
+
+## How to do it
+
+1. Write material, environment and acceptance in three rows; copy The same prompt keeps the character consistent across three shots into the first row.
+2. Run only AI Video Tool: Controllability First for 20 minutes. Do not add the method from AI Audio Tool: Rights and Quality.
+3. Attach AI Audio Tool: Rights and Quality: treat Camera motion and duration respond to specific controls as a mid-point gate and stop there if it fails.
+4. Use Cloud Render: Cost and Transfer as a control and judge the visible change with Failure cases are saved and the boundary is known.
+5. Change one variable per round; archive the failed and successful versions together.
+6. Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.
+
+This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.
+
+## Worked example
+
+Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.
+
+| Step | Operation | Result and check |
+|---|---|---|
+| 1 | Write the condition sheet with The same prompt keeps the character consistent across three shots and lock material and equipment | Three rows complete; another person can restate the input |
+| 2 | Make version A using only AI Video Tool: Controllability First | Continue only when The same prompt keeps the character consistent across three shots holds |
+| 3 | Make version B by adding AI Audio Tool: Rights and Quality and checking Camera motion and duration respond to specific controls | The two versions differ in one variable |
+| 4 | Review with Cloud Render: Cost and Transfer against Failure cases are saved and the boundary is known | Keep the change if a difference is observable; otherwise revert |
+
+Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Do not be fooled by demo reels; they show success, not character … | Rewrite row one of the condition sheet as a tickable version of The same prompt keeps the character consistent across three shots | Return to the single page AI Video Tool: Controllability First | A third person can restate the input |
+| Do not judge timbre alone; a personal-use license still blocks co… | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
+| Do not look at price per frame alone; uploading 10 GB can take lo… | Rewrite Failure cases are saved and the boundary is known as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
+| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+
+## Failure and fix
+
+| Symptom | Real cause | Fix |
+|---|---|---|
+| Do not be fooled by demo reels; they show success, not character … | Input conditions were never written in a checkable form | Rewrite row one with The same prompt keeps the character consistent across three shots |
+| Do not judge timbre alone; a personal-use license still blocks co… | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
+| Do not look at price per frame alone; uploading 10 GB can take lo… | The acceptance line states a conclusion, not an observable signal | Rewrite Failure cases are saved and the boundary is known as a concrete action or state |
+| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+
+## Acceptance checklist
+
+- [ ] The same prompt keeps the character consistent across three shots
+- [ ] Camera motion and duration respond to specific controls
+- [ ] Failure cases are saved and the boundary is known
+- [ ] Sibilance, pauses, and tails are assessed on a thirty-second line
+- [ ] Commercial license and clone scope have written terms
+- [ ] Output clears the current project without extra licensing
+- [ ] All three gates (The same prompt keeps the character consistent across three shots; Camera motion and duration respond to specific controls; Failure cases are saved and the boundary is known) were checked and ticked in the record.
+- [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
+
+## Reusable output
+
+<a href="../../../assets/templates/deep-ai-toolchain-record.en.md" download>Download the AI toolchain: generation, voice, render record template (Markdown)</a>
+
+The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.
+
+## Boundaries
+
+- This is a TVCN composite exercise with no named client, measurement sample or success rate. Every result is a judgement criterion, not measured data.
+- Sources support terminology and general rules only; they do not verify the condition mix, time values or acceptance gates on this page.
+- Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
 
 <!-- SOURCES_START -->
 ## References and further reading
@@ -57,4 +131,3 @@ source_kind: sourced
 - [S19] [Generative Adversarial Nets (2014)](https://arxiv.org/abs/1406.2661) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Problem” section against the original GAN paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 - [S20] [Denoising Diffusion Probabilistic Models (2020)](https://arxiv.org/abs/2006.11239) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Judgement” section against the original DDPM paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
-

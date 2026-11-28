@@ -5,8 +5,8 @@ type: case
 lang: en
 translation_key: main.case.case-interview-composite
 translation_status: source
-title: 'Interview case: forty-five minutes, one person'
-summary: 'A composite review of a 45-minute interview: two people, three lights, one backup, make the subject comfortable first.'
+title: 'Interview case: question chain, privacy and two cameras'
+summary: "Break a 45-minute interview into seven question blocks: confirm edit permission first, record continuously on two cameras, then cut eight minutes through privacy and evidence gates."
 slug: case-interview-composite
 aliases:
 - case-interview-composite
@@ -14,45 +14,142 @@ canonical_site: main
 canonical_path: /en/article/case-interview-composite/
 status: published
 diagram: /images/diagrams/en/case-interview-composite.svg
-diagram_alt: 'Diagram: Interview case: forty-five minutes, one person.'
-diagram_caption: 'Read "Many studio windows and high daytime contrast." and "A large soft source from the window side, not kill…": does the limit become an action?'
+diagram_alt: "Interview decision diagram: seven question blocks run from current work to reflection with a privacy and fact gate; camera A holds a medium shot, B a closer view, and permission precedes editing."
+diagram_caption: "Read the privacy gate in the question chain first, then the two-camera and backup-sound lanes; confirm usage before rolling and limit rough-cut notes to facts and privacy after it."
 difficulty: intermediate
 stage: field-note
 format: case-study
 authors:
 - TVCN Editorial
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
 related: [main.case.case-music-performance-composite, main.case.case-music-video, context.history.16mm]
 sources: []
 source_kind: experience
+test_context: "This anonymised composite teaching review merges and rewrites multiple similar interview projects; question durations, equipment, budget and edit outcomes are teaching assumptions, with no real client data, interviewee quotations or effectiveness statistics."
+known_failures: "Consent scope, third-party privacy, withdrawal requests and platform rules vary by region and project; this page offers no legal guarantee, and a permission record does not replace local professional advice."
 ---
-<p>Anonymised composite review: A 45-minute interview with an independent designer in his studio; two crew, one main camera and one side camera. This is not one client&amp;#x27;s real project; it compresses constraints, decisions and failures that recur across field work into one reusable case.</p>
-<p class="media-disclosure" data-case-media-note="1">Case note: an anonymised composite; there are no location photographs. The diagram is structural, not one client record.</p>
-<figure class="article-media case-path"><table><caption>Review path: four gates</caption><thead><tr><th>Stage</th><th>Question to answer</th><th>Failure signal</th></tr></thead><tbody><tr><td>Task</td><td>Can one selling point be proved on screen?</td><td>The point needs voice-over</td></tr><tr><td>Rehearsal</td><td>Can the product action be done right first time?</td><td>The actor waits for a cue</td></tr><tr><td>Shoot</td><td>Does each of six shots answer one question?</td><td>Shots repeat the same information</td></tr><tr><td>Review</td><td>Which step is irreversible?</td><td>Everything is fixed in post</td></tr></tbody></table><figcaption><span>Structural diagram, not a location still; use it to check the review order.</span><span class="mono">TVCN diagram</span></figcaption></figure>
+<p class="media-disclosure"><strong>Anonymised composite teaching review:</strong> this page merges and rewrites multiple similar projects. People, places, clients and amounts do not correspond to one real project; there are no real client data or effectiveness statistics. All answer themes, timecodes and edit allocations are teaching designs.</p>
+
 <!-- DIAGRAM_START -->
-<h2>图解</h2>
-<figure>
-  <img src="/images/diagrams/en/case-interview-composite.svg" alt="Diagram: Interview case: forty-five minutes, one person.">
-  <figcaption>Read &quot;Many studio windows and high daytime contrast.&quot; and &quot;A large soft source from the window side, not kill…&quot;: does the limit become an action?</figcaption>
+## Diagram
+
+<figure class="article-diagram" data-media-id="case-interview-composite-core">
+  <img src="/images/diagrams/en/case-interview-composite.svg" width="1280" height="720" alt="Interview decision diagram: seven question blocks run from current work to reflection with a privacy and fact gate; camera A holds a medium shot, B a closer view, and permission precedes editing.">
+  <figcaption>Read the privacy gate in the question chain first, then the two-camera and backup-sound lanes; confirm usage before rolling and limit rough-cut notes to facts and privacy after it. Original TVCN teaching diagram, not a location photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
+## Task and deliverables
 
+Teaching setup: a two-person team consists of a producer/interviewer and a camera operator/sound recordist. Equipment is two locked cameras, three controllable lights, a lavalier, separate recorder and camera B backup sound. The budget is ¥8,000. Rig and test 90 minutes early, record for 45 minutes, then spend 10 minutes on hands, workbench and plates; verify two copies the same day.
 
-<section><h2 id="section-1">Task and limits</h2><p>A composite review of a 45-minute interview: two people, three lights, one backup, make the subject comfortable first.</p><ul><li>Many studio windows and high daytime contrast.</li><li>The subject will not repeat answers; no stop and restart.</li><li>One 45-minute window; gear cannot fail.</li></ul></section>
-<section><h2 id="section-2">Schedule</h2><p>Rig and test 90 minutes early; 45 minutes uninterrupted; the last 10 minutes for hands, desk and plates; two backups the same day.</p><p>The schedule does not fill every hour; it puts the irreversible action where energy and light are most reliable, and leaves pickups only for hooks and continuity.</p></section>
-<section><h2 id="section-3">Budget</h2><p>Total ¥8,000: labour 3,000, gear 3,000, location 1,000, post 1,000.</p><p>Protect three things first: the unrepeatable location, sound backup and post retries; gear upgrades come after.</p></section>
-<section><h2 id="section-4">Three decisions</h2><p>A large soft source from the window side, not killing the window; keep the studio clutter so the person has a place.</p><p>Main camera 35mm medium, side camera 50mm close; no lens changes to avoid interrupting.</p><p>Questions follow what are you doing now, why this way, which failure; not a CV order.</p></section>
-<section><h2 id="section-5">Three failures</h2><p>The first version killed the window to white and looked like a studio; the second kept the window and only filled the face.</p><p>The side camera started at 85mm, too tight, and the subject tightened; 50mm fixed it.</p><p>Air-conditioning entered the track and over-denoising thinned the voice; room tone stayed and only low end was controlled.</p></section>
-<figure class="article-media case-failures" data-case-failure-table="1"><table><caption>Three failures and fixes</caption><thead><tr><th>What went wrong</th><th>Fix used</th></tr></thead><tbody><tr><td>The first version killed the window to white and looked like a studio</td><td>the second kept the window and only filled the face.</td></tr><tr><td>The side camera started at 85mm, too tight, and the subject tightened</td><td>50mm fixed it.</td></tr><tr><td>Air-conditioning entered the track and over-denoising thinned the voice</td><td>room tone stayed and only low end was controlled.</td></tr></tbody></table><figcaption><span>Structural table, not a location still; the three fixes come from the same composite review.</span><span class="mono">TVCN 图解</span></figcaption></figure>
-<section><h2 id="section-6">Result</h2><p>One 45-minute take, an eight-minute cut; no repeated answers, window and studio kept. Lesson: the technical goal of an interview is don&#x27;t interrupt, not cleanest.</p></section>
-<section><h2 id="section-7">Reuse list</h2><ul><li>Test light before the subject enters.</li><li>Medium main, close side, no lens changes.</li><li>Ask now, why, failure.</li><li>Keep room tone; do not over-denoise.</li></ul></section>
-<section><h2 id="section-8">Field breakdown</h2><p>Picture: Many studio windows and high daytime contrast. This decides where the first camera goes, not the other way round. A large soft source from the window side, not killing the window; keep the studio clutter so the person has a place.</p><p>Sound: Main camera 35mm medium, side camera 50mm close; no lens changes to avoid interrupting. Record one clean pass on location and cut picture to it; do not cover the problem with music later.</p><p>Delivery: One 45-minute take, an eight-minute cut; no repeated answers, window and studio kept. Lesson: the technical goal of an interview is don't interrupt, not cleanest. Check naming, duration and platform specs before handoff, or the content is right and the format still comes back.</p></section><section><h2 id="section-9">Rejected option</h2><p>The faster-looking option was to hand The subject will not repeat answers; no stop and restart. to the usual pipeline, shoot pretty images first and add story later. It was rejected for a concrete reason: The side camera started at 85mm, too tight, and the subject tightened; 50mm fixed it. The saving was not time; it was the condition that makes the work repeatable.</p></section><section><h2 id="section-10">If we did it again</h2><p>Next time we would start with "Test light before the subject enters." and put "The first version killed the window to white and looked like a studio; the second kept the window and only filled the face." into the pre-shoot checklist; the budget would add a review hour before it adds gear. A case becomes a method only when the failure condition moves upstream.</p></section>
+Deliver one eight-minute interview film, the complete 45-minute recording, confirmed transcript, privacy-removal log, permission and withdrawal record, rough-cut response log and final QC. The goal is not to ask the most questions but to obtain a specific object, choice, failure or method from each answer block that can safely enter the edit.
+
+## Constraint table
+
+| Input or condition | Where to confirm it | Common mistake or limit |
+|---|---|---|
+| Platforms, term, territory and paid promotion | Itemised permission page confirmed by both parties | Saying only “for promotion” without scope |
+| Whether name, face, voice and workplace are public | Separate permission items checked on site | Assuming participation makes everything public |
+| Third-party names, client material and screen content | Subject markers, frame scan and privacy log | Treating a contract or chat screen as set dressing |
+| Pause, off-record and withdrawal process | Pre-roll explanation and on-site agreement | Letting the editor interpret an ambiguous withdrawal |
+| One 45-minute window without repeated answers | Schedule, question cards and timer | Restarting answers for lens changes |
+| Continuous two-camera and primary/backup sound | Batteries, cards, timecode and signal-path tests | Refining the main camera while the side camera drops |
+| Rough-cut changes limited to facts and privacy | Written edit-permission terms | Turning fact-checking into unlimited creative revisions |
+
+## Pre-production decisions
+
+1. **Decide whether editing is permitted before deciding how to shoot**: state purpose, platforms, term, territory, paid promotion, name/face/voice, workplace and third-party information on the permission page. Do not roll while any required item is unresolved.
+2. **Make the question chain pursue concrete evidence**: move through what you do now, how, why this choice, which failure, what changed and what you think now. Ask for an object, action or time point before asking for biography.
+3. **Put a privacy gate between answer and footage**: the subject may say pause, off-record, background only or not public. Log the timecode, scan desk and screens, and never retain sensitive third-party information merely because it looks good.
+4. **Use both cameras for continuity**: A holds a 35 mm medium shot and B a closer 50 mm frame, both locked and rolling. The interviewer monitors sound rather than interrupting answers to change lenses.
+5. **Create one primary and one backup sound path**: the lav feeds a separate recorder and camera B records backup sound. Keep sync within one frame at 25 fps, or 0.04 seconds, and retain 30 seconds of room tone.
+6. **Bound rough-cut permission**: allow two working days for the subject to check facts, privacy and explicitly agreed content. Creative approval does not transfer automatically unless contracted; confirm the final version before release.
+
+## How to do it: the eight-step interview chain
+
+1. **Write the question chain and evidence targets**: give each of seven blocks one main question, one follow-up and a concrete object to request; estimate minutes rather than expanding the résumé on the fly.
+2. **Complete permission item by item**: confirm use, public identity, sensitive topics, pause and withdrawal, and the rough-cut response window. Both parties retain a copy and its version enters the shot log.
+3. **Rig light, composition and noise control**: preserve window light and fill only the face with a large soft source. Remove names, screens and files from the background, switch off controllable noise and record room tone.
+4. **Test both cameras and sound**: align A/B timecode, check cards and batteries for 45 minutes, and disconnect the primary recorder to test camera B backup. Use the real seated posture to check whether hands leave frame.
+5. **Explain and time the recording**: repeat pause words and off-record markers and confirm ongoing consent. Follow the chain for 45 minutes and log every break, exit or pause by timecode.
+6. **Follow up without interrupting**: ask for an example, who decided and which step cost most. Mark privacy information immediately and pause when necessary rather than pretending it can always be removed later.
+7. **Close, capture plates and verify**: after the closing answer, film hands, workbench and plates. Copy twice and verify; do not clear source cards, and archive permission and removal records with the project.
+8. **Transcribe, apply the privacy gate, cut and respond**: mark transcript timecodes and sensitive items, remove unauthorised content before cutting eight minutes, and log factual, privacy and agreed changes. Re-run QC after revisions.
+
+The order puts permission before capture and privacy before rhythm. If purpose remains unresolved in step 2, postpone. If the subject withdraws an answer in step 5, stop or skip it and update the record rather than guessing during the rough cut.
+
+## Complete question table: 45 minutes to eight
+
+All conditions are teaching assumptions: 25 fps, 100 Mb/s on each of A/B and 2,700 seconds of formal recording; the subject is a fictional independent designer in a studio with controllable window light and three lamps.
+
+| Question block | Time / main question and evidence target | Privacy or fact gate | Eight-minute allocation |
+|---|---|---|---:|
+| Q1 Current work | 0—5 minutes: which specific object are you making now? Request a name or describable feature | May the work name and client relationship be public? | 20 seconds |
+| Q2 Process | 5—12 minutes: which steps run from sketch to object? Request one failed step | Drawings, screens and unpublished process | 60 seconds |
+| Q3 Key choice | 12—20 minutes: why this material or structure? Request a comparable alternative | Costs, quotes and third-party names | 100 seconds |
+| Q4 Failure and cost | 20—28 minutes: which rework was worst? Request a time point and consequence | Non-public responsible parties and contract details; may serve as the opening hook | 100 seconds, including a 20-second hook |
+| Q5 Method and change | 28—35 minutes: which working method changed? Request a repeatable action | Does the method expose unauthorised third-party material? | 90 seconds |
+| Q6 Reflection | 35—42 minutes: which old habit would you reject now? Request a specific judgement | Self-assessment and future plans require subject confirmation | 70 seconds |
+| Q7 Close | 42—45 minutes: what needs correcting or marking non-public? | Final withdrawal, correction and additions | 40 seconds |
+| Total | 45 minutes of complete recording | Every sensitive item has a timecode and status | 480 seconds = eight minutes |
+
+Capacity: 2 cameras × 100 Mb/s × 2,700 seconds ÷ 8 = 67.5 GB of picture; two-channel 48 kHz / 24-bit sound is about 0.78 GB; with 20% headroom this is about 81.94 GB per copy on 256 GB media. Budget: two crew ¥3,200; equipment ¥1,600; location ¥600; transcription ¥400; post ¥1,400; reserve ¥800; total ¥8,000. The final cut uses only authorised answers that pass the privacy gate. If Q4 cannot be public, choose a new hook from Q3 or Q5 rather than inventing a more dramatic statement.
+
+## Decision table
+
+| Situation | First action | Alternative | How to verify |
+|---|---|---|---|
+| Permission purpose is still undefined | Pause recording and define platforms, term and paid promotion | Record an internal test with restricted access | Both parties hold the same permission version |
+| The subject names sensitive third-party information | Mark the timecode and pause to confirm removal scope | Remove the whole answer and keep the removal record | Transcript, privacy log and final film exclude it |
+| Camera B fills its card while A continues | Keep A rolling and change B's card between answers | Lose some B coverage rather than restart A | Main record stays continuous; B gaps are logged |
+| Air conditioning enters the primary track | Mark timecode and compare camera B backup | Use same-scene room tone for noise control | The voice does not thin after two-track comparison |
+| The subject withdraws an answer mid-interview | Stop or skip it and update the withdrawal log | If already filmed, isolate the material and notify the editor | The answer is absent from the film and every derivative |
+| A client file appears in the background | Pause to clear it or change position | Blur it and inspect every frame, reflection and screen | The film and safety version pass a frame scan |
+| Feedback demands a rewritten conclusion | Separate factual correction, privacy removal and creative opinion | Execute contracted items only and log new requests for discussion | Each response has a status, owner and version |
+
+## Failures and fixes
+
+| Symptom | Actual cause | Fix |
+|---|---|---|
+| Release cannot be decided after the shoot | Permission said only “promotion”, leaving purpose and identity unclear | Stop release, complete permission or remove unconfirmed content and repeat QC |
+| Answers are vivid but no structure emerges | Questions followed biography instead of objects and causality | Mark object, step, choice, failure and change, then rebuild question cards |
+| Camera A is fine but all usable sound is lost | Primary and backup came from the same failure chain | Take independent backup sound on B and test by disconnecting the primary |
+| The subject repeats answers whenever the side camera changes | Technical operation entered the answer window | Lock both cameras, test early and monitor rather than operate during answers |
+| Heavy denoising makes the voice robotic | Noise, air conditioning and room reflections were treated as one problem | Compare original tracks, process lightly and retain room tone |
+| A background contract remains identifiable | Only the main composition was checked, not screens, reflections or transitions | Clear the set, inspect frame by frame and export a new safety version |
+| Feedback rounds continue indefinitely | Fact-checking and creative approval were not separated | Limit feedback to agreed items and two working days; discuss new scope separately |
+
+## Acceptance checklist
+
+- [ ] Permission states purpose, platforms, term, territory, paid promotion, public identity and withdrawal, with matching versions.
+- [ ] Seven question blocks total 45 minutes, and each contains a concrete object, action, choice, failure or method.
+- [ ] Pause, off-record, withdrawal and third-party sensitive items have timecodes, handling status and a reviewer.
+- [ ] A/B cover the main interview continuously, with primary and backup sound within one frame at 25 fps.
+- [ ] Original recording, transcript, privacy-removal log, permission and two-copy verification correspond.
+- [ ] Film allocations total 480 seconds, all quotations come from actual audio, and no edit invents meaning.
+- [ ] Factual and privacy responses are closed item by item; unauthorised creative changes are excluded.
+- [ ] Backgrounds, screens, reflections and captions pass a scan, and the actual eight-minute file is watched and heard in full on the target device.
+
+## Reusable output
+
+Download and duplicate the [interview question-chain, privacy and edit-permission record (Markdown)](../../../assets/templates/case-interview-composite-record.en.md). Enter permission version and withdrawal process first, then the seven question blocks. Leave one timecode per sensitive answer and classify each edit note as factual, privacy, agreed or new scope.
+
+| Timecode | Question block | Transcript summary | Risk type | Handling: remove / rewrite / retain | Confirmer and date |
+|---|---|---|---|---|---|
+| Teaching example: 00:23:14 | Q4 | An unpublished client name is mentioned | Third-party privacy | Remove and check the adjacent 10 seconds |  |
+|  |  |  |  |  |  |
+
+## Limits
+
+- The 45 minutes, seven blocks, 35/50 mm lenses, two working days, eight minutes and ¥8,000 are teaching assumptions, not industry norms, market quotes or outcome promises.
+- Permission, likeness, voice, labour, privacy and withdrawal rules vary by region and platform; this page provides a record structure, not legal advice.
+- A pre-release withdrawal stops further use in this project, but copies already saved or reposted by third parties may be impossible to remove completely.
+- Final acceptance uses actual files, permission versions, privacy logs, response records and target playback. This page has no real client data, client quotations, audience feedback or success rate.
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note: this page draws on an anonymised composite of 6 个访谈项目的合并复盘，单人或双人、45 分钟素材. Figures are ranges; people, places and clients are withheld; it does not represent one client job and no external laboratory test was run.
+This page is an anonymised composite teaching review that merges and rewrites multiple similar interview projects. People, places, clients and amounts do not correspond to one real project, and there are no real client data or effectiveness statistics. It organises question-chain, identity and privacy confirmation, continuous two-camera recording, sound backup and edit-permission experience only; it does not claim legal review, psychological research or audience experiments. There are no external sources because general background cannot substantiate the seven-block structure, two-working-day response window or specific acceptance lines. Real permission, withdrawal and release requirements must be confirmed by local professionals and the receiver.
 <!-- SOURCES_END -->
-

@@ -14,8 +14,8 @@ canonical_site: shoot
 canonical_path: /en/article/deep-set-safety/
 status: published
 diagram: /images/diagrams/en/deep-set-safety.svg
-diagram_alt: 'Diagram: Set safety: risk, permit, wrap.'
-diagram_caption: 'Read "Set Safety: Cables, Heights, Roads" and "Risk Assessment: Fill One Page Before You Roll": write the condition first, then check whether the failure can be recorded.'
+diagram_alt: 'Decision map for Set safety: risk, permit, wrap: conditions, three gates, same-condition comparison and acceptance.'
+diagram_caption: 'Read from Set Safety: Cables, Heights, Roads on the left: set the input with No cable crosses a walkway untaped and every stand is sandbagged, act with High stands have a spotter and everyone near the road wears hi-vis, and accept with Any crew member can name the nearest hospital, assembly point, and on-set contact. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.'
 difficulty: intermediate
 stage: deep-guide
 depth: deep
@@ -23,33 +23,107 @@ deep_minutes: 9
 format: deep-guide
 authors:
 - TVCN Editorial
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
 related: [shoot.deep.deep-sound-rig, shoot.sound.dual-system-sound, post.deep.deep-asset-management]
 sources:
 - S18
 - S36
 source_kind: sourced
 ---
-<p>Set safety is not a signature; risk, permit and wrap checks must reach every moving person. One page of &amp;quot;Set Safety: Cables, Heights, Roads&amp;quot; solves one local problem; joining &amp;quot;Set Safety: Cables, Heights, Roads&amp;quot;, &amp;quot;Risk Assessment: Fill One Page Before You Roll&amp;quot; and &amp;quot;Permits: Parks, Transit, Shops&amp;quot; exposes the real failure: conditions are missing, too many variables move, and the result cannot be reproduced.</p>
+<p>Set safety is not a signature; risk, permit and wrap checks must reach every moving person. This page joins Set Safety: Cables, Heights, Roads, Risk Assessment: Fill One Page Before You Roll and Permits: Parks, Transit, Shops into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
-<h2>图解</h2>
-<figure>
-  <img src="/images/diagrams/en/deep-set-safety.svg" alt="Diagram: Set safety: risk, permit, wrap.">
-  <figcaption>Read &quot;Set Safety: Cables, Heights, Roads&quot; and &quot;Risk Assessment: Fill One Page Before You Roll&quot;: write the condition first, then check whether the failure can be recorded.</figcaption>
+## Diagram
+
+<figure class="article-diagram" data-media-id="deep-set-safety-core">
+  <img src="/images/diagrams/en/deep-set-safety.svg" width="1280" height="720" alt="Decision map for Set safety: risk, permit, wrap: conditions, three gates, same-condition comparison and acceptance.">
+  <figcaption>Read from Set Safety: Cables, Heights, Roads on the left: set the input with No cable crosses a walkway untaped and every stand is sandbagged, act with High stands have a spotter and everyone near the road wears hi-vis, and accept with Any crew member can name the nearest hospital, assembly point, and on-set contact. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
+## Start with the answer
 
+Task: in one working session, join Set Safety: Cables, Heights, Roads, Risk Assessment: Fill One Page Before You Roll and Permits: Parks, Transit, Shops into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
 
-<section><h2 id="section-1">Problem</h2><p>The problem is not a lack of methods; each step works alone, but together they fail because the condition was not written, too many variables moved and the result cannot be reproduced.</p><p>The order is condition, judgement, one variable and evidence. A step is complete only when the next person can repeat it.</p></section>
-<section><h2 id="section-2">Judgement</h2><ul><li>First gate in &quot;Set Safety: Cables, Heights, Roads&quot;: No cable crosses a walkway untaped and every stand is sandbagged.</li><li>Second gate in &quot;Risk Assessment: Fill One Page Before You Roll&quot;: High stands have a spotter and everyone near the road wears hi-vis.</li><li>Third gate in &quot;Permits: Parks, Transit, Shops&quot;: Any crew member can name the nearest hospital, assembly point, and on-set contact.</li></ul><p>If one gate fails, return to its single page; do not hide an unsolved point inside a longer chain.</p></section>
-<section><h2 id="section-3">Method</h2><ol><li>Write the condition first: turn &quot;Tape cables flat across walkways and sandbag every light stand.&quot; from &quot;Set Safety: Cables, Heights, Roads&quot; into three rows: material, environment, acceptance.</li><li>Run one minimal action: follow &quot;Set Safety: Cables, Heights, Roads&quot; for 30 seconds and do not add the second page yet.</li><li>Attach the second page: Put a person on high stands and wear hi-vis near roads..</li><li>Use the third page as a control: Put the nearest hospital, assembly point, and contact in the call sheet and read….</li><li>Change one variable at a time; write the other conditions down instead of remembering them.</li><li>Film the failure too: put failure and success side by side to see which step cannot be skipped.</li><li>Ask the next person to reproduce from the record; if they cannot, the record is not finished.</li></ol></section>
-<section><h2 id="section-4">Field test</h2><p>A reproducible test, not a client case: take 30 seconds of material, make version A using &quot;No cable crosses a walkway untaped and every stand is sandbagged.&quot; from &quot;Set Safety: Cables, Heights, Roads&quot;, then version B using &quot;High stands have a spotter and everyone near the road wears hi-vi…&quot; from &quot;Risk Assessment: Fill One Page Before You Roll&quot;; only one variable may differ. Put them side by side and record what breaks first in &quot;Permits: Parks, Transit, Shops&quot;: condition, action or acceptance. If it works on the first try, add one real constraint and run it again.</p></section>
-<section><h2 id="section-5">Failure table</h2><div class="table-scroll"><table class="data-table"><thead><tr><th>Symptom</th><th>Cause</th><th>Replacement action</th></tr></thead><tbody><tr><td>Do not let one person carry a light stand; if it falls, nobody ca…</td><td>Condition was not written</td><td>Return to page one and rewrite the three rows</td></tr><tr><td>Do not fill the form and lock it in a drawer; if nobody heard it…</td><td>Condition was not written</td><td>Return to page one and rewrite the three rows</td></tr><tr><td>Do not treat “we&#x27;ll shoot quickly and leave” as permission; secur…</td><td>Condition was not written</td><td>Return to page one and rewrite the three rows</td></tr></tbody></table></div></section>
-<section><h2 id="section-6">Acceptance</h2><ul><li>No cable crosses a walkway untaped and every stand is sandbagged.</li><li>High stands have a spotter and everyone near the road wears hi-vis.</li><li>Any crew member can name the nearest hospital, assembly point, and on-set contact.</li><li>Tape every cable</li><li>Keep the walkway clear</li><li>No chairs as stands</li><li>Do not overload power strips</li><li>Someone holds the ladder</li><li>All four boxes contain specifics, not “be careful.”</li><li>Every risk has a named owner and crew can state their own item.</li></ul></section>
-<section><h2 id="section-7">Alternatives</h2><ul><li>For a single-point problem in "Set Safety: Cables, Heights, Roads", go back to <a href="https://shoot.tvcn.org/en/article/set-safety/">Set Safety: Cables, Heights, Roads</a>; do not use the whole chain.</li><li>To compare two actions, read <a href="https://shoot.tvcn.org/en/article/risk-assessment/">Risk Assessment: Fill One Page Before You Roll</a> and leave the third page alone.</li><li>For acceptance only, use <a href="https://shoot.tvcn.org/en/article/permit/">Permits: Parks, Transit, Shops</a> as a self-test sheet.</li></ul></section>
+Conclusion: set the input with No cable crosses a walkway untaped and every stand is sandbagged, run one minimal action with High stands have a spotter and everyone near the road wears hi-vis, and judge hand-off with Any crew member can name the nearest hospital, assembly point, and on-set contact. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Input for Set Safety: Cables, Heights, Roads | Single page, material list and on-site record | Do not let one person carry a light stand; if it falls, nobody ca… |
+| Intermediate result of Risk Assessment: Fill One Page Before You Roll | Single page, sample or project file | Do not fill the form and lock it in a drawer; if nobody heard it… |
+| Hand-off gate of Permits: Parks, Transit, Shops | Single page and a third review | Do not treat “we'll shoot quickly and leave” as permission; secur… |
+| Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
+| Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
+
+This page is for creators who know the three single pages and need to join them inside a fixed time. It is not a substitute for formal training and does not present one tool workflow as the only answer.
+
+## How to do it
+
+1. Write material, environment and acceptance in three rows; copy No cable crosses a walkway untaped and every stand is sandbagged into the first row.
+2. Run only Set Safety: Cables, Heights, Roads for 20 minutes. Do not add the method from Risk Assessment: Fill One Page Before You Roll.
+3. Attach Risk Assessment: Fill One Page Before You Roll: treat High stands have a spotter and everyone near the road wears hi-vis as a mid-point gate and stop there if it fails.
+4. Use Permits: Parks, Transit, Shops as a control and judge the visible change with Any crew member can name the nearest hospital, assembly point, and on-set contact.
+5. Change one variable per round; archive the failed and successful versions together.
+6. Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.
+
+This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.
+
+## Worked example
+
+Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.
+
+| Step | Operation | Result and check |
+|---|---|---|
+| 1 | Write the condition sheet with No cable crosses a walkway untaped and every stand is sandbagged and lock material and equipment | Three rows complete; another person can restate the input |
+| 2 | Make version A using only Set Safety: Cables, Heights, Roads | Continue only when No cable crosses a walkway untaped and every stand is sandbagged holds |
+| 3 | Make version B by adding Risk Assessment: Fill One Page Before You Roll and checking High stands have a spotter and everyone near the road wears hi-vis | The two versions differ in one variable |
+| 4 | Review with Permits: Parks, Transit, Shops against Any crew member can name the nearest hospital, assembly point, and on-set contact | Keep the change if a difference is observable; otherwise revert |
+
+Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Do not let one person carry a light stand; if it falls, nobody ca… | Rewrite row one of the condition sheet as a tickable version of No cable crosses a walkway untaped and every stand is sandbagged | Return to the single page Set Safety: Cables, Heights, Roads | A third person can restate the input |
+| Do not fill the form and lock it in a drawer; if nobody heard it… | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
+| Do not treat “we'll shoot quickly and leave” as permission; secur… | Rewrite Any crew member can name the nearest hospital, assembly point, and on-set contact as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
+| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+
+## Failure and fix
+
+| Symptom | Real cause | Fix |
+|---|---|---|
+| Do not let one person carry a light stand; if it falls, nobody ca… | Input conditions were never written in a checkable form | Rewrite row one with No cable crosses a walkway untaped and every stand is sandbagged |
+| Do not fill the form and lock it in a drawer; if nobody heard it… | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
+| Do not treat “we'll shoot quickly and leave” as permission; secur… | The acceptance line states a conclusion, not an observable signal | Rewrite Any crew member can name the nearest hospital, assembly point, and on-set contact as a concrete action or state |
+| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+
+## Acceptance checklist
+
+- [ ] No cable crosses a walkway untaped and every stand is sandbagged
+- [ ] High stands have a spotter and everyone near the road wears hi-vis
+- [ ] Any crew member can name the nearest hospital, assembly point, and on-set contact
+- [ ] Tape every cable
+- [ ] Keep the walkway clear
+- [ ] No chairs as stands
+- [ ] All three gates (No cable crosses a walkway untaped and every stand is sandbagged; High stands have a spotter and everyone near the road wears hi-vis; Any crew member can name the nearest hospital, assembly point, and on-set contact) were checked and ticked in the record.
+- [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
+
+## Reusable output
+
+<a href="../../../assets/templates/deep-set-safety-record.en.md" download>Download the Set safety: risk, permit, wrap record template (Markdown)</a>
+
+The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.
+
+## Boundaries
+
+- This is a TVCN composite exercise with no named client, measurement sample or success rate. Every result is a judgement criterion, not measured data.
+- Sources support terminology and general rules only; they do not verify the condition mix, time values or acceptance gates on this page.
+- Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
 
 <!-- SOURCES_START -->
 ## References and further reading
@@ -57,4 +131,3 @@ source_kind: sourced
 - [S18] [CMSI: Dangerous Documentaries](https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Problem” section against documentary risk and ethics handbook, not legal advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 - [S36] [NRTA: Official Site](https://www.nrta.gov.cn/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Judgement” section against NRTA official site, not permit agency service; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
-

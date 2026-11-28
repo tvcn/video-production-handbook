@@ -5,8 +5,8 @@ type: case
 lang: en
 translation_key: main.case.case-music-performance-composite
 translation_status: source
-title: 'Music video case: live playback and three safety lines'
-summary: 'A composite review of a live music video: playback, camera sync and performer safety; if one line breaks, stop.'
+title: 'Music performance case: clear rights, sync picture and sound'
+summary: 'Turn music rights, synchronisation, three cameras and separate sound into an eight-step chain; use a 3:12 teaching example to decide clearance, capture, pickups and delivery.'
 slug: case-music-performance-composite
 aliases:
 - case-music-performance-composite
@@ -14,45 +14,143 @@ canonical_site: main
 canonical_path: /en/article/case-music-performance-composite/
 status: published
 diagram: /images/diagrams/en/case-music-performance-composite.svg
-diagram_alt: 'Diagram: Music video case: live playback and three safety lines.'
-diagram_caption: 'Read "No air conditioning and a drummer with limited sta…" and "One full playback track, no section-by-section lip…": does the limit become an action?'
+diagram_alt: "Clear rights, then lock one timebase: Song, recording and venue permissions must precede three-camera coverage and independent audio; If a right or timebase gap remains, pause or pick it up before the edit."
+diagram_caption: "Read the three cards as one path, then check the gates and the closing acceptance line. If any gate fails, repair that stage before moving on. This is an original TVCN teaching diagram, not footage or product testing."
 difficulty: intermediate
 stage: field-note
 format: case-study
 authors:
 - TVCN Editorial
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
 related: [main.case.case-music-video, main.case.case-news, context.history.16mm]
 sources: []
 source_kind: experience
+test_context: "This anonymised composite teaching review merges and rewrites multiple similar music-performance projects; equipment, crew size, budget, duration and outcomes are teaching assumptions, with no real client data, client quotations or effectiveness statistics."
+known_failures: "Composition, recording, playback, synchronisation and venue permissions may have different rights holders; timebase drift, player latency, location noise and dangerous actions change results, and a clearance sheet does not replace project-specific professional review."
 ---
-<p>Anonymised composite review: A band shoots a three-minute video in an old warehouse with drums, bass, singer and 20 extras; one night only. This is not one client&amp;#x27;s real project; it compresses constraints, decisions and failures that recur across field work into one reusable case.</p>
-<p class="media-disclosure" data-case-media-note="1">Case note: an anonymised composite; there are no location photographs. The diagram is structural, not one client record.</p>
-<figure class="article-media case-path"><table><caption>Review path: four gates</caption><thead><tr><th>Stage</th><th>Question to answer</th><th>Failure signal</th></tr></thead><tbody><tr><td>Task</td><td>Can one selling point be proved on screen?</td><td>The point needs voice-over</td></tr><tr><td>Rehearsal</td><td>Can the product action be done right first time?</td><td>The actor waits for a cue</td></tr><tr><td>Shoot</td><td>Does each of six shots answer one question?</td><td>Shots repeat the same information</td></tr><tr><td>Review</td><td>Which step is irreversible?</td><td>Everything is fixed in post</td></tr></tbody></table><figcaption><span>Structural diagram, not a location still; use it to check the review order.</span><span class="mono">TVCN diagram</span></figcaption></figure>
+<p class="media-disclosure"><strong>Anonymised composite teaching review:</strong> this page merges and rewrites multiple similar music-performance projects. People, places, clients and amounts do not correspond to one real project; there are no real client data, client quotations or effectiveness statistics. All equipment, budgets, crew sizes, durations and outcomes are teaching assumptions used to demonstrate executable decisions.</p>
+
 <!-- DIAGRAM_START -->
-<h2>图解</h2>
-<figure>
-  <img src="/images/diagrams/en/case-music-performance-composite.svg" alt="Diagram: Music video case: live playback and three safety lines.">
-  <figcaption>Read &quot;No air conditioning and a drummer with limited sta…&quot; and &quot;One full playback track, no section-by-section lip…&quot;: does the limit become an action?</figcaption>
+## Diagram
+
+<figure class="article-diagram" data-media-id="case-music-performance-composite-core">
+  <img src="/images/diagrams/en/case-music-performance-composite.svg" width="1280" height="720" alt="Clear rights, then lock one timebase: Song, recording and venue permissions must precede three-camera coverage and independent audio; If a right or timebase gap remains, pause or pick it up before the edit.">
+  <figcaption>Read the three cards as one path, then check the gates and the closing acceptance line. If any gate fails, repair that stage before moving on. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
+## Task and deliverables
 
+Teaching setup: the five-person field team is a producer, director of photography, two camera operators and a sound recordist; the band has four members and there are 20 extras. Equipment is one player that accepts an external timebase, three cameras at the same frame rate, tripods, a stabiliser, two capacitor microphones, one shotgun microphone, an eight-track recorder, monitoring headphones and monitoring. The shoot lasts six hours on a ¥38,000 budget; models are not performance claims.
 
-<section><h2 id="section-1">Task and limits</h2><p>A composite review of a live music video: playback, camera sync and performer safety; if one line breaks, stop.</p><ul><li>No air conditioning and a drummer with limited stamina.</li><li>Twenty extras cannot all be in frame; blocking must layer.</li><li>The singer jumps onto a speaker; the landing must be safe.</li></ul></section>
-<section><h2 id="section-2">Schedule</h2><p>19:00 light and playback test; 21:00 extras and band wide; 23:00 singer close-ups and speaker jump; 01:00 plates; 02:00 wrap, no all-nighter.</p><p>The schedule does not fill every hour; it puts the irreversible action where energy and light are most reliable, and leaves pickups only for hooks and continuity.</p></section>
-<section><h2 id="section-3">Budget</h2><p>Total ¥38,000: location 6,000, band 10,000, extras 4,000, lighting 10,000, camera 6,000, post 2,000.</p><p>Protect three things first: the unrepeatable location, sound backup and post retries; gear upgrades come after.</p></section>
-<section><h2 id="section-4">Three decisions</h2><p>One full playback track, no section-by-section lip sync; all cameras lock to one timecode and align by waveform.</p><p>Extras in three layers: back row ambient, middle row singing, front row two clear actions; no everyone-looks-at-camera.</p><p>Three empty jumps before the speaker jump; two coloured tapes mark the landing; only two takes, the second with a wide safety.</p></section>
-<section><h2 id="section-5">Three failures</h2><p>Playback started mid-song and the lip sync failed; the fix was play the whole track from the top.</p><p>Extras rushed forward and it looked like a concert; they were reset into three layers.</p><p>Oil on the warehouse floor made the landing slip; production stopped, cleaned and taped before continuing.</p></section>
-<figure class="article-media case-failures" data-case-failure-table="1"><table><caption>Three failures and fixes</caption><thead><tr><th>What went wrong</th><th>Fix used</th></tr></thead><tbody><tr><td>Playback started mid-song and the lip sync failed</td><td>the fix was play the whole track from the top.</td></tr><tr><td>Extras rushed forward and it looked like a concert</td><td>they were reset into three layers.</td></tr><tr><td>Oil on the warehouse floor made the landing slip</td><td>production stopped, cleaned and taped before continuing.</td></tr></tbody></table><figcaption><span>Structural table, not a location still; the three fixes come from the same composite review.</span><span class="mono">TVCN 图解</span></figcaption></figure>
-<section><h2 id="section-6">Result</h2><p>A 3:12 cut; the speaker jump uses the second wide take; band and extras each have one complete editable pass. Lesson: safety lines belong in the shot order, not on paper.</p></section>
-<section><h2 id="section-7">Reuse list</h2><ul><li>Always play the full track from the top.</li><li>Lock timecode before discussing movement.</li><li>Layer extras; do not give everyone an action.</li><li>Rehearse dangerous actions empty before the take.</li></ul></section>
-<section><h2 id="section-8">Field breakdown</h2><p>Picture: No air conditioning and a drummer with limited stamina. This decides where the first camera goes, not the other way round. One full playback track, no section-by-section lip sync; all cameras lock to one timecode and align by waveform.</p><p>Sound: Extras in three layers: back row ambient, middle row singing, front row two clear actions; no everyone-looks-at-camera. Record one clean pass on location and cut picture to it; do not cover the problem with music later.</p><p>Delivery: A 3:12 cut; the speaker jump uses the second wide take; band and extras each have one complete editable pass. Lesson: safety lines belong in the shot order, not on paper. Check naming, duration and platform specs before handoff, or the content is right and the format still comes back.</p></section><section><h2 id="section-9">Rejected option</h2><p>The faster-looking option was to hand Twenty extras cannot all be in frame; blocking must layer. to the usual pipeline, shoot pretty images first and add story later. It was rejected for a concrete reason: Extras rushed forward and it looked like a concert; they were reset into three layers. The saving was not time; it was the condition that makes the work repeatable.</p></section><section><h2 id="section-10">If we did it again</h2><p>Next time we would start with "Always play the full track from the top." and put "Playback started mid-song and the lip sync failed; the fix was play the whole track from the top." into the pre-shoot checklist; the budget would add a review hour before it adds gear. A case becomes a method only when the failure condition moves upstream.</p></section>
+Deliver one 3:12, 1080p25 landscape master. It must contain at least 30 continuous editable seconds each of the singer close-up, bassist and drummer medium shot, and extras wide shot. Also deliver a clearance table, timebase and latency log, three-camera shot log, sound-file list, backup verification and a 15-second vertical trailer. The trailer is rebuilt from cleared footage and adds no uncleared music section.
+
+## Constraint table
+
+| Input or condition | Where to confirm it | Common mistake or limit |
+|---|---|---|
+| Composition, recording, playback and sync are cleared separately | Contracts, permission emails, rights holders and scope | Treating possession of an audio file as permission to publish a film |
+| Clearance covers platform, territory, term and paid use | Scope fields and approver in each permission | Confirming only permission to shoot, then omitting release or advertising |
+| Three cameras share 25 fps and one timebase | Camera menus, generator and a 10-minute test | Hand-clapping only, then forcing drifting cameras to align |
+| Player latency and offsets are measured | Player, monitoring and recorder test records | Assuming every device has zero latency |
+| Drummer and singer have limited stamina | Rehearsal timing, action count and on-site lead | Repeating complete performances until performers are exhausted |
+| Twenty extras stay in assigned zones | Blocking plan, exits and roll call | Giving everyone an action, blocking exits or camera sightlines |
+| The speaker jump is a teaching hazard | Action lead, empty rehearsal, landing point and stop condition | Filming without protection or obstructing the safety view |
+| Sound has an independent backup | Recorder files, card capacity and two-copy verification | Keeping camera sound only, then discovering clipping at wrap |
+
+## Pre-production decisions
+
+1. **Split rights before splitting shots**: list composition, recording, public playback, audiovisual synchronisation, venue and performer-image permissions separately, each with rights holder and scope. If a required item is pending, film non-identifying rehearsal material or pause the relevant work rather than seek clearance after delivery.
+2. **Synchronisation is not playback permission**: combining music with performance pictures requires the relevant synchronisation clearance; public performance may also require venue or music licensing. Actual arrangements vary by territory and must be reviewed for the project.
+3. **Protect complete performance with one full track**: select a cleared continuous track without count-in instructions and log its version and start code. Camera microphones are references; the audience-facing version needs a traceable source.
+4. **Measure system offsets before locking timebase**: run all three cameras and the player at 25 fps. Record a 10-minute test with a visible cue and separate audio, measure each device's offset and log it. Matching timecode does not mean zero audio latency.
+5. **Give each camera a task**: A is locked on band and rhythm, B uses a long lens on singer and hands, and C uses the stabiliser for extras and space. Only the action lead calls the speaker jump; cameras never hurry it.
+6. **Design sound before performance**: record drums, bass and singer separately, use the shotgun for applause and ambience, and monitor for clipping and bleed. Do not treat the extras' singing as cleared source material.
+
+## How to do it: the eight-step chain
+
+1. **Freeze the clearance table**: record work, recording, use, platform, territory, term, paid placement and approver. Mark pending items as stop conditions; never enter default permission.
+2. **Freeze the technical master**: log audio filename, checksum, duration, sample rate and playback start. Export one frame-rate and timebase table for cameras, recorder and player.
+3. **Run a sync test**: record 10 minutes with a visible cue and reference sound, measure each device's sound-picture offset, adjust and repeat. Any change must be explainable.
+4. **Rehearse action and stamina**: rehearse singer, drummer and extras by section. Rehearse hazardous action empty, inspect the landing and define take limits and stop conditions.
+5. **Capture the full wide and separate sound first**: while performers are freshest, record one complete section with all cameras rolling; retain independent drum, bass, singer and ambience tracks.
+6. **Add replaceable close-ups and action**: keep the same track, tempo and action order, then cover singer, hands, layered extras and the jump wide. Log offsets again after each camera change.
+7. **Finish with ambience and sound pickups**: record 30 seconds of applause, footsteps and ambience. Replace failed location sound only with a clearly logged pickup from the same version; never present it as live sync sound.
+8. **Check rights and sync before packaging**: select takes against the log, check lip sync and rhythm, then apply offsets. Verify two copies, export to platform specifications and check clearance scope again.
+
+The order puts irreversible clearance, safety and complete performance before replaceable coverage. If offsets remain unstable after step 3, simplify the device chain or use visible sync markers later; do not guess a waveform start.
+
+## Worked example: three cameras, offsets and capacity
+
+All conditions are teaching assumptions: 25 fps, three cameras at 100 Mb/s each, a six-hour shoot, 48 kHz / 24-bit sound and a 192-second master. Test offsets are not equipment performance measurements.
+
+| Step | Calculation or action | Result |
+|---|---|---|
+| 1 | Divide clearance into composition, recording, sync, public playback, venue and image rights; enter scope and approver for each | All six categories pass before public-performance filming |
+| 2 | At 25 fps one frame is 40 ms; A is 40 ms, B 80 ms and C 120 ms late, logged as 1, 2 and 3 frames | Move each sound-picture start without changing speed |
+| 3 | Three cameras: 100 Mb/s × 21,600 seconds × 3 ÷ 8 | 810 GB picture; reserve 300 GB in each camera |
+| 4 | Eight tracks: 48,000 × 24 bit × 8 × 21,600 ÷ 8 | About 249.6 GB sound; add 20% capacity headroom |
+| 5 | Master: intro 16 s, verse 48 s, chorus 40 s, interlude 24 s, second chorus 40 s, outro 24 s | 192 seconds total, or 3:12 |
+| 6 | Budget: venue 6,000; band 10,000; extras 4,000; lighting 10,000; camera 6,000; post 2,000 yuan | ¥38,000 total, a teaching allocation rather than a quote |
+| 7 | Three empty jumps, two recorded jumps; C holds a locked wide on the second, with a separate landing reaction | Hazard stays within planned takes; the safety lead can stop it |
+
+The final decision is to keep the full wide as the sound and narrative spine, using close-ups only for information. If clearance permits internal screening only, the master cannot be published. If B's measured offset changes from two to five frames on retest, repeat the sync test instead of reusing the old record.
+
+## Decision table
+
+| Situation | First action | Alternative | How to verify |
+|---|---|---|---|
+| Recording is cleared but sync is pending | Pause the music-picture release version | Deliver silent rehearsal material marked uncleared | Permission covers the actual use and platform |
+| Camera offsets differ | Log and correct each offset separately | Reduce to one camera plus separate sound | Head and tail cues repeat with stable offsets |
+| Player starts mid-song | Restart the cleared track from the beginning | Rebuild from the recorded full section without faking continuity | Track version, start code and lip sync agree |
+| Singer audio clips | Lower input gain and rerecord the section | Use a logged same-version pickup | Peaks, waveform and headphone playback pass |
+| Drummer tires | Shorten formal performance sections and rest | Keep drum ambience and cover story with close-ups | Next downbeat and drum timing still align |
+| Extras crowd the exit | Clear and reset three layers | Reduce numbers, keeping back and middle rows | Exit, sightline and roll-call checks pass |
+| Landing point slips again | Stop the hazardous action immediately | Remove the jump and use a floor-level action | Safety lead confirms before resuming |
+
+## Failures and fixes
+
+| Symptom | Actual cause | Fix |
+|---|---|---|
+| Timecodes match but lip sync is still offset | Timebase sync was mistaken for zero playback and recording latency | Move each track by its measured offset and retest head and tail cues |
+| Platform mutes the finished music | Clearance omitted public playback or territory | Remove the version, verify rights-holder scope and replace with cleared music if needed |
+| A has the full performance while B has empty shots | Cameras had no assigned task or rolling window | Define required actions per camera before rolling; fill information from the same section |
+| Singer's breath masks the song | Close-mic position and gain followed framing alone | Change distance, angle and gain; record and monitor a test |
+| All extras look at camera | Three layers received no distinct actions | Back row moves as ambience, middle row sings, front row performs one action |
+| Landing tape moves but filming continues | Schedule replaced the safety check | Stop, reset and rehearse empty; resume only after the safety lead confirms |
+| Files are missing after all three cards are cleared | Copy progress was checked without file verification | Retain source cards, restore from a valid copy and verify before clearing |
+
+## Acceptance checklist
+
+- [ ] Clearance covers composition, recording, sync, public playback, venue and image rights for the actual platform, territory and term.
+- [ ] All cameras run at 25 fps, with logged timebase source, test duration and per-camera sound-picture offset.
+- [ ] Head and tail sync retests pass, with no persistent drift between singer lip sync and beat.
+- [ ] Wide, close-up and extras sections each contain at least 30 continuous editable seconds with distinct camera tasks.
+- [ ] Drums, bass, singer and ambience have independent tracks, with no untreated clipping on headphone playback.
+- [ ] Hazardous action stays within planned takes, and empty rehearsal, landing, exits and stop conditions are confirmed.
+- [ ] The master timeline totals 192 seconds and the trailer 15 seconds; actual exports match the delivery sheet.
+- [ ] Two copies pass file-count, size and checksum checks, and media and clearance files are mutually traceable.
+
+## Reusable output
+
+Download and duplicate the [music-performance clearance, sync and sound record (Markdown)](../../../assets/templates/case-music-performance-composite-record.en.md). Enter clearance scope and playback version first, then per-camera offsets, sound files and hazardous-action stop conditions. Leave unconfirmed cells blank.
+
+| Item | Teaching example | Status |
+|---|---|---|
+| Clearance / track | Recording and sync confirmed; public playback pending | Stop public version |
+| Sync / camera B | 25 fps, 80 ms, or two frames | Retest passed |
+| Delivery / master | 16 + 48 + 40 + 24 + 40 + 24 = 192 seconds | Ready for packaging |
+
+## Limits
+
+- Five crew, four musicians, 20 extras, ¥38,000, six hours and 3:12 are teaching assumptions, not market averages, staffing standards or success rates.
+- Permission categories, rights holders and use rules vary by territory and contract. This page gives no legal guarantee, and professional review cannot be replaced by a table.
+- Frame-offset correction handles constant latency only; it does not automatically repair speed changes, clock drift or different edit speeds. Retest records decide.
+- Final acceptance uses project permissions, actual exported picture and sound, target playback devices and on-site safety confirmation. This page has no real client data, client quotations or effectiveness statistics.
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note: this page draws on an anonymised composite of 5 个 MV 项目的合并复盘，现场 Playback 与三条安全线. Figures are ranges; people, places and clients are withheld; it does not represent one client job and no external laboratory test was run.
+This page is an anonymised composite teaching review that merges and rewrites multiple similar music-performance projects. People, places, clients and amounts do not correspond to one real project, and there are no real client data, client quotations or effectiveness statistics. Equipment, budget, crew size, duration, offsets and delivery outcomes are teaching assumptions. It organises experience in rights separation, shared timebase, camera roles and independent sound recording only; it does not claim a copyright legal opinion, equipment performance test or audience study. The original page has no external source that substantiates these specific methods, so it remains experience with source references removed. Actual permissions, platform rules and device specifications must be reconfirmed per project.
 <!-- SOURCES_END -->
-

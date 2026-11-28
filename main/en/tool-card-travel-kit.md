@@ -15,40 +15,110 @@ canonical_site: main
 canonical_path: /en/article/tool-card-travel-kit/
 status: published
 diagram: /images/diagrams/en/tool-card-travel-kit.svg
-diagram_alt: Structure diagram for Travel Kit.
-diagram_caption: 'Watch “Light: one body, one 24–70mm-equivalent zoom, one small”
-  and “Full: add one wide or tele, spare batteries”; judge whether the symptom can
-  be restated as one observable sentence.'
+diagram_alt: 'Decision map for Travel Kit: minimum, working and insured tiers, then same-condition acceptance.'
+diagram_caption: 'Read from Light on the left: treat one body, one 24–70mm-equivalent zoom, one small shotgun or lav, one ND, two cards, one SSD, one lightweight reversing tripod as the delivery floor, add add one wide or tele, spare batteries and a small fill light; everything fits one carry-on for working conditions, and use a drone with no shot plan, a third duplicate focal length, and lights the location cannot power for high-risk work. Do not deliver when a tier fails. Original TVCN diagram, not a photograph.'
 difficulty: beginner
 stage: field-note
 format: handbook
 authors:
 - TVCN Editorial
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
 related: [main.case.case-brand-product-composite, main.case.case-corporate-composite, context.literacy.media-literacy]
 source_kind: experience
 ---
-<p>The first constraint on a travel shoot is the bag and the walk, not the number of lenses. If body, two lenses, audio and tripod exceed what you can lift after an hour, you start missing shots.</p>
+<p>Travel light: one body, one lens, small stabilizer, two batteries, one ND, one pouch. This page joins Light, Full and Leave behind into a delivery chain: set the floor, add the working tier, then decide on the insured tier by risk.</p>
 <!-- DIAGRAM_START -->
-<h2>Diagram</h2>
-<figure>
-  <img src="/images/diagrams/en/tool-card-travel-kit.svg" alt="Structure diagram for Travel Kit.">
-  <figcaption>Watch “Light: one body, one 24–70mm-equivalent zoom, one small” and “Full: add one wide or tele, spare batteries”; judge whether the symptom can be restated as one observable sentence.</figcaption>
+## Diagram
+
+<figure class="article-diagram" data-media-id="tool-card-travel-kit-core">
+  <img src="/images/diagrams/en/tool-card-travel-kit.svg" width="1280" height="720" alt="Decision map for Travel Kit: minimum, working and insured tiers, then same-condition acceptance.">
+  <figcaption>Read from Light on the left: treat one body, one 24–70mm-equivalent zoom, one small shotgun or lav, one ND, two cards, one SSD, one lightweight reversing tripod as the delivery floor, add add one wide or tele, spare batteries and a small fill light; everything fits one carry-on for working conditions, and use a drone with no shot plan, a third duplicate focal length, and lights the location cannot power for high-risk work. Do not deliver when a tier fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-<section><h2 id="section-1">Weight budget before focal length</h2>
 
-<ul><li><strong>Light:</strong> one body, one 24–70mm-equivalent zoom, one small shotgun or lav, one ND, two cards, one SSD, one lightweight reversing tripod.</li><li><strong>Full:</strong> add one wide or tele, spare batteries and a small fill light; everything fits one carry-on.</li><li><strong>Leave behind:</strong> a drone with no shot plan, a third duplicate focal length, and lights the location cannot power.</li></ul>
-<h2 id="section-2">Three things at the end of each day</h2>
-<ol><li>Copy the day to the SSD, then play back from the card to confirm the files are not empty.</li><li>Charge batteries; format a card only after the backup is verified.</li><li>Write tomorrow's first location and light time; do not decide at the location.</li></ol>
-<h2 id="section-3">Field test</h2>
-<p>Before leaving, wear the final bag, walk ten minutes and climb one floor, then shoot 30 seconds. If a strap cuts, the tripod wobbles or an audio cable is missing, remove gear at the table, not at the destination.</p></section><section><h2 id="section-4">On set</h2><p>One body, one lens, a small gimbal, two batteries, ND, and a waist bag. Weigh it and walk a day before going.</p></section><section><h2 id="section-5">Avoid</h2><p>Do not carry three lenses “just in case”; after half a day you cannot shoot anything.</p></section>
-<h2>Check</h2><ul><li>Total weight is measured and survives a full-day walk.</li><li>One body and one lens only, no extra optics.</li><li>Batteries, ND, and gimbal sit in the waist bag for one-hand access.</li></ul>
+## Start with the answer
+
+Task: in one 20-minute check, turn Travel Kit from advice into a three-tier tickable sheet. Deliver a fallback configuration, a candidate configuration and a failure record.
+
+Conclusion: make Light pass first, add Full according to on-site risk, and enter Leave behind only for high-risk or external delivery. Stacking tiers out of order is how the decisive item gets missed.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Light | On-site sheet, material or equipment list | Do not carry three lenses “just in case”; after half a day you cannot shoot anything |
+| Full | Project spec, delivery platform requirement | The delivery checklist was not ticked item by item |
+| Leave behind | Risk level, client or platform terms | The failure record was missing |
+| Record and playback | Same sheet and same material | Recording conclusions without ticks prevents review |
+| Time and equipment | Call sheet, equipment list or project version | Changing several things at once prevents attribution |
+
+This page is for creators with basic gear who need a structured self-check before delivery. It is not a professional inspection and does not present one kit as the only answer.
+
+## How to do it
+
+1. Write Light as three condition rows: material, environment and acceptance.
+2. Run only the minimum tier for 20 minutes. Do not add Full yet.
+3. Add Full by ticking add one wide or tele, spare batteries and a small fill light; everything fits one carry-on item by item and logging every failure.
+4. Decide on Leave behind by risk: high-risk or external delivery must check a drone with no shot plan, a third duplicate focal length, and lights the location cannot power.
+5. Change one variable per round; archive failed and successful versions together.
+6. Ask another person to repeat the check for 10 minutes. They should be able to restate the order and the gates.
+
+Secure the floor first, add capability second, and treat long-tail risk last. Starting with advanced gear tends to leave the basic miss inside the deliverable.
+
+## Worked example
+
+Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; the baseline and candidate differ in one variable; all tiers are judged item by item.
+
+| Step | Operation | Result and check |
+|---|---|---|
+| 1 | Write Light with one body, one 24–70mm-equivalent zoom, one small shotgun or lav, one ND, two cards, one SSD, one lightweight reversing tripod and lock the material | Three rows complete; another person can restate the input |
+| 2 | Make baseline A using only the minimum tier | Continue only when every minimum item passes |
+| 3 | Make candidate B by adding add one wide or tele, spare batteries and a small fill light; everything fits one carry-on | The two versions differ in one variable |
+| 4 | Check a drone with no shot plan, a third duplicate focal length, and lights the location cannot power when risk is high | Keep the change if every item can be ticked; otherwise revert |
+
+Final decision: keep the fallback that passes all tiers. Replace it only when the candidate still shows an observable benefit under the same conditions; otherwise revert and record why.
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Do not carry three lenses “just in case”; after half a day you cannot shoot anything | Rewrite the minimum condition as a tickable version of one body, one 24–70mm-equivalent zoom, one small shotgun or lav, one ND, two cards, one SSD, one lightweight reversing tripod | Return to the basic sheet | A third person can restate the input |
+| The delivery checklist was not ticked item by item | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Records differ in one variable only |
+| The failure record was missing | Rewrite a drone with no shot plan, a third duplicate focal length, and lights the location cannot power as a visible or audible action | Use a stricter check | The change is visible without explanation |
+| The next person cannot repeat the check | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+
+## Failure and fix
+
+| Symptom | Real cause | Fix |
+|---|---|---|
+| Do not carry three lenses “just in case”; after half a day you cannot shoot anything | The minimum tier was never written in a checkable form | Rewrite row one with one body, one 24–70mm-equivalent zoom, one small shotgun or lav, one ND, two cards, one SSD, one lightweight reversing tripod |
+| The delivery checklist was not ticked item by item | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
+| The failure record was missing | The acceptance line states a conclusion, not an observable signal | Rewrite a drone with no shot plan, a third duplicate focal length, and lights the location cannot power as a concrete action or state |
+| The checklist was not ticked item by item | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+
+## Acceptance checklist
+
+- [ ] Total weight is measured and survives a full-day walk
+- [ ] One body and one lens only, no extra optics
+- [ ] Batteries, ND, and gimbal sit in the waist bag for one-hand access
+- [ ] All three tiers (Light; Full; Leave behind) were ticked and failed items were recorded.
+- [ ] Fallback and candidate configurations have records and the failure reason is traceable.
+
+## Reusable output
+
+<a href="../../../assets/templates/tool-card-travel-kit-record.en.md" download>Download the Travel Kit record template (Markdown)</a>
+
+The template has a three-tier condition sheet, an A/B variable log, item-by-item ticks, a failure record and an acceptance column. Copy one per check and record only observable facts.
+
+## Boundaries
+
+- This page covers only this checking order, not a professional inspection.
+- This is a TVCN composite exercise with no named client, measurement sample or success rate. Every result is a judgement criterion, not measured data.
+- Equipment versions, platform rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
 
 <!-- SOURCES_START -->
 ## Experience note
 
 Experience note:This page draws on 5 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for “Travel Kit”, not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
 <!-- SOURCES_END -->
-

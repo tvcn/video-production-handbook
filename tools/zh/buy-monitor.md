@@ -14,15 +14,15 @@ canonical_site: tools
 canonical_path: /article/buy-monitor/
 status: published
 diagram: /images/diagrams/zh/buy-monitor.svg
-diagram_alt: 购买监视器专题图解
-diagram_caption: 示意：亮度、色域、LUT、延迟、接口，五项决定现场能不能信它。
+diagram_alt: '购买监视器：亮度、色域与延迟 检查图：条件、通过线与记录'
+diagram_caption: '从左侧条件向右看：先锁定真实配置，再逐项检查并留下记录；任一项不过就不要下单。图中为 TVCN 原创流程示意，不是实拍。'
 difficulty: intermediate
 stage: handbook
 format: guide
 authors:
 - TVCN 工具组
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 sources:
 - S24
 - S26
@@ -34,11 +34,56 @@ source_kind: sourced
 ---
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
-<figure>
-  <img src="/images/diagrams/zh/buy-monitor.svg" alt="购买监视器专题图解">
-  <figcaption>示意：亮度、色域、LUT、延迟、接口，五项决定现场能不能信它。</figcaption>
+<figure class="article-diagram" data-media-id="buy-monitor-core">
+  <img src="/images/diagrams/zh/buy-monitor.svg" width="1280" height="720" alt="购买监视器：亮度、色域与延迟 检查图：条件、通过线与记录">
+  <figcaption>从左侧条件向右看：先锁定真实配置，再逐项检查并留下记录；任一项不过就不要下单。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## 先看结论
+
+任务：用一次可复现检查，把「购买监视器：亮度、色域与延迟」从参数表变成能放进项目采购单的结论。
+
+结论：监视器不是“外接大屏”。现场要亮到看得见、色彩要能校准、延迟要能对焦；三项任何一项不够，都还不如机头屏。 先确认真实配置与使用条件，再按检查表逐项打勾；任何一项不过，都不要因为标价或参数漂亮而下单。
+
+## 适用条件
+
+| 输入/条件 | 从哪里确认 | 不适用或常见错误 |
+|---|---|---|
+| 使用场景 | 本页适合清单：见原文 | 场景不匹配时不要套用 |
+| 现场条件 | 本页测试口径与检查表 | 条件变化时结论可能失效 |
+| 预算与供货 | 价格带、发票与保修 | 已知失败：低价渠道固件/保修不一致；样片不能代表量产；页内价格与库存会过期。 |
+
+复核环境：Windows 11 工作站 + iPhone 13，Chrome 131；机身/镜头按公开规格与短时样片核对，不做实验室仪器测量。
+
+## 完整例子
+
+条件：TVCN 复核口径，不是实验室测试；先锁定真实配置，再按同一组动作逐项判定。
+
+| 检查项 | 通过线 | 记录方式 |
+|---|---|---|
+| 亮度 | 户外日光下暗部可见 | 窗边/户外 |
+| 色域 | Rec.709 色卡无明显偏色 | 校准后色卡 |
+| LUT | 3D LUT 加载正确 | Log 素材 |
+| 延迟 | 移动物体无明显滞后 | 横移/手挥 |
+| 接口 | SDI/HDMI 与锁定供电 | 现场接线 |
+
+最终决定：检查表全部通过才进入采购；只通过价格或单项参数不算完成。
+
+## 失败与修复
+
+| 现象 | 真正原因 | 修复动作 |
+|---|---|---|
+| 买回来才发现不适用 | 场景与检查条件没有先对齐 | 先按适用条件重选品类，再回到检查表 |
+| 现场表现与参数不一致 | 只看标称参数，没有做同条件试拍 | 用本页测试口径复做一次 |
+| 已知失败：低价渠道固件/保修不一致；样片不能代表量产；页内价格与库存会过期。 | 价格、供货或版本变化 | 记录报价日期、序列号与保修，必要时换渠道 |
+
+## 可复用产出
+
+<a href="../../assets/templates/buy-monitor-record.zh.md" download>下载购买监视器：亮度、色域与延迟检查记录模板（Markdown）</a>
+
+模板包含条件表、逐项检查、失败记录与验收栏；每次采购复制一份，只记录可观察事实。
+
 <h2>先判断：你缺的是哪一环</h2><p>室内监看 500 nit 够；户外必须 1000 nit 以上或加遮光罩。只看参数不够，带相机去店里，接上自己的 Log 素材，加载一个 LUT，拍移动物体看延迟。</p><p><strong>适合：</strong></p><ul><li>外景/高光环境，需要高亮</li><li>调色/多机位，需要 LUT 与校准</li><li>跟焦，需要低延迟</li></ul><p><strong>不适合：</strong></p><ul><li>室内固定机位，机头屏够用</li><li>只用来给客户看，不需要校准</li><li>预算极低，先买灯/麦</li></ul><h2>测试口径：可复现，不写假跑分</h2><p>把监视器带到窗边/户外，看 1000 nit 是否还能看清暗部；接相机加载项目 LUT，对比机头屏；拍一个横向移动物体，看画面是否拖尾。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>检查项</th><th>通过线</th><th>参考/记录</th></tr></thead><tbody><tr><td>亮度</td><td>户外日光下暗部可见</td><td>窗边/户外</td></tr><tr><td>色域</td><td>Rec.709 色卡无明显偏色</td><td>校准后色卡</td></tr><tr><td>LUT</td><td>3D LUT 加载正确</td><td>Log 素材</td></tr><tr><td>延迟</td><td>移动物体无明显滞后</td><td>横移/手挥</td></tr><tr><td>接口</td><td>SDI/HDMI 与锁定供电</td><td>现场接线</td></tr></tbody></table></div><h2>价格带：先看总拥有成本</h2><p>不只看标价，还要看卡、电池、转接、云台、灯架、软件订阅和维修。以下按“能完成一类真实项目”的最低配置分档，不是入门玩具价。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>档位</th><th>参考价</th><th>包含</th><th>注意</th></tr></thead><tbody><tr><td>入门</td><td>1,000–3,000</td><td>5–7 寸、500 nit、HDMI</td><td>户外与校准有限</td></tr><tr><td>主力</td><td>3,000–8,000</td><td>7 寸、1000 nit、SDI、LUT</td><td>电池/遮光罩另算</td></tr><tr><td>进阶</td><td>8,000–25,000</td><td>高亮、广色域、专业校准</td><td>套件与供电</td></tr></tbody></table></div><p>价格为 2026 年 11 月中国大陆渠道参考，含税与否以实际报价为准；不构成购买建议。</p><h2>替代与升级：别在错误的轴上加钱</h2><ul><li>机头屏 + 遮光罩</li><li>租高亮监视器</li><li>先买录机带监看</li></ul><h2>购买执行：带片子去，不带参数去</h2><p>下单前按顺序做一遍；任何一步失败，都不要用“后期能修”说服自己。</p><ol><li>带相机和 Log 素材</li><li>窗边看 1000 nit</li><li>加载 3D LUT 对比</li><li>拍移动物体看延迟</li><li>确认 SDI/供电接口</li></ol><h2>验收</h2><ul><li>户外能看清暗部。</li><li>Rec.709 可校准。</li><li>3D LUT 加载正确。</li><li>对焦无明显延迟。</li><li>SDI/HDMI 与供电锁定。</li><li>电池/遮光罩算进总价。</li></ul>
 
 <!-- SOURCES_START -->

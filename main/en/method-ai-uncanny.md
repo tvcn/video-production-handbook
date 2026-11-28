@@ -5,8 +5,9 @@ type: template
 lang: en
 translation_key: main.method.method-ai-uncanny
 translation_status: reviewed
-title: AI Looks Uncanny
-summary: Check eyes, hands, lip sync, and motion; any one breaks the illusion.
+translation_reviewed: 2026-11-28
+title: Diagnosing Unnatural AI Shots
+summary: "Locate unnaturalness through observable face, hand, movement, voice and rhythm records; log a timecode and symptom before choosing regeneration, repair or a different shot."
 slug: method-ai-uncanny
 aliases:
 - method-ai-uncanny
@@ -14,42 +15,132 @@ canonical_site: main
 canonical_path: /en/article/method-ai-uncanny/
 status: published
 diagram: /images/diagrams/en/method-ai-uncanny.svg
-diagram_alt: Structure diagram for AI Looks Uncanny.
-diagram_caption: Watch “Zoom into eye highlights, finger joints, teeth, and” and “Check
-  lip closure and motion direction, especially turns”; judge whether the symptom can
-  be restated as one observable sentence.
+diagram_alt: "Replace fake with timecode and symptom: Localise face, hands, motion, sound and rhythm before choosing repair or reframing; Without time and observable symptom, the repair choice is only a guess."
+diagram_caption: "Read the three cards as one path, then check the gates and the closing acceptance line. If any gate fails, repair that stage before moving on. This is an original TVCN teaching diagram, not footage or product testing."
 difficulty: beginner
 stage: field-note
 format: handbook
 authors:
 - TVCN Editorial
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
-related: [main.method.method-audio-hiss, main.method.method-axis-jump, context.history.16mm]
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
+related: [main.method.method-ai-consistency, main.method.method-ai-rights, tools.deep.deep-ai-toolchain]
+sources: []
 source_kind: experience
+test_context: "This is an original fictional teaching diagnostic. Clips, people, timecodes and judgements are illustrative; no model was tested, and there is no audience research, psychological measurement or real-client feedback."
+known_failures: "Naturalness depends on shot context, playback size and viewer; it cannot be converted into one universal score. Local repairs can create new edge, lip-sync or movement problems. A passing still does not make continuous action pass."
 ---
-<p>Take the frame closest to the face and place it beside a live-action frame from the same scene on a phone. If you notice skin or catchlights before performance, it is not usable. Then watch the clip muted and check whether the motion gives it away.</p>
+<p class="media-disclosure"><strong>Original fictional teaching setup:</strong> the clips and judgements below demonstrate symptom logging. They are not a model benchmark, audience study or real-client feedback.</p>
+
 <!-- DIAGRAM_START -->
-<h2>Diagram</h2>
-<figure>
-  <img src="/images/diagrams/en/method-ai-uncanny.svg" alt="Structure diagram for AI Looks Uncanny.">
-  <figcaption>Watch “Zoom into eye highlights, finger joints, teeth, and” and “Check lip closure and motion direction, especially turns”; judge whether the symptom can be restated as one observable sentence.</figcaption>
+## Diagram
+
+<figure class="article-diagram" data-media-id="method-ai-uncanny-core">
+  <img src="/images/diagrams/en/method-ai-uncanny.svg" width="1280" height="720" alt="Replace fake with timecode and symptom: Localise face, hands, motion, sound and rhythm before choosing repair or reframing; Without time and observable symptom, the repair choice is only a guess.">
+  <figcaption>Read the three cards as one path, then check the gates and the closing acceptance line. If any gate fails, repair that stage before moving on. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-<section><h2 id="section-1">Identify which kind of “fake”</h2>
-<ul><li><strong>Skin and light:</strong> too-clean skin, catchlights in the wrong place, background and subject lit from different directions. Fix the source first, not with more smoothing.</li><li><strong>Motion:</strong> knees bending backwards, fingers merging, clothes without inertia. Shorten the action or shoot it live.</li><li><strong>Detail:</strong> garbled text, asymmetric earrings, the wrong number of teeth. Hide it wide; replace it close.</li></ul>
-<h2 id="section-3">When not to use it</h2>
-<p>Do not replace a hero close-up, long dialogue, a real interview or a news scene with generated images. Use AI for inserts, backgrounds, concept frames and pickups that cannot be shot.</p></section><section><h2 id="section-4">On set</h2><p>Check eyes, hands, lips, and motion. If any one breaks, regenerate or change the shot.</p></section><section><h2 id="section-5">Do this</h2><p>An AI image feels fake: check eyes, hands, lip sync, and motion. When one of these breaks, the audience leaves.</p><ol><li>Zoom into eye highlights, finger joints, teeth, and ears.</li><li>Check lip closure and motion direction, especially turns and walks.</li><li>Reframe the failure: hands out of frame, face in profile, shorter shot.</li></ol></section><section><h2 id="section-6">Avoid</h2><p>Do not hide it with filters or skin smoothing; the more you polish, the faker it gets.</p></section><section><h2>Boundary</h2><p>This page only covers “AI Looks Uncanny”; it does not replace The Audio Has Hiss, You Crossed the Axis, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section><section><h2>Alternative</h2><p>If “Zoom into eye highlights, finger joints, teeth, and ears” is not the main problem, start with “Check lip closure and motion direction, especially turns and walks”; only upgrade after both hold.</p></section><section><h2>60-second test</h2><p>Run one 60-second test against check 1: Eye highlights, finger joints, teeth, and ears were checked at full size. If check 2 (Lip closure and motion direction were checked) does not change, do not add gear or budget.</p></section>
-<h2>Check</h2><ul><li>Eye highlights, finger joints, teeth, and ears were checked at full size.</li><li>Lip closure and motion direction were checked.</li><li>Failures were reframed: hands out, profile, or a shorter shot.</li></ul>
 
+## Start with the answer
 
-> Intent split: this page covers the practical details of “AI Looks Uncanny”; start with <a href="https://tools.tvcn.org/article/deep-ai-toolchain/">AI toolchain: generation, voice, render</a> for the cluster-level judgement, then return here.
+Do not give an AI image an “uncanny-valley score”. Write a timecode plus a visible or audible symptom: the face changes, a finger count changes, a foot slides, a word ending is cut, or a pause misses the action. Check face, hands, movement, voice and rhythm separately, then distinguish a local defect, a continuous-motion problem and a sound-edit problem before choosing regeneration, manual repair or a different shot.
 
+## When to use it
+
+| Input or condition | Where to confirm it | Common mistake or limit |
+|---|---|---|
+| Original generated file and timeline are available | Media folder and edit project | Judging only a compressed preview |
+| Playback works at the target size | Delivery spec and playback device | Replacing sequence playback with an enlarged still |
+| Face or hands carry essential information | Shot list and performance goal | Spending equal effort on every background detail |
+| Continuous action and sound are present | Complete clip and waveform | Keeping only the most attractive frame |
+| Frame-by-frame and slow playback are possible | Player with visible timecode | Treating slow motion as final perception |
+| A reference or original sound is available | Live reference, recording, character sheet | Claiming what is wrong without a baseline |
+| Repair respects permissions | Asset licence and release scope | Patching with an unauthorised real-person asset |
+
+Use it for short films, ads, storyboard previews and mixed live-action/generated projects. First state what the shot must communicate. When viewers must trust identity or sustained performance, prefer live action to endless repair.
+
+## How to do it: eight observable steps
+
+1. **Watch at normal speed.** Log the first timecode where something feels wrong and describe only the phenomenon, not “very fake” or “creepy”.
+2. **Classify the face.** Inspect catchlights, left-right symmetry, nostrils, teeth, ears, hairline and skin edges during turns. Separate flicker, drift and fixed deviations.
+3. **Classify the hands.** Inspect knuckles, fingertip counts, grip, palm direction and prop contact. Check whether a hand changes shape during interaction.
+4. **Classify movement.** Inspect weight, foot contact, clothing inertia, occlusion and direction. Log sliding, reverse bending or sudden changes with timecodes.
+5. **Classify voice.** Listen to breath, sibilance, word endings, emotional changes, space and timbre jumps. Use lip shapes to locate issues, not stills to judge dialogue.
+6. **Classify rhythm.** Compare pauses, stress, action starts and cuts. Keep sound problems separate from picture problems.
+7. **Choose the smallest repair.** Patch a single-frame defect, shorten or regenerate continuous deformation, return to recording for voice problems, and use an establishing shot when the scene does not need the person.
+8. **Retest the complete clip.** Watch at target size and normal speed, then muted, audio-only and frame by frame. Check that the fix created no new problem.
+
+Locate before treating. Otherwise skin smoothing, filters and music changes happen together and nobody can tell which action helped.
+
+## Worked example: a 20-second doorway clip
+
+Conditions: original fictional character “Xiaoman” says “I'm home” at a doorway and then picks up keys. The clip is 20 seconds with generated pictures and post-produced sound. All timecodes and symptoms are teaching settings.
+
+| Timecode | Observation | Observable symptom | Judgement and action | Retest result |
+|---|---|---|---|---|
+| 00:02.1 | Normal speed | Right and left eye catchlights disagree | Fixed face deviation; try a local patch | Clean edge; keep |
+| 00:05.8 | Frame by frame | Door handle passes through fingers | Incorrect hand-prop contact | Shorten key action |
+| 00:08.0 | Muted slow playback | Right toes turn inward | Abnormal movement direction | Change to a stationary turn |
+| 00:11.4 | Audio only | End of “home” is cut | Sound-edit problem | Replace with complete phrase |
+| 00:13.2 | Sound-picture comparison | Pause starts before key action | Rhythm mismatch | Move the cut; keep picture |
+| 00:16.5 | Normal speed | Right doorframe edge subtly warps | Background deformation | Crop away the right frame |
+| 00:18.0–20.0 | Full playback | No new flicker at the patch | Combined retest | Keep as a candidate |
+
+The final choice is the repaired 20-second version, limited to this clip and this size. A close-up or vertical crop requires another check of patch edges and action range.
+
+## Decision table
+
+| Situation | First action | Alternative | How to verify |
+|---|---|---|---|
+| One-frame ear deformation | Local patch | Cut to profile or a wide | Play one second before and after |
+| Fingers overlap continuously | Shorten hand action | Hide the hand or use a prop insert | Check contact frame by frame |
+| Feet slide | Use stationary action or live action | Crop the feet and bridge with sound | Check contact point and weight |
+| Lip sync cannot be matched | Use post-dialogue or hide the mouth | Regenerate a short phrase | Listen to the complete line in sync |
+| Timbre changes mid-shot | Rerecord or patch in sections | Cover with ambience | Listen to audio alone |
+| Action misses a pause | Move the cut or sound | Extend a reaction shot | Compare waveform and action boundaries |
+| Several failures occur together | Stop local repair | Use another shot, establishing view or live action | Replace the flawed beat in the full sequence |
+
+## Failures and fixes
+
+| Symptom | Actual cause | Fix |
+|---|---|---|
+| Face alternates between round and narrow | Continuous generation lacks a stable identity baseline | Lock the character reference and shorten movement |
+| Skin becomes textureless after smoothing | Smoothing hides shape and lighting errors | Return to the original; fix edges and light first |
+| Finger count is right but the grip fails | Knuckle and prop contact were not checked | Change the grip or use a prop insert |
+| Walking looks like sliding | Foot contact and weight are discontinuous | Use stationary action or live action |
+| Clothes look glued to the body | Movement lacks weight and inertia | Slow down, shorten travel or use a wide |
+| Dialogue sounds mechanical while picture passes | Voice rhythm does not match performance | Rerecord against action pauses |
+| One patch fixes while another flickers | Local repair is unstable across frames | Redo the full shot; reduce frame-by-frame patching |
+| Music hides the problem | Review attention was split | Retest muted, then listen to audio separately |
+
+## Acceptance checklist
+
+- [ ] Every issue has a timecode, observation method and one-sentence symptom.
+- [ ] Face, hands, movement, voice and rhythm are checked separately.
+- [ ] Eyes, teeth, ears, fingertips and prop contact are reviewed at target size.
+- [ ] Feet, weight, clothing and occlusion pass continuous playback.
+- [ ] Word endings, breath, timbre and space are checked audio-only.
+- [ ] Lip shapes, stress, pauses and action boundaries are compared.
+- [ ] Playback around repairs reveals no new flicker, edge or movement issue.
+- [ ] The final candidate passes a complete normal-speed delivery-size review, with failures retained.
+
+## Reusable output
+
+Download the [AI Naturalness Diagnostic Record (English)](../../../assets/templates/method-ai-uncanny-record.en.md). Enter timecode and symptom first, then choose a treatment; do not make regeneration the default for every issue.
+
+## Limits
+
+- This page uses no uncanny-valley scale, psychological measurement or audience research and does not turn personal impressions into scientific claims.
+- Example clips and judgements are original fictional teaching, not measured performance of any model, software or client.
+- Stills, slow motion and frame stepping are diagnostic tools; final acceptance is normal-speed playback at target size with complete sound.
+- Repairs must respect asset licences and likeness permissions. Replace essential performance with live action or drop the shot when it cannot pass review.
+
+<!-- INTENT_SCOPE -->
+> Intent split: this page diagnoses observable face, hand, movement, voice and rhythm problems, not tool selection or rights release. Use <a href="https://tools.tvcn.org/en/article/deep-ai-toolchain/">AI toolchain: generation, voice, render</a> to judge the chain, then return here to locate shot problems; handle rights gaps on the rights page.
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 4 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for “AI Looks Uncanny”, not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+This is an original fictional teaching method with no external audience research, model test or real-client feedback. The five observation areas organise review; they are not a diagnostic scale. Shot context, playback and viewers change perception, so each project must accept its actual clips.
 <!-- SOURCES_END -->
-

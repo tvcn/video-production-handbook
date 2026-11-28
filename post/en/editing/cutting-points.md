@@ -5,11 +5,11 @@ type: article
 lang: en
 translation_key: post.editing.cutting-points
 translation_status: reviewed
-translation_reviewed: 2026-11-21
-title: "Cut Points: Action, Eye Line, Sound"
-summary: "A scene that will not cut usually has the wrong cut point, not too little footage. At every cut, the eye, the ear, or an action needs somewhere to land."
+translation_reviewed: 2026-11-28
+title: "Cut Points: Hand Off Information, Action, Eye Line and Sound"
+summary: "Deliver the new information first, then seek an action, eye-line or sound handoff. If none carries the cut, keep or replace the shot instead of forcing a frame rule."
 slug: cutting-points
-aliases: [cut points, edit point, transition]
+aliases: [cutting-points, cut points, edit point, J-cut, L-cut]
 canonical_site: post
 canonical_path: /en/article/cutting-points/
 status: published
@@ -20,64 +20,128 @@ tools: [edit]
 authors: ["TVCN Post Desk"]
 reviewers: [technical-reviewer]
 cover: /images/post/cutting-points.webp
-diagram: /images/diagrams/en/cutting-points.png
-diagram_alt: "Three seams: action, eye line, sound"
-diagram_caption: "Every cut needs one thing to catch attention. Action is steadiest, eye line is smoothest, sound is freest. With none of them, the seam jumps."
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
+diagram: /images/diagrams/en/cutting-points.svg
+diagram_alt: "Cut-point decision flow: confirm the incoming shot's information, try action, eye line and sound in turn, then play through and record the decision."
+diagram_caption: "Check what the incoming shot adds, then look for an action, eye-line or sound handoff. If none works, keep the current cut and revisit the footage."
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
 source_kind: experience
-related: [post.deep.deep-asset-management, post.deep.deep-color-pipeline, shoot.camera.composition]
+related: [post.editing.fine-cut, post.editing.sound-bridge, shoot.camera.composition]
+test_context: "Checked against the decision table, timecode arithmetic and observable acceptance actions. The worked example is a fictional 12-second, 24 fps sequence; no audience test, software rerun or universal cut rule is claimed."
+known_failures: "Check deliberately for information lost while chasing motion, eye-line direction treated as the only spatial clue, clipped word endings on J/L-cuts, repeated or speed-changing action, music hiding unsupported cuts, and single-frame review without context."
 ---
 <!-- DIAGRAM_START -->
 ## Diagram
 
-<figure>
-  <img src="/images/diagrams/en/cutting-points.png" alt="Three seams: action, eye line, sound">
-  <figcaption>Every cut needs one thing to catch attention. Action is steadiest, eye line is smoothest, sound is freest. With none of them, the seam jumps.</figcaption>
+<figure class="article-diagram" data-media-id="cutting-points-core">
+  <img src="/images/diagrams/en/cutting-points.svg" width="1280" height="720" alt="Cut-point decision flow: confirm the incoming shot's information, try action, eye line and sound in turn, then play through and record the decision.">
+  <figcaption>Check what the incoming shot adds, then look for an action, eye-line or sound handoff. If none works, keep the current cut and revisit the footage. Original TVCN decision diagram, not a measured timeline.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-A scene that will not cut usually has the wrong cut point, not too little footage.
+## Start with the answer
 
-## Cut on action: move through the seam
+A cut works first because the incoming shot tells the viewer something the outgoing shot did not—not because a hand happens to be halfway through a move. Write down that new information, then test action, eye line and sound as possible handoffs. One clear carrier is enough; the others only need to avoid conflict. If none carries the cut, keep it or change the footage rather than hiding the problem with a transition or music.
 
-Cut while the hand is reaching, the door is half open, the body is mid-turn. The action covers the seam. The eye is following the hand and does not notice the frame changed.
+## When to use it
 
-Do not wait for the action to finish. Once it stops, the cut lands with a thud. Put the cut while motion is still running, and start the next shot in the second half of the same action. The viewer reads one continuous move.
+| Input or condition | Where to confirm it | Common mistake or limit |
+|---|---|---|
+| Reference picture plays continuously | Sequence version, duration and cut list | Comparing two still frames without their context |
+| Incoming shot has a clear information job | One sentence: “The viewer now knows…” | Changing shots only because they look nicer |
+| Action has readable direction and speed | Play the full move; mark acceleration, pause and contact | Cutting every move at its midpoint |
+| Gaze target and reaction are readable | Eyes, head direction and reverse-shot composition | Treating screen left/right as the only spatial evidence |
+| Continuous sound is available | Source handles, shared room tone and bridge range | Trimming a word ending or breath to fit the sound |
+| Frame rate and timecode mode are known | Sequence settings and delivery brief | Mixing 24/25/30 fps or confusing drop-frame with dropped pictures |
+| One variable can be compared | Save a version with cut points and the changed variable | Moving the cut, retiming and adding music at once |
 
-Action cuts are the most reliable and the cheapest. If there is no action, make one: set the cup down, pull the door open, turn the page. A hand with a job gives the cut somewhere to hide.
+Use this on narrative, interview and dialogue sequences that already have a rough structure. First unify the reference picture and give each shot one information job. If the overall order is wrong, return to the rough cut instead of polishing the seams.
 
-## Cut on eye line: let the viewer follow the look
+## How to do it
 
-A looks offscreen; cut to B’s reaction. The viewer follows the gaze. This is not an editing trick; it is the order in which people look: first who is looking, then what they see.
+1. Mark information changes. State what each shot reveals about a person, goal, obstacle or result. Flag repetitive reactions and unchanging action as possible trims, but do not delete them yet.
+2. Name the baseline. Record the sequence version, outgoing and incoming points, and sound version. Save an untouched reference so every comparison can return to the same state.
+3. Try the leanest information cut. Compare positions just before, at and just after the new information appears. Avoid revealing the result early or delaying information already understood.
+4. Test action next. Look for contact, acceleration, a turn or a weight shift; continue the same move in the incoming shot without replaying it. With no readable direction, do not assume the midpoint is safest.
+5. Test eye line. Identify who is looking, at what, and who reacts; compare look–target–reaction orders. Direction and axis are spatial clues alongside blocking, composition and dialogue, not absolute rules.
+6. Test sound last. Use a J-cut to establish the next space early or an L-cut to let the previous space ring out. Keep word endings and breaths intact, and prevent room tone from dropping to zero at the picture cut.
+7. Compare one variable. Move only this cut or replace only the incoming shot—do not add retiming, music and transitions. Play from about two seconds before to two seconds after the seam.
+8. Record and review. Note the carrier, exact frame, information sacrificed and any sound still needed. Watch once at normal speed, once muted and once audio-only before moving on.
 
-Match the direction. If A looks frame right, B should look back from frame left. Reverse it and the two stop sharing a room. Most axis problems show up here.
+Information comes first because a seamless cut can still be incomprehensible. Action, eye line and sound are handoff tools, not three boxes that must all be checked. Choose one primary carrier and make sure the others do not contradict it.
 
-Do not cut while the viewer is still searching. If the previous shot has no landing point, give it one: the photo on the table, the person in the doorway, the phone in hand. Once the eye has a target, the cut holds.
+## Worked example: a 12-second doorway exchange
 
-## Cut on sound: let the next line arrive early
+Conditions: fictional sequence, 12 seconds, 24 fps non-drop, starting at 00:00:00:00. A looks toward the doorway from frame right; B enters from frame left. Both shots have handles and B's line has complete source handles. Frame positions and playback lengths are teaching assumptions, not universal editing standards.
 
-Bring the next scene’s sound in before its picture: a J-cut. Let the previous scene’s sound run into the new one: an L-cut. Sound is freer than picture. It covers the jump and builds the next place early.
+| Step | Calculation or action | Result |
+|---|---|---|
+| 1 | 12 seconds × 24 fps = 288 frames; list three candidates: A notices the door, B crosses it, B speaks | New information arrives as “someone comes,” “enters the space,” then “intention” |
+| 2 | Original cut is frame 168: 168 ÷ 24 = 7.00 seconds; the discovery has not arrived | Do not keep it merely because the action is near its midpoint |
+| 3 | Information candidate is frame 156: 156 ÷ 24 = 6.50 seconds; A's eyes have just started turning | Reveals awareness without giving away B's full reaction |
+| 4 | Compare action candidates at frames 156, 162 and 168; at 162 B has crossed without repeating a step | Frame 162 becomes the action candidate; check speed through the seam |
+| 5 | Confirm gaze target, entry direction and character positions together, not screen direction alone | Eye line supports the information handoff with no spatial contradiction |
+| 6 | Bring B's “It's me” in 8 frames early: 8 ÷ 24 ≈ 0.33 seconds; retain the natural inhale | J-cut candidate preserves the whole line without a music cover |
+| 7 | Play frames 138–186: 48 frames = 2.00 seconds; compare muted and audio-only versions | Choose awareness first, then the complete line, with no repeated action |
+| 8 | Record picture cut at 156, sound in at 148 and the reason; return to baseline and replay | Create a reviewable cut card rather than “it feels smooth” |
 
-Sound cuts matter most in dialogue. The last line is still running when the next face appears, and the viewer does not feel the jump because the ear is still following the line. Do not bury it under music; the moment the music swells, the audience knows you are hiding.
+The final choice cuts picture at frame 156 and starts sound at frame 148: it establishes that someone has arrived before action and eye line complete the handoff. If the early line reveals the key result, remove the J-cut. If the threshold action cannot continue, hold A's reaction and find another usable shot of B.
 
-A cut point is not a frame number; it is a handoff of attention. Ask at every cut: what is the viewer watching, hearing, or waiting for? One answer and the cut holds. No answer, and the perfect frame will not save it.
+## Decision table
 
-## Checks
+| Situation | First action | Alternative | How to verify |
+|---|---|---|---|
+| Incoming shot adds no information | Remove or replace it | Extend the outgoing reaction or pause | Play two seconds either side and name what is newly known |
+| Action is smooth but reveals too much | Move the cut to the right information beat | Hold the outgoing shot longer | Compare when the result becomes known, not just motion |
+| The same action plays twice | Enter after the incoming action has progressed | Use a reaction or sound handoff | Check whether contact, turn or step repeats |
+| Gaze target is unclear | Add a target or extend the look | Use dialogue, sound or blocking | Muted playback still identifies who looks at what |
+| Screen directions reverse but space reads | Check positions and dialogue before reversing | Reorder shots or add a neutral view | Combine eyes, head and blocking rather than one cue |
+| Sound bridge works but picture jumps | Rebuild the picture information/action carrier | Shorten the bridge or use an L-cut | Muted picture works before sound returns |
+| No carrier works | Keep the current cut and mark the missing material | Replace the shot or record a reaction | Log the gap; do not cover it with music or a flashy transition |
 
-- You can name the action, eye line, or sound carrying each cut.
-- Action cuts land mid-motion, not after the action stops.
-- Sound bridges do not step on dialogue or hide under music.
+## Failures and fixes
 
+| Symptom | Actual cause | Fix |
+|---|---|---|
+| Smooth cut, unclear new scene | Motion or visual match wins over information | Write the information job and move the cut to its arrival |
+| The same hand reaches twice | Both shots repeat the same action | Enter later in the incoming action or use a reaction |
+| A character appears to teleport | Screen-direction reversal ignored blocking and motion | Check axis, position and travel; add a neutral shot if needed |
+| Sound bridge swallows the first word | Sound in-point leaves no word or breath handle | Restore source handles, move the J-cut later and listen word by word |
+| The room goes silent at the cut | Room tone stops or changes source | Use matched continuous tone and check crossfades |
+| Every seam needs music | Neither picture nor sound carries the handoff | Rebuild muted, then treat music as the final emotional layer |
+| Wrong seconds at 24 fps | Arithmetic used another frame rate | Recalculate from sequence settings and label drop/non-drop |
 
-> Intent split: this page covers the practical details of “Cut Points: Action, Eye Line, Sound”; start with <a href="https://post.tvcn.org/article/fine-cut/">Fine Cut: Remove the Rough Edges</a> for the cluster-level judgement, then return here.
+## Acceptance checklist
+
+- [ ] Every cut states the incoming shot's new information and the before/after causality remains clear.
+- [ ] The chosen action, eye-line or sound carrier is identifiable within two seconds of the seam.
+- [ ] Action does not repeat contact, turns or steps or jump noticeably in speed.
+- [ ] Eye line checks target, reaction, blocking and axis—not screen left/right alone.
+- [ ] J/L-cuts preserve word starts, endings and breaths; room tone does not abruptly reach zero.
+- [ ] Muted playback still communicates the picture information; audio-only playback keeps the order understandable.
+- [ ] Each comparison changes one variable; baseline versions and problem timecodes are saved.
+- [ ] Unsupported cuts are kept, replaced or marked for pickup, not hidden with music or transitions.
+
+## Reusable output
+
+Download the cut-point decision record. Copy one row per seam to capture the information job, four types of evidence, exact frames, single-variable comparison and final decision.
+
+<a href="../../../assets/templates/cutting-points-record.en.md" download>Download the Cut-Point Decision Record (Markdown)</a>
+
+> Intent split: this page handles how an individual cut hands off information, action, eye line and sound. Start with <a href="https://post.tvcn.org/en/article/fine-cut/">Fine Cut: Remove the Rough Edges</a> for the cluster-level judgement, then return here for the specific seam.
 
 <!-- INTENT_SCOPE -->
+<section><h2>Intent boundary</h2><p>This page only covers “Cut Points: Hand Off Information, Action, Eye Line and Sound.” Overall structure and fine-cut pace belong to fine-cut; sound layering and sound-bridge production belong to sound and sound-bridge.</p></section>
 
-<section><h2>Boundary</h2><p>This page only covers “Cut Points: Action, Eye Line, Sound”; it does not replace Asset management: structure, proxies, versions, Colour pipeline: management, primary, LUT, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section>
+## Limits
+
+- This page covers shot-to-shot handoffs and cut selection, not rough-cut structure, performance selection, action coverage or mixing.
+- The 12 seconds, 24 fps, 8-frame bridge and two-second playback windows are teaching assumptions, not universal standards for delivery pace or platform.
+- “Mid-action is safer” and “reverse screen direction” are candidate tests only; abandon them when information or spatial continuity suffers.
+- The example is a fictional timeline calculation with no audience, device or software testing; accept against the reference picture, sound and target delivery version.
+
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 4 post-production reviews under the listed software versions, source formats and delivery platform; it covers the operating order for “Cut Points: Action, Eye Line, Sound”, not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.
+This is a project-workflow experience article and lists no external sources. The project materials used for internal review are the cut-point decision record, frame arithmetic and through-cut playback method. They do not prove that a particular cut suits all footage and include no audience test, software-version trial or certification.
 <!-- SOURCES_END -->
-

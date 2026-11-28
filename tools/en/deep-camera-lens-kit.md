@@ -14,8 +14,8 @@ canonical_site: tools
 canonical_path: /en/article/deep-camera-lens-kit/
 status: published
 diagram: /images/diagrams/en/deep-camera-lens-kit.svg
-diagram_alt: 'Diagram: Camera and lens kit: one body, three lenses.'
-diagram_caption: 'Read "Mirrorless for Video: Heat, Rolling Shutter, Crop" and "Prime Lens: Move Your Feet": write the condition first, then check whether the failure can be recorded.'
+diagram_alt: 'Decision map for Camera and lens kit: one body, three lenses: conditions, three gates, same-condition comparison and acceptance.'
+diagram_caption: 'Read from Mirrorless for Video: Heat, Rolling Shutter, Crop on the left: set the input with A thirty-minute 4K 25p run logs temperature or warnings, act with Rolling shutter on the railing is visible and described, and accept with The 4K 60p crop has a before-and-after angle comparison. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.'
 difficulty: intermediate
 stage: deep-guide
 depth: deep
@@ -23,8 +23,8 @@ deep_minutes: 9
 format: deep-guide
 authors:
 - TVCN Editorial
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
 related: [tools.deep.deep-live-stream-chain, tools.deep.deep-location-sound-chain, shoot.camera.axis-line]
 sources:
 - S31
@@ -32,25 +32,99 @@ sources:
 - S53
 source_kind: sourced
 ---
-<p>The body sets the floor; lenses decide what you can capture. One body and three lenses finish more often. One page of &amp;quot;Mirrorless for Video: Heat, Rolling Shutter, Crop&amp;quot; solves one local problem; joining &amp;quot;Mirrorless for Video: Heat, Rolling Shutter, Crop&amp;quot;, &amp;quot;Prime Lens: Move Your Feet&amp;quot; and &amp;quot;Zoom Lens: Convenience Has a Cost&amp;quot; exposes the real failure: conditions are missing, too many variables move, and the result cannot be reproduced.</p>
+<p>The body sets the floor; lenses decide what you can capture. One body and three lenses finish more often. This page joins Mirrorless for Video: Heat, Rolling Shutter, Crop, Prime Lens: Move Your Feet and Zoom Lens: Convenience Has a Cost into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
-<h2>图解</h2>
-<figure>
-  <img src="/images/diagrams/en/deep-camera-lens-kit.svg" alt="Diagram: Camera and lens kit: one body, three lenses.">
-  <figcaption>Read &quot;Mirrorless for Video: Heat, Rolling Shutter, Crop&quot; and &quot;Prime Lens: Move Your Feet&quot;: write the condition first, then check whether the failure can be recorded.</figcaption>
+## Diagram
+
+<figure class="article-diagram" data-media-id="deep-camera-lens-kit-core">
+  <img src="/images/diagrams/en/deep-camera-lens-kit.svg" width="1280" height="720" alt="Decision map for Camera and lens kit: one body, three lenses: conditions, three gates, same-condition comparison and acceptance.">
+  <figcaption>Read from Mirrorless for Video: Heat, Rolling Shutter, Crop on the left: set the input with A thirty-minute 4K 25p run logs temperature or warnings, act with Rolling shutter on the railing is visible and described, and accept with The 4K 60p crop has a before-and-after angle comparison. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
+## Start with the answer
 
+Task: in one working session, join Mirrorless for Video: Heat, Rolling Shutter, Crop, Prime Lens: Move Your Feet and Zoom Lens: Convenience Has a Cost into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
 
-<section><h2 id="section-1">Problem</h2><p>The problem is not a lack of methods; each step works alone, but together they fail because the condition was not written, too many variables moved and the result cannot be reproduced.</p><p>The order is condition, judgement, one variable and evidence. A step is complete only when the next person can repeat it.</p></section>
-<section><h2 id="section-2">Judgement</h2><ul><li>First gate in &quot;Mirrorless for Video: Heat, Rolling Shutter, Crop&quot;: A thirty-minute 4K 25p run logs temperature or warnings.</li><li>Second gate in &quot;Prime Lens: Move Your Feet&quot;: Rolling shutter on the railing is visible and described.</li><li>Third gate in &quot;Zoom Lens: Convenience Has a Cost&quot;: The 4K 60p crop has a before-and-after angle comparison.</li></ul><p>If one gate fails, return to its single page; do not hide an unsolved point inside a longer chain.</p></section>
-<section><h2 id="section-3">Method</h2><ol><li>Write the condition first: turn &quot;Record thirty minutes of 4K 25p and watch for a heat warning.&quot; from &quot;Mirrorless for Video: Heat, Rolling Shutter, Crop&quot; into three rows: material, environment, acceptance.</li><li>Run one minimal action: follow &quot;Mirrorless for Video: Heat, Rolling Shutter, Crop&quot; for 30 seconds and do not add the second page yet.</li><li>Attach the second page: Pan across a railing to see rolling shutter..</li><li>Use the third page as a control: Switch to 4K 60p and check whether the angle narrows..</li><li>Change one variable at a time; write the other conditions down instead of remembering them.</li><li>Film the failure too: put failure and success side by side to see which step cannot be skipped.</li><li>Ask the next person to reproduce from the record; if they cannot, the record is not finished.</li></ol></section>
-<section><h2 id="section-4">Field test</h2><p>A reproducible test, not a client case: take 30 seconds of material, make version A using &quot;A thirty-minute 4K 25p run logs temperature or warnings.&quot; from &quot;Mirrorless for Video: Heat, Rolling Shutter, Crop&quot;, then version B using &quot;Rolling shutter on the railing is visible and described.&quot; from &quot;Prime Lens: Move Your Feet&quot;; only one variable may differ. Put them side by side and record what breaks first in &quot;Zoom Lens: Convenience Has a Cost&quot;: condition, action or acceptance. If it works on the first try, add one real constraint and run it again.</p></section>
-<section><h2 id="section-5">Failure table</h2><div class="table-scroll"><table class="data-table"><thead><tr><th>Symptom</th><th>Cause</th><th>Replacement action</th></tr></thead><tbody><tr><td>Do not test for three minutes; overheating often appears around m…</td><td>Condition was not written</td><td>Return to page one and rewrite the three rows</td></tr><tr><td>Do not stay glued to the tripod; the prime&#x27;s value is making you …</td><td>Condition was not written</td><td>Return to page one and rewrite the three rows</td></tr><tr><td>Do not check center sharpness only; edges and backlight expose a …</td><td>Condition was not written</td><td>Return to page one and rewrite the three rows</td></tr></tbody></table></div></section>
-<section><h2 id="section-6">Acceptance</h2><ul><li>A thirty-minute 4K 25p run logs temperature or warnings.</li><li>Rolling shutter on the railing is visible and described.</li><li>The 4K 60p crop has a before-and-after angle comparison.</li><li>At least three positions cover the same person at one focal length.</li><li>The background and perspective change from two meters of walking is described.</li><li>The 24 vs 50 decision comes from walking, not review videos.</li><li>Wide-open backlit window and railing shots record edge performance.</li><li>Distortion and breathing are named, not just “good quality.”</li><li>Weight is measured and the saved step is stated.</li><li>The condition from Mirrorless for Video: Heat, Rolling Shutter, Crop fits on one line and can be repeated by someone else.</li></ul></section>
-<section><h2 id="section-7">Alternatives</h2><ul><li>For a single-point problem in "Mirrorless for Video: Heat, Rolling Shutter, Crop", go back to <a href="https://tools.tvcn.org/en/article/mirrorless-video/">Mirrorless for Video: Heat, Rolling Shutter, Crop</a>; do not use the whole chain.</li><li>To compare two actions, read <a href="https://tools.tvcn.org/en/article/prime-lens/">Prime Lens: Move Your Feet</a> and leave the third page alone.</li><li>For acceptance only, use <a href="https://tools.tvcn.org/en/article/zoom-lens/">Zoom Lens: Convenience Has a Cost</a> as a self-test sheet.</li></ul></section>
+Conclusion: set the input with A thirty-minute 4K 25p run logs temperature or warnings, run one minimal action with Rolling shutter on the railing is visible and described, and judge hand-off with The 4K 60p crop has a before-and-after angle comparison. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Input for Mirrorless for Video: Heat, Rolling Shutter, Crop | Single page, material list and on-site record | Do not test for three minutes; overheating often appears around m… |
+| Intermediate result of Prime Lens: Move Your Feet | Single page, sample or project file | Do not stay glued to the tripod; the prime's value is making you … |
+| Hand-off gate of Zoom Lens: Convenience Has a Cost | Single page and a third review | Do not check center sharpness only; edges and backlight expose a … |
+| Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
+| Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
+
+This page is for creators who know the three single pages and need to join them inside a fixed time. It is not a substitute for formal training and does not present one tool workflow as the only answer.
+
+## How to do it
+
+1. Write material, environment and acceptance in three rows; copy A thirty-minute 4K 25p run logs temperature or warnings into the first row.
+2. Run only Mirrorless for Video: Heat, Rolling Shutter, Crop for 20 minutes. Do not add the method from Prime Lens: Move Your Feet.
+3. Attach Prime Lens: Move Your Feet: treat Rolling shutter on the railing is visible and described as a mid-point gate and stop there if it fails.
+4. Use Zoom Lens: Convenience Has a Cost as a control and judge the visible change with The 4K 60p crop has a before-and-after angle comparison.
+5. Change one variable per round; archive the failed and successful versions together.
+6. Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.
+
+This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.
+
+## Worked example
+
+Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.
+
+| Step | Operation | Result and check |
+|---|---|---|
+| 1 | Write the condition sheet with A thirty-minute 4K 25p run logs temperature or warnings and lock material and equipment | Three rows complete; another person can restate the input |
+| 2 | Make version A using only Mirrorless for Video: Heat, Rolling Shutter, Crop | Continue only when A thirty-minute 4K 25p run logs temperature or warnings holds |
+| 3 | Make version B by adding Prime Lens: Move Your Feet and checking Rolling shutter on the railing is visible and described | The two versions differ in one variable |
+| 4 | Review with Zoom Lens: Convenience Has a Cost against The 4K 60p crop has a before-and-after angle comparison | Keep the change if a difference is observable; otherwise revert |
+
+Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Do not test for three minutes; overheating often appears around m… | Rewrite row one of the condition sheet as a tickable version of A thirty-minute 4K 25p run logs temperature or warnings | Return to the single page Mirrorless for Video: Heat, Rolling Shutter, Crop | A third person can restate the input |
+| Do not stay glued to the tripod; the prime's value is making you … | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
+| Do not check center sharpness only; edges and backlight expose a … | Rewrite The 4K 60p crop has a before-and-after angle comparison as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
+| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+
+## Failure and fix
+
+| Symptom | Real cause | Fix |
+|---|---|---|
+| Do not test for three minutes; overheating often appears around m… | Input conditions were never written in a checkable form | Rewrite row one with A thirty-minute 4K 25p run logs temperature or warnings |
+| Do not stay glued to the tripod; the prime's value is making you … | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
+| Do not check center sharpness only; edges and backlight expose a … | The acceptance line states a conclusion, not an observable signal | Rewrite The 4K 60p crop has a before-and-after angle comparison as a concrete action or state |
+| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+
+## Acceptance checklist
+
+- [ ] A thirty-minute 4K 25p run logs temperature or warnings
+- [ ] Rolling shutter on the railing is visible and described
+- [ ] The 4K 60p crop has a before-and-after angle comparison
+- [ ] At least three positions cover the same person at one focal length
+- [ ] The background and perspective change from two meters of walking is described
+- [ ] The 24 vs 50 decision comes from walking, not review videos
+- [ ] All three gates (A thirty-minute 4K 25p run logs temperature or warnings; Rolling shutter on the railing is visible and described; The 4K 60p crop has a before-and-after angle comparison) were checked and ticked in the record.
+- [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
+
+## Reusable output
+
+<a href="../../../assets/templates/deep-camera-lens-kit-record.en.md" download>Download the Camera and lens kit: one body, three lenses record template (Markdown)</a>
+
+The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.
+
+## Boundaries
+
+- This is a TVCN composite exercise with no named client, measurement sample or success rate. Every result is a judgement criterion, not measured data.
+- Sources support terminology and general rules only; they do not verify the condition mix, time values or acceptance gates on this page.
+- Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
 
 <!-- SOURCES_START -->
 ## References and further reading
@@ -59,4 +133,3 @@ source_kind: sourced
 - [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Judgement” section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 - [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Method” section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
-

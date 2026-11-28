@@ -5,9 +5,9 @@ type: calculator
 lang: en
 translation_key: tools.calculator.storage-calculator
 translation_status: reviewed
-title: 'Storage Calculator: How Long Can You Roll?'
-summary: Calculate space from bitrate, duration, and copies; do not trust the camera's
-  remaining-time guess.
+translation_reviewed: 2026-11-28
+title: 'Storage Calculator: Separate GB Before Scheduling Cards'
+summary: 'A decimal 128GB card at 200Mbps with a 10 percent reserve gives about 76.8 minutes; plan the original and two backups separately without converting capacity to GiB twice.'
 slug: storage-calculator
 aliases:
 - storage-calculator
@@ -15,46 +15,142 @@ canonical_site: tools
 canonical_path: /en/article/storage-calculator/
 status: published
 diagram: /images/diagrams/en/storage-calculator.svg
-diagram_alt: 'Structure diagram for Storage Calculator: How Long Can You Roll?.'
-diagram_caption: Watch “4K at 100 Mbps is about 45 GB” and “Add two backups, so total
-  times three.”; judge whether the spec maps to one concrete shooting problem.
+diagram_alt: 'Teaching assumptions of a decimal 128GB card at 200Mbps with 10 percent reserve give about 76.8 minutes; original and two backups are budgeted separately and formatted capacity is checked elsewhere'
+diagram_caption: 'Follow decimal capacity on the left through bitrate and reserve to record time: 128GB keeps 12.8GB of planning headroom and yields about 76.8 minutes. Three copies need three independent destinations; 76.8 minutes alone does not mean backup is complete. Original TVCN explanatory diagram, not a test result.'
 difficulty: beginner
 stage: field-note
 format: handbook
 authors:
 - TVCN Tools Desk
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
-related: [tools.producing.stripboard, tools.calculator.subtitle-cps, shoot.camera.composition]
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
+related: [tools.guide.buy-storage, tools.guide.buy-storage-cards, tools.deep.deep-backup-321]
 source_kind: experience
+test_context: "Copy and formula review only: no write test was performed on cards, cameras, readers or backup systems. The 128GB, 200Mbps, 10 percent reserve and three-copy plan are teaching assumptions, not market data or a device-performance report."
+known_failures: "Known limits: the calculator uses decimal GB and does not model file-system overhead, extra audio, containers, variable bitrate, segmented recording, sustained card speed or heat. Entering GiB as GB deducts capacity twice, and a reserve percentage is not measured free space."
 ---
-<p>Record time in minutes ≈ capacity in GB × 8 × 1000 ÷ bitrate in Mbps ÷ 60 . This is a decimal-GB ceiling; reserve 10–15% for formatting, audio and the last file.</p>
+
 <!-- DIAGRAM_START -->
-<h2>Diagram</h2>
-<figure>
-  <img src="/images/diagrams/en/storage-calculator.svg" alt="Structure diagram for Storage Calculator: How Long Can You Roll?.">
-  <figcaption>Watch “4K at 100 Mbps is about 45 GB” and “Add two backups, so total times three.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+## Diagram
+
+<figure class="article-diagram" data-media-id="storage-calculator-core">
+  <img src="/images/diagrams/en/storage-calculator.svg" width="1280" height="720" alt="Teaching assumptions of a decimal 128GB card at 200Mbps with 10 percent reserve give about 76.8 minutes; original and two backups are budgeted separately and formatted capacity is checked elsewhere">
+  <figcaption>Follow decimal capacity on the left through bitrate and reserve to record time: 128GB keeps 12.8GB of planning headroom and yields about 76.8 minutes. Three copies need three independent destinations; 76.8 minutes alone does not mean backup is complete. Original TVCN explanatory diagram, not a test result.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-<section><h2 id="section-1">Formula</h2><p>Record time in minutes ≈ <strong>capacity in GB × 8 × 1000 ÷ bitrate in Mbps ÷ 60</strong>. This is a decimal-GB ceiling; reserve 10–15% for formatting, audio and the last file.</p><p>Example: a 128 GB card at 200 Mbps: 128 × 8 × 1000 ÷ 200 ÷ 60 ≈ 85 minutes. At an 80% safety line, plan 68 minutes.</p><h2 id="section-2">Field table</h2><ul><li>100 Mbps: 128 GB ≈ 170 min; 256 GB ≈ 341 min.</li><li>200 Mbps: 128 GB ≈ 85 min; 256 GB ≈ 170 min.</li><li>400 Mbps: 128 GB ≈ 42 min; 256 GB ≈ 85 min.</li></ul><h2 id="section-3">Limits</h2><p>Usable capacity, file system and camera buffer all change the result; long takes also depend on heat and card speed. Do not replace a field test with “record time.”</p></section><section><h2 id="section-4">On set</h2><p>4K at 100 Mbps is about 45 GB per hour. Add two backups and keep at least 20 percent free on the card.</p></section><section><h2 id="section-5">Do this</h2><p>A storage calculator uses bitrate, duration, and backup copies; do not trust the camera's remaining-time estimate.</p><ol><li>4K at 100 Mbps is about 45 GB per hour.</li><li>Add two backups, so total times three.</li><li>Keep at least 20 percent headroom on the card.</li></ol></section><section><h2 id="section-6">Avoid</h2><p>Do not trust camera remaining time; it assumes the current bitrate and breaks when the format changes.</p></section><section class="calc-widget" data-calculator="storage-calculator">
-<h2 id="section-7">Storage calculator</h2>
-<p class="calc-lede">Uses decimal GB (1GB=8000 Mb); formatted capacity and recording overhead will reduce it.</p>
-<div class="calc-grid"><label class="calc-field"><span>Card capacity (GB)</span><input type="number" inputmode="decimal" data-calc="capacity" data-default="128" value="128" step="1" min="1"></label><label class="calc-field"><span>Recording bitrate (Mbps)</span><input type="number" inputmode="decimal" data-calc="bitrate" data-default="200" value="200" step="1" min="1"></label><label class="calc-field"><span>Safety reserve (%)</span><input type="number" inputmode="decimal" data-calc="safety" data-default="10" value="10" step="1" min="0"></label></div>
-<div class="calc-output" aria-live="polite"><strong data-out="result">Record —</strong><span data-out="detail">Long takes also depend on battery, clip splitting and card speed.</span></div>
-<div class="calc-actions"><button type="button" data-reset>Reset defaults</button></div>
-<p class="calc-formula">Formula: minutes = capacityGB × 8000 ÷ bitrateMbps ÷ 60 × (1 − safety).</p>
-<noscript><p class="calc-noscript">With JavaScript off: 128GB, 200Mbps, 10% reserve is about 76 minutes.</p></noscript>
-</section><script src="/assets/calculators.js" defer></script><section><p><strong>Boundary</strong></p><p>It does not replace an on-set reading. The number is a starting point; the monitor, scope or actual recording decides.</p></section><section><h2>Alternative</h2><p>If “4K at 100 Mbps is about 45 GB” is not the main problem, start with the basic move behind “Add two backups, so total times three.”. Upgrade only after both hold.</p></section><section><h2>60-second test</h2><p>Run a 60-second test with the gear you own, focused on “4K at 100 Mbps is about 45 GB”, and record one number. If the number does not change, do not add budget.</p></section>
-<h2>Check</h2><ul><li>Bitrate, duration, and backup count use real values.</li><li>The total includes three copies and 20 percent headroom.</li><li>The result is written into the call sheet, not read off the camera.</li></ul>
 
+## Start with the answer
 
-> Intent split: this page covers the practical details of “Storage Calculator: How Long Can You Roll?”; start with <a href="https://tools.tvcn.org/article/buy-storage/">Buying Project Storage: Speed, Capacity, and Backup</a> for the cluster-level judgement, then return here.
+The task is to turn card capacity, bitrate and reserve into an executable recording window. With the default teaching assumptions—nominal decimal 128GB, 200Mbps and a 10% reserve—one card gives an estimated **76.8 minutes**. A 70-minute plan leaves about 6.8 minutes in the model.
+
+128GB is decimal capacity, not the same thing as 128GiB on an operating-system display. A nominal 128GB is about 119.2GiB by binary conversion alone, before formatting reduces usable space further. Keep 128 in the calculator instead of converting to GiB and deducting capacity again. The original plus two backups are three independent destinations, each needing its own capacity and copy window.
+
+<!-- CALCULATOR -->
+
+## When to use it
+
+| Input or condition | Where to confirm it | Common mistake or limit |
+|---|---|---|
+| Nominal capacity of 128GB | Card label, packaging or manufacturer specification | Entering an operating-system GiB value as decimal GB |
+| Recording bitrate of 200Mbps | Current camera mode and a project test file | Replacing bitrate with the “4K” resolution label |
+| Reserve of 10% | Project storage plan; a teaching assumption here | Assuming it already covers every formatting and file overhead |
+| Target continuous record time | Shot list, rehearsal and longest planned take | Dividing a whole day by card count without changeover and backup |
+| Card type and sustained write ability | Camera compatibility list, manufacturer data and a long-record test | Looking only at capacity or peak speed |
+| File system and formatted free space | Camera format menu and computer disk information | Mixing nominal capacity, GiB and available bytes |
+| Backup destinations and copy time | Each drive's free space, reader speed and verification workflow | Calling multiple folders on one drive independent backups |
+
+Use it for constant or nearly constant average-bitrate recording estimates and for comparing capacity, bitrate and reserve. Variable bitrate, proxies, extra audio tracks, special containers and high frame rates need actual files or a fuller bitrate model. This page does not certify sustained card performance.
+
+## How to do it
+
+1. Record bitrate from the current camera mode rather than guessing from “4K”; enter 200Mbps for the teaching example.
+2. Record nominal capacity from the card label and confirm decimal GB; enter 128 rather than a GiB display value.
+3. Record formatted available bytes and file system separately for field checks; do not put them into the decimal-capacity field.
+4. Write the 10% reserve as a project assumption and list which changeover, file-tail, audio or container costs it is meant to cover.
+5. Enter 128, 200 and 10, read about 76.8 minutes and keep both the unrounded result and displayed rounding in the record.
+6. Schedule the longest take plus changeover margin. A 70-minute plan uses about 15.47GB of planning capacity per hour, with reserve retained.
+7. List available capacity and expected copy windows separately for the original, Backup A and Backup B; backup is complete only when all copies finish.
+8. Record a test of the planned duration with the target camera and card, then inspect files, segmentation, heat and actual use before signing off the window.
+
+Unit consistency comes before scheduling because GB/GiB mistakes create precise-looking but false answers. Separating backup capacity prevents a card that is still recording from being mistaken for safely copied media.
+
+## Worked example
+
+Conditions: all values are teaching assumptions. One nominal 128GB decimal-capacity card, average video bitrate 200Mbps, reserve 10%, planned continuous recording 70 minutes and two independent backup drives. No real write or backup-speed test was performed.
+
+### Full substitution
+
+| Step | Calculation or action | Result |
+|---|---|---|
+| 1 | 1GB = 8000Mb; convert nominal capacity to Mb | 128 × 8000 = 1,024,000Mb |
+| 2 | Storage per second = 200Mbps ÷ 8 | 25MB/s |
+| 3 | Storage per minute = 25 × 60 | 1500MB = 1.5GB/min |
+| 4 | Theoretical time without reserve = 1,024,000 ÷ 200 ÷ 60 | ≈ 85.333 minutes |
+| 5 | Reserve = 128 × 10% | 12.8GB; planning capacity is 115.2GB |
+| 6 | Calculator result = 128 × 8000 ÷ 200 ÷ 60 × 0.90 | 76.8 minutes |
+| 7 | Planned use for 70 minutes = 70 × 1.5 | 105GB; 10.2GB remains against 115.2GB |
+| 8 | Budget each of the three destinations separately | Up to 115.2GB per destination, 345.6GB total, not on one card |
+
+Final decision: provisionally schedule 70 minutes of continuous recording with about 6.8 minutes of model margin, but only after a target-device long-record test. If 200Mbps is a variable-bitrate peak rather than an average, or formatting and extra tracks exceed the assumptions, shorten the card plan, change cards or retest instead of reusing 76.8 minutes.
+
+## Decision table
+
+| Situation | First action | Alternative | How to verify |
+|---|---|---|---|
+| Longest take exceeds the card estimate | Split the take, change cards or lower average bitrate | Increase capacity and recalculate | New plan is below the tested recording window |
+| Camera displays about 119GiB | Check nominal 128GB against binary conversion | Record decimal specification as the input basis | 128GB ÷ 2³⁰ converts to about 119.2GiB |
+| Formatted free space is lower | Record formatting and file-system use separately | Increase reserve and reschedule cards | Menu bytes match the record |
+| Variable-bitrate shots vary widely | Measure actual file average bitrate and peak | Recalculate conservatively at a higher average | Comparable-shot file size can be reproduced |
+| Original has room but backup drives do not | Add independent destinations or reduce the batch | Complete both backups in batches before formatting | Backup A and B have complete files and verification records |
+| Long recording stops or splits | Check sustained writing, format, heat and compatibility | Use a validated card or shorten each segment | Target-format long-record test passes |
+| Camera time differs from the calculator | Check actual files for the current format | Re-enter average bitrate and round conservatively | Actual usage and model variance are documented |
+
+## Failures and fixes
+
+| Symptom | Actual cause | Fix |
+|---|---|---|
+| A 128GB card calculates to about 64 minutes | Capacity was first converted to about 119GiB and then treated as decimal GB | Restore 128 in the calculator and record GiB/free space separately |
+| Entering 10 produces about 76.8 minutes | 10 means 10%, not 10 minutes or 0.1% | Confirm units and recalculate 1 − 10/100 = 0.9 |
+| Theoretical 85 minutes cannot be recorded | Formatting, extra tracks, segmentation or sustained-write limits | Correct the plan with actual files and a target-card long-record test |
+| Three “backups” occupy one drive | Multiple folders were mistaken for independent copies | Distribute across independent media and verify each copy |
+| Remaining time changes after a new shot | Variable bitrate follows scene complexity | Update average bitrate from the new shot's actual usage |
+| Copy finishes but files will not open | Interrupted copy, missing verification or damaged source | Stop formatting the original, recopy and verify integrity |
+| Total capacity is enough but the shoot still stops | No changeover, copy or battery windows were scheduled | Add card-change and backup blocks to the shot schedule |
+
+### Avoid
+
+Do not treat nominal capacity as formatted free space. Do not convert units twice to match a computer display. Do not replace project records with camera remaining time. Do not format the original before backup verification. Do not use a capacity calculation as proof of card speed.
+
+## Acceptance checklist
+
+- [ ] Capacity is explicitly decimal GB; 128 was not converted to about 119GiB and then entered again.
+- [ ] 200Mbps comes from the current mode or actual files, not a “4K” label.
+- [ ] The 10% reserve is a stated planning assumption; formatting and extra overhead have separate checks.
+- [ ] 128×8000÷200÷60×0.9 recalculates to 76.8 minutes with consistent rounding.
+- [ ] The 70-minute plan uses about 105GB and leaves about 6.8 minutes of model margin.
+- [ ] Original, Backup A and Backup B each have a destination, free-capacity figure and copy window.
+- [ ] Card type, file system, long-record segmentation and actual file use are confirmed by a field test.
+- [ ] The example is labelled as teaching assumptions, not market data, platform rules or measured results.
+
+## Reusable output
+
+<a href="../../../assets/templates/storage-calculator-record.en.md" download>Download the storage-time and backup verification record template (Markdown)</a>
+
+The template covers unit basis, formatted free space, bitrate source, reserve assumption, card window, three destinations and measured variance. Add a row for each card or recording mode and retain earlier records after a change.
+
+## Limits
+
+- The formula uses decimal GB: 1GB = 8000Mb. A nominal 128GB converts to about 119.2GiB; formatted usable capacity must be recorded separately.
+- The 10% reserve is a teaching assumption, not a universal measured value for file systems, audio, containers, variable bitrate or device overhead.
+- 128GB, 200Mbps, 70 minutes and three copies are demonstrations. This page contains no real device-write test, market data or platform rules.
+- Final acceptance uses a long recording with the target camera, card and format, plus temperature notes, actual files and backup verification.
+
+> Intent split: this page covers units, substitution and field verification for “Storage Calculator: Separate GB Before Scheduling Cards”; the owner is `tools.guide.buy-storage`. Read <a href="https://tools.tvcn.org/en/article/buy-storage/">Buying Project Storage: Speed, Capacity, and Backup</a> for the cluster-level storage decision, then return here for a single-card window. This page does not replace storage purchasing.
 
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page documents the parameter limits of “Storage Calculator: How Long Can You Roll?”, drawing on 5 production calculations and on-set playbacks under the listed camera/firmware and distances; it is for estimates only, not unlisted gear, extreme temperatures, legal/platform compliance or cinema masters.
+Experience note: This page provides transparent formulas, unit comparisons, recalculable demonstrations and a record method. It does not use a real card, camera or backup-system run as evidence. 128GB, 200Mbps, 10% reserve, 70 minutes and three destinations are teaching assumptions; 76.8 minutes and 345.6GB are calculations from those assumptions, not measured capacity or market data. Use it for early card scheduling at constant or nearly constant average bitrate, not sustained-write certification, file-system design, platform upload rules or a replacement for backup verification. Final acceptance uses target-device long recordings, actual files and backup records.
 <!-- SOURCES_END -->
-

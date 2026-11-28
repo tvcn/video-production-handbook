@@ -14,8 +14,8 @@ canonical_site: animation
 canonical_path: /en/article/deep-loop-cycle-design/
 status: published
 diagram: /images/diagrams/en/deep-loop-cycle-design.svg
-diagram_alt: 'Diagram: Loop design: walk, run and breathing.'
-diagram_caption: 'Read "Loop Cycle: Match the First and Last Frame" and "Run Cycle: Feet and Center of Gravity": write the condition first, then check whether the failure can be recorded.'
+diagram_alt: 'Decision map for Loop design: walk, run and breathing: conditions, three gates, same-condition comparison and acceptance.'
+diagram_caption: 'Read from Loop Cycle: Match the First and Last Frame on the left: set the input with First and last frames are the same pose in position and shape, act with Eight to twelve frames fill the middle at an even rhythm, and accept with Ten loops play with no hitch or stick at the seam. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.'
 difficulty: intermediate
 stage: deep-guide
 depth: deep
@@ -23,8 +23,8 @@ deep_minutes: 9
 format: deep-guide
 authors:
 - TVCN Editorial
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
 related: [animation.deep.deep-render-budget, animation.deep.deep-rig-handoff, formats.brand.brand-film]
 sources:
 - S62
@@ -32,25 +32,99 @@ sources:
 - S59
 source_kind: sourced
 ---
-<p>A loop is not a matching first and last frame; it is weight, contact and rhythm closing on the same beat. One page of &amp;quot;Loop Cycle: Match the First and Last Frame&amp;quot; solves one local problem; joining &amp;quot;Loop Cycle: Match the First and Last Frame&amp;quot;, &amp;quot;Run Cycle: Feet and Center of Gravity&amp;quot; and &amp;quot;The Twelve Principles: Use One at a Time&amp;quot; exposes the real failure: conditions are missing, too many variables move, and the result cannot be reproduced.</p>
+<p>A loop is not a matching first and last frame; it is weight, contact and rhythm closing on the same beat. This page joins Loop Cycle: Match the First and Last Frame, Run Cycle: Feet and Center of Gravity and The Twelve Principles: Use One at a Time into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
-<h2>图解</h2>
-<figure>
-  <img src="/images/diagrams/en/deep-loop-cycle-design.svg" alt="Diagram: Loop design: walk, run and breathing.">
-  <figcaption>Read &quot;Loop Cycle: Match the First and Last Frame&quot; and &quot;Run Cycle: Feet and Center of Gravity&quot;: write the condition first, then check whether the failure can be recorded.</figcaption>
+## Diagram
+
+<figure class="article-diagram" data-media-id="deep-loop-cycle-design-core">
+  <img src="/images/diagrams/en/deep-loop-cycle-design.svg" width="1280" height="720" alt="Decision map for Loop design: walk, run and breathing: conditions, three gates, same-condition comparison and acceptance.">
+  <figcaption>Read from Loop Cycle: Match the First and Last Frame on the left: set the input with First and last frames are the same pose in position and shape, act with Eight to twelve frames fill the middle at an even rhythm, and accept with Ten loops play with no hitch or stick at the seam. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
+## Start with the answer
 
+Task: in one working session, join Loop Cycle: Match the First and Last Frame, Run Cycle: Feet and Center of Gravity and The Twelve Principles: Use One at a Time into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
 
-<section><h2 id="section-1">Problem</h2><p>The problem is not a lack of methods; each step works alone, but together they fail because the condition was not written, too many variables moved and the result cannot be reproduced.</p><p>The order is condition, judgement, one variable and evidence. A step is complete only when the next person can repeat it.</p></section>
-<section><h2 id="section-2">Judgement</h2><ul><li>First gate in &quot;Loop Cycle: Match the First and Last Frame&quot;: First and last frames are the same pose in position and shape.</li><li>Second gate in &quot;Run Cycle: Feet and Center of Gravity&quot;: Eight to twelve frames fill the middle at an even rhythm.</li><li>Third gate in &quot;The Twelve Principles: Use One at a Time&quot;: Ten loops play with no hitch or stick at the seam.</li></ul><p>If one gate fails, return to its single page; do not hide an unsolved point inside a longer chain.</p></section>
-<section><h2 id="section-3">Method</h2><ol><li>Write the condition first: turn &quot;Draw the same pose at the head and tail.&quot; from &quot;Loop Cycle: Match the First and Last Frame&quot; into three rows: material, environment, acceptance.</li><li>Run one minimal action: follow &quot;Loop Cycle: Match the First and Last Frame&quot; for 30 seconds and do not add the second page yet.</li><li>Attach the second page: Fill eight to twelve frames between them..</li><li>Use the third page as a control: Play on loop and check the last-to-first transition for a jump..</li><li>Change one variable at a time; write the other conditions down instead of remembering them.</li><li>Film the failure too: put failure and success side by side to see which step cannot be skipped.</li><li>Ask the next person to reproduce from the record; if they cannot, the record is not finished.</li></ol></section>
-<section><h2 id="section-4">Field test</h2><p>A reproducible test, not a client case: take 30 seconds of material, make version A using &quot;First and last frames are the same pose in position and shape.&quot; from &quot;Loop Cycle: Match the First and Last Frame&quot;, then version B using &quot;Eight to twelve frames fill the middle at an even rhythm.&quot; from &quot;Run Cycle: Feet and Center of Gravity&quot;; only one variable may differ. Put them side by side and record what breaks first in &quot;The Twelve Principles: Use One at a Time&quot;: condition, action or acceptance. If it works on the first try, add one real constraint and run it again.</p></section>
-<section><h2 id="section-5">Failure table</h2><div class="table-scroll"><table class="data-table"><thead><tr><th>Symptom</th><th>Cause</th><th>Replacement action</th></tr></thead><tbody><tr><td>Do not leave a one-frame mismatch at the seam; repetition makes t…</td><td>Condition was not written</td><td>Return to page one and rewrite the three rows</td></tr><tr><td>Do not fix arms first; sliding feet make even smooth arms look fl…</td><td>Condition was not written</td><td>Return to page one and rewrite the three rows</td></tr><tr><td>Do not apply all twelve principles at once; the action becomes a …</td><td>Condition was not written</td><td>Return to page one and rewrite the three rows</td></tr></tbody></table></div></section>
-<section><h2 id="section-6">Acceptance</h2><ul><li>First and last frames are the same pose in position and shape.</li><li>Eight to twelve frames fill the middle at an even rhythm.</li><li>Ten loops play with no hitch or stick at the seam.</li><li>All four key poses read: contact, down, passing, airborne.</li><li>The planted foot rolls heel to toe instead of sliding flat.</li><li>Vertical travel stays within one head and the loop does not float.</li><li>One action uses one main principle and you can say what it solves.</li><li>Anticipation, action, and settle have written frame counts, not random drawing.</li><li>Remove the principle and the action reads worse, proving it mattered.</li><li>Three principles per shot</li></ul></section>
-<section><h2 id="section-7">Alternatives</h2><ul><li>For a single-point problem in "Loop Cycle: Match the First and Last Frame", go back to <a href="https://animation.tvcn.org/en/article/loop-cycle/">Loop Cycle: Match the First and Last Frame</a>; do not use the whole chain.</li><li>To compare two actions, read <a href="https://animation.tvcn.org/en/article/run-cycle/">Run Cycle: Feet and Center of Gravity</a> and leave the third page alone.</li><li>For acceptance only, use <a href="https://animation.tvcn.org/en/article/animation-principles/">The Twelve Principles: Use One at a Time</a> as a self-test sheet.</li></ul></section>
+Conclusion: set the input with First and last frames are the same pose in position and shape, run one minimal action with Eight to twelve frames fill the middle at an even rhythm, and judge hand-off with Ten loops play with no hitch or stick at the seam. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Input for Loop Cycle: Match the First and Last Frame | Single page, material list and on-site record | Do not leave a one-frame mismatch at the seam; repetition makes t… |
+| Intermediate result of Run Cycle: Feet and Center of Gravity | Single page, sample or project file | Do not fix arms first; sliding feet make even smooth arms look fl… |
+| Hand-off gate of The Twelve Principles: Use One at a Time | Single page and a third review | Do not apply all twelve principles at once; the action becomes a … |
+| Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
+| Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
+
+This page is for creators who know the three single pages and need to join them inside a fixed time. It is not a substitute for formal training and does not present one tool workflow as the only answer.
+
+## How to do it
+
+1. Write material, environment and acceptance in three rows; copy First and last frames are the same pose in position and shape into the first row.
+2. Run only Loop Cycle: Match the First and Last Frame for 20 minutes. Do not add the method from Run Cycle: Feet and Center of Gravity.
+3. Attach Run Cycle: Feet and Center of Gravity: treat Eight to twelve frames fill the middle at an even rhythm as a mid-point gate and stop there if it fails.
+4. Use The Twelve Principles: Use One at a Time as a control and judge the visible change with Ten loops play with no hitch or stick at the seam.
+5. Change one variable per round; archive the failed and successful versions together.
+6. Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.
+
+This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.
+
+## Worked example
+
+Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.
+
+| Step | Operation | Result and check |
+|---|---|---|
+| 1 | Write the condition sheet with First and last frames are the same pose in position and shape and lock material and equipment | Three rows complete; another person can restate the input |
+| 2 | Make version A using only Loop Cycle: Match the First and Last Frame | Continue only when First and last frames are the same pose in position and shape holds |
+| 3 | Make version B by adding Run Cycle: Feet and Center of Gravity and checking Eight to twelve frames fill the middle at an even rhythm | The two versions differ in one variable |
+| 4 | Review with The Twelve Principles: Use One at a Time against Ten loops play with no hitch or stick at the seam | Keep the change if a difference is observable; otherwise revert |
+
+Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Do not leave a one-frame mismatch at the seam; repetition makes t… | Rewrite row one of the condition sheet as a tickable version of First and last frames are the same pose in position and shape | Return to the single page Loop Cycle: Match the First and Last Frame | A third person can restate the input |
+| Do not fix arms first; sliding feet make even smooth arms look fl… | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
+| Do not apply all twelve principles at once; the action becomes a … | Rewrite Ten loops play with no hitch or stick at the seam as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
+| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+
+## Failure and fix
+
+| Symptom | Real cause | Fix |
+|---|---|---|
+| Do not leave a one-frame mismatch at the seam; repetition makes t… | Input conditions were never written in a checkable form | Rewrite row one with First and last frames are the same pose in position and shape |
+| Do not fix arms first; sliding feet make even smooth arms look fl… | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
+| Do not apply all twelve principles at once; the action becomes a … | The acceptance line states a conclusion, not an observable signal | Rewrite Ten loops play with no hitch or stick at the seam as a concrete action or state |
+| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+
+## Acceptance checklist
+
+- [ ] First and last frames are the same pose in position and shape
+- [ ] Eight to twelve frames fill the middle at an even rhythm
+- [ ] Ten loops play with no hitch or stick at the seam
+- [ ] All four key poses read: contact, down, passing, airborne
+- [ ] The planted foot rolls heel to toe instead of sliding flat
+- [ ] Vertical travel stays within one head and the loop does not float
+- [ ] All three gates (First and last frames are the same pose in position and shape; Eight to twelve frames fill the middle at an even rhythm; Ten loops play with no hitch or stick at the seam) were checked and ticked in the record.
+- [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
+
+## Reusable output
+
+<a href="../../../assets/templates/deep-loop-cycle-design-record.en.md" download>Download the Loop design: walk, run and breathing record template (Markdown)</a>
+
+The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.
+
+## Boundaries
+
+- This is a TVCN composite exercise with no named client, measurement sample or success rate. Every result is a judgement criterion, not measured data.
+- Sources support terminology and general rules only; they do not verify the condition mix, time values or acceptance gates on this page.
+- Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
 
 <!-- SOURCES_START -->
 ## References and further reading
@@ -59,4 +133,3 @@ source_kind: sourced
 - [S63] [Toon Boom: Documentation](https://docs.toonboom.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Judgement” section against Toon Boom documentation, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 - [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Method” section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
-

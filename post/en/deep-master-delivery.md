@@ -14,8 +14,8 @@ canonical_site: post
 canonical_path: /en/article/deep-master-delivery/
 status: published
 diagram: /images/diagrams/en/deep-master-delivery.svg
-diagram_alt: 'Diagram: Master delivery: master, QC, platform.'
-diagram_caption: 'Read "Mastering: One File to Rule the Delivery" and "QC: Black Frames, Frozen Frames, Dead Audio": write the condition first, then check whether the failure can be recorded.'
+diagram_alt: 'Decision map for Master delivery: master, QC, platform: conditions, three gates, same-condition comparison and acceptance.'
+diagram_caption: 'Read from Mastering: One File to Rule the Delivery on the left: set the input with The master is the highest-quality format and its filename says master, act with Every platform version traces back to the same master with no backward overwrite, and accept with The master opens, plays, and relinks on a clean machine. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.'
 difficulty: intermediate
 stage: deep-guide
 depth: deep
@@ -23,8 +23,8 @@ deep_minutes: 9
 format: deep-guide
 authors:
 - TVCN Editorial
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
 related: [post.deep.deep-sound-mix, post.deep.deep-subtitle-delivery, shoot.camera.axis-line]
 sources:
 - S28
@@ -32,25 +32,99 @@ sources:
 - S13
 source_kind: sourced
 ---
-<p>Delivery is not one export; master, QC and platform specs must align once or the launch comes back. One page of &amp;quot;Mastering: One File to Rule the Delivery&amp;quot; solves one local problem; joining &amp;quot;Mastering: One File to Rule the Delivery&amp;quot;, &amp;quot;QC: Black Frames, Frozen Frames, Dead Audio&amp;quot; and &amp;quot;Platform Deliverables: One Master, Many Safe Areas&amp;quot; exposes the real failure: conditions are missing, too many variables move, and the result cannot be reproduced.</p>
+<p>Delivery is not one export; master, QC and platform specs must align once or the launch comes back. This page joins Mastering: One File to Rule the Delivery, QC: Black Frames, Frozen Frames, Dead Audio and Platform Deliverables: One Master, Many Safe Areas into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
-<h2>图解</h2>
-<figure>
-  <img src="/images/diagrams/en/deep-master-delivery.svg" alt="Diagram: Master delivery: master, QC, platform.">
-  <figcaption>Read &quot;Mastering: One File to Rule the Delivery&quot; and &quot;QC: Black Frames, Frozen Frames, Dead Audio&quot;: write the condition first, then check whether the failure can be recorded.</figcaption>
+## Diagram
+
+<figure class="article-diagram" data-media-id="deep-master-delivery-core">
+  <img src="/images/diagrams/en/deep-master-delivery.svg" width="1280" height="720" alt="Decision map for Master delivery: master, QC, platform: conditions, three gates, same-condition comparison and acceptance.">
+  <figcaption>Read from Mastering: One File to Rule the Delivery on the left: set the input with The master is the highest-quality format and its filename says master, act with Every platform version traces back to the same master with no backward overwrite, and accept with The master opens, plays, and relinks on a clean machine. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
+## Start with the answer
 
+Task: in one working session, join Mastering: One File to Rule the Delivery, QC: Black Frames, Frozen Frames, Dead Audio and Platform Deliverables: One Master, Many Safe Areas into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
 
-<section><h2 id="section-1">Problem</h2><p>The problem is not a lack of methods; each step works alone, but together they fail because the condition was not written, too many variables moved and the result cannot be reproduced.</p><p>The order is condition, judgement, one variable and evidence. A step is complete only when the next person can repeat it.</p></section>
-<section><h2 id="section-2">Judgement</h2><ul><li>First gate in &quot;Mastering: One File to Rule the Delivery&quot;: The master is the highest-quality format and its filename says master.</li><li>Second gate in &quot;QC: Black Frames, Frozen Frames, Dead Audio&quot;: Every platform version traces back to the same master with no backward overwrite.</li><li>Third gate in &quot;Platform Deliverables: One Master, Many Safe Areas&quot;: The master opens, plays, and relinks on a clean machine.</li></ul><p>If one gate fails, return to its single page; do not hide an unsolved point inside a longer chain.</p></section>
-<section><h2 id="section-3">Method</h2><ol><li>Write the condition first: turn &quot;Make the master in the highest-quality ProRes or DNxHR and name it master.&quot; from &quot;Mastering: One File to Rule the Delivery&quot; into three rows: material, environment, acceptance.</li><li>Run one minimal action: follow &quot;Mastering: One File to Rule the Delivery&quot; for 30 seconds and do not add the second page yet.</li><li>Attach the second page: Derive platform, vertical, and subtitle versions from it; never edit backward..</li><li>Use the third page as a control: Confirm the master opens, plays, and relinks before delivery..</li><li>Change one variable at a time; write the other conditions down instead of remembering them.</li><li>Film the failure too: put failure and success side by side to see which step cannot be skipped.</li><li>Ask the next person to reproduce from the record; if they cannot, the record is not finished.</li></ol></section>
-<section><h2 id="section-4">Field test</h2><p>A reproducible test, not a client case: take 30 seconds of material, make version A using &quot;The master is the highest-quality format and its filename says ma…&quot; from &quot;Mastering: One File to Rule the Delivery&quot;, then version B using &quot;Every platform version traces back to the same master with no bac…&quot; from &quot;QC: Black Frames, Frozen Frames, Dead Audio&quot;; only one variable may differ. Put them side by side and record what breaks first in &quot;Platform Deliverables: One Master, Many Safe Areas&quot;: condition, action or acceptance. If it works on the first try, add one real constraint and run it again.</p></section>
-<section><h2 id="section-5">Failure table</h2><div class="table-scroll"><table class="data-table"><thead><tr><th>Symptom</th><th>Cause</th><th>Replacement action</th></tr></thead><tbody><tr><td>Do not use “latest” as the filename; delivery must be traceable.</td><td>Condition was not written</td><td>Return to page one and rewrite the three rows</td></tr><tr><td>Do not judge sound on laptop speakers; you will miss low end and …</td><td>Condition was not written</td><td>Return to page one and rewrite the three rows</td></tr><tr><td>Only the result is kept, not the condition</td><td>Condition was not written</td><td>Return to page one and rewrite the three rows</td></tr></tbody></table></div></section>
-<section><h2 id="section-6">Acceptance</h2><ul><li>The master is the highest-quality format and its filename says master.</li><li>Every platform version traces back to the same master with no backward overwrite.</li><li>The master opens, plays, and relinks on a clean machine.</li><li>Black frames and freezes: watch from head to tail at 1x and log timecode.</li><li>Dropouts and peaks: listen with headphones, not just the waveform; check left/right and phase.</li><li>Subtitles: check safe area, typos, line breaks, timing and forced subtitles.</li><li>One master; every platform version traces back.</li><li>Each platform has frame, runtime, caption, and loudness specs.</li><li>Vertical is recomposed, not center-cropped.</li><li>All three caption types are played.</li></ul></section>
-<section><h2 id="section-7">Alternatives</h2><ul><li>For a single-point problem in "Mastering: One File to Rule the Delivery", go back to <a href="https://post.tvcn.org/en/article/mastering/">Mastering: One File to Rule the Delivery</a>; do not use the whole chain.</li><li>To compare two actions, read <a href="https://post.tvcn.org/en/article/qc/">QC: Black Frames, Frozen Frames, Dead Audio</a> and leave the third page alone.</li><li>For acceptance only, use <a href="https://post.tvcn.org/en/article/platform-deliverables/">Platform Deliverables: One Master, Many Safe Areas</a> as a self-test sheet.</li></ul></section>
+Conclusion: set the input with The master is the highest-quality format and its filename says master, run one minimal action with Every platform version traces back to the same master with no backward overwrite, and judge hand-off with The master opens, plays, and relinks on a clean machine. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Input for Mastering: One File to Rule the Delivery | Single page, material list and on-site record | Do not use “latest” as the filename; delivery must be traceable. |
+| Intermediate result of QC: Black Frames, Frozen Frames, Dead Audio | Single page, sample or project file | Do not judge sound on laptop speakers; you will miss low end and … |
+| Hand-off gate of Platform Deliverables: One Master, Many Safe Areas | Single page and a third review | Only the result is kept, not the condition |
+| Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
+| Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
+
+This page is for creators who know the three single pages and need to join them inside a fixed time. It is not a substitute for formal training and does not present one tool workflow as the only answer.
+
+## How to do it
+
+1. Write material, environment and acceptance in three rows; copy The master is the highest-quality format and its filename says master into the first row.
+2. Run only Mastering: One File to Rule the Delivery for 20 minutes. Do not add the method from QC: Black Frames, Frozen Frames, Dead Audio.
+3. Attach QC: Black Frames, Frozen Frames, Dead Audio: treat Every platform version traces back to the same master with no backward overwrite as a mid-point gate and stop there if it fails.
+4. Use Platform Deliverables: One Master, Many Safe Areas as a control and judge the visible change with The master opens, plays, and relinks on a clean machine.
+5. Change one variable per round; archive the failed and successful versions together.
+6. Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.
+
+This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.
+
+## Worked example
+
+Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.
+
+| Step | Operation | Result and check |
+|---|---|---|
+| 1 | Write the condition sheet with The master is the highest-quality format and its filename says master and lock material and equipment | Three rows complete; another person can restate the input |
+| 2 | Make version A using only Mastering: One File to Rule the Delivery | Continue only when The master is the highest-quality format and its filename says master holds |
+| 3 | Make version B by adding QC: Black Frames, Frozen Frames, Dead Audio and checking Every platform version traces back to the same master with no backward overwrite | The two versions differ in one variable |
+| 4 | Review with Platform Deliverables: One Master, Many Safe Areas against The master opens, plays, and relinks on a clean machine | Keep the change if a difference is observable; otherwise revert |
+
+Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Do not use “latest” as the filename; delivery must be traceable. | Rewrite row one of the condition sheet as a tickable version of The master is the highest-quality format and its filename says master | Return to the single page Mastering: One File to Rule the Delivery | A third person can restate the input |
+| Do not judge sound on laptop speakers; you will miss low end and … | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
+| Only the result is kept, not the condition | Rewrite The master opens, plays, and relinks on a clean machine as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
+| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+
+## Failure and fix
+
+| Symptom | Real cause | Fix |
+|---|---|---|
+| Do not use “latest” as the filename; delivery must be traceable. | Input conditions were never written in a checkable form | Rewrite row one with The master is the highest-quality format and its filename says master |
+| Do not judge sound on laptop speakers; you will miss low end and … | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
+| Only the result is kept, not the condition | The acceptance line states a conclusion, not an observable signal | Rewrite The master opens, plays, and relinks on a clean machine as a concrete action or state |
+| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+
+## Acceptance checklist
+
+- [ ] The master is the highest-quality format and its filename says master
+- [ ] Every platform version traces back to the same master with no backward overwrite
+- [ ] The master opens, plays, and relinks on a clean machine
+- [ ] Black frames and freezes: watch from head to tail at 1x and log timecode
+- [ ] Dropouts and peaks: listen with headphones, not just the waveform; check left/right and phase
+- [ ] Subtitles: check safe area, typos, line breaks, timing and forced subtitles
+- [ ] All three gates (The master is the highest-quality format and its filename says master; Every platform version traces back to the same master with no backward overwrite; The master opens, plays, and relinks on a clean machine) were checked and ticked in the record.
+- [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
+
+## Reusable output
+
+<a href="../../../assets/templates/deep-master-delivery-record.en.md" download>Download the Master delivery: master, QC, platform record template (Markdown)</a>
+
+The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.
+
+## Boundaries
+
+- This is a TVCN composite exercise with no named client, measurement sample or success rate. Every result is a judgement criterion, not measured data.
+- Sources support terminology and general rules only; they do not verify the condition mix, time values or acceptance gates on this page.
+- Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
 
 <!-- SOURCES_START -->
 ## References and further reading
@@ -59,4 +133,3 @@ source_kind: sourced
 - [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Judgement” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 - [S13] [DCI: Digital Cinema System Specification](https://www.dcimovies.com/dci-specification/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Method” section against DCI digital-cinema specification, not streaming upload rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
-

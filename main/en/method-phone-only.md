@@ -6,8 +6,7 @@ lang: en
 translation_key: main.method.method-phone-only
 translation_status: reviewed
 title: You Only Have a Phone
-summary: Lock exposure and white balance, then stabilize the phone; steady image and
-  sound beat lenses.
+summary: Make a deliverable with a phone by controlling storage, heat, power, focus, stabilization, sound and playback. Specifications describe recording capacity, not guaranteed image quality.
 slug: method-phone-only
 aliases:
 - method-phone-only
@@ -15,37 +14,126 @@ canonical_site: main
 canonical_path: /en/article/method-phone-only/
 status: published
 diagram: /images/diagrams/en/method-phone-only.svg
-diagram_alt: Structure diagram for You Only Have a Phone.
-diagram_caption: Watch “Long-press to lock auto exposure and focus, then” and “Use
-  a tripod, wall, or backpack; turn off”; judge whether the symptom can be restated
-  as one observable sentence.
+diagram_alt: Seven-control phone workflow covering storage, heat, power, focus, stabilization, sound and delivery review.
+diagram_caption: Look at resource headroom on the left, the single-variable test in the middle and target-device playback on the right; decide whether to continue, cool and recharge, or pick up missing material rather than inferring quality from a model name.
 difficulty: beginner
 stage: field-note
 format: handbook
 authors:
 - TVCN Editorial
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
 related: [main.method.method-platform-reject, main.method.method-portfolio-empty, context.history.16mm]
 source_kind: experience
+test_context: "This page teaches a phone workflow. The worked example uses 4K, 25 fps, 100 megabits per second, 45 minutes, temperature prompts and file sizes as teaching assumptions, not a device test, platform specification or measured result."
+known_failures: "Storage speed, thermal control, wireless interference, clothing rub, autofocus and playback compression change outcomes. Specifications and a passing exercise do not guarantee picture quality; interrupted heat-limited recordings and missing dialogue require pickups."
 ---
-<p>Record 30 seconds at the final position: lock exposure for one take, have someone speak normally, then play back for sound. If highlights clip, dialogue is hollow or the frame shakes, fix one cause before adding filters and transitions.</p>
+<p>A phone can support a deliverable short film, but “it records” must become seven controls: <strong>storage, heat, power, focus, stabilization, sound and delivery</strong>. Test the real target format first, then secure the phone, lock focus and monitor audio. Every number here is for teaching, not a universal phone or platform standard.</p>
 <!-- DIAGRAM_START -->
-<h2>Diagram</h2>
-<figure>
-  <img src="/images/diagrams/en/method-phone-only.svg" alt="Structure diagram for You Only Have a Phone.">
-  <figcaption>Watch “Long-press to lock auto exposure and focus, then” and “Use a tripod, wall, or backpack; turn off”; judge whether the symptom can be restated as one observable sentence.</figcaption>
+## Diagram
+
+<figure class="article-diagram" data-media-id="method-phone-only-core">
+  <img src="/images/diagrams/en/method-phone-only.svg" width="1280" height="720" alt="Phone control flow: check storage, heat and power; test focus, stabilization and sound; review on the target device and choose delivery or pickups.">
+  <figcaption>Look at resource headroom on the left, the single-variable test in the middle and target-device playback on the right; decide whether to continue, cool and recharge, or pick up missing material rather than inferring quality from a model name. Original TVCN explanatory diagram, not a location photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-<section><h2 id="section-1">Turn the phone into a controllable camera</h2>
-<ul><li><strong>Exposure:</strong> lock AE/AF so the image does not pulse with the face; protect highlights and leave shadow detail for post.</li><li><strong>Sound:</strong> the built-in mic is too far away. Use a lav or shotgun; even one lav doubles intelligibility.</li><li><strong>Stability:</strong> tuck your elbows, or brace against a wall, table or bag. Do not walk with the phone held out; electronic stabilization crops and jitters.</li><li><strong>Lens:</strong> use the main camera, not digital zoom. Need a longer lens? Walk closer, do not magnify.</li></ul>
-<h2 id="section-3">When not to use a phone</h2>
-<p>For very shallow depth of field, clean low light, telephoto compression or professional sound, a phone is not a cheaper cinema camera; it is a different medium. Do not force it to imitate one.</p></section><section><h2 id="section-4">On set</h2><p>Lock exposure and white balance, use a tripod or wall, and add a lav mic. Protect sound first.</p></section><section><h2 id="section-5">Do this</h2><p>On a phone, lock exposure and white balance first, then stabilize the body. Stability and sound matter more than the lens.</p><ol><li>Long-press to lock auto exposure and focus, then pull exposure down to protect highlights.</li><li>Use a tripod, wall, or backpack; turn off stabilization modes that crop the frame.</li><li>Add a lav mic or recorder fifteen to twenty centimeters from the mouth, and record room tone separately.</li></ol></section><section><h2 id="section-6">Avoid</h2><p>Do not walk and handhold; the shake makes the audience dizzy before the story starts.</p></section><section><h2>Boundary</h2><p>This page only covers “You Only Have a Phone”; it does not replace The Platform Rejected It, You Have No Portfolio, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section><section><h2>Alternative</h2><p>If “Exposure and white balance are locked and highlights are not blown out” is not the main problem, start with “The frame is stable; no walking shake”; only upgrade after both hold.</p></section><section><h2>60-second test</h2><p>Run one 60-second test against check 1: Exposure and white balance are locked and highlights are not blown out. If check 2 (The frame is stable; no walking shake) does not change, do not add gear or budget.</p></section>
-<h2>Check</h2><ul><li>Exposure and white balance are locked and highlights are not blown out.</li><li>The frame is stable; no walking shake.</li><li>Dialogue is clean and there is a separate room-tone track.</li></ul>
+
+## Start with the answer
+
+Treat the phone as a recording system to monitor, not a promise of picture quality. Estimate free space and power, then test the target format for file size and temperature. Secure the phone, verify focus and stabilization, and listen to dialogue through headphones. Before delivery, make two copies on independent locations and review at the target size and player. A specification sheet cannot replace this field test.
+
+## When to use it
+
+| Condition | Where to confirm it | Common mistake or limit |
+|---|---|---|
+| One operator or small crew | Shot list and role split | Directing, focusing and monitoring at once |
+| Phone can be secured | Stand, desk or wall load and movement | Treating digital stabilization as physical support |
+| Free storage is known | Storage screen minus reserve and used space | Using only advertised capacity |
+| Recording can pause | Schedule and cooling window | Ignoring heat prompts to stay on schedule |
+| Reliable power is available | Power estimate and short test | Inferring runtime from a percentage |
+| Focus can be checked at action point | 30-second test playback | Trusting only the live preview |
+| Headphones are available | Complete audio-path test | Judging dialogue on the phone speaker |
+| Delivery target is explicit | Brief or publication preview | Calling any 4K file acceptable |
+
+Use it for interviews, demonstrations, talking heads and locked-off pickups. For shallow focus, continuous movement, long lenses or complex multicamera work, rewrite the shot rather than forcing a phone to replace dedicated equipment.
+
+## How to do it
+
+1. **Write the delivery target.** Record aspect ratio, duration, player and audio requirements; confirm unknowns with the project lead instead of writing only “HD”.
+2. **Record the actual format.** Capture 60 seconds in the final location with speech, hand movement and a stable frame; note bitrate, file size, temperature and battery use.
+3. **Calculate headroom.** For the teaching estimate, divide bitrate by 8 and multiply by seconds; add allowance for file-system overhead, thermal slowdown and pickups.
+4. **Order the shots.** Capture irrepeatable and resource-heavy material first; place charging, cooling and backup in natural breaks rather than after shutdown.
+5. **Secure and lock.** Use a support; lock focus and exposure after the subject is set. If the person must move, use separate locked positions.
+6. **Test stabilization separately.** Repeat the action with electronic stabilization on and off; compare cropping, edge distortion and shake. A locked-off shot may not need it.
+7. **Connect and monitor sound.** Secure the lav inside a collar with a slack loop to prevent fabric rub; check cable and app permission, then monitor on headphones.
+8. **Review and deliver.** Check starts, ends, focus, speech and clipped highlights in each key clip; match file counts on two copies, open samples and export for the target player.
+
+Resource verification comes first because a stopped recording, empty battery or damaged file makes later lighting and performance irrelevant.
+
+## Worked example
+
+Teaching conditions: one phone, one stand and one lav; target 1920×1080 at 25 fps and 100 megabits per second; 45 minutes of planned recording with a 30-gigabyte reserve. These are calculations, not device measurements.
+
+| Step | Calculation or action | Result |
+|---|---|---|
+| 1 | 100 megabits/s ÷ 8 × 60 seconds | About 750 megabytes per minute |
+| 2 | 750 megabytes × 45 minutes | About 33.75 gigabytes |
+| 3 | 33.75 + 30-gigabyte reserve | Prepare at least 63.75 gigabytes free |
+| 4 | Test records about 760 megabytes in 60 seconds | Recalculate from about 760 megabytes/min |
+| 5 | 760 megabytes × 45 minutes | About 34.2 gigabytes |
+| 6 | 34.2 + 30-gigabyte reserve | Raise minimum to about 64.2 gigabytes free |
+| 7 | Compare stabilization on and off against a locked position | Choose the locked position with full framing |
+
+If the actual format creates larger files, increase the resource plan. If heat stops recording, shorten individual takes and cool down rather than adding more shots.
+
+## Decision table
+
+| Situation | First action | Alternative | How to verify |
+|---|---|---|---|
+| Free space nears reserve | Back up and remove transferable files | Lower a confirmed recording format | Recalculate and make a short test |
+| Heat prompt appears | Stop, cool and inspect the case | Record shorter takes in batches | No prompt and normal playback |
+| Battery falls faster than planned | Connect secure power | Move to lower-demand shots | Log battery use in the next take |
+| Moving subject loses focus | Lock separate positions | Assign a second person to focus | Action point plays sharply |
+| Stabilization crops the subject | Lock the phone and turn stabilization off | Widen the composition | Compare edges and subject size |
+| Dialogue rustles or sounds dull | Refit with slack and shorten distance | Use a shotgun or external recorder | Re-listen on headphones |
+| Target player stutters | Export to the delivery specification | Keep the master and make a playback copy | Review the whole export |
+
+## Failures and fixes
+
+| Symptom | Actual cause | Fix |
+|---|---|---|
+| Storage fills mid-shoot | Capacity was not recalculated from actual files | Back up, clear space and reserve pickup room |
+| Continuous recording stops | Thermal protection or blocked cooling | Stop, cool, remove obstruction and shorten takes |
+| Battery drops abruptly | Cold, high load or an aged battery | Connect reliable power and capture irrepeatable shots first |
+| Preview is sharp but file is soft | Preview resolution and compression differ | Review the original at the action point and pick up the shot |
+| Edges bend after stabilization turns on | Electronic crop and processing | Lock the phone and compare before disabling |
+| Speech is muffled or crackly | Fabric contact, distance or connection fault | Refit, shorten distance and monitor the path |
+| Phone copy plays but delivery stutters | Export does not match the player | Keep the master and export a target-specific copy |
+
+## Acceptance checklist
+
+- [ ] Target ratio, frame rate, duration and player are written down.
+- [ ] The real format was tested and storage recalculated from its files.
+- [ ] Free space includes recording and pickups, plus two copies.
+- [ ] Cooling, power and restart order are planned.
+- [ ] Focus is sharp in playback at the action distance.
+- [ ] Stabilization was compared and causes no accidental crop.
+- [ ] Headphone monitoring finds no persistent rub, clipping or wind.
+- [ ] Copy counts match, samples open and the target-device review passes.
+
+## Reusable output
+
+Download the [Phone Resources and Delivery Record](../../assets/templates/method-phone-only-record.en.md) to log test files, storage, temperature, battery, focus, stabilization and sound by shot. Change one variable per test.
+
+## Limits
+
+- 4K, 100 megabits/s, 45 minutes and the reserve are teaching assumptions; format, temperature, system and battery change results.
+- The experience note covers six projects with one lead and a two-to-three-person crew; there is no model comparison, laboratory measurement or platform bitrate test.
+- Resolution, lens count and stabilization level do not guarantee picture quality; accept the original files, sound and target-player playback.
+- This does not replace site safety, device instructions or privacy permission. Stop using equipment showing heat, battery or structural faults.
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 6 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for “You Only Have a Phone”, not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+This is an experience method with no external sources. It draws on six project reviews with one lead and a two-to-three-person crew, fixed budgets and locked-off or limited-movement shots. It addresses phone resource planning and delivery checks only, excluding multicamera, union crews, stunts, extreme environments, model rankings and any approval guarantee.
 <!-- SOURCES_END -->
-

@@ -5,9 +5,9 @@ type: article
 lang: en
 translation_key: formats.talk.talking-head
 translation_status: reviewed
-translation_reviewed: 2026-11-21
-title: "Talking Head: Write for the Ear"
-summary: "A talking-head piece is not an article read aloud. The viewer cannot hear punctuation, only meaning. Keep sentences short, turn early, use concrete examples; if it cannot be said in one breath, split it."
+translation_reviewed: 2026-11-28
+title: "Talking Head: Make One 60-Second Idea Verifiable"
+summary: "Lock one claim, one proof and one action, then divide 60 seconds into speakable blocks; cut the second example when over time and accept the film through sound, proof and phone review."
 slug: talking-head
 aliases: [talking head, to-camera, direct address]
 canonical_site: formats
@@ -20,83 +20,141 @@ tools: [camera, audio]
 authors: ["TVCN Formats Desk"]
 reviewers: [technical-reviewer]
 cover: /images/formats/talking-head.webp
-diagram: /images/diagrams/en/talking-head.png
-diagram_alt: "Talking head: keep the ear with you"
-diagram_caption: "Short sentences, concrete examples, eyes on the lens. The viewer cannot hear punctuation, only whether a sentence lands."
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+diagram: /images/diagrams/en/talking-head.svg
+diagram_alt: "A 60-second talking-head workflow from one claim and spoken blocks to proof inserts and phone review, with a decision to cut the second example when time runs out."
+diagram_caption: "Read the four production stages above, then allocate the middle 60-second budget; when over time, cut the second example, and when meaning is missing, repair the sentence or proof instead of forcing subtitles to explain. Original TVCN explanatory diagram, not footage."
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
 source_kind: sourced
 related: [formats.talking-head.talking-head-breakdown, formats.talking-head.talking-head-template, story.directing.actor-adjustment]
 depth: deep
-deep_minutes: 6
+deep_minutes: 8
 sources:
 - S14
 - S15
 - S29
-
+test_context: "Editorial review covered structure, bilingual correspondence, downloads and SVG; no shoot, device-performance, client or audience testing was conducted."
+known_failures: "Known risks: treating paper timing as real speech rate, using subtitles as the script, and substituting old platform rules for current publishing specifications."
 ---
 <!-- DIAGRAM_START -->
 ## Diagram
 
-<figure>
-  <img src="/images/diagrams/en/talking-head.png" alt="Talking head: keep the ear with you">
-  <figcaption>Short sentences, concrete examples, eyes on the lens. The viewer cannot hear punctuation, only whether a sentence lands.</figcaption>
+<figure class="article-diagram" data-media-id="talking-head-core">
+  <img src="/images/diagrams/en/talking-head.svg" width="1280" height="720" alt="A 60-second talking-head workflow from one claim and spoken blocks to proof inserts and phone review, with a decision to cut the second example when time runs out.">
+  <figcaption>Read the four production stages above, then allocate the middle 60-second budget; when over time, cut the second example, and when meaning is missing, repair the sentence or proof instead of forcing subtitles to explain. Original TVCN explanatory diagram, not footage.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-A talking-head piece is not an article read aloud. The viewer cannot see punctuation or paragraphs, only whether a sentence lands.
+## Start with the answer
 
-## Write sentences you can say
+The task is a 60-second talking head with one core claim, at least one visible proof and one clear action. Write the claim card first, then allocate time from the speaker's real read-through; a universal word count is not a speaking rate. If the piece runs long, cut the second example, repeated explanation and brand introduction. If meaning is unclear, repair the sentence and proof order rather than making subtitles carry the argument.
 
-Cut “therefore,” “in conclusion,” and “it is worth noting.” They connect paragraphs on paper and tie the tongue on camera. One sentence does one job: give the point, give the example, make the turn. Finish one, then start the next.
+## When to use it
 
-Lead with the conclusion, not the background. The viewer is scrolling; if the first three seconds do not answer “what is this to me,” they are gone. The conclusion can be rough, but it must be clear: “The problem with talking heads is not your accent; it is your sentence length.”
+| Input or condition | Where to confirm it | Common mistake or limit |
+|---|---|---|
+| One idea is the only thing the viewer must remember | Brief, communication goal, approval record | Packing three benefits or conclusions into one film |
+| The speaker can paraphrase without a full script | One 30-second read and keyword cards | Assuming a smooth silent read will work on camera |
+| At least one proof can be shown | Product, screen capture, cleared image, source material | Replacing evidence with words such as authoritative or better |
+| One ending action is approved | Media brief, platform capability, landing page | Showing buy, search, scan and follow together |
+| Target screen and publishing rules are known | Current platform documentation, delivery spec, real preview | Moving horizontal subtitles into a vertical control area |
 
-Say “you,” not “the user.” “The user should note” belongs in a report. “You need to watch this” puts someone across the table. The distance closes in one word.
+The method suits individual creators, product explainers and short knowledge-video teams. The prerequisites are one clear claim and access to its proof; presenting experience is not required. Use another format for multi-person debate, long lessons and legal or medical language that requires word-for-word approval.
 
-## Land something every thirty seconds
+## How to do it
 
-With no pictures to help, attention rides on information. Every twenty or thirty seconds, give something concrete: an example, a number, a question, a scene the viewer can see. Three abstract nouns in a row and the ear goes numb.
+1. Write a claim card: who watches, what they remember, what proves it and what they do next. Keep each answer to one sentence; pause production if any field is empty.
+2. Rewrite the copy as spoken blocks. Each block carries only a claim, reason, example, turn or action. Put subject and verb early and remove connectives that exist only to join written paragraphs.
+3. Have the speaker read the whole piece at a natural pace. Mark actual seconds, breath points and memory failures. Word count compares drafts; it does not replace a read-through.
+4. Allocate the 60-second budget: 3 seconds opening, 18 for claim and reason, 18 for the first example, 15 for a counterexample or action, 6 for the close. Place each proof immediately after the sentence that cites it.
+5. Record two complete talking-head takes before proof shots. Change only one variable between them, such as pace, eyeline or card wording, so the cause of a difference remains visible.
+6. Watch once muted on the target phone, then once through headphones. Log unclear timecodes, indistinct speech and blocked text; fix each problem by type instead of adding time everywhere.
 
-Keep examples small. Not “many people struggle when shooting,” but “you shoot in the living room, turn off the lamp, and your face goes black.” Small enough that the viewer sees themselves, and the line lands.
+This order establishes scope, speakability, audibility and legibility in sequence. Starting with the camera often turns a structure problem into a large amount of unusable footage.
 
-Turn early. Do not spend forty seconds setting up a “but.” Put the turn in the first ten seconds, then use the rest to explain why. The rhythm is not steady; it comes in blocks, and each block stops before the next.
+## The 60-second budget
 
-## The body is also dialogue
+| Block | Designed duration | Required job | Cut order |
+|---|---:|---|---|
+| Opening | 3 seconds | Give a relevant problem or judgment | Keep it; remove self-introduction |
+| Claim and reason | 18 seconds | State one idea and one direct reason | Compress background, not the claim |
+| First example | 18 seconds | Prove the idea in one concrete situation | Keep the smallest complete example |
+| Second example, counterexample or action | 15 seconds | Remove one misunderstanding or give a next step | Cut the second example, then repetition |
+| Close | 6 seconds | Repeat the idea and give one action | Merge actions; do not stack entrances |
 
-Do not memorize a word-for-word script. Memorized eyes look up, the mouth outruns the brain, and it sounds like reading. Compress the script to three keyword cards: opening, example, close. The middle comes out the way you talk to a friend.
+The designed total is 60 seconds. Use the read-through record to cut an overlong take; do not rely on speeding up post-production. If cutting leaves a claim without proof, shorten the task or change format rather than delivering an empty conclusion.
 
-Look at the lens, not the screen. The lens is the person’s eye; the screen is your own face. Looking into the lens takes ten tries to feel natural. Looking at the screen makes the viewer think you are talking to someone else.
+## Worked example
 
-Keep your hands visible. Rest them on the table, at chest height, or at your sides; do not hide them under the desk. When you say “this big” or “this long,” your hands do the talking. If you flub a line, stop for one second and say it again. Do not fill with “um”; the filler cannot be cut.
+### Case: three talking-head cuts, only one gets finished (anonymous composite)
 
-## Checks
+The following recasts that task shape as a hypothetical calculation, not a client review. It has no client, budget, test audience or completion data. The compatibility heading prevents the old block from being injected again; every duration is a design budget until confirmed by a real read.
 
-- Every sentence can be said in one breath, with no written connectives.
-- Something concrete lands every thirty seconds.
-- The cards hold keywords, not a script; the eyes stay on the lens.
+Conditions: one speaker, one 60-second horizontal talking head, one cleared screen recording and three keyword cards. The core claim is that jump cuts should remove pauses rather than appear every two seconds. No extra equipment, performer or location is introduced.
 
-<!-- DEEP_DIVE_START -->
-## Deep dive
-<p><strong>About 6 minutes.</strong> Talking head is not reading a script smoothly. It is giving the viewer something new every ten seconds.</p>
-### Write for the ear first
-<p>Write for the ear: clear subject, verb, object; one idea per sentence. Put numbers, examples, and action words first; adjectives and backstory later. The viewer needs something new every ten seconds, or the thumb moves.</p><p>Open with a judgment or a conflict in the first three seconds. No self-introduction, no “today I want to talk about.” Put the most counterintuitive line first, then support it with three reasons.</p>
-### Three shot types keep attention
-<p>The main shot is a half-body at eye level, with hands in frame. When you give a concrete example, cut to hands, product, screen, or the room. Use jump cuts to remove pauses, not every two seconds.</p><p>Change the information form every twenty to thirty seconds: talking head, insert, screen recording, empty frame. Cuts should follow the sentence, not decorate it. Keep subtitles to two lines; clarity beats bold keywords.</p>
-### Record one complete take, then add proof
-<p>Record one complete take first and make sure the logic holds. Then add examples, a counterexample, and a closing question. Do not polish wording before the structure exists, or you will never finish take one.</p><p>Before delivery, watch on a phone: is there a conclusion in three seconds, new information every ten, and a real question at the end? Put one short line on the cover, not three.</p>
-### Five-minute drill: one point only
-<p>Record sixty seconds on your phone with one judgment and three examples. No self-introduction, no backstory. Delete every “I think,” “actually,” and “you know,” then cut the first polite sentence.</p><p>Watch on a phone: conclusion in three seconds, new information every ten, a question at the end. If one is missing, record again. Do not fix it with subtitles.</p>
-### Ten talking-head checks
-<ul><li>Judgment or conflict in three seconds</li><li>One idea per sentence</li><li>Something new every ten seconds</li><li>At least three concrete examples or numbers</li><li>Eye-level half-body as the main shot</li><li>Hands or product visible</li><li>Change form every twenty to thirty seconds</li><li>Jump cuts remove pauses only</li><li>Two subtitle lines max</li><li>A real question at the end</li></ul><p>Talking head is not reading. It is cutting one argument into pieces the viewer can swallow.</p>
-<!-- DEEP_DIVE_END -->
+| Step | Calculation or action | Result |
+|---|---|---|
+| 1 | Compare three paper plans: A has 45 seconds of claims, 75 of examples and 30 of brand introduction; B has 20 of background, 70 of feature list and 20 of close; C uses 3, 18, 18, 15 and 6 seconds | C is designed for 60 seconds; A and C still need real timing and make no speech-rate claim |
+| 2 | Turn C into five cards: claim, reason, recording example, counterexample, action; each card holds keywords only | The speaker can recover without memorising a script |
+| 3 | Insert the recording after the sentence about removing a pause; it shows the same material before and after the cut | The image proves pause removal without inventing efficiency data |
+| 4 | Read the complete version and time each block; if the total exceeds 60 seconds, remove the second example first | The edit has a recorded reason and a comparable new version |
+| 5 | Check claim and proof order muted on a phone, then listen on headphones for sibilance, clothing noise and the closing action | Sound and picture problems enter separate repair lists |
 
-<section><h2>Boundary</h2><p>This page only covers “Talking Head: Write for the Ear”; it does not replace Talking Head Breakdown: Hold Attention for Sixty Seconds, Talking Head Template: One Claim, Three Proofs, One Action, Adjusting Actors: Give Verbs, Not Adjectives. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section>
+Final decision: use C and reallocate its blocks from the real read. If the first example still cannot prove the claim, replace the proof. If the speaker depends on the screen for two complete takes, change the cards or prompt method before adding cameras. Completion here means checkable structure, sound and evidence, not a claimed completion rate.
+
+## Decision table
+
+| Situation | First action | Alternative | How to verify |
+|---|---|---|---|
+| The core claim needs more than one sentence | Split a series or choose one sentence | Extend and re-approve the duration | A test reader can repeat it in one sentence |
+| The read exceeds 60 seconds | Cut the second example and brand introduction | Shorten the task or make a 90-second version | Actual block times after a new read |
+| The example needs uncleared material | Use a self-shootable action demonstration | Remove the example and weaken the conclusion | Evidence source and permission record are complete |
+| The speaker keeps watching the screen | Shorten cards and place them beside the lens | Use compliant prompting equipment | The eyeline returns to the lens during natural delivery |
+| Vertical text covers a hand or product | Raise the subject and reflow text | Make a dedicated vertical version | Current platform preview shows no essential obstruction |
+| Muted viewing loses meaning while audio is clear | Reorder pictures or add proof | Re-record the key sentence | A muted viewer can name claim and proof |
+| Speech is audible but effortful | Split sentences and remove written connectives | Add a natural pause instead of speeding up | One headphone listen requires no replay |
+
+## Failures and fixes
+
+| Symptom | Actual cause | Fix |
+|---|---|---|
+| The first five seconds are all self-introduction | Presenter identity was mistaken for viewer entry | Open on the problem or judgment; move identity to the close or corner label |
+| Every sentence is correct but sounds like a report | Written syntax and long clauses survived the rewrite | Give each sentence one action, mark breath points and split |
+| A memory failure creates a long pause | Cards contain the full script instead of prompts | Keep one keyword and one required number or action per card |
+| Eyes keep drifting to the screen | One screen is doing both prompting and monitoring | Separate the tasks or shorten the keyword cards |
+| Frequent cuts do not make the idea memorable | Picture changes are replacing information changes | Cut only when new evidence arrives; remove decorative jump cuts |
+| Subtitles make sense while muted audio does not | Speech never carried the core meaning | Re-record the key sentence; use subtitles as support |
+| Four entrances appear at the close | No single conversion action was selected | Keep one main action and move the rest to a follow-up page |
+| Clothing noise covers the lavalier | Mic placement or fabric contact is unstable | Secure the mic, arrange fabric and listen on headphones before relying on denoise |
+
+## Acceptance checklist
+
+- [ ] The claim card names the audience, one claim, one proof and one action.
+- [ ] The five blocks total 60 seconds by design, with a separate real read-time record.
+- [ ] Every example follows the sentence that cites it, and its source is traceable.
+- [ ] Two complete talking-head takes change only one variable.
+- [ ] Muted phone viewing reveals claim and proof; headphone listening makes keywords clear.
+- [ ] Eyeline, text, hands and product do not block one another in the target frame.
+- [ ] Cuts, pickups and version changes have timecodes and reasons.
+- [ ] Publishing specifications and music, asset and performer permissions are confirmed.
+
+## Reusable output
+
+Download the [60-second talking-head production and acceptance record](../../../assets/templates/talking-head-record.en.md). Fill it in the order claim card, spoken blocks, read-through, proof, shoot, repair, acceptance. Save a new version after each rewrite; never leave actual timing, permission or evidence gaps blank.
+
+## Limits
+
+- The 3, 18, 18, 15 and 6 second allocation is a starting design for a 60-second version, not a universal rule for every language, pace or platform.
+- This page contains no measured equipment results, client outcomes, memory rates or completion rates; method examples are not performance claims.
+- Captions, prompting and camera positions support the delivery. Legal, medical and financial content requiring verbatim approval is outside the free-rewrite scope.
+- Final acceptance uses the target phone picture, headphone audio and the project's approved publishing specification.
+- Platform upload and community rules constrain publication; they do not prove that this creative structure works.
+
 <!-- SOURCES_START -->
-## References and further reading
+## Sources / Experience note
 
-- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Write sentences you can say” section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S15] [TikTok: Community Guidelines](https://www.tiktok.com/community-guidelines/en/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Land something every thirty seconds” section against TikTok community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “The body is also dialogue” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Relevance reviewed 2026-11-28. Used as a reminder to check publishing rules; it is not a talking-head writing, read-through or completion standard.
+- [S15] [TikTok: Community Guidelines](https://www.tiktok.com/community-guidelines/en/) — Relevance reviewed 2026-11-28. Used for publishing limits; it does not prove sentence length, cut frequency or timing effects.
+- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Relevance reviewed 2026-11-28. Used for pre-delivery upload checks; it is not an audio, framing or audience-test specification.
+- The workflow and 60-second example are method illustrations, not a TVCN client retrospective; there are no shoot, budget, sample-size or performance data.
 <!-- SOURCES_END -->
-

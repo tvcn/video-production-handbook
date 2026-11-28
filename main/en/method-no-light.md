@@ -5,9 +5,9 @@ type: template
 lang: en
 translation_key: main.method.method-no-light
 translation_status: reviewed
+translation_reviewed: 2026-11-28
 title: You Have No Lights
-summary: Use window, white wall, reflector, and phone light; find direction before
-  intensity.
+summary: 'Find window direction with a three-position test, then adjust bounce, negative fill and practicals one variable at a time, with a 60-second check and record sheet.'
 slug: method-no-light
 aliases:
 - method-no-light
@@ -15,37 +15,129 @@ canonical_site: main
 canonical_path: /en/article/method-no-light/
 status: published
 diagram: /images/diagrams/en/method-no-light.svg
-diagram_alt: Structure diagram for You Have No Lights.
-diagram_caption: Watch “Turn the subject forty-five degrees to the window” and “Use
-  a white wall or paper as a”; judge whether the symptom can be restated as one observable
-  sentence.
+diagram_alt: 'No-light setup: side window light reaches the subject, a white board returns light to the shadow, a black flag darkens the background and the camera frames the result; a three-position test decides whether to continue or stop.'
+diagram_caption: 'Follow the light arrows in the plan view: move the subject relative to the window first, then bounce the shadow and control the background, with phone light last. The three-position test decides whether to continue, change the shot or stop. Original TVCN explanatory diagram, not a location photograph.'
 difficulty: beginner
 stage: field-note
 format: handbook
 authors:
 - TVCN Editorial
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
 related: [main.method.method-no-script, main.method.method-one-location, context.history.16mm]
 source_kind: experience
 ---
-<p>Place the same person by the window, one meter away, and with their back to it; shoot each. Choose the frame with shadow detail and a clear direction on the face. Do not use an on-camera light; it flattens every space.</p>
 <!-- DIAGRAM_START -->
-<h2>Diagram</h2>
-<figure>
-  <img src="/images/diagrams/en/method-no-light.svg" alt="Structure diagram for You Have No Lights.">
-  <figcaption>Watch “Turn the subject forty-five degrees to the window” and “Use a white wall or paper as a”; judge whether the symptom can be restated as one observable sentence.</figcaption>
+## Diagram
+
+<figure class="article-diagram" data-media-id="method-no-light-core">
+  <img src="/images/diagrams/en/method-no-light.svg" width="1280" height="720" alt="No-light setup: side window light reaches the subject, a white board returns light to the shadow, a black flag darkens the background and the camera frames the result; a three-position test decides whether to continue or stop.">
+  <figcaption>Follow the light arrows in the plan view: move the subject relative to the window first, then bounce the shadow and control the background, with phone light last. The three-position test decides whether to continue, change the shot or stop. Original TVCN explanatory diagram, not a location photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-<section><h2 id="section-1">Use the light you already have</h2>
-<ul><li><strong>Window:</strong> turn the subject sideways to the window, not toward it; it is a free large softbox.</li><li><strong>Bounce:</strong> a white wall, paper or foam board fills the shadow; try reflection before buying a light.</li><li><strong>Black flag:</strong> a dark shirt or card darkens the background and separates the subject.</li><li><strong>Practicals:</strong> a lamp, screen or torch can be in frame, but check color temperature and flicker first.</li></ul>
-<h2 id="section-3">When not to force it</h2>
-<p>If the room has only mixed practicals and cannot be changed, shoot silhouette or atmosphere instead of forcing a lit face. Having no light is not a crime; pretending you do ruins the film.</p></section><section><h2 id="section-4">On set</h2><p>Find a window at 45 degrees, use a white wall as fill, and diffuse a phone light with tissue. Shoot half-body first.</p></section><section><h2 id="section-5">Do this</h2><p>With no lights, find direction first: window, white wall, reflector, phone light. Shape comes before brightness.</p><ol><li>Turn the subject forty-five degrees to the window and drop the background one stop.</li><li>Use a white wall or paper as a reflector to lift the shadow a little, not to flatten it.</li><li>Diffuse a phone light with tissue and use it only for an eye light or edge; never hit the face straight on.</li></ol></section><section><h2 id="section-6">Avoid</h2><p>Do not turn on every room light; light from all sides flattens the face.</p></section><section><h2>Boundary</h2><p>This page only covers “You Have No Lights”; it does not replace You Cannot Write a Script, You Only Have One Room, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section><section><h2>Alternative</h2><p>If “Turn the subject forty-five degrees to the window and drop the background one stop” is not the main problem, start with “Use a white wall or paper as a reflector to lift the shadow a little, not to flatten it”; only upgrade after both hold.</p></section><section><h2>60-second test</h2><p>Run one 60-second test against check 1: The subject faces the window at an angle, the nose casts a shadow, and the background is a stop darker. If check 2 (The shadow is lifted slightly but fabric texture is still visible) does not change, do not add gear or budget.</p></section>
-<h2>Check</h2><ul><li>The subject faces the window at an angle, the nose casts a shadow, and the background is a stop darker.</li><li>The shadow is lifted slightly but fabric texture is still visible.</li><li>Phone light only makes an eye light or edge; no flat bright patch on the face.</li></ul>
+
+## Start with the answer
+
+Without lights, let the window set the face direction before adding bounce, negative fill or a phone. Turning the subject from facing the window to facing across it usually preserves more shape than switching on every ceiling light. Forty-five degrees is a starting point, not a rule. Photograph the same person by the window, one metre away and with their back to it; choose the frame with shadow detail and a clear direction on the face.
+
+Change one variable at a time: position, bounce, background and only then phone light. If mixed practical light cannot be corrected, the subject has no usable detail or fill destroys the shape, do not force a lit talking head. Change to a silhouette, environment or hand detail instead.
+
+## When to use it
+
+| Input or condition | Where to confirm it | Common mistake or limit |
+|---|---|---|
+| A usable window | Observe direction, obstructions and actual light at shoot time | Assuming a bright room means useful window light |
+| The same person and composition | Three-position test frames and camera marks | Changing expression, distance or focal length between comparisons |
+| A white wall, paper or foam board | Compare colour and reflection strength on location | Assuming every white surface is neutral, or bouncing from a coloured wall |
+| A black card, dark cloth or flag | Framing limits and safe mounting | Placing it near a hot lamp or blocking a walkway |
+| Phone light as the last resort | Battery, heat, flicker and diffusion method | Flattening the window light with an on-camera or frontal phone light |
+| Acceptable delivery brightness | Target-device playback and the exposure intention | Equating visibility with usable detail, or flattening the image for uniform brightness |
+
+Use this for one-person or two-to-three-person crews, static or lightly moving indoor interviews and product demonstrations. You need to be able to switch off conflicting lights, stabilise the camera and review playback. It is not designed for moving coverage, multicamera synchronisation, stunts, high-risk work or complex scenes that depend on practical fixtures.
+
+## How to do it
+
+1. **Switch off conflicts and shoot a baseline.** Turn off ceiling lights with a conflicting colour. Lock camera position, focal length, subject distance and white balance. Use a neutral grey or white-balance card according to its instructions if available; otherwise record the setting and do not claim that white paper calibrated the camera.
+2. **Run the three-position test.** Place the same person by the window, one metre away and with their back to it. Keep exposure and composition constant. Magnify the target screen to inspect the nose shadow, catchlight and dark-surface texture.
+3. **Turn the subject to find direction.** Start about 45° across the window and compare 15° increments. Choose the face with both a lit side and a shadow. Do not move camera, subject and reflector at the same time.
+4. **Fill the shadow without flattening it.** Put the white board opposite the dark side of the face and bring it closer in small moves. Stop when fabric or skin detail just appears. If both sides of the face become equally bright, reduce or remove the board.
+5. **Separate the background.** Use black card or dark cloth to block an overly bright background from the camera's view. Confirm it does not block light travelling from window to nose. Aim for subject priority, not a compulsory number of stops.
+6. **Add phone light last and verify.** Place the phone to the side with temporary diffusion such as tissue, keeping the material clear of hot parts. Use it only for an eye light or edge, stop if it heats up and keep it away from other flammables. Record a 30-second speaking test for flicker, colour shifts, hotspots and sound.
+
+Position, reflection and negative fill change the direction and ratio of existing light. A phone is the easiest way to erase that shape, so it comes last. Keep the three test frames as baselines; every later frame must identify the one variable that changed.
+
+## Use the light you already have
+
+- **Window:** place the subject across the window and change distance and angle to control direction and softness. A large window is not automatically the right choice.
+- **Bounce:** a white wall, paper or foam board can return light into the shadow. Check colour first and begin with low intensity.
+- **Black flag:** use a black card, dark cloth or flag to reduce background light reaching the lens and create separation.
+- **Practicals:** a lamp, screen or torch may stay in frame, but record a short test for stable colour and flicker before deciding to keep or switch it off.
+
+## A three-position test
+
+Photograph the same person by the window, one metre away and with their back to it, holding composition and exposure constant. Choose the frame that keeps dark detail and a clear facial direction. A flattering but flat face and a sculpted but black face both fail. Do not use an on-camera light; it erases the spatial relationship created by the window. If none of the three positions works, move the subject or change the shot before adding equipment.
+
+## When not to force it
+
+If the room has only mixed practicals and they cannot be switched off, inspect an actual recording. If colour cast or flicker remains obvious, shoot a silhouette, environment, hands or product detail rather than forcing a lit face. Having no usable face does not mean having no image, but pretending fill solved the problem makes the edit more expensive.
+
+## Worked example
+
+This is a **substitution calculation, not a measured sample**. Assume one side window, one speaker, a locked camera, a subject about one metre from the window, an available white board and ceiling lights that can be switched off. The goal is not maximum facial brightness; it is a nose-side shadow with detail in dark fabric. If a one-stop brightness difference is the composition target, **relative brightness ratio = 2 to the power of the stop difference**, so one stop is approximately 2×. This is an exposure conversion, not a meter reading for the room.
+
+| Step | Calculation or action | Result |
+|---|---|---|
+| 1. Photograph three positions | Window-side, one metre away and back to window, with other settings locked | Comparable baselines A, B and C |
+| 2. Choose direction | Assume B has a clear nose shadow and dark texture, A is too hard and C is too dark | Start from B without adding a light |
+| 3. Lift the shadow | Move the white board in from a distance, photographing each move; stop when detail first appears | Direction remains and the board stops advancing |
+| 4. Control the background | Assume the background still competes, so block the bright region with black card | Attention returns to the subject; remove the card if it blocks the window light |
+| 5. Verify a 30-second clip | Check speech, highlights, skin, background and phone light for stability | Keep the setup if it passes; otherwise return to one-variable tests |
+
+The decision here is “side window light with a small amount of bounce,” not that 45°, one metre or one stop fits every room. If B cannot be colour-corrected, or dark detail can only be bought by clipping the bright side, change the shot. If a lit face is mandatory and cannot be produced safely, stop and change location or add compliant lighting equipment.
+
+## Decision table
+
+| Situation | First action | Alternative | How to verify |
+|---|---|---|---|
+| Facing the window causes squinting and two equal lit sides | Turn across the window, starting near 45° | Move the subject away or change eye line | A nose shadow appears while the eyes stay open and lively |
+| The face has direction but dark areas lack texture | Add a small neutral white bounce | Raise exposure and accept highlight changes, then compare | Detail appears without broad bright-side clipping |
+| The face works but the background dominates | Reduce background light with black card or dark cloth | Move the camera or tighten the frame to exclude the bright area | The subject is seen first and the flag does not block window light |
+| The face flattens when the phone turns on | Remove the phone and return to window plus bounce | Place the phone to the side for only an edge or catchlight | One clear lit side and one shadow side remain |
+| Practicals cause colour cast or flicker | Switch off the conflicting source and retest | Change to silhouette, environment or detail instead of a lit face | Target-device playback is stable with no colour jumps |
+
+## Failures and fixes
+
+| Symptom | Actual cause | Fix |
+|---|---|---|
+| Every light is on and the face is bright but shapeless | Light from several directions fills the nose shadow | Switch off conflicts, keep one main direction and fill only as needed |
+| More white board makes skin look flat and white | The bounce is too large or too close and fills the entire shadow | Reduce, move away or angle the board; stop when detail first appears |
+| The face darkens as soon as the black flag appears | The flag blocks light travelling from window to subject | Remove it and find a camera-side position that blocks only the background |
+| The phone creates a bright patch and occasional flicker | The source is too close and hard, or its output conflicts with the shutter | Diffuse and move it to the side, then change position or shutter and retest; switch it off if the problem remains |
+| The three test frames differ but no cause can be chosen | Distance, exposure or white balance changed during comparison | Lock camera and exposure, then repeat with subject position as the only variable |
+
+## Acceptance checklist
+
+- [ ] The three positions can be compared with the same composition, exposure and white balance.
+- [ ] The face has one clear main direction and the nose shadow is not fully filled.
+- [ ] Dark detail just appears without broad bright-side clipping from added fill.
+- [ ] The background does not dominate, and black cloth or flags block neither key light nor walkways.
+- [ ] Phone light only adds an edge or catchlight; diffusion stays clear of hot parts and the light is switched off if it heats up.
+- [ ] The 30-second test plays on the target device without visible flicker, colour jumps or hotspots.
+- [ ] Sound is clear, and subject position and camera distance remain repeatable through speech and action.
+
+## Reusable output
+
+Download the [no-light three-position record sheet (Markdown)](../../../assets/templates/method-no-light-record.en.md). Record location, window direction and equipment first, then positions A/B/C, the single changed variable, reference frame and stop condition. The template does not prescribe a passing exposure number.
+
+## Limits
+
+- Forty-five degrees, one metre, one stop and a 2× ratio are starting points or conversion examples, not fixed settings for every window, lens or complexion.
+- This page provides no measured sample, illuminance or colour-temperature data. The result depends on the location and must be reviewed on the target device.
+- White paper and walls are not guaranteed neutral. Flicker and heat from phone lights and practicals vary with the device, shutter and recording mode.
+- Final acceptance uses the project's exposure intention, acceptable highlight and shadow detail, location sound and the actual delivery image. Use appropriate metering or complex lighting methods when precision is required.
 
 <!-- SOURCES_START -->
-## Experience note
+## Sources / Experience note
 
-Experience note:This page draws on 5 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for “You Have No Lights”, not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+This page retains the original source basis: field reviews from five one-person or two-to-three-person projects with defined budgets and schedules, covering the decision order when no lighting kit is available. The three-position record, one-variable workflow and brightness-ratio conversion added here are method calculations, not illuminance, colour-temperature or camera-model measurements. No external laboratory test is claimed. The experience excludes multicamera, union crews, stunts and high-risk sets, and does not establish a universal angle, distance or fill level.
 <!-- SOURCES_END -->
-

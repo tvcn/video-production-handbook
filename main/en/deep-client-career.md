@@ -14,8 +14,8 @@ canonical_site: main
 canonical_path: /en/article/deep-client-career/
 status: published
 diagram: /images/diagrams/en/deep-client-career.svg
-diagram_alt: 'Diagram: Client career: career, first client, quote.'
-diagram_caption: 'Read "Career & Clients" and "How to Get the First Client": write the condition first, then check whether the failure can be recorded.'
+diagram_alt: 'Decision map for Client career: career, first client, quote: conditions, three gates, same-condition comparison and acceptance.'
+diagram_caption: 'Read from Career & Clients on the left: set the input with The client profile names industry, budget range, and cadence, act with The portfolio reads in thirty seconds, and accept with The showreel uses only your shots and does not inflate roles. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.'
 difficulty: intermediate
 stage: deep-guide
 depth: deep
@@ -23,8 +23,8 @@ deep_minutes: 9
 format: deep-guide
 authors:
 - TVCN Editorial
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
 related: [main.deep.deep-first-film, main.paths.first-film, context.deep.deep-ai-regulation]
 sources:
 - S19
@@ -32,25 +32,99 @@ sources:
 - S04
 source_kind: sourced
 ---
-<p>A client is not won by the lowest quote; scope, delivery and revisions decide whether it is a sustainable business. One page of &amp;quot;Career &amp;amp; Clients&amp;quot; solves one local problem; joining &amp;quot;Career &amp;amp; Clients&amp;quot;, &amp;quot;How to Get the First Client&amp;quot; and &amp;quot;Your Quote Is Too Low&amp;quot; exposes the real failure: conditions are missing, too many variables move, and the result cannot be reproduced.</p>
+<p>A client is not won by the lowest quote; scope, delivery and revisions decide whether it is a sustainable business. This page joins Career & Clients, How to Get the First Client and Your Quote Is Too Low into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
-<h2>图解</h2>
-<figure>
-  <img src="/images/diagrams/en/deep-client-career.svg" alt="Diagram: Client career: career, first client, quote.">
-  <figcaption>Read &quot;Career &amp; Clients&quot; and &quot;How to Get the First Client&quot;: write the condition first, then check whether the failure can be recorded.</figcaption>
+## Diagram
+
+<figure class="article-diagram" data-media-id="deep-client-career-core">
+  <img src="/images/diagrams/en/deep-client-career.svg" width="1280" height="720" alt="Decision map for Client career: career, first client, quote: conditions, three gates, same-condition comparison and acceptance.">
+  <figcaption>Read from Career & Clients on the left: set the input with The client profile names industry, budget range, and cadence, act with The portfolio reads in thirty seconds, and accept with The showreel uses only your shots and does not inflate roles. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
+## Start with the answer
 
+Task: in one working session, join Career & Clients, How to Get the First Client and Your Quote Is Too Low into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
 
-<section><h2 id="section-1">Problem</h2><p>The problem is not a lack of methods; each step works alone, but together they fail because the condition was not written, too many variables moved and the result cannot be reproduced.</p><p>The order is condition, judgement, one variable and evidence. A step is complete only when the next person can repeat it.</p></section>
-<section><h2 id="section-2">Judgement</h2><ul><li>First gate in &quot;Career &amp; Clients&quot;: The client profile names industry, budget range, and cadence.</li><li>Second gate in &quot;How to Get the First Client&quot;: The portfolio reads in thirty seconds.</li><li>Third gate in &quot;Your Quote Is Too Low&quot;: The showreel uses only your shots and does not inflate roles.</li></ul><p>If one gate fails, return to its single page; do not hide an unsolved point inside a longer chain.</p></section>
-<section><h2 id="section-3">Method</h2><ol><li>Write the condition first: turn &quot;List ten people or shops you might know; pick one with a real need.&quot; from &quot;Career &amp; Clients&quot; into three rows: material, environment, acceptance.</li><li>Run one minimal action: follow &quot;Career &amp; Clients&quot; for 30 seconds and do not add the second page yet.</li><li>Attach the second page: Give them a one-page plan: what, how long, what they get, what it costs..</li><li>Use the third page as a control: Do one small job, deliver on time, then ask for a quote or referral..</li><li>Change one variable at a time; write the other conditions down instead of remembering them.</li><li>Film the failure too: put failure and success side by side to see which step cannot be skipped.</li><li>Ask the next person to reproduce from the record; if they cannot, the record is not finished.</li></ol></section>
-<section><h2 id="section-4">Field test</h2><p>A reproducible test, not a client case: take 30 seconds of material, make version A using &quot;The client profile names industry, budget range, and cadence.&quot; from &quot;Career &amp; Clients&quot;, then version B using &quot;The portfolio reads in thirty seconds.&quot; from &quot;How to Get the First Client&quot;; only one variable may differ. Put them side by side and record what breaks first in &quot;Your Quote Is Too Low&quot;: condition, action or acceptance. If it works on the first try, add one real constraint and run it again.</p></section>
-<section><h2 id="section-5">Failure table</h2><div class="table-scroll"><table class="data-table"><thead><tr><th>Symptom</th><th>Cause</th><th>Replacement action</th></tr></thead><tbody><tr><td>Do not mass-message “I make videos”; a specific plan beats a self…</td><td>Condition was not written</td><td>Return to page one and rewrite the three rows</td></tr><tr><td>Do not say “let me win it first”; the low price becomes the new s…</td><td>Condition was not written</td><td>Return to page one and rewrite the three rows</td></tr><tr><td>Only the result is kept, not the condition</td><td>Condition was not written</td><td>Return to page one and rewrite the three rows</td></tr></tbody></table></div></section>
-<section><h2 id="section-6">Acceptance</h2><ul><li>The client profile names industry, budget range, and cadence.</li><li>The portfolio reads in thirty seconds.</li><li>The showreel uses only your shots and does not inflate roles.</li><li>The quote has four parts and a numeric revision count.</li><li>The contract has six clauses and payment dates.</li><li>Every delivery item is ticked; out-of-scope work is re-quoted.</li><li>The follow-up asks specific questions; the next plan has timing and scope.</li><li>Ten people or shops were listed and one with a real need was chosen.</li><li>A one-page plan states what, how long, what they get, and the price.</li><li>The small job was delivered on time and earned a quote or referral.</li></ul></section>
-<section><h2 id="section-7">Alternatives</h2><ul><li>For a single-point problem in "Career & Clients", go back to <a href="https://tvcn.org/en/article/path-career/">Career & Clients</a>; do not use the whole chain.</li><li>To compare two actions, read <a href="https://tvcn.org/en/article/method-first-client/">How to Get the First Client</a> and leave the third page alone.</li><li>For acceptance only, use <a href="https://tvcn.org/en/article/method-quote-low/">Your Quote Is Too Low</a> as a self-test sheet.</li></ul></section>
+Conclusion: set the input with The client profile names industry, budget range, and cadence, run one minimal action with The portfolio reads in thirty seconds, and judge hand-off with The showreel uses only your shots and does not inflate roles. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Input for Career & Clients | Single page, material list and on-site record | Do not mass-message “I make videos”; a specific plan beats a self… |
+| Intermediate result of How to Get the First Client | Single page, sample or project file | Do not say “let me win it first”; the low price becomes the new s… |
+| Hand-off gate of Your Quote Is Too Low | Single page and a third review | Only the result is kept, not the condition |
+| Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
+| Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
+
+This page is for creators who know the three single pages and need to join them inside a fixed time. It is not a substitute for formal training and does not present one tool workflow as the only answer.
+
+## How to do it
+
+1. Write material, environment and acceptance in three rows; copy The client profile names industry, budget range, and cadence into the first row.
+2. Run only Career & Clients for 20 minutes. Do not add the method from How to Get the First Client.
+3. Attach How to Get the First Client: treat The portfolio reads in thirty seconds as a mid-point gate and stop there if it fails.
+4. Use Your Quote Is Too Low as a control and judge the visible change with The showreel uses only your shots and does not inflate roles.
+5. Change one variable per round; archive the failed and successful versions together.
+6. Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.
+
+This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.
+
+## Worked example
+
+Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.
+
+| Step | Operation | Result and check |
+|---|---|---|
+| 1 | Write the condition sheet with The client profile names industry, budget range, and cadence and lock material and equipment | Three rows complete; another person can restate the input |
+| 2 | Make version A using only Career & Clients | Continue only when The client profile names industry, budget range, and cadence holds |
+| 3 | Make version B by adding How to Get the First Client and checking The portfolio reads in thirty seconds | The two versions differ in one variable |
+| 4 | Review with Your Quote Is Too Low against The showreel uses only your shots and does not inflate roles | Keep the change if a difference is observable; otherwise revert |
+
+Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Do not mass-message “I make videos”; a specific plan beats a self… | Rewrite row one of the condition sheet as a tickable version of The client profile names industry, budget range, and cadence | Return to the single page Career & Clients | A third person can restate the input |
+| Do not say “let me win it first”; the low price becomes the new s… | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
+| Only the result is kept, not the condition | Rewrite The showreel uses only your shots and does not inflate roles as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
+| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+
+## Failure and fix
+
+| Symptom | Real cause | Fix |
+|---|---|---|
+| Do not mass-message “I make videos”; a specific plan beats a self… | Input conditions were never written in a checkable form | Rewrite row one with The client profile names industry, budget range, and cadence |
+| Do not say “let me win it first”; the low price becomes the new s… | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
+| Only the result is kept, not the condition | The acceptance line states a conclusion, not an observable signal | Rewrite The showreel uses only your shots and does not inflate roles as a concrete action or state |
+| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+
+## Acceptance checklist
+
+- [ ] The client profile names industry, budget range, and cadence
+- [ ] The portfolio reads in thirty seconds
+- [ ] The showreel uses only your shots and does not inflate roles
+- [ ] The quote has four parts and a numeric revision count
+- [ ] The contract has six clauses and payment dates
+- [ ] Every delivery item is ticked; out-of-scope work is re-quoted
+- [ ] All three gates (The client profile names industry, budget range, and cadence; The portfolio reads in thirty seconds; The showreel uses only your shots and does not inflate roles) were checked and ticked in the record.
+- [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
+
+## Reusable output
+
+<a href="../../../assets/templates/deep-client-career-record.en.md" download>Download the Client career: career, first client, quote record template (Markdown)</a>
+
+The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.
+
+## Boundaries
+
+- This is a TVCN composite exercise with no named client, measurement sample or success rate. Every result is a judgement criterion, not measured data.
+- Sources support terminology and general rules only; they do not verify the condition mix, time values or acceptance gates on this page.
+- Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
 
 <!-- SOURCES_START -->
 ## References and further reading
@@ -59,4 +133,3 @@ source_kind: sourced
 - [S20] [Denoising Diffusion Probabilistic Models (2020)](https://arxiv.org/abs/2006.11239) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Judgement” section against the original DDPM paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 - [S04] [CAC: Interim Measures for Generative AI Services](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Failure table” section against China's generative-AI service rules, not technical implementation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
-

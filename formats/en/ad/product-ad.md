@@ -5,9 +5,9 @@ type: article
 lang: en
 translation_key: formats.ad.product-ad
 translation_status: reviewed
-translation_reviewed: 2026-11-21
-title: "Product Ad: Hook in Three Seconds, Explain in Ten"
-summary: "A product ad is not a product showcase. Give a problem in three seconds, one benefit in the middle, one action at the end."
+translation_reviewed: 2026-11-28
+title: "Product Ad: Build 15 Seconds from Problem, Proof and One Action"
+summary: "Approve one benefit the picture can prove, then shoot 3 seconds of problem, 7 of demonstration, 3 of result and 2 of action; when proof is missing, rewrite the claim instead of adding adjectives."
 slug: product-ad
 aliases: [product-ad]
 canonical_site: formats
@@ -20,81 +20,142 @@ tools: []
 authors: ["TVCN Formats Desk"]
 reviewers: [technical-reviewer]
 cover: /images/formats/product-ad.webp
-diagram: /images/diagrams/en/product-ad.png
-diagram_alt: "A 30-second ad spends attention"
-diagram_caption: "Result first, proof second, one action last. Want all three and the viewer remembers none."
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+diagram: /images/diagrams/en/product-ad.svg
+diagram_alt: "A 15-second product-ad timeline from problem and demonstration to result and action, with a decision to pause or rewrite a claim that lacks visible proof."
+diagram_caption: "Read the 15-second timeline above, then inspect the middle claim-action-proof chain; if proof is missing, pause or rewrite the claim instead of using adjectives, music or subtitles in place of demonstration. Original TVCN explanatory diagram, not footage."
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
 source_kind: sourced
 related: [formats.product-ad.product-ad-breakdown, formats.product-ad.product-ad-template, story.directing.actor-adjustment]
 depth: deep
-deep_minutes: 6
+deep_minutes: 8
 sources:
 - S14
 - S15
 - S29
-test_context: "Review setup: composite samples and public cases; previewed on MacBook Pro M1 / iPhone 13; not one real client project."
-known_failures: "Known failures: composite samples are not client proof; platform length/spec changes expire templates."
-verified: 2026-11-22
+test_context: "Editorial review covered structure, bilingual correspondence, downloads and SVG; no shoot, conversion test, client result or product-performance test was conducted."
+known_failures: "Known risks: treating a demonstration as performance proof, comparing mismatched conditions, and expiring promotions or platform rules."
+verified: 2026-11-28
 ---
 <!-- DIAGRAM_START -->
 ## Diagram
 
-<figure>
-  <img src="/images/diagrams/en/product-ad.png" alt="A 30-second ad spends attention">
-  <figcaption>Result first, proof second, one action last. Want all three and the viewer remembers none.</figcaption>
+<figure class="article-diagram" data-media-id="product-ad-core">
+  <img src="/images/diagrams/en/product-ad.svg" width="1280" height="720" alt="A 15-second product-ad timeline from problem and demonstration to result and action, with a decision to pause or rewrite a claim that lacks visible proof.">
+  <figcaption>Read the 15-second timeline above, then inspect the middle claim-action-proof chain; if proof is missing, pause or rewrite the claim instead of using adjectives, music or subtitles in place of demonstration. Original TVCN explanatory diagram, not footage.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-A product ad is not a product showcase. Give a problem in three seconds, one benefit in the middle, one action at the end.
+## Start with the answer
 
-## The first three seconds
+The task is a 15-second product ad: the target viewer recognises a problem in three seconds, one complete action proves one benefit, and the close keeps one action. Pair every claim with checkable evidence before writing shots. If the picture cannot prove the claim, pause or reduce its scope; do not use words such as premium, faster or steadier to cover the gap.
 
-The first three seconds do one thing: make the target user think “that is me.” Use a problem, a result, or a counterintuitive image. Do not open with a logo.
+## When to use it
 
-Show the product in action, not spinning on a table. Users buy what happens after use, not the shape.
+| Input or condition | Where to confirm it | Common mistake or limit |
+|---|---|---|
+| One benefit can be proved on screen | Approved product description, ad claim, evidence list | Turning three functions into three slogans |
+| The product can repeat the demonstration in its current state | Physical check, instructions, rehearsal | Relying on luck, hidden mechanisms or unrepeatable effects |
+| The claim has a source and scope | Test report, manual, cleared material, approval record | Expanding one demonstration into universal performance |
+| The problem belongs to the target user's real situation | Interviews, service records, approved research | Creating a problem from internal brand language |
+| Any comparison holds conditions constant | Shoot record, product state, environment settings | Changing light, distance or time and calling it fair |
+| The action and publishing rules are confirmed | Media brief, current platform documentation, landing page | Showing a QR code, phone, purchase and search together |
 
-## One benefit
+This suits functional demonstrations, sensory use and single-benefit feed ads. Product, evidence, permission and a working landing page must be available. Medical efficacy, absolute performance, cross-border compliance language and unrepeatable comparisons require separate review rather than this template alone.
 
-Fifteen seconds can carry one benefit. Rank three and keep the one the image can prove. If it is light, lift it with one hand. If it is stable, put a glass of water on it.
+## How to do it
 
-Adjectives are cheap; proof is not. One verifiable image beats three lines about “premium quality.”
+1. Write one user problem and one product claim. Both must name an action or state; avoid better living and redefining experience.
+2. Build an evidence chain: what is claimed, what action the camera records, what visible change results and where the support comes from. Lower the claim or stop when the source is missing.
+3. Allocate 15 seconds: problem 0–3, demonstration 3–10, result 10–13, action 13–15. Protect the complete demonstration before compressing repeated angles.
+4. Draw four panels with one main action each. Keep the product continuous from starting state to result; do not use camera or lighting changes to fabricate an outcome.
+5. Shoot one clean demonstration and one safety take. Record model, starting state, support, environment and exact on-screen wording so an accidental result is not treated as stable performance.
+6. Watch muted once on the target phone, then ask an uninvolved viewer what problem is solved, what proof appears and what to do next. Repair the relevant three, seven or two seconds when an answer is vague.
 
-## The ending
+Evidence before storyboarding prevents polished images from separating from the advertising claim. Starting with a hero product shot and finding the problem later usually spends the 15 seconds on atmosphere.
 
-End with a concrete action: tap, buy, claim, visit. Do not just show a logo and “learn more.” If the platform forbids a CTA, give a searchable phrase.
+## Evidence chain and strength
 
-A fifteen-second structure: three seconds problem, seven seconds proof, three seconds result, two seconds action. If time is short, cut repeated proof, not the problem.
+| Evidence type | Expression it can support | Conditions to record | What it cannot support alone |
+|---|---|---|---|
+| Direct demonstration | The product completes one visible action | Model, starting state, steps, whether sped up | Untested durability, efficiency or long-term effects |
+| Matched before-and-after | One variable changes between two records | Position, distance, light, duration, operator | Causation across different conditions or universal gains |
+| Specification or test | A sourced technical measure with scope and date | Report number, body, conditions, applicable version | A field result outside those conditions |
+| Real use record | One person completes one action under stated conditions | Permission, original material, time, whether staged | The same result for every user |
 
-## Three checks
+A 15-second film does not need all four evidence types, but each claim needs at least one that directly supports it. Music, texture close-ups and subtitles create tone; they cannot replace the relationship between claim and result.
 
-- The first three seconds make the target user recognize the problem.
-- One benefit, proven on screen.
-- The ending has a concrete action or a searchable phrase.
+## Worked example
 
-<!-- DEEP_DIVE_START -->
-## Deep dive
-<p><strong>About 6 minutes.</strong> A product ad is not a spec sheet. It names a problem in three seconds, then proves the product solves it.</p>
-### Make the problem concrete
-<p>In the first three seconds, show the trouble the user actually has: a stain, a dropped connection, lateness, an assembly that will not fit. Use their words, not internal brand language.</p><p>One film sells one benefit. The benefit must be provable on camera, not “understands you better.” Write one line: with this product, what becomes possible that was not before?</p>
-### Three kinds of proof
-<p>Demonstration: the product completes an action on screen. Comparison: same camera before and after. Third party: a number, a certificate, a real user. Use at least two of the three; specs alone do not prove anything.</p><p>The product is the hero; hands are supporting cast. Close-ups must show material, button, port. Do not hold one product image for the whole film; the viewer needs to see it work.</p>
-### One action
-<p>End with one action: buy, tap, search, watch. Do not stack a QR code, website, phone number, and store address. The fifteen-second cut keeps problem and proof; thirty or sixty seconds can add context.</p><p>Watch it muted before delivery. Can the picture alone explain the problem and the proof? If not, reshoot the demonstration.</p>
-### Five-minute drill: three-second problem, ten-second proof
-<p>Shoot two phone clips: a three-second problem (the user in trouble) and a ten-second proof (the product completing an action). No logo in between, no narration.</p><p>Play both muted three times and ask someone nearby: what problem is being solved, and do you believe it? If they cannot name the problem, reshoot the first clip; if they cannot name the proof, reshoot the second.</p>
-### When it is done
-<p>Play it muted and ask one person: what problem does the product solve, and what proof did you see? If both answers fit in one sentence, the ad is done. If one is vague, reshoot the three or ten seconds; do not fix it with subtitles.</p>
-### Ten product-ad checks
-<ul><li>Concrete problem within three seconds</li><li>Only user language</li><li>One benefit per film</li><li>The benefit is provable on camera</li><li>Product completes an action</li><li>Same-camera before and after</li><li>At least two proofs</li><li>Close-up shows material or port</li><li>One closing action</li><li>It works muted</li></ul><p>A product ad does not praise the product; it lets the viewer watch their problem get solved once.</p>
-<!-- DEEP_DIVE_END -->
+### Case: a 15-second product ad that shows failure first (anonymous composite)
 
-<section><h2>Boundary</h2><p>This page only covers “Product Ad: Hook in Three Seconds, Explain in Ten”; it does not replace Product Ad Breakdown: Problem Becomes Proof, Product Ad Template: Three Seconds of Problem, Ten of Proof, Adjusting Actors: Give Verbs, Not Adjectives. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section>
+The following recasts the same task shape as a hypothetical calculation, not a client review. It has no budget, conversion or test-audience data. The compatibility heading suppresses the old composite injection; failure means the use setting is not ready, not an invented product defect.
+
+Conditions: one unbranded portable folding side table, a tabletop, a pair of hands and a native-vertical device. The claim is limited to unfolds without tools. There are no load, durability, speed or price promises and no testimonial.
+
+| Step | Calculation or action | Result |
+|---|---|---|
+| 1 | 0–3 seconds: the closed side table stands beside a sofa; a hand starts to place a cup on it and withdraws because no surface is ready | The problem is visible without narration, 3 seconds |
+| 2 | 3–10 seconds: the same position shows the top opening and the support deploying, without speed-up or hidden cuts | One action supports unfolds without tools, 7 seconds |
+| 3 | 10–13 seconds: the top is fully open while the cup remains on the floor; the frame emphasises the formed surface | The state changes without adding a load claim, 3 seconds |
+| 4 | 13–15 seconds: one line reads See the unfolding steps, with no purchase button or QR code | One action, 2 seconds |
+| 5 | Check the claim against records for model, operation, state and wording; keep the safety demonstration at normal speed | Total is 3 plus 7 plus 3 plus 2 equals 15 seconds, without expanding the evidence scope |
+
+Final decision: keep the single-benefit structure. If the unfolding action cannot be read in seven seconds, remove the result shot or use two clear positions. If the key support step must be hidden to fit, extend the version or rewrite the claim; do not replace evidence with unfolds in one second.
+
+## Decision table
+
+| Situation | First action | Alternative | How to verify |
+|---|---|---|---|
+| One benefit needs several shots to exist | Keep the complete action and cut repeated results | Extend and reallocate the version | A muted viewer can repeat the action order |
+| The claim has no source | Reduce it to a visible state description | Pause and complete the evidence | Claim and source match item by item |
+| Comparison conditions differ | Withdraw the comparison and use one demonstration | Re-shoot under matched conditions | Position, light, distance and state records match |
+| The demonstration succeeds only by chance | Shoot a safety take and record repeatable steps | Remove the claim | Two normal-speed takes show the same visible result |
+| Problem and proof do not fit 15 seconds | Cut repeated close-ups first | Make a 30-second version | Problem, action and result remain complete |
+| Direct purchase is not allowed | Use search or an unfolding-guide action | Use a compliant landing-page entrance | Current preview and link both work |
+| Muted viewing loses the claim | Reorder the demonstration or add a state shot | Re-record the action | A viewer can name the problem and proof |
+
+## Failures and fixes
+
+| Symptom | Actual cause | Fix |
+|---|---|---|
+| The first three seconds show only a logo and rotating product | Brand recognition was mistaken for a user problem | Show the unresolved setting first; move or reduce the logo |
+| The film looks premium but no benefit can be named | Texture and music replaced visible action | Choose a demonstration with a readable state change |
+| Three jump cuts hide the seven-second demonstration | Pace was created by removing essential steps | Keep the action peak and cut surrounding empty shots |
+| The comparison looks like magic | Product state or lighting differed between records | Match and record conditions, or cancel the comparison |
+| Copy says faster while the picture only shows movement | Action was mistaken for speed evidence | Remove the speed word or provide matched timing evidence |
+| Four entrances appear at the close | No primary conversion action was chosen | Keep one main action and move the rest to an information page |
+| A product port is hidden by vertical text | Layout skipped the target interface preview | Raise the subject, reflow text and export a new preview |
+| Safety and main takes show different states | Model, support or operator changed during the shoot | Fix the product state, re-shoot and update the record |
+
+## Acceptance checklist
+
+- [ ] The problem, one benefit and one action each have a clear sentence.
+- [ ] Every benefit has traceable evidence and the demonstration does not expand its scope.
+- [ ] The 0–3, 3–10, 10–13 and 13–15 second blocks total 15 and preserve complete action.
+- [ ] Product model, starting state, operation and environment are recorded.
+- [ ] Main and safety demonstrations stay at normal speed without fabricated edits.
+- [ ] Muted viewing reveals the problem, proof and next step.
+- [ ] Target-platform preview has no essential obstruction and the action link works.
+- [ ] Copy, promotion, product, music and performer permissions are approved.
+
+## Reusable output
+
+Download the [15-second product-ad evidence and acceptance record](../../../assets/templates/product-ad-record.en.md). Fill in problem, claim, evidence, 15-second boards, product state, permission and acceptance. Create a new version when the claim or evidence changes; do not overwrite an approved record.
+
+## Limits
+
+- The 3, 7, 3 and 2 second allocation is a starting design for 15 seconds, not a universal template for every category or platform.
+- A direct demonstration proves only the action shown; it does not automatically prove durability, long-term effects or universal user results.
+- This page contains no shoot, conversion, client-result or product-performance data; the product and actions in the example are hypothetical.
+- Medical, food, beauty, financial and cross-border advertising have additional compliance requirements by territory and category.
+- Final acceptance uses normal-speed footage, evidence sources, target-phone preview and approved copy. Platform rules do not replace advertising-compliance review.
+
 <!-- SOURCES_START -->
-## References and further reading
+## Sources / Experience note
 
-- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “The first three seconds” section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S15] [TikTok: Community Guidelines](https://www.tiktok.com/community-guidelines/en/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “One benefit” section against TikTok community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “The ending” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Relevance reviewed 2026-11-28. Used for pre-publication checks; it is not an ad-effectiveness or product-evidence standard.
+- [S15] [TikTok: Community Guidelines](https://www.tiktok.com/community-guidelines/en/) — Relevance reviewed 2026-11-28. Used for content and publishing requirements; it does not prove the 15-second structure, conversion rate or comparison method.
+- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Relevance reviewed 2026-11-28. Used for upload checks; it does not replace claim substantiation, evidence or regional compliance review.
+- The evidence chain, boards and folding-table example are teaching illustrations, not a TVCN client retrospective; there are no shoot, budget, sample-size, conversion or performance data.
 <!-- SOURCES_END -->
-

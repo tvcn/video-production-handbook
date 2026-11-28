@@ -1,11 +1,77 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="Three steps">
-<rect width="1280" height="720" fill="#f4f1eb"/>
-<rect x="0" y="0" width="1280" height="8" fill="#7a5a72"/>
-<text x="54" y="58" fill="#7a5a72" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="2">TVCN / THREE STEPS / 271</text>
-<text x="54" y="112" fill="#171513" font-family="ui-sans-serif,system-ui,sans-serif" font-size="30" font-weight="700"><tspan x="54" dy="0">Source Check: Who Posted It First?</tspan></text>
-<text x="1226" y="112" text-anchor="end" fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="12">LITERACY</text>
-<rect x="54" y="224" width="368" height="378" rx="12" fill="#fffdf8" stroke="#171513" stroke-opacity=".16"/><text x="82" y="268" fill="#7a5a72" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="700">STEP 01</text><circle cx="96" cy="316" r="23" fill="#7a5a72"/><text x="96" y="324" text-anchor="middle" fill="#fff" font-family="ui-monospace,Consolas,monospace" font-size="18" font-weight="700">1</text><text x="82" y="378" fill="#171513" font-family="ui-sans-serif,system-ui,sans-serif" font-size="19" font-weight="600"><tspan x="82" dy="0">Find the original source.</tspan></text><rect x="452" y="224" width="368" height="378" rx="12" fill="#fffdf8" stroke="#171513" stroke-opacity=".16"/><text x="480" y="268" fill="#7a5a72" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="700">STEP 02</text><circle cx="494" cy="316" r="23" fill="#7a5a72"/><text x="494" y="324" text-anchor="middle" fill="#fff" font-family="ui-monospace,Consolas,monospace" font-size="18" font-weight="700">2</text><text x="480" y="378" fill="#171513" font-family="ui-sans-serif,system-ui,sans-serif" font-size="19" font-weight="600"><tspan x="480" dy="0">See what was cut and</tspan><tspan x="480" dy="25">amplified.</tspan></text><rect x="850" y="224" width="368" height="378" rx="12" fill="#fffdf8" stroke="#171513" stroke-opacity=".16"/><text x="878" y="268" fill="#7a5a72" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="700">STEP 03</text><circle cx="892" cy="316" r="23" fill="#7a5a72"/><text x="892" y="324" text-anchor="middle" fill="#fff" font-family="ui-monospace,Consolas,monospace" font-size="18" font-weight="700">3</text><text x="878" y="378" fill="#171513" font-family="ui-sans-serif,system-ui,sans-serif" font-size="19" font-weight="600"><tspan x="878" dy="0">Ask what it wants you to</tspan><tspan x="878" dy="25">believe.</tspan></text>
-<line x1="54" y1="654" x2="1226" y2="654" stroke="#171513" stroke-opacity=".14"/>
-<text x="54" y="686" fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="12">TVCN / LOCAL FIELD NOTE</text>
-<text x="1226" y="686" text-anchor="end" fill="#6f675d" font-family="ui-sans-serif,system-ui,sans-serif" font-size="12">Do all three, then look again</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Source-check flow and fallback routes after failed reverse search</title>
+  <desc id="desc">The flow saves material, isolates the claim, traces provenance and seeks independent corroboration before use. Failed reverse search leads to keywords, keyframes, account history and archives. Insufficient evidence leads to narrowed wording, disclosure or rejection.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#7a5a72"/>
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#f4f1eb"/>
+  <rect width="1280" height="9" fill="#7a5a72"/>
+  <text x="54" y="54" fill="#7a5a72" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="700" letter-spacing="2">TVCN / PROVENANCE DECISION / ORIGINAL DIAGRAM</text>
+  <text x="54" y="108" fill="#171513" font-family="Arial,Helvetica,sans-serif" font-size="38" font-weight="700">No first post found? Change the route, not the standard</text>
+  <text x="54" y="143" fill="#6f675d" font-family="Arial,Helvetica,sans-serif" font-size="17">Separate provenance, event evidence and publishing context. Narrow the claim instead of filling gaps.</text>
+
+  <g font-family="Arial,Helvetica,sans-serif">
+    <rect x="54" y="205" width="270" height="156" rx="14" fill="#fffdf8" stroke="#7a5a72" stroke-width="2"/>
+    <text x="76" y="239" fill="#7a5a72" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700">01 / PRESERVE</text>
+    <text x="76" y="278" fill="#171513" font-size="23" font-weight="700">Save the material</text>
+    <text x="76" y="310" fill="#6f675d" font-size="16">Link, account, publication time</text>
+    <text x="76" y="336" fill="#6f675d" font-size="16">Original file and context</text>
+
+    <rect x="348" y="205" width="270" height="156" rx="14" fill="#fffdf8" stroke="#7a5a72" stroke-width="2"/>
+    <text x="370" y="239" fill="#7a5a72" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700">02 / CLAIM</text>
+    <text x="370" y="278" fill="#171513" font-size="23" font-weight="700">Isolate the claim</text>
+    <text x="370" y="310" fill="#6f675d" font-size="16">Who, when, where and what</text>
+    <text x="370" y="336" fill="#6f675d" font-size="16">A file does not prove narration</text>
+
+    <rect x="642" y="205" width="270" height="156" rx="14" fill="#fffdf8" stroke="#7a5a72" stroke-width="2"/>
+    <text x="664" y="239" fill="#7a5a72" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700">03 / TRACE</text>
+    <text x="664" y="278" fill="#171513" font-size="23" font-weight="700">Trace the source chain</text>
+    <text x="664" y="310" fill="#6f675d" font-size="16">Reverse search and account history</text>
+    <text x="664" y="336" fill="#6f675d" font-size="16">Original file, watermark and crop</text>
+
+    <rect x="936" y="205" width="290" height="156" rx="14" fill="#fffdf8" stroke="#7a5a72" stroke-width="2"/>
+    <text x="958" y="239" fill="#7a5a72" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700">04 / CORROBORATE</text>
+    <text x="958" y="278" fill="#171513" font-size="23" font-weight="700">Seek independent support</text>
+    <text x="958" y="310" fill="#6f675d" font-size="16">A different route to the evidence</text>
+    <text x="958" y="336" fill="#6f675d" font-size="16">Check shared citations and conflicts</text>
+
+    <line x1="324" y1="283" x2="344" y2="283" stroke="#7a5a72" stroke-width="2" marker-end="url(#arrow)"/>
+    <line x1="618" y1="283" x2="638" y2="283" stroke="#7a5a72" stroke-width="2" marker-end="url(#arrow)"/>
+    <line x1="912" y1="283" x2="932" y2="283" stroke="#7a5a72" stroke-width="2" marker-end="url(#arrow)"/>
+  </g>
+
+  <path d="M777 361 L777 410 L328 410 L328 452" fill="none" stroke="#7a5a72" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="470" y="398" fill="#7a5a72" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700">REVERSE SEARCH FAILS</text>
+
+  <rect x="54" y="456" width="548" height="198" rx="14" fill="#efe4ed" stroke="#7a5a72"/>
+  <text x="78" y="490" fill="#7a5a72" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700">Change route, keep the evidence standard</text>
+  <g font-family="Arial,Helvetica,sans-serif" font-size="16" fill="#171513">
+    <rect x="78" y="514" width="230" height="48" rx="8" fill="#fffdf8"/>
+    <text x="94" y="544">Keywords and exact phrases</text>
+    <rect x="330" y="514" width="248" height="48" rx="8" fill="#fffdf8"/>
+    <text x="346" y="544">Caption-free keyframes</text>
+    <rect x="78" y="580" width="230" height="48" rx="8" fill="#fffdf8"/>
+    <text x="94" y="610">Account history and archives</text>
+    <rect x="330" y="580" width="248" height="48" rx="8" fill="#fffdf8"/>
+    <text x="346" y="610">Institutions and uploader</text>
+  </g>
+
+  <path d="M1081 361 L1081 452" fill="none" stroke="#7a5a72" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="662" y="456" width="564" height="198" rx="14" fill="#fffdf8" stroke="#7a5a72" stroke-width="2"/>
+  <text x="686" y="490" fill="#7a5a72" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700">Decision gate before use</text>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <circle cx="698" cy="527" r="7" fill="#55735b"/>
+    <text x="718" y="533" fill="#171513" font-size="17">Enough evidence: use and state the scope</text>
+    <circle cx="698" cy="565" r="7" fill="#c98a42"/>
+    <text x="718" y="571" fill="#171513" font-size="17">Partly supported: narrow and keep the gap</text>
+    <circle cx="698" cy="603" r="7" fill="#a55252"/>
+    <text x="718" y="609" fill="#171513" font-size="17">Unconfirmed: disclose early or reject</text>
+  </g>
+
+  <line x1="602" y1="555" x2="658" y2="555" stroke="#7a5a72" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="54" y1="683" x2="1226" y2="683" stroke="#171513" stroke-opacity=".14"/>
+  <text x="54" y="706" fill="#6f675d" font-family="Arial,Helvetica,sans-serif" font-size="12">Original teaching diagram · No search result does not prove a false scene</text>
+  <text x="1226" y="706" text-anchor="end" fill="#7a5a72" font-family="ui-monospace,Consolas,monospace" font-size="12">LOG EVERY ROUTE AND GAP</text>
 </svg>

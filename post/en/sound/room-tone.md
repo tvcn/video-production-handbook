@@ -5,11 +5,11 @@ type: article
 lang: en
 translation_key: post.sound.room-tone
 translation_status: reviewed
-translation_reviewed: 2026-11-21
-title: "Room Tone: Do Not Let the Picture Live in a Vacuum"
-summary: "The room's sound is not noise; it is the space. In every location, record thirty seconds of nothing: no voices, no movement, just the room. When the dialogue stops, room tone takes over, and the cut stops sounding like a cut."
+translation_reviewed: 2026-11-28
+title: "Room Tone: Match the Recording, Hold the Cut, Shape the Transition"
+summary: "Match ambience by space, microphone and gain, keep a shared floor across cuts, and give scene transitions a sound job. Get permission and protect privacy before recording."
 slug: room-tone
-aliases: [room tone, ambience, background sound, silence]
+aliases: [room-tone, ambience, room-tone recording, cut continuity, scene transitions, recording ethics]
 canonical_site: post
 canonical_path: /en/article/room-tone/
 status: published
@@ -20,58 +20,128 @@ tools: [audio]
 authors: ["TVCN Post Desk"]
 reviewers: [technical-reviewer]
 cover: /images/post/room-tone.webp
-diagram: /images/diagrams/en/room-tone.png
-diagram_alt: "Thirty seconds of room, holding dozens of cuts"
-diagram_caption: "Room tone is one continuous floor. Where dialogue breaks, it stitches two shots together. It does not need to be loud; it needs to be there."
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
+diagram: /images/diagrams/en/room-tone.svg
+diagram_alt: "Room-tone workflow: confirm permission and matched recording, inspect the shared floor at cuts, design the scene transition, then review audio-only."
+diagram_caption: "First check whether ambience matches the space, microphone and gain, then whether the picture cut loses its shared floor. Define the transition's sound job and handle recording ethics before post."
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
 source_kind: experience
-related: [post.vfx.rotoscoping, post.editing.rough-cut, shoot.camera.composition]
+related: [post.sound.sound, post.sound.sound-post, post.editing.sound-bridge]
+test_context: "Checked by recording-condition comparison, cut-point waveform and audio-only playback, and transition-task records. The example is a fictional 40-second, 24 fps, 48 kHz interior sequence; no field recording test, audience data or platform certification is claimed."
+known_failures: "Check deliberately for one bed reused across spaces, timbre jumps from microphone/gain changes, room tone dropping to zero at cuts, audible loops, music covering scene transitions, equipment switched off without permission, and captured private conversations or sensitive locations."
 ---
 <!-- DIAGRAM_START -->
 ## Diagram
 
-<figure>
-  <img src="/images/diagrams/en/room-tone.png" alt="Thirty seconds of room, holding dozens of cuts">
-  <figcaption>Room tone is one continuous floor. Where dialogue breaks, it stitches two shots together. It does not need to be loud; it needs to be there.</figcaption>
+<figure class="article-diagram" data-media-id="room-tone-core">
+  <img src="/images/diagrams/en/room-tone.svg" width="1280" height="720" alt="Room-tone workflow: confirm permission and matched recording, inspect the shared floor at cuts, design the scene transition, then review audio-only.">
+  <figcaption>First check whether ambience matches the space, microphone and gain, then whether the picture cut loses its shared floor. Define the transition's sound job and handle recording ethics before post. Original TVCN flow diagram, not a measured waveform.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-The room's sound is not noise; it is the space. In every location, record thirty seconds of nothing: no voices, no movement, just the room. When the dialogue stops, room tone takes over, and the cut stops sounding like a cut.
+## Start with the answer
 
-## Thirty seconds in every space
+Ambience carries the space, not just the gap between lines. Record with the same space, microphone position, pattern, gain and equipment state; in post, keep a shared floor through each cut before deciding whether the transition continues, contrasts or deliberately breaks. The 30 seconds in this example are a teaching starting point, not a rule—record enough stable material for the actual use. Permission, private conversations and sensitive locations must be handled before recording; post cannot repair missing consent.
 
-Before recording, ask everyone to stop: no walking, no paper, no light adjustments. Put the microphone where the dialogue mic was and roll thirty seconds. Name the file with location and date, something like “kitchen_1120_room.” In the edit, those thirty seconds are worth more than a cue.
+## When to use it
 
-If the room has a fridge, an AC, or a fluorescent hum, record one pass normal and one with them off. Do not quietly kill the room on the day. The silence the audience hears still contains those sounds.
+| Input or condition | Where to confirm it | Common mistake or limit |
+|---|---|---|
+| Each space has traceable recordings | Sound report, filenames and recording log | Using one generic bed for the whole film |
+| Microphone settings match dialogue | Model, position, pattern, distance and wind protection | Moving the mic somewhere “quieter” and changing the timbre |
+| Gain and device state are logged | Recorder gain, filters, power and sample rate | Logging only the filename and losing the reason for differences |
+| Steady sound can be separated from events | Continuous listening with footsteps, speech and starts marked | Looping a passage that contains events as pure tone |
+| Cuts have editable handles | Source handles, shared ambience and overlap range | Cutting ambience directly against a dialogue ending |
+| Transition job is explicit | Time, place, relationship and sound brief | Raising music at every scene change without explaining space |
+| Permission and privacy boundaries are clear | Location release, participant consent and sensitive-content list | Switching equipment off without consent or covertly capturing speech |
 
-## Room tone is the glue
+Use this for interior/exterior dialogue, interviews, documentary and short films that need matched space. First lock the picture version and each scene's sound job. If room-tone recording is not permitted, document the limit and consider matched pickup recording or a different approach; do not assume “quieter is always fine.”
 
-When dialogue drops between two shots, room tone fills the hole and the ear stops hearing a gap. It does not need to be loud; it needs to be there. A low bed of room under the line goes unnoticed until it is removed, and then everything sounds fake.
+## How to do it
 
-Match the tone to the space. A living room and a hallway are two different rooms; one generic bed cannot run under the whole film. Across a cut, the room tone has to continue, or the sound jumps before the picture does.
+1. Confirm permission first. Explain the room-tone purpose, duration and range of equipment adjustments to the location owner and participants. Mark no-record areas and private conversations; permission to record dialogue does not imply permission to capture every conversation.
+2. Match dialogue conditions. Keep the same microphone, position, pattern, distance, gain and necessary wind protection. Log sample rate, bit depth, recorder and power state before rolling.
+3. Ask for stillness and listen. Stop unnecessary walking, paper handling and equipment adjustments, but do not switch off fridges, air conditioning or shared systems without permission. Listen for steady sound, events and recording faults.
+4. Choose length by stability. Start with a usable candidate such as 30 seconds in this example; a shorter passage may suffice if it covers the gap without looping. Mark speech, door slams and equipment starts, then find another clean section.
+5. Document provenance. Put scene, take, time, space, microphone conditions, gain and limits in filenames and logs. Distinguish location tone, stable sound extracted from a matched long take, and later pickup recording.
+6. Lay the shared floor. Fill dialogue gaps with scene-matched ambience, extend it across picture cuts, then treat overlaps. Choose crossfade length by listening to the material rather than applying a universal frame count.
+7. Design the transition. Decide whether it is continuous time, an adjacent space, an explicit time jump or a subjective break. Use continuation, a short bridge, contrast or a deliberate gap accordingly; add music only after that job works.
+8. Review audio-only and archive. Listen through scenes and cuts with eyes closed; note space changes, floors reaching zero and audible loops. Save source recordings, used ranges and permission records.
 
-## Do not cover a dead room with music
+Matching comes first because a “cleaner” substitute can still replace the room's timbre. Transition design comes later because a continuous floor removes the break, while the sound job explains why the audience has arrived somewhere new.
 
-If the room sounds wrong, fix the room: close the window, turn off the fridge, lower the AC, move the table. Music cannot cover a dead room; it only tells the audience “do not notice this.”
+## Worked example: 40 seconds of interior dialogue
 
-Music is allowed, but room tone is the floor. Lay the room first, then add music. Reverse the order and post becomes a permanent hole-patching job.
+Conditions: fictional 40-second, 24 fps, 48 kHz sequence with two office conversations and a cut to a corridor. RT01 is 30 seconds of office tone and RT02 is 18 seconds of corridor tone, each matching its dialogue setup. Lengths, crossfade frames and level differences are teaching assumptions, not universal standards.
 
-## Checks
+| Step | Calculation or action | Result |
+|---|---|---|
+| 1 | 40 seconds × 24 fps = 960 frames; list dialogue gaps, the office-to-corridor cut and the corridor line ending | Separate positions needing continuity from positions needing a space change |
+| 2 | Check RT01 against office dialogue mic position, pattern and gain; check RT02 the same way | Each recording matches its own space; “both indoors” is not enough |
+| 3 | RT01 has paper handling at 00:00:08–00:00:11; select an event-free stable section and log the exclusion | Do not treat an event as a room feature to loop |
+| 4 | Extend office tone across the cut and try a 6-frame crossfade: 6 ÷ 24 = 0.25 seconds | The floor crosses the picture cut without an audio-only drop |
+| 5 | At 00:00:21:00, let the office floor fall before corridor tone establishes itself | The space change reads without a “two rooms at once” overlap |
+| 6 | Bring the corridor entrance sound 12 frames early: 12 ÷ 24 = 0.50 seconds; retain the natural door or step | A sound-bridge candidate whose lead is adjusted to picture and action |
+| 7 | Compare continuation, crossfade and break versions, changing only the transition; choose the hardest line in each space | Select the version that locates the change without masking consonants |
+| 8 | Listen through with eyes closed and inspect permission logs; archive RT01/RT02 sources and used ranges | Continuity, transition purpose and recording provenance are reviewable |
 
-- Every location has thirty seconds of room tone, findable by filename?
-- Does room tone run continuously under the cuts without jumping?
-- Was the dead room fixed, or covered with music?
+The final choice keeps RT01 under the office material, uses a 12-frame bridge to establish the corridor, then hands over to RT02. If the early door sound reveals offscreen information too soon, remove the bridge. If corridor tone contains a private conversation, mark it unusable and obtain permission again or find a compliant alternative—do not use noise reduction to “clean” an ethical problem.
 
+## Decision table
 
-> Intent split: this page covers the practical details of “Room Tone: Do Not Let the Picture Live in a Vacuum”; start with <a href="https://post.tvcn.org/article/loudness/">Loudness: Platform Target and True Peak</a> for the cluster-level judgement, then return here.
+| Situation | First action | Alternative | How to verify |
+|---|---|---|---|
+| Same room, different mic position | Group by recording conditions and find a closer match | Extract stable tone from a matched long take | Compare timbre, distance and space side by side |
+| Only one generic ambience recording | Find matched material or record a pickup | Keep real differences and shorten long beds | Audio-only space recognition; do not force uniformity |
+| Room drops out at a cut | Extend the shared floor and crossfade | Extract a continuous section from adjacent matched footage | Listen either side of the cut for sudden silence |
+| An obvious loop repeats | Use longer stable material or move the overlap | Combine matched takes and compare timbre | Mark the loop point and listen three times |
+| Transition marks a time jump | Design a purposeful contrast or break | Establish the new time with a real sound action | Check whether the no-music version explains the change |
+| Source tone contains an event | Exclude the event or record again | Treat locally without presenting it as original space | Check provenance and ensure the event is not looped |
+| Room tone is not permitted | Document the limit and seek a compliant alternative | Matched pickup or different shot | Verify permission and source; do not record covertly |
+
+## Failures and fixes
+
+| Symptom | Actual cause | Fix |
+|---|---|---|
+| The room seems to switch off at every cut | Ambience does not continue through picture edits | Extend the shared floor and inspect edit points and crossfades |
+| One room sounds near and far | Mic position, pattern or gain differs | Group by recording conditions and replace with matched material |
+| A sound repeats every few seconds | A short loop contains an event or strong periodic feature | Use longer stable material, exclude the event and move overlaps |
+| Office and corridor sound like one room | One bed was reused everywhere | Use scene-matched ambience and design the transition |
+| Transition music makes the space feel faker | Music replaces spatial and causal explanation | Build the no-music bridge or contrast, then reconsider music |
+| A “perfect” empty room after equipment was killed | The location changed without permission | Restore the state and re-record with logged conditions |
+| Private speech remains a worry after denoising | An ethical issue was treated as a tonal one | Mark unusable; obtain permission again or replace the source |
+
+## Acceptance checklist
+
+- [ ] Every used passage traces to a space, take, microphone conditions, gain and date.
+- [ ] Ambience matches its dialogue conditions without mixing rooms or obviously different distances.
+- [ ] Dialogue gaps retain a shared floor; cuts have no sudden silence, timbre jump or doubled room.
+- [ ] Loop points and events are marked; three continuous listens reveal no obvious repetition.
+- [ ] Each scene transition states a continuation, contrast or break job and works without music.
+- [ ] Sound bridges preserve action/dialogue information without revealing results early or masking consonants.
+- [ ] Location permission, participant consent and sensitive-content limits are recorded; no unauthorized shutdown or covert capture occurred.
+- [ ] Audio-only review passes; source recordings, used ranges and ethical limits are archived.
+
+## Reusable output
+
+Download the ambience match and scene-transition record. It keeps matched recording conditions, cut continuity, transition jobs, used ranges and permission status together instead of relying on filenames alone.
+
+<a href="../../../assets/templates/room-tone-record.en.md" download>Download the Ambience Match and Scene-Transition Record (Markdown)</a>
+
+> Intent split: this page handles ambience capture conditions, cut continuity and scene transitions. Start with <a href="https://post.tvcn.org/en/article/loudness/">Loudness: Platform Target and True Peak</a> for the cluster judgement, then return here. Read sound for layer order and sound-post for final mix, masters and delivery measurement.
 
 <!-- INTENT_SCOPE -->
+<section><h2>Intent boundary</h2><p>This page only covers “Room Tone: Match the Recording, Hold the Cut, Shape the Transition.” It does not handle dialogue-performance repair, music arrangement, bus loudness, true peak or mastering certification.</p></section>
 
-<section><h2>Boundary</h2><p>This page only covers “Room Tone: Do Not Let the Picture Live in a Vacuum”; it does not replace Rotoscoping: One Frame at a Time, The Rough Cut: Make the Film Work First, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section>
+## Limits
+
+- This page covers ambience capture conditions, cut continuity and scene transitions. It does not repeat the dialogue/ambience/music layer order from the sound article or replace final loudness, true peak and mastering.
+- The 30/18-second recordings, 6-frame crossfade, 12-frame bridge and 24 fps are teaching assumptions; recording length and transition method depend on location and material.
+- Continuity does not mean filling every second: time jumps, subjective breaks and purposeful gaps may stop the bed when the change is intentional and legible.
+- The example includes no field recording, legal determination, audience test or platform measurement. Confirm permission under local and venue rules; accept against reference picture, sound and recipient specifications.
+
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 5 post-production reviews under the listed software versions, source formats and delivery platform; it covers the operating order for “Room Tone: Do Not Let the Picture Live in a Vacuum”, not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.
+This is a project-workflow experience article and lists no external sources. Internal review uses the matched-recording checklist, audio-only cut review, transition-task table and provenance record. It does not prove that a fixed duration, crossfade or bridge suits every space and is not legal advice or a substitute for ethical approval.
 <!-- SOURCES_END -->
-

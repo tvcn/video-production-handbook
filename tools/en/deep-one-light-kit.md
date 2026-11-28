@@ -14,8 +14,8 @@ canonical_site: tools
 canonical_path: /en/article/deep-one-light-kit/
 status: published
 diagram: /images/diagrams/en/deep-one-light-kit.svg
-diagram_alt: 'Diagram: One-light kit: softbox, reflector, colour.'
-diagram_caption: 'Read "One-Light Portrait: Direction First" and "Softbox: Size Decides Softness": write the condition first, then check whether the failure can be recorded.'
+diagram_alt: 'Decision map for One-light kit: softbox, reflector, colour: conditions, three gates, same-condition comparison and acceptance.'
+diagram_caption: 'Read from One-Light Portrait: Direction First on the left: set the input with The light sits at 45 degrees, one meter away, with position logged, act with The nose shadow clearly shows light direction, and accept with Softbox size is chosen after direction is confirmed. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.'
 difficulty: intermediate
 stage: deep-guide
 depth: deep
@@ -23,33 +23,107 @@ deep_minutes: 9
 format: deep-guide
 authors:
 - TVCN Editorial
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
 related: [tools.deep.deep-post-workstation, tools.deep.deep-storage-chain, shoot.camera.axis-line]
 sources:
 - S31
 - S23
 source_kind: sourced
 ---
-<p>One light is enough only when soft area, bounce position and colour temperature agree. One page of &amp;quot;One-Light Portrait: Direction First&amp;quot; solves one local problem; joining &amp;quot;One-Light Portrait: Direction First&amp;quot;, &amp;quot;Softbox: Size Decides Softness&amp;quot; and &amp;quot;Reflector: Five Surfaces, One Job&amp;quot; exposes the real failure: conditions are missing, too many variables move, and the result cannot be reproduced.</p>
+<p>One light is enough only when soft area, bounce position and colour temperature agree. This page joins One-Light Portrait: Direction First, Softbox: Size Decides Softness and Reflector: Five Surfaces, One Job into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
-<h2>图解</h2>
-<figure>
-  <img src="/images/diagrams/en/deep-one-light-kit.svg" alt="Diagram: One-light kit: softbox, reflector, colour.">
-  <figcaption>Read &quot;One-Light Portrait: Direction First&quot; and &quot;Softbox: Size Decides Softness&quot;: write the condition first, then check whether the failure can be recorded.</figcaption>
+## Diagram
+
+<figure class="article-diagram" data-media-id="deep-one-light-kit-core">
+  <img src="/images/diagrams/en/deep-one-light-kit.svg" width="1280" height="720" alt="Decision map for One-light kit: softbox, reflector, colour: conditions, three gates, same-condition comparison and acceptance.">
+  <figcaption>Read from One-Light Portrait: Direction First on the left: set the input with The light sits at 45 degrees, one meter away, with position logged, act with The nose shadow clearly shows light direction, and accept with Softbox size is chosen after direction is confirmed. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
+## Start with the answer
 
+Task: in one working session, join One-Light Portrait: Direction First, Softbox: Size Decides Softness and Reflector: Five Surfaces, One Job into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
 
-<section><h2 id="section-1">Problem</h2><p>The problem is not a lack of methods; each step works alone, but together they fail because the condition was not written, too many variables moved and the result cannot be reproduced.</p><p>The order is condition, judgement, one variable and evidence. A step is complete only when the next person can repeat it.</p></section>
-<section><h2 id="section-2">Judgement</h2><ul><li>First gate in &quot;One-Light Portrait: Direction First&quot;: The light sits at 45 degrees, one meter away, with position logged.</li><li>Second gate in &quot;Softbox: Size Decides Softness&quot;: The nose shadow clearly shows light direction.</li><li>Third gate in &quot;Reflector: Five Surfaces, One Job&quot;: Softbox size is chosen after direction is confirmed.</li></ul><p>If one gate fails, return to its single page; do not hide an unsolved point inside a longer chain.</p></section>
-<section><h2 id="section-3">Method</h2><ol><li>Write the condition first: turn &quot;Place the light at 45 degrees, one meter from the face.&quot; from &quot;One-Light Portrait: Direction First&quot; into three rows: material, environment, acceptance.</li><li>Run one minimal action: follow &quot;One-Light Portrait: Direction First&quot; for 30 seconds and do not add the second page yet.</li><li>Attach the second page: Shoot one frame and watch the nose shadow..</li><li>Use the third page as a control: Then decide the softbox size..</li><li>Change one variable at a time; write the other conditions down instead of remembering them.</li><li>Film the failure too: put failure and success side by side to see which step cannot be skipped.</li><li>Ask the next person to reproduce from the record; if they cannot, the record is not finished.</li></ol></section>
-<section><h2 id="section-4">Field test</h2><p>A reproducible test, not a client case: take 30 seconds of material, make version A using &quot;The light sits at 45 degrees, one meter away, with position logge…&quot; from &quot;One-Light Portrait: Direction First&quot;, then version B using &quot;The nose shadow clearly shows light direction.&quot; from &quot;Softbox: Size Decides Softness&quot;; only one variable may differ. Put them side by side and record what breaks first in &quot;Reflector: Five Surfaces, One Job&quot;: condition, action or acceptance. If it works on the first try, add one real constraint and run it again.</p></section>
-<section><h2 id="section-5">Failure table</h2><div class="table-scroll"><table class="data-table"><thead><tr><th>Symptom</th><th>Cause</th><th>Replacement action</th></tr></thead><tbody><tr><td>Do not change softboxes first; without direction, every size is a…</td><td>Condition was not written</td><td>Return to page one and rewrite the three rows</td></tr><tr><td>Do not buy a pricier lamp for softness; moving the softbox closer…</td><td>Condition was not written</td><td>Return to page one and rewrite the three rows</td></tr><tr><td>Do not start with gold; warm skin is hard to pull back to neutral…</td><td>Condition was not written</td><td>Return to page one and rewrite the three rows</td></tr></tbody></table></div></section>
-<section><h2 id="section-6">Acceptance</h2><ul><li>The light sits at 45 degrees, one meter away, with position logged.</li><li>The nose shadow clearly shows light direction.</li><li>Softbox size is chosen after direction is confirmed.</li><li>0.8 m and 1.5 m samples use the same light.</li><li>The closer frame has visibly softer shadow edges.</li><li>Eye-light size changes with distance and is compared.</li><li>A white-side 45-degree fill sample exists.</li><li>Silver is used only after white proves insufficient, with a comparison.</li><li>Gold is not default, or its warmth is justified.</li><li>The condition from One-Light Portrait: Direction First fits on one line and can be repeated by someone else.</li></ul></section>
-<section><h2 id="section-7">Alternatives</h2><ul><li>For a single-point problem in "One-Light Portrait: Direction First", go back to <a href="https://tools.tvcn.org/en/article/lighting-one-light/">One-Light Portrait: Direction First</a>; do not use the whole chain.</li><li>To compare two actions, read <a href="https://tools.tvcn.org/en/article/softbox/">Softbox: Size Decides Softness</a> and leave the third page alone.</li><li>For acceptance only, use <a href="https://tools.tvcn.org/en/article/reflector/">Reflector: Five Surfaces, One Job</a> as a self-test sheet.</li></ul></section>
+Conclusion: set the input with The light sits at 45 degrees, one meter away, with position logged, run one minimal action with The nose shadow clearly shows light direction, and judge hand-off with Softbox size is chosen after direction is confirmed. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Input for One-Light Portrait: Direction First | Single page, material list and on-site record | Do not change softboxes first; without direction, every size is a… |
+| Intermediate result of Softbox: Size Decides Softness | Single page, sample or project file | Do not buy a pricier lamp for softness; moving the softbox closer… |
+| Hand-off gate of Reflector: Five Surfaces, One Job | Single page and a third review | Do not start with gold; warm skin is hard to pull back to neutral… |
+| Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
+| Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
+
+This page is for creators who know the three single pages and need to join them inside a fixed time. It is not a substitute for formal training and does not present one tool workflow as the only answer.
+
+## How to do it
+
+1. Write material, environment and acceptance in three rows; copy The light sits at 45 degrees, one meter away, with position logged into the first row.
+2. Run only One-Light Portrait: Direction First for 20 minutes. Do not add the method from Softbox: Size Decides Softness.
+3. Attach Softbox: Size Decides Softness: treat The nose shadow clearly shows light direction as a mid-point gate and stop there if it fails.
+4. Use Reflector: Five Surfaces, One Job as a control and judge the visible change with Softbox size is chosen after direction is confirmed.
+5. Change one variable per round; archive the failed and successful versions together.
+6. Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.
+
+This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.
+
+## Worked example
+
+Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.
+
+| Step | Operation | Result and check |
+|---|---|---|
+| 1 | Write the condition sheet with The light sits at 45 degrees, one meter away, with position logged and lock material and equipment | Three rows complete; another person can restate the input |
+| 2 | Make version A using only One-Light Portrait: Direction First | Continue only when The light sits at 45 degrees, one meter away, with position logged holds |
+| 3 | Make version B by adding Softbox: Size Decides Softness and checking The nose shadow clearly shows light direction | The two versions differ in one variable |
+| 4 | Review with Reflector: Five Surfaces, One Job against Softbox size is chosen after direction is confirmed | Keep the change if a difference is observable; otherwise revert |
+
+Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Do not change softboxes first; without direction, every size is a… | Rewrite row one of the condition sheet as a tickable version of The light sits at 45 degrees, one meter away, with position logged | Return to the single page One-Light Portrait: Direction First | A third person can restate the input |
+| Do not buy a pricier lamp for softness; moving the softbox closer… | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
+| Do not start with gold; warm skin is hard to pull back to neutral… | Rewrite Softbox size is chosen after direction is confirmed as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
+| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+
+## Failure and fix
+
+| Symptom | Real cause | Fix |
+|---|---|---|
+| Do not change softboxes first; without direction, every size is a… | Input conditions were never written in a checkable form | Rewrite row one with The light sits at 45 degrees, one meter away, with position logged |
+| Do not buy a pricier lamp for softness; moving the softbox closer… | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
+| Do not start with gold; warm skin is hard to pull back to neutral… | The acceptance line states a conclusion, not an observable signal | Rewrite Softbox size is chosen after direction is confirmed as a concrete action or state |
+| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+
+## Acceptance checklist
+
+- [ ] The light sits at 45 degrees, one meter away, with position logged
+- [ ] The nose shadow clearly shows light direction
+- [ ] Softbox size is chosen after direction is confirmed
+- [ ] 0.8 m and 1.5 m samples use the same light
+- [ ] The closer frame has visibly softer shadow edges
+- [ ] Eye-light size changes with distance and is compared
+- [ ] All three gates (The light sits at 45 degrees, one meter away, with position logged; The nose shadow clearly shows light direction; Softbox size is chosen after direction is confirmed) were checked and ticked in the record.
+- [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
+
+## Reusable output
+
+<a href="../../../assets/templates/deep-one-light-kit-record.en.md" download>Download the One-light kit: softbox, reflector, colour record template (Markdown)</a>
+
+The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.
+
+## Boundaries
+
+- This is a TVCN composite exercise with no named client, measurement sample or success rate. Every result is a judgement criterion, not measured data.
+- Sources support terminology and general rules only; they do not verify the condition mix, time values or acceptance gates on this page.
+- Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
 
 <!-- SOURCES_START -->
 ## References and further reading
@@ -57,4 +131,3 @@ source_kind: sourced
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Problem” section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 - [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Judgement” section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
-

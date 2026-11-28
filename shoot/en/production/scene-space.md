@@ -5,79 +5,144 @@ type: article
 lang: en
 translation_key: shoot.production.scene-space
 translation_status: reviewed
-translation_reviewed: 2026-11-21
-title: "Let the Room Speak First"
-summary: "Before anyone speaks, the room is already talking: shoes at the door, two cups on the table, one lamp left on. Set dressing is the first line."
+translation_reviewed: 2026-11-28
+title: "Scene-Space Record: Measure People, Furniture, Entrances and Sightlines"
+summary: "Choose three audience messages, then measure people, furniture, entrances, sightlines and camera positions. Use clear widths, occlusion and eyelines to prove the space works instead of counting props."
 slug: scene-space
-aliases: [scene-space, set dressing]
+aliases: [scene-space, scene space, set dressing]
 canonical_site: shoot
 canonical_path: /en/article/scene-space/
 status: published
 difficulty: intermediate
 stage: shoot
 format: short-film
-tools: []
+tools: [tape-measure, camera]
 authors: ["TVCN Shoot Desk"]
 reviewers: [technical-reviewer]
 cover: /images/shoot/scene-space.webp
-diagram: /images/diagrams/en/scene-space.png
-diagram_alt: "Three layers in a room: entry, use, hiding"
-diagram_caption: "The eye starts at the door, moves to the table, and only then is allowed into the corner. The room is the first line."
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
-source_kind: sourced
-related: [shoot.camera.sensor-size, shoot.art.set-dressing, post.color.color]
-sources:
-- S31
-- S52
-- S53
-- S23
+diagram: /images/diagrams/en/scene-space.svg
+diagram_alt: "Measured scene plan: a five-by-four-metre room marks the entrance, person, table, key props, two sightlines, camera and clearances"
+diagram_caption: "People, furniture, entrance, sightlines and camera share one coordinate system. Measure clear paths and occlusion before arranging story information. Original TVCN diagram, not a location plan."
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
+source_kind: experience
+related: [shoot.safety.risk-assessment, shoot.art.set-dressing, post.color.color]
+test_context: "Layout method reviewed on 2026-11-28 using a five-by-four-metre teaching room to check coordinates, clear paths, person occlusion, eyeline endpoints and camera access. All dimensions are teaching assumptions; no real room, furniture, lens or camera was measured and no on-screen scale is promised."
+known_failures: "Known failures: props are logged without positions; old camera positions survive furniture moves; doorway width is mistaken for a clear path; standing replaces seated occlusion; camera or fixtures block traffic; eyelines say only “toward the door” without start and endpoint; a plan replaces review in the delivery frame."
+verified: 2026-11-28
 ---
 <!-- DIAGRAM_START -->
 ## Diagram
 
-<figure>
-  <img src="/images/diagrams/en/scene-space.png" alt="Three layers in a room: entry, use, hiding">
-  <figcaption>The eye starts at the door, moves to the table, and only then is allowed into the corner. The room is the first line.</figcaption>
+<figure class="article-diagram" data-media-id="scene-space-core">
+  <img src="/images/diagrams/en/scene-space.svg" width="1280" height="720" alt="Measured scene plan: a five-by-four-metre room marks the entrance, person, table, key props, two sightlines, camera and clearances">
+  <figcaption>Look at the coordinate origin at lower left and the five room markers: entrance, person, table, prop and camera share one ground coordinate system. Measure the clear route from person to entrance and walk both sightlines to test table occlusion; move furniture or camera accordingly rather than guessing during a take. Original TVCN teaching diagram, not a location photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-Before anyone speaks, the room is already talking. Set dressing is the first line.
+## Start with the answer
 
-## Decide who has lived here
+Use coordinates before decoration: where the person stands, what area furniture occupies, where the entrance is, who looks at whom and where the camera sits. Props explain a person; positional relationships make the action readable. Neither replaces the other.
 
-Before asking how to make a room look good, write three lines: who lives here, what they just did, and what they do not want anyone to see. If you cannot write those lines, the room is only a backdrop.
+Apply “three messages, five coordinates, two paths”: give each shot at most three priority messages; locate the person, key furniture, entrance, eyeline endpoint and camera; preserve separate performer and equipment routes. After layout, walk from the entrance and from the actual camera, then verify in the delivery frame. A floor plan alone cannot declare the space finished.
 
-Take a shared flat: two pairs of shoes at the door, one lined up, one kicked over; a bowl left in the sink for three days; a tie hanging on the bedroom handle, never given away. The audience reads two people living at different speeds without a word of explanation.
+## When to use it
 
-## Props need a use and a before/after
+| Input or condition | Where to confirm it | Common mistake or limit |
+|---|---|---|
+| Room dimensions and fixed obstacles are measurable | Tape, measured sketch | Furniture area is estimated by eye |
+| Entrance and door swing are identified | On-site check, door arc | Only the opening is measured, not leaf and handle |
+| Posture, height and action range are known | Rehearsal, costume check | A standing point replaces sitting or reaching |
+| Key furniture dimensions are measured | Actual furniture | Catalogue dimensions are used without checking |
+| Each eyeline has a start, endpoint and possible blocker | Rehearsal, eye-height marks | “Looks toward the window” is the whole note |
+| Camera, lens and frame are chosen | Camera plan, test | The room is filled before a position is found |
+| Performer and equipment paths are separate | Safe blocking, location plan | Door opening width becomes clear path width |
+| Key props have states and handling actions | Script, continuity log | Decoration accumulates without use |
 
-Props are not decoration. They should be picked up, put down, knocked over, hidden. Before the shoot, give every key prop a state: full, empty, clean, used. The audience reads the change of state, not the object.
+Use it for interior drama, interviews, product demonstrations and shots that establish environment. The location must permit measurement and adjustment. It does not cover structural safety, electrical loads, special effects or high-risk action, which require separate assessment.
 
-Three things at the entry: keys, mail, shoes. Three on the table: a cup, pills, bills. One thing in the corner: what he does not want seen. Three groups are enough. More and the room becomes a prop warehouse.
+## How to do it
 
-Then make one thing wrong. A chair facing the door. An expired train ticket on the fridge. A bunch of flowers still wrapped in the bin. The audience asks why, and the scene starts.
+1. Write three audience messages in priority order, such as “he just came home,” “two cups remain on the table” and “he avoids the bedroom door.” Each must be visible through a position, prop or occlusion relationship.
+2. Set an origin at the room's lower-left corner. Draw dimensions, opening, door swing, windows, columns and fixed furniture in metres; do not mix paces with measurements.
+3. Mark person coordinates (x, y) and eye height, then add sitting, standing, reaching and walking ranges. Include costume volume in the boundary.
+4. Place key furniture one item at a time and log footprint and height. Tables, chair backs and tall cabinets change occlusion; measure clear paths before deciding what stays.
+5. Draw each eyeline as an arrow with start coordinate, eye height, endpoint coordinate and endpoint height. Walk it at eye height to test furniture and door obstructions.
+6. Mark camera coordinates, optical-axis height, direction and intended frame. Walk the performer's entrance route and the planned camera path separately.
+7. Capture an entrance-view baseline and a main-view baseline. Compare first attention, person occlusion, apparent room scale and the order in which key props appear.
+8. After moving one variable, update the plan and retest: furniture, person, entrance state, eyeline or camera. Hand over the final layout, clear widths and reason for each change.
 
-## The light belongs to the room too
+### Give Information an Endpoint, Not Just a Look
 
-If the room has only a ceiling light, people look like they are in an office. If there is one table lamp, they sit toward it. The position of light decides whether the character wants to be seen.
+“Two pairs of shoes” become information only when they sit near the entrance, relate clearly and remain outside the door swing. Place key props where a person can handle them, an eyeline can pass and a camera can read them. Give each a state and a user.
 
-Find the sources already in the room: window, table lamp, fridge door, hallway light. Give each one a reason: it is not dark yet, he is waiting, she forgot to turn it off. Add a reflector or a sheet of white paper to open the shadow; do not light the whole room.
+### Block the Action Before Filling the Room
 
-Before shooting, walk from the door to the window with a phone. What the eye sees first and second is often not what looked good on the floor plan.
+The route from entrance to chair decides whether furniture can stay. Camera and lighting supports need their own route. If the paths conflict, remove furniture or change the camera position; never ask a performer to squeeze between equipment.
 
-## Checks
+## Worked example
 
-- You can name who lived here, what just happened, and what is hidden.
-- Key props carry wear or a change of state.
-- The light comes from the room, and one thing is wrong enough to make the audience ask why.
+Conditions: this is a teaching setup, not a real room measurement. The room is 5.00 m × 4.00 m with origin (0,0) at lower left. A 0.90 m opening is centred on the south wall and swings inward. The table is 0.75 m high and the person's eye height is 1.60 m. The audience should see the person, then two cups, then notice a bedroom door.
 
-<section><h2>Boundary</h2><p>This page only covers “Let the Room Speak First”; it does not replace Sensor Size: What the Frame Really Changes, Set Dressing: Props Tell the Character, Color: Match First, Style Second. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section>
+| Step | Calculation or action | Result |
+|---|---|---|
+| 1 | Entrance centre is (2.50,0.00); initial person position is (2.00,1.20) | Entrance and person coordinates are fixed |
+| 2 | Table occupies x=2.20–3.40, y=1.80–2.80; cups are at (2.55,2.10) and (2.95,2.10) | Prop positions can be repeated |
+| 3 | Person to table's south edge: 1.80 − 1.20 = 0.60 m | Approach is possible, but seated range still needs checking |
+| 4 | Table's south edge to the opening's north edge is 1.80 − 0.00 = 1.80 m; the clear opening is 0.90 m, with the door-swing area checked separately | Record passage clearance and opening width separately; keep the layout only if the leaf misses the action zone |
+| 5 | Eyeline A: (2.00,1.20,1.60 m) → (2.55,2.10,0.82 m); check table occlusion | Cup rims sit below eye level and read from above |
+| 6 | Eyeline B: eyes → east bedroom-door centre (5.00,2.00,1.20 m); inspect at 1.60 m | The table and tall cabinet do not block it |
+| 7 | Camera at (2.50,−2.00), axis 1.45 m, aimed at (2.50,1.60) | Person and table lead; the door sits deeper in the room |
+
+Keep this layout but move one cup 0.10 m toward the table edge so it remains identifiable in a closer shot. If the person must pass between table and east wall, measure that clear width first and move the table if it is insufficient. If backing the camera up makes the door disappear behind a wall, change the camera position rather than adding props.
+
+## Decision table
+
+| Situation | First action | Alternative | How to verify |
+|---|---|---|---|
+| A cluttered table attracts first attention | Remove information and emphasise one action prop | Change camera or use a tighter frame | First attention lands correctly in the delivery frame |
+| The person hides a key prop | Move the person or table relative position | Change direction and redraw the eyeline | The prop is fully readable in the main view |
+| The entrance route is awkward | Widen the clear path by moving furniture | Change the entrance route and opening state | A full costume walkthrough succeeds |
+| A chair back or cabinet cuts an eyeline | Lower the obstruction or move the endpoint | Change posture and camera position | An eye-height walk finds no blocker |
+| There is no support space behind camera | Shorten the move or choose a stable position | Use an already verified locked frame | Equipment stays out of performer traffic |
+| The room feels too large or small | Add foreground or change distance and crop | Adjust furniture scale and placement | Spatial impression matches adjacent shots |
+
+## Failures and fixes
+
+| Symptom | Actual cause | Fix |
+|---|---|---|
+| The plan works but every take shows chair backs | Only top view was checked, not eye-height occlusion | Walk from person and camera eye heights |
+| The performer keeps hitting the table | Action range was treated as a point, ignoring body and costume | Mark sit, stand and reach boundaries, then rearrange |
+| A wide doorway still cannot be passed | Door leaf, handle or equipment occupies swing and path | Measure clear width and sweep area |
+| Two cups merge into one object | Prop spacing, shot size or perspective is insufficient | Change coordinates, distance or frame |
+| Room geography changes after a camera move | Old coordinates survive changed furniture or direction | Redraw the plan and capture a new space baseline |
+| The key door cannot be found on screen | Wall or furniture limits the camera position | Verify an entrance view before choosing the main view |
+| The set looks rich but playback has no focus | More than three messages compete without priority | Remove secondary props and retain action and eyeline relations |
+
+## Acceptance checklist
+
+- [ ] Room dimensions, fixed obstacles, opening and door swing are logged.
+- [ ] Person coordinates, posture, eye height and action range are repeatable.
+- [ ] Key furniture, props and entrance have coordinates, dimensions or states.
+- [ ] Every eyeline has a start, endpoint, heights and an occlusion check.
+- [ ] Camera coordinates, direction, axis height and frame are logged.
+- [ ] Performer and equipment paths are walked separately with clear widths.
+- [ ] Entrance and main-view baselines pass delivery-frame playback with correct information order.
+- [ ] Every move is written back to the layout and continuity records.
+
+## Reusable output
+
+Download the [scene-space measurement record](../../../assets/templates/scene-space-record.en.md) and keep coordinates, clear paths, eyelines and camera in one table. Add a version when furniture or performer positions change instead of overwriting the old layout.
+
+## Limits
+
+- Coordinates communicate a layout; they do not replace measurement. Angle, occlusion and spatial impression must be checked from the actual camera.
+- Every room, furniture and distance value here is a teaching assumption, not a measurement of a location, lens or camera.
+- A plan cannot show expression, light colour, lens distortion or edit order; those require delivery-frame review and adjacent-shot comparison.
+- Structural, electrical, support and special-effects safety is outside this method and must be confirmed by the appropriate specialists.
+
 <!-- SOURCES_START -->
-## References and further reading
+## Experience note
 
-- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “The light belongs to the room too” section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Decide who has lived here” section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Props need a use and a before/after” section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+This page organises repeatable spatial measurement and blocking into a field guide. No new real-room, furniture or equipment measurements or auditable project sample count are claimed. It applies to ordinary interiors that can be measured, adjusted and reviewed; it excludes structural assessment, electrical design, special effects and high-risk action.
 <!-- SOURCES_END -->
-

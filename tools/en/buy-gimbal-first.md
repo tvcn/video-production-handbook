@@ -14,15 +14,15 @@ canonical_site: tools
 canonical_path: /en/article/buy-gimbal-first/
 status: published
 diagram: /images/diagrams/en/buy-gimbal-first.svg
-diagram_alt: Gimbal buying diagram
-diagram_caption: 'Diagram: payload, balance, locks, follow, and battery decide whether it survives a walking shot.'
+diagram_alt: 'Check map for Your First Gimbal: Payload, Balance, and Follow: conditions, pass lines and records.'
+diagram_caption: 'Read from the condition on the left: lock the real rig, tick each check and keep a record. Do not buy when any item fails. Original TVCN diagram, not a photograph.'
 difficulty: intermediate
 stage: handbook
 format: guide
 authors:
 - TVCN Tools Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 sources:
 - S31
 - S52
@@ -35,12 +35,57 @@ source_kind: sourced
 ---
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
-  <img src="/images/diagrams/en/buy-gimbal-first.svg" alt="Gimbal buying diagram">
-  <figcaption>Diagram: payload, balance, locks, follow, and battery decide whether it survives a walking shot.</figcaption>
+<figure class="article-diagram" data-media-id="buy-gimbal-first-core">
+  <img src="/images/diagrams/en/buy-gimbal-first.svg" width="1280" height="720" alt="Check map for Your First Gimbal: Payload, Balance, and Follow: conditions, pass lines and records.">
+  <figcaption>Read from the condition on the left: lock the real rig, tick each check and keep a record. Do not buy when any item fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-<h2>First decision: which link is missing</h2><p>Decide whether you need walking follow or locked-off motion. The former needs follow and locks; the latter needs payload and low angles. Keep the rig under 70% of the rating; otherwise balance and motor headroom disappear.</p><p><strong>Fits:</strong></p><ul><li>Solo walking follow</li><li>Product/space motion</li><li>Limited budget, one general gimbal</li></ul><p><strong>Does not fit:</strong></p><ul><li>Long lens/heavy cinema rig</li><li>High-speed chase/extreme sports</li><li>Millimetre-repeatable motion</li></ul><h2>Test protocol: reproducible, no invented scores</h2><p>Mount and balance the rig. Release each axis and check drift. Lock each axis and check play. Turn quickly and check follow lag. Run 30 minutes and check battery and motor heat.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Reference/log</th></tr></thead><tbody><tr><td>承重</td><td>整机不超过标称 70%</td><td>整机称重</td></tr><tr><td>调平</td><td>三轴松手 5 秒不漂</td><td>逐轴调平</td></tr><tr><td>轴锁</td><td>锁死无松动</td><td>手持轻推</td></tr><tr><td>跟随</td><td>快速转向不滞后/不抖</td><td>走动测试</td></tr><tr><td>电池</td><td>实测 4 小时以上</td><td>30 分钟记录</td></tr></tbody></table></div><h2>Price bands: total cost of ownership first</h2><p>Look beyond the sticker: cards, batteries, adapters, gimbal, stands, software subscriptions, and repair. Bands describe the minimum kit for a real project type, not toy pricing.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Tier</th><th>Reference</th><th>Includes</th><th>Watch</th></tr></thead><tbody><tr><td>Entry</td><td>¥800–2,000</td><td>Phone/mirrorless gimbal</td><td>Limited payload/follow</td></tr><tr><td>Main</td><td>¥2,000–5,000</td><td>Mirrorless/small cinema gimbal</td><td>Battery/accessories</td></tr><tr><td>Advanced</td><td>¥5,000–15,000</td><td>Pro gimbal/remote focus</td><td>Weight and crew</td></tr></tbody></table></div><p>Prices are China mainland channel references as of November 2026; tax and quotes vary. Not buying advice.</p><h2>Alternatives and upgrades: do not add money on the wrong axis</h2><ul><li>Rent one for a project</li><li>Tripod + slider</li><li>Used previous-gen flagship</li></ul><h2>Buying steps: bring footage, not spec sheets</h2><p>Run these in order before paying. If one fails, do not tell yourself post will fix it.</p><ol><li>Weigh the rig</li><li>Balance each axis</li><li>Lock and push</li><li>Fast turn follow</li><li>30-min battery/heat</li></ol><h2>Check</h2><ul><li>Rig under 70% rating.</li><li>Axes do not drift on release.</li><li>Locks have no play.</li><li>Fast turn does not lag.</li><li>4+ hours real runtime.</li><li>Motors are not hot after balance.</li></ul>
+
+## Start with the answer
+
+Task: use one reproducible check to turn Your First Gimbal: Payload, Balance, and Follow from a spec sheet into a purchase decision you can put in a project file.
+
+Conclusion: A gimbal is not magic for walking. Payload headroom, three-axis balance, follow feel, battery, and axis locks decide whether you can finish a shot. Confirm the real rig and conditions first, then tick every item in the check table. Do not buy on price or a single spec when any item fails.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Use case | Fits list on this page: see the original list | Do not apply when the scene does not match |
+| Field conditions | Test protocol and check table | Conclusions may fail when conditions change |
+| Budget and supply | Price bands, invoice and warranty | Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire. |
+
+Review setup: Windows 11 workstation + iPhone 13, Chrome 131; bodies/lenses checked against public specs and short samples, not lab instruments.
+
+## Worked example
+
+Conditions: a TVCN review protocol, not a laboratory test. Lock the real rig first, then judge each item with the same actions.
+
+| Check | Pass line | Record |
+|---|---|---|
+| Payload | Whole rig stays below 70% of the rating | Weigh the whole rig |
+| Leveling | No drift within five seconds of release on all axes | Level axis by axis |
+| Axis lock | Locked tight with no looseness | Gentle handheld push |
+| Tracking | No lag or shake in fast turns | Walking test |
+| Battery | More than four hours measured | 30 Minute-by-minute record |
+
+Final decision: purchase only when every item passes. Passing on price or one specification is not enough.
+
+## Failure and fix
+
+| Symptom | Real cause | Fix |
+|---|---|---|
+| It does not fit after purchase | Scene and test conditions were not aligned | Re-select the category, then return to the check table |
+| Field result disagrees with the spec | Only the rated spec was read, with no same-condition test | Repeat the test protocol on this page |
+| Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire. | Price, stock or firmware version changed | Record quote date, serial number and warranty; change supplier if needed |
+
+## Reusable output
+
+<a href="../../../assets/templates/buy-gimbal-first-record.en.md" download>Download the Your First Gimbal: Payload, Balance, and Follow check record (Markdown)</a>
+
+The template has a condition sheet, item-by-item checks, a failure record and an acceptance column. Copy one per purchase and record only observable facts.
+
+<h2>First decision: which link is missing</h2><p>Decide whether you need walking follow or locked-off motion. The former needs follow and locks; the latter needs payload and low angles. Keep the rig under 70% of the rating; otherwise balance and motor headroom disappear.</p><p><strong>Fits:</strong></p><ul><li>Solo walking follow</li><li>Product/space motion</li><li>Limited budget, one general gimbal</li></ul><p><strong>Does not fit:</strong></p><ul><li>Long lens/heavy cinema rig</li><li>High-speed chase/extreme sports</li><li>Millimetre-repeatable motion</li></ul><h2>Test protocol: reproducible, no invented scores</h2><p>Mount and balance the rig. Release each axis and check drift. Lock each axis and check play. Turn quickly and check follow lag. Run 30 minutes and check battery and motor heat.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Reference/log</th></tr></thead><tbody><tr><td>Payload</td><td>Whole rig stays below 70% of the rating</td><td>Weigh the whole rig</td></tr><tr><td>Leveling</td><td>No drift within five seconds of release on all axes</td><td>Level axis by axis</td></tr><tr><td>Axis lock</td><td>Locked tight with no looseness</td><td>Gentle handheld push</td></tr><tr><td>Tracking</td><td>No lag or shake in fast turns</td><td>Walking test</td></tr><tr><td>Battery</td><td>More than four hours measured</td><td>30 Minute-by-minute record</td></tr></tbody></table></div><h2>Price bands: total cost of ownership first</h2><p>Look beyond the sticker: cards, batteries, adapters, gimbal, stands, software subscriptions, and repair. Bands describe the minimum kit for a real project type, not toy pricing.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Tier</th><th>Reference</th><th>Includes</th><th>Watch</th></tr></thead><tbody><tr><td>Entry</td><td>¥800–2,000</td><td>Phone/mirrorless gimbal</td><td>Limited payload/follow</td></tr><tr><td>Main</td><td>¥2,000–5,000</td><td>Mirrorless/small cinema gimbal</td><td>Battery/accessories</td></tr><tr><td>Advanced</td><td>¥5,000–15,000</td><td>Pro gimbal/remote focus</td><td>Weight and crew</td></tr></tbody></table></div><p>Prices are China mainland channel references as of November 2026; tax and quotes vary. Not buying advice.</p><h2>Alternatives and upgrades: do not add money on the wrong axis</h2><ul><li>Rent one for a project</li><li>Tripod + slider</li><li>Used previous-gen flagship</li></ul><h2>Buying steps: bring footage, not spec sheets</h2><p>Run these in order before paying. If one fails, do not tell yourself post will fix it.</p><ol><li>Weigh the rig</li><li>Balance each axis</li><li>Lock and push</li><li>Fast turn follow</li><li>30-min battery/heat</li></ol><h2>Check</h2><ul><li>Rig under 70% rating.</li><li>Axes do not drift on release.</li><li>Locks have no play.</li><li>Fast turn does not lag.</li><li>4+ hours real runtime.</li><li>Motors are not hot after balance.</li></ul>
 
 
 > Intent split: this page covers the practical details of “Your First Gimbal: Payload, Balance, and Follow”; start with <a href="https://tools.tvcn.org/article/gimbal-balance/">Gimbal Balance: Five Minutes Before Power</a> for the cluster-level judgement, then return here.

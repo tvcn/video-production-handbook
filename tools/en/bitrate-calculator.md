@@ -1,55 +1,153 @@
 ---
-id: tools.calculator.bitrate-calculator.en
-site: tools
-type: calculator
-lang: en
-translation_key: tools.calculator.bitrate-calculator
-translation_status: reviewed
-title: 'Bitrate Calculator: How Big Is the File?'
-summary: Calculate file size from minutes and Mbps; know if the drive fits before
-  delivery.
-slug: bitrate-calculator
+
+id: "tools.calculator.bitrate-calculator.en"
+site: "tools"
+type: "calculator"
+lang: "en"
+translation_key: "tools.calculator.bitrate-calculator"
+translation_status: "reviewed"
+title: 'Bitrate Calculator: Set the Average, Then Plan Capacity'
+summary: "Ten minutes and decimal 4GB imply about 53.3Mbps average video bitrate, excluding audio and container overhead; check VBR peak and copy capacity separately instead of treating one number as a speed test."
+slug: "bitrate-calculator"
 aliases:
 - bitrate-calculator
-canonical_site: tools
-canonical_path: /en/article/bitrate-calculator/
-status: published
-diagram: /images/diagrams/en/bitrate-calculator.svg
-diagram_alt: 'Structure diagram for Bitrate Calculator: How Big Is the File?.'
-diagram_caption: Watch “Enter minutes and Mbps.” and “Calculate GB and add 20 percent
-  headroom.”; judge whether the spec maps to one concrete shooting problem.
-difficulty: beginner
-stage: field-note
-format: handbook
+canonical_site: "tools"
+canonical_path: "/en/article/bitrate-calculator/"
+status: "published"
+diagram: "/images/diagrams/en/bitrate-calculator.svg"
+diagram_alt: "Average first, then peak and copies: 53.3 Mbps answers only what average video bitrate fills 4 GB in 10 minutes; Average informs planning, peak informs transfer, copies inform storage."
+diagram_caption: "Read the three cards as one path, then check the gates and the closing acceptance line. If any gate fails, repair that stage before moving on. This is an original TVCN teaching diagram, not footage or product testing."
+difficulty: "beginner"
+stage: "field-note"
+format: "handbook"
 authors:
 - TVCN Tools Desk
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
-related: [tools.tutorial.boom-swing, tools.calculator.budget-calculator, shoot.camera.composition]
-source_kind: experience
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
+related: [tools.guide.buy-storage, tools.calculator.storage-calculator, tools.guide.delivery-specs]
+source_kind: "experience"
+test_context: "Formula, defaults and bilingual wording reviewed on 2026-11-28: 10 minutes and decimal 4GB recalculate to 53.333…Mbps. No real clips were recorded or uploaded; 5%–10%, two copies and 20GB free space are teaching assumptions, not platform rules, market quotes or measurements."
+known_failures: "Known failures: the calculator derives only average bitrate from decimal GB and total seconds; it does not identify audio, containers, proxies, GiB, VBR peaks, encoder buffers, card speed, network throughput or changing platform limits. If target size includes every track, 53.3Mbps overstates the pure-video average."
 ---
-<p>File size in GB ≈ bitrate in Mbps × duration in seconds ÷ 8 ÷ 1000 . Bitrate is megabits per second, storage counts bytes, so divide by 8; divide by 1000 for decimal GB.</p>
+
 <!-- DIAGRAM_START -->
-<h2>Diagram</h2>
-<figure>
-  <img src="/images/diagrams/en/bitrate-calculator.svg" alt="Structure diagram for Bitrate Calculator: How Big Is the File?.">
-  <figcaption>Watch “Enter minutes and Mbps.” and “Calculate GB and add 20 percent headroom.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+## Diagram
+
+<figure class="article-diagram" data-media-id="bitrate-calculator-core">
+  <img src="/images/diagrams/en/bitrate-calculator.svg" width="1280" height="720" alt="Average first, then peak and copies: 53.3 Mbps answers only what average video bitrate fills 4 GB in 10 minutes; Average informs planning, peak informs transfer, copies inform storage.">
+  <figcaption>Read the three cards as one path, then check the gates and the closing acceptance line. If any gate fails, repair that stage before moving on. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-<section><h2 id="section-1">Formula and units</h2><p>File size in GB ≈ <strong>bitrate in Mbps × duration in seconds ÷ 8 ÷ 1000</strong>. Bitrate is megabits per second, storage counts bytes, so divide by 8; divide by 1000 for decimal GB.</p><p>Example: 4K at 100 Mbps for 10 minutes: 100 × 600 ÷ 8 ÷ 1000 = 7.5 GB. At 200 Mbps 4:2:2 10-bit, the same duration is 15 GB.</p><h2 id="section-2">Three extras</h2><ul><li>Audio, proxies and metadata add 5–15%.</li><li>Cards and drives are sold in decimal capacity while the OS shows binary; “missing” gigabytes are normal.</li><li>Multiply by camera count for multicam, not just the A camera.</li></ul><h2 id="section-3">Limits</h2><p>With variable bitrate this is an average, not every second. Card speed is sustained write; do not reverse this size formula into a card-speed claim.</p></section><section><h2 id="section-4">On set</h2><p>Enter minutes and Mbps to get GB. Add 20 percent headroom, then check the card and drive.</p></section><section><h2 id="section-5">Do this</h2><p>A bitrate calculator converts minutes and Mbps into file size; know whether the drive fits before delivery.</p><ol><li>Enter minutes and Mbps.</li><li>Calculate GB and add 20 percent headroom.</li><li>Compare with free space on card and drive.</li></ol></section><section><h2 id="section-6">Avoid</h2><p>Do not read Mbps as MB; the factor of eight undercounts the drive.</p></section><section class="calc-widget" data-calculator="bitrate-calculator">
-<h2 id="section-7">Bitrate / file size calculator</h2>
-<p class="calc-lede">Given duration and target size, estimate average bitrate; audio and container overhead excluded.</p>
-<div class="calc-grid"><label class="calc-field"><span>Duration (minutes)</span><input type="number" inputmode="decimal" data-calc="minutes" data-default="10" value="10" step="0.1" min="0.1"></label><label class="calc-field"><span>Target size (GB)</span><input type="number" inputmode="decimal" data-calc="size" data-default="4" value="4" step="0.1" min="0.1"></label></div>
-<div class="calc-output" aria-live="polite"><strong data-out="result">Bitrate —</strong><span data-out="detail">Leave 5%–10% headroom for audio and container on upload.</span></div>
-<div class="calc-actions"><button type="button" data-reset>Reset defaults</button></div>
-<p class="calc-formula">Formula: Mbps = sizeGB × 8000 ÷ durationSeconds.</p>
-<noscript><p class="calc-noscript">With JavaScript off: 10 minutes at 4GB is about 53.3 Mbps.</p></noscript>
-</section><script src="/assets/calculators.js" defer></script><section><p><strong>Boundary</strong></p><p>It does not replace an on-set reading. The number is a starting point; the monitor, scope or actual recording decides.</p></section><section><h2>Alternative</h2><p>If “Enter minutes and Mbps.” is not the main problem, start with the basic move behind “Calculate GB and add 20 percent headroom.”. Upgrade only after both hold.</p></section><section><h2>60-second test</h2><p>Run a 60-second test with the gear you own, focused on “Enter minutes and Mbps.”, and record one number. If the number does not change, do not add budget.</p></section>
-<h2>Check</h2><ul><li>Minutes and Mbps convert correctly to GB.</li><li>The result includes 20 percent headroom.</li><li>Free space on card and drive is checked before delivery.</li></ul>
+
+## Start with the answer
+
+The job is to turn duration and target size into an average bitrate you can verify, not to find one universal recording setting. The default teaching case is **10 minutes and decimal 4GB**: 4×8000÷(10×60)=**53.333…Mbps, displayed as about 53.3Mbps**. This is the average represented by pure video data and **explicitly excludes audio and container overhead**.
+
+If 4GB is a total-file ceiling including audio and the container, budget those items independently or apply one clearly stated planning allowance. This page demonstrates 10%, leaving a 3.6GB video budget and about 48Mbps video average. Average bitrate predicts long-term data volume; VBR peak belongs in encoder and link checks; storage capacity must separately accumulate shots, overhead and copies. None of the three replaces the others.
+
+<!-- CALCULATOR -->
+
+## When to use it
+
+| Input or condition | Where to confirm it | Common mistake or limit |
+|---|---|---|
+| Final duration: 10 minutes | Locked edit in/out points and delivery version | Substituting total footage duration |
+| Target size: 4GB | Project size plan or explicit delivery ceiling | Failing to say whether audio, subtitles and container count |
+| Decimal GB | Target specification or capacity-table unit definition | Entering GiB or MB as GB |
+| Average video bitrate | Encoder setting, same-mode sample or file analysis | Substituting the VBR peak |
+| VBR peak and buffer | Encoder configuration and an actual encode log | Assuming peak × duration equals file size |
+| Audio, container and proxy budget | Track list, container spec or measured file delta | Deducting one overhead item twice |
+| Shot and copy count | Shot list, data-management plan and destination list | Counting only camera A or one drive |
+| Upload and playback limits | Current recipient spec and a link test | Treating average bitrate as instantaneous throughput |
+
+Use it for early file-size estimates, encoding-target comparisons and storage budgets. It does not measure sustained writing, encoder capacity or network speed. VBR, extra tracks, unusual containers, multicam and platform transcoding need actual files or a fuller model.
+
+## How to do it
+
+1. Lock the delivery version and record its final seconds; the default is 600, not total footage duration.
+2. State whether 4GB means “pure-video budget” or “all-content ceiling,” and confirm decimal GB.
+3. Enter 10 and 4. Record 53.3Mbps and retain 53.333… before rounding so later steps do not compound error.
+4. If 4GB includes everything, list audio, container, subtitle or proxy budgets independently. If unknown, use one explicitly stated planning allowance and only one deduction path.
+5. Record average, peak and control mode separately. CBR stays near a target; VBR may move above or below it, so complex shots need actual-file review.
+6. Put the export target, peak limit, buffer settings and audio tracks into the preset, then encode a sample with shadows, motion, grain and subtitles.
+7. Read actual file size, total bitrate and video average bitrate. If capacity is short, revise shot structure, the average target or media allocation.
+8. Schedule each destination using real free capacity, copy count, audio/container overhead, planning allowance and copy windows before approving format or upload.
+
+Confirming the budget boundary before separating average from peak prevents a precise-looking but wrong result. Actual files and destination capacity turn the estimate into an executable plan.
+
+## Worked example
+
+Conditions: all values are teaching assumptions. A 600-second delivery has a decimal 4GB total-file ceiling; audio and container receive a 10% planning allowance of the total. Two copies will be kept, each on media with 20GB free. No real encoding, upload or write test was performed.
+
+### Full substitution and check table
+
+| Step | Calculation or action | Result |
+|---|---|---|
+| 1 | Duration: 10×60 | 600 seconds |
+| 2 | Target bits: 4GB×8000Mb/GB | 32,000Mb |
+| 3 | Direct calculator result: 32,000÷600 | 53.333…Mbps, displayed as about 53.3Mbps; pure-video average excluding audio and container |
+| 4 | Reverse check: 53.333…×600÷8000 | 4.000GB; defaults and formula agree |
+| 5 | Teaching allowance: 4×10% | 0.4GB; video budget 3.6GB; not measured overhead |
+| 6 | Video average for total-ceiling path: 3.6×8000÷600 | 48Mbps; used only for this teaching budget |
+| 7 | Two-copy capacity: 4×1.10×2 | 8.8GB; 4.4GB planned per copy with the same 10% allowance |
+| 8 | Compare with destinations: 8.8 against 20GB free | 11.2GB unplanned; still check existing files, formatting and copy windows |
+
+Final decision: if 4GB is a pure-video budget, start near 53.3Mbps average. If it is a total-file ceiling, this teaching case starts near 48Mbps video average plus a 0.4GB content/container allowance. A separately chosen 90Mbps VBR peak is only a teaching instantaneous limit; do not multiply it by 600 seconds to predict size. Verify both actual average and peak from the file and encode log. If the real total exceeds 4GB, lower the video average, compress audio or renegotiate the ceiling instead of adding copies to hide the delivery overrun.
+
+## Decision table
+
+| Situation | First action | Alternative | How to verify |
+|---|---|---|---|
+| 4GB means pure video | Start near 53.3Mbps average | Fine-tune with a same-mode sample | Video bitrate×duration÷8000 is near 4GB |
+| 4GB is a total ceiling | Deduct audio and container budget first | Use one stated planning allowance | Video, audio and container together stay under 4GB |
+| VBR sample exceeds target | Lower average or tighten peak | Shorten complex passages | Log actual total bitrate and peak |
+| Average passes but peak fails | Adjust encoder peak and buffer | Use a compatible encoder or segments | No log violations; sample decodes normally |
+| Upload fails or is rejected | Check total size, format and current spec | Re-encode at lower average | Recipient downloads completely and verifies |
+| One drive lacks capacity | Reduce batch or add independent media | Complete copies in batches | Every destination has complete verified files |
+| Transfer succeeds but playback stutters | Check throughput against actual peaks | Supply a lower-average version | Full sample plays continuously on target network |
+
+## Failures and fixes
+
+| Symptom | Actual cause | Fix |
+|---|---|---|
+| Default result is written as 533Mbps | Missing the eightfold Mb-to-MB conversion | Return to GB×8000÷seconds and check units |
+| 53.3Mbps is described as all-content | Audio, container and subtitle boundaries were omitted | List their budgets separately and recalculate video average |
+| VBR size equals peak × duration | Instantaneous peak was mistaken for duration average | Use total file bits÷duration; inspect peak in the log |
+| File still exceeds 4GB after allowance | Real overhead exceeds the teaching 10% or average drifts | Read actual track sizes, lower video target and re-encode |
+| Two copies total 8.8GB but do not fit | Existing files and formatted free space were ignored | Replan from each drive's actual free bytes |
+| Capacity fits but recording stops | Sustained writing, card type, heat or segment limit | Run a target-device long-take test; capacity proves no speed |
+| Upload succeeds but playback is wrong | Preset, color tags or container mismatch | Check delivery spec, decoded sample and recipient playback |
+
+### Avoid
+
+Do not substitute resolution for bitrate; do not treat GiB as GB; do not use peak to predict whole-file size; do not deduct the same audio/container allowance twice; do not infer card speed from capacity.
+
+## Acceptance checklist
+
+- [ ] Defaults remain 10 minutes and 4GB, with calculator and formula both giving about 53.3Mbps.
+- [ ] Page and record state that this result excludes audio, container and other extra tracks.
+- [ ] The decimal-GB unit and “pure-video” or “total-ceiling” boundary are written down.
+- [ ] Average, peak and CBR/VBR are recorded separately; peak × duration is not used as file size.
+- [ ] The teaching 10% allowance is applied once and checked separately against actual track budgets.
+- [ ] The total-ceiling teaching path recalculates to a 3.6GB video budget and about 48Mbps.
+- [ ] Copy capacity is checked against real destinations, overhead and copy windows, not label capacity alone.
+- [ ] Actual encoded files, recipient specifications and device tests provide evidence; every example value is labeled as a teaching assumption.
+
+## Reusable output
+
+<a href="../../../assets/templates/bitrate-calculator-record.en.md" download>Download the bitrate, peak and capacity verification record (Markdown)</a>
+
+The template covers budget boundaries, default formula checks, average and peak, content allowances, shot capacity, two-copy destinations and measured differences. Add one row per encoding version and retain the previous record after a preset change.
+
+## Limits
+
+- The formula uses decimal GB: 1GB=8000Mb; Mbps=GB×8000÷seconds. It does not handle GiB, file systems or rounding automatically.
+- The calculator derives only average bitrate and excludes audio, container, subtitles, proxies and metadata; 10% is a teaching allowance, not a universal measured overhead.
+- Actual VBR file size is determined by total bits; peak supports encoder, buffer and link checks. No device or platform was tested here.
+- Final acceptance uses the target encoder's actual files, the recipient's written spec, independent-media verification and full uploaded playback.
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page documents the parameter limits of “Bitrate Calculator: How Big Is the File?”, drawing on 5 production calculations and on-set playbacks under the listed camera/firmware and distances; it is for estimates only, not unlisted gear, extreme temperatures, legal/platform compliance or cinema masters.
+This page provides a reproducible formula, a default-value check and a recording workflow; it does not present any real camera, encoder, card or platform test as evidence. Ten minutes, 4GB, a 10% allowance, a 90Mbps peak, two copies and 20GB free space are teaching assumptions. The 53.3Mbps, 48Mbps and 8.8GB values are calculations under those assumptions, not market quotes, platform limits or measured performance. Use the page for pre-delivery encoding and capacity planning, not sustained-write certification, network testing, color/container QC or a guarantee that every recipient applies the same rules.
 <!-- SOURCES_END -->
-

@@ -65,6 +65,8 @@ The registry for 506 bilingual pairs (1012 documents). Pages cite `Sxx`; every v
 | <a id="s70"></a>S70 | FFmpeg / FFmpeg | 文档 / Documentation | [https://ffmpeg.org/documentation.html](https://ffmpeg.org/documentation.html) | 编解码、封装与滤镜文档。 / Codec, muxing and filter documentation. | A | 2026-11-26 |
 | <a id="s81"></a>S81 | RTDNA / RTDNA | RTDNA 伦理准则 / RTDNA Ethics | [https://www.rtdna.org/ethics](https://www.rtdna.org/ethics) | 新闻伦理、独立性、更正与透明原则。 / Journalism ethics, independence, correction and transparency. | B | 2026-11-27 |
 | <a id="s83"></a>S83 | AP / Associated Press | 新闻价值观与原则 / News Values and Principles | [https://www.ap.org/about/news-values-and-principles/](https://www.ap.org/about/news-values-and-principles/) | 通讯社准确、公正与来源标准。 / Wire-service standards for accuracy, fairness and sourcing. | B | 2026-11-26 |
+| <a id="s84"></a>S84 | Manhattan Theatre Club | TheatreLink 2025 | [https://www.manhattantheatreclub.com/learning/theatrelink-2025/](https://www.manhattantheatreclub.com/learning/theatrelink-2025/) | 导演与演员工作、动机和目标、分段排练与走位。 / Director-actor work, motivation and objectives, sectional rehearsal and staging. | B | 2026-11-28 |
+| <a id="s85"></a>S85 | 国家互联网信息办公室 / Cyberspace Administration of China | 人工智能生成合成内容标识办法 / Measures for Labeling AI-Generated and Synthetic Content | [https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm](https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm) | 中国大陆显式与隐式标识、服务提供者和传播平台义务及施行日期。 / China mainland explicit and implicit labels, provider and dissemination-platform duties, and effective date. | A | 2026-11-28 |
 
 说明：A 级为官方规范、监管文本、标准组织或厂商规格；B 级为行业机构、博物馆/档案馆、同行评审论文；C 级为有编辑把关的行业媒体。来源块只写“用于核对哪一段”，不把延伸阅读伪装成逐句脚注。
 

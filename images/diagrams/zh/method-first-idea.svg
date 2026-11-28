@@ -1,11 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="三步流程">
-<rect width="1280" height="720" fill="#f4f1eb"/>
-<rect x="0" y="0" width="1280" height="8" fill="#bf4f2a"/>
-<text x="54" y="58" fill="#bf4f2a" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="2">TVCN / THREE STEPS / 295</text>
-<text x="54" y="112" fill="#171513" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="34" font-weight="700"><tspan x="54" dy="0">只有一个模糊想法</tspan></text>
-<text x="1226" y="112" text-anchor="end" fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="12">METHOD</text>
-<rect x="54" y="224" width="368" height="378" rx="12" fill="#fffdf8" stroke="#171513" stroke-opacity=".16"/><text x="82" y="268" fill="#bf4f2a" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="700">STEP 01</text><circle cx="96" cy="316" r="23" fill="#bf4f2a"/><text x="96" y="324" text-anchor="middle" fill="#fff" font-family="ui-monospace,Consolas,monospace" font-size="18" font-weight="700">1</text><text x="82" y="376" fill="#171513" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="27" font-weight="600"><tspan x="82" dy="0">先把问题写成一个可观察</tspan><tspan x="82" dy="33">的现象。</tspan></text><text x="82" y="466" fill="#6f675d" font-family="ui-sans-serif,system-ui,sans-serif" font-size="15"><tspan x="82" dy="0">Write the problem as an</tspan><tspan x="82" dy="21">observable symptom.</tspan></text><rect x="452" y="224" width="368" height="378" rx="12" fill="#fffdf8" stroke="#171513" stroke-opacity=".16"/><text x="480" y="268" fill="#bf4f2a" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="700">STEP 02</text><circle cx="494" cy="316" r="23" fill="#bf4f2a"/><text x="494" y="324" text-anchor="middle" fill="#fff" font-family="ui-monospace,Consolas,monospace" font-size="18" font-weight="700">2</text><text x="480" y="376" fill="#171513" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="27" font-weight="600"><tspan x="480" dy="0">再只改一个变量，做最小</tspan><tspan x="480" dy="33">测试。</tspan></text><text x="480" y="466" fill="#6f675d" font-family="ui-sans-serif,system-ui,sans-serif" font-size="15"><tspan x="480" dy="0">Change one variable and run a</tspan><tspan x="480" dy="21">minimal test.</tspan></text><rect x="850" y="224" width="368" height="378" rx="12" fill="#fffdf8" stroke="#171513" stroke-opacity=".16"/><text x="878" y="268" fill="#bf4f2a" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="700">STEP 03</text><circle cx="892" cy="316" r="23" fill="#bf4f2a"/><text x="892" y="324" text-anchor="middle" fill="#fff" font-family="ui-monospace,Consolas,monospace" font-size="18" font-weight="700">3</text><text x="878" y="376" fill="#171513" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="27" font-weight="600"><tspan x="878" dy="0">最后把有效修正写进检查</tspan><tspan x="878" dy="33">单。</tspan></text><text x="878" y="466" fill="#6f675d" font-family="ui-sans-serif,system-ui,sans-serif" font-size="15"><tspan x="878" dy="0">Put the working fix on a</tspan><tspan x="878" dy="21">checklist.</tspan></text>
-<line x1="54" y1="654" x2="1226" y2="654" stroke="#171513" stroke-opacity=".14"/>
-<text x="54" y="686" fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="12">TVCN / LOCAL FIELD NOTE</text>
-<text x="1226" y="686" text-anchor="end" fill="#6f675d" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="12">三步做完，再回看画面</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="模糊想法收束流程">
+<rect width="1280" height="720" fill="#f4f1eb"/><rect width="1280" height="8" fill="#bf4f2a"/>
+<text x="54" y="54" font-family="sans-serif" font-size="14" fill="#bf4f2a" font-weight="700">TVCN / FIRST IDEA / 02</text>
+<text x="54" y="108" font-family="Microsoft YaHei,sans-serif" font-size="34" font-weight="700" fill="#171513">把一句模糊念头减到三镜能说明</text>
+<rect x="54" y="148" width="252" height="186" rx="12" fill="#171513"/>
+<text x="80" y="190" font-family="Microsoft YaHei,sans-serif" font-size="21" font-weight="700" fill="#fffdf8">原念头</text>
+<text x="80" y="242" font-family="Microsoft YaHei,sans-serif" font-size="22" fill="#fffdf8">她想留住</text><text x="80" y="277" font-family="Microsoft YaHei,sans-serif" font-size="22" fill="#fffdf8">夏天的感觉</text>
+<text x="80" y="312" font-family="Microsoft YaHei,sans-serif" font-size="15" fill="#efb39d">“感觉”不可拍</text>
+<rect x="342" y="148" width="266" height="186" rx="12" fill="#fffdf8" stroke="#171513"/>
+<text x="366" y="190" font-family="Microsoft YaHei,sans-serif" font-size="21" font-weight="700" fill="#171513">换成具体对象</text>
+<text x="366" y="242" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#4e4942">许棠 · 蓝布</text><text x="366" y="277" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#4e4942">梅雨前要晾干</text>
+<text x="366" y="312" font-family="Microsoft YaHei,sans-serif" font-size="15" fill="#bf4f2a">对象＋目标＋时刻</text>
+<rect x="644" y="148" width="266" height="186" rx="12" fill="#fffdf8" stroke="#171513"/>
+<text x="668" y="190" font-family="Microsoft YaHei,sans-serif" font-size="21" font-weight="700" fill="#171513">放一个硬障碍</text>
+<text x="668" y="242" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#4e4942">雨云压低</text><text x="668" y="277" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#4e4942">椅背仍然滴水</text>
+<text x="668" y="312" font-family="Microsoft YaHei,sans-serif" font-size="15" fill="#bf4f2a">障碍真的阻止目标</text>
+<rect x="946" y="148" width="280" height="186" rx="12" fill="#fffdf8" stroke="#bf4f2a" stroke-width="2"/>
+<text x="970" y="190" font-family="Microsoft YaHei,sans-serif" font-size="21" font-weight="700" fill="#171513">写一个越障动作</text>
+<text x="970" y="242" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#4e4942">把布桌推到窗边</text><text x="970" y="277" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#4e4942">打开一条窗缝</text>
+<text x="970" y="312" font-family="Microsoft YaHei,sans-serif" font-size="15" fill="#bf4f2a">动词＋对象＋路径</text>
+<path d="M306 241 H336 M608 241 H638 M910 241 H940" stroke="#bf4f2a" stroke-width="3" fill="none"/>
+<text x="54" y="391" font-family="Microsoft YaHei,sans-serif" font-size="20" font-weight="700" fill="#171513">两分钟三镜测试：同一个蓝布，三种状态</text>
+<rect x="54" y="418" width="372" height="172" rx="12" fill="#fffdf8" stroke="#171513"/>
+<text x="80" y="460" font-family="Microsoft YaHei,sans-serif" font-size="19" font-weight="700" fill="#bf4f2a">镜1 · 交代</text><text x="80" y="508" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#171513">湿布搭在椅背</text><text x="80" y="550" font-family="Microsoft YaHei,sans-serif" font-size="17" fill="#4e4942">许棠知道它还没有干</text>
+<rect x="454" y="418" width="372" height="172" rx="12" fill="#fffdf8" stroke="#171513"/>
+<text x="480" y="460" font-family="Microsoft YaHei,sans-serif" font-size="19" font-weight="700" fill="#bf4f2a">镜2 · 受阻</text><text x="480" y="508" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#171513">滴水＋雨声接近</text><text x="480" y="550" font-family="Microsoft YaHei,sans-serif" font-size="17" fill="#4e4942">第一次晾晒失败</text>
+<rect x="854" y="418" width="372" height="172" rx="12" fill="#171513"/>
+<text x="880" y="460" font-family="Microsoft YaHei,sans-serif" font-size="19" font-weight="700" fill="#efb39d">镜3 · 改变</text><text x="880" y="508" font-family="Microsoft YaHei,sans-serif" font-size="20" fill="#fffdf8">窗边不再滴水</text><text x="880" y="550" font-family="Microsoft YaHei,sans-serif" font-size="17" fill="#fffdf8">状态变了，不等于布已干</text>
+<text x="54" y="640" font-family="Microsoft YaHei,sans-serif" font-size="19" fill="#171513">三镜说不清，就删词或改动作；不要继续凑点子。</text>
+<text x="1226" y="684" text-anchor="end" font-family="Microsoft YaHei,sans-serif" font-size="14" fill="#6f675d">原创教学示意 · 非观众测试</text>
 </svg>

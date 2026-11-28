@@ -5,9 +5,9 @@ type: article
 lang: en
 translation_key: context.viewing.screen-size
 translation_status: reviewed
-translation_reviewed: 2026-11-21
-title: 'Why Faces Got Closer: Cinema to Phone'
-summary: Faces did not get closer because directors fell in love with close-ups. The screen changed. Cinema could hold a face; TV gave it a living room; the phone gives it a thumb.
+translation_reviewed: 2026-11-28
+title: 'Screen Size and Viewing Distance: Calculate Before Framing'
+summary: Calculate subject angle and UI crop risk from pixel density, physical dimensions, viewing distance and visible area; neither size nor PPI equals picture quality.
 slug: screen-size
 aliases:
 - screen size
@@ -25,59 +25,133 @@ authors:
 reviewers:
 - technical-reviewer
 cover: /images/context/screen-size.webp
-diagram: /images/diagrams/en/screen-size.png
-diagram_alt: 'One face: cinema, TV, phone'
-diagram_caption: The smaller the screen, the closer the viewer, the tighter the shot. Taste did not change; reading conditions did.
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
-sources:
-- S10
-- S11
+diagram: /images/diagrams/en/screen-size.svg
+diagram_alt: Diagonal and resolution yield PPI and physical dimensions; distance and subject frame fraction yield viewing angle; UI overlays reduce the visible area.
+diagram_caption: Read the inputs on the left, the three calculations in the middle, then compare subject angle and visible area on the target devices. Higher PPI means denser pixels, not better picture quality.
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
+test_context: Geometric check for a 55-inch 3840×2160 display and a 6.1-inch 1080×2400 display at 250 cm and 35 cm, with an assumed 180+300 px UI overlay. No HDR, luminance, color or real-app test.
+known_failures: Nominal diagonal may exclude bezels; player UI varies by device, version and orientation; angle calculations omit vision, ambient light, compression and display quality; size-only crops can lose captions or subjects.
+sources: []
 related: [context.history.smartphone-video, context.history.sound-era, formats.documentary.documentary-template]
-source_kind: sourced
+source_kind: experience
 ---
 <!-- DIAGRAM_START -->
 ## Diagram
 
-<figure>
-  <img src="/images/diagrams/en/screen-size.png" alt="One face: cinema, TV, phone">
-  <figcaption>The smaller the screen, the closer the viewer, the tighter the shot. Taste did not change; reading conditions did.</figcaption>
+<figure class="article-diagram" data-media-id="screen-size-core">
+  <img src="/images/diagrams/en/screen-size.svg" width="1280" height="720" alt="Diagonal and resolution yield PPI and physical dimensions; distance and subject frame fraction yield viewing angle; UI overlays reduce the visible area.">
+  <figcaption>Where to look: inputs on the left, three calculations in the middle and target-device comparisons on the right. Higher PPI means denser pixels, not better picture quality. What to do next: compare subject angle and visible area before cropping or re-editing. Original TVCN calculation diagram, not a device photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-Shot size did not change because directors fell in love with close-ups. The screen and the viewing distance changed together.
+## Task and answer
 
-## Cinema: the wide shot is the default
+The task is to frame one scene for different screens. **Measure diagonal, resolution and viewing distance; calculate subject angle and UI-visible area; only then choose shot size.** Size changes physical image dimensions, while PPI describes pixel density. Neither alone proves picture quality. A smaller screen does not automatically require a tighter shot: in this example, a face occupying 20% of a 55-inch screen is about 3.13°, while 20% of the phone screen at 35 cm is about 4.63°.
 
-The cinema screen is large, the audience sits in the dark, and the eye can scan the whole frame. A wide shot can hold the room, the people, and the background without losing information. A face can be small because the screen is half a wall.
+## When to use it
 
-This is not “directors used to be better.” The viewing conditions allowed them to spread information out. The audience had no phone and no pause button; it followed the frame.
+| Input or condition | Where to confirm it | Common mistake or limit |
+|---|---|---|
+| Nominal diagonal d | Device specification or measured active display | Treating the body outline as the display |
+| Pixel width and height | Actual delivery file or display mode | Substituting camera recording resolution for platform display |
+| Aspect ratio | File properties and player preview | Assuming every phone is 9:16 |
+| Viewing distance D | Eyes to screen plane, measured on location | Treating arm length or seat number as fixed |
+| Subject frame fraction f | Subject height divided by frame height on one reference image | Estimating only as “close” |
+| UI overlay size | Preview from target app, model and system version | Reusing another player's safe area |
+| Acceptance environment | Target device, orientation, ambient light, audio and captions | Reviewing only in a desktop full-screen player |
+| Picture-quality assessment | Resolution, bitrate, codec, luminance, color, HDR and viewing conditions | Using inches or PPI as a quality score |
 
-## TV: the medium shot becomes living-room language
+Use this for cross-screen framing, vertical re-edits and caption-safe checks. Prerequisites: read file properties, use a tape measure and measure one consistent frame proportion.
 
-Television moved into the living room. The screen shrank to 4:3 and the viewing distance became a few meters. A face in a wide shot turned into a dot, so shows moved to medium and close shots. Sitcoms, talk shows, and news all held the viewer with one face and one line.
+## Calculation method
 
-A smaller screen pulls the framing closer. That is reading conditions, not taste. TV composition also became more centered, because the edges were often blocked by furniture.
+For a 16:9 display:
 
-## Phone: one face, one action
+- Width `Ws = d × 2.54 × 16 / √337` cm; height `Hs = d × 2.54 × 9 / √337` cm, where d is inches.
+- `PPI = √(Wpx² + Hpx²) / d`. PPI excludes luminance, color accuracy, contrast, motion processing and compression.
+- For subject height fraction f, viewed normal to the screen, angle is approximately `θ = 2 × atan(f × Hs / (2D))`, with D in cm and the result in radians.
+- To match that angle on a target device, `f_target = 2D_target × tan(θ/2) / Hs_target`.
+- UI-visible height `Hsafe = Hpx − top overlay − bottom overlay`; visible-height ratio `Hsafe / Hpx`. The subject's share of the visible area is `f / (Hsafe / Hpx)`.
 
-A vertical phone is a thumb wide, and the viewer is thirty centimeters away. A wide shot reads as a pile of small people and background; the space is gone. The most useful frame is “face high, hands or object low,” one action per shot.
+The model assumes a flat screen, a centered normal viewpoint and a subject near the image plane. Wide angles, off-axis viewing, curved screens and VR need other models.
 
-For the same scene, a cinema version can establish the room with a wide. The phone version has to be re-cut from close shots and inserts. Do not crop a landscape frame into vertical; decide again who the audience sees first.
+## How to do it
 
-Vertical is not a smaller movie. It has its own shot sizes, pace, and viewing distance. Shooting for the phone beats cropping for it.
+1. **Lock the delivery version:** record filename, pixel dimensions, aspect ratio, frame rate and actual publication size. Do not replace platform output with the camera's maximum setting.
+2. **Measure the target display:** record diagonal, active width/height and viewing distance. Treat a nominal “55-inch” value as a specification check, not an on-site measurement.
+3. **Calculate PPI and physical size:** confirm units and record results. Put PPI in the pixel-density field, never in a picture-quality score.
+4. **Mark subject fraction:** measure face, hand or key-object height as f on one reference frame. Measure captions and badges separately.
+5. **Calculate reference angle:** substitute Hs and D for each target. Compare “looks equally large” only when the angles match.
+6. **Check UI occlusion:** measure top, bottom, left and right overlays in the target app's preview, recalculate visible area and test whether the subject enters the caption zone.
+7. **Choose reshoot, re-edit or crop:** retain framing when angles are close; adjust the reference box or shot size when they differ; redesign the layout when UI hides key content instead of scaling the whole frame.
+8. **Verify on device:** play at target distance, brightness and orientation; record smallest readable text, subject completeness and crop result, then obtain a second review.
 
-## Checks
+Geometry comes before taste; otherwise “bigger is clearer” and “phones need close-ups” become unsupported rules.
 
-- You can explain why a wide shot fails on a phone.
-- The same scene has cinema, TV, and phone framing plans.
-- The phone version holds one face and one action per scene.
+## Worked example
 
-<section><h2>Boundary</h2><p>This page only covers “Why Faces Got Closer: Cinema to Phone”; it does not replace Smartphone Video: Everyone Has a Camera, Sound Era: The Voice Arrived, Documentary Template: One Person, One Thing, One Change. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section>
+Conditions for this teaching calculation: A is a 55-inch 16:9 3840×2160 display at 250 cm. B is a 6.1-inch 1080×2400 display at 35 cm, with 180 px top and 300 px bottom UI overlays. The measured subject is face height.
+
+| Step | Calculation or action | Result |
+|---|---|---|
+| 1 | A: `√337≈18.3576`; calculate physical dimensions | About 121.8 cm wide and 68.5 cm high |
+| 2 | A: `√(3840²+2160²)/55` | About 80.1 PPI; pixel density only |
+| 3 | A: f=20%, D=250 cm | `2atan(0.2×68.5/500)`≈3.13° |
+| 4 | B: Hs from 9:20 ratio; f=20%, D=35 cm | Hs≈14.1 cm; angle≈4.63° |
+| 5 | Match B to A's 3.13° | f≈13.5%; it need not be 20% |
+| 6 | B: visible height 2400−180−300 | 1080×1440 visible area, 60% height; a 13.5% full-frame face is about 22.5% of visible height |
+
+Decision: keep 20% face height on A and start B near 13.5% of full-frame height while avoiding UI. If captions or hand action must also read on the phone, redistribute the frame rather than enlarging the face. At a 60 cm phone distance, the same 20% face height is about 2.70°, so shot size must be recalculated. Matching here means geometric angle only, not luminance, color, detail or perceived quality.
+
+## Decision table
+
+| Situation | First action | Alternative | How to verify |
+|---|---|---|---|
+| Subject angles are similar | Keep framing | Adjust caption placement | Recalculate θ and compare on device |
+| Phone subject is too large | Lower f or increase reference distance | Use a medium shot with action | Recalculate f at target D |
+| Phone subject is too small | Raise f or shorten actual viewing distance | Insert a key detail | Check face and hand readability together |
+| UI hides captions | Re-layout captions and subject | Supply a UI-free version | Inspect target-app preview frame by frame |
+| Landscape-to-vertical crop loses action | Redesign the frame | Add mattes or separate versions | Compare visible area and story order |
+| 4K file looks duller than phone | Check luminance, color and codec | Control ambient light | Compare one test image on both displays |
+| Distance cannot be fixed | Design for shortest and longest distance | Use a more tolerant composition | Pass acceptance at both distances |
+
+## Failures and fixes
+
+| Symptom | Actual cause | Fix |
+|---|---|---|
+| Phone version cuts off the face | Whole-frame composition ignored UI | Reposition subject and captions inside visible area |
+| Face is tiny on the large TV | Greater distance reduces subject angle | Raise f at actual D or use a closer shot |
+| Face is too large on the phone | 20% is already large at close range | Lower f and match angle rather than tightening blindly |
+| Captions blur after cropping | Low-resolution master was scaled before text was added | Return to the original raster and render captions separately |
+| 4K file looks worse than the phone | Resolution was treated as all of quality | Compare luminance, gamut, HDR, bitrate and ambient light with one image |
+| Results differ across phones | UI proportions vary by app, model and version | Save a preview for every target combination |
+| Calculation differs from the real view | Off-axis, curved or inaccurate nominal dimensions | Measure active display and viewpoint; record the deviation |
+
+## Acceptance checklist
+
+- [ ] File dimensions, aspect ratio and actual publication version are recorded.
+- [ ] Diagonal, active display and viewing distance are checked.
+- [ ] PPI is labeled pixel density, not a picture-quality conclusion.
+- [ ] Subject fraction f and angle θ have reproducible records.
+- [ ] Framing on both targets is compared by equal angle or explicit difference.
+- [ ] All UI overlays are measured in the target app preview.
+- [ ] Captions, face and key action remain complete and readable in the visible area.
+- [ ] Shortest and longest viewing distances pass on-device review and second approval.
+
+## Reusable output
+
+Download and duplicate the [screen-size and UI crop worksheet](../../../assets/templates/screen-size-record.en.md). Enter d, Wpx, Hpx, D, f, θ, UI overlays and the device result. Without a download, keep four columns: input, formula, result and screenshot ID.
+
+## Limits
+
+- This page uses a flat, normal-view, small-angle geometric model; it does not cover curved screens, wide angles, off-axis viewing, VR or vision differences.
+- The 55-inch and 6.1-inch examples are specification calculations, not TVCN tests of specific models; UI overlays are explicit assumptions.
+- Angle matching does not judge quality; HDR, luminance, color accuracy, contrast, codec and motion need separate tests.
+- Final framing is accepted on the target device and app at actual distance with the delivery file, not ranked by inches or PPI.
+
 <!-- SOURCES_START -->
-## References and further reading
+## Experience note
 
-- [S10] [BFI: Film History and Moving Image Research](https://www.bfi.org.uk/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Cinema: the wide shot is the default” section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S11] [Britannica: Photography](https://www.britannica.com/technology/photography) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “TV: the medium shot becomes living-room language” section against Britannica photography entry, not a how-to manual; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+Evidence base: 0 verified TVCN multi-device location comparisons. This page comes from reproducible plane geometry and UI-pixel measurement, not media-history claims. It applies to cross-screen composition, vertical re-edits, caption-safe areas and geometric-angle comparison. Example values can be independently recalculated. It excludes display-quality tests on real models, platform-performance effects, audience preference and viewing-health conclusions. The former BFI and Britannica links do not support this calculation model, so they are not listed as sources.
 <!-- SOURCES_END -->
-

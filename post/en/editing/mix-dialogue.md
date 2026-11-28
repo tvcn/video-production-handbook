@@ -5,11 +5,11 @@ type: article
 lang: en
 translation_key: post.editing.mix-dialogue
 translation_status: reviewed
-translation_reviewed: 2026-11-21
-title: "Mixing: Land the Dialogue Before the Music"
-summary: "The audience can ignore the music; they cannot afford to miss the line. Level the dialogue first, then push the music down. Music is background, not a cover-up."
+translation_reviewed: 2026-11-28
+title: "Dialogue Mixing: Clarity, Natural Dynamics and Masking"
+summary: "Anchor intelligibility and dynamics to a reference line, then resolve music and ambience masking. Cross-check headphones, phone and laptop without turning listening settings into standards."
 slug: mix-dialogue
-aliases: [mixing, dialogue mix, ducking music]
+aliases: [mix-dialogue, dialogue mixing, intelligibility, dynamics, masking, playback devices]
 canonical_site: post
 canonical_path: /en/article/mix-dialogue/
 status: published
@@ -20,61 +20,128 @@ tools: [audio, edit]
 authors: ["TVCN Post Desk"]
 reviewers: [technical-reviewer]
 cover: /images/post/mix-dialogue.webp
-diagram: /images/diagrams/en/mix-dialogue.png
-diagram_alt: "Dialogue, music, and the quiet between"
-diagram_caption: "Where the dialogue is, the music gives way. It does not need to disappear, only sit 6–10 dB lower. Leave a little quiet around the important line."
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
+diagram: /images/diagrams/en/mix-dialogue.svg
+diagram_alt: "Dialogue premix flow: lock a reference line, repair intelligibility, preserve natural dynamics, resolve music and ambience masking, then cross-check three device types."
+diagram_caption: "First check whether the reference line works without subtitles, then whether music or ambience masks word starts. Conflicting device results send you back to dialogue and masking, not to a universal loudness claim."
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
 source_kind: experience
-related: [post.accessibility.multilingual-subtitles, post.sound.music-editing, shoot.camera.composition]
+related: [post.sound.sound, post.sound.loudness, post.accessibility.multilingual-subtitles]
+test_context: "Checked by line-level intelligibility, single-variable A/B, device cross-checks and timecode records. The example is a fictional 60-second, 24 fps, 48 kHz premix; no audience data, specific software rerun or platform measurement pass is claimed."
+known_failures: "Check deliberately for flattened performance from line-by-line levelling, heavy compression, consonants masked by music or ambience, missed words on phone, harsh headphones, contradictory device results, automation following the wrong word starts, and premix peaks mistaken for delivery loudness."
 ---
 <!-- DIAGRAM_START -->
 ## Diagram
 
-<figure>
-  <img src="/images/diagrams/en/mix-dialogue.png" alt="Dialogue, music, and the quiet between">
-  <figcaption>Where the dialogue is, the music gives way. It does not need to disappear, only sit 6–10 dB lower. Leave a little quiet around the important line.</figcaption>
+<figure class="article-diagram" data-media-id="mix-dialogue-core">
+  <img src="/images/diagrams/en/mix-dialogue.svg" width="1280" height="720" alt="Dialogue premix flow: lock a reference line, repair intelligibility, preserve natural dynamics, resolve music and ambience masking, then cross-check three device types.">
+  <figcaption>First check whether the reference line works without subtitles, then whether music or ambience masks word starts. Conflicting device results send you back to dialogue and masking, not to a universal loudness claim. Original TVCN flow diagram, not a measured interface.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-The audience can ignore the music. They cannot afford to miss the line. Level the dialogue first, then push the music down. Music is background, not a cover-up.
+## Start with the answer
 
-## Level the dialogue first
+A dialogue premix should not make every line equally loud. It should make a reference line intelligible, preserve emotional variation, and keep words intact when music and ambience arrive. Repair intelligibility first, retain natural dynamics next, then resolve masking; A/B every added layer. Headphones, phone and laptop reveal different faults, but listening volumes and attenuation values belong to the project, not to a universal standard.
 
-Listen line by line. Remove pops, mouth noise, and obvious room tone; match every take and every microphone to the same level. Do not ride one master track: pull it up for the quiet line and the next line will blow out.
+## When to use it
 
-Play the dialogue track alone, without picture. Listen for clarity, not beauty. Mark every word you cannot hear and fix it in the cut or with an alternate take.
+| Input or condition | Where to confirm it | Common mistake or limit |
+|---|---|---|
+| Picture and dialogue can be locked | Sequence version, source names and alternate-take list | Riding levels while the picture keeps changing |
+| A natural reference line exists | Choose complete words, natural level and distance | Anchoring to the loudest or quietest line |
+| Intelligibility and tone can be separated | Listen without subtitles; log missed words, dullness and harshness | Sending every tonal problem to noise reduction or EQ |
+| Dialogue, music and ambience are separable | Track routing and bus automation | Repeatedly pulling a mixed master and damaging every layer |
+| Word starts and endings have handles | Source handles, edit points and fades | Hiding clipped consonants or breaths with fades |
+| Three device types can be repeated | Headphone, phone and laptop models and playback paths | Approving on one device or changing volume constantly |
+| Dynamics can be bypassed | Save untreated version and automation snapshot | Hearing only the processed version and forgetting the natural dynamics |
 
-## Make music give way
+Use this from edit through premix for interviews, dialogue scenes, narration and documentary shorts. First unify sample rate, routing and reference picture. If a source line is missing words or badly distorted, replace it, record a pickup or use ADR rather than compression and music.
 
-Duck music 6–10 dB under dialogue. Do not start at full and stay there. Use sidechain or manual keyframes: drop when the line enters, come back when it leaves.
+## How to do it
 
-Music should enter for a reason: an action, a turn, a scene change, a jump in time. Do not lay it under everything or the audience hears “this is the part where I should feel something” before they hear the story.
+1. Lock the baseline. Record picture, dialogue, music, ambience and device versions; save dialogue without music or extra effects so comparisons start from the same state.
+2. Choose a reference line. Pick natural distance, complete word boundaries and clear information; listen twice without subtitles. Judge normal and soft lines against it instead of chasing one fixed level.
+3. Repair intelligibility. Mark missed words, plosives, clothing noise, steady noise and sibilance line by line. Replace incomplete sources first, treat local faults conservatively, then confirm consonants and breaths survive.
+4. Keep natural dynamics. Use clip gain to bring obvious jumps toward the reference range while retaining whispers, emphasis and pauses. Consider local dynamics only for genuinely uncontrolled peaks, with a bypass comparison.
+5. Add ambience. Lay matched, continuous room tone and keep it stable under speech. If it masks word starts, change its source or spectral space before raising dialogue.
+6. Add music and find masking. Toggle music by section and mark lyrics, synths or drums covering consonants. First move, thin or automate the music before adding more dialogue processing.
+7. Cross-check devices. Use the same file and playback path on headphones, phone and laptop. Revisit the reference and hardest line on each, log timecodes and treat disagreements as evidence rather than a vote.
+8. Save and hand off. Retain dialogue, music and ambience stems with automation; record project-specific settings, device findings and open faults. Final loudness, true peak, channels and mastering belong to sound post.
 
-## Silence is part of the mix
+Clarity comes before dynamics, and dynamics before masking, because each added layer changes the previous one. Raising dialogue whenever music enters flattens the performance. Identify which layer covers the word before making the smallest effective change.
 
-Not every minute needs music. Leave half a second of quiet before or after an important line so it can land. Keep room tone underneath; do not create a vacuum. A fridge hum or distant traffic is more real than total silence.
+## Worked example: a 60-second two-person premix
 
-At the end, let the music leave before the picture does. The last bit of quiet is what people remember.
+Conditions: fictional 60-second, 24 fps, 48 kHz sequence with six dialogue lines, matched ambience and a candidate song with lyrics. D02 is the reference. Clip gain, a 6 dB music reduction, 20/250 ms automation timing and roughly half phone volume below are teaching assumptions, not software defaults or universal standards.
 
-## Checks
+| Step | Calculation or action | Result |
+|---|---|---|
+| 1 | 60 seconds × 24 fps = 1440 frames; listen twice to D02 without subtitles | Its word starts, negation and ending are complete, so it becomes the normal anchor |
+| 2 | D01 is soft and D04 loud relative to D02; compare peaks and perception, then use clip gain | Correct jumps without forcing all six lines to one height |
+| 3 | D03 has a plosive and ambience masks D05's “not”; inspect alternate takes and handles first | Treat D03 locally and replace D05 with a complete source; keep natural breaths |
+| 4 | Add matched ambience; D05's word is missed again at 00:00:31:12 | Classify ambience masking instead of raising dialogue again |
+| 5 | Lower ambience around 31 seconds and inspect word starts | D05 is intelligible, ambience stays continuous and never drops to silence |
+| 6 | When music enters, D02 and D06 consonants blur; try a 6 dB music reduction under speech | Log the affected timecodes; 6 dB is only this round's starting point |
+| 7 | Start automation about 20 ms before the music meets the word and recover about 250 ms after it ends; refine line by line | Avoid an abrupt return; A/B determines the actual values, not a default preset |
+| 8 | Play the same premix on headphones, phone at roughly half volume and laptop; log all three results | D06 still fails on phone, so revise the music arrangement; headphone harshness returns to sibilance/dynamics |
 
-- Every line is clear without relying on subtitles.
-- Music clearly gives way under dialogue, not just turned down once.
-- There is at least one deliberate pause that is not filled with music.
+Keep the natural loud and soft moments, move the problem music passage and rebuild automation. Do not use master gain to compensate every device. If D06 has no clearer source, or every device needs a large dialogue boost, record a pickup/ADR or change the music rather than compressing further.
 
+## Decision table
 
-<!-- V11_DEEPEN -->
+| Situation | First action | Alternative | How to verify |
+|---|---|---|---|
+| One soft line is fully intelligible | Clip-gain it toward the reference range | Check distance and microphone differences | Play beside the reference and retain emotional intensity |
+| One loud line has uncontrolled peaks | Treat local peaks or replace the take | Use conservative dynamics with bypass | Word starts, endings and breaths remain complete |
+| Music erases a negation | Remove or rebuild automation for that music passage | Use a less lyric-dense, spectrally thinner arrangement | Toggle music and transcribe the key word |
+| Continuous ambience masks a whisper | Change the source or automate that passage | Find a more complete source for the whisper | Audio-only check keeps words clear and ambience stable |
+| Phone works, headphones hurt | Inspect sibilance, plosives and local peaks | Reduce residual harshness from treatment | Same file on both devices with timecodes |
+| Headphones work, phone misses words | Inspect midrange masking and lyrics | Repeat on the real phone and change the arrangement | Fixed playback path and approximate volume, twice |
+| Every line needs a large boost | Stop compensating; inspect sources and routing | Pickup, ADR or rebuild music/ambience | Confirm the no-music baseline already works |
 
+## Failures and fixes
 
-> Intent split: this page covers the practical details of “Mixing: Land the Dialogue Before the Music”; start with <a href="https://post.tvcn.org/article/loudness/">Loudness: Platform Target and True Peak</a> for the cluster-level judgement, then return here.
+| Symptom | Actual cause | Fix |
+|---|---|---|
+| Dialogue is loud but lyrics remain unclear | Master gain raises masking instead of resolving spectral conflict | Revert master gain; change music, ambience or source dialogue |
+| Six flat lines with no emotion | Dynamic consistency was mistaken for level consistency | Restore clip gain and repair only uncontrolled jumps |
+| Muffled voice and missing breaths after limiting | Processing is too heavy or follows the wrong syllable | Reduce it, work locally and compare bypassed |
+| Phone misses words that headphones catch | Playback path and masking differ; approval was headphone-only | Repeat on the fixed phone path; change music and ambience first |
+| Sibilance hurts on headphones | Source sibilance or EQ/noise-treatment residue | Listen before/after locally; do not remove all high frequency globally |
+| Automation falls after the consonant | Trigger follows rather than anticipates the masked word | Move automation before the word and adjust for actual latency |
+| Good-looking premix numbers distort at final mix | Premix peaks or listening values were treated as delivery measurements | Retain stems and headroom; measure final output to the target spec |
+
+## Acceptance checklist
+
+- [ ] Reference and hardest lines are understood word for word without subtitles, including negations, names, numbers and endings.
+- [ ] Dialogue jumps are repaired without flattening natural emphasis or emotional range.
+- [ ] Dynamics can be bypassed; no dullness, metallic sound or disappearing breaths are introduced.
+- [ ] Ambience stays continuous without sudden silence and creates no new missed words.
+- [ ] Music on/off A/B identifies the exact consonants, lyrics or instruments being masked.
+- [ ] Headphones, phone and laptop hear the same version; conflicts have documented decisions.
+- [ ] Automation entry, exit and recovery follow the actual lines rather than lowering everything indiscriminately.
+- [ ] Premix settings are labelled project-specific; final loudness, true peak, channels and mastering are handed to sound post.
+
+## Reusable output
+
+Download the dialogue premix and device-check record. It places the reference line, line-level faults, masking positions, automation values and three device results in one reusable table.
+
+<a href="../../../assets/templates/mix-dialogue-record.en.md" download>Download the Dialogue Premix and Device-Check Record (Markdown)</a>
+
+> Intent split: this page handles premix dialogue clarity, natural dynamics, masking and device listening. Start with <a href="https://post.tvcn.org/en/article/loudness/">Loudness: Platform Target and True Peak</a> for the cluster judgement, then return here. Read sound for layer order and sound-post for final mixing and master measurement.
 
 <!-- INTENT_SCOPE -->
+<section><h2>Intent boundary</h2><p>This page only covers “Dialogue Mixing: Clarity, Natural Dynamics and Masking.” It does not repeat sound layering, ambience capture, final loudness/true-peak measurement or mastering.</p></section>
 
-<section><h2>Boundary</h2><p>This page only covers “Mixing: Land the Dialogue Before the Music”; it does not replace Multilingual Subtitles: One Language at a Time, Music Editing: Let the Music Follow the Action, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section>
+## Limits
+
+- This page covers edit-to-premix dialogue clarity, natural dynamics, masking and device listening. It does not repeat the overall layer order from the sound article or replace final mixing and delivery measurement.
+- Clip gain, 6 dB music attenuation, 20/250 ms timing and half phone volume are teaching assumptions for this example—not standards, defaults or platform requirements.
+- Cross-device listening exposes faults in the tested paths; it does not certify every phone, headphone, laptop or listening environment.
+- The example claims no audience comprehension rate, specific software rerun or loudness certification; accept against target devices, reference picture and the recipient's written specification.
+
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 5 post-production reviews under the listed software versions, source formats and delivery platform; it covers the operating order for “Mixing: Land the Dialogue Before the Music”, not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.
+This is a project-workflow experience article and lists no external sources. Internal review uses line-level intelligibility, music on/off A/B, same-version device cross-checks and masking records. It does not prove that an attenuation value, automation time or listening volume suits all material, and it does not replace audience testing or final-mix measurement.
 <!-- SOURCES_END -->
-

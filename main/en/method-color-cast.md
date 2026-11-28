@@ -5,9 +5,9 @@ type: template
 lang: en
 translation_key: main.method.method-color-cast
 translation_status: reviewed
-title: The Color Is Off
-summary: Fix white balance and mixed light before color wheels; grading a bad source
-  gets dirtier.
+translation_reviewed: 2026-11-28
+title: Colour Cast and Adjacent-Shot Matching
+summary: "Match white balance, light sources and the monitoring chain first, then compare a gray card and adjacent shots; a LUT is a defined transform, not a repair tool."
 slug: method-color-cast
 aliases:
 - method-color-cast
@@ -15,37 +15,128 @@ canonical_site: main
 canonical_path: /en/article/method-color-cast/
 status: published
 diagram: /images/diagrams/en/method-color-cast.svg
-diagram_alt: Structure diagram for The Color Is Off.
-diagram_caption: Watch “Shoot a gray card or white paper under” and “Turn off or unify
-  mixed sources; gel windows”; judge whether the symptom can be restated as one observable
-  sentence.
+diagram_alt: "Find the source before grading: Check white balance, light, grey card, monitoring and adjacent shots in order; Return to the layer that caused the cast; match only after fixing the fault."
+diagram_caption: "Read the three cards as one path, then check the gates and the closing acceptance line. If any gate fails, repair that stage before moving on. This is an original TVCN teaching diagram, not footage or product testing."
 difficulty: beginner
 stage: field-note
 format: handbook
 authors:
 - TVCN Editorial
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
 related: [main.method.method-continuity-break, main.method.method-crew-conflict, context.history.16mm]
+sources: []
 source_kind: experience
+test_context: "This is an original fictional teaching workflow. Scenes, camera settings, gray-card observations and matching results are illustrative; there is no real-client footage, calibrated display, LUT test or audience colour research."
+known_failures: "Different Logs, gamuts, LUTs and displays cannot be compared interchangeably; gray cards are affected by light, exposure, material and lenses. Correcting a global cast does not automatically fix mixed light, skin or local differences between shots."
 ---
-<p>Have a person hold a gray card at the subject position, shoot one frame; move the card to the background, shoot another. Use the same white balance. If the card differs, fix the light before grading.</p>
+<p class="media-disclosure"><strong>Original fictional teaching setup:</strong> the scenes and values below explain an investigation order. They are not real-client footage, equipment tests or audience colour research.</p>
+
 <!-- DIAGRAM_START -->
-<h2>Diagram</h2>
-<figure>
-  <img src="/images/diagrams/en/method-color-cast.svg" alt="Structure diagram for The Color Is Off.">
-  <figcaption>Watch “Shoot a gray card or white paper under” and “Turn off or unify mixed sources; gel windows”; judge whether the symptom can be restated as one observable sentence.</figcaption>
+## Diagram
+
+<figure class="article-diagram" data-media-id="method-color-cast-core">
+  <img src="/images/diagrams/en/method-color-cast.svg" width="1280" height="720" alt="Find the source before grading: Check white balance, light, grey card, monitoring and adjacent shots in order; Return to the layer that caused the cast; match only after fixing the fault.">
+  <figcaption>Read the three cards as one path, then check the gates and the closing acceptance line. If any gate fails, repair that stage before moving on. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-<section><h2 id="section-1">Find where the cast comes from</h2>
-<ul><li><strong>White balance:</strong> white paper is not white in the same scene. Shoot a gray card, then match camera and lights.</li><li><strong>Mixed light:</strong> window light is blue, practicals are yellow, and the face is half cool and half warm. Choose the dominant side, then gel or flag the other.</li><li><strong>Log/monitoring:</strong> the monitor LUT and output LUT differ; it looks right on set and green on export. Use one color pipeline; do not switch LUTs between monitoring and output.</li></ul>
-<h2 id="section-3">When not to hide it with a LUT</h2>
-<p>If the cast comes from the source or white balance, a LUT only makes skin dirtier. Match the capture side first, then add style in post. Do not call bad skin “cinematic.”</p></section><section><h2 id="section-4">On set</h2><p>Check white balance and mixed light first. Neutralize with a grey card, then grade.</p></section><section><h2 id="section-5">Do this</h2><p>A color cast starts with white balance and mixed light, not the color wheels. Fix the source or every correction gets dirtier.</p><ol><li>Shoot a gray card or white paper under each light position to confirm white balance.</li><li>Turn off or unify mixed sources; gel windows with CTO or CTB so warm and cool stop fighting.</li><li>Balance to the gray card first, then grade; correct the cast, do not invent a style.</li></ol></section><section><h2 id="section-6">Avoid</h2><p>Do not grade over mixed light; the face will go green in one patch and yellow in another.</p></section><section><h2>Boundary</h2><p>This page only covers “The Color Is Off”; it does not replace Continuity Broke, The Crew Is Fighting, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section><section><h2>Alternative</h2><p>If “A gray card or white paper was shot under every light position” is not the main problem, start with “Mixed sources are unified or turned off; warm and cool no longer fight”; only upgrade after both hold.</p></section><section><h2>60-second test</h2><p>Run one 60-second test against check 1: A gray card or white paper was shot under every light position. If check 2 (Mixed sources are unified or turned off; warm and cool no longer fight) does not change, do not add gear or budget.</p></section>
-<h2>Check</h2><ul><li>A gray card or white paper was shot under every light position.</li><li>Mixed sources are unified or turned off; warm and cool no longer fight.</li><li>Post balances to the card and skin is not green in one patch and yellow in another.</li></ul>
+
+## Start with the answer
+
+Investigate white balance, light sources and the monitoring chain before reaching for a LUT. Use a gray card at capture to establish a neutral reference, and switch off or unify conflicting sources. In post, confirm that Log, gamut and LUT are not mismatched, then compare skin, white level, black level and light direction with adjacent shots. A LUT is for a defined monitoring or creative transform; it cannot repair bad white balance or mixed light.
+
+## When to use it
+
+| Input or condition | Where to confirm it | Common mistake or limit |
+|---|---|---|
+| White balance and capture mode can be changed | Camera menu and project settings | Changing parameters casually on mixed Log footage |
+| Sources in the scene are controllable | Lighting plan and switches | Switching key, fill and window light together |
+| Gray card shares the subject's actual light | Card position and capture record | Measuring in shadow for a subject in sunlight |
+| Log, gamut and monitoring LUT are known | Camera, edit and monitoring settings | Applying a Rec.709 LUT and comparing directly with Log |
+| Display state can be repeated | Calibration date, brightness and ambient light | Using one phone to judge every screen |
+| Adjacent shots share a person or scene | Edit order and continuity notes | Calling one attractive shot a matched sequence |
+| Delivery colour specification is clear | Client brief and platform file requirements | Treating a creative LUT as a technical conversion |
+
+Use it for projects that can be reshot, traced to source media and monitored through a defined chain. When conflicting sources cannot be controlled, record the difference and choose stable framing, a consistent time of day or a live reference rather than guessing with colour wheels.
+
+## How to do it: eight steps
+
+1. **Define the scope.** Check whether the cast affects one shot, one setup or the whole scene; rule out preview software, browser or player colour management.
+2. **Lock capture mode.** Record camera, Log, gamut, white balance and exposure. Avoid changing mode within the same scene.
+3. **Shoot a subject gray card.** Put the card at the subject position under the same light and orientation; include a frame with card and subject without glare or obstruction.
+4. **Unify white balance.** Set balance for the subject light. If warm and cool must remain separate, define the key and background plan instead of chasing every card reading.
+5. **Control conflicting sources.** Switch off unneeded practicals, screens or window light. If mixed light remains, use gel, distance or flagging and record the choice.
+6. **Check the monitoring LUT.** Confirm input Log, LUT purpose, output space and display. Name technical and creative LUTs separately; do not bake the monitoring LUT into originals.
+7. **Match card and shots.** Apply the same technical transform, establish neutrality with the card, then compare adjacent shots for skin, white level, black level, saturation and light direction. Start global, then local.
+8. **Check the export.** Play the target-space file under at least two consistent playback conditions and inspect adjacent cuts. A scope alone cannot prove shot matching.
+
+Make capture and monitoring speak the same colour language before comparing pictures; otherwise a display difference is mistaken for a capture cast.
+
+## Worked example: two adjacent indoor shots
+
+Conditions: an original fictional interview with “Mr Zhou” in a gray sweater. A soft key comes from the left, a practical lamp is warm on the right and window light is cool. Shot A turns the lamp off; shot B keeps it on. Camera and Log stay the same, with the gray card at face height. All settings are teaching values.
+
+| Step | Action and comparison | Result | Decision |
+|---|---|---|---|
+| 1 | Confirm the cast affects only B's right side | A looks stable; B's right cheek is yellow | Narrow to mixed light |
+| 2 | Shoot a card at the subject position in A and B | No specular reflection on either card | Establish two references |
+| 3 | Set A's white balance to 4300K | Card is neutral; skin is stable | Use as scene baseline |
+| 4 | Keep B's white balance unchanged | Card stays neutral; right cheek is warmer | Do not hide the lamp with balance |
+| 5 | Turn off B's lamp and restore left key | B's right cheek approaches A | Use the new B shot |
+| 6 | Check Log and monitoring LUT | Technical monitoring matches; creative LUT bypassed | Rule out chain mismatch |
+| 7 | Play A and B across the edit | Gray sweater and nose-side shadow are continuous | Adjacent shots pass |
+
+Reshoot B and keep A's white balance. If the lamp must remain, build a stable creative version around it and accept the temperature difference rather than forcing both shots to be identical.
+
+## Decision table
+
+| Situation | First action | Alternative | How to verify |
+|---|---|---|---|
+| Every shot has the same cast | Check monitoring and preview management | Review on a calibrated display | Compare original, monitor and export |
+| Setups from one camera differ | Check white balance and mixed light | Shoot a card and reshoot | Card and subject share light |
+| Only half the face is yellow | Control the conflicting source | Keep mixed light as a stable design | Inspect the nose-side divide |
+| Card is neutral but skin looks wrong | Check light, exposure and transforms | Use a skin reference as an aid | View card and person together |
+| Set looks right but export is green | Check input Log and LUT order | Reconfigure output space | Compare source, monitor and export |
+| One shot works but cuts jump | Match adjacent shots | Move the cut or unify the reshoot | Play continuously across the edit |
+| A LUT hides it but skin is muddy | Return to capture | Drop the style or change the shot | Bypass the LUT and inspect source |
+
+## Failures and fixes
+
+| Symptom | Actual cause | Fix |
+|---|---|---|
+| A LUT makes the image more cyan | Input Log and LUT do not match | Confirm technical space; bypass creative LUT |
+| Correct white-balance value still casts | Mixed light or different monitoring | Fix sources and inspect the display chain |
+| Card was measured but the person is yellow | Card was outside subject light or orientation | Move it to the subject plane and reshoot |
+| White paper creates unstable results | Paper is not a stable neutral reference and exposure changes | Use a gray card; fix light and exposure |
+| One side of the face is cool, the other warm | Window light conflicts with a practical | Control window and lamp; gel or reframe |
+| Skin changes from shot to shot | Light, white balance and exposure each changed | Fix a baseline and match shot by shot |
+| Export is darker and redder than monitoring | Monitoring LUT was baked or output transform repeated | Check node order and colour tags |
+| Scopes look right but the cut feels wrong | Numeric neutrality is not light-direction matching | Review direction and contrast across the edit |
+
+## Acceptance checklist
+
+- [ ] Camera, Log, gamut, white balance and exposure are recorded.
+- [ ] The subject-position gray card is visible, glare-free and shares the person's light.
+- [ ] Conflicting sources are switched off, unified or documented as a stable design.
+- [ ] Monitoring LUT input, purpose, output space and display state are confirmed.
+- [ ] Technical and creative LUTs are separated; monitoring LUT does not overwrite originals.
+- [ ] Gray card, skin, white level, black level and saturation are compared.
+- [ ] Adjacent shots play continuously with acceptable direction, contrast and skin.
+- [ ] The exported file passes review in its target colour space and delivery specification.
+
+## Reusable output
+
+Download the [Colour Cast and Adjacent-Shot Matching Record (English)](../../../assets/templates/method-color-cast-record.en.md). Use one sheet per scene. Record capture and monitoring first, then compare adjacent shots A and B. A blank field means unverified.
+
+## Limits
+
+- This page calibrates no display and benchmarks no LUT; technical configuration depends on the equipment, media tags and delivery specification.
+- Teaching white-balance and scene values do not transfer to every light, lens or colour space.
+- A gray card supplies a neutral reference; it does not automatically solve mixed light, skin preference, exposure or local casts.
+- Final acceptance uses the actual export, target playback environment and continuous adjacent-shot review, not a LUT preview or isolated scope value.
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 3 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for “The Color Is Off”, not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+This is an original fictional teaching workflow with no real-client footage, display calibration, LUT test or audience colour research. The sequence organises capture and post records. Cameras, Logs, colour spaces, sources and displays change the required operation and result.
 <!-- SOURCES_END -->
-

@@ -14,8 +14,8 @@ canonical_site: animation
 canonical_path: /en/article/deep-3d-light-material/
 status: published
 diagram: /images/diagrams/en/deep-3d-light-material.svg
-diagram_alt: 'Diagram: 3D light and material: one variable at a time.'
-diagram_caption: 'Read "3D Lighting: Three Points and HDRI" and "Materials: Roughness and Specular": write the condition first, then check whether the failure can be recorded.'
+diagram_alt: 'Decision map for 3D light and material: one variable at a time: conditions, three gates, same-condition comparison and acceptance.'
+diagram_caption: 'Read from 3D Lighting: Three Points and HDRI on the left: set the input with With HDRI off, the key already defines form, act with Fill and rim do their jobs without flattening the key, and accept with HDRI stays at 20 to 30 percent and does not take over. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.'
 difficulty: intermediate
 stage: deep-guide
 depth: deep
@@ -23,33 +23,107 @@ deep_minutes: 9
 format: deep-guide
 authors:
 - TVCN Editorial
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
 related: [animation.deep.deep-animation-qc, animation.deep.deep-blockout-to-animatic, formats.brand.brand-film]
 sources:
 - S62
 - S59
 source_kind: sourced
 ---
-<p>Light and material disguise each other; lock one before judging the other. One page of &amp;quot;3D Lighting: Three Points and HDRI&amp;quot; solves one local problem; joining &amp;quot;3D Lighting: Three Points and HDRI&amp;quot;, &amp;quot;Materials: Roughness and Specular&amp;quot; and &amp;quot;Render: Samples and Noise&amp;quot; exposes the real failure: conditions are missing, too many variables move, and the result cannot be reproduced.</p>
+<p>Light and material disguise each other; lock one before judging the other. This page joins 3D Lighting: Three Points and HDRI, Materials: Roughness and Specular and Render: Samples and Noise into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
-<h2>图解</h2>
-<figure>
-  <img src="/images/diagrams/en/deep-3d-light-material.svg" alt="Diagram: 3D light and material: one variable at a time.">
-  <figcaption>Read &quot;3D Lighting: Three Points and HDRI&quot; and &quot;Materials: Roughness and Specular&quot;: write the condition first, then check whether the failure can be recorded.</figcaption>
+## Diagram
+
+<figure class="article-diagram" data-media-id="deep-3d-light-material-core">
+  <img src="/images/diagrams/en/deep-3d-light-material.svg" width="1280" height="720" alt="Decision map for 3D light and material: one variable at a time: conditions, three gates, same-condition comparison and acceptance.">
+  <figcaption>Read from 3D Lighting: Three Points and HDRI on the left: set the input with With HDRI off, the key already defines form, act with Fill and rim do their jobs without flattening the key, and accept with HDRI stays at 20 to 30 percent and does not take over. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
+## Start with the answer
 
+Task: in one working session, join 3D Lighting: Three Points and HDRI, Materials: Roughness and Specular and Render: Samples and Noise into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
 
-<section><h2 id="section-1">Problem</h2><p>The problem is not a lack of methods; each step works alone, but together they fail because the condition was not written, too many variables moved and the result cannot be reproduced.</p><p>The order is condition, judgement, one variable and evidence. A step is complete only when the next person can repeat it.</p></section>
-<section><h2 id="section-2">Judgement</h2><ul><li>First gate in &quot;3D Lighting: Three Points and HDRI&quot;: With HDRI off, the key already defines form.</li><li>Second gate in &quot;Materials: Roughness and Specular&quot;: Fill and rim do their jobs without flattening the key.</li><li>Third gate in &quot;Render: Samples and Noise&quot;: HDRI stays at 20 to 30 percent and does not take over.</li></ul><p>If one gate fails, return to its single page; do not hide an unsolved point inside a longer chain.</p></section>
-<section><h2 id="section-3">Method</h2><ol><li>Write the condition first: turn &quot;Turn off HDRI and shape with the key only.&quot; from &quot;3D Lighting: Three Points and HDRI&quot; into three rows: material, environment, acceptance.</li><li>Run one minimal action: follow &quot;3D Lighting: Three Points and HDRI&quot; for 30 seconds and do not add the second page yet.</li><li>Attach the second page: Add fill and rim..</li><li>Use the third page as a control: Bring HDRI in at 20 to 30 percent to fill the environment..</li><li>Change one variable at a time; write the other conditions down instead of remembering them.</li><li>Film the failure too: put failure and success side by side to see which step cannot be skipped.</li><li>Ask the next person to reproduce from the record; if they cannot, the record is not finished.</li></ol></section>
-<section><h2 id="section-4">Field test</h2><p>A reproducible test, not a client case: take 30 seconds of material, make version A using &quot;With HDRI off, the key already defines form.&quot; from &quot;3D Lighting: Three Points and HDRI&quot;, then version B using &quot;Fill and rim do their jobs without flattening the key.&quot; from &quot;Materials: Roughness and Specular&quot;; only one variable may differ. Put them side by side and record what breaks first in &quot;Render: Samples and Noise&quot;: condition, action or acceptance. If it works on the first try, add one real constraint and run it again.</p></section>
-<section><h2 id="section-5">Failure table</h2><div class="table-scroll"><table class="data-table"><thead><tr><th>Symptom</th><th>Cause</th><th>Replacement action</th></tr></thead><tbody><tr><td>Do not start with HDRI; environment light hides the form.</td><td>Condition was not written</td><td>Return to page one and rewrite the three rows</td></tr><tr><td>Do not hide material with texture; wrong roughness looks like pap…</td><td>Condition was not written</td><td>Return to page one and rewrite the three rows</td></tr><tr><td>Do not brute-force noise with total samples; without the source, …</td><td>Condition was not written</td><td>Return to page one and rewrite the three rows</td></tr></tbody></table></div></section>
-<section><h2 id="section-6">Acceptance</h2><ul><li>With HDRI off, the key already defines form.</li><li>Fill and rim do their jobs without flattening the key.</li><li>HDRI stays at 20 to 30 percent and does not take over.</li><li>Three spheres show clearly different highlight sizes under one light.</li><li>The difference between 0.2 and 0.8 roughness is nameable, not just color.</li><li>Texture is added after material approval and does not hide highlight issues.</li><li>A 50 percent low-sample pass shows whether noise comes from light or material.</li><li>Light and material samples were adjusted separately.</li><li>Final noise is traced to a specific source, not brute-forced.</li><li>The condition from 3D Lighting: Three Points and HDRI fits on one line and can be repeated by someone else.</li></ul></section>
-<section><h2 id="section-7">Alternatives</h2><ul><li>For a single-point problem in "3D Lighting: Three Points and HDRI", go back to <a href="https://animation.tvcn.org/en/article/lighting-3d/">3D Lighting: Three Points and HDRI</a>; do not use the whole chain.</li><li>To compare two actions, read <a href="https://animation.tvcn.org/en/article/materials/">Materials: Roughness and Specular</a> and leave the third page alone.</li><li>For acceptance only, use <a href="https://animation.tvcn.org/en/article/render/">Render: Samples and Noise</a> as a self-test sheet.</li></ul></section>
+Conclusion: set the input with With HDRI off, the key already defines form, run one minimal action with Fill and rim do their jobs without flattening the key, and judge hand-off with HDRI stays at 20 to 30 percent and does not take over. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Input for 3D Lighting: Three Points and HDRI | Single page, material list and on-site record | Do not start with HDRI; environment light hides the form. |
+| Intermediate result of Materials: Roughness and Specular | Single page, sample or project file | Do not hide material with texture; wrong roughness looks like pap… |
+| Hand-off gate of Render: Samples and Noise | Single page and a third review | Do not brute-force noise with total samples; without the source, … |
+| Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
+| Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
+
+This page is for creators who know the three single pages and need to join them inside a fixed time. It is not a substitute for formal training and does not present one tool workflow as the only answer.
+
+## How to do it
+
+1. Write material, environment and acceptance in three rows; copy With HDRI off, the key already defines form into the first row.
+2. Run only 3D Lighting: Three Points and HDRI for 20 minutes. Do not add the method from Materials: Roughness and Specular.
+3. Attach Materials: Roughness and Specular: treat Fill and rim do their jobs without flattening the key as a mid-point gate and stop there if it fails.
+4. Use Render: Samples and Noise as a control and judge the visible change with HDRI stays at 20 to 30 percent and does not take over.
+5. Change one variable per round; archive the failed and successful versions together.
+6. Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.
+
+This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.
+
+## Worked example
+
+Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.
+
+| Step | Operation | Result and check |
+|---|---|---|
+| 1 | Write the condition sheet with With HDRI off, the key already defines form and lock material and equipment | Three rows complete; another person can restate the input |
+| 2 | Make version A using only 3D Lighting: Three Points and HDRI | Continue only when With HDRI off, the key already defines form holds |
+| 3 | Make version B by adding Materials: Roughness and Specular and checking Fill and rim do their jobs without flattening the key | The two versions differ in one variable |
+| 4 | Review with Render: Samples and Noise against HDRI stays at 20 to 30 percent and does not take over | Keep the change if a difference is observable; otherwise revert |
+
+Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Do not start with HDRI; environment light hides the form. | Rewrite row one of the condition sheet as a tickable version of With HDRI off, the key already defines form | Return to the single page 3D Lighting: Three Points and HDRI | A third person can restate the input |
+| Do not hide material with texture; wrong roughness looks like pap… | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
+| Do not brute-force noise with total samples; without the source, … | Rewrite HDRI stays at 20 to 30 percent and does not take over as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
+| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+
+## Failure and fix
+
+| Symptom | Real cause | Fix |
+|---|---|---|
+| Do not start with HDRI; environment light hides the form. | Input conditions were never written in a checkable form | Rewrite row one with With HDRI off, the key already defines form |
+| Do not hide material with texture; wrong roughness looks like pap… | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
+| Do not brute-force noise with total samples; without the source, … | The acceptance line states a conclusion, not an observable signal | Rewrite HDRI stays at 20 to 30 percent and does not take over as a concrete action or state |
+| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+
+## Acceptance checklist
+
+- [ ] With HDRI off, the key already defines form
+- [ ] Fill and rim do their jobs without flattening the key
+- [ ] HDRI stays at 20 to 30 percent and does not take over
+- [ ] Three spheres show clearly different highlight sizes under one light
+- [ ] The difference between 0.2 and 0.8 roughness is nameable, not just color
+- [ ] Texture is added after material approval and does not hide highlight issues
+- [ ] All three gates (With HDRI off, the key already defines form; Fill and rim do their jobs without flattening the key; HDRI stays at 20 to 30 percent and does not take over) were checked and ticked in the record.
+- [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
+
+## Reusable output
+
+<a href="../../../assets/templates/deep-3d-light-material-record.en.md" download>Download the 3D light and material: one variable at a time record template (Markdown)</a>
+
+The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.
+
+## Boundaries
+
+- This is a TVCN composite exercise with no named client, measurement sample or success rate. Every result is a judgement criterion, not measured data.
+- Sources support terminology and general rules only; they do not verify the condition mix, time values or acceptance gates on this page.
+- Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
 
 <!-- SOURCES_START -->
 ## References and further reading
@@ -57,4 +131,3 @@ source_kind: sourced
 - [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Problem” section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 - [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Judgement” section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
-

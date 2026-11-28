@@ -5,9 +5,9 @@ type: article
 lang: en
 translation_key: tools.delivery.publish-checklist
 translation_status: reviewed
-translation_reviewed: 2026-11-21
+translation_reviewed: 2026-11-28
 title: "Twelve Checks Before Publishing: Do Not Lose the Last Hour"
-summary: "Three groups of checks: rights, technical, and publishing. Each takes ten minutes; do not discover a black frame or a typo after upload."
+summary: "Close the final film with 12 checks across rights, technical delivery and publishing; pause on any open blocker, review a private upload on a phone, and keep a traceable release record."
 slug: publish-checklist
 aliases: [publish-checklist]
 canonical_site: tools
@@ -20,16 +20,21 @@ tools: [output, rights, cover]
 authors: ["TVCN Tools Desk"]
 reviewers: [technical-reviewer]
 cover: /images/tools/publish-checklist.webp
-diagram: /images/diagrams/en/publish-checklist.png
-diagram_alt: "Before publishing: 12 checks in three groups"
-diagram_caption: "Rights, technical, publishing: four checks each. Every item takes under ten minutes. Do not discover a black frame, a typo, or a missing clearance after upload."
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+diagram: /images/diagrams/en/publish-checklist.svg
+diagram_alt: "Four checks in each rights, technical and publishing group feed a release gate; open blockers pause release and all 12 must have evidence"
+diagram_caption: "Read the release gate on the right: a rights gap, film fault or publishing error causes a hold; publish only when all 12 items have evidence. Original TVCN process diagram, not a photograph."
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
 source_kind: sourced
 related: [tools.capability.reflector, tools.guide.rent-camera, shoot.camera.composition]
 depth: deep
 deep_minutes: 6
 sources:
+- S02
+- S22
+- S14
+- S15
+- S27
 - S29
 - S28
 
@@ -37,56 +42,142 @@ sources:
 <!-- DIAGRAM_START -->
 ## Diagram
 
-<figure>
-  <img src="/images/diagrams/en/publish-checklist.png" alt="Before publishing: 12 checks in three groups">
-  <figcaption>Rights, technical, publishing: four checks each. Every item takes under ten minutes. Do not discover a black frame, a typo, or a missing clearance after upload.</figcaption>
+<figure class="article-diagram" data-media-id="publish-checklist-core">
+  <img src="/images/diagrams/en/publish-checklist.svg" width="1280" height="720" alt="Four checks in each rights, technical and publishing group feed a release gate; open blockers pause release and all 12 must have evidence">
+  <figcaption>Read the release gate on the right: a rights gap, film fault or publishing error causes a hold; publish only when all 12 items have evidence. Original TVCN process diagram, not a photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Check rights first
+## Start with the answer
 
-Music, fonts, likeness, location, and AI disclosure: five separate checks. A platform music library is not a commercial license; a verbal yes is not a likeness release.
+Divide the 12 checks into rights, technical delivery and publishing. Each needs a file, reading or playback result, not an assumption that it is probably fine. Unclear rights, an unplayable film, mistimed subtitles or a cover that crops the subject are blockers: pause until they are closed.
 
-Keep the paperwork in one folder named for the project and date. If a complaint arrives after publishing, you can find it in ten minutes instead of pulling the whole film.
+After the checks pass, upload privately and inspect the real publication page on a phone. Confirm ratio, subtitles, sound and cover before switching to public. Archive the export, cover, rights index and platform preview with the release record.
 
-## Then check the file
+## When to use it
 
-Ratio, bitrate, loudness, subtitles, black frames, and file name. Watch the film from start to finish, not on the timeline; the timeline will not tell you the dialogue is muddy on a phone speaker.
+| Input or condition | Where to confirm it | Common mistake or limit |
+|---|---|---|
+| Platform, region, account type and public time | Current platform documentation and written client approval | Reusing an old tutorial or another platform's specification |
+| Rights scope | Music, font, asset, likeness and location files plus validity dates | Treating a free download, verbal approval or platform library as full clearance |
+| Final film and subtitle masters | Final export, subtitle file and client-approved version | Approving the timeline without watching the exported file |
+| Technical and audio acceptance targets | Written client or platform specification, loudness and true-peak report | Presenting an experience-based value as a platform requirement |
+| Release blocker rules | Project release sheet, owner and escalation path | One person checking, fixing and approving everything |
 
-Proofread subtitles by reading them aloud, not just scanning the screen. Check names, numbers, and place names separately; those are the three most common mistakes.
-
-## Finally, check the publishing
-
-Title, cover, platform rules, backup, and schedule. Can you see the face at thumbnail size? Does the title promise something the film does not deliver?
-
-Do not close the laptop right after uploading. Open it on your phone once, confirm ratio, subtitles, and sound, then shut down.
-
-## Three checks
-
-- All five permissions can be found within ten minutes.
-- The film has been watched once on a phone speaker.
-- The subject reads at thumbnail size.
+Use this for online publication, client delivery and event releases that already have a final film. Legal advice, platform review and advertising compliance still need the appropriate regional specialists; this page does not replace them.
 
 <!-- DEEP_DIVE_START -->
-## Deep dive
-<p><strong>About 6 minutes.</strong> Publishing is not pressing upload. It is closing rights, subtitles, cover, backup, and version on the same day.</p>
-### Clear rights first
-<p>Check music, fonts, footage, likeness, and location one by one. If there is no written permission, do not use it. Free download does not mean commercial use.</p><p>Label AI-generated material and read both platform rules and local law; do not trust a single tutorial.</p><p>Keep the permission files in the project archive, named by asset and expiry. Someone will ask again in six months.</p>
-### Technical delivery
-<p>Play the export yourself: opening, ending, subtitles, sound, black frames. Do not trust the progress bar. Name the file with date, project, version, platform.</p><p>One wrong subtitle character is remembered; one wrong cover ratio is cropped by the platform.</p><p>Use the platform’s current bitrate, resolution, and loudness spec, not a blog post from three years ago; platforms change requirements.</p>
-### The first 24 hours
-<p>Check for platform compression, cropping, and lip-sync drift first, then read comments for misunderstanding. Log the issues for the next version.</p><p>Back up the original project and export. Do not overwrite the published version; keep a read-only archive.</p><p>Write the actual spec into the project README so the next release does not start from trial and error.</p>
-### One page before publishing
-<p>Put platform, resolution, bitrate, loudness, cover ratio, and subtitle language on one sheet and tick each item at release.</p><p>Archive the sheet after publishing; the next release on the same platform starts from it instead of trial and error.</p><p>When the platform changes a spec, change the sheet first, then the export preset. Do not fix one file and forget the next.</p>
-### Ten checks before publishing
-<ul><li>Written permission for music, fonts, footage</li><li>Likeness and location releases complete</li><li>AI material labeled</li><li>Subtitles proofread character by character</li><li>Opening and ending complete</li><li>Loudness and bitrate match the platform</li><li>Cover survives all three ratios</li><li>Filename has date, project, version, platform</li><li>Project and export backed up</li><li>Published version kept read-only</li></ul><p>Publishing is not the end; it turns this version into the foundation for the next.</p>
+## Go deeper: for people already shooting
+
+### Check rights first
+
+1. Music, assets and fonts: record the rightsholder, licence type, platform, territory, term and commercial-use permission. For platform-library music, keep the licence page or terms that applied at the time.
+2. Likeness and location: confirm that recognisable people and the location representative can sign for this project and use; the paperwork must match the job.
+3. Generated or synthetic media: record what was used, where it is disclosed and who approved it. Check current platform rules and applicable regional requirements too.
+4. Rights index: archive files by asset ID with expiry and restrictions. If an item is missing, replace the asset rather than publishing on hope.
+
+### Then check the file
+
+1. Picture and container: compare ratio, resolution, frame rate, codec, bitrate and colour tags with the target platform's current requirements.
+2. Sound: check channels, sample rate, loudness and true peak. Save the written target before saving the measured result.
+3. Full playback: watch the exported film from start to finish and log black frames, flashes, sync drift, clipping, truncation and subtitle timing.
+4. Subtitles: read them at normal speed and check names, numbers, place names, proper nouns and safe areas separately. Do not only scan the text.
+
+### Finally, check the publishing
+
+1. Title and description: every promise must appear in the film. Avoid misleading keywords and unsupported numbers.
+2. Cover: inspect the subject, type and crop at platform-preview and thumbnail sizes, preserving a safe area.
+3. Backup and version: archive the project, final film, subtitles, cover, rights index and release record. Increment versions rather than overwriting them.
+4. Timing and preview: confirm time zone, date, visibility and schedule. Review a private upload on a phone before publishing.
+
+## How to do it
+
+1. Put all 12 items, evidence locations, reviewers and blocker rules on the release sheet before any public upload.
+2. Check rights, then technical delivery, then publishing. Resolve issues that can stop the whole release before polishing titles and covers.
+3. For every failure, record a timecode or page location, cause, owner and retest result. If a fix creates a new export, repeat every affected check.
+4. Once all blockers are closed, obtain approval. Then upload privately and inspect the real publication page on a phone.
+5. After publishing, save the link, release time, processing status and first playback result. If platform cropping or compression is abnormal, replace the version or pause visibility.
+
+Rights come first because replacing music or obtaining a release can change the film. Watch the film before the publication page because the export may differ from the timeline and the platform may transcode or crop it again. This order reduces rework and avoids publishing before the evidence exists.
+
+## Worked example
+
+Conditions: a hypothetical 90-second product film for a 16:9 platform, exported at 1080p, 25 fps and stereo. Two people appear, one licensed music track and one licensed font are used, and no generated imagery is included. The client's written audio target is assumed to be −16 LUFS-I with true peak no higher than −1 dBTP; this is a demonstration target, not a claimed universal platform requirement.
+
+| Group and number | Check | Hypothetical result and evidence |
+|---|---|---|
+| Rights 1 | Verify music, font and asset licences | Files cover commercial use, the platform and this project; index R01–R03 |
+| Rights 2 | Verify two likeness releases and the location file | Signatures match the shoot date and use; index R04–R05 |
+| Rights 3 | Verify generated-media use and disclosure | No generated imagery; reopen this item if any is added |
+| Rights 4 | Check licence terms and archive | Publication falls within every term; another reviewer can open the index |
+| Technical 1 | Compare export settings | Media properties match the release sheet; save the properties screenshot |
+| Technical 2 | Measure sound | Demonstration readings of −16.2 LUFS-I and −1.3 dBTP meet the assumed target |
+| Technical 3 | Play the complete export | No black frames, clipping or sync drift; record 00:00–01:30 watched |
+| Technical 4 | Proof subtitles and names | Product model, numbers and both names pass character by character |
+| Publishing 1 | Check title and description | No function is promised that the film does not show; owner confirms |
+| Publishing 2 | Check the cover at thumbnail size | Subject and model remain visible and readable on a phone |
+| Publishing 3 | Back up and lock the version | v03 project, film, subtitles, cover and index are archived |
+| Publishing 4 | Upload privately and review on a phone | Ratio, subtitles, sound and cover pass; approval precedes public release |
+
+Decision: publish only when all 12 items have evidence. If item 7 reveals an unintended 12-frame black section, pause, fix the export and repeat technical items 1–4. Re-uploading the same file without that retest is not a fix.
+
+## Decision table
+
+| Situation | First action | Alternative | How to verify |
+|---|---|---|---|
+| Music has only verbal permission | Stop using it and choose a licensed track | Complete written clearance before restoring it | The licence matches the track, platform and term |
+| The film is clear on a computer but muddy on a phone | Rebalance dialogue and music | Subtitles alone do not repair the sound | The actual published file plays fully on a phone speaker |
+| The cover works in one ratio but crops a face in another | Export a separate cover for each ratio | Recompose around a safe area and preview again | Neither thumbnail nor publication page crops the subject |
+| A subtitle name conflicts with the source | Check the footage and camera report for the real name | Remove the name if it cannot be confirmed | Two reviewers compare the same source |
+| The platform version drifts out of sync | Save preview evidence and check frame rate and audio settings | Re-export with a compatible codec | The new publication page stays in sync from start to end |
+| Fewer than ten minutes remain before a scheduled release | Cancel the schedule and finish phone review | Reschedule for the next day and recheck time-sensitive details | The release record includes complete checks and an approver |
+
+## Failures and fixes
+
+| Symptom | Actual cause | Fix |
+|---|---|---|
+| A music claim arrives after publication | Only downloadability was checked, not platform, territory, term and commercial scope | Pause distribution, retrieve the indexed licence and replace the track if permission cannot be proved |
+| Many licence files exist but none matches the asset | Files are organised by person's name without asset IDs or use records | Map R numbers to asset names, terms and file paths |
+| The computer version is fine but platform subtitles drift | Export frame rate, subtitle basis or platform transcoding differs from the timeline | Lock the target frame rate, re-export and check sections on the publication page |
+| Dialogue is clear in headphones but muddy on a phone | Acceptance used only an ideal monitoring setup | Rebalance dialogue and music, then retest on a phone speaker |
+| The cover passes preview but crops the model in a feed | Only the large cover was checked, not thumbnail and alternate ratios | Recompose for actual crops and save separate ratio versions |
+| The uploaded title still shows an old price | The publication page was not compared with the final script or client approval | Update the release sheet, title and description, then recheck before publishing |
+
+## Acceptance checklist
+
+- [ ] All 12 items across the three groups have an evidence location.
+- [ ] Every blocker is closed; missing files, faults and errors are not deferred.
+- [ ] The final export has been watched from start to finish, not only on the timeline.
+- [ ] Subtitle names, numbers and place names match sources; timing and safe areas pass.
+- [ ] Sound has a written target, actual readings and a phone-speaker retest.
+- [ ] Title, description and cover pass on the publication page and at thumbnail size.
+- [ ] A private upload passed phone review and approval preceded public release.
+- [ ] Project, film, subtitles, cover, rights index and release record are archived.
+
+## Reusable output
+
+<a href="../../../assets/templates/publish-checklist-record.en.md" download>Download the 12-item pre-publication record template (Markdown)</a>
+
+The template includes evidence fields for all 12 items, blockers, fixes and retests, private preview, release approval and post-publication review. Create a new record for every release and retain the previous version.
+
+## Limits
+
+- Platform specifications, copyright rules and generated-media disclosure requirements change. Recheck current pages and applicable regional rules on the release date.
+- This is a verification workflow, not legal, tax or advertising advice, and it cannot guarantee platform approval.
+- Phone playback catches cropping, readability and speaker problems; it does not replace calibrated monitors, speakers or formal QC.
+- People, projects, readings and timing in the worked example are demonstrations, not client cases or measured data.
+- Final acceptance uses the target platform's public page, written client standard and project delivery specification, not the local timeline alone.
+
 <!-- DEEP_DIVE_END -->
 
-<section><h2>Boundary</h2><p>This page only covers “Twelve Checks Before Publishing: Do Not Lose the Last Hour”; it does not replace Reflector: Five Surfaces, One Job, Renting a Camera: Insurance, Deposit, Check, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section>
 <!-- SOURCES_START -->
-## References and further reading
+## Sources and further reading
 
-- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Check rights first” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S28] [Netflix: Partner Help](https://partnerhelp.netflixstudios.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Then check the file” section against Netflix delivery help, not general platform rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S02] [WIPO: Copyright FAQ](https://www.wipo.int/en/web/copyright/faq-copyright) — Source-registry access date 2026-11-26. Used to check the background on copyright protection and rights scope in “Check rights first”; specific permission still depends on the contract and applicable law.
+- [S22] [National People's Congress: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Source-registry access date 2026-11-26. Used to check the legal background on portrait rights, privacy, contracts and location rights; it is not project-specific legal advice.
+- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Source-registry access date 2026-11-26. Used to check the platform-rules entry point for copyright, misleading content and disclosure; current terms still need review before release.
+- [S15] [TikTok: Community Guidelines](https://www.tiktok.com/community-guidelines/en/) — Source-registry access date 2026-11-26. Supports the warning that generated-content and commercial-disclosure requirements differ by platform; one platform's rules are not universal.
+- [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Source-registry access date 2026-11-27. Used to check loudness and true-peak measurement terminology in “Then check the file”; the client or platform must supply the target value.
+- [S29] [YouTube: Upload Encoding Recommendations](https://support.google.com/youtube/answer/1722171) — Source-registry access date 2026-11-26. Used to check picture, frame-rate, bitrate and audio-codec items; it is not a universal specification for every platform.
+- [S28] [Netflix: Partner Help](https://partnerhelp.netflixstudios.com/) — Source-registry access date 2026-11-26. Supports the instruction to verify QC and delivery requirements for the actual destination; Netflix specifications do not directly apply to ordinary online releases.
 <!-- SOURCES_END -->
-

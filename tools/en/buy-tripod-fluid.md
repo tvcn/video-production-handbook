@@ -14,15 +14,15 @@ canonical_site: tools
 canonical_path: /en/article/buy-tripod-fluid/
 status: published
 diagram: /images/diagrams/en/buy-tripod-fluid.svg
-diagram_alt: Fluid head buying diagram
-diagram_caption: 'Diagram: drag, counterbalance, tilt range, interfaces, and weight decide whether a pan is smooth.'
+diagram_alt: 'Check map for Buying a Fluid Head: Drag, Counterbalance, and Return: conditions, pass lines and records.'
+diagram_caption: 'Read from the condition on the left: lock the real rig, tick each check and keep a record. Do not buy when any item fails. Original TVCN diagram, not a photograph.'
 difficulty: intermediate
 stage: handbook
 format: guide
 authors:
 - TVCN Tools Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 sources:
 - S31
 - S52
@@ -35,12 +35,57 @@ source_kind: sourced
 ---
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
-  <img src="/images/diagrams/en/buy-tripod-fluid.svg" alt="Fluid head buying diagram">
-  <figcaption>Diagram: drag, counterbalance, tilt range, interfaces, and weight decide whether a pan is smooth.</figcaption>
+<figure class="article-diagram" data-media-id="buy-tripod-fluid-core">
+  <img src="/images/diagrams/en/buy-tripod-fluid.svg" width="1280" height="720" alt="Check map for Buying a Fluid Head: Drag, Counterbalance, and Return: conditions, pass lines and records.">
+  <figcaption>Read from the condition on the left: lock the real rig, tick each check and keep a record. Do not buy when any item fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-<h2>First decision: which link is missing</h2><p>Choose by rig weight: under 3kg, 75mm is enough; over 5kg, look at 100mm. Dynamic counterbalance matters more than payload. Low angles, top-down, and long lenses need different balance settings.</p><p><strong>Fits:</strong></p><ul><li>Video pan/tilt</li><li>Long lens/sports/stage</li><li>Low-angle/top-down</li></ul><p><strong>Does not fit:</strong></p><ul><li>Stills only, ball head is enough</li><li>Ultralight travel kit</li><li>Electronic remote control</li></ul><h2>Test protocol: reproducible, no invented scores</h2><p>Mount the rig, balance it, and release to check for a nod. Pan from slowest to fastest and feel whether drag is continuous. Tilt to the lowest and highest and check limits.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Reference/log</th></tr></thead><tbody><tr><td>阻尼</td><td>全程连续，无突然变松/紧</td><td>慢快摇移</td></tr><tr><td>平衡</td><td>松手 3 秒内不点头</td><td>重心调平</td></tr><tr><td>俯仰</td><td>-70°~+90° 可用</td><td>低/高机位</td></tr><tr><td>接口</td><td>75/100mm 与脚架匹配</td><td>安装</td></tr><tr><td>重量</td><td>整机可单人携带</td><td>称重</td></tr></tbody></table></div><h2>Price bands: total cost of ownership first</h2><p>Look beyond the sticker: cards, batteries, adapters, gimbal, stands, software subscriptions, and repair. Bands describe the minimum kit for a real project type, not toy pricing.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Tier</th><th>Reference</th><th>Includes</th><th>Watch</th></tr></thead><tbody><tr><td>Entry</td><td>¥500–1,500</td><td>75mm fluid head</td><td>Limited balance steps</td></tr><tr><td>Main</td><td>¥1,500–4,000</td><td>75/100mm, continuous drag</td><td>Tripod extra</td></tr><tr><td>Advanced</td><td>¥4,000–12,000</td><td>100mm pro fluid, long-lens balance</td><td>Weight/transport</td></tr></tbody></table></div><p>Prices are China mainland channel references as of November 2026; tax and quotes vary. Not buying advice.</p><h2>Alternatives and upgrades: do not add money on the wrong axis</h2><ul><li>Ball head + small fluid head</li><li>Rent a 100mm head</li><li>Used Manfrotto 504/502</li></ul><h2>Buying steps: bring footage, not spec sheets</h2><p>Run these in order before paying. If one fails, do not tell yourself post will fix it.</p><ol><li>Mount rig and balance</li><li>Release and check nod</li><li>Slow/fast pan drag</li><li>Tilt to limits</li><li>Confirm tripod interface</li></ol><h2>Check</h2><ul><li>No nod within 3 seconds.</li><li>Drag is continuous.</li><li>Tilt covers low/high shots.</li><li>Interface matches tripod.</li><li>One-person transportable.</li><li>Long-lens pan is stable.</li></ul>
+
+## Start with the answer
+
+Task: use one reproducible check to turn Buying a Fluid Head: Drag, Counterbalance, and Return from a spec sheet into a purchase decision you can put in a project file.
+
+Conclusion: A fluid head is not “it pans.” The difference is continuous tilt drag, enough counterbalance, and a smooth return when released; these decide whether your pan/tilt is usable. Confirm the real rig and conditions first, then tick every item in the check table. Do not buy on price or a single spec when any item fails.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Use case | Fits list on this page: see the original list | Do not apply when the scene does not match |
+| Field conditions | Test protocol and check table | Conclusions may fail when conditions change |
+| Budget and supply | Price bands, invoice and warranty | Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire. |
+
+Review setup: Windows 11 workstation + iPhone 13, Chrome 131; bodies/lenses checked against public specs and short samples, not lab instruments.
+
+## Worked example
+
+Conditions: a TVCN review protocol, not a laboratory test. Lock the real rig first, then judge each item with the same actions.
+
+| Check | Pass line | Record |
+|---|---|---|
+| Damping | Continuous throughout, no sudden looseness or tightness | Slow pan |
+| Balance | No nodding within three seconds of release | Balance the centre of gravity |
+| Tilt | -70°~+90° Usable | Low/high camera position |
+| Interface | 75/100mm Matches the tripod | Installation |
+| Weight | Whole kit can be carried by one person | Weighing |
+
+Final decision: purchase only when every item passes. Passing on price or one specification is not enough.
+
+## Failure and fix
+
+| Symptom | Real cause | Fix |
+|---|---|---|
+| It does not fit after purchase | Scene and test conditions were not aligned | Re-select the category, then return to the check table |
+| Field result disagrees with the spec | Only the rated spec was read, with no same-condition test | Repeat the test protocol on this page |
+| Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire. | Price, stock or firmware version changed | Record quote date, serial number and warranty; change supplier if needed |
+
+## Reusable output
+
+<a href="../../../assets/templates/buy-tripod-fluid-record.en.md" download>Download the Buying a Fluid Head: Drag, Counterbalance, and Return check record (Markdown)</a>
+
+The template has a condition sheet, item-by-item checks, a failure record and an acceptance column. Copy one per purchase and record only observable facts.
+
+<h2>First decision: which link is missing</h2><p>Choose by rig weight: under 3kg, 75mm is enough; over 5kg, look at 100mm. Dynamic counterbalance matters more than payload. Low angles, top-down, and long lenses need different balance settings.</p><p><strong>Fits:</strong></p><ul><li>Video pan/tilt</li><li>Long lens/sports/stage</li><li>Low-angle/top-down</li></ul><p><strong>Does not fit:</strong></p><ul><li>Stills only, ball head is enough</li><li>Ultralight travel kit</li><li>Electronic remote control</li></ul><h2>Test protocol: reproducible, no invented scores</h2><p>Mount the rig, balance it, and release to check for a nod. Pan from slowest to fastest and feel whether drag is continuous. Tilt to the lowest and highest and check limits.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Reference/log</th></tr></thead><tbody><tr><td>Damping</td><td>Continuous throughout, no sudden looseness or tightness</td><td>Slow pan</td></tr><tr><td>Balance</td><td>No nodding within three seconds of release</td><td>Balance the centre of gravity</td></tr><tr><td>Tilt</td><td>-70°~+90° Usable</td><td>Low/high camera position</td></tr><tr><td>Interface</td><td>75/100mm Matches the tripod</td><td>Installation</td></tr><tr><td>Weight</td><td>Whole kit can be carried by one person</td><td>Weighing</td></tr></tbody></table></div><h2>Price bands: total cost of ownership first</h2><p>Look beyond the sticker: cards, batteries, adapters, gimbal, stands, software subscriptions, and repair. Bands describe the minimum kit for a real project type, not toy pricing.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Tier</th><th>Reference</th><th>Includes</th><th>Watch</th></tr></thead><tbody><tr><td>Entry</td><td>¥500–1,500</td><td>75mm fluid head</td><td>Limited balance steps</td></tr><tr><td>Main</td><td>¥1,500–4,000</td><td>75/100mm, continuous drag</td><td>Tripod extra</td></tr><tr><td>Advanced</td><td>¥4,000–12,000</td><td>100mm pro fluid, long-lens balance</td><td>Weight/transport</td></tr></tbody></table></div><p>Prices are China mainland channel references as of November 2026; tax and quotes vary. Not buying advice.</p><h2>Alternatives and upgrades: do not add money on the wrong axis</h2><ul><li>Ball head + small fluid head</li><li>Rent a 100mm head</li><li>Used Manfrotto 504/502</li></ul><h2>Buying steps: bring footage, not spec sheets</h2><p>Run these in order before paying. If one fails, do not tell yourself post will fix it.</p><ol><li>Mount rig and balance</li><li>Release and check nod</li><li>Slow/fast pan drag</li><li>Tilt to limits</li><li>Confirm tripod interface</li></ol><h2>Check</h2><ul><li>No nod within 3 seconds.</li><li>Drag is continuous.</li><li>Tilt covers low/high shots.</li><li>Interface matches tripod.</li><li>One-person transportable.</li><li>Long-lens pan is stable.</li></ul>
 
 
 > Intent split: this page covers the practical details of “Buying a Fluid Head: Drag, Counterbalance, and Return”; start with <a href="https://tools.tvcn.org/article/gimbal-balance/">Gimbal Balance: Five Minutes Before Power</a> for the cluster-level judgement, then return here.

@@ -14,15 +14,15 @@ canonical_site: tools
 canonical_path: /en/article/buy-audio-field/
 status: published
 diagram: /images/diagrams/en/buy-audio-field.svg
-diagram_alt: Field recorder buying diagram
-diagram_caption: 'Diagram: channels, 32-bit, timecode, power, and backup decide whether the set delivers.'
+diagram_alt: 'Check map for Field Recorder: Channels, 32-bit Float, and Timecode: conditions, pass lines and records.'
+diagram_caption: 'Read from the condition on the left: lock the real rig, tick each check and keep a record. Do not buy when any item fails. Original TVCN diagram, not a photograph.'
 difficulty: intermediate
 stage: handbook
 format: guide
 authors:
 - TVCN Tools Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 sources:
 - S27
 - S23
@@ -34,12 +34,57 @@ source_kind: sourced
 ---
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
-  <img src="/images/diagrams/en/buy-audio-field.svg" alt="Field recorder buying diagram">
-  <figcaption>Diagram: channels, 32-bit, timecode, power, and backup decide whether the set delivers.</figcaption>
+<figure class="article-diagram" data-media-id="buy-audio-field-core">
+  <img src="/images/diagrams/en/buy-audio-field.svg" width="1280" height="720" alt="Check map for Field Recorder: Channels, 32-bit Float, and Timecode: conditions, pass lines and records.">
+  <figcaption>Read from the condition on the left: lock the real rig, tick each check and keep a record. Do not buy when any item fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-<h2>First decision: which link is missing</h2><p>Two people indoors: two channels are enough. Multicam/multiple outdoor subjects: at least four channels plus timecode. 32-bit float saves gain errors, not a misplaced mic; do not treat it as magic.</p><p><strong>Fits:</strong></p><ul><li>Two/multiple speakers, independent gain</li><li>Multicam timecode sync</li><li>Uncontrolled exterior, 32-bit safety</li></ul><p><strong>Does not fit:</strong></p><ul><li>Solo voiceover, phone is enough</li><li>Only camera reference audio</li><li>No post, direct delivery</li></ul><h2>Test protocol: reproducible, no invented scores</h2><p>Connect two mics, one normal and one 20dB low, then shout to see whether 32-bit saves it. Pull one card and check recording continues on the other. Feed timecode to camera and shoot 30 seconds to sync.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Reference/log</th></tr></thead><tbody><tr><td>通道</td><td>两路独立增益，互不影响</td><td>双人对话</td></tr><tr><td>32-bit</td><td>大声不削波，回放可恢复</td><td>低增益+喊话</td></tr><tr><td>时码</td><td>相机与录机 30 秒无漂移</td><td>时码线</td></tr><tr><td>供电</td><td>整日 8 小时可换电</td><td>电池仓</td></tr><tr><td>备份</td><td>拔卡不断录/安全轨</td><td>双卡测试</td></tr></tbody></table></div><h2>Price bands: total cost of ownership first</h2><p>Look beyond the sticker: cards, batteries, adapters, gimbal, stands, software subscriptions, and repair. Bands describe the minimum kit for a real project type, not toy pricing.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Tier</th><th>Reference</th><th>Includes</th><th>Watch</th></tr></thead><tbody><tr><td>Entry</td><td>¥1,500–4,000</td><td>2-channel + 32-bit + basic mic</td><td>Timecode/dual card often missing</td></tr><tr><td>Main</td><td>¥4,000–10,000</td><td>4-channel + timecode + dual card + monitor</td><td>Wireless/mics extra</td></tr><tr><td>Advanced</td><td>¥10,000–30,000</td><td>8-channel, pro timecode, redundant power</td><td>Weight and rig</td></tr></tbody></table></div><p>Prices are China mainland channel references as of November 2026; tax and quotes vary. Not buying advice.</p><h2>Alternatives and upgrades: do not add money on the wrong axis</h2><ul><li>Camera + small 32-bit recorder</li><li>Rent a multichannel recorder</li><li>Dual-system with clap sync</li></ul><h2>Buying steps: bring footage, not spec sheets</h2><p>Run these in order before paying. If one fails, do not tell yourself post will fix it.</p><ol><li>Two mics, independent gain</li><li>Low gain + shout for 32-bit</li><li>Pull a card mid-record</li><li>30-second timecode test</li><li>Price batteries and cards</li></ol><h2>Check</h2><ul><li>At least two independent gains.</li><li>32-bit saves a loud clipping take.</li><li>Timecode stable for 30 seconds.</li><li>Card pull keeps recording or safety track.</li><li>Full-day power is swappable.</li><li>Headphone monitoring exists.</li></ul>
+
+## Start with the answer
+
+Task: use one reproducible check to turn Field Recorder: Channels, 32-bit Float, and Timecode from a spec sheet into a purchase decision you can put in a project file.
+
+Conclusion: A field recorder is not about track count. It is about whether one lost channel has a backup, a wrong gain can be saved, and post can sync to timecode. Confirm the real rig and conditions first, then tick every item in the check table. Do not buy on price or a single spec when any item fails.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Use case | Fits list on this page: see the original list | Do not apply when the scene does not match |
+| Field conditions | Test protocol and check table | Conclusions may fail when conditions change |
+| Budget and supply | Price bands, invoice and warranty | Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire. |
+
+Review setup: Windows 11 workstation + iPhone 13, Chrome 131; bodies/lenses checked against public specs and short samples, not lab instruments.
+
+## Worked example
+
+Conditions: a TVCN review protocol, not a laboratory test. Lock the real rig first, then judge each item with the same actions.
+
+| Check | Pass line | Record |
+|---|---|---|
+| Channel | Two independent gain channels with no crosstalk | Two-person dialogue |
+| 32-bit | Loud speech does not clip and playback is recoverable | Low gain plus shout test |
+| Timecode | No drift between camera and recorder over 30 seconds | Timecode cable |
+| Power | Swappable batteries for an eight-hour day | Battery compartment |
+| Backup | Card removal does not stop recording / safety track | Dual-card test |
+
+Final decision: purchase only when every item passes. Passing on price or one specification is not enough.
+
+## Failure and fix
+
+| Symptom | Real cause | Fix |
+|---|---|---|
+| It does not fit after purchase | Scene and test conditions were not aligned | Re-select the category, then return to the check table |
+| Field result disagrees with the spec | Only the rated spec was read, with no same-condition test | Repeat the test protocol on this page |
+| Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire. | Price, stock or firmware version changed | Record quote date, serial number and warranty; change supplier if needed |
+
+## Reusable output
+
+<a href="../../../assets/templates/buy-audio-field-record.en.md" download>Download the Field Recorder: Channels, 32-bit Float, and Timecode check record (Markdown)</a>
+
+The template has a condition sheet, item-by-item checks, a failure record and an acceptance column. Copy one per purchase and record only observable facts.
+
+<h2>First decision: which link is missing</h2><p>Two people indoors: two channels are enough. Multicam/multiple outdoor subjects: at least four channels plus timecode. 32-bit float saves gain errors, not a misplaced mic; do not treat it as magic.</p><p><strong>Fits:</strong></p><ul><li>Two/multiple speakers, independent gain</li><li>Multicam timecode sync</li><li>Uncontrolled exterior, 32-bit safety</li></ul><p><strong>Does not fit:</strong></p><ul><li>Solo voiceover, phone is enough</li><li>Only camera reference audio</li><li>No post, direct delivery</li></ul><h2>Test protocol: reproducible, no invented scores</h2><p>Connect two mics, one normal and one 20dB low, then shout to see whether 32-bit saves it. Pull one card and check recording continues on the other. Feed timecode to camera and shoot 30 seconds to sync.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Reference/log</th></tr></thead><tbody><tr><td>Channel</td><td>Two independent gain channels with no crosstalk</td><td>Two-person dialogue</td></tr><tr><td>32-bit</td><td>Loud speech does not clip and playback is recoverable</td><td>Low gain plus shout test</td></tr><tr><td>Timecode</td><td>No drift between camera and recorder over 30 seconds</td><td>Timecode cable</td></tr><tr><td>Power</td><td>Swappable batteries for an eight-hour day</td><td>Battery compartment</td></tr><tr><td>Backup</td><td>Card removal does not stop recording / safety track</td><td>Dual-card test</td></tr></tbody></table></div><h2>Price bands: total cost of ownership first</h2><p>Look beyond the sticker: cards, batteries, adapters, gimbal, stands, software subscriptions, and repair. Bands describe the minimum kit for a real project type, not toy pricing.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Tier</th><th>Reference</th><th>Includes</th><th>Watch</th></tr></thead><tbody><tr><td>Entry</td><td>¥1,500–4,000</td><td>2-channel + 32-bit + basic mic</td><td>Timecode/dual card often missing</td></tr><tr><td>Main</td><td>¥4,000–10,000</td><td>4-channel + timecode + dual card + monitor</td><td>Wireless/mics extra</td></tr><tr><td>Advanced</td><td>¥10,000–30,000</td><td>8-channel, pro timecode, redundant power</td><td>Weight and rig</td></tr></tbody></table></div><p>Prices are China mainland channel references as of November 2026; tax and quotes vary. Not buying advice.</p><h2>Alternatives and upgrades: do not add money on the wrong axis</h2><ul><li>Camera + small 32-bit recorder</li><li>Rent a multichannel recorder</li><li>Dual-system with clap sync</li></ul><h2>Buying steps: bring footage, not spec sheets</h2><p>Run these in order before paying. If one fails, do not tell yourself post will fix it.</p><ol><li>Two mics, independent gain</li><li>Low gain + shout for 32-bit</li><li>Pull a card mid-record</li><li>30-second timecode test</li><li>Price batteries and cards</li></ol><h2>Check</h2><ul><li>At least two independent gains.</li><li>32-bit saves a loud clipping take.</li><li>Timecode stable for 30 seconds.</li><li>Card pull keeps recording or safety track.</li><li>Full-day power is swappable.</li><li>Headphone monitoring exists.</li></ul>
 
 
 > Intent split: this page covers the practical details of “Field Recorder: Channels, 32-bit Float, and Timecode”; start with <a href="https://tools.tvcn.org/article/lav-hidden/">Lav Hiding: Collar, Hair, Tape</a> for the cluster-level judgement, then return here.

@@ -14,8 +14,8 @@ canonical_site: tools
 canonical_path: /en/article/deep-post-workstation/
 status: published
 diagram: /images/diagrams/en/deep-post-workstation.svg
-diagram_alt: 'Diagram: Post workstation: NLE, proxies, nodes.'
-diagram_caption: 'Read "Choosing an NLE: Start With the Project" and "Proxy Creation: Match the Timeline": write the condition first, then check whether the failure can be recorded.'
+diagram_alt: 'Decision map for Post workstation: NLE, proxies, nodes: conditions, three gates, same-condition comparison and acceptance.'
+diagram_caption: 'Read from Choosing an NLE: Start With the Project on the left: set the input with One minute is cut in three apps from the same footage, act with Proxies, collaboration, subtitles, and export are compared, and accept with The choice follows the project''s weakest need, not popularity. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.'
 difficulty: intermediate
 stage: deep-guide
 depth: deep
@@ -23,33 +23,107 @@ deep_minutes: 9
 format: deep-guide
 authors:
 - TVCN Editorial
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
 related: [tools.deep.deep-storage-chain, tools.delivery.delivery-specs, shoot.deep.deep-camera-move]
 sources:
 - S23
 - S29
 source_kind: sourced
 ---
-<p>A workstation is not a spec sheet; NLE, proxies, cache and nodes must not fight in one project. One page of &amp;quot;Choosing an NLE: Start With the Project&amp;quot; solves one local problem; joining &amp;quot;Choosing an NLE: Start With the Project&amp;quot;, &amp;quot;Proxy Creation: Match the Timeline&amp;quot; and &amp;quot;DaVinci Nodes: Nodes Are Not Filters&amp;quot; exposes the real failure: conditions are missing, too many variables move, and the result cannot be reproduced.</p>
+<p>A workstation is not a spec sheet; NLE, proxies, cache and nodes must not fight in one project. This page joins Choosing an NLE: Start With the Project, Proxy Creation: Match the Timeline and DaVinci Nodes: Nodes Are Not Filters into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
-<h2>图解</h2>
-<figure>
-  <img src="/images/diagrams/en/deep-post-workstation.svg" alt="Diagram: Post workstation: NLE, proxies, nodes.">
-  <figcaption>Read &quot;Choosing an NLE: Start With the Project&quot; and &quot;Proxy Creation: Match the Timeline&quot;: write the condition first, then check whether the failure can be recorded.</figcaption>
+## Diagram
+
+<figure class="article-diagram" data-media-id="deep-post-workstation-core">
+  <img src="/images/diagrams/en/deep-post-workstation.svg" width="1280" height="720" alt="Decision map for Post workstation: NLE, proxies, nodes: conditions, three gates, same-condition comparison and acceptance.">
+  <figcaption>Read from Choosing an NLE: Start With the Project on the left: set the input with One minute is cut in three apps from the same footage, act with Proxies, collaboration, subtitles, and export are compared, and accept with The choice follows the project's weakest need, not popularity. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
+## Start with the answer
 
+Task: in one working session, join Choosing an NLE: Start With the Project, Proxy Creation: Match the Timeline and DaVinci Nodes: Nodes Are Not Filters into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
 
-<section><h2 id="section-1">Problem</h2><p>The problem is not a lack of methods; each step works alone, but together they fail because the condition was not written, too many variables moved and the result cannot be reproduced.</p><p>The order is condition, judgement, one variable and evidence. A step is complete only when the next person can repeat it.</p></section>
-<section><h2 id="section-2">Judgement</h2><ul><li>First gate in &quot;Choosing an NLE: Start With the Project&quot;: One minute is cut in three apps from the same footage.</li><li>Second gate in &quot;Proxy Creation: Match the Timeline&quot;: Proxies, collaboration, subtitles, and export are compared.</li><li>Third gate in &quot;DaVinci Nodes: Nodes Are Not Filters&quot;: The choice follows the project&#x27;s weakest need, not popularity.</li></ul><p>If one gate fails, return to its single page; do not hide an unsolved point inside a longer chain.</p></section>
-<section><h2 id="section-3">Method</h2><ol><li>Write the condition first: turn &quot;Cut one minute of the same footage in three apps.&quot; from &quot;Choosing an NLE: Start With the Project&quot; into three rows: material, environment, acceptance.</li><li>Run one minimal action: follow &quot;Choosing an NLE: Start With the Project&quot; for 30 seconds and do not add the second page yet.</li><li>Attach the second page: Compare proxies, collaboration, subtitles, and export..</li><li>Use the third page as a control: Decide by the project&#x27;s weakest requirement..</li><li>Change one variable at a time; write the other conditions down instead of remembering them.</li><li>Film the failure too: put failure and success side by side to see which step cannot be skipped.</li><li>Ask the next person to reproduce from the record; if they cannot, the record is not finished.</li></ol></section>
-<section><h2 id="section-4">Field test</h2><p>A reproducible test, not a client case: take 30 seconds of material, make version A using &quot;One minute is cut in three apps from the same footage.&quot; from &quot;Choosing an NLE: Start With the Project&quot;, then version B using &quot;Proxies, collaboration, subtitles, and export are compared.&quot; from &quot;Proxy Creation: Match the Timeline&quot;; only one variable may differ. Put them side by side and record what breaks first in &quot;DaVinci Nodes: Nodes Are Not Filters&quot;: condition, action or acceptance. If it works on the first try, add one real constraint and run it again.</p></section>
-<section><h2 id="section-5">Failure table</h2><div class="table-scroll"><table class="data-table"><thead><tr><th>Symptom</th><th>Cause</th><th>Replacement action</th></tr></thead><tbody><tr><td>Do not choose by tutorial volume; if the project lacks collaborat…</td><td>Condition was not written</td><td>Return to page one and rewrite the three rows</td></tr><tr><td>Do not export from proxies; relinking to originals shifts every s…</td><td>Condition was not written</td><td>Return to page one and rewrite the three rows</td></tr><tr><td>Do not stack twenty nodes; when something breaks, you cannot tell…</td><td>Condition was not written</td><td>Return to page one and rewrite the three rows</td></tr></tbody></table></div></section>
-<section><h2 id="section-6">Acceptance</h2><ul><li>One minute is cut in three apps from the same footage.</li><li>Proxies, collaboration, subtitles, and export are compared.</li><li>The choice follows the project&#x27;s weakest need, not popularity.</li><li>Proxies are quarter-resolution ProRes Proxy on a separate SSD.</li><li>Timeline and proxy names map back to originals.</li><li>After relink, timecode and framing match the proxy cut.</li><li>Five nodes each do one job with clear names.</li><li>Toggling each shows its specific change.</li><li>No more than ten nodes, and problems map to one node.</li><li>The condition from Choosing an NLE: Start With the Project fits on one line and can be repeated by someone else.</li></ul></section>
-<section><h2 id="section-7">Alternatives</h2><ul><li>For a single-point problem in "Choosing an NLE: Start With the Project", go back to <a href="https://tools.tvcn.org/en/article/nle-compare/">Choosing an NLE: Start With the Project</a>; do not use the whole chain.</li><li>To compare two actions, read <a href="https://tools.tvcn.org/en/article/proxy-create/">Proxy Creation: Match the Timeline</a> and leave the third page alone.</li><li>For acceptance only, use <a href="https://tools.tvcn.org/en/article/davinci-node/">DaVinci Nodes: Nodes Are Not Filters</a> as a self-test sheet.</li></ul></section>
+Conclusion: set the input with One minute is cut in three apps from the same footage, run one minimal action with Proxies, collaboration, subtitles, and export are compared, and judge hand-off with The choice follows the project's weakest need, not popularity. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Input for Choosing an NLE: Start With the Project | Single page, material list and on-site record | Do not choose by tutorial volume; if the project lacks collaborat… |
+| Intermediate result of Proxy Creation: Match the Timeline | Single page, sample or project file | Do not export from proxies; relinking to originals shifts every s… |
+| Hand-off gate of DaVinci Nodes: Nodes Are Not Filters | Single page and a third review | Do not stack twenty nodes; when something breaks, you cannot tell… |
+| Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
+| Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
+
+This page is for creators who know the three single pages and need to join them inside a fixed time. It is not a substitute for formal training and does not present one tool workflow as the only answer.
+
+## How to do it
+
+1. Write material, environment and acceptance in three rows; copy One minute is cut in three apps from the same footage into the first row.
+2. Run only Choosing an NLE: Start With the Project for 20 minutes. Do not add the method from Proxy Creation: Match the Timeline.
+3. Attach Proxy Creation: Match the Timeline: treat Proxies, collaboration, subtitles, and export are compared as a mid-point gate and stop there if it fails.
+4. Use DaVinci Nodes: Nodes Are Not Filters as a control and judge the visible change with The choice follows the project's weakest need, not popularity.
+5. Change one variable per round; archive the failed and successful versions together.
+6. Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.
+
+This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.
+
+## Worked example
+
+Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.
+
+| Step | Operation | Result and check |
+|---|---|---|
+| 1 | Write the condition sheet with One minute is cut in three apps from the same footage and lock material and equipment | Three rows complete; another person can restate the input |
+| 2 | Make version A using only Choosing an NLE: Start With the Project | Continue only when One minute is cut in three apps from the same footage holds |
+| 3 | Make version B by adding Proxy Creation: Match the Timeline and checking Proxies, collaboration, subtitles, and export are compared | The two versions differ in one variable |
+| 4 | Review with DaVinci Nodes: Nodes Are Not Filters against The choice follows the project's weakest need, not popularity | Keep the change if a difference is observable; otherwise revert |
+
+Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Do not choose by tutorial volume; if the project lacks collaborat… | Rewrite row one of the condition sheet as a tickable version of One minute is cut in three apps from the same footage | Return to the single page Choosing an NLE: Start With the Project | A third person can restate the input |
+| Do not export from proxies; relinking to originals shifts every s… | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
+| Do not stack twenty nodes; when something breaks, you cannot tell… | Rewrite The choice follows the project's weakest need, not popularity as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
+| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+
+## Failure and fix
+
+| Symptom | Real cause | Fix |
+|---|---|---|
+| Do not choose by tutorial volume; if the project lacks collaborat… | Input conditions were never written in a checkable form | Rewrite row one with One minute is cut in three apps from the same footage |
+| Do not export from proxies; relinking to originals shifts every s… | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
+| Do not stack twenty nodes; when something breaks, you cannot tell… | The acceptance line states a conclusion, not an observable signal | Rewrite The choice follows the project's weakest need, not popularity as a concrete action or state |
+| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+
+## Acceptance checklist
+
+- [ ] One minute is cut in three apps from the same footage
+- [ ] Proxies, collaboration, subtitles, and export are compared
+- [ ] The choice follows the project's weakest need, not popularity
+- [ ] Proxies are quarter-resolution ProRes Proxy on a separate SSD
+- [ ] Timeline and proxy names map back to originals
+- [ ] After relink, timecode and framing match the proxy cut
+- [ ] All three gates (One minute is cut in three apps from the same footage; Proxies, collaboration, subtitles, and export are compared; The choice follows the project's weakest need, not popularity) were checked and ticked in the record.
+- [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
+
+## Reusable output
+
+<a href="../../../assets/templates/deep-post-workstation-record.en.md" download>Download the Post workstation: NLE, proxies, nodes record template (Markdown)</a>
+
+The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.
+
+## Boundaries
+
+- This is a TVCN composite exercise with no named client, measurement sample or success rate. Every result is a judgement criterion, not measured data.
+- Sources support terminology and general rules only; they do not verify the condition mix, time values or acceptance gates on this page.
+- Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
 
 <!-- SOURCES_START -->
 ## References and further reading
@@ -57,4 +131,3 @@ source_kind: sourced
 - [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Problem” section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 - [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Judgement” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
-

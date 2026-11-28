@@ -14,15 +14,15 @@ canonical_site: tools
 canonical_path: /en/article/buy-light-kit/
 status: published
 diagram: /images/diagrams/en/buy-light-kit.svg
-diagram_alt: Light kit buying diagram
-diagram_caption: 'Diagram: color, output, temperature, noise, and control decide whether a light can hit a face.'
+diagram_alt: 'Check map for Buying a Light Kit: Soft Before Bright: conditions, pass lines and records.'
+diagram_caption: 'Read from the condition on the left: lock the real rig, tick each check and keep a record. Do not buy when any item fails. Original TVCN diagram, not a photograph.'
 difficulty: intermediate
 stage: handbook
 format: guide
 authors:
 - TVCN Tools Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 sources:
 - S31
 - S23
@@ -34,12 +34,57 @@ source_kind: sourced
 ---
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
-  <img src="/images/diagrams/en/buy-light-kit.svg" alt="Light kit buying diagram">
-  <figcaption>Diagram: color, output, temperature, noise, and control decide whether a light can hit a face.</figcaption>
+<figure class="article-diagram" data-media-id="buy-light-kit-core">
+  <img src="/images/diagrams/en/buy-light-kit.svg" width="1280" height="720" alt="Check map for Buying a Light Kit: Soft Before Bright: conditions, pass lines and records.">
+  <figcaption>Read from the condition on the left: lock the real rig, tick each check and keep a record. Do not buy when any item fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-<h2>First decision: which link is missing</h2><p>Buy one large soft source plus a reflector/diffusion, then a second light. The first light must dim, hold color, and run quiet. On a budget, solve direction and softness on a face before buying color effects.</p><p><strong>Fits:</strong></p><ul><li>Interview/voiceover, one or two</li><li>Indoor product, controlled ratio</li><li>Small crew, fast setup</li></ul><p><strong>Does not fit:</strong></p><ul><li>Large events needing high output</li><li>Bright exteriors needing power</li><li>Complex color effects</li></ul><h2>Test protocol: reproducible, no invented scores</h2><p>Put the light through a softbox on a face. Shoot normal skin, shadow side, and highlight. Record 30 seconds of sync sound for fan noise. Put two lights at the same temperature on one wall and compare.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Reference/log</th></tr></thead><tbody><tr><td>显色</td><td>肤色自然，不偏绿/品</td><td>人脸 4K 回放</td></tr><tr><td>输出</td><td>柔光后 ISO 800 可用</td><td>测光表/波形</td></tr><tr><td>色温</td><td>两灯同场景无跳色</td><td>双灯对比</td></tr><tr><td>噪声</td><td>1 米录音无风扇声</td><td>30 秒同期</td></tr><tr><td>控光</td><td>能做出 2:1–4:1 光比</td><td>柔光/旗板</td></tr></tbody></table></div><h2>Price bands: total cost of ownership first</h2><p>Look beyond the sticker: cards, batteries, adapters, gimbal, stands, software subscriptions, and repair. Bands describe the minimum kit for a real project type, not toy pricing.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Tier</th><th>Reference</th><th>Includes</th><th>Watch</th></tr></thead><tbody><tr><td>Entry</td><td>¥1,000–3,000</td><td>One COB + softbox + stand</td><td>Limited output/color</td></tr><tr><td>Main</td><td>¥3,000–8,000</td><td>Two COBs + softbox/grid + reflector</td><td>Battery/control extra</td></tr><tr><td>Advanced</td><td>¥8,000–20,000</td><td>Three lights, RGB, pro control, wireless</td><td>Weight and power</td></tr></tbody></table></div><p>Prices are China mainland channel references as of November 2026; tax and quotes vary. Not buying advice.</p><h2>Alternatives and upgrades: do not add money on the wrong axis</h2><ul><li>One light + reflector</li><li>Rent two COBs</li><li>Window light + diffusion</li></ul><h2>Buying steps: bring footage, not spec sheets</h2><p>Run these in order before paying. If one fails, do not tell yourself post will fix it.</p><ol><li>Softbox on face in 4K</li><li>Meter ISO 800 through diffusion</li><li>Two-light color match</li><li>Record fan at 1m</li><li>Build 2:1/4:1 ratio</li></ol><h2>Check</h2><ul><li>First light is soft and dimmable.</li><li>Skin is not green/magenta.</li><li>ISO 800 works through diffusion.</li><li>Two lights match color.</li><li>No fan noise at 1m.</li><li>Softbox/flag can build ratio.</li></ul>
+
+## Start with the answer
+
+Task: use one reproducible check to turn Buying a Light Kit: Soft Before Bright from a spec sheet into a purchase decision you can put in a project file.
+
+Conclusion: The first light kit is not the brightest; it is the easiest to control skin and shadow. Soft area, consistent color, and dimmability matter more than peak output. Confirm the real rig and conditions first, then tick every item in the check table. Do not buy on price or a single spec when any item fails.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Use case | Fits list on this page: see the original list | Do not apply when the scene does not match |
+| Field conditions | Test protocol and check table | Conclusions may fail when conditions change |
+| Budget and supply | Price bands, invoice and warranty | Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire. |
+
+Review setup: Windows 11 workstation + iPhone 13, Chrome 131; bodies/lenses checked against public specs and short samples, not lab instruments.
+
+## Worked example
+
+Conditions: a TVCN review protocol, not a laboratory test. Lock the real rig first, then judge each item with the same actions.
+
+| Check | Pass line | Record |
+|---|---|---|
+| Color rendering | Natural skin tone, no green or magenta cast | 4K face playback |
+| Output | ISO 800 usable after diffusion | Light meter or waveform |
+| Color temperature | No color jump between two lights in the same scene | Two-light comparison |
+| Noise | 1 No fan noise at the tested distance | 30 seconds of sync sound |
+| Light control | Can achieve two:1–4:1 Lighting ratio | Diffusion/flags |
+
+Final decision: purchase only when every item passes. Passing on price or one specification is not enough.
+
+## Failure and fix
+
+| Symptom | Real cause | Fix |
+|---|---|---|
+| It does not fit after purchase | Scene and test conditions were not aligned | Re-select the category, then return to the check table |
+| Field result disagrees with the spec | Only the rated spec was read, with no same-condition test | Repeat the test protocol on this page |
+| Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire. | Price, stock or firmware version changed | Record quote date, serial number and warranty; change supplier if needed |
+
+## Reusable output
+
+<a href="../../../assets/templates/buy-light-kit-record.en.md" download>Download the Buying a Light Kit: Soft Before Bright check record (Markdown)</a>
+
+The template has a condition sheet, item-by-item checks, a failure record and an acceptance column. Copy one per purchase and record only observable facts.
+
+<h2>First decision: which link is missing</h2><p>Buy one large soft source plus a reflector/diffusion, then a second light. The first light must dim, hold color, and run quiet. On a budget, solve direction and softness on a face before buying color effects.</p><p><strong>Fits:</strong></p><ul><li>Interview/voiceover, one or two</li><li>Indoor product, controlled ratio</li><li>Small crew, fast setup</li></ul><p><strong>Does not fit:</strong></p><ul><li>Large events needing high output</li><li>Bright exteriors needing power</li><li>Complex color effects</li></ul><h2>Test protocol: reproducible, no invented scores</h2><p>Put the light through a softbox on a face. Shoot normal skin, shadow side, and highlight. Record 30 seconds of sync sound for fan noise. Put two lights at the same temperature on one wall and compare.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Reference/log</th></tr></thead><tbody><tr><td>Color rendering</td><td>Natural skin tone, no green or magenta cast</td><td>4K face playback</td></tr><tr><td>Output</td><td>ISO 800 usable after diffusion</td><td>Light meter or waveform</td></tr><tr><td>Color temperature</td><td>No color jump between two lights in the same scene</td><td>Two-light comparison</td></tr><tr><td>Noise</td><td>1 No fan noise at the tested distance</td><td>30 seconds of sync sound</td></tr><tr><td>Light control</td><td>Can achieve two:1–4:1 Lighting ratio</td><td>Diffusion/flags</td></tr></tbody></table></div><h2>Price bands: total cost of ownership first</h2><p>Look beyond the sticker: cards, batteries, adapters, gimbal, stands, software subscriptions, and repair. Bands describe the minimum kit for a real project type, not toy pricing.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Tier</th><th>Reference</th><th>Includes</th><th>Watch</th></tr></thead><tbody><tr><td>Entry</td><td>¥1,000–3,000</td><td>One COB + softbox + stand</td><td>Limited output/color</td></tr><tr><td>Main</td><td>¥3,000–8,000</td><td>Two COBs + softbox/grid + reflector</td><td>Battery/control extra</td></tr><tr><td>Advanced</td><td>¥8,000–20,000</td><td>Three lights, RGB, pro control, wireless</td><td>Weight and power</td></tr></tbody></table></div><p>Prices are China mainland channel references as of November 2026; tax and quotes vary. Not buying advice.</p><h2>Alternatives and upgrades: do not add money on the wrong axis</h2><ul><li>One light + reflector</li><li>Rent two COBs</li><li>Window light + diffusion</li></ul><h2>Buying steps: bring footage, not spec sheets</h2><p>Run these in order before paying. If one fails, do not tell yourself post will fix it.</p><ol><li>Softbox on face in 4K</li><li>Meter ISO 800 through diffusion</li><li>Two-light color match</li><li>Record fan at 1m</li><li>Build 2:1/4:1 ratio</li></ol><h2>Check</h2><ul><li>First light is soft and dimmable.</li><li>Skin is not green/magenta.</li><li>ISO 800 works through diffusion.</li><li>Two lights match color.</li><li>No fan noise at 1m.</li><li>Softbox/flag can build ratio.</li></ul>
 <h2>Decision tree: soft or hard, power, then power supply</h2>
 <p>More light is not better light. Close portraits need soft; product detail needs hard; night exteriors need spill control. Decide soft/hard first, choose power by distance, then battery or mains.</p><ol><li>Write the subject distance: 0.5m, 1.5m, 3m.</li><li>Close portrait: softbox/lantern; product: bare head plus control.</li><li>Estimate power from distance and aperture, not wattage alone.</li><li>Mains for fixed interior, battery for exterior; budget runtime and weight.</li></ol>
 <h2>Eight comparisons: brightness is not the only metric</h2>

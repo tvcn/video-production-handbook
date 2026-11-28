@@ -14,8 +14,8 @@ canonical_site: tools
 canonical_path: /en/article/deep-location-sound-chain/
 status: published
 diagram: /images/diagrams/en/deep-location-sound-chain.svg
-diagram_alt: 'Diagram: Location sound chain: mic to backup.'
-diagram_caption: 'Read "Field Recorder: 32-Bit Is Not Magic" and "Shotgun Mic: Point It, Get Close": write the condition first, then check whether the failure can be recorded.'
+diagram_alt: 'Decision map for Location sound chain: mic to backup: conditions, three gates, same-condition comparison and acceptance.'
+diagram_caption: 'Read from Field Recorder: 32-Bit Is Not Magic on the left: set the input with Quiet dialogue peaks near -12 dB with audible noise floor, act with Deliberate clipping is recovered to intelligibility in 32-bit, and accept with A wind test proves float cannot rescue wind-eaten dialogue. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.'
 difficulty: intermediate
 stage: deep-guide
 depth: deep
@@ -23,33 +23,107 @@ deep_minutes: 9
 format: deep-guide
 authors:
 - TVCN Editorial
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
 related: [tools.deep.deep-one-light-kit, tools.deep.deep-post-workstation, shoot.camera.axis-line]
 sources:
 - S27
 - S23
 source_kind: sourced
 ---
-<p>Location sound is not one microphone; it is mic, wireless, recorder, backup and log. One page of &amp;quot;Field Recorder: 32-Bit Is Not Magic&amp;quot; solves one local problem; joining &amp;quot;Field Recorder: 32-Bit Is Not Magic&amp;quot;, &amp;quot;Shotgun Mic: Point It, Get Close&amp;quot; and &amp;quot;Wireless Lav: Frequency and Backup&amp;quot; exposes the real failure: conditions are missing, too many variables move, and the result cannot be reproduced.</p>
+<p>Location sound is not one microphone; it is mic, wireless, recorder, backup and log. This page joins Field Recorder: 32-Bit Is Not Magic, Shotgun Mic: Point It, Get Close and Wireless Lav: Frequency and Backup into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
-<h2>图解</h2>
-<figure>
-  <img src="/images/diagrams/en/deep-location-sound-chain.svg" alt="Diagram: Location sound chain: mic to backup.">
-  <figcaption>Read &quot;Field Recorder: 32-Bit Is Not Magic&quot; and &quot;Shotgun Mic: Point It, Get Close&quot;: write the condition first, then check whether the failure can be recorded.</figcaption>
+## Diagram
+
+<figure class="article-diagram" data-media-id="deep-location-sound-chain-core">
+  <img src="/images/diagrams/en/deep-location-sound-chain.svg" width="1280" height="720" alt="Decision map for Location sound chain: mic to backup: conditions, three gates, same-condition comparison and acceptance.">
+  <figcaption>Read from Field Recorder: 32-Bit Is Not Magic on the left: set the input with Quiet dialogue peaks near -12 dB with audible noise floor, act with Deliberate clipping is recovered to intelligibility in 32-bit, and accept with A wind test proves float cannot rescue wind-eaten dialogue. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
+## Start with the answer
 
+Task: in one working session, join Field Recorder: 32-Bit Is Not Magic, Shotgun Mic: Point It, Get Close and Wireless Lav: Frequency and Backup into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
 
-<section><h2 id="section-1">Problem</h2><p>The problem is not a lack of methods; each step works alone, but together they fail because the condition was not written, too many variables moved and the result cannot be reproduced.</p><p>The order is condition, judgement, one variable and evidence. A step is complete only when the next person can repeat it.</p></section>
-<section><h2 id="section-2">Judgement</h2><ul><li>First gate in &quot;Field Recorder: 32-Bit Is Not Magic&quot;: Quiet dialogue peaks near -12 dB with audible noise floor.</li><li>Second gate in &quot;Shotgun Mic: Point It, Get Close&quot;: Deliberate clipping is recovered to intelligibility in 32-bit.</li><li>Third gate in &quot;Wireless Lav: Frequency and Backup&quot;: A wind test proves float cannot rescue wind-eaten dialogue.</li></ul><p>If one gate fails, return to its single page; do not hide an unsolved point inside a longer chain.</p></section>
-<section><h2 id="section-3">Method</h2><ol><li>Write the condition first: turn &quot;Record quiet dialogue with peaks at -12 dB.&quot; from &quot;Field Recorder: 32-Bit Is Not Magic&quot; into three rows: material, environment, acceptance.</li><li>Run one minimal action: follow &quot;Field Recorder: 32-Bit Is Not Magic&quot; for 30 seconds and do not add the second page yet.</li><li>Attach the second page: Deliberately clip once and see whether 32-bit recovers it..</li><li>Use the third page as a control: Test wind and confirm float cannot rescue it; do not treat it as insurance..</li><li>Change one variable at a time; write the other conditions down instead of remembering them.</li><li>Film the failure too: put failure and success side by side to see which step cannot be skipped.</li><li>Ask the next person to reproduce from the record; if they cannot, the record is not finished.</li></ol></section>
-<section><h2 id="section-4">Field test</h2><p>A reproducible test, not a client case: take 30 seconds of material, make version A using &quot;Quiet dialogue peaks near -12 dB with audible noise floor.&quot; from &quot;Field Recorder: 32-Bit Is Not Magic&quot;, then version B using &quot;Deliberate clipping is recovered to intelligibility in 32-bit.&quot; from &quot;Shotgun Mic: Point It, Get Close&quot;; only one variable may differ. Put them side by side and record what breaks first in &quot;Wireless Lav: Frequency and Backup&quot;: condition, action or acceptance. If it works on the first try, add one real constraint and run it again.</p></section>
-<section><h2 id="section-5">Failure table</h2><div class="table-scroll"><table class="data-table"><thead><tr><th>Symptom</th><th>Cause</th><th>Replacement action</th></tr></thead><tbody><tr><td>Do not treat 32-bit as universal insurance; it cannot save wind n…</td><td>Condition was not written</td><td>Return to page one and rewrite the three rows</td></tr><tr><td>Do not rescue a distant shotgun with noise reduction; dialogue is…</td><td>Condition was not written</td><td>Return to page one and rewrite the three rows</td></tr><tr><td>Do not record on the factory frequency; one interference hit ruin…</td><td>Condition was not written</td><td>Return to page one and rewrite the three rows</td></tr></tbody></table></div></section>
-<section><h2 id="section-6">Acceptance</h2><ul><li>Quiet dialogue peaks near -12 dB with audible noise floor.</li><li>Deliberate clipping is recovered to intelligibility in 32-bit.</li><li>A wind test proves float cannot rescue wind-eaten dialogue.</li><li>One line is recorded at one, two, and three meters.</li><li>Playback reveals dialogue buried past two meters.</li><li>Shots beyond two meters have a lav or boom alternative.</li><li>A two-minute scan logs a clean frequency.</li><li>The transmitter sits at the lower back with no visible cable.</li><li>A 32-bit backup track exists and works independently.</li><li>The condition from Field Recorder: 32-Bit Is Not Magic fits on one line and can be repeated by someone else.</li></ul></section>
-<section><h2 id="section-7">Alternatives</h2><ul><li>For a single-point problem in "Field Recorder: 32-Bit Is Not Magic", go back to <a href="https://tools.tvcn.org/en/article/field-recorder/">Field Recorder: 32-Bit Is Not Magic</a>; do not use the whole chain.</li><li>To compare two actions, read <a href="https://tools.tvcn.org/en/article/shotgun-mic/">Shotgun Mic: Point It, Get Close</a> and leave the third page alone.</li><li>For acceptance only, use <a href="https://tools.tvcn.org/en/article/lav-system/">Wireless Lav: Frequency and Backup</a> as a self-test sheet.</li></ul></section>
+Conclusion: set the input with Quiet dialogue peaks near -12 dB with audible noise floor, run one minimal action with Deliberate clipping is recovered to intelligibility in 32-bit, and judge hand-off with A wind test proves float cannot rescue wind-eaten dialogue. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Input for Field Recorder: 32-Bit Is Not Magic | Single page, material list and on-site record | Do not treat 32-bit as universal insurance; it cannot save wind n… |
+| Intermediate result of Shotgun Mic: Point It, Get Close | Single page, sample or project file | Do not rescue a distant shotgun with noise reduction; dialogue is… |
+| Hand-off gate of Wireless Lav: Frequency and Backup | Single page and a third review | Do not record on the factory frequency; one interference hit ruin… |
+| Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
+| Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
+
+This page is for creators who know the three single pages and need to join them inside a fixed time. It is not a substitute for formal training and does not present one tool workflow as the only answer.
+
+## How to do it
+
+1. Write material, environment and acceptance in three rows; copy Quiet dialogue peaks near -12 dB with audible noise floor into the first row.
+2. Run only Field Recorder: 32-Bit Is Not Magic for 20 minutes. Do not add the method from Shotgun Mic: Point It, Get Close.
+3. Attach Shotgun Mic: Point It, Get Close: treat Deliberate clipping is recovered to intelligibility in 32-bit as a mid-point gate and stop there if it fails.
+4. Use Wireless Lav: Frequency and Backup as a control and judge the visible change with A wind test proves float cannot rescue wind-eaten dialogue.
+5. Change one variable per round; archive the failed and successful versions together.
+6. Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.
+
+This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.
+
+## Worked example
+
+Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.
+
+| Step | Operation | Result and check |
+|---|---|---|
+| 1 | Write the condition sheet with Quiet dialogue peaks near -12 dB with audible noise floor and lock material and equipment | Three rows complete; another person can restate the input |
+| 2 | Make version A using only Field Recorder: 32-Bit Is Not Magic | Continue only when Quiet dialogue peaks near -12 dB with audible noise floor holds |
+| 3 | Make version B by adding Shotgun Mic: Point It, Get Close and checking Deliberate clipping is recovered to intelligibility in 32-bit | The two versions differ in one variable |
+| 4 | Review with Wireless Lav: Frequency and Backup against A wind test proves float cannot rescue wind-eaten dialogue | Keep the change if a difference is observable; otherwise revert |
+
+Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Do not treat 32-bit as universal insurance; it cannot save wind n… | Rewrite row one of the condition sheet as a tickable version of Quiet dialogue peaks near -12 dB with audible noise floor | Return to the single page Field Recorder: 32-Bit Is Not Magic | A third person can restate the input |
+| Do not rescue a distant shotgun with noise reduction; dialogue is… | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
+| Do not record on the factory frequency; one interference hit ruin… | Rewrite A wind test proves float cannot rescue wind-eaten dialogue as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
+| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+
+## Failure and fix
+
+| Symptom | Real cause | Fix |
+|---|---|---|
+| Do not treat 32-bit as universal insurance; it cannot save wind n… | Input conditions were never written in a checkable form | Rewrite row one with Quiet dialogue peaks near -12 dB with audible noise floor |
+| Do not rescue a distant shotgun with noise reduction; dialogue is… | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
+| Do not record on the factory frequency; one interference hit ruin… | The acceptance line states a conclusion, not an observable signal | Rewrite A wind test proves float cannot rescue wind-eaten dialogue as a concrete action or state |
+| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+
+## Acceptance checklist
+
+- [ ] Quiet dialogue peaks near -12 dB with audible noise floor
+- [ ] Deliberate clipping is recovered to intelligibility in 32-bit
+- [ ] A wind test proves float cannot rescue wind-eaten dialogue
+- [ ] One line is recorded at one, two, and three meters
+- [ ] Playback reveals dialogue buried past two meters
+- [ ] Shots beyond two meters have a lav or boom alternative
+- [ ] All three gates (Quiet dialogue peaks near -12 dB with audible noise floor; Deliberate clipping is recovered to intelligibility in 32-bit; A wind test proves float cannot rescue wind-eaten dialogue) were checked and ticked in the record.
+- [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
+
+## Reusable output
+
+<a href="../../../assets/templates/deep-location-sound-chain-record.en.md" download>Download the Location sound chain: mic to backup record template (Markdown)</a>
+
+The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.
+
+## Boundaries
+
+- This is a TVCN composite exercise with no named client, measurement sample or success rate. Every result is a judgement criterion, not measured data.
+- Sources support terminology and general rules only; they do not verify the condition mix, time values or acceptance gates on this page.
+- Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
 
 <!-- SOURCES_START -->
 ## References and further reading
@@ -57,4 +131,3 @@ source_kind: sourced
 - [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Problem” section against BS.1770 loudness measurement, not microphone buying advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 - [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Judgement” section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
-

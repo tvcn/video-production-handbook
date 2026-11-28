@@ -5,9 +5,9 @@ type: article
 lang: en
 translation_key: post.editing.transitions
 translation_status: reviewed
-translation_reviewed: 2026-11-21
+translation_reviewed: 2026-11-28
 title: "Transitions: Mark Time, Do Not Hide It"
-summary: "A dissolve, a fade, a wipe is not decoration. Every transition answers: how long, where, and who is still here. If it cannot answer, hard cut."
+summary: "Make the hard cut work first, then ask how much time passes, where we go and who remains. Choose a dissolve, fade or sound bridge only when that answer needs extra time or sound."
 slug: transitions
 aliases: [transitions, dissolve, fade, match cut]
 canonical_site: post
@@ -20,58 +20,122 @@ tools: [edit]
 authors: ["TVCN Post Desk"]
 reviewers: [technical-reviewer]
 cover: /images/post/transitions.webp
-diagram: /images/diagrams/en/transitions.png
-diagram_alt: "Hard cut, dissolve, sound first"
-diagram_caption: "A transition is not decoration; it answers “how long, where.” If it cannot, hard cut. If time needs to stretch, dissolve. If the answer is in sound, let sound cross first."
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
+diagram: /images/diagrams/en/transitions.svg
+diagram_alt: "Transition decision tree: test the hard cut, then judge whether time, place or character relationships are clear; choose a dissolve, sound bridge, fade or picture repair only for a stated task."
+diagram_caption: "Keep the hard cut when it explains time, place and people; test a dissolve only when time must stretch, a sound bridge when space needs an audible link, and a fade only at a section boundary. Original TVCN decision diagram, not an effect preset."
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
 source_kind: experience
 related: [post.editing.versioning, post.vfx.vfx-composite, shoot.camera.composition]
 ---
 <!-- DIAGRAM_START -->
 ## Diagram
 
-<figure>
-  <img src="/images/diagrams/en/transitions.png" alt="Hard cut, dissolve, sound first">
-  <figcaption>A transition is not decoration; it answers “how long, where.” If it cannot, hard cut. If time needs to stretch, dissolve. If the answer is in sound, let sound cross first.</figcaption>
+<figure class="article-diagram" data-media-id="transitions-core">
+  <img src="/images/diagrams/en/transitions.svg" width="1280" height="720" alt="Transition decision tree: test the hard cut, then judge whether time, place or character relationships are clear; choose a dissolve, sound bridge, fade or picture repair only for a stated task.">
+  <figcaption>Keep the hard cut when it explains time, place and people; test a dissolve only when time must stretch, a sound bridge when space needs an audible link, and a fade only at a section boundary. Original TVCN decision diagram, not an effect preset.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-A dissolve, a fade, a wipe is not decoration. Every transition answers three questions: how long, where, and who is still here. If it cannot answer, hard cut.
+## Start with the answer
 
-## Hard cut is the default
+A transition explains a change in time, place or character relationship; it is not decoration for an edit point. Build every candidate as a hard cut first. Add a treatment only when the hard cut creates a clear misunderstanding: use a dissolve for elapsed time, a sound bridge when a new space must be heard early, and a fade when a whole section begins or ends. If picture lacks spatial information, repair picture instead of hiding the missing coverage with an effect.
 
-Time and place continue: cut. The audience does not need to be told “this is another shot.” A hard cut is the fastest and least distracting. Most films should be ninety percent hard cuts.
+## When to use it
 
-Do not use a fancy transition to cover a scene you failed to shoot clearly. The audience sees a dissolve and does not think time passed; they think “something is being hidden.”
+| Input or condition | Where to confirm it | Common mistake or limit |
+|---|---|---|
+| Shot content and order are locked | Reference sequence, shot list and picture version | Using a transition to hide an undecided scene order |
+| The change can be written in one sentence | How long, where, who remains or what state changes | Saying only “make it more elegant” without a verifiable task |
+| A hard-cut baseline has been watched | Normal, muted and audio-only notes | Assuming every edit point needs an effect |
+| Source handles are sufficient | Frames available before and after each clip | Black frames, freezes or duplicated action when an effect extends |
+| Frame rate and timebase are clear | Sequence settings and delivery specification | Dragging by seconds without checking actual frames |
+| Sound has a natural join | Ambience, tail, breath or next-scene entry | Accidental dialogue overlap or an answer revealed early |
 
-## Dissolve only when time stretches
+Use this for structural decisions before picture lock, dialogue-space changes, time ellipsis and section boundaries. Version naming, compositing light and composition are separate tasks; a transition cannot repair them.
 
-A dissolve says time has passed, places have merged, a state has changed. The two images need to share composition, action, or color, or it reads as an accident. If the person sits in the same place and the light goes from day to dusk, the dissolve holds.
+## How to do it
 
-Do not dissolve between every scene. The first one tells the audience years passed; the third one starts a slideshow. One or two in a short film is enough.
+1. Build the hard-cut version. Replace every candidate effect with a cut and record the adjacent shots, cut timecode and source handles. Do not stack a new effect on an old one.
+2. Write the change. Use a sentence such as “six hours later,” “from corridor to room,” “he stays put but she has decided to leave,” or “this section ends.” If no specific change can be named, keep the hard cut.
+3. Diagnose in three passes. Watch normally for misunderstanding, muted for independent picture geography, and audio-only for early revelation or a broken sound space. Locate the fault in picture, sound or time.
+4. Choose the smallest tool. Hard cut for continuity; test a dissolve for elapsed time when shots share composition, action or color; use a sound bridge when a place must be anticipated; reserve fades for section boundaries.
+5. Start short. Test dissolves at 8–16 frames, sound bridges at 6–18 frames and section fades at 12–24 frames. These are starting points for a test, not fixed standards; speech, action and narrative set the length.
+6. Check handles and overlap. Record total effect frames, lead and tail around the hard-cut point, and confirm enough source on both sides. Reject black frames, freezes, repeated action and accidental speech overlap.
+7. Run a single-variable A/B. Version A is the hard cut; version B changes one transition only. Keep shot order, dialogue, ambience, music and loudness conditions identical, then compare when the change becomes clear.
+8. Record and recheck. State whether the treatment is kept, shortened, removed or sent back to picture. Recalculate after changing the cut, retiming or replacing media.
 
-## Sound can cross first
+Hard cut first, task second and effect last turns a habit into a decision. The shortest treatment that explains the change usually interrupts attention least.
 
-The picture is still in the old room, but the sound has entered the new one: a doorbell, traffic, the next scene's dialogue. The audience hears the new space before seeing it, and the transition softens.
+## Worked example: one doorway from day to night
 
-The reverse works too: the picture has cut to the new scene while the old room's sound stays half a second. One sound stitches two spaces together, cheaper than an effect and more believable.
+Conditions: fictional 24 fps non-drop-frame sequence starting at 00:00:00:00. Shot A shows a doorway by day; shot B shows the same doorway six hours later with nearly identical camera position, framing and doorframe. The planned hard cut is 00:00:12:00, with at least 24 source-handle frames on each side. People and location are teaching constructs, not a client project or test.
 
-## Checks
+| Step | Calculation or action | Result |
+|---|---|---|
+| 1 | Hard-cut version: A ends at 12:00 and B starts at 12:00 | The place reads, but the viewer cannot tell whether light changed or hours passed |
+| 2 | Write the change: “Six hours later, he is still waiting for news” | The task includes elapsed time and waiting, not merely a softer effect |
+| 3 | Test a 24-frame dissolve from 11:12 to 12:12 | 12:00 is the midpoint; 24 frames ÷ 24 fps = 1 second, with 12 frames on each side |
+| 4 | Check handles: 12 frames before the cut and 12 after | Each side needs 12 extra frames; shorten or return to a hard cut if either side lacks them |
+| 5 | Test a sound-bridge alternative: night ambience enters 8 frames early at 11:16 | 8 frames ÷ 24 fps ≈ 0.33 seconds; no revealing dialogue enters early |
+| 6 | A/B changes only the 24-frame dissolve; music and ambience versions stay identical | Keep it if “six hours later” becomes clearer; otherwise test 16 frames or a hard cut with a time cue |
 
-- Does this transition answer “how long, where”?
-- If it were a hard cut, would the audience misunderstand? If not, cut.
-- Do the two images share composition, action, or sound?
+The decision is to keep the 24-frame dissolve provisionally because the shared doorframe makes the overlap read as one place and the time task is explicit. If shot B has a completely different composition, the dissolve becomes a double image; use a hard cut with a time cue instead. If the incoming sound carries the answer, withdraw the 8-frame bridge. These frame counts explain this timeline only; they do not prove a universal duration.
 
+## Decision table: judge whether a transition is necessary
 
-> Intent split: this page covers the practical details of “Transitions: Mark Time, Do Not Hide It”; start with <a href="https://post.tvcn.org/article/fine-cut/">Fine Cut: Remove the Rough Edges</a> for the cluster-level judgement, then return here.
+| Situation | First action | Alternative | How to verify |
+|---|---|---|---|
+| Time and place continue; only the angle changes | Hard cut | Carry attention through action or eyeline | Ask whether time or place seems to change |
+| A clear time jump joins related compositions | Short dissolve | Hard cut with a time title or action ellipsis | Can the viewer say how much time passed? |
+| The next place must be heard before it is seen | J-cut sound bridge | Off-screen voice or reaction shot | Audio only: does space arrive early without revealing the answer? |
+| The previous tail belongs on the new picture | L-cut sound bridge | Extend a reaction shot with continuing ambience | Is the previous line complete and the next one unhurried? |
+| A section ends or another begins | Section fade | Hard cut to black or a title card | Does it read as structure rather than a playback accident? |
+| A hard cut leaves character position unclear | Repair eyeline, action or relationship coverage | Use existing ambience to support orientation | Muted: can the viewer describe people, place and direction? |
+| A dissolve creates a ghost image with no time task | Remove it and restore the hard cut | Match shape or action without an effect | Is information clearer without the effect? |
+
+## Failures and fixes
+
+| Symptom | Actual cause | Fix |
+|---|---|---|
+| A dissolve looks like two slides stacked | The shots share no composition, action or color relationship | Shorten or remove it; use a hard cut with a time cue |
+| Black frames appear inside the effect | Insufficient handles or broken media links | Restore the full source range, relink and recalculate lead and tail |
+| A sound-first bridge spoils the suspense | It brings in key dialogue instead of environmental information | Move only non-narrative sound earlier, shorten the bridge or remove it |
+| The previous line collides with the next after a picture cut | The L-cut is too long and the dialogue gap was not checked | Keep the complete tail, then shorten overlap at a natural pause |
+| A fade looks like a playback failure | It has no structural task or the player adds its own black | Make the boundary explicit and test the actual player |
+| Transition length changes after frame-rate conversion | It was set by seconds rather than actual frames | Recalculate total frames and cut position in the new timebase |
+| Every shot fades and the film feels slack | Effects replace shot choice and structure | Remove task-free effects and retain only cuts and necessary transitions |
+
+## Acceptance checklist: Checks
+
+- [ ] Every retained transition states one time, place, character or section task.
+- [ ] The hard-cut baseline was watched; task-free dissolves, wipes and fades were removed.
+- [ ] Total frames, lead and tail are calculated at the actual frame rate.
+- [ ] Source handles are sufficient, with no black frames, freezes, repeated action or offline media.
+- [ ] Sound bridges do not clip lines, overlap accidentally or reveal an answer early.
+- [ ] Muted picture explains space, and normal playback does not confuse time or people.
+- [ ] A/B changes one variable while music, dialogue, ambience and loudness stay matched.
+- [ ] Transitions, subtitles and sound are rechecked after cut or delivery-version changes.
+
+## Reusable output: Extend the workflow
+
+Download the transition decision record. It captures the hard-cut baseline, change task, effect frames, source handles, A/B conditions, failure fixes and sign-off for each edit point.
+
+<a href="../../../assets/templates/transitions-record.en.md" download>Download the transition decision and frame record (Markdown)</a>
+
+## Boundary and Limits
+
+- This page claims no universal ratio of cuts, dissolves or sound bridges for all films. Quantity follows information tasks and attention.
+- The 8–16, 6–18 and 12–24 frame ranges, plus the example's 24-frame dissolve and 8-frame bridge, are test starting points rather than platform rules or measured conclusions.
+- Transitions cannot repair missing coverage, wrong eyelines, crossed geography, inconsistent light or broken performance; those layers need their own fixes.
+- The example claims no client approval, audience comprehension rate, project count or software rerun. It demonstrates a repeatable record and frame calculation.
+- Final acceptance is continuous playback of the locked master in the target player, aspect ratio and sound version.
+
+> Intent split: this page covers cut points, transition tasks and sound bridges. Read [Fine Cut: Remove the Rough Edges](https://post.tvcn.org/en/article/fine-cut/) first for the cluster-level pacing judgement within and between shots, then return here.
 
 <!-- INTENT_SCOPE -->
-
-<section><h2>Boundary</h2><p>This page only covers “Transitions: Mark Time, Do Not Hide It”; it does not replace Versioning: Never Name It Final, Compositing: Make Both Layers Believe the Same Light, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section>
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 3 post-production reviews under the listed software versions, source formats and delivery platform; it covers the operating order for “Transitions: Mark Time, Do Not Hide It”, not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.
+This page is an editing-method note and cites no external experiment or client data. The worked example is a fictional teaching setup; frame counts demonstrate the relationship between a hard cut, dissolve and sound bridge. They include no audience test, success rate or measured claim about effect quality. Effect names, default lengths and handle behaviour vary by software version and must be checked in the current project.
 <!-- SOURCES_END -->
-

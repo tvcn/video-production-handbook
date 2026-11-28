@@ -5,9 +5,9 @@ type: path
 lang: en
 translation_key: main.path.path-producing
 translation_status: reviewed
+translation_reviewed: 2026-11-28
 title: Producing & Management
-summary: Producing is not ordering lunch; it locks scope, money, people, time, permits,
-  and risk into one table, and knows which overrun stops the shoot.
+summary: "Put scope, budget, schedule, people, permissions and risk in one record before working backward from delivery. When a stop line is reached, pause, reduce scope or change resources instead of borrowing against the project with ‘we will sort it out later.’"
 slug: path-producing
 aliases:
 - path-producing
@@ -15,58 +15,146 @@ canonical_site: main
 canonical_path: /en/article/path-producing/
 status: published
 diagram: /images/diagrams/en/path-producing.svg
-diagram_alt: Structure diagram for Producing & Management.
-diagram_caption: 'Watch “Step 1: Scope : Three columns: deliverables, non-deliverables,”
-  and “Step 2: Budget : Each block has a”; judge whether the symptom can be restated
-  as one observable sentence.'
+diagram_alt: "Scope, budget, schedule, people, permissions and risk form the shoot stop line; an unpassed stop line pauses or reschedules work before shooting, delivery and review."
+diagram_caption: "Check that all six plans have owners and confirmation dates, then test the shoot stop line; missing permission, an exceeded budget or an unfilled key role must be corrected in the plan rather than forced through on set."
 difficulty: intermediate
 stage: field-note
 format: learning-path
 authors:
 - TVCN Editorial
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
 related: [main.path.path-story, main.tool.tool-card-accessibility, context.literacy.media-literacy]
 depth: deep
 deep_minutes: 7
-source_kind: sourced
-sources:
-- S19
-- S20
-- S04
-
+source_kind: experience
+test_context: "This page provides a production-planning method. The worked example uses a fictional project, relative dates and cost units, with no real client, quote, location permission or shoot record."
+known_failures: "Contract, labour, tax, insurance, permit, privacy and safety requirements vary by region and project. This page cannot replace local professionals or the on-site lead."
 ---
-<p>Bring a real project with cast, location, gear, budget, and a delivery date. If none, use a film you will actually shoot in the next three months, not a hypothetical.</p>
 <!-- DIAGRAM_START -->
-<h2>Diagram</h2>
-<figure>
-  <img src="/images/diagrams/en/path-producing.svg" alt="Structure diagram for Producing &amp; Management.">
-  <figcaption>Watch “Step 1: Scope : Three columns: deliverables, non-deliverables,” and “Step 2: Budget : Each block has a”; judge whether the symptom can be restated as one observable sentence.</figcaption>
+## Diagram
+
+<figure class="article-diagram" data-media-id="path-producing-core">
+  <img src="/images/diagrams/en/path-producing.svg" width="1280" height="720" alt="Scope, budget, schedule, people, permissions and risk form the shoot stop line; an unpassed stop line pauses or reschedules work before shooting, delivery and review.">
+  <figcaption>Check that all six plans have owners and confirmation dates, then test the shoot stop line; missing permission, an exceeded budget or an unfilled key role must be corrected in the plan rather than forced through on set. Original TVCN explanatory diagram, not a location photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-<section></section><section><h2 id="section-2">How the path runs</h2><p>Producing works backward: define the stop line, build the schedule backward, then fill the budget. Do not start with a gear list and discover the money is short.</p><ol><li><strong>Step 1: Scope</strong>: Three columns: deliverables, non-deliverables, revisions. Put “one more cut” and “one more subtitle language” under out of scope or a separate quote. Scope is a contract exhibit, not a wish list. <em>Output: A one-page scope sheet.</em></li><li><strong>Step 2: Budget</strong>: Each block has a cap and cannot borrow from another. Contingency sits before the shoot, not at the end. The budget must answer “if one day disappears, which block is cut?” If not, it is numbers, not a decision tool. Rights, insurance, and transport get their own rows. <em>Output: A five-block budget and one “cut first” answer.</em></li><li><strong>Step 3: Schedule</strong>: Lock delivery, then reserve thirty percent for post, forty for shoot, thirty for prep. Shoot the same location on the same day; shoot difficult light and children first. Leave a pickup window each day. Put a latest-decision date for cast, location, and gear. <em>Output: A reverse schedule and three latest-decision dates.</em></li><li><strong>Step 4: People</strong>: Director, camera, sound, light, producing, post: who does it, who backs up, who to call. Do not write “we'll figure it out.” A key role without a backup is project risk. <em>Output: A crew table: role/primary/backup/contact.</em></li><li><strong>Step 5: Permits and risk</strong>: Ask for permits for public space, shops, transit, and parks; confirm insurance covers gear and third parties. Risk sheet: who can get hurt, what can fall, who owns it, nearest hospital. The whole crew reads it; producing does not sign alone. <em>Output: Permit list, risk sheet, nearest hospital.</em></li><li><strong>Step 6: Shoot day</strong>: Send the call sheet a day early with time, address, contact, parking, meals, hospital, load-out. Ten minutes before roll, the crew names the three must-get shots. Before wrap, confirm backup, log, prop return, and tomorrow's call sheet. <em>Output: Daily call sheet, three must-get shots, wrap checklist.</em></li><li><strong>Step 7: Delivery and close</strong>: Lock one master with resolution, bitrate, captions, loudness, and filename. Archive releases by project for at least three years. Close with a review: where the budget overran, where the schedule failed, what changes next time. <em>Output: Master, delivery sheet, rights archive, review.</em></li></ol></section><section><h2 id="section-3">Three exercises</h2><ol><li><strong>Exercise 1: One-page scope</strong>: Write deliverables/non-deliverables/revisions; show it to someone outside the project. <em>Output: A one-page scope.</em></li><li><strong>Exercise 2: Reverse schedule</strong>: Build fourteen days backward from delivery and mark three latest-decision dates. <em>Output: A reverse schedule.</em></li><li><strong>Exercise 3: Risk sheet</strong>: List weather, gear, people, and rights risks with one owner each. <em>Output: A four-row risk sheet.</em></li></ol></section><section><h2 id="section-4">Deliverables</h2><ul><li>One-page scope</li><li>Five-block budget</li><li>Reverse schedule and three latest-decision dates</li><li>Crew table with backups</li><li>Permit list and risk sheet</li><li>Daily call sheet and wrap checklist</li><li>Master, delivery sheet, rights archive, review</li></ul></section><section><h2 id="section-5">Where it goes wrong</h2><ul><li>Starting with a gear list: gear is a result, not a starting point; lock scope and delivery first.</li><li>Expanding scope with “we'll do it first”: if money and time do not change, the project ends badly.</li><li>A risk sheet only producing reads: if the crew does not read it, it does not exist.</li></ul></section><section><h2 id="section-6">Next step</h2><p>Next, take path-distribution to release, or return to path-live-film to tighten shoot execution.</p></section>
-<h2>Check</h2><ul><li>Scope states exclusions and revision count.</li><li>Contingency is at least ten percent; every block is capped.</li><li>Every key role has a backup and a contact.</li><li>Every shoot day has a Plan B.</li><li>Permits, insurance, noise, load-out, and hospital sit on one sheet.</li><li>One master, archived rights, and one concrete review change.</li></ul>
 
-<!-- DEEP_DIVE_START -->
-## Deep dive
-<p><strong>About 7 minutes.</strong> Producing is not managing people. It is keeping money, time, crew, and permission on the same sheet.</p>
-### Four budget blocks
-<p>Prep, shoot, post, contingency. Each block has a cap; do not borrow across them. Contingency is at least ten percent, held before the shoot, not at the end. Talent, location, music, and font licenses get their own line.</p><p>The budget must answer “if we lose a day, which block gets cut?” If it cannot, it is a list of numbers, not a decision tool.</p>
-### Schedule and call sheet
-<p>Break the script into strips: scene, pages, cast, props, camera. Shoot the same location on the same day; schedule the difficult light and children first. Leave one pickup window each day; do not fill every hour.</p><p>The call sheet states time, address, contact, parking, meals, nearest hospital. Send it the day before, not the morning of. Everyone should know when to arrive and what they are doing.</p>
-### Risk, permits, delivery
-<p>Before rolling, fill one risk page: who can get hurt, what can fall, who is responsible, nearest hospital. Read it to the crew. For public space, shops, subway, parks, ask permission first; do not shoot and apologize later.</p><p>Before delivery, define one master: resolution, bitrate, subtitles, loudness, naming. Keep three backups, one off-site. Producing does not end at wrap; it ends when the next person can find the files and the rights.</p>
-### Five-minute drill: one-page production sheet
-<p>Take a small project and write one page: four budget blocks, two shoot days, five scenes, three names, three permits, one delivery spec. Every row gets an owner and a date.</p><p>Show it to someone outside the project and ask, “if it rains tomorrow, which row changes first?” If they can answer, the sheet works. If not, add priorities.</p>
-### Ten producing checks
-<ul><li>Budget in four blocks</li><li>Contingency at least ten percent</li><li>Licenses on their own line</li><li>Budget answers what gets cut first</li><li>Script broken into strips</li><li>Same location, same day</li><li>Pickup window each day</li><li>Call sheet sent the day before</li><li>Risk page read to crew</li><li>One master and three backups</li></ul><p>Producing is not making everyone listen. It is making everyone know, on the same day, where the money is, where the time is, and who does the next thing.</p>
-<!-- DEEP_DIVE_END -->
+## Task and answer
+
+Producing makes scope, money, time, people, permission and risk constrain one another in the same record. Define deliverables, exclusions, revision count and stop conditions first; work backward from delivery through preparation, shooting, post and confirmation; then assign budget and people. Do not shoot when the stop line fails. If a stop condition is reached during production, pause, reduce scope or add approved resources instead of saying we will sort it out later.
+
+A plan works when someone outside the project can answer three questions: what must be finished today, what is cut first if time or money runs out, and who decides and notifies others when a risk occurs.
+
+## When to use it
+
+| Input or condition | Where to confirm it | Common mistake or limit |
+|---|---|---|
+| Deliverables, exclusions and revision count | Contract exhibit, project brief, written confirmation | Treating a wish list as approved scope |
+| Total budget, payment dates and cost basis | Quote, contract, purchase or rental confirmation | Listing gear only and omitting transport, rights, insurance and contingency |
+| Delivery date and fixed events | Client launch plan, venue availability, event schedule | Scheduling the shoot first and discovering there is no post time |
+| Key roles and availability | Crew confirmation, availability, work agreement | Filling a key role with we will decide later |
+| Location, cast, music, font and other permissions | Permits, licences, location agreements, contracts | Seeking permission after the shoot or treating a chat agreement as complete documentation |
+| Weather, equipment, people and safety risks | Site survey, forecast, equipment list, safety lead | Keeping the risk sheet with the producer alone or writing only be careful |
+| Shoot stop line and decision maker | Budget, permit status, schedule and fallback plan | Letting everyone interpret a stop condition differently on set |
+
+Use this for producers, directors, content leads, studios and cross-department projects. You should distinguish scope, budget, schedule, rights and risk records. Large projects may use specialist software, but these fields and gates still apply. This is not a contract, legal opinion, insurance policy or safety plan.
+
+## How to do it: how the path runs
+
+1. Lock scope: record deliverables, exclusions, formats, languages, revision rounds, approvers and how new requests are priced. Every extra version enters scope or is explicitly excluded.
+2. Define the shoot stop line: make necessary permissions, insurance confirmation, key roles, site access, available equipment, weather thresholds and budget caps into start conditions. Give each an evidence source, owner and latest-decision date.
+3. Work backward: start at delivery and allocate client confirmation, post, QC, shooting and preparation. Include moves, backups, meals, lighting, load-out and revision time rather than scheduling roll time alone.
+4. Build the budget: separate preparation, shooting, post, rights, delivery and contingency, each with a cap and owner. Lock contingency before shooting, and make the budget answer which block is cut first if a day is lost.
+5. Assign people: name a lead, backup, contact and arrival time for directing, camera, sound, lighting, art, producing, post and safety. Where a key role has no backup, document the risk and alternative.
+6. Confirm permissions and risks: check location, people, trademarks, music, fonts and equipment use against the actual plan. Inspect hazards, controls, owners, assembly points and medical resources. Do not shoot with unclear permission or uncontrolled high-risk work.
+7. Issue the call sheet and execute: release the current version at least one day ahead with meeting point, entrance, time blocks, owners, parking, meals, medical information and load-out. Every block needs a start, end, prerequisites and completion signal.
+8. Wrap and close: back up and verify media, record actual times, unfinished items, prop returns and next-day changes. Check the master against specifications before delivery, archive permissions and receipts, and record one concrete improvement.
+
+Stop line first, schedule second, budget third prevents a gear list from dictating scope. Every on-set change returns to the same plan: changing time affects people and budget; changing scope affects delivery and rights.
+
+## Worked example
+
+Conditions: this teaching setup is a four-person unit with two shoot days, one 90-second main film, one 30-second vertical version and subtitles in one language, delivered within 14 calendar days. The total budget is 100 cost units for relative calculation only, not currency or a real quote. People, locations and outcomes are fictional.
+
+| Step | Calculation or action | Result |
+|---|---|---|
+| 1 | Define scope: 90-second main film, 30-second vertical version, one subtitle language and two consolidated revision rounds; exclude extra shoot days and a second language | Every deliverable has a format, owner, approver and completion signal |
+| 2 | Allocate budget: preparation 20, shooting 40, post 20, rights 10, delivery 5 and contingency 15 | Total 100 units; each block has its own cap, and contingency is 15% |
+| 3 | Schedule 14 days backward: preparation days 1–4, shooting days 5–6, post days 7–12 and confirmation days 13–14 | 4 + 2 + 6 + 2 = 14 days; moves, backups and confirmation have separate time |
+| 4 | Set latest decisions: location and cast by day 2, equipment and backup by day 3, call sheet by day 4 | A missed decision date triggers the stop line rather than being silently extended |
+| 5 | Assign four leads: producer and site coordination, director and edit, camera and lighting, sound; record rental equipment and backup as risks | Each role has a backup contact or equipment alternative; four people are not pretended to cover every simultaneous task |
+| 6 | Risk example: rain on exterior day 5 triggers the confirmed indoor alternative; if that venue lacks permission, reschedule | Trigger, decision maker, fallback venue, notification path and cost change share one record |
+| 7 | At wrap, verify two media copies and record actual times, gaps and the next call sheet | A shoot day is not complete with failed backup or missing essential shots |
+| 8 | Deliver and review: lock one master after post QC, derive the vertical version, archive permissions and collect receipts | The review records one concrete change, such as increasing the next move allowance from 20 to 35 minutes |
+
+The decision is to follow the 14-day plan and 100-unit cap, subject to stop-line evidence before shooting. If equipment is unconfirmed on day 3, use a quoted alternative or postpone rather than pretending money outside contingency solves it. If the client adds a second subtitle language, recalculate post and confirmation time. If two shoot days become three, update budget, people and delivery date together.
+
+## Decision table
+
+| Situation | First action | Alternative | How to verify |
+|---|---|---|---|
+| New request arrives without more budget or time | Pause the promise, estimate the change and ask both parties to choose | Replace an equal amount of existing scope | Revised scope, budget and dates have written confirmation |
+| Required permission is missing on shoot day | Stop or use a venue with confirmed permission | Reschedule and notify everyone affected | Permit, venue scope and validity match the actual shoot |
+| Key role is suddenly absent | Activate a confirmed backup or reduce execution scope | Postpone rather than assigning unrelated people to high-risk work | Backup, duties and times are written into the current plan |
+| Exterior weather reaches the trigger | Let the named decision maker activate the permitted fallback | Move indoors or reschedule | Notification, venue, people and budget changes are recorded |
+| Shoot overruns while delivery stays fixed | Remove lowest-priority shots first and protect sound and post time | Add approved resources or change delivery | Recalculate scope, post time and QC time |
+| Budget reaches a block cap | Freeze new spending in that block and compare replacements | Use approved contingency and update the forecast | Committed, paid, forecast and remaining amounts reconcile |
+| Media backup fails | Protect the source card and pause formatting or continued shooting | Activate a verified second recording path | File counts, sizes and checksums match the list |
+| Licence does not cover the planned use | Stop release of the material or shot | Replace it and recalculate edit and post time | Licence covers platform, territory, term and adaptation |
+
+## Where it goes wrong: failures and fixes
+
+| Symptom | Actual cause | Fix |
+|---|---|---|
+| Client keeps asking for one extra thing | New requests never trigger scope, budget and date reassessment | Create a change row, state the impact and obtain confirmation before work |
+| Gear is booked but no usable person is available on set | Equipment was listed before duties and availability | Return to the crew table and confirm leads, backups, arrival times and alternatives |
+| The schedule looks tight but loses an hour every day | Moves, backups, lighting, meals and load-out have no separate time | Recalculate from actual times, then remove content or add time |
+| Everyone waits for one decision after an exterior cancellation | No weather trigger, decision maker or permitted fallback exists | Define trigger, decision, notification and fallback, then rehearse before shooting |
+| Verbal site approval cannot support release | Permission does not cover actual platforms, territory, term or material | Pause release, obtain rights or replace material and recheck |
+| Total spend is within budget but required rights cannot be paid | Block funds were moved freely and rights had no priority row | Freeze nonessential spending, reschedule payments and confirm minimum rights needs |
+| The call sheet changes daily but people still arrive at the old time | Changes never returned to the current version or collected receipts | Raise the version, withdraw the old one and confirm affected roles by name |
+| Files and permissions cannot be found after wrap | Close-out has no owner, folder rule or archive acceptance | Create an archive list covering master, media, permissions, receipts and review |
+
+## Acceptance
+
+- [ ] Scope states deliverables, exclusions, formats, languages, revision rounds and the route for new requests.
+- [ ] Budget blocks have caps, and committed, paid, forecast and remaining amounts reconcile; contingency is locked before shooting.
+- [ ] The reverse schedule includes preparation, shooting, moves, backups, post, QC, confirmation and revisions.
+- [ ] Every key role has a lead, backup or alternative, contact and arrival time.
+- [ ] Location, people, music, font and other permissions cover actual use; required permits are confirmed before shooting.
+- [ ] Risks have triggers, controls, decision makers, notification paths and on-site resources.
+- [ ] The current call sheet is issued early, key roles acknowledge it, and every change returns to one version.
+- [ ] Every shoot day records must-get shots, time blocks, completion signals and verified wrap backups.
+- [ ] A failed stop line actually pauses, reduces scope or reschedules work; no verbal exemption overrides it.
+- [ ] One master, destination versions, manifest, rights archive and receipts can be found by the next owner.
+- [ ] The review records at least one specific change for the next project.
+
+## Reusable output: deliverables
+
+Download and duplicate the [producing scope, schedule and risk record template](../../../assets/templates/path-producing-record.en.md). Keep one master record per project and duplicate the time-block and wrap sheets for each shoot day. Raise the version when scope or a stop line changes, and retain earlier decisions.
+
+| Plan item | Current value | Source or evidence | Owner | Latest decision | State |
+|---|---|---|---|---|---|
+| Teaching example: location permission | Two indoor fallback venues pending real confirmation | Permit file and venue scope | Producer | Day 2 | Pending |
+|  |  |  |  |  |  |
+
+## Next step
+
+After the plan passes, enter shoot execution and the seven post-production gates. Actual time, spending and gaps from each shoot day return to the master record. Use the delivery specification and receipt template for multiple destinations rather than confirming release requirements after wrap.
+
+## Limits
+
+- No real client, market quote, location permission, insurance confirmation or shoot data was used for this page. Budget units, dates, people and outcomes are teaching assumptions.
+- A 15% contingency and 14-day schedule are planning examples, not industry standards or guarantees of adequate margin. Recalculate them from the contract, scale, location and risks.
+- The four-person split is illustrative, not a qualification, working-hours or high-risk-operation recommendation. A title does not replace competence or on-site confirmation.
+- Contract, labour, tax, insurance, privacy, permission and safety requirements vary by region and project. This page gives no legal opinion and cannot replace professional review or an on-site safety plan.
+- Acceptance requires signed documents, valid permissions, actual spending, shoot records, master files and recipient receipts. A planned value is not an event that has already happened.
+
+<!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
-## References and further reading
+## Experience note
 
-- [S19] [Generative Adversarial Nets (2014)](https://arxiv.org/abs/1406.2661) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “How the path runs” section against the original GAN paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S20] [Denoising Diffusion Probabilistic Models (2020)](https://arxiv.org/abs/2006.11239) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Three exercises” section against the original DDPM paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S04] [CAC: Interim Measures for Generative AI Services](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Deliverables” section against China's generative-AI service rules, not technical implementation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+This page provides a production-planning order, stop line and review method. It claims no specific number of client projects or field tests as its basis. The budget, crew, dates and risk triggers demonstrate record format only; rebuild the actual plan from contracts, quotes, venues and people. If a project uses generative AI services, music, fonts, performers or location material, check the applicable regional rules, contracts and platform terms separately; this workflow is not proof of permission.
 <!-- SOURCES_END -->
-

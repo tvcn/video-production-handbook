@@ -5,9 +5,9 @@ type: article
 lang: en
 translation_key: shoot.camera.shot-size
 translation_status: reviewed
-translation_reviewed: 2026-11-21
-title: "Shot Size: Decide How Much the Audience Sees"
-summary: "Shot size is not a vocabulary list of wide, medium, and close. It sets the distance between the audience and the person: do they see where he stands, or only an eye? Ask what this cut needs before moving the camera back."
+translation_reviewed: 2026-11-28
+title: "Shot-Size Record: Match Information, Frame Crop and Viewing Distance"
+summary: "Name what this cut must reveal, then choose shot size from subject occupancy, crop boundaries and viewing distance. Wide, medium and close are outcomes, not templates to apply by name."
 slug: shot-size
 aliases: [shot size, wide shot, medium shot, close-up]
 canonical_site: shoot
@@ -20,56 +20,135 @@ tools: [camera, storyboard]
 authors: ["TVCN Shoot Desk"]
 reviewers: [technical-reviewer]
 cover: /images/shoot/shot-size.webp
-diagram: /images/diagrams/en/shot-size.png
-diagram_alt: "Five sizes: how close the audience stands"
-diagram_caption: "Shot size is not lens distance; it is the relationship between viewer and person. Wide gives the situation, full gives action, medium gives hands, close gives hesitation, and the close-up leaves one detail."
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
+diagram: /images/diagrams/en/shot-size.svg
+diagram_alt: "Shot-size decision diagram: five crops serve one subject-information task, while subject occupancy, screen size and viewing distance test readability"
+diagram_caption: "Choose information first, check crop and viewing conditions, then name the shot size. Original TVCN diagram, not a filmed example."
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
 source_kind: experience
 related: [shoot.camera.shutter-angle, shoot.production.slate-continuity, post.color.color]
+test_context: "Shot-size method reviewed on 2026-11-28 using subject-height occupancy, aspect ratio, subtitle safety and viewing angle to check five sizes. All dimensions, percentages and viewing distances are teaching assumptions; no named camera, lens or display was tested and cross-medium appearance is not claimed."
+known_failures: "Known failures: the size is named before its task; focal length is mistaken for shot size; vertical or widescreen crop is ignored; a large monitor substitutes for a phone; subtitles cover action; old framing survives a frame change; an excessively close shot removes action or environmental reference."
+verified: 2026-11-28
 ---
 <!-- DIAGRAM_START -->
 ## Diagram
 
-<figure>
-  <img src="/images/diagrams/en/shot-size.png" alt="Five sizes: how close the audience stands">
-  <figcaption>Shot size is not lens distance; it is the relationship between viewer and person. Wide gives the situation, full gives action, medium gives hands, close gives hesitation, and the close-up leaves one detail.</figcaption>
+<figure class="article-diagram" data-media-id="shot-size-core">
+  <img src="/images/diagrams/en/shot-size.svg" width="1280" height="720" alt="Shot-size decision diagram: five crops serve one subject-information task, while subject occupancy, screen size and viewing distance test readability">
+  <figcaption>Look at the five crops on the left: each names the information the audience needs, with the wide retaining door and road and the close-up retaining only the eyes. Use occupancy and viewing conditions on the right to move, change frame or reduce information, then verify at target screen size; do not rely on the label “close-up.” Original TVCN teaching diagram, not a location photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Wide: show where he is
+## Start with the answer
 
-In a wide shot the person is small and the place is large. The audience sees the door, the road, the wall, the awning, then the person. It is not a landscape photograph; it describes the relationship between a person and a situation: how big the place is, how far the exit, whether anyone else is near.
+Shot size is not simply camera distance or another name for focal length. It is the amount of information the viewer receives in one cut: first write what must be seen and what may be ignored, then decide how much frame the person occupies and where the edges fall.
 
-If the person is too small to recognize, the audience sees only a place, not a person. A wide shot can open or close a scene, but three wides in a row and the viewer loses a handhold.
+Run a crop test from one composition: check subject-height occupancy, whether hands enter frame, whether environmental reference remains, and whether subtitles or platform crops damage information. Finally, review at the intended screen size and viewing distance. A close-up on a phone may not reveal the eyes, while a wide on a large screen may make the person too small.
 
-## Full and medium: action and relationship
-
-A full shot shows the whole body: what he is doing, where he stands, how far he is from the next person. A medium shot cuts at the waist, so the hands can still work and the face still reads. For dialogue, medium is the workhorse: both people are in frame, and a step forward is visible.
-
-Do not stay in medium for the sake of “cinematic.” The audience forgets the room and where the character came from. Medium is a working size, not a default aesthetic.
-
-## Close and detail: one piece of information
-
-A close shot cuts at the chest; the face starts to matter. A close-up on the face, an eye, or a hand leaves one piece of information. It is a promise: something will happen next. Do not spend a close-up on a throwaway line, and do not ask the viewer to watch the eyes, the background, and the subtitle at once.
-
-Do not change size just for variety. Too many jumps in one scene and the viewer tires. Hold one main size to establish the relationship, then change once on the action that matters.
-
-## Checks
-
-- Does this size show the one thing this cut needs?
-- In the wide, is the person still recognizable? In the medium, does the room still exist?
-- After the close-up, does something happen that deserves the size?
-
-
-> Intent split: this page covers the practical details of “Shot Size: Decide How Much the Audience Sees”; start with <a href="https://shoot.tvcn.org/article/camera-height/">Camera Height: Lower Before You Change Lenses</a> for the cluster-level judgement, then return here.
+> Intent split: this page owns the practical details of shot-size selection, frame cropping and viewing distance; start with <a href="https://shoot.tvcn.org/article/camera-height/">The Camera-Height Record: Measure Eye Level Before Offsetting</a> for the cluster-level judgement of camera height and viewpoint, then return here.
 
 <!-- INTENT_SCOPE -->
 
-<section><h2>Boundary</h2><p>This page only covers “Shot Size: Decide How Much the Audience Sees”; it does not replace Shutter Angle: The Amount of Blur, Continuity: Every Take Has to Cut, Color: Match First, Style Second. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section>
+## When to use it
+
+| Input or condition | Where to confirm it | Common mistake or limit |
+|---|---|---|
+| The cut has one observable information task | Storyboard, line, action note | It says only “close-up” |
+| Posture and action range are rehearsed | Blocking, action marks | A standing frame is used for sitting or turning |
+| Recording frame, crop and delivery ratio are known | Camera settings, delivery spec | Monitor crop replaces recording frame |
+| Key action boundaries are marked | Rehearsal, composition guides | Hands leave frame only during the take |
+| Subtitle placement and safe area are known | Subtitle proof, platform spec | Text covers the face or key prop |
+| Target screen size and viewing distance are known | Delivery proof, review setup | Only the on-set monitor is used |
+| Spatial references connect to adjacent shots | Storyboard, axis and continuity logs | Every cut changes size without orientation |
+| A baseline and crop preview are possible | Camera, offline proxy | Position, focal length and frame change together |
+
+Use it for drama, interviews, product demonstrations and any shot that controls audience information. Direction, camera and editorial must agree on task and delivery frame. It does not replace lens selection, rig safety or model-specific platform encoding rules.
+
+## How to do it
+
+1. Write one information sentence, such as “show the door's position and the key in his right hand at the same time.” Remove unnecessary second and third goals.
+2. List boundaries that must remain complete: head, eyeline, hand, prop contact or feet. Then list what may be cropped. Let those boundaries determine size, not a label.
+3. Lock posture, camera position, focal length, recording frame and exposure, then capture a baseline with the full action. Do not begin pressed close to the person.
+4. Enable composition guides and recording-crop preview. Measure the approximate share of frame height occupied by the person and log crop edges such as “below knee,” “waist down” or “shoulder line,” not “roughly medium.”
+5. Test action extremes: reach, stand, turn and prop movement. If necessary action leaves frame, widen the shot or alter the action rather than discovering it during production.
+6. Overlay subtitles, platform UI and vertical recrop previews. Check whether face, hands and key props are blocked. Passing horizontal review does not prove derivative frames pass.
+7. Review the baseline at target screen size and distance. Compare readability of face and hands. If unclear, reduce simultaneous information or enlarge the key area instead of pushing in blindly.
+8. Play surrounding shots continuously to confirm space and action. Log final size, frame, occupancy, crop edge, viewing condition and reason for each change.
+
+### Occupancy Supports Reproduction; Names Support Conversation
+
+Subject-height occupancy is a logging tool, not a universal aesthetic rule. Body type, posture, perspective and frame alter the percentage; the same percentage can serve different information. Describe “occupancy + crop edge + information task,” then use wide, medium or close for quick discussion.
+
+### Viewing Distance Changes Effective Information
+
+An equally sized face needs more frame occupancy or less competing information on a small screen. At a long viewing distance, subtle eyes and finger actions may disappear. Establish delivery conditions before choosing a close-up, rather than sacrificing readability for a promised cinematic feel.
+
+## Worked example
+
+Conditions: this is a teaching setup, not an equipment measurement. The person is 1.70 m tall with arms at their sides; recording frame is 16:9 with 1080 pixels of height. The task is to show the person, a door and the key in the right hand. Target viewing is a 6-inch phone in portrait at about 40 cm; the eye expression is assumed too subtle to lead, so action must remain readable.
+
+| Step | Calculation or action | Result |
+|---|---|---|
+| 1 | Capture a full baseline with the person occupying 90% of frame height | 1080 × 0.90 = 972 pixels |
+| 2 | Crop below the waist, retaining head to mid-thigh, with person at about 65% height | About 702 pixels; both hand and door remain |
+| 3 | Try a close view with shoulders and head at 90% height | About 972 pixels, but door and hand are excluded |
+| 4 | Recrop 16:9 centrally to 9:16, retaining about 31.6% of original width | Much of the side environment is lost |
+| 5 | Check portrait: right hand nears an edge and only a sliver of door remains | The task fails despite passing horizontal review |
+| 6 | Use a looser waist-up frame at about 55% person height and shift slightly toward entrance | About 594 pixels; door and hand return to safe area |
+| 7 | Play the full action on the 6-inch phone at 40 cm | Action reads; eyes are not the primary information |
+| 8 | Play after the preceding wide to confirm door position and action | Keep the looser version and log portrait crop |
+
+Choose the looser waist-up composition, not the largest close-up. At about 55% frame height it preserves door and right hand; if portrait delivery is unnecessary, reassess the tighter version. Only when the task changes to “read the eyes” should a close-up lead, with door and hand removed as simultaneous goals.
+
+## Decision table
+
+| Situation | First action | Alternative | How to verify |
+|---|---|---|---|
+| One cut must explain three things | Split the shot or keep only top priority | Widen but reduce simultaneous action | Nothing competes at target size |
+| A close-up does not reveal the eyes | Enlarge the face area and reduce competing information | Improve performance, light or delivery proof | Eyes are identifiable at target size and distance |
+| A person is lost in a wide | Increase occupancy or add voice and action cues | Establish identity in a following close shot | Viewers know whom to follow |
+| Horizontal passes but portrait fails | Rebuild safe areas or capture native portrait | Reject unacceptable automatic recropping | Face, hand and prop remain in safe area |
+| A reach or stand leaves frame | Widen or change the action path | Split preparation and action into two shots | Action extremes remain complete |
+| Subtitles cover key action | Move subject, text or choose another size | Change subtitle timing | Overlay proof shows no critical obstruction |
+| Viewers lose spatial orientation | Add environmental reference or reorder adjacent shots | Return to a wider baseline | Continuous playback explains place and direction |
+
+## Failures and fixes
+
+| Symptom | Actual cause | Fix |
+|---|---|---|
+| Focal length changes but occupancy barely changes | Camera position or crop changed at the same time | Lock position and frame, then change one variable |
+| Expressions read on the monitor but not on a phone | Screen size and distance were excluded | Review on target device and enlarge the face area |
+| Hands leave frame during performance | Framing used only the static posture | Rehearse extremes and redraw required boundaries |
+| Portrait recrop leaves only a face | Key information was placed at the sides | Move key subjects into shared safety or shoot native portrait |
+| Consecutive close-ups disorient viewers | There is no environmental or spatial baseline | Retain or insert a wider establishing reference |
+| Everyone is cut at the knees | A fixed ratio replaced posture and task | Set edges from action, costume and story relation |
+| Face position changes after a format switch | Monitor crop, recording frame or recrop rules differ | Align previews, log crop and review the final file |
+
+## Acceptance checklist
+
+- [ ] Every cut names its information task and content to ignore.
+- [ ] Required head, hand, prop or action boundaries are marked.
+- [ ] A fixed-variable baseline exists with occupancy and crop edges logged.
+- [ ] Reach, stand, turn and other action extremes preserve required information.
+- [ ] Subtitles, platform UI and derivative-frame crops are checked.
+- [ ] Readability is verified at target screen size and viewing distance.
+- [ ] Adjacent-shot playback preserves space, direction and action.
+- [ ] Final size, frame, occupancy, viewing conditions and change reasons are logged.
+
+## Reusable output
+
+Download the [shot-size and crop record](../../../assets/templates/shot-size-record.en.md) to place information task, occupancy, required boundaries and viewing conditions in one handoff table for direction, camera and editorial.
+
+## Limits
+
+- Shot size is defined by information in the final frame. Focal length, camera distance and sensor crop are implementation choices, not substitutes for the task.
+- Subject-height occupancy aids reproduction; it is not a fixed aesthetic standard across bodies, cameras or frames.
+- Every pixel, percentage and viewing distance here is a teaching assumption, not a measurement of a named camera, lens or display.
+- Final acceptance uses readability, action completeness and adjacent-shot continuity in the delivery frame at its intended screen size and distance; a name does not guarantee audience response.
+
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 3 on-set tests and shoot reviews under the listed camera/lens/audio gear and one location; it covers the on-set decisions for “Shot Size: Decide How Much the Audience Sees”, not an external laboratory test, unlisted gear, extreme weather, stunts or high-risk permitted sets.
+This page turns information tasks, crop records and target-viewing checks into a field method, with no new equipment tests or auditable project sample. It applies to conventional work that permits rehearsal, a baseline and final-frame preview; it excludes specialised rig safety, platform encoding parameters and unverified automatic recrop promises.
 <!-- SOURCES_END -->
-

@@ -1,65 +1,153 @@
 ---
-id: tools.guide.buy-monitor-hdr.en
-site: tools
-type: article
-lang: en
-translation_key: tools.guide.buy-monitor-hdr
-translation_status: reviewed
-title: 'Buying an HDR Monitor: Peak Nits Is Not Everything'
-summary: HDR monitoring depends on peak, black level, gamut, tone mapping, and calibration. Buying on “1000 nits” alone gets a bright screen with clipped highlights.
-slug: buy-monitor-hdr
+
+id: "tools.guide.buy-monitor-hdr.en"
+site: "tools"
+type: "article"
+lang: "en"
+translation_key: "tools.guide.buy-monitor-hdr"
+translation_status: "reviewed"
+title: 'Buying an HDR Monitor: Verify Five Separate Jobs'
+summary: "Separate on-set monitoring, HDR delivery, metadata QC, calibration and budget, then use one verified chain, shadow-to-highlight samples and a calibration report to decide whether to buy, rent or pause; no specific product is recommended."
+slug: "buy-monitor-hdr"
 aliases:
 - buy-monitor-hdr
-canonical_site: tools
-canonical_path: /en/article/buy-monitor-hdr/
-status: published
-diagram: /images/diagrams/en/buy-monitor-hdr.svg
-diagram_alt: HDR monitor buying diagram
-diagram_caption: 'Diagram: peak, black, gamut, tone mapping, and calibration decide whether HDR grading is trustworthy.'
-difficulty: intermediate
-stage: handbook
-format: guide
+canonical_site: "tools"
+canonical_path: "/en/article/buy-monitor-hdr/"
+status: "published"
+diagram: "/images/diagrams/en/buy-monitor-hdr.svg"
+diagram_alt: "Pass five gates before buying: Peak brightness cannot replace purpose, signal, metadata, calibration and budget; If a gate fails, log the gap and retest; do not buy from one headline number."
+diagram_caption: "Read the three cards as one path, then check the gates and the closing acceptance line. If any gate fails, repair that stage before moving on. This is an original TVCN teaching diagram, not footage or product testing."
+difficulty: "intermediate"
+stage: "handbook"
+format: "guide"
 deep_minutes: 7
-depth: deep
+depth: "deep"
 authors:
 - TVCN Tools Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
-sources:
-- S24
-- S26
-test_context: 'Review setup: Windows 11 workstation + iPhone 13, Chrome 131; bodies/lenses checked against public specs and short samples, not lab instruments.'
-known_failures: 'Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire.'
-verified: 2026-11-22
-related: [tools.guide.buy-nas-raid, tools.guide.buy-post-software, shoot.camera.axis-line]
-source_kind: sourced
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
+related: [tools.guide.scope-monitor, tools.guide.delivery-specs, tools.guide.color-checker]
+source_kind: "experience"
+test_context: "Purpose separation, PQ/HLG and metadata QC workflow, and teaching-budget arithmetic reviewed on 2026-11-28. No monitor, signal generator, probe or platform was instrument-tested; 1000nit, D65, 30-minute warm-up, 10% brightness and the 29100 budget are teaching assumptions, not quotes or product findings."
+known_failures: "Known failures: visual samples reveal functional problems but cannot certify luminance, gamut, EOTF or ΔE; correct PQ/HLG tags do not prove the transform; local dimming, panel finish, firmware, ambient light and calibration drift affect judgement. Rental terms, prices, warranty and availability require supplier confirmation."
 ---
+
 <!-- DIAGRAM_START -->
-<h2>Diagram</h2>
-<figure>
-  <img src="/images/diagrams/en/buy-monitor-hdr.svg" alt="HDR monitor buying diagram">
-  <figcaption>Diagram: peak, black, gamut, tone mapping, and calibration decide whether HDR grading is trustworthy.</figcaption>
+## Diagram
+
+<figure class="article-diagram" data-media-id="buy-monitor-hdr-core">
+  <img src="/images/diagrams/en/buy-monitor-hdr.svg" width="1280" height="720" alt="Pass five gates before buying: Peak brightness cannot replace purpose, signal, metadata, calibration and budget; If a gate fails, log the gap and retest; do not buy from one headline number.">
+  <figcaption>Read the three cards as one path, then check the gates and the closing acceptance line. If any gate fails, repair that stage before moving on. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-<h2>First decision: which link is missing</h2><p>Decide whether you deliver HDR or only view HDR references. For reference only, a calibrated SDR screen with a transform LUT can work. For an HDR master, peak, black, gamut, and tone mapping must all pass. Do not use a TV as a grading monitor; its sharpening and dynamic contrast lie.</p><p><strong>Fits:</strong></p><ul><li>HDR master/grading</li><li>Platform HDR delivery QC</li><li>PQ/HLG reference</li></ul><p><strong>Does not fit:</strong></p><ul><li>SDR-only delivery</li><li>Under ¥10k, do SDR first</li><li>Viewing only, no grading</li></ul><h2>Test protocol: reproducible, no invented scores</h2><p>Bring an HDR clip with a window, neon, and a dark scene. Use a signal generator to confirm PQ/HLG. Check whether blacks go grey and highlights clip to white. Use a color chart for P3 coverage.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Reference/log</th></tr></thead><tbody><tr><td>峰值</td><td>窗外/霓虹有层次，不切白</td><td>HDR 测试片</td></tr><tr><td>黑位</td><td>暗场黑得下去，不发灰</td><td>黑场片段</td></tr><tr><td>色域</td><td>P3 色卡无明显偏差</td><td>色卡</td></tr><tr><td>色调映射</td><td>PQ/HLG 切换正确</td><td>信号发生器</td></tr><tr><td>校准</td><td>3D LUT/自动校准可查</td><td>校准报告</td></tr></tbody></table></div><h2>Price bands: total cost of ownership first</h2><p>Look beyond the sticker: cards, batteries, adapters, gimbal, stands, software subscriptions, and repair. Bands describe the minimum kit for a real project type, not toy pricing.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Tier</th><th>Reference</th><th>Includes</th><th>Watch</th></tr></thead><tbody><tr><td>Entry</td><td>¥5,000–12,000</td><td>Bright SDR/entry HDR</td><td>Limited HDR calibration</td></tr><tr><td>Main</td><td>¥12,000–35,000</td><td>HDR monitoring, P3, 3D LUT</td><td>Calibration extra</td></tr><tr><td>Advanced</td><td>¥35,000–100,000</td><td>Pro HDR master monitor</td><td>Environment/calibration</td></tr></tbody></table></div><p>Prices are China mainland channel references as of November 2026; tax and quotes vary. Not buying advice.</p><h2>Alternatives and upgrades: do not add money on the wrong axis</h2><ul><li>Calibrated SDR + transform LUT</li><li>Rent an HDR suite</li><li>SDR master first</li></ul><h2>Buying steps: bring footage, not spec sheets</h2><p>Run these in order before paying. If one fails, do not tell yourself post will fix it.</p><ol><li>Bring HDR test clip</li><li>Signal generator PQ/HLG</li><li>Check black level</li><li>Color chart P3</li><li>Check calibration report/LUT</li></ol><h2>Check</h2><ul><li>Highlights have layers, not clipped white.</li><li>Dark scenes are not grey.</li><li>P3 gamut is acceptable.</li><li>PQ/HLG switch correct.</li><li>3D LUT/calibration report exists.</li><li>Room light is controllable.</li></ul>
 
-<!-- DEEP_DIVE_START -->
-## Deep dive
-<p><strong>About 7 minutes.</strong> This section does not repeat the method above. It adds three things: two conditions, a counterexample and a reusable model, so you can decide when to change the method.</p>
-### Condition A: mostly SDR
-<p>If ninety percent of the work is SDR, an HDR monitor is not the first priority. SDR needs accurate black, stable white and a reliable waveform; a 1000-nit HDR monitor with a bad SDR preset is worse. Check whether the SDR preset can be calibrated.</p><p>SDR monitoring also depends on ambient light: a bright room forces brightness up and black drifts. Decide shading and room level before buying; without environment control, an expensive monitor is still guesswork.</p>
-### Condition B: HDR delivery
-<p>HDR delivery starts with who watches: PQ or HLG, what peak, whether Dolby Vision is required. The monitor must display the target peak and tone-map reliably; “1000 nits” is not enough, check mapping at 100, 400 and 1000 nits.</p><p>HDR also depends on shadows: it is not only brightness; black and near-black separation matter more. Take your own dark footage to test, not the showroom demo; demos are all highlights. If shadows collapse, HDR is only bright.</p>
-### Counterexample: buying on peak nits alone
-<p>A monitor claims 1600 nits. At home everything below 100 nits is black, shadows have no layers; HDR highlights are bright but faces in shadow are a patch. The spec wins, the image loses.</p><p>The fix is not a brighter monitor; test three bands with your footage: shadow, mid, highlight. If each band shows layers, it is HDR monitoring. Peak is a ceiling, not a capability.</p>
-### Reusable model
-<p><strong>Delivery target → peak → tone mapping → shadows → environment.</strong> Set delivery, then peak, then mapping, then shadows, then room. With all five, an HDR monitor is not a spec ornament.</p><p>Before buying, run a three-band test: same footage at 100, 400 and 1000 nits, check shadow, skin and highlight. Only pay when all three are acceptable.</p>
-<!-- DEEP_DIVE_END -->
+## Start with the answer
+
+First decide which result you need: on-set exposure and composition, an HDR master, delivery QC, or all three. **Monitoring** answers “can I judge this on set,” **delivery** answers “does the file meet the recipient's requirements,” **metadata** answers “are signal identity and tags correct,” **calibration** answers “is the current display state documented,” and **budget** answers “can we sustain the whole workflow.” One “1000nit” claim proves none of the others.
+
+The teaching case uses PQ, D65 and a 1000nit target peak for an HDR master. Every value is an assumption, not a universal platform requirement. If you only need ordinary monitoring, rent or use a calibrated reference display first. Signing a master or delivery requires target-mode calibration, instrument evidence, metadata QC and a controlled environment. This article recommends no specific product.
+
+## When to use it
+
+| Input or condition | Where to confirm it | Common mistake or limit |
+|---|---|---|
+| Job: monitoring, master or delivery QC | Project brief and sign-off responsibility | Treating on-set visibility as delivery compliance |
+| Target transfer, gamut, peak and EOTF | Recipient's current written delivery spec | Assuming every platform requires 1000nit or Dolby Vision |
+| Source state and display transform | Camera menus, proxies, grading nodes and LUT version | Applying an HDR monitoring mode directly to Log |
+| Input, bandwidth and color management | Monitor and converter specifications | Matching resolution but ignoring depth, gamut and range |
+| Metadata and display intent | File inspector, signal generator and playback chain | Assuming a normal picture proves correct tags |
+| Calibration support and report | Probe-compatible mode, report and calibration log | Treating a bundled 3D LUT as complete calibration |
+| Viewing environment | Shading, ambient level, reflections and viewing-angle record | Judging in showroom light or enhanced modes |
+| Total ownership budget | Purchase/rental, probe, mount, cable and maintenance list | Comparing panel sticker prices only |
+
+For producers, cinematographers, colorists and delivery staff preparing to buy, rent or accept a monitor. You need access to file metadata, the target mode and calibration records. This page provides no brand ranking, price band or laboratory certification.
+
+## How to do it
+
+1. Write five separate boxes: on-set monitoring, HDR master, delivery-file QC, metadata QC and budget approval. Supply evidence for each; none substitutes for another.
+2. Copy the recipient's current spec, including transfer, source gamut, white point, peak, bitrate, container and subtitles. Until confirmed, treat the work as a test and do not sign delivery.
+3. Draw the chain: camera or player, cable/converter, grading output and monitor input. Record range, bit depth, color space, LUT or display-transform version at each stage.
+4. In the target input and display mode, disable dynamic contrast, sharpening and ambient compensation. The teaching case uses PQ, D65 and a 1000nit target, with a 30-minute device-procedure warm-up.
+5. Play shadow, midtone and highlight samples through the same verified chain. Check near-black separation, skin continuity and highlight roll-off; this finds functional problems but proves neither gamut nor luminance.
+6. Calibrate in the final operating mode and save a report listing instrument, firmware, mode, white point, EOTF/gamma, gamut, luminance, environment and date. A 3D LUT is a correction tool, not the report itself.
+7. Check file and display separately: inspect tags, confirm transport recognition with a controlled signal and observe mapping on the target player. Check PQ/HLG, MaxCLL/MaxFALL and other fields against the delivery spec.
+8. Put panel, calibration, mount/cables, shading, backup or rental, shipping and future calibration into one budget. A failed gate means repair, another workflow or a pause; peak brightness cannot cancel a failure.
+
+The order is delivery target→chain→display mode→picture→calibration→metadata→budget because mastering depends on the final signal path. Starting from peak numbers or showroom demos confuses player transforms, ambient light and uncalibrated state with panel capability.
+
+## Worked example
+
+Conditions: all values are teaching assumptions. The project will finish and sign a PQ, D65, Rec.2020-source-gamut HDR master with a 1000nit target peak. An external signal chain and calibratable monitor operate in a controlled room. The budget ceiling is 30000; calibration thresholds are project exercises, not industry or product standards.
+
+### Full substitution and check table
+
+| Step | Calculation or action | Result |
+|---|---|---|
+| 1 | Split the 30000 task into five purposes | Monitoring, mastering, delivery QC, metadata QC and calibration each have an owner |
+| 2 | Record teaching target: PQ, D65, Rec.2020, 1000nit | Test card created; a real project must replace this with recipient specs |
+| 3 | Connect source→playback/grading output→monitor; lock range and transform | Input identified correctly; transformed Log source enters PQ monitoring |
+| 4 | Warm target mode for 30 minutes; inspect shadow/midtone/highlight bands | Near-black separates, skin remains continuous and highlights do not cut to white; functional observation only |
+| 5 | Check mapping and sustained display with 100, 400 and 1000nit patterns | Record actual instrument values; never mark “pass” by eye alone |
+| 6 | Teaching limits: |Δx| and |Δy|≤0.005; EOTF and gamut use report limits | Report must give measured values, limits, instrument and date or it fails |
+| 7 | Separately check PQ, source gamut, white point and target-peak metadata in the file and with a controlled signal | Tags, transport recognition and actual display transform agree |
+| 8 | Budget: panel 18000＋calibration 2500＋shading 2000＋mount/cables 1500＋two later calibrations 3600＋teaching reserve 1500 | Total 29100; 900 unallocated; not a market quote |
+
+Final decision: the teaching case reaches purchase approval only when all five purpose groups have evidence and the total stays under 30000. If it supports only on-set monitoring, rent mastering and delivery services instead of also charging rental to the panel purchase. Missing calibration reports, metadata or delivery specifications mean a pause regardless of claimed peak. A mastering monitor does not replace recipient automated QC, just as file inspection does not replace display checks in the target environment.
+
+## Decision table
+
+| Situation | First action | Alternative | How to verify |
+|---|---|---|---|
+| Only exposure and composition on set | Rent or use a calibrated reference display | Build a lightweight monitoring chain | Shadows, skin and highlights are readable in target mode |
+| Formal HDR master and sign-off | Add target-mode calibration and room control | Outsource to a documented suite | Report, instrument and delivery spec refer to the same mode |
+| Picture looks normal but metadata is suspect | Pause sign-off; inspect file and chain | Remux or rebuild the transform | Tags, recognition and display intent agree |
+| PQ/HLG switch behaves oddly | Check source, input mode and transform | Isolate stages with a known signal | Each output matches the intended transfer |
+| Peak is high but near-black collapses | Check black, EOTF, room and calibration | Change mode or rent reference equipment | Instrument report and near-black pattern both pass |
+| Work is mostly SDR | Accept the SDR mode and calibration first | Keep an HDR rental allowance | SDR white, EOTF and daily footage pass |
+| Panel is cheap but the kit exceeds budget | Compare rental, calibration and purchase totals | Upgrade in phases | Project-period or five-year cost recalculates |
+
+## Failures and fixes
+
+| Symptom | Actual cause | Fix |
+|---|---|---|
+| Highlights are bright but shadowed faces block up | Peak-only judgement; EOTF, black or calibration ignored | Recalibrate target mode and repeat three-band samples |
+| One file looks different on two displays | Range, transform, metadata or mode mismatch | Freeze the chain, swap one stage at a time and log versions |
+| PQ/HLG switches but picture is wrong | File tags and mode differ, or source is still Log | Verify source state, display transform and input recognition |
+| Color chart looks close by eye | Room light and visual adaptation hide error | Measure the same mode with a probe and save the report |
+| Color changes after calibration | Dynamic display features override calibration | Disable features, save the mode and remeasure |
+| Small 1000nit window works but large areas dim | Peak, sustained luminance or local dimming differ | Instrument-test target area and duration |
+| Budget covers only the panel | Calibration, room, cables and future service were omitted | Rent or defer instead of treating the panel as the report |
+
+### Avoid
+
+Do not replace project footage with showroom demos; do not treat “HDR support” as target-mode calibration; do not treat correct file metadata as correct display; do not judge ΔE, gamut coverage or sustained luminance by eye; do not rank products by peak.
+
+## Acceptance checklist
+
+- [ ] Monitoring, mastering, delivery QC, metadata QC, calibration and budget each have an owner and evidence.
+- [ ] Current recipient specifications are on the test card; teaching PQ/HLG and peak values are not presented as universal.
+- [ ] Range, bit depth, gamut and display transform are recorded for every signal-chain stage.
+- [ ] Target mode has judgment-altering features disabled, with warm-up and room conditions logged.
+- [ ] Shadow, midtone and highlight samples pass functional review without being called instrument certification.
+- [ ] Calibration report lists mode, instrument, firmware, date, white point, EOTF/gamma, gamut and measured luminance.
+- [ ] File tags, controlled-signal recognition and the target player's actual display transform are checked separately.
+- [ ] The 29100 teaching budget recalculates and contains no product recommendation; failures have a repair, rental or pause decision.
+
+## Reusable output
+
+<a href="../../../assets/templates/buy-monitor-hdr-record.en.md" download>Download the HDR monitor purpose, signal-chain and acceptance record (Markdown)</a>
+
+The template covers five purpose groups, delivery specs, stage-by-stage signal chain, three-band picture tests, calibration-report index, metadata fields, total ownership budget and purchase gates. Use one record per candidate and never mix reports from different modes.
+
+## Limits
+
+- This page recommends no product and provides no market quote; PQ, HLG, Rec.2020, D65, 1000nit, 30 minutes and every amount are teaching assumptions.
+- Visual sample review finds obvious functional problems only; luminance, gamut, EOTF, white point and ΔE need suitable instruments and procedures.
+- File tags, signal transport, display transform and calibration are different stages; one passing stage does not prove another.
+- Final acceptance combines the recipient's written spec, actual files on one signal chain, target-mode calibration evidence and a controlled environment.
 
 <!-- SOURCES_START -->
-## References and further reading
+## Experience note
 
-- [S24] [ACESCentral: ACES](https://acescentral.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “First decision: which link is missing” section against ACES color specification, not a grading tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S26] [ITU-R BT.2020](https://www.itu.int/rec/R-REC-BT.2020/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Test protocol: reproducible, no invented scores” section against BT.2020 UHD parameters, not on-set exposure advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+This page is a purpose-separation and acceptance handbook. It uses no external product review, channel quote or instrument measurement as evidence, so sources that do not directly support these methods have been removed. The 1000nit target, 100/400/1000nit patterns, |Δx|/|Δy|≤0.005, 30-minute warm-up, two later calibrations and 29100 budget are teaching examples, not industry thresholds, market data or performance findings for any model. Use it to separate tasks, verify the chain and collect evidence before purchase or rental; it does not replace manufacturer specifications, recipient rules, calibration-service reports or legal and safety review.
 <!-- SOURCES_END -->
-

@@ -5,9 +5,9 @@ type: article
 lang: en
 translation_key: shoot.camera.camera-move
 translation_status: reviewed
-translation_reviewed: 2026-11-21
+translation_reviewed: 2026-11-28
 title: "Camera Movement: Ask Why Before How"
-summary: Moving the camera is easy. Keeping the audience from noticing the machine is the work. Write down what they should follow, discover, or feel before you move.
+summary: "Turn camera movement into a verifiable change in information or emotion: choose follow, reveal or pressure, plan the start and stop, compare a locked-off version, and keep a shot record."
 slug: camera-move
 aliases: [camera-move, camera movement, blocking]
 canonical_site: shoot
@@ -20,61 +20,136 @@ tools: [camera, gimbal]
 authors: ["TVCN Shoot Desk"]
 reviewers: [technical-reviewer]
 cover: /images/shoot/camera-move.webp
-diagram: /images/diagrams/en/camera-move.png
-diagram_alt: "Three moves, three reasons"
-diagram_caption: "Follow, reveal, pressure: one per shot. Stop after the move so the cut has somewhere to land."
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
+diagram: /images/diagrams/en/camera-move.svg
+diagram_alt: "Camera movement decision diagram: define the information or emotion that must change, choose follow, reveal or pressure, then schedule launch, travel and stop."
+diagram_caption: "Read what each move changes on the left, then the timing bar on the right. Use one primary move per shot and leave launch and stop margins. If movement changes neither information nor emotion, lock the camera off."
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
 source_kind: experience
 related: [shoot.camera.composition, shoot.coverage.coverage, post.color.color]
 ---
 <!-- DIAGRAM_START -->
 ## Diagram
 
-<figure>
-  <img src="/images/diagrams/en/camera-move.png" alt="Three moves, three reasons">
-  <figcaption>Follow, reveal, pressure: one per shot. Stop after the move so the cut has somewhere to land.</figcaption>
+<figure class="article-diagram" data-media-id="camera-move-core">
+  <img src="/images/diagrams/en/camera-move.svg" width="1280" height="720" alt="Camera movement decision diagram: define the information or emotion that must change, choose follow, reveal or pressure, then schedule launch, travel and stop.">
+  <figcaption>Read what each move changes on the left, then the timing bar on the right. Use one primary move per shot and leave launch and stop margins. If movement changes neither information nor emotion, lock the camera off. Original TVCN explanatory diagram, not a set photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Write the reason on the shot list
+## Start with the answer
 
-Next to every moving shot, write one sentence: why does the camera move? To follow someone, to reveal what they cannot see, or to make them feel cornered. If you cannot write the reason, lock the camera off first.
+**Task:** make every camera move produce an identifiable change in information or emotion, with start and end frames that can be edited.
 
-Movement is not a story. Motivation is. The audience will not care that the dolly runs smooth; they forget the machine only when they are being taken somewhere.
+**Answer:** write what the audience knows at the start and what they know or feel by the end. Choose one primary move: follow, reveal or pressure. Budget launch, travel and stop separately, then hold the final composition long enough to read. Shoot a locked-off comparison under the same action. If you cannot name the change, or the locked-off version is clearer, do not move.
 
-## Three moves, one per shot
+## When to use it
 
-- **Follow.** Keep the subject at roughly the same size in frame and let the audience walk with them. Good for travel, presence, and long takes. Match the operator’s pace to the subject’s; do not let the stabilizer arrive first.
-- **Reveal.** Start on a detail, then pan or boom out to the larger space. Good for information gaps: a hand first, then the knife on the table. Move slowly enough for the eye to read.
-- **Pressure.** Push in slowly, or hold the subject still and let the background recede. Good for the seconds before a decision. Push fast and the scene becomes a thriller.
+| Input or condition | Where to confirm it | Common mistake or limit |
+|---|---|---|
+| Information or emotion that must change | Script, shot list, director's one-sentence intention | Writing only “make it premium” without defining the difference |
+| Subject action and walking speed | Blocking, on-set walk-through, timed action | Moving at the operator's pace instead of the subject's |
+| Available path and obstructions | Site measurement, equipment layout, safety review | Looking only through the viewfinder and missing cables or people |
+| Support and operator | Stabilizer, dolly, slider or handheld plan | Assuming movable equipment guarantees a repeatable safe path |
+| Delivery aspect ratio and edit handles | Shot template, edit target, delivery specification | Putting the subject at the edge with no usable launch or stop |
+| Light and focus conditions | Exposure test, focus rehearsal, lighting setup | Letting exposure or focus change while testing movement |
 
-Pick one primary move per shot. Follow and pan and push in the same shot, and the audience stops knowing where to look.
+Use this for narrative shots with a complete action and a path that can be rehearsed. The operator must be able to mark positions, review a full take and shoot both a moving and a locked-off version. It does not replace stabilizer calibration, action safety, lighting or focus instruction.
 
-## Stop after the move
+## How to do it
 
-Most shots do not need more movement. They need stillness. When the camera reaches its new position, hold on the face or on the empty space and let the audience digest what they just saw.
+1. Write the task in two columns: what the audience knows at the start and what they know or feel at the end. If the columns match, begin with a locked-off shot.
+2. Choose one primary move. Follow preserves the subject relationship; reveal expands visible information; pressure changes viewing distance or spatial tension. Split a shot if pan, push and lateral travel carry different tasks.
+3. Mark the start, the end and the composition after the stop. The end is not merely where the camera arrives; it is where the person, key prop or spatial relationship becomes readable.
+4. Schedule time around the action. Reserve launch margin, calculate the readable travel section and keep stop margin. Do not fill the whole shot duration with movement.
+5. Walk the path with the subject or a stand-in at real speed, then walk it with the operator and equipment. Record acceleration, turns, obstructions and mandatory pauses.
+6. Shoot one complete moving take first, then a locked-off version from the same setup. Change only one variable at a time: path, speed, focal length or composition.
+7. Review the complete take in the delivery aspect ratio. Check information change, subject readability, start and stop disturbance, and the hold. Log the shot number, version, failure and fix before selecting a take.
 
-The cut often lives in that stop. If you never settle, the edit has to cut from a frame that is still moving.
+This order proves why the camera moves before how it moves, then accepts the result through full-frame playback. Adjusting equipment first often only makes an intention-free move smoother.
 
-## Checks
+### Separate the three primary moves
 
-- Every moving shot has a written reason.
-- One primary movement per shot.
-- The move ends with a hold long enough to read.
+Follow keeps the subject's relative size and position broadly stable; it does not require the camera to touch the subject. Reveal changes the information field; moving slowly is only one way to make it readable. Pressure changes perceived distance or spatial tension; it does not always require a physical push-in.
 
+### The hold belongs to the shot
 
-<!-- V11_DEEPEN -->
+Keep the final composition long enough for the audience to read the new information. If the subject keeps walking, the background keeps moving or the cut is already due, redesign the end position instead of asking electronic stabilization to repair the edit.
 
+## Worked example
 
-> Intent split: this page covers the practical details of “Camera Movement: Ask Why Before How”; start with <a href="https://shoot.tvcn.org/article/stabilizer/">Stabilizer: Walk Like You Mean It</a> for the cluster-level judgement, then return here.
+Conditions: a workflow calculation written by TVCN, not a client project or equipment test. Assume a six-second corridor reveal at 24 fps, totaling 144 frames. At the start the camera sees only a door gap and a hand; at the end it sees evidence on a table. The path is about 1.2 m, the route is clear and delivery is 16:9.
+
+| Step | Calculation or action | Result |
+|---|---|---|
+| 1 | Write the task: begin with “someone is behind the door”; end with “the evidence is on the table” | Choose reveal; do not add follow or push-in |
+| 2 | Split six seconds into 0.5 s launch, 4 s travel and 1.5 s stop | 12 frames launch, 96 frames travel, 36 frames stop |
+| 3 | Calculate average speed: 1.2 m ÷ 4 s | Planned average is about 0.3 m/s; launch and braking are not uniform speed |
+| 4 | Mark the door gap at the start and the evidence at the end; tape camera and subject positions | Both compositions are repeatable and the path misses people |
+| 5 | Shoot the moving version, then locked-off start and end versions | Obtain the change process and both information states |
+| 6 | Review all three in full and check that the evidence remains readable for at least 1.5 s after the stop | If unclear, remove the obstruction or change the end position rather than accelerating |
+
+Final decision: keep the moving version if it reveals the evidence without losing the hand action and the stop remains readable. If the locked-off end already explains the information more clearly, remove the move. If the path cannot be repeated safely, use two locked-off shots. The frame counts and speed are demonstration budgets; recalculate them for the action, equipment and actual frames.
+
+## Decision table
+
+| Situation | First action | Alternative | How to verify |
+|---|---|---|---|
+| The camera moves but no new information arrives | Compare with the locked-off version and remove the move | Add one visible change, such as a door opening | A viewer can state what is newly known |
+| The followed subject grows or shrinks | Match camera and subject relative speed | Reduce complexity and use a medium locked-off angle | Subject size stays within the intended range |
+| The key prop is unreadable in a reveal | Extend travel and increase the stop margin | Cut to a locked-off detail at the key information | The prop and its relationship read after a pause |
+| Launch or arrival visibly jerks | Separate acceleration from travel and reduce the speed change | Shorten the path or use a locked-off shot | Slow review shows no abrupt composition jump |
+| One shot follows, pans and pushes | Keep one primary move and split the other tasks | Use two fixed information states | Each shot has one movement reason |
+| People or equipment block the path | Shorten the route and mark a safe boundary | Use a locked-off shot or a permitted post move | A full rehearsal stays outside the occupied area |
+| Vertical cropping loses the subject | Redesign path and end composition | Shoot a separate vertical version | The full action survives in a 9:16 template |
+| The move is exciting but the fixed version is clearer | Select the fixed version | Keep a short move only at an emotional beat | Information can be retold without discussing technique |
+
+## Failures and fixes
+
+| Symptom | Actual cause | Fix |
+|---|---|---|
+| The camera moves continuously but nothing happens | Start and end contain no information difference | Define the difference; lock off if there is none |
+| The followed subject pulses larger and smaller | Operator rhythm does not match the subject and distance changes | Hold path and composition, then match subject speed |
+| The evidence in a reveal cannot be read | Movement and reading share the same time, with too little stop margin | Slow the reveal, extend the stop or cut to a fixed detail |
+| The launch feels like a yank | Excessive launch acceleration with no run-up | Shorten travel, add launch distance and reshoot both ends |
+| The arrival brakes abruptly and will not settle | No deceleration zone and no marked end position | Mark the end, reserve braking distance and review the stop |
+| Three movements split attention | Multiple narrative tasks occupy one shot | Keep one primary move and split the rest |
+| The move is smooth but a door repeatedly hides the subject | The path was designed around the camera frame rather than the action | Walk it with the subject and change path or end position |
+| The exciting take has no edit point | No readable composition or hold after the stop | Add stop margin or provide a locked-off cut point |
+
+## Acceptance checklist
+
+- [ ] One sentence states the information or emotion gained through movement.
+- [ ] Each shot has one primary movement; other tasks are split or clearly subordinate.
+- [ ] Start, end and post-stop composition are marked on location.
+- [ ] The action is complete, without obvious subject size pumping or repeated obstruction.
+- [ ] Launch and stop are free of abrupt disturbance, and key information remains readable.
+- [ ] Moving and locked-off versions use the same action, light and composition goal.
+- [ ] Subject and key props remain usable in the target horizontal or vertical frame.
+- [ ] The record identifies the selected version, rejection reason and remaining pickup needs.
+
+## Reusable output
+
+<a href="../../../assets/templates/camera-move-record.en.md" download>Download the camera movement design and location record template (Markdown)</a>
+
+The template covers movement purpose, start and end composition, frame budget, path risk, locked-off comparison, failure fixes and acceptance. Copy it for each important moving shot. The reusable model is information difference → one primary move → start and stop timing → full comparison → acceptance; do not record equipment alone.
+
+## Limits
+
+- Frame counts, distances and speeds are workflow examples, not measured capabilities of any camera, stabilizer or dolly and not universal best settings.
+- This page claims no named client, shoot count, audience test or effect statistic. Every stated result is an observable acceptance condition.
+- Lens perspective, subject gait, in-body stabilization, stabilizer mode and editing change the judgement. Follow the relevant equipment manual and site safety requirements.
+- Final acceptance uses the complete action in the delivery aspect ratio and at the real edit point. Smoothness is not the only standard; clear information, emotional purpose and usable endpoints matter equally.
+
+### Boundary
+
+This method applies when a path can be rehearsed and a complete action can be repeated. Unrepeatable events, hazardous action and changing crowds need a separate safety and coverage plan; do not force a complex move merely to use this checklist.
+
+> Intent split: this page covers movement purpose, path, timing and stopping. Read [Stabilizer: Walk Like You Mean It](https://shoot.tvcn.org/en/article/stabilizer/) first for the cluster-level movement method, then return here.
 
 <!-- INTENT_SCOPE -->
-
-<section><h2>Boundary</h2><p>This page only covers “Camera Movement: Ask Why Before How”; it does not replace Composition: Tell the Eye Where to Look, Coverage: Do Not Shoot One Angle, Color: Match First, Style Second. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section>
 <!-- SOURCES_START -->
-## Experience note
+## Sources / Experience note
 
-Experience note:This page draws on 5 on-set tests and shoot reviews under the listed camera/lens/audio gear and one location; it covers the on-set decisions for “Camera Movement: Ask Why Before How”, not an external laboratory test, unlisted gear, extreme weather, stunts or high-risk permitted sets.
+Experience boundary: this page offers a reusable movement design and recording process. It claims no named client, on-set count or laboratory test. Durations, frame counts, distances and speeds in the example are calculation conditions. Reconfirm equipment capability, personnel safety, location permission and the final image during the actual shoot. No external equipment review is used here as proof of narrative effect.
 <!-- SOURCES_END -->
-

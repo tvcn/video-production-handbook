@@ -14,15 +14,15 @@ canonical_site: tools
 canonical_path: /article/buy-batteries/
 status: published
 diagram: /images/diagrams/zh/buy-batteries.svg
-diagram_alt: 购买电池专题图解
-diagram_caption: 示意：容量、电压、通信、充电、胀包，五项决定电池能不能带出门。
+diagram_alt: '购买电池：容量、通信与安全 检查图：条件、通过线与记录'
+diagram_caption: '从左侧条件向右看：先锁定真实配置，再逐项检查并留下记录；任一项不过就不要下单。图中为 TVCN 原创流程示意，不是实拍。'
 difficulty: intermediate
 stage: handbook
 format: guide
 authors:
 - TVCN 工具组
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 sources:
 - S23
 - S29
@@ -34,11 +34,56 @@ source_kind: sourced
 ---
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
-<figure>
-  <img src="/images/diagrams/zh/buy-batteries.svg" alt="购买电池专题图解">
-  <figcaption>示意：容量、电压、通信、充电、胀包，五项决定电池能不能带出门。</figcaption>
+<figure class="article-diagram" data-media-id="buy-batteries-core">
+  <img src="/images/diagrams/zh/buy-batteries.svg" width="1280" height="720" alt="购买电池：容量、通信与安全 检查图：条件、通过线与记录">
+  <figcaption>从左侧条件向右看：先锁定真实配置，再逐项检查并留下记录；任一项不过就不要下单。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## 先看结论
+
+任务：用一次可复现检查，把「购买电池：容量、通信与安全」从参数表变成能放进项目采购单的结论。
+
+结论：电池不是“能开机就行”。副厂电池可能不显示电量、突然掉电、胀包；拍一天项目，电池是安全件，不是省钱件。 先确认真实配置与使用条件，再按检查表逐项打勾；任何一项不过，都不要因为标价或参数漂亮而下单。
+
+## 适用条件
+
+| 输入/条件 | 从哪里确认 | 不适用或常见错误 |
+|---|---|---|
+| 使用场景 | 本页适合清单：见原文 | 场景不匹配时不要套用 |
+| 现场条件 | 本页测试口径与检查表 | 条件变化时结论可能失效 |
+| 预算与供货 | 价格带、发票与保修 | 已知失败：低价渠道固件/保修不一致；样片不能代表量产；页内价格与库存会过期。 |
+
+复核环境：Windows 11 工作站 + iPhone 13，Chrome 131；机身/镜头按公开规格与短时样片核对，不做实验室仪器测量。
+
+## 完整例子
+
+条件：TVCN 复核口径，不是实验室测试；先锁定真实配置，再按同一组动作逐项判定。
+
+| 检查项 | 通过线 | 记录方式 |
+|---|---|---|
+| 容量 | 实测达标称 80% | 连续录制 |
+| 电压 | 负载下不骤跌 | 录制中读 |
+| 通信 | 电量/温度正常显示 | 机内 |
+| 充电 | 认证充电器，时间正常 | 充电记录 |
+| 胀包 | 无鼓包/漏液/异味 | 外观/手感 |
+
+最终决定：检查表全部通过才进入采购；只通过价格或单项参数不算完成。
+
+## 失败与修复
+
+| 现象 | 真正原因 | 修复动作 |
+|---|---|---|
+| 买回来才发现不适用 | 场景与检查条件没有先对齐 | 先按适用条件重选品类，再回到检查表 |
+| 现场表现与参数不一致 | 只看标称参数，没有做同条件试拍 | 用本页测试口径复做一次 |
+| 已知失败：低价渠道固件/保修不一致；样片不能代表量产；页内价格与库存会过期。 | 价格、供货或版本变化 | 记录报价日期、序列号与保修，必要时换渠道 |
+
+## 可复用产出
+
+<a href="../../assets/templates/buy-batteries-record.zh.md" download>下载购买电池：容量、通信与安全检查记录模板（Markdown）</a>
+
+模板包含条件表、逐项检查、失败记录与验收栏；每次采购复制一份，只记录可观察事实。
+
 <h2>先判断：你缺的是哪一环</h2><p>机身电池优先原厂或认证副厂；大容量 V-mount 要看电芯与 BMS，不只看 Wh。拍一天至少 2.5 倍预计耗电，极端温度要留余量。任何胀包、掉电、通信异常，立即停用。</p><p><strong>适合：</strong></p><ul><li>整日拍摄，需要可靠供电</li><li>寒冷/高温环境</li><li>多机位，需要统一电池</li></ul><p><strong>不适合：</strong></p><ul><li>只拍短片段</li><li>无认证的超低价副厂</li><li>已经胀包的旧电池</li></ul><h2>测试口径：可复现，不写假跑分</h2><p>满电装机身，连续录到自动关机，记录实际时长与标称差距；负载下看电压是否掉；机内看电量/温度是否正常；充电时摸温度，查是否胀包。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>检查项</th><th>通过线</th><th>参考/记录</th></tr></thead><tbody><tr><td>容量</td><td>实测达标称 80%</td><td>连续录制</td></tr><tr><td>电压</td><td>负载下不骤跌</td><td>录制中读</td></tr><tr><td>通信</td><td>电量/温度正常显示</td><td>机内</td></tr><tr><td>充电</td><td>认证充电器，时间正常</td><td>充电记录</td></tr><tr><td>胀包</td><td>无鼓包/漏液/异味</td><td>外观/手感</td></tr></tbody></table></div><h2>价格带：先看总拥有成本</h2><p>不只看标价，还要看卡、电池、转接、云台、灯架、软件订阅和维修。以下按“能完成一类真实项目”的最低配置分档，不是入门玩具价。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>档位</th><th>参考价</th><th>包含</th><th>注意</th></tr></thead><tbody><tr><td>入门</td><td>150–400</td><td>认证副厂小电池</td><td>通信/寿命有限</td></tr><tr><td>主力</td><td>400–1,200</td><td>原厂/认证大容量</td><td>多块轮换</td></tr><tr><td>进阶</td><td>1,200–3,000</td><td>V-mount/专业 BMS</td><td>充电器与运输</td></tr></tbody></table></div><p>价格为 2026 年 11 月中国大陆渠道参考，含税与否以实际报价为准；不构成购买建议。</p><h2>替代与升级：别在错误的轴上加钱</h2><ul><li>租 V-mount 拍项目</li><li>假电池 + 市电</li><li>充电站 + 多块小电</li></ul><h2>购买执行：带片子去，不带参数去</h2><p>下单前按顺序做一遍；任何一步失败，都不要用“后期能修”说服自己。</p><ol><li>满电连续录制到关机</li><li>负载下读电压</li><li>机内看通信</li><li>充电摸温度/查胀包</li><li>算 2.5 倍日耗</li></ol><h2>验收</h2><ul><li>实测容量达标称 80%。</li><li>负载下电压不骤跌。</li><li>电量/温度可读。</li><li>充电不异常发热。</li><li>无胀包/漏液。</li><li>日耗 2.5 倍备电。</li></ul>
 
 <!-- SOURCES_START -->

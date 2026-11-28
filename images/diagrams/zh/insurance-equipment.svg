@@ -1,10 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="保险四类">
-<rect width="1280" height="720" fill="#f4f1eb"/>
-<rect x="0" y="0" width="1280" height="8" fill="#7a5a72"/>
-<text x="54" y="58" fill="#7a5a72" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="2">INSURANCE</text>
-<text x="1226" y="58" text-anchor="end" fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="12">TECHNICAL PLATE / INSURANCE</text>
-<text x="54" y="206" fill="#7a5a72" font-family="ui-monospace,Consolas,monospace" font-size="11" font-weight="700">险种</text><text x="354" y="206" fill="#7a5a72" font-family="ui-monospace,Consolas,monospace" font-size="11" font-weight="700">覆盖</text><text x="714" y="206" fill="#7a5a72" font-family="ui-monospace,Consolas,monospace" font-size="11" font-weight="700">常见除外</text><line x1="54" y1="224" x2="1174" y2="224" stroke="#171513" stroke-opacity=".12"/><foreignObject x="54" y="238" width="284" height="60"><div xmlns="http://www.w3.org/1999/xhtml" style="font-family:Noto Sans SC,Microsoft YaHei,sans-serif;font-size:14px;line-height:1.5;color:#171513">财产一切险</div></foreignObject><foreignObject x="354" y="238" width="344" height="60"><div xmlns="http://www.w3.org/1999/xhtml" style="font-family:Noto Sans SC,Microsoft YaHei,sans-serif;font-size:14px;line-height:1.5;color:#171513">火灾/盗抢/意外</div></foreignObject><foreignObject x="714" y="238" width="444" height="60"><div xmlns="http://www.w3.org/1999/xhtml" style="font-family:Noto Sans SC,Microsoft YaHei,sans-serif;font-size:14px;line-height:1.5;color:#171513">磨损/故意/未申报</div></foreignObject><line x1="54" y1="302" x2="1174" y2="302" stroke="#171513" stroke-opacity=".12"/><foreignObject x="54" y="316" width="284" height="60"><div xmlns="http://www.w3.org/1999/xhtml" style="font-family:Noto Sans SC,Microsoft YaHei,sans-serif;font-size:14px;line-height:1.5;color:#171513">机器损坏险</div></foreignObject><foreignObject x="354" y="316" width="344" height="60"><div xmlns="http://www.w3.org/1999/xhtml" style="font-family:Noto Sans SC,Microsoft YaHei,sans-serif;font-size:14px;line-height:1.5;color:#171513">突发故障</div></foreignObject><foreignObject x="714" y="316" width="444" height="60"><div xmlns="http://www.w3.org/1999/xhtml" style="font-family:Noto Sans SC,Microsoft YaHei,sans-serif;font-size:14px;line-height:1.5;color:#171513">老化/电压/未按保养</div></foreignObject><line x1="54" y1="380" x2="1174" y2="380" stroke="#171513" stroke-opacity=".12"/><foreignObject x="54" y="394" width="284" height="60"><div xmlns="http://www.w3.org/1999/xhtml" style="font-family:Noto Sans SC,Microsoft YaHei,sans-serif;font-size:14px;line-height:1.5;color:#171513">公众责任险</div></foreignObject><foreignObject x="354" y="394" width="344" height="60"><div xmlns="http://www.w3.org/1999/xhtml" style="font-family:Noto Sans SC,Microsoft YaHei,sans-serif;font-size:14px;line-height:1.5;color:#171513">第三方人身/财产</div></foreignObject><foreignObject x="714" y="394" width="444" height="60"><div xmlns="http://www.w3.org/1999/xhtml" style="font-family:Noto Sans SC,Microsoft YaHei,sans-serif;font-size:14px;line-height:1.5;color:#171513">雇员/合同责任</div></foreignObject><line x1="54" y1="458" x2="1174" y2="458" stroke="#171513" stroke-opacity=".12"/><foreignObject x="54" y="472" width="284" height="60"><div xmlns="http://www.w3.org/1999/xhtml" style="font-family:Noto Sans SC,Microsoft YaHei,sans-serif;font-size:14px;line-height:1.5;color:#171513">货运险</div></foreignObject><foreignObject x="354" y="472" width="344" height="60"><div xmlns="http://www.w3.org/1999/xhtml" style="font-family:Noto Sans SC,Microsoft YaHei,sans-serif;font-size:14px;line-height:1.5;color:#171513">运输中损失</div></foreignObject><foreignObject x="714" y="472" width="444" height="60"><div xmlns="http://www.w3.org/1999/xhtml" style="font-family:Noto Sans SC,Microsoft YaHei,sans-serif;font-size:14px;line-height:1.5;color:#171513">包装不当/延误</div></foreignObject><foreignObject x="54" y="610" width="1120" height="36"><div xmlns="http://www.w3.org/1999/xhtml" style="font-family:Noto Sans SC,Microsoft YaHei,sans-serif;font-size:13px;line-height:1.5;color:#6f675d">示意：器材、损坏、责任、货运，四类风险不要用一张保单硬覆盖。</div></foreignObject>
-<line x1="54" y1="654" x2="1226" y2="654" stroke="#171513" stroke-opacity=".14"/>
-<text x="54" y="686" fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="12">TVCN / TECHNICAL DIAGRAM</text>
-<text x="1226" y="686" text-anchor="end" fill="#6f675d" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="12">示意图，不是现场记录</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">器材保险核对与理赔记录流程</title>
+  <desc id="desc">器材清单、保单字段、除外责任和价值依据分别核对，出险后进入事故记录和书面专业确认。</desc>
+  <defs>
+    <style>
+      .bg{fill:#f5f7fb}.card{fill:#fff;stroke:#cbd5e1;stroke-width:2}.title{font:700 34px sans-serif;fill:#0f172a}.sub{font:400 19px sans-serif;fill:#475569}.head{font:700 22px sans-serif;fill:#0f172a}.body{font:400 18px sans-serif;fill:#334155}.small{font:400 16px sans-serif;fill:#475569}.line{stroke:#64748b;stroke-width:3;fill:none}.tag{font:700 16px sans-serif;fill:#1d4ed8}
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#64748b"/></marker>
+  </defs>
+  <rect width="1280" height="720" class="bg"/>
+  <text x="64" y="66" class="title">按保单核对，不猜赔付</text>
+  <text x="64" y="102" class="sub">器材价值、保险金额和维修报价是三个数；任何计算都不是付款承诺</text>
+  <text x="64" y="156" class="tag">投保前与出险后共用一套记录</text>
+  <rect x="64" y="184" width="260" height="108" rx="16" class="card"/>
+  <text x="88" y="223" class="head">器材清单</text>
+  <text x="88" y="255" class="body">型号 · 序列号 · 照片</text>
+  <text x="88" y="280" class="small">自有 / 租赁与取得凭证</text>
+  <rect x="64" y="316" width="260" height="108" rx="16" class="card"/>
+  <text x="88" y="355" class="head">保单字段</text>
+  <text x="88" y="387" class="body">主体 · 期间 · 地域</text>
+  <text x="88" y="412" class="small">保险金额与价值基础</text>
+  <rect x="64" y="448" width="260" height="108" rx="16" class="card"/>
+  <text x="88" y="487" class="head">除外责任</text>
+  <text x="88" y="519" class="body">条款原文 · 触发条件</text>
+  <text x="88" y="544" class="small">特别约定与书面回复</text>
+  <rect x="64" y="580" width="260" height="76" rx="16" class="card"/>
+  <text x="88" y="612" class="head">价值依据</text>
+  <text x="88" y="641" class="body">发票 · 估值 · 报价</text>
+  <path d="M324 238 H382 V309 H436" class="line" marker-end="url(#arrow)"/>
+  <path d="M324 370 H436" class="line" marker-end="url(#arrow)"/>
+  <path d="M324 502 H382 V389 H436" class="line" marker-end="url(#arrow)"/>
+  <path d="M324 618 H382 V445 H436" class="line" marker-end="url(#arrow)"/>
+  <rect x="436" y="274" width="298" height="190" rx="18" fill="#e0edff" stroke="#2563eb" stroke-width="2"/>
+  <text x="460" y="314" class="head">逐项对应</text>
+  <text x="460" y="350" class="body">器材 ↔ 保单明细</text>
+  <text x="460" y="382" class="body">用途 ↔ 条款条件</text>
+  <text x="460" y="414" class="body">价值 ↔ 计算字段</text>
+  <text x="460" y="446" class="small">缺口必须写“待确认”</text>
+  <path d="M734 369 H804" class="line" marker-end="url(#arrow)"/>
+  <rect x="804" y="274" width="412" height="90" rx="16" class="card"/>
+  <text x="828" y="313" class="head">无缺口：继续核验</text>
+  <text x="828" y="345" class="body">仍以签发保单和书面核定为准</text>
+  <rect x="804" y="384" width="412" height="90" rx="16" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+  <text x="828" y="423" class="head">有缺口：书面提问</text>
+  <text x="828" y="455" class="body">经纪 / 保险公司 / 律师复核</text>
+  <path d="M1010 474 V516" class="line" marker-end="url(#arrow)"/>
+  <rect x="804" y="528" width="412" height="112" rx="18" class="card"/>
+  <text x="828" y="567" class="head">出险后建立时间线</text>
+  <text x="828" y="599" class="body">发现 · 报案 · 查勘 · 授权</text>
+  <text x="828" y="624" class="body">报价 · 补件 · 书面结论</text>
 </svg>

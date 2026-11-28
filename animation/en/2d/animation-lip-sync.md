@@ -5,9 +5,9 @@ type: article
 lang: en
 translation_key: animation.2d.animation-lip-sync
 translation_status: reviewed
-translation_reviewed: 2026-11-21
+translation_reviewed: 2026-11-28
 title: "Lip Sync: Close on Consonants, Open on Vowels"
-summary: "Lip sync is not a drawing for every word. Land the closed consonants, open on the vowels, let the expression arrive late, and the audience believes the voice."
+summary: "Split locked dialogue into closed, open, round and wide mouth groups, align closed consonants with their release, then connect vowels and late expression; includes a constructed 72-frame example, decision table and downloadable record."
 slug: animation-lip-sync
 aliases: [animation-lip-sync, lip sync, mouth chart]
 canonical_site: animation
@@ -20,64 +20,182 @@ tools: []
 authors: ["TVCN Animation Desk"]
 reviewers: [technical-reviewer]
 cover: /images/animation/animation-lip-sync.webp
-diagram: /images/diagrams/en/animation-lip-sync.png
-diagram_alt: "Four mouth shapes: closed, open, round, wide"
-diagram_caption: "Skip the full phoneme chart. Land the closed consonants, open on vowels. A five-second line needs five to eight shapes."
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+diagram: /images/diagrams/en/animation-lip-sync.svg
+diagram_alt: "Lip sync starts with locked audio and four mouth groups: closed, open, round and wide. Closed consonants align with their release before vowels connect them; eyes and head follow later, and both muted and audible reviews must pass."
+diagram_caption: "Check whether waveform closure marks align with lip closure and release, then verify that expression arrives after the mouth. Any dialogue or audio revision requires new mouth timing, not only an expression move. Original TVCN timing diagram, not speech-recognition or motion-capture data."
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
 source_kind: sourced
 related: [animation.principles.animation-principles, animation.timing.animation-timing, formats.brand.brand-film]
 sources:
 - S63
 - S62
 - S59
-- S59
+test_context: "Review method: timeline, keyframe, layer and audio-preview terminology checked against public Toon Boom, Blender and After Effects documentation; a constructed 72-frame line checks workflow clarity. No speech-recognition accuracy, performer lip test or client-shot test is claimed."
+known_failures: "Common failures: cutting a shape for every letter, closed consonants placed before or after release, long vowel holds that look like chewing, eyes landing with the mouth, a nod on every word and reused timing after an audio replacement."
+verified: 2026-11-22
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
-<figure>
-  <img src="/images/diagrams/en/animation-lip-sync.png" alt="Four mouth shapes: closed, open, round, wide">
-  <figcaption>Skip the full phoneme chart. Land the closed consonants, open on vowels. A five-second line needs five to eight shapes.</figcaption>
+<figure class="article-diagram" data-media-id="animation-lip-sync-core">
+  <img src="/images/diagrams/en/animation-lip-sync.svg" width="1280" height="720" alt="Lip sync starts with locked audio and four mouth groups: closed, open, round and wide. Closed consonants align with their release before vowels connect them; eyes and head follow later, and both muted and audible reviews must pass.">
+  <figcaption>Check whether waveform closure marks align with lip closure and release, then verify that expression arrives after the mouth. Any dialogue or audio revision requires new mouth timing, not only an expression move. Original TVCN timing diagram, not speech-recognition or motion-capture data.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-Lip sync is not a drawing for every word. The audience watches the closure, not the lip detail.
+## Task and answer
 
-## Sort the voice into four mouths
+The task is to turn one locked voice track into a performant, reviewable mouth-timing chart while eyes, head and body follow the language rather than acting as a per-letter metronome. Confirm the audio version and language, then map the voice into closed, open, round and wide mouth groups. Align closed consonants such as m, b and p with closure and release first, connect vowels next, and add late expression last.
 
-You do not need the full phoneme chart. Start with four mouth groups: closed (m, b, p), open (a), round (o, u), wide (e, i). Most dialogue needs no more than these.
+Closure timing, stress and reaction usually tell the audience that the character is speaking more clearly than lip detail. Do not cut a new shape for every letter or treat four mouth groups as a universal language standard. The final record must include audio version, transcript, closure frames, mouth changes and expression offsets.
 
-Draw one clear profile or front view for each group and pin it beside the lightbox. Do not invent a fifth mouth mid-scene. The more consistent the set, the more the audience believes one person is speaking.
+## When to use it
 
-If the design is simple, use fewer shapes. Closed and open can carry a scene. Timing of the closure matters more than lip detail.
+| Input or condition | Where to confirm it | Common mistake or limit |
+|---|---|---|
+| Locked audio and version | Sound file, timeline, filename and version record | Starting mouth work while dialogue can still change |
+| Language and pronunciation | Transcript, native-language review or performer confirmation | Applying English phoneme assumptions to every language |
+| Frame rate and range | Shot list, timeline and downstream output specification | Letting preview speed decide mouth frames |
+| Character mouth design | Character design, model limits and side reference | Inventing a new mouth from frame to frame |
+| Shot scale and visibility | Composition, character size and target player | Adding tiny changes invisible outside a close-up |
+| Expression and head layers | Eye, brow, head and body layer list | Landing mouth, eyes and head together |
+| Review method | Muted shape review, audible sync review and target player | Judging only mouth stills without release or stress |
+| Language and performance goal | Dialogue director, character state and scene purpose | Chasing phoneme accuracy while ignoring the character |
 
-## The closed frame matters more than the open one
+Use this workflow for 2D or 3D character animation with locked dialogue, basic mouth designs and frame-by-frame playback. The animator needs waveform display, frame numbers, audio versions and separate expression layers. It does not replace voice performance, speech recognition, facial motion capture or sign language. Off-screen dialogue and singing need separate visibility and rhythm decisions.
 
-The audience decides “is he speaking” on the consonant closure. On m, b, and p, the lips actually meet, even for a single frame. A mouth left half open reads as dubbing no matter how good the track is.
+## How to do it
 
-Listen once, mark the closed-lip sounds on the waveform, put the closed shape one or two frames before each mark, then move into the vowel. Do not cut a shape for every letter. A five-second line needs five to eight mouth shapes.
+### 1. Lock the sound and listen for three event types
 
-Keep the closure clean. Too many in-betweens make the mouth look like it is chewing.
+1. Record the sound file, sample rate, shot start, frame rate and total frames in the shot record.
+2. Listen first for closures and plosive releases, then vowel length, then sentence stress and pauses.
+3. Mark closure candidates against the transcript. Ask the performer about unclear reductions instead of letting automatic transcription guess.
+4. Save a marked reference audio clip or screenshot so every mouth frame can return to the same event.
 
-## Let the expression lag; stop nodding
+Listening for release before drawing separates the closed event from the release event. Frame numbers only have meaning after the audio is locked.
 
-Do not land eyes and brows on the same frame as the mouth. Let the eyes arrive two to four frames late, the head a little after that. The audience hears the stress first and sees the reaction second; that is where believability comes from.
+### 2. Build four basic mouth groups
 
-The head can move on a stressed word. At the end of a line, stop the mouth first and let the eyes settle. The worst habit is a nod on every word, like keeping time. One sentence needs one main action: look away, lower the head, blink, take a breath.
+1. Closed: the lips meet for sounds that require a real closure in the chosen language.
+2. Open: the jaw drops clearly for low vowels and some open vowels.
+3. Round: the lips round and project for rounded vowels.
+4. Wide: the mouth corners spread for spread vowels; add one neutral shape when needed.
+5. Save a front, side or three-quarter reference for each group and record jaw, lip and facial-deformation limits.
 
-## Checks
+### Four mouth shapes: closed, open, round, wide
 
-- Four mouth shapes cover the whole line.
-- Every closed consonant actually closes for at least one frame.
-- Eyes and head arrive after the mouth; the mouth stops first at the end.
+The four groups are a simplified character-design map, not a complete phoneme chart. Choose the closest readable shape for each sound instead of sacrificing character consistency to phoneme count. A simple style may use closed, open and neutral only, but closure still aligns with release.
 
-<section><h2>Boundary</h2><p>This page only covers “Lip Sync: Close on Consonants, Open on Vowels”; it does not replace The Twelve Principles: Use One at a Time, Timing in Animation: The Weight Lives Between Two Keys, Brand Film: Make Them Believe One Sentence. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section>
+### 3. Place closures before connecting vowels
+
+1. Place a true lip closure shortly before each candidate release and hold it for at least one project frame.
+2. Open at the release. Longer vowels may hold longer, but shape still follows performance and character limits.
+3. Keep at least one readable vowel between adjacent closures; do not cut a shape at every letter boundary.
+4. For plosives, inspect closure, brief pressure and release so the mouth does not open early or late.
+5. Play muted to check whether one character appears to speak. If the line is unreadable, return to the mouth map instead of hiding it with expression.
+
+One frame of closure is an operating start, not a fixed duration at every frame rate. Low frame rates and fast reductions may not show every sound; preserve closure contrast and sentence stress first.
+
+### 4. Delay expression and give the head one sentence action
+
+1. Let the mouth lead. Start with eyes and brows 2–4 frames later and the head a little later still.
+2. Give one sentence one main head action, such as looking at the other character, lowering or turning slightly. Stress can trigger it, but do not nod on every word.
+3. Stop the mouth first at line end, then let gaze and head settle. During pauses, keep the character listening or thinking.
+4. Record blinks, breaths and cloth offsets separately rather than sharing mouth keyframes.
+
+Expression explains how something is said; mouth shapes explain what is said. Exact synchrony looks like a sticker, while excessive delay becomes an afterthought. Adjust both to shot scale.
+
+### 5. Review in two modes and control revisions
+
+1. Play continuously without sound to inspect mouth variety, character consistency, open-close rhythm and line-end state.
+2. Play with sound to check closure release, stress, pauses and expression sentence by sentence.
+3. Check again in the target player at the delivery frame rate so preview speed cannot create false sync.
+4. When dialogue, audio edit or shot start changes, mark the old chart obsolete. Rebuild sound events before migrating reusable mouth art.
+
+## Worked example
+
+Exercise disclosure: the line, frames and offsets below demonstrate the method. They are not speech-recognition output, performer lip data or a client shot.
+
+Conditions: English line Meet me by the map., 3 seconds, 24 fps, 72 frames, medium close-up; four mouth groups plus one neutral transition. Audio and shot are locked, with time reserved for expression to settle at line end.
+
+| Step | Calculation or action | Verifiable result |
+|---|---|---|
+| 1. Calculate the range | 3 seconds × 24 fps | 72 frames, numbered 1–72 |
+| 2. Mark closure events | m in Meet at f1; m in me at f12; b in by at f24; m in map at f42; p at f54 | Five closure candidates have frame numbers |
+| 3. Place closure and release | f1–f2 closed, wide release at f3; f12–f13 closed, wide release at f14; f24–f25 closed, open-wide release at f26 | The first three closures close before opening beside the candidate release |
+| 4. Connect vowels and pause | Open-wide f26–f35; neutral transition for the f36–f41; f42–f43 closed, open at f44; hold open through f53 | The reduction in by the has a readable transition and map has a sustained vowel |
+| 5. Finish the line | f54–f55 closed and hold through f72, with only performance-necessary variation | The final p closes without continued chewing |
+| 6. Add expression offsets | Gaze lands at f27 after the f24 stress; head starts a small turn at f29; both settle after f59 | Eyes lag 3 frames, head follows the mouth, and action serves the sentence |
+| 7. Review in two modes | Muted shape review, then audible check of five releases and the ending | Keep sentence-level passes, failures and retests rather than approving stills |
+
+Final decision: proceed to final paint and output only when all five closures remain legible at the target frame rate and expression does not anticipate the language. If the reduction in by the is unclear, ask the performer and rebuild f24–f41; faster expression cannot hide incorrect mouth timing.
+
+## Decision table
+
+| Situation | First action | Alternative | How to verify |
+|---|---|---|---|
+| Every letter has a shape but the mouth chews | Merge adjacent sounds into readable closure and vowel changes | Simplify to three mouth groups | Retell the line from muted shape rhythm |
+| Closure release is consistently half a beat off | Re-time closure and opening against release points | At low frame rates preserve closure contrast and remove minor sounds | Mark early or late events while listening |
+| Accurate mouth shapes still look dubbed | Delay gaze and head reaction after stress | Reduce lip detail and add one sentence-level expression | A/B compare only the expression offset |
+| The head nods on every word | Remove per-letter actions and keep one sentence action | Move stress response to gaze or shoulders | Count head actions in muted playback |
+| The design supports only two mouth shapes | Use closed and open with a neutral transition | Add either one round or one wide shape | Check whether closure contrast survives the whole line |
+| Audio changed but duration barely moved | Re-mark releases and invalidate the old chart | Migrate only unaffected mouth art | Compare old/new waveforms and endpoints |
+| A fast reduction is unclear | Ask the performer and preserve sentence stress | Slow the performance or reduce mouth changes | A native-language reviewer retells the words |
+| Muted review passes but audible sync fails | Rebuild mouth timing from sound events | Move shot start and migrate expression with it | Review both modes on the same version |
+
+## Failures and fixes
+
+| Symptom | Actual cause | Fix |
+|---|---|---|
+| The mouth moves constantly but no words read | Letter-by-letter cuts lack readable closures and vowel holds | Merge changes, preserve closure contrast and main vowels, then retell muted |
+| The lips open before the plosive is heard | Opening was placed at the letter centre instead of the sound release | Close before release, open on release and retest each sentence |
+| Vowels drag and the mouth chews | Mouth shapes are held like poses instead of following sound length | Shorten holds, exit before the next consonant and retain character state |
+| Mouth timing is accurate but eyes know first | Expression lands with or before the mouth, ignoring stress timing | Delay gaze 2–4 frames and head further, then A/B only the offsets |
+| The head acts like a per-letter metronome | Every word has a key action instead of one sentence intention | Remove excess motion and keep one main gaze or head turn |
+| The character's mouth changes identity each frame | No reference shapes; lip, jaw and registration drift | Return to four reference groups, stabilize registration and allow only needed deformation |
+| All timing shifts after an audio replacement | Sound events changed but old frames and offsets were reused | Mark the chart obsolete, re-mark releases and migrate reusable shapes |
+| Preview sync changes after export | Downstream changes sequence frame rate or audio start | Keep the range, verify 24 fps interpretation and audio offset, then recheck endpoint events |
+
+## Acceptance checklist
+
+- [ ] Audio version, transcript, language, frame rate, shot start and range are locked.
+- [ ] Closed, open, round and wide groups have references and documented design limits.
+- [ ] Closed consonants have closure, hold and release frames legible at the target rate.
+- [ ] Vowel length follows sound without pointless holds or letter-by-letter cuts.
+- [ ] Eyes, brows and head follow the mouth with offsets recorded in frames.
+- [ ] Each sentence has one main head action and no per-letter nodding.
+- [ ] Muted review communicates mouth rhythm and character consistency.
+- [ ] Audible review passes closure release, stress, pauses and line endings sentence by sentence.
+- [ ] Audio or shot-start changes invalidate the old chart and trigger retiming.
+- [ ] The record contains sound events, mouth timing, fixes and retest results.
+
+## Reusable output
+
+[Download the lip-sync sound-event and expression-timing record (Markdown)](../../../assets/templates/animation-lip-sync-record.en.md). It covers sound versions, four mouth groups, closure events, sentence timing, expression offsets, two-mode review, fixes and acceptance. Duplicate it for each line and create a new version after an audio change.
+
+## Limits
+
+- Four mouth groups are a simplified design map, not a complete phoneme chart or a universal language rule. Confirm each language with native-language review and character design.
+- m, b and p are the closed consonants in this English example; other languages do not necessarily share the same sound system or articulation.
+- The 72 frames come from 3 seconds × 24 fps. Frame numbers are a constructed exercise, not performer recordings, recognition-accuracy data or client-shot results.
+- One frame of closure and a 2–4-frame gaze delay are debugging starts, not fixed answers for every frame rate, shot scale or character style.
+- Fast reductions, singing, off-screen speech and extremely simple characters may need different strategies. This article does not replace voice performance, facial motion capture or sign language.
+- Official documentation checks software terminology, not sync or performance quality. Accept on locked audio, target frame rate, target player and delivery specification.
+
+## Go deeper: for people already shooting
+
+Carry the mouth chart into production with performance principles, action timing and shot purpose. Read [The Twelve Principles: Use One at a Time](https://animation.tvcn.org/article/animation-principles/) when choosing the principles a line should emphasise, [Timing in Animation: The Weight Lives Between Two Keys](https://animation.tvcn.org/article/animation-timing/) when shaping weight between poses, and [Brand Film: Make Them Believe One Sentence](https://formats.tvcn.org/article/brand-film/) when dialogue must serve one message and one change.
+
+<!-- DEEP_DIVE_END -->
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S63] [Toon Boom: Documentation](https://docs.toonboom.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Sort the voice into four mouths” section against Toon Boom documentation, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “The closed frame matters more than the open one” section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Let the expression lag; stop nodding” section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-<!-- SOURCES_END -->
+- [S63] [Toon Boom official documentation](https://docs.toonboom.com/). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Checks 2D timeline, keyframe, drawing, layer and audio-preview terminology. Software features are not phoneme-mapping or performance-aesthetic standards.
+- [S62] [Blender Official Manual](https://docs.blender.org/manual/en/latest/). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Cross-checks keyframe, deformation, animation and image-sequence concepts. It does not prove this line's sync result or represent speech-recognition capability.
+- [S59] [Adobe After Effects official guide](https://helpx.adobe.com/after-effects/user-guide.html). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Checks layer timing, audio preview and downstream output. It does not support this article's closure frames, expression offsets or language judgements.
 
+Method note: the four mouth groups, sound-event chart and expression offsets are a reusable TVCN constructed exercise. No client-line, performer-count or recognition-accuracy claim is made. Frame numbers explain the sequence; actual projects require locked sound and native-language review.
+<!-- SOURCES_END -->

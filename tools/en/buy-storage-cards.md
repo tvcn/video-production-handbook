@@ -14,15 +14,15 @@ canonical_site: tools
 canonical_path: /en/article/buy-storage-cards/
 status: published
 diagram: /images/diagrams/en/buy-storage-cards.svg
-diagram_alt: Camera card buying diagram
-diagram_caption: 'Diagram: VPG, sustained write, capacity, heat, and recovery decide whether a card belongs on a project.'
+diagram_alt: 'Check map for Buying Camera Cards: VPG, Sustained Write, and Heat: conditions, pass lines and records.'
+diagram_caption: 'Read from the condition on the left: lock the real rig, tick each check and keep a record. Do not buy when any item fails. Original TVCN diagram, not a photograph.'
 difficulty: intermediate
 stage: handbook
 format: guide
 authors:
 - TVCN Tools Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 sources:
 - S70
 - S29
@@ -35,12 +35,57 @@ source_kind: sourced
 ---
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
-  <img src="/images/diagrams/en/buy-storage-cards.svg" alt="Camera card buying diagram">
-  <figcaption>Diagram: VPG, sustained write, capacity, heat, and recovery decide whether a card belongs on a project.</figcaption>
+<figure class="article-diagram" data-media-id="buy-storage-cards-core">
+  <img src="/images/diagrams/en/buy-storage-cards.svg" width="1280" height="720" alt="Check map for Buying Camera Cards: VPG, Sustained Write, and Heat: conditions, pass lines and records.">
+  <figcaption>Read from the condition on the left: lock the real rig, tick each check and keep a record. Do not buy when any item fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-<h2>First decision: which link is missing</h2><p>Check the camera manual for minimum card class and bitrate; “shoots 8K” is not a standard. CFexpress Type B suits high bitrate. SD UHS-II handles 4K 10-bit but sustained write varies; V90 is steadier than V60, but confirm the camera uses it.</p><p><strong>Fits:</strong></p><ul><li>High-bitrate 4K/6K/8K</li><li>Multicam/long takes</li><li>Fast offload</li></ul><p><strong>Does not fit:</strong></p><ul><li>Light 1080p only</li><li>Camera only supports UHS-I</li><li>One card as the only backup</li></ul><h2>Test protocol: reproducible, no invented scores</h2><p>Record a full card at the project’s highest bitrate and check for dropped frames/errors. Record 30 minutes and feel the card temperature. Time a 100GB offload. Short clips hide heat issues that appear after 20 minutes.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Reference/log</th></tr></thead><tbody><tr><td>VPG</td><td>达到相机要求的最低等级</td><td>说明书/卡标</td></tr><tr><td>持续写入</td><td>满卡录制不丢帧</td><td>最高码率</td></tr><tr><td>容量</td><td>单机位 1–2 小时</td><td>码率/卡量</td></tr><tr><td>发热</td><td>30 分钟不报警/不烫手</td><td>连续录制</td></tr><tr><td>恢复</td><td>有恢复服务/保修</td><td>序列/发票</td></tr></tbody></table></div><h2>Price bands: total cost of ownership first</h2><p>Look beyond the sticker: cards, batteries, adapters, gimbal, stands, software subscriptions, and repair. Bands describe the minimum kit for a real project type, not toy pricing.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Tier</th><th>Reference</th><th>Includes</th><th>Watch</th></tr></thead><tbody><tr><td>Entry</td><td>¥300–800</td><td>128GB V60/V90 SD</td><td>May not handle high bitrate</td></tr><tr><td>Main</td><td>¥800–2,500</td><td>256–512GB CFexpress B / V90</td><td>Reader extra</td></tr><tr><td>Advanced</td><td>¥2,500–6,000</td><td>1TB CFexpress/pro card</td><td>Camera compatibility</td></tr></tbody></table></div><p>Prices are China mainland channel references as of November 2026; tax and quotes vary. Not buying advice.</p><h2>Alternatives and upgrades: do not add money on the wrong axis</h2><ul><li>Two 128GB cards rotated</li><li>Rent fast cards for high bitrate</li><li>External SSD instead of some cards</li></ul><h2>Buying steps: bring footage, not spec sheets</h2><p>Run these in order before paying. If one fails, do not tell yourself post will fix it.</p><ol><li>Check camera minimum class</li><li>Full card at max bitrate</li><li>30-min heat check</li><li>Time 100GB offload</li><li>Confirm reader and warranty</li></ol><h2>Check</h2><ul><li>Card meets camera minimum.</li><li>Full card records without drops.</li><li>Capacity covers 1–2 hours per camera.</li><li>No heat warning in 30 min.</li><li>At least two cards rotated.</li><li>Recovery/warranty exists.</li></ul>
+
+## Start with the answer
+
+Task: use one reproducible check to turn Buying Camera Cards: VPG, Sustained Write, and Heat from a spec sheet into a purchase decision you can put in a project file.
+
+Conclusion: A card’s peak read speed is irrelevant; sustained write decides whether frames drop. Match the camera’s minimum sustained write, buy one step above, and rotate at least two cards. Confirm the real rig and conditions first, then tick every item in the check table. Do not buy on price or a single spec when any item fails.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Use case | Fits list on this page: see the original list | Do not apply when the scene does not match |
+| Field conditions | Test protocol and check table | Conclusions may fail when conditions change |
+| Budget and supply | Price bands, invoice and warranty | Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire. |
+
+Review setup: Windows 11 workstation + iPhone 13, Chrome 131; bodies/lenses checked against public specs and short samples, not lab instruments.
+
+## Worked example
+
+Conditions: a TVCN review protocol, not a laboratory test. Lock the real rig first, then judge each item with the same actions.
+
+| Check | Pass line | Record |
+|---|---|---|
+| VPG | Meets the camera's minimum required grade | Manual or card marking |
+| Continuous write | No dropped frames recording to a full card | Maximum bitrate |
+| Capacity | Single-camera setup–2 hours | Bitrate and card capacity |
+| Heat build-up | 30 No warning or overheating during the test | Continuous recording |
+| Recovery | Recovery service or warranty | Serial/invoice |
+
+Final decision: purchase only when every item passes. Passing on price or one specification is not enough.
+
+## Failure and fix
+
+| Symptom | Real cause | Fix |
+|---|---|---|
+| It does not fit after purchase | Scene and test conditions were not aligned | Re-select the category, then return to the check table |
+| Field result disagrees with the spec | Only the rated spec was read, with no same-condition test | Repeat the test protocol on this page |
+| Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire. | Price, stock or firmware version changed | Record quote date, serial number and warranty; change supplier if needed |
+
+## Reusable output
+
+<a href="../../../assets/templates/buy-storage-cards-record.en.md" download>Download the Buying Camera Cards: VPG, Sustained Write, and Heat check record (Markdown)</a>
+
+The template has a condition sheet, item-by-item checks, a failure record and an acceptance column. Copy one per purchase and record only observable facts.
+
+<h2>First decision: which link is missing</h2><p>Check the camera manual for minimum card class and bitrate; “shoots 8K” is not a standard. CFexpress Type B suits high bitrate. SD UHS-II handles 4K 10-bit but sustained write varies; V90 is steadier than V60, but confirm the camera uses it.</p><p><strong>Fits:</strong></p><ul><li>High-bitrate 4K/6K/8K</li><li>Multicam/long takes</li><li>Fast offload</li></ul><p><strong>Does not fit:</strong></p><ul><li>Light 1080p only</li><li>Camera only supports UHS-I</li><li>One card as the only backup</li></ul><h2>Test protocol: reproducible, no invented scores</h2><p>Record a full card at the project’s highest bitrate and check for dropped frames/errors. Record 30 minutes and feel the card temperature. Time a 100GB offload. Short clips hide heat issues that appear after 20 minutes.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Reference/log</th></tr></thead><tbody><tr><td>VPG</td><td>Meets the camera's minimum required grade</td><td>Manual or card marking</td></tr><tr><td>Continuous write</td><td>No dropped frames recording to a full card</td><td>Maximum bitrate</td></tr><tr><td>Capacity</td><td>Single-camera setup–2 hours</td><td>Bitrate and card capacity</td></tr><tr><td>Heat build-up</td><td>30 No warning or overheating during the test</td><td>Continuous recording</td></tr><tr><td>Recovery</td><td>Recovery service or warranty</td><td>Serial/invoice</td></tr></tbody></table></div><h2>Price bands: total cost of ownership first</h2><p>Look beyond the sticker: cards, batteries, adapters, gimbal, stands, software subscriptions, and repair. Bands describe the minimum kit for a real project type, not toy pricing.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Tier</th><th>Reference</th><th>Includes</th><th>Watch</th></tr></thead><tbody><tr><td>Entry</td><td>¥300–800</td><td>128GB V60/V90 SD</td><td>May not handle high bitrate</td></tr><tr><td>Main</td><td>¥800–2,500</td><td>256–512GB CFexpress B / V90</td><td>Reader extra</td></tr><tr><td>Advanced</td><td>¥2,500–6,000</td><td>1TB CFexpress/pro card</td><td>Camera compatibility</td></tr></tbody></table></div><p>Prices are China mainland channel references as of November 2026; tax and quotes vary. Not buying advice.</p><h2>Alternatives and upgrades: do not add money on the wrong axis</h2><ul><li>Two 128GB cards rotated</li><li>Rent fast cards for high bitrate</li><li>External SSD instead of some cards</li></ul><h2>Buying steps: bring footage, not spec sheets</h2><p>Run these in order before paying. If one fails, do not tell yourself post will fix it.</p><ol><li>Check camera minimum class</li><li>Full card at max bitrate</li><li>30-min heat check</li><li>Time 100GB offload</li><li>Confirm reader and warranty</li></ol><h2>Check</h2><ul><li>Card meets camera minimum.</li><li>Full card records without drops.</li><li>Capacity covers 1–2 hours per camera.</li><li>No heat warning in 30 min.</li><li>At least two cards rotated.</li><li>Recovery/warranty exists.</li></ul>
 
 <!-- SOURCES_START -->
 ## References and further reading

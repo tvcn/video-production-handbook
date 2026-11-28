@@ -6,7 +6,7 @@ lang: en
 translation_key: main.case.case-documentary-composite
 translation_status: source
 title: 'Documentary case: ninety minutes that cannot be repeated'
-summary: 'A composite review of a 90-minute documentary: one unrepeatable scene, two people, three ethical lines.'
+summary: "An anonymised composite teaching review of question chains, consent, privacy, unrepeatable events, sound and edit permissions; 90 minutes of footage and an 18-minute film are teaching assumptions."
 slug: case-documentary-composite
 aliases:
 - case-documentary-composite
@@ -14,45 +14,132 @@ canonical_site: main
 canonical_path: /en/article/case-documentary-composite/
 status: published
 diagram: /images/diagrams/en/case-documentary-composite.svg
-diagram_alt: 'Diagram: Documentary case: ninety minutes that cannot be repeated.'
-diagram_caption: 'Read "A 12-square-metre shop; gear cannot block the path…" and "One camera and one prime lens; no lens swaps. Nine…": does the limit become an action?'
+diagram_alt: "Ask what to film, then what may be shown: Anonymised composite review: questions, consent, privacy and rights govern the edit; Every accepted clip traces to a question, consent record, privacy check and rights list."
+diagram_caption: "Read the three cards as one path, then check the gates and the closing acceptance line. If any gate fails, repair that stage before moving on. This is an original TVCN teaching diagram, not footage or product testing."
 difficulty: intermediate
 stage: field-note
 format: case-study
 authors:
 - TVCN Editorial
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
 related: [main.case.case-event-composite, main.case.case-experimental, context.history.16mm]
 sources: []
 source_kind: experience
+test_context: "This anonymised composite teaching review merges multiple similar documentary projects. People, places, clients, amounts, runtimes, equipment and outcomes are teaching assumptions; there are no real client data or effectiveness statistics."
+known_failures: "Consent can be withdrawn or unclear; masking and blurring do not remove every re-identification risk; unrepeatable events can lack picture or sound; interview, music and archive clips may lack editing or distribution permission."
 ---
-<p>Anonymised composite review: An old watch repairer closes his shop and opens it one last time; the team has one 90-minute window and cannot restage. This is not one client&amp;#x27;s real project; it compresses constraints, decisions and failures that recur across field work into one reusable case.</p>
-<p class="media-disclosure" data-case-media-note="1">Case note: an anonymised composite; there are no location photographs. The diagram is structural, not one client record.</p>
-<figure class="article-media case-path"><table><caption>Review path: four gates</caption><thead><tr><th>Stage</th><th>Question to answer</th><th>Failure signal</th></tr></thead><tbody><tr><td>Task</td><td>Can one selling point be proved on screen?</td><td>The point needs voice-over</td></tr><tr><td>Rehearsal</td><td>Can the product action be done right first time?</td><td>The actor waits for a cue</td></tr><tr><td>Shoot</td><td>Does each of six shots answer one question?</td><td>Shots repeat the same information</td></tr><tr><td>Review</td><td>Which step is irreversible?</td><td>Everything is fixed in post</td></tr></tbody></table><figcaption><span>Structural diagram, not a location still; use it to check the review order.</span><span class="mono">TVCN diagram</span></figcaption></figure>
+<p class="media-disclosure"><strong>Anonymised composite teaching review:</strong> this page merges and rewrites multiple similar documentary projects. People, places, clients and amounts do not correspond to one real project; there are no real client data or effectiveness statistics. Every project, amount, duration and result is a teaching assumption.</p>
+
 <!-- DIAGRAM_START -->
-<h2>图解</h2>
-<figure>
-  <img src="/images/diagrams/en/case-documentary-composite.svg" alt="Diagram: Documentary case: ninety minutes that cannot be repeated.">
-  <figcaption>Read &quot;A 12-square-metre shop; gear cannot block the path…&quot; and &quot;One camera and one prime lens; no lens swaps. Nine…&quot;: does the limit become an action?</figcaption>
+## Diagram
+
+<figure class="article-diagram" data-media-id="case-documentary-composite-core">
+  <img src="/images/diagrams/en/case-documentary-composite.svg" width="1280" height="720" alt="Ask what to film, then what may be shown: Anonymised composite review: questions, consent, privacy and rights govern the edit; Every accepted clip traces to a question, consent record, privacy check and rights list.">
+  <figcaption>Read the three cards as one path, then check the gates and the closing acceptance line. If any gate fails, repair that stage before moving on. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
+## Task and answer
 
+Teaching setup: a three-person team records the closing of a 12 m² watch-repair shop during one unrepeatable 90-minute window, with an 18-minute short and a ¥26,000 budget. The answer is not to record everything. Use a question chain to decide what must be answered, consent and privacy to decide what cannot be recorded, and sound and edit permissions to decide what can enter the film. Unrepeatable does not mean permission can be overridden.
 
-<section><h2 id="section-1">Task and limits</h2><p>A composite review of a 90-minute documentary: one unrepeatable scene, two people, three ethical lines.</p><ul><li>A 12-square-metre shop; gear cannot block the path.</li><li>The man will not repeat actions; one take only.</li><li>No staging and no asking him to perform again for emotion.</li></ul></section>
-<section><h2 id="section-2">Schedule</h2><p>The day before is observation and light testing only; on the day, rig 60 minutes early and never call cut; the last 15 minutes go to lights off and the lock.</p><p>The schedule does not fill every hour; it puts the irreversible action where energy and light are most reliable, and leaves pickups only for hooks and continuity.</p></section>
-<section><h2 id="section-3">Budget</h2><p>Total ¥26,000: two days of labour 10,000, gear 8,000, post 6,000, insurance and travel 2,000; no studio.</p><p>Protect three things first: the unrepeatable location, sound backup and post retries; gear upgrades come after.</p></section>
-<section><h2 id="section-4">Three decisions</h2><p>One camera and one prime lens; no lens swaps. Ninety minutes go to the person, not the gear.</p><p>Hands and tools first, face second; the audience learns him through action before a statement.</p><p>Do not ask why he closes; film the ten seconds after he locks the door, letting the gap carry the reason.</p></section>
-<section><h2 id="section-5">Three failures</h2><p>Two cameras were planned; the second blocked the tool box in the small room and was removed before the hands were captured.</p><p>Someone suggested asking him to repeat why he was closing; the team refused and used room tone and the lock instead.</p><p>Window contrast clipped; no fill was added, the camera moved to side-backlight to keep the white outside.</p></section>
-<figure class="article-media case-failures" data-case-failure-table="1"><table><caption>Three failures and fixes</caption><thead><tr><th>What went wrong</th><th>Fix used</th></tr></thead><tbody><tr><td>Two cameras were planned</td><td>the second blocked the tool box in the small room and was removed before the hands were captured.</td></tr><tr><td>Someone suggested asking him to repeat why he was closing</td><td>the team refused and used room tone and the lock instead.</td></tr><tr><td>Window contrast clipped</td><td>no fill was added, the camera moved to side-backlight to keep the white outside.</td></tr></tbody></table><figcaption><span>Structural table, not a location still; the three fixes come from the same composite review.</span><span class="mono">TVCN 图解</span></figcaption></figure>
-<section><h2 id="section-6">Result</h2><p>An 18-minute film from 90 minutes of material; the ratio is low but the key actions are intact. No restaging and no voice-over explanation. Lesson: restraint is not shooting less; it is knowing which second you cannot interrupt.</p></section>
-<section><h2 id="section-7">Reuse list</h2><ul><li>Do an observation day before locking camera.</li><li>One camera, one prime in a small room.</li><li>Never ask a person to repeat an emotional action.</li><li>Use room tone and silence instead of explanation.</li></ul></section>
-<section><h2 id="section-8">Field breakdown</h2><p>Picture: A 12-square-metre shop; gear cannot block the path. This decides where the first camera goes, not the other way round. One camera and one prime lens; no lens swaps. Ninety minutes go to the person, not the gear.</p><p>Sound: Hands and tools first, face second; the audience learns him through action before a statement. Record one clean pass on location and cut picture to it; do not cover the problem with music later.</p><p>Delivery: An 18-minute film from 90 minutes of material; the ratio is low but the key actions are intact. No restaging and no voice-over explanation. Lesson: restraint is not shooting less; it is knowing which second you cannot interrupt. Check naming, duration and platform specs before handoff, or the content is right and the format still comes back.</p></section><section><h2 id="section-9">Rejected option</h2><p>The faster-looking option was to hand The man will not repeat actions; one take only. to the usual pipeline, shoot pretty images first and add story later. It was rejected for a concrete reason: Someone suggested asking him to repeat why he was closing; the team refused and used room tone and the lock instead. The saving was not time; it was the condition that makes the work repeatable.</p></section><section><h2 id="section-10">If we did it again</h2><p>Next time we would start with "Do an observation day before locking camera." and put "Two cameras were planned; the second blocked the tool box in the small room and was removed before the hands were captured." into the pre-shoot checklist; the budget would add a review hour before it adds gear. A case becomes a method only when the failure condition moves upstream.</p></section>
+This cross-project teaching setup is not a record of any real watch repairer or client. People, places, amounts and outcomes cannot be mapped to one project, and there are no audience or effectiveness findings.
+
+## Constraint table
+
+| Input or condition | Where to confirm it | Common mistake or limit |
+|---|---|---|
+| Question chain: why close, how the craft appears, how to say goodbye | Preliminary observation, director's questions and rough-cut goal | Shooting pretty cutaways first and adding story in voice-over |
+| Consent to filming, recording and use | Pre-shoot explanation, consent record and later confirmation | Treating willingness to talk as permission for every use |
+| Names, addresses, receipts and tool identifiers | Observation and shot-by-shot privacy review | Relying only on blur while ignoring backgrounds and sound |
+| Lights-off, door-locking and other unrepeatable actions | Venue confirmation, action list and time window | Asking for repeats or delaying the action for a shot |
+| 12 m² room and clear route | Walk-through, toolbox and marked path | Placing a second camera before finding its position |
+| Dialogue, tools, door and room sound | Independent recorder tests, monitoring and backup | Recording camera reference only and planning to hide it with music |
+| Edit, music, archive and distribution permission | Rights list, permission documents and delivery scope | Assuming picture clearance also clears sound and release |
+
+## How to do it
+
+1. **Write the question chain**: split “closing—craft—farewell” into four observable questions, each with an action or sound. Voice-over connects recorded facts rather than replacing evidence.
+2. **Observe before placing cameras**: use the previous day for routes, tool positions and contrast only, without requesting performance. Tape camera boundaries, the clear route and objects that must not move.
+3. **Explain and confirm consent**: describe what will be filmed, how it may be edited, where it may appear, what can be withdrawn and the contact window. Record questions and limits; do not force a signature during an emotional moment.
+4. **Run a privacy pre-review**: list faces, names, addresses, receipts, plates and background conversation. Decide to close, mask, avoid or exclude. Apply the same review to private information in sound.
+5. **Schedule unrepeatable actions**: put the last job, lights-off and door-locking on the timeline and assign one quiet observer. Camera does not interrupt the action to change lenses.
+6. **Build the sound chain**: test a primary recorder and independent backup; cameras receive reference sound only. Capture 60 seconds of room tone in advance and door/tool sounds at the end without switching off venue devices unilaterally.
+7. **Pass every edit through rights**: check consent scope, privacy and context for each selected clip. Never join different moments into one real quotation. Clear music, archive and fonts as well.
+8. **Review before delivery**: accept through the rights list, privacy table, sound log and actual export together. Unauthorised or potentially harmful material does not enter the final version.
+
+This order puts irreversible human relationships before equipment. A missed shot can be acknowledged; editing cannot manufacture consent or turn experience from several projects into a factual claim about one person.
+
+## Worked example
+
+All conditions are teaching assumptions: 24 fps, 100 Mb/s, 90 minutes of footage, 48 kHz/24-bit stereo sound, a three-person team, a ¥26,000 budget and an 18-minute 1080p24 delivery.
+
+| Step | Calculation or action | Result |
+|---|---|---|
+| 1 | 90 minutes = 5,400 seconds; 100 Mb/s × 5,400 ÷ 8 | About 67.5 GB of picture; 84.4 GB with 25% headroom |
+| 2 | 48,000 × 3 bytes × 2 channels × 5,400 seconds | About 1.56 GB of raw sound; primary and backup stored and verified separately |
+| 3 | Timeline: rig 60, observation 15, craft 35, unrepeatable closing 25, environment/close 15 | 150 minutes total, including a 90-minute unrepeatable window |
+| 4 | Question chain: three craft-action sections, one closing action and one farewell pause | Each has picture or sound evidence; no requested explanatory repeat |
+| 5 | Privacy review finds a name on a receipt and background conversation | Move the receipt before shooting; mark private conversation as unusable |
+| 6 | Budget: two-day crew 10,000, equipment 6,000, sound 2,000, post 5,000, insurance/travel 1,500, reserve 1,500 | ¥26,000 total; consent review and sound backup come first |
+| 7 | 18-minute structure: opening 1, craft 7, closing 6, farewell 4 | 18 minutes total; every selected clip passes consent, privacy and rights checks |
+
+The final film uses only authorised, non-misleading material and keeps the closing action continuous, with no recreated lock. If the person changes their mind about a clip, pause its use and discuss removal, replacement or delay. If key sound lacks permission, retain authorised natural sound or a silent image rather than using music as a substitute for rights.
+
+## Decision table
+
+| Situation | First action | Alternative | How to verify |
+|---|---|---|---|
+| The person declines to explain the closure | Stop pressing and film agreed actions and environment | Use authorised synchronous sound with silence | Consent record and selected clip scope agree |
+| An unrepeatable action begins | Keep a respectful continuous record without requesting a restart | Retain available sound and picture only | The log confirms complete, uninterrupted action |
+| An unrelated person enters the background | Move, mask or mark for exclusion | Remove the whole range and check captions | Full-frame and sound review covers identity and place |
+| Primary sound is obstructed | Monitor the backup and mark timecode | Replace the bad range from the independent backup | Headphone and waveform checks pass |
+| An emotional music track is proposed | Verify edit, sync and distribution permission | Use cleared material or no music | Permission covers actual channels and term |
+| The participant later changes their mind about a clip | Pause use and discuss impact and alternatives | Remove it or delay publication | New confirmation and final version agree |
+| Material cannot support the question chain | State the gap instead of inventing facts in narration | Shorten the film or add authorised observation material | Every factual statement maps to a clip |
+
+## Failures and fixes
+
+| Symptom | Actual cause | Fix |
+|---|---|---|
+| The film resembles promotion and loses the person's agency | The question chain began with a selling point and demanded cooperation | Return to observed facts and remove unauthorised explanation |
+| Only half the locking action appears | Camera interrupted for a lens or position change | Fix focal length and position beforehand; do not operate once the action starts |
+| An unrelated person remains identifiable | Review covered the subject but not backgrounds, sound and location combinations | Run full-frame and sound checks; exclude the range when needed |
+| A quotation changes meaning | Separate moments and contexts were joined | Restore context, insert a clear gap or remove the splice |
+| Music covers the closing sequence | Neither original sound nor music rights were checked in advance | Check original-sound permission; replace material or omit music if uncleared |
+| Primary and backup sound fail together | Both paths still shared a fault point | Redesign independent power and signal paths and test by disconnecting the primary |
+| Distribution rights are missing after rough cut | Consent covered recording but not use channels | Complete the rights list and withhold public export until cleared |
+
+## Acceptance checklist
+
+- [ ] Opening, diagram and source note identify an anonymised composite teaching review, not one real project.
+- [ ] Every question-chain item has observable picture or sound; narration does not replace evidence.
+- [ ] Consent records cover filming, recording, editing and intended public use, including later changes.
+- [ ] Faces, names, addresses, receipts, background talk and location clues receive two reviews.
+- [ ] Unrepeatable actions are not recreated, interrupted or manufactured, and gaps are recorded honestly.
+- [ ] Independent primary and backup sound, key actions, room tone and verified files are locatable and playable.
+- [ ] Selected clips, quotations, music, archive and distribution rights match the rights list.
+- [ ] The actual export is watched and monitored in full; 18 minutes is only a teaching acceptance setting.
+
+## Reusable output
+
+Download and duplicate the [documentary question-chain, consent and edit-permission record](../../../assets/templates/case-documentary-composite-record.en.md). Fill the question chain and do-not-film list first, then consent, unrepeatable actions, sound and rights. Every selected clip must map back to a permission record.
+
+| Question | Picture or sound evidence | Consent scope | Privacy treatment | Selected? |
+|---|---|---|---|---|
+| Teaching example: how to say goodbye | Room tone and locking action after lights-off | Only the explained short-film use | Exclude house number and background talk | After review |
+|  |  |  |  |  |
+
+## Limits
+
+- The 12 m² room, three-person team, 90 minutes, 18 minutes, 24 fps, 100 Mb/s and ¥26,000 are teaching assumptions, not real client data or effectiveness statistics.
+- Consent is not permanently settled by one signature. Public scope, the person's wishes, privacy risk and legal requirements change and need continuing review.
+- Masking, blurring, pseudonyms or anonymisation cannot guarantee non-identification; place, voice, relationships and event combinations can still expose identity.
+- This page gives no legal advice. Final acceptance uses actual consent documents, rights lists, privacy review and a playable film. Every result is a teaching assumption, not a distribution-performance promise.
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note: this page draws on an anonymised composite of 5 个纪录短片的合并复盘，拍摄周期 1–3 天. Figures are ranges; people, places and clients are withheld; it does not represent one client job and no external laboratory test was run.
+Anonymised composite teaching review: this page merges and rewrites multiple similar documentary projects. People, places, clients and amounts do not correspond to one real project; there are no real client data or effectiveness statistics. Every project, amount, duration and result is a teaching assumption used only to demonstrate how question chains, consent, privacy, unrepeatable events, sound and edit permission enter the record. There are no external sources because general material cannot prove a particular person's consent or a clip's release rights. Real projects must reconfirm permission, privacy and legal requirements.
 <!-- SOURCES_END -->
-

@@ -5,9 +5,9 @@ type: article
 lang: en
 translation_key: formats.brand.brand-film
 translation_status: reviewed
-translation_reviewed: 2026-11-21
+translation_reviewed: 2026-11-28
 title: "Brand Film: Make Them Believe One Sentence"
-summary: "A brand film does not explain specs; it leaves one attitude. The product is evidence, not the protagonist."
+summary: "Turn a brand stance into an arguable sentence, then prove it through human action, visible results and a rights-cleared evidence chain; the 90-second teaching example invents no client outcomes."
 slug: brand-film
 aliases: [brand film, brand video, manifesto]
 canonical_site: formats
@@ -20,77 +20,136 @@ tools: [script, lookdev, budget]
 authors: ["TVCN Formats Desk"]
 reviewers: [technical-reviewer]
 cover: /images/formats/brand-film.webp
-diagram: /images/diagrams/en/brand-film.png
-diagram_alt: "Brand film: one stance, two proofs"
-diagram_caption: "A brand film does not explain specs; it leaves one attitude. The product is evidence, not the hero; a human action lands the proof."
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+diagram: /images/diagrams/en/brand-film.svg
+diagram_alt: "Brand-film evidence chain from stance through filmability, human action, resistance and cost, product evidence, result verification and rights review, ending on action; a missing link returns to rewriting or evidence."
+diagram_caption: "Follow the five links from stance to evidence, then inspect the three exit conditions; when a stance cannot become action, a result has no source or rights are unclear, return to that link instead of covering the gap with slogans."
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
 source_kind: sourced
-related: [formats.brand-film.brand-film-breakdown, formats.brand-film.brand-film-template, story.directing.actor-adjustment]
+related: [formats.brand.brand-film-breakdown, formats.brand.brand-film-template, story.directing.actor-adjustment]
 depth: deep
 deep_minutes: 7
 sources:
 - S16
 - S42
-test_context: "Review setup: composite samples and public cases; previewed on MacBook Pro M1 / iPhone 13; not one real client project."
-known_failures: "Known failures: composite samples are not client proof; platform length/spec changes expire templates."
-verified: 2026-11-22
+test_context: "The 90-second case is a fictional teaching exercise for a repair brand; no real client spend, performance increase, viewing data or return is claimed."
+known_failures: "Check vague slogans, staged product displays, unsupported results, implied claims, uncleared music or fonts, and dependence on subtitles after brand identifiers are removed."
+verified: 2026-11-28
 ---
 <!-- DIAGRAM_START -->
 ## Diagram
 
-<figure>
-  <img src="/images/diagrams/en/brand-film.png" alt="Brand film: one stance, two proofs">
-  <figcaption>A brand film does not explain specs; it leaves one attitude. The product is evidence, not the hero; a human action lands the proof.</figcaption>
+<figure class="article-diagram" data-media-id="brand-film-core">
+  <img src="/images/diagrams/en/brand-film.svg" width="1280" height="720" alt="Brand-film evidence chain from stance through filmability, human action, resistance and cost, product evidence, result verification and rights review, ending on action; a missing link returns to rewriting or evidence.">
+  <figcaption>Follow the five links from stance to evidence, then inspect the three exit conditions; when a stance cannot become action, a result has no source or rights are unclear, return to that link instead of covering the gap with slogans. Original TVCN process diagram, not a client film or factory record.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Write one stance first
+<h2>Task and answer</h2>
+<p>A brand film should not list company history or specifications. It should help viewers understand and remember one stance through a specific person's choice. The stance must be arguable and filmable; human action must carry resistance and cost, the product must function as a tool, results must have sources and the ending must land on an action.</p>
+<p>Attitude does not replace proof. If viewers cannot say what the person believes after the brand name and subtitles are removed, rewrite the stance or capture the real process instead of adding a narration summary. The 90-second example below is a fictional teaching exercise.</p>
 
-The first line is not “founded in 1998”; it is an attitude someone could disagree with. For example, “slow down, and you can see.”
+<h2>When to use it</h2>
+<div class="table-scroll"><table class="data-table"><caption>Conditions to confirm before production</caption><thead><tr><th>Input or condition</th><th>Where to confirm it</th><th>Common mistake or limit</th></tr></thead><tbody>
+<tr><td>One brand stance and a possible objection</td><td>Brand brief, positioning, audience research or decision-maker approval</td><td>Using innovation, quality or care, which any brand could claim</td></tr>
+<tr><td>The stance can become action and cost</td><td>Real workflow, person interview and location observation</td><td>Proving an abstract attitude with aerial shots, smiles and subtitles</td></tr>
+<tr><td>People, locations and products may be filmed</td><td>Likeness, location, product, trademark and confidentiality agreements</td><td>Replacing a defined use scope with verbal permission</td></tr>
+<tr><td>Every result has a traceable source</td><td>Inspection record, process document or approved data statement</td><td>Turning a visual before-and-after into a performance or revenue claim</td></tr>
+<tr><td>Channels, duration and approvers are defined</td><td>Media plan, current platform requirements and compliance workflow</td><td>Reusing one master automatically across every placement</td></tr>
+<tr><td>The budget funds evidence, not only scale</td><td>Itemized budget, shoot days, props, sound and post-production</td><td>Spending on buildings and crowds while key process coverage is missing</td></tr>
+</tbody></table></div>
+<p>This approach suits small and mid-sized productions with access to genuine work processes. Medical, financial, education, food and child-related claims require stricter review. Narrative method does not replace advertising law, sector rules or product substantiation.</p>
 
-The more specific the stance, the easier the images. Vague “craft” and “passion” all look the same on screen.
+<h2>How to do it</h2>
+<ol>
+<li>Write the stance and objection. State what the brand chooses to stand by, then write who might disagree. If nobody could object, the line is probably only an adjective.</li>
+<li>Convert the stance into action. List what the person does extra, refuses or gives up. Each action needs a real condition; never ask someone to perform values for the camera.</li>
+<li>Build an evidence matrix. List stance, action, resistance, cost, product role, visible result and source. A blank row is a missing proof, not an invitation to fill it with subtitles.</li>
+<li>Confirm people and rights. Record role, location, product identifiers, confidential material, channels and term. Obtain the corresponding approval for client or inspection claims.</li>
+<li>Cover the process. Capture the action's beginning, blockage, choice, product use and result separately; retain wide, hand-detail, reaction and location sound for each key scene.</li>
+<li>Assemble a subtitle-free sample. Ask someone unfamiliar with the brand what the person believes. If the answer is only “nice photography,” return to action and cost.</li>
+<li>Lock the ending and review. Return to the opening action or continued work after the choice; review brand marks, product claims, music, fonts and data before export.</li>
+</ol>
+<p>Evidence must precede spectacle because scale cannot prove values. Testing without subtitles before adding brand information shows whether the action communicates the stance itself.</p>
 
-## Prove it with one person
+<h3>Write one stance first</h3>
+<p>Turn “we value quality” into “repair what can be repaired, and explain what cannot,” then check whether real actions support it. A useful stance is not louder but more specific and verifiable.</p>
 
-Do not prove the brand with a crowd of smiles. Choose one person doing one concrete thing, and let the product be a tool in their hand, not an icon.
+<h3>Prove it with one person</h3>
+<p>The person must act within genuine constraints. Choose an action inside their role, not a recitation of company values, and do not place the product at the center of every shot.</p>
 
-The less the product appears, the more weight each appearance has. A brand film is not a long product ad.
+<h3>End on an action</h3>
+<p>The ending can show continued repair, handover, a closed door or departure. Viewers should see the consequence of a choice, not a subtitle saying who the brand is.</p>
 
-## End on an action
+<h2>Worked example: a 90-second repair-brand film</h2>
+<p>Conditions: a fictional brand, Renew Wood, with the stance “repair what can be repaired; be clear when it cannot.” A repairer works at one bench for two shoot days. The target is 90 seconds with no narration. A wooden chair is the object; results show restored structure and continued use, not longer lifespan, environmental benefit or customer satisfaction.</p>
+<div class="table-scroll"><table class="data-table"><caption>Beat-by-beat evidence and timecodes</caption><thead><tr><th>Beat</th><th>Final-cut timecode</th><th>Action and evidence</th><th>Stance supported</th></tr></thead><tbody>
+<tr><td>Establish action</td><td>00:00–00:12</td><td>The repairer lifts the loose back, inspects it and chooses an approach</td><td>Check repairability first</td></tr>
+<tr><td>Show resistance</td><td>00:12–00:28</td><td>Old adhesive blocks disassembly; retain the pause and tool choice</td><td>Repair is not easy or instant</td></tr>
+<tr><td>Choice and cost</td><td>00:28–00:48</td><td>The repairer rejects a quick cover-up for slower removal</td><td>Repair comes before cosmetic concealment</td></tr>
+<tr><td>Product as tool</td><td>00:48–01:10</td><td>Tools and hands carry the process; branding never covers the action</td><td>The product serves the task</td></tr>
+<tr><td>Verify result</td><td>01:10–01:24</td><td>The joint is inspected and the chair tested by sitting; only visible states appear</td><td>The result enters a checkable process</td></tr>
+<tr><td>Return to the person</td><td>01:24–01:30</td><td>The repairer returns the chair and continues with the next piece</td><td>The choice persists beyond the slogan</td></tr>
+</tbody></table></div>
+<p>Runtime arithmetic: 12＋16＋20＋22＋14＋6＝90 seconds. Keep the complete evidence of inspection, resistance, rejected shortcut, repair and review. Place the brand end card in the final two seconds without another summary subtitle. If the brand requests flawless or permanent results, require substantiation and review; remove unsupported wording rather than implying it visually.</p>
 
-Do not end with “this is our brand.” End on an action: close the door, leave, turn back, keep working. Let the audience say the attitude themselves.
+<h2>Decision table</h2>
+<div class="table-scroll"><table class="data-table"><caption>Choices when evidence or conditions are missing</caption><thead><tr><th>Situation</th><th>First action</th><th>Alternative</th><th>How to verify</th></tr></thead><tbody>
+<tr><td>The stance cannot become an action</td><td>Rewrite it as a concrete choice</td><td>Narrow it to the person's actual workflow</td><td>Can resistance, choice and result be written?</td></tr>
+<tr><td>Product dominates while human action is unclear</td><td>Remove pure display shots</td><td>Keep the product inside use, repair or handover</td><td>Does the action survive with the logo hidden?</td></tr>
+<tr><td>A beautiful result has no source</td><td>Add process evidence or remove the effect claim</td><td>Describe only the visible state without quantified conclusions</td><td>Each result maps to a document and approver</td></tr>
+<tr><td>The person refuses the real action</td><td>Stop staging and renegotiate scope</td><td>Film another task within the role or choose another person</td><td>The person confirms expression and actual work agree</td></tr>
+<tr><td>Viewers remember music and buildings only</td><td>Give more time to choice and cost</td><td>Remove decoration and return to core evidence</td><td>Without subtitles or branding, what do viewers say the person believes?</td></tr>
+<tr><td>Brand marks or music are uncleared</td><td>Hold the affected version from release</td><td>Replace with licensed material</td><td>Licence covers channel, territory and term</td></tr>
+</tbody></table></div>
 
-A brand film can have no voice-over, but it cannot have no stance. Without a stance, it is just a more expensive promo.
+<h2>Failures and fixes</h2>
+<div class="table-scroll"><table class="data-table"><caption>Distinct symptoms, causes and fixes</caption><thead><tr><th>Symptom</th><th>Actual cause</th><th>Fix</th></tr></thead><tbody>
+<tr><td>Polished images, but only the brand name is remembered</td><td>Subtitles carry the entire stance and the person makes no clear choice</td><td>Review with subtitles hidden and capture genuine resistance, choice and result</td></tr>
+<tr><td>The product occupies every center frame</td><td>The product has become the protagonist and logos interrupt action</td><td>Remove pure posing and integrate the product into use, repair or handover</td></tr>
+<tr><td>The person appears to recite company values</td><td>Copy became promotional language and direction asked for an attitude performance</td><td>Use a concrete task within the role and retain authentic synchronous reactions</td></tr>
+<tr><td>A before-and-after is read as a performance promise</td><td>Visual change lacks boundaries and sources</td><td>Remove quantified wording, add process evidence and send for compliance review</td></tr>
+<tr><td>Only handsome shots remain without the brand name</td><td>The film has no cost the person is willing to pay</td><td>Rewrite the stance and capture genuine refusal, waiting or rework</td></tr>
+<tr><td>Subtitle positions break across channel versions</td><td>A single master was cropped mechanically without checking each text safe area</td><td>Reflow to current specifications and inspect every export</td></tr>
+</tbody></table></div>
 
-## Three checks
+<h2>Acceptance checklist</h2>
+<h3>Three checks</h3>
+<p>Three gates apply: does the stance become action, can the result be traced, and do rights and claims pass review? Discuss music, visual style and the end card only after those gates.</p>
+<ul>
+<li>[ ] The stance is one specific, arguable judgement rather than a set of adjectives.</li>
+<li>[ ] Each stance has an action, resistance, cost and visible result.</li>
+<li>[ ] The person acts authentically within their role instead of reciting values.</li>
+<li>[ ] The product serves the process; display shots do not replace evidence.</li>
+<li>[ ] Results, data and comparisons trace to sources and approvers.</li>
+<li>[ ] A subtitle-free viewer can say what the person believes.</li>
+<li>[ ] The ending retains action and aftermath rather than a slogan summary.</li>
+<li>[ ] Likeness, location, trademark, music, font and channel rights are confirmed.</li>
+</ul>
 
-- You can state the stance in one arguable sentence.
-- The product is evidence, not the hero of every shot.
-- The ending lands on an action, not a slogan.
+<h2>Reusable output</h2>
+<p>Use the brand-film stance and evidence record to connect the brief, shots, result sources and release review. Update a fresh copy for every pickup, stance rewrite or channel change; chat messages are not an acceptance record.</p>
+<p><a href="../../../assets/templates/brand-film-record.en.md" download>Download the brand-film stance and evidence record (Markdown)</a></p>
 
-<!-- DEEP_DIVE_START -->
-## Deep dive
-<p><strong>About 7 minutes.</strong> A brand film is not a company profile. It is one stance, proved by one person doing one thing.</p>
-### Write a stance someone could argue with
-<p>Do not write “innovation, quality, care.” Anyone can use those. Write a stance someone might disagree with, such as “slower is the only way to finish.”</p><p>The stance must become an action: waiting, redoing, refusing an order, turning the light off. Only action proves it; a slogan cannot.</p>
-### Prove it with one person
-<p>Choose one employee, customer, or founder and let them do something in a real situation that embodies the stance. Do not have them recite company values to camera.</p><p>The product is evidence, not the hero. Show it being used, repaired, refused. A hand, a desk, a workbench is more useful than a building.</p>
-### The landing
-<p>Return to the opening action at the end and let the viewer see the cost or result. No drone shot with a subtitle summary. Keep it ninety to one hundred eighty seconds, few subtitles, room for silence.</p><p>If the film still works with the brand name removed, the stance is real. If nothing remains without the name, rewrite it.</p>
-### Five-minute drill: remove the brand name
-<p>Write a stance someone could argue with, then shoot one twenty-second action: what a person did extra, or gave up, for that sentence. No office, no logo.</p><p>Remove every brand name and show it to someone who does not know the client. If they can still name the stance, it works. If not, rewrite the stance; do not add a subtitle explanation.</p>
-### When it is done
-<p>Remove the brand name, logo, and product name, then show it to a stranger. If they can still say in one sentence what these people believe, the film is done. If they only say “nice shots,” rewrite the stance. Do not add a narration summary.</p>
-### Ten brand-film checks
-<ul><li>The stance can be argued with</li><li>The stance becomes an action</li><li>One main person</li><li>The person acts in a real situation</li><li>No recited values</li><li>Product is evidence, not hero</li><li>Show use, repair, or refusal</li><li>End returns to the opening action</li><li>It works without the brand name</li><li>No drone-and-subtitle summary</li></ul><p>A brand film does not say who you are; it shows what you are willing to pay for.</p>
-<!-- DEEP_DIVE_END -->
+<h2>Boundary</h2>
+<ul>
+<li>The 90-second runtime, two shoot days and every action are fictional calculations, not proof of an optimal brand-film duration or budget.</li>
+<li>Repairability describes a choice in the example, not a durability, environmental, safety or commercial-effect promise. Actual claims need brand and compliance approval.</li>
+<li>No real client spend, return, satisfaction or playback data is reported and no audience test is claimed.</li>
+<li>Accept authorization, evidence, target-channel display and sector review separately; narrative success is not advertising compliance.</li>
+</ul>
 
-<section><h2>Boundary</h2><p>This page only covers “Brand Film: Make Them Believe One Sentence”; it does not replace Brand Film Breakdown: Build a World in Ninety Seconds, Brand Film Template: Stance, Evidence, Landing, Adjusting Actors: Give Verbs, Not Adjectives. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section>
+<h2>Go deeper: for people already shooting</h2>
+<p>Label every shot as establishing, resistance, choice, evidence or aftermath. Move unlabeled shots to a deletion candidate bin; then check sources for the shots that carry labels. Revisions then address the stance rather than personal taste.</p>
+<h3>Deep dive: test the chain with a counterexample</h3>
+<p>Write an opposing example for each stance: if the person took the shortcut, could the film still seem to prove the line? If so, action and stance are unrelated. Next ask whether the result has an independent record, location document or repeatable process. Without counterexample thinking, any serious work can be cut into the same brand values.</p>
+<h3>Case: a 90-second brand film that needed two cities removed (anonymous composite)</h3>
+<p>This heading preserves the legacy navigation label. The paragraph does not supply or repeat an anonymous client, cities, budget or outcomes; the 90-second repair exercise is explicitly fictional. Removing cities and spectacle unrelated to human evidence is reusable. The specific setting, brand promise and authorization conditions are not.</p>
+
 <!-- SOURCES_START -->
-## References and further reading
-
-- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Write one stance first” section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Prove it with one person” section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+<h2>References and further reading</h2>
+<ul>
+<li>[S16] <a href="https://www.bbc.co.uk/editorialguidelines/">BBC Editorial Guidelines</a> — Accessed 2026-11-28. Used to check accuracy, conflicts of interest and harm principles; not advertising legal advice or proof that the brand-film structure or example works.</li>
+<li>[S42] <a href="https://www.khanacademy.org/partner-content/pixar">Pixar in a Box: Storytelling</a> — Accessed 2026-11-28. Used for narrative concepts such as character goals, obstacles and choices; not a source for brand strategy, pricing or marketing performance.</li>
+</ul>
 <!-- SOURCES_END -->
-

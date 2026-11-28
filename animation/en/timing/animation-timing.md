@@ -5,9 +5,9 @@ type: article
 lang: en
 translation_key: animation.timing.animation-timing
 translation_status: reviewed
-translation_reviewed: 2026-11-21
+translation_reviewed: 2026-11-28
 title: "Timing in Animation: The Weight Lives Between Two Keys"
-summary: "A ball falls off a table. How many in-betweens you draw, and how far apart they sit, tells the audience whether it is a ping-pong ball or a shot put."
+summary: "State weight, force and contact, then A/B test key-pose frames and spacing; includes a constructed 48-frame accelerating fall, a decision table and a downloadable timing record."
 slug: animation-timing
 aliases: [animation-timing]
 canonical_site: animation
@@ -20,76 +20,174 @@ tools: [animation, edit]
 authors: ["TVCN Animation Desk"]
 reviewers: [technical-reviewer]
 cover: /images/animation/animation-timing.webp
-diagram: /images/diagrams/en/animation-timing.png
-diagram_alt: "Spacing is weight"
-diagram_caption: "Same total distance. Change the spacing of the in-betweens and the audience reads a ping-pong ball or a shot put."
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+diagram: /images/diagrams/en/animation-timing.svg
+diagram_alt: "The same falling distance has constant-speed and accelerating timing charts. The accelerating version packs poses near the start and spreads them before landing; compare spacing, then judge contact and holds."
+diagram_caption: "Compare the position gap between the two versions at the same moment to see which expresses acceleration. If weight still does not read without sound, fix key poses and contact before adding motion blur or effects. Original TVCN timing diagram, not a physical simulation."
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
 source_kind: sourced
 related: [animation.2d.animation-walk, animation.principles.anticipation, formats.documentary.documentary-template]
 depth: deep
-deep_minutes: 6
+deep_minutes: 9
 sources:
 - S12
 - S62
-
+test_context: "Review method: keyframe, interpolation and curve terminology checked against the Blender manual; spacing and total frames checked with a constructed frame chart. No physical simulation, client shot or audience test is claimed."
+known_failures: "Common failures: treating equal spacing as rhythm, hiding timing errors with a frame-rate change, omitting contact holds, conflicting loop-entry and loop-exit velocities, and adding inbetweens to incorrect key poses."
+verified: 2026-11-22
 ---
+<!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
 
-<figure>
-  <img src="/images/diagrams/en/animation-timing.png" alt="Spacing is weight">
-  <figcaption>Same total distance. Change the spacing of the in-betweens and the audience reads a ping-pong ball or a shot put.</figcaption>
+<figure class="article-diagram" data-media-id="animation-timing-core">
+  <img src="/images/diagrams/en/animation-timing.svg" width="1280" height="720" alt="The same falling distance has constant-speed and accelerating timing charts. The accelerating version packs poses near the start and spreads them before landing; compare spacing, then judge contact and holds.">
+  <figcaption>Compare the position gap between the two versions at the same moment to see which expresses acceleration. If weight still does not read without sound, fix key poses and contact before adding motion blur or effects. Original TVCN timing diagram, not a physical simulation.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Decide the weight first
+## Task and answer
 
-The same move from A to B reads as a steady slide when the in-betweens are evenly spaced. Pack them near the start and end and spread them in the middle, and you get acceleration and deceleration. That is what animators mean by spacing.
+The task is to translate heavy, light, pushed and self-propelled into inspectable frame numbers, pose spacing and contact holds. State the weight and force hypothesis first, then place key poses. Spacing between poses determines local velocity; software curves only supplement poses that already exist. Muted playback and contact frames must prove the final sense of weight.
 
-Before drawing, ask: is it thrown, or does it walk? Does it bounce, and how many times? Once those answers are fixed, the in-betweens mostly place themselves.
+Do not choose a default easing curve first. Ask who applies force, in which direction, what is hit and whether anything rebounds after the force stops. Different answers require different keys and holds. Change one timing variable per A/B test while keeping picture and sound conditions constant.
 
-## Test at 12, finish at 24
+## When to use it
 
-Do not animate every frame in the rough pass. Test the timing on twos at 12 fps; a wrong action is obvious there. Once the rhythm works, fill in to 24. Otherwise you spend hours polishing a move that was wrong to begin with.
+| Input or condition | Where to confirm it | Common mistake or limit |
+|---|---|---|
+| Action purpose | Boards, dialogue or shot brief | Writing only make it natural, with nothing comparable |
+| Weight and material hypothesis | Character design, prop notes and real reference | Letting a default curve stand in for object judgement |
+| Force and direction | Action plan, contact marks and velocity arrows | Changing force, pose and camera together |
+| Frame rate and duration | Shot list, animation preset and downstream spec | Changing frame rate without renumbering poses |
+| Contact and rebound | Ground, table or prop contact notes | Discussing motion blur without a contact pose |
+| Review method | Muted playback, frame stepping and target device | Judging velocity from one isolated inbetween |
 
-Shoot live-action reference when you can, especially for lifting, sitting, and turning. Real bodies do not move at a constant speed. The most common animation mistake is being too smooth.
+Use this workflow for character, prop and graphic-animation timing. The animator needs frame-rate control, visible frame numbers, frame stepping and version duplication for A/B tests. It provides no real gravity, material or air-resistance model and does not replace action direction or physical simulation.
 
-## Judge a loop by its ends
+## How to do it
 
-When a cycle is done, put the first and last frame side by side. If they do not line up, the loop will pop. Fix the ends before touching the middle; doing it the other way wastes ten passes.
+### Decide the weight first
 
-For a walk, watch the feet. If the planted foot slides, the character looks like they are on ice. Holding the contact frame one extra beat often does more than adding more in-betweens.
+1. Write a falsifiable sentence, such as a metal strip is pushed quickly, hits the table edge and rebounds once.
+2. Mark the force point, travel direction, contact and stop position. Draw poses before drawing speed effects.
+3. Choose three review images: before force, during force and after contact. Ask a viewer to name weight, direction and result.
 
-## Three checks
+If the viewer can only say it looks smooth, causality is missing. Return to force and contact rather than adding inbetweens.
 
-- You can say whether the action is heavy or light, and why.
-- The action reads clearly in the 12 fps test.
-- The first and last frames of the loop connect without a pop.
+### Test at 12, finish at 24
 
-<!-- DEEP_DIVE_START -->
-## Deep dive
-<p><strong>About 6 minutes.</strong> Animation timing is not constant speed. It is acceleration, deceleration, holds, and suddenness; those four create weight.</p>
+1. A rough pass may use a separate low-frame-rate timing chart, but record its conversion to the delivery rate. Preserve seconds and beats, then renumber poses for the target rate.
+2. Play the keys at the target frame rate and confirm launch, travel and contact. A low-frame-rate pass does not become correct at a higher rate automatically.
+3. Add inbetweens after the rhythm is approved. Lock key frames and total duration so curve edits cannot lengthen the approved timing.
+
+Frame rate changes sampling density, not the weight of an action. Moving from 12 fps to 24 fps requires redistributed frame positions and endpoint checks, not only a project-setting change.
+
 ### Spacing decides speed
-<p>Between two keys, inbetweens close to the start read as a slow launch; close to the end read as a fast drop. Even spacing is constant speed, usually the fakest. Adjust spacing before curves.</p><p>One action needs at least two speeds: slow start, fast middle, held landing. All constant speed makes objects float.</p>
-### A hold is also action
-<p>A hold is not missing drawings; it lets the audience read the last one. Two frames before a turn, three before a line, four after a landing. The right hold gives action cause and effect.</p><p>Too long breaks the flow, too short blurs it. Watch frame by frame on the phone and find the longest hold the eye can still read.</p>
-### Easing is not universal
-<p>Heavy objects launch slow and land fast; light objects launch fast and settle slow. Elastic things rebound; machines move linear. Easing everything makes the frame look like jelly.</p><p>Ask how heavy it is, who pushes it, what it hits. The answer decides the curve, not the software default.</p>
-### Five-minute drill: one action, three timings
-<p>Animate a hand picking up a cup three ways: constant, slow start fast landing, fast start slow settle. Change only spacing, not drawings. Play them in sequence and see which reads as a cup, which as a balloon.</p><p>Show the three to one person and ask how heavy the cup is. The more specific the answer, the better the timing.</p>
-### When the timing is right
-<p>Cover the image and watch only motion: you can feel the weight. Slow it by half: you still see launch, travel, landing. Mute it: the action still has rhythm. All three pass.</p><p>If only sound effects give weight, the visual timing is not there yet. Adjust spacing and holds before adding music.</p>
-### Watch the landing again
-<p>Slow the four frames around the landing: if there is no hold at contact, the weight is not there yet. Add one hold frame and remove one rebound frame; that is usually enough. Timing is not about smoothness; it is about daring to stop.</p>
-### Ten timing checks
-<ul><li>Spacing adjusted first</li><li>At least two speeds per action</li><li>Slow start, fast middle, held landing</li><li>Constant speed only for machines</li><li>Hold lets the last drawing read</li><li>Hold length checked frame by frame</li><li>Heavy: slow launch, fast landing</li><li>Light: fast launch, slow settle</li><li>Elastic rebounds</li><li>Curve decided by weight</li></ul><p>Right timing makes an audience believe a ball has weight. Wrong timing makes the finest drawing look like paper.</p>
-<!-- DEEP_DIVE_END -->
 
-<!-- SOURCES_START -->
+1. Calculate frame intervals and displacement between keys. Local average velocity is displacement divided by frame interval; inspect the numbers before the curve.
+2. Place a breakdown where velocity changes most. Dense poses near the start usually read as a slow launch; sparse poses near the end usually read as a fast fall.
+3. Move only that breakdown in the A/B version. Keep every other pose and frame fixed, and compare positions on the same frame.
+
+Equal spacing is not always wrong: a mechanical motion may intentionally use it. The mistake is applying equal spacing or one easing style to every object without an action purpose.
+
+### Judge a loop by its ends
+
+1. Inspect the velocity direction and pose as the final frame enters the first. Loop images may differ, but motion states must connect.
+2. Then inspect the middle for repeated pauses, balance drift and contact slide. Fix the seam before the middle.
+3. Recalculate every key frame when the loop length changes. Do not stretch an old loop to a new duration.
+
+### A hold is also action
+
+1. Mark hold frames before contact, decisions and direction changes. A hold needs a readable pose, not an automatic blurred repeat.
+2. Add or remove one frame at a time. Watch whether the previous pose remains readable and the next pose arrives without a sudden pop.
+3. If sound is required to explain contact, fix the contact pose and hold before deciding whether sound should reinforce it.
+
+## Worked example
+
+Exercise disclosure: the metal strip, displacement and frame numbers below demonstrate a timing chart. They are not a physical simulation, client shot or audience-test result.
+
+Conditions: a metal strip is pushed left across a still table, accelerates through 288 screen units and stops at the table edge; 24 fps, 2 seconds, 48 frames; seven key poses only, with no rebound or motion blur. The starting centre is 0 and the contact centre is 288.
+
+| Step | Calculation or action | Verifiable result |
+|---|---|---|
+| 1. Count frames | 2 seconds × 24 fps | 48 frames, numbered 1–48, with 47 frame intervals |
+| 2. Place key poses | f1=0, f9=2, f17=18, f25=66, f33=162, f41=258, f48=288 | Small early displacement, larger later displacement and a clear contact frame |
+| 3. Compare constant spacing | Distributing 288 evenly over 47 intervals puts f25 at about 147 | At the same frame, acceleration is at 66 and constant spacing is at about 147 |
+| 4. Add breakdowns | f5=0, f13=6, f21=30, f29=96, f37=196, f45=280 | Mid-section gaps widen, then the final gaps narrow |
+| 5. Inspect contact | Compare displacement and pose at f47 and f48 | f48 stops at 288 without passing the table edge |
+| 6. Run a muted A/B | A uses seven keys; B changes only f29 from 96 to 114 | B flattens mid-section acceleration, isolating one variable |
+| 7. Fill inbetweens | After approving A, lock the keys and fill remaining frames | A 48-frame, 2-second test sequence is ready to export |
+
+Final decision: take A into inbetweening because it preserves total distance and duration while making the slow launch, fast fall and stop clearer. If the shot requires deceleration, bounce or drag, change the force hypothesis and key poses before rebuilding the chart.
+
+## Decision table
+
+| Situation | First action | Alternative | How to verify |
+|---|---|---|---|
+| The object slides at constant speed | Cluster keys toward the start or end | Add a pose that states force direction | Compare positions on the same frame |
+| The launch feels explosive | Add a pre-launch hold or earlier anticipation | Reduce spacing in the first section | Watch muted to see whether force reads before motion |
+| Contact has no weight | Add a contact pose and inspect the stop | Adjust rebound count and direction | Step through frames around contact |
+| Every object feels like jelly | Remove shared easing and design by force | Use linear timing for mechanical objects | A/B compare material hypotheses |
+| A loop suddenly accelerates at the seam | Fix final velocity and first-frame balance | Shorten or lengthen the cycle unit | Play the seam and compare frame by frame |
+| A 12 fps test fails at 24 fps | Redistribute poses for the target rate | Keep a deliberate low-frame-rate style and document it | Verify seconds, total frames and contact time |
+| Timing works only with sound | Fix spacing and holds first | Let sound reinforce established contact | Compare muted and sound versions under identical conditions |
+
+## Failures and fixes
+
+| Symptom | Actual cause | Fix |
+|---|---|---|
+| The object looks like a sticker sliding on a table | Key poses show no force, compression or contact change | Add launch and contact poses, then redistribute spacing |
+| Every action uses the same easing | Material and force hypotheses never entered timing design | Remove shared curves and write a different hypothesis for each action class |
+| A fall slows through the middle | Breakdowns sit near the end and pose changes oppose the force | Reorder keys and breakdowns along the acceleration direction |
+| The object keeps sliding after landing | The contact frame does not lock the stop and later frames still move | Fix the contact centre and remove or redraw post-contact displacement |
+| Similar loop endpoints still jump | Entry and exit velocity directions or balance changes do not connect | Align the velocity states entering and leaving the loop |
+| Raising frame rate makes the action slower | Only the project rate changed; key frames were not renumbered | Preserve seconds, recalculate frame positions and verify total frames |
+| Slow review looks fine but normal playback feels false | Too much intermediate information hides the normal-speed beats | Choose beats at normal speed, then add only necessary inbetweens |
+
+## Acceptance checklist
+
+- [ ] Weight, material, force direction and contact result are written as a falsifiable hypothesis.
+- [ ] Frame rate, duration, total frames and endpoint positions are calculated.
+- [ ] Every key-pose interval and displacement is recorded.
+- [ ] Every breakdown changes observable velocity rather than merely filling distance.
+- [ ] A/B versions change only one timing variable.
+- [ ] The contact frame has a fixed position with no unintended slide after stopping.
+- [ ] Loop-seam velocity direction and balance changes connect.
+- [ ] Muted playback communicates weight, direction and result.
+- [ ] Downstream interpretation, duration and key contact times are verified.
+
+### Three checks
+
+Keep at least three judgements: launch, travel and contact must have distinct timing; force must read without sound; and seconds must remain correct after a frame-rate change. A failure in any one returns to the corresponding key poses.
+
+## Reusable output
+
+[Download the animation timing and spacing record (Markdown)](../../../assets/templates/animation-timing-record.en.md). It covers the weight hypothesis, key-pose frames, displacement and intervals, breakdowns, contact holds, loop seams and A/B review. Duplicate it for each action test.
+
+## Limits
+
+- Frame intervals and displacement describe local average screen velocity; they do not derive real mass, friction or air resistance.
+- The 48 frames come from 2 seconds × 24 fps. The 288 screen units and every pose are constructed values, not a measured trajectory or gravity model.
+- Seven keys and six breakdowns demonstrate a configuration; they are not a quantity standard for every action.
+- Twelve and 24 fps are sampling methods, not automatic labels for rough and finished work. Delivery specifications and action purpose take priority.
+- Hold length, rebound count and curve shape depend on shot, material and viewing conditions; do not copy them across projects.
+- Accept on the target frame rate, player and muted review. Motion blur, sound and editing cannot replace incorrect timing.
+
+## Go deeper: for people already shooting
+
+Read [The Walk Cycle: The Foot Plant](https://animation.tvcn.org/article/animation-walk/) when combining the timing chart with foot contact, [Anticipation: Show the Next Move](https://animation.tvcn.org/article/anticipation/) when the audience must predict direction, and [Documentary Template: One Person, One Thing, One Change](https://formats.tvcn.org/article/documentary-template/) when timing must serve a human change.
+
 ## References and further reading
 
-- [S12] [Britannica: Animation](https://www.britannica.com/art/animation) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Decide the weight first” section against Britannica animation history, not software documentation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Test at 12, finish at 24” section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-<!-- SOURCES_END -->
+Blender documentation checks keyframe, interpolation and curve terminology; Britannica checks the background of animation as a technique and field. Neither supplies the object's real weight nor proves that the constructed chart passes an audience test. Passage-level uses appear in the sources and method notes below.
 
+<!-- DEEP_DIVE_END -->
+<!-- SOURCES_START -->
+## Sources and method notes
+
+- [S12] [Britannica: Animation](https://www.britannica.com/art/animation). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Checks animation as a frame-by-frame technique and its conceptual background. It does not support this page's weight judgements, hold lengths or physical parameters.
+- [S62] [Blender Official Manual](https://docs.blender.org/manual/en/latest/). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Checks keyframe, interpolation, curve and timeline terminology. Default software curves are not treated as material models, and the documentation does not prove the constructed action's aesthetic result.
+
+Method note: the timing chart and acceptance order are a reusable TVCN constructed exercise. No client-project, audience or test count is claimed. Displacement values demonstrate the relationship between frame intervals and local velocity; recalculate every action for its shot conditions.
+<!-- SOURCES_END -->

@@ -5,9 +5,9 @@ type: calculator
 lang: en
 translation_key: tools.calculators.fov
 translation_status: reviewed
-translation_reviewed: 2026-11-21
+translation_reviewed: 2026-11-28
 title: 'Lens Field-of-View Calculator: Focal Length, Sensor, and Horizontal Angle'
-summary: Enter sensor width and focal length to estimate horizontal field of view, and decide whether a lens is wide enough for a room, a landscape, or a close-up.
+summary: Enter sensor width, focal length, target width and camera distance to estimate horizontal field of view, current coverage and the minimum distance needed; includes a worked case, decision tables and a downloadable field record.
 slug: fov
 canonical_site: tools
 canonical_path: /en/article/fov/
@@ -23,64 +23,126 @@ authors:
 reviewers:
 - technical-reviewer
 diagram: /images/diagrams/en/fov.svg
-diagram_alt: 'Field of view: frame and focal length together'
-diagram_caption: 'Same focal length: a smaller frame is a narrower view. Narrower is not a zoom.'
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
+diagram_alt: 'A 35mm lens on full frame covers about 3.09m at 3m; a 6m scene needs about 5.83m of camera distance'
+diagram_caption: 'Compare the two camera positions: coverage at 3m falls below the 6m target line and meets it at about 5.83m. Calculate coverage before deciding to move back or change lenses.'
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
 source_kind: experience
 related: [tools.capability.gimbal, tools.tutorial.gimbal-balance, shoot.camera.composition]
 ---
 <!-- DIAGRAM_START -->
 ## Diagram
 
-<figure>
-  <img src="/images/diagrams/en/fov.svg" alt="Field of view: frame and focal length together">
-  <figcaption>Same focal length: a smaller frame is a narrower view. Narrower is not a zoom.</figcaption>
+<figure class="fov-diagram" data-media-id="fov-framing-plot">
+  <img src="/images/diagrams/en/fov.svg" width="1280" height="720" alt="A 35mm lens on full frame covers about 3.09m at 3m; a 6m scene needs about 5.83m of camera distance">
+  <figcaption>Compare the two camera positions: coverage at 3m falls below the 6m target line and meets it at about 5.83m. Calculate coverage before deciding to move back or change lenses. Original TVCN geometry diagram, not a location photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## What this calculator solves
+## Start with the answer
 
-“Is a 24mm wide enough indoors?” “Will an 85mm feel too tight for a person?” Do not guess. Estimate the horizontal angle first.
+A 35mm lens on a full-frame camera gives a horizontal field of view of about 54.4°. At a camera distance of 3m, it covers about 3.09m horizontally. To fit a 6m-wide doorway, the camera needs to be at least about 5.83m away. A 24mm lens covers about 4.50m at 3m, which is wider but still short of 6m.
+
+This is not a rule of thumb about whether 35mm is “wide enough.” It is a checkable chain: **sensor width and focal length set the angle; angle and camera distance set the coverage width.**
+
+<!-- CALCULATOR -->
+
+## When to use it
+
+| Input | Where to find it | Common mistake |
+|---|---|---|
+| Sensor width | Camera specification; check crop or teleconverter mode | Treating APS-C as a 36mm full-frame sensor |
+| Actual focal length | Lens marking or EXIF; read the current zoom value | Substituting “equivalent focal length” for the real focal length |
+| Target width | Measure the full horizontal span that must remain visible | Measuring only the subject and missing hands, props or safety margin |
+| Camera distance | Measure from the focal plane to the target plane | Measuring tripod-to-wall instead of camera-to-subject or doorway |
+
+Use it to estimate room wides, two-person dialogue, product tables, doorways and environmental coverage. Facial perspective, close-focus distortion, focus breathing and gimbal crop still need an on-set check.
 
 ## Formula
 
-\[
-\theta = 2 \times \arctan\left(\frac{w}{2f}\right)
-\]
+Horizontal field of view:
 
-Where \(w\) is sensor width, \(f\) is focal length, and \(\theta\) is the horizontal field of view.
+**θ = 2 × arctan(w ÷ (2f)) × 180 ÷ π**
 
-## Common sensor widths
+Horizontal coverage at the current camera distance:
 
-- Full frame: 36mm
-- APS-C: 23.5mm
-- M4/3: 17.3mm
+**C = 2 × d × tan(θ ÷ 2)**
 
-## How to use it
+Minimum camera distance for the target width:
 
-1. Choose the sensor width.
-2. Enter the focal length.
-3. Read the horizontal angle.
-4. If the angle is too narrow for the space, go wider; if faces distort, go longer.
+**d ≥ W ÷ (2 × tan(θ ÷ 2)**
 
-## Three checks
+Here w is sensor width and f is actual focal length, in the same unit; θ is horizontal field of view; d is camera distance; C is coverage width; and W is target width. Distance and width use the same unit. The formulas do not include distortion, focus breathing or camera crop.
 
-- You can explain what wide and long lenses change, beyond “zoom.”
-- You know the same focal length gives a different angle on different sensor sizes.
-- You can use the angle to estimate camera distance.
+## Conversion example: how far back for a 6m scene
 
-## Boundary
+Conditions: 36mm full-frame sensor width, 35mm lens, 6m-wide target doorway and a current camera distance of 3m.
 
-This is horizontal field of view. It does not include distortion, focus breathing, or real-world lens marking error. Cinema lenses should be measured on set.
+| Step | Calculation | Result |
+|---|---|---|
+| 1. Find the ratio | 36 ÷ (2 × 35) | 0.5143 |
+| 2. Find horizontal field of view | 2 × arctan(0.5143) × 180 ÷ π | 54.4° |
+| 3. Find the half-angle tangent | tan(54.4° ÷ 2) | 0.5143 |
+| 4. Find coverage at 3m | 2 × 3 × 0.5143 | 3.09m |
+| 5. Find the minimum distance for 6m | 6 ÷ (2 × 0.5143) | 5.83m |
 
-## Practice
+At 3m, coverage is about 2.91m short of the target. Move back to about 5.83m and add 5%–10% headroom. If moving back would hit a wall or change the blocking, consider a 24mm lens, a vertical frame or a composition that does not require the whole doorway.
 
-Take a 24mm and a 50mm lens into the same room, from the same tripod position. Calculate each horizontal angle first, then compare the frames: how much wall does the 24mm hold, and how much larger is the person at 50mm? If you can explain why a wider angle is not the same as a bigger subject, you have used this page.
+## Input-output decision table
+
+All values below assume a nominal 36mm full-frame sensor, a 6m target width and a 3m camera distance.
+
+| Actual focal length | Horizontal field of view | Coverage at 3m | Minimum distance for 6m | On-set reading |
+|---|---:|---:|---:|---|
+| 24mm | 73.7° | 4.50m | 4.00m | Still short at 3m; move to about 4m |
+| 35mm | 54.4° | 3.09m | 5.83m | Useful medium view; a 6m wide needs distance |
+| 50mm | 39.6° | 2.16m | 8.33m | Better for people than tight-room wides |
+| 85mm | 23.9° | 1.27m | 14.17m | Check room and subject distance before use |
+
+On an APS-C camera with a 23.5mm sensor width, the same 35mm lens gives about 37.1° horizontal field of view, close to a 52mm full-frame view. Similar angle does not mean identical perspective: the real 35mm perspective still depends on the actual camera position.
+
+## What to change when space is tight
+
+| Situation | First action | Do not start with | How to verify |
+|---|---|---|---|
+| Target is only slightly wider than coverage | Move back 0.5–1m or widen the lens a little | Changing camera bodies | Recalculate and review a test take |
+| Moving back hits a wall or changes blocking | Use a wider lens, go vertical or remove nonessential objects | Forcing everything into one wide shot | Compare subject size, edge stretch and background information |
+| The person looks natural but the room does not fit | Keep the person shot and add a separate establishing shot | Pushing the person back just to show the room | Cut between a medium and a wide |
+| Facial edges look distorted | Move back and use a longer focal length to preserve subject size | Moving closer to the wide end | Check the face and straight edges, not only frame centre |
+| Stabilisation crops the image | Recalculate for the actual output frame and reserve crop margin | Assuming the full sensor width remains visible | Test with stabilisation and delivery mode active |
+
+## Field check: measure the frame with a door
+
+1. Choose a doorway with a known width and treat both jambs as edges that must remain fully visible.
+2. Lock camera position, focal length, frame size and stabilisation state; change one variable at a time.
+3. Record the formula result before shooting a static reference; do not estimate distance from memory.
+4. On the camera or monitor, check whether both jambs remain visible, the subject is preserved and edge rendering is acceptable.
+5. Record calculated coverage beside the photographed result. If they differ by more than about 10%, check crop mode, sensor width and the distance measurement.
+
+<div class="table-scroll"><table class="data-table spec-table"><caption>Example field record</caption><thead><tr><th>Lens / frame</th><th>Target width</th><th>Camera distance</th><th>Calculated coverage</th><th>Photographed result</th></tr></thead><tbody><tr><td>35mm / full frame</td><td>6.00m</td><td>3.00m</td><td>3.09m</td><td>Both jambs cropped, matching the calculation</td></tr><tr><td>35mm / full frame</td><td>6.00m</td><td>6.00m</td><td>6.17m</td><td>Doorway complete; subject smaller but acceptable for an establishing shot</td></tr></tbody></table></div>
+
+<a href="../../../assets/templates/fov-framing-record.en.md" download>Download the FOV field record template (Markdown)</a>
+
+## Common failures and fixes
+
+| Symptom | Actual cause | Fix |
+|---|---|---|
+| The calculation says it cannot fit, but the photographed frame does | Sensor width was still entered as full frame despite active crop | Check recording or teleconverter mode and recalculate with the real width |
+| The doorway fits but the person is tiny | Only environmental width was optimised, not subject scale | Split an environment wide from a person medium; keep the narrative priority |
+| The same lens seems to “zoom” after a body change | Sensor width changed the angle; the lens did not physically zoom | Recalculate with the actual frame and compare from the same position |
+| Coverage is narrower during close focus | Focus breathing or internal crop | Focus at the real working distance and adjust from the photographed result |
+| The formula is right but stabilisation crops an edge | Electronic or optical stabilisation reduces the usable frame | Activate the actual delivery mode and reserve 5%–10% coverage margin |
+
+## Limits
+
+- This calculates **horizontal field of view**, not vertical, diagonal or final composition.
+- Sensor width is nominal. S35, anamorphic, pixel binning and crop modes need their actual specifications.
+- Results exclude lens distortion, focus breathing, vignetting, stabilisation crop and focal-length marking error.
+- Equal angle does not mean equal perspective; camera position, subject distance and background distance all matter.
+- Final acceptance uses the target device, delivery frame and actual output. A calculator does not replace a test take.
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page documents the parameter limits of “Lens Field-of-View Calculator: Focal Length, Sensor, and Horizontal Angle”, drawing on 3 production calculations and on-set playbacks under the listed camera/firmware and distances; it is for estimates only, not unlisted gear, extreme temperatures, legal/platform compliance or cinema masters.
+Experience note: Values on this page are calculated from standard geometry using nominal sensor widths; they are not measurements of a particular camera or lens. The example assumes no additional crop, a camera facing the target plane squarely and a horizontal target width. Distortion, focus breathing, stabilisation and recording modes can change the photographed result, so verify it on set. This page is not for unspecified formats, extreme close focus or cinema-master decisions.
 <!-- SOURCES_END -->
-

@@ -5,9 +5,9 @@ type: article
 lang: en
 translation_key: shoot.production.b-roll
 translation_status: reviewed
-translation_reviewed: 2026-11-21
+translation_reviewed: 2026-11-28
 title: 'B-roll: Give the Sentence a Picture'
-summary: When someone says “I set up at five every morning” and the camera stays on their face, the audience can only listen. B-roll turns that line into something visible.
+summary: 'Turn a line into time, place, action and objects, then cover each information unit with whole, detail and action frames. Includes a worked example, decisions, fixes, wrap checks, a scene photograph and pickup record.'
 slug: b-roll
 aliases:
 - b-roll
@@ -25,11 +25,11 @@ authors:
 reviewers:
 - technical-reviewer
 cover: /images/shoot/b-roll.webp
-diagram: /images/diagrams/en/b-roll.png
-diagram_alt: 'B-roll: turn one line into four shots'
-diagram_caption: When the subject says “I set up at five every morning” and the camera stays on the face, the audience can only listen. B-roll makes the line visible.
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+diagram: /images/diagrams/en/b-roll.svg
+diagram_alt: 'An example line about setting up at five maps to an alarm, cart, steamer and old scale; the side panel lists whole, detail, action and sound checks'
+diagram_caption: 'Read down from the line: time, action, process and detail each have a visible object. Then check the side panel: complete whole, detail and action frames for every noun, ten-second handles around actions and thirty seconds of room tone per location; use this list before leaving.'
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
 source_kind: sourced
 related: [shoot.blocking.blocking, shoot.sound.boom-operator, post.color.color]
 depth: deep
@@ -38,62 +38,169 @@ sources:
 - S31
 - S52
 - S53
-
+test_context: 'Review method: public equipment documentation compared with the shooting workflow; no new client footage or field test was performed. The line, shot count and time budget are explicitly labelled process examples.'
+known_failures: 'Known failures: actions cannot be repeated; focus or obstruction hides detail; room tone contains sudden noise; footage can imply facts that were never established.'
 ---
 <!-- DIAGRAM_START -->
 ## Diagram
 
-<figure>
-  <img src="/images/diagrams/en/b-roll.png" alt="B-roll: turn one line into four shots">
-  <figcaption>When the subject says “I set up at five every morning” and the camera stays on the face, the audience can only listen. B-roll makes the line visible.</figcaption>
+<figure class="article-diagram" data-media-id="b-roll-core">
+  <img src="/images/diagrams/en/b-roll.svg" width="1280" height="720" alt="An example line about setting up at five maps to an alarm, cart, steamer and old scale; the side panel lists whole, detail, action and sound checks">
+  <figcaption>Read down from the line: time, action, process and detail each have a visible object. Then check the side panel: complete whole, detail and action frames for every noun, ten-second handles around actions and thirty seconds of room tone per location; use this list before leaving. Original TVCN explanatory diagram, not a location photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## List the nouns before you leave
+## Start with the answer
 
-Circle the concrete nouns in the interview: the scale, the old bicycle, the cash tin, the alley before dawn. For each noun, shoot three things: the whole, the detail, the action. If you wait until you are on location to “find the feeling,” you usually find nothing.
+The job of B-roll is not to collect beautiful shots; it is to give facts in the main line something visible, editable and checkable. Circle concrete nouns and actions, then prepare a whole, a detail and an action frame for every information unit. Capture a complete and a detail take of important actions with at least ten seconds before and after, and record at least thirty seconds of clean room tone at every location. Play back before leaving and prioritise unrepeatable hands, feet and processes. Next, write a three-line pickup list and tick through space, action and environmental change.
 
-The more specific the noun, the easier the edit. You cannot shoot “life.” You can shoot a man flattening bills one at a time.
+## When to use it
 
-## Hands, feet, back
+| Input or condition | Where to confirm it | Common mistake or limit |
+|---|---|---|
+| Main line or narration passage | Interview transcript, edit log | Searching only for a “feeling” |
+| Concrete time, place, action and object | Marked transcript, location scout | Replacing facts with vague atmosphere |
+| Person and location permission | Releases, permission scope | Assuming permission to shoot includes permission to publish |
+| Whether an action can repeat | Blocking, on-set judgement | Shooting faces before unrepeatable hands |
+| Matching dialogue position | Timecode or paragraph number | Media with no narrative counterpart |
+| Frame, frame rate and recording format | Shooting and delivery specification | B-roll that differs from the main camera |
+| Location sound conditions | Monitoring, recording playback | Treating speech or sudden noise as room tone |
 
-Hands working, feet walking, a back leaving. Faces carry feeling; hands and feet carry life. Hold ten seconds before and after each action so the edit has room to cut.
+Use it for documentary interviews, character shorts and narratives requiring process evidence. The reader needs to list information units, inspect focus and exposure, monitor sound and play back before wrap. This page provides no legal permission conclusion and does not replace directing, sound-recording or editing pages.
 
-Do not come back with only mediums. A wide says where he is, a close-up says how he does it, and you still need one shot that shows the action from start to finish. With all three, a sentence can breathe.
+## How to do it
 
-## Room tone is picture too
+1. Copy the line and circle time, place, person, action and object. Turn “life is hard” into a filmable action such as flattening coins or pushing a cart over a threshold.
+2. Give every information unit one question: does it answer environment, action, time or relationship? If none, demote it to atmosphere or remove it.
+3. Prepare three frames for every concrete noun: the whole shows where, the detail shows how and the action shows what happens. They may use different shot scales, but none replaces the others.
+4. Shoot unrepeatable hand contact, feet, thresholds, switches and object interaction before faces. Capture a complete and a detail take of each important action, with at least ten seconds on both sides.
+5. Cover at least three groups: establish space, human detail and environmental change. Confirm a beginning and end for each; do not retain only the middle.
+6. Record at least thirty seconds of clean room tone at each location from a similar camera and recorder state. Wait for dialogue, footsteps and sudden noise to end.
+7. Play back every item before leaving and inspect focus, obstruction, exposure, action continuity and sound. Pick up missing material by replacement cost, not beauty.
+8. Record what each shot supports and what it cannot support; hand over permissions and file locations with the media.
 
-Do not mute the location. The scale hitting the counter, the roller shutter, a radio in the distance: those sounds hold the picture up. At every new place, record thirty seconds of clean room tone. It patches more holes than you expect.
+Listing information before shooting prevents attractive objects from hijacking the day. Capturing unrepeatable actions first prevents the edit from discovering a missing process after the location is gone.
 
-Play it back in the car before you leave. If something is missing, go back while you are still on the street. Finding out at the edit that you never shot a hand is too late.
+### Deep dive: leave an in-point and an out-point
 
-## Checks
+B-roll is not filler. It supplies the main story with evidence and rhythm. Completeness matters more than volume.
 
-- Every concrete noun has a wide, a detail, and an action.
-- Every action has ten seconds of handle on both sides.
-- Every location has thirty seconds of room tone.
-
-<!-- DEEP_DIVE_START -->
-## Deep dive
-<p><strong>About 5 minutes.</strong> B-roll is not filler. It gives the main story something to cut to and details that make it credible.</p>
 ### Shoot hands, feet, and backs first
-<p>Before a character enters, shoot the hand pushing the door, the foot crossing the threshold, the back pausing. These let the edit cut anywhere in the main action.</p><p>Do not shoot only faces. A face is emotion; hands and feet are action. Action footage cuts more easily.</p><p>Get two takes per action: one complete, one detail only. The detail take gives the edit room.</p>
+
+Hands touching objects, feet crossing thresholds and backs pausing or leaving establish action and spatial relationship. Before someone enters, capture the hand pushing the door, the foot crossing and the back stopping; do not add a disconnected walking shot after the person has gone.
+
 ### Every b-roll shot answers something
-<p>Ask of every b-roll shot: what does it answer? Environment, action, time, relationship. If nothing, it is a pretty outtake.</p><p>Shoot at least three groups per location: establishing space, human detail, environmental change. Two takes each so they can be joined.</p><p>B-roll needs a beginning and an end; a middle fragment alone gives the editor no in-point or out-point.</p>
+
+An establishing shot answers where, a hand detail answers how, a clock or sky answers when, and distance between people answers relationship. One shot may answer several questions, but “nice atmosphere” is not a verifiable answer.
+
 ### Do not let b-roll steal the scene
-<p>Keep b-roll shorter than the main shot unless it carries a turn; past three seconds, the audience assumes it is the point.</p><p>If the color, movement, or sound in the b-roll is stronger than the main story, cut it; it will pull attention away.</p><p>More is not better. Two or three usable details per scene beat twenty beautiful shots.</p>
-### Pickup list: three lines
-<p>For every main location, list three lines: space, action, environmental change. Strike them out when shot; do not rely on memory.</p><p>Do not shoot ten b-roll shots at once. Get three usable ones, confirm an in-point and an out-point, then add a second take.</p><p>With five minutes left, shoot hands and feet before faces; a face can act again, hands and feet cannot.</p>
+
+If colour, movement or sound is stronger than the main story, ask whether the shot carries a turn. If not, shorten, demote or replace it. Three seconds is not a hard maximum; a longer shot may work when it deliberately becomes the subject.
+
+### List the nouns before you leave
+
+Nouns must be concrete enough to locate: an old scale, a cart, an alarm clock, a tin. Map each to whole, detail and action. On location, add only objects that genuinely serve the line rather than expanding the list indefinitely.
+
+### Hands, feet, back
+
+This does not require three mechanical repetitions. Obtain evidence of action beginning, action completing and the person leaving. The complete take preserves causality and the detail take supplies an edit entry; both need clear starts and ends.
+
+### Room tone is picture too
+
+Room tone maintains spatial continuity but must not fabricate a place or time. Record sound consistent with the pictured location and label camera and state; never use another street’s sound to imply this one.
+
+## Scene note: registered licensed photograph
+
+<figure class="article-photo" data-media-id="red-carpet-photographer">
+  <img src="../../../assets/media/photos/red-carpet-photographer.jpg" alt="A photographer raises a camera at the edge of a red-carpet event">
+  <figcaption>This registered licensed photograph only illustrates the scene of a photographer working at the edge of an event. It is not a test image for this page and does not prove the shot count, duration or steps here. The builder adds creator and licence information automatically.</figcaption>
+</figure>
+
+The photograph shows a working scene, not a B-roll acceptance sample. Do not describe its equipment, people, location or actions as results tested on this page.
+
+## Worked example
+
+Conditions: this is a process calculation example, not a client project, testimony or field test. Assume a line: “I set up at five, steam the first batch, then weigh with the old scale.” One accessible stall has a cart, alarm clock, steamer and old scale, and person and location permissions are in place. Main footage is 16:9 at 25fps; B-roll uses the same specification. Available time is 35 minutes.
+
+| Step | Calculation or action | Result |
+|---|---|---|
+| 1 | Circle alarm clock, cart, steamer and old scale, plus set up, steam and weigh | 4 information units; no generic street coverage yet |
+| 2 | Plan whole, detail and action for each unit; add complete and detail takes for every action | 6 planned clips per unit, 24 total |
+| 3 | Reserve at least ten seconds before and after each action; estimate a 20-second handle window plus action time | 24 × about 30 seconds = about 12 minutes recording |
+| 4 | Add 12 minutes for moves, playback, positioning and waiting | Shooting and review subtotal: 24 minutes |
+| 5 | Record 30 seconds of room tone and reserve 6 minutes for obstruction, focus and buffer | 30 seconds + 6 minutes; 35 minutes total |
+| 6 | Check in line order: time, setup, steaming, weighing | Every fact has checkable coverage with an edit-ready start and end |
+
+For the alarm unit, capture the clock in the stall as the whole, the 05:00 display as the detail and a hand switching it off as the action; then add complete and detail action takes. Apply the same plan to the other three units. Final decision: if the weighing footage shows only the result, not object contact and process, keep it as a detail rather than evidence that the person used the old scale. When time is tight, protect complete actions and detail takes before pure atmosphere.
+
+### Counterexample: a pretty outtake
+
+A steam shot looks beautiful but reveals no relationship between person and steamer and cannot establish the order in “steam the first batch.” It may work as brief atmosphere, not process evidence. Add a complete action in which the person lifts the lid, steam appears and the hand leaves, with handles on both sides.
+
+## Decision table
+
+| Situation | First action | Alternative | How to verify |
+|---|---|---|---|
+| Action cannot repeat | Capture complete action and detail take | Ask for a clearly marked repeat on the same path | Play back start, end and object contact |
+| A noun has no physical counterpart | Find verifiable alternative evidence | Revise narration or mark the gap | Check item by item against the line |
+| Only five minutes remain | Pick up hands, feet and key process | Drop pure atmosphere | Confirm the three-line list covers core facts |
+| B-roll movement overpowers the story | Shorten or replace with a static detail | Use it as an explicit turn | Review alongside dialogue |
+| Room tone is noisy | Wait for sudden noise to end and record again | Record separate labelled segments | Listen to all thirty seconds on headphones |
+| Footage may mislead | Remove or demote to atmosphere | Capture the process that establishes causality | Check implied sequence against records |
+| Frame or frame rate differs | Reshoot to the main-camera specification | Document and assess the crop | Test in one timeline |
+
+## Failures and fixes
+
+| Symptom | Actual cause | Fix |
+|---|---|---|
+| Plenty of media cannot support the line | No information units were planned before shooting | Rebuild the noun-and-action list and remove unrelated shots |
+| Action never cuts cleanly | Only the middle was recorded, without handles | Capture the complete action with at least ten seconds on both sides |
+| Close-up is colour without information | Focus, obstruction or exposure hides key contact | Adjust focus and camera, then magnify playback to verify the action |
+| Unrepeatable hand action is gone | Easy faces and scenery were shot first | Reorder pickups by replacement cost |
+| Audience drops out whenever B-roll appears | Movement, colour or sound overpowers the main story | Shorten, demote or replace with a neutral shot |
+| Space jumps at every B-roll cut | Whole, detail and action come from incompatible directions | Add an establishing shot and preserve action-axis continuity |
+| Footsteps remain in room tone | Recording began before the environment settled | Pause activity, monitor and rerecord thirty seconds |
+| Picture implies a causal chain that never happened | Props, order or edit context overstate the evidence | Remove misleading footage, capture the real process and check the record |
+| Focus is soft only after playback | The set was judged by composition rather than detail | Magnify the key area on playback and pick it up immediately |
+| Permissions and files are disconnected | Handoff retains shots but not releases or paths | Add permissions, filenames and backup locations to the record |
+
+## Acceptance checklist
+
 ### Ten b-roll checks
-<ul><li>Shoot hands, feet, backs first</li><li>Every action has a full and a detail take</li><li>Every b-roll shot answers a question</li><li>One group each for space, detail, change</li><li>At least two takes per group</li><li>B-roll has an in and an out</li><li>Keep each shot under three seconds</li><li>Color and movement do not overpower the story</li><li>Sound does not bury dialogue</li><li>Pick up missing details before wrap</li></ul><p>B-roll is not extra; it is the edit’s way out.</p>
-<!-- DEEP_DIVE_END -->
 
-<section><h2>Boundary</h2><p>This page only covers “B-roll: Give the Sentence a Picture”; it does not replace Blocking: Let the Body Tell the Story, Boom Operator: Follow the Action, Not the Line, Color: Match First, Style Second. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section>
+- [ ] Every information unit has whole, detail and action frames.
+- [ ] Every important action has a complete and a detail take.
+- [ ] Every shot has a clear in-point and out-point.
+- [ ] Actions have at least ten seconds before and after.
+- [ ] Every location has at least thirty seconds of clean room tone.
+- [ ] Establishing space, human detail and environmental change are covered.
+- [ ] Colour and movement do not overpower the story, or explicitly carry a turn.
+- [ ] Sound does not bury dialogue and location relationships do not mislead.
+- [ ] Focus, exposure, obstruction, frame and frame rate meet the specification.
+- [ ] Playback, backup and replacement-cost pickups were completed before leaving.
+
+## Reusable output
+
+Download the [B-roll Coverage and Pickup Record Template](../../../assets/templates/b-roll-record.en.md). It places the line, information units, three frame types, action handles, room tone, three-line pickup list and ten checks in one record.
+
+### Pickup list: three lines
+
+List only three lines per main location: space, action and environmental change. Each line needs the missing shot, reason it is irreplaceable, owner and status. In a five-minute window, address the unrepeatable action first; do not expand three lines into an unranked wish list.
+
+## Limits
+
+- Ten-second handles, thirty seconds of room tone and 24 planned shots are workflow starting points and an example budget, not universal minimums or maximums. Action length, edit needs and delivery specifications change them.
+- No new client footage, testimony, number of shoots or audience tests is claimed. The example person and stall are fictional conditions.
+- The licensed photograph is a scene illustration, not a page test, and it does not replace person, location or music permissions for a real project.
+- B-roll can provide visual correspondence but cannot alone prove time, causality or quantity. Fact-checking still requires reliable sources and complete records.
+- Final acceptance uses main-camera specifications, target frame, action readability, sound quality and permission scope. This page does not replace legal, safety or specialist sound judgement.
+
 <!-- SOURCES_START -->
-## References and further reading
+## Sources / Experience note
 
-- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “List the nouns before you leave” section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Hands, feet, back” section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Room tone is picture too” section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+No client-project count, number of shoots or amount of tested footage is claimed. Shot counts and timing are calculation examples. Sources support equipment and recording-specification context only; equipment specifications are not evidence of B-roll effectiveness.
+
+- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-28. Used to check the camera, lens and lighting documentation entry and production terminology; it is not a B-roll checklist tutorial and does not verify the time budget here.
+- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-28. Used to check camera specifications and Log-C/colour-pipeline terminology as background for keeping main footage and B-roll consistent; it is not an independent footage test.
+- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-28. Used to check body, recording-format and interface terminology relevant to frame, frame-rate and file handoff; it does not prove that a shot supports the main line.
 <!-- SOURCES_END -->
-

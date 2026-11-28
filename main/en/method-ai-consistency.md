@@ -5,8 +5,9 @@ type: template
 lang: en
 translation_key: main.method.method-ai-consistency
 translation_status: reviewed
-title: AI Characters Drift
-summary: Build a character sheet and carry one reference into every shot.
+translation_reviewed: 2026-11-28
+title: AI Character and Shot Consistency
+summary: "Lock character, scene, prop, lighting and camera references, then run same-condition regression checks; return drift to the layer that failed."
 slug: method-ai-consistency
 aliases:
 - method-ai-consistency
@@ -14,52 +15,131 @@ canonical_site: main
 canonical_path: /en/article/method-ai-consistency/
 status: published
 diagram: /images/diagrams/en/method-ai-consistency.svg
-diagram_alt: Structure diagram for AI Characters Drift.
-diagram_caption: 'Watch “Lock ten traits: age, hair, face shape, brows,” and “Generate
-  front, side, and back views; choose one”; judge whether the symptom can be restated
-  as one observable sentence.'
+diagram_alt: "Lock five layers, then change one: Character, scene, prop, light and camera need references before outputs can be compared; Send each failure back to its reference layer and repair only that layer."
+diagram_caption: "Read the three cards as one path, then check the gates and the closing acceptance line. If any gate fails, repair that stage before moving on. This is an original TVCN teaching diagram, not footage or product testing."
 difficulty: beginner
 stage: field-note
 format: handbook
 authors:
 - TVCN Editorial
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
-related: [main.method.method-ai-rights, main.method.method-ai-uncanny, context.history.16mm]
-sources:
-- S19
-- S20
-- S04
-source_kind: sourced
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
+related: [main.method.method-ai-rights, main.method.method-ai-uncanny, tools.deep.deep-ai-toolchain]
+sources: []
+source_kind: experience
+test_context: "This is an original fictional teaching workflow. The character, project, settings and results are illustrative; no specific model was run or benchmarked, and there is no audience research, real client or performance statistic."
+known_failures: "Tools differ in support for image, character and video references; identical seeds do not guarantee consistency across versions. Close-up identity, complex occlusion and continuous action may still require manual repair, live action or shorter shots."
 ---
-<p>Generate front, profile and looking-down views and compare them in one image. If cheekbones, nose bridge, hairline and wardrobe do not align, do not start batch generation. Fix the references, then the prompt. When not to force it For long dialogue, complex expressions or sharing the frame with a real actor, shoot a live reference first and use generation for wides and inserts. Do not hide drift with “we&#x27;ll match it in post.”</p>
+<p class="media-disclosure"><strong>Original fictional teaching setup:</strong> the character, shots and values below demonstrate a recording method. They are not model tests, audience tests or a real client case.</p>
+
 <!-- DIAGRAM_START -->
-<h2>Diagram</h2>
-<figure>
-  <img src="/images/diagrams/en/method-ai-consistency.svg" alt="Structure diagram for AI Characters Drift.">
-  <figcaption>Watch “Lock ten traits: age, hair, face shape, brows,” and “Generate front, side, and back views; choose one”; judge whether the symptom can be restated as one observable sentence.</figcaption>
+## Diagram
+
+<figure class="article-diagram" data-media-id="method-ai-consistency-core">
+  <img src="/images/diagrams/en/method-ai-consistency.svg" width="1280" height="720" alt="Lock five layers, then change one: Character, scene, prop, light and camera need references before outputs can be compared; Send each failure back to its reference layer and repair only that layer.">
+  <figcaption>Read the three cards as one path, then check the gates and the closing acceptance line. If any gate fails, repair that stage before moving on. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
+## Start with the answer
 
-<section><h2 id="section-1">Lock four things</h2>
-<ul><li><strong>Face:</strong> one front, one profile and one three-quarter reference; fix hair and brow shape. Do not rely on a text description each time.</li><li><strong>Wardrobe:</strong> material, color, collar and buttons in the character sheet; do not switch to a near-match color in the same scene.</li><li><strong>Light:</strong> key direction, color temperature and softness in the shot card; change the light before changing the face.</li><li><strong>Lens:</strong> focal length and shot size change the face. The same character on a wide and a tele looks like two people; lock the lens first.</li></ul>
-<h2 id="section-2">Three-angle test</h2>
-<p>Generate front, profile and looking-down views and compare them in one image. If cheekbones, nose bridge, hairline and wardrobe do not align, do not start batch generation. Fix the references, then the prompt.</p>
-<h2 id="section-3">When not to force it</h2>
-<p>For long dialogue, complex expressions or sharing the frame with a real actor, shoot a live reference first and use generation for wides and inserts. Do not hide drift with “we'll match it in post.”</p></section><section><h2 id="section-4">On set</h2><p>Use a character sheet, three views, and one reference. Compare face, wardrobe, and hair shot by shot.</p></section><section><h2 id="section-5">Do this</h2><p>AI character drift: build a character sheet and three views, then carry the same reference into every shot.</p><ol><li>Lock ten traits: age, hair, face shape, brows, nose, wardrobe, shoes, accessories, build, skin tone.</li><li>Generate front, side, and back views; choose one as the master.</li><li>Every shot carries the same reference and the same description; change only action and camera.</li></ol></section><section><h2 id="section-6">Avoid</h2><p>Do not rewrite the adjectives for every shot; each one grows a different person.</p></section><section><h2 id="section-7">Boundary</h2><p>This page only covers “AI Characters Drift”; it does not replace AI Rights Are Unclear, AI Looks Uncanny, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section><section><h2 id="section-8">Alternative</h2><p>If “Lock ten traits: age, hair, face shape, brows, nose, wardrobe, shoes, accessories, build, skin tone” is not the main problem, start with “Generate front, side, and back views; choose one as the master”; only upgrade after both hold.</p></section><section><h2 id="section-9">60-second test</h2><p>Run one 60-second test against check 1: Ten traits are locked and one three-view master is chosen. If check 2 (Every shot carries the same reference and the same description) does not change, do not add gear or budget.</p></section>
-<h2 id="section-12">Check</h2><ul><li>Ten traits are locked and one three-view master is chosen.</li><li>Every shot carries the same reference and the same description.</li><li>Only action and camera change; the adjectives are not rewritten.</li></ul>
+AI consistency is not “describe the person at greater length”. Build one reusable baseline and compare every new shot with it. Lock at least character, scene, prop, lighting and camera references; keep a generation record for each shot and change one variable at a time. Check identity and wardrobe close up, space and props wide, and path and speed in moving shots. When a layer fails, return to that layer rather than hiding drift with a promise to match it in post.
 
+## When to use it
 
-> Intent split: this page covers the practical details of “AI Characters Drift”; start with <a href="https://tools.tvcn.org/article/deep-ai-toolchain/">AI toolchain: generation, voice, render</a> for the cluster-level judgement, then return here.
+| Input or condition | Where to confirm it | Common mistake or limit |
+|---|---|---|
+| One character appears in at least two shots | Shot list and cast schedule | Applying a sequence workflow to a single concept image |
+| The tool accepts image, character or video references | Current documentation and a small test | Treating reference support as exact copying |
+| Inputs have permission for the intended use | Releases and asset log | Using an unclear real-person photo or client asset |
+| An identity baseline has been chosen | Front, profile and three-quarter references | Rewriting facial traits per shot without a master |
+| Scene and props can be numbered | Scene map, prop list and photographs | Writing “red cup” without its chip or position |
+| Lighting has a stated direction | Lighting sketch and reference frame | Changing key direction and temperature together |
+| Camera settings can be recorded | Camera settings, storyboard and generation log | Writing only “close-up”, omitting lens, height and move |
 
+Use it for short films, ads, storyboard previews and small shot sequences. Prerequisites are exportable references, saved generation settings and shot-by-shot playback. Prefer a live-action baseline when continuous realistic performance is required.
+
+## How to do it: eight steps
+
+1. **Map dependencies.** Split every shot into character, scene, prop, lighting and camera fields; mark what must be inherited.
+2. **Build the character master.** For an original fictional character, save front, profile, three-quarter and full-body references. Fix hairstyle, face shape, wardrobe and a distinctive feature.
+3. **Build the scene master.** Save a view showing doors, windows, walls, major furniture and the standing area. Do not confuse a framing change with a scene change.
+4. **Build the prop master.** Number key props and record colour, material, size, wear and which hand holds them. Even the direction of a cup chip matters.
+5. **Write the lighting card.** Record key direction, colour temperature, softness, shadow direction and ambient balance. Aim for a repeatable description, not false physical precision.
+6. **Write the camera card.** Record equivalent focal length, height, distance, shot size, movement direction and speed. Keep lens and axis stable within dialogue coverage when possible.
+7. **Run a three-shot regression.** Generate a front close-up, profile medium and prop-led wide with the same references. Compare each layer before scaling up.
+8. **Log changes and retest.** Change only one of action, camera position or lighting. Update the baseline after a pass; after a failure, keep the failed output and return to the responsible layer.
+
+Freeze the constants before testing action and camera movement. Reversing the order mixes reference errors, random variation and genuine creative changes.
+
+## Worked example: six-shot comparison record
+
+Conditions: original fictional character “Alan” wears a dark blue coat, has a small mole on the right cheek and holds a red enamel cup with a chip facing right. There is one indoor scene, a front-left key light and a 50mm equivalent reference lens. Six shots total 24 seconds. Every value is a teaching setting.
+
+| Shot | Locked reference | Only change | Comparison | Result and decision |
+|---|---|---|---|---|
+| S01 front close-up | Character master, 50mm, 1.5m height | None; establishes baseline | Mole, brows, hairline | Pass; save as identity baseline |
+| S02 profile medium | Same character and scene | Camera moves right | Nose bridge, ear, coat collar | Pass; keep camera card |
+| S03 cup close-up | Prop 01, chip facing right | Hand action | Rim, chip, holding hand | Fingers overlap; redo action |
+| S04 window wide | Scene master, front-left key | Shot size becomes wide | Doors, table, standing area | Table shifts; return to scene reference |
+| S05 walking medium | 50mm, fixed path | Two steps forward | Wardrobe and prop inertia | Cup changes hands; shorten to one step |
+| S06 turn close-up | Character master, fixed light direction | Expression and head turn | Mole, eye shape, nose-side shadow | Pass; keep as pickup template |
+
+Use S01, S02, S04 and S06; shorten S03 and the path in S05. If the lens must change from 50mm to 35mm equivalent, establish new face-shape and space baselines instead of carrying over the close-up conclusion.
+
+## Decision table
+
+| Situation | First action | Alternative | How to verify |
+|---|---|---|---|
+| Every shot looks like a different person | Return to the character master | Reduce shot-size changes | Compare facial features and markers in three views |
+| Face matches but clothes do not | Fix wardrobe reference and material | Use a wide that hides fabric | Check collar, buttons and folds |
+| The set is rebuilt each time | Reduce composition changes | Use single-scene establishing shots | Compare doors, windows and furniture |
+| Cup details change | Add a separate prop reference | Keep the prop out of frame | Check chip direction and holding hand |
+| Light and shadow relationships differ | Fix key direction before generating | Use soft light or silhouette | Compare nose-side shadows and cast shadows |
+| Wide and telephoto faces differ | Build a baseline for each lens | Keep one lens in the scene | Compare expression and distance directly |
+| References match but drift remains | Save failures and shorten action | Repair manually or shoot live | Repeat at least three times with the same conditions |
+
+## Failures and fixes
+
+| Symptom | Actual cause | Fix |
+|---|---|---|
+| The prompt keeps growing | Text is compensating for missing visual references | Remove repeated adjectives; add a character or prop reference |
+| The mole changes side or hair changes | Identity features lack a master | Choose one three-view set; fix the mole and hairline |
+| Colour is close but fabric differs | Only colour was recorded, not material or reflectance | Add a fabric close-up and fix the lighting |
+| Doors and windows move | Framing changes were treated as scene changes | Fix the scene image and camera path |
+| The cup chip disappears | The prop is too small or weakly referenced | Add a separate prop image or change the shot |
+| Shadows switch sides | Lighting wording is vague and camera moves too | Write “front-left key”; fix camera before action |
+| One fix changes the whole batch | A bad reference or model version was inherited | Return to the previous baseline and rerun failed shots only |
+| The face deforms during movement | Static reference locks cannot cover continuous deformation | Split the move, reduce occlusion or use live action |
+
+## Acceptance checklist
+
+- [ ] All five reference types have files or explicit records; the character has a three-view baseline.
+- [ ] Key props are numbered with colour, material, wear and position recorded.
+- [ ] Every shot records lens, camera position, size, light direction and its single changed variable.
+- [ ] The three-shot regression covers front, profile, prop interaction and wide space.
+- [ ] Mole, hair, wardrobe, doors, windows and cup chip are compared item by item.
+- [ ] Moving shots are watched at normal speed, muted and frame by frame.
+- [ ] Failed outputs are saved with the responsible layer, fix and retest result.
+- [ ] The final sequence plays continuously at the target size without unrecorded drift.
+
+## Reusable output
+
+Download the [AI Consistency and Regression Record (English)](../../../assets/templates/method-ai-consistency-record.en.md). Use one sheet per scene: fill the five reference types first, then the single changed variable for each shot. A blank field means unverified, not passed.
+
+## Limits
+
+- This page benchmarks no specific model; reference support, parameter names and output limits depend on the actual tool version.
+- Teaching values demonstrate the record format and make no success-rate, speed or quality promise.
+- Identical seeds, prompts and references can still differ; continuous shots require human review.
+- Final acceptance uses actual output files, target playback size and project shot list, not one attractive sample frame.
+
+<!-- INTENT_SCOPE -->
+> Intent split: this page covers reference locking and regression checks for character, scene, prop, lighting and camera. Use <a href="https://tools.tvcn.org/en/article/deep-ai-toolchain/">AI toolchain: generation, voice, render</a> to judge whether the workflow is traceable, then return here for shot and sequence consistency.
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
-## References and further reading
+## Experience note
 
-- [S19] [Generative Adversarial Nets (2014)](https://arxiv.org/abs/1406.2661) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Lock four things” section against the original GAN paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S20] [Denoising Diffusion Probabilistic Models (2020)](https://arxiv.org/abs/2006.11239) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Lock four things” section against the original DDPM paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S04] [CAC: Interim Measures for Generative AI Services](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Three failures” section against China's generative-AI service rules, not technical implementation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+This is an original fictional teaching method with no external research or product test and no real client project. Reference locking, three-shot regression and single-variable records are workflow recommendations. Models, versions, reference quality and manual repair change the result, so every project must verify its actual outputs.
 <!-- SOURCES_END -->
-

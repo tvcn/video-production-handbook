@@ -6,8 +6,8 @@ lang: en
 translation_key: tools.producing.stripboard
 translation_status: reviewed
 translation_reviewed: 2026-11-21
-title: "Stripboard: Turn the Script into Shootable Days"
-summary: "Scheduling is not filling the calendar in script order. Break the script into strips by location and cast, then group them into days: one company move, one actor call. The schedule protects the performance, not just the progress."
+title: "Stripboard: group scenes and define daily completion"
+summary: "Turn the script into movable scene strips, group by location, cast, light and transitions, then protect each day with observable completion signals rather than a vague promise to finish."
 slug: stripboard
 aliases: [stripboard, shooting schedule, breakdown, production board]
 canonical_site: tools
@@ -20,57 +20,126 @@ tools: [budget, sheet]
 authors: ["TVCN Tools Desk"]
 reviewers: [technical-reviewer]
 cover: /images/tools/stripboard.webp
-diagram: /images/diagrams/en/stripboard.png
-diagram_alt: "Strip it: same color, same place; same actor, same day"
-diagram_caption: "Break the script into strips, then group by location and cast. The company moves and actor calls show up on the table before the shoot."
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
-source_kind: sourced
+diagram: /images/diagrams/en/stripboard.svg
+diagram_alt: "Shoot-order diagram: scene strips are grouped by location, cast, light and transition constraints, then each day is accepted against must-get shots and wrap signals."
+diagram_caption: "Read strip colours and people at the top, hard constraints in the middle, and daily completion signals at the bottom; a strip that will not fit needs scope or date changes, not automatic overtime."
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
+source_kind: experience
 related: [tools.calculator.subtitle-cps, tools.tutorial.subtitle-srt, shoot.camera.composition]
-sources:
-- S41
-- S22
-- S35
+sources: []
+test_context: "Copy, duration and budget arithmetic review only: no real crew call sheet or scheduling software. Scenes, cast, amounts, durations and completion outcomes are teaching assumptions."
+known_failures: "Page count and shot time have no fixed ratio; weather, cast performance, venues and lighting change; schedules do not replace labour rules, contracts or safety plans, and rescheduling reopens every dependency."
 ---
 <!-- DIAGRAM_START -->
 ## Diagram
 
-<figure>
-  <img src="/images/diagrams/en/stripboard.png" alt="Strip it: same color, same place; same actor, same day">
-  <figcaption>Break the script into strips, then group by location and cast. The company moves and actor calls show up on the table before the shoot.</figcaption>
+<figure class="article-diagram" data-media-id="stripboard-core">
+  <img src="/images/diagrams/en/stripboard.svg" width="1280" height="720" alt="Shoot-order diagram: scene strips are grouped by location, cast, light and transition constraints, then each day is accepted against must-get shots and wrap signals.">
+  <figcaption>Read strip colours and people at the top, hard constraints in the middle, and daily completion signals at the bottom; a strip that will not fit needs scope or date changes, not automatic overtime. Original TVCN teaching diagram, not a location photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-Scheduling is not filling the calendar in script order. Break the script into strips, then group them. One company move a day, one actor call. The schedule protects the performance, not just the progress.
+## Task and answer
 
-## Strip first, dates later
+The task is to convert narrative order into shootable order. The answer: make one strip per scene with location, day/night, cast, pages, equipment and estimated shot time, then group around location, availability, light and transition constraints. Every day needs an opening, a must-get ending and observable completion signals so an overrun has a defined cut, not a collective wait.
 
-One strip per scene: location, day or night, cast, page count, props, special needs. Color every strip at the same location the same color; put strips that share an actor next to each other. Do this before dates and you will see “three company moves today” before noon, not after.
+This page suits writers, producers, directors and camera/lighting leads. It assumes a stable scene breakdown and basic shot list. Complex action, children, effects and hazardous work require more detailed professional scheduling.
 
-Write the reason a scene cannot move: daylight, shop hours, actor availability, a special prop. If you cannot name the reason, it can move.
+## When to use it
 
-## Group by location and cast
+| Input or condition | Where to confirm it | Common mistake or limit |
+|---|---|---|
+| Location, day/night and pages for every scene | Locked script and scene breakdown | Filling the calendar in narrative order |
+| Cast dates and working limits | Cast, agent or project-contract confirmation | Recording “available” without usable hours |
+| Window light, business hours and venue closure | Scout record and venue confirmation | Treating light as identical all day |
+| Lighting, set changes, carries and company moves | Timed tests or comparable project records | Calling a company move ten minutes |
+| Why a scene must share a date | Continuity, props, permission or unrepeatable action | Marking every scene urgent |
+| Must-get and optional shots each day | Director, producer and delivery list | Writing only total pages, without completion signals |
+| Breaks, travel, backup and pack-down | Local rules, venue and production plan | Hiding all buffers inside shooting blocks |
 
-Keep one location per day when you can. A company move is not ten minutes; it is unloading, parking, relighting, waiting for keys. Half a day is gone. If an actor is available for one day only, put all their scenes on that day, even if the script separates them by ten pages.
+## How to do it
 
-Do not force day and night into the same day. Switching to night means waiting for the sun while the whole crew costs money. Better to add a shoot day than ask an actor to play a clear-headed scene at three in the morning.
+1. **Strip the script**: give each scene its own number, location, day/night, cast, pages, props, special equipment and estimated shot time. Do not mix locations under one vague strip.
+2. **Mark hard constraints**: state why a scene cannot move, such as one cast date, a two-hour window-light period, venue closure or an unrepeatable action. If no reason exists, mark it movable.
+3. **Group by location**: calculate loading, carrying, parking, lighting and restoration, then minimise company moves. Different sets at one location still need changeover time.
+4. **Group by cast**: within feasible locations, place each actor's scenes on one day and check arrival, makeup, breaks and departure. Cross-day returns are not free.
+5. **Sequence by light**: separate window light, sunset and artificial night blocks. If day/night is only a story label, specify blackout or lighting rather than waiting for the sky.
+6. **Insert transitions and recovery**: give set changes, company moves, meals, backup and pack-down their own blocks, owners and prerequisites.
+7. **Define daily completion**: open with a self-contained establishing shot, schedule heavy performance or equipment mid-day and end with a must-get action. Also list optional shots to drop first.
+8. **Publish and log actuals**: convert the board to a call sheet and obtain key-role confirmation. Record actual durations and unfinished strips for the next version instead of changing the plan in chat.
 
-## Start easy, end with the shot you need
+Move immutable boundaries first, then optimise the pictures. This makes cuts deliberate and prevents transitions, breaks and backup from disappearing into “shooting time.”
 
-Put the simplest scene on day one and let the crew find its rhythm. Start each day with a shot that can stand alone; end with the shot you must have. If weather turns, shoot interiors first, then go outside.
+## Worked example
 
-The board is not a contract. It is the thing you make decisions against. When it changes, write the change on the call sheet; do not leave it in a group chat.
+All conditions are teaching assumptions: 11 scenes, two locations, four actors and two days with an 11-hour on-site window each. A, B and C work only on day one; D works only on day two. Day and night are created with controlled interior light, not by waiting for sunset. The budget is ¥12,000.
 
-## Checks
+| Step | Calculation or action | Result |
+|---|---|---|
+| 1 | Split 11 scenes into 11 strips: six at location A and five at B | Colours separate before any narrative-order scheduling |
+| 2 | Day one A/B/C: 1.5 + 2 + 1.5 + 2 hours of shooting blocks | 7 hours shooting; 60 minutes load/light, 60 meal, 30 + 30 changeovers and 60 wrap total 11 hours |
+| 3 | Day two D: 2 + 2 + 1.5 + 2 hours of shooting blocks | 7.5 hours shooting; 60 load, 60 meal, 30 changeover and 30 wrap total 11 hours |
+| 4 | Day-one window-light scenes run 08:00–09:30; artificial night runs 15:00–17:00 | Cast and light blocks align without extending the day for sunset |
+| 5 | Day two reserves 14:30–15:00 for blackout and night-light switching | Changeover has an owner and test instead of consuming performance time |
+| 6 | Must-get signals: S1/S2/S6 on day one, S7/S11 on day two; the rest are optional | Overruns drop extra angles before key action and continuous dialogue |
+| 7 | Budget: crew 6,000, equipment 2,000, locations 1,200, travel/meals 800, post 1,500, reserve 500 | ¥12,000 total; reserve does not automatically fund overtime |
 
-- Every strip carries location, day or night, cast, pages, and special needs.
-- Does the day hold one location where possible, and one actor call?
-- Does each day have an easy start and a must-get ending?
+The final board uses two days, one location per day and one call per actor. If D arrives one hour late on day two, shoot tool and space coverage first, then D. If the artificial-night test fails, drop optional S10 and protect S11's key action instead of staying up to use real night.
+
+## Decision table
+
+| Situation | First action | Alternative | How to verify |
+|---|---|---|---|
+| An actor is available for half a day | Group all their scenes into that half-day and reduce changeovers | Reschedule or confirm a new split availability | Arrival, shooting, breaks and departure all have blocks |
+| Two locations look ten minutes apart | Recalculate loading, parking, lighting and restoration | Keep one day but drop optional shots | The call sheet contains a complete company-move block |
+| Day and night scenes share a day | Separate light blocks or create controlled looks | Split days and recheck venue and cast | Each block has setup, test and completion signals |
+| A key action cannot be repeated | Place it where cast energy and light are most reliable | Reduce other shots in that block | The log confirms complete action and sound |
+| Mornings repeatedly overrun | Drop optional angles before key action | Reduce scenes or add a fully costed day | Unfinished strips and next-version changes are logged |
+| A venue becomes unavailable | Use a verified fallback or reschedule | Reorder scenes while retaining the cast-day principle | New power, sound and permission are reconfirmed |
+| Backup time is squeezed out | Keep the backup block and delay optional shots | Assign a parallel backup owner without skipping verification | File counts, sizes and checksums are complete |
+
+## Failures and fixes
+
+| Symptom | Actual cause | Fix |
+|---|---|---|
+| Three company moves in one day | Narrative order was scheduled before locations | Regroup by location and time every move |
+| An actor returns for three days and performs inconsistently | Locations were grouped without grouping people | Reorder all their scenes within feasible locations and confirm breaks |
+| A day scene becomes night by waiting for darkness | Story day/night was treated as natural time | Specify artificial night light or change the date; remove empty waiting |
+| Every day misses a few shots | Pages omitted lighting, changes and backup | Rebuild from measured durations and define optional shots |
+| The last scene rushes and loses sound | Completion signals named pictures but not sync sound and backup | Add both to wrap acceptance and move key scenes earlier |
+| An actor follows the old time from chat | Schedule changes never returned to the call sheet | Raise a version, notify affected roles and collect confirmation |
+| Relighting overruns after every move | Power, blackout and camera positions were not pre-scouted | Add a transition rehearsal and move the problem into pre-production |
+
+## Acceptance checklist
+
+- [ ] Every scene has an individual strip with location, day/night, cast, pages and equipment.
+- [ ] Every immovable strip has a reason; movable strips are not all marked urgent.
+- [ ] Same-location scenes share days where possible and company moves have full timed blocks.
+- [ ] Each principal has one call where possible, with executable arrival, break and departure times.
+- [ ] Window light, day/night and artificial setups have separate blocks without empty daylight waiting.
+- [ ] Every day names must-get shots, optional shots and the overrun cut order.
+- [ ] Daily completion includes picture, sound, logs and verified duplicate media.
+- [ ] Call-sheet and board versions agree, and actual times feed the next version.
+
+## Reusable output
+
+Download and duplicate the [scene-strip and daily completion record](../../assets/templates/stripboard-record.zh.md). Fill hard constraints before moving strips. Keep at least one must-get action per day and write what gets dropped first.
+
+| Scene | Location / day-night | Cast | Hard constraint | Estimate | Must-get signal | Optional item |
+|---|---|---|---|---|---|---|
+| Teaching example: S6 | A / scripted night | A, B | Artificial blackout available after 15:00 | 120 min | Continuous dialogue and key action | Extra close-ups |
+|  |  |  |  |  |  |  |
+
+## Limits
+
+- The 11 scenes, two days, four actors, 11-hour days and ¥12,000 are teaching assumptions, not standard working hours, market prices or a real project.
+- Pages, shot count and duration have no universal conversion. Action complexity, cast, equipment and venue require timed tests or measurements.
+- This page replaces no contract, labour rule, insurance, venue permit or specialist safety plan. Children and hazardous actions need separate confirmation.
+- Every project, amount, duration and result is a teaching assumption; final acceptance uses the locked call sheet, site actuals and delivery list.
 
 <!-- SOURCES_START -->
-## References and further reading
+## Experience note
 
-- [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Strip first, dates later” section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Group by location and cast” section against China's Civil Code, not industry custom; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+This page turns scheduling methods into fillable strips and completion signals, not a real crew's records. Scenes, people, budget, hours and outcomes are teaching assumptions. There are no external sources because general material cannot decide a specific project's cast, light or move durations. Actual scheduling must reconfirm contracts, labour, venue, safety and weather.
 <!-- SOURCES_END -->
-

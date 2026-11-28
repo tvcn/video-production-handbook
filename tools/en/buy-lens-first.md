@@ -14,15 +14,15 @@ canonical_site: tools
 canonical_path: /en/article/buy-lens-first/
 status: published
 diagram: /images/diagrams/en/buy-lens-first.svg
-diagram_alt: Lens-first buying diagram
-diagram_caption: 'Diagram: focal length, aperture, breathing, close focus, and filter size decide whether it becomes a main lens.'
+diagram_alt: 'Check map for Buy the Lens First: Focal Length, Aperture, Breathing: conditions, pass lines and records.'
+diagram_caption: 'Read from the condition on the left: lock the real rig, tick each check and keep a record. Do not buy when any item fails. Original TVCN diagram, not a photograph.'
 difficulty: intermediate
 stage: handbook
 format: guide
 authors:
 - TVCN Tools Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 sources:
 - S31
 - S52
@@ -35,12 +35,57 @@ source_kind: sourced
 ---
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
-  <img src="/images/diagrams/en/buy-lens-first.svg" alt="Lens-first buying diagram">
-  <figcaption>Diagram: focal length, aperture, breathing, close focus, and filter size decide whether it becomes a main lens.</figcaption>
+<figure class="article-diagram" data-media-id="buy-lens-first-core">
+  <img src="/images/diagrams/en/buy-lens-first.svg" width="1280" height="720" alt="Check map for Buy the Lens First: Focal Length, Aperture, Breathing: conditions, pass lines and records.">
+  <figcaption>Read from the condition on the left: lock the real rig, tick each check and keep a record. Do not buy when any item fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-<h2>First decision: which link is missing</h2><p>List the focal lengths in your last 20 films. If 35mm and 50mm dominate, buy a fast 35 or 50 first. If you shoot events and cannot move, consider a 24-70 zoom. The first lens should not exceed 60% of the budget; leave money for a second lens or light.</p><p><strong>Fits:</strong></p><ul><li>Portrait/interview, shallow depth</li><li>Low-light interiors, no light</li><li>One lens to build a look</li></ul><p><strong>Does not fit:</strong></p><ul><li>Events/sports needing fast zoom</li><li>Product macro at 1:1</li><li>One ultra-wide for everything</li></ul><h2>Test protocol: reproducible, no invented scores</h2><p>Bring the body and shoot three frames: a face, a hand detail, and a backlit window. Check edges, chromatic aberration, focus breathing, and vignetting—not only centre sharpness.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Reference/log</th></tr></thead><tbody><tr><td>焦段</td><td>在常用场景中不用频繁换镜</td><td>一天拍摄记录</td></tr><tr><td>光圈</td><td>常用光线下 ISO 不超过 3200</td><td>暗光人像</td></tr><tr><td>呼吸</td><td>推拉焦时构图变化可接受</td><td>近距对焦视频</td></tr><tr><td>最近对焦</td><td>能拍手/产品，不撞镜头</td><td>尺子/产品</td></tr><tr><td>滤镜</td><td>与现有 77/82mm 通用</td><td>口径与转接</td></tr></tbody></table></div><h2>Price bands: total cost of ownership first</h2><p>Look beyond the sticker: cards, batteries, adapters, gimbal, stands, software subscriptions, and repair. Bands describe the minimum kit for a real project type, not toy pricing.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Tier</th><th>Reference</th><th>Includes</th><th>Watch</th></tr></thead><tbody><tr><td>Entry</td><td>¥1,500–4,000</td><td>One domestic/used fast prime</td><td>Test breathing and edges</td></tr><tr><td>Main</td><td>¥4,000–12,000</td><td>OEM 35/50/85 or 24-70 F2.8</td><td>Weight vs price</td></tr><tr><td>Advanced</td><td>¥12,000–30,000</td><td>Cine lens/high-end zoom</td><td>Rig and follow focus extra</td></tr></tbody></table></div><p>Prices are China mainland channel references as of November 2026; tax and quotes vary. Not buying advice.</p><h2>Alternatives and upgrades: do not add money on the wrong axis</h2><ul><li>Rent three, buy after</li><li>Used OEM prime</li><li>Add light instead of glass</li></ul><h2>Buying steps: bring footage, not spec sheets</h2><p>Run these in order before paying. If one fails, do not tell yourself post will fix it.</p><ol><li>List focal lengths from 20 films</li><li>Shoot face/hand/backlight</li><li>Compare breathing and close focus</li><li>Check filters and hood</li><li>Check warranty/used glass</li></ol><h2>Check</h2><ul><li>First lens covers 70% of work.</li><li>ISO is acceptable in low light.</li><li>Breathing does not hurt video focus.</li><li>Close focus handles product/hands.</li><li>Filter size matches existing kit.</li><li>40% of budget remains for a second lens/light.</li></ul>
+
+## Start with the answer
+
+Task: use one reproducible check to turn Buy the Lens First: Focal Length, Aperture, Breathing from a spec sheet into a purchase decision you can put in a project file.
+
+Conclusion: The lens decides half the image and holds value better than a body. Buy one focal length that covers 70% of your work, then a second; do not start with three cheap zooms. Confirm the real rig and conditions first, then tick every item in the check table. Do not buy on price or a single spec when any item fails.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Use case | Fits list on this page: see the original list | Do not apply when the scene does not match |
+| Field conditions | Test protocol and check table | Conclusions may fail when conditions change |
+| Budget and supply | Price bands, invoice and warranty | Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire. |
+
+Review setup: Windows 11 workstation + iPhone 13, Chrome 131; bodies/lenses checked against public specs and short samples, not lab instruments.
+
+## Worked example
+
+Conditions: a TVCN review protocol, not a laboratory test. Lock the real rig first, then judge each item with the same actions.
+
+| Check | Pass line | Record |
+|---|---|---|
+| Focal length | No frequent lens changes in common scenes | One-day shoot log |
+| Aperture | ISO stays at or below 3200 in common light | Low-light portrait |
+| Focus breathing | Composition change during zoom is acceptable | Close-focus video |
+| Minimum focus | Can shoot hands or products without hitting the lens | Ruler/product |
+| Filter | Compatible with existing 77/82mm | Aperture and adapters |
+
+Final decision: purchase only when every item passes. Passing on price or one specification is not enough.
+
+## Failure and fix
+
+| Symptom | Real cause | Fix |
+|---|---|---|
+| It does not fit after purchase | Scene and test conditions were not aligned | Re-select the category, then return to the check table |
+| Field result disagrees with the spec | Only the rated spec was read, with no same-condition test | Repeat the test protocol on this page |
+| Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire. | Price, stock or firmware version changed | Record quote date, serial number and warranty; change supplier if needed |
+
+## Reusable output
+
+<a href="../../../assets/templates/buy-lens-first-record.en.md" download>Download the Buy the Lens First: Focal Length, Aperture, Breathing check record (Markdown)</a>
+
+The template has a condition sheet, item-by-item checks, a failure record and an acceptance column. Copy one per purchase and record only observable facts.
+
+<h2>First decision: which link is missing</h2><p>List the focal lengths in your last 20 films. If 35mm and 50mm dominate, buy a fast 35 or 50 first. If you shoot events and cannot move, consider a 24-70 zoom. The first lens should not exceed 60% of the budget; leave money for a second lens or light.</p><p><strong>Fits:</strong></p><ul><li>Portrait/interview, shallow depth</li><li>Low-light interiors, no light</li><li>One lens to build a look</li></ul><p><strong>Does not fit:</strong></p><ul><li>Events/sports needing fast zoom</li><li>Product macro at 1:1</li><li>One ultra-wide for everything</li></ul><h2>Test protocol: reproducible, no invented scores</h2><p>Bring the body and shoot three frames: a face, a hand detail, and a backlit window. Check edges, chromatic aberration, focus breathing, and vignetting—not only centre sharpness.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Reference/log</th></tr></thead><tbody><tr><td>Focal length</td><td>No frequent lens changes in common scenes</td><td>One-day shoot log</td></tr><tr><td>Aperture</td><td>ISO stays at or below 3200 in common light</td><td>Low-light portrait</td></tr><tr><td>Focus breathing</td><td>Composition change during zoom is acceptable</td><td>Close-focus video</td></tr><tr><td>Minimum focus</td><td>Can shoot hands or products without hitting the lens</td><td>Ruler/product</td></tr><tr><td>Filter</td><td>Compatible with existing 77/82mm</td><td>Aperture and adapters</td></tr></tbody></table></div><h2>Price bands: total cost of ownership first</h2><p>Look beyond the sticker: cards, batteries, adapters, gimbal, stands, software subscriptions, and repair. Bands describe the minimum kit for a real project type, not toy pricing.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Tier</th><th>Reference</th><th>Includes</th><th>Watch</th></tr></thead><tbody><tr><td>Entry</td><td>¥1,500–4,000</td><td>One domestic/used fast prime</td><td>Test breathing and edges</td></tr><tr><td>Main</td><td>¥4,000–12,000</td><td>OEM 35/50/85 or 24-70 F2.8</td><td>Weight vs price</td></tr><tr><td>Advanced</td><td>¥12,000–30,000</td><td>Cine lens/high-end zoom</td><td>Rig and follow focus extra</td></tr></tbody></table></div><p>Prices are China mainland channel references as of November 2026; tax and quotes vary. Not buying advice.</p><h2>Alternatives and upgrades: do not add money on the wrong axis</h2><ul><li>Rent three, buy after</li><li>Used OEM prime</li><li>Add light instead of glass</li></ul><h2>Buying steps: bring footage, not spec sheets</h2><p>Run these in order before paying. If one fails, do not tell yourself post will fix it.</p><ol><li>List focal lengths from 20 films</li><li>Shoot face/hand/backlight</li><li>Compare breathing and close focus</li><li>Check filters and hood</li><li>Check warranty/used glass</li></ol><h2>Check</h2><ul><li>First lens covers 70% of work.</li><li>ISO is acceptable in low light.</li><li>Breathing does not hurt video focus.</li><li>Close focus handles product/hands.</li><li>Filter size matches existing kit.</li><li>40% of budget remains for a second lens/light.</li></ul>
 
 <!-- SOURCES_START -->
 ## References and further reading

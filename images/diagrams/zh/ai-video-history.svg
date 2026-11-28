@@ -1,11 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="三步流程">
-<rect width="1280" height="720" fill="#f4f1eb"/>
-<rect x="0" y="0" width="1280" height="8" fill="#7a5a72"/>
-<text x="54" y="58" fill="#7a5a72" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="2">TVCN / THREE STEPS / 270</text>
-<text x="54" y="112" fill="#171513" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="34" font-weight="700"><tspan x="54" dy="0">AI 影像前史：从滤镜到生成</tspan></text>
-<text x="1226" y="112" text-anchor="end" fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="12">HISTORY</text>
-<rect x="54" y="224" width="368" height="378" rx="12" fill="#fffdf8" stroke="#171513" stroke-opacity=".16"/><text x="82" y="268" fill="#7a5a72" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="700">STEP 01</text><circle cx="96" cy="316" r="23" fill="#7a5a72"/><text x="96" y="324" text-anchor="middle" fill="#fff" font-family="ui-monospace,Consolas,monospace" font-size="18" font-weight="700">1</text><text x="82" y="376" fill="#171513" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="27" font-weight="600"><tspan x="82" dy="0">先看它解决了什么旧问题。</tspan></text><text x="82" y="433" fill="#6f675d" font-family="ui-sans-serif,system-ui,sans-serif" font-size="15"><tspan x="82" dy="0">Ask which old problem it</tspan><tspan x="82" dy="21">solved.</tspan></text><rect x="452" y="224" width="368" height="378" rx="12" fill="#fffdf8" stroke="#171513" stroke-opacity=".16"/><text x="480" y="268" fill="#7a5a72" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="700">STEP 02</text><circle cx="494" cy="316" r="23" fill="#7a5a72"/><text x="494" y="324" text-anchor="middle" fill="#fff" font-family="ui-monospace,Consolas,monospace" font-size="18" font-weight="700">2</text><text x="480" y="376" fill="#171513" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="27" font-weight="600"><tspan x="480" dy="0">再看谁出钱、谁观看、谁</tspan><tspan x="480" dy="33">控制。</tspan></text><text x="480" y="466" fill="#6f675d" font-family="ui-sans-serif,system-ui,sans-serif" font-size="15"><tspan x="480" dy="0">Ask who paid, watched, and</tspan><tspan x="480" dy="21">controlled.</tspan></text><rect x="850" y="224" width="368" height="378" rx="12" fill="#fffdf8" stroke="#171513" stroke-opacity=".16"/><text x="878" y="268" fill="#7a5a72" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="700">STEP 03</text><circle cx="892" cy="316" r="23" fill="#7a5a72"/><text x="892" y="324" text-anchor="middle" fill="#fff" font-family="ui-monospace,Consolas,monospace" font-size="18" font-weight="700">3</text><text x="878" y="376" fill="#171513" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="27" font-weight="600"><tspan x="878" dy="0">最后看它留下了什么限制。</tspan></text><text x="878" y="433" fill="#6f675d" font-family="ui-sans-serif,system-ui,sans-serif" font-size="15"><tspan x="878" dy="0">See what limits it left behind.</tspan></text>
-<line x1="54" y1="654" x2="1226" y2="654" stroke="#171513" stroke-opacity=".14"/>
-<text x="54" y="686" fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="12">TVCN / LOCAL FIELD NOTE</text>
-<text x="1226" y="686" text-anchor="end" fill="#6f675d" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="12">三步做完，再回看画面</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">AI影像前史：处理、合成与生成的分支谱系</title>
+  <desc id="desc">自动处理分支包含滤镜、修复、抠像和补帧；生成分支包含2014年GAN、2020年DDPM和之后的视频生成。下方三列分别列出处理、合成、生成的输入、人工控制点和必须保存的记录。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111019"/><stop offset="1" stop-color="#090b11"/></linearGradient>
+    <linearGradient id="branch" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#b78ac7"/><stop offset="1" stop-color="#75c8d1"/></linearGradient>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#8b94a3"/></marker>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="7" stdDeviation="10" flood-color="#000" flood-opacity=".32"/></filter>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <g stroke="#e8e4f0" stroke-opacity=".06"><path d="M64 0V720M1216 0V720M0 104H1280M0 648H1280"/></g>
+  <text x="72" y="54" fill="#b78ac7" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="3">TVCN / AI VIDEO LINEAGE / 02</text>
+  <text x="72" y="110" fill="#f4f0f8" font-family="Arial,'Microsoft YaHei',sans-serif" font-size="38" font-weight="700">AI影像前史：不是一条直线</text>
+  <text x="72" y="140" fill="#a7a3b2" font-family="Arial,sans-serif" font-size="16">PROCESSING · COMPOSITING · GENERATION</text>
+  <rect x="72" y="183" width="146" height="144" rx="14" fill="#1d1926" stroke="#5d476c"/>
+  <text x="145" y="224" text-anchor="middle" fill="#c8a3d7" font-family="Arial,'Microsoft YaHei',sans-serif" font-size="13" font-weight="700">已有素材</text>
+  <text x="145" y="259" text-anchor="middle" fill="#f4f0f8" font-family="Arial,sans-serif" font-size="19" font-weight="700">INPUT</text>
+  <text x="145" y="294" text-anchor="middle" fill="#a7a3b2" font-family="Arial,'Microsoft YaHei',sans-serif" font-size="13">像素 · 图层 · 条件</text>
+  <path d="M218 226H260V208H284" fill="none" stroke="#8b94a3" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M218 283H260V302H284" fill="none" stroke="#8b94a3" stroke-width="2" marker-end="url(#arrow)"/>
+  <g font-family="Arial,'Microsoft YaHei',sans-serif">
+    <text x="298" y="180" fill="#b78ac7" font-size="13" font-weight="700" letter-spacing="2">自动处理与合成 / PROCESS &amp; COMPOSITE</text>
+    <rect x="298" y="198" width="190" height="58" rx="10" fill="#1b1722" stroke="#5d476c"/>
+    <text x="393" y="232" text-anchor="middle" fill="#f4f0f8" font-size="17">滤镜 · 修复</text>
+    <path d="M488 227H516" stroke="#8b94a3" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="522" y="198" width="190" height="58" rx="10" fill="#1b1722" stroke="#5d476c"/>
+    <text x="617" y="232" text-anchor="middle" fill="#f4f0f8" font-size="17">抠像 · 遮罩 · 跟踪</text>
+    <path d="M712 227H740" stroke="#8b94a3" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="746" y="198" width="190" height="58" rx="10" fill="#1b1722" stroke="#5d476c"/>
+    <text x="841" y="232" text-anchor="middle" fill="#f4f0f8" font-size="17">补帧 · 光流 · 变速</text>
+    <rect x="964" y="198" width="244" height="58" rx="10" fill="#1b1722" stroke="#5d476c"/>
+    <text x="1086" y="222" text-anchor="middle" fill="#c8a3d7" font-size="12">规则或学习方法</text>
+    <text x="1086" y="244" text-anchor="middle" fill="#f4f0f8" font-size="15">不等于生成式AI</text>
+    <text x="298" y="294" fill="#75c8d1" font-size="13" font-weight="700" letter-spacing="2">生成模型 / GENERATIVE MODELS</text>
+    <rect x="298" y="312" width="252" height="58" rx="10" fill="#121d23" stroke="#3e6f78"/>
+    <text x="424" y="336" text-anchor="middle" fill="#9ddde3" font-size="13">2014</text>
+    <text x="424" y="358" text-anchor="middle" fill="#f4f0f8" font-size="17">GAN · 原始论文</text>
+    <path d="M550 341H578" stroke="#8b94a3" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="584" y="312" width="252" height="58" rx="10" fill="#121d23" stroke="#3e6f78"/>
+    <text x="710" y="336" text-anchor="middle" fill="#9ddde3" font-size="13">2020</text>
+    <text x="710" y="358" text-anchor="middle" fill="#f4f0f8" font-size="17">DDPM · 原始论文</text>
+    <path d="M836 341H864" stroke="#8b94a3" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="870" y="312" width="338" height="58" rx="10" fill="#121d23" stroke="#3e6f78"/>
+    <text x="1039" y="336" text-anchor="middle" fill="#9ddde3" font-size="13">之后 / LATER</text>
+    <text x="1039" y="358" text-anchor="middle" fill="#f4f0f8" font-size="17">图生视频 · 文生视频 · 可控生成</text>
+  </g>
+  <text x="72" y="408" fill="#b78ac7" font-family="Arial,'Microsoft YaHei',sans-serif" font-size="14" font-weight="700" letter-spacing="2">按输入、控制点和证据选方法 / CHOOSE BY INPUT, CONTROL AND EVIDENCE</text>
+  <g font-family="Arial,'Microsoft YaHei',sans-serif" filter="url(#shadow)">
+    <rect x="72" y="430" width="360" height="164" rx="14" fill="#18151f" stroke="#45374f"/>
+    <rect x="460" y="430" width="360" height="164" rx="14" fill="#18151f" stroke="#45374f"/>
+    <rect x="848" y="430" width="360" height="164" rx="14" fill="#18151f" stroke="#45374f"/>
+    <text x="96" y="462" fill="#c8a3d7" font-size="20" font-weight="700">处理 / PROCESS</text>
+    <text x="96" y="493" fill="#a7a3b2" font-size="14">输入：已有像素或序列</text>
+    <text x="96" y="519" fill="#f4f0f8" font-size="14">控制：区域 · 强度 · 停止条件</text>
+    <text x="96" y="554" fill="#9ddde3" font-size="14">记录：原片 · 前后对照 · 参数</text>
+    <text x="484" y="462" fill="#c8a3d7" font-size="20" font-weight="700">合成 / COMPOSITE</text>
+    <text x="484" y="493" fill="#a7a3b2" font-size="14">输入：两个或多个已有元素</text>
+    <text x="484" y="519" fill="#f4f0f8" font-size="14">控制：遮罩 · 光线 · 运动 · 镜头</text>
+    <text x="484" y="554" fill="#9ddde3" font-size="14">记录：板素材 · 图层 · 节点</text>
+    <text x="872" y="462" fill="#c8a3d7" font-size="20" font-weight="700">生成 / GENERATE</text>
+    <text x="872" y="493" fill="#a7a3b2" font-size="14">输入：文本 · 图像 · 噪声 · 参考</text>
+    <text x="872" y="519" fill="#f4f0f8" font-size="14">控制：输入 · 筛选 · 修改 · 用途</text>
+    <text x="872" y="554" fill="#9ddde3" font-size="14">记录：模型 · 提示词 · 候选 · 权利</text>
+  </g>
+  <rect x="72" y="616" width="1136" height="34" rx="8" fill="#75c8d1" fill-opacity=".08" stroke="#75c8d1" stroke-opacity=".3"/>
+  <text x="96" y="639" fill="#bce9ed" font-family="Arial,'Microsoft YaHei',sans-serif" font-size="14">看哪里：先读上方分支，再按下方三列选择；生成候选不能替代原始事实。</text>
+  <text x="1208" y="683" text-anchor="end" fill="#777887" font-family="Arial,'Microsoft YaHei',sans-serif" font-size="12">TVCN 原创示意 · 不是产品实测 · 2026-11-28</text>
 </svg>

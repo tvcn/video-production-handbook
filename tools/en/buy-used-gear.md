@@ -14,15 +14,15 @@ canonical_site: tools
 canonical_path: /en/article/buy-used-gear/
 status: published
 diagram: /images/diagrams/en/buy-used-gear.svg
-diagram_alt: Used gear buying diagram
-diagram_caption: 'Diagram: shutter, sensor, ports, service, and price decide whether used gear is worth it.'
+diagram_alt: 'Check map for Buying Used Gear: Shutter, Sensor, and Service: conditions, pass lines and records.'
+diagram_caption: 'Read from the condition on the left: lock the real rig, tick each check and keep a record. Do not buy when any item fails. Original TVCN diagram, not a photograph.'
 difficulty: intermediate
 stage: handbook
 format: guide
 authors:
 - TVCN Tools Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 sources:
 - S31
 - S52
@@ -35,12 +35,57 @@ source_kind: sourced
 ---
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
-  <img src="/images/diagrams/en/buy-used-gear.svg" alt="Used gear buying diagram">
-  <figcaption>Diagram: shutter, sensor, ports, service, and price decide whether used gear is worth it.</figcaption>
+<figure class="article-diagram" data-media-id="buy-used-gear-core">
+  <img src="/images/diagrams/en/buy-used-gear.svg" width="1280" height="720" alt="Check map for Buying Used Gear: Shutter, Sensor, and Service: conditions, pass lines and records.">
+  <figcaption>Read from the condition on the left: lock the real rig, tick each check and keep a record. Do not buy when any item fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-<h2>First decision: which link is missing</h2><p>Check known faults and repair cost: some bodies have shutter/mainboard/slot issues. Used is worth the risk below 60% of new; below 50% usually hides something. For lenses, check fungus, scratches, and AF motor; for bodies, shutter, sensor, ports, and slots.</p><p><strong>Fits:</strong></p><ul><li>Limited budget, previous flagship</li><li>Test shoot/in-person OK</li><li>Repair channel available</li></ul><p><strong>Does not fit:</strong></p><ul><li>Need new warranty</li><li>No test/return</li><li>Risky model/grey import</li></ul><h2>Test protocol: reproducible, no invented scores</h2><p>Meet with a laptop and card: shoot a white wall for dead pixels, 30-second exposure for hot noise, video for rolling shutter/AF, test HDMI/USB/slots, and check shutter count and serial.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Reference/log</th></tr></thead><tbody><tr><td>快门</td><td>低于标称寿命 50%</td><td>快门数</td></tr><tr><td>传感器</td><td>白墙无坏点，长曝无异常热噪</td><td>白墙/30 秒</td></tr><tr><td>接口</td><td>HDMI/USB/卡槽逐个正常</td><td>现场测试</td></tr><tr><td>维修</td><td>序列号可查，有维修记录</td><td>官方/第三方</td></tr><tr><td>价格</td><td>新机 60–75% 以下</td><td>行情对比</td></tr></tbody></table></div><h2>Price bands: total cost of ownership first</h2><p>Look beyond the sticker: cards, batteries, adapters, gimbal, stands, software subscriptions, and repair. Bands describe the minimum kit for a real project type, not toy pricing.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Tier</th><th>Reference</th><th>Includes</th><th>Watch</th></tr></thead><tbody><tr><td>Entry</td><td>¥1,000–3,000</td><td>Previous APS-C/lens</td><td>Shutter/sensor risk</td></tr><tr><td>Main</td><td>¥3,000–8,000</td><td>Previous full-frame/pro lens</td><td>Service/accessories</td></tr><tr><td>Advanced</td><td>¥8,000–20,000</td><td>Used cinema/pro lens</td><td>Test/maintenance</td></tr></tbody></table></div><p>Prices are China mainland channel references as of November 2026; tax and quotes vary. Not buying advice.</p><h2>Alternatives and upgrades: do not add money on the wrong axis</h2><ul><li>Rent a month first</li><li>Buy official refurbished</li><li>New entry instead of old flagship</li></ul><h2>Buying steps: bring footage, not spec sheets</h2><p>Run these in order before paying. If one fails, do not tell yourself post will fix it.</p><ol><li>Check known faults/repair cost</li><li>White wall/long exposure</li><li>Test each port/slot</li><li>Check shutter/serial</li><li>Write return/warranty terms</li></ol><h2>Check</h2><ul><li>Shutter under 50% life.</li><li>Sensor has no dead pixels/scratches/fungus.</li><li>All ports/slots work.</li><li>Serial is checkable.</li><li>Price below 60–75% of new.</li><li>Test/return terms exist.</li></ul>
+
+## Start with the answer
+
+Task: use one reproducible check to turn Buying Used Gear: Shutter, Sensor, and Service from a spec sheet into a purchase decision you can put in a project file.
+
+Conclusion: Used is not “cheap”; it is risk priced in. Check shutter, sensor, ports, and service history before negotiating. Without a test shoot and return terms, walk away. Confirm the real rig and conditions first, then tick every item in the check table. Do not buy on price or a single spec when any item fails.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Use case | Fits list on this page: see the original list | Do not apply when the scene does not match |
+| Field conditions | Test protocol and check table | Conclusions may fail when conditions change |
+| Budget and supply | Price bands, invoice and warranty | Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire. |
+
+Review setup: Windows 11 workstation + iPhone 13, Chrome 131; bodies/lenses checked against public specs and short samples, not lab instruments.
+
+## Worked example
+
+Conditions: a TVCN review protocol, not a laboratory test. Lock the real rig first, then judge each item with the same actions.
+
+| Check | Pass line | Record |
+|---|---|---|
+| Shutter | Below 50% of rated life | Shutter count |
+| Sensor | No dead pixels on white wall and no abnormal hot pixels in long exposure | White wall/30 seconds |
+| Interface | HDMI/USB/Each slot works normally | On-site test |
+| Repair | Serial number traceable with service record | Official/third party |
+| Price | New unit–75% Below | Market price comparison |
+
+Final decision: purchase only when every item passes. Passing on price or one specification is not enough.
+
+## Failure and fix
+
+| Symptom | Real cause | Fix |
+|---|---|---|
+| It does not fit after purchase | Scene and test conditions were not aligned | Re-select the category, then return to the check table |
+| Field result disagrees with the spec | Only the rated spec was read, with no same-condition test | Repeat the test protocol on this page |
+| Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire. | Price, stock or firmware version changed | Record quote date, serial number and warranty; change supplier if needed |
+
+## Reusable output
+
+<a href="../../../assets/templates/buy-used-gear-record.en.md" download>Download the Buying Used Gear: Shutter, Sensor, and Service check record (Markdown)</a>
+
+The template has a condition sheet, item-by-item checks, a failure record and an acceptance column. Copy one per purchase and record only observable facts.
+
+<h2>First decision: which link is missing</h2><p>Check known faults and repair cost: some bodies have shutter/mainboard/slot issues. Used is worth the risk below 60% of new; below 50% usually hides something. For lenses, check fungus, scratches, and AF motor; for bodies, shutter, sensor, ports, and slots.</p><p><strong>Fits:</strong></p><ul><li>Limited budget, previous flagship</li><li>Test shoot/in-person OK</li><li>Repair channel available</li></ul><p><strong>Does not fit:</strong></p><ul><li>Need new warranty</li><li>No test/return</li><li>Risky model/grey import</li></ul><h2>Test protocol: reproducible, no invented scores</h2><p>Meet with a laptop and card: shoot a white wall for dead pixels, 30-second exposure for hot noise, video for rolling shutter/AF, test HDMI/USB/slots, and check shutter count and serial.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Reference/log</th></tr></thead><tbody><tr><td>Shutter</td><td>Below 50% of rated life</td><td>Shutter count</td></tr><tr><td>Sensor</td><td>No dead pixels on white wall and no abnormal hot pixels in long exposure</td><td>White wall/30 seconds</td></tr><tr><td>Interface</td><td>HDMI/USB/Each slot works normally</td><td>On-site test</td></tr><tr><td>Repair</td><td>Serial number traceable with service record</td><td>Official/third party</td></tr><tr><td>Price</td><td>New unit–75% Below</td><td>Market price comparison</td></tr></tbody></table></div><h2>Price bands: total cost of ownership first</h2><p>Look beyond the sticker: cards, batteries, adapters, gimbal, stands, software subscriptions, and repair. Bands describe the minimum kit for a real project type, not toy pricing.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Tier</th><th>Reference</th><th>Includes</th><th>Watch</th></tr></thead><tbody><tr><td>Entry</td><td>¥1,000–3,000</td><td>Previous APS-C/lens</td><td>Shutter/sensor risk</td></tr><tr><td>Main</td><td>¥3,000–8,000</td><td>Previous full-frame/pro lens</td><td>Service/accessories</td></tr><tr><td>Advanced</td><td>¥8,000–20,000</td><td>Used cinema/pro lens</td><td>Test/maintenance</td></tr></tbody></table></div><p>Prices are China mainland channel references as of November 2026; tax and quotes vary. Not buying advice.</p><h2>Alternatives and upgrades: do not add money on the wrong axis</h2><ul><li>Rent a month first</li><li>Buy official refurbished</li><li>New entry instead of old flagship</li></ul><h2>Buying steps: bring footage, not spec sheets</h2><p>Run these in order before paying. If one fails, do not tell yourself post will fix it.</p><ol><li>Check known faults/repair cost</li><li>White wall/long exposure</li><li>Test each port/slot</li><li>Check shutter/serial</li><li>Write return/warranty terms</li></ol><h2>Check</h2><ul><li>Shutter under 50% life.</li><li>Sensor has no dead pixels/scratches/fungus.</li><li>All ports/slots work.</li><li>Serial is checkable.</li><li>Price below 60–75% of new.</li><li>Test/return terms exist.</li></ul>
 
 
 > Intent split: this page covers the practical details of “Buying Used Gear: Shutter, Sensor, and Service”; start with <a href="https://tools.tvcn.org/article/buy-camera-budget/">Buying a Camera: Budget Before Body</a> for the cluster-level judgement, then return here.

@@ -5,9 +5,9 @@ type: article
 lang: en
 translation_key: formats.publish.thumbnail
 translation_status: reviewed
-translation_reviewed: 2026-11-21
+translation_reviewed: 2026-11-28
 title: Does the Cover Still Read at 200 Pixels?
-summary: On a phone, a cover is the size of a thumb. Secure one face, one action, one contrast before adding type.
+summary: "Choose one subject and a truthful promise, then test a 200-pixel-wide monochrome proof and required crops; use reproducible dimensions and recorded small-size checks, not taste or invented click data."
 slug: thumbnail
 aliases: [thumbnail, cover, video thumbnail]
 canonical_site: formats
@@ -20,11 +20,11 @@ tools: []
 authors: ["TVCN Formats Desk"]
 reviewers: [technical-reviewer]
 cover: /images/formats/thumbnail.webp
-diagram: /images/diagrams/en/thumbnail.png
-diagram_alt: "At 200 px, can you still tell?"
-diagram_caption: "On a phone the cover is thumb-sized. Secure one face, one action, one contrast before adding type. Lose one and the thumbnail becomes a color block."
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+diagram: /images/diagrams/en/thumbnail.svg
+diagram_alt: "Thumbnail decision flow: define subject and film promise, calculate a 200-pixel proof from a 1280 by 720 master, inspect 16:9, 1:1 and 9:16 crops, then record recognition and delivery specifications."
+diagram_caption: "Check the master-to-proof scale on the left and subject survival in the three center crops; the right-hand test records only what people actually report, never treating preference as click data."
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
 source_kind: sourced
 related: [formats.tutorial.tutorial-breakdown, formats.tutorial.tutorial-structure, story.screenplay.logline]
 depth: deep
@@ -32,61 +32,124 @@ deep_minutes: 5
 sources:
 - S16
 - S14
-
+test_context: "Dimensions, ratios and crop coordinates are calculated for the fictional master in this article; no real platform A/B test, click-rate test or audience measurement is claimed."
+known_failures: "Check desktop-only review, obsolete platform sizes, text obstruction, cross-ratio cropping, promises the film cannot keep, and preference scores presented as traffic data."
+verified: 2026-11-28
 ---
 <!-- DIAGRAM_START -->
 ## Diagram
 
-<figure>
-  <img src="/images/diagrams/en/thumbnail.png" alt="At 200 px, can you still tell?">
-  <figcaption>On a phone the cover is thumb-sized. Secure one face, one action, one contrast before adding type. Lose one and the thumbnail becomes a color block.</figcaption>
+<figure class="article-diagram" data-media-id="thumbnail-core">
+  <img src="/images/diagrams/en/thumbnail.svg" width="1280" height="720" alt="Thumbnail decision flow: define subject and film promise, calculate a 200-pixel proof from a 1280 by 720 master, inspect 16:9, 1:1 and 9:16 crops, then record recognition and delivery specifications.">
+  <figcaption>Check the master-to-proof scale on the left and subject survival in the three center crops; the right-hand test records only what people actually report, never treating preference as click data. Original TVCN dimension and decision diagram, not a platform interface or test screenshot.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-## Make a black-and-white proof at thumb size
+<h2>Task and answer</h2>
+<p>A thumbnail must identify its subject quickly in a list and set an accurate expectation for the film. Choose one subject, one action and one truthful promise before building a 1280×720 master. Check recognition in a 200-pixel-wide monochrome proof, inspect required crops, then accept the exported file against the current publication specification.</p>
+<p>A width of 200 pixels is a stress check in this article, not a mandatory display size on any platform. Preference is not click-through. Without real tests, deliver versions, dimensions, crop coordinates and a blank test record rather than invented results.</p>
 
-Turn the frame black and white, then shrink it to 200 pixels wide. If the subject disappears, reshoot or recrop. Color and type cannot rescue composition. Plenty of covers look fine at 1080 and turn into a color smudge in a phone list.
+<h2>When to use it</h2>
+<div class="table-scroll"><table class="data-table"><caption>Conditions to confirm before design</caption><thead><tr><th>Input or condition</th><th>Where to confirm it</th><th>Common mistake or limit</th></tr></thead><tbody>
+<tr><td>The film's one-sentence promise</td><td>Final film, script or approved publishing brief</td><td>Promising a result that the film does not deliver</td></tr>
+<tr><td>Placement, ratio and file specification</td><td>Current upload page or official help page</td><td>Copying old dimensions or treating a 16:9 master as universal</td></tr>
+<tr><td>One key frame with clear rights</td><td>Asset provenance, likeness and location releases</td><td>Publishing an uncleared still or recognizable face</td></tr>
+<tr><td>One subject and a clear reading order</td><td>Small-size proof and crop overlay</td><td>Competing people, actions and text at equal priority</td></tr>
+<tr><td>Reproducible type and export settings</td><td>Source file, font licence and export preset</td><td>Font substitution changes wrapping or repeated compression blurs type</td></tr>
+<tr><td>The proof matches target-device scale</td><td>Phone list, browser or target-client screenshot</td><td>Enlarging a 27-inch desktop preview to judge thumb-size reading</td></tr>
+</tbody></table></div>
+<p>Use this workflow when a final film or reliable key frame exists. If the film is not locked, make candidates and mark them pending film review. Minors, medical claims, financial returns and controversial figures also require the relevant content review.</p>
 
-The black-and-white proof also forces you to see the face, the action, and the light instead of falling for a grade.
+<h2>How to do it</h2>
+<ol>
+<li>Write subject and promise. State who or what is doing what and what the film will show. Let image and words divide the information rather than repeat each other.</li>
+<li>Choose the key frame. Prefer a visible action, gaze or object relationship. Remove unrelated people and decoration before adding filters or type.</li>
+<li>Build a 1280×720 master. Record aspect ratio, subject bounds, fonts, sizes and reference margins; derive other ratios from this master instead of reflowing each from scratch.</li>
+<li>Make a stress proof. Convert the color design to monochrome and shrink it to 200 pixels wide. Do not enlarge it; inspect silhouette, action direction and light-dark separation.</li>
+<li>Inspect crops and obstruction. Make 16:9, 1:1 and 9:16 candidates where required, with subject bounds and text boxes marked. Treat unsupported ratios as risk previews, not platform specifications.</li>
+<li>Run a two-second recognition record. Place candidates in a list-like context and ask someone outside the design what they saw and expected, after two seconds without prompting. Record their words verbatim.</li>
+<li>Review the film and export. Confirm that every promise appears in the film, export to the current specification and save version, dimensions, file checksum and review date.</li>
+</ol>
+<p>Subject comes before proof, and proof before crops, because color and type conceal composition. Recognition comes before release because preference is not reproducible and does not prove that the film's subject was communicated.</p>
 
-## One face, one action, one contrast
+<h3>Make a black-and-white proof at thumb size</h3>
+<p>The monochrome proof removes color dependence but does not replace a color legibility check. If the subject disappears, recompose, relight or change the frame; do not cover a failed composition with heavier type.</p>
 
-A face reads faster than a landscape. An action reads faster than a pose. A strong light-dark contrast reads faster than detail. With three or more people, the viewer does not know where to look. Keep one clear center and let everything else fall back.
+<h3>One face, one action, one contrast</h3>
+<p>These are design priorities, not a numerical formula. A faceless frame can use a clear action or object relationship. The aim is one subject, one visual center and light-dark separation from the background.</p>
 
-If there is no face, show something happening: a hand entering frame, a door pushed open, an object falling. A still empty scene usually needs type to hold it up.
+<h3>Keep the words to three or five</h3>
+<p>Word count is a starting point, not a universal rule. First ask whether the words add information absent from the film. Rewrite long or multi-line copy for the small proof and accept type size, weight and background contrast together.</p>
 
-## Keep the words to three or five
+<h2>Worked example: a 1280×720 master becomes a 200-pixel proof</h2>
+<p>Conditions: a fictional chair-restoration short showing hands repairing a chair. The master is 1280×720. The subject bounds are x=470–810 and y=140–580, or 340×440 pixels. The words “A Chair Reborn” use a 64-pixel type size below the subject without covering the hands. All coordinates are teaching settings.</p>
+<div class="table-scroll"><table class="data-table"><caption>Dimension and crop calculations</caption><thead><tr><th>Step</th><th>Calculation or action</th><th>Result</th></tr></thead><tbody>
+<tr><td>Scale the master</td><td>Scale＝200÷1280＝0.15625</td><td>The proof is 200×112.5 pixels; record how the tool rounds export dimensions</td></tr>
+<tr><td>Scale the subject</td><td>340×0.15625＝53.125; 440×0.15625＝68.75</td><td>Approximately 53×69 pixels; confirm the silhouette in the actual list</td></tr>
+<tr><td>Scale the type</td><td>64×0.15625＝10</td><td>The mathematical size is 10 pixels; this is not a passed legibility or compression test</td></tr>
+<tr><td>8% reference margin</td><td>1280×8%＝102.4; 720×8%＝57.6</td><td>Approximately 102×58 pixels on the master, not a platform safe-area rule</td></tr>
+<tr><td>Centered 1:1 crop</td><td>Crop x=280–1000, y=0–720</td><td>The subject survives with 190 pixels to either crop edge</td></tr>
+<tr><td>Centered 9:16 crop</td><td>Width＝720×9÷16＝405; x=(1280−405)÷2=437.5</td><td>Crop x≈437.5–842.5; about 32.5 pixels remain on either side of the subject</td></tr>
+<tr><td>Monochrome and recognition</td><td>Hide type once, then show it</td><td>Record subject and promise separately; the example leaves results blank</td></tr>
+</tbody></table></div>
+<p>The current publication specification governs delivery. If 9:16 is not required for the placement, this vertical crop only exposes risks from an overly centered or wide subject. If the real vertical placement needs additional interface clearance, recalculate from a current screenshot rather than reusing the 8% reference margin.</p>
 
-Cover type is a road sign, not a title. “She left” does more than “a story about leaving.” Small type turns into a line at phone size, especially over a bright background.
+<h2>Decision table</h2>
+<div class="table-scroll"><table class="data-table"><caption>Choose the next action from observed signals</caption><thead><tr><th>Situation</th><th>First action</th><th>Alternative</th><th>How to verify</th></tr></thead><tbody>
+<tr><td>The subject is unclear in the monochrome proof</td><td>Change the frame or recompose</td><td>Keep the source and increase subject-background separation</td><td>Can someone name subject and action with type hidden?</td></tr>
+<tr><td>The large image works but the proof is decoration</td><td>Remove decoration and move closer</td><td>Replace a pose with an action or object relationship</td><td>Compare silhouettes before and after removal</td></tr>
+<tr><td>Type becomes a line in the proof</td><td>Reduce information or resize the layout</td><td>Remove type and rely on an accurate image</td><td>Read the final-size export without enlargement</td></tr>
+<tr><td>A crop removes hands or the key object</td><td>Move the subject or reflow that ratio</td><td>Choose a more centered key frame</td><td>Overlay crop and subject bounds</td></tr>
+<tr><td>Testers name different subjects</td><td>Remove the second visual center</td><td>Separate hierarchy with depth, tone or space</td><td>Retest with a new uninvolved viewer and record exact words</td></tr>
+<tr><td>The film does not deliver the promise</td><td>Change the cover rather than exaggerating the claim</td><td>Use a concrete action the film supports</td><td>Cite the matching film timecode</td></tr>
+<tr><td>Current and legacy specifications conflict</td><td>Follow the current upload page and official guidance</td><td>Contact platform support and save the response</td><td>Upload preview or returned encoding details</td></tr>
+</tbody></table></div>
 
-Make three covers for the same film and test them in the feed. Do not ask a colleague which one looks better. Data is faster than taste, and more honest.
+<h2>Failures and fixes</h2>
+<div class="table-scroll"><table class="data-table"><caption>Distinct symptoms, causes and fixes</caption><thead><tr><th>Symptom</th><th>Actual cause</th><th>Fix</th></tr></thead><tbody>
+<tr><td>The cover is clear on desktop and blurred in a phone list</td><td>A large preview was used instead of a target-size export</td><td>Export at the target display size and inspect it inside an actual list context</td></tr>
+<tr><td>Type wraps differently on a phone</td><td>Font substitution, tracking or scaling changes text width</td><td>Embed a usable font or outline it, then inspect the final file's wrapping</td></tr>
+<tr><td>One ratio always crops the subject</td><td>The design considered only 16:9, not the crop intersection</td><td>Calculate the common safe region or reflow each required ratio</td></tr>
+<tr><td>Monochrome passes but color pulls attention elsewhere</td><td>Saturation or temperature creates a second visual center</td><td>Reduce non-subject saturation or change the background, then retest in color</td></tr>
+<tr><td>Clicks are high but viewers leave immediately</td><td>The cover promises something the film does not deliver</td><td>Remove unsupported promises and cite a film timecode for every claim</td></tr>
+<tr><td>Testers like the design but cannot describe it</td><td>Leading questions invited aesthetic scores, not first-look information</td><td>Use an unprompted two-second retelling and record subject, action and expectation</td></tr>
+</tbody></table></div>
 
-## Checks
+<h2>Acceptance checklist</h2>
+<h3>Checks</h3>
+<p>Check the wordless proof for subject recognition, then actual crops and type, then the film's promise. A handsome large preview cannot establish small-size performance, so the order must not be reversed.</p>
+<ul>
+<li>[ ] Subject, action and film promise each have one clear sentence.</li>
+<li>[ ] Master dimensions, subject bounds, type and export preset are recorded.</li>
+<li>[ ] The 200-pixel monochrome proof identifies the subject without type.</li>
+<li>[ ] Current placement, file specification and interface obstruction are rechecked against official information.</li>
+<li>[ ] Every required crop retains the subject and complete text.</li>
+<li>[ ] The two-second test preserves exact words, version, device, date and conditions.</li>
+<li>[ ] Every result or claim on the cover maps to a film timecode.</li>
+<li>[ ] Likeness, location, font and third-party image rights are confirmed.</li>
+</ul>
 
-- The subject still reads in a 200-pixel black-and-white proof.
-- There is one clear center.
-- Cover type is five words or fewer and stays legible on a phone.
+<h2>Reusable output</h2>
+<p>Use the thumbnail design and small-proof test record for master calculations, crop coordinates, candidates, verbatim feedback and final file details. Leave results blank when no real test has occurred; never fill in inferred pass counts.</p>
+<p><a href="../../../assets/templates/thumbnail-record.en.md" download>Download the thumbnail design and small-proof test record (Markdown)</a></p>
 
-<!-- DEEP_DIVE_START -->
-## Deep dive
-<p><strong>About 5 minutes.</strong> A thumbnail is not a shrunken poster. It is one image that has to be recognized in a phone list within two seconds.</p>
-### Recognize the person, then the event
-<p>At thumb size, first check whether there is a face or an action; if not, only text remains. A face should occupy at least a third of the frame, eyes to camera or to the key object.</p><p>The title should not repeat the image; the image gives emotion, the title gives information.</p><p>With two subjects, the audience looks for the face first. Blur or crop the secondary person so they do not steal focus.</p>
-### Contrast and breathing room
-<p>The thumbnail needs light-dark or warm-cool contrast, a clean background, and at least eight percent margin around the subject. Do not put type over the face or key action where the platform UI will cover it.</p><p>Check three crops: 16:9, 1:1, and 9:16. If the subject survives the crop, it is a thumbnail.</p><p>Two lines of type at most: the first line asks, the second delivers. Do not write a promise the film cannot keep.</p>
-### Test it, do not guess
-<p>Make three versions: face, action, object. Put them in a phone list and ask five people what they saw within two seconds. If they cannot say, redo it.</p><p>Do not use click-through as the only measure; the film must deliver what the cover promises. Disappointment makes the next cover fail.</p><p>Compare the three on a real phone, not on a 27-inch monitor pretending to be thumb size.</p>
-### Three-cover test
-<p>Make three covers for one film: face, action, object. Put them in a phone list and ask five people what they saw in two seconds; write down their first word.</p><p>If the first words disagree, the image has no claim. Remove decoration and keep one subject.</p><p>Export at the platform’s real size and do not judge on a desktop enlargement; thumb size is the test.</p>
-### Ten thumbnail checks
-<ul><li>Readable at thumb size</li><li>A face or an action is visible</li><li>Face fills at least a third</li><li>Title does not repeat the image</li><li>Clean background</li><li>Eight percent margin around the subject</li><li>Two lines of type at most</li><li>Subject survives 16:9, 1:1, and 9:16</li><li>Test on a phone with five people</li><li>The film delivers the promise</li></ul><p>The cover only makes people stop; the film makes them stay.</p>
-<!-- DEEP_DIVE_END -->
+<h2>Boundary</h2>
+<ul>
+<li>A 200-pixel width, an 8% reference margin and three to five words are working checks or starting points in this article, not mandatory platform rules.</li>
+<li>The 16:9, 1:1 and 9:16 previews cover common crop risks only. Current placement requirements, interface obstruction, compression and accessibility still need separate acceptance.</li>
+<li>No real click-through, retention or audience result is claimed. Preference, recognition and traffic are different measures and cannot replace one another.</li>
+<li>Accept the current platform file on the target device with a film that fulfills its promise, not an enlarged design preview.</li>
+</ul>
 
-<section><h2>Boundary</h2><p>This page only covers “Does the Cover Still Read at 200 Pixels?”; it does not replace Tutorial Breakdown: Teach in Five Minutes, Tutorial Structure: One Problem, One Skill, The One-Line Story: Who Wants What, and What Stands in the Way. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section>
+<h2>Go deeper: for people already shooting</h2>
+<p>Find three film timecodes that can fulfill the cover, then return to the key frame and inspect subject clarity. If the image cannot support the copy, change the frame before writing a more dramatic title.</p>
+<h3>Deep dive: turn preference questions into information questions</h3>
+<p>Do not ask which design feels more sophisticated. Ask who or what the viewer saw, what was happening and what they expected next. Record the nouns, actions and expectation words, then locate the issue in subject, crop or type. Aesthetic preference becomes useful only when the viewer's promise matches the film.</p>
+
 <!-- SOURCES_START -->
-## References and further reading
-
-- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Make a black-and-white proof at thumb size” section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “One face, one action, one contrast” section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+<h2>References and further reading</h2>
+<ul>
+<li>[S16] <a href="https://www.bbc.co.uk/editorialguidelines/">BBC Editorial Guidelines</a> — Accessed 2026-11-28. Used to check accuracy, harm and editorial judgement principles; not a source for thumbnail dimensions or proof that the composition and test method here improve clicks.</li>
+<li>[S14] <a href="https://support.google.com/youtube/answer/2801973">YouTube Community Guidelines</a> — Accessed 2026-11-28. Used as a reminder to check current publication rules; not a thumbnail design specification or evidence for dimensions, traffic or creative performance.</li>
+</ul>
 <!-- SOURCES_END -->
-

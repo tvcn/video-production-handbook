@@ -4,9 +4,10 @@ site: main
 type: case
 lang: en
 translation_key: main.case.case-brand-product-composite
-translation_status: source
+translation_status: reviewed
+translation_reviewed: 2026-11-28
 title: 'Product case: one claim, six shots'
-summary: 'A composite review of a 30-second product ad: six shots, one claim, one real use, no spec dump.'
+summary: 'Turn one product claim into six filmable questions and a 30-second chain of evidence, with shot planning, rehearsal, failure fixes and a downloadable record.'
 slug: case-brand-product-composite
 aliases:
 - case-brand-product-composite
@@ -14,45 +15,117 @@ canonical_site: main
 canonical_path: /en/article/case-brand-product-composite/
 status: published
 diagram: /images/diagrams/en/case-brand-product-composite.svg
-diagram_alt: 'Diagram: Product case: one claim, six shots.'
-diagram_caption: 'Read "No office wide shot; one desk and one table only." and "Shot one is not the product beauty shot; it is the…": does the limit become an action?'
+diagram_alt: 'A product claim passes an evidence gate: 92°C needs measurement or rewriting; six shots then form a 30-second proof chain before a delivery gate.'
+diagram_caption: 'Read the evidence gate on the left: a timer proves waiting time, not 92°C. Then follow the six shot questions and use the gate on the right to choose delivery, a pickup or a copy rewrite. Original TVCN explanatory diagram, not a location photograph.'
 difficulty: intermediate
 stage: field-note
 format: case-study
 authors:
 - TVCN Editorial
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
 related: [main.case.case-corporate-composite, main.case.case-documentary-composite, context.history.16mm]
 sources: []
 source_kind: experience
 ---
-<p>Anonymised composite review: A portable coffee maker for commuters; the client gives one claim, &amp;quot;92-degree coffee at your desk&amp;quot;, and 30 seconds to prove it. This is not one client&amp;#x27;s real project; it compresses constraints, decisions and failures that recur across field work into one reusable case.</p>
-<p class="media-disclosure" data-case-media-note="1">Case note: an anonymised composite; there are no location photographs. The diagram is structural, not one client record.</p>
-<figure class="article-media case-path"><table><caption>Review path: four gates</caption><thead><tr><th>Stage</th><th>Question to answer</th><th>Failure signal</th></tr></thead><tbody><tr><td>Task</td><td>Can one selling point be proved on screen?</td><td>The point needs voice-over</td></tr><tr><td>Rehearsal</td><td>Can the product action be done right first time?</td><td>The actor waits for a cue</td></tr><tr><td>Shoot</td><td>Does each of six shots answer one question?</td><td>Shots repeat the same information</td></tr><tr><td>Review</td><td>Which step is irreversible?</td><td>Everything is fixed in post</td></tr></tbody></table><figcaption><span>Structural diagram, not a location still; use it to check the review order.</span><span class="mono">TVCN diagram</span></figcaption></figure>
 <!-- DIAGRAM_START -->
-<h2>图解</h2>
-<figure>
-  <img src="/images/diagrams/en/case-brand-product-composite.svg" alt="Diagram: Product case: one claim, six shots.">
-  <figcaption>Read &quot;No office wide shot; one desk and one table only.&quot; and &quot;Shot one is not the product beauty shot; it is the…&quot;: does the limit become an action?</figcaption>
+## Diagram
+
+<figure class="article-diagram" data-media-id="case-brand-product-composite-core">
+  <img src="/images/diagrams/en/case-brand-product-composite.svg" width="1280" height="720" alt="A product claim passes an evidence gate: 92°C needs measurement or rewriting; six shots then form a 30-second proof chain before a delivery gate.">
+  <figcaption>Read the evidence gate on the left: a timer proves waiting time, not 92°C. Then follow the six shot questions and use the gate on the right to choose delivery, a pickup or a copy rewrite. Original TVCN explanatory diagram, not a location photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
+## Start with the answer
 
+The task is to prove one product claim in 30 seconds, using one office desk, one battery-powered portable coffee maker and six shots. The answer is not to shoot six flattering angles. It is to pass an **evidence gate** first: the original composite brief says “92°C coffee at your desk,” but a timer can record a 90-second wait without proving temperature. Without a verifiable temperature record, rewrite the line as non-numeric “hot coffee at your desk,” or obtain the measurement before shooting.
 
-<section><h2 id="section-1">Task and limits</h2><p>A composite review of a 30-second product ad: six shots, one claim, one real use, no spec dump.</p><ul><li>No office wide shot; one desk and one table only.</li><li>The product cannot use mains power; battery only.</li><li>The actor is not a barista; the action must be learnable in one go.</li></ul></section>
-<section><h2 id="section-2">Schedule</h2><p>Half a day rehearsing the product action, half a day shooting six shots; each shot answers one question: can it, is it fast, is it hot, does it smell, is it clean, would you use it daily.</p><p>The schedule does not fill every hour; it puts the irreversible action where energy and light are most reliable, and leaves pickups only for hooks and continuity.</p></section>
-<section><h2 id="section-3">Budget</h2><p>Total ¥18,000: product and props 3,000, location 4,000, camera and light 8,000, post 3,000; no cafe rental, one real office.</p><p>Protect three things first: the unrepeatable location, sound backup and post retries; gear upgrades come after.</p></section>
-<section><h2 id="section-4">Three decisions</h2><p>Shot one is not the product beauty shot; it is the commuter&#x27;s cold coffee at the office door, establishing why.</p><p>Shot two is one action: fill, press, wait 90 seconds; a timer screen provides time evidence.</p><p>The last shot is not specs; it is the cup handed to a colleague, replacing the word good with a share action.</p></section>
-<section><h2 id="section-5">Three failures</h2><p>The first cut used six product angles and looked like a product page; two angles made it an ad.</p><p>The actor pressed the wrong button and the light did not come on; rehearsal added a visible finger mark.</p><p>Office daylight was green and white balance drifted; the fix was killing the ceiling lights and bouncing one reflector.</p></section>
-<figure class="article-media case-failures" data-case-failure-table="1"><table><caption>Three failures and fixes</caption><thead><tr><th>What went wrong</th><th>Fix used</th></tr></thead><tbody><tr><td>The first cut used six product angles and looked like a product page</td><td>two angles made it an ad.</td></tr><tr><td>The actor pressed the wrong button and the light did not come on</td><td>rehearsal added a visible finger mark.</td></tr><tr><td>Office daylight was green and white balance drifted</td><td>the fix was killing the ceiling lights and bouncing one reflector.</td></tr></tbody></table><figcaption><span>Structural table, not a location still; the three fixes come from the same composite review.</span><span class="mono">TVCN 图解</span></figcaption></figure>
-<section><h2 id="section-6">Result</h2><p>A 30-second film where each of six shots answers one question; the client changed one end card line. Lesson: proof is harder than beauty; get the use action right first.</p></section>
-<section><h2 id="section-7">Reuse list</h2><ul><li>Write six questions before six shots.</li><li>Rehearse the product action ten times and mark finger positions.</li><li>Measure white balance before adding light.</li><li>End on a person-to-person action, not a spec.</li></ul></section>
-<section><h2 id="section-8">Field breakdown</h2><p>Picture: No office wide shot; one desk and one table only. This decides where the first camera goes, not the other way round. Shot one is not the product beauty shot; it is the commuter's cold coffee at the office door, establishing why.</p><p>Sound: Shot two is one action: fill, press, wait 90 seconds; a timer screen provides time evidence. Record one clean pass on location and cut picture to it; do not cover the problem with music later.</p><p>Delivery: A 30-second film where each of six shots answers one question; the client changed one end card line. Lesson: proof is harder than beauty; get the use action right first. Check naming, duration and platform specs before handoff, or the content is right and the format still comes back.</p></section><section><h2 id="section-9">Rejected option</h2><p>The faster-looking option was to hand The product cannot use mains power; battery only. to the usual pipeline, shoot pretty images first and add story later. It was rejected for a concrete reason: The actor pressed the wrong button and the light did not come on; rehearsal added a visible finger mark. The saving was not time; it was the condition that makes the work repeatable.</p></section><section><h2 id="section-10">If we did it again</h2><p>Next time we would start with "Write six questions before six shots." and put "The first cut used six product angles and looked like a product page; two angles made it an ad." into the pre-shoot checklist; the budget would add a review hour before it adds gear. A case becomes a method only when the failure condition moves upstream.</p></section>
+The six shots answer six separate questions: why it is needed, whether it can be operated, how long it takes, what result is visible, whether it is convenient and whether someone would share it. Allocate the six durations to total 30 seconds. Check the evidence before polishing the images or delivery format.
+
+## When to use it
+
+| Input or condition | Where to confirm it | Common mistake or limit |
+|---|---|---|
+| One checkable claim | Client brief, product specification, approved test or measurement record | Treating an advertising adjective as fact, or explaining an unproved claim in voice-over |
+| 30-second delivery | Current platform specification and client-approved duration | Giving each of six shots six seconds, or shooting before structuring |
+| One desk and workstation | Location scout, camera and blocking sketch | Using an office wide shot as explanation, leaving every shot as scenery |
+| Battery power | Product manual, full-charge state and one complete trial run | Assuming mains power, then losing power mid-shoot |
+| An actor who is not a barista | Rehearsal record, finger position and one complete operation | Letting the actor guess buttons on set, or filming the cue card |
+| Numeric claims about temperature or time | Instrument record, test conditions or approved compliance material | Treating a timer screen as a thermometer, or splicing two operations into one proof |
+
+Use this for 15–60 second single-product ads, demonstrations and small brand pieces. Prerequisites are a product that can be lawfully demonstrated, a repeatable actor action and permission to control basic sound and light. It does not replace product safety certification, laboratory reports or advertising compliance review.
+
+## How to do it
+
+1. **Write the evidence gate.** Split the claim into subject, action, result, measurement and condition. Label each as visible, timeable, measurable or subjective. Delete or rewrite unsupported numbers now rather than asking post-production to rescue them.
+2. **Write six questions before six shots.** Give each question one visible action, one frame size and a target duration. The sequence must move through problem, operation, result and use value; it must not read as six product photographs.
+3. **Lock repeatable conditions.** Rehearse the same fully charged product at least ten times and record the failed step. Put finger marks outside the frame. Keep water level, cup fill and button order consistent. Confirm battery coverage for the shoot and record one clean pass of location sound.
+4. **Shoot a baseline, then the proof action.** Lock camera position, focal length, exposure and white balance. Record the timer start and end. If the claim still includes temperature, measure separately with suitable equipment and record the conditions; do not edit two operations into one apparently continuous proof.
+5. **Order by irreversibility.** Shoot the full operation, liquid state and actor action first. Product details, hooks and continuity pickups come later. Log the shot number, take, question and evidence file for every setup.
+6. **Cut the evidence chain before packaging it.** Assemble the six planned sections, remove duplicate angles and watch muted to test cause and effect. Then listen for operation sound. Finish with duration, aspect ratio, caption safety and file naming.
+
+This order stops expensive errors before the camera rolls: an unsupported number does not consume half a day, an unrepeatable action does not fill the shoot, and a shot without a question does not become another close-up in the edit.
+
+## Worked example
+
+This is a **working-assumption calculation** based on the original anonymous composite, not measurements from a new shoot. Conditions: a portable coffee maker, one commuter, one colleague, one desk in a real office, battery power and a 30-second film. The original draft asks for “92°C coffee at your desk”; the rehearsal sequence is fill, press and wait 90 seconds. Neither 92°C nor 90 seconds has been retested for this page.
+
+| Step | Calculation or action | Result |
+|---|---|---|
+| 1. Review the claim | A timer can support 90 seconds; 92°C needs separate temperature evidence | Remove 92°C without a temperature record and rewrite as “hot coffee” |
+| 2. Allocate six shots | 4 + 6 + 8 + 4 + 4 + 4 seconds | 30 seconds total, with no extra transition allowance |
+| 3. Assign shot jobs | Cold-coffee problem → fill and press → full wait → visible result → reset → share | Six distinct questions in a cause-and-effect order |
+| 4. Calculate the budget | Product and props 3,000 + location 4,000 + camera and light 8,000 + post 3,000 CNY | 18,000 CNY total, a scheduling assumption rather than a quote |
+| 5. Schedule half a day each for rehearsal and shooting | Confirm ten operations, battery and noise before filming the full process | Put the irreversible action in the most reliable people-and-light window |
+
+A workable shot plan is S1: the commuter enters with cold coffee, 4 seconds; S2: fill and press at the desk, 6 seconds; S3: a continuous timer view of the wait, 8 seconds; S4: coffee and visible steam, 4 seconds; S5: clean and reset, 4 seconds; S6: hand the cup to a colleague, 4 seconds. S3 proves elapsed time only. S4 does not automatically prove 92°C.
+
+The original composite delivery record describes a 30-second, six-shot film in which the client changed one end-card line. That is not a conversion or temperature test. If the client insists on 92°C, the decision changes: obtain measurement records that meet their compliance requirements and put the test conditions through copy approval, or do not film the numeric claim.
+
+## Decision table
+
+| Situation | First action | Alternative | How to verify |
+|---|---|---|---|
+| A numeric claim has no matching evidence | Remove the number or rewrite the observable result | Obtain compliant measurement before shooting | The evidence matches the product, conditions and claim |
+| The actor still presses the wrong button on take ten | Simplify the action path and rehearse again | Replace the full-body operation with a filmable hand detail | Three consecutive correct runs without cues |
+| The battery cannot cover the shoot | Schedule charging or a spare around complete operations | Reduce shot count, not rehearsal | A full-charge trial covers the longest operation |
+| The six-shot cut still looks like a product page | Remove duplicate angles and turn product details into action evidence | Keep two product angles and use human reactions to connect them | The problem and result remain clear with sound muted |
+| Location sound is unusable | Keep usable operation sound and record the same action separately | Use a no-dialogue structure instead of hiding the problem with music | Headphone playback reveals no abrupt replacement |
+
+## Failures and fixes
+
+| Symptom | Actual cause | Fix |
+|---|---|---|
+| A 90-second timer appears to prove 92°C | Time evidence has been mistaken for temperature evidence | Remove the temperature number, or add a separate measurement record and test conditions |
+| The product light stays off and the actor misses the button again | Rehearsal memorised steps without removing button-recognition errors | Mark finger position outside frame, simplify cues and pass three unprompted runs before shooting |
+| Six attractive angles still leave no memorable claim | Shots were divided by product appearance rather than viewer questions | Rewrite the six questions, remove duplicate angles and replace them with action or reaction |
+| The office looks green and the reflector flattens the face | Auto white balance follows mixed window light, and the bounce is too broad | Lock white balance, switch off the conflicting ceiling light and reduce or angle the reflector |
+| Liquid state and cup fill jump between shots | Each close-up was reset independently without a continuity reference | Photograph fill level, water and button state before shooting, then reset to that reference |
+
+## Acceptance checklist
+
+- [ ] Every numeric claim has matching evidence; unsupported numbers are removed or rewritten.
+- [ ] Each of the six shots answers a different question and together explains problem, action and result.
+- [ ] The six target durations total 30 seconds; transitions, captions and the end card do not displace proof.
+- [ ] The actor completes the same operation three times without cues, and finger marks stay out of frame.
+- [ ] Battery state covers the longest operation; cup fill, liquid state and product orientation remain consistent.
+- [ ] The evidence chain works muted, and operation and location sound are clear on headphones.
+- [ ] Playback on the target device and aspect ratio passes caption safety, naming and version checks.
+
+## Reusable output
+
+Download the [six-shot product case record template (Markdown)](../../../assets/templates/case-brand-product-composite-record.en.md). It records the claim evidence, six questions and shots, durations, budget assumptions, rehearsal, failure fixes and acceptance. Leave unknown cells blank; never present an estimate as a measurement.
+
+## Limits
+
+- The 30-second runtime, 90-second wait, 92°C claim, 18,000 CNY budget and half-day schedule come from the original composite input or this page's working assumptions. They do not transfer to every product, market or team.
+- No product test was repeated for this page. Warmth, aroma and willingness to share are narrative choices, not proof of product performance.
+- Temperature claims require review against product instructions, applicable rules and the client's compliance process. This page does not assess food or beverage safety.
+- Final acceptance uses approved evidence, current target-platform specifications and the actual picture and sound, not the shot list alone.
 
 <!-- SOURCES_START -->
-## Experience note
+## Sources / Experience note
 
-Experience note: this page draws on an anonymised composite of 8 个产品广告项目的合并复盘，交付为 15/30/60 秒三版. Figures are ranges; people, places and clients are withheld; it does not represent one client job and no external laboratory test was run.
+This page retains the original source basis: an anonymised composite of eight product-advertising projects covering 15-, 30- and 60-second versions, with people, places and clients withheld. The evidence classes, six-question structure, timing and budget calculations added here explain the original decision sequence; they are not new project statistics or product tests. The original records include no external laboratory report, so this page does not treat 92°C, 90 seconds or client feedback as independent measurement evidence. It makes no claims about conversion, food safety or advertising compliance.
 <!-- SOURCES_END -->
-

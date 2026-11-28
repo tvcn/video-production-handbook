@@ -5,9 +5,9 @@ type: article
 lang: en
 translation_key: shoot.camera.lens-distance
 translation_status: reviewed
-translation_reviewed: 2026-11-21
+translation_reviewed: 2026-11-28
 title: "Focal Length: Decide How Close the Audience Stands"
-summary: "Wide is not “fit everything in,” and long is not “shoot far away.” Focal length decides how close the audience stands before it decides how the face and background stack. Walk the scene first, then change the lens."
+summary: "Use camera distance to control perspective and focal length to finish the frame: hold subject size, compare facial proportions and background relationships, then record sensor, crop, focal length and measured distance."
 slug: lens-distance
 aliases: [focal length, wide angle, telephoto, lens choice]
 canonical_site: shoot
@@ -20,58 +20,136 @@ tools: [camera]
 authors: ["TVCN Shoot Desk"]
 reviewers: [technical-reviewer]
 cover: /images/shoot/lens-distance.webp
-diagram: /images/diagrams/en/lens-distance.png
-diagram_alt: "Wide, normal, long: where the audience stands"
-diagram_caption: "Wide pulls foreground and background apart; long presses the person into the background. Decide whether the audience stands at the door, the table, or across the street before changing lenses."
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
+diagram: /images/diagrams/en/lens-distance.svg
+diagram_alt: "Focal length and camera distance diagram: 50mm at 3 m and 30mm at 1.8 m cover similar subject size, but produce different perspective and background relationships."
+diagram_caption: "Compare the two camera positions. Subject size can match while facial and background proportions change. Choose viewing distance through blocking, then finish the frame with focal length; changing only the lens does not create the same perspective shift."
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
 source_kind: experience
 related: [shoot.lighting.lighting-style, shoot.live.live-encoding, post.color.color]
 ---
 <!-- DIAGRAM_START -->
 ## Diagram
 
-<figure>
-  <img src="/images/diagrams/en/lens-distance.png" alt="Wide, normal, long: where the audience stands">
-  <figcaption>Wide pulls foreground and background apart; long presses the person into the background. Decide whether the audience stands at the door, the table, or across the street before changing lenses.</figcaption>
+<figure class="article-diagram" data-media-id="lens-distance-core">
+  <img src="/images/diagrams/en/lens-distance.svg" width="1280" height="720" alt="Focal length and camera distance diagram: 50mm at 3 m and 30mm at 1.8 m cover similar subject size, but produce different perspective and background relationships.">
+  <figcaption>Compare the two camera positions. Subject size can match while facial and background proportions change. Choose viewing distance through blocking, then finish the frame with focal length; changing only the lens does not create the same perspective shift. Original TVCN explanatory diagram, not a set photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-Focal length is not “wide” versus “far.” It first decides where the audience stands to look at the person, then how the face and background stack.
+## Start with the answer
 
-## Wide opens the room and pushes the person away
+**Task:** hold a usable subject size and complete action while deciding how close the audience stands and whether the background should expand or flatten.
 
-A wide lens fits the whole room and pulls foreground and background apart. Put it close to a face and the nose grows, the background drops back, and the viewer feels shoved in front of the subject. It is right for corridors, cars, tight rooms, or making two people look far apart.
+**Answer:** perspective depends mainly on camera-to-subject distance and the subject's own depth. Focal length primarily finishes the frame from the chosen position. Choose distance through blocking, then use a lens or zoom to restore subject size. To change where the audience appears to stand, changing focal length alone is insufficient: move the camera and reframe.
 
-Do not open the zoom to its widest just to “get it all in.” Ask first: in this room, does the audience stand at the door or sit at the table? At the door, go wide. At the table, step back and use something longer.
+## When to use it
 
-## Long presses the person into the background
+| Input or condition | Where to confirm it | Common mistake or limit |
+|---|---|---|
+| Target shot size and subject scale | Shot list, blocking sketch, monitor guides | Saying only “go wide” or “go long” without a frame goal |
+| Camera-to-subject distance | Tape measure, rangefinder, floor marks | Confusing focal length with lens-to-subject distance |
+| Sensor size and crop | Body specification, recording mode, lens setting | Comparing equivalent focal lengths without crop |
+| Subject and background depth | Site measurement, blocking, prop placement | Attributing every background-size change to focal length |
+| Available movement and obstruction | Rehearsal, site photographs, traffic plan | Entering a restricted area to reach an ideal distance |
+| Focus, aperture and lens constraints | Lens specification, focus test, depth preview | Replacing spatial relationships with blur or ignoring minimum focus |
 
-A long lens pulls the far thing closer and flattens the person against the background. The subject floats out of the room. It is right for watching, for looking without being seen, for finding one face in a crowd. The viewer stands across the street, not disturbing anything, but seeing clearly.
+Use this for dialogue, two-person relationships, spatial establishment and shot matching. The operator must be able to move the camera or performers and confirm the recording crop. It does not choose lighting power, exposure, a lens purchase or a universally best perspective.
 
-Press too hard and the space becomes a sheet of paper; the viewer no longer knows where anyone is. Keep a piece of foreground: a railing, a shoulder, leaves. Let them know what they are standing behind.
+## How to do it
 
-## Pick the distance before the lens
+1. Write the audience position first: doorway, table edge, corridor end or opposite sidewalk. Explain the distance through blocking and action before naming a focal length.
+2. Fix target subject size. Mark an acceptable region around the eyes, shoulder line or action area on the monitor so different lenses are not compared by vague closeness.
+3. Place the camera through blocking and measure to the eyes or action plane. If the site forbids the distance, move the performer, change direction or redesign the background before considering crop.
+4. At that distance, choose focal length to restore target subject size. Record sensor, recording crop, actual focal length and camera distance; all four are required.
+5. Compare two changes separately. At one camera position, focal length mainly changes coverage. To change perspective while holding subject size, change distance and reframe.
+6. Inspect facial near-far proportions, edge stretch, nose-to-ear relationship, background scale and obstruction. Change distance or subject orientation before deciding whether a different lens is necessary.
+7. Shoot a complete action, review it in the delivery aspect ratio and match eyelines, camera logic and performer positions to adjacent shots. Log the decision.
 
-If you can move, move. Two steps forward or one step back is cheaper than a lens and faster. Zoom is a compromise: the wall, the crowd, or the clock has blocked the position.
+This order treats viewing distance as the narrative choice and focal length as the framing tool. Choosing a lens first often produces correct specifications in an incoherent space.
 
-Do not change focal length in a scene just to make it “rich.” Wide establishes the relationship; long delivers a judgment. Between the two, the audience's position has to make sense.
+### What changing lens at one position changes
 
-## Checks
+With the camera fixed, a shorter focal length includes more environment and a longer one narrows coverage. The subject also becomes smaller or larger, but one object's internal perspective does not become that of another camera position. To hold subject size, move back with a longer lens or closer with a shorter lens; distance has then changed.
 
-- When the wide lens is close to a face, is the distortion what you want?
-- Has the long lens flattened the space into paper? Does the viewer still know where the person is?
-- Before changing lenses, did you try the position your feet can reach?
+### Backgrounds are not automatically compressed
 
+A long lens can make a distant background appear larger and closer to the subject, but the result also depends on subject-background distance, camera position and aperture. A far background and one close behind the performer will not behave identically. Compare complete frames instead of memorizing “telephoto compresses space.”
 
-> Intent split: this page covers the practical details of “Focal Length: Decide How Close the Audience Stands”; start with <a href="https://shoot.tvcn.org/article/camera-height/">Camera Height: Lower Before You Change Lenses</a> for the cluster-level judgement, then return here.
+## Worked example
+
+Conditions: a geometric calculation written by TVCN, not a client project or lens test. Assume a full-frame 36 × 24 mm sensor, 16:9 recording and no additional crop. One performer at 3.0 m with a 50mm lens produces a medium close-up. To move the audience to the table edge while holding subject size, compare 30mm at 1.8 m.
+
+| Step | Calculation or action | Result |
+|---|---|---|
+| 1 | Record common conditions: 36 mm sensor width, same performer, same eye plane | Both setups can use the same geometric model |
+| 2 | Estimate horizontal coverage at 3.0 m with 50mm: 3.0 × 36 ÷ 50 | About 2.16 m |
+| 3 | Estimate horizontal coverage at 1.8 m with 30mm: 1.8 × 36 ÷ 30 | About 2.16 m, broadly similar subject-size planning |
+| 4 | Move to 1.8 m and reframe with 30mm instead of reusing the old center line | Nose, cheek and ear proportions become more pronounced |
+| 5 | Keep the background relationship and compare one lamp's scale and obstruction in both versions | The nearer setup has stronger perspective difference and needs background redesign |
+| 6 | Check table clearance, performer retreat and 9:16 crop, then shoot the complete action | Use the nearer setup only if action, safety and aspect ratio all work |
+
+Final decision: use 1.8 m with 30mm if the director wants the audience at the table edge and spatial pressure. Reduce the angle toward the nose. Keep 3.0 m with 50mm for a stable, restrained relationship. If the nearer camera blocks retreat or vertical crop loses the action, move the performer rather than shortening focal length again. This simplified model excludes lens design, distortion, focus breathing and actual crop error.
+
+## Decision table
+
+| Situation | First action | Alternative | How to verify |
+|---|---|---|---|
+| The subject is only far away | Confirm the closest permitted distance, then choose focal length for the shot | Stay back with a long lens and retain spatial reference | Subject reads and location remains legible |
+| The audience distance must change | Move the camera and reframe | Move the performer or background | Perspective still differs at matched subject size |
+| A close wide-angle face looks exaggerated | Increase distance or change subject orientation | Use a longer lens and reframe | Nose, ear and cheek proportions match intent |
+| A long-lens image looks like a flat card | Add foreground, lateral relation or scale cues | Use a shorter lens from farther back, or move the background | The viewer can locate the performer in space |
+| There is no room to move back | Move the performer, camera direction or background | Use a shorter lens but keep the face away from the edge | Action survives and facial stretch is acceptable |
+| A lens change suddenly feels closer | Check whether position or crop also changed | Match subject size before comparing | Only the intended variable changes |
+| One face stretches in a two-shot | Bring both faces toward one focus plane or change angle | Split into singles | Facial proportions and eyelines are acceptable |
+| Vertical crop breaks the two-shot | Rearrange depth and reframe | Shoot a separate vertical version | Eyes, hands and subtitle area survive |
+
+## Failures and fixes
+
+| Symptom | Actual cause | Fix |
+|---|---|---|
+| Lens changes but perspective barely changes | Camera distance and subject size did not change together | Move the camera, then restore the same shot size with focal length |
+| The nose dominates a wide close-up | The face is close to the camera and perspective difference is amplified | Increase distance, turn the face or use a longer lens and reframe |
+| The long-lens performer looks pasted onto the background | Distance, depth-scale difference and missing spatial cues flatten the scene | Add foreground or lateral relation and change performer-background distance |
+| Eyelines fail between two shots | Focal length and camera position changed without re-marking the relationship | Mark eyeline, performer position and background reference, then match |
+| Full-frame and cropped comparisons disagree | Sensor width or recording crop was omitted | Normalize field of view, then compare actual distance |
+| The planned move back hits a wall | The plan began with focal length rather than blocking | Move the performer or change direction; use a shorter lens with edge control if necessary |
+| The background lamp is unexpectedly huge | The performer and background are too close for the intended perspective | Move the background or camera rather than zooming alone |
+| Focus drifts after a zoom change | Focus breathing or a changed focus point accompanies focal length change | Refocus, shoot the complete action and record actual focal length |
+
+## Acceptance checklist
+
+- [ ] Audience distance can be described as a position such as doorway, table edge or opposite sidewalk.
+- [ ] Subject size has an acceptable range in the delivery frame.
+- [ ] The record includes sensor, crop, actual focal length and camera-to-subject distance.
+- [ ] Any intended perspective change also changes camera or performer distance and reframes.
+- [ ] Facial proportions, edge stretch and orientation match the scene's purpose.
+- [ ] Background scale and obstruction locate the performer instead of serving blur alone.
+- [ ] Adjacent shots have compatible eyelines, performer positions and spatial direction.
+- [ ] The complete action passes playback in the target aspect ratio without substituting parameters for image judgement.
+
+## Reusable output
+
+<a href="../../../assets/templates/lens-distance-record.en.md" download>Download the focal length and camera distance record template (Markdown)</a>
+
+The template covers target shot size, audience position, sensor and crop, coverage calculation, facial perspective, background relationship and adjacent-shot matching. Copy it for each important two-shot or size change. The reusable model is audience position → distance → focal-length framing → perspective check → shot match.
+
+## Limits
+
+- Coverage calculations use a simplified geometric model for rough framing at a given distance; they are not lens-imaging, distortion, depth-of-field or focus tests.
+- Full-frame dimensions, 50mm, 30mm and distances in the example are calculation conditions, not equipment tests or a claim that every lens looks identical at the same focal length.
+- Marked zoom focal length, focus breathing, body thickness, additional crop and output scaling can alter the result. Verify the actual recording mode.
+- Final acceptance uses the complete action, delivery aspect ratio, adjacent-shot relationship and real viewing distance. This page does not replace exposure, white balance, lighting or focus tests.
+
+### Boundary
+
+This method applies when the camera or performers can move and the same action can be repeated. Extreme wide-angle effects, specialty lenses, macro work and inaccessible positions need their own optical and safety checks; do not treat the simplified coverage formula as an imaging guarantee.
+
+> Intent split: this page covers focal length, camera distance and perspective. Read [The Camera-Height Record: Measure Eye Level Before Offsetting](https://shoot.tvcn.org/en/article/camera-height/) first for the cluster-level viewpoint and frame judgement, then return here.
 
 <!-- INTENT_SCOPE -->
-
-<section><h2>Boundary</h2><p>This page only covers “Focal Length: Decide How Close the Audience Stands”; it does not replace Lighting Style: Soft, Hard, Natural, Live Encoding: Bitrate, Uplink, Backup, Color: Match First, Style Second. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section>
 <!-- SOURCES_START -->
-## Experience note
+## Sources / Experience note
 
-Experience note:This page draws on 6 on-set tests and shoot reviews under the listed camera/lens/audio gear and one location; it covers the on-set decisions for “Focal Length: Decide How Close the Audience Stands”, not an external laboratory test, unlisted gear, extreme weather, stunts or high-risk permitted sets.
+Experience boundary: this page separates geometric calculation from on-set judgement. TVCN wrote every example; it claims no client project, lens measurement or audience study. The simplified formula explains the operating order of choosing focal length at one distance and changing distance at matched subject size. Verify real lenses, sensor crop, recording modes and picture purpose separately, then accept the result through an actual take.
 <!-- SOURCES_END -->
-

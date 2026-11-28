@@ -5,9 +5,9 @@ type: article
 lang: en
 translation_key: formats.documentary.documentary
 translation_status: reviewed
-translation_reviewed: 2026-11-21
+translation_reviewed: 2026-11-28
 title: "Documentary Short: Capture a Change"
-summary: "Find one person, then wait for one thing to happen. The film usually works because something changed between the first day and the last."
+summary: "Build an evidence chain from person, deadline, obstacle and visible change; obtain ongoing consent, observe before directing, then prove the change with coverage, interviews and location sound."
 slug: documentary
 aliases: [documentary]
 canonical_site: formats
@@ -20,11 +20,11 @@ tools: []
 authors: ["TVCN Formats Desk"]
 reviewers: [technical-reviewer]
 cover: /images/formats/documentary.webp
-diagram: /images/diagrams/en/documentary.png
-diagram_alt: "One scene, four kinds of coverage"
-diagram_caption: "What goes missing in the edit is usually the other side of the moment. Cover action, reaction, place, and sound."
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+diagram: /images/diagrams/en/documentary.svg
+diagram_alt: "Documentary evidence chain from person and deadline through consent, observation, coverage, interview, edit and review; missing proof returns to the location."
+diagram_caption: "Follow the arrows to test whether person, deadline, obstacle and before-and-after actions form an evidence chain; the final branch decides pickup, new subject or stop, never narration that invents change."
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
 source_kind: sourced
 related: [formats.documentary.documentary-breakdown, formats.documentary.documentary-template, story.directing.actor-adjustment]
 depth: deep
@@ -32,66 +32,126 @@ deep_minutes: 7
 sources:
 - S43
 - S16
-test_context: "Review setup: composite samples and public cases; previewed on MacBook Pro M1 / iPhone 13; not one real client project."
-known_failures: "Known failures: composite samples are not client proof; platform length/spec changes expire templates."
-verified: 2026-11-22
+test_context: "A fictional teaching scenario demonstrates evidence chains, timecodes and the record form; no real client shoot, audience test or platform-data validation is claimed."
+known_failures: "Check changing consent, subject withdrawal, an unrealized change, conflicts between interviews and location sound, and narration that manufactures causality."
+verified: 2026-11-28
 ---
 <!-- DIAGRAM_START -->
 ## Diagram
 
-<figure>
-  <img src="/images/diagrams/en/documentary.png" alt="One scene, four kinds of coverage">
-  <figcaption>What goes missing in the edit is usually the other side of the moment. Cover action, reaction, place, and sound.</figcaption>
+<figure class="article-diagram" data-media-id="documentary-core">
+  <img src="/images/diagrams/en/documentary.svg" width="1280" height="720" alt="Documentary evidence chain from person and deadline through consent, observation, coverage, interview, edit and review; missing proof returns to the location.">
+  <figcaption>Follow the arrows to test whether person, deadline, obstacle and before-and-after actions form an evidence chain; the final branch decides pickup, new subject or stop, never narration that invents change. Original TVCN process diagram, not location footage.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-Documentary is not recording life. It is finding a before and an after. A change gives you structure.
+<h2>Task and answer</h2>
+<p>The task is not to collect interviews but to let viewers watch one person make a different choice under a specific constraint. Define who must do what, by when and against which obstacle; then record the obstacle, choice and result. A change is established only when actions before and after can be traced to footage.</p>
+<p>If no change happens, the valid output may be a record marked not established, not a narration, flashback or interview that turns footage into a change. The eight-minute example below is a fictional teaching exercise, not a client case or measured result.</p>
 
-## Find a change
+<h2>When to use it</h2>
+<div class="table-scroll"><table class="data-table"><caption>Conditions to confirm before rolling</caption><thead><tr><th>Input or condition</th><th>Where to confirm it</th><th>Common mistake or limit</th></tr></thead><tbody>
+<tr><td>The person faces an observable decision now</td><td>Location conversation, schedule, real deadline or task</td><td>Choosing a person with memories but no ongoing action</td></tr>
+<tr><td>The change hypothesis can be disproved</td><td>One sentence in the shooting log</td><td>Assuming change first, then selecting only supportive footage</td></tr>
+<tr><td>Informed consent covers use, scope and identifiable details</td><td>Consent record, publication list, local law and platform rules</td><td>Treating “you may film” as permanent cross-platform permission</td></tr>
+<tr><td>A safe position does not disrupt the event</td><td>Location scout, safety review, subject and venue confirmation</td><td>Asking for dangerous repeats or directing the real decision</td></tr>
+<tr><td>Sound can support the key choice</td><td>Headphone monitoring, recording levels and noise check</td><td>Recording interviews only and replacing missing location sound with music</td></tr>
+<tr><td>The schedule allows waiting or stopping</td><td>Shooting plan, budget, crew rotation and stop criteria</td><td>Turning a production deadline into pressure for personal change</td></tr>
+</tbody></table></div>
+<p>This workflow suits a small team with basic camera, sound and editing skills. Minors, medical care, legal disputes and hazardous locations require the relevant professional and compliance input; do not apply the ordinary subject workflow unchanged.</p>
 
-Ask: what changes for this person during this time? A move, a graduation, a shop opening, quitting, a first performance. The change can be an event or an attitude.
+<h2>How to do it</h2>
+<ol>
+<li>Write the change hypothesis. Use person, task, deadline, obstacle and observable choice, then state evidence that would disprove it. “Becomes stronger” or “heals” is not a photographable result.</li>
+<li>Confirm consent and boundaries. Explain purpose, channels, identifiable details, storage and withdrawal; if consent changes, stop the affected filming and record it instead of arguing on location.</li>
+<li>Record environment and process first. Capture how the person starts, what blocks them and how they react. Consider action, reaction, place and sound without asking for a performed change.</li>
+<li>Log every day. After wrap, record clip IDs, key timecodes, facts that support or disprove the hypothesis and the next verifiable question. Write no change when none occurs.</li>
+<li>Gather specific interview detail. Ask for chronological actions and compare them with location records. Flag inconsistencies instead of letting one interview override all footage.</li>
+<li>Assemble by evidence. Order beginning, obstacle, choice and result before placing interviews or narration. Every explanatory line must point to at least one visible action.</li>
+<li>Review without narration. Ask someone outside the shoot to locate the change and describe the actions before and after it. If they cannot, return to the log and identify the gap.</li>
+</ol>
+<p>The order matters. Filming cannot begin without consent and boundaries. Without process, interviews become opinion. Without a log, reactions from different days can be mistaken for continuous causality.</p>
 
-Without change, you have a pile of nice footage. The change does not need to be grand; even “he finally looks at the camera” can be enough.
+<h3>Find a change</h3>
+<p>Turn an abstract theme into a visible choice. Learning to cooperate is not enough; accepting help, changing a method or stopping before a deadline can be photographed. Change may be one action, one decision or a changed relationship to the environment.</p>
 
-## Interview questions
+<h3>Interview questions</h3>
+<p>Ask what happened first, who or what blocked the person and which action changed. Do not let an interview preview a result that has not happened. When a subject describes a feeling, return to a concrete action and time.</p>
 
-Do not ask “what do you think.” Ask for specifics: “What time did you get up that day?” “How did it feel the first time you took payment?” “What did you say?” Details bring emotion; opinions do not.
+<h3>Structure</h3>
+<p>Use four functions: establish, obstruct, choose and aftermath. Open on an ongoing event, return to the beginning in the middle and retain action and cost after the change. Narration supplies only what images cannot show and must identify its source.</p>
 
-Let the subject finish. Do not rush to fill the gap. Three seconds of silence is often better than another question.
+<h2>Worked example: an eight-minute night-market film</h2>
+<p>Conditions: a fictional scene. A vendor plans to pack up alone by 22:00, but rain puts cardboard boxes at risk. The vendor first declines a neighbour's help, then asks for it when a box becomes difficult to move. A one-person unit films for three nights; the target cut is eight minutes. Every timecode is a teaching design, not real footage.</p>
+<div class="table-scroll"><table class="data-table"><caption>An evidence chain from footage to final cut</caption><thead><tr><th>Beat</th><th>Final-cut timecode</th><th>Footage and action</th><th>What it proves</th></tr></thead><tbody>
+<tr><td>Beginning</td><td>00:00–00:35</td><td>Keep the packing plan in environment and location sound</td><td>The goal, deadline and initial solo state</td></tr>
+<tr><td>Obstacle arrives</td><td>00:35–01:20</td><td>Use rain and the threatened boxes without explanatory titles</td><td>External conditions alter the plan</td></tr>
+<tr><td>First choice</td><td>01:20–02:10</td><td>Keep the neighbour's offer and the vendor's refusal in full</td><td>Help is declined at this moment, not by editorial invention</td></tr>
+<tr><td>Action is blocked</td><td>02:10–03:00</td><td>Show the failed lift and pause as a continuous action</td><td>The cost of refusing becomes visible</td></tr>
+<tr><td>Second choice</td><td>03:00–04:20</td><td>Keep synchronous sound: “Hold this side for me.”</td><td>The person changes action; sound and image corroborate it</td></tr>
+<tr><td>Shared completion</td><td>04:20–05:40</td><td>Retain the handover, coordination and box movement</td><td>Cooperation is demonstrated, not merely asserted</td></tr>
+<tr><td>Interview check</td><td>05:40–07:20</td><td>Use only details about specific actions, with no advance result</td><td>Context is added without replacing location evidence</td></tr>
+<tr><td>Aftermath</td><td>07:20–08:00</td><td>Return to the protected boxes and continued packing</td><td>Life continues without a slogan summary</td></tr>
+</tbody></table></div>
+<p>Runtime arithmetic: 35＋45＋50＋50＋80＋80＋100＋40＝480 seconds, or eight minutes. Keep the continuous evidence of refusal, blockage, request and cooperation. If the request exists only in an interview, remove that causal claim. If no choice occurs across three nights, end the project or change subjects rather than inventing one in narration.</p>
 
-## Structure
+<h2>Decision table</h2>
+<div class="table-scroll"><table class="data-table"><caption>Choices when footage cannot prove change</caption><thead><tr><th>Situation</th><th>First action</th><th>Alternative</th><th>How to verify</th></tr></thead><tbody>
+<tr><td>The state changes but no concrete action does</td><td>Record the state and wait for another real task</td><td>End or change subjects when the window closes</td><td>Can a changed action be located by timecode?</td></tr>
+<tr><td>A key choice lacks environment or reaction</td><td>Plan a more complete process pickup next time</td><td>Bridge with same-location sound and adjacent action</td><td>Does motive survive when the pickup is hidden?</td></tr>
+<tr><td>Interview and location records conflict</td><td>Flag the conflict and verify time and source</td><td>Remove unsupported conclusions; keep verifiable detail</td><td>Can each line be traced to footage, log or audio?</td></tr>
+<tr><td>The person withdraws publication consent</td><td>Stop the affected filming and publication immediately</td><td>Review existing material with the relevant adviser</td><td>Consent record, use scope and withdrawal time</td></tr>
+<tr><td>Filming creates danger or disruption</td><td>Stop and move to a safe position</td><td>Abandon the scene and use existing context</td><td>Venue, safety lead and person all confirm</td></tr>
+<tr><td>Viewers cannot name the change</td><td>Locate the missing obstacle or choice</td><td>Add real footage or narrow the claim</td><td>Can they retell both actions without narration?</td></tr>
+</tbody></table></div>
 
-Use four beats: change, obstacle, cost, now. Start with something happening, return to how the change began, and end on an action today.
+<h2>Failures and fixes</h2>
+<div class="table-scroll"><table class="data-table"><caption>Distinct symptoms, causes and fixes</caption><thead><tr><th>Symptom</th><th>Actual cause</th><th>Fix</th></tr></thead><tbody>
+<tr><td>Many interviews, but no clear change</td><td>Opinion replaces before-and-after action evidence</td><td>Build a change table with in, out and visible action; remove unsupported judgements</td></tr>
+<tr><td>Reactions appear to share one moment</td><td>Different days were cut into continuous causality</td><td>Check the log by date, signal the time gap or use archival material</td></tr>
+<tr><td>Location sound is unusable and narration carries everything</td><td>Position, monitoring or backup failed during recording</td><td>Check originals first; use synchronous sound where possible and identify interview-only context</td></tr>
+<tr><td>The person suddenly becomes cooperative on camera</td><td>The request alters behaviour or increases consent pressure</td><td>Step back, reduce prompting and log the intervention; reconsider or exclude the section</td></tr>
+<tr><td>Motive disappears after a trim</td><td>The removed shot carried the obstacle or cost</td><td>Restore process before the choice and remove repeated interviews first</td></tr>
+<tr><td>A beautiful ending claims lasting transformation</td><td>One action has been packaged as permanent change</td><td>Narrow the claim to this choice and retain uncertainty about what follows</td></tr>
+</tbody></table></div>
 
-Do not let narration explain everything. Let images and location sound carry half the information; narration fills only what the audience cannot see.
+<h2>Acceptance checklist</h2>
+<h3>Three checks</h3>
+<p>Pass three gates first: can the change be located, can its evidence be traced, and are rights and safety clear? If any gate fails, add evidence or pause release instead of debating whether the footage feels moving.</p>
+<ul>
+<li>[ ] One sentence names person, task, deadline, obstacle and observable choice.</li>
+<li>[ ] Consent scope, channels, identifiable details and withdrawal method are recorded.</li>
+<li>[ ] Beginning, obstacle, choice and result each have footage and timecodes.</li>
+<li>[ ] Interview details trace to specific actions and do not replace evidence.</li>
+<li>[ ] A narration-free viewer can locate the change.</li>
+<li>[ ] Dates, scenes and reactions are not edited into false continuity.</li>
+<li>[ ] Unrealized change remains recorded as unrealized, without an invented result.</li>
+<li>[ ] Safety, privacy, music and third-party rights are confirmed separately.</li>
+</ul>
 
-## Three checks
+<h2>Reusable output</h2>
+<p>Use the documentary evidence record to manage consent, hypotheses, daily logs, coverage, interview checks and acceptance. Copy it for each shooting round and complete it after wrap rather than relying on edit-day memory.</p>
+<p><a href="../../../assets/templates/documentary-record.en.md" download>Download the documentary evidence record (Markdown)</a></p>
 
-- You can name the before and after for this person.
-- The interview has three concrete details, not opinions.
-- The ending lands on an action today.
+<h2>Limits</h2>
+<ul>
+<li>The eight-minute runtime, three nights and all timecodes are fictional calculations. They do not establish an optimal duration and no audience test is claimed.</li>
+<li>Consent does not settle every privacy, likeness, music, location or minor-release issue. Check the law of the release territory, platform policy and individual circumstances separately.</li>
+<li>This page does not replace safety, journalism, legal or psychological support. When a person is in crisis, safety and professional help take priority over filming.</li>
+<li>Accept picture, sound, subtitles and authorization on the target playback chain, not the claim that moving footage was captured.</li>
+</ul>
 
-<!-- DEEP_DIVE_START -->
-## Deep dive
-<p><strong>About 7 minutes.</strong> A documentary short is not a collection of interviews. It waits for a change that is happening now.</p>
-### Choose someone in the middle of a decision
-<p>Do not find “a person with a story” and sit them down to talk about the past. Find someone facing a deadline, a conflict, a choice. The audience wants now, not recollection.</p><p>Write a hypothesis before rolling: will he finish, will he change? Let the location disprove it. If you did not capture a change, do not cut one into existence.</p>
-### Wait, do not push
-<p>Ask about actions: what did you do first that day, who stopped you, what did you change? Do not ask “how did you feel?”</p><p>Shoot process, not conclusions. Shoot the failure, the retry, the hesitation. If the material is thin, wait another day; do not fill it with narration.</p>
-### Structure and ethics
-<p>One person, one ongoing event, one change. End after the change; do not summarize its meaning.</p><p>When filming vulnerable people, explain use, scope, and the right to withdraw. Avoid the face when you can; blur early when you must.</p>
-### Five-minute drill: wait ten minutes for one action
-<p>Find someone doing something and write one hypothesis before rolling: will they finish today? Shoot ten minutes without interrupting: hands, feet, breathing, the doorway.</p><p>Look for the second where change happens: a pause, a changed action, a sigh. If there is no change, keep it as material. Do not cut it into a story that is not there.</p>
-### When it is done
-<p>Ask someone who has not seen the footage to point to the minute where the change happens and say what the person did before and after. If they can, the film is done. If not, you shot a state, not a change. Wait another day; do not force the cut.</p>
-### Ten documentary checks
-<ul><li>The person is mid-decision</li><li>A deadline or friction exists</li><li>A hypothesis before rolling</li><li>The hypothesis can be disproved</li><li>Questions ask about actions</li><li>Failure or retry is on camera</li><li>End after the change</li><li>No narration invents the change</li><li>Use and scope are explained</li><li>Vulnerable subjects are protected</li></ul><p>Documentary does not explain life; it lets the audience watch one person actually change once.</p>
-<!-- DEEP_DIVE_END -->
+<h2>Go deeper: for people already shooting</h2>
+<p>Sort material by date rather than emotion, then mark clips that support or disprove the hypothesis. The next step is not a more emotional interview but checking whether every causal link works without narration.</p>
+<h3>Deep dive: work backward from the cut</h3>
+<p>List timecodes carrying the obstacle, choice and result, then return to source footage for same-location action and sound. Mark interview-only claims as unproven, conflicts as contradictory and absent change as not observed. Those labels determine pickups, revisions or stopping.</p>
+<h3>Case: an 8-minute documentary that waited for a change</h3>
+<p>This heading preserves the legacy navigation label. The paragraph provides method only: it does not present the fictional vendor as an anonymous client review or reuse budget, client outcomes or platform performance. Waiting for a real decision and checking each claim are reusable; the person, runtime and consent conditions are not.</p>
 
 <!-- SOURCES_START -->
-## References and further reading
-
-- [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Find a change” section against BFI archive material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Interview questions” section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+<h2>References and further reading</h2>
+<ul>
+<li>[S43] <a href="https://www.bfi.org.uk/bfi-national-archive">BFI: National Archive</a> — Accessed 2026-11-28. Used for archive, provenance and work-context terminology; not used to prove the change structure, timecodes or audience response in this article.</li>
+<li>[S16] <a href="https://www.bbc.co.uk/editorialguidelines/">BBC Editorial Guidelines</a> — Accessed 2026-11-28. Used to check accuracy, impartiality, harm and consent principles; not a filming release or a substitute for local law and platform rules.</li>
+</ul>
 <!-- SOURCES_END -->
-

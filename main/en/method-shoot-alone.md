@@ -5,9 +5,9 @@ type: template
 lang: en
 translation_key: main.method.method-shoot-alone
 translation_status: reviewed
+translation_reviewed: 2026-11-28
 title: You Are Shooting Alone
-summary: Use a locked camera and continuous action; do not act, operate, and pull
-  focus at once.
+summary: Split solo work into continuous action with a locked camera, preset focus and separate sound; includes a complete cup-placement example, decision table, seven failure fixes and a shoot record.
 slug: method-shoot-alone
 aliases:
 - method-shoot-alone
@@ -15,60 +15,134 @@ canonical_site: main
 canonical_path: /en/article/method-shoot-alone/
 status: published
 diagram: /images/diagrams/en/method-shoot-alone.svg
-diagram_alt: Structure diagram for You Are Shooting Alone.
-diagram_caption: Watch “Shoot the empty frame and the wide first,” and “Check framing
-  on a monitor, pre-focus, then walk”; judge whether the symptom can be restated as
-  one observable sentence.
+diagram_alt: 'Solo-shoot plan: the camera and monitor stay fixed while a performer follows floor marks through one continuous action and sound is recorded separately; a decision gate chooses locking, simplification or another person.'
+diagram_caption: Read the camera and action marks on the left to confirm the performer never has to operate the camera. The decision gate on the right continues only when one person can control focus, framing and sound; otherwise simplify or add help. Original TVCN explanatory diagram, not a location photograph.
 difficulty: beginner
 stage: field-note
 format: handbook
 authors:
 - TVCN Editorial
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
 related: [main.method.method-story-slow, main.method.method-subtitle-bad, context.history.16mm]
 depth: deep
-deep_minutes: 6
+deep_minutes: 8
 source_kind: sourced
 sources:
-- S19
-- S20
-- S04
+- S31
+- S16
 
 ---
-<p>The time goes into moving the camera, pulling focus and recording sound. Design fixed positions, preset focus and continuous action. If a tripod and auto exposure solve it, do not do it manually on the day.</p>
 <!-- DIAGRAM_START -->
-<h2>Diagram</h2>
-<figure>
-  <img src="/images/diagrams/en/method-shoot-alone.svg" alt="Structure diagram for You Are Shooting Alone.">
-  <figcaption>Watch “Shoot the empty frame and the wide first,” and “Check framing on a monitor, pre-focus, then walk”; judge whether the symptom can be restated as one observable sentence.</figcaption>
+## Diagram
+
+<figure class="article-diagram" data-media-id="method-shoot-alone-core">
+  <img src="/images/diagrams/en/method-shoot-alone.svg" width="1280" height="720" alt="Solo-shoot plan: the camera and monitor stay fixed while a performer follows floor marks through one continuous action and sound is recorded separately; a decision gate chooses locking, simplification or another person.">
+  <figcaption>Read the camera and action marks on the left to confirm the performer never has to operate the camera. The decision gate on the right continues only when one person can control focus, framing and sound; otherwise simplify or add help. Original TVCN explanatory diagram, not a location photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-<section><h2 id="section-1">Shooting alone starts with shots that need no second pair of hands</h2><p>One action per shot, play back immediately. Do not shoot ten and discover at home that none work.</p><h2 id="section-2">Limits</h2><p>Do not attempt complex follow-focus and tracking alone. It is not impossible; it is unrecoverable when it fails. Save complexity for a crew.</p></section><section><h2 id="section-3">On set</h2><p>Lock the camera, shoot your blocking and action, then shoot the empty frame. Do not act and pull focus at once.</p></section><section><h2 id="section-4">Do this</h2><p>Shooting alone means locked-off camera and continuous action. Do not act, operate, and pull focus at the same time.</p><ol><li>Shoot the empty frame and the wide first, then lock the camera down.</li><li>Check framing on a monitor, pre-focus, then walk into position and do the action.</li><li>Shoot the same action three times: wide, medium, close-up. Cut them together later.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not handhold and follow yourself; focus and framing will drift.</p></section><section><p><strong>Boundary</strong></p><p>This page only covers “You Are Shooting Alone”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first.</p></section><section><h2>Alternative</h2><p>If “The camera is locked and the empty frame and wide are shot first” is not the main problem, start with “Each action has a wide, medium, and close-up take”; only upgrade after both hold.</p></section><section><h2>60-second test</h2><p>Run one 60-second test against check 1: The camera is locked and the empty frame and wide are shot first. If check 2 (Each action has a wide, medium, and close-up take) does not change, do not add gear or budget.</p></section><section><h2>When not to use</h2><p>This page only covers “You Are Shooting Alone”; it does not replace The Opening Is Too Slow, The Subtitles Are Hard to Read, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section>
-<h2>Check</h2><ul><li>The camera is locked and the empty frame and wide are shot first.</li><li>Each action has a wide, medium, and close-up take.</li><li>Focus is set before the walk; the lens does not hunt.</li></ul>
 
-<!-- DEEP_DIVE_START -->
-## Deep dive
-<p><strong>About 6 minutes.</strong> Shooting alone is not doing three jobs at once. It is cutting the shots down to what one person can control.</p>
-### Fewer setups, fewer actions
-<p>One camera, one action, one take. Do not combine a move, a zoom, and blocking in the same shot. Each shot delivers one piece of information: space, relationship, reaction, or detail.</p><p>Shoot for the edit: wide for space, medium for action, close for reaction, insert for hands or prop. Get at least two takes per size; do not move on after one.</p>
-### Separate monitoring from sound
-<p>Use a tripod and a phone as monitor; do not hold the camera and the script at once. Record sound separately, clap at the head, and listen for ten seconds after the take. One person can run dual-system.</p><p>If you only have the camera mic, get the camera close, turn off the air conditioner and close the window. Do not plan to save dialogue with noise reduction; what you cannot hear on set will not come back in post.</p>
-### Shoot enough coverage
-<p>Shoot the same action three ways: normal speed, slower, hands only. That gives the edit choices. Do not shoot one perfect take; the perfect one is often unusable.</p><p>After each take check three things: focus, exposure, sound. If one is broken, reshoot immediately. For a solo shooter, the most expensive mistake is coming back for pickups.</p>
-### Five-minute drill: one person, three shots
-<p>On a tripod, shoot three shots: a wide, a hand detail, a reaction. One action each, no zoom. Cut them into fifteen seconds on the phone and check for space, action, and reaction.</p><p>Add whichever is missing, then put the person in frame. When shooting alone, make sure it can be cut before making it beautiful.</p>
-### When the solo shoot is done
-<p>Done does not mean every shot is perfect. It means every shot can cut: the wide establishes space, the medium shows action, the close reads reaction, the insert connects detail. If one size is missing, shoot it; do not force the same take to do the job.</p><p>Before wrapping, play the material back by scene: dialogue clear, focus holding, every take backed up. When all three pass, the shoot is done. For a solo shooter, the wrap check is worth more than ten extra takes.</p>
-### Ten solo-shoot checks
-<ul><li>One camera, one piece of information</li><li>At least two takes per size</li><li>Wide, medium, close, insert covered</li><li>Tripod plus phone monitor</li><li>Sound recorded separately</li><li>Clap at the head</li><li>Listen for ten seconds</li><li>Same action shot three ways</li><li>Focus, exposure, sound checked</li><li>Cuttable first, beautiful second</li></ul><p>Shooting alone is not heroics. It is reducing every shot to what one person can actually control at once.</p>
-<!-- DEEP_DIVE_END -->
+## Start with the answer
+
+Shooting alone starts by separating the performer from the operator in time: lock the frame, set focus and start sound, then enter the picture and complete one continuous action. Do not act, press record and pull focus at once. A locked camera, preset focus, separate sound and immediate playback reduce simultaneous demands more reliably than an unattended second camera.
+
+Give each shot one job, then cover the action with a wide, medium, close-up or insert as needed. A shot passes when focus, exposure, sound and the action boundaries survive playback, not merely when something was recorded. Resolve a failed element on location rather than planning to fix it after wrap.
+
+## When to use it
+
+| Input or condition | Where to confirm it | Common mistake or limit |
+|---|---|---|
+| One action that can be performed completely | Script, blocking route and a rehearsal | Combining several actions while the performer also operates equipment |
+| A safely supported camera position | Tripod load, floor, wind and walkways | Leaving equipment unsupported or blocking an exit |
+| Focus that can be set in advance | Position marks, lens and distance test | Expecting autofocus to remain exact throughout movement |
+| Sound that can be started independently | Recorder storage, battery and sync test | Camera rolls while the recorder starts late or is not monitored |
+| A short clip that can be played back | Target screen, headphones and the recorded file | Judging from the live view alone without listening |
+| A manageable movement range | Two rehearsals and a short test | Giving one person fast movement, camera operation and performance |
+
+Use it for one-person or two-person interviews, product demonstrations, handwork, short interior shots and static scenes. You need to operate recording, focus and exposure controls, place sound equipment and organise files. It does not cover tracking shots, synchronised multicamera work, stunts, work at height, traffic filming or other high-risk production.
+
+## Shooting alone starts with shots that need no second pair of hands
+
+“No second pair of hands” does not mean doing everything simultaneously. It means sequencing the work: the operator finishes framing, focus, exposure and sound before the performer handles only the action. If an action genuinely needs a third person for safety or continuity, reduce it, change the position or add a person. Luck is not a safety control.
+
+## How to do it
+
+1. **Write the shot as one filmable sentence.** For example: “The person enters from left, stops at the table and places the cup on the mark.” Name the single fact the viewer should learn.
+2. **Block before placing equipment.** Mark entry, action and stop with tape, then walk the route twice without equipment. Check that the performer will not touch the tripod, leave frame or need to operate the camera.
+3. **Lock repeatable camera conditions.** Set recording format, frame rate, shutter, white balance and exposure. Lock them where possible; otherwise write down the settings. Record ten seconds to check duration, storage, battery and heat under real conditions.
+4. **Focus at the action point, then step out.** Focus on the performer or an equal-height stand-in and check the nearest and farthest positions. For shallow depth, stop down or change distance before rolling rather than pulling focus during the walk. Confirm any focus-assist result in a recorded clip.
+5. **Treat sound as an independent system.** Place the recorder early, listen for room noise and clothing movement on headphones, then make a clap or another clear sync signal after recording starts. If only the camera microphone is available, move the camera closer and record a separate ambience take.
+6. **Perform continuously for at least two takes.** Use the first to expose problems and the second for coverage. Change one condition per take, such as speed or movement size. Use a wide for the whole route, a medium for the main action and a close-up or insert for hands and props; do not expect one zoom position to cover everything.
+7. **Review and decide immediately.** Listen for at least ten seconds and inspect the action start and end. Magnify to check focus and look for exposure changes. Record the shot number and settings for a pass; diagnose focus, framing, exposure or sound before a reshoot.
+8. **Back up before wrap.** Copy by scene and shot number to two independent locations, open sample files and reconcile counts. Add a third off-site copy when the delivery agreement requires it. Copying a folder is not proof of a successful backup.
+
+Blocking first lets equipment serve the action. Focus first frees the performer from operating the camera. Sound comes before coverage because missing location information is difficult to restore later. Coverage comes last so a weak base shot does not multiply into more weak material.
+
+## Worked example
+
+This is a **substitution calculation, not a measured sample or client case**. Conditions: one person operates camera and recorder; the performer enters only during recording. The setup uses an interior table, locked camera, tripod, headphones, independent recorder and two padded stools. The goal is a 20-second cup-placement action, logged at 25fps.
+
+| Step | Calculation or action | Result |
+|---|---|---|
+| 1. Design the action | Entry 0–4 s, pick up 4–10 s, place 10–16 s, hold 16–20 s | A beginning, peak and ending without improvised cues |
+| 2. Calculate timing | 20 s × 25fps = 500 frames; frames 0–499 contain 499 intervals | Frame count is not confused with interval count |
+| 3. Lock conditions | Mark cup and hand positions, focus at the action point, keep camera and exposure fixed | The performer handles the action, not recording or focus |
+| 4. Record sound | Capture ten seconds of ambience, make a sync clap, then record two continuous takes | An independent track and a checkable sync point |
+| 5. Add coverage | Repeat as a wide, medium and hand insert, with at least two candidates per size | The edit need not make one take perform every function |
+| 6. Verify and back up | Review the 500-frame action boundaries, hear ten seconds on each side of sync and inspect both copies | Passing shots, failure causes and copy locations are recorded |
+
+The final decision is a locked camera with preset focus, not an unattended second camera. If rehearsal shows a long reach for the cup, a need to press record during the action or a focus plane that cannot cover the route, shorten the route, change the position or add an operator. The 500-frame result is arithmetic, not a device-performance measurement or an autofocus guarantee.
+
+## Decision table
+
+| Situation | First action | Alternative | How to verify |
+|---|---|---|---|
+| Action completes in one fixed area | Lock the camera and preset focus | Shorten the route | The performer stays visible and focus holds in two reviews |
+| The performer must cross a long distance | Divide the action or add a position | Reduce the steps and keep the key action on one plane | The essential action appears completely in at least one shot |
+| Movement crosses a shallow focus plane | Stop down, change distance or reposition | Use a reliable focus assistant | Normal-speed playback shows no focus hunting |
+| Camera microphone picks up wind or room noise | Move to independent sound with monitoring | Shorten camera distance and remove the noise source | Headphones and target playback both reveal the key words |
+| Camera overheats or is about to stop | Shorten individual takes and allow cooling | Change equipment or record in segments | The test and actual files open completely |
+| An action cannot be repeated | Lock one continuous take and record ambience separately | Add a second tested device | Action, sync and two independent files are present |
+| The performer must operate while acting | Operate first, then perform, or add a person | Remove the on-action operation | Both hands remain responsible for the action throughout |
+
+## Failures and fixes
+
+| Symptom | Actual cause | Fix |
+|---|---|---|
+| Playback shows the performer outside the focus plane | Focus was set in an empty space or from a different height and position | Focus on an equal-height stand-in at the action point and retain position marks |
+| Recording starts after the action begins | Performance and device start were scheduled as one event | Use a countdown, timer or remote control and confirm the record indicator before moving |
+| The picture is clear but dialogue is unintelligible | Only the image was monitored, not sound at the performance distance | Listen to the actual track on headphones, move the microphone and record another short test |
+| The wide shows space but no usable detail exists | One focal length and one take were expected to provide all coverage | Repeat the unchanged action in a medium and hand insert |
+| Every take has a different rhythm | There was no timing reference or action mark | Use a beat or cue for the start, change only speed per take and log it |
+| The performer collides with the camera route | Equipment was placed before the route was walked | Remove the equipment, repeat the blocking and then choose the camera position and marks |
+| Both “backups” came from one card | Folders were copied without independent storage | Copy to separate physical media, open samples and reconcile file counts |
+
+## Acceptance checklist
+
+- [ ] The shot states one action and one fact without requiring simultaneous performance, recording and focus pulling.
+- [ ] Entry, action and stop are marked; rehearsal avoids equipment, frame loss and blocked walkways.
+- [ ] Focus, exposure, white balance and recording format are logged and tested at the action distance.
+- [ ] Sound starts first and is monitored; ten seconds on each side of sync are intelligible.
+- [ ] Each shot has at least two candidates and essential sizes have separate coverage.
+- [ ] Playback checks focus, exposure, sound and complete action; the failure cause is recorded.
+- [ ] Two copies are on different physical media, open correctly and reconcile by file count.
+- [ ] Irrepeatable or high-risk actions receive a separate assessment; this method is not a safety permit.
+
+## Reusable output
+
+Download the [solo-shoot and backup record (Markdown)](../../../assets/templates/method-shoot-alone-record.en.md). Enter the action sentence, positions and sound conditions first, then log settings, coverage, playback, failure causes and backup locations for each shot. The template prescribes no camera model or passing parameter.
+
+## Limits
+
+- Locked framing, auto exposure and preset focus reduce simultaneous variables; they are not optimal for every shot. Moving subjects, changing light and deep focus planes may still need manual control or a crew.
+- This page provides no measured sample, focus-success rate, overheating time or client outcome. All timings and frame counts are calculations.
+- Autofocus, recording limits, heat and microphone behaviour vary by camera, lens, recorder and firmware. Confirm them against the actual device documentation and a recorded test.
+- Final acceptance uses the intended purpose, target player, complete action, intelligible sound and delivery specification. Site safety personnel and applicable rules override this workflow where safety is involved.
 
 <!-- SOURCES_START -->
-## References and further reading
+## Sources / Experience note
 
-- [S19] [Generative Adversarial Nets (2014)](https://arxiv.org/abs/1406.2661) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Shooting alone starts with shots that need no second pair of hands” section against the original GAN paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S20] [Denoising Diffusion Probabilistic Models (2020)](https://arxiv.org/abs/2006.11239) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against the original DDPM paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S04] [CAC: Interim Measures for Generative AI Services](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Three failures” section against China's generative-AI service rules, not technical implementation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S31] [ARRI Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-28. Used as a technical-documentation entry point for cameras, lenses and lighting, reminding readers to confirm recording, focus and exposure operation in the specific device manual. It is not a solo-shooting standard and does not prove performance on any model.
+- [S16] [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — A 2026-11-28 access attempt failed during retrieval; the 2026-11-26 registration is retained and no same-day review is claimed. Used for privacy, consent and filming-risk principles. It supplies no camera settings and does not replace location permission.
+- The workflow, coverage strategy and backup checks are a method synthesis, not a claim about TVCN project counts or client results. The hypothetical example contains no shoot, equipment-performance or audience-test data.
 <!-- SOURCES_END -->
-

@@ -5,9 +5,9 @@ type: article
 lang: en
 translation_key: formats.drama.vertical-drama
 translation_status: reviewed
-translation_reviewed: 2026-11-21
-title: "Vertical Drama: A Want in the First Three Seconds"
-summary: "Vertical drama has no time for a world. Put a want in the first frame, an obstacle by the third second, and leave one question unanswered."
+translation_reviewed: 2026-11-28
+title: "Vertical Drama: Turn a 30-Second Two-Person Scene into One Relationship Turn"
+summary: "Write the want, blocker and information gap before dialogue, then allocate false answer, clue, escalation and turn across 30 seconds; shoot native vertical and verify who gains control."
 slug: vertical-drama
 aliases: [vertical-drama, vertical drama, short drama]
 canonical_site: formats
@@ -20,86 +20,145 @@ tools: []
 authors: ["TVCN Formats Desk"]
 reviewers: [technical-reviewer]
 cover: /images/formats/vertical-drama.webp
-diagram: /images/diagrams/en/vertical-drama.png
-diagram_alt: "Vertical structure: face high, hands low, question last"
-diagram_caption: "Want in the first frame, obstacle by second three, one turn per scene. Shoot vertical; do not crop."
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+diagram: /images/diagrams/en/vertical-drama.svg
+diagram_alt: "A 30-second vertical two-person scene timeline, character information gap and face-high hands-low framing, with a decision that the turn must change control."
+diagram_caption: "Allocate want, false answer, clue and turn on the right, then compare the vertical framing on the left; if the turn does not change who controls whom, repair the action instead of adding a second reversal. Original TVCN explanatory diagram, not footage."
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
 source_kind: sourced
 related: [formats.vlog.vlog-breakdown, formats.vlog.vlog-structure, story.screenplay.logline]
 depth: deep
-deep_minutes: 6
+deep_minutes: 8
 sources:
 - S14
 - S15
 - S29
-test_context: "Review setup: composite samples and public cases; previewed on MacBook Pro M1 / iPhone 13; not one real client project."
-known_failures: "Known failures: composite samples are not client proof; platform length/spec changes expire templates."
-verified: 2026-11-22
+test_context: "Editorial review covered structure, bilingual correspondence, downloads and SVG; no shoot, audience test or platform-device test was conducted."
+known_failures: "Known risks: losing faces and hands through horizontal cropping, revealing the clue only after the turn, and stale safe areas after platform interfaces change."
+verified: 2026-11-28
 ---
 <!-- DIAGRAM_START -->
 ## Diagram
 
-<figure>
-  <img src="/images/diagrams/en/vertical-drama.png" alt="Vertical structure: face high, hands low, question last">
-  <figcaption>Want in the first frame, obstacle by second three, one turn per scene. Shoot vertical; do not crop.</figcaption>
+<figure class="article-diagram" data-media-id="vertical-drama-core">
+  <img src="/images/diagrams/en/vertical-drama.svg" width="1280" height="720" alt="A 30-second vertical two-person scene timeline, character information gap and face-high hands-low framing, with a decision that the turn must change control.">
+  <figcaption>Allocate want, false answer, clue and turn on the right, then compare the vertical framing on the left; if the turn does not change who controls whom, repair the action instead of adding a second reversal. Original TVCN explanatory diagram, not footage.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
-Vertical drama has no time for a world. The first frame has to put a want on screen.
+## Start with the answer
 
-## One person, one want in the first frame
+The task is a 30-second two-person vertical scene: a concrete want in second one, a blocker by second three, a tightening information gap, then one action that changes control between the characters. Write who knows what and when the other person learns it before writing dialogue. If control does not change after the turn, repair the action rather than adding a second reversal.
 
-A vertical screen cannot hold environment, two people, subtitles, and mood at once. The first frame should hold one person, one want, one obstacle. She wants in; the door is locked. He needs a signature; the pen is dry. She came to return the key; he thinks she came back.
+## When to use it
 
-Do not open on an empty city shot. A viewer swiping a vertical feed asks, “Is this about me?” One person staring at one object builds that faster than ten seconds of scenery.
+| Input or condition | Where to confirm it | Common mistake or limit |
+|---|---|---|
+| One relationship change fits within 30 seconds | Scene sheet, blocking rehearsal, test timing | A shocking line without a changed situation |
+| Two main characters share one space | Script, location and performer plan | A new character explains backstory or solves the conflict |
+| Want and blocker have visible objects | Prop list and action design | Voice-over saying I must get it instead of showing it |
+| The information gap works in pictures | Viewpoint map, prop positions, shot plan | Calling it suspense when everyone knows everything |
+| Capture is native vertical | Camera or phone mounting direction, target preview | Cropping horizontal footage and losing heads, hands or props |
+| Performers, location and music are cleared | Releases, location permission, asset records | Assuming short-form work removes clearance duties |
 
-The want has to be visible: a door, a contract, a phone, a key, a pregnancy test. Do not let a voice-over announce “I have to get the money today.” Show the payment notice in her hand; that lands harder than saying it.
+This suits two-person interiors, product-based narrative shorts and series openers. It requires action rehearsal, prop continuity and shots that obey the information gap. Long character development, ensemble scenes and stories needing extensive backstory do not fit this 30-second structure.
 
-## One information gap per scene
+## How to do it
 
-Short drama runs on an information gap, not an argument. One person knows; the other does not. She knows the contract is fake; he is still counting his commission. He knows the child is not his; she is still choosing a name.
+1. Write the relationship before and after: who controls the resource at the start and who gains it at the end. The want, blocker and final action must serve that change.
+2. Write an information-gap contract: what A knows, what B does not know, when the audience knows and when B discovers it. One item per field; do not add several secrets.
+3. Allocate 30 seconds: want and blocker 0–3, false answer 3–10, clue 10–14, escalation 14–22, turn 22–27, aftermath 27–30. Make the action work before writing lines.
+4. Rehearse for vertical framing: face in the upper third, hands and key props in the lower third. Mark control-area obstructions in the target platform's current preview instead of using a fixed pixel safe area.
+5. Shoot one locked vertical master, then add close-ups and prop details that express the information gap. Record each prop state, such as a key, contract or screen, in every shot.
+6. Show the scene once to someone outside the creative team. Ask what each person wants, who blocks it, who ends in control and which action changed the relationship. Repair the relevant beat if any answer is missing.
 
-One gap per scene, one turn. Add a second and third reversal and the audience gets tired and stops believing. One scene written through beats five twists.
+Defining the information relationship before the camera prevents decorative coverage and constant pickups. Shooting first and adding backstory later usually turns 30 seconds into an unreadable collage.
 
-Turn on an action, not a line like “I knew all along.” Push the contract back, put the key on the table, turn the phone screen around.
+## Information-gap and turn contract
 
-## Vertical framing: face high, hands low
+| Element | Required question | Observable form | What cannot replace it |
+|---|---|---|---|
+| Want | Who needs what from whom? | Reach, block, hand over, withdraw | A line saying I really need it |
+| Blocker | Who can stop the exchange? | Hold a prop, close a door, refuse to sign | Abstract background |
+| Information gap | Who knows, who does not, and when is it discovered? | Audience sees a receipt before a character does | Narration explaining the secret |
+| Clue | When does the basis for the turn first appear? | Prop enters, screen lights, form of address | New evidence appearing only at the turn |
+| Turn action | Who does what to whom, and how does the resource move? | Push, release, hand over, change position | I knew all along |
+| Aftermath | What new question remains after control changes? | A new address, silence, unanswered call | A moral summary |
 
-The most useful vertical frame is “face in the upper third, hands or object in the lower third.” The audience reads expression first, action second. For a confrontation, do not force a two-shot. Cut between close-ups; the faces get bigger and the pressure rises.
+Use one information gap and one turn per scene. The clue may inform the audience first or let both audience and character misjudge; either way, its basis must already exist in the picture.
 
-Vertical movement works better than horizontal blocking: entering, going downstairs, sitting, standing up. A sideways pan in vertical easily throws the subject out of frame. Mount the phone vertically; do not shoot wide and crop later, or you lose heads and hands.
+## Worked example
 
-Keep subtitles in the bottom safe area, off the mouth and hands. Platform UI covers the bottom, so lift important action a little.
+### Case: a 60-second vertical drama plants the turn in the first ten seconds
 
-## Checks
+The compatibility heading is retained, but the example below is rewritten as a hypothetical 30-second scene, not a client review. It contains no client, budget, performer-test or audience data. The heading suppresses the old composite injection; its 60-second structure is not this page's acceptance standard.
 
-- In the first three seconds, you can name the want and the obstacle.
-- One information gap per scene, one turn.
-- Face high, hands low, and one question left unanswered.
+Conditions: two performers, one permitted room, one native-vertical device, a table and a key. A wants the key back; B withholds it because the balance is unpaid. A holds a payment receipt that B has not seen. Every shot serves this single information gap.
 
-<!-- DEEP_DIVE_START -->
-## Deep dive
-<p><strong>About 6 minutes.</strong> Vertical drama is not a long show cut short. It builds a want, hides information, and turns once in thirty seconds.</p>
-### A want in three seconds
-<p>In the first second, someone wants something concrete: money, keys, a signature, an admission. In the second, show who blocks it. No company, job title, or backstory first.</p><p>An information gap drives the form: the audience knows something the character does not, or the character knows something we do not. Either one pulls the viewer forward.</p>
-### One room, two people, one turn
-<p>One location is enough: a front desk, a car, a table, an elevator. Two people are enough: the one who wants and the one who blocks. A third person only splits attention.</p><p>Offer a false answer so the viewer thinks the problem will resolve one way; then turn it with an action or a line. The turn must change the relationship, not just swap a sentence.</p>
-### Vertical performance and coverage
-<p>Use medium and close shots; the face should fill about a third of the frame. Do not place two people too far apart or the expressions vanish. Keep lines short, under twelve characters, and leave the pauses.</p><p>Do not use a three-shot montage for backstory. Hide it in a prop, a form of address, an action. End on a hook: a new problem, threat, or secret. No moral summary.</p>
-### Five-minute drill: one room, one turn
-<p>Write a thirty-second scene: one person wants, one blocks, one prop decides what is true. Give a false answer in the first fifteen seconds, then turn it with an action in the last fifteen.</p><p>Shoot vertical medium shots, lines under twelve characters. Show it to someone new and ask who ended up with power. If they cannot answer, the turn changed a line, not the relationship.</p>
-### When it is done
-<p>Show it to someone new and ask who ended up with power and which line changed the relationship. If both answers are clear, the scene is done. If they only say “there was a twist” but cannot name the change, the turn is still only in the dialogue.</p>
-### Ten vertical-drama checks
-<ul><li>A concrete want in second one</li><li>The blocker visible in second two</li><li>An information gap exists</li><li>One location only</li><li>Two main characters only</li><li>False answer and turn</li><li>The turn changes the relationship</li><li>Medium or close framing</li><li>Lines under twelve characters</li><li>A new question at the end</li></ul><p>Short drama is not short. It is every second changing the distance between two people.</p>
-<!-- DEEP_DIVE_END -->
+| Step | Calculation or action | Result |
+|---|---|---|
+| 1 | 0–3 seconds: B holds the key; A reaches and is blocked. A says Key. | Want and blocker are visible, 3 seconds |
+| 2 | 3–10 seconds: B says The balance is unpaid. A stops reaching, creating a false answer | The audience temporarily accepts B's control, 7 seconds |
+| 3 | 10–14 seconds: prop close-up shows the paid receipt in A's hand while B stays outside the frame | The audience knows first, 4 seconds |
+| 4 | 14–22 seconds: A pushes the receipt to the table centre; B looks from the key to the receipt | Discovery occurs without a new secret, 8 seconds |
+| 5 | 22–27 seconds: B releases the key and A takes it; the resource changes hands | The turn changes control, 5 seconds |
+| 6 | 27–30 seconds: B asks Why not tell me earlier? A picks up a bag without answering | A new question remains without a moral, 3 seconds |
+
+The six blocks total 30 seconds. Final decision: keep one information gap and use B releasing the key as the turn. If a viewer can only say there was a twist but cannot explain the handover, rebuild seconds 14–27. If platform controls cover the receipt, move the prop and camera rather than cropping B's reaction.
+
+## Decision table
+
+| Situation | First action | Alternative | How to verify |
+|---|---|---|---|
+| The want cannot be seen in three seconds | Replace it with a touchable or transferable prop | Add one close-up and a short line | A muted viewer can name who wants what |
+| Both characters know the same information | Remove the false suspense and write open conflict | Build a new viewpoint gap | The contract states who knows and who does not |
+| The clue appears only at the turn | Move evidence into the first ten seconds | Write an openly declared conflict instead | A rewind finds the evidence already in frame |
+| A vertical two-shot hides expression | Use close-up reverse coverage | Shorten the distance and change blocking | Expressions read at phone size |
+| Horizontal movement loses the character | Use vertical movement or a locked frame | Split the action across two shots | Face, hands and key props are not lost together |
+| The ending changes no relationship | Change the resource handover | Remove the dialogue twist and rebuild the close | A viewer can name who gains control |
+| A third character must explain | Hide information in a prop or action | Expand to a longer version | The scene still works after the new character is removed |
+
+## Failures and fixes
+
+| Symptom | Actual cause | Fix |
+|---|---|---|
+| The opening resembles a city promo | Environment replaced the character's want | Open directly on the target object and blocking action |
+| Dialogue reveals everything but pictures do not change | Information disclosure was mistaken for dramatic turn | Make a resource, position or form of address change visibly |
+| The twist appears to come from nowhere | Key evidence entered only at the turn | Move it earlier and give it one unexplained appearance |
+| Three reversals occur in one scene | Extra secrets hide an unchanged relationship | Keep one handover and remove later explanations |
+| Vertical cropping cuts heads or hands | Framing was not designed for vertical capture | Re-shoot native vertical and recheck text and props |
+| Text covers the receipt or key | Layout ignored the target interface | Raise the action and reflow text in the current preview |
+| Performers stand too far apart | Stage distance replaced vertical scale | Shorten the distance and use close-up reverse coverage |
+| The next episode cannot continue | The aftermath leaves no concrete state | End on prop position, an unanswered call or an unanswered question |
+
+## Acceptance checklist
+
+- [ ] A concrete want appears in second one and a visible blocker by second three.
+- [ ] The information-gap contract states who knows, who does not and when discovery occurs.
+- [ ] The basis for the turn appears within the first ten seconds, not as a final new prop.
+- [ ] Six designed blocks total 30 seconds and the shoot has a timing record.
+- [ ] The scene uses one information gap and one relationship turn.
+- [ ] Native vertical capture keeps face, hands and key props clear of platform controls.
+- [ ] An outside viewer can name who gains control and the action that changes the relationship.
+- [ ] Performer, location, music and prop-asset permissions are confirmed.
+
+## Reusable output
+
+Download the [30-second vertical-drama design and acceptance record](../../../assets/templates/vertical-drama-record.en.md). Fill in relationship change, information gap, 30-second budget, shots, continuity and viewing feedback. Save a new version when the clue position or closing action changes, keeping the previous version for comparison.
+
+## Limits
+
+- The 30-second duration and six-block allocation are design starting points, not platform recommendations or retention guarantees.
+- This page contains no shoot, test-screening, client or audience-performance data; users must record their own viewing feedback.
+- Safe areas change with platform, version, device and interface. Final review uses the publishing account's current preview.
+- Vertical composition does not replace blocking, evidence planning or continuity management.
+- Final acceptance uses target-phone legibility, complete 30-second material and the project's clearance list. Platform rules constrain publication; they do not prove the drama works.
 
 <!-- SOURCES_START -->
-## References and further reading
+## Sources / Experience note
 
-- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “One person, one want in the first frame” section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S15] [TikTok: Community Guidelines](https://www.tiktok.com/community-guidelines/en/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “One information gap per scene” section against TikTok community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Vertical framing: face high, hands low” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Relevance reviewed 2026-11-28. Used for pre-publication checks; it is not a vertical-drama structure or audience-performance standard.
+- [S15] [TikTok: Community Guidelines](https://www.tiktok.com/community-guidelines/en/) — Relevance reviewed 2026-11-28. Used for content and publishing requirements; it does not prove the 30-second rhythm, line length or turn method.
+- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Relevance reviewed 2026-11-28. Used for upload checks; it does not replace target-platform safe-area previews.
+- The scene, timing and review questions are teaching examples, not a TVCN project retrospective; there are no client, budget, sample-size or performance data.
 <!-- SOURCES_END -->
-

@@ -14,8 +14,8 @@ canonical_site: post
 canonical_path: /en/article/deep-sound-mix/
 status: published
 diagram: /images/diagrams/en/deep-sound-mix.svg
-diagram_alt: 'Diagram: Sound mix: dialogue, loudness, foley.'
-diagram_caption: 'Read "Sound Post: The Order from Dialogue to Final Mix" and "Loudness: Platform Target and True Peak": write the condition first, then check whether the failure can be recorded.'
+diagram_alt: 'Decision map for Sound mix: dialogue, loudness, foley: conditions, three gates, same-condition comparison and acceptance.'
+diagram_caption: 'Read from Sound Post: The Order from Dialogue to Final Mix on the left: set the input with Dialogue is clear without captions, act with Ambience is continuous across every cut, and accept with Effects match screen direction. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.'
 difficulty: intermediate
 stage: deep-guide
 depth: deep
@@ -23,33 +23,107 @@ deep_minutes: 9
 format: deep-guide
 authors:
 - TVCN Editorial
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
 related: [post.deep.deep-subtitle-delivery, post.assets.dit-data-handoff, shoot.deep.deep-camera-move]
 sources:
 - S27
 - S35
 source_kind: sourced
 ---
-<p>Mixing is not making it louder; dialogue, loudness and foley need their places so the audience is not tired. One page of &amp;quot;Sound Post: The Order from Dialogue to Final Mix&amp;quot; solves one local problem; joining &amp;quot;Sound Post: The Order from Dialogue to Final Mix&amp;quot;, &amp;quot;Loudness: Platform Target and True Peak&amp;quot; and &amp;quot;Foley: Steps, Cloth, Doors&amp;quot; exposes the real failure: conditions are missing, too many variables move, and the result cannot be reproduced.</p>
+<p>Mixing is not making it louder; dialogue, loudness and foley need their places so the audience is not tired. This page joins Sound Post: The Order from Dialogue to Final Mix, Loudness: Platform Target and True Peak and Foley: Steps, Cloth, Doors into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
-<h2>图解</h2>
-<figure>
-  <img src="/images/diagrams/en/deep-sound-mix.svg" alt="Diagram: Sound mix: dialogue, loudness, foley.">
-  <figcaption>Read &quot;Sound Post: The Order from Dialogue to Final Mix&quot; and &quot;Loudness: Platform Target and True Peak&quot;: write the condition first, then check whether the failure can be recorded.</figcaption>
+## Diagram
+
+<figure class="article-diagram" data-media-id="deep-sound-mix-core">
+  <img src="/images/diagrams/en/deep-sound-mix.svg" width="1280" height="720" alt="Decision map for Sound mix: dialogue, loudness, foley: conditions, three gates, same-condition comparison and acceptance.">
+  <figcaption>Read from Sound Post: The Order from Dialogue to Final Mix on the left: set the input with Dialogue is clear without captions, act with Ambience is continuous across every cut, and accept with Effects match screen direction. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
+## Start with the answer
 
+Task: in one working session, join Sound Post: The Order from Dialogue to Final Mix, Loudness: Platform Target and True Peak and Foley: Steps, Cloth, Doors into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
 
-<section><h2 id="section-1">Problem</h2><p>The problem is not a lack of methods; each step works alone, but together they fail because the condition was not written, too many variables moved and the result cannot be reproduced.</p><p>The order is condition, judgement, one variable and evidence. A step is complete only when the next person can repeat it.</p></section>
-<section><h2 id="section-2">Judgement</h2><ul><li>First gate in &quot;Sound Post: The Order from Dialogue to Final Mix&quot;: Dialogue is clear without captions.</li><li>Second gate in &quot;Loudness: Platform Target and True Peak&quot;: Ambience is continuous across every cut.</li><li>Third gate in &quot;Foley: Steps, Cloth, Doors&quot;: Effects match screen direction.</li></ul><p>If one gate fails, return to its single page; do not hide an unsolved point inside a longer chain.</p></section>
-<section><h2 id="section-3">Method</h2><ol><li>Write the condition first: turn &quot;Mix to the platform target, commonly -14 LUFS.&quot; from &quot;Sound Post: The Order from Dialogue to Final Mix&quot; into three rows: material, environment, acceptance.</li><li>Run one minimal action: follow &quot;Sound Post: The Order from Dialogue to Final Mix&quot; for 30 seconds and do not add the second page yet.</li><li>Attach the second page: Set true peak at -1 dB and leave another 0.5 to 1 dB of margin..</li><li>Use the third page as a control: Do not slam the limiter; go back to dialogue and dynamics..</li><li>Change one variable at a time; write the other conditions down instead of remembering them.</li><li>Film the failure too: put failure and success side by side to see which step cannot be skipped.</li><li>Ask the next person to reproduce from the record; if they cannot, the record is not finished.</li></ol></section>
-<section><h2 id="section-4">Field test</h2><p>A reproducible test, not a client case: take 30 seconds of material, make version A using &quot;Dialogue is clear without captions.&quot; from &quot;Sound Post: The Order from Dialogue to Final Mix&quot;, then version B using &quot;Ambience is continuous across every cut.&quot; from &quot;Loudness: Platform Target and True Peak&quot;; only one variable may differ. Put them side by side and record what breaks first in &quot;Foley: Steps, Cloth, Doors&quot;: condition, action or acceptance. If it works on the first try, add one real constraint and run it again.</p></section>
-<section><h2 id="section-5">Failure table</h2><div class="table-scroll"><table class="data-table"><thead><tr><th>Symptom</th><th>Cause</th><th>Replacement action</th></tr></thead><tbody><tr><td>Do not treat loudness as competition; a flattened limiter makes d…</td><td>Condition was not written</td><td>Return to page one and rewrite the three rows</td></tr><tr><td>Do not fill every quiet beat with Foley; silence has weight too.</td><td>Condition was not written</td><td>Return to page one and rewrite the three rows</td></tr><tr><td>Only the result is kept, not the condition</td><td>Condition was not written</td><td>Return to page one and rewrite the three rows</td></tr></tbody></table></div></section>
-<section><h2 id="section-6">Acceptance</h2><ul><li>Dialogue is clear without captions.</li><li>Ambience is continuous across every cut.</li><li>Effects match screen direction.</li><li>Music never buries a key line.</li><li>Loudness matches platform; three devices checked.</li><li>DX/AMB/SFX/MX delivered as stems.</li><li>Integrated loudness sits near the platform target, not guessed by ear.</li><li>True peak stays at or below -1 dB with no continuous red.</li><li>Dialogue stays clear and music or ambience does not flatten the dynamics.</li><li>Solo dialogue and confirm every line is intelligible</li></ul></section>
-<section><h2 id="section-7">Alternatives</h2><ul><li>For a single-point problem in "Sound Post: The Order from Dialogue to Final Mix", go back to <a href="https://post.tvcn.org/en/article/sound-post-workflow/">Sound Post: The Order from Dialogue to Final Mix</a>; do not use the whole chain.</li><li>To compare two actions, read <a href="https://post.tvcn.org/en/article/loudness/">Loudness: Platform Target and True Peak</a> and leave the third page alone.</li><li>For acceptance only, use <a href="https://post.tvcn.org/en/article/foley/">Foley: Steps, Cloth, Doors</a> as a self-test sheet.</li></ul></section>
+Conclusion: set the input with Dialogue is clear without captions, run one minimal action with Ambience is continuous across every cut, and judge hand-off with Effects match screen direction. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Input for Sound Post: The Order from Dialogue to Final Mix | Single page, material list and on-site record | Do not treat loudness as competition; a flattened limiter makes d… |
+| Intermediate result of Loudness: Platform Target and True Peak | Single page, sample or project file | Do not fill every quiet beat with Foley; silence has weight too. |
+| Hand-off gate of Foley: Steps, Cloth, Doors | Single page and a third review | Only the result is kept, not the condition |
+| Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
+| Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
+
+This page is for creators who know the three single pages and need to join them inside a fixed time. It is not a substitute for formal training and does not present one tool workflow as the only answer.
+
+## How to do it
+
+1. Write material, environment and acceptance in three rows; copy Dialogue is clear without captions into the first row.
+2. Run only Sound Post: The Order from Dialogue to Final Mix for 20 minutes. Do not add the method from Loudness: Platform Target and True Peak.
+3. Attach Loudness: Platform Target and True Peak: treat Ambience is continuous across every cut as a mid-point gate and stop there if it fails.
+4. Use Foley: Steps, Cloth, Doors as a control and judge the visible change with Effects match screen direction.
+5. Change one variable per round; archive the failed and successful versions together.
+6. Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.
+
+This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.
+
+## Worked example
+
+Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.
+
+| Step | Operation | Result and check |
+|---|---|---|
+| 1 | Write the condition sheet with Dialogue is clear without captions and lock material and equipment | Three rows complete; another person can restate the input |
+| 2 | Make version A using only Sound Post: The Order from Dialogue to Final Mix | Continue only when Dialogue is clear without captions holds |
+| 3 | Make version B by adding Loudness: Platform Target and True Peak and checking Ambience is continuous across every cut | The two versions differ in one variable |
+| 4 | Review with Foley: Steps, Cloth, Doors against Effects match screen direction | Keep the change if a difference is observable; otherwise revert |
+
+Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Do not treat loudness as competition; a flattened limiter makes d… | Rewrite row one of the condition sheet as a tickable version of Dialogue is clear without captions | Return to the single page Sound Post: The Order from Dialogue to Final Mix | A third person can restate the input |
+| Do not fill every quiet beat with Foley; silence has weight too. | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
+| Only the result is kept, not the condition | Rewrite Effects match screen direction as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
+| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+
+## Failure and fix
+
+| Symptom | Real cause | Fix |
+|---|---|---|
+| Do not treat loudness as competition; a flattened limiter makes d… | Input conditions were never written in a checkable form | Rewrite row one with Dialogue is clear without captions |
+| Do not fill every quiet beat with Foley; silence has weight too. | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
+| Only the result is kept, not the condition | The acceptance line states a conclusion, not an observable signal | Rewrite Effects match screen direction as a concrete action or state |
+| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+
+## Acceptance checklist
+
+- [ ] Dialogue is clear without captions
+- [ ] Ambience is continuous across every cut
+- [ ] Effects match screen direction
+- [ ] Music never buries a key line
+- [ ] Loudness matches platform; three devices checked
+- [ ] DX/AMB/SFX/MX delivered as stems
+- [ ] All three gates (Dialogue is clear without captions; Ambience is continuous across every cut; Effects match screen direction) were checked and ticked in the record.
+- [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
+
+## Reusable output
+
+<a href="../../../assets/templates/deep-sound-mix-record.en.md" download>Download the Sound mix: dialogue, loudness, foley record template (Markdown)</a>
+
+The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.
+
+## Boundaries
+
+- This is a TVCN composite exercise with no named client, measurement sample or success rate. Every result is a judgement criterion, not measured data.
+- Sources support terminology and general rules only; they do not verify the condition mix, time values or acceptance gates on this page.
+- Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
 
 <!-- SOURCES_START -->
 ## References and further reading
@@ -57,4 +131,3 @@ source_kind: sourced
 - [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Problem” section against BS.1770 loudness measurement, not microphone buying advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 - [S35] [Avid: Resource Center](https://www.avid.com/resource-center) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Judgement” section against Avid resource center, not an independent review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
-

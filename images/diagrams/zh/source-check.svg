@@ -1,11 +1,77 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="三步流程">
-<rect width="1280" height="720" fill="#f4f1eb"/>
-<rect x="0" y="0" width="1280" height="8" fill="#7a5a72"/>
-<text x="54" y="58" fill="#7a5a72" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="2">TVCN / THREE STEPS / 271</text>
-<text x="54" y="112" fill="#171513" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="34" font-weight="700"><tspan x="54" dy="0">来源核查：这条视频最初是谁发的</tspan></text>
-<text x="1226" y="112" text-anchor="end" fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="12">LITERACY</text>
-<rect x="54" y="224" width="368" height="378" rx="12" fill="#fffdf8" stroke="#171513" stroke-opacity=".16"/><text x="82" y="268" fill="#7a5a72" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="700">STEP 01</text><circle cx="96" cy="316" r="23" fill="#7a5a72"/><text x="96" y="324" text-anchor="middle" fill="#fff" font-family="ui-monospace,Consolas,monospace" font-size="18" font-weight="700">1</text><text x="82" y="376" fill="#171513" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="27" font-weight="600"><tspan x="82" dy="0">先找原始来源。</tspan></text><text x="82" y="433" fill="#6f675d" font-family="ui-sans-serif,system-ui,sans-serif" font-size="15"><tspan x="82" dy="0">Find the original source.</tspan></text><rect x="452" y="224" width="368" height="378" rx="12" fill="#fffdf8" stroke="#171513" stroke-opacity=".16"/><text x="480" y="268" fill="#7a5a72" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="700">STEP 02</text><circle cx="494" cy="316" r="23" fill="#7a5a72"/><text x="494" y="324" text-anchor="middle" fill="#fff" font-family="ui-monospace,Consolas,monospace" font-size="18" font-weight="700">2</text><text x="480" y="376" fill="#171513" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="27" font-weight="600"><tspan x="480" dy="0">再看删掉了什么、放大了</tspan><tspan x="480" dy="33">什么。</tspan></text><text x="480" y="466" fill="#6f675d" font-family="ui-sans-serif,system-ui,sans-serif" font-size="15"><tspan x="480" dy="0">See what was cut and amplified.</tspan></text><rect x="850" y="224" width="368" height="378" rx="12" fill="#fffdf8" stroke="#171513" stroke-opacity=".16"/><text x="878" y="268" fill="#7a5a72" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="700">STEP 03</text><circle cx="892" cy="316" r="23" fill="#7a5a72"/><text x="892" y="324" text-anchor="middle" fill="#fff" font-family="ui-monospace,Consolas,monospace" font-size="18" font-weight="700">3</text><text x="878" y="376" fill="#171513" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="27" font-weight="600"><tspan x="878" dy="0">最后问它想让你相信什么。</tspan></text><text x="878" y="433" fill="#6f675d" font-family="ui-sans-serif,system-ui,sans-serif" font-size="15"><tspan x="878" dy="0">Ask what it wants you to</tspan><tspan x="878" dy="21">believe.</tspan></text>
-<line x1="54" y1="654" x2="1226" y2="654" stroke="#171513" stroke-opacity=".14"/>
-<text x="54" y="686" fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="12">TVCN / LOCAL FIELD NOTE</text>
-<text x="1226" y="686" text-anchor="end" fill="#6f675d" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="12">三步做完，再回看画面</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">来源核查与反向搜索失败后的决策流程</title>
+  <desc id="desc">流程从保存素材、拆出待核说法，经过溯源链和独立佐证，到达采用决定。反向搜索失败时转入关键词、关键帧、账号历史和机构档案；证据不足则限制说法、披露或弃用。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#7a5a72"/>
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="#f4f1eb"/>
+  <rect width="1280" height="9" fill="#7a5a72"/>
+  <text x="54" y="54" fill="#7a5a72" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="700" letter-spacing="2">TVCN / PROVENANCE DECISION / ORIGINAL DIAGRAM</text>
+  <text x="54" y="108" fill="#171513" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="38" font-weight="700">来源核查：搜不到首发，不等于没有路径</text>
+  <text x="54" y="143" fill="#6f675d" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="17">把来源、事件和发布语境分开；证据不足时，限制说法比补故事更重要。</text>
+
+  <g font-family="Noto Sans SC,Microsoft YaHei,sans-serif">
+    <rect x="54" y="205" width="270" height="156" rx="14" fill="#fffdf8" stroke="#7a5a72" stroke-width="2"/>
+    <text x="76" y="239" fill="#7a5a72" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700">01 / PRESERVE</text>
+    <text x="76" y="278" fill="#171513" font-size="23" font-weight="700">保存素材</text>
+    <text x="76" y="310" fill="#6f675d" font-size="16">链接、账号、发布时间</text>
+    <text x="76" y="336" fill="#6f675d" font-size="16">完整文件与上下文</text>
+
+    <rect x="348" y="205" width="270" height="156" rx="14" fill="#fffdf8" stroke="#7a5a72" stroke-width="2"/>
+    <text x="370" y="239" fill="#7a5a72" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700">02 / CLAIM</text>
+    <text x="370" y="278" fill="#171513" font-size="23" font-weight="700">拆出待核说法</text>
+    <text x="370" y="310" fill="#6f675d" font-size="16">谁、何时、何地、何事</text>
+    <text x="370" y="336" fill="#6f675d" font-size="16">文件存在不等于解说为真</text>
+
+    <rect x="642" y="205" width="270" height="156" rx="14" fill="#fffdf8" stroke="#7a5a72" stroke-width="2"/>
+    <text x="664" y="239" fill="#7a5a72" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700">03 / TRACE</text>
+    <text x="664" y="278" fill="#171513" font-size="23" font-weight="700">追首发与转发链</text>
+    <text x="664" y="310" fill="#6f675d" font-size="16">反向搜索、账号历史</text>
+    <text x="664" y="336" fill="#6f675d" font-size="16">原始文件与水印裁剪</text>
+
+    <rect x="936" y="205" width="290" height="156" rx="14" fill="#fffdf8" stroke="#7a5a72" stroke-width="2"/>
+    <text x="958" y="239" fill="#7a5a72" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700">04 / CORROBORATE</text>
+    <text x="958" y="278" fill="#171513" font-size="23" font-weight="700">找独立佐证</text>
+    <text x="958" y="310" fill="#6f675d" font-size="16">不同路径取得证据</text>
+    <text x="958" y="336" fill="#6f675d" font-size="16">检查共同引用与关键矛盾</text>
+
+    <line x1="324" y1="283" x2="344" y2="283" stroke="#7a5a72" stroke-width="2" marker-end="url(#arrow)"/>
+    <line x1="618" y1="283" x2="638" y2="283" stroke="#7a5a72" stroke-width="2" marker-end="url(#arrow)"/>
+    <line x1="912" y1="283" x2="932" y2="283" stroke="#7a5a72" stroke-width="2" marker-end="url(#arrow)"/>
+  </g>
+
+  <path d="M777 361 L777 410 L328 410 L328 452" fill="none" stroke="#7a5a72" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="500" y="398" fill="#7a5a72" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="15" font-weight="700">反向搜索失败</text>
+
+  <rect x="54" y="456" width="548" height="198" rx="14" fill="#efe4ed" stroke="#7a5a72"/>
+  <text x="78" y="490" fill="#7a5a72" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="22" font-weight="700">换路径，不换结论标准</text>
+  <g font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="16" fill="#171513">
+    <rect x="78" y="514" width="230" height="48" rx="8" fill="#fffdf8"/>
+    <text x="94" y="544">关键词与完整短语</text>
+    <rect x="330" y="514" width="248" height="48" rx="8" fill="#fffdf8"/>
+    <text x="346" y="544">去字幕与关键帧</text>
+    <rect x="78" y="580" width="230" height="48" rx="8" fill="#fffdf8"/>
+    <text x="94" y="610">账号历史与网页存档</text>
+    <rect x="330" y="580" width="248" height="48" rx="8" fill="#fffdf8"/>
+    <text x="346" y="610">机构档案与联系上传者</text>
+  </g>
+
+  <path d="M1081 361 L1081 452" fill="none" stroke="#7a5a72" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="662" y="456" width="564" height="198" rx="14" fill="#fffdf8" stroke="#7a5a72" stroke-width="2"/>
+  <text x="686" y="490" fill="#7a5a72" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="22" font-weight="700">采用前的决策门</text>
+  <g font-family="Noto Sans SC,Microsoft YaHei,sans-serif">
+    <circle cx="698" cy="527" r="7" fill="#55735b"/>
+    <text x="718" y="533" fill="#171513" font-size="17">证据足够：采用，并写清证明范围</text>
+    <circle cx="698" cy="565" r="7" fill="#c98a42"/>
+    <text x="718" y="571" fill="#171513" font-size="17">部分成立：限制说法，保留缺口</text>
+    <circle cx="698" cy="603" r="7" fill="#a55252"/>
+    <text x="718" y="609" fill="#171513" font-size="17">无法确认：提前披露，或弃用</text>
+  </g>
+
+  <line x1="602" y1="555" x2="658" y2="555" stroke="#7a5a72" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="54" y1="683" x2="1226" y2="683" stroke="#171513" stroke-opacity=".14"/>
+  <text x="54" y="706" fill="#6f675d" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="12">原创教学示意 · 没有搜索结果不等于素材为假</text>
+  <text x="1226" y="706" text-anchor="end" fill="#7a5a72" font-family="ui-monospace,Consolas,monospace" font-size="12">LOG EVERY ROUTE AND GAP</text>
 </svg>

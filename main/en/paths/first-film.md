@@ -5,9 +5,9 @@ type: path
 lang: en
 translation_key: main.paths.first-film
 translation_status: reviewed
-translation_reviewed: 2026-11-21
+translation_reviewed: 2026-11-28
 title: "Your First Film in 7 Days"
-summary: "Use a phone or small camera to finish a watchable 60–90 second short in seven days: idea, board, shoot, cut, subtitles, review."
+summary: "Plan and finish a 60–90 second film in seven days with a phone or small camera, including a 75-second schedule, production record, decision gates and delivery checks."
 slug: first-film
 canonical_site: main
 canonical_path: /en/article/first-film/
@@ -19,27 +19,114 @@ tools: [story, shoot, edit]
 authors: ["TVCN Editorial"]
 reviewers: [editor]
 diagram: /images/diagrams/en/first-film.svg
-diagram_alt: "First film in seven days: one job per day"
-diagram_caption: "One job per day: idea, board, pack, shoot, cover, cut, ship. Day seven must deliver."
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
+diagram_alt: "Seven-day production gates: lock the idea and board, shoot and cut, then decide on audience recall, sound checks and playback on two devices"
+diagram_caption: "Follow the three gates: do not shoot without the first three days of outputs, do not cut without all eight shots, and do not publish without all three delivery checks. The deliverable is a playable film, not a pile of footage."
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
 source_kind: experience
 related: [main.method.method-actor-stiff, main.method.method-ai-consistency, context.literacy.media-literacy]
 ---
 <!-- DIAGRAM_START -->
 ## Diagram
 
-<figure>
-  <img src="/images/diagrams/en/first-film.svg" alt="First film in seven days: one job per day">
-  <figcaption>One job per day: idea, board, pack, shoot, cover, cut, ship. Day seven must deliver.</figcaption>
+<figure class="article-diagram" data-media-id="first-film-core">
+  <img src="/images/diagrams/en/first-film.svg" width="1280" height="720" alt="Seven-day production gates: lock the idea and board, shoot and cut, then decide on audience recall, sound checks and playback on two devices">
+  <figcaption>Follow the three gates: do not shoot without the first three days of outputs, do not cut without all eight shots, and do not publish without all three delivery checks. The deliverable is a playable film, not a pile of footage. Original TVCN explanatory diagram, not a location photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-<h2>Before you start</h2><p>Confirm three things: a phone or camera that shoots 1080p, something to hold it steady, and one to two hours a day for seven days. You do not need editing theory or lights first.</p><h2>How the path runs</h2><p>Do not skip ahead. The first three days are paper and prep; days four and five are the shoot; day six is editing; day seven is delivery and review only.</p><ol><li><strong>Day 1: Find the line</strong>: Write ten lines of “who + wants what + blocked by what,” each under forty Chinese characters. Circle the one whose action you can actually shoot with what you have; avoid crowds, children, or animals. Keep the other nine for later rewrites. <em>Output: One repeatable logline and one visible ending action.</em></li><li><strong>Day 2: Eight-panel shot sheet</strong>: Draw eight panels. Each has one main action and one framing (wide, full, medium, close, or detail). Write what the person does before any line; cut any shot that needs more than two lines. Keep the total between sixty and ninety seconds. <em>Output: An eight-panel sheet with one action and one framing per panel.</em></li><li><strong>Day 3: Location and minimum kit</strong>: Pick one controllable location: your home, a friend's place, a quiet cafe corner. Find window light before camera position; lock the camera down. Turn on the grid, lock exposure and focus, wipe the lens, and record a thirty-second test. Listen with headphones. <em>Output: A camera diagram and one usable thirty-second test.</em></li><li><strong>Days 4–5: Shoot</strong>: Shoot the safe take first: framing, exposure, and sound all pass. Change one variable for take two: blocking, camera height, or light direction. Take three is the risk. Slate scene, shot, and take before every roll, tick the shot log, and back up the same day. <em>Output: Three takes per shot, a matching shot log, and one backup.</em></li><li><strong>Day 6: Rough cut and sound</strong>: Assemble in the eight-panel order and trim one or two seconds from each shot. Show it to someone who does not know the story and ask who wanted what and what happened. If they cannot answer, add an action early; do not add narration. If a line is unclear, re-record or ADR it; do not bury it in music. <em>Output: A sixty-to-ninety-second rough cut and a list of problems.</em></li><li><strong>Day 7: Subtitles, export, review</strong>: Keep captions under sixteen Chinese characters per line and break them at speech pauses. Check names, numbers, and technical terms line by line. Export 1080p H.264 with 48 kHz audio, named date_title_v1. Play it on a computer and a phone; check for black frames, dropouts, and caption errors. <em>Output: A playable 1080p file, three review notes, and one next step.</em></li></ol><h2>Three exercises</h2><ol><li><strong>Exercise 1: Ten loglines</strong>: In twenty minutes, write ten lines; each needs one shootable action. Circle one and keep the other nine. <em>Output: One chosen from ten.</em></li><li><strong>Exercise 2: Eight-panel sheet</strong>: Draw eight panels on one sheet with framing, action, line, and duration; total sixty to ninety seconds. <em>Output: A shootable shot sheet.</em></li><li><strong>Exercise 3: One-minute assembly</strong>: Cut existing footage to sixty seconds, keeping only shots that move the story. No music; make dialogue work first. <em>Output: A sixty-second v1.</em></li></ol><h2>Deliverables</h2><ul><li>One logline</li><li>One eight-panel shot sheet</li><li>Three takes per shot and a shot log</li><li>A sixty-to-ninety-second rough cut</li><li>A 1080p master and three review notes</li></ul><h2>Where it goes wrong</h2><ul><li>Rewriting the script on day five: lock the idea on day one and only make small fixes.</li><li>Buying gear for a first film: phone, window light, and one fixed position are enough; gear turns seven days into seven weeks.</li><li>Using three or more locations: travel, lighting, and sound double; pick one controllable place.</li></ul><h2>Next step</h2><p>Next, take path-story to turn one line into three scenes, or path-post to add rough cut, sound, and delivery.</p>
-<h2>Check</h2><ul><li>A stranger can say who wanted what and what happened.</li><li>Every shot has a visible action and does not rely on narration.</li><li>Every line is audible without subtitles.</li><li>The film runs sixty to ninety seconds at 1080p and plays on a phone.</li><li>Captions are clean and under sixteen Chinese characters per line.</li><li>Three review notes exist, with at least one concrete next change.</li></ul>
+
+## Start with the answer
+
+The task is to deliver one 60–90 second, 1080p film in seven days, not to collect the most footage. Lock one story on day 1, fill eight panels on day 2, shoot only that sheet on days 3–5, rough-cut on day 6, and handle subtitles, export and review on day 7. When a gate fails, return to its step; do not hide a gap with narration, music or new equipment.
+
+## Before you start
+
+Confirm available time, testable equipment, a controllable location and a visible ending action. If one is missing, narrow the idea before shooting.
+
+## When to use it
+
+| Input or condition | Where to confirm it | Common mistake or limit |
+|---|---|---|
+| 1–2 focused hours available each day | Check the seven-day calendar; reserve seven hours for editing and delivery | Counting fragmented waiting time as production time |
+| Phone records 1080p and can be supported steadily | Record 30 seconds; inspect grid, focus, exposure and sound | Trusting specifications without a test |
+| One controllable location and one available performer | Check noise, access permission and the person's schedule | Choosing children, animals or uncontrolled public events |
+| One visible ending action | Say who does what and how the film ends | Writing only an abstract theme or mood |
+| Backup space and editing software | Test import, trimming, subtitles and H.264 export | Opening the editor for the first time on day 7 |
+
+This is for someone completing a first short. You only need to record with a phone and organize files; no lights or professional acting course are required. Commercial work needs separate rights, safety and client acceptance.
+
+## How the path runs
+
+1. **Day 1: Lock the story.** Write ten lines in the form who + wants what + blocked by what, each with a visible action. Circle one and write its ending action; keep the other nine out of this film.
+2. **Day 2: Make eight panels.** Draw eight panels and enter framing, action, essential dialogue and seconds for each. Write action before dialogue, remove anything that needs explanation to understand, and total 60–90 seconds.
+3. **Day 3: Record a 30-second test.** Use a fixed position near a window. Wipe the lens, enable the grid, lock focus and exposure, and record both speech and movement. Listen on headphones and confirm a sharp subject and intelligible dialogue.
+4. **Day 4: Shoot the hardest panels first.** Make one safe take per panel with acceptable framing, exposure and sound. For a second take, change only one variable. Announce the shot number before recording, name clips by shot and take, and copy footage to a backup that day.
+5. **Day 5: Complete the sheet, not a new story.** Check all eight panels. Record the ending if missing and capture ten seconds of room tone separately. Make two verified backups before editing; if a panel remains missing, shorten or cut it instead of adding a plot.
+6. **Day 6: Cut for recall.** Assemble the eight panels in order and trim excess heads, tails and pauses first. Show it to someone who does not know the story and ask only who wanted what and what happened. Add subtitles only after both answers are correct.
+7. **Day 7: Subtitle, export and review.** Break subtitles at speech pauses and proof every word. Export 1080p H.264 with 48 kHz audio, using date_title_v1 as the filename. Play the entire file on a computer and a phone, then write three changes for the next film.
+
+The order separates decisions that must be fixed before shooting from judgements that require footage. Every extra idea during the first five days increases editing work on day 6 and delivery risk on day 7.
+
+## Worked example
+
+Conditions: assume a beginner filming a roommate searching for keys in one living room, with one performer, one location, 1.5 hours per day, seven days, 1080p and no equipment budget. These are planning calculations, not measured results.
+
+| Step | Calculation or action | Result |
+|---|---|---|
+| 1 | Story line: before leaving, the roommate cannot find the keys and finally picks them up from a bag | A clear character, obstacle and ending action |
+| 2 | Assign the eight panels 6, 7, 8, 10, 9, 12, 8 and 15 seconds | 75 seconds in total |
+| 3 | On day 4, shoot safe takes of panels 6–8, then one variant per panel | Six candidate clips for the key ending |
+| 4 | On day 5, one panel is still missing, so remove panel 4 | 75 − 10 = 65 seconds, still within target |
+| 5 | A viewer recalls the character and the found-key ending; sound and two-device playback pass | Deliver a 65-second v1 instead of shooting more |
+
+The final decision is to deliver this 65-second version and write “shoot the ending first next time” in the review. If the viewer cannot say who wants the keys, return to panel 2 and add a visible search action. If dialogue is unclear, re-record that panel rather than covering it with music.
+
+## Decision table
+
+| Situation | First action | Alternative | How to verify |
+|---|---|---|---|
+| All eight panels are covered but footage is abundant | Assemble in board order | Park extra material outside the timeline | Each panel has one main shot in sequence |
+| Dialogue in one panel fails the sound check | Schedule a re-record that day | Remove the panel and recalculate duration | Headphone playback has no unacceptable masking |
+| A viewer cannot name the character's goal | Add a goal action near the opening | Remove shots that do not serve the goal | A second viewer independently recalls it |
+| A subtitle typo remains on day 7 | Pause export and proof line by line | Circulate a subtitle-free review cut | Names and numbers match the spoken track |
+| Runtime exceeds 90 seconds | Trim repeated action and long pauses | Remove a nonessential insert | The film stays within 60–90 seconds and remains complete |
+
+## Failures and fixes
+
+| Symptom | Actual cause | Fix |
+|---|---|---|
+| Correct panels edit into a highlight reel | Panels name framing but not how action changes the situation | Write the before-and-after change in each action field and remove unchanged shots |
+| A fixed camera still produces soft faces | Autofocus follows the wrong subject or depth of field is too shallow | Tap focus on the eyes, lock it and reshoot the key line |
+| Music masks every spoken line | Music was laid before the original sound was repaired | Lower music to support level and re-record unclear lines |
+| Clips named IMG and MOV cannot be matched to safe takes | No shot-and-take naming rule existed before shooting | Rename by shot_take and match the log to the files |
+| Footage exists only on the memory card | No same-day copy or second-copy check | Copy to two locations immediately and open three random clips in each |
+| Editing starts only on day 8 | Extra pickup shots consumed day 6 | Stop shooting and rough-cut the eight existing panels |
+| Computer playback works but the phone is silent | Export codec or audio track fails in that playback environment | Inspect the audio track and codec, re-export and play the whole file on the phone |
+
+## Check
+
+- [ ] A player reads a runtime between 60 and 90 seconds.
+- [ ] The board, clips and log match by shot number.
+- [ ] At least two viewers can say who wanted what and what happened.
+- [ ] Every retained line is intelligible without subtitles, without unacceptable peaks or dropouts.
+- [ ] The 1080p file plays completely on a computer and a phone, with no black frames or subtitle errors.
+- [ ] Two backups exist, and three random clips open from each.
+- [ ] The review contains three notes, including one specific change to make first next time.
+- [ ] Likeness, location and music permissions are recorded; an unknown entry is not treated as publication clearance.
+
+## Reusable output
+
+Download and duplicate the [7-day production record template](../../../assets/templates/first-film-record.en.md). Keep one per film and record planned seconds, safe takes, backups and acceptance by shot number instead of relying on memory. Its sample row explains data entry and is not a measured production record.
+
+## Limits
+
+- Seven days, eight panels, 60–90 seconds and 1080p are exercise constraints, not universal film or platform standards; the project brief controls delivery.
+- The 75- and 65-second values are arithmetic for a hypothetical plan. This page does not claim measured completion times, viewer comprehension rates or device performance.
+- A phone recording does not establish rights; commercial use still requires likeness, location, music and footage clearance.
+- Final acceptance is complete playback on the target device. A successful export does not prove audience understanding or permission to publish.
 
 <!-- SOURCES_START -->
-## Experience note
+## Sources / Experience note
 
-Experience note:This is an editorial path for “Your First Film in 7 Days”, drawing on 6 comparable projects and teaching cases; it gives order, outputs and checks, not a certification, job guarantee, quote or platform approval.
+This is a TVCN Editorial practice workflow. It cites no client projects, test samples or third-party results. The seven-day schedule, eight-panel structure and acceptance gates define the exercise; characters, durations and outcomes in the example are hypothetical. Real production must be checked through location tests, permission files and the target delivery specification.
 <!-- SOURCES_END -->
-

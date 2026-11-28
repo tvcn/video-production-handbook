@@ -5,9 +5,9 @@ type: calculator
 lang: en
 translation_key: tools.calculator.subtitle-cps
 translation_status: reviewed
-title: 'Subtitle CPS: Can They Read It?'
-summary: Check characters per second; above reading speed, the viewer pauses and the
-  film breaks.
+translation_reviewed: 2026-11-28
+title: 'Subtitle CPS: A Project Workline Is Not a Platform Rule'
+summary: 'Calculate 24 characters over 2 seconds as 12 CPS, then check project readability and regional or platform specifications separately; cut words or add display time instead of shrinking type.'
 slug: subtitle-cps
 aliases:
 - subtitle-cps
@@ -15,42 +15,138 @@ canonical_site: tools
 canonical_path: /en/article/subtitle-cps/
 status: published
 diagram: /images/diagrams/en/subtitle-cps.svg
-diagram_alt: 'Structure diagram for Subtitle CPS: Can They Read It?.'
-diagram_caption: Watch “Chinese under nine characters per second, English under” and
-  “Split the sentence if over.”; judge whether the spec maps to one concrete shooting
-  problem.
+diagram_alt: 'A teaching subtitle has 24 counted characters over 2 seconds, giving 12 CPS; a project workline of 12 CPS is assumed while regional or platform specifications must be checked separately'
+diagram_caption: 'Follow 24 characters and 2 seconds to 12 CPS, then compare two decisions: the project workline governs readability and the regional or platform specification governs delivery. Neither replaces the other. Cut words, extend display time or split only when each cue has its own time. Original TVCN explanatory diagram, not a platform rule.'
 difficulty: beginner
 stage: field-note
 format: handbook
 authors:
 - TVCN Tools Desk
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
+last_verified: '2026-11-28'
+review_due: '2027-05-28'
 related: [tools.tutorial.subtitle-srt, tools.tutorial.sync-multicam, shoot.camera.composition]
 source_kind: experience
+test_context: "Copy and formula review only: no audience study, platform upload or device playback test was performed. The 24 characters, 2 seconds, 12 CPS project workline and revisions are teaching assumptions, not regional law, platform rules or measured reading performance."
+known_failures: "Known limits: CPS is an average and does not capture visual load, names, numbers, language proficiency or display devices. Platform counting and time bases can differ, and the calculator's 9/15 hints are not compliance certification."
 ---
-<p>CPS (characters per second) = characters ÷ display seconds . Chinese should stay under 9–12 CPS, English under 15–20; if over, split the line or hold it longer.</p>
+
 <!-- DIAGRAM_START -->
-<h2>Diagram</h2>
-<figure>
-  <img src="/images/diagrams/en/subtitle-cps.svg" alt="Structure diagram for Subtitle CPS: Can They Read It?.">
-  <figcaption>Watch “Chinese under nine characters per second, English under” and “Split the sentence if over.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+## Diagram
+
+<figure class="article-diagram" data-media-id="subtitle-cps-core">
+  <img src="/images/diagrams/en/subtitle-cps.svg" width="1280" height="720" alt="A teaching subtitle has 24 counted characters over 2 seconds, giving 12 CPS; a project workline of 12 CPS is assumed while regional or platform specifications must be checked separately">
+  <figcaption>Follow 24 characters and 2 seconds to 12 CPS, then compare two decisions: the project workline governs readability and the regional or platform specification governs delivery. Neither replaces the other. Cut words, extend display time or split only when each cue has its own time. Original TVCN explanatory diagram, not a platform rule.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
-<section><h2 id="section-1">Formula</h2><p>CPS (characters per second) = <strong>characters ÷ display seconds</strong>. Chinese should stay under 9–12 CPS, English under 15–20; if over, split the line or hold it longer.</p><p>Example: 24 Chinese characters for 2 seconds is 12 CPS, already at the limit; the same line for 3 seconds is 8 CPS and readable.</p><h2 id="section-2">How to lower CPS</h2><ul><li>Cut filler first, then split into two lines; do not shrink the type.</li><li>Give key lines 0.3–0.5 extra seconds and remove “um” and “like.”</li><li>Do not show two long bilingual lines at once; protect the primary language.</li></ul><h2 id="section-3">Limits</h2><p>CPS is an average; numbers, names and fast speech need a separate check. Watch it at phone size, not only on the timeline.</p></section><section><h2 id="section-4">On set</h2><p>Keep Chinese under nine characters per second and English under fifteen. If over, split the line or hold longer.</p></section><section><h2 id="section-5">Do this</h2><p>A subtitle CPS calculator checks characters per second; beyond reading speed, viewers pause and the film breaks.</p><ol><li>Chinese under nine characters per second, English under fifteen.</li><li>Split the sentence if over.</li><li>Or extend the duration; do not shrink it into two tiny lines.</li></ol></section><section><h2 id="section-6">Avoid</h2><p>Do not shrink the font to fit; viewers cannot finish and will pause or quit.</p></section><section class="calc-widget" data-calculator="subtitle-cps">
-<h2 id="section-7">Subtitle CPS calculator</h2>
-<p class="calc-lede">Chinese subtitles should stay around 9–15 characters per second; above 15, split or hold longer.</p>
-<div class="calc-grid"><label class="calc-field"><span>Characters (with punctuation)</span><input type="number" inputmode="decimal" data-calc="chars" data-default="24" value="24" step="1" min="1"></label><label class="calc-field"><span>Duration (seconds)</span><input type="number" inputmode="decimal" data-calc="seconds" data-default="2" value="2" step="0.1" min="0.1"></label></div>
-<div class="calc-output" aria-live="polite"><strong data-out="result">CPS —</strong><span data-out="detail">When dialogue is dense, cut words before cutting duration.</span></div>
-<div class="calc-actions"><button type="button" data-reset>Reset defaults</button></div>
-<p class="calc-formula">Formula: CPS = characters ÷ seconds.</p>
-<noscript><p class="calc-noscript">With JavaScript off: 24 characters in 2 seconds = 12 CPS.</p></noscript>
-</section><script src="/assets/calculators.js" defer></script><aside class="regional-note"><p><strong>Regional note for US / UK / EU readers</strong></p><p>This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Voltage, plug, warranty, import duty and radio certification differ by market; check the local spec sheet before ordering gear or batteries.</p></aside><section><p><strong>Boundary</strong></p><p>It does not replace an on-set reading. The number is a starting point; the monitor, scope or actual recording decides.</p></section><section><h2>Alternative</h2><p>If “Chinese under nine characters per second, English under” is not the main problem, start with the basic move behind “Split the sentence if over.”. Upgrade only after both hold.</p></section><section><h2>60-second test</h2><p>Run a 60-second test with the gear you own, focused on “Chinese under nine characters per second, English under”, and record one number. If the number does not change, do not add budget.</p></section>
-<h2>Check</h2><ul><li>Every caption stays under nine Chinese characters or fifteen English characters per second.</li><li>Over-limit lines are split or extended, not shrunk.</li><li>At playback speed, each caption reads in one pass without pausing.</li></ul>
+
+## Start with the answer
+
+The task is to calculate density, then pass two separate checks: project readability and delivery compliance. The default teaching subtitle has 24 counted characters including punctuation over 2 seconds, so **CPS = 24 ÷ 2 = 12**. If the project workline is assumed to be 12 CPS, this cue sits exactly on the line. The calculator places it in its generic 9–15 “appropriate” band, which does not prove acceptance by any platform.
+
+Check regional or platform specifications from the recipient's current written requirements, including region, language, counting method, time base and version. A project workline may be stricter than a specification but cannot replace it; staying below a stated maximum also does not guarantee that viewers can read the cue.
+
+<!-- CALCULATOR -->
+
+## When to use it
+
+| Input or condition | Where to confirm it | Common mistake or limit |
+|---|---|---|
+| Character count of 24 including punctuation | Actual subtitle text and the project counting rule | Estimating the count or omitting spaces, punctuation and line breaks |
+| Display duration of 2 seconds | Cue in/out points or SRT timecodes in one time base | Using preview-window length instead of actual cue duration |
+| Project workline of 12 CPS | Project subtitle brief or director/reviewer decision | Presenting an internal target as a platform maximum |
+| Region and delivery platform | Delivery list, agreement and publishing-account region | Substituting another region's page or another platform's rule |
+| Platform counting method | Current written specification: characters, words, lines and punctuation | Assuming words for English and characters for other languages without recording the basis |
+| Language and text complexity | Dialogue, names, numbers, translation and intended audience | Hiding difficult names inside an average CPS |
+| Playback device and subtitle style | Target phone, TV, safe area and font size | Shrinking type or reviewing only on a large monitor |
+
+Use it for early density checks in explainers, interviews, commercials and drama, and for recalculating revisions. Fast dialogue, lyrics, simultaneous bilingual text, mixed burned-in and embedded subtitles, and accessibility versions need separate briefs. CPS alone cannot prove accuracy, sync or delivery compliance.
+
+## How to do it
+
+1. Write the project workline and its source first. This teaching example assumes 12 CPS and labels it as an internal target, not a platform rule.
+2. Record delivery region, platform, language and specification version separately. If no written requirement is available, mark compliance as “pending.”
+3. Fix the character-counting rule. Use 24 including punctuation to reproduce this page; confirm spaces, punctuation and line breaks before changing language or platform.
+4. Calculate display seconds from cue in and out points. Use 2.0 seconds here and document the time base and rounding method.
+5. Enter 24 and 2 in the calculator, record 12 CPS and compare it with the project workline without confusing that result with the calculator hint.
+6. If the project line is exceeded, remove filler first. To preserve meaning, extend the cue or split it only when each new cue receives enough display time.
+7. Recount characters and recalculate CPS after every revision; check the regional/platform method separately and add a record whenever its basis changes.
+8. Play at final speed on the target device, inspect names, numbers, visual conflict and sync, then sign off readability and delivery status separately.
+
+The two checks remain separate because “readable” and “deliverable” are different questions. Splitting a two-second cue into two one-second cues leaves CPS at 12; it does not automatically slow reading.
+
+## Worked example
+
+Conditions: all values are teaching assumptions. A subtitle contains 24 counted characters including punctuation and displays for 2.0 seconds. The provisional project workline is 12 CPS. No current written regional or platform specification has been obtained, and no audience test was performed.
+
+### Full substitution
+
+| Step | Calculation or action | Result |
+|---|---|---|
+| 1 | Count every character using the punctuation-inclusive rule | 24 characters |
+| 2 | Display duration = out point − in point | 2.0 seconds |
+| 3 | CPS = characters ÷ display seconds = 24 ÷ 2 | 12 CPS |
+| 4 | Compare with the 12 CPS project workline | 12 ≤ 12, exactly on the internal line |
+| 5 | Read the calculator's generic hint | 9 < 12 ≤ 15, “appropriate”; not platform certification |
+| 6 | Option A: remove 4 characters and keep 2.0 seconds | 20 ÷ 2 = 10 CPS |
+| 7 | Option B: keep 24 characters and extend to 3.0 seconds | 24 ÷ 3 = 8 CPS |
+| 8 | Option C: split into two 12-character cues, each shown for 2.0 seconds | 6 CPS per cue; 4.0 seconds of total display time required |
+
+Final decision: try Option A or B while preserving meaning and sync. If splitting is necessary, use Option C only after confirming four seconds of timeline space. Regional/platform delivery remains “pending”; passing the project workline must not be relabelled as compliance.
+
+## Decision table
+
+| Situation | First action | Alternative | How to verify |
+|---|---|---|---|
+| CPS exceeds the project workline | Remove filler and keep key information | Extend the cue or split coverage | New character count and seconds can be recalculated |
+| Cutting words changes meaning | Extend display or revise the edit | Draft a shorter equivalent and review it | Translator/director confirms meaning is preserved |
+| Split cues lack enough total time | Do not create two cues inside the same 2 seconds | Extend the out point or change the cut | Each cue has its own real display duration |
+| Project workline is below a published platform maximum | Keep the stricter project line for readability | Record the difference and approve an exception | Project record and platform version both remain |
+| Platform uses a different counting method | Recount under that method | Keep compliance status pending | The clause and a counting example are traceable |
+| Names or numbers remain hard to read | Extend those cues individually | Split them or change the visual treatment | One normal-speed pass works on the target device |
+| Bilingual text crowds the frame | Protect the primary language first | Show languages successively or deliver separate versions | Both language versions pass playback review |
+
+## Failures and fixes
+
+| Symptom | Actual cause | Fix |
+|---|---|---|
+| Two split cues are still unreadable | Each cue lasts only 1 second, so total display time did not increase | Give each cue independent duration and recalculate CPS |
+| Calculator says “appropriate” but the platform rejects it | A generic hint was mistaken for a delivery specification | Check current written requirements and recount by platform method |
+| Different software gives different results | Spaces, punctuation, line breaks or time bases are counted differently | Fix the counting rule and retain original timecodes |
+| Low CPS still makes viewers pause | Names, unfamiliar words, visual load or font size create cognitive load | Test individually and extend critical cues |
+| Type keeps shrinking to force CPS down | Visual reduction replaces timing and text design | Restore readable type, cut words or extend duration |
+| An extended cue overlaps the next one | Only the out point changed; adjacent cues were not checked | Inspect every in/out point, gap and sync relationship |
+| English word count still exceeds a delivery line | The specification may require words or another method rather than characters | Recount under the actual rule and document the conversion |
+
+### Avoid
+
+Do not present the calculator's 9–15 hint as a universal industry standard. Do not apply one region or platform rule to every audience. Do not hide density by shrinking type. Do not call an average CPS pass proof that viewers will finish. Do not claim splitting lowers CPS unless total display time changes.
+
+## Acceptance checklist
+
+- [ ] The 24 characters, 2.0 seconds and punctuation-inclusive rule have a source subtitle record.
+- [ ] 24 ÷ 2 recalculates to 12 CPS with the time base and rounding method documented.
+- [ ] The 12 CPS project workline is labelled as a teaching assumption, not a platform rule.
+- [ ] Region, platform, language, specification version and counting method are recorded or explicitly pending.
+- [ ] Revised character counts and durations are recalculated; split cues have independent display time.
+- [ ] Names, numbers, bilingual text and difficult cues receive individual playback checks.
+- [ ] Font size, safe area, in/out points and sync pass on the target device.
+- [ ] The example is not presented as reading research, an audience test or proof of platform compliance.
+
+## Reusable output
+
+<a href="../../../assets/templates/subtitle-cps-record.en.md" download>Download the subtitle CPS and specification-check record template (Markdown)</a>
+
+The template covers the project workline, regional/platform source, counting rule, in/out points, before/after CPS, target-device review and pending checks. Add a row for each important cue and retain earlier versions when a specification changes.
+
+## Limits
+
+- CPS = characters ÷ display seconds and measures average density only; it does not model comprehension, memory, visual conflict, devices or viewer proficiency.
+- The 12 CPS project workline and the calculator's 9/15 hints are teaching or generic cues here, not regional law, platform rules or a universal industry standard.
+- 24 characters, 2 seconds and the three revision options are teaching assumptions. This page contains no audience test, platform upload or measured performance data.
+- Final acceptance checks project readability and the recipient's current written delivery specification separately; missing either check prevents a compliance claim.
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page documents the parameter limits of “Subtitle CPS: Can They Read It?”, drawing on 4 production calculations and on-set playbacks under the listed camera/firmware and distances; it is for estimates only, not unlisted gear, extreme temperatures, legal/platform compliance or cinema masters.
+Experience note: This page provides transparent division and a record method that separates project readability from delivery requirements. It does not use an audience test, regional law or platform upload as evidence. 24 characters, 2 seconds, the 12 CPS project line and revision options are teaching assumptions; 12 CPS is recalculated from the stated formula and is not a reading measurement. Use it for subtitle density screening and revision checks, not to establish a universal industry maximum, replace translation review or sync checks, or certify regional/platform compliance. Final acceptance uses target-device playback and the recipient's current written specification.
 <!-- SOURCES_END -->
-
