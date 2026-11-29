@@ -15,10 +15,8 @@ canonical_site: context
 canonical_path: /en/article/streaming/
 status: published
 diagram: /images/diagrams/en/streaming.svg
-diagram_alt: 'Structure diagram for Streaming: Watching Became a List.'
-diagram_caption: Watch “Compare runtimes for the same genre on streaming” and “Count
-  what the first thirty seconds deliver.”; judge what old problem it replaced and
-  what new limit it added.
+diagram_alt: 'Work map for Streaming: Watching Became a List: old problem, steps and acceptance.'
+diagram_caption: 'Read from the old problem on the left: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not an archive photograph.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -28,19 +26,81 @@ sources:
 - S10
 - S11
 - S50
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [context.history.technicolor, context.history.vfx-history, formats.documentary.documentary-template]
 source_kind: sourced
 ---
 <p>Streaming turned viewing from channels and schedules into lists and recommendations. Titles, first frames, artwork and metadata began deciding whether anyone clicked; distribution no longer depended only on cinemas and TV windows.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
-  <img src="/images/diagrams/en/streaming.svg" alt="Structure diagram for Streaming: Watching Became a List.">
-  <figcaption>Watch “Compare runtimes for the same genre on streaming” and “Count what the first thirty seconds deliver.”; judge what old problem it replaced and what new limit it added.</figcaption>
+<figure class="article-diagram" data-media-id="streaming-core">
+  <img src="/images/diagrams/en/streaming.svg" width="1280" height="720" alt="Work map for Streaming: Watching Became a List: old problem, steps and acceptance.">
+  <figcaption>Read from the old problem on the left: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not an archive photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Streaming: Watching Became a List from a narrative or concept into one executable work judgement.
+
+Conclusion: Streaming turned viewing from a schedule into a list, and redesigned length and openings. Confirm the old problem it solved, reproduce it once with the steps, then use the checklist to decide whether to borrow it.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Old problem and current use | Use it today: For platform delivery, confirm artwork, title, first frame, captions and multilingual metadata; do not deliver only a video file | Do not cut every film into the same opening for recommendations. The entry must be clear; not every film needs a three-second twist |
+| Field conditions | Streaming recommends by list, and the first thirty seconds decide retention. Watch how length and openings changed | Do not open streaming like a theatrical film; viewers can swipe away at any second. Use it today Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do. Find one contemporary work and mark one old limit it inherited. Find one condition it no longer needs and say why. Write one thing it still cannot do today |
+| Source boundary | Source block and original links | A secondary account is a lead, not evidence |
+
+## Steps to run
+
+1. Compare runtimes for the same genre on streaming and TV
+2. Count what the first thirty seconds deliver
+3. See how list recommendation changes a first episode's opening
+
+Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
+
+## Worked example
+
+Conditions: a TVCN teaching exercise using today's material to reproduce a historical or conceptual judgement. Not an archive record and not a measurement.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Compare runtimes for the same genre on streaming and TV | The action can be restated and its basis identified |
+| 2 | Count what the first thirty seconds deliver | The action can be restated and its basis identified |
+| 3 | See how list recommendation changes a first episode's opening | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Do not cut every film into the same opening for recommendations. The entry must be clear; not every film needs a three-second twist | Check the definition against the source block | Quote only what can be confirmed | The boundary of the claim is explicit |
+| Do not open streaming like a theatrical film; viewers can swipe away at any second. Use it today Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do. Find one contemporary work and mark one old limit it inherited. Find one condition it no longer needs and say why. Write one thing it still cannot do today | Stop the analogy and confirm material and scene | Move to a smaller observation point | Another person can restate the phenomenon |
+| A historical look is borrowed directly into today | Write down the old problem first | Borrow the method, not the conclusion | Today's output still passes the checklist |
+
+## Failure and fix
+
+| Symptom | Real cause | Fix |
+|---|---|---|
+| Do not cut every film into the same opening for recommendations. The entry must be clear; not every film needs a three-second twist | A secondary account was treated as primary evidence | Check each claim against the source block |
+| Do not open streaming like a theatrical film; viewers can swipe away at any second. Use it today Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do. Find one contemporary work and mark one old limit it inherited. Find one condition it no longer needs and say why. Write one thing it still cannot do today | Scene or material conditions were ignored | Record conditions and repeat once |
+| Style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+
+## Acceptance checklist
+
+- [ ] Runtime differences between streaming and TV are named
+- [ ] The first thirty seconds carry a hook, not credits
+- [ ] One concrete effect of list recommendation on the opening is identified
+- [ ] Source boundary and conditions are written down
+
+## Reusable output
+
+<a href="../../../assets/templates/streaming-record.en.md" download>Download the Streaming: Watching Became a List work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-2">How to use it now</h2><ul><li>For platform delivery, confirm artwork, title, first frame, captions and multilingual metadata; do not deliver only a video file.</li><li>For series, design the first three seconds and the previous episode's ending as entry points, not an afterthought.</li><li>When studying streaming history, read recommendation, rights windows and production budgets together, not only convenience.</li></ul><h2 id="section-3">Do not misread</h2><p>Do not cut every film into the same opening for recommendations. The entry must be clear; not every film needs a three-second twist.</p><h2 id="section-4">Streaming is not “upload the film”; it redistributes bitrate, caching and rights</h2>
 <p>Streaming turns delivery from one master into multiple bitrates, devices and regions. Viewers see adaptive bitrate, not your master; network, device and rights decide the final image.</p>
 <h3>Common misreading</h3>

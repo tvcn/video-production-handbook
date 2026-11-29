@@ -1,7 +1,7 @@
 # TVCN 内容仓索引 / Content Index
 
-> 1012 个 Markdown，506 对中英内容，8 个内容站，1012 篇 published，1012 个图解引用（526 个 SVG）。
-> 1012 Markdown files, 506 bilingual pairs, 8 content sites, 1012 published, 1012 diagram references (526 SVG files).
+> 1012 个 Markdown，506 对中英内容，8 个内容站，1012 篇 published，1012 个图解引用（527 个 SVG）。
+> 1012 Markdown files, 506 bilingual pairs, 8 content sites, 1012 published, 1012 diagram references (527 SVG files).
 
 本页由 `build/make-content-index.py` 生成；不要手改。机器可读版本见 [`index.json`](index.json)，仓库说明见 [`README.md`](README.md)。
 
