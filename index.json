@@ -7,8 +7,8 @@
     "sites": 8,
     "published": 1012,
     "diagrams": 1012,
-    "deep_documents": 336,
-    "deep_pairs": 168
+    "deep_documents": 352,
+    "deep_pairs": 176
   },
   "sites": [
     {
@@ -13263,8 +13263,8 @@
       "canonical_path": "/article/ai-video-tool/",
       "status": "published",
       "diagram": "/images/diagrams/zh/ai-video-tool.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/zh/ai-video-tool.md"
     },
     {
@@ -13279,8 +13279,8 @@
       "canonical_path": "/en/article/ai-video-tool/",
       "status": "published",
       "diagram": "/images/diagrams/en/ai-video-tool.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/en/ai-video-tool.md"
     },
     {
@@ -13295,8 +13295,8 @@
       "canonical_path": "/article/anamorphic/",
       "status": "published",
       "diagram": "/images/diagrams/zh/anamorphic.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/zh/anamorphic.md"
     },
     {
@@ -13311,8 +13311,8 @@
       "canonical_path": "/en/article/anamorphic/",
       "status": "published",
       "diagram": "/images/diagrams/en/anamorphic.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/en/anamorphic.md"
     },
     {
@@ -13359,8 +13359,8 @@
       "canonical_path": "/article/audio-interface/",
       "status": "published",
       "diagram": "/images/diagrams/zh/audio-interface.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/zh/audio-interface.md"
     },
     {
@@ -13375,8 +13375,8 @@
       "canonical_path": "/en/article/audio-interface/",
       "status": "published",
       "diagram": "/images/diagrams/en/audio-interface.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/en/audio-interface.md"
     },
     {
@@ -13391,8 +13391,8 @@
       "canonical_path": "/article/cfexpress/",
       "status": "published",
       "diagram": "/images/diagrams/zh/cfexpress.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/zh/cfexpress.md"
     },
     {
@@ -13407,8 +13407,8 @@
       "canonical_path": "/en/article/cfexpress/",
       "status": "published",
       "diagram": "/images/diagrams/en/cfexpress.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/en/cfexpress.md"
     },
     {
@@ -13455,8 +13455,8 @@
       "canonical_path": "/article/cloud-render/",
       "status": "published",
       "diagram": "/images/diagrams/zh/cloud-render.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/zh/cloud-render.md"
     },
     {
@@ -13471,8 +13471,8 @@
       "canonical_path": "/en/article/cloud-render/",
       "status": "published",
       "diagram": "/images/diagrams/en/cloud-render.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/en/cloud-render.md"
     },
     {
@@ -13775,8 +13775,8 @@
       "canonical_path": "/article/led-panel/",
       "status": "published",
       "diagram": "/images/diagrams/zh/led-panel.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/zh/led-panel.md"
     },
     {
@@ -13791,8 +13791,8 @@
       "canonical_path": "/en/article/led-panel/",
       "status": "published",
       "diagram": "/images/diagrams/en/led-panel.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/en/led-panel.md"
     },
     {
@@ -13839,8 +13839,8 @@
       "canonical_path": "/article/lto-archive/",
       "status": "published",
       "diagram": "/images/diagrams/zh/lto-archive.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/zh/lto-archive.md"
     },
     {
@@ -13855,8 +13855,8 @@
       "canonical_path": "/en/article/lto-archive/",
       "status": "published",
       "diagram": "/images/diagrams/en/lto-archive.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/en/lto-archive.md"
     },
     {
@@ -14319,8 +14319,8 @@
       "canonical_path": "/article/timecode/",
       "status": "published",
       "diagram": "/images/diagrams/zh/timecode.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/zh/timecode.md"
     },
     {
@@ -14335,8 +14335,8 @@
       "canonical_path": "/en/article/timecode/",
       "status": "published",
       "diagram": "/images/diagrams/en/timecode.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/en/timecode.md"
     },
     {

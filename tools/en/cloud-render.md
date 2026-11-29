@@ -18,8 +18,10 @@ diagram: /images/diagrams/en/cloud-render.svg
 diagram_alt: 'Work map for Cloud Render: Cost and Transfer: answer, steps and acceptance.'
 diagram_caption: 'Read from the answer: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not a lab test or vendor claim.'
 difficulty: beginner
-stage: field-note
-format: handbook
+stage: deep-guide
+depth: deep
+deep_minutes: 5
+format: deep-guide
 authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
@@ -27,7 +29,7 @@ review_due: '2027-05-29'
 related: [tools.capability.cob-light, tools.tutorial.color-checker, shoot.camera.composition]
 source_kind: experience
 ---
-<p>With small media, short renders and a team in one city, a local machine is faster. Cloud rendering is for peak queues and temporary capacity, not a replacement for daily editing.</p>
+<p>With small media, short renders and a team in one city, a local machine is faster. Cloud rendering is for peak queues and temporary capacity, not a replacement for daily editing. This page treats upload, render, and download-and-rerun as three separate bills: measure real upstream first, price one test shot second, then count reruns and final download. Time is only saved when all three are accounted for — looking at price per frame alone is how upload and iterations eat the saving.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure class="article-diagram" data-media-id="cloud-render-core">
@@ -35,83 +37,105 @@ source_kind: experience
   <figcaption>Read from the answer: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not a lab test or vendor claim.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<!-- DEEP_DIVE_START -->
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each…
+Task: time one real upload and price one ten-second test shot, work out the three bills — upload, render, and download-and-rerun — then decide whether this shoot goes cloud or stays local.
 
-Conclusion：Calculate upload time and output cost; with big media, upload is slower than render.
-
-<p><strong>Steps to run</strong></p>
-1. Upload: total media times upstream bandwidth is often longer than the render; test real upload, not the plan's claim
-2. Render: priced by frame, node minute or GPU hour; run one ten-second test shot to get the real unit cost
-3. Download and rerun: failures, versions and final download all count; first-pass pricing underestimates
-
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
-
-<p><strong>Do three calculations</strong></p>
-<ul><li><strong>Upload:</strong> total media times upstream bandwidth is often longer than the render; test real upload, not the plan's claim.</li><li><strong>Render:</strong> priced by frame, node minute or GPU hour; run one ten-second test shot to get the real unit cost.</li><li><strong>Download and rerun:</strong> failures, versions and final download all count; first-pass pricing underestimates.</li></ul>
+Conclusion: calculate upload time first, output cost second, download and rerun last. Total media divided by real upstream bandwidth is often longer than the render itself; whether priced by frame, node minute or GPU hour, get the real unit cost from a test shot. Go cloud only when all three together are faster and cheaper than local; otherwise stay local.
 
 ## Conditions
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Upload 10 GB as a test and calculate the transfer time. Render 100 frames and compare local and cloud cost | This page solves one concrete problem and does not replace other pages |
-| Field conditions | Field practice: Upload: total media times upstream bandwidth is often longer than the render; test real upload, not the plan's claim | Do not look at price per frame alone; uploading 10 GB can take longer than rendering |
-| Source boundary | Source block and original links | The experience note covers listed conditions only, not a lab test |
+| Real upstream bandwidth and the day's total media | Time a 10 GB upload on the target platform | Do not trust the plan's advertised bandwidth; upstream is usually far slower than downstream |
+| Pricing model and a test shot | Whether the platform charges by frame, node minute or GPU hour | Do not look at price per frame alone; failures and version iterations double it |
+| Frequency of download and rerun | How many versions this shoot expects and how big the output is | First-pass pricing underestimates; downloading large files costs time too |
+| Source boundary | Experience note at the foot of the page | This page does not cover a specific platform's price, account quota or data-security compliance |
 
 ## Do this
 
-<p>Upload 10 GB as a test and calculate the transfer time. Render 100 frames and compare local and cloud cost.</p>
+Work out three bills separately, each timed and priced on its own. Do not let one frame's price stand for the whole project.
 
-<p>Cloud rendering starts with upload time and cost per frame; large media uploads slower than it renders.</p><ol><li>Upload 10 GB as a test and calculate upload time.</li><li>Render 100 frames and compare local versus cloud cost.</li><li>If upload exceeds render time, do not go cloud.</li></ol>
+**Bill one: upload**
+
+1. Time a real 10 GB upload on the target platform and note the duration to get real upstream speed.
+2. Divide total media by real upstream speed to get this shoot's total upload time.
+
+**Bill two: render cost**
+
+3. Run one ten-second test shot and price it by the platform's actual model (frame / node minute / GPU hour) to get the real unit cost.
+4. Multiply unit cost by this shoot's total render volume to get the render cost.
+
+**Bill three: download and rerun**
+
+5. Count failed reruns, version iterations and final output download — expected iterations times the per-round cost.
+6. Add the three bills and compare with the local option: go cloud only if total time is shorter and cost acceptable.
 
 ## Worked example
 
-Conditions: Calculate upload time and output cost;
+Conditions: a TVCN composite exercise, not a client case or a lab test; one ten-second test shot and a 10 GB upload sample, priced by the platform's actual model.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Upload: total media times upstream bandwidth is often longer than the render; test real upload, not the plan's claim | [ ] A 10 GB upload is timed |
-| 2 | Render: priced by frame, node minute or GPU hour; run one ten-second test shot to get the real unit cost | [ ] Local and cloud costs are compared over 100… |
-| 3 | Download and rerun: failures, versions and final download all count; first-pass pricing underestimates | [ ] Upload time is compared with render time and… |
+| 1 | Time a 10 GB upload sample | Real upstream speed, not the plan's claim |
+| 2 | Divide total media by real upstream speed | This shoot's total upload time |
+| 3 | Run a ten-second test shot; note pricing unit and unit cost | The real render unit cost for this machine |
+| 4 | Multiply per-round cost by expected iterations | Total cost including reruns and download |
+| 5 | Add the three bills and compare with local | A clear answer on whether cloud saves or costs |
+
+Final decision: use cloud rendering only when “upload + render + download-and-rerun” together are faster than local and the cost is acceptable; otherwise stay local and reserve the cloud for peak queues.
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace… | Upload 10 GB as a test and calculate upload time. | Render 100 frames and compare local versus cloud cost. | [ ] A 10 GB upload is timed |
-| Do not look at price per frame alone; uploading 10… | If upload exceeds render time, do not go cloud. | Do not look at price per frame alone; uploading 10… | [ ] Local and cloud costs are compared over 100… |
-| Calculate upload time and output cost; | Follow the order and keep a checkable record at each… | Do not look at price per frame alone; uploading 10… | [ ] Upload time is compared with render time and… |
+| Uploading 10 GB takes longer than rendering | Render locally, or compress media before upload | Send only the heaviest shots to cloud | Real upload time must be below render time to go cloud |
+| Cost estimate used only price per frame and the bill doubled | Count failed reruns and version iterations in the total | Lock the unit cost with a ten-second test shot | The three bills add up to the budget, with no missing item |
+| Render peak is queued and local machines are insufficient | Use cloud as temporary capacity for peak shots only | Queue off-peak locally | Compare queue wait time with total cloud turnaround |
+| Small media, short renders, team in one city | Render daily work locally | Use cloud only for occasional peaks | Local turnaround from submit to output is shorter |
 
 ## Failure and fix
 
-<p>Do not look at price per frame alone; uploading 10 GB can take longer than rendering.</p>
-
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not look at price per frame alone; uploading 10 GB can take longer than rendering | A key condition was ignored | Record conditions and repeat once |
-| This page solves one concrete problem and does not replace other pages | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
-| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| Total cloud turnaround is longer than local | Upload time was left out, or the plan's advertised bandwidth was used | Recalculate with measured upstream; if upload exceeds render, stay local |
+| Bill far exceeds the estimate | Only the first pass was counted; reruns and iterations were missed | Lock the unit cost with a test shot and multiply by iteration count |
+| Format incompatibility found after upload, requiring re-upload | Platform format/version requirements were not checked before upload | Run a small sample through the whole pipeline before uploading |
+| Cloud rendering became the daily editing environment | Peak capacity was confused with everyday work | Keep daily work local; cloud takes only temporary peaks and queues |
+
+## Why count three bills instead of just the unit price
+
+Cloud turnaround is made of upload, render, and download-and-rerun; underestimating any one segment flips the conclusion. Price per frame covers only rendering — cheap on paper, but with large media the upload can outlast the render, and version iterations double the render cost. Separating the three bills lets each segment be timed and priced on its own, so whichever one overruns can be fixed directly (compress media, change the pricing model, cut iterations) instead of vaguely concluding “cloud is too expensive” or “cloud is faster.”
+
+## When to stay local
+
+With small media, short renders and a team in one city, a local machine gets from submit to output faster and is not bound by upstream bandwidth or account quota. Cloud's real value is peak queues and temporary capacity: when one shot is unusually heavy and the deadline is tight, paying per use beats keeping a high-spec machine year-round. The only test that matters is this: will the delivery time you lose to queuing cost more than the upload and iteration cost of the cloud? If not, stay local.
+
+## Check
+
+- [ ] A 10 GB upload is timed, giving real upstream speed
+- [ ] Real render unit cost came from a test shot, not the list price
+- [ ] Failed reruns, version iterations and final download are counted in the total
+- [ ] The three bills are added and compared with the local option, with a clear conclusion
+- [ ] Platform format/version requirements checked and a small sample ran through
 
 ## Reusable output
 
 <a href="../../assets/templates/cloud-render-record.en.md" download>Download the Cloud Render: Cost and Transfer work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+The template carries a condition sheet, logs for the three bills, failure attribution and a check column. Record only observable facts; do not substitute specs or style labels for a judgment.
 
-## Check
+## Limits
 
-- [ ] A 10 GB upload is timed
-- [ ] Local and cloud costs are compared over 100 frames
-- [ ] Upload time is compared with render time and a conclusion is stated
-- [ ] Source boundary and conditions are written down
-
-<ul><li>A 10 GB upload is timed.</li><li>Local and cloud costs are compared over 100 frames.</li><li>Upload time is compared with render time and a conclusion is stated.</li></ul>
+- This page draws on anonymised, composite gear trials and on-set playbacks, not a laboratory test, and does not correspond to any single platform.
+- It does not cover a specific platform's price, account quota or data-security compliance; check official terms and the project's confidentiality requirements.
+- Upload, render, and download-and-rerun are three independent costs; this page counts them separately and does not carry a conclusion from one over to another.
+- Bandwidth, pricing models and iteration frequency shift the thresholds; accept against measured timings and budget on the target project.
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 4 gear trials and on-set playbacks under the listed model/firmware, once indoors and once outdoors; it covers the selection and use limits of “Cloud Render: Cost and Transfer”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification.
+Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed samples and platform pricing model once indoors and once outdoors; it covers the selection and use limits of “Cloud Render: Cost and Transfer”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Capacities, durations and unit prices in the text are judgement examples, not measurements.
 <!-- SOURCES_END -->
-

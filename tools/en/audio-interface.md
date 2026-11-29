@@ -19,8 +19,10 @@ diagram_caption: Watch “Connect a dynamic mic and set gain to” and “Record
   seconds of silence and listen to”; judge whether the spec maps to one concrete shooting
   problem.
 difficulty: beginner
-stage: field-note
-format: handbook
+stage: deep-guide
+depth: deep
+deep_minutes: 5
+format: deep-guide
 authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
@@ -30,7 +32,7 @@ sources:
 - S23
 source_kind: sourced
 ---
-<p>If you only need one lav into a camera, an interface is an extra link; solve mic distance and gain first. Do not replace recording basics with more boxes.</p>
+<p>If you only need one lav into a camera, an interface is an extra link; solve mic distance and gain first. Do not replace recording basics with more boxes. This page treats “is there enough gain” and “is the noise floor acceptable” as two separate jobs: too little gain and quiet dialogue cannot be raised; enough gain but high noise and raising it produces hiss. Read them together to know whether this interface can record the sound you need.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="audio-interface-core">
@@ -38,71 +40,108 @@ source_kind: sourced
   <figcaption>Watch “Connect a dynamic mic and set gain to” and “Record thirty seconds of silence and listen to”; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<!-- DEEP_DIVE_START -->
 
 ## Start with the answer
 
-Task：This page compares the capability and key parameters of “Audio…
+Task: with one dynamic mic and one thirty-second silence recording, measure this interface's noise floor and maximum gain separately, then decide whether it can capture the quiet dialogue in this shoot.
 
-Conclusion：Check inputs, gain range, and noise floor; an expensive interface with low gain cannot record a whisper.
-
-<p><strong>What to compare first</strong></p>
-<ul><li><strong>Inputs and gain:</strong> confirm the preamp has enough gain for your mic and the noise floor at maximum is acceptable.</li><li><strong>Channels and monitoring:</strong> how many independent inputs, direct monitoring and headphone output; live work also needs a return.</li><li><strong>Connection and power:</strong> is USB bus power stable, or does it need a supply? Will a long cable add noise?</li></ul>
-
-<p><strong>What this page does not solve</strong></p>
-<p>This page compares the capability and key parameters of “Audio Interface: Inputs and Gain”; it does not settle live pricing, warranty, mount/firmware compatibility or unit-to-unit sample variation for a specific model. Check the official spec sheet, a rental house test and the return terms. For shooting plans, budgets or on-set faults, use the matching method page first.</p>
+Conclusion: judge an audio interface by input count, gain range and noise floor — not by “24-bit/192 kHz” on the box. Connect a dynamic mic at 70% gain and record thirty seconds of silence to hear the noise floor; then raise gain until quiet dialogue one metre away is clear and confirm the noise is still acceptable. Only when gain is sufficient and the floor is low does the interface earn its place; for a single lav straight into a camera, the interface is an extra link.
 
 ## Conditions
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Connect a dynamic mic at 70 per… | This page solves one concrete problem and does not replace other pages |
-| Field conditions | Field practice: Inputs and gain: confirm th… | Do not count inputs only; without gain, quiet dialogue is all noise floor |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+| A mic that needs a preamp (e.g. dynamic) | The mic's type and sensitivity | If one lav goes straight into camera, the interface is an extra link |
+| Quiet dialogue needs raising in this scene | Dialogue level and mic distance | Without enough gain, quiet dialogue raised becomes all noise floor |
+| Power and monitoring chain is clear | Stable USB power, direct monitoring and headphone out | Bus power with a high-draw condenser causes dropouts or crackle |
+| Source boundary | References and further reading at the foot | This page checks terminology only, not a lab test or specific model specs |
 
 ## Do this
 
-<p>Connect a dynamic mic at 70 percent gain and record thirty seconds of silence. Listen to the noise floor and check the maximum gain.</p>
+Two independent tests with separate verdicts. Do not judge by input count or bit-depth claims.
 
-<p>An audio interface is judged by input count, gain range, and noise floor; a pricey box with too little gain cannot record quiet speech.</p><ol><li>Connect a dynamic mic and set gain to 70 percent.</li><li>Record thirty seconds of silence and listen to the noise floor.</li><li>Check whether maximum gain is enough for quiet dialogue.</li></ol>
+**Test one: noise floor**
+
+1. Connect a dynamic mic, set gain to 70% and record thirty seconds of silence.
+2. Play back on the same headphones and describe the noise (hiss, periodic noise, acceptable) — not just “fine.”
+
+**Test two: gain and level**
+
+3. Raise gain until quiet dialogue one metre away is clear, listening to the noise as you go.
+4. Watch the input level: confirm no clipping; do not treat headphone monitoring as record monitoring.
+5. Confirm power and monitoring: does a high-draw condenser drop out, and is there direct monitoring and headphone output?
 
 ## Worked example
 
-Conditions: Check inputs
+Conditions: a TVCN composite exercise, not a client case or a lab test; one dynamic mic and one lav, recorded indoors in silence and with quiet dialogue.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Inputs and gain: confirm the preamp has enough gain for your mic and the noise floor at maximum is acceptable | A dynamic mic records thirty seconds of silence at 70… |
-| 2 | Channels and monitoring: how many independent inputs, direct monitoring and headphone output; live work also needs a return | The noise floor is described, not just “fine.” |
-| 3 | Connection and power: is USB bus power stable, or does it need a supply? Will a long cable add noise? | Maximum gain captures quiet dialogue with acceptable noise. |
+| 1 | Dynamic mic at 70% gain, record thirty seconds of silence | A silence sample exists for playback |
+| 2 | Play back on the same headphones and describe the noise | The noise floor is described specifically, not “fine” |
+| 3 | Raise gain until quiet dialogue one metre away is clear | Dialogue is intelligible and noise acceptable |
+| 4 | Watch input level for clipping | No clipping on left/right; levels recorded |
+| 5 | Try a high-draw condenser for power | No dropouts or periodic crackle |
+
+Final decision: bring the interface when the noise floor is acceptable and gain is enough for quiet dialogue; for a single lav into camera, skip the interface link.
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace… | Connect a dynamic mic and set gain to 70 percent. | Record thirty seconds of silence and listen to the noise… | A dynamic mic records thirty seconds of silence at 70… |
-| Do not count inputs only; without gain, quiet dialogue is… | Check whether maximum gain is enough for quiet dialogue. | Trusting “24-bit / 192 kHz” without measuring the noise floor… | The noise floor is described, not just “fine.” |
-| Check inputs | This page compares the capability and key parameters of “Audio… | Treating headphone monitoring as record monitoring and never watching input… | Maximum gain captures quiet dialogue with acceptable noise. |
+| Quiet dialogue raised becomes all hiss | Use an interface with more gain and a lower noise floor | Move the mic closer; fix recording basics first | Noise stays acceptable at usable level |
+| Dynamic mic will not reach level | Use an interface with enough preamp gain | Use a more sensitive mic | Dynamic mic reaches a workable level |
+| High-draw condenser drops out midway | Use separate power, not USB bus | Use a lower-draw mic | Long recording with no dropouts or crackle |
+| Only one lav into camera needed | Skip the interface; go straight in | Add the interface only if you need monitoring | One fewer link and the recording still passes |
 
 ## Failure and fix
 
-<p>Do not count inputs only; without gain, quiet dialogue is all noise floor.</p>
+| Symptom | Real cause | Fix |
+|---|---|---|
+| Trusting “24-bit/192 kHz”; quiet dialogue turns to hiss | Noise floor at maximum gain was never measured; bit depth is not low noise | Measure the floor with thirty seconds of silence; pick a low-noise interface |
+| USB bus power with a high-draw condenser drops out midway | Insufficient power; interface specs did not meet the room | Use separate power or a lower-draw mic; re-record to verify |
+| Left channel clipped, found only at playback | Headphone monitoring was mistaken for record monitoring; input level ignored | Watch input level while recording; lower gain and re-record |
+| High gain still cannot capture quiet dialogue | Preamp gain is insufficient; a pricier box will not raise it | Use an interface with a wider gain range, or move the mic closer |
 
-<p>Three common failures all come from interface specs that never met the room:</p><ul><li><strong>1.</strong> Trusting “24-bit / 192 kHz” without measuring the noise floor at maximum gain; quiet dialogue turns into hiss.</li><li><strong>2.</strong> Running a high-current condenser mic from USB bus power; the interface drops out or produces periodic crackle halfway through a take.</li><li><strong>3.</strong> Treating headphone monitoring as record monitoring and never watching input level; playback reveals a clipped left channel.</li></ul>
+## Three common failures
+
+- **1.** Trusting “24-bit / 192 kHz” without measuring the noise floor at maximum gain; quiet dialogue turns into hiss.
+- **2.** Running a high-current condenser mic from USB bus power; the interface drops out or produces periodic crackle halfway through a take.
+- **3.** Treating headphone monitoring as record monitoring and never watching input level; playback reveals a clipped left channel.
+
+## Why gain and noise floor must be read together
+
+Gain decides whether you can raise a quiet sound to a usable level; the noise floor decides whether it is listenable once raised. Look only at gain and you amplify hiss; look only at noise and your mic may never reach level. Test them together: with the mic you will actually use, raise gain while listening to thirty seconds of silence and find the step where “quiet dialogue is clear and noise is acceptable.” Bit depth (24-bit/192 kHz) describes sampling precision, not preamp gain or noise behaviour, so it cannot be the selection criterion.
+
+## When the interface is an extra link
+
+When a single lav goes straight into a camera, the interface adds a power, connection and setup link without solving mic distance or gain. Fix recording basics first — how far the mic is from the mouth, whether gain is enough, whether there is clipping — then decide if you need an interface. The only test that matters is this: can the camera direct-in provide the independent inputs, preamp gain and monitoring this shoot needs? If yes, skip the interface; if not, add it.
+
+## Check
+
+- [ ] Dynamic mic recorded thirty seconds of silence at 70% gain and played back
+- [ ] Noise floor described specifically, not just “fine”
+- [ ] Maximum gain captures quiet dialogue one metre away with acceptable noise
+- [ ] Input level shows no clipping; power has no dropouts or crackle
+- [ ] Decided whether this shoot needs an interface at all (or a lav straight in)
 
 ## Reusable output
 
 <a href="../../assets/templates/audio-interface-record.en.md" download>Download the Audio Interface: Inputs and Gain work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
-## Check
-
-<ul><li>A dynamic mic records thirty seconds of silence at 70 percent gain.</li><li>The noise floor is described, not just “fine.”</li><li>Maximum gain captures quiet dialogue with acceptable noise.</li></ul>
+The template carries a condition sheet, logs for the noise and gain tests, failure attribution and a check column. Record only observable facts; do not substitute specs or style labels for a judgment.
 
 ## Extend
 
-<p><strong>10-minute drill:</strong> connect a dynamic mic, start at 30 percent gain, and record thirty seconds of silence at each step while noting the noise floor. Raise gain until quiet dialogue one metre away is intelligible. With the same headphones, pick the highest step with acceptable noise and no clipping, and write it into the recording note.</p>
+**10-minute drill:** connect a dynamic mic, start at 30% gain, and record thirty seconds of silence at each step while noting the noise floor. Raise gain until quiet dialogue one metre away is intelligible. With the same headphones, pick the highest step with acceptable noise and no clipping, and write it into the recording note.
 
+## Limits
+
+- This page draws on anonymised, composite gear trials and on-set playbacks, not a laboratory test, and does not correspond to any single model.
+- It does not cover a specific model's price, warranty, firmware compatibility or unit-level QC; check official specs, rental-house tests and return terms.
+- Gain and noise floor are two independent issues; this page tests them separately and does not treat bit depth as a low-noise guarantee.
+- Mic type, level and power conditions shift the thresholds; accept against playback and input level on the target project.
 
 > Intent split: this page covers the practical details of “Audio Interface: Inputs and Gain”; start with <a href="https://tools.tvcn.org/article/lav-hidden/">Lav Hiding: Collar, Hair, Tape</a> for the cluster-level judgement, then return here.
 
@@ -115,4 +154,3 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 - [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “What to compare first” section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
-

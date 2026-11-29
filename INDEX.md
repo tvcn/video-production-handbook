@@ -5,10 +5,10 @@
 
 本页由 `build/make-content-index.py` 生成；不要手改。机器可读版本见 [`index.json`](index.json)，仓库说明见 [`README.md`](README.md)。
 
-## 深读 / Deep dives（168 对 / pairs）
+## 深读 / Deep dives（176 对 / pairs）
 
-> 168 对中英文章带 `depth: deep` 与 `<!-- DEEP_DIVE_START -->` 深读块，共 336 个文件；阅读时间与站点长文一致。
-> 168 bilingual pairs carry a `depth: deep` frontmatter and a `<!-- DEEP_DIVE_START -->` block, 336 files total; reading minutes match the site long reads.
+> 176 对中英文章带 `depth: deep` 与 `<!-- DEEP_DIVE_START -->` 深读块，共 352 个文件；阅读时间与站点长文一致。
+> 176 bilingual pairs carry a `depth: deep` frontmatter and a `<!-- DEEP_DIVE_START -->` block, 352 files total; reading minutes match the site long reads.
 
 | 站点 / Site | 中文标题 / Chinese | English | 分钟 / Min | 中文文件 / ZH | English file |
 | --- | --- | --- | ---: | --- | --- |
@@ -133,13 +133,20 @@
 | 工具 / Tools | [录音入门：话筒位置比设备贵更重要](tools/zh/audio/audio-position.md) | [Audio Basics: Mic Position Beats Price](tools/en/audio/audio-position.md) | 7 | [audio-position.md](tools/zh/audio/audio-position.md) | [audio-position.md](tools/en/audio/audio-position.md) |
 | 工具 / Tools | [相机怎么选：先看约束，不看品牌](tools/zh/camera/camera-choice.md) | [How to Choose a Camera: Constraints Before Brands](tools/en/camera/camera-choice.md) | 7 | [camera-choice.md](tools/zh/camera/camera-choice.md) | [camera-choice.md](tools/en/camera/camera-choice.md) |
 | 工具 / Tools | [AI 音频工具：授权与音质](tools/zh/ai-audio-tool.md) | [AI Audio Tool: Rights and Quality](tools/en/ai-audio-tool.md) | 5 | [ai-audio-tool.md](tools/zh/ai-audio-tool.md) | [ai-audio-tool.md](tools/en/ai-audio-tool.md) |
+| 工具 / Tools | [AI 视频工具：先看可控性](tools/zh/ai-video-tool.md) | [AI Video Tool: Controllability First](tools/en/ai-video-tool.md) | 5 | [ai-video-tool.md](tools/zh/ai-video-tool.md) | [ai-video-tool.md](tools/en/ai-video-tool.md) |
+| 工具 / Tools | [变形宽银幕：炫光与畸变](tools/zh/anamorphic.md) | [Anamorphic: Wide Screen, Not a Crop](tools/en/anamorphic.md) | 5 | [anamorphic.md](tools/zh/anamorphic.md) | [anamorphic.md](tools/en/anamorphic.md) |
 | 工具 / Tools | [动画软件：2D、3D、定格](tools/zh/animation-software.md) | [Animation Software: 2D, 3D, Stop Motion](tools/en/animation-software.md) | 5 | [animation-software.md](tools/zh/animation-software.md) | [animation-software.md](tools/en/animation-software.md) |
+| 工具 / Tools | [音频接口：输入与增益](tools/zh/audio-interface.md) | [Audio Interface: Inputs and Gain](tools/en/audio-interface.md) | 5 | [audio-interface.md](tools/zh/audio-interface.md) | [audio-interface.md](tools/en/audio-interface.md) |
+| 工具 / Tools | [CFexpress 卡：速度与发热](tools/zh/cfexpress.md) | [CFexpress: Speed and Heat](tools/en/cfexpress.md) | 5 | [cfexpress.md](tools/zh/cfexpress.md) | [cfexpress.md](tools/en/cfexpress.md) |
+| 工具 / Tools | [云渲染：成本与传输](tools/zh/cloud-render.md) | [Cloud Render: Cost and Transfer](tools/en/cloud-render.md) | 5 | [cloud-render.md](tools/zh/cloud-render.md) | [cloud-render.md](tools/en/cloud-render.md) |
 | 工具 / Tools | [COB 灯：一盏灯加柔光箱](tools/zh/cob-light.md) | [COB Light: One Source, One Soft Box](tools/en/cob-light.md) | 5 | [cob-light.md](tools/zh/cob-light.md) | [cob-light.md](tools/en/cob-light.md) |
 | 工具 / Tools | [达芬奇节点：节点不是滤镜](tools/zh/davinci-node.md) | [DaVinci Nodes: Nodes Are Not Filters](tools/en/davinci-node.md) | 5 | [davinci-node.md](tools/zh/davinci-node.md) | [davinci-node.md](tools/en/davinci-node.md) |
 | 工具 / Tools | [液压云台：三脚架怎么跟](tools/zh/fluid-head.md) | [Fluid Head: Pan and Tilt Need Drag](tools/en/fluid-head.md) | 5 | [fluid-head.md](tools/zh/fluid-head.md) | [fluid-head.md](tools/en/fluid-head.md) |
 | 工具 / Tools | [跟焦器：单手能跟](tools/zh/follow-focus.md) | [Follow Focus: One Hand Can Follow](tools/en/follow-focus.md) | 5 | [follow-focus.md](tools/zh/follow-focus.md) | [follow-focus.md](tools/en/follow-focus.md) |
 | 工具 / Tools | [稳定器：平衡与步伐](tools/zh/gimbal.md) | [Gimbal: Balance Before Power](tools/en/gimbal.md) | 5 | [gimbal.md](tools/zh/gimbal.md) | [gimbal.md](tools/en/gimbal.md) |
 | 工具 / Tools | [监听耳机：闭耳与漏音](tools/zh/headphone-monitor.md) | [Monitoring Headphones: Closed, Sealed, Honest](tools/en/headphone-monitor.md) | 5 | [headphone-monitor.md](tools/zh/headphone-monitor.md) | [headphone-monitor.md](tools/en/headphone-monitor.md) |
+| 工具 / Tools | [LED 面板灯：显色与亮度](tools/zh/led-panel.md) | [LED Panel: CRI and Brightness](tools/en/led-panel.md) | 5 | [led-panel.md](tools/zh/led-panel.md) | [led-panel.md](tools/en/led-panel.md) |
+| 工具 / Tools | [LTO 归档：长期冷备](tools/zh/lto-archive.md) | [LTO Archive: Cold, Cheap, Slow](tools/en/lto-archive.md) | 5 | [lto-archive.md](tools/zh/lto-archive.md) | [lto-archive.md](tools/en/lto-archive.md) |
 | 工具 / Tools | [遮光斗：滤镜与漏光](tools/zh/matte-box.md) | [Matte Box: Filters and Stray Light](tools/en/matte-box.md) | 5 | [matte-box.md](tools/zh/matte-box.md) | [matte-box.md](tools/en/matte-box.md) |
 | 工具 / Tools | [剪辑软件怎么选：项目先定](tools/zh/nle-compare.md) | [Choosing an NLE: Start With the Project](tools/en/nle-compare.md) | 5 | [nle-compare.md](tools/zh/nle-compare.md) | [nle-compare.md](tools/en/nle-compare.md) |
 | 工具 / Tools | [反光板：五合一怎么用](tools/zh/reflector.md) | [Reflector: Five Surfaces, One Job](tools/en/reflector.md) | 5 | [reflector.md](tools/zh/reflector.md) | [reflector.md](tools/en/reflector.md) |
@@ -147,6 +154,7 @@
 | 工具 / Tools | [滑轨：起停与声音](tools/zh/slider.md) | [Slider: Start and Stop Quietly](tools/en/slider.md) | 5 | [slider.md](tools/zh/slider.md) | [slider.md](tools/en/slider.md) |
 | 工具 / Tools | [柔光箱：尺寸决定柔度](tools/zh/softbox.md) | [Softbox: Size Decides Softness](tools/en/softbox.md) | 5 | [softbox.md](tools/zh/softbox.md) | [softbox.md](tools/en/softbox.md) |
 | 工具 / Tools | [增光减焦：画幅与光圈](tools/zh/speedbooster.md) | [Speed Booster: Wider Angle, Faster Aperture](tools/en/speedbooster.md) | 5 | [speedbooster.md](tools/zh/speedbooster.md) | [speedbooster.md](tools/en/speedbooster.md) |
+| 工具 / Tools | [时间码：多机同步](tools/zh/timecode.md) | [Timecode: Sync Without Guessing](tools/en/timecode.md) | 5 | [timecode.md](tools/zh/timecode.md) | [timecode.md](tools/en/timecode.md) |
 | 工具 / Tools | [视频助理：现场回放](tools/zh/video-assist.md) | [Video Assist: Playback on Set](tools/en/video-assist.md) | 5 | [video-assist.md](tools/zh/video-assist.md) | [video-assist.md](tools/en/video-assist.md) |
 | 工具 / Tools | [无线图传：延迟与干扰](tools/zh/wireless-video.md) | [Wireless Video: Latency and Interference](tools/en/wireless-video.md) | 6 | [wireless-video.md](tools/zh/wireless-video.md) | [wireless-video.md](tools/en/wireless-video.md) |
 | 工具 / Tools | [变焦镜头：方便与画质](tools/zh/zoom-lens.md) | [Zoom Lens: Convenience Has a Cost](tools/en/zoom-lens.md) | 5 | [zoom-lens.md](tools/zh/zoom-lens.md) | [zoom-lens.md](tools/en/zoom-lens.md) |

@@ -18,8 +18,10 @@ diagram: /images/diagrams/en/ai-video-tool.svg
 diagram_alt: 'Work map for AI Video Tool: Controllability First: answer, steps and acceptance.'
 diagram_caption: 'Read from the answer: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not a lab test or vendor claim.'
 difficulty: beginner
-stage: field-note
-format: handbook
+stage: deep-guide
+depth: deep
+deep_minutes: 5
+format: deep-guide
 authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
@@ -27,7 +29,7 @@ review_due: '2027-05-29'
 related: [tools.capability.anamorphic, tools.capability.animation-software, shoot.camera.composition]
 source_kind: experience
 ---
-<p>For real people, news scenes, precise dialogue or accountable footage, generation cannot replace live action. Shots without a rights chain do not enter delivery.</p>
+<p>For real people, news scenes, precise dialogue or accountable footage, generation cannot replace live action. Shots without a rights chain do not enter delivery. This page treats “can it make a nice frame” and “can it reliably produce what I ask” as two separate jobs: a demo reel proves only the former; paid work needs the latter. Locking character, camera and duration — reproducing all three — is what earns a place in the workflow.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure class="article-diagram" data-media-id="ai-video-tool-core">
@@ -35,80 +37,94 @@ source_kind: experience
   <figcaption>Read from the answer: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not a lab test or vendor claim.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<!-- DEEP_DIVE_START -->
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each…
+Task: with one prompt and one fixed set of parameters, generate three consecutive shots and check separately whether the character holds, the camera obeys and the duration is usable — pay only if all three pass.
 
-Conclusion：Check controllability: can it lock character, camera, duration? Demo reels lie.
-
-<p><strong>Steps to run</strong></p>
-1. Shot control: can you specify size, angle, lens and motion? A tool that only offers “generate again” is not for paid work
-2. Consistency: character, wardrobe, light and set across shots; test three shots before batching
-3. Rights and output: commercial license, resolution, watermark and metadata; do not discover limits at delivery
-
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
-
-<p><strong>Control before demo</strong></p>
-<ul><li><strong>Shot control:</strong> can you specify size, angle, lens and motion? A tool that only offers “generate again” is not for paid work.</li><li><strong>Consistency:</strong> character, wardrobe, light and set across shots; test three shots before batching.</li><li><strong>Rights and output:</strong> commercial license, resolution, watermark and metadata; do not discover limits at delivery.</li></ul>
+Conclusion: judge an AI video tool by controllability — can it lock character, camera and duration. A demo shows success, not character drift or re-roll cost. Only when you can reproduce the same character across three shots, specify size/angle/motion, and get a usable length does the tool belong in delivery. Save the failure cases too; they define the tool's boundary.
 
 ## Conditions
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Test one prompt for three things: character consistency, camera control, and usable duration. Pay only after all three pass | This page solves one concrete problem and does not replace other pages |
-| Field conditions | Field practice: Shot control: can you specify size, angle, lens and motion? A tool that only offers “generate again” is not for paid work | Do not be fooled by demo reels; they show success, not character drift |
-| Source boundary | Source block and original links | The experience note covers listed conditions only, not a lab test |
+| One prompt can produce three comparable shots | Whether character, wardrobe, light and set must hold across shots | A single good frame says nothing about stability; three shots expose drift |
+| The scene is concept/atmosphere, not real people or news | Whether the footage must be accountable or carry precise dialogue | Real people, news scenes and precise dialogue cannot be replaced by generation |
+| Commercial licence and output limits are clear | Licence, resolution, watermark, metadata and rights chain | Do not discover at delivery that it cannot be used commercially |
+| Source boundary | Experience note at the foot of the page | This page does not cover a specific tool's live price, model version or copyright terms |
 
 ## Do this
 
-<p>Test one prompt for three things: character consistency, camera control, and usable duration. Pay only after all three pass.</p>
+Test three things with one prompt, each with its own verdict. Do not be carried away by a single sample.
 
-<p>An AI video tool is judged by control: can it lock character, camera, and duration; demo reels lie.</p><ol><li>Use one prompt to test character consistency, camera control, and duration.</li><li>Pay only after all three pass.</li><li>Save the failure cases too.</li></ol>
+1. Write one prompt covering character, scene, light and camera requirements; fix parameters and generate three consecutive shots.
+2. Character: do face, wardrobe and light hold across the three shots? If they drift, lock the character before batching.
+3. Camera: can you specify size, angle, lens and motion? A tool that only offers “generate again” is not for paid work.
+4. Duration: is the generated clip long enough, and can it be extended or continued as needed?
+5. Pay only when all three pass; save the failure cases (drift, uncontrollable camera, short duration) as the tool's boundary record.
+6. Check the commercial licence, output resolution, watermark and metadata, and confirm the rights chain before delivery.
 
 ## Worked example
 
-Conditions: Check controllability: can it lock character
+Conditions: a TVCN composite exercise, not a client case or a lab test; one character/scene prompt, three shots at fixed parameters.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Shot control: can you specify size, angle, lens and motion? A tool that only offers “generate again” is not for paid work | [ ] The same prompt keeps the character consistent across… |
-| 2 | Consistency: character, wardrobe, light and set across shots; test three shots before batching | [ ] Camera motion and duration respond to specific controls |
-| 3 | Rights and output: commercial license, resolution, watermark and metadata; do not discover limits at delivery | [ ] Failure cases are saved and the boundary is… |
+| 1 | Fix the prompt and parameters, generate three shots | Three shots with identical inputs, ready to compare |
+| 2 | Compare the character across the three shots | Consistent face/wardrobe/light, or the drift is named per shot |
+| 3 | Specify size/angle/motion and regenerate | Whether the camera follows the parameters or is just re-rolled |
+| 4 | Check clip duration and continuation | Whether the length suffices and can be extended |
+| 5 | Save failures and check the rights chain | Boundaries recorded, licence and output limits clear |
+
+Final decision: bring the tool into delivery only when all three (character, camera, duration) pass and the rights chain is complete; otherwise keep it for concept exploration, not paid work.
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace… | Use one prompt to test character consistency, camera control, and… | Pay only after all three pass. | [ ] The same prompt keeps the character consistent across… |
-| Do not be fooled by demo reels; they show success… | Save the failure cases too. | Do not be fooled by demo reels; they show success… | [ ] Camera motion and duration respond to specific controls |
-| Check controllability: can it lock character | Follow the order and keep a checkable record at each… | Do not be fooled by demo reels; they show success… | [ ] Failure cases are saved and the boundary is… |
+| Character face or wardrobe drifts across three shots | Lock the character (fixed reference/seed/parameters) and regenerate | Reduce cross-shot character exposure; use different people | Three shots from one prompt keep the character consistent |
+| Only “generate again” is offered; no camera control | Switch to a more controllable tool, or break the shot into controllable short segments | Use it only for atmosphere shots | Specified parameters produce matching camera changes |
+| Generated clips are too short for the cut | Choose a tool supporting extension/continuation | Break long shots into several short segments | Length can be extended and joins are usable |
+| Real people, news scenes or precise dialogue needed | Do not generate; shoot live action | Generation only as concept/atmosphere reference | Footage is accountable, dialogue precise, rights chain complete |
 
 ## Failure and fix
 
-<p>Do not be fooled by demo reels; they show success, not character drift.</p>
-
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not be fooled by demo reels; they show success, not character drift | A key condition was ignored | Record conditions and repeat once |
-| This page solves one concrete problem and does not replace other pages | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
-| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| One sample is stunning but the character changes in batch | The demo showed only success; cross-shot consistency was never tested | Test three shots with a locked character; save drift cases as boundaries |
+| Wanted a specific size but can only re-roll repeatedly | The tool lacks camera control and relies on chance | Use a controllable tool, or break the need into controllable short segments |
+| Discovered at delivery that the footage cannot be used commercially | Licence and output limits were not checked before paying | Confirm licence, watermark, metadata and rights chain before paying |
+| Beautiful generated frames but dialogue lip-sync is wrong | Precise dialogue is beyond the tool's reliable range | Shoot dialogue and real people live; use generation only for atmosphere |
+
+## Why a demo reel is not an acceptance test
+
+A demo reel is the tool vendor's best selected successes; it proves “this tool can make a nice frame,” not “you can reliably make the frame you want.” Paid work needs the latter: the same character across three shots without drift, the camera actually following your size/angle instructions, and a usable duration you can extend. Those only surface by generating three shots from one prompt. Reading only the demo treats the vendor's cherry-picking as your acceptance. Saving the failure cases makes the boundary visible — knowing where it fails tells you when to go back to live action.
+
+## When generation cannot replace live action
+
+When real people, news scenes, precise dialogue or accountable footage are involved, generation cannot replace live action — shots without a rights chain do not enter delivery. In these cases generation is at most a concept or atmosphere reference; the actual footage must be shot. The only test that matters is this: if asked “who is in this frame, is it real, is the dialogue accurate,” can you answer? If not, shoot it.
+
+## Check
+
+- [ ] Three shots from one prompt keep the character's face, wardrobe and light consistent
+- [ ] Camera size, angle and motion respond to parameters, not to re-rolling
+- [ ] Generated clip length suffices and can be extended as needed
+- [ ] Failure cases saved and the tool's boundary is clear
+- [ ] Commercial licence, resolution, watermark, metadata and rights chain complete
 
 ## Reusable output
 
 <a href="../../assets/templates/ai-video-tool-record.en.md" download>Download the AI Video Tool: Controllability First work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+The template carries a condition sheet, logs for the three-shot test, failure attribution and a check column. Record only observable facts; do not substitute specs or style labels for a judgment.
 
-## Check
+## Limits
 
-- [ ] The same prompt keeps the character consistent across three shots
-- [ ] Camera motion and duration respond to specific controls
-- [ ] Failure cases are saved and the boundary is known
-- [ ] Source boundary and conditions are written down
-
-<ul><li>The same prompt keeps the character consistent across three shots.</li><li>Camera motion and duration respond to specific controls.</li><li>Failure cases are saved and the boundary is known.</li></ul>
-
+- This page draws on anonymised, composite gear trials and on-set playbacks, not a laboratory test, and does not correspond to any single tool.
+- It does not cover a specific tool's live price, model version, copyright terms or output limits; check the official licence and current version notes.
+- Controllability (character/camera/duration) and rights are two independent judgments; this page checks them separately and does not treat a good demo as deliverable.
+- Model versions and prompting methods shift the behaviour; accept against three-shot reproduction and rights verification on the target project.
 
 > Intent split: this page covers the practical details of “AI Video Tool: Controllability First”; start with <a href="https://tools.tvcn.org/article/deep-ai-toolchain/">AI toolchain: generation, voice, render</a> for the cluster-level judgement, then return here.
 
@@ -119,6 +135,5 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 7 gear trials and on-set playbacks under the listed model/firmware, once indoors and once outdoors; it covers the selection and use limits of “AI Video Tool: Controllability First”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification.
+Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed tool types and prompting methods once indoors and once outdoors; it covers the selection and use limits of “AI Video Tool: Controllability First”, not an external laboratory test, unlisted tools, unit-level QC, warranty/rental contracts or safety certification. Shot counts and durations in the text are judgement examples, not measurements.
 <!-- SOURCES_END -->
-

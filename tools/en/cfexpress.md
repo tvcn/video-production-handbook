@@ -18,8 +18,10 @@ diagram: /images/diagrams/en/cfexpress.svg
 diagram_alt: 'Work map for CFexpress: Speed and Heat: answer, steps and acceptance.'
 diagram_caption: 'Read from the answer: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not a lab test or vendor claim.'
 difficulty: beginner
-stage: field-note
-format: handbook
+stage: deep-guide
+depth: deep
+deep_minutes: 5
+format: deep-guide
 authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
@@ -27,7 +29,7 @@ review_due: '2027-05-29'
 related: [tools.capability.cine-camera, tools.capability.cloud-render, shoot.camera.composition]
 source_kind: experience
 ---
-<p>For low-bitrate stills or short clips, do not pay for the fastest spec. Once the card exceeds the camera&#x27;s write ceiling, extra speed does not become image quality.</p>
+<p>For low-bitrate stills or short clips, do not pay for the fastest spec. Once the card exceeds the camera's write ceiling, extra speed does not become image quality. This page treats peak speed and sustained write as two separate jobs: first match the camera's write ceiling, then test whether sustained write drops, then size capacity for a day of footage. The card is usable only when all three hold — reading the advertising number as one lump is how a long take stops midway.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure class="article-diagram" data-media-id="cfexpress-core">
@@ -35,86 +37,106 @@ source_kind: experience
   <figcaption>Read from the answer: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not a lab test or vendor claim.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<!-- DEEP_DIVE_START -->
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each…
+Task: with one maximum-bitrate recording and one sustained-write copy to an SSD, check separately whether the card drops mid-take and whether the camera can use its speed, then decide if a faster spec is worth paying for.
 
-Conclusion：Check sustained write and heat, not peak speed; on long takes, thermal throttling hurts before capacity.
-
-<p><strong>Steps to run</strong></p>
-1. Sustained write: look at sustained, not peak; a card that throttles after a few minutes will stop a long take
-2. Heat: cards and readers get hot; a reader that slows or disconnects during a long copy lacks cooling
-3. Capacity and backup: calculate from one day's footage and dual-card backup, not the advertised “record time.”
-
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
-
-<p><strong>What to compare first</strong></p>
-<ul><li><strong>Sustained write:</strong> look at sustained, not peak; a card that throttles after a few minutes will stop a long take.</li><li><strong>Heat:</strong> cards and readers get hot; a reader that slows or disconnects during a long copy lacks cooling.</li><li><strong>Capacity and backup:</strong> calculate from one day's footage and dual-card backup, not the advertised “record time.”</li></ul>
-
-<p><strong>When not to use it</strong></p>
-<p>For low-bitrate stills or short clips, do not pay for the fastest spec. Once the card exceeds the camera's write ceiling, extra speed does not become image quality.</p>
+Conclusion: match the camera's write ceiling first, then test sustained write and heat, then size for dual-card backup. The advertised peak holds for seconds; a long take runs on sustained write. When the card is faster than the camera's write ceiling, the extra money does not become image quality. If any of the three fails, change the card or lower the bitrate — do not let “the box says it records for hours” override the test.
 
 ## Conditions
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Record ten minutes at the highest bitrate and feel the card temperature. Copy to an SSD and measure sustained write speed | This page solves one concrete problem and does not replace other pages |
-| Field conditions | Field practice: Sustained write: look at sustained, not peak; a card that throttles after a few minutes will stop a long take | Do not trust peak write; thermal throttling after ten minutes breaks long takes |
-| Source boundary | Source block and original links | The experience note covers listed conditions only, not a lab test |
+| Camera supports CFexpress and the target bitrate is known | Official camera specs and the chosen recording format/bitrate | A faster card is still capped by the camera; check the camera before the card |
+| Longest single take and recording density | How long the longest shot runs and how many takes in a row | Short clips and low-bitrate stills hide thermal throttling; only long takes expose it |
+| Reader and copy-chain cooling | Whether the reader has a heatsink; how many cards you copy in a row | The card holds speed but the reader drops — the fault is the reader, not the card |
+| Source boundary | Experience note at the foot of the page | This page does not cover a specific model's price, firmware compatibility or unit-level QC |
 
 ## Do this
 
-<p>Record ten minutes at the highest bitrate and feel the card temperature. Copy to an SSD and measure sustained write speed.</p>
+Three separate tests, each with a record. Do not change the card and the bitrate at once.
 
-<p>CFexpress cards are judged by sustained write and heat, not peak speed; on long takes, thermal throttling hurts more than capacity.</p><ol><li>Record ten minutes at maximum bitrate and feel the card temperature.</li><li>Copy to SSD and measure sustained write for a drop.</li><li>If it drops, change card or lower bitrate.</li></ol>
+**Step one: match the camera's write ceiling**
+
+1. Check the official camera specs for the actual bitrate of your format and which CFexpress type (A/B/C) it accepts.
+2. If the card's sustained write is far above the camera's ceiling, the extra speed is unusable — buy to the ceiling, not to the peak number.
+
+**Step two: test sustained write and heat**
+
+3. Record ten minutes at the format's highest bitrate; note any stop and feel the card temperature.
+4. Copy to an SSD and watch for a sharp drop in the sustained-write curve as the card warms.
+5. If it stops or drops: swap in another card and repeat first; if it still drops, lower the bitrate — change one variable at a time.
+
+**Step three: size for dual-card backup**
+
+6. Size the card count from a real day's footage plus dual-card backup, not the advertised “record time.”
+7. Record this card's usable boundary on this camera (highest bitrate × take length that holds) as the basis for the next shoot.
 
 ## Worked example
 
-Conditions: Check sustained write and heat
+Conditions: a TVCN composite exercise, not a client case or a lab test; one CFexpress-capable camera and two cards with different claimed speeds, recorded by an indoor window and copied to an SSD.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Sustained write: look at sustained, not peak; a card that throttles after a few minutes will stop a long take | [ ] A ten-minute maximum-bitrate take completes and card temperature… |
-| 2 | Heat: cards and readers get hot; a reader that slows or disconnects during a long copy lacks cooling | [ ] Sustained copy to SSD shows no sharp drop |
-| 3 | Capacity and backup: calculate from one day's footage and dual-card backup, not the advertised “record time.” | [ ] A card change or bitrate reduction is prepared… |
+| 1 | Check the camera's actual bitrate and accepted card type | The write ceiling is a clear number and the card type matches |
+| 2 | Record ten minutes at maximum bitrate; note stops and card temperature | Whether it stopped, and a temperature reading |
+| 3 | Copy to an SSD and watch the sustained-write curve | Whether the curve drops noticeably as the card warms |
+| 4 | Repeat at the same bitrate with the other card | Whether the stop/drop follows the card or the camera |
+| 5 | Size cards from a day's footage plus dual backup | The number of cards needed, not the advertised record time |
+
+Final decision: keep the cheapest card that “records ten minutes without stopping + copies without dropping + covers dual backup.” Pay for a higher spec only if it actually records longer or copies faster.
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace… | Record ten minutes at maximum bitrate and feel the card… | Copy to SSD and measure sustained write for a drop. | [ ] A ten-minute maximum-bitrate take completes and card temperature… |
-| Do not trust peak write; thermal throttling after ten minutes… | If it drops, change card or lower bitrate. | Do not trust peak write; thermal throttling after ten minutes… | [ ] Sustained copy to SSD shows no sharp drop |
-| Check sustained write and heat | Follow the order and keep a checkable record at each… | Do not trust peak write; thermal throttling after ten minutes… | [ ] A card change or bitrate reduction is prepared… |
+| High-bitrate take stops midway and the card is hot | Switch to a card with adequate sustained write and better cooling | Lower the recording bitrate or frame rate | Re-record ten minutes at the same bitrate without stopping |
+| The card holds, but the SSD copy slows or the reader drops | Use a cooled reader and copy cards one at a time | Let the card cool before copying | Copying several cards in a row no longer drops |
+| The card's claimed speed far exceeds the camera's write ceiling | Buy a cheaper card sized to the camera's ceiling | Put the budget into capacity or a second card | Both cards record identical files at the same bitrate |
+| Only low-bitrate stills or short clips | Do not buy the top spec | Prioritise capacity and reliability | Card count from a day's footage plus dual backup is enough |
 
 ## Failure and fix
 
-<p>Do not trust peak write; thermal throttling after ten minutes breaks long takes.</p>
-
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not trust peak write; thermal throttling after ten minutes breaks long takes | A key condition was ignored | Record conditions and repeat once |
-| This page solves one concrete problem and does not replace other pages | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
-| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| A long take stops halfway | The claimed figure was peak speed; sustained write cannot hold the bitrate | Use a card with adequate sustained write, or lower the bitrate and retest for ten minutes |
+| Fine for the first minutes, then frames drop | Rising card temperature triggered thermal throttling | Use a better-cooled card, lower the bitrate, or record in segments |
+| The card holds speed but the reader drops midway | The reader lacks cooling; the card is not at fault | Use a cooled reader, copy cards separately, avoid sustained full load |
+| The fastest card did not improve image quality | The card is faster than the camera's write ceiling; the extra speed is unusable | Buy to the camera's ceiling; spend the saving on capacity or a second card |
+
+## Why peak speed is not a long-take metric
+
+The advertised peak usually holds only for a short burst, on an empty card, at low temperature; a long take runs on sustained write — whether the bitrate holds steady for the whole shot. The two are measured differently: peak reads the instant maximum, sustained write reads whether the curve drops after a few minutes. Choosing on peak shows nothing in a short clip, but stops a long take midway. So whether this card works is decided by ten minutes at your bitrate on your camera, not by the largest number on the box.
+
+## When not to buy the top spec
+
+For low-bitrate stills, short clips, or a camera with a low write ceiling, the extra speed of a top-spec card is unusable. Put the money into capacity and reliability instead: size the card count from a day's footage plus dual backup and pick a stable model whose sustained write is sufficient. The only test that matters is this: will the shots you lose to insufficient card speed cost more than the upgrade? If not, do not upgrade.
+
+## Check
+
+- [ ] Ten minutes at the format's maximum bitrate with no stop, and temperature recorded
+- [ ] Sustained-write curve to the SSD shows no sharp drop
+- [ ] Card speed matches the camera's write ceiling; no money paid for unusable speed
+- [ ] Card count sized from a day's footage plus dual backup, not advertised record time
+- [ ] Before/after records exist for each fix (card swap, bitrate reduction)
 
 ## Reusable output
 
 <a href="../../assets/templates/cfexpress-record.en.md" download>Download the CFexpress: Speed and Heat work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+The template carries a condition sheet, logs for the three tests, failure attribution and a check column. Record only observable facts; do not substitute specs or style labels for a judgment.
 
-## Check
+## Limits
 
-- [ ] A ten-minute maximum-bitrate take completes and card temperature is logged
-- [ ] Sustained copy to SSD shows no sharp drop
-- [ ] A card change or bitrate reduction is prepared if it drops
-- [ ] Source boundary and conditions are written down
-
-<ul><li>A ten-minute maximum-bitrate take completes and card temperature is logged.</li><li>Sustained copy to SSD shows no sharp drop.</li><li>A card change or bitrate reduction is prepared if it drops.</li></ul>
+- This page draws on anonymised, composite gear trials and on-set playbacks, not a laboratory test, and does not correspond to any single model.
+- It does not cover a specific model's price, warranty, card-type/firmware compatibility or unit-level QC; check official specs, rental-house tests and return terms.
+- Peak speed, sustained write and heat are three independent issues; this page tests them separately and does not carry a conclusion from one over to another.
+- Cameras, bitrates and team habits shift the thresholds; accept against playback and delivery standards on the target project.
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 3 gear trials and on-set playbacks under the listed model/firmware, once indoors and once outdoors; it covers the selection and use limits of “CFexpress: Speed and Heat”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification.
+Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed camera/bitrate once indoors and once outdoors; it covers the selection and use limits of “CFexpress: Speed and Heat”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Bitrates, durations and card temperatures in the text are judgement examples, not measurements.
 <!-- SOURCES_END -->
-

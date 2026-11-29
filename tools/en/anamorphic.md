@@ -20,8 +20,10 @@ diagram_caption: Watch “Shoot neon at night and look for oval” and “Shoot 
   check whether horizontal stretch”; judge whether the spec maps to one concrete shooting
   problem.
 difficulty: beginner
-stage: field-note
-format: handbook
+stage: deep-guide
+depth: deep
+deep_minutes: 5
+format: deep-guide
 authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
@@ -29,7 +31,7 @@ review_due: '2027-05-29'
 related: [tools.capability.animation-software, tools.calculator.aspect-calculator, shoot.camera.composition]
 source_kind: experience
 ---
-<p>For wide, light, fast autofocus or clean images, do not use an anamorphic. It is a style choice with a cost.</p>
+<p>For wide, light, fast autofocus or clean images, do not use an anamorphic. It is a style choice with a cost. This page treats anamorphic and cropping as two separate jobs: cropping merely cuts top and bottom, while anamorphic squeezes horizontally and restores it — which is why you get oval bokeh and horizontal stretch. Flare is only a by-product; what has to pass is the desqueezed image.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="anamorphic-core">
@@ -37,71 +39,93 @@ source_kind: experience
   <figcaption>Watch “Shoot neon at night and look for oval” and “Shoot a face and check whether horizontal stretch”; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<!-- DEEP_DIVE_START -->
 
 ## Start with the answer
 
-Task：This page compares the capability and key parameters of “Anamorphic…
+Task: with one night-neon shot and one face sample, confirm separately that this rig genuinely squeezes horizontally and that desqueezed faces are acceptably distorted, then decide if it is worth using on this shoot.
 
-Conclusion：Anamorphic is not a top-and-bottom crop; it squeezes the image horizontally and restores it, giving oval bokeh and specific distortion.
-
-<p><strong>What to compare first</strong></p>
-<ul><li><strong>Squeeze ratio:</strong> confirm 1.33x/1.5x/2x compatibility with sensor and desqueeze; a mismatch distorts.</li><li><strong>Flare and distortion:</strong> flare is not the only selling point; edge distortion and close focus affect composition.</li><li><strong>Focus and weight:</strong> manual focus, long throw and heavy front; a gimbal needs rebalancing.</li></ul>
-
-<p><strong>What this page does not solve</strong></p>
-<p>This page compares the capability and key parameters of “Anamorphic: Wide Screen, Not a Crop”; it does not settle live pricing, warranty, mount/firmware compatibility or unit-to-unit sample variation for a specific model. Check the official spec sheet, a rental house test and the return terms. For shooting plans, budgets or on-set faults, use the matching method page first.</p>
+Conclusion: anamorphic is not a top-and-bottom crop; it squeezes horizontally and restores it, giving oval bokeh and specific distortion. First confirm the squeeze ratio matches the sensor and the post desqueeze (a mismatch changes face shape), then see whether oval bokeh and blue horizontal flare are the look you want, then check horizontal stretch and edge distortion on a face. The rig is right only when all three hold.
 
 ## Conditions
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Shoot neon at night and look fo… | This page solves one concrete problem and does not replace other pages |
-| Field conditions | Field practice: Squeeze ratio: confirm 1.33… | Do not call cropping anamorphic; without oval bokeh and horizontal squeeze, it is only widescreen |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+| Squeeze ratio matches sensor and post desqueeze | Confirm 1.33x/1.5x/2x matches the frame size and desqueeze setting | A mismatch slimmes round faces; align the ratio before talking style |
+| Frame contains neon or point lights that show flare | Night scenes, backlight, point sources | Soft daylight shows no oval bokeh; the flare selling point disappears |
+| Manual focus and a heavier front are acceptable | Focusing method and whether a gimbal is used | Long manual focus throw is slower; a heavy front needs rebalancing |
+| Source boundary | Experience note at the foot of the page | This page does not cover a specific model's price, mount compatibility or unit-level QC |
 
 ## Do this
 
-<p>Shoot neon at night and look for oval bokeh and the horizontal blue flare. Then shoot a face and judge the horizontal stretch.</p>
+Three separate confirmations; do not conclude from flare alone.
 
-<p>Anamorphic does not crop the top and bottom; it squeezes horizontally and expands back, producing oval bokeh and unique distortion.</p><ol><li>Shoot neon at night and look for oval bokeh and a horizontal blue line.</li><li>Shoot a face and check whether horizontal stretch is acceptable.</li><li>Keep anamorphic and cropping as separate ideas.</li></ol>
+1. Confirm the squeeze ratio (1.33x/1.5x/2x) matches the sensor frame and post desqueeze, then shoot a round object to see if it is round again after desqueeze.
+2. Shoot night neon and look for oval bokeh and a horizontal blue line — the look you want, or proof it is only a widescreen crop.
+3. Shoot a face and judge whether horizontal stretch and edge distortion are acceptable — this is the image you actually deliver after desqueeze.
+4. Rebalance before putting it on a gimbal: an anamorphic has a heavier front and longer focus throw, so focus and balance must be redone.
+5. Keep anamorphic and cropping separate: horizontal squeeze and oval bokeh mean anamorphic; merely cutting top and bottom is cropping.
 
 ## Worked example
 
-Conditions: Anamorphic is not a top-and-bottom crop;
+Conditions: a TVCN composite exercise, not a client case or a lab test; one anamorphic lens, night neon plus a face sample, once indoors and once outdoors.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Squeeze ratio: confirm 1.33x/1.5x/2x compatibility with sensor and desqueeze; a mismatch distorts | Neon night footage shows oval bokeh or a horizontal blue… |
-| 2 | Flare and distortion: flare is not the only selling point; edge distortion and close focus affect composition | A face sample reveals horizontal stretch and whether it is… |
-| 3 | Focus and weight: manual focus, long throw and heavy front; a gimbal needs rebalancing | Anamorphic and cropping are clearly distinguished. |
+| 1 | Align squeeze ratio with desqueeze and shoot a round object | The round object is round again after desqueeze, with no horizontal stretch |
+| 2 | Shoot night neon | Oval bokeh or a horizontal blue line appears — or is confirmed absent |
+| 3 | Shoot a face and desqueeze | Horizontal stretch and edge distortion have a sample to judge |
+| 4 | Rebalance on a gimbal | It balances and holds focus without the front dipping |
+| 5 | Compare anamorphic and cropped footage | The two can be told apart, not confused |
+
+Final decision: use the anamorphic rig only when all three hold — ratio aligned, look acceptable, distortion acceptable; otherwise fall back to a normal lens with cropping.
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace… | Shoot neon at night and look for oval bokeh and… | Shoot a face and check whether horizontal stretch is acceptable. | Neon night footage shows oval bokeh or a horizontal blue… |
-| Do not call cropping anamorphic; without oval bokeh and horizontal… | Keep anamorphic and cropping as separate ideas. | Do not call cropping anamorphic; without oval bokeh and horizontal… | A face sample reveals horizontal stretch and whether it is… |
-| Anamorphic is not a top-and-bottom crop; | This page compares the capability and key parameters of “Anamorphic… | Do not call cropping anamorphic; without oval bokeh and horizontal… | Anamorphic and cropping are clearly distinguished. |
+| Faces slim and straight lines bend after desqueeze | Check the squeeze ratio against the sensor and post desqueeze | Switch to a lens matching the frame, or change the desqueeze setting | Shoot a round object; it is round again after desqueeze |
+| You want oval bokeh and horizontal flare | Shoot a sample under night neon or point lights | Add a flare plugin in post (not true anamorphic) | The sample shows oval bokeh and a horizontal blue line |
+| You need wide angle, light weight or fast autofocus | Skip the anamorphic; use a normal lens | Use it only for a few style shots | A normal lens covers the required focal lengths and focus speed |
+| Gimbal cannot balance and focus lags | Rebalance and revise the focus plan | Use a normal lens for this shoot | It balances without dipping and focus keeps up with the action |
 
 ## Failure and fix
 
-<p>Do not call cropping anamorphic; without oval bokeh and horizontal squeeze, it is only widescreen.</p>
-
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not call cropping anamorphic; without oval bokeh and horizontal squeeze, it is only widescreen | A key condition was ignored | Record conditions and repeat once |
-| This page solves one concrete problem and does not replace other pages | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
-| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| Faces are visibly slimmed after desqueeze | The squeeze ratio does not match the sensor or post desqueeze | Align ratio and frame, reshoot a round object to verify |
+| The image is just widescreen with no oval bokeh | Cropping was mistaken for anamorphic, or the scene had no point lights | Reshoot under neon/point lights to confirm real anamorphic |
+| People at the frame edge are stretched | The lens's inherent edge distortion exceeds what is acceptable | Reframe to avoid edges, or use a lens with less distortion |
+| Gimbal will not balance and focus cannot keep up | The cost of a heavy front and long manual focus throw was ignored | Rebalance, revise focus, or use a normal lens for this shoot |
+
+## Why flare is not the only standard
+
+Oval bokeh and a horizontal blue line are the easiest anamorphic signatures to spot, but they are only style by-products. What decides whether the lens works is the desqueezed image: is the ratio right (do round faces stay round), is distortion acceptable (are edge people stretched), and can focus and balance hold (is focus slow, does the gimbal dip)? Choosing on flare alone means buying the selling point and ignoring the delivery. Accepting the three separately tells you whether you have a usable anamorphic lens or just a lens that makes flare.
+
+## When not to use an anamorphic
+
+When you need wide angle, light weight, fast autofocus or a clean image, an anamorphic's costs outweigh the gains: long manual focus throw, heavy front, edge distortion and mandatory desqueeze all slow the shoot. The only test that matters is this: will the balance, focus and framing costs of the anamorphic look cost more than the look is worth on this shoot? If not, use a normal lens and do not pay for flare.
+
+## Check
+
+- [ ] Squeeze ratio matches the sensor and post desqueeze; a round object is round again after desqueeze
+- [ ] Night-neon sample shows oval bokeh or a blue flare (or confirms the look is not applicable)
+- [ ] Desqueezed face has acceptable horizontal stretch and edge distortion
+- [ ] Gimbal rebalanced and focus keeps up with the action
+- [ ] Anamorphic and cropping can be told apart, not confused
 
 ## Reusable output
 
 <a href="../../assets/templates/anamorphic-record.en.md" download>Download the Anamorphic: Wide Screen, Not a Crop work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+The template carries a condition sheet, logs for the three confirmations, failure attribution and a check column. Record only observable facts; do not substitute specs or style labels for a judgment.
 
-## Check
+## Limits
 
-<ul><li>Neon night footage shows oval bokeh or a horizontal blue line.</li><li>A face sample reveals horizontal stretch and whether it is acceptable.</li><li>Anamorphic and cropping are clearly distinguished.</li></ul>
-
+- This page draws on anonymised, composite gear trials and on-set playbacks, not a laboratory test, and does not correspond to any single model.
+- It does not cover a specific model's price, warranty, mount compatibility or unit-level QC; check official specs, rental-house tests and return terms.
+- Style (flare) and delivery (distortion, focus, balance) are two independent judgments; this page accepts them separately and does not carry the flare result over to image quality.
+- Sensors, ratios and team habits shift the thresholds; accept against playback and delivery standards on the target project.
 
 > Intent split: this page covers the practical details of “Anamorphic: Wide Screen, Not a Crop”; start with <a href="https://tools.tvcn.org/article/buy-lens-first/">Buy the Lens First: Focal Length, Aperture, Breathing</a> for the cluster-level judgement, then return here.
 
@@ -112,6 +136,5 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 7 gear trials and on-set playbacks under the listed model/firmware, once indoors and once outdoors; it covers the selection and use limits of “Anamorphic: Wide Screen, Not a Crop”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification.
+Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed lenses and ratios once indoors and once outdoors; it covers the selection and use limits of “Anamorphic: Wide Screen, Not a Crop”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Ratios, focal lengths and distortion descriptions in the text are judgement examples, not measurements.
 <!-- SOURCES_END -->
-
