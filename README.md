@@ -16,8 +16,8 @@
 | context 带来源配对 | 0 |
 | 公开来源条目 | 61 |
 | 经验型标记文件 | 318 |
-| 带深读的配对 | 182 |
-| 深读 Markdown | 364 |
+| 带深读的配对 | 186 |
+| 深读 Markdown | 372 |
 | 模板正文逐篇重写 | 506 对 |
 | 主题专属验收 | 506 对 × 3 条 |
 
@@ -27,7 +27,7 @@
 94 个英文结构稿做过中英对照审校（结构、术语与无中文残留；不是第二次母语逐句润色）。
 context 站 0 对在文末列出延伸阅读，具体链接集中在 [`SOURCES.md`](SOURCES.md) 的 61 条来源里。
 另有 318 个文件用 `source_kind: experience` 明确标成经验型内容，不伪造外部引用。
-182 对文章带 `depth: deep` 与 `<!-- DEEP_DIVE_START -->` 深读块，共 364 个中英文文件；深读与站点逐篇对应，不是另一套独立文章。
+186 对文章带 `depth: deep` 与 `<!-- DEEP_DIVE_START -->` 深读块，共 372 个中英文文件；深读与站点逐篇对应，不是另一套独立文章。
 
 2026-11-22 已把 506 对页面的“怎么做 / Do this”正文逐篇重写，并把每篇 3 条验收改为主题专属；中文与英文、站点与 Markdown 同步，共涉及 1012 个文件。
 
@@ -145,8 +145,8 @@ This is the bilingual content repository for the TVCN video-knowledge site. It c
 plus 1012 diagram references backed by 531 SVG files. Every document carries a `diagram` field and a
 `<!-- DIAGRAM_START -->` figure block. `status` is an explicit publication signal; currently
 1012 of 1012 files are published. The machine-readable index is [`index.json`](index.json); the human-readable table of contents is
-[`INDEX.md`](INDEX.md). 182 pairs carry `depth: deep` and a `<!-- DEEP_DIVE_START -->` block,
-364 files in both languages; the deep dives correspond one-to-one with site articles, not a separate set. Image paths use `/images/diagrams/<lang>/<slug>.<ext>` relative to the
+[`INDEX.md`](INDEX.md). 186 pairs carry `depth: deep` and a `<!-- DEEP_DIVE_START -->` block,
+372 files in both languages; the deep dives correspond one-to-one with site articles, not a separate set. Image paths use `/images/diagrams/<lang>/<slug>.<ext>` relative to the
 content-repo root. If the repository is deployed separately, either mount `images/` at the site root
 or add a `media_base` rewrite in the generator.
 

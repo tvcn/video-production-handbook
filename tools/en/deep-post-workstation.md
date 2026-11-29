@@ -88,19 +88,19 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not choose by tutorial volume; if the project lacks collaborat… | Rewrite row one of the condition sheet as a tickable version of One minute is cut in three apps from the same footage | Return to the single page Choosing an NLE: Start With the Project | A third person can restate the input |
-| Do not export from proxies; relinking to originals shifts every s… | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
-| Do not stack twenty nodes; when something breaks, you cannot tell… | Rewrite The choice follows the project's weakest need, not popularity as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
-| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+| Software was chosen by tutorial count but the project's missing collaboration remains | Pick by the project's weakest need — collaboration, colour or speed | Return to the Choosing an NLE: Start With the Project page | One minute of the same footage cut in each candidate shows a real difference |
+| You exported from proxies and subtitles shifted after relinking | Relink to originals for final export and re-check subtitles | Isolate one subtitle position in a 10-minute test | Subtitle positions match between proxy and original export |
+| Twenty nodes are stacked and you cannot tell which one broke it | One task per node, and be able to say what each does | Turn off a suspect node and compare to locate the problem | Each node turned off causes an explainable change |
+| The next person cannot reproduce the same workstation flow | Complete the software, proxy settings and node order record | Agree a same-condition check and walk through it | They independently reproduce the same timeline from the record |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not choose by tutorial volume; if the project lacks collaborat… | Input conditions were never written in a checkable form | Rewrite row one with One minute is cut in three apps from the same footage |
-| Do not export from proxies; relinking to originals shifts every s… | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
-| Do not stack twenty nodes; when something breaks, you cannot tell… | The acceptance line states a conclusion, not an observable signal | Rewrite The choice follows the project's weakest need, not popularity as a concrete action or state |
-| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+| Many tutorials watched but collaboration still breaks in the wrong app | Software was chosen by tutorial volume and popularity, not project need | List the project's weakest need and use it as the selection basis |
+| Proxies edited smoothly but subtitles shifted on the originals | Proxy resolution differs and subtitles were never checked on originals | Export from originals and re-check subtitle positions |
+| Too many nodes and no way to locate the problem | Several tasks were stacked in one node so switching it off reveals nothing | Split into one task per node and turn them off one by one |
+| The next person cannot reproduce the workstation flow | Software version, proxy settings and node order were not recorded | Archive failed versions and add a flow log so they can reproduce it |
 
 ## Acceptance checklist
 

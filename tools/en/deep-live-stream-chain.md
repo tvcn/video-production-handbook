@@ -88,19 +88,19 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not share one wireless link between director and focus; one dr… | Rewrite row one of the condition sheet as a tickable version of Latency and dropouts are logged across the set | Return to the single page Wireless Video: Latency and Interference | A third person can restate the input |
-| Do not back up without marking; when the director asks for playba… | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
-| Do not jam once and shoot all day; drift shows up in the afternoo… | Rewrite Dropout spots have a response, such as antennas or channel change as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
-| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+| Director and focus share one wireless link; one drop stops them both | Split director monitoring and focus signals onto separate links | Return to the Wireless Video: Latency and Interference page | Latency and dropouts are logged across the set |
+| Media is backed up but unmarked; the director asks for playback | Mark good takes on set as you back up | Isolate marking alone in a 10-minute test | The director can jump straight to the marked take |
+| Timecode was jammed once and drift shows up in the afternoon | Re-check timecode at noon and again in the afternoon | Add a timecode generator to key cameras for continuous jam | Cameras still match in the afternoon |
+| The next person cannot assemble the same live chain | Complete the wireless, monitoring, timecode and backup record | Agree a same-condition check and walk through it | They independently build the same chain from the record |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not share one wireless link between director and focus; one dr… | Input conditions were never written in a checkable form | Rewrite row one with Latency and dropouts are logged across the set |
-| Do not back up without marking; when the director asks for playba… | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
-| Do not jam once and shoot all day; drift shows up in the afternoo… | The acceptance line states a conclusion, not an observable signal | Rewrite Dropout spots have a response, such as antennas or channel change as a concrete action or state |
-| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+| One wireless drop stops both director and focus | One link carried two purposes with no split | Put director monitoring and focus on separate links |
+| The director asks for playback and the whole crew flips through cards | Only backup was done; no on-set marking | Mark good takes before playback and mark as you back up |
+| Timecode matched in the morning but cameras drift by afternoon | Timecode was set once with no all-day re-check | Re-jam at noon and keep key cameras on continuous timecode |
+| The next person cannot assemble the same live chain | Wireless, monitoring, timecode and backup were not logged | Archive failed setups and add a chain log so they can reproduce it |
 
 ## Acceptance checklist
 

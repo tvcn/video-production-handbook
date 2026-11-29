@@ -88,19 +88,19 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not be fooled by demo reels; they show success, not character … | Rewrite row one of the condition sheet as a tickable version of The same prompt keeps the character consistent across three shots | Return to the single page AI Video Tool: Controllability First | A third person can restate the input |
-| Do not judge timbre alone; a personal-use license still blocks co… | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
-| Do not look at price per frame alone; uploading 10 GB can take lo… | Rewrite Failure cases are saved and the boundary is known as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
-| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+| The reel shows a consistent character but your prompt gives three different faces | Lock one character reference image and change only one descriptor at a time | Return to the AI Video Tool: Controllability First page and fix consistency first | Three shots from the same prompt still match in face and clothing |
+| The voice sounds right but the license is personal-only and the project is commercial | Switch to a source with commercial terms, or record it yourself | Isolate the license question in a 10-minute check | A written license covers the project's commercial scope |
+| You priced only render-per-frame, and uploading 10 GB took longer than rendering | Measure real upload speed and include transfer in the total cost | Shrink the media or render locally | The same asset has an upload+render+download total before comparing prices |
+| The next person cannot reproduce the same shots and voice from the record | Complete the variable log, failed prompts and versions | Agree a same-condition review and run through it together | They run it independently and get the same shots and sound |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not be fooled by demo reels; they show success, not character … | Input conditions were never written in a checkable form | Rewrite row one with The same prompt keeps the character consistent across three shots |
-| Do not judge timbre alone; a personal-use license still blocks co… | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
-| Do not look at price per frame alone; uploading 10 GB can take lo… | The acceptance line states a conclusion, not an observable signal | Rewrite Failure cases are saved and the boundary is known as a concrete action or state |
-| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+| The character's face and clothing drift across three shots | No locked character reference; each generation introduced a new variable | Fix the reference image and seed, then change only one descriptor |
+| The voice passes on sound but delivery reveals a personal-only license | Timbre was judged on a listen; the license scope was never checked | Switch to a commercially licensed source or self-record, and log the license scope |
+| The cloud bill was cheap but the project stalled on upload | Only price per frame was compared; upload speed and transfer time were not measured | Measure upload first and include transfer and re-runs in the cost |
+| The next person generates different shots and sound from the record | Failed prompts, versions and the variable log were not kept | Archive the failed versions and log so they can independently repeat it |
 
 ## Acceptance checklist
 

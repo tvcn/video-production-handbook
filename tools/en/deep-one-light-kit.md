@@ -88,19 +88,19 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not change softboxes first; without direction, every size is a… | Rewrite row one of the condition sheet as a tickable version of The light sits at 45 degrees, one meter away, with position logged | Return to the single page One-Light Portrait: Direction First | A third person can restate the input |
-| Do not buy a pricier lamp for softness; moving the softbox closer… | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
-| Do not start with gold; warm skin is hard to pull back to neutral… | Rewrite Softbox size is chosen after direction is confirmed as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
-| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+| You swapped softboxes but the light direction is still wrong | Fix the position first: 45 degrees, one meter from the face, and log it | Return to the One-Light Portrait: Direction First page and fix direction | The nose shadow has a clear direction showing where the light comes from |
+| A pricier lamp still gives a hard shadow | Move the existing softbox closer instead of buying a better lamp | Isolate distance alone in a 10-minute test | The closer shot has a softer shadow edge, with only distance changed |
+| Gold made the skin warm and hard to neutralize | Use the white reflector first and confirm colour temperature before trying gold | Switch back to white and shoot a comparison | Both shots share the same white balance and skin returns to neutral |
+| The next person cannot set up the same light from the record | Complete the light-position, distance and reflector log | Agree a same-condition review and run through it together | They set the light independently and get the same shadow direction |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not change softboxes first; without direction, every size is a… | Input conditions were never written in a checkable form | Rewrite row one with The light sits at 45 degrees, one meter away, with position logged |
-| Do not buy a pricier lamp for softness; moving the softbox closer… | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
-| Do not start with gold; warm skin is hard to pull back to neutral… | The acceptance line states a conclusion, not an observable signal | Rewrite Softbox size is chosen after direction is confirmed as a concrete action or state |
-| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+| Changing boxes left the shadow direction still wrong | Direction was never set first; it was treated as a softness problem | Set the 45-degree position and log it before choosing a box size |
+| A pricier lamp still gives a hard shadow edge | Softness comes from emitting area and distance, not lamp price | Move the softbox closer and re-shoot changing only distance |
+| The face went yellow after using the gold reflector | The reflector changed colour temperature before direction was confirmed | Re-shoot with white, then decide on gold after colour temperature is settled |
+| The next person cannot set up the same light from the record | Light position, distance and reflector choice were not logged | Archive failed shots and add a light-position log so they can repeat it |
 
 ## Acceptance checklist
 

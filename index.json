@@ -7,8 +7,8 @@
     "sites": 8,
     "published": 1012,
     "diagrams": 1012,
-    "deep_documents": 364,
-    "deep_pairs": 182
+    "deep_documents": 372,
+    "deep_pairs": 186
   },
   "sites": [
     {
@@ -13935,8 +13935,8 @@
       "canonical_path": "/article/nas/",
       "status": "published",
       "diagram": "/images/diagrams/zh/nas.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/zh/nas.md"
     },
     {
@@ -13951,8 +13951,8 @@
       "canonical_path": "/en/article/nas/",
       "status": "published",
       "diagram": "/images/diagrams/en/nas.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/en/nas.md"
     },
     {
@@ -13967,8 +13967,8 @@
       "canonical_path": "/article/nd-gel/",
       "status": "published",
       "diagram": "/images/diagrams/zh/nd-gel.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/zh/nd-gel.md"
     },
     {
@@ -13983,8 +13983,8 @@
       "canonical_path": "/en/article/nd-gel/",
       "status": "published",
       "diagram": "/images/diagrams/en/nd-gel.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/en/nd-gel.md"
     },
     {
@@ -14063,8 +14063,8 @@
       "canonical_path": "/article/prime-lens/",
       "status": "published",
       "diagram": "/images/diagrams/zh/prime-lens.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/zh/prime-lens.md"
     },
     {
@@ -14079,8 +14079,8 @@
       "canonical_path": "/en/article/prime-lens/",
       "status": "published",
       "diagram": "/images/diagrams/en/prime-lens.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/en/prime-lens.md"
     },
     {
@@ -14351,8 +14351,8 @@
       "canonical_path": "/article/tripod/",
       "status": "published",
       "diagram": "/images/diagrams/zh/tripod.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/zh/tripod.md"
     },
     {
@@ -14367,8 +14367,8 @@
       "canonical_path": "/en/article/tripod/",
       "status": "published",
       "diagram": "/images/diagrams/en/tripod.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/en/tripod.md"
     },
     {

@@ -88,19 +88,19 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not treat 32-bit as universal insurance; it cannot save wind n… | Rewrite row one of the condition sheet as a tickable version of Quiet dialogue peaks near -12 dB with audible noise floor | Return to the single page Field Recorder: 32-Bit Is Not Magic | A third person can restate the input |
-| Do not rescue a distant shotgun with noise reduction; dialogue is… | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
-| Do not record on the factory frequency; one interference hit ruin… | Rewrite A wind test proves float cannot rescue wind-eaten dialogue as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
-| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+| You trusted 32-bit but wind and bad placement still cannot be fixed | Place the mic and add wind protection before worrying about headroom | Return to the Field Recorder: 32-Bit Is Not Magic page | Quiet dialogue peaks near −12 dB with an audible floor that does not cover it |
+| A distant shotgun has dialogue buried in ambient sound | Move the shotgun close and aim at the mouth; do not rely on noise reduction | Isolate mic distance alone in a 10-minute test | The same line is clear up close, with far less ambient cover |
+| You rolled on the factory frequency and interference ruined the take | Scan for two minutes on arrival, pick a clean band and record a backup | Switch to wired or a lav if interference is heavy | Two clean minutes after switching, with an independent backup track |
+| The next person cannot assemble the same sound chain | Complete the mic distance, wind protection, frequency and backup record | Agree a same-condition check and walk through it | They independently build the same chain from the record |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not treat 32-bit as universal insurance; it cannot save wind n… | Input conditions were never written in a checkable form | Rewrite row one with Quiet dialogue peaks near -12 dB with audible noise floor |
-| Do not rescue a distant shotgun with noise reduction; dialogue is… | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
-| Do not record on the factory frequency; one interference hit ruin… | The acceptance line states a conclusion, not an observable signal | Rewrite A wind test proves float cannot rescue wind-eaten dialogue as a concrete action or state |
-| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+| Float rescued the clipping but not the wind | Wind is an acoustic problem, not a level problem | Add a wind muff and re-aim the mic; use float only as headroom |
+| A distant shotgun's dialogue is buried in ambient noise | The mic was too far; noise reduction cannot restore covered dialogue | Move closer and aim at the source, or switch to a lav |
+| The factory frequency hissed the moment you rolled | No on-site scan; a crowded band was hit | Scan for two minutes, switch to a clean band and record a backup |
+| The next person cannot assemble the same sound chain | Mic distance, wind protection, frequency and backup were not logged | Archive failed samples and add a chain log so they can reproduce it |
 
 ## Acceptance checklist
 

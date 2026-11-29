@@ -89,19 +89,19 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not plan to back up tomorrow; if the card is lost, three copie… | Rewrite row one of the condition sheet as a tickable version of Three copies complete the same day with matching file counts | Return to the single page 3-2-1 Backup: Finish It Today | A third person can restate the input |
-| Do not give everyone read-write; two simultaneous edits erase a v… | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
-| Do not use LTO as an editing disk; a 1 TB restore takes hours and… | Rewrite The card is formatted only after all three are confirmed as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
-| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+| You plan to back up tomorrow but the card could be lost first | Complete three copies the same day and check the file counts match | Return to the 3-2-1 Backup: Finish It Today page | Three copies have matching counts and the card is not formatted before they are confirmed |
+| Everyone has read-write and two people edit the same file | Assign permissions by role; give write access only to those who need it | Isolate the permission conflict in a 10-minute test | No file is overwritten by two people at once and versions are traceable |
+| LTO is being used as an editing disk and a 1 TB restore takes hours | Keep LTO for long-term cold storage; edit from NAS or SSD | Keep today's media on the local array | Media needed today needs no restore from LTO |
+| The next person cannot find one of the backups from the record | Complete the three locations, media and log | Agree a same-condition check and walk through it | They independently find all three copies from the record |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not plan to back up tomorrow; if the card is lost, three copie… | Input conditions were never written in a checkable form | Rewrite row one with Three copies complete the same day with matching file counts |
-| Do not give everyone read-write; two simultaneous edits erase a v… | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
-| Do not use LTO as an editing disk; a 1 TB restore takes hours and… | The acceptance line states a conclusion, not an observable signal | Rewrite The card is formatted only after all three are confirmed as a concrete action or state |
-| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+| The card was lost and not one of the three copies existed | The backup was pushed to “tomorrow” instead of done the same day | Make all three copies before wrap and format the card only after confirming them |
+| Two people's edits overwrote each other and the version was lost | Everyone had read-write and permissions were not assigned by role | Remove unnecessary write access and leave one person maintaining the master |
+| You tried to pull media from LTO and cannot edit for half a day | A cold-storage medium was treated as an online editing disk | Keep today's media on NAS/SSD; use LTO only for long-term archive |
+| The next person cannot find a backup from the record | Locations, media and logs were not kept | Archive the failed record and add a log of all three locations so they can check independently |
 
 ## Acceptance checklist
 

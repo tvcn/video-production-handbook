@@ -89,19 +89,19 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not test for three minutes; overheating often appears around m… | Rewrite row one of the condition sheet as a tickable version of A thirty-minute 4K 25p run logs temperature or warnings | Return to the single page Mirrorless for Video: Heat, Rolling Shutter, Crop | A third person can restate the input |
-| Do not stay glued to the tripod; the prime's value is making you … | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
-| Do not check center sharpness only; edges and backlight expose a … | Rewrite The 4K 60p crop has a before-and-after angle comparison as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
-| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+| Fine for three minutes but it overheats and stops at twenty | Record 30 minutes of 4K 25p at the project format and log temperature and warnings | Return to the Mirrorless for Video: Heat, Rolling Shutter, Crop page | Thirty minutes with no stop, or the warning time is logged |
+| A prime on a tripod still gives no framing choices | Force yourself to move and change position instead of staying on the tripod | Isolate position alone in a 10-minute test | Two positions on the same scene show a visibly different angle |
+| A zoom is sharp at center but soft at the edges and backlit | Check the edges at the widest setting and into backlight before using it | Compare with a prime at the same position | Edges and backlight are acceptable, not just the center |
+| The next person cannot assemble the same body-and-lens kit | Complete the body, lens, format and crop record | Agree a same-condition check and walk through it | They independently assemble the same kit and reproduce the framing |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not test for three minutes; overheating often appears around m… | Input conditions were never written in a checkable form | Rewrite row one with A thirty-minute 4K 25p run logs temperature or warnings |
-| Do not stay glued to the tripod; the prime's value is making you … | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
-| Do not check center sharpness only; edges and backlight expose a … | The acceptance line states a conclusion, not an observable signal | Rewrite The 4K 60p crop has a before-and-after angle comparison as a concrete action or state |
-| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+| Fine for three minutes, then it overheats and stops at twenty | The test was too short to reproduce continuous-work overheating | Record 30 minutes at the project format and log the temperature or warning time |
+| A prime shot from a tripod still shows no framing choice | A fixed position defeated the prime's value of forcing you to move | Leave the tripod and re-shoot from a walked-to position |
+| The zoom is sharp at center but soft at the edges and backlit | Only center sharpness was checked; widest and backlit edges were not | Re-shoot backlit at the widest setting; use the lens only if edges hold up |
+| The next person cannot assemble the same kit | Body, lens, format and crop were not recorded | Archive failed combinations and add a configuration log so they can reproduce it |
 
 ## Acceptance checklist
 

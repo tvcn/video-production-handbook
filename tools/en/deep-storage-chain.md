@@ -89,19 +89,19 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not make RAID 0 the only storage; one drive failure takes all … | Rewrite row one of the condition sheet as a tickable version of RAID 0 holds working media only and originals are backed up elsewhere | Return to the single page storage | A third person can restate the input |
-| Do not plan to back up tomorrow; if the card is lost, three copie… | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
-| Only the result is kept, not the condition | Rewrite A full-drive test logs the write-speed drop as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
-| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+| RAID 0 is the only storage and one drive failure takes everything | Use RAID as a working disk and keep separate independent backups | Return to the storage page | Three copies complete the same day with matching file counts |
+| You plan to back up tomorrow but the card could be lost first | Make three copies before wrap and format the card only after confirming | Isolate backup alone in a 10-minute test | Three copies have matching counts and the card is not formatted first |
+| Only “storage is enough” is recorded, not capacity and media | Log capacity, media, speed and location | Check one actual file as a closer observation point | The next person can find and read the media from the record |
+| The next person cannot find the media | Complete the three locations, media and log | Agree a same-condition check and walk through it | They independently find all three copies from the record |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not make RAID 0 the only storage; one drive failure takes all … | Input conditions were never written in a checkable form | Rewrite row one with RAID 0 holds working media only and originals are backed up elsewhere |
-| Do not plan to back up tomorrow; if the card is lost, three copie… | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
-| Only the result is kept, not the condition | The acceptance line states a conclusion, not an observable signal | Rewrite A full-drive test logs the write-speed drop as a concrete action or state |
-| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+| One drive failed and all media on RAID 0 was lost | Redundancy-free RAID 0 was treated as the only storage | Use RAID as a working disk and keep three independent backups |
+| The card was lost and not one of the three copies existed | Backup was pushed to “tomorrow” instead of done the same day | Make three copies before wrap and format the card only after confirming |
+| Only “enough” was recorded and the next person cannot find the media | Capacity, media and location were not logged | Add a capacity/media/location log and verify by reading one actual file |
+| The next person cannot find the media from the record | Failed versions and location logs were not kept | Archive the failed record and add a location log so they can check independently |
 
 ## Acceptance checklist
 

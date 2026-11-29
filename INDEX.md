@@ -5,10 +5,10 @@
 
 本页由 `build/make-content-index.py` 生成；不要手改。机器可读版本见 [`index.json`](index.json)，仓库说明见 [`README.md`](README.md)。
 
-## 深读 / Deep dives（182 对 / pairs）
+## 深读 / Deep dives（186 对 / pairs）
 
-> 182 对中英文章带 `depth: deep` 与 `<!-- DEEP_DIVE_START -->` 深读块，共 364 个文件；阅读时间与站点长文一致。
-> 182 bilingual pairs carry a `depth: deep` frontmatter and a `<!-- DEEP_DIVE_START -->` block, 364 files total; reading minutes match the site long reads.
+> 186 对中英文章带 `depth: deep` 与 `<!-- DEEP_DIVE_START -->` 深读块，共 372 个文件；阅读时间与站点长文一致。
+> 186 bilingual pairs carry a `depth: deep` frontmatter and a `<!-- DEEP_DIVE_START -->` block, 372 files total; reading minutes match the site long reads.
 
 | 站点 / Site | 中文标题 / Chinese | English | 分钟 / Min | 中文文件 / ZH | English file |
 | --- | --- | --- | ---: | --- | --- |
@@ -154,13 +154,17 @@
 | 工具 / Tools | [LTO 归档：长期冷备](tools/zh/lto-archive.md) | [LTO Archive: Cold, Cheap, Slow](tools/en/lto-archive.md) | 5 | [lto-archive.md](tools/zh/lto-archive.md) | [lto-archive.md](tools/en/lto-archive.md) |
 | 工具 / Tools | [遮光斗：滤镜与漏光](tools/zh/matte-box.md) | [Matte Box: Filters and Stray Light](tools/en/matte-box.md) | 5 | [matte-box.md](tools/zh/matte-box.md) | [matte-box.md](tools/en/matte-box.md) |
 | 工具 / Tools | [微单拍视频：过热、果冻、裁切](tools/zh/mirrorless-video.md) | [Mirrorless for Video: Heat, Rolling Shutter, Crop](tools/en/mirrorless-video.md) | 5 | [mirrorless-video.md](tools/zh/mirrorless-video.md) | [mirrorless-video.md](tools/en/mirrorless-video.md) |
+| 工具 / Tools | [NAS：团队共享](tools/zh/nas.md) | [NAS: Shared Storage, Shared Rules](tools/en/nas.md) | 5 | [nas.md](tools/zh/nas.md) | [nas.md](tools/en/nas.md) |
+| 工具 / Tools | [灯光色纸：CTO、CTB、ND](tools/zh/nd-gel.md) | [Lighting Gel: CTO, CTB, ND](tools/en/nd-gel.md) | 5 | [nd-gel.md](tools/zh/nd-gel.md) | [nd-gel.md](tools/en/nd-gel.md) |
 | 工具 / Tools | [剪辑软件怎么选：项目先定](tools/zh/nle-compare.md) | [Choosing an NLE: Start With the Project](tools/en/nle-compare.md) | 5 | [nle-compare.md](tools/zh/nle-compare.md) | [nle-compare.md](tools/en/nle-compare.md) |
+| 工具 / Tools | [定焦镜头：先走动，再变焦](tools/zh/prime-lens.md) | [Prime Lens: Move Your Feet](tools/en/prime-lens.md) | 5 | [prime-lens.md](tools/zh/prime-lens.md) | [prime-lens.md](tools/en/prime-lens.md) |
 | 工具 / Tools | [反光板：五合一怎么用](tools/zh/reflector.md) | [Reflector: Five Surfaces, One Job](tools/en/reflector.md) | 5 | [reflector.md](tools/zh/reflector.md) | [reflector.md](tools/en/reflector.md) |
 | 工具 / Tools | [枪麦：指向性与离轴](tools/zh/shotgun-mic.md) | [Shotgun Mic: Point It, Get Close](tools/en/shotgun-mic.md) | 5 | [shotgun-mic.md](tools/zh/shotgun-mic.md) | [shotgun-mic.md](tools/en/shotgun-mic.md) |
 | 工具 / Tools | [滑轨：起停与声音](tools/zh/slider.md) | [Slider: Start and Stop Quietly](tools/en/slider.md) | 5 | [slider.md](tools/zh/slider.md) | [slider.md](tools/en/slider.md) |
 | 工具 / Tools | [柔光箱：尺寸决定柔度](tools/zh/softbox.md) | [Softbox: Size Decides Softness](tools/en/softbox.md) | 5 | [softbox.md](tools/zh/softbox.md) | [softbox.md](tools/en/softbox.md) |
 | 工具 / Tools | [增光减焦：画幅与光圈](tools/zh/speedbooster.md) | [Speed Booster: Wider Angle, Faster Aperture](tools/en/speedbooster.md) | 5 | [speedbooster.md](tools/zh/speedbooster.md) | [speedbooster.md](tools/en/speedbooster.md) |
 | 工具 / Tools | [时间码：多机同步](tools/zh/timecode.md) | [Timecode: Sync Without Guessing](tools/en/timecode.md) | 5 | [timecode.md](tools/zh/timecode.md) | [timecode.md](tools/en/timecode.md) |
+| 工具 / Tools | [三脚架：云台与承重](tools/zh/tripod.md) | [Tripod: Load and Head](tools/en/tripod.md) | 5 | [tripod.md](tools/zh/tripod.md) | [tripod.md](tools/en/tripod.md) |
 | 工具 / Tools | [视频助理：现场回放](tools/zh/video-assist.md) | [Video Assist: Playback on Set](tools/en/video-assist.md) | 5 | [video-assist.md](tools/zh/video-assist.md) | [video-assist.md](tools/en/video-assist.md) |
 | 工具 / Tools | [无线图传：延迟与干扰](tools/zh/wireless-video.md) | [Wireless Video: Latency and Interference](tools/en/wireless-video.md) | 6 | [wireless-video.md](tools/zh/wireless-video.md) | [wireless-video.md](tools/en/wireless-video.md) |
 | 工具 / Tools | [变焦镜头：方便与画质](tools/zh/zoom-lens.md) | [Zoom Lens: Convenience Has a Cost](tools/en/zoom-lens.md) | 5 | [zoom-lens.md](tools/zh/zoom-lens.md) | [zoom-lens.md](tools/en/zoom-lens.md) |
