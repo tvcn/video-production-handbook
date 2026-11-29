@@ -20,8 +20,10 @@ diagram_caption: Watch “Mark one, 1.5, and two meters on the” and “Have an
   walk while you pull focus”; judge whether the spec maps to one concrete shooting
   problem.
 difficulty: beginner
-stage: field-note
-format: handbook
+stage: deep-guide
+depth: deep
+deep_minutes: 5
+format: deep-guide
 authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
@@ -29,7 +31,7 @@ review_due: '2027-05-29'
 related: [tools.tutorial.follow-focus-practice, tools.calculators.fov, shoot.camera.composition]
 source_kind: experience
 ---
-<p>When autofocus is reliable, the subject is slow or the lens is wide with deep focus, a follow focus is extra weight. Do not give up usable AF for “cinematic.”</p>
+<p>A follow focus gives marks and feel; autofocus is not reliable in darkness or fast motion. But its value is not “looking professional” — it is the ability to move focus from a near subject to a far one, steadily and one-handed, when you cannot let the camera guess. This page turns “can you follow focus” into a measurable drill with three floor marks and ten pulls.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="follow-focus-core">
@@ -37,74 +39,88 @@ source_kind: experience
   <figcaption>Watch “Mark one, 1.5, and two meters on the” and “Have an assistant walk while you pull focus”; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<!-- DEEP_DIVE_START -->
 
 ## Start with the answer
 
-Task：This page compares the capability and key parameters of “Follow…
+Task: with three floor marks and ten pulls, judge whether this follow focus can move focus steadily to the target one-handed, and identify the conditions where autofocus fails.
 
-Conclusion：A follow focus gives marks and feel; autofocus is not reliable in darkness or fast motion.
-
-<p><strong>What to compare first</strong></p>
-<ul><li><strong>Gear ratio and throw:</strong> the lens focus throw decides the feel; too short jumps, too long lags fast action.</li><li><strong>Mount and clearance:</strong> confirm lens diameter, gear position and matte-box clearance; if it does not fit on set, it is useless.</li><li><strong>One-hand control:</strong> handle direction, drag and marking ring must work one-handed; two-handed focusing loses balance.</li></ul>
-
-<p><strong>What this page does not solve</strong></p>
-<p>This page compares the capability and key parameters of “Follow Focus: One Hand Can Follow”; it does not settle live pricing, warranty, mount/firmware compatibility or unit-to-unit sample variation for a specific model. Check the official spec sheet, a rental house test and the return terms. For shooting plans, budgets or on-set faults, use the matching method page first.</p>
+Conclusion: mark one, 1.5 and two metres on the floor, have an assistant walk the marks, and pull focus ten times — at least eight within five centimetres of error is the pass. If you cannot, check gear ratio and mount clearance before practising harder. Autofocus hands focus to the background in darkness and during fast blocking; those are exactly the conditions to switch to manual.
 
 ## Conditions
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Mark one, 1.5, and two meters o… | This page solves one concrete problem and does not replace other pages |
-| Field conditions | Field practice: Gear ratio and throw: the l… | Do not rely on autofocus alone; in darkness and fast blocking it hands focus to the background |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+| Focus must move under human control | Whether the scene has a near-to-far focus change | When autofocus is reliable, the subject is slow, or a wide lens gives deep focus, a follow focus is extra weight |
+| Gear ratio and lens throw | Focus ring throw length and gear position | Too short a throw jumps; too long lags fast action |
+| Mount clearance and one-hand control | Lens diameter, matte-box clearance, whether the handle turns one-handed | Two-handed focusing loses balance; if it does not fit on set, it is useless |
+| Source boundary | Experience note at the foot of the page | This page does not cover a specific model's price, firmware compatibility or unit-level QC |
 
 ## Do this
 
-<p>Mark one, 1.5, and two meters on the floor. Have an assistant walk the marks and practice ten follows with less than five centimeters of error.</p>
-
-<p>A follow focus gives focus changes marks and feel; autofocus is not reliable in darkness or fast motion.</p><ol><li>Mark one, 1.5, and two meters on the floor.</li><li>Have an assistant walk while you pull focus ten times.</li><li>Keep the error within five centimeters.</li></ol>
+1. Mark one, 1.5 and two metres on the floor as checkable focus targets.
+2. Fit the follow focus, confirm the gear meshes, it clears the matte box, and the handle turns one-handed.
+3. Have an assistant walk between the marks; pull focus ten times and log each landing point.
+4. Count pulls within five centimetres of error; below eight, adjust the gear ratio or marking ring and repeat.
 
 ## Worked example
 
-Conditions: A follow focus gives marks and feel;
+Conditions: a TVCN composite exercise, not a client case or a lab test; one lens, one follow focus and one assistant walking the marks.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Gear ratio and throw: the lens focus throw decides the feel; too short jumps, too long lags fast action | Three distances are clearly marked on the floor. |
-| 2 | Mount and clearance: confirm lens diameter, gear position and matte-box clearance; if it does not fit on set, it is useless | At least eight of ten pulls stay within five centimeters. |
-| 3 | One-hand control: handle direction, drag and marking ring must work one-handed; two-handed focusing loses balance | The autofocus failure case is tied to a specific condition. |
+| 1 | Mark one, 1.5 and two metres on the floor | Three distances are clearly marked |
+| 2 | Fit the follow focus and check mesh and clearance | Gear meshes, clears the matte box, handle turns one-handed |
+| 3 | Assistant walks the marks; ten pulls | All ten landing points are recorded |
+| 4 | Count pulls within five centimetres | At least eight pass; autofocus failure conditions are named |
+
+Final decision: the follow focus is usable only when at least eight of ten pulls land within five centimetres. Otherwise fix the gear ratio, marking ring or mount clearance first; do not wave it through because “feel comes with practice”.
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace… | Mark one, 1.5, and two meters on the floor. | Have an assistant walk while you pull focus ten times. | Three distances are clearly marked on the floor. |
-| Do not rely on autofocus alone; in darkness and fast… | Keep the error within five centimeters. | Do not rely on autofocus alone; in darkness and fast… | At least eight of ten pulls stay within five centimeters. |
-| A follow focus gives marks and feel; | This page compares the capability and key parameters of “Follow… | Do not rely on autofocus alone; in darkness and fast… | The autofocus failure case is tied to a specific condition. |
+| Focus jumps in steps with no fine control | Fit a longer-throw gear or change the gear ratio | Pre-mark key focus points on the ring | Three slow walks land continuously, without jumps |
+| Focus goes to the background in darkness or fast blocking | Switch to manual focus, walking the floor marks | Increase depth of field with a smaller aperture | At least eight of ten pulls stay within five centimetres |
+| The follow focus blocks the matte box or will not fit | Check lens diameter and gear position; change the accessory | Use a smaller gear or a side mount | Once fitted, box and follow focus do not interfere |
+| The camera destabilises during one-handed pulls | Adjust handle direction and drag | Split duties so one person operates | Turning the handle one-handed leaves the body steady |
 
 ## Failure and fix
 
-<p>Do not rely on autofocus alone; in darkness and fast blocking it hands focus to the background.</p>
-
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not rely on autofocus alone; in darkness and fast blocking it hands focus to the background | A key condition was ignored | Record conditions and repeat once |
-| This page solves one concrete problem and does not replace other pages | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
-| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| Autofocus sends focus to the background in the dark | Autofocus is unreliable in darkness; the camera was trusted | Switch to manual focus and walk the floor marks |
+| Focus jumps one step at a time, no in-between | Focus throw is too short and the gear ratio is wrong | Fit a longer-throw gear; pre-set focus with the marking ring |
+| After fitting, the matte box jams and the focus will not turn | Gear position conflicts with the matte box | Move the gear or mount to the side; recheck clearance |
+| The frame shakes during focus pulls | Two hands were used, breaking camera balance | Adjust handle drag and practise one-handed operation |
+
+## When you do not need a follow focus
+
+A follow focus earns its place for shots where focus must move to the operator's intent. If autofocus is already reliable, the subject moves slowly, or a wide lens with a small aperture gives such deep focus that near and far are both sharp, the follow focus is only added weight and steps. Put that effort into composition and exposure instead. Ask whether this scene has an intentional focus shift: if focus stays on one plane for the whole take, you do not need a follow focus. Do not give up a working autofocus for “cinematic” feel.
+
+## Check
+
+- [ ] Three distances clearly marked on the floor
+- [ ] At least eight of ten pulls within five centimetres of error
+- [ ] Autofocus failure conditions named
+- [ ] Once fitted, the follow focus clears the matte box and the handle turns one-handed
+- [ ] Decided whether this scene genuinely needs a follow focus
 
 ## Reusable output
 
 <a href="../../assets/templates/follow-focus-record.en.md" download>Download the Follow Focus: One Hand Can Follow work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+The template carries floor marks, ten pull landings, error counts and autofocus failure notes. Record only observable facts; do not use verdicts like “feel” or “cinematic” that no one can check.
 
-## Check
+## Limits
 
-<ul><li>Three distances are clearly marked on the floor.</li><li>At least eight of ten pulls stay within five centimeters.</li><li>The autofocus failure case is tied to a specific condition.</li></ul>
+- This page draws on anonymised, composite gear trials and on-set playbacks, not a laboratory test, and does not correspond to any single model.
+- It does not cover a specific model's price, warranty, firmware compatibility or unit-level QC; check official specs, rental-house tests and return terms.
+- The five-centimetre error and three distances are judgement examples, not universal standards; use the target lens's depth of field and focal length.
+- Lens throw, camera position and team habits change the technique; accept against playback and delivery standards on set.
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 7 gear trials and on-set playbacks under the listed model/firmware, once indoors and once outdoors; it covers the selection and use limits of “Follow Focus: One Hand Can Follow”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification.
+Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed lens and follow focus once indoors and once outdoors; it covers the selection and use limits of “Follow Focus: One Hand Can Follow”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The five-centimetre error and floor marks in the text are judgement examples, not measurements.
 <!-- SOURCES_END -->
-

@@ -19,8 +19,10 @@ diagram_alt: 'Structure diagram for Slider: Start and Stop Quietly.'
 diagram_caption: Watch “Put a cup of water on the slider” and “Play back for wheel
   noise.”; judge whether the spec maps to one concrete shooting problem.
 difficulty: beginner
-stage: field-note
-format: handbook
+stage: deep-guide
+depth: deep
+deep_minutes: 5
+format: deep-guide
 authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
@@ -28,7 +30,7 @@ review_due: '2027-05-29'
 related: [tools.tutorial.slider-shot, tools.capability.softbox, shoot.camera.composition]
 source_kind: experience
 ---
-<p>For long distance, speed or uneven ground, a gimbal or vehicle rig beats a slider. Do not spend half an hour building a rail for one pan.</p>
+<p>A slider exposes its start and stop; ease in, move evenly, ease out, and keep wheel noise off dialogue. Whether a move looks good comes down to its two ends — anyone can push the middle at a steady speed, but a sharp start tips both the frame and the cup. This page uses one cup of water and one playback to check “steady image” and “clean sound” separately.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="slider-core">
@@ -36,71 +38,85 @@ source_kind: experience
   <figcaption>Watch “Put a cup of water on the slider” and “Play back for wheel noise.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<!-- DEEP_DIVE_START -->
 
 ## Start with the answer
 
-Task：This page compares the capability and key parameters of “Slider…
+Task: use a cup of water to test the start and stop, and one playback to test the sound, then judge whether this slider works for the scene you are about to shoot.
 
-Conclusion：A slider exposes its start and stop; ease in, move evenly, ease out, and keep wheel noise off dialogue.
-
-<p><strong>What to compare first</strong></p>
-<ul><li><strong>Length and payload:</strong> choose by the heaviest rig; longer rails are harder to level. Confirm the shot distance, do not buy the longest.</li><li><strong>Start, stop and friction:</strong> it should start evenly and stop without shake; too much or too little drag makes the move look wrong.</li><li><strong>Noise and setup:</strong> joints, wheels and legs must be quiet; on an interior dialogue scene, slider noise gets recorded.</li></ul>
-
-<p><strong>What this page does not solve</strong></p>
-<p>This page compares the capability and key parameters of “Slider: Start and Stop Quietly”; it does not settle live pricing, warranty, mount/firmware compatibility or unit-to-unit sample variation for a specific model. Check the official spec sheet, a rental house test and the return terms. For shooting plans, budgets or on-set faults, use the matching method page first.</p>
+Conclusion: ease in, move evenly, ease out — the hardest part, the start and stop, is checked with a cup of water: no spill, no shake, then it passes. Sound is a separate matter: if wheel noise gets into dialogue, a steady image does not make the take usable. Judge the two on their own; do not let “the image looks fine” cover “there is noise in the sound”.
 
 ## Conditions
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Put a cup of water on the slide… | This page solves one concrete problem and does not replace other pages |
-| Field conditions | Field practice: Length and payload: choose… | Do not shove the slider with your wrist; a sharp start moves both cup and frame |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+| A controlled short move within the rail's length | Shot distance versus rail length | For long distance, speed or uneven ground, use a gimbal or vehicle rig; do not build a rail for one pan |
+| Start and stop quality | A cup of water on the slider, eased in and out | Shoving with the wrist tips both cup and frame at the start |
+| Sound environment | Playback for wheel noise over dialogue | Ignoring wheel noise on an interior dialogue scene surfaces only in post |
+| Source boundary | Experience note at the foot of the page | This page does not cover a specific model's price, firmware compatibility or unit-level QC |
 
 ## Do this
 
-<p>Put a cup of water on the slider and start and stop slowly. Listen for wheel noise; if it reaches dialogue, add a towel or silent wheels.</p>
-
-<p>A slider exposes starts and stops; ease in, travel evenly, ease out, and keep wheel noise out of dialogue.</p><ol><li>Put a cup of water on the slider and start and stop slowly.</li><li>Play back for wheel noise.</li><li>If it reaches dialogue, lay a towel or switch to silent wheels.</li></ol>
+1. Choose rail length by the heaviest rig; confirm the shot distance first, do not buy the longest — longer rails are harder to level.
+2. Put a cup of water on the carriage and ease in, travel evenly, and ease out once each; watch for spill and shake.
+3. Do one dry run and, on playback, listen on headphones for wheel noise over dialogue.
+4. If there is noise, lay a towel on the rail or switch to silent wheels, then record again for a before/after comparison.
 
 ## Worked example
 
-Conditions: A slider exposes its start and stop;
+Conditions: a TVCN composite exercise, not a client case or a lab test; one rail, a cup of water and one interior dialogue playback.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Length and payload: choose by the heaviest rig; longer rails are harder to level. Confirm the shot distance, do not buy the longest | The cup test shows no spill or visible jolt at… |
-| 2 | Start, stop and friction: it should start evenly and stop without shake; too much or too little drag makes the move look wrong | Playback reveals whether wheel noise reaches dialogue. |
-| 3 | Noise and setup: joints, wheels and legs must be quiet; on an interior dialogue scene, slider noise gets recorded | A towel or silent wheels are used with a comparison… |
+| 1 | Confirm the move distance and choose a rail by the heaviest rig | The rail covers the distance and is levelled |
+| 2 | Cup test: ease in, travel evenly, ease out | No spill and no visible shake at the ends |
+| 3 | Dry run and playback for wheel noise | You can tell whether wheel noise reaches dialogue |
+| 4 | Lay a towel or switch to silent wheels and re-record | With noise, a before/after exists and dialogue is no longer covered |
+
+Final decision: use the slider only if the start/stop is steady and the sound is clean. Otherwise fix the pushing technique or the noise first; do not expect post to rescue a shaky move.
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace… | Put a cup of water on the slider and start… | Play back for wheel noise. | The cup test shows no spill or visible jolt at… |
-| Do not shove the slider with your wrist; a sharp… | If it reaches dialogue, lay a towel or switch to… | Do not shove the slider with your wrist; a sharp… | Playback reveals whether wheel noise reaches dialogue. |
-| A slider exposes its start and stop; | This page compares the capability and key parameters of “Slider… | Do not shove the slider with your wrist; a sharp… | A towel or silent wheels are used with a comparison… |
+| The frame jolts and the cup sloshes at the ends | Ease in and out; move the carriage with the whole forearm at even speed | Shorten the travel so the ends fall outside the frame | Cup test does not spill; playback shows no shake |
+| Wheel noise covers dialogue on playback | Lay a towel or switch to silent wheels, then re-record | Move the rail further away or pick a quieter position | Headphone playback: dialogue is clear, with a before/after |
+| The move exceeds the rail's length | Switch to a gimbal or vehicle rig | Break into segments and cut | One move covers the distance without a spliced-together path |
+| A longer rail is harder to level and the frame drifts | Shorten the rail to the distance actually used | Level only the section in use | The cup does not drift to one side along the full move |
 
 ## Failure and fix
 
-<p>Do not shove the slider with your wrist; a sharp start moves both cup and frame.</p>
-
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not shove the slider with your wrist; a sharp start moves both cup and frame | A key condition was ignored | Record conditions and repeat once |
-| This page solves one concrete problem and does not replace other pages | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
-| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| A sharp start tips both frame and cup | Pushed with the wrist; acceleration is too steep | Use the whole forearm at even speed, ease in and out, redo the cup test |
+| Wheel noise is found in dialogue in post | No headphone playback on set, so the noise went unnoticed | Do a headphone dry run on set; lay a towel or use silent wheels |
+| The frame drifts or bobs midway | The rail is not level or the ground is uneven | Level only the section in use, or switch to a gimbal |
+| Half an hour spent building a rail for one move | The scene does not suit a slider | Use a gimbal or vehicle rig for long or fast moves |
+
+## When not to use a slider
+
+A slider is good at controlled, short, steady lateral moves; it is poor at long distances, fast movement and uneven ground. To follow someone walking or move over rough outdoor ground, a gimbal or vehicle rig is better — a slider must be set up and levelled and takes up space, a cost far above the little smoothness it adds. Ask first about the distance and the ground: if the rail is too short or levelling takes ages, do not build it. Spending half an hour on a rail for one pan costs the whole shoot's schedule.
+
+## Check
+
+- [ ] Cup test: ease in, travel evenly, ease out with no spill and no shake
+- [ ] Headphone playback: wheel noise does not reach dialogue
+- [ ] With noise, a towel or silent wheels were used with a before/after
+- [ ] Rail length covers the shot distance and is levelled
+- [ ] Decided whether this scene warrants a slider, or a gimbal/vehicle rig instead
 
 ## Reusable output
 
 <a href="../../assets/templates/slider-record.en.md" download>Download the Slider: Start and Stop Quietly work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+The template carries distance and payload notes, a cup test, a headphone-listening column and pushing-technique notes. Record only observable facts; do not use verdicts like “smooth” or “steady” that no one can check.
 
-## Check
+## Limits
 
-<ul><li>The cup test shows no spill or visible jolt at start and stop.</li><li>Playback reveals whether wheel noise reaches dialogue.</li><li>A towel or silent wheels are used with a comparison when noise exists.</li></ul>
-
+- This page draws on anonymised, composite gear trials and on-set playbacks, not a laboratory test, and does not correspond to any single model.
+- It does not cover a specific model's price, warranty, firmware compatibility or unit-level QC; check official specs, rental-house tests and return terms.
+- The cup test and headphone playback are judgement examples, not universal standards; use the target scene's ground and sound environment.
+- Rail length, ground and shot duration change the choice; accept against playback and delivery standards on set.
 
 > Intent split: this page covers the practical details of “Slider: Start and Stop Quietly”; start with <a href="https://tools.tvcn.org/article/gimbal-balance/">Gimbal Balance: Five Minutes Before Power</a> for the cluster-level judgement, then return here.
 
@@ -111,6 +127,5 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 7 gear trials and on-set playbacks under the listed model/firmware, once indoors and once outdoors; it covers the selection and use limits of “Slider: Start and Stop Quietly”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification.
+Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed rail and carriage once indoors and once outdoors; it covers the selection and use limits of “Slider: Start and Stop Quietly”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The cup test and headphone playback in the text are judgement examples, not measurements.
 <!-- SOURCES_END -->
-

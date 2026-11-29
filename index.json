@@ -7,8 +7,8 @@
     "sites": 8,
     "published": 1012,
     "diagrams": 1012,
-    "deep_documents": 300,
-    "deep_pairs": 150
+    "deep_documents": 316,
+    "deep_pairs": 158
   },
   "sites": [
     {
@@ -13615,8 +13615,8 @@
       "canonical_path": "/article/fluid-head/",
       "status": "published",
       "diagram": "/images/diagrams/zh/fluid-head.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/zh/fluid-head.md"
     },
     {
@@ -13631,8 +13631,8 @@
       "canonical_path": "/en/article/fluid-head/",
       "status": "published",
       "diagram": "/images/diagrams/en/fluid-head.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/en/fluid-head.md"
     },
     {
@@ -13647,8 +13647,8 @@
       "canonical_path": "/article/follow-focus/",
       "status": "published",
       "diagram": "/images/diagrams/zh/follow-focus.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/zh/follow-focus.md"
     },
     {
@@ -13663,8 +13663,8 @@
       "canonical_path": "/en/article/follow-focus/",
       "status": "published",
       "diagram": "/images/diagrams/en/follow-focus.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/en/follow-focus.md"
     },
     {
@@ -13679,8 +13679,8 @@
       "canonical_path": "/article/gimbal/",
       "status": "published",
       "diagram": "/images/diagrams/zh/gimbal.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/zh/gimbal.md"
     },
     {
@@ -13695,8 +13695,8 @@
       "canonical_path": "/en/article/gimbal/",
       "status": "published",
       "diagram": "/images/diagrams/en/gimbal.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/en/gimbal.md"
     },
     {
@@ -13871,8 +13871,8 @@
       "canonical_path": "/article/matte-box/",
       "status": "published",
       "diagram": "/images/diagrams/zh/matte-box.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/zh/matte-box.md"
     },
     {
@@ -13887,8 +13887,8 @@
       "canonical_path": "/en/article/matte-box/",
       "status": "published",
       "diagram": "/images/diagrams/en/matte-box.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/en/matte-box.md"
     },
     {
@@ -13999,8 +13999,8 @@
       "canonical_path": "/article/nle-compare/",
       "status": "published",
       "diagram": "/images/diagrams/zh/nle-compare.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/zh/nle-compare.md"
     },
     {
@@ -14015,8 +14015,8 @@
       "canonical_path": "/en/article/nle-compare/",
       "status": "published",
       "diagram": "/images/diagrams/en/nle-compare.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/en/nle-compare.md"
     },
     {
@@ -14095,8 +14095,8 @@
       "canonical_path": "/article/reflector/",
       "status": "published",
       "diagram": "/images/diagrams/zh/reflector.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/zh/reflector.md"
     },
     {
@@ -14111,8 +14111,8 @@
       "canonical_path": "/en/article/reflector/",
       "status": "published",
       "diagram": "/images/diagrams/en/reflector.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/en/reflector.md"
     },
     {
@@ -14191,8 +14191,8 @@
       "canonical_path": "/article/slider/",
       "status": "published",
       "diagram": "/images/diagrams/zh/slider.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/zh/slider.md"
     },
     {
@@ -14207,8 +14207,8 @@
       "canonical_path": "/en/article/slider/",
       "status": "published",
       "diagram": "/images/diagrams/en/slider.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/en/slider.md"
     },
     {
@@ -14383,8 +14383,8 @@
       "canonical_path": "/article/video-assist/",
       "status": "published",
       "diagram": "/images/diagrams/zh/video-assist.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/zh/video-assist.md"
     },
     {
@@ -14399,8 +14399,8 @@
       "canonical_path": "/en/article/video-assist/",
       "status": "published",
       "diagram": "/images/diagrams/en/video-assist.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/en/video-assist.md"
     },
     {

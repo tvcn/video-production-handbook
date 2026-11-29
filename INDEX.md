@@ -5,10 +5,10 @@
 
 本页由 `build/make-content-index.py` 生成；不要手改。机器可读版本见 [`index.json`](index.json)，仓库说明见 [`README.md`](README.md)。
 
-## 深读 / Deep dives（150 对 / pairs）
+## 深读 / Deep dives（158 对 / pairs）
 
-> 150 对中英文章带 `depth: deep` 与 `<!-- DEEP_DIVE_START -->` 深读块，共 300 个文件；阅读时间与站点长文一致。
-> 150 bilingual pairs carry a `depth: deep` frontmatter and a `<!-- DEEP_DIVE_START -->` block, 300 files total; reading minutes match the site long reads.
+> 158 对中英文章带 `depth: deep` 与 `<!-- DEEP_DIVE_START -->` 深读块，共 316 个文件；阅读时间与站点长文一致。
+> 158 bilingual pairs carry a `depth: deep` frontmatter and a `<!-- DEEP_DIVE_START -->` block, 316 files total; reading minutes match the site long reads.
 
 | 站点 / Site | 中文标题 / Chinese | English | 分钟 / Min | 中文文件 / ZH | English file |
 | --- | --- | --- | ---: | --- | --- |
@@ -132,6 +132,14 @@
 | 片型 / Formats | [婚礼片结构：先保仪式，再谈风格](formats/zh/wedding-structure.md) | [Wedding Film Structure: Ceremony Before Style](formats/en/wedding-structure.md) | 7 | [wedding-structure.md](formats/zh/wedding-structure.md) | [wedding-structure.md](formats/en/wedding-structure.md) |
 | 工具 / Tools | [录音入门：话筒位置比设备贵更重要](tools/zh/audio/audio-position.md) | [Audio Basics: Mic Position Beats Price](tools/en/audio/audio-position.md) | 7 | [audio-position.md](tools/zh/audio/audio-position.md) | [audio-position.md](tools/en/audio/audio-position.md) |
 | 工具 / Tools | [相机怎么选：先看约束，不看品牌](tools/zh/camera/camera-choice.md) | [How to Choose a Camera: Constraints Before Brands](tools/en/camera/camera-choice.md) | 7 | [camera-choice.md](tools/zh/camera/camera-choice.md) | [camera-choice.md](tools/en/camera/camera-choice.md) |
+| 工具 / Tools | [液压云台：三脚架怎么跟](tools/zh/fluid-head.md) | [Fluid Head: Pan and Tilt Need Drag](tools/en/fluid-head.md) | 5 | [fluid-head.md](tools/zh/fluid-head.md) | [fluid-head.md](tools/en/fluid-head.md) |
+| 工具 / Tools | [跟焦器：单手能跟](tools/zh/follow-focus.md) | [Follow Focus: One Hand Can Follow](tools/en/follow-focus.md) | 5 | [follow-focus.md](tools/zh/follow-focus.md) | [follow-focus.md](tools/en/follow-focus.md) |
+| 工具 / Tools | [稳定器：平衡与步伐](tools/zh/gimbal.md) | [Gimbal: Balance Before Power](tools/en/gimbal.md) | 5 | [gimbal.md](tools/zh/gimbal.md) | [gimbal.md](tools/en/gimbal.md) |
+| 工具 / Tools | [遮光斗：滤镜与漏光](tools/zh/matte-box.md) | [Matte Box: Filters and Stray Light](tools/en/matte-box.md) | 5 | [matte-box.md](tools/zh/matte-box.md) | [matte-box.md](tools/en/matte-box.md) |
+| 工具 / Tools | [剪辑软件怎么选：项目先定](tools/zh/nle-compare.md) | [Choosing an NLE: Start With the Project](tools/en/nle-compare.md) | 5 | [nle-compare.md](tools/zh/nle-compare.md) | [nle-compare.md](tools/en/nle-compare.md) |
+| 工具 / Tools | [反光板：五合一怎么用](tools/zh/reflector.md) | [Reflector: Five Surfaces, One Job](tools/en/reflector.md) | 5 | [reflector.md](tools/zh/reflector.md) | [reflector.md](tools/en/reflector.md) |
+| 工具 / Tools | [滑轨：起停与声音](tools/zh/slider.md) | [Slider: Start and Stop Quietly](tools/en/slider.md) | 5 | [slider.md](tools/zh/slider.md) | [slider.md](tools/en/slider.md) |
+| 工具 / Tools | [视频助理：现场回放](tools/zh/video-assist.md) | [Video Assist: Playback on Set](tools/en/video-assist.md) | 5 | [video-assist.md](tools/zh/video-assist.md) | [video-assist.md](tools/en/video-assist.md) |
 | 工具 / Tools | [器材维护：开机前、收工后与存放](tools/zh/deep-camera-maintenance.md) | [Gear Maintenance: Before Call, After Wrap, In Storage](tools/en/deep-camera-maintenance.md) | 8 | [deep-camera-maintenance.md](tools/zh/deep-camera-maintenance.md) | [deep-camera-maintenance.md](tools/en/deep-camera-maintenance.md) |
 | 工具 / Tools | [灯光安全：电、热、坠与承重](tools/zh/deep-lighting-safety.md) | [Lighting Safety: Power, Heat, Falls, Load](tools/en/deep-lighting-safety.md) | 8 | [deep-lighting-safety.md](tools/zh/deep-lighting-safety.md) | [deep-lighting-safety.md](tools/en/deep-lighting-safety.md) |
 | 工具 / Tools | [AI 工具链：生成、配音、渲染](tools/zh/deep-ai-toolchain.md) | [AI toolchain: generation, voice, render](tools/en/deep-ai-toolchain.md) | 9 | [deep-ai-toolchain.md](tools/zh/deep-ai-toolchain.md) | [deep-ai-toolchain.md](tools/en/deep-ai-toolchain.md) |

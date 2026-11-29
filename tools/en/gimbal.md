@@ -19,8 +19,10 @@ diagram_alt: 'Structure diagram for Gimbal: Balance Before Power.'
 diagram_caption: Watch “Balance all three axes and listen for motor” and “Walk a ten-meter
   straight line.”; judge whether the spec maps to one concrete shooting problem.
 difficulty: beginner
-stage: field-note
-format: handbook
+stage: deep-guide
+depth: deep
+deep_minutes: 5
+format: deep-guide
 authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
@@ -28,7 +30,7 @@ review_due: '2027-05-29'
 related: [tools.tutorial.gimbal-balance, tools.tutorial.handheld-brace, shoot.camera.composition]
 source_kind: experience
 ---
-<p>For locked-off shots, long lenses or repeatable motion, a tripod and slider beat a gimbal. Do not trade “can walk” for “can hold.”</p>
+<p>Balance the gimbal before powering up; motors fighting imbalance cause shake and battery drain. A gimbal is not there to “cancel out” an unbalanced rig — the harder the motors work, the shakier the image and the faster the battery dies. This page checks “balanced” and “walk” separately, by listening to the motors at power-on and walking ten metres.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="gimbal-core">
@@ -36,71 +38,85 @@ source_kind: experience
   <figcaption>Watch “Balance all three axes and listen for motor” and “Walk a ten-meter straight line.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<!-- DEEP_DIVE_START -->
 
 ## Start with the answer
 
-Task：This page compares the capability and key parameters of “Gimbal…
+Task: use a motor-listening check at power-on and a ten-metre walk to judge whether this gimbal is balanced and whether your walk produces a steady frame.
 
-Conclusion：Balance the gimbal before powering up; motors fighting imbalance cause shake and battery drain.
-
-<p><strong>What to compare first</strong></p>
-<ul><li><strong>Payload and balance:</strong> calculate the full rig; lens length changes tilt balance, and a payload rating is not a promise of balance.</li><li><strong>Axis locks and plate:</strong> three axes lock and the plate returns repeatably; otherwise every lens change means rebalancing.</li><li><strong>Follow and latency:</strong> check follow speed, deadband and motor noise; too responsive chases footsteps, too slow loses the subject.</li></ul>
-
-<p><strong>What this page does not solve</strong></p>
-<p>This page compares the capability and key parameters of “Gimbal: Balance Before Power”; it does not settle live pricing, warranty, mount/firmware compatibility or unit-to-unit sample variation for a specific model. Check the official spec sheet, a rental house test and the return terms. For shooting plans, budgets or on-set faults, use the matching method page first.</p>
+Conclusion: balance all three axes before powering up. If the motors hum continuously at power-on, they are fighting an imbalance — the image will shake more and the battery will drain; power down and rebalance. Once balanced, walk ten metres in a straight line and play back for vertical bounce. Bounce is a walking problem, not a machine problem; fix the two separately.
 
 ## Conditions
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Balance all three axes and list… | This page solves one concrete problem and does not replace other pages |
-| Field conditions | Field practice: Payload and balance: calcul… | Do not let motors correct imbalance; constant effort makes the image shakier |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+| A steady frame while moving | Whether the scene needs walking shots | For locked-off shots, long lenses or repeatable motion, use a tripod and slider; do not trade “can walk” for “can hold” |
+| Whether all three axes are balanced | Whether motors hum continuously at power-on | Letting motors correct imbalance makes the image shakier, not steadier |
+| Walk and centre of gravity | Ten-metre straight walk, played back for bounce | Off-centre rig or a hurried gait makes the frame bob with each step |
+| Source boundary | Experience note at the foot of the page | This page does not cover a specific model's price, firmware compatibility or unit-level QC |
 
 ## Do this
 
-<p>Balance all three axes and listen for motor noise. Walk ten meters straight and check for vertical bounce.</p>
-
-<p>A gimbal must be balanced before power-on; motors constantly correcting imbalance cause shake and drain battery.</p><ol><li>Balance all three axes and listen for motor noise at power-on.</li><li>Walk a ten-meter straight line.</li><li>Play back and check vertical bounce.</li></ol>
+1. Calculate payload with the full rig — lens, matte box, cables; a payload rating is not a promise of balance — then balance all three axes.
+2. Power on and listen: a continuous hum means it is not balanced; power down and rebalance until the motors are quiet.
+3. Walk ten metres in a straight line at even pace and play back for vertical bounce.
+4. Keep one clip from before balancing and one after, for comparison.
 
 ## Worked example
 
-Conditions: Balance the gimbal before powering up;
+Conditions: a TVCN composite exercise, not a client case or a lab test; one gimbal with a full rig and a ten-metre straight walk.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Payload and balance: calculate the full rig; lens length changes tilt balance, and a payload rating is not a promise of balance | Three axes balance and motors do not hum constantly at… |
-| 2 | Axis locks and plate: three axes lock and the plate returns repeatably; otherwise every lens change means rebalancing | A ten-meter walk shows no vertical bounce. |
-| 3 | Follow and latency: check follow speed, deadband and motor noise; too responsive chases footsteps, too slow loses the subject | Footage exists before and after balancing for comparison. |
+| 1 | Balance all three axes with the full rig | Released axes do not tip to one side |
+| 2 | Power on and listen to the motors | No continuous hum, only small corrections |
+| 3 | Walk ten metres in a straight line | Playback shows no vertical bounce |
+| 4 | Keep clips before and after balancing | Two clips exist and the difference is visible |
+
+Final decision: the gimbal is usable only when the motors stay quiet after balancing and the straight walk shows no bounce. Otherwise rebalance first, then work on the walk; do not wave it through because “post can stabilise it”.
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace… | Balance all three axes and listen for motor noise at… | Walk a ten-meter straight line. | Three axes balance and motors do not hum constantly at… |
-| Do not let motors correct imbalance; constant effort makes the… | Play back and check vertical bounce. | Do not let motors correct imbalance; constant effort makes the… | A ten-meter walk shows no vertical bounce. |
-| Balance the gimbal before powering up; | This page compares the capability and key parameters of “Gimbal… | Do not let motors correct imbalance; constant effort makes the… | Footage exists before and after balancing for comparison. |
+| Motors hum and heat up at power-on | Power down and rebalance all three axes | Strip the rig down to what balances | After balancing, motors are quiet and battery drains normally |
+| The frame bounces on the walk | Slow the gait and absorb with slightly bent knees | Lower the centre of gravity or find flatter ground | Ten-metre walk plays back without bounce |
+| Every lens change means long rebalancing | Use a rig with axis locks and a repeatable quick-release plate | Keep one lens setup | Rebalancing after a swap takes visibly less time and repeats |
+| The frame chases footsteps or loses the subject | Adjust follow speed and deadband | Turn off an over-sensitive follow mode | At even pace the subject stays steady and footsteps are not tracked |
 
 ## Failure and fix
 
-<p>Do not let motors correct imbalance; constant effort makes the image shakier.</p>
-
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not let motors correct imbalance; constant effort makes the image shakier | A key condition was ignored | Record conditions and repeat once |
-| This page solves one concrete problem and does not replace other pages | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
-| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| Motors hum and the battery drains fast | Three axes are not balanced; motors fight the weight | Power down and rebalance using the full rig's centre of gravity |
+| The frame bobs with each step | Hurried gait or off-centre rig | Slow down, bend the knees to absorb, verify with a straight walk |
+| Rebalancing is needed after every lens change | Axis locks and plate do not return repeatably | Use a lockable rig and keep a fixed lens combination |
+| The frame chases footsteps or loses the person | Follow is too sensitive or too slow | Adjust follow speed and deadband; pick a suitable mode |
+
+## When not to use a gimbal
+
+A gimbal is good at steady frames while moving; it is poor at locked-off shots, long lenses and motion that must repeat exactly. A tripod is steadier and draws no power for a fixed shot; at long focal lengths a gimbal's tiny wobble is magnified; for retracing the same path again and again, a slider is far more repeatable than a human hand. Ask whether this scene needs to move: if the camera is locked off or only needs small adjustments, do not bring the gimbal. Do not trade “can walk” for “can hold” — there are many ways to hold steady, and the gimbal is only one of them.
+
+## Check
+
+- [ ] Three axes balanced; no continuous motor hum at power-on
+- [ ] Ten-metre straight walk shows no vertical bounce
+- [ ] One clip exists from before and after balancing, for comparison
+- [ ] Payload calculated with the full rig and centre of gravity aligned
+- [ ] Decided whether this scene needs a gimbal, or a tripod/slider is more suitable
 
 ## Reusable output
 
 <a href="../../assets/templates/gimbal-record.en.md" download>Download the Gimbal: Balance Before Power work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+The template carries payload and centre-of-gravity notes, motor state before and after balancing, a ten-metre playback column and gait notes. Record only observable facts; do not use verdicts like “steady” or “silky” that no one can check.
 
-## Check
+## Limits
 
-<ul><li>Three axes balance and motors do not hum constantly at power-on.</li><li>A ten-meter walk shows no vertical bounce.</li><li>Footage exists before and after balancing for comparison.</li></ul>
-
+- This page draws on anonymised, composite gear trials and on-set playbacks, not a laboratory test, and does not correspond to any single model.
+- It does not cover a specific model's price, warranty, firmware compatibility or unit-level QC; check official specs, rental-house tests and return terms.
+- The ten-metre walk and motor hum are judgement examples, not universal standards; use the target rig and ground.
+- Payload, lens and gait habits change the balancing technique; accept against playback and delivery standards on set.
 
 > Intent split: this page covers the practical details of “Gimbal: Balance Before Power”; start with <a href="https://tools.tvcn.org/article/gimbal-balance/">Gimbal Balance: Five Minutes Before Power</a> for the cluster-level judgement, then return here.
 
@@ -111,6 +127,5 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 4 gear trials and on-set playbacks under the listed model/firmware, once indoors and once outdoors; it covers the selection and use limits of “Gimbal: Balance Before Power”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification.
+Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed gimbal and full rig once indoors and once outdoors; it covers the selection and use limits of “Gimbal: Balance Before Power”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The ten-metre walk and motor hum in the text are judgement examples, not measurements.
 <!-- SOURCES_END -->
-

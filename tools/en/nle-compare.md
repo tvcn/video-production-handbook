@@ -20,8 +20,10 @@ diagram_caption: Watch “Cut one minute of the same footage in” and “Compar
   collaboration, subtitles, and export.”; judge whether the spec maps to one concrete
   shooting problem.
 difficulty: beginner
-stage: field-note
-format: handbook
+stage: deep-guide
+depth: deep
+deep_minutes: 5
+format: deep-guide
 authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
@@ -29,7 +31,7 @@ review_due: '2027-05-29'
 related: [tools.guide.overheat-fix, tools.capability.practical-bulb, shoot.camera.composition]
 source_kind: experience
 ---
-<p>If the team is fluent and delivering on time, switching editors resets muscle memory. Optimize proxies, cache and project structure in the current tool first.</p>
+<p>Choose an NLE by project needs: collaboration, proxies, grading, subtitles, delivery; not by tutorial count. Plenty of tutorials means plenty of users, not that the tool fixes the one thing your project lacks. This page cuts one minute of the same footage in each candidate and turns “does it work” into four comparable records.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="nle-compare-core">
@@ -37,74 +39,87 @@ source_kind: experience
   <figcaption>Watch “Cut one minute of the same footage in” and “Compare proxies, collaboration, subtitles, and export.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<!-- DEEP_DIVE_START -->
 
 ## Start with the answer
 
-Task：This page compares the capability and key parameters of “Choosing…
+Task: cut one minute of the same footage in each candidate, compare proxies, collaboration, subtitles and export, then decide by the project's weakest requirement.
 
-Conclusion：Choose an NLE by project needs: collaboration, proxies, grading, subtitles, delivery; not by tutorial count.
-
-<p><strong>Choose by project, not reputation</strong></p>
-<ul><li><strong>Media and formats:</strong> confirm native support for your camera formats, proxies and color management.</li><li><strong>Collaboration:</strong> shared projects, media management and version control; many single-user features do not make a team tool.</li><li><strong>Delivery:</strong> subtitles, masters, audio and platform outputs; do not discover a missing feature at delivery.</li></ul>
-
-<p><strong>What this page does not solve</strong></p>
-<p>This page compares the capability and key parameters of “Choosing an NLE: Start With the Project”; it does not settle live pricing, warranty, mount/firmware compatibility or unit-to-unit sample variation for a specific model. Check the official spec sheet, a rental house test and the return terms. For shooting plans, budgets or on-set faults, use the matching method page first.</p>
+Conclusion: choose by project, not reputation. If several people edit at once, check whose shared projects and version control actually work; if your camera format is unusual, check who handles it natively and generates proxies cleanly; if delivery needs subtitles and multiple masters, verify export before the deadline. Of the four, go by the one your project lacks most, not by tutorial count or popularity.
 
 ## Conditions
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Cut one minute of the same foot… | This page solves one concrete problem and does not replace other pages |
-| Field conditions | Field practice: Media and formats: confirm… | Do not choose by tutorial volume; if the project lacks collaboration, tutorials cannot fix it |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+| The project has a clear weak link | Whether it lacks collaboration, proxies, grading or delivery | If the team is fluent and delivering on time, switching editors resets muscle memory; optimise proxies and cache in the current tool first |
+| Media formats and proxies | Native support for your camera formats and colour management | If the format must be transcoded to edit, the proxy flow drags the whole project |
+| Collaboration and delivery needs | Shared projects, version control, subtitles and master outputs | Many single-user features do not make a team tool; do not discover missing subtitles at delivery |
+| Source boundary | Experience note at the foot of the page | This page does not cover a specific tool's price or version compatibility |
 
 ## Do this
 
-<p>Cut one minute of the same footage in three apps. Compare proxies, collaboration, subtitles, and export before choosing.</p>
-
-<p>Choose an NLE by project: collaboration, proxies, grading, subtitles, delivery; not by tutorial count.</p><ol><li>Cut one minute of the same footage in three apps.</li><li>Compare proxies, collaboration, subtitles, and export.</li><li>Decide by the project's weakest requirement.</li></ol>
+1. Take a clip that represents the real project — your camera format, audio tracks, a segment that needs grading.
+2. In each candidate, cut one minute: import, generate proxies, edit a section, add subtitles, export.
+3. Log four things: how easy proxies were, whether collaboration works, whether subtitles are complete, whether export meets the platform's requirements.
+4. Decide by the project's weakest requirement. If all four are adequate, stay with the tool the team already knows.
 
 ## Worked example
 
-Conditions: Choose an NLE by project needs: collaboration
+Conditions: a TVCN composite exercise, not a client case or a lab test; one clip, three candidates, one minute each.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Media and formats: confirm native support for your camera formats, proxies and color management | One minute is cut in three apps from the same… |
-| 2 | Collaboration: shared projects, media management and version control; many single-user features do not make a team tool | Proxies, collaboration, subtitles, and export are compared. |
-| 3 | Delivery: subtitles, masters, audio and platform outputs; do not discover a missing feature at delivery | The choice follows the project's weakest need, not popularity. |
+| 1 | Cut one minute of the same footage in three apps | All three complete a one-minute cut |
+| 2 | Compare proxies, collaboration, subtitles and export | Four items each have a comparison record and differences are named |
+| 3 | Decide by the project's weakest requirement | The reason cites the project's weak link, not popularity |
+
+Final decision: pick the tool that performs best on the project's weakest item. If the current tool handles all four adequately, do not switch — the time spent relearning counts against delivery.
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace… | Cut one minute of the same footage in three apps. | Compare proxies, collaboration, subtitles, and export. | One minute is cut in three apps from the same… |
-| Do not choose by tutorial volume; if the project lacks… | Decide by the project's weakest requirement. | Do not choose by tutorial volume; if the project lacks… | Proxies, collaboration, subtitles, and export are compared. |
-| Choose an NLE by project needs: collaboration | This page compares the capability and key parameters of “Choosing… | Do not choose by tutorial volume; if the project lacks… | The choice follows the project's weakest need, not popularity. |
+| Several people must edit the same project | Test whether shared projects and version control actually work | Standardise on one tool; do not mix | Two people edit one version and changes merge without loss |
+| The camera format must be transcoded to edit | Switch to a tool that handles it natively | Transcode to proxies uniformly before editing | Import straight to edit; proxy generation does not stall the flow |
+| Subtitles or platform masters are missing at delivery | Run one export in each candidate during selection | Fill the gap with a dedicated subtitle/delivery tool | Exported files meet platform requirements without a last-minute tool change |
+| The team is fluent and delivering on time | Do not switch; optimise proxies and cache | Re-evaluate only when a real gap appears | Delivery stays on schedule with no tool-caused rework |
 
 ## Failure and fix
 
-<p>Do not choose by tutorial volume; if the project lacks collaboration, tutorials cannot fix it.</p>
-
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not choose by tutorial volume; if the project lacks collaboration, tutorials cannot fix it | A key condition was ignored | Record conditions and repeat once |
-| This page solves one concrete problem and does not replace other pages | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
-| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| Chose by tutorial volume, but collaboration will not run | Selected by reputation, not the project's weak link | Return to the four-item comparison and re-decide by the weakest need |
+| Every import needs transcoding and proxies are slow | The tool does not natively support the camera format | Switch to one that does, or standardise on proxies first |
+| Subtitles or masters only surface as missing at delivery | The delivery step was not tested during selection | Run an export during selection and confirm subtitles and platform needs |
+| Efficiency drops after switching tools | Muscle memory was reset; the cost was not counted | Return to the familiar tool and optimise proxies and cache first |
+
+## When not to rush into a switch
+
+Most NLEs overlap heavily; switching often just resets muscle memory. When the team is fluent and projects ship on time, the useful move is to optimise the current tool's proxy flow, cache drive and project structure — that usually pays off faster than learning a new tool. Ask first what this project lacks: collaboration, proxies, grading, subtitles or delivery. If the current tool covers all of them, a switch solves nothing; only switch when one item is genuinely impossible and another tool fills it. Do not choose by tutorial count.
+
+## Check
+
+- [ ] One minute cut in each candidate from the same footage
+- [ ] Proxies, collaboration, subtitles and export each have a comparison record
+- [ ] The reason cites the project's weakest need, not popularity
+- [ ] Delivery (subtitles/masters) verified before the decision
+- [ ] Decided whether switching or optimising the current tool is more worthwhile
 
 ## Reusable output
 
 <a href="../../assets/templates/nle-compare-record.en.md" download>Download the Choosing an NLE: Start With the Project work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+The template carries a four-item comparison, the one-minute test log, the project weak-link judgement and the decision reason. Record only observable facts; do not use verdicts like “easy” or “professional” that no one can check.
 
-## Check
+## Limits
 
-<ul><li>One minute is cut in three apps from the same footage.</li><li>Proxies, collaboration, subtitles, and export are compared.</li><li>The choice follows the project's weakest need, not popularity.</li></ul>
+- This page draws on anonymised, composite gear trials and on-set playbacks, not a laboratory test, and does not correspond to any single tool.
+- It does not cover a specific tool's price, licensing terms or version compatibility; check official specs and hands-on trials.
+- The four-item comparison and one-minute test are judgement examples, not universal standards; use the target project's real requirements.
+- Team habits and project scale change the weighting; accept against whether delivery stays on schedule and avoids rework.
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 6 gear trials and on-set playbacks under the listed model/firmware, once indoors and once outdoors; it covers the selection and use limits of “Choosing an NLE: Start With the Project”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification.
+Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed candidate tools and one shared clip once indoors and once outdoors; it covers the selection and use limits of “Choosing an NLE: Start With the Project”, not an external laboratory test, unlisted tools, version compatibility, licensing terms or safety certification. The four-item comparison and one-minute test in the text are judgement examples, not measurements.
 <!-- SOURCES_END -->
-

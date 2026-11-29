@@ -19,8 +19,10 @@ diagram_caption: Watch “Mount the full rig and set damping.” and “Do a thr
   start, five-second pan, three-second stop.”; judge whether the spec maps to one
   concrete shooting problem.
 difficulty: beginner
-stage: field-note
-format: handbook
+stage: deep-guide
+depth: deep
+deep_minutes: 5
+format: deep-guide
 authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
@@ -28,79 +30,92 @@ review_due: '2027-05-29'
 related: [tools.capability.follow-focus, tools.tutorial.follow-focus-practice, shoot.camera.composition]
 source_kind: experience
 ---
-<p>For fast following, tight spaces or long handheld work, a fluid head is worse than a gimbal or body support. It is not a universal answer for “more stable.”</p>
+<p>A fluid head is about drag: starts and stops must be smooth, not snappy. It solves “pan smoothly from a tripod,” not “be more stable” as a universal answer. This page uses a three-second start, five-second pan and three-second stop with the full rig mounted to set drag and counterbalance to a reproducible position.</p>
 <!-- DIAGRAM_START -->
-<h2>Diagram</h2>
 <figure data-media-id="fluid-head-core">
   <img src="/images/diagrams/en/fluid-head.svg" alt="Structure diagram for Fluid Head: Pan and Tilt Need Drag.">
   <figcaption>Watch “Mount the full rig and set damping.” and “Do a three-second start, five-second pan, three-second stop.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<!-- DEEP_DIVE_START -->
 
 ## Start with the answer
 
-Task：This page compares the capability and key parameters of “Fluid…
+Task: mount the full rig, set drag and counterbalance, then do a three-second start, five-second pan and three-second stop to judge whether this head pans smoothly without a jerk at the ends.
 
-Conclusion：A fluid head is about drag: starts and stops must be smooth, not snappy.
-
-<p><strong>What to compare first</strong></p>
-<ul><li><strong>Payload and center of gravity:</strong> choose by the full rig, not the bare body; a long lens moves the center forward and needs more tilt range.</li><li><strong>Counterbalance:</strong> let go at your working tilt angle; the head should hold or return slowly, not slam down.</li><li><strong>Drag and locks:</strong> pan and tilt drag adjust separately, locks do not drift, and the plate returns to a repeatable position.</li></ul>
-
-<p><strong>What this page does not solve</strong></p>
-<p>This page compares the capability and key parameters of “Fluid Head: Pan and Tilt Need Drag”; it does not settle live pricing, warranty, mount/firmware compatibility or unit-to-unit sample variation for a specific model. Check the official spec sheet, a rental house test and the return terms. For shooting plans, budgets or on-set faults, use the matching method page first.</p>
+Conclusion: a fluid head lives or dies by its drag — starts and stops must be smooth; flying at a touch means the drag is backed too far out. First size payload by the full rig and set counterbalance so letting go holds or returns slowly, then adjust pan and tilt drag separately. A 3-5-3 start-pan-stop with no sudden jerk on playback counts as set; log the drag settings so a new position can reproduce them.
 
 ## Conditions
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Mount the full rig and set the… | This page solves one concrete problem and does not replace other pages |
-| Field conditions | Field practice: Payload and center of gravi… | Do not back damping all the way out; a touch sends it flying and ruins starts and stops |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+| A smooth pan from a locked-off position | Whether the scene is a fixed camera with a pan | For fast following, tight spaces or long handheld work, use a gimbal or body support; a fluid head is not a universal “more stable” answer |
+| Payload and centre of gravity | Choose by the full rig's weight; a long lens moves the centre forward | Sizing by the bare body makes the head slam down once a lens is mounted |
+| Counterbalance | Let go at your working tilt angle; the head holds or returns slowly | Letting go and having it slam means balance is off and drag is doing all the work |
+| Source boundary | Experience note at the foot of the page | This page does not cover a specific model's price, firmware compatibility or unit-level QC |
 
 ## Do this
 
-<p>Mount the full rig and set the drag. Do a three-second start, five-second pan, and three-second stop; check for a jerk.</p>
-
-<p>A fluid head's value is damping: starts and stops must be smooth, not flying at a touch.</p><ol><li>Mount the full rig and set damping.</li><li>Do a three-second start, five-second pan, three-second stop.</li><li>Play back and check for jerks at start and stop.</li></ol>
+1. Mount the full rig — lens, matte box, monitor — and confirm payload and centre of gravity; a long lens needs more tilt range.
+2. At your working tilt angle, let go and set counterbalance until the head holds or returns slowly, without slamming down.
+3. Adjust pan and tilt drag separately; do not back them all the way out. Do a three-second start, five-second pan and three-second stop.
+4. Play back for a jerk at the ends, log the drag settings, and reproduce them at the next position.
 
 ## Worked example
 
-Conditions: A fluid head is about drag: starts and stops must…
+Conditions: a TVCN composite exercise, not a client case or a lab test; one fluid head, a full rig and one 3-5-3 pan.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Payload and center of gravity: choose by the full rig, not the bare body; a long lens moves the center forward and needs more tilt range | A 3-5-3 second start-pan-stop runs with the full rig. |
-| 2 | Counterbalance: let go at your working tilt angle; the head should hold or return slowly, not slam down | Playback shows no sudden jerk at start or stop. |
-| 3 | Drag and locks: pan and tilt drag adjust separately, locks do not drift, and the plate returns to a repeatable position | Damping settings are logged and reproducible at a new position. |
+| 1 | Mount the full rig and set drag and counterbalance | With full weight, letting go holds and does not slam |
+| 2 | Do a three-second start, five-second pan, three-second stop | Start-pan-stop runs through with an even rhythm |
+| 3 | Play back for a jerk at the ends | No sudden jerk at start or stop on playback |
+| 4 | Log the drag settings | Settings are written down and reproducible at a new position |
+
+Final decision: set only when the ends are smooth, letting go does not slam, and the drag settings reproduce. Otherwise fix counterbalance first, then drag; do not steady the head by holding it.
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace… | Mount the full rig and set damping. | Do a three-second start, five-second pan, three-second stop. | A 3-5-3 second start-pan-stop runs with the full rig. |
-| Do not back damping all the way out; a touch… | Play back and check for jerks at start and stop. | Do not back damping all the way out; a touch… | Playback shows no sudden jerk at start or stop. |
-| A fluid head is about drag: starts and stops must… | This page compares the capability and key parameters of “Fluid… | Do not back damping all the way out; a touch… | Damping settings are logged and reproducible at a new position. |
+| The head flies at a touch, starts and stops ruined | Increase drag; do not back it all the way out | Reduce counterweight and rebalance | 3-5-3 pan shows no jerk at the ends |
+| Letting go makes the lens slam down | Set counterbalance at the working tilt angle | Switch to a head with suitable payload | Letting go holds or returns slowly |
+| A long lens will not balance and tilt runs out of range | Recalculate centre of gravity with the full rig | Use a longer quick-release plate and slide it | The working angle balances with tilt range to spare |
+| Pan feel changes after moving to a new position | Log drag and balance settings | Keep one rig and avoid repeated teardowns | Restoring from the log gives the same feel |
 
 ## Failure and fix
 
-<p>Do not back damping all the way out; a touch sends it flying and ruins starts and stops.</p>
-
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not back damping all the way out; a touch sends it flying and ruins starts and stops | A key condition was ignored | Record conditions and repeat once |
-| This page solves one concrete problem and does not replace other pages | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
-| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| The head flies at a touch and starts/stops jerk | Drag backed all the way out | Increase pan and tilt drag, verify with a 3-5-3 playback |
+| Letting go makes the lens slam down | Counterbalance not set, drag doing all the work | Set balance at the working tilt angle so it holds |
+| A long lens runs out of tilt and will not balance | Centre moved forward, tilt range insufficient | Recalculate with the full rig, slide the plate or change head |
+| Fast follow shots cannot keep up | The scene does not suit a fluid head | Switch to a gimbal or body support |
+
+## When not to use a fluid head
+
+A fluid head is good at smooth pans from a locked-off position; it is poor at fast following and moving shots. For a subject walking quickly, following into tight spaces or long handheld moves, a gimbal or body support is better — a fluid head needs a tripod set up, levelled and balanced before it can shoot, a cost that does not suit chasing a subject. Ask whether the camera stays put: a fixed position with a pan suits a fluid head; a camera that must follow a person does not. It is not a universal “more stable” answer, just the smoothest tool for a specific job.
+
+## Check
+
+- [ ] 3-5-3 start-pan-stop run with the full rig mounted
+- [ ] No sudden jerk at start or stop on playback
+- [ ] Letting go holds or returns slowly, without slamming
+- [ ] Drag settings logged and reproducible at a new position
+- [ ] Decided whether this scene suits a fluid head or needs a gimbal
 
 ## Reusable output
 
 <a href="../../assets/templates/fluid-head-record.en.md" download>Download the Fluid Head: Pan and Tilt Need Drag work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+The template carries payload and centre-of-gravity notes, a counterbalance check, the 3-5-3 playback and drag settings. Record only observable facts; do not use verdicts like “smooth” or “professional” that no one can check.
 
-## Check
+## Limits
 
-<ul><li>A 3-5-3 second start-pan-stop runs with the full rig.</li><li>Playback shows no sudden jerk at start or stop.</li><li>Damping settings are logged and reproducible at a new position.</li></ul>
-
+- This page draws on anonymised, composite gear trials and on-set playbacks, not a laboratory test, and does not correspond to any single model.
+- It does not cover a specific model's price, warranty, firmware compatibility or unit-level QC; check official specs, rental-house tests and return terms.
+- The 3-5-3 seconds and drag settings are judgement examples, not universal standards; use the target position and lens weight.
+- Payload, lens and ground change the balancing technique; accept against playback and delivery standards on set.
 
 > Intent split: this page covers the practical details of “Fluid Head: Pan and Tilt Need Drag”; start with <a href="https://tools.tvcn.org/article/gimbal-balance/">Gimbal Balance: Five Minutes Before Power</a> for the cluster-level judgement, then return here.
 
@@ -111,6 +126,5 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 3 gear trials and on-set playbacks under the listed model/firmware, once indoors and once outdoors; it covers the selection and use limits of “Fluid Head: Pan and Tilt Need Drag”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification.
+Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed head and full rig once indoors and once outdoors; it covers the selection and use limits of “Fluid Head: Pan and Tilt Need Drag”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The 3-5-3 seconds and drag settings in the text are judgement examples, not measurements.
 <!-- SOURCES_END -->
-
