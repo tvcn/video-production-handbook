@@ -74,9 +74,10 @@ Final decision: purchase only when every item passes. Passing on price or one sp
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| It does not fit after purchase | Scene and test conditions were not aligned | Re-select the category, then return to the check table |
-| Field result disagrees with the spec | Only the rated spec was read, with no same-condition test | Repeat the test protocol on this page |
-| Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire. | Price, stock or firmware version changed | Record quote date, serial number and warranty; change supplier if needed |
+| An expensive mic still sounds hollow, with a high floor | The in-camera preamp and automatic gain are still doing the work | Add a recorder with manual gain; keep camera audio as reference only |
+| Close speech pops and the sibilance bites | The mic is too close, with no off-axis or close-talk handling | Pull back, add a pop filter, and confirm the popping is gone on playback |
+| Outdoor moving shots are all wind and handling noise | No wind protection, or a shotgun used for moving subjects | Switch to a lav with a furry windshield; walk and listen for cable noise |
+| A quiet room shows obvious hiss at 50% gain | The mic's self-noise is too high for quiet interviews | Use a lower-self-noise mic; re-record 30 seconds of room tone to compare |
 
 ## Reusable output
 

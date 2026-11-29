@@ -74,9 +74,10 @@ Final decision: purchase only when every item passes. Passing on price or one sp
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| It does not fit after purchase | Scene and test conditions were not aligned | Re-select the category, then return to the check table |
-| Field result disagrees with the spec | Only the rated spec was read, with no same-condition test | Repeat the test protocol on this page |
-| Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire. | Price, stock or firmware version changed | Record quote date, serial number and warranty; change supplier if needed |
+| Charge jumps, then the camera dies at 20 percent | An off-brand pack's communication protocol does not match, or cells are mismatched | Use an OEM/certified pack; record continuously to shutdown to retest runtime |
+| Runtime halves and voltage sags in the cold | Lithium internal resistance rises at low temperature; the rated capacity no longer holds | Keep spares warm, and carry 2.5× the day's expected draw |
+| The pack swells or gets hot while charging | Ageing cells or a poor BMS — a safety risk | Stop using it immediately, dispose of it as hazardous waste, do not recharge |
+| A cheap pack claims high capacity but will not finish a take | Only the Wh figure was read, not effective capacity under load | Record to shutdown; if measured capacity is under 80% of the claim, replace it |
 
 ## Reusable output
 

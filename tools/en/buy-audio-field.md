@@ -74,9 +74,10 @@ Final decision: purchase only when every item passes. Passing on price or one sp
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| It does not fit after purchase | Scene and test conditions were not aligned | Re-select the category, then return to the check table |
-| Field result disagrees with the spec | Only the rated spec was read, with no same-condition test | Repeat the test protocol on this page |
-| Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire. | Price, stock or firmware version changed | Record quote date, serial number and warranty; change supplier if needed |
+| Multicamera footage will not line up in post | The recorder has no timecode, or the cable to the camera is loose | Connect the timecode cable, shoot 30 seconds to confirm no drift, then roll |
+| One channel clips and the whole interview is lost | Single-card recording with no safety track | Enable dual-card or a safety track; pull a card to confirm recording continues |
+| A wrong gain cannot be rescued | 32-bit was treated as magic while the mic placement was wrong | Test low gain plus a shout for recoverability, and reposition the mic |
+| Recording stops midway through the day | Battery runtime cannot cover a full day, with no swap window | Test for an eight-hour swappable day; carry enough spare batteries |
 
 ## Reusable output
 

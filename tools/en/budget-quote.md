@@ -85,9 +85,9 @@ Reproduce once with this page's object: Four stop-shoot lines are written
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace… | Four stop-shoot lines are written | Five blocks each have a cap and cut order | Four stop-shoot lines are written. |
-| This page solves one concrete problem and does not replace… | Contingency is 10–15%, not margin | A product film quoted three cuts, but the contract said… | Five blocks each have a cap and cut order. |
-| A budget is not a cost list; | Follow the order and keep a checkable record at each… | The fix is not an argument; it is version and… | Contingency is 10–15%, not margin. |
+| The client wants to cut the budget | Name which block, how many days and how many versions are removed | Subtract a percentage from the total | Each of the five blocks has a cap and cut order tied to a deliverable |
+| The quote lists only “post editing” with no revision count | Specify two rough-cut rounds, one fine-cut, one caption pass; extra rounds priced per version | Agree verbally to “revise until satisfied” | The contract states revision rounds as numbers with overage pricing |
+| One item breaking would stop the shoot | Write cast dates, location permits, gear rental and key crew time as hard limits | Fix the total first, then squeeze line items | All four stop-shoot lines have caps; contingency of 10–15% is listed separately |
 
 ## Failure and fix
 
