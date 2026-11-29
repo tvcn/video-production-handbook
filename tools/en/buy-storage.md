@@ -75,9 +75,10 @@ Final decision: purchase only when every item passes. Passing on price or one sp
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| It does not fit after purchase | Scene and test conditions were not aligned | Re-select the category, then return to the check table |
-| Field result disagrees with the spec | Only the rated spec was read, with no same-condition test | Repeat the test protocol on this page |
-| Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire. | Price, stock or firmware version changed | Record quote date, serial number and warranty; change supplier if needed |
+| Copying footage is far slower than the rated speed | Real interface throughput is insufficient; only drive capacity was read | Measure actual copy speed; if short, change the interface or use a faster drive |
+| The drive slows and heats up during a long copy | Cooling cannot sustain continuous writes | Use a drive that holds speed without throttling, or add cooling / copy in batches |
+| The drive runs out on the worst shoot day | Capacity was sized for an average day, with no margin | Buy enough for two copies of the worst day with room left over |
+| Old project footage cannot be found later | No archive index or long-term warranty | Build a catalogue and choose a drive with a 3–5 year, recoverable warranty |
 
 ## Reusable output
 

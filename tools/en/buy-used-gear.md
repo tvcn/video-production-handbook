@@ -75,9 +75,10 @@ Final decision: purchase only when every item passes. Passing on price or one sp
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| It does not fit after purchase | Scene and test conditions were not aligned | Re-select the category, then return to the check table |
-| Field result disagrees with the spec | Only the rated spec was read, with no same-condition test | Repeat the test protocol on this page |
-| Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire. | Price, stock or firmware version changed | Record quote date, serial number and warranty; change supplier if needed |
+| Dead pixels or abnormal long-exposure noise | Only the exterior was checked; no white-wall or long-exposure test | Shoot white wall and long exposure; if abnormal, negotiate down or walk away |
+| Shutter count far past the rating | The shutter count was not checked, only the low price | Check the count; beyond 50% of rated life, negotiate down or decline |
+| Some HDMI/USB/card slots fail | Ports were never tested one by one | Plug and test every port; price any faults into the repair cost |
+| It turns out to be a repaired or unknown-source unit | Serial number, service history and return terms were not checked | Verify serial and service records; without return terms, no deal is cheap enough |
 
 ## Reusable output
 

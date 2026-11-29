@@ -74,9 +74,10 @@ Final decision: purchase only when every item passes. Passing on price or one sp
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| It does not fit after purchase | Scene and test conditions were not aligned | Re-select the category, then return to the check table |
-| Field result disagrees with the spec | Only the rated spec was read, with no same-condition test | Repeat the test protocol on this page |
-| Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire. | Price, stock or firmware version changed | Record quote date, serial number and warranty; change supplier if needed |
+| Horizontal banding appears under a fast shutter | The light flickers; rated brightness does not reveal it | Shoot at 1/50–1/125 step by step; if banding shows, use a flicker-free light |
+| Colour shifts when the light is dimmed | The dimming circuit biases colour at low output | Compare 100% to 50%; if it shifts, avoid that range or change the light |
+| Battery dies after thirty minutes at full power | Runtime cannot sustain full output | Test thirty minutes at full power; if it drops, use a bigger or spare battery |
+| DMX/wireless control lags | The control link was never measured and cannot keep up | Test response on a console; if it lags, change the control setup |
 
 ## Reusable output
 

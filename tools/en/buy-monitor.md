@@ -74,9 +74,10 @@ Final decision: purchase only when every item passes. Passing on price or one sp
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| It does not fit after purchase | Scene and test conditions were not aligned | Re-select the category, then return to the check table |
-| Field result disagrees with the spec | Only the rated spec was read, with no same-condition test | Repeat the test protocol on this page |
-| Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire. | Price, stock or firmware version changed | Record quote date, serial number and warranty; change supplier if needed |
+| Shadow detail is invisible in daylight | Brightness is insufficient; looking fine indoors says nothing outdoors | Shoot in daylight and check shadows; if unreadable, use a brighter monitor or hood |
+| Rec.709 colour chart does not match, monitoring is off | The panel is uncalibrated or inaccurate | Compare against a chart; if it shifts noticeably, calibrate or use a wider-gamut monitor |
+| Moving subjects smear and focus cannot be judged | Display latency is high and focus judgement is distorted | Film a moving subject and check lag; if it trails, use a low-latency monitor |
+| The power connector loosens and it dies mid-shoot | Locking SDI/HDMI and power were not confirmed | Use locking connectors and power, and check the connection before rolling |
 
 ## Reusable output
 

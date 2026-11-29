@@ -75,9 +75,10 @@ Final decision: purchase only when every item passes. Passing on price or one sp
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| It does not fit after purchase | Scene and test conditions were not aligned | Re-select the category, then return to the check table |
-| Field result disagrees with the spec | Only the rated spec was read, with no same-condition test | Repeat the test protocol on this page |
-| Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire. | Price, stock or firmware version changed | Record quote date, serial number and warranty; change supplier if needed |
+| A bright window clips to white and cannot be recovered | Dynamic range is insufficient; the bit-depth claim is not usable stops | Shoot a window two stops down; if it clips hard, choose a wider-DR body |
+| Skin goes to mush in the shadows | High-ISO noise was not tested at the project's ISO | Shoot a skin sample at the working ISO; if noisy, add light or change body |
+| Recorder and camera timecode will not match | TC in/out was never set to the recorder | Feed timecode and shoot 30 seconds to confirm agreement before rolling |
+| Shoulder rig unbalances after ten minutes | Rig weight and centre of mass were not counted in total cost | Build it with monitor/base/handle and carry for ten minutes; rebalance or cut kit |
 
 ## Reusable output
 

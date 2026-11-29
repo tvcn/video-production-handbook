@@ -74,9 +74,10 @@ Final decision: purchase only when every item passes. Passing on price or one sp
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| It does not fit after purchase | Scene and test conditions were not aligned | Re-select the category, then return to the check table |
-| Field result disagrees with the spec | Only the rated spec was read, with no same-condition test | Repeat the test protocol on this page |
-| Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire. | Price, stock or firmware version changed | Record quote date, serial number and warranty; change supplier if needed |
+| Skin looks green or magenta and dirty | The light renders colour poorly; only peak output was compared | Shoot a skin sample; if the cast shows, switch to a better-rendering light |
+| ISO still climbs after diffusing | Output is insufficient; rated wattage is not usable brightness after diffusion | Check whether ISO 800 works after diffusion; if not, use a brighter light |
+| The two lights do not match in one scene | Colour temperatures differ or shift when dimmed | Compare both lights in one scene; if they jump, match temperature or replace |
+| Fan hum is audible a metre away | Cooling noise was never tested and shows in quiet scenes | Record at one metre; if audible, use a silent light or move it away |
 
 ## Reusable output
 

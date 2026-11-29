@@ -75,9 +75,10 @@ Final decision: purchase only when every item passes. Passing on price or one sp
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| It does not fit after purchase | Scene and test conditions were not aligned | Re-select the category, then return to the check table |
-| Field result disagrees with the spec | Only the rated spec was read, with no same-condition test | Repeat the test protocol on this page |
-| Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire. | Price, stock or firmware version changed | Record quote date, serial number and warranty; change supplier if needed |
+| Constant lens changes in common scenes miss shots | The focal length does not cover 70% of use before buying a second lens | Run one lens through your common scenes and log changes before choosing lengths |
+| ISO climbs past 3200 in normal light | Aperture was ignored for focal length | Shoot in your working light; if ISO is too high, choose a faster aperture |
+| Framing jumps and focus breathes on a pull | The lens has poor focus breathing and was never pull-tested | Pull focus and retest; if framing shifts, change the lens or stabilise in post |
+| Filter threads do not match existing lenses | Only the lens was priced, not filters and adapters | Choose a 77/82mm thread that matches your kit, or price filters into the total |
 
 ## Reusable output
 

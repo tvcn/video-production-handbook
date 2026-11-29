@@ -74,9 +74,10 @@ Final decision: purchase only when every item passes. Passing on price or one sp
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| It does not fit after purchase | Scene and test conditions were not aligned | Re-select the category, then return to the check table |
-| Field result disagrees with the spec | Only the rated spec was read, with no same-condition test | Repeat the test protocol on this page |
-| Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire. | Price, stock or firmware version changed | Record quote date, serial number and warranty; change supplier if needed |
+| “500 m” drops out in the real venue | The claim is line-of-sight in open air, not an obstructed space | Walk the whole venue; if it drops, change frequency or add an antenna |
+| Audio cuts when the subject turns or is blocked | Transmitter and receiver lose line of sight | Reposition the mic and receiver; test a turn with no dropout before rolling |
+| Lip-sync does not match the sound | Wireless latency is too high | Clap and check the offset; if obvious, switch to a lower-latency system |
+| Two kits interfere in the same room | The two systems share a frequency | Set different frequencies and record both together to confirm no crosstalk |
 
 ## Reusable output
 

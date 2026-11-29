@@ -75,9 +75,10 @@ Final decision: purchase only when every item passes. Passing on price or one sp
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| It does not fit after purchase | Scene and test conditions were not aligned | Re-select the category, then return to the check table |
-| Field result disagrees with the spec | Only the rated spec was read, with no same-condition test | Repeat the test protocol on this page |
-| Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire. | Price, stock or firmware version changed | Record quote date, serial number and warranty; change supplier if needed |
+| The frame wobbles in the wind | Leg stiffness is low; a rated load is not stability | Nudge the legs and watch for sustained sway; if it swings, use thicker legs or lower height |
+| A two-second exposure is soft | Torsional rigidity is low and the longest lens amplifies vibration | Test a two-second exposure at the longest focal length; if soft, upgrade or use a cable release |
+| The head sags thirty seconds after locking | The head's lock is weak or worn | Lock it and watch for thirty seconds; if it sags, replace the head |
+| Raising the centre column makes it shakier | A raised column reduces stability | Reach eye level with leg height instead of extending the column |
 
 ## Reusable output
 

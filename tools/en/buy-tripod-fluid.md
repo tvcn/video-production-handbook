@@ -75,9 +75,10 @@ Final decision: purchase only when every item passes. Passing on price or one sp
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| It does not fit after purchase | Scene and test conditions were not aligned | Re-select the category, then return to the check table |
-| Field result disagrees with the spec | Only the rated spec was read, with no same-condition test | Repeat the test protocol on this page |
-| Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire. | Price, stock or firmware version changed | Record quote date, serial number and warranty; change supplier if needed |
+| The pan jerks, damping loose then tight | Damping is not continuous; only rotation was checked | Pan slowly through the full range; if it jumps, use a smoother head |
+| The lens dips after release and rebounds unevenly | The rig is not balanced; the spring cannot hold it | Balance until it holds for three seconds, then pan |
+| The tilt locks at its limit | Tilt range is insufficient and was never measured | Test tilt to -70°/+90°; if short, change the head |
+| Head and tripod do not fit | The 75/100mm bowl size was not checked | Confirm the bowl size before the shoot; adapt or replace |
 
 ## Reusable output
 

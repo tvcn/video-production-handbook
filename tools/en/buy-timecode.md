@@ -74,9 +74,10 @@ Final decision: purchase only when every item passes. Passing on price or one sp
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| It does not fit after purchase | Scene and test conditions were not aligned | Re-select the category, then return to the check table |
-| Field result disagrees with the spec | Only the rated spec was read, with no same-condition test | Repeat the test protocol on this page |
-| Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire. | Price, stock or firmware version changed | Record quote date, serial number and warranty; change supplier if needed |
+| Three cameras drift apart by the afternoon | The timecode generator drifts; long-term stability was never tested | Run an eight-hour drift test; beyond one frame, replace it or align by clap |
+| Timecode breaks when swapping batteries | The unit lacks battery-swap holdover | Test continuity across a swap; if it breaks, use a model with holdover |
+| Master and recorder ports will not connect | The connector does not match the camera/recorder | Check ports before the shoot; if incompatible, change the cable or model |
+| Post cannot read timecode metadata | Timecode was not written into file metadata | Shoot a clip and confirm post can read it; if not, change the setting |
 
 ## Reusable output
 

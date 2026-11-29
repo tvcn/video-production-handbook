@@ -75,9 +75,10 @@ Final decision: purchase only when every item passes. Passing on price or one sp
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| It does not fit after purchase | Scene and test conditions were not aligned | Re-select the category, then return to the check table |
-| Field result disagrees with the spec | Only the rated spec was read, with no same-condition test | Repeat the test protocol on this page |
-| Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire. | Price, stock or firmware version changed | Record quote date, serial number and warranty; change supplier if needed |
+| Focus holds at tele but shifts when zooming wide | The lens is not parfocal; focus must be pulled again after a zoom | Focus at tele, zoom to wide and retest; if it shifts, use a parfocal lens |
+| The frame scales and breathing shows on a push | Zoom breathing was never tested; only the range was compared | Push at close focus and recheck framing; if it scales, change the lens |
+| Servo zoom clicks into the recorded audio | Servo speed/noise is uncontrollable, or audio was not separated | Adjust speed and retest audio; if still noisy, zoom manually or record audio separately |
+| Handheld shakes after five minutes, rig is front-heavy | Zoom weight was not included in balance | Handhold for five minutes; if front-heavy, use a gimbal or a lighter lens |
 
 ## Reusable output
 

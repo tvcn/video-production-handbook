@@ -75,9 +75,10 @@ Final decision: purchase only when every item passes. Passing on price or one sp
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| It does not fit after purchase | Scene and test conditions were not aligned | Re-select the category, then return to the check table |
-| Field result disagrees with the spec | Only the rated spec was read, with no same-condition test | Repeat the test protocol on this page |
-| Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire. | Price, stock or firmware version changed | Record quote date, serial number and warranty; change supplier if needed |
+| Copying footage crawls with several people at once | Throughput is insufficient; only capacity was compared | Measure 500MB/s+ sustained over 10GbE; if short, upgrade the link or add SSD cache |
+| The array is nearly unusable during a rebuild | Rebuild performance collapse was not planned for | Time a rebuild and confirm work can continue; otherwise use a faster RAID level |
+| RAID was treated as a backup and data is gone | RAID is not a backup; deletes and array failure are unrecoverable | Add a separate backup and an off-site copy; a hot spare is not a backup |
+| Fan noise covers dialogue in the studio | NAS noise was not considered in a work area | Measure at one metre; if disruptive, move it to a quiet room or a silent model |
 
 ## Reusable output
 

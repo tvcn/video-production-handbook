@@ -75,9 +75,10 @@ Final decision: purchase only when every item passes. Passing on price or one sp
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| It does not fit after purchase | Scene and test conditions were not aligned | Re-select the category, then return to the check table |
-| Field result disagrees with the spec | Only the rated spec was read, with no same-condition test | Repeat the test protocol on this page |
-| Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire. | Price, stock or firmware version changed | Record quote date, serial number and warranty; change supplier if needed |
+| Motors whine and the frame shakes after power-on | The three axes were not balanced; motors fight the imbalance | Let go for five seconds with no drift before recording; balance first |
+| Tracking lags at the rated payload limit | No headroom left in the motors | Keep the rig under 70% of rated payload; shed weight or step up a size |
+| The frame lags or shakes on fast turns | Follow settings are too damped, or torque is insufficient | Raise follow response and retest; still shaky, slow the move or change gimbal |
+| An axis lock loosens and the lens dips mid-shoot | A lock is not seated or is worn, shifting the centre of mass | Tighten all axes and rebalance; replace it if a locked axis still plays |
 
 ## Reusable output
 

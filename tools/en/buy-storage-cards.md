@@ -75,9 +75,10 @@ Final decision: purchase only when every item passes. Passing on price or one sp
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| It does not fit after purchase | Scene and test conditions were not aligned | Re-select the category, then return to the check table |
-| Field result disagrees with the spec | Only the rated spec was read, with no same-condition test | Repeat the test protocol on this page |
-| Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire. | Price, stock or firmware version changed | Record quote date, serial number and warranty; change supplier if needed |
+| High-bitrate recording drops frames midway | Sustained write is insufficient; the rated read speed is irrelevant | Buy a card one VPG grade above the camera's requirement; retest a full card |
+| The card warns and gets hot after thirty minutes | Cooling cannot sustain the target bitrate | Use a better-cooled card or lower the bitrate; retest for thirty minutes |
+| Only one card, and recording stops when it fills | No rotation card or backup was planned | Keep at least two cards rotating, sized for one to two hours per camera |
+| Footage is unrecoverable when a card fails | No recovery service or warranty was checked | Choose a brand with recovery/warranty, and back up important footage promptly |
 
 ## Reusable output
 

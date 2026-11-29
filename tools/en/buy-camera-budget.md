@@ -75,9 +75,10 @@ Final decision: purchase only when every item passes. Passing on price or one sp
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| It does not fit after purchase | Scene and test conditions were not aligned | Re-select the category, then return to the check table |
-| Field result disagrees with the spec | Only the rated spec was read, with no same-condition test | Repeat the test protocol on this page |
-| Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire. | Price, stock or firmware version changed | Record quote date, serial number and warranty; change supplier if needed |
+| Straight lines lean and the image jellies on a fast pan | The sensor read speed is too low; only pixels and price were compared | Pan fast in a real test; if lines skew, choose a faster-readout body |
+| 4K shuts down after half an hour | Cooling cannot sustain the target mode; the rated continuous record does not hold | Record 4K30p for 30 minutes again; if it warns, lower the mode or change body |
+| Focus hunts and eye/subject switches breathe | Autofocus with the chosen lens was never tested | Try eye/subject switching with your lens; if it hunts, change the focus setup |
+| The wrong body forced every accessory to be replaced | The real gap — low light, AF, 10-bit or audio — was not identified first | List the actual gaps, then pick the body for those, not for spec stacking |
 
 ## Reusable output
 
