@@ -90,19 +90,19 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Only the result is kept, not the condition | Rewrite row one of the condition sheet as a tickable version of The condition from 1839 fits on one line and can be repeated by someone else | Return to the single page 1839 | A third person can restate the input |
-| Image history is not a year list; 1839, 1895 and photography together show how recording became narrative. | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
-| Image history is not a year list; 1839, 1895 and photography together show how recording became narrative. | Rewrite A failure is recorded as condition, action and result, not a feeling as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
-| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+| Image history is told as a year list with no technical conditions | Write the 1839 imaging medium, exposure condition and viewing method in one line | Return to the 1839 page and add only that condition | Another person can repeat the line and name the matching year |
+| The 1895 screening is treated as the whole origin of film | Separate captured records from paid public screening, listing equipment and audience conditions for each | Explain one condition first, then decide whether to expand | The two versions differ only in the screening condition |
+| A still-photography conclusion is applied directly to moving images | Name the difference in time and viewing method before deciding whether the analogy holds | Use the photo-history observation point as a separate note | The reader can say which conclusion applies only to stills |
+| A failure is recorded as a feeling | Write the failure as condition, action and result, and tag it to 1839, 1895 or photography | Keep only the failure that can be tied to one year | All three columns have text and no vague judgement |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Only the result is kept, not the condition | Input conditions were never written in a checkable form | Rewrite row one with The condition from 1839 fits on one line and can be repeated by someone else |
-| Image history is not a year list; 1839, 1895 and photography together show how recording became narrative. | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
-| Image history is not a year list; 1839, 1895 and photography together show how recording became narrative. | The acceptance line states a conclusion, not an observable signal | Rewrite A failure is recorded as condition, action and result, not a feeling as a concrete action or state |
-| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+| The audience remembers only dates | Dates were never linked to equipment, medium or viewing conditions | Add one repeatable condition line to each date |
+| Public screening and captured record are mixed into one event | The audience and equipment conditions differ | Write shooting and screening conditions separately and compare one item |
+| A still-photography conclusion is stated as a moving-image fact | The time dimension and viewing difference were never named | State the difference before deciding whether to cite the conclusion |
+| The failure note is one line of evaluation | It lacks condition, action and result | Rewrite it in three lines and tag the source year |
 
 ## Acceptance checklist
 

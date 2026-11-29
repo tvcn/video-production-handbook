@@ -89,19 +89,19 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not treat “many people shared it” as evidence; sharing is only… | Rewrite row one of the condition sheet as a tickable version of The earliest account, original file, and timestamp are saved | Return to the single page media-literacy | A third person can restate the input |
-| Do not mistake the feed for the world; it reflects your watch tim… | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
-| Only the result is kept, not the condition | Rewrite At least three of four match: time, place, weather, signage as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
-| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+| Many shares are treated as evidence | Save the earliest account, original file and timestamp before weighing reach | Mark the claim unverified when no original is found | All three records exist and another person can open them in order |
+| The feed is treated as the whole picture | Log your own watch time and interactions, then compare another account or time window | Run one comparison from the source-check page only | At least two repeat-driving behaviours are written down |
+| Only the conclusion is kept | Record checks against time, place, weather and signage; accept only when three of four match | Flag any mismatch as unresolved | All four items are ticked and mismatches have notes |
+| The next person cannot find a second independent source from the record | Write screenshots, original links and reverse-search steps into one record | Send the original link and timestamped screenshot instead | The reader finds a second independent source from the record |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not treat “many people shared it” as evidence; sharing is only… | Input conditions were never written in a checkable form | Rewrite row one with The earliest account, original file, and timestamp are saved |
-| Do not mistake the feed for the world; it reflects your watch tim… | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
-| Only the result is kept, not the condition | The acceptance line states a conclusion, not an observable signal | Rewrite At least three of four match: time, place, weather, signage as a concrete action or state |
-| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+| Share count was used as proof | Reach was never separated from the original source | Save the earliest account and original file before discussing shares |
+| Repeated content was treated as consensus | The feed reflects personal watch time and interaction | Compare another account or time window and record the difference |
+| The check ended in one believable or not believable line | Time, place, weather and signage were never ticked item by item | Complete the four checks and mark gaps as unresolved |
+| No one can find the original from a screenshot | A screenshot is not the original and no reverse-search steps were kept | Add the original link, timestamp and search steps |
 
 ## Acceptance checklist
 

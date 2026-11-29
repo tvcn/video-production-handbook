@@ -89,19 +89,19 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Only the result is kept, not the condition | Rewrite row one of the condition sheet as a tickable version of Deliverables have count, duration, ratio, language | Return to the single page copyright | A third person can restate the input |
-| Copyright is not a line saying cleared; copyright, contract and music licence must match use, term and territory. | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
-| Copyright is not a line saying cleared; copyright, contract and music licence must match use, term and territory. | Rewrite Acceptance standard and one approver as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
-| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+| Someone says cleared but cannot name the use, term or territory | Split copyright, contract and music licence into use, term and territory; a missing column is not cleared | Ship a fallback for the smallest use and territory first | Each right has matching wording in the contract or library terms |
+| The client asks for one more revision that was never priced | State included revision rounds and the overage rate in the quote | Do only the contracted rounds and issue a separate confirmation for more | Revision records line up with the priced rounds |
+| Music came from a platform library that does not cover the release platform | Check the licensed platform list, then switch tracks or buy an extension | Use an original or rights-clear track instead | Track name, platform list and licence term appear on one line |
+| Several reviewers give conflicting notes | Name one approver and one acceptance standard; keep other notes as comments | Move conflicting notes into the next revision round | Only one approver's confirmation is attached to the final cut |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Only the result is kept, not the condition | Input conditions were never written in a checkable form | Rewrite row one with Deliverables have count, duration, ratio, language |
-| Copyright is not a line saying cleared; copyright, contract and music licence must match use, term and territory. | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
-| Copyright is not a line saying cleared; copyright, contract and music licence must match use, term and territory. | The acceptance line states a conclusion, not an observable signal | Rewrite Acceptance standard and one approver as a concrete action or state |
-| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+| The film was taken down for unlicensed music | A platform library was treated as valid on every platform | Check the release platform list, switch tracks or extend the licence |
+| Extra revisions were never paid for | Revision rounds and overage rates were missing from the quote | Write the rounds and rate, then confirm the excess separately |
+| The contract says cleared but deliverables are vague | Count, duration, ratio and language were never written | Put all four in the delivery sheet and tick them off |
+| The cut keeps changing between reviewers | Approval standard and approver were not unique | Name one approver and fold other notes into the next round |
 
 ## Acceptance checklist
 

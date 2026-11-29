@@ -88,19 +88,19 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not conclude “it looks fake”; name the specific mismatches. | Rewrite row one of the condition sheet as a tickable version of Explicit label is visible/audible | Return to the single page AI Content Labels: Explicit, Implicit, and Platform Duties | A third person can restate the input |
-| Do not treat rushes as disposable; they contain client privacy to… | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
-| Only the result is kept, not the condition | Rewrite Editing did not remove/tamper labels as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
-| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+| A film has AI-generated shots but only a general disclaimer in the credits | Log each generated shot and align the on-screen label, credit note and project metadata | Pull any shot that cannot be aligned until it is relabelled | Three sampled shots each match one record in the film, the log and the project file |
+| Reviewers call a deepfake by looking at the face alone | At one shared timecode, record errors in lip sync, reflections, background text and audio sync | Return the disputed shot to the uncomposited source and use authorised material | Two reviewers point to the same mismatch at the same timecode |
+| The implicit label disappeared after export | Check metadata fields before and after export with a file property or media info tool | Re-export and write the label back without changing the picture | Label fields match across versions and both screenshots are kept |
+| Unauthorised rushes slipped into the delivery package | Separate rushes from finished media; list only authorised items and clearance records | Quarantine any rush whose rights cannot be confirmed | Every delivered filename matches the rights log with no extra media |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not conclude “it looks fake”; name the specific mismatches. | Input conditions were never written in a checkable form | Rewrite row one with Explicit label is visible/audible |
-| Do not treat rushes as disposable; they contain client privacy to… | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
-| Only the result is kept, not the condition | The acceptance line states a conclusion, not an observable signal | Rewrite Editing did not remove/tamper labels as a concrete action or state |
-| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+| A disclaimer was added but the platform still asked for labels | The statement stayed at principle level and never reached individual shots or metadata | Add explicit labels shot by shot and keep the implicit-label export record |
+| Two reviewers reached opposite conclusions on the same deepfake | They relied on facial intuition without a shared observation point | Mark lip, reflection and background-text errors at the same timecode |
+| The exported file has no implicit label | Export stripped metadata or a second composite overwrote the tag | Re-export, check metadata fields and keep screenshots |
+| The delivery drive contains unauthorised rushes | Rushes were not isolated and the delivery list was not checked against rights | Quarantine the rushes and rebuild the package from the rights log |
 
 ## Acceptance checklist
 
