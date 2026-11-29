@@ -24,8 +24,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Animation Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [animation.deep.deep-2d-layer-depth, animation.deep.deep-3d-light-material, formats.documentary.documentary-template]
 depth: deep
 deep_minutes: 6
@@ -43,6 +43,45 @@ sources:
   <figcaption>Watch “Use box figures to set head, chest, and” and “Lock the camera and a ten-second duration.”; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Blockout: Proportions and Camera First into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Blockout sets scale, camera, and timing before detail. Get it wrong and everything is redone. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Block the figure with three boxes… | Blockout is not a low-poly final. Do not fight over faces and cloth here; scale, weight and camera must already work |
+| Field conditions | Field practice: Scale: compare character and… | Do not animate performance before the camera is locked; it will be reworked |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Scale: compare character and set height with a known measurement; do not eyeball it | The action can be restated and its basis identified |
+| 2 | Camera: lock lens and height before motion; one shot solves one spatial relationship | The action can be restated and its basis identified |
+| 3 | Order: cut by edit point, not by production convenience; build the version that tells the story | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Page steps do not match the set | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/blockout-record.en.md" download>Download the Blockout: Proportions and Camera First work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">Lock scale, camera and timing first</h2><p>Make a playblast with no materials or lights and check silhouette and composition. If it does not read now, detail will not make it read later.</p><h2 id="section-2">Limits</h2><p>Blockout is not a low-poly final. Do not fight over faces and cloth here; scale, weight and camera must already work.</p><h2 id="section-3">Blockout watches only three things</h2>
 <p>Blockout is not a low-poly preview; it decides scale, camera and shot order. Use gray boxes or mannequins with no materials or lights. Get these three wrong and everything downstream redoes.</p>
 <ol><li>Scale: compare character and set height with a known measurement; do not eyeball it.</li><li>Camera: lock lens and height before motion; one shot solves one spatial relationship.</li><li>Order: cut by edit point, not by production convenience; build the version that tells the story.</li></ol>

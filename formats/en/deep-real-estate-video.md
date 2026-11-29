@@ -23,8 +23,8 @@ depth: deep
 deep_minutes: 8
 authors:
 - TVCN Editorial
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [formats.real-estate.real-estate-video-structure, formats.real-estate.real-estate-video-template, shoot.production.scene-space]
 verified: 2026-11-26
 source_kind: sourced
@@ -40,6 +40,46 @@ sources:
   <figcaption>Check entry, route, function and decision. If the camera only sweeps rooms and nobody walks, the viewer will not remember the layout.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Real Estate Video: Turn a Floor Plan into a Route into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: A real estate video is not a room sweep. It shows a route through daily life: from the entry to the chair, how the space is used. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Confirm gear, scene and acceptanc… | A property video cannot replace listing facts: area, orientation, title and price come from text and the agent, not from images. It is not for commercial leasing or architectural documentary, which need fuller spatial analysis. Get owner or tenant permission before shooting, and do not show house numbers, plates or private photos |
+| Field conditions | Field practice: Clear route: the viewer can r… | Conclusions may fail when conditions change |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Clear route: the viewer can repeat entry, shoes, living room, kitchen, bedroom in order | The action can be restated and its basis identified |
+| 2 | Credible scale: a person or a piece of furniture gives reference; wide angle alone makes rooms look falsely large | The action can be restated and its basis identified |
+| 3 | Visible function: each space has at least one use action: sit, boil water, open a cabinet, look out | The action can be restated and its basis identified |
+| 4 | Directional light: the viewer knows where light comes from; not every room is equally bright | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Page steps do not match the set | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/deep-real-estate-video-record.en.md" download>Download the Real Estate Video: Turn a Floor Plan into a Route work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 
 <section><h2 id="section-1">On location</h2><p>A ninety-square-metre three-bedroom with good light and a long corridor. The client asks for “high-end”; the previous video sweeps from the entry to the main bedroom with a wide lens and piano music. The owner says it looks like a hotel, not a home. The agent says buyers cannot remember which room faces south.</p></section>
 <section><h2 id="section-2">What to look for</h2><ul><li><strong>Clear route:</strong> the viewer can repeat entry, shoes, living room, kitchen, bedroom in order.</li><li><strong>Credible scale:</strong> a person or a piece of furniture gives reference; wide angle alone makes rooms look falsely large.</li><li><strong>Visible function:</strong> each space has at least one use action: sit, boil water, open a cabinet, look out.</li><li><strong>Directional light:</strong> the viewer knows where light comes from; not every room is equally bright.</li></ul></section>

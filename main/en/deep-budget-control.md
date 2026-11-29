@@ -23,8 +23,8 @@ depth: deep
 deep_minutes: 8
 authors:
 - TVCN Editorial
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [main.method.method-budget-overrun, main.path.path-producing, tools.producing.budget-map]
 verified: 2026-11-26
 source_kind: sourced
@@ -40,6 +40,45 @@ sources:
   <figcaption>Check whether quote, reserve and collection are separate gates. If one is swallowed by a single total, the overrun moves somewhere you cannot see.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Budget Control: Quote, Reserve, Overrun into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: A budget is not one total. Separate the quote, the reserve and the change order so overruns have a place to show up. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Confirm gear, scene and acceptanc… | This works for custom projects with changes and multiple deliverables. It is not for fixed-price catalogue work, and it does not replace a contract, tax advice or insurance. If the client budget is fixed, cut scope before cutting the reserve; if scope cannot be cut, state in writing that changes are billed separately |
+| Field conditions | Field practice: Variables have no unit price:… | Conclusions may fail when conditions change |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Variables have no unit price: actor reschedule, extra location and extra versions have no number, so they become “we will figure it out later” | The action can be restated and its basis identified |
+| 2 | Reserve below 10%: the problem is not thin margin; there is no slot for change, so the first change eats post | The action can be restated and its basis identified |
+| 3 | Payment and delivery milestones do not match: if 70% is collected only after delivery, the team has no leverage by the third revision | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Page steps do not match the set | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/deep-budget-control-record.en.md" download>Download the Budget Control: Quote, Reserve, Overrun work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 
 <section><h2 id="section-1">On location</h2><p>A small team takes a three-minute brand film: four delivery versions, two shoot days, one actor and one location. The producer quotes a flat 80,000 and writes zero reserve. On day three the client adds a night scene; 12,000 comes out of post. The film ships, one grade is skipped, and everyone still says they did not lose money.</p></section>
 <section><h2 id="section-2">What to look for</h2><ul><li><strong>Variables have no unit price:</strong> actor reschedule, extra location and extra versions have no number, so they become “we will figure it out later”.</li><li><strong>Reserve below 10%:</strong> the problem is not thin margin; there is no slot for change, so the first change eats post.</li><li><strong>Payment and delivery milestones do not match:</strong> if 70% is collected only after delivery, the team has no leverage by the third revision.</li></ul></section>

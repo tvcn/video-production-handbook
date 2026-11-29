@@ -23,8 +23,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Editorial
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [main.method.method-scene-boring, main.method.method-shoot-alone, context.history.16mm]
 depth: deep
 deep_minutes: 7
@@ -43,6 +43,45 @@ sources:
   <figcaption>Watch “Calculate break-even: days times day rate plus gear,” and “Add ten to twenty percent risk, and state”; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Your Quote Is Too Low into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Price days, gear, post, and revisions; low quotes repel good clients. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Price days, gear, post, and revis… | Do not comfort yourself with “I will raise prices later.” The first client locks expectations at the low price; raising it later requires explaining value again, not sending a message |
+| Field conditions | Field practice: 50% after script or storyboar… | Do not say “let me win it first”; the low price becomes the new standard. Regional note for US / UK / EU readers This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Contracts, tax, insurance and consent rules differ by market; use the local currency and local counsel before signing or invoicing. Boundary This page only covers “Your Quote Is Too Low”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | 50% after script or storyboard approval, before the shoot. No money, no camera | The action can be restated and its basis identified |
+| 2 | 30% after rough-cut approval, 20% before final delivery. Final files leave only after the watermarked cut is approved | The action can be restated and its basis identified |
+| 3 | Client-caused delays bill as extra shoot days; weather and force majeure are separate, not hidden inside “revisions.” | The action can be restated and its basis identified |
+
+## Failure and fix
+
+| Symptom | Real cause | Fix |
+|---|---|---|
+| Do not say “let me win it first”; the low price becomes the new standard. Regional note for US / UK / EU readers This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Contracts, tax, insurance and consent rules differ by market; use the local currency and local counsel before signing or invoicing. Boundary This page only covers “Your Quote Is Too Low”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first | A key condition was ignored | Record conditions and repeat once |
+| Do not comfort yourself with “I will raise prices later.” The first client locks expectations at the low price; raising it later requires explaining value again, not sending a message | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
+| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+
+## Reusable output
+
+<a href="../../assets/templates/method-quote-low-record.en.md" download>Download the Your Quote Is Too Low work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">Low quotes usually miss three costs</h2><p>Calculate the break-even line before profit. A job below break-even costs more to take than refuse.</p><h2 id="section-2">Limits</h2><p>Do not comfort yourself with “I will raise prices later.” The first client locks expectations at the low price; raising it later requires explaining value again, not sending a message.</p><h2 id="section-3">A quote is not a number; it is three levels of risk</h2>
 <p>The difference between ¥3,000 and ¥30,000 for the same 60-second film is not “expensive or cheap.” It is who absorbs changes, delays and rights. Split the quote into three tiers so the client knows what the money buys.</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th>Tier</th><th>Fits</th><th>Includes</th><th>Excludes</th></tr></thead><tbody>

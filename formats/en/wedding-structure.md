@@ -24,8 +24,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Formats Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [formats.wedding.wedding-template, formats.brand.brand-film, story.screenplay.logline]
 depth: deep
 deep_minutes: 7
@@ -47,6 +47,45 @@ source_kind: sourced
   <figcaption>Watch “Use two cameras: a wide master for the” and “Keep vows complete without slow motion.”; judge whether the reason given in the first three seconds still holds at the end.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Wedding Film Structure: Ceremony Before Style into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Protect ceremony and vows before slow motion and grading; style cannot save a missed ritual. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Cover the ceremony with two camer… | Do not write “happy forever” for them. A wedding film can be warm, but narration should not summarize their lives; leave one true line of their own |
+| Field conditions | Field practice: Use two cameras: a wide maste… | Do not use slow motion instead of emotion; slow is not deep. 20-second audio demo: one check point and the most common failure. Transcript and steps are in the article |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Use two cameras: a wide master for the flow, a close-up for hands and rings | The action can be restated and its basis identified |
+| 2 | Keep vows complete without slow motion | The action can be restated and its basis identified |
+| 3 | Then add one quiet reaction shot | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Page steps do not match the set | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/wedding-structure-record.en.md" download>Download the Wedding Film Structure: Ceremony Before Style work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">Use the actions of the day, not dress still lifes</h2><p>Keep vows sync and pull the music back. The audience needs to hear what they said, not a song.</p><h2 id="section-2">Limits</h2><p>Do not write “happy forever” for them. A wedding film can be warm, but narration should not summarize their lives; leave one true line of their own.</p></section><section><h2 id="section-3">On set</h2><p>Cover the ceremony with two cameras: a wide for the flow, a close for hands and rings. Do not cut to slow motion during the vows.</p></section><section><h2 id="section-4">Do this</h2><p>A wedding film protects ceremony and vows before slow motion and grading; a missed ritual cannot be saved by style.</p><ol><li>Use two cameras: a wide master for the flow, a close-up for hands and rings.</li><li>Keep vows complete without slow motion.</li><li>Then add one quiet reaction shot.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not use slow motion instead of emotion; slow is not deep.</p></section><figure class="article-audio"><audio controls preload="none" src="../../../assets/audio/en/fmt-wedding.en.mp3"></audio><figcaption>20-second audio demo: one check point and the most common failure. Transcript and steps are in the article.</figcaption></figure><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> A wide master covers the ceremony without gaps.</li><li><strong>2.</strong> Vows run complete without slow motion or music cuts.</li><li><strong>3.</strong> At least one quiet reaction shot exists, not a posed smile.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“A wide master covers the ceremony without gaps”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Vows run complete without slow motion or music…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use slow motion instead of emotion; slow is not deep.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Break down one 30-second reference, mark the timecodes for “Use two cameras: a wide master for the” and “Keep vows complete without slow motion.”, then answer: if one disappeared, would the film still hold?</p></section>
 <h2>Check</h2><ul><li>A wide master covers the ceremony without gaps.</li><li>Vows run complete without slow motion or music cuts.</li><li>At least one quiet reaction shot exists, not a posed smile.</li></ul>
 

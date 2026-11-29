@@ -24,8 +24,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Post Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [post.color.hdr, post.color.hdr-workflow, shoot.camera.composition]
 depth: deep
 deep_minutes: 6
@@ -43,6 +43,45 @@ sources:
   <figcaption>Watch “Record footsteps, cloth rub, and door handles after” and “Mute the picture and sync each sound to”; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Foley: Steps, Cloth, Doors into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Foley does not add ambience; it rebuilds the sound of visible action: steps, cloth, handles. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Record footsteps, cloth rustle, a… | Foley is not “more sound equals richer.” Do not add actions the picture does not show; the audience feels the separation |
+| Field conditions | Field practice: Feet by surface: wood, concre… | Do not fill every quiet beat with Foley; silence has weight too |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Feet by surface: wood, concrete, carpet. Record one foot at a time, not both | The action can be restated and its basis identified |
+| 2 | Cloth only on visible movement, never a continuous bed; keep it 12–18dB under dialogue | The action can be restated and its basis identified |
+| 3 | Door handles, cups and paper on a close mic, dry. Leave reverb to the mix | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Page steps do not match the set | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/foley-record.en.md" download>Download the Foley: Steps, Cloth, Doors work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">Sync to action before getting creative</h2><p>Layer contact, movement and ambience separately and mix them independently; do not put everything on one track.</p><h2 id="section-2">Limits</h2><p>Foley is not “more sound equals richer.” Do not add actions the picture does not show; the audience feels the separation.</p><h2 id="section-3">Foley in three layers: feet, cloth, props</h2>
 <p>Foley is not “add sound effects”; it makes on-screen action carry audible weight. Feet first, cloth second, prop contact last. Record them separately so post can adjust.</p>
 <ol><li>Feet by surface: wood, concrete, carpet. Record one foot at a time, not both.</li><li>Cloth only on visible movement, never a continuous bed; keep it 12–18dB under dialogue.</li><li>Door handles, cups and paper on a close mic, dry. Leave reverb to the mix.</li></ol>

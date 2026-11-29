@@ -23,8 +23,8 @@ depth: deep
 deep_minutes: 8
 authors:
 - TVCN Editorial
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [context.law.documentary-ethics, context.law.privacy-blur, post.assets.archive-reuse]
 verified: 2026-11-26
 source_kind: sourced
@@ -40,6 +40,46 @@ sources:
   <figcaption>Check original, restoration, alteration and credit. Showing only the restored image lets the audience mistake an edit for history.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Archive Ethics: Restoration, Alteration, Credit into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Archives are not neutral material. Restoration, alteration and credit all rewrite history; keep the original, the scope and the permission record. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Confirm gear, scene and acceptanc… | This is an editorial ethics framework, not a substitute for copyright, privacy or archive licence terms. Permission for home archives must separate use from alteration; agreeing to use is not agreeing to change. News archives are more public, but that does not mean free editing; with minors, victims or privacy, protect the person before completeness |
+| Field conditions | Field practice: Is the original preserved: wa… | Conclusions may fail when conditions change |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Is the original preserved: was an unprocessed scan or file kept before restoration? Without the original, restoration cannot be checked | The action can be restated and its basis identified |
+| 2 | Is restoration scope stated: scratches only, or also speed, colour, framing and sound? The larger the scope, the more it needs explanation | The action can be restated and its basis identified |
+| 3 | Is alteration labelled: removing an argument is an ethical decision and a historical edit; without a label, the audience misreads | The action can be restated and its basis identified |
+| 4 | Is credit complete: shooter, archive, restorer and licensor; missing one breaks the chain | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Page steps do not match the set | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/deep-archive-ethics-record.en.md" download>Download the Archive Ethics: Restoration, Alteration, Credit work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 
 <section><h2 id="section-1">On location</h2><p>A 16mm home movie from 1968: scratched, red cast, no sound. A new film wants it for a story about a family moving. The family agrees but asks to remove an argument. The producers restore the image, add music and use subtitles for narration, but do not label restoration or removal. The audience believes they saw the complete original.</p></section>
 <section><h2 id="section-2">What to look for</h2><ul><li><strong>Is the original preserved:</strong> was an unprocessed scan or file kept before restoration? Without the original, restoration cannot be checked.</li><li><strong>Is restoration scope stated:</strong> scratches only, or also speed, colour, framing and sound? The larger the scope, the more it needs explanation.</li><li><strong>Is alteration labelled:</strong> removing an argument is an ethical decision and a historical edit; without a label, the audience misreads.</li><li><strong>Is credit complete:</strong> shooter, archive, restorer and licensor; missing one breaks the chain.</li></ul></section>

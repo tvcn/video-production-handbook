@@ -23,8 +23,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Tech Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [shoot.sound.boom-operator, shoot.production.camera-height, post.color.color]
 depth: deep
 deep_minutes: 6
@@ -46,6 +46,45 @@ source_kind: sourced
   <figcaption>Watch “Tape the door, chair, and camera positions on” and “Walk the actor from the door to the”; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Blocking: Let the Body Tell the Story into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Blocking is not pretty placement; it makes relationships visible in space: who approaches, who retreats, who blocks whom. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Tape the door, the chair, and the… | Do not pose people into a poster. If the body does not move, the relationship does not move either |
+| Field conditions | Field practice: Tape the door, chair, and cam… | Do not pose people like a poster; a false body makes a false relationship |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Tape the door, chair, and camera positions on the floor | The action can be restated and its basis identified |
+| 2 | Walk the actor from the door to the chair, stopping two seconds in frame, without lines | The action can be restated and its basis identified |
+| 3 | Shoot a wide first and review who blocks whom and whether the distance reads | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Page steps do not match the set | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/blocking-record.en.md" download>Download the Blocking: Let the Body Tell the Story work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">Make the relationship spatial</h2><p>Shoot a wide and play it back: if the bodies alone tell you who holds power, the blocking works. If a line has to explain it, re-block.</p><h2 id="section-2">Limits</h2><p>Do not pose people into a poster. If the body does not move, the relationship does not move either.</p></section><section><h2 id="section-3">On set</h2><p>Tape the door, the chair, and the camera on the floor. Walk the actor from the door to the chair, stopping two seconds in front of the camera. Shoot one wide and check who blocks whom.</p></section><section><h2 id="section-4">Do this</h2><p> Mark the positions, move the actor through the space with one action, then check the relationship in a wide.</p><ol><li>Tape the door, chair, and camera positions on the floor.</li><li>Walk the actor from the door to the chair, stopping two seconds in frame, without lines.</li><li>Shoot a wide first and review who blocks whom and whether the distance reads.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not pose people like a poster; a false body makes a false relationship.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> In the wide, you can see who approaches, who retreats, and who blocks whom without dialogue.</li><li><strong>2.</strong> The actor takes an action path, not a pose; start, turn, and end are visible in frame.</li><li><strong>3.</strong> A blocking diagram or phone video lets another person walk the same path.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“In the wide, you can see who approaches, who r…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The actor takes an action path, not a pose; st…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not pose people like a poster; a false body makes a false relationship.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only “Tape the door, chair, and camera positions on”. Compare highlights, skin and background; keep the one that is editable.</p></section>
 <h2>Check</h2><ul><li>In the wide, you can see who approaches, who retreats, and who blocks whom without dialogue.</li><li>The actor takes an action path, not a pose; start, turn, and end are visible in frame.</li><li>A blocking diagram or phone video lets another person walk the same path.</li></ul>
 

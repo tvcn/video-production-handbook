@@ -23,8 +23,8 @@ deep_minutes: 7
 depth: deep
 authors:
 - TVCN Formats Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 sources:
 - S16
 - S14
@@ -41,6 +41,43 @@ source_kind: sourced
   <figcaption>Diagram: time, beat, picture, sound, and job aligned in five columns.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Fashion & Beauty Breakdown: Six Beats in Practice into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Composite sample: break fashion & beauty into six beats and read picture, sound, and the pass line beat by beat; illustrative numbers are not client data. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Confirm gear, scene and acceptanc… | This page only covers “Fashion & Beauty Breakdown: Six Beats in Practice”; it does not replace Fashion & Beauty Structure: Six Beats, Fashion & Beauty Template: One Sheet to Shoot, Adjusting Actors: Give Verbs, Not Adjectives. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## Deep dive About 7 minutes. This section does not repeat the method above. It adds three things: two conditions, a counterexample and a reusable model, so you can decide when to change the method. ### Condition A: product evidence The first job of a product-evidence beauty film is to make people believe what the product did. Every look needs three proofs: the same angle before and after, a close texture shot and the wear state. Do not only show a beautiful face; beauty does not prove the product. Control variables in evidence shots: same light, same lens, same background, only product or time changes. More variables and the audience cannot tell product from light. Write an evidence sheet before shooting: which three shots must share conditions. ### Condition B: mood or brand A mood beauty film does not prove the product; it builds “who you become”. The character's state matters more than the product: where she goes, whom she meets, why she puts on makeup. The product appears in action, not dialogue; lipstick is the last action before leaving, not a product display. Mood work also needs a real anchor: a pore, a loose hair, an edge not perfectly blended. Total perfection becomes plastic advertising; one imperfection makes the audience believe a person. ### Counterexample: beautiful, but nobody knows what is sold A forty-five-second beauty film: model in bathroom, by window, on street, beautiful light, tasteful music. After it, viewers remember the mood, not the product name, texture or who it suits. The brand paid for a mood film. The fix is not voice-over; add an evidence block: three seconds of before and after from the same angle, two seconds of texture, one second of wear. The block does not need beauty; it needs clarity. Clarity makes the mood useful. ### Reusable model Character state → product evidence → texture → afterglow. Give the person somewhere to go, give the product three proofs, show texture, end on the state after use. With all four, a beauty film is both beautiful and credible. Each segment answers one question: character answers “who I want to be”, evidence answers “what the product did”, texture answers “how it feels”, afterglow answers “what happens after”. ## References and further reading - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Sample note: not a real client” section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Beat by beat: five columns” section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
+| Field conditions | Field practice: Labeled composite, not a real… | Conclusions may fail when conditions change |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Steps to run
+
+1. Labeled composite, not a real client
+2. Picture and sound serve the same job per beat
+3. At least one before/after is checkable
+4. Music does not cover key location sound
+5. Ending leaves an action/question, no summary
+6. Structure survives removing any one beat
+
+Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Labeled composite, not a real client | The action can be restated and its basis identified |
+| 2 | Picture and sound serve the same job per beat | The action can be restated and its basis identified |
+| 3 | At least one before/after is checkable | The action can be restated and its basis identified |
+| 4 | Music does not cover key location sound | The action can be restated and its basis identified |
+
 <h2>Sample note: not a real client</h2><p>Composite sample: a 30-second matte lipstick film. Not one real project; product, talent, and shade are composite.</p><p>The point is not to memorize shots but to see what makes each beat work. For a client film, replace every number, brand, and person with your own footage and evidence.</p><h2>Beat by beat: five columns</h2><p>Read time, then beat, then whether picture and sound serve the same job. If one column disagrees, the beat becomes “pretty but useless.”</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Time</th><th>Beat</th><th>Picture</th><th>Sound</th><th>Job</th></tr></thead><tbody><tr><td>00:00–00:06</td><td>Material</td><td>Lip/fabric macro</td><td>Fabric rub</td><td>Texture first</td></tr><tr><td>00:06–00:14</td><td>Movement</td><td>Turn/raise hand</td><td>Ambience</td><td>Body before product</td></tr><tr><td>00:14–00:22</td><td>Product</td><td>Hand opens/applies</td><td>Click/apply</td><td>No pack rotation</td></tr><tr><td>00:22–00:28</td><td>Light</td><td>Same shot soft→hard</td><td>Music shifts</td><td>Texture visible</td></tr><tr><td>00:28–00:34</td><td>Proof</td><td>Lip edge/blend</td><td>Quiet</td><td>No skin smoothing</td></tr><tr><td>00:34–00:40</td><td>End</td><td>Look/leave</td><td>Ambience</td><td>No slogan</td></tr></tbody></table></div><h2>Picture and sound: what to copy, what not</h2><p><strong>Copy</strong>: before/after of one action, hand close-ups, ambience cuts, locked-off repetition. <strong>Do not copy</strong>: slow motion for emotion, music covering location sound, illustrative numbers as results. Borrow shots, not evidence.</p><h2>Three reusable moves</h2><p>1. Shoot the same action twice—failure and success—and cut them together; the viewer compares. 2. Every 15 seconds, give a hand/object close-up to ground abstract information. 3. Do not summarize at the end; leave an action or a question as a door to the next piece.</p><h2>Failure and check: breakdown is not copying</h2><p>The common failure is “the shots look similar, but the proof is fake.” Ask three questions: what happens if this beat is removed? Does the sound stand alone? Is the result checkable? If two answers fail, re-shoot or re-cut.</p><h2>Check</h2><ul><li>Labeled composite, not a real client.</li><li>Picture and sound serve the same job per beat.</li><li>At least one before/after is checkable.</li><li>Music does not cover key location sound.</li><li>Ending leaves an action/question, no summary.</li><li>Structure survives removing any one beat.</li></ul>
 
 <section><h2>Boundary</h2><p>This page only covers “Fashion & Beauty Breakdown: Six Beats in Practice”; it does not replace Fashion & Beauty Structure: Six Beats, Fashion & Beauty Template: One Sheet to Shoot, Adjusting Actors: Give Verbs, Not Adjectives. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section>

@@ -23,8 +23,8 @@ depth: deep
 deep_minutes: 8
 authors:
 - TVCN Editorial
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [post.editing.cutting-points, post.editing.mix-dialogue, story.screenplay.dialogue]
 verified: 2026-11-26
 source_kind: sourced
@@ -40,6 +40,46 @@ sources:
   <figcaption>Check information, reaction, breath and overlap. If every line is cut clean, the characters sound like they are reading, not talking.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Dialogue Editing: Let the Pause Speak into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Dialogue editing is not smoothing audio. It is choosing when the audience hears a reaction and when it hears silence. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Confirm gear, scene and acceptanc… | This suits performed dialogue with exchanges. It is not for fast commercial voice-over, and it does not replace the mix. Editing cannot save a performance: if the actor has no reaction, better cutting only moves the emptiness. Check whether the listener is on camera before designing pauses |
+| Field conditions | Field practice: Does the pause carry informat… | Conclusions may fail when conditions change |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Does the pause carry information: after the pause, the listener changes; a pause with no change is only empty time | The action can be restated and its basis identified |
+| 2 | Enough reaction shots: the speaker can be off-screen, but the listener must be on; the audience needs to see where the line lands | The action can be restated and its basis identified |
+| 3 | Breath removed: every line butts against the next and the characters have no lungs; one breath gives the audience time to judge | The action can be restated and its basis identified |
+| 4 | Overlap flattened: real arguments interrupt; turning everything into turns lowers the conflict | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Page steps do not match the set | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/deep-dialogue-edit-record.en.md" download>Download the Dialogue Editing: Let the Pause Speak work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 
 <section><h2 id="section-1">On location</h2><p>A kitchen argument, two angles, one overlap: the wife says “you never listen” while the husband says “I did”. The rough cut cleans both lines, so the audience hears the wife finish, then the husband start. The argument becomes two people taking turns. The director says it is not real but does not know the cut caused it.</p></section>
 <section><h2 id="section-2">What to look for</h2><ul><li><strong>Does the pause carry information:</strong> after the pause, the listener changes; a pause with no change is only empty time.</li><li><strong>Enough reaction shots:</strong> the speaker can be off-screen, but the listener must be on; the audience needs to see where the line lands.</li><li><strong>Breath removed:</strong> every line butts against the next and the characters have no lungs; one breath gives the audience time to judge.</li><li><strong>Overlap flattened:</strong> real arguments interrupt; turning everything into turns lowers the conflict.</li></ul></section>

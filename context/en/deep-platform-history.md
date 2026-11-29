@@ -23,8 +23,8 @@ depth: deep
 deep_minutes: 8
 authors:
 - TVCN Editorial
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [context.history.streaming, context.history.video-tape, context.deep.deep-media-literacy]
 verified: 2026-11-26
 source_kind: sourced
@@ -40,6 +40,46 @@ sources:
   <figcaption>Check the entry shift across channel, site and feed. When the entry changes, the opening, duration and ending must be rewritten.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Platform History: From Channels to Feeds into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Platforms are not neutral containers. From channels to feeds, the entry, attention and duration changed, and so did the grammar of images. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Confirm gear, scene and acceptanc… | This is a framework for viewing conditions, not an industry study, and it does not replace the platform's current rules. Regions and platforms do not move in sync; the channel, site and feed timelines differ across China, the US and Europe. Mark region and period when writing platform history; do not flatten the world into one line |
+| Field conditions | Field practice: Where the entry is: does the… | Conclusions may fail when conditions change |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Where the entry is: does the viewer open a channel, search a title or get pushed by a feed? The entry decides the opening | The action can be restated and its basis identified |
+| 2 | What sets duration: a schedule gives a fixed slot, a site gives a progress bar, a feed gives the cost of swiping away | The action can be restated and its basis identified |
+| 3 | Person or problem in the first three seconds: a feed with no person leaves the viewer unsure who they are watching | The action can be restated and its basis identified |
+| 4 | Whether the ending loops: a feed replays and the ending meets the opening; a channel does not | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Page steps do not match the set | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/deep-platform-history-record.en.md" download>Download the Platform History: From Channels to Feeds work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 
 <section><h2 id="section-1">On location</h2><p>A director puts the same three-minute short in three places: a late-night TV slot, a video-site front page and a short-video feed. The TV cut opens with twenty seconds of black and titles; the site cut opens with ten seconds of logo; the feed cut has no person in the first three seconds and completion is very low. The director says the film did not change; the platform says the audience did not wait.</p></section>
 <section><h2 id="section-2">What to look for</h2><ul><li><strong>Where the entry is:</strong> does the viewer open a channel, search a title or get pushed by a feed? The entry decides the opening.</li><li><strong>What sets duration:</strong> a schedule gives a fixed slot, a site gives a progress bar, a feed gives the cost of swiping away.</li><li><strong>Person or problem in the first three seconds:</strong> a feed with no person leaves the viewer unsure who they are watching.</li><li><strong>Whether the ending loops:</strong> a feed replays and the ending meets the opening; a channel does not.</li></ul></section>

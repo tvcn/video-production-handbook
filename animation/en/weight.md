@@ -26,8 +26,8 @@ deep_minutes: 8
 depth: deep
 authors:
 - TVCN Animation Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [animation.2d.2d-animation, animation.2d.2d-camera, formats.documentary.documentary-template]
 sources:
 - S12
@@ -42,6 +42,45 @@ source_kind: sourced
   <figcaption>Watch “Accelerate for two frames before contact.” and “Hold two frames after contact, then rebound for”; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Weight: The Acceleration on Landing into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Weight is not a pose; it is acceleration in the landing frames. Without it, everything floats. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Accelerate two frames before impa… | Weight is not slow motion. Slowing everything looks underwater; weight lives in the acceleration and deceleration curves |
+| Field conditions | Field practice: Accelerate for two frames bef… | Do not draw the pose without acceleration; even a heavy pose lands like a balloon |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Accelerate for two frames before contact | The action can be restated and its basis identified |
+| 2 | Hold two frames after contact, then rebound for three | The action can be restated and its basis identified |
+| 3 | Add one or two frames of delay to heavy objects so weight lands after contact | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Page steps do not match the set | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/weight-record.en.md" download>Download the Weight: The Acceleration on Landing work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">Weight is support and delay</h2><p>Test with a box: empty versus full changes lean, breath and step rate. Changing only box color does not convince.</p><h2 id="section-2">Limits</h2><p>Weight is not slow motion. Slowing everything looks underwater; weight lives in the acceleration and deceleration curves.</p></section><section><h2 id="section-3">On set</h2><p>Accelerate two frames before impact, hold two frames on contact, then settle for three. Add one or two frames of delay for heavy objects.</p></section><section><h2 id="section-4">Do this</h2><p>Weight is not a pose; it is the acceleration and deceleration at landing. Without it, everything floats.</p><ol><li>Accelerate for two frames before contact.</li><li>Hold two frames after contact, then rebound for three.</li><li>Add one or two frames of delay to heavy objects so weight lands after contact.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not draw the pose without acceleration; even a heavy pose lands like a balloon.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The fall accelerates, then holds and rebounds after contact.</li><li><strong>2.</strong> Heavy objects lag one or two frames longer than light ones.</li><li><strong>3.</strong> Cover the pose and watch only the landing point; weight still reads.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The fall accelerates, then holds and rebounds…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Heavy objects lag one or two frames longer tha…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not draw the pose without acceleration; even a heavy pose lands like a balloon.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “Hold two frames after contact, then rebound for”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p></section>
 <h2>Check</h2><ul><li>The fall accelerates, then holds and rebounds after contact.</li><li>Heavy objects lag one or two frames longer than light ones.</li><li>Cover the pose and watch only the landing point; weight still reads.</li></ul>
 
