@@ -45,7 +45,7 @@ sources:
 
 ## Start with the answer
 
-Task：Give the lines different rhythms—one slow, one fast—and connect on…
+Task：Give the lines different rhythms—one slow, one fast—and connect on action, sound or graphic match so the viewer does not get lost
 
 Conclusion：Parallel editing is not back-and-forth; it makes the audience ask when the two lines will collide.
 
@@ -56,8 +56,8 @@ Conclusion：Parallel editing is not back-and-forth; it makes the audience ask w
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Give each line a countdown: A h… | More intercutting is not more tension. Without a meeting point, fast switching is two films taking turns |
-| Field conditions | Field practice: Give each line a countdown:… | Do not cut back and forth for technique; without a countdown, the cross has no pressure |
+| Core use | Summary and field note: Give each line a countdown: A has ten minutes left, B has three | More intercutting is not more tension. Without a meeting point, fast switching is two films taking turns |
+| Field conditions | Field practice: Give each line a countdown: A has ten minutes left, B has three | Do not cut back and forth for technique; without a countdown, the cross has no pressure |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>More intercutting is not more tension. Without a meeting point, fast switching is two films taking turns.</p>
@@ -74,23 +74,23 @@ Conditions: Parallel editing is not back-and-forth;
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Give each line a countdown: A has ten minutes, B has three | Each line has a readable countdown so the audience can… |
+| 1 | Give each line a countdown: A has ten minutes, B has three | Each line has a readable countdown so the audience can calculate who arrives first |
 | 2 | Cross when the audience starts calculating, not every ten seconds | The cross happens at rising pressure, not at even intervals. |
-| 3 | After the cross, let the lines share an object, sound, or action | After the cross, the lines share an element instead of… |
+| 3 | After the cross, let the lines share an object, sound, or action | After the cross, the lines share an element instead of running separately |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| More intercutting is not more tension. | Give each line a countdown: A has ten minutes, B… | Cross when the audience starts calculating, not every ten seconds. | Each line has a readable countdown so the audience can… |
-| Do not cut back and forth for technique; without a… | After the cross, let the lines share an object, sound… | Check 1 is only staged (“Each line has a readable… | The cross happens at rising pressure, not at even intervals. |
-| Parallel editing is not back-and-forth; | Give the lines different rhythms—one slow, one fast—and connect on… | Do not cut back and forth for technique; without a… | After the cross, the lines share an element instead of… |
+| More intercutting is not more tension. | Give each line a countdown: A has ten minutes, B has three | Cross when the audience starts calculating, not every ten seconds. | Each line has a readable countdown so the audience can calculate who arrives first |
+| Do not cut back and forth for technique; without a countdown, the cross has no pressure | After the cross, let the lines share an object, sound, or action | Check 1 is only staged (“Each line has a readable countdown so the audience can calculate who arrives first | The cross happens at rising pressure, not at even intervals. |
+| Parallel editing is not back-and-forth; | Give the lines different rhythms—one slow, one fast—and connect on action, sound or graphic match so the viewer does not get lost | Do not cut back and forth for technique; without a countdown, the cross has no pressure | After the cross, the lines share an element instead of running separately |
 
 ## Failure and fix
 
 <p>Do not cut back and forth for technique; without a countdown, the cross has no pressure.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Each line has a readable countdown so the audi…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The cross happens at rising pressure, not at e…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not cut back and forth for technique; without a countdown, the cross has no pressure.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Each line has a readable countdown so the audience can calculate who arrives first”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The cross happens at rising pressure, not at even intervals”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not cut back and forth for technique; without a countdown, the cross has no pressure.</li></ul>
 
 ## Reusable output
 

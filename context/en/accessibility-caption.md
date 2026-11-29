@@ -46,7 +46,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each…
+Task：Follow the order and keep a checkable record at each step
 
 Conclusion：Accessible captions tell Deaf viewers who speaks, what happens, and how it sounds, not just the words.
 
@@ -90,15 +90,15 @@ Conditions: Windows 11 + Chrome; checked against public films, scripts and platf
 |---|---|---|
 | 1 | Label speakers and name them when voices change | [ ] Speaker labels appear when voices change |
 | 2 | Write key sounds as [door slam], [footsteps approaching] | [ ] At least three key sounds are bracketed |
-| 3 | Keep under nine characters per second and mark tone in words | [ ] Rate stays under nine characters per second and… |
+| 3 | Keep under nine characters per second and mark tone in words | [ ] Rate stays under nine characters per second and tone is written |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Auto captions do not go live unchecked. | Label speakers and name them when voices change. | Write key sounds as [door slam], [footsteps approaching]. | [ ] Speaker labels appear when voices change |
-| Do not caption dialogue only; missing door slams, footsteps, and… | Keep under nine characters per second and mark tone in… | Do not caption dialogue only; missing door slams, footsteps, and… | [ ] At least three key sounds are bracketed |
-| Accessible captions tell Deaf viewers who speaks | Follow the order and keep a checkable record at each… | Do not caption dialogue only; missing door slams, footsteps, and… | [ ] Rate stays under nine characters per second and… |
+| Do not caption dialogue only; missing door slams, footsteps, and tone breaks the story for deaf viewers | Keep under nine characters per second and mark tone in words | Do not caption dialogue only; missing door slams, footsteps, and tone breaks the story for deaf viewers | [ ] At least three key sounds are bracketed |
+| Accessible captions tell Deaf viewers who speaks | Follow the order and keep a checkable record at each step | Do not caption dialogue only; missing door slams, footsteps, and tone breaks the story for deaf viewers | [ ] Rate stays under nine characters per second and tone is written |
 
 ## Failure and fix
 

@@ -42,7 +42,7 @@ sources:
 
 ## Start with the answer
 
-Task：Check with a comparison frame: foreground and background blacks and…
+Task：Check with a comparison frame: foreground and background blacks and whites must match
 
 Conclusion：Separate background, character, and light. Flattened layers force a full redraw for one change.
 
@@ -65,8 +65,8 @@ Conclusion：Separate background, character, and light. Flattened layers force a
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Use four layers: background, ch… | Compositing is not adding effects. No amount of effects fixes misaligned lines; align the base layers first |
-| Field conditions | Field practice: Toggle every element and ma… | Do not draw everything on one layer; one change forces a full redraw |
+| Core use | Summary and field note: Use four layers: background, character, foreground, light effect | Compositing is not adding effects. No amount of effects fixes misaligned lines; align the base layers first |
+| Field conditions | Field practice: Toggle every element and make a list | Do not draw everything on one layer; one change forces a full redraw |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Compositing is not adding effects. No amount of effects fixes misaligned lines; align the base layers first.</p>
@@ -83,24 +83,24 @@ Conditions: Separate background
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Toggle every element and make a list. One missing shadow or contact shadow makes the layer float | Background, character, foreground, and light are separate layers with clear… |
-| 2 | Use the smallest edge setting, several light passes. One maxed-out pass eats detail | Shadows live on their own layer, not baked into the… |
-| 3 | Match color on neutral gray first, then skin. Eyes alone drift on a colored background | Changing an action moves only the character layer; background and… |
-| 4 | Put the light pass on top but mask it behind foreground objects; otherwise light goes through walls | Background, character, foreground, and light are separate layers with clear… |
+| 1 | Toggle every element and make a list. One missing shadow or contact shadow makes the layer float | Background, character, foreground, and light are separate layers with clear structure |
+| 2 | Use the smallest edge setting, several light passes. One maxed-out pass eats detail | Shadows live on their own layer, not baked into the character |
+| 3 | Match color on neutral gray first, then skin. Eyes alone drift on a colored background | Changing an action moves only the character layer; background and light stay |
+| 4 | Put the light pass on top but mask it behind foreground objects; otherwise light goes through walls | Background, character, foreground, and light are separate layers with clear structure |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Compositing is not adding effects. | Use four layers: background, character, foreground, light effect. | Grade each layer separately and keep shadows off the character… | Background, character, foreground, and light are separate layers with clear… |
-| Do not draw everything on one layer; one change forces… | Composite position first, then light and shadow. | Check 1 is only staged (“Background, character, foreground, and light… | Shadows live on their own layer, not baked into the… |
-| Separate background | Check with a comparison frame: foreground and background blacks and… | Do not draw everything on one layer; one change forces… | Changing an action moves only the character layer; background and… |
+| Compositing is not adding effects. | Use four layers: background, character, foreground, light effect. | Grade each layer separately and keep shadows off the character layer | Background, character, foreground, and light are separate layers with clear structure |
+| Do not draw everything on one layer; one change forces a full redraw | Composite position first, then light and shadow. | Check 1 is only staged (“Background, character, foreground, and light are separate layers with clear structure | Shadows live on their own layer, not baked into the character |
+| Separate background | Check with a comparison frame: foreground and background blacks and whites must match | Do not draw everything on one layer; one change forces a full redraw | Changing an action moves only the character layer; background and light stay |
 
 ## Failure and fix
 
 <p>Do not draw everything on one layer; one change forces a full redraw.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Background, character, foreground, and light a…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Shadows live on their own layer, not baked int…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not draw everything on one layer; one change forces a full redraw.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Background, character, foreground, and light are separate layers with clear structure”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Shadows live on their own layer, not baked into the character”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not draw everything on one layer; one change forces a full redraw.</li></ul>
 
 ## Reusable output
 

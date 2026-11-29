@@ -15,7 +15,7 @@ canonical_path: /article/method-music-over/
 status: published
 diagram: /images/diagrams/zh/method-music-over.svg
 diagram_alt: 音乐盖对白的结构示意图。
-diagram_caption: 看“独奏对白，确认每个字都能听清”和“音乐在对白段落降六到十分贝，或加侧链…”两处，判断症状能不能被复述成一句可观察的话。
+diagram_caption: 看“独奏对白，确认每个字都能听清”和“音乐在对白段落降六到十分贝，或加侧链和自动化”两处，判断症状能不能被复述成一句可观察的话。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -32,7 +32,7 @@ source_kind: experience
 <h2>图解</h2>
 <figure data-media-id="method-music-over-core">
   <img src="/images/diagrams/zh/method-music-over.svg" alt="音乐盖对白的结构示意图。">
-  <figcaption>看“独奏对白，确认每个字都能听清”和“音乐在对白段落降六到十分贝，或加侧链…”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
+  <figcaption>看“独奏对白，确认每个字都能听清”和“音乐在对白段落降六到十分贝，或加侧链和自动化”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

@@ -45,7 +45,7 @@ sources:
 
 ## Start with the answer
 
-Task：Before touching the puppet each frame, ask whether it will…
+Task：Before touching the puppet each frame, ask whether it will fall
 
 Conclusion：A stop-motion puppet must stand, walk, and repeat before acting. A soft armature collapses in ten frames.
 
@@ -68,8 +68,8 @@ Conclusion：A stop-motion puppet must stand, walk, and repeat before acting. A 
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Make the puppet stand for ten s… | Harder is not better. Too rigid looks robotic; leave softness where it bends and stiffness where it carries weight |
-| Field conditions | Field practice: Standardize controller name… | Do not let the armature stay soft; it collapses within ten frames |
+| Core use | Summary and field note: Make the puppet stand for ten seconds without wobble, then walk three steps without collapsing | Harder is not better. Too rigid looks robotic; leave softness where it bends and stiffness where it carries weight |
+| Field conditions | Field practice: Standardize controller names: left/right, FK/IK, mirror rules on one page | Do not let the armature stay soft; it collapses within ten frames |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Harder is not better. Too rigid looks robotic; leave softness where it bends and stiffness where it carries weight.</p>
@@ -86,24 +86,24 @@ Conditions: A stop-motion puppet must stand
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Standardize controller names: left/right, FK/IK, mirror rules on one page. Animators should not guess | The puppet stands ten seconds without wobble and the feet… |
+| 1 | Standardize controller names: left/right, FK/IK, mirror rules on one page. Animators should not guess | The puppet stands ten seconds without wobble and the feet are weighted |
 | 2 | Lock axes that should not move and hide unused controls. A rig that can be bumped will be bumped | Three steps hold without collapse or sudden joint lock. |
 | 3 | Save a screenshot of every extreme pose as the rig acceptance record. “It works” is not evidence | Ten frames of one pose show no positional drift. |
-| 4 | Weight joints before muscles; a full-body weight pass hides problems inside other problems | The puppet stands ten seconds without wobble and the feet… |
+| 4 | Weight joints before muscles; a full-body weight pass hides problems inside other problems | The puppet stands ten seconds without wobble and the feet are weighted |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Harder is not better. | Stand the puppet for ten seconds without wobble. | Walk three steps without collapse. | The puppet stands ten seconds without wobble and the feet… |
-| Do not let the armature stay soft; it collapses within… | Use a metal armature and add weight to the feet. | Check 1 is only staged (“The puppet stands ten seconds… | Three steps hold without collapse or sudden joint lock. |
-| A stop-motion puppet must stand | Before touching the puppet each frame, ask whether it will… | Do not let the armature stay soft; it collapses within… | Ten frames of one pose show no positional drift. |
+| Harder is not better. | Stand the puppet for ten seconds without wobble. | Walk three steps without collapse. | The puppet stands ten seconds without wobble and the feet are weighted |
+| Do not let the armature stay soft; it collapses within ten frames | Use a metal armature and add weight to the feet. | Check 1 is only staged (“The puppet stands ten seconds without wobble and the feet are weighted | Three steps hold without collapse or sudden joint lock. |
+| A stop-motion puppet must stand | Before touching the puppet each frame, ask whether it will fall | Do not let the armature stay soft; it collapses within ten frames | Ten frames of one pose show no positional drift. |
 
 ## Failure and fix
 
 <p>Do not let the armature stay soft; it collapses within ten frames.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The puppet stands ten seconds without wobble a…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Three steps hold without collapse or sudden jo…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not let the armature stay soft; it collapses within ten frames.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The puppet stands ten seconds without wobble and the feet are weighted”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Three steps hold without collapse or sudden joint lock”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not let the armature stay soft; it collapses within ten frames.</li></ul>
 
 ## Reusable output
 

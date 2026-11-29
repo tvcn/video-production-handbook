@@ -43,7 +43,7 @@ sources:
 
 ## Start with the answer
 
-Task：Make a static version and ask a colleague to state…
+Task：Make a static version and ask a colleague to state the conclusion in five seconds
 
 Conclusion：One line carries one claim. More lines mean less memory.
 
@@ -54,8 +54,8 @@ Conclusion：One line carries one claim. More lines mean less memory.
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: One line carries one variable.… | Decoration cannot replace data. A chart without sample, period and source is illustration; write those three first |
-| Field conditions | Field practice: Each line carries one varia… | Do not make one line tell three things; the audience remembers none |
+| Core use | Summary and field note: One line carries one variable. Draw it static first, then grow it with the data | Decoration cannot replace data. A chart without sample, period and source is illustration; write those three first |
+| Field conditions | Field practice: Each line carries one variable only | Do not make one line tell three things; the audience remembers none |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Decoration cannot replace data. A chart without sample, period and source is illustration; write those three first.</p>
@@ -72,23 +72,23 @@ Conditions: One line carries one claim.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Each line carries one variable only | Each line maps to one variable and its title names… |
-| 2 | Draw the line static first, then grow it with data | The line grows with the number instead of finishing before… |
+| 1 | Each line carries one variable only | Each line maps to one variable and its title names it |
+| 2 | Draw the line static first, then grow it with data | The line grows with the number instead of finishing before data |
 | 3 | Do not add labels and icons at the same time; let the line speak | Muted playback lets you repeat what each line says. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Decoration cannot replace data. | Each line carries one variable only. | Draw the line static first, then grow it with data. | Each line maps to one variable and its title names… |
-| Do not make one line tell three things; the audience… | Do not add labels and icons at the same time… | Check 1 is only staged (“Each line maps to one… | The line grows with the number instead of finishing before… |
-| One line carries one claim. | Make a static version and ask a colleague to state… | Do not make one line tell three things; the audience… | Muted playback lets you repeat what each line says. |
+| Decoration cannot replace data. | Each line carries one variable only. | Draw the line static first, then grow it with data. | Each line maps to one variable and its title names it |
+| Do not make one line tell three things; the audience remembers none | Do not add labels and icons at the same time… | Check 1 is only staged (“Each line maps to one variable and its title names it | The line grows with the number instead of finishing before data |
+| One line carries one claim. | Make a static version and ask a colleague to state the conclusion in five seconds | Do not make one line tell three things; the audience remembers none | Muted playback lets you repeat what each line says. |
 
 ## Failure and fix
 
 <p>Do not make one line tell three things; the audience remembers none.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Each line maps to one variable and its title n…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The line grows with the number instead of fini…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not make one line tell three things; the audience remembers none.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Each line maps to one variable and its title names it”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The line grows with the number instead of finishing before data”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not make one line tell three things; the audience remembers none.</li></ul>
 
 ## Reusable output
 

@@ -68,8 +68,8 @@ Conclusion：Backup is not finished when the copy ends; restore one random file 
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Use 3-2-1: three copies, two me… | This page only covers “Backup Recovery: Rehearse One Restore”; it does not replace CG Integration: Match Light, Shadow, Atmosphere, Cleanup: Remove the Mistake, Keep the Information, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S70] [FFmpeg: Documentation](https://ffmpeg.org/documentation.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Fake backups” section against FFmpeg codec/muxing documentation, not a delivery spec; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S35] [Avid: Resource Center](https://www.avid.com/resource-center) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against Avid resource center, not an independent review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Do this” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
-| Field conditions | Field practice: Follow 3-2-1: three copies,… | Do not copy without restoring; a failing drive does not warn you |
+| Core use | Summary and field note: Use 3-2-1: three copies, two media types, one offsite | This page only covers “Backup Recovery: Rehearse One Restore”; it does not replace CG Integration: Match Light, Shadow, Atmosphere, Cleanup: Remove the Mistake, Keep the Information, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S70] [FFmpeg: Documentation](https://ffmpeg.org/documentation.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Fake backups” section against FFmpeg codec/muxing documentation, not a delivery spec; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S35] [Avid: Resource Center](https://www.avid.com/resource-center) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against Avid resource center, not an independent review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Do this” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
+| Field conditions | Field practice: Follow 3-2-1: three copies, two media types, one off-site | Do not copy without restoring; a failing drive does not warn you |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -84,23 +84,23 @@ Conditions: Backup is not finished when the copy ends;
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Follow 3-2-1: three copies, two media types, one off-site | Three copies, two media types and one offsite copy are… |
-| 2 | Restore one random file to another machine | A random file restores on another machine and plays or… |
-| 3 | Open it, confirm playback or relink, and record the recovery time | Restore time, steps and checksum are logged; another person can… |
+| 1 | Follow 3-2-1: three copies, two media types, one off-site | Three copies, two media types and one offsite copy are identifiable |
+| 2 | Restore one random file to another machine | A random file restores on another machine and plays or relinks |
+| 3 | Open it, confirm playback or relink, and record the recovery time | Restore time, steps and checksum are logged; another person can repeat it |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Backup Recovery: Rehearse One Restore”; it… | Follow 3-2-1: three copies, two media types, one off-site. | Restore one random file to another machine. | Three copies, two media types and one offsite copy are… |
-| Do not copy without restoring; a failing drive does not… | Open it, confirm playback or relink, and record the recovery… | Check 1 is only staged (“Three copies, two media types… | A random file restores on another machine and plays or… |
-| Backup is not finished when the copy ends; | Three copies: card/in-camera, on-set SSD and backup drive. | Do not copy without restoring; a failing drive does not… | Restore time, steps and checksum are logged; another person can… |
+| This page only covers “Backup Recovery: Rehearse One Restore”; it does not replace CG Integration: Match Light, Shadow, Atmosphere, Cleanup: Remove the Mistake, Keep the Information, Composition: Tell the Eye Where to Look | Follow 3-2-1: three copies, two media types, one off-site. | Restore one random file to another machine. | Three copies, two media types and one offsite copy are identifiable |
+| Do not copy without restoring; a failing drive does not warn you | Open it, confirm playback or relink, and record the recovery time | Check 1 is only staged (“Three copies, two media types, and one off-site copy can all be named | A random file restores on another machine and plays or relinks |
+| Backup is not finished when the copy ends; | Three copies: card/in-camera, on-set SSD and backup drive. | Do not copy without restoring; a failing drive does not warn you | Restore time, steps and checksum are logged; another person can repeat it |
 
 ## Failure and fix
 
 <p>Do not copy without restoring; a failing drive does not warn you.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Three copies, two media types, and one off-sit…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“A random file restores on another machine and…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not copy without restoring; a failing drive does not warn you.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Three copies, two media types, and one off-site copy can all be named”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“A random file restores on another machine and plays or relinks”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not copy without restoring; a failing drive does not warn you.</li></ul>
 
 ## Reusable output
 

@@ -36,7 +36,7 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：Fix three variables: three minutes, Bilibili/Channels, and the goal is…
+Task：Fix three variables: three minutes, Bilibili/Channels, and the goal is the person stands on their own, not the host finishing questions
 
 Conclusion：A nine-beat breakdown of a three-minute interview: answer hook, person at work, question one, evidence, question two, turn, context, close, hold.
 
@@ -69,7 +69,7 @@ Conclusion：A nine-beat breakdown of a three-minute interview: answer hook, per
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Core use | Summary and field note: Confirm gear, scene and accepta… | This page only covers “Interview Breakdown: Make a Person Land in Three Minutes”; it does not replace Interview Structure: The Question Matters More, Interview Template: Person, Question, Scene, Adjusting Actors: Give Verbs, Not Adjectives. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## Experience note Experience note:This page draws on 4 format breakdowns of finished films, 30 seconds to five minutes, delivered to one platform; it covers the structure and decision order of “Interview Breakdown: Make a Person Land in Three Minutes”, not an external laboratory test, multi-camera live, cinema delivery or a long-form custom narrative |
-| Field conditions | Field practice: 0:00–0:08 | Picture: the pe… | Conclusions may fail when conditions change |
+| Field conditions | Field practice: 0:00–0:08 | Picture: the person works/walks/operates | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -82,7 +82,7 @@ Conditions: A nine-beat breakdown of a three-minute interview: answer hook
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | 0:00–0:08 | Picture: the person is already speaking; first line is an answer/conflict. Sound: sync. Job: hook first, no introduction. Steal: start mid-answer. Do not copy: host intro | The first line within eight seconds is an answer/conflict, not… |
+| 1 | 0:00–0:08 | Picture: the person is already speaking; first line is an answer/conflict. Sound: sync. Job: hook first, no introduction. Steal: start mid-answer. Do not copy: host intro | The first line within eight seconds is an answer/conflict, not an intro |
 | 2 | 0:08–0:25 | Picture: the person works/walks/operates; interview continues. Sound: action plus interview. Job: give the person a body, not just a face. Steal: cover interview with work. Do not copy: cut faces throughout | The person is working within twenty-five seconds. |
 | 3 | 0:25–0:50 | Picture: question one, but keep the answer, not the question. Sound: answer. Job: let viewers listen to the person, not the reporter. Steal: cut the question. Do not copy: keep “what do you think.” | Questions are cut; answers remain. |
 | 4 | 0:50–1:15 | Picture: evidence: hands, object, document, place. Sound: action. Job: make the claim verifiable. Steal: one touchable proof. Do not copy: repeat the answer in captions | Every answer has one touchable proof. |
@@ -91,13 +91,13 @@ Conditions: A nine-beat breakdown of a three-minute interview: answer hook
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Interview Breakdown: Make a Person Land… | 0:00–0:08 | 0:08–0:25 | The first line within eight seconds is an answer/conflict, not… |
-| This page only covers “Interview Breakdown: Make a Person Land… | 0:25–0:50 | This page only covers “Interview Breakdown: Make a Person Land… | The person is working within twenty-five seconds. |
-| A nine-beat breakdown of a three-minute interview: answer hook | Fix three variables: three minutes, Bilibili/Channels, and the goal is… | The note covers listed conditions only, not a lab test | Questions are cut; answers remain. |
+| This page only covers “Interview Breakdown: Make a Person Land in Three Minutes” | 0:00–0:08 | 0:08–0:25 | The first line within eight seconds is an answer/conflict, not an intro |
+| This page only covers “Interview Breakdown: Make a Person Land in Three Minutes” | 0:25–0:50 | This page only covers “Interview Breakdown: Make a Person Land in Three Minutes” | The person is working within twenty-five seconds. |
+| A nine-beat breakdown of a three-minute interview: answer hook | Fix three variables: three minutes, Bilibili/Channels, and the goal is the person stands on their own, not the host finishing questions | The note covers listed conditions only, not a lab test | Questions are cut; answers remain. |
 
 ## Failure and fix
 
-This page only covers “Interview Breakdown: Make a Person Land…
+This page only covers “Interview Breakdown: Make a Person Land in Three Minutes”
 
 ## Check
 

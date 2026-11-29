@@ -43,7 +43,7 @@ sources:
 
 ## Start with the answer
 
-Task：Use staging instead of coverage: play a scene in one…
+Task：Use staging instead of coverage: play a scene in one space with blocking and framing changes
 
 Conclusion：Cut what you cannot shoot, then make what remains more specific.
 
@@ -54,8 +54,8 @@ Conclusion：Cut what you cannot shoot, then make what remains more specific.
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Cross out the three most expens… | Savings are not a shorter film. The necessary change cannot be cut; remove the story and the saved budget cannot buy it back |
-| Field conditions | Field practice: Strike the three most expen… | Do not hide an empty script behind scale; an unaffordable scene also hides the character |
+| Core use | Summary and field note: Cross out the three most expensive scenes: crowds, night exteriors, vehicles | Savings are not a shorter film. The necessary change cannot be cut; remove the story and the saved budget cannot buy it back |
+| Field conditions | Field practice: Strike the three most expensive scenes: crowd, night exterior, vehicles | Do not hide an empty script behind scale; an unaffordable scene also hides the character |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Savings are not a shorter film. The necessary change cannot be cut; remove the story and the saved budget cannot buy it back.</p>
@@ -72,23 +72,23 @@ Conditions: Cut what you cannot shoot
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Strike the three most expensive scenes: crowd, night exterior, vehicles | The three costliest scenes are gone and the script stands… |
+| 1 | Strike the three most expensive scenes: crowd, night exterior, vehicles | The three costliest scenes are gone and the script stands without them |
 | 2 | Rewrite with one room, two people, one prop | The rewrite uses one room, two people, and one prop. |
-| 3 | Confirm the conflict still holds, then add detail instead of scale | The conflict stays clear and the character becomes more specific… |
+| 3 | Confirm the conflict still holds, then add detail instead of scale | The conflict stays clear and the character becomes more specific, not smaller |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Savings are not a shorter film. | Strike the three most expensive scenes: crowd, night exterior, vehicles. | Rewrite with one room, two people, one prop. | The three costliest scenes are gone and the script stands… |
-| Do not hide an empty script behind scale; an unaffordable… | Confirm the conflict still holds, then add detail instead of… | Check 1 is only staged (“The three costliest scenes are… | The rewrite uses one room, two people, and one prop. |
-| Cut what you cannot shoot | Use staging instead of coverage: play a scene in one… | Do not hide an empty script behind scale; an unaffordable… | The conflict stays clear and the character becomes more specific… |
+| Savings are not a shorter film. | Strike the three most expensive scenes: crowd, night exterior, vehicles. | Rewrite with one room, two people, one prop. | The three costliest scenes are gone and the script stands without them |
+| Do not hide an empty script behind scale; an unaffordable scene also hides the character | Confirm the conflict still holds, then add detail instead of scale | Check 1 is only staged (“The three costliest scenes are gone and the script stands without them | The rewrite uses one room, two people, and one prop. |
+| Cut what you cannot shoot | Use staging instead of coverage: play a scene in one space with blocking and framing changes | Do not hide an empty script behind scale; an unaffordable scene also hides the character | The conflict stays clear and the character becomes more specific, not smaller |
 
 ## Failure and fix
 
 <p>Do not hide an empty script behind scale; an unaffordable scene also hides the character.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The three costliest scenes are gone and the sc…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The rewrite uses one room, two people, and one…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not hide an empty script behind scale; an unaffordable scene also hides the character.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The three costliest scenes are gone and the script stands without them”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The rewrite uses one room, two people, and one prop”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not hide an empty script behind scale; an unaffordable scene also hides the character.</li></ul>
 
 ## Reusable output
 

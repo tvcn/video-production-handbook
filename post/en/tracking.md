@@ -44,7 +44,7 @@ sources:
 
 ## Start with the answer
 
-Task：Choose textured, high-contrast, non-repeating features: a wall corner, label, screw…
+Task：Choose textured, high-contrast, non-repeating features: a wall corner, label, screw or floor pattern
 
 Conclusion：Put tracking points on real, textured, unoccluded surfaces; a flat wall will drift.
 
@@ -64,8 +64,8 @@ Conclusion：Put tracking points on real, textured, unoccluded surfaces; a flat 
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Place three tracking points: a… | This page only covers “Tracking: Put the Point on Something Real”; it does not replace Transitions: Mark Time, Do Not Hide It, Versioning: Never Name It Final, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S30] [DaVinci Resolve: Official Documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against official Resolve product/documentation entry, not a third-party tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Do this” section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
-| Field conditions | Field practice: Place three points: a textu… | Do not put points on a flat wall or mirror; the tracker has nothing to grab |
+| Core use | Summary and field note: Place three tracking points: a textured corner, a high-contrast mark, and a backup | This page only covers “Tracking: Put the Point on Something Real”; it does not replace Transitions: Mark Time, Do Not Hide It, Versioning: Never Name It Final, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S30] [DaVinci Resolve: Official Documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against official Resolve product/documentation entry, not a third-party tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Do this” section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
+| Field conditions | Field practice: Place three points: a textured corner, a high-contrast mark, and a backup | Do not put points on a flat wall or mirror; the tracker has nothing to grab |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -80,17 +80,17 @@ Conditions: Put tracking points on real
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Place three points: a textured corner, a high-contrast mark, and a backup | Reprojection error at delivery size is 1–2px or less; no… |
-| 2 | Switch to manual keys when a point is occluded | Play the full shot: no scale drift, foot slide or… |
+| 1 | Place three points: a textured corner, a high-contrast mark, and a backup | Reprojection error at delivery size is 1–2px or less; no slide at 200% |
+| 2 | Switch to manual keys when a point is occluded | Play the full shot: no scale drift, foot slide or sudden point jump |
 | 3 | Play the whole shot and check for drift or sliding | Occlusion sections have manual keys and no hard transition. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Tracking: Put the Point on Something… | Place three points: a textured corner, a high-contrast mark, and… | Switch to manual keys when a point is occluded. | Reprojection error at delivery size is 1–2px or less; no… |
-| Do not put points on a flat wall or mirror… | Play the whole shot and check for drift or sliding. | Flat wall: no texture, so the tracker drifts. | Play the full shot: no scale drift, foot slide or… |
-| Put tracking points on real | Choose textured, high-contrast, non-repeating features: a wall corner, label, screw… | Do not put points on a flat wall or mirror… | Occlusion sections have manual keys and no hard transition. |
+| This page only covers “Tracking: Put the Point on Something Real” | Place three points: a textured corner, a high-contrast mark, and a backup | Switch to manual keys when a point is occluded. | Reprojection error at delivery size is 1–2px or less; no slide at 200% |
+| Do not put points on a flat wall or mirror… | Play the whole shot and check for drift or sliding. | Flat wall: no texture, so the tracker drifts. | Play the full shot: no scale drift, foot slide or sudden point jump |
+| Put tracking points on real | Choose textured, high-contrast, non-repeating features: a wall corner, label, screw or floor pattern | Do not put points on a flat wall or mirror… | Occlusion sections have manual keys and no hard transition. |
 
 ## Failure and fix
 
@@ -98,7 +98,7 @@ Conditions: Put tracking points on real
 
 <ol><li>Flat wall: no texture, so the tracker drifts. Add temporary marks or key manually.</li><li>Reflective or transparent surface: the point moves and the solve scales. Move to nearby real texture.</li><li>Rolling shutter: fast pans warp the plate. Undistort first or change the lens.</li><li>Occlusion: points disappear and do not recover. Place backup points and switch to manual keys.</li></ol>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“At least two of three points stay visible and…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“When occlusion happens, manual keys take over…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not put points on a flat wall or mirror; the tracker has nothing to grab.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“At least two of three points stay visible and textured through the shot”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“When occlusion happens, manual keys take over with no hard jump”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not put points on a flat wall or mirror; the tracker has nothing to grab.</li></ul>
 
 ## Reusable output
 

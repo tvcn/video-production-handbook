@@ -42,7 +42,7 @@ sources:
 
 ## Start with the answer
 
-Task：This page only covers “News Template: Scene, Context, Impact”; it…
+Task：This page only covers “News Template: Scene, Context, Impact”; it does not replace Product Ad: Hook in Three Seconds, Explain in Ten, Product Ad Breakdown: Problem Becomes Proof, The One-Line Story: Who Wants What, and What Stands in the Way
 
 Conclusion：Scene, context, impact; each section answers one viewer question.
 
@@ -59,8 +59,8 @@ Conclusion：Scene, context, impact; each section answers one viewer question.
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: What happened, why, and what ha… | This page only covers “News Template: Scene, Context, Impact”; it does not replace Product Ad: Hook in Three Seconds, Explain in Ten, Product Ad Breakdown: Problem Becomes Proof, The One-Line Story: Who Wants What, and What Stands in the Way. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S83] [AP: News Values and Principles](https://www.ap.org/about/news-values-and-principles/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “A usable 60-second segment table” section against AP news values, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Fill three lines before rolling” section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
-| Field conditions | Field practice: What happened: one fact wit… | Do not turn context into a history lecture; viewers need why this happened now |
+| Core use | Summary and field note: What happened, why, and what happens next | This page only covers “News Template: Scene, Context, Impact”; it does not replace Product Ad: Hook in Three Seconds, Explain in Ten, Product Ad Breakdown: Problem Becomes Proof, The One-Line Story: Who Wants What, and What Stands in the Way. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S83] [AP: News Values and Principles](https://www.ap.org/about/news-values-and-principles/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “A usable 60-second segment table” section against AP news values, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Fill three lines before rolling” section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
+| Field conditions | Field practice: What happened: one fact without adjectives | Do not turn context into a history lecture; viewers need why this happened now |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -77,21 +77,21 @@ Conditions: Scene
 |---|---|---|
 | 1 | What happened: one fact without adjectives | The three parts answer what happened, why, and what next. |
 | 2 | Who confirmed: name, document and date; write “unverified” if missing | Context keeps only what directly explains the current event. |
-| 3 | Next step: what can the viewer do, or what must they wait for? | The ending gives a concrete next step or names the… |
+| 3 | Next step: what can the viewer do, or what must they wait for? | The ending gives a concrete next step or names the uncertainty |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “News Template: Scene, Context, Impact”; it… | What happened on scene. | Why it happened. | The three parts answer what happened, why, and what next. |
-| Do not turn context into a history lecture; viewers need… | What happens next and what viewers can do. | Check 1 is only staged (“The three parts answer what… | Context keeps only what directly explains the current event. |
-| Scene | This page only covers “News Template: Scene, Context, Impact”; it… | Do not turn context into a history lecture; viewers need… | The ending gives a concrete next step or names the… |
+| This page only covers “News Template: Scene, Context, Impact”; it does not replace Product Ad: Hook in Three Seconds, Explain in Ten, Product Ad Breakdown: Problem Becomes Proof, The One-Line Story: Who Wants What, and What Stands in the Way | What happened on scene. | Why it happened. | The three parts answer what happened, why, and what next. |
+| Do not turn context into a history lecture; viewers need why this happened now | What happens next and what viewers can do. | Check 1 is only staged (“The three parts answer what happened, why, and what next | Context keeps only what directly explains the current event. |
+| Scene | This page only covers “News Template: Scene, Context, Impact”; it does not replace Product Ad: Hook in Three Seconds, Explain in Ten, Product Ad Breakdown: Problem Becomes Proof, The One-Line Story: Who Wants What, and What Stands in the Way | Do not turn context into a history lecture; viewers need why this happened now | The ending gives a concrete next step or names the uncertainty |
 
 ## Failure and fix
 
 <p>Do not turn context into a history lecture; viewers need why this happened now.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The three parts answer what happened, why, and…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Context keeps only what directly explains the…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not turn context into a history lecture; viewers need why this happened now.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The three parts answer what happened, why, and what next”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Context keeps only what directly explains the current event”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not turn context into a history lecture; viewers need why this happened now.</li></ul>
 
 ## Check
 

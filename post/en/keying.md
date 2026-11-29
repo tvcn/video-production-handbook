@@ -40,7 +40,7 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：Do not force one keyer on glass, gauze and smoke.…
+Task：Do not force one keyer on glass, gauze and smoke. Split layers
 
 Conclusion：Keying checks edges before color. If the edge is mush, grading cannot save it.
 
@@ -54,8 +54,8 @@ Conclusion：Keying checks edges before color. If the edge is mush, grading cann
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Check the edge first: hair, fin… | This page solves one concrete problem and does not replace other pages |
-| Field conditions | Field practice: Check hair, fingers, and a… | Do not fix flaws at 400 percent that nobody sees at delivery size |
+| Core use | Summary and field note: Check the edge first: hair, fingers, a clear cup | This page solves one concrete problem and does not replace other pages |
+| Field conditions | Field practice: Check hair, fingers, and a transparent glass edge | Do not fix flaws at 400 percent that nobody sees at delivery size |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -72,17 +72,17 @@ Conditions: Keying checks edges before color.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Check hair, fingers, and a transparent glass edge | At delivery size, hair, fingers and transparent objects have no… |
-| 2 | Do a rough and then a fine pass, adding one to two pixels of feather | Edges track the subject in motion; no frame jumps or… |
-| 3 | Fix spill and review at delivery size, not at 400 percent | No green bounce on face and shoulders; a white collar… |
+| 1 | Check hair, fingers, and a transparent glass edge | At delivery size, hair, fingers and transparent objects have no hard cut, jagged edge or black line |
+| 2 | Do a rough and then a fine pass, adding one to two pixels of feather | Edges track the subject in motion; no frame jumps or sticks |
+| 3 | Fix spill and review at delivery size, not at 400 percent | No green bounce on face and shoulders; a white collar stays white |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace… | Check hair, fingers, and a transparent glass edge. | Do a rough and then a fine pass, adding one… | At delivery size, hair, fingers and transparent objects have no… |
-| Do not fix flaws at 400 percent that nobody sees… | Fix spill and review at delivery size, not at 400… | Hair becomes a hard block: raise matte detail, do not… | Edges track the subject in motion; no frame jumps or… |
-| Keying checks edges before color. | Do not force one keyer on glass, gauze and smoke.… | Do not fix flaws at 400 percent that nobody sees… | No green bounce on face and shoulders; a white collar… |
+| This page solves one concrete problem and does not replace other pages | Check hair, fingers, and a transparent glass edge. | Do a rough and then a fine pass, adding one to two pixels of feather | At delivery size, hair, fingers and transparent objects have no hard cut, jagged edge or black line |
+| Do not fix flaws at 400 percent that nobody sees at delivery size | Fix spill and review at delivery size, not at 400 percent | Hair becomes a hard block: raise matte detail, do not just lower tolerance | Edges track the subject in motion; no frame jumps or sticks |
+| Keying checks edges before color. | Do not force one keyer on glass, gauze and smoke. Split layers | Do not fix flaws at 400 percent that nobody sees at delivery size | No green bounce on face and shoulders; a white collar stays white |
 
 ## Failure and fix
 
@@ -90,7 +90,7 @@ Conditions: Keying checks edges before color.
 
 <ol><li>Hair becomes a hard block: raise matte detail, do not just lower tolerance; roto the fine strands separately.</li><li>Edges chatter in motion: check shutter and motion blur; fix per frame, not with overall blur.</li><li>Green spill on the face: lower screen brightness first, then suppress spill; do not desaturate the whole face.</li><li>Transparent objects vanish: split the layer and keep refraction and edge highlights.</li></ol>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Hair, fingers, and transparent edges show no h…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The edge tracks through motion without jitter…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not fix flaws at 400 percent that nobody sees at delivery size.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Hair, fingers, and transparent edges show no hard cut or jagged line”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The edge tracks through motion without jitter or drift”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not fix flaws at 400 percent that nobody sees at delivery size.</li></ul>
 
 ## Reusable output
 

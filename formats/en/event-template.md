@@ -39,7 +39,7 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：This page only covers “Event Template: Open, Live, Close”; it…
+Task：This page only covers “Event Template: Open, Live, Close”; it does not replace Experimental Breakdown: Rule, Repetition, Break, Experimental Structure: Rules Before Effects, The One-Line Story: Who Wants What, and What Stands in the Way
 
 Conclusion：Open, live, close. The live section needs ambience, not wall-to-wall music.
 
@@ -56,8 +56,8 @@ Conclusion：Open, live, close. The live section needs ambience, not wall-to-wal
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Result, three live highlights,… | This page only covers “Event Template: Open, Live, Close”; it does not replace Experimental Breakdown: Rule, Repetition, Break, Experimental Structure: Rules Before Effects, The One-Line Story: Who Wants What, and What Stands in the Way. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## Experience note Experience note:This page draws on 6 format breakdowns of finished films, 30 seconds to five minutes, delivered to one platform; it covers the structure and decision order of “Event Template: Open, Live, Close”, not an external laboratory test, multi-camera live, cinema delivery or a long-form custom narrative |
-| Field conditions | Field practice: Result: what happened by th… | Do not score everything; without site sound, it feels like a promo |
+| Core use | Summary and field note: Result, three live highlights, and a close with time, place, and action | This page only covers “Event Template: Open, Live, Close”; it does not replace Experimental Breakdown: Rule, Repetition, Break, Experimental Structure: Rules Before Effects, The One-Line Story: Who Wants What, and What Stands in the Way. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## Experience note Experience note:This page draws on 6 format breakdowns of finished films, 30 seconds to five minutes, delivered to one platform; it covers the structure and decision order of “Event Template: Open, Live, Close”, not an external laboratory test, multi-camera live, cinema delivery or a long-form custom narrative |
+| Field conditions | Field practice: Result: what happened by the end | Do not score everything; without site sound, it feels like a promo |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -80,15 +80,15 @@ Conditions: close.
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Event Template: Open, Live, Close”; it… | Open with the result. | Give three highlights with ambient sound. | The opening gives the result, not an emcee walking on. |
-| Do not score everything; without site sound, it feels like… | Close with time, place, and action, not an officials list. | Check 1 is only staged (“The opening gives the result… | The site section has three highlights and audible ambience. |
-| close. | This page only covers “Event Template: Open, Live, Close”; it… | Do not score everything; without site sound, it feels like… | The close states time, place, and how to join. |
+| This page only covers “Event Template: Open, Live, Close”; it does not replace Experimental Breakdown: Rule, Repetition, Break, Experimental Structure: Rules Before Effects, The One-Line Story: Who Wants What, and What Stands in the Way | Open with the result. | Give three highlights with ambient sound. | The opening gives the result, not an emcee walking on. |
+| Do not score everything; without site sound, it feels like a promo | Close with time, place, and action, not an officials list. | Check 1 is only staged (“The opening gives the result, not an emcee walking on | The site section has three highlights and audible ambience. |
+| close. | This page only covers “Event Template: Open, Live, Close”; it does not replace Experimental Breakdown: Rule, Repetition, Break, Experimental Structure: Rules Before Effects, The One-Line Story: Who Wants What, and What Stands in the Way | Do not score everything; without site sound, it feels like a promo | The close states time, place, and how to join. |
 
 ## Failure and fix
 
 <p>Do not score everything; without site sound, it feels like a promo.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The opening gives the result, not an emcee wal…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The site section has three highlights and audi…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not score everything; without site sound, it feels like a promo.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The opening gives the result, not an emcee walking on”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The site section has three highlights and audible ambience”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not score everything; without site sound, it feels like a promo.</li></ul>
 
 ## Check
 

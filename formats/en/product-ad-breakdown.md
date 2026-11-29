@@ -43,7 +43,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Fix three variables first: sixty seconds, feed/commerce platform, and one…
+Task：Fix three variables first: sixty seconds, feed/commerce platform, and one goal (finish, remember, or buy)
 
 Conclusion：A nine-beat breakdown of a sixty-second product ad: problem, failed fix, product, demo, proof, objection, second proof, result, action.
 
@@ -73,7 +73,7 @@ Conclusion：A nine-beat breakdown of a sixty-second product ad: problem, failed
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Core use | Summary and field note: Confirm gear, scene and accepta… | This page solves one concrete problem and does not replace other pages |
-| Field conditions | Field practice: 0:00–0:03 | Picture: the pr… | Conclusions may fail when conditions change |
+| Field conditions | Field practice: 0:00–0:03 | Picture: the problem happens, fumbling or one failed action | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -86,7 +86,7 @@ Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iP
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | 0:00–0:03 | Picture: the problem happens, fumbling or one failed action. Sound: sync, room before music. Job: let viewers recognize their own problem. Steal: open on action, not product. Do not copy: turn the problem into a spectacle | The first three seconds show a concrete problem, not a… |
+| 1 | 0:00–0:03 | Picture: the problem happens, fumbling or one failed action. Sound: sync, room before music. Job: let viewers recognize their own problem. Steal: open on action, not product. Do not copy: turn the problem into a spectacle | The first three seconds show a concrete problem, not a turntable |
 | 2 | 0:03–0:08 | Picture: the old fix fails, reaction; product still absent. Sound: a sigh or object drop. Job: make the problem cost something. Steal: make failure visible. Do not copy: narrate “it's hard.” | Product enters no earlier than five seconds. |
 | 3 | 0:08–0:12 | Picture: product enters, one object only. Sound: product sound, light music. Job: answer the problem, no brand history. Steal: the product solves that one failure. Do not copy: open on a turntable | One same-setup, verifiable proof exists mid-section. |
 | 4 | 0:12–0:20 | Picture: one function demo that can be repeated. Sound: sync, key action emphasized. Job: prove it actually works. Steal: one continuous demo. Do not copy: five close-ups pretending to be a demo | Price/spec reads only key numbers, not a manual. |
@@ -95,13 +95,13 @@ Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iP
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace… | 0:00–0:03 | 0:03–0:08 | The first three seconds show a concrete problem, not a… |
-| This page solves one concrete problem and does not replace… | 0:08–0:12 | This page solves one concrete problem and does not replace… | Product enters no earlier than five seconds. |
-| A nine-beat breakdown of a sixty-second product ad: problem | Fix three variables first: sixty seconds, feed/commerce platform, and one… | The note covers listed conditions only, not a lab test | One same-setup, verifiable proof exists mid-section. |
+| This page solves one concrete problem and does not replace other pages | 0:00–0:03 | 0:03–0:08 | The first three seconds show a concrete problem, not a turntable |
+| This page solves one concrete problem and does not replace other pages | 0:08–0:12 | This page solves one concrete problem and does not replace other pages | Product enters no earlier than five seconds. |
+| A nine-beat breakdown of a sixty-second product ad: problem | Fix three variables first: sixty seconds, feed/commerce platform, and one goal (finish, remember, or buy) | The note covers listed conditions only, not a lab test | One same-setup, verifiable proof exists mid-section. |
 
 ## Failure and fix
 
-This page solves one concrete problem and does not replace…
+This page solves one concrete problem and does not replace other pages
 
 ## Reusable output
 

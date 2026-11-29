@@ -46,7 +46,7 @@ sources:
 
 ## Start with the answer
 
-Task：Walk the actor through the whole space and listen for…
+Task：Walk the actor through the whole space and listen for dropouts, static and cloth noise
 
 Conclusion：Hide the lav, secure it, and record a backup track before worrying about brand.
 
@@ -57,8 +57,8 @@ Conclusion：Hide the lav, secure it, and record a backup track before worrying 
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Hide the capsule ten centimeter… | Wireless is not cable-free. Batteries, blocking and body absorption drop signal; critical dialogue needs a second recording |
-| Field conditions | Field practice: Hide the capsule ten centim… | Do not drop the transmitter in a pocket or record one track; rub and loss have no second chance |
+| Core use | Summary and field note: Hide the capsule ten centimeters below the collar and secure it with medical tape | Wireless is not cable-free. Batteries, blocking and body absorption drop signal; critical dialogue needs a second recording |
+| Field conditions | Field practice: Hide the capsule ten centimeters below the collar and secure it with medical tape | Do not drop the transmitter in a pocket or record one track; rub and loss have no second chance |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Wireless is not cable-free. Batteries, blocking and body absorption drop signal; critical dialogue needs a second recording.</p>
@@ -75,23 +75,23 @@ Conditions: Hide the lav
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Hide the capsule ten centimeters below the collar and secure it with medical tape | The thirty-second test has no cloth rub, AC hum, or… |
-| 2 | Put the transmitter at the lower back and record a backup track | The transmitter is not in a pocket, the cable has… |
-| 3 | Listen for thirty seconds before rolling and check rub, AC, and plosives | The backup track recorded alongside the main and can be… |
+| 1 | Hide the capsule ten centimeters below the collar and secure it with medical tape | The thirty-second test has no cloth rub, AC hum, or plosive |
+| 2 | Put the transmitter at the lower back and record a backup track | The transmitter is not in a pocket, the cable has slack, and the mic does not swing when the actor walks |
+| 3 | Listen for thirty seconds before rolling and check rub, AC, and plosives | The backup track recorded alongside the main and can be switched in playback |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Wireless is not cable-free. | Hide the capsule ten centimeters below the collar and secure… | Put the transmitter at the lower back and record a… | The thirty-second test has no cloth rub, AC hum, or… |
-| Do not drop the transmitter in a pocket or record… | Listen for thirty seconds before rolling and check rub, AC… | Check 1 is only staged (“The thirty-second test has no… | The transmitter is not in a pocket, the cable has… |
-| Hide the lav | Walk the actor through the whole space and listen for… | Do not drop the transmitter in a pocket or record… | The backup track recorded alongside the main and can be… |
+| Wireless is not cable-free. | Hide the capsule ten centimeters below the collar and secure it with medical tape | Put the transmitter at the lower back and record a backup track | The thirty-second test has no cloth rub, AC hum, or plosive |
+| Do not drop the transmitter in a pocket or record one track | Listen for thirty seconds before rolling and check rub, AC, and plosives | Check 1 is only staged (“The thirty-second test has no cloth rub, AC hum, or plosive | The transmitter is not in a pocket, the cable has slack, and the mic does not swing when the actor walks |
+| Hide the lav | Walk the actor through the whole space and listen for dropouts, static and cloth noise | Do not drop the transmitter in a pocket or record one track | The backup track recorded alongside the main and can be switched in playback |
 
 ## Failure and fix
 
 <p>Do not drop the transmitter in a pocket or record one track; rub and loss have no second chance.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The thirty-second test has no cloth rub, AC hu…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The transmitter is not in a pocket, the cable…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not drop the transmitter in a pocket or record one track; rub and loss have no second chance.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The thirty-second test has no cloth rub, AC hum, or plosive”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The transmitter is not in a pocket, the cable has slack, and the mic does not swing when the actor walks”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not drop the transmitter in a pocket or record one track; rub and loss have no second chance.</li></ul>
 
 ## Reusable output
 

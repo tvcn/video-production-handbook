@@ -42,7 +42,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each…
+Task：Follow the order and keep a checkable record at each step
 
 Conclusion：Editing manipulation often removes one sentence; cut the premise and the conclusion changes.
 
@@ -84,17 +84,17 @@ Conditions: Editing manipulation often removes one sentence;
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Find the unedited footage or full interview and watch ten seconds on each side | [ ] The unedited footage or full interview was found… |
-| 2 | Mark the removed premise, the opposing view, and the time gap | [ ] The removed premise, opposing view, and time gap… |
-| 3 | Ask whether the conclusion changes without that line; if it does, it is manipulation | [ ] You can say whether the conclusion changes without… |
+| 1 | Find the unedited footage or full interview and watch ten seconds on each side | [ ] The unedited footage or full interview was found and ten seconds on each side watched |
+| 2 | Mark the removed premise, the opposing view, and the time gap | [ ] The removed premise, opposing view, and time gap are marked |
+| 3 | Ask whether the conclusion changes without that line; if it does, it is manipulation | [ ] You can say whether the conclusion changes without that line |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| A cut is not automatically deception. | Find the unedited footage or full interview and watch ten… | Mark the removed premise, the opposing view, and the time… | [ ] The unedited footage or full interview was found… |
-| Do not just say “it was edited”; name what was… | Ask whether the conclusion changes without that line; if it… | Do not just say “it was edited”; name what was… | [ ] The removed premise, opposing view, and time gap… |
-| Editing manipulation often removes one sentence; | Follow the order and keep a checkable record at each… | Do not just say “it was edited”; name what was… | [ ] You can say whether the conclusion changes without… |
+| A cut is not automatically deception. | Find the unedited footage or full interview and watch ten seconds on each side | Mark the removed premise, the opposing view, and the time gap | [ ] The unedited footage or full interview was found and ten seconds on each side watched |
+| Do not just say “it was edited”; name what was removed and how the meaning changed | Ask whether the conclusion changes without that line; if it does, it is manipulation | Do not just say “it was edited”; name what was removed and how the meaning changed | [ ] The removed premise, opposing view, and time gap are marked |
+| Editing manipulation often removes one sentence; | Follow the order and keep a checkable record at each step | Do not just say “it was edited”; name what was removed and how the meaning changed | [ ] You can say whether the conclusion changes without that line |
 
 ## Failure and fix
 

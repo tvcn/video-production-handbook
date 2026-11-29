@@ -44,7 +44,7 @@ sources:
 
 ## Start with the answer
 
-Task：Match frame rate, shutter, white balance and audio sample rate.…
+Task：Match frame rate, shutter, white balance and audio sample rate. Color can be matched later
 
 Conclusion：Draw the camera map, then sync timecode. The edit must know which camera stood where.
 
@@ -55,8 +55,8 @@ Conclusion：Draw the camera map, then sync timecode. The edit must know which c
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Draw a top-down camera map and… | Sync is not one-time. Long records drift; realign every twenty to thirty minutes, and use a timecode generator for critical scenes |
-| Field conditions | Field practice: Draw a top-down map and lab… | Do not put two cameras on the same size; multicam is not duplicate cam |
+| Core use | Summary and field note: Draw a top-down camera map and mark what A, B, and C cover | Sync is not one-time. Long records drift; realign every twenty to thirty minutes, and use a timecode generator for critical scenes |
+| Field conditions | Field practice: Draw a top-down map and label what size A, B, and C shoot | Do not put two cameras on the same size; multicam is not duplicate cam |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Sync is not one-time. Long records drift; realign every twenty to thirty minutes, and use a timecode generator for critical scenes.</p>
@@ -73,7 +73,7 @@ Conditions: Draw the camera map
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Draw a top-down map and label what size A, B, and C shoot | The map shows what A, B, and C each cover… |
+| 1 | Draw a top-down map and label what size A, B, and C shoot | The map shows what A, B, and C each cover with no duplicate size |
 | 2 | Sync by timecode or clap and confirm all three angles align | All three angles align frame-accurately on the timeline. |
 | 3 | Check that each camera contributes different information, not the same size | Each angle offers different information, so cuts have a reason. |
 
@@ -81,15 +81,15 @@ Conditions: Draw the camera map
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Sync is not one-time. | Draw a top-down map and label what size A, B… | Sync by timecode or clap and confirm all three angles… | The map shows what A, B, and C each cover… |
-| Do not put two cameras on the same size; multicam… | Check that each camera contributes different information, not the same… | Check 1 is only staged (“The map shows what A… | All three angles align frame-accurately on the timeline. |
-| Draw the camera map | Match frame rate, shutter, white balance and audio sample rate.… | Do not put two cameras on the same size; multicam… | Each angle offers different information, so cuts have a reason. |
+| Sync is not one-time. | Draw a top-down map and label what size A, B, and C shoot | Sync by timecode or clap and confirm all three angles align | The map shows what A, B, and C each cover with no duplicate size |
+| Do not put two cameras on the same size; multicam is not duplicate cam | Check that each camera contributes different information, not the same size | Check 1 is only staged (“The map shows what A, B, and C each cover with no duplicate size | All three angles align frame-accurately on the timeline. |
+| Draw the camera map | Match frame rate, shutter, white balance and audio sample rate. Color can be matched later | Do not put two cameras on the same size; multicam is not duplicate cam | Each angle offers different information, so cuts have a reason. |
 
 ## Failure and fix
 
 <p>Do not put two cameras on the same size; multicam is not duplicate cam.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The map shows what A, B, and C each cover with…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“All three angles align frame-accurately on the…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not put two cameras on the same size; multicam is not duplicate cam.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The map shows what A, B, and C each cover with no duplicate size”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“All three angles align frame-accurately on the timeline”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not put two cameras on the same size; multicam is not duplicate cam.</li></ul>
 
 ## Reusable output
 

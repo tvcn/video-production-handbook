@@ -45,7 +45,7 @@ sources:
 
 ## Start with the answer
 
-Task：Do not blow a fan directly at the sensor; it…
+Task：Do not blow a fan directly at the sensor; it adds vibration and dust
 
 Conclusion：Cool it, shoot in segments, lower bitrate; do not put a wet towel on the body.
 
@@ -56,8 +56,8 @@ Conclusion：Cool it, shoot in segments, lower bitrate; do not put a wet towel o
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Lower the bitrate, turn off sta… | Overheating is not “broken.” It appears with heat, direct sun and high bitrate together; change conditions before blaming the body |
-| Field conditions | Field practice: Lower resolution or bitrate… | Do not use a wet towel or ice pack directly; condensation shorts the camera |
+| Core use | Summary and field note: Lower the bitrate, turn off stabilization, open the battery door, and shoot in shorter takes | Overheating is not “broken.” It appears with heat, direct sun and high bitrate together; change conditions before blaming the body |
+| Field conditions | Field practice: Lower resolution or bitrate and turn off in-body stabilization and long monitoring | Do not use a wet towel or ice pack directly; condensation shorts the camera |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Overheating is not “broken.” It appears with heat, direct sun and high bitrate together; change conditions before blaming the body.</p>
@@ -74,23 +74,23 @@ Conditions: Cool it
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Lower resolution or bitrate and turn off in-body stabilization and long monitoring | Resolution or bitrate is lower and stabilization and long monitoring… |
-| 2 | Open the battery door or add a heat sink; keep the body out of direct sun | The battery door or heat sink is handled and the… |
-| 3 | Stop for five minutes every twenty and shoot in shorter blocks | The camera stops five minutes every twenty and shoots in… |
+| 1 | Lower resolution or bitrate and turn off in-body stabilization and long monitoring | Resolution or bitrate is lower and stabilization and long monitoring are off |
+| 2 | Open the battery door or add a heat sink; keep the body out of direct sun | The battery door or heat sink is handled and the body is out of direct sun |
+| 3 | Stop for five minutes every twenty and shoot in shorter blocks | The camera stops five minutes every twenty and shoots in blocks |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Overheating is not “broken.” It appears with heat, direct sun… | Lower resolution or bitrate and turn off in-body stabilization and… | Open the battery door or add a heat sink; keep… | Resolution or bitrate is lower and stabilization and long monitoring… |
-| Do not use a wet towel or ice pack directly… | Stop for five minutes every twenty and shoot in shorter… | Check 1 is only staged (“Resolution or bitrate is lower… | The battery door or heat sink is handled and the… |
-| Cool it | Do not blow a fan directly at the sensor; it… | Do not use a wet towel or ice pack directly… | The camera stops five minutes every twenty and shoots in… |
+| Overheating is not “broken.” It appears with heat, direct sun and high bitrate together | Lower resolution or bitrate and turn off in-body stabilization and long monitoring | Open the battery door or add a heat sink; keep the body out of direct sun | Resolution or bitrate is lower and stabilization and long monitoring are off |
+| Do not use a wet towel or ice pack directly… | Stop for five minutes every twenty and shoot in shorter blocks | Check 1 is only staged (“Resolution or bitrate is lower and stabilization and long monitoring are off | The battery door or heat sink is handled and the body is out of direct sun |
+| Cool it | Do not blow a fan directly at the sensor; it adds vibration and dust | Do not use a wet towel or ice pack directly… | The camera stops five minutes every twenty and shoots in blocks |
 
 ## Failure and fix
 
 <p>Do not use a wet towel or ice pack directly; condensation shorts the camera.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Resolution or bitrate is lower and stabilizati…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The battery door or heat sink is handled and t…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use a wet towel or ice pack directly; condensation shorts the camera.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Resolution or bitrate is lower and stabilization and long monitoring are off”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The battery door or heat sink is handled and the body is out of direct sun”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use a wet towel or ice pack directly; condensation shorts the camera.</li></ul>
 
 ## Reusable output
 

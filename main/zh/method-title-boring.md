@@ -15,7 +15,7 @@ canonical_path: /article/method-title-boring/
 status: published
 diagram: /images/diagrams/zh/method-title-boring.svg
 diagram_alt: 标题没信息的结构示意图。
-diagram_caption: 看“用“人物加动作加结果或代价”写三版标…”和“删掉“震撼、高级、必看”这类空词”两处，判断症状能不能被复述成一句可观察的话。
+diagram_caption: 看“用“人物加动作加结果或代价”写三版标题”和“删掉“震撼、高级、必看”这类空词”两处，判断症状能不能被复述成一句可观察的话。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -32,7 +32,7 @@ source_kind: experience
 <h2>图解</h2>
 <figure data-media-id="method-title-boring-core">
   <img src="/images/diagrams/zh/method-title-boring.svg" alt="标题没信息的结构示意图。">
-  <figcaption>看“用“人物加动作加结果或代价”写三版标…”和“删掉“震撼、高级、必看”这类空词”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
+  <figcaption>看“用“人物加动作加结果或代价”写三版标题”和“删掉“震撼、高级、必看”这类空词”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

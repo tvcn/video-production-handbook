@@ -43,7 +43,7 @@ sources:
 
 ## Start with the answer
 
-Task：Put permit number, contact, valid window and restrictions on the…
+Task：Put permit number, contact, valid window and restrictions on the call sheet so everyone knows what not to touch
 
 Conclusion：A permit is not paper; it decides whether you can stand a light, block a walkway, or frame a sign.
 
@@ -54,8 +54,8 @@ Conclusion：A permit is not paper; it decides whether you can stand a light, bl
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Ask three questions: can you ri… | A small crew is not a waiver. Fewer people and a small camera may lower the approval level, but do not remove it; enforcement varies by city |
-| Field conditions | Field practice: Ask: can we set a light, ca… | Do not treat “we'll shoot quickly and leave” as permission; security can stop both the camera and the footage |
+| Core use | Summary and field note: Ask three questions: can you rig lights, can you block the sidewalk, can you show the storefront | A small crew is not a waiver. Fewer people and a small camera may lower the approval level, but do not remove it; enforcement varies by city |
+| Field conditions | Field practice: Ask: can we set a light, can we block the pavement, can we show the storefront | Do not treat “we'll shoot quickly and leave” as permission; security can stop both the camera and the footage |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>A small crew is not a waiver. Fewer people and a small camera may lower the approval level, but do not remove it; enforcement varies by city.</p>
@@ -73,22 +73,22 @@ Conditions: A permit is not paper;
 | Step | Operation | Observable result |
 |---|---|---|
 | 1 | Ask: can we set a light, can we block the pavement, can we show the storefront? | Lighting, pavement, and storefront questions all have clear answers. |
-| 2 | Put the answers and permit contact in the call sheet and mark restricted areas | The call sheet lists the permit contact, valid hours, and… |
-| 3 | If one answer is unclear, change the shot or the plan; do not wing it on the day | If one item was denied, the shot or plan changed… |
+| 2 | Put the answers and permit contact in the call sheet and mark restricted areas | The call sheet lists the permit contact, valid hours, and restricted areas |
+| 3 | If one answer is unclear, change the shot or the plan; do not wing it on the day | If one item was denied, the shot or plan changed instead of being forced on location |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| A small crew is not a waiver. | Ask: can we set a light, can we block the… | Put the answers and permit contact in the call sheet… | Lighting, pavement, and storefront questions all have clear answers. |
-| Do not treat “we'll shoot quickly and leave” as permission… | If one answer is unclear, change the shot or the… | Check 1 is only staged (“Lighting, pavement, and storefront questions… | The call sheet lists the permit contact, valid hours, and… |
-| A permit is not paper; | Put permit number, contact, valid window and restrictions on the… | Do not treat “we&#x27;ll shoot quickly and leave” as permission… | If one item was denied, the shot or plan changed… |
+| A small crew is not a waiver. | Ask: can we set a light, can we block the pavement, can we show the storefront | Put the answers and permit contact in the call sheet and mark restricted areas | Lighting, pavement, and storefront questions all have clear answers. |
+| Do not treat “we'll shoot quickly and leave” as permission… | If one answer is unclear, change the shot or the plan | Check 1 is only staged (“Lighting, pavement, and storefront questions all have clear answers | The call sheet lists the permit contact, valid hours, and restricted areas |
+| A permit is not paper; | Put permit number, contact, valid window and restrictions on the call sheet so everyone knows what not to touch | Do not treat “we&#x27;ll shoot quickly and leave” as permission… | If one item was denied, the shot or plan changed instead of being forced on location |
 
 ## Failure and fix
 
 <p>Do not treat “we'll shoot quickly and leave” as permission; security can stop both the camera and the footage.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Lighting, pavement, and storefront questions a…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The call sheet lists the permit contact, valid…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not treat “we&#x27;ll shoot quickly and leave” as permission; security can stop both the camera and the footage.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Lighting, pavement, and storefront questions all have clear answers”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The call sheet lists the permit contact, valid hours, and restricted areas”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not treat “we&#x27;ll shoot quickly and leave” as permission; security can stop both the camera and the footage.</li></ul>
 
 ## Reusable output
 

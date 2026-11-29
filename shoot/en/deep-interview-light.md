@@ -43,7 +43,7 @@ sources:
 
 ## Start with the answer
 
-Task：A small room at three in the afternoon, one west-facing…
+Task：A small room at three in the afternoon, one west-facing window, one subject, two cameras
 
 Conclusion：Interview lighting is not about brightening a face. It makes the subject willing to talk and gives the edit reactions; set direction first, then ratio, then add lamps.
 
@@ -61,14 +61,14 @@ Conclusion：Interview lighting is not about brightening a face. It makes the su
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Core use | Summary and field note: Confirm gear, scene and accepta… | This setup suits single-subject interviews, two-person conversations and small documentaries. It is not for dramatic scenes that need theatrical shadow, and it does not replace sound. In an interview, sound ruins a film faster than light: fix the lav and room tone before chasing a catchlight |
-| Field conditions | Field practice: Catchlight: there is a stab… | Conclusions may fail when conditions change |
+| Field conditions | Field practice: Catchlight: there is a stable point of light in the eyes | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>This setup suits single-subject interviews, two-person conversations and small documentaries. It is not for dramatic scenes that need theatrical shadow, and it does not replace sound. In an interview, sound ruins a film faster than light: fix the lav and room tone before chasing a catchlight.</p>
 
 ## Do this
 
-Catchlight: there is a stable point of light in the…
+Catchlight: there is a stable point of light in the eyes
 
 ## Worked example
 
@@ -76,17 +76,17 @@ Conditions: Interview lighting is not about brightening a face.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Catchlight: there is a stable point of light in the eyes; without it, the subject looks lifeless | There is a stable catchlight in the eyes that does… |
-| 2 | Face-to-background ratio: the face is 1.5–2 stops brighter than the background; equal brightness flattens the person against the wall | The face is 1.5–2 stops above the background, and the… |
-| 3 | Mixed colour temperature: daylight at 5600K and room lamps at 3200K; if half the face is cool and half warm, post cannot fully fix it | Skin highlights are not clipped; forehead and nose are not… |
+| 1 | Catchlight: there is a stable point of light in the eyes; without it, the subject looks lifeless | There is a stable catchlight in the eyes that does not disappear over ninety minutes |
+| 2 | Face-to-background ratio: the face is 1.5–2 stops brighter than the background; equal brightness flattens the person against the wall | The face is 1.5–2 stops above the background, and the background still has detail |
+| 3 | Mixed colour temperature: daylight at 5600K and room lamps at 3200K; if half the face is cool and half warm, post cannot fully fix it | Skin highlights are not clipped; forehead and nose are not pure white |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This setup suits single-subject interviews, two-person conversations and small documentaries.… | Catchlight: there is a stable point of light in the… | Face-to-background ratio: the face is 1.5–2 stops brighter than the… | There is a stable catchlight in the eyes that does… |
-| This setup suits single-subject interviews, two-person conversations and small documentaries.… | Mixed colour temperature: daylight at 5600K and room lamps at… | Two lamps flat: one on each side removes shadows; nose… | The face is 1.5–2 stops above the background, and the… |
-| Interview lighting is not about brightening a face. | A small room at three in the afternoon, one west-facing… | Background brighter than the face: a white wall or window… | Skin highlights are not clipped; forehead and nose are not… |
+| This setup suits single-subject interviews, two-person conversations and small documentaries. It is not for dramatic scenes that need theatrical shadow, and it does not replace sound | Catchlight: there is a stable point of light in the eyes | Face-to-background ratio: the face is 1.5–2 stops brighter than the background | There is a stable catchlight in the eyes that does not disappear over ninety minutes |
+| This setup suits single-subject interviews, two-person conversations and small documentaries. It is not for dramatic scenes that need theatrical shadow, and it does not replace sound | Mixed colour temperature: daylight at 5600K and room lamps at 3200K | Two lamps flat: one on each side removes shadows; nose and cheeks merge, and the face looks unreal | The face is 1.5–2 stops above the background, and the background still has detail |
+| Interview lighting is not about brightening a face. | A small room at three in the afternoon, one west-facing window, one subject, two cameras | Background brighter than the face: a white wall or window pulls the eye away | Skin highlights are not clipped; forehead and nose are not pure white |
 
 ## Failure and fix
 

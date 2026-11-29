@@ -50,7 +50,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Read references for direction, shadow hardness and face brightness, not…
+Task：Read references for direction, shadow hardness and face brightness, not only tone
 
 Conclusion：Pick one direction first: soft, hard, or natural. All three at once means no attitude.
 
@@ -61,8 +61,8 @@ Conclusion：Pick one direction first: soft, hard, or natural. All three at once
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Pick one reference: soft, hard,… | Style is not a new look every scene. The film needs one ratio through-line; changing every scene reads as chaos |
-| Field conditions | Field practice: Choose one reference: soft… | Do not open three lamps at once; without direction, three lamps only make it brighter |
+| Core use | Summary and field note: Pick one reference: soft, hard, or window light | Style is not a new look every scene. The film needs one ratio through-line; changing every scene reads as chaos |
+| Field conditions | Field practice: Choose one reference: soft source, hard source, or window light, and use one direction only | Do not open three lamps at once; without direction, three lamps only make it brighter |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Style is not a new look every scene. The film needs one ratio through-line; changing every scene reads as chaos.</p>
@@ -79,23 +79,23 @@ Conditions: Windows 11 workstation; Sony FX3 / Canon R5 public menus and samples
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Choose one reference: soft source, hard source, or window light, and use one direction only | All three stills share one key direction; three styles are… |
-| 2 | Shoot three intensities from that direction and compare facial structure | You can name the intensity with the clearest facial structure… |
+| 1 | Choose one reference: soft source, hard source, or window light, and use one direction only | All three stills share one key direction; three styles are not mixed on one face |
+| 2 | Shoot three intensities from that direction and compare facial structure | You can name the intensity with the clearest facial structure and say why |
 | 3 | Pick the take with the clearest structure, then decide whether the shadow needs fill | Shadows keep detail without being flattened by fill. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Style is not a new look every scene. | Choose one reference: soft source, hard source, or window light… | Shoot three intensities from that direction and compare facial structure. | All three stills share one key direction; three styles are… |
-| Do not open three lamps at once; without direction, three… | Pick the take with the clearest structure, then decide whether… | Check 1 is only staged (“All three stills share one… | You can name the intensity with the clearest facial structure… |
-| Pick one direction first: soft | Read references for direction, shadow hardness and face brightness, not… | Do not open three lamps at once; without direction, three… | Shadows keep detail without being flattened by fill. |
+| Style is not a new look every scene. | Choose one reference: soft source, hard source, or window light, and use one direction only | Shoot three intensities from that direction and compare facial structure. | All three stills share one key direction; three styles are not mixed on one face |
+| Do not open three lamps at once; without direction, three lamps only make it brighter | Pick the take with the clearest structure, then decide whether the shadow needs fill | Check 1 is only staged (“All three stills share one key direction | You can name the intensity with the clearest facial structure and say why |
+| Pick one direction first: soft | Read references for direction, shadow hardness and face brightness, not only tone | Do not open three lamps at once; without direction, three lamps only make it brighter | Shadows keep detail without being flattened by fill. |
 
 ## Failure and fix
 
 <p>Do not open three lamps at once; without direction, three lamps only make it brighter.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“All three stills share one key direction; thre…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“You can name the intensity with the clearest f…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not open three lamps at once; without direction, three lamps only make it brighter.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“All three stills share one key direction; three styles are not mixed on one face”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“You can name the intensity with the clearest facial structure and say why”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not open three lamps at once; without direction, three lamps only make it brighter.</li></ul>
 
 ## Reusable output
 

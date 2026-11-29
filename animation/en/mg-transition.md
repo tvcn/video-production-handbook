@@ -44,7 +44,7 @@ sources:
 
 ## Start with the answer
 
-Task：Write “from what to what” before animating; do not let…
+Task：Write “from what to what” before animating; do not let a preset decide the content
 
 Conclusion：A graphic transition morphs one shape into another, not a white flash or random push.
 
@@ -55,8 +55,8 @@ Conclusion：A graphic transition morphs one shape into another, not a white fla
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Choose one shape change: circle… | A transition cannot hide a structural problem. If two sections are unrelated, a smooth transition only delays; cut one first |
-| Field conditions | Field practice: Choose a shape pair: circle… | Do not use white flashes and pushes as universal transitions; if shapes do not connect, the audience loses the thread |
+| Core use | Summary and field note: Choose one shape change: circle to square, line to arrow | A transition cannot hide a structural problem. If two sections are unrelated, a smooth transition only delays; cut one first |
+| Field conditions | Field practice: Choose a shape pair: circle to square, line to arrow | Do not use white flashes and pushes as universal transitions; if shapes do not connect, the audience loses the thread |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>A transition cannot hide a structural problem. If two sections are unrelated, a smooth transition only delays; cut one first.</p>
@@ -74,22 +74,22 @@ Conditions: A graphic transition morphs one shape into another
 | Step | Operation | Observable result |
 |---|---|---|
 | 1 | Choose a shape pair: circle to square, line to arrow | The same shape morphs across the transition instead of hard-cutting. |
-| 2 | Complete the morph in eight to twelve frames | The morph completes in eight to twelve frames at a… |
-| 3 | Do not use a white flash; the information on both sides must connect | Without a white flash, information still connects and the audience… |
+| 2 | Complete the morph in eight to twelve frames | The morph completes in eight to twelve frames at a readable speed |
+| 3 | Do not use a white flash; the information on both sides must connect | Without a white flash, information still connects and the audience knows where they are |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | A transition cannot hide a structural problem. | Choose a shape pair: circle to square, line to arrow. | Complete the morph in eight to twelve frames. | The same shape morphs across the transition instead of hard-cutting. |
-| Do not use white flashes and pushes as universal transitions… | Do not use a white flash; the information on both… | Check 1 is only staged (“The same shape morphs across… | The morph completes in eight to twelve frames at a… |
-| A graphic transition morphs one shape into another | Write “from what to what” before animating; do not let… | Do not use white flashes and pushes as universal transitions… | Without a white flash, information still connects and the audience… |
+| Do not use white flashes and pushes as universal transitions… | Do not use a white flash; the information on both sides must connect | Check 1 is only staged (“The same shape morphs across the transition instead of hard-cutting | The morph completes in eight to twelve frames at a readable speed |
+| A graphic transition morphs one shape into another | Write “from what to what” before animating; do not let a preset decide the content | Do not use white flashes and pushes as universal transitions… | Without a white flash, information still connects and the audience knows where they are |
 
 ## Failure and fix
 
 <p>Do not use white flashes and pushes as universal transitions; if shapes do not connect, the audience loses the thread.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The same shape morphs across the transition in…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The morph completes in eight to twelve frames…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use white flashes and pushes as universal transitions; if shapes do not connect, the audience loses the thread.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The same shape morphs across the transition instead of hard-cutting”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The morph completes in eight to twelve frames at a readable speed”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use white flashes and pushes as universal transitions; if shapes do not connect, the audience loses the thread.</li></ul>
 
 ## Reusable output
 

@@ -56,8 +56,8 @@ Conclusion：Log is not 'flat looks pro'; it preserves highlights and shadows fo
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Expose the face slightly above… | Log is not free latitude. Noise still exists at high ISO; light the scene rather than lifting in post |
-| Field conditions | Field practice: Expose the face slightly ab… | Do not treat a flat image as a style; without correct exposure and color management, Log is harder to rescue |
+| Core use | Summary and field note: Expose the face slightly above middle grey and use the waveform to keep highlights off the ceiling | Log is not free latitude. Noise still exists at high ISO; light the scene rather than lifting in post |
+| Field conditions | Field practice: Expose the face slightly above middle grey and use the waveform to keep highlights off the ceiling | Do not treat a flat image as a style; without correct exposure and color management, Log is harder to rescue |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Log is not free latitude. Noise still exists at high ISO; light the scene rather than lifting in post.</p>
@@ -74,23 +74,23 @@ Conditions: Log is not 'flat looks pro';
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Expose the face slightly above middle gray and confirm on the waveform | Skin sits slightly above middle gray, shadows are not crushed… |
-| 2 | Keep highlights below the ceiling; do not blow the sky for a brighter face | A color chart was shot for every setup and post… |
-| 3 | Shoot a color chart before rolling to give post a transform reference | You can state the exposure intent of the Log take… |
+| 1 | Expose the face slightly above middle gray and confirm on the waveform | Skin sits slightly above middle gray, shadows are not crushed, and highlights are unclipped |
+| 2 | Keep highlights below the ceiling; do not blow the sky for a brighter face | A color chart was shot for every setup and post can apply one transform |
+| 3 | Shoot a color chart before rolling to give post a transform reference | You can state the exposure intent of the Log take instead of “we'll fix it later |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Log is not free latitude. | Expose the face slightly above middle gray and confirm on… | Keep highlights below the ceiling; do not blow the sky… | Skin sits slightly above middle gray, shadows are not crushed… |
-| Do not treat a flat image as a style; without… | Shoot a color chart before rolling to give post a… | Check 1 is only staged (“Skin sits slightly above middle… | A color chart was shot for every setup and post… |
-| Log is not 'flat looks pro'; | Apply the conversion LUT first, then primary and look. | Do not treat a flat image as a style; without… | You can state the exposure intent of the Log take… |
+| Log is not free latitude. | Expose the face slightly above middle gray and confirm on the waveform | Keep highlights below the ceiling; do not blow the sky for a brighter face | Skin sits slightly above middle gray, shadows are not crushed, and highlights are unclipped |
+| Do not treat a flat image as a style; without correct exposure and color management, Log is harder to rescue | Shoot a color chart before rolling to give post a transform reference | Check 1 is only staged (“Skin sits slightly above middle gray, shadows are not crushed, and highlights are unclipped | A color chart was shot for every setup and post can apply one transform |
+| Log is not 'flat looks pro'; | Apply the conversion LUT first, then primary and look. | Do not treat a flat image as a style; without correct exposure and color management, Log is harder to rescue | You can state the exposure intent of the Log take instead of “we'll fix it later |
 
 ## Failure and fix
 
 <p>Do not treat a flat image as a style; without correct exposure and color management, Log is harder to rescue.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Skin sits slightly above middle gray, shadows…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“A color chart was shot for every setup and pos…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not treat a flat image as a style; without correct exposure and color management, Log is harder to rescue.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Skin sits slightly above middle gray, shadows are not crushed, and highlights are unclipped”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“A color chart was shot for every setup and post can apply one transform”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not treat a flat image as a style; without correct exposure and color management, Log is harder to rescue.</li></ul>
 
 ## Reusable output
 

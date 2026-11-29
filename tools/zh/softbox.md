@@ -15,7 +15,7 @@ canonical_path: /article/softbox/
 status: published
 diagram: /images/diagrams/zh/softbox.svg
 diagram_alt: 柔光箱：尺寸决定柔度的结构示意图。
-diagram_caption: 看“同一盏灯，柔光箱分别放 0.8 米和…”和“各拍一张”两处，判断这个参数能不能对应到一个具体的拍摄问题。
+diagram_caption: 看“同一盏灯，柔光箱分别放 0.8 米和 1.5 米，各拍一张”和“比较影子边缘和眼神光大小”两处，判断这个参数能不能对应到一个具体的拍摄问题。
 difficulty: beginner
 stage: deep-guide
 depth: deep

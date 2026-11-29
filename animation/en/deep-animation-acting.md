@@ -43,7 +43,7 @@ sources:
 
 ## Start with the answer
 
-Task：A 3D short shot: the character walks to a door…
+Task：A 3D short shot: the character walks to a door, stops, opens it and enters the dark
 
 Conclusion：A character that moves is not necessarily acting. Give it an intention, then anticipation, action and reaction, and the audience will believe it thinks.
 
@@ -61,14 +61,14 @@ Conclusion：A character that moves is not necessarily acting. Give it an intent
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Core use | Summary and field note: Confirm gear, scene and accepta… | This suits character shots, narrative animation and performance-led 3D or 2D. It is not for pure physical cycles such as walk or run, or effects simulation, which depend more on curves and physics. Acting cannot replace rigging either: if a body part has no controller, no intention can be animated. Check the rig before discussing performance |
-| Field conditions | Field practice: Visible intention: the audi… | Conclusions may fail when conditions change |
+| Field conditions | Field practice: Visible intention: the audience can say what the character wants before the door opens: enter, escape, check if someone is inside | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>This suits character shots, narrative animation and performance-led 3D or 2D. It is not for pure physical cycles such as walk or run, or effects simulation, which depend more on curves and physics. Acting cannot replace rigging either: if a body part has no controller, no intention can be animated. Check the rig before discussing performance.</p>
 
 ## Do this
 
-Visible intention: the audience can say what the character wants…
+Visible intention: the audience can say what the character wants before the door opens: enter, escape, check if someone is inside
 
 ## Worked example
 
@@ -76,8 +76,8 @@ Conditions: A character that moves is not necessarily acting.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Visible intention: the audience can say what the character wants before the door opens: enter, escape, check if someone is inside | The audience can say what the character wants before the… |
-| 2 | Anticipation: the body first goes the other way or holds, then acts; without it, the motion feels pushed | At least one anticipation group precedes the action; it does… |
+| 1 | Visible intention: the audience can say what the character wants before the door opens: enter, escape, check if someone is inside | The audience can say what the character wants before the action |
+| 2 | Anticipation: the body first goes the other way or holds, then acts; without it, the motion feels pushed | At least one anticipation group precedes the action; it does not start directly |
 | 3 | Eyes have a target: the eyes reach the handle, the gap or the peephole before the hand; eyes and hand arriving together look fake | Eyes, head and hand arrive at three separate times. |
 | 4 | Reaction changes the body: after the door opens, weight, breath or hand position changes; without reaction, the action is only completed | After the action, the body shows a reaction change. |
 
@@ -85,9 +85,9 @@ Conditions: A character that moves is not necessarily acting.
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This suits character shots, narrative animation and performance-led 3D or… | Visible intention: the audience can say what the character wants… | Anticipation: the body first goes the other way or holds… | The audience can say what the character wants before the… |
-| This suits character shots, narrative animation and performance-led 3D or… | Eyes have a target: the eyes reach the handle, the… | Only key poses: stand, reach, pull and step are accurate… | At least one anticipation group precedes the action; it does… |
-| A character that moves is not necessarily acting. | A 3D short shot: the character walks to a door… | Expression before action: the face shows surprise before the hand… | Eyes, head and hand arrive at three separate times. |
+| This suits character shots, narrative animation and performance-led 3D or 2D | Visible intention: the audience can say what the character wants before the door opens: enter, escape, check if someone is inside | Anticipation: the body first goes the other way or holds, then acts | The audience can say what the character wants before the action |
+| This suits character shots, narrative animation and performance-led 3D or 2D | Eyes have a target: the eyes reach the handle, the gap or the peephole before the hand | Only key poses: stand, reach, pull and step are accurate, but the body has no process of deciding | At least one anticipation group precedes the action; it does not start directly |
+| A character that moves is not necessarily acting. | A 3D short shot: the character walks to a door, stops, opens it and enters the dark | Expression before action: the face shows surprise before the hand reaches the door | Eyes, head and hand arrive at three separate times. |
 
 ## Failure and fix
 

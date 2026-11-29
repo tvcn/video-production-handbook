@@ -15,7 +15,7 @@ canonical_path: /article/audio-description/
 status: published
 diagram: /images/diagrams/zh/audio-description.svg
 diagram_alt: 口述影像：把画面说给人听的结构示意图。
-diagram_caption: 看“每 20 到 30 秒留一个空，不要…”和“只讲谁在动、往哪走、手里是什么”两处，判断剪掉一个镜头后，节奏是更快还是更乱。
+diagram_caption: 看“每 20 到 30 秒留一个空，不要盖对白”和“只讲谁在动、往哪走、手里是什么”两处，判断剪掉一个镜头后，节奏是更快还是更乱。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -35,7 +35,7 @@ sources:
 <h2>图解</h2>
 <figure data-media-id="audio-description-core">
   <img src="/images/diagrams/zh/audio-description.svg" alt="口述影像：把画面说给人听的结构示意图。">
-  <figcaption>看“每 20 到 30 秒留一个空，不要…”和“只讲谁在动、往哪走、手里是什么”两处，判断剪掉一个镜头后，节奏是更快还是更乱。</figcaption>
+  <figcaption>看“每 20 到 30 秒留一个空，不要盖对白”和“只讲谁在动、往哪走、手里是什么”两处，判断剪掉一个镜头后，节奏是更快还是更乱。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -57,7 +57,7 @@ sources:
 
 | 输入/条件 | 从哪里确认 | 不适用或常见错误 |
 |---|---|---|
-| 核心用途 | 摘要与现场说明：每 20 到 30 秒留一个空，讲谁在动、往哪走、手里是什么；… | 描述不是评论。不要写“她很悲伤”，写“她低头，把照片翻过去”；让听众自己判断情绪 |
+| 核心用途 | 摘要与现场说明：每 20 到 30 秒留一个空，讲谁在动、往哪走、手里是什么；不要描述情绪 | 描述不是评论。不要写“她很悲伤”，写“她低头，把照片翻过去”；让听众自己判断情绪 |
 | 现场条件 | 现场做法：每 20 到 30 秒留一个空，不要盖对白 | 别描述“他很悲伤”；让动作和声音自己说 |
 | 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
 
@@ -107,7 +107,7 @@ sources:
 
 ## 延伸
 
-<p><strong>10 分钟练习：</strong>拿一段 30 秒素材做 A/B，只改“每 20 到 30 秒留一个空，不要…”；记下一个时间码和一处差异，再决定是否保留。</p>
+<p><strong>10 分钟练习：</strong>拿一段 30 秒素材做 A/B，只改“每 20 到 30 秒留一个空，不要盖对白”；记下一个时间码和一处差异，再决定是否保留。</p>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读

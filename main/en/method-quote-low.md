@@ -79,8 +79,8 @@ Conclusion：Price days, gear, post, and revisions; low quotes repel good client
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Price days, gear, post, and revis… | Do not comfort yourself with “I will raise prices later.” The first client locks expectations at the low price; raising it later requires explaining value again, not sending a message |
-| Field conditions | Field practice: 50% after script or storyboar… | Do not say “let me win it first”; the low price becomes the new standard. Regional note for US / UK / EU readers This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Contracts, tax, insurance and consent rules differ by market; use the local currency and local counsel before signing or invoicing. Boundary This page only covers “Your Quote Is Too Low”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first |
+| Core use | Summary and field note: Price days, gear, post, and revisions | Do not comfort yourself with “I will raise prices later.” The first client locks expectations at the low price; raising it later requires explaining value again, not sending a message |
+| Field conditions | Field practice: 50% after script or storyboard approval, before the shoot | Do not say “let me win it first”; the low price becomes the new standard. Regional note for US / UK / EU readers This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Contracts, tax, insurance and consent rules differ by market; use the local currency and local counsel before signing or invoicing. Boundary This page only covers “Your Quote Is Too Low”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Do not comfort yourself with “I will raise prices later.” The first client locks expectations at the low price; raising it later requires explaining value again, not sending a message.</p>
@@ -97,17 +97,17 @@ Conditions: Price days
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | 50% after script or storyboard approval, before the shoot. No money, no camera | Break-even is calculated: days times day rate plus gear, location… |
-| 2 | 30% after rough-cut approval, 20% before final delivery. Final files leave only after the watermarked cut is approved | Ten to twenty percent risk is added, with revision rounds… |
-| 3 | Client-caused delays bill as extra shoot days; weather and force majeure are separate, not hidden inside “revisions.” | Three tiers let the client choose scope; the rate is… |
+| 1 | 50% after script or storyboard approval, before the shoot. No money, no camera | Break-even is calculated: days times day rate plus gear, location, post, and tax |
+| 2 | 30% after rough-cut approval, 20% before final delivery. Final files leave only after the watermarked cut is approved | Ten to twenty percent risk is added, with revision rounds and overtime stated) does not change, do not add gear or budget |
+| 3 | Client-caused delays bill as extra shoot days; weather and force majeure are separate, not hidden inside “revisions.” | Three tiers let the client choose scope; the rate is not cut |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not comfort yourself with “I will raise prices later.”… | Calculate break-even: days times day rate plus gear, location, post… | Add ten to twenty percent risk, and state revision rounds… | Break-even is calculated: days times day rate plus gear, location… |
-| Do not say “let me win it first”; the low… | Offer three tiers: basic, standard, rush. | Do not say “let me win it first”; the low… | Ten to twenty percent risk is added, with revision rounds… |
-| Price days | Calculate the break-even line before profit. | This page only covers “Your Quote Is Too Low”; it… | Three tiers let the client choose scope; the rate is… |
+| Do not comfort yourself with “I will raise prices later.” The first client locks expectations at the low price | Calculate break-even: days times day rate plus gear, location, post, and tax” is not the main problem, start with “Add ten to twenty percent risk, and state revision rounds and overtime” | Add ten to twenty percent risk, and state revision rounds and overtime” | Break-even is calculated: days times day rate plus gear, location, post, and tax |
+| Do not say “let me win it first”; the low price becomes the new standard | Offer three tiers: basic, standard, rush. | Do not say “let me win it first”; the low price becomes the new standard | Ten to twenty percent risk is added, with revision rounds and overtime stated) does not change, do not add gear or budget |
+| Price days | Calculate the break-even line before profit. | This page only covers “Your Quote Is Too Low”; it does not replace A Scene Has No Change, You Are Shooting Alone, 16mm: Cinema Left the Theater | Three tiers let the client choose scope; the rate is not cut |
 
 ## Failure and fix
 

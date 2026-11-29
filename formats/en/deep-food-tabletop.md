@@ -15,7 +15,7 @@ canonical_path: /en/article/deep-food-tabletop/
 status: published
 diagram: /images/diagrams/en/deep-food-tabletop.svg
 diagram_alt: 'Decision map for Food tabletop: template, structure, breakdown: conditions, three gates, same-condition comparison and acceptance.'
-diagram_caption: 'Read from Food & Table Template: One Sheet to Shoot on the left: set the input with The condition from Food & Table Template: One Sheet to Shoot fits on one line and can be r…, act with Only one variable changes and the other page''s result still reproduces, and accept with A failure is recorded as condition, action and result, not a feeling. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.'
+diagram_caption: 'Read from Food & Table Template: One Sheet to Shoot on the left: set the input with The condition from Food & Table Template: One Sheet to Shoot fits on one line and can be repeated by someone else, run one minimal action with Only one variable changes and the other page, act with Only one variable changes and the other page''s result still reproduces, and accept with A failure is recorded as condition, action and result, not a feeling. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.'
 difficulty: intermediate
 stage: deep-guide
 depth: deep
@@ -39,7 +39,7 @@ source_kind: sourced
 
 <figure class="article-diagram" data-media-id="deep-food-tabletop-core">
   <img src="/images/diagrams/en/deep-food-tabletop.svg" width="1280" height="720" alt="Decision map for Food tabletop: template, structure, breakdown: conditions, three gates, same-condition comparison and acceptance.">
-  <figcaption>Read from Food & Table Template: One Sheet to Shoot on the left: set the input with The condition from Food & Table Template: One Sheet to Shoot fits on one line and can be r…, act with Only one variable changes and the other page's result still reproduces, and accept with A failure is recorded as condition, action and result, not a feeling. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
+  <figcaption>Read from Food & Table Template: One Sheet to Shoot on the left: set the input with The condition from Food & Table Template: One Sheet to Shoot fits on one line and can be repeated by someone else, run one minimal action with Only one variable changes and the other page, act with Only one variable changes and the other page's result still reproduces, and accept with A failure is recorded as condition, action and result, not a feeling. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -47,7 +47,7 @@ source_kind: sourced
 
 Task: in one working session, join Food & Table Template: One Sheet to Shoot, Food & Table Structure: Six Beats and Food & Table Breakdown: Six Beats in Practice into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
 
-Conclusion: set the input with The condition from Food & Table Template: One Sheet to Shoot fits on one line and can be r…, run one minimal action with Only one variable changes and the other page's result still reproduces, and judge hand-off with A failure is recorded as condition, action and result, not a feeling. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+Conclusion: set the input with The condition from Food & Table Template: One Sheet to Shoot fits on one line and can be repeated by someone else, run one minimal action with Only one variable changes and the other page's result still reproduces, and judge hand-off with A failure is recorded as condition, action and result, not a feeling. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
 
 ## Conditions
 
@@ -63,7 +63,7 @@ This page is for creators who know the three single pages and need to join them 
 
 ## How to do it
 
-1. Write material, environment and acceptance in three rows; copy The condition from Food & Table Template: One Sheet to Shoot fits on one line and can be r… into the first row.
+1. Write material, environment and acceptance in three rows; copy The condition from Food & Table Template: One Sheet to Shoot fits on one line and can be repeated by someone else into the first row.
 2. Run only Food & Table Template: One Sheet to Shoot for 20 minutes. Do not add the method from Food & Table Structure: Six Beats.
 3. Attach Food & Table Structure: Six Beats: treat Only one variable changes and the other page's result still reproduces as a mid-point gate and stop there if it fails.
 4. Use Food & Table Breakdown: Six Beats in Practice as a control and judge the visible change with A failure is recorded as condition, action and result, not a feeling.
@@ -78,8 +78,8 @@ Conditions: a TVCN composite exercise, not a client case or a measurement. One 2
 
 | Step | Operation | Result and check |
 |---|---|---|
-| 1 | Write the condition sheet with The condition from Food & Table Template: One Sheet to Shoot fits on one line and can be r… and lock material and equipment | Three rows complete; another person can restate the input |
-| 2 | Make version A using only Food & Table Template: One Sheet to Shoot | Continue only when The condition from Food & Table Template: One Sheet to Shoot fits on one line and can be r… holds |
+| 1 | Write the condition sheet with The condition from Food & Table Template: One Sheet to Shoot fits on one line and can be repeated by someone else and lock material and equipment | Three rows complete; another person can restate the input |
+| 2 | Make version A using only Food & Table Template: One Sheet to Shoot | Continue only when The condition from Food & Table Template: One Sheet to Shoot fits on one line and can be repeated by someone else holds |
 | 3 | Make version B by adding Food & Table Structure: Six Beats and checking Only one variable changes and the other page's result still reproduces | The two versions differ in one variable |
 | 4 | Review with Food & Table Breakdown: Six Beats in Practice against A failure is recorded as condition, action and result, not a feeling | Keep the change if a difference is observable; otherwise revert |
 
@@ -89,19 +89,19 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Only the result is kept, not the condition | Rewrite row one of the condition sheet as a tickable version of The condition from Food & Table Template: One Sheet to Shoot fits on one line and can be r… | Return to the single page Food & Table Template: One Sheet to Shoot | A third person can restate the input |
-| Food film is not a reel of close-ups; tabletop, sound and a 30-second action order decide appetite. | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
-| Food film is not a reel of close-ups; tabletop, sound and a 30-second action order decide appetite. | Rewrite A failure is recorded as condition, action and result, not a feeling as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
-| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+| The cut is a reel of close-ups and nobody knows what dish is being made | Shoot a thirty-second action order: prep, heat, finish, each with a visible result | Start from one finished plate and work backwards to the actions | Without captions, a viewer can say what happens first and next |
+| The only sound is narration and the food sounds are missing | Record chopping, searing and biting separately and check them against the picture | Watch once muted, then record the missing sounds on set | With eyes closed, a listener can tell which step is underway |
+| The footage looks right but the evidence is fake | Shoot one continuous action with real ingredients and keep the original file and time | Label stand-in shots as illustration and keep them out of the acceptance sequence | Ingredient states stay continuous with no jump cuts faking a result |
+| A failure is written as a feeling | Record it in three lines: condition, action, result, and tag the section it came from | Keep only the failure that can be located in the original footage | All three lines have text and the timecode finds the shot |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Only the result is kept, not the condition | Input conditions were never written in a checkable form | Rewrite row one with The condition from Food & Table Template: One Sheet to Shoot fits on one line and can be r… |
-| Food film is not a reel of close-ups; tabletop, sound and a 30-second action order decide appetite. | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
-| Food film is not a reel of close-ups; tabletop, sound and a 30-second action order decide appetite. | The acceptance line states a conclusion, not an observable signal | Rewrite A failure is recorded as condition, action and result, not a feeling as a concrete action or state |
-| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+| The viewer cannot follow the recipe | Close-ups broke the action order | Re-cut the shots into a thirty-second sequence |
+| The sound is all music | Location sound was never recorded separately | Record key action sounds and keep them separate from music |
+| It looks delicious but the steps do not match | A stand-in or jump cut broke ingredient continuity | Reshoot a continuous action with real ingredients |
+| The only note is that it did not taste good | No condition, action or result was written | Rewrite it in three lines and add a timecode |
 
 ## Acceptance checklist
 
@@ -109,7 +109,7 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 - [ ] Only one variable changes and the other page's result still reproduces
 - [ ] A failure is recorded as condition, action and result, not a feeling
 - [ ] A colleague can reproduce the same version without asking you
-- [ ] All three gates (The condition from Food & Table Template: One Sheet to Shoot fits on one line and can be r…; Only one variable changes and the other page's result still reproduces; A failure is recorded as condition, action and result, not a feeling) were checked and ticked in the record.
+- [ ] All three gates (The condition from Food & Table Template: One Sheet to Shoot fits on one line and can be repeated by someone else; Only one variable changes and the other page's result still reproduces; A failure is recorded as condition, action and result, not a feeling) were checked and ticked in the record.
 - [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
 
 ## Reusable output

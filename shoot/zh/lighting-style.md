@@ -15,7 +15,7 @@ canonical_path: /article/lighting-style/
 status: published
 diagram: /images/diagrams/zh/lighting-style.svg
 diagram_alt: 灯光风格：柔、硬、自然的结构示意图。
-diagram_caption: 看“先选一个参考：柔光、硬光或窗光，只用…”和“用同一方向拍三档强度，比较脸上结构”两处，判断高光、肤色和声音有没有被同时保住。
+diagram_caption: 看“先选一个参考：柔光、硬光或窗光，只用一个方向”和“用同一方向拍三档强度，比较脸上结构”两处，判断高光、肤色和声音有没有被同时保住。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -39,7 +39,7 @@ source_kind: sourced
 <h2>图解</h2>
 <figure data-media-id="lighting-style-core">
   <img src="/images/diagrams/zh/lighting-style.svg" alt="灯光风格：柔、硬、自然的结构示意图。">
-  <figcaption>看“先选一个参考：柔光、硬光或窗光，只用…”和“用同一方向拍三档强度，比较脸上结构”两处，判断高光、肤色和声音有没有被同时保住。</figcaption>
+  <figcaption>看“先选一个参考：柔光、硬光或窗光，只用一个方向”和“用同一方向拍三档强度，比较脸上结构”两处，判断高光、肤色和声音有没有被同时保住。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -56,7 +56,7 @@ source_kind: sourced
 
 | 输入/条件 | 从哪里确认 | 不适用或常见错误 |
 |---|---|---|
-| 核心用途 | 摘要与现场说明：先选一个参考：柔光、硬光或窗光。只用一种方向，拍三档不同强度；… | 风格不是每场换一种。整片要有一条光比主线；每场都换，观众只感到乱 |
+| 核心用途 | 摘要与现场说明：先选一个参考：柔光、硬光或窗光。只用一种方向，拍三档不同强度；挑脸上结构最清楚的一条 | 风格不是每场换一种。整片要有一条光比主线；每场都换，观众只感到乱 |
 | 现场条件 | 现场做法：先选一个参考：柔光、硬光或窗光，只用一个方向 | 别一上来就开三盏；没有方向，三盏只是更亮 |
 | 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
 
@@ -106,7 +106,7 @@ source_kind: sourced
 
 ## 延伸
 
-<p><strong>10 分钟练习：</strong>用同一扇窗拍三条 10 秒，只改“先选一个参考：柔光、硬光或窗光，只用…”；比较高光、肤色和背景，选一条能直接剪的。</p>
+<p><strong>10 分钟练习：</strong>用同一扇窗拍三条 10 秒，只改“先选一个参考：柔光、硬光或窗光，只用一个方向”；比较高光、肤色和背景，选一条能直接剪的。</p>
 
 <!-- DEEP_DIVE_START -->
 ## 深读

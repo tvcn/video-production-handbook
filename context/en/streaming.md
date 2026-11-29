@@ -42,7 +42,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each…
+Task：Follow the order and keep a checkable record at each step
 
 Conclusion：Streaming turned viewing from a schedule into a list, and redesigned length and openings.
 
@@ -90,16 +90,16 @@ Conditions: Streaming turned viewing from a schedule into a list
 | Step | Operation | Observable result |
 |---|---|---|
 | 1 | Compare runtimes for the same genre on streaming and TV | [ ] Runtime differences between streaming and TV are named |
-| 2 | Count what the first thirty seconds deliver | [ ] The first thirty seconds carry a hook, not… |
-| 3 | See how list recommendation changes a first episode's opening | [ ] One concrete effect of list recommendation on the… |
+| 2 | Count what the first thirty seconds deliver | [ ] The first thirty seconds carry a hook, not credits |
+| 3 | See how list recommendation changes a first episode's opening | [ ] One concrete effect of list recommendation on the opening is identified |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not cut every film into the same opening for… | Compare runtimes for the same genre on streaming and TV. | Count what the first thirty seconds deliver. | [ ] Runtime differences between streaming and TV are named |
-| Do not open streaming like a theatrical film; viewers can… | See how list recommendation changes a first episode's opening. | Do not open streaming like a theatrical film; viewers can… | [ ] The first thirty seconds carry a hook, not… |
-| Streaming turned viewing from a schedule into a list | Follow the order and keep a checkable record at each… | Write one thing it still cannot do today. | [ ] One concrete effect of list recommendation on the… |
+| Do not cut every film into the same opening for recommendations | Compare runtimes for the same genre on streaming and TV. | Count what the first thirty seconds deliver. | [ ] Runtime differences between streaming and TV are named |
+| Do not open streaming like a theatrical film; viewers can swipe away at any second | See how list recommendation changes a first episode's opening. | Do not open streaming like a theatrical film; viewers can swipe away at any second | [ ] The first thirty seconds carry a hook, not credits |
+| Streaming turned viewing from a schedule into a list | Follow the order and keep a checkable record at each step | Write one thing it still cannot do today. | [ ] One concrete effect of list recommendation on the opening is identified |
 
 ## Failure and fix
 

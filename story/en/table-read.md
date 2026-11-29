@@ -46,7 +46,7 @@ sources:
 
 ## Start with the answer
 
-Task：After the read ask what they think the character wants…
+Task：After the read ask what they think the character wants, then which line felt most false
 
 Conclusion：A table read tracks three problems only: unclear, boring, out of character. Do not turn it into a seminar.
 
@@ -57,8 +57,8 @@ Conclusion：A table read tracks three problems only: unclear, boring, out of ch
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Hand out three colors: blue for… | A table read is not a performance review. Do not rewrite a line because someone read it flat; first decide whether the line or the reading is the problem |
-| Field conditions | Field practice: Use three sticky notes: blu… | Do not turn the read into a line-by-line rewrite; ten pages changed overnight collapse the next day |
+| Core use | Summary and field note: Hand out three colors: blue for confusing, red for boring, yellow for false character | A table read is not a performance review. Do not rewrite a line because someone read it flat; first decide whether the line or the reading is the problem |
+| Field conditions | Field practice: Use three sticky notes: blue for confusing, red for boring, yellow for out of character | Do not turn the read into a line-by-line rewrite; ten pages changed overnight collapse the next day |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>A table read is not a performance review. Do not rewrite a line because someone read it flat; first decide whether the line or the reading is the problem.</p>
@@ -75,23 +75,23 @@ Conditions: A table read tracks three problems only: unclear
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Use three sticky notes: blue for confusing, red for boring, yellow for out of character | Three problem types are separated by color and not mixed… |
-| 2 | Discuss at most three notes per act; do not rewrite every line | No act discusses more than three notes and no line-by-line… |
-| 3 | After the read, fix only the repeat note and log the rest for the next round | Only one repeated problem is changed after the read; the… |
+| 1 | Use three sticky notes: blue for confusing, red for boring, yellow for out of character | Three problem types are separated by color and not mixed in discussion |
+| 2 | Discuss at most three notes per act; do not rewrite every line | No act discusses more than three notes and no line-by-line rewrite happens |
+| 3 | After the read, fix only the repeat note and log the rest for the next round | Only one repeated problem is changed after the read; the rest are logged |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| A table read is not a performance review. | Use three sticky notes: blue for confusing, red for boring… | Discuss at most three notes per act; do not rewrite… | Three problem types are separated by color and not mixed… |
-| Do not turn the read into a line-by-line rewrite; ten… | After the read, fix only the repeat note and log… | Check 1 is only staged (“Three problem types are separated… | No act discusses more than three notes and no line-by-line… |
-| A table read tracks three problems only: unclear | After the read ask what they think the character wants… | Do not turn the read into a line-by-line rewrite; ten… | Only one repeated problem is changed after the read; the… |
+| A table read is not a performance review. | Use three sticky notes: blue for confusing, red for boring, yellow for out of character | Discuss at most three notes per act; do not rewrite line by line | Three problem types are separated by color and not mixed in discussion |
+| Do not turn the read into a line-by-line rewrite; ten pages changed overnight collapse the next day | After the read, fix only the repeat note and log the rest for the next round | Check 1 is only staged (“Three problem types are separated by color and not mixed in discussion | No act discusses more than three notes and no line-by-line rewrite happens |
+| A table read tracks three problems only: unclear | After the read ask what they think the character wants, then which line felt most false | Do not turn the read into a line-by-line rewrite; ten pages changed overnight collapse the next day | Only one repeated problem is changed after the read; the rest are logged |
 
 ## Failure and fix
 
 <p>Do not turn the read into a line-by-line rewrite; ten pages changed overnight collapse the next day.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Three problem types are separated by color and…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“No act discusses more than three notes and no…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not turn the read into a line-by-line rewrite; ten pages changed overnight collapse the next day.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Three problem types are separated by color and not mixed in discussion”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“No act discusses more than three notes and no line-by-line rewrite happens”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not turn the read into a line-by-line rewrite; ten pages changed overnight collapse the next day.</li></ul>
 
 ## Reusable output
 

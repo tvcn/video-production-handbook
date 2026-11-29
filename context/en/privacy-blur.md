@@ -43,7 +43,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each…
+Task：Follow the order and keep a checkable record at each step
 
 Conclusion：Blurring is not politeness; addresses, plates, medical records, and minors need protection when identifiable.
 
@@ -85,7 +85,7 @@ Conditions: Blurring is not politeness;
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Find house numbers, plates, medical records, and minors frame by frame | [ ] Addresses, plates, records, and minors are checked frame… |
+| 1 | Find house numbers, plates, medical records, and minors frame by frame | [ ] Addresses, plates, records, and minors are checked frame by frame |
 | 2 | Cover reflections and water mirroring, not just the subject | [ ] Reflections and mirrored surfaces are covered too |
 | 3 | Play back after treatment to confirm nothing readable remains | [ ] Playback reveals no readable sensitive information |
 
@@ -93,9 +93,9 @@ Conditions: Blurring is not politeness;
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Blurring is not consent. | Find house numbers, plates, medical records, and minors frame by… | Cover reflections and water mirroring, not just the subject. | [ ] Addresses, plates, records, and minors are checked frame… |
-| Do not blur only the subject; a plate in a… | Play back after treatment to confirm nothing readable remains. | Do not blur only the subject; a plate in a… | [ ] Reflections and mirrored surfaces are covered too |
-| Blurring is not politeness; | Follow the order and keep a checkable record at each… | This English page keeps mainland-China examples where they are part… | [ ] Playback reveals no readable sensitive information |
+| Blurring is not consent. | Find house numbers, plates, medical records, and minors frame by frame | Cover reflections and water mirroring, not just the subject. | [ ] Addresses, plates, records, and minors are checked frame by frame |
+| Do not blur only the subject; a plate in a reflection is still readable | Play back after treatment to confirm nothing readable remains. | Do not blur only the subject; a plate in a reflection is still readable | [ ] Reflections and mirrored surfaces are covered too |
+| Blurring is not politeness; | Follow the order and keep a checkable record at each step | This English page keeps mainland-China examples where they are part of the method | [ ] Playback reveals no readable sensitive information |
 
 ## Failure and fix
 

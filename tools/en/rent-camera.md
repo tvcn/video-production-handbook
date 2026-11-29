@@ -45,7 +45,7 @@ sources:
 
 ## Start with the answer
 
-Task：Test card slots, sensor, audio and battery at pickup; do…
+Task：Test card slots, sensor, audio and battery at pickup; do not discover it on set
 
 Conclusion：Insurance, deposit, and a hands-on check; film scratches and dead pixels as evidence.
 
@@ -56,8 +56,8 @@ Conclusion：Insurance, deposit, and a hands-on check; film scratches and dead p
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Shoot a 4K video at pickup: six… | Do not save rent by taking an unfamiliar body. Learning the menu on set spends the crew's money on your lesson |
-| Field conditions | Field practice: At pickup, shoot 4K video o… | Do not rely on stills; video proves whether a mark was pre-existing or new |
+| Core use | Summary and field note: Shoot a 4K video at pickup: six sides, mount, sensor, shutter | Do not save rent by taking an unfamiliar body. Learning the menu on set spends the crew's money on your lesson |
+| Field conditions | Field practice: At pickup, shoot 4K video of all six sides, mount, sensor, shutter, and screen | Do not rely on stills; video proves whether a mark was pre-existing or new |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Do not save rent by taking an unfamiliar body. Learning the menu on set spends the crew's money on your lesson.</p>
@@ -74,7 +74,7 @@ Conditions: Insurance
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | At pickup, shoot 4K video of all six sides, mount, sensor, shutter, and screen | Pickup video covers six sides, mount, sensor, shutter, and screen… |
+| 1 | At pickup, shoot 4K video of all six sides, mount, sensor, shutter, and screen | Pickup video covers six sides, mount, sensor, shutter, and screen in 4K |
 | 2 | Test recording, autofocus, stabilization, ports, and batteries one by one | Recording, autofocus, stabilization, ports, and batteries were tested. |
 | 3 | Shoot the same pass before returning and compare it with the pickup video | The same pass is shot before return and compared. |
 
@@ -82,15 +82,15 @@ Conditions: Insurance
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not save rent by taking an unfamiliar body. | At pickup, shoot 4K video of all six sides, mount… | Test recording, autofocus, stabilization, ports, and batteries one by one. | Pickup video covers six sides, mount, sensor, shutter, and screen… |
-| Do not rely on stills; video proves whether a mark… | Shoot the same pass before returning and compare it with… | Check 1 is only staged (“Pickup video covers six sides… | Recording, autofocus, stabilization, ports, and batteries were tested. |
-| Insurance | Test card slots, sensor, audio and battery at pickup; do… | Do not rely on stills; video proves whether a mark… | The same pass is shot before return and compared. |
+| Do not save rent by taking an unfamiliar body. | At pickup, shoot 4K video of all six sides, mount, sensor, shutter, and screen | Test recording, autofocus, stabilization, ports, and batteries one by one. | Pickup video covers six sides, mount, sensor, shutter, and screen in 4K |
+| Do not rely on stills; video proves whether a mark was pre-existing or new | Shoot the same pass before returning and compare it with the pickup video | Check 1 is only staged (“Pickup video covers six sides, mount, sensor, shutter, and screen in 4K | Recording, autofocus, stabilization, ports, and batteries were tested. |
+| Insurance | Test card slots, sensor, audio and battery at pickup; do not discover it on set | Do not rely on stills; video proves whether a mark was pre-existing or new | The same pass is shot before return and compared. |
 
 ## Failure and fix
 
 <p>Do not rely on stills; video proves whether a mark was pre-existing or new.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Pickup video covers six sides, mount, sensor…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Recording, autofocus, stabilization, ports, an…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not rely on stills; video proves whether a mark was pre-existing or new.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Pickup video covers six sides, mount, sensor, shutter, and screen in 4K”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Recording, autofocus, stabilization, ports, and batteries were tested”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not rely on stills; video proves whether a mark was pre-existing or new.</li></ul>
 
 ## Reusable output
 

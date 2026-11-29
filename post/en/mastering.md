@@ -45,7 +45,7 @@ sources:
 
 ## Start with the answer
 
-Task：Name it with date, version and project; keep two copies…
+Task：Name it with date, version and project; keep two copies, one offline
 
 Conclusion：The master is the single trusted source; platform, vertical, and subtitled versions derive from it.
 
@@ -56,8 +56,8 @@ Conclusion：The master is the single trusted source; platform, vertical, and su
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Make the master in high-quality… | A master is not “the biggest file.” Bitrate beyond platform and display needs only costs storage; the goal is no visible compression, not the largest number |
-| Field conditions | Field practice: Make the master in the high… | Do not use “latest” as the filename; delivery must be traceable |
+| Core use | Summary and field note: Make the master in high-quality ProRes or DNxHR and name it master | A master is not “the biggest file.” Bitrate beyond platform and display needs only costs storage; the goal is no visible compression, not the largest number |
+| Field conditions | Field practice: Make the master in the highest-quality ProRes or DNxHR and name it master | Do not use “latest” as the filename; delivery must be traceable |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>A master is not “the biggest file.” Bitrate beyond platform and display needs only costs storage; the goal is no visible compression, not the largest number.</p>
@@ -74,23 +74,23 @@ Conditions: The master is the single trusted source;
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Make the master in the highest-quality ProRes or DNxHR and name it master | The master is the highest-quality format and its filename says… |
-| 2 | Derive platform, vertical, and subtitle versions from it; never edit backward | Every platform version traces back to the same master with… |
+| 1 | Make the master in the highest-quality ProRes or DNxHR and name it master | The master is the highest-quality format and its filename says master |
+| 2 | Derive platform, vertical, and subtitle versions from it; never edit backward | Every platform version traces back to the same master with no backward overwrite |
 | 3 | Confirm the master opens, plays, and relinks before delivery | The master opens, plays, and relinks on a clean machine. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| A master is not “the biggest file.” Bitrate beyond platform… | Make the master in the highest-quality ProRes or DNxHR and… | Derive platform, vertical, and subtitle versions from it; never edit… | The master is the highest-quality format and its filename says… |
-| Do not use “latest” as the filename; delivery must be… | Confirm the master opens, plays, and relinks before delivery. | Check 1 is only staged (“The master is the highest-quality… | Every platform version traces back to the same master with… |
-| The master is the single trusted source; | Name it with date, version and project; keep two copies… | Do not use “latest” as the filename; delivery must be… | The master opens, plays, and relinks on a clean machine. |
+| A master is not “the biggest file.” Bitrate beyond platform and display needs only costs storage | Make the master in the highest-quality ProRes or DNxHR and name it master | Derive platform, vertical, and subtitle versions from it; never edit backward | The master is the highest-quality format and its filename says master |
+| Do not use “latest” as the filename; delivery must be traceable | Confirm the master opens, plays, and relinks before delivery. | Check 1 is only staged (“The master is the highest-quality format and its filename says master | Every platform version traces back to the same master with no backward overwrite |
+| The master is the single trusted source; | Name it with date, version and project; keep two copies, one offline | Do not use “latest” as the filename; delivery must be traceable | The master opens, plays, and relinks on a clean machine. |
 
 ## Failure and fix
 
 <p>Do not use “latest” as the filename; delivery must be traceable.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The master is the highest-quality format and i…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Every platform version traces back to the same…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use “latest” as the filename; delivery must be traceable.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The master is the highest-quality format and its filename says master”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Every platform version traces back to the same master with no backward overwrite”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use “latest” as the filename; delivery must be traceable.</li></ul>
 
 ## Reusable output
 

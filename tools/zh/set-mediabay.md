@@ -15,7 +15,7 @@ canonical_path: /article/set-mediabay/
 status: published
 diagram: /images/diagrams/zh/set-mediabay.svg
 diagram_alt: 素材车：现场拷卡与命名的结构示意图。
-diagram_caption: 看“现场设一张桌子：读卡器、SSD、笔记…”和“拷完校验 checksum”两处，判断这个参数能不能对应到一个具体的拍摄问题。
+diagram_caption: 看“现场设一张桌子：读卡器、SSD、笔记本、标签”和“拷完校验 checksum”两处，判断这个参数能不能对应到一个具体的拍摄问题。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -35,7 +35,7 @@ sources:
 <h2>图解</h2>
 <figure data-media-id="set-mediabay-core">
   <img src="/images/diagrams/zh/set-mediabay.svg" alt="素材车：现场拷卡与命名的结构示意图。">
-  <figcaption>看“现场设一张桌子：读卡器、SSD、笔记…”和“拷完校验 checksum”两处，判断这个参数能不能对应到一个具体的拍摄问题。</figcaption>
+  <figcaption>看“现场设一张桌子：读卡器、SSD、笔记本、标签”和“拷完校验 checksum”两处，判断这个参数能不能对应到一个具体的拍摄问题。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -52,7 +52,7 @@ sources:
 
 | 输入/条件 | 从哪里确认 | 不适用或常见错误 |
 |---|---|---|
-| 核心用途 | 摘要与现场说明：现场设一张桌子：读卡器、SSD、笔记本、标签；拷完校验 che… | 素材站不是剪辑台。不要在现场盘上直接剪；先做副本和代理，再开工程，避免误删和性能瓶颈 |
+| 核心用途 | 摘要与现场说明：现场设一张桌子：读卡器、SSD、笔记本、标签；拷完校验 checksum，再命名 | 素材站不是剪辑台。不要在现场盘上直接剪；先做副本和代理，再开工程，避免误删和性能瓶颈 |
 | 现场条件 | 现场做法：现场设一张桌子：读卡器、SSD、笔记本、标签 | 别把卡带回机房再整理；现场不命名，后期要花一倍时间认素材 |
 | 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
 
@@ -96,7 +96,7 @@ sources:
 
 ## 延伸
 
-<p><strong>10 分钟练习：</strong>用现有器材做 60 秒测试，只测“现场设一张桌子：读卡器、SSD、笔记…”；记下两个数字：一个是你需要的，一个是器材实际给出的。</p>
+<p><strong>10 分钟练习：</strong>用现有器材做 60 秒测试，只测“现场设一张桌子：读卡器、SSD、笔记本、标签”；记下两个数字：一个是你需要的，一个是器材实际给出的。</p>
 
 ## 可复用产出
 

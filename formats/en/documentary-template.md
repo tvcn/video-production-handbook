@@ -41,7 +41,7 @@ sources:
 
 ## Start with the answer
 
-Task：This page only covers “Documentary Template: One Person, One Thing…
+Task：This page only covers “Documentary Template: One Person, One Thing, One Change”
 
 Conclusion：One person, one concrete task, one visible change. Do not start with an era.
 
@@ -58,8 +58,8 @@ Conclusion：One person, one concrete task, one visible change. Do not start wit
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: One person, one ongoing task, o… | This page only covers “Documentary Template: One Person, One Thing, One Change”; it does not replace Event Breakdown: Make a Live Event Clear in Ninety Seconds, Event Film Structure: Result First, Process Second, The One-Line Story: Who Wants What, and What Stands in the Way. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “A usable 60-second segment table” section against BFI archive material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Fill three lines before rolling” section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
-| Field conditions | Field practice: One person: name and one ta… | Do not start with historical background; that is usually a thesis, not a film |
+| Core use | Summary and field note: One person, one ongoing task, one visible change | This page only covers “Documentary Template: One Person, One Thing, One Change”; it does not replace Event Breakdown: Make a Live Event Clear in Ninety Seconds, Event Film Structure: Result First, Process Second, The One-Line Story: Who Wants What, and What Stands in the Way. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “A usable 60-second segment table” section against BFI archive material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Fill three lines before rolling” section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
+| Field conditions | Field practice: One person: name and one task for today | Do not start with historical background; that is usually a thesis, not a film |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -82,15 +82,15 @@ Conditions: One person
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Documentary Template: One Person, One Thing… | Choose one person and one task in progress. | Shoot the task before the interview. | The film has one person and one task in progress. |
-| Do not start with historical background; that is usually a… | Wait for a visible change before fixing the structure. | Check 1 is only staged (“The film has one person… | Interview does not open the piece; action comes first. |
-| One person | This page only covers “Documentary Template: One Person, One Thing… | Do not start with historical background; that is usually a… | A visible change occurs, not only the subject saying so. |
+| This page only covers “Documentary Template: One Person, One Thing, One Change” | Choose one person and one task in progress. | Shoot the task before the interview. | The film has one person and one task in progress. |
+| Do not start with historical background; that is usually a thesis, not a film | Wait for a visible change before fixing the structure. | Check 1 is only staged (“The film has one person and one task in progress | Interview does not open the piece; action comes first. |
+| One person | This page only covers “Documentary Template: One Person, One Thing, One Change” | Do not start with historical background; that is usually a thesis, not a film | A visible change occurs, not only the subject saying so. |
 
 ## Failure and fix
 
 <p>Do not start with historical background; that is usually a thesis, not a film.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The film has one person and one task in progre…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Interview does not open the piece; action come…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not start with historical background; that is usually a thesis, not a film.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The film has one person and one task in progress”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Interview does not open the piece; action comes first”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not start with historical background; that is usually a thesis, not a film.</li></ul>
 
 ## Check
 

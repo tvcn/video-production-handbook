@@ -15,7 +15,7 @@ canonical_path: /article/method-too-long/
 status: published
 diagram: /images/diagrams/zh/method-too-long.svg
 diagram_alt: 片子太长的结构示意图。
-diagram_caption: 看“给每一场标“提供了什么新信息”，没有…”和“合并功能相同的角色和场景”两处，判断症状能不能被复述成一句可观察的话。
+diagram_caption: 看“给每一场标“提供了什么新信息”，没有就删”和“合并功能相同的角色和场景”两处，判断症状能不能被复述成一句可观察的话。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -33,7 +33,7 @@ source_kind: experience
 <h2>图解</h2>
 <figure data-media-id="method-too-long-core">
   <img src="/images/diagrams/zh/method-too-long.svg" alt="片子太长的结构示意图。">
-  <figcaption>看“给每一场标“提供了什么新信息”，没有…”和“合并功能相同的角色和场景”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
+  <figcaption>看“给每一场标“提供了什么新信息”，没有就删”和“合并功能相同的角色和场景”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

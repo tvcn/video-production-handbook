@@ -15,7 +15,7 @@ canonical_path: /article/blocking/
 status: published
 diagram: /images/diagrams/zh/blocking.svg
 diagram_alt: 走位：让人用身体说话的结构示意图。
-diagram_caption: 看“在地上标出门、椅子和摄影机的准确位置”和“让演员从门走到椅子，在镜头前停两秒…”两处，判断高光、肤色和声音有没有被同时保住。
+diagram_caption: 看“在地上标出门、椅子和摄影机的准确位置”和“让演员从门走到椅子，在镜头前停两秒，不拿台词”两处，判断高光、肤色和声音有没有被同时保住。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -39,7 +39,7 @@ source_kind: sourced
 <h2>图解</h2>
 <figure data-media-id="blocking-core">
   <img src="/images/diagrams/zh/blocking.svg" alt="走位：让人用身体说话的结构示意图。">
-  <figcaption>看“在地上标出门、椅子和摄影机的准确位置”和“让演员从门走到椅子，在镜头前停两秒…”两处，判断高光、肤色和声音有没有被同时保住。</figcaption>
+  <figcaption>看“在地上标出门、椅子和摄影机的准确位置”和“让演员从门走到椅子，在镜头前停两秒，不拿台词”两处，判断高光、肤色和声音有没有被同时保住。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -56,7 +56,7 @@ source_kind: sourced
 
 | 输入/条件 | 从哪里确认 | 不适用或常见错误 |
 |---|---|---|
-| 核心用途 | 摘要与现场说明：在地上标出门、椅子和摄影机的位置。让演员从门走到椅子，在镜头前停两… | 不要为了构图让人物站成海报。身体不动，关系也不会动 |
+| 核心用途 | 摘要与现场说明：在地上标出门、椅子和摄影机的位置。让演员从门走到椅子，在镜头前停两秒 | 不要为了构图让人物站成海报。身体不动，关系也不会动 |
 | 现场条件 | 现场做法：在地上标出门、椅子和摄影机的准确位置 | 别让人物为了构图站成海报；身体一假，关系就假 |
 | 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
 

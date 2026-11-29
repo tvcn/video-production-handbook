@@ -45,7 +45,7 @@ sources:
 
 ## Start with the answer
 
-Task：End each scene on an unfinished action and catch it…
+Task：End each scene on an unfinished action and catch it at the next opening
 
 Conclusion：Carry an action, a sound, or an object across the cut instead of using a title card to explain time.
 
@@ -56,8 +56,8 @@ Conclusion：Carry an action, a sound, or an object across the cut instead of us
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Find a shared action between sc… | A transition is not a title card. “Three days later” is weaker than stubble, light or wardrobe; titles are the last resort |
-| Field conditions | Field practice: Find a shared action: door… | Do not use a title card for time; if an action can bridge it, do not write it |
+| Core use | Summary and field note: Find a shared action between scenes: close a door, then open one | A transition is not a title card. “Three days later” is weaker than stubble, light or wardrobe; titles are the last resort |
+| Field conditions | Field practice: Find a shared action: door closes in one scene, opens in the next | Do not use a title card for time; if an action can bridge it, do not write it |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>A transition is not a title card. “Three days later” is weaker than stubble, light or wardrobe; titles are the last resort.</p>
@@ -76,21 +76,21 @@ Conditions: Carry an action
 |---|---|---|
 | 1 | Find a shared action: door closes in one scene, opens in the next | Adjacent scenes share at least one action, object, or sound. |
 | 2 | Or a shared object: cup picked up, then set down | The time jump reads without a title card. |
-| 3 | Use sound arriving early or late to bridge the spaces without a card | Remove the card and the audience can still say how… |
+| 3 | Use sound arriving early or late to bridge the spaces without a card | Remove the card and the audience can still say how much time passed or where they are |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| A transition is not a title card. | Find a shared action: door closes in one scene, opens… | Or a shared object: cup picked up, then set down. | Adjacent scenes share at least one action, object, or sound. |
-| Do not use a title card for time; if an… | Use sound arriving early or late to bridge the spaces… | Check 1 is only staged (“Adjacent scenes share at least… | The time jump reads without a title card. |
-| Carry an action | End each scene on an unfinished action and catch it… | Do not use a title card for time; if an… | Remove the card and the audience can still say how… |
+| A transition is not a title card. | Find a shared action: door closes in one scene, opens in the next | Or a shared object: cup picked up, then set down. | Adjacent scenes share at least one action, object, or sound. |
+| Do not use a title card for time; if an action can bridge it, do not write it | Use sound arriving early or late to bridge the spaces without a card | Check 1 is only staged (“Adjacent scenes share at least one action, object, or sound | The time jump reads without a title card. |
+| Carry an action | End each scene on an unfinished action and catch it at the next opening | Do not use a title card for time; if an action can bridge it, do not write it | Remove the card and the audience can still say how much time passed or where they are |
 
 ## Failure and fix
 
 <p>Do not use a title card for time; if an action can bridge it, do not write it.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Adjacent scenes share at least one action, obj…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The time jump reads without a title card”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use a title card for time; if an action can bridge it, do not write it.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Adjacent scenes share at least one action, object, or sound”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The time jump reads without a title card”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use a title card for time; if an action can bridge it, do not write it.</li></ul>
 
 ## Reusable output
 

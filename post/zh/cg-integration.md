@@ -15,7 +15,7 @@ canonical_path: /article/cg-integration/
 status: published
 diagram: /images/diagrams/zh/cg-integration.svg
 diagram_alt: CG 合成：光、影、雾一起对的结构示意图。
-diagram_caption: 看“先对主光方向，让 CG 和实拍受光一…”和“再对影子软硬和空气雾，确定空间深度”两处，判断剪掉一个镜头后，节奏是更快还是更乱。
+diagram_caption: 看“先对主光方向，让 CG 和实拍受光一致”和“再对影子软硬和空气雾，确定空间深度”两处，判断剪掉一个镜头后，节奏是更快还是更乱。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -31,7 +31,7 @@ source_kind: experience
 <h2>图解</h2>
 <figure data-media-id="cg-integration-core">
   <img src="/images/diagrams/zh/cg-integration.svg" alt="CG 合成：光、影、雾一起对的结构示意图。">
-  <figcaption>看“先对主光方向，让 CG 和实拍受光一…”和“再对影子软硬和空气雾，确定空间深度”两处，判断剪掉一个镜头后，节奏是更快还是更乱。</figcaption>
+  <figcaption>看“先对主光方向，让 CG 和实拍受光一致”和“再对影子软硬和空气雾，确定空间深度”两处，判断剪掉一个镜头后，节奏是更快还是更乱。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -48,7 +48,7 @@ source_kind: experience
 
 | 输入/条件 | 从哪里确认 | 不适用或常见错误 |
 |---|---|---|
-| 核心用途 | 摘要与现场说明：先对三样：主光方向、影子软硬、空气雾；再对颗粒和镜头畸变，最后… | CG 不能救没有拍好的 plate。实拍没有运动模糊、没有正确透视，后期加特效只会更假；先拍对 |
+| 核心用途 | 摘要与现场说明：先对三样：主光方向、影子软硬、空气雾；再对颗粒和镜头畸变，最后才加细节 | CG 不能救没有拍好的 plate。实拍没有运动模糊、没有正确透视，后期加特效只会更假；先拍对 |
 | 现场条件 | 现场做法：先对主光方向，让 CG 和实拍受光一致 | 别先抠细节；光和影不对，细节越多越假 |
 | 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
 
@@ -103,7 +103,7 @@ source_kind: experience
 
 ## 延伸
 
-<p><strong>10 分钟练习：</strong>拿一段 30 秒素材做 A/B，只改“先对主光方向，让 CG 和实拍受光一…”；记下一个时间码和一处差异，再决定是否保留。</p>
+<p><strong>10 分钟练习：</strong>拿一段 30 秒素材做 A/B，只改“先对主光方向，让 CG 和实拍受光一致”；记下一个时间码和一处差异，再决定是否保留。</p>
 
 <!-- INTENT_SCOPE -->
 

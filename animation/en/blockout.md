@@ -46,7 +46,7 @@ sources:
 
 ## Start with the answer
 
-Task：Make a playblast with no materials or lights and check…
+Task：Make a playblast with no materials or lights and check silhouette and composition
 
 Conclusion：Blockout sets scale, camera, and timing before detail. Get it wrong and everything is redone.
 
@@ -62,8 +62,8 @@ Conclusion：Blockout sets scale, camera, and timing before detail. Get it wrong
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Block the figure with three boxes… | Blockout is not a low-poly final. Do not fight over faces and cloth here; scale, weight and camera must already work |
-| Field conditions | Field practice: Scale: compare character and… | Do not animate performance before the camera is locked; it will be reworked |
+| Core use | Summary and field note: Block the figure with three boxes: head, chest, pelvis | Blockout is not a low-poly final. Do not fight over faces and cloth here; scale, weight and camera must already work |
+| Field conditions | Field practice: Scale: compare character and set height with a known measurement | Do not animate performance before the camera is locked; it will be reworked |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Blockout is not a low-poly final. Do not fight over faces and cloth here; scale, weight and camera must already work.</p>
@@ -82,21 +82,21 @@ Conditions: Blockout sets scale
 |---|---|---|
 | 1 | Scale: compare character and set height with a known measurement; do not eyeball it | The box figure reads head, chest, and pelvis proportions. |
 | 2 | Camera: lock lens and height before motion; one shot solves one spatial relationship | Camera and ten-second duration are locked with screenshots and settings. |
-| 3 | Order: cut by edit point, not by production convenience; build the version that tells the story | The final shot matches the blockout camera without a composition… |
+| 3 | Order: cut by edit point, not by production convenience; build the version that tells the story | The final shot matches the blockout camera without a composition change |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Blockout is not a low-poly final. | Use box figures to set head, chest, and pelvis proportions. | Lock the camera and a ten-second duration. | The box figure reads head, chest, and pelvis proportions. |
-| Do not animate performance before the camera is locked; it… | Only model after proportion and camera are approved. | Check 1 is only staged (“The box figure reads head… | Camera and ten-second duration are locked with screenshots and settings. |
-| Blockout sets scale | Make a playblast with no materials or lights and check… | Do not animate performance before the camera is locked; it… | The final shot matches the blockout camera without a composition… |
+| Do not animate performance before the camera is locked; it will be reworked | Only model after proportion and camera are approved. | Check 1 is only staged (“The box figure reads head, chest, and pelvis proportions | Camera and ten-second duration are locked with screenshots and settings. |
+| Blockout sets scale | Make a playblast with no materials or lights and check silhouette and composition | Do not animate performance before the camera is locked; it will be reworked | The final shot matches the blockout camera without a composition change |
 
 ## Failure and fix
 
 <p>Do not animate performance before the camera is locked; it will be reworked.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The box figure reads head, chest, and pelvis p…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Camera and ten-second duration are locked with…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not animate performance before the camera is locked; it will be reworked.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The box figure reads head, chest, and pelvis proportions”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Camera and ten-second duration are locked with screenshots and settings”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not animate performance before the camera is locked; it will be reworked.</li></ul>
 
 ## Reusable output
 

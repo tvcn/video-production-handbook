@@ -79,8 +79,8 @@ Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iP
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Fashion and beauty is not a runway clip. | Material close-up | Body movement | Each of six beats is one clear sentence. |
-| Fashion and beauty is not a runway clip. | Product enters | Logo/drone first : the viewer does not know whose story… | Beat one is a problem/action, not a logo. |
-| Fashion and beauty is not a runway clip. | Fashion and beauty is not a runway clip. | Logo/drone first : the viewer does not know whose story… | At least one primary shot per beat. |
+| Fashion and beauty is not a runway clip. | Product enters | Logo/drone first : the viewer does not know whose story this is | Beat one is a problem/action, not a logo. |
+| Fashion and beauty is not a runway clip. | Fashion and beauty is not a runway clip. | Logo/drone first : the viewer does not know whose story this is | At least one primary shot per beat. |
 
 ## Failure and fix
 

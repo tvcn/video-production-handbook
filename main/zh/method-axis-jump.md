@@ -15,7 +15,7 @@ canonical_path: /article/method-axis-jump/
 status: published
 diagram: /images/diagrams/zh/method-axis-jump.svg
 diagram_alt: 越轴了的结构示意图。
-diagram_caption: 看“在两人之间拍一条全景或中性镜头，重新…”和“下一个镜头保持同一侧，不要跨到对面”两处，判断症状能不能被复述成一句可观察的话。
+diagram_caption: 看“在两人之间拍一条全景或中性镜头，重新建立轴线”和“下一个镜头保持同一侧，不要跨到对面”两处，判断症状能不能被复述成一句可观察的话。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -32,7 +32,7 @@ source_kind: experience
 <h2>图解</h2>
 <figure data-media-id="method-axis-jump-core">
   <img src="/images/diagrams/zh/method-axis-jump.svg" alt="越轴了的结构示意图。">
-  <figcaption>看“在两人之间拍一条全景或中性镜头，重新…”和“下一个镜头保持同一侧，不要跨到对面”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
+  <figcaption>看“在两人之间拍一条全景或中性镜头，重新建立轴线”和“下一个镜头保持同一侧，不要跨到对面”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

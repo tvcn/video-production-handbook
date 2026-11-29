@@ -44,7 +44,7 @@ sources:
 
 ## Start with the answer
 
-Task：For “SRT Subtitles: Encoding, Timing, Punctuation”, check three directions first.…
+Task：For “SRT Subtitles: Encoding, Timing, Punctuation”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows
 
 Conclusion：SRT needs UTF-8, timing, and punctuation; wrong encoding shows garbage on platform.
 
@@ -64,7 +64,7 @@ Conclusion：SRT needs UTF-8, timing, and punctuation; wrong encoding shows garb
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Save as UTF-8 with millisecond… | This page only covers “SRT Subtitles: Encoding, Timing, Punctuation”; it does not replace Multicam Sync: Timecode and Clap, Test Protocol Library: Ten Reproducible On-Set Tests, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S68] [W3C: WebVTT](https://www.w3.org/TR/webvtt1/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against WebVTT caption format, not platform review rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Do this” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
+| Core use | Summary and field note: Save as UTF-8 with millisecond timing | This page only covers “SRT Subtitles: Encoding, Timing, Punctuation”; it does not replace Multicam Sync: Timecode and Clap, Test Protocol Library: Ten Reproducible On-Set Tests, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S68] [W3C: WebVTT](https://www.w3.org/TR/webvtt1/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against WebVTT caption format, not platform review rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Do this” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
 | Field conditions | Field practice: Save as UTF-8 | Do not save Chinese SRT as ANSI; platforms show question marks |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
@@ -82,9 +82,9 @@ Reproduce once with this page's object: Save as UTF-8.
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “SRT Subtitles: Encoding, Timing, Punctuation”; it… | Save as UTF-8. | Time to the millisecond. | The file is UTF-8 and Chinese renders correctly. |
-| Do not save Chinese SRT as ANSI; platforms show question… | No more than two lines per caption, sixteen characters per… | Check 1 is only staged (“The file is UTF-8 and… | Timing is to the millisecond with no overlaps. |
-| SRT needs UTF-8 | For “SRT Subtitles: Encoding, Timing, Punctuation”, check three directions first.… | With “SRT Subtitles: Encoding, Timing, Punctuation”, these three moves make… | Captions stay within two lines of sixteen characters with punctuation. |
+| This page only covers “SRT Subtitles: Encoding, Timing, Punctuation”; it does not replace Multicam Sync: Timecode and Clap, Test Protocol Library: Ten Reproducible On-Set Tests, Composition: Tell the Eye Where to Look | Save as UTF-8. | Time to the millisecond. | The file is UTF-8 and Chinese renders correctly. |
+| Do not save Chinese SRT as ANSI; platforms show question marks | No more than two lines per caption, sixteen characters per line | Check 1 is only staged (“The file is UTF-8 and Chinese renders correctly | Timing is to the millisecond with no overlaps. |
+| SRT needs UTF-8 | For “SRT Subtitles: Encoding, Timing, Punctuation”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows | With “SRT Subtitles: Encoding, Timing, Punctuation”, these three moves make it worse | Captions stay within two lines of sixteen characters with punctuation. |
 
 ## Failure and fix
 
@@ -92,7 +92,7 @@ Reproduce once with this page's object: Save as UTF-8.
 
 <p>With “SRT Subtitles: Encoding, Timing, Punctuation”, these three moves make it worse. Pick one replacement action and do not change three variables at once.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Failure</th><th>Why it gets worse</th><th>Replace with</th></tr></thead><tbody><tr><td>Ship machine translation</td><td>Word order and terms are wrong and the viewer cannot follow</td><td>Do at least one human pass</td></tr><tr><td>Fill one line</td><td>The viewer cannot finish reading and the subtitle covers the image</td><td>Split into two lines</td></tr><tr><td>Overlapping cues</td><td>Two subtitles appear at once</td><td>Check in/out times</td></tr></tbody></table></div>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The file is UTF-8 and Chinese renders correctl…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Timing is to the millisecond with no overlaps”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not save Chinese SRT as ANSI; platforms show question marks.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The file is UTF-8 and Chinese renders correctly”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Timing is to the millisecond with no overlaps”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not save Chinese SRT as ANSI; platforms show question marks.</li></ul>
 
 ## Reusable output
 

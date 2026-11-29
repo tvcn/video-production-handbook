@@ -42,7 +42,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each…
+Task：Follow the order and keep a checkable record at each step
 
 Conclusion：Check where the axis starts, what the total is, and whether the same group is compared.
 
@@ -92,9 +92,9 @@ Conditions: Check where the axis starts
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Charts are not decoration. | See whether the vertical axis starts at zero; truncation exaggerates… | Find the denominator and sample size, and confirm the same… | [ ] The vertical axis start is checked |
-| Do not read only the bar heights; look at what… | Redraw the chart yourself; if the numbers do not match… | Do not read only the bar heights; look at what… | [ ] Denominator, sample size, and definitions are confirmed |
-| Check where the axis starts | Follow the order and keep a checkable record at each… | Do not read only the bar heights; look at what… | [ ] The chart was redrawn; mismatches are labeled unverifiable |
+| Charts are not decoration. | See whether the vertical axis starts at zero; truncation exaggerates difference | Find the denominator and sample size, and confirm the same definition across groups | [ ] The vertical axis start is checked |
+| Do not read only the bar heights; look at what the chart leaves out | Redraw the chart yourself; if the numbers do not match, label it unverifiable | Do not read only the bar heights; look at what the chart leaves out | [ ] Denominator, sample size, and definitions are confirmed |
+| Check where the axis starts | Follow the order and keep a checkable record at each step | Do not read only the bar heights; look at what the chart leaves out | [ ] The chart was redrawn; mismatches are labeled unverifiable |
 
 ## Failure and fix
 

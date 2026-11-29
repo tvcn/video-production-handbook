@@ -18,7 +18,7 @@ canonical_path: /article/sound-era/
 status: published
 diagram: /images/diagrams/zh/sound-era.svg
 diagram_alt: 有声片：观众第一次听见对白的结构示意图。
-diagram_caption: 看“看《爵士歌手》，数同步对白和歌曲有几…”和“数字幕卡还剩多少”两处，判断它替代了什么旧办法，又新增了什么限制。
+diagram_caption: 看“看《爵士歌手》，数同步对白和歌曲有几分钟”和“数字幕卡还剩多少”两处，判断它替代了什么旧办法，又新增了什么限制。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -38,7 +38,7 @@ source_kind: sourced
 <h2>图解</h2>
 <figure data-media-id="sound-era-core">
   <img src="/images/diagrams/zh/sound-era.svg" alt="有声片：观众第一次听见对白的结构示意图。">
-  <figcaption>看“看《爵士歌手》，数同步对白和歌曲有几…”和“数字幕卡还剩多少”两处，判断它替代了什么旧办法，又新增了什么限制。</figcaption>
+  <figcaption>看“看《爵士歌手》，数同步对白和歌曲有几分钟”和“数字幕卡还剩多少”两处，判断它替代了什么旧办法，又新增了什么限制。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

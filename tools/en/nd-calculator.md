@@ -39,7 +39,7 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：Fix aperture and ISO, then slow the shutter to the…
+Task：Fix aperture and ISO, then slow the shutter to the target
 
 Conclusion：The ND calculator puts shutter, aperture, ISO, and target exposure in one formula; calculate before swapping.
 
@@ -65,8 +65,8 @@ Conclusion：The ND calculator puts shutter, aperture, ISO, and target exposure 
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Enter 1/50, f/2.8, ISO 100 and… | The formula only covers exposure, not color cast, vignetting or long-exposure heat noise. Shoot a test clip after changing the filter; do not trust the calculator alone |
-| Field conditions | Field practice: 1 stop = 1/2 light, 2 stops… | Do not use defaults as the answer; they are not your project or light |
+| Core use | Summary and field note: Enter 1/50, f/2.8, ISO 100 and meter the scene EV | The formula only covers exposure, not color cast, vignetting or long-exposure heat noise. Shoot a test clip after changing the filter; do not trust the calculator alone |
+| Field conditions | Field practice: 1 stop = 1/2 light, 2 stops = 1/4, 3 stops = 1/8, 10 stops = 1/1024 | Do not use defaults as the answer; they are not your project or light |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>The formula only covers exposure, not color cast, vignetting or long-exposure heat noise. Shoot a test clip after changing the filter; do not trust the calculator alone.</p>

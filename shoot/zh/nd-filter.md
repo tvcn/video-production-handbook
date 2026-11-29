@@ -15,7 +15,7 @@ canonical_path: /article/nd-filter/
 status: published
 diagram: /images/diagrams/zh/nd-filter.svg
 diagram_alt: ND 滤镜：白天大光圈怎么拍的结构示意图。
-diagram_caption: 看“正午、f/2.8、ISO 100，先…”和“如果快门仍高于 1/50，再加 3 …”两处，判断高光、肤色和声音有没有被同时保住。
+diagram_caption: 看“正午、f/2.8、ISO 100，先用 6 档 ND”和“如如果快门仍高于 1/50，再加 3 档，直到回到目标快门”两处，判断高光、肤色和声音有没有被同时保住。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -38,7 +38,7 @@ sources:
 <h2>图解</h2>
 <figure data-media-id="nd-filter-core">
   <img src="/images/diagrams/zh/nd-filter.svg" alt="ND 滤镜：白天大光圈怎么拍的结构示意图。">
-  <figcaption>看“正午、f/2.8、ISO 100，先…”和“如果快门仍高于 1/50，再加 3 …”两处，判断高光、肤色和声音有没有被同时保住。</figcaption>
+  <figcaption>看“正午、f/2.8、ISO 100，先用 6 档 ND”和“如如果快门仍高于 1/50，再加 3 档，直到回到目标快门”两处，判断高光、肤色和声音有没有被同时保住。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -55,7 +55,7 @@ sources:
 
 | 输入/条件 | 从哪里确认 | 不适用或常见错误 |
 |---|---|---|
-| 核心用途 | 摘要与现场说明：正午、f/2.8、ISO 100，先用 6 档 ND。如果快门… | ND 不能替代收光圈。景深需要 F1.4 时，ND 才有意义；需要 F8 时，先收光圈，再考虑 ND |
+| 核心用途 | 摘要与现场说明：正午、f/2.8、ISO 100，先用 6 档 ND。如果快门仍高于 1/50，再加 3 档 | ND 不能替代收光圈。景深需要 F1.4 时，ND 才有意义；需要 F8 时，先收光圈，再考虑 ND |
 | 现场条件 | 现场做法：正午、f/2.8、ISO 100，先用 6 档 ND | 别用 ND 压暗后不回调光圈或快门；可变 ND 也别一拧到最黑 |
 | 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
 
@@ -105,7 +105,7 @@ sources:
 
 ## 延伸
 
-<p><strong>10 分钟练习：</strong>用同一扇窗拍三条 10 秒，只改“正午、f/2.8、ISO 100，先…”；比较高光、肤色和背景，选一条能直接剪的。</p>
+<p><strong>10 分钟练习：</strong>用同一扇窗拍三条 10 秒，只改“正午、f/2.8、ISO 100，先用 6 档 ND”；比较高光、肤色和背景，选一条能直接剪的。</p>
 
 <!-- DEEP_DIVE_START -->
 ## 深读

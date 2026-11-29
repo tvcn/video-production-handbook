@@ -46,7 +46,7 @@ sources:
 
 ## Start with the answer
 
-Task：After writing the theme sentence, ask which action proves it.…
+Task：After writing the theme sentence, ask which action proves it. If no action exists, it is still a concept
 
 Conclusion：Do not let a character speak the theme; make them choose under pressure and reveal it.
 
@@ -57,8 +57,8 @@ Conclusion：Do not let a character speak the theme; make them choose under pres
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Write one theme sentence no cha… | Do not let a character announce the theme. They can be wrong, contradict it, or fail to say it; the structure proves the theme, not a line |
-| Field conditions | Field practice: Write one theme sentence th… | Do not summarize the theme in dialogue; let the choice expose the stance |
+| Core use | Summary and field note: Write one theme sentence no character will say, then design a choice: they give up B for A | Do not let a character announce the theme. They can be wrong, contradict it, or fail to say it; the structure proves the theme, not a line |
+| Field conditions | Field practice: Write one theme sentence the character will never say | Do not summarize the theme in dialogue; let the choice expose the stance |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Do not let a character announce the theme. They can be wrong, contradict it, or fail to say it; the structure proves the theme, not a line.</p>
@@ -76,22 +76,22 @@ Conditions: Do not let a character speak the theme;
 | Step | Operation | Observable result |
 |---|---|---|
 | 1 | Write one theme sentence the character will never say | Nobody speaks the theme sentence; the choice carries it. |
-| 2 | Design a choice: they give up B for A | The choice has a clear A and B so the… |
-| 3 | Shoot the reach and the stop; let the audience read the theme | The last action is a reach or a stop, not… |
+| 2 | Design a choice: they give up B for A | The choice has a clear A and B so the audience knows what was given up |
+| 3 | Shoot the reach and the stop; let the audience read the theme | The last action is a reach or a stop, not an explanatory line |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Do not let a character announce the theme. | Write one theme sentence the character will never say. | Design a choice: they give up B for A. | Nobody speaks the theme sentence; the choice carries it. |
-| Do not summarize the theme in dialogue; let the choice… | Shoot the reach and the stop; let the audience read… | Check 1 is only staged (“Nobody speaks the theme sentence… | The choice has a clear A and B so the… |
-| Do not let a character speak the theme; | After writing the theme sentence, ask which action proves it.… | Do not summarize the theme in dialogue; let the choice… | The last action is a reach or a stop, not… |
+| Do not summarize the theme in dialogue; let the choice expose the stance | Shoot the reach and the stop; let the audience read the theme | Check 1 is only staged (“Nobody speaks the theme sentence, ask which action proves it | The choice has a clear A and B so the audience knows what was given up |
+| Do not let a character speak the theme; | After writing the theme sentence, ask which action proves it. If no action exists, it is still a concept | Do not summarize the theme in dialogue; let the choice expose the stance | The last action is a reach or a stop, not an explanatory line |
 
 ## Failure and fix
 
 <p>Do not summarize the theme in dialogue; let the choice expose the stance.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Nobody speaks the theme sentence; the choice c…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The choice has a clear A and B so the audience…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not summarize the theme in dialogue; let the choice expose the stance.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Nobody speaks the theme sentence; the choice carries it”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The choice has a clear A and B so the audience knows what was given up”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not summarize the theme in dialogue; let the choice expose the stance.</li></ul>
 
 ## Reusable output
 

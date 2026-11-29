@@ -15,7 +15,7 @@ canonical_path: /article/night-practical/
 status: published
 diagram: /images/diagrams/zh/night-practical.svg
 diagram_alt: 夜景实用光：曝光平衡的结构示意图。
-diagram_caption: 看“让 practical 留在画面里…”和“小灯从侧面补脸”两处，判断这个参数能不能对应到一个具体的拍摄问题。
+diagram_caption: 看“让 practical 留在画面里，亮度 30%”和“小灯从侧面补脸”两处，判断这个参数能不能对应到一个具体的拍摄问题。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -37,7 +37,7 @@ sources:
 <h2>图解</h2>
 <figure data-media-id="night-practical-core">
   <img src="/images/diagrams/zh/night-practical.svg" alt="夜景实用光：曝光平衡的结构示意图。">
-  <figcaption>看“让 practical 留在画面里…”和“小灯从侧面补脸”两处，判断这个参数能不能对应到一个具体的拍摄问题。</figcaption>
+  <figcaption>看“让 practical 留在画面里，亮度 30%”和“小灯从侧面补脸”两处，判断这个参数能不能对应到一个具体的拍摄问题。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -54,7 +54,7 @@ sources:
 
 | 输入/条件 | 从哪里确认 | 不适用或常见错误 |
 |---|---|---|
-| 核心用途 | 摘要与现场说明：让 practical 在画面里，亮度 30%；小灯从侧面补脸… | 夜景不是把画面调亮。黑要黑得下去，灯要亮得起来；全画面灰亮，反而没有夜晚 |
+| 核心用途 | 摘要与现场说明：让 practical 在画面里，亮度 30%；小灯从侧面补脸，背景保持暗 | 夜景不是把画面调亮。黑要黑得下去，灯要亮得起来；全画面灰亮，反而没有夜晚 |
 | 现场条件 | 现场做法：让 practical 留在画面里，亮度 30% | 别把整条街提亮；夜景一平，实用光就不成立了 |
 | 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
 
@@ -104,7 +104,7 @@ sources:
 
 ## 延伸
 
-<p><strong>10 分钟练习：</strong>用现有器材做 60 秒测试，只测“让 practical 留在画面里…”；记下两个数字：一个是你需要的，一个是器材实际给出的。</p>
+<p><strong>10 分钟练习：</strong>用现有器材做 60 秒测试，只测“让 practical 留在画面里，亮度 30%”；记下两个数字：一个是你需要的，一个是器材实际给出的。</p>
 
 <!-- DEEP_DIVE_START -->
 ## 深读

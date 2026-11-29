@@ -47,7 +47,7 @@ sources:
 
 ## Start with the answer
 
-Task：Name files date_scene_shot_version, never “final” or “revised.” Version numbers only…
+Task：Name files date_scene_shot_version, never “final” or “revised.” Version numbers only go up, so even the trash shows order
 
 Conclusion：Set folders and naming before software; if the app changes, the media still makes sense.
 
@@ -58,8 +58,8 @@ Conclusion：Set folders and naming before software; if the app changes, the med
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Create 01_media, 02_project, 03… | Structure is not decoration. The test is whether someone with the drive can find the original media and the latest project in five minutes |
-| Field conditions | Field practice: Create 01_media, 02_project… | Do not leave media on the desktop; a system reinstall erases it |
+| Core use | Summary and field note: Create 01_media, 02_project, 03_exports, and 04_docs at the root | Structure is not decoration. The test is whether someone with the drive can find the original media and the latest project in five minutes |
+| Field conditions | Field practice: Create 01_media, 02_project, 03_exports, and 04_docs at the root | Do not leave media on the desktop; a system reinstall erases it |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Structure is not decoration. The test is whether someone with the drive can find the original media and the latest project in five minutes.</p>
@@ -76,23 +76,23 @@ Conditions: Set folders and naming before software;
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Create 01_media, 02_project, 03_exports, and 04_docs at the root | The four root folders exist and media, project, exports, and… |
+| 1 | Create 01_media, 02_project, 03_exports, and 04_docs at the root | The four root folders exist and media, project, exports, and docs each live in place |
 | 2 | Name files date_scene_camera, never “final” | Filenames carry date, scene, and camera and sort cleanly. |
-| 3 | Keep proxies and originals separate and back up the same day | On another machine or app, the path still leads to… |
+| 3 | Keep proxies and originals separate and back up the same day | On another machine or app, the path still leads to the original media |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Structure is not decoration. | Create 01_media, 02_project, 03_exports, and 04_docs at the root. | Name files date_scene_camera, never “final”. | The four root folders exist and media, project, exports, and… |
-| Do not leave media on the desktop; a system reinstall… | Keep proxies and originals separate and back up the same… | Check 1 is only staged (“The four root folders exist… | Filenames carry date, scene, and camera and sort cleanly. |
-| Set folders and naming before software; | Name files date_scene_shot_version, never “final” or “revised.” Version numbers only… | Do not leave media on the desktop; a system reinstall… | On another machine or app, the path still leads to… |
+| Structure is not decoration. | Create 01_media, 02_project, 03_exports, and 04_docs at the root. | Name files date_scene_camera, never “final”. | The four root folders exist and media, project, exports, and docs each live in place |
+| Do not leave media on the desktop; a system reinstall erases it | Keep proxies and originals separate and back up the same day | Check 1 is only staged (“The four root folders exist and media, project, exports, and docs each live in place | Filenames carry date, scene, and camera and sort cleanly. |
+| Set folders and naming before software; | Name files date_scene_shot_version, never “final” or “revised.” Version numbers only go up, so even the trash shows order | Do not leave media on the desktop; a system reinstall erases it | On another machine or app, the path still leads to the original media |
 
 ## Failure and fix
 
 <p>Do not leave media on the desktop; a system reinstall erases it.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The four root folders exist and media, project…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Filenames carry date, scene, and camera and so…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not leave media on the desktop; a system reinstall erases it.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The four root folders exist and media, project, exports, and docs each live in place”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Filenames carry date, scene, and camera and sort cleanly”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not leave media on the desktop; a system reinstall erases it.</li></ul>
 
 ## Check
 

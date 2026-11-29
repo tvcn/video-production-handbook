@@ -15,7 +15,7 @@ canonical_path: /article/method-client-revision/
 status: published
 diagram: /images/diagrams/zh/method-client-revision.svg
 diagram_alt: 客户反复改的结构示意图。
-diagram_caption: 看“在 brief 里写一句“这条片要让…”和“把修改分轮，每轮只收一类意见；超出合…”两处，判断症状能不能被复述成一句可观察的话。
+diagram_caption: 看“在 brief 里写一句“这条片要让谁做什么”和“把修改分轮，每轮只收一类意见；超出合同轮次另报价”两处，判断症状能不能被复述成一句可观察的话。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -38,7 +38,7 @@ sources:
 <h2>图解</h2>
 <figure data-media-id="method-client-revision-core">
   <img src="/images/diagrams/zh/method-client-revision.svg" alt="客户反复改的结构示意图。">
-  <figcaption>看“在 brief 里写一句“这条片要让…”和“把修改分轮，每轮只收一类意见；超出合…”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
+  <figcaption>看“在 brief 里写一句“这条片要让谁做什么”和“把修改分轮，每轮只收一类意见；超出合同轮次另报价”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

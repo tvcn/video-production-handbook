@@ -44,7 +44,7 @@ sources:
 
 ## Start with the answer
 
-Task：For “ProRes Export: Archive and Delivery”, check three directions first.…
+Task：For “ProRes Export: Archive and Delivery”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows
 
 Conclusion：ProRes is for archive and regrading, not direct upload everywhere; big files, but editable.
 
@@ -64,7 +64,7 @@ Conclusion：ProRes is for archive and regrading, not direct upload everywhere; 
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Archive in ProRes 422 HQ and de… | This page only covers “ProRes Export: Archive and Delivery”; it does not replace Exposure Check: Waveform, Zebra, False Color, Field Monitor: Brightness, Scopes, LUT, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S65] [ITU-T H.264](https://www.itu.int/rec/T-REC-H.264/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against H.264 codec standard, not platform upload rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Do this” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
+| Core use | Summary and field note: Archive in ProRes 422 HQ and deliver 422 | This page only covers “ProRes Export: Archive and Delivery”; it does not replace Exposure Check: Waveform, Zebra, False Color, Field Monitor: Brightness, Scopes, LUT, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S65] [ITU-T H.264](https://www.itu.int/rec/T-REC-H.264/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against H.264 codec standard, not platform upload rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Do this” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
 | Field conditions | Field practice: Archive in ProRes 422 HQ | Do not treat ProRes as a platform delivery format; it gets compressed back to H.264 anyway |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
@@ -82,9 +82,9 @@ Reproduce once with this page's object: Archive in ProRes 422 HQ.
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “ProRes Export: Archive and Delivery”; it… | Archive in ProRes 422 HQ. | Deliver in 422. | Archive is ProRes 422 HQ and regradable. |
-| Do not treat ProRes as a platform delivery format; it… | Do not upload ProRes to platforms; the file is too… | Check 1 is only staged (“Archive is ProRes 422 HQ… | Client delivery is 422 within the contracted size. |
-| ProRes is for archive and regrading | For “ProRes Export: Archive and Delivery”, check three directions first.… | With “ProRes Export: Archive and Delivery”, these three moves make… | A separate H.264 upload exists; ProRes is not uploaded. |
+| This page only covers “ProRes Export: Archive and Delivery”; it does not replace Exposure Check: Waveform, Zebra, False Color, Field Monitor: Brightness, Scopes, LUT, Composition: Tell the Eye Where to Look | Archive in ProRes 422 HQ. | Deliver in 422. | Archive is ProRes 422 HQ and regradable. |
+| Do not treat ProRes as a platform delivery format; it gets compressed back to H | Do not upload ProRes to platforms; the file is too large | Check 1 is only staged (“Archive is ProRes 422 HQ and regradable”) | Client delivery is 422 within the contracted size. |
+| ProRes is for archive and regrading | For “ProRes Export: Archive and Delivery”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows | With “ProRes Export: Archive and Delivery”, these three moves make it worse | A separate H.264 upload exists; ProRes is not uploaded. |
 
 ## Failure and fix
 
@@ -92,7 +92,7 @@ Reproduce once with this page's object: Archive in ProRes 422 HQ.
 
 <p>With “ProRes Export: Archive and Delivery”, these three moves make it worse. Pick one replacement action and do not change three variables at once.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Failure</th><th>Why it gets worse</th><th>Replace with</th></tr></thead><tbody><tr><td>Upload ProRes to a platform</td><td>The file is huge and gets rejected or transcoded</td><td>Make a separate H.264 deliverable</td></tr><tr><td>Use LT as master</td><td>There is too little room for grading and shadows break</td><td>Use HQ for the master</td></tr><tr><td>Ignore audio</td><td>Wrong audio channels are discovered in post</td><td>Check before export</td></tr></tbody></table></div>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Archive is ProRes 422 HQ and regradable”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Client delivery is 422 within the contracted s…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not treat ProRes as a platform delivery format; it gets compressed back to H.264 anyway.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Archive is ProRes 422 HQ and regradable”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Client delivery is 422 within the contracted size”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not treat ProRes as a platform delivery format; it gets compressed back to H.264 anyway.</li></ul>
 
 ## Reusable output
 

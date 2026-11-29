@@ -44,7 +44,7 @@ sources:
 
 ## Start with the answer
 
-Task：Shoot a chart and balance to the dominant source; keep…
+Task：Shoot a chart and balance to the dominant source; keep secondary color as layering
 
 Conclusion：Do not white-balance mixed light into one color; keep the cool window and warm bulb for depth.
 
@@ -55,8 +55,8 @@ Conclusion：Do not white-balance mixed light into one color; keep the cool wind
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: With 5600K daylight outside and… | Mixed light is not “bad white balance.” A warm-cool contrast can be the point; if skin is acceptable, do not unify every lamp |
-| Field conditions | Field practice: With 5600K daylight outside… | Do not white-balance every source to white; fighting temperatures flatten the room |
+| Core use | Summary and field note: With 5600K daylight outside and 3200K bulbs inside, do not force one white balance | Mixed light is not “bad white balance.” A warm-cool contrast can be the point; if skin is acceptable, do not unify every lamp |
+| Field conditions | Field practice: With 5600K daylight outside and 3200K bulbs inside, do not force one white balance | Do not white-balance every source to white; fighting temperatures flatten the room |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Mixed light is not “bad white balance.” A warm-cool contrast can be the point; if skin is acceptable, do not unify every lamp.</p>
@@ -73,23 +73,23 @@ Conditions: Do not white-balance mixed light into one color;
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | With 5600K daylight outside and 3200K bulbs inside, do not force one white balance | The frame shows a cool window and a warm bulb… |
-| 2 | Let the window stay cool and the bulb stay warm | Skin stays neutral without a green or yellow cast on… |
-| 3 | Balance the face in between so skin does not follow the background | One white balance was not used to erase both sources… |
+| 1 | With 5600K daylight outside and 3200K bulbs inside, do not force one white balance | The frame shows a cool window and a warm bulb as an intentional contrast |
+| 2 | Let the window stay cool and the bulb stay warm | Skin stays neutral without a green or yellow cast on one side |
+| 3 | Balance the face in between so skin does not follow the background | One white balance was not used to erase both sources into one color |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Mixed light is not “bad white balance.” A warm-cool contrast… | With 5600K daylight outside and 3200K bulbs inside, do not… | Let the window stay cool and the bulb stay warm. | The frame shows a cool window and a warm bulb… |
-| Do not white-balance every source to white; fighting temperatures flatten… | Balance the face in between so skin does not follow… | Check 1 is only staged (“The frame shows a cool… | Skin stays neutral without a green or yellow cast on… |
-| Do not white-balance mixed light into one color; | Shoot a chart and balance to the dominant source; keep… | Do not white-balance every source to white; fighting temperatures flatten… | One white balance was not used to erase both sources… |
+| Mixed light is not “bad white balance.” A warm-cool contrast can be the point | With 5600K daylight outside and 3200K bulbs inside, do not force one white balance | Let the window stay cool and the bulb stay warm. | The frame shows a cool window and a warm bulb as an intentional contrast |
+| Do not white-balance every source to white; fighting temperatures flatten the room | Balance the face in between so skin does not follow the background | Check 1 is only staged (“The frame shows a cool window and a warm bulb as an intentional contrast | Skin stays neutral without a green or yellow cast on one side |
+| Do not white-balance mixed light into one color; | Shoot a chart and balance to the dominant source; keep secondary color as layering | Do not white-balance every source to white; fighting temperatures flatten the room | One white balance was not used to erase both sources into one color |
 
 ## Failure and fix
 
 <p>Do not white-balance every source to white; fighting temperatures flatten the room.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The frame shows a cool window and a warm bulb…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Skin stays neutral without a green or yellow c…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not white-balance every source to white; fighting temperatures flatten the room.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The frame shows a cool window and a warm bulb as an intentional contrast”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Skin stays neutral without a green or yellow cast on one side”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not white-balance every source to white; fighting temperatures flatten the room.</li></ul>
 
 ## Reusable output
 

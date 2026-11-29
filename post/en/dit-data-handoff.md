@@ -43,7 +43,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each…
+Task：Follow the order and keep a checkable record at each step
 
 Conclusion：DIT is not card copying. It guarantees checksums, three copies, filenames that trace to the log, and proxies that match source.
 
@@ -67,8 +67,8 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Three copies are not three driv… | This page solves one concrete problem and does not replace other pages |
-| Field conditions | Field practice: Every card copy has a check… | Conclusions may fail when conditions change |
+| Core use | Summary and field note: Three copies are not three drives in one bag | This page solves one concrete problem and does not replace other pages |
+| Field conditions | Field practice: Every card copy has a checksum manifest | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -83,9 +83,9 @@ Reproduce once with this page's object: Three copies are not three drives in one
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace… | Three copies are not three drives in one bag. | Label each copy: project, date, contents, checksum filename. | Every card copy has a checksum manifest. |
-| This page solves one concrete problem and does not replace… | Three copies are not three drives in one bag. | On a location shoot, the DIT made three copies, all… | At least three copies, not in one physical location. |
-| DIT is not card copying. | Follow the order and keep a checkable record at each… | The only fix was a re-shoot. | Original folders kept; renames logged. |
+| This page solves one concrete problem and does not replace other pages | Three copies are not three drives in one bag. | Label each copy: project, date, contents, checksum filename. | Every card copy has a checksum manifest. |
+| This page solves one concrete problem and does not replace other pages | Three copies are not three drives in one bag. | On a location shoot, the DIT made three copies, all in one hotel room: two drives and a laptop | At least three copies, not in one physical location. |
+| DIT is not card copying. | Follow the order and keep a checkable record at each step | The only fix was a re-shoot. | Original folders kept; renames logged. |
 
 ## Failure and fix
 

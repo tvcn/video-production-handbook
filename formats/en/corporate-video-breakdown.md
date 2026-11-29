@@ -42,7 +42,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each…
+Task：Follow the order and keep a checkable record at each step
 
 Conclusion：Composite sample: break corporate video into six beats and read picture, sound, and the pass line beat by beat; illustrative numbers are not client data.
 
@@ -76,7 +76,7 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Core use | Summary and field note: Confirm gear, scene and accepta… | This page only covers “Corporate Video Breakdown: Six Beats in Practice”; it does not replace Corporate Video Structure: Six Beats, Corporate Video Template: One Sheet to Shoot, Adjusting Actors: Give Verbs, Not Adjectives. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Sample note: not a real client” section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Beat by beat: five columns” section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
-| Field conditions | Field practice: Labeled composite, not a re… | Conclusions may fail when conditions change |
+| Field conditions | Field practice: Labeled composite, not a real client | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -98,13 +98,13 @@ Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iP
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Corporate Video Breakdown: Six Beats in… | Labeled composite, not a real client | Picture and sound serve the same job per beat | Labeled composite, not a real client. |
-| This page only covers “Corporate Video Breakdown: Six Beats in… | At least one before/after is checkable | This page only covers “Corporate Video Breakdown: Six Beats in… | Picture and sound serve the same job per beat. |
-| Composite sample: break corporate video into six beats and read… | Follow the order and keep a checkable record at each… | The note covers listed conditions only, not a lab test | At least one before/after is checkable. |
+| This page only covers “Corporate Video Breakdown: Six Beats in Practice” | Labeled composite, not a real client | Picture and sound serve the same job per beat | Labeled composite, not a real client. |
+| This page only covers “Corporate Video Breakdown: Six Beats in Practice” | At least one before/after is checkable | This page only covers “Corporate Video Breakdown: Six Beats in Practice” | Picture and sound serve the same job per beat. |
+| Composite sample: break corporate video into six beats and read picture, sound, and the pass line beat by beat | Follow the order and keep a checkable record at each step | The note covers listed conditions only, not a lab test | At least one before/after is checkable. |
 
 ## Failure and fix
 
-This page only covers “Corporate Video Breakdown: Six Beats in…
+This page only covers “Corporate Video Breakdown: Six Beats in Practice”
 
 ## Check
 

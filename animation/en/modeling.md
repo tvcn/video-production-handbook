@@ -44,7 +44,7 @@ sources:
 
 ## Start with the answer
 
-Task：Start with big planes, add edges gradually; do not begin…
+Task：Start with big planes, add edges gradually; do not begin with pores
 
 Conclusion：Read the silhouette before polygon count. A wrong outline stays wrong at any density.
 
@@ -67,8 +67,8 @@ Conclusion：Read the silhouette before polygon count. A wrong outline stays wro
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Check the silhouette first: ren… | Polygon count is not precision. Round what should be round, hard what should be hard; polygons in unseen places only slow render |
-| Field conditions | Field practice: Block out proportions and c… | Do not fix a silhouette with subdivision; more polygons will not make it recognizable |
+| Core use | Summary and field note: Check the silhouette first: render the model black and see if the shape reads | Polygon count is not precision. Round what should be round, hard what should be hard; polygons in unseen places only slow render |
+| Field conditions | Field practice: Block out proportions and camera relationship before topology | Do not fix a silhouette with subdivision; more polygons will not make it recognizable |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Polygon count is not precision. Round what should be round, hard what should be hard; polygons in unseen places only slow render.</p>
@@ -95,14 +95,14 @@ Conditions: Read the silhouette before polygon count.
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Polygon count is not precision. | Render the model black and check the silhouette. | Subdivide only after the outline identifies the character. | The black silhouette identifies the character without color or texture. |
-| Do not fix a silhouette with subdivision; more polygons will… | Allocate polygons by shot distance: more close, fewer far. | Check 1 is only staged (“The black silhouette identifies the… | Subdivision happens after silhouette approval, not before. |
-| Read the silhouette before polygon count. | Start with big planes, add edges gradually; do not begin… | Do not fix a silhouette with subdivision; more polygons will… | Close shots carry more polygons than wide shots by plan. |
+| Do not fix a silhouette with subdivision; more polygons will not make it recognizable | Allocate polygons by shot distance: more close, fewer far. | Check 1 is only staged (“The black silhouette identifies the character without color or texture | Subdivision happens after silhouette approval, not before. |
+| Read the silhouette before polygon count. | Start with big planes, add edges gradually; do not begin with pores | Do not fix a silhouette with subdivision; more polygons will not make it recognizable | Close shots carry more polygons than wide shots by plan. |
 
 ## Failure and fix
 
 <p>Do not fix a silhouette with subdivision; more polygons will not make it recognizable.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The black silhouette identifies the character…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Subdivision happens after silhouette approval…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not fix a silhouette with subdivision; more polygons will not make it recognizable.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The black silhouette identifies the character without color or texture”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Subdivision happens after silhouette approval, not before”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not fix a silhouette with subdivision; more polygons will not make it recognizable.</li></ul>
 
 ## Reusable output
 

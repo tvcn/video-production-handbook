@@ -79,8 +79,8 @@ Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iP
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Food video is not a rotating platter. | Ingredient close-up | Hands enter | Each of six beats is one clear sentence. |
-| Food video is not a rotating platter. | Heat/time | Logo/drone first : the viewer does not know whose story… | Beat one is a problem/action, not a logo. |
-| Food video is not a rotating platter. | Food video is not a rotating platter. | Logo/drone first : the viewer does not know whose story… | At least one primary shot per beat. |
+| Food video is not a rotating platter. | Heat/time | Logo/drone first : the viewer does not know whose story this is | Beat one is a problem/action, not a logo. |
+| Food video is not a rotating platter. | Food video is not a rotating platter. | Logo/drone first : the viewer does not know whose story this is | At least one primary shot per beat. |
 
 ## Failure and fix
 

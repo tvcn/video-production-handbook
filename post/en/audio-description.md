@@ -44,7 +44,7 @@ sources:
 
 ## Start with the answer
 
-Task：Fit description into dialogue gaps and never cover a line.…
+Task：Fit description into dialogue gaps and never cover a line. Time it first
 
 Conclusion：Audio description says what is invisible but necessary: who moves, where, and what they hold.
 
@@ -60,8 +60,8 @@ Conclusion：Audio description says what is invisible but necessary: who moves, 
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Leave a gap every 20 to 30 seco… | Description is not commentary. Do not write “she is sad”; write “she looks down and turns the photo over.” Let the listener judge |
-| Field conditions | Field practice: One information point per g… | Do not say “he is sad”; let action and sound say it |
+| Core use | Summary and field note: Leave a gap every 20 to 30 seconds and say who moves, where they go, and what is in hand | Description is not commentary. Do not write “she is sad”; write “she looks down and turns the photo over.” Let the listener judge |
+| Field conditions | Field practice: One information point per gap | Do not say “he is sad”; let action and sound say it |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Description is not commentary. Do not write “she is sad”; write “she looks down and turns the photo over.” Let the listener judge.</p>
@@ -78,23 +78,23 @@ Conditions: Audio description says what is invisible but necessary: who moves
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | One information point per gap; prioritize relationships, spatial position and key action | Description lands in dialogue gaps and never covers a key… |
+| 1 | One information point per gap; prioritize relationships, spatial position and key action | Description lands in dialogue gaps and never covers a key line |
 | 2 | Avoid dialogue and important sound. Speak 10% slower and leave a one-second margin | Each passage names who moves, where, and what is held. |
-| 3 | Do not judge or spoil. Not “he looks sad”; write “he lowers his head, hand stops on the door handle.” | No emotion is interpreted; the listener can judge from action… |
+| 3 | Do not judge or spoil. Not “he looks sad”; write “he lowers his head, hand stops on the door handle.” | No emotion is interpreted; the listener can judge from action and sound |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Description is not commentary. | Leave a gap every 20 to 30 seconds and never… | Say who moves, where they go, and what they hold. | Description lands in dialogue gaps and never covers a key… |
-| Do not say “he is sad”; let action and sound… | Do not describe emotions; let performance and sound carry them. | Check 1 is only staged (“Description lands in dialogue gaps… | Each passage names who moves, where, and what is held. |
-| Audio description says what is invisible but necessary: who moves | Fit description into dialogue gaps and never cover a line.… | Do not say “he is sad”; let action and sound… | No emotion is interpreted; the listener can judge from action… |
+| Description is not commentary. | Leave a gap every 20 to 30 seconds and never cover dialogue | Say who moves, where they go, and what they hold. | Description lands in dialogue gaps and never covers a key line |
+| Do not say “he is sad”; let action and sound say it | Do not describe emotions; let performance and sound carry them. | Check 1 is only staged (“Description lands in dialogue gaps and never covers a key line | Each passage names who moves, where, and what is held. |
+| Audio description says what is invisible but necessary: who moves | Fit description into dialogue gaps and never cover a line. Time it first | Do not say “he is sad”; let action and sound say it | No emotion is interpreted; the listener can judge from action and sound |
 
 ## Failure and fix
 
 <p>Do not say “he is sad”; let action and sound say it.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Description lands in dialogue gaps and never c…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Each passage names who moves, where, and what…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not say “he is sad”; let action and sound say it.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Description lands in dialogue gaps and never covers a key line”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Each passage names who moves, where, and what is held”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not say “he is sad”; let action and sound say it.</li></ul>
 
 ## Reusable output
 

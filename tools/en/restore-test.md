@@ -39,7 +39,7 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：Record restore time and missing files; if every restore needs…
+Task：Record restore time and missing files; if every restore needs manual hunting, the structure or checksum is broken
 
 Conclusion：Restore one random file from backup; a backup that will not open does not exist.
 
@@ -55,8 +55,8 @@ Conclusion：Restore one random file from backup; a backup that will not open do
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Restore one random file to anot… | RAID and sync folders are not backup. They sync deletions and encryption. Keep one offline, read-only or versioned copy and test restore regularly |
-| Field conditions | Field practice: Pick at random, not “the mo… | Do not trust a green check in backup software; without a restore, you do not know it opens |
+| Core use | Summary and field note: Restore one random file to another machine and play it | RAID and sync folders are not backup. They sync deletions and encryption. Keep one offline, read-only or versioned copy and test restore regularly |
+| Field conditions | Field practice: Pick at random, not “the most important,” so you do not only rehearse the familiar path | Do not trust a green check in backup software; without a restore, you do not know it opens |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>RAID and sync folders are not backup. They sync deletions and encryption. Keep one offline, read-only or versioned copy and test restore regularly.</p>
@@ -82,14 +82,14 @@ Conditions: Restore one random file from backup;
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | RAID and sync folders are not backup. | Pick one file at random. | Restore it to another machine. | A random file is chosen, not the most familiar one. |
-| Do not trust a green check in backup software; without… | Open and play; if it fails, redo the backup. | Check 1 is only staged (“A random file is chosen… | Restore goes to another machine, not the original path. |
-| Restore one random file from backup; | Record restore time and missing files; if every restore needs… | Do not trust a green check in backup software; without… | The file opens and plays; failures trigger a redo log. |
+| Do not trust a green check in backup software; without a restore, you do not know it opens | Open and play; if it fails, redo the backup. | Check 1 is only staged (“A random file is chosen, not the most familiar one | Restore goes to another machine, not the original path. |
+| Restore one random file from backup; | Record restore time and missing files; if every restore needs manual hunting, the structure or checksum is broken | Do not trust a green check in backup software; without a restore, you do not know it opens | The file opens and plays; failures trigger a redo log. |
 
 ## Failure and fix
 
 <p>Do not trust a green check in backup software; without a restore, you do not know it opens.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“A random file is chosen, not the most familiar…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Restore goes to another machine, not the origi…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not trust a green check in backup software; without a restore, you do not know it opens.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“A random file is chosen, not the most familiar one”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Restore goes to another machine, not the original path”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not trust a green check in backup software; without a restore, you do not know it opens.</li></ul>
 
 ## Reusable output
 

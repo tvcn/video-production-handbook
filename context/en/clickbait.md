@@ -42,7 +42,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each…
+Task：Follow the order and keep a checkable record at each step
 
 Conclusion：Clickbait promises a strong result and delivers a weak example; summarize title and body separately.
 
@@ -84,17 +84,17 @@ Conditions: Clickbait promises a strong result and delivers a weak example;
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Rewrite the title as a promise and the body as evidence | [ ] The title is rewritten as a promise and… |
-| 2 | Check whether they describe the same thing and whether the evidence supports the promise | [ ] They describe the same thing and the evidence… |
-| 3 | If the title promises A and the body gives B, it is clickbait | [ ] You can name where the title promises A… |
+| 1 | Rewrite the title as a promise and the body as evidence | [ ] The title is rewritten as a promise and the body as evidence |
+| 2 | Check whether they describe the same thing and whether the evidence supports the promise | [ ] They describe the same thing and the evidence supports the promise |
+| 3 | If the title promises A and the body gives B, it is clickbait | [ ] You can name where the title promises A and the body gives B |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| A hook may create suspense, not false facts. | Rewrite the title as a promise and the body as… | Check whether they describe the same thing and whether the… | [ ] The title is rewritten as a promise and… |
-| Do not just call the title exaggerated; name the evidence… | If the title promises A and the body gives B… | Do not just call the title exaggerated; name the evidence… | [ ] They describe the same thing and the evidence… |
-| Clickbait promises a strong result and delivers a weak example; | Follow the order and keep a checkable record at each… | Do not just call the title exaggerated; name the evidence… | [ ] You can name where the title promises A… |
+| A hook may create suspense, not false facts. | Rewrite the title as a promise and the body as evidence | Check whether they describe the same thing and whether the evidence supports the promise | [ ] The title is rewritten as a promise and the body as evidence |
+| Do not just call the title exaggerated; name the evidence the body is missing | If the title promises A and the body gives B, it is clickbait | Do not just call the title exaggerated; name the evidence the body is missing | [ ] They describe the same thing and the evidence supports the promise |
+| Clickbait promises a strong result and delivers a weak example; | Follow the order and keep a checkable record at each step | Do not just call the title exaggerated; name the evidence the body is missing | [ ] You can name where the title promises A and the body gives B |
 
 ## Failure and fix
 

@@ -41,7 +41,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each…
+Task：Follow the order and keep a checkable record at each step
 
 Conclusion：The Lumière brothers projected a train arriving, and the audience flinched at something not there.
 
@@ -91,17 +91,17 @@ Conditions: The Lumière brothers projected a train arriving
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Lock the camera and let the train approach on a diagonal into depth | [ ] The camera is locked and the train enters… |
-| 2 | Do not cut; hold one long take | [ ] No cut occurs; one long take carries the… |
-| 3 | Note that the fear comes from motion toward the lens, not 3D | [ ] The fear comes from motion toward the lens… |
+| 1 | Lock the camera and let the train approach on a diagonal into depth | [ ] The camera is locked and the train enters on a diagonal into depth |
+| 2 | Do not cut; hold one long take | [ ] No cut occurs; one long take carries the shot |
+| 3 | Note that the fear comes from motion toward the lens, not 3D | [ ] The fear comes from motion toward the lens, not stereoscopy |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not treat a fixed camera as laziness. | Lock the camera and let the train approach on a… | Do not cut; hold one long take. | [ ] The camera is locked and the train enters… |
-| Do not attribute the reaction to 3D; it is a… | Note that the fear comes from motion toward the lens… | Do not attribute the reaction to 3D; it is a… | [ ] No cut occurs; one long take carries the… |
-| The Lumière brothers projected a train arriving | Follow the order and keep a checkable record at each… | Do not attribute the reaction to 3D; it is a… | [ ] The fear comes from motion toward the lens… |
+| Do not treat a fixed camera as laziness. | Lock the camera and let the train approach on a diagonal into depth | Do not cut; hold one long take. | [ ] The camera is locked and the train enters on a diagonal into depth |
+| Do not attribute the reaction to 3D; it is a train coming toward the camera | Note that the fear comes from motion toward the lens, not 3D | Do not attribute the reaction to 3D; it is a train coming toward the camera | [ ] No cut occurs; one long take carries the shot |
+| The Lumière brothers projected a train arriving | Follow the order and keep a checkable record at each step | Do not attribute the reaction to 3D; it is a train coming toward the camera | [ ] The fear comes from motion toward the lens, not stereoscopy |
 
 ## Failure and fix
 

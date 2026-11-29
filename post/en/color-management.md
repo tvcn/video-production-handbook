@@ -43,7 +43,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each…
+Task：Follow the order and keep a checkable record at each step
 
 Conclusion：Color management is not applying a cinematic LUT. It answers what the source space is, what the monitor is, and what delivery needs, then puts the transform on the right node.
 
@@ -74,7 +74,7 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Core use | Summary and field note: Confirm gear, scene and accepta… | This page solves one concrete problem and does not replace other pages |
-| Field conditions | Field practice: Every source has a named in… | Conclusions may fail when conditions change |
+| Field conditions | Field practice: Every source has a named input transform | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -89,9 +89,9 @@ Reproduce once with this page's object: Every source has a named input transform
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace… | Every source has a named input transform | Working, display, and delivery spaces are written separately | Every source has a named input transform. |
-| This page solves one concrete problem and does not replace… | One creative LUT sits on the correct node | A three-camera interview used three camera models and one “film… | Working, display, and delivery spaces are written separately. |
-| Color management is not applying a cinematic LUT. | Follow the order and keep a checkable record at each… | The fix is per-camera input transforms into one working space… | One creative LUT sits on the correct node. |
+| This page solves one concrete problem and does not replace other pages | Every source has a named input transform | Working, display, and delivery spaces are written separately | Every source has a named input transform. |
+| This page solves one concrete problem and does not replace other pages | One creative LUT sits on the correct node | A three-camera interview used three camera models and one “film LUT” on all sources | Working, display, and delivery spaces are written separately. |
+| Color management is not applying a cinematic LUT. | Follow the order and keep a checkable record at each step | The fix is per-camera input transforms into one working space, then one creative LUT | One creative LUT sits on the correct node. |
 
 ## Failure and fix
 

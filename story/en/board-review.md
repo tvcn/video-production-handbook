@@ -44,7 +44,7 @@ sources:
 
 ## Start with the answer
 
-Task：Ask camera and edit each for one “how I would…
+Task：Ask camera and edit each for one “how I would shoot/cut this” question
 
 Conclusion：In a board review, camera finds positions, edit finds gaps, and the director chooses three panels to fix.
 
@@ -55,8 +55,8 @@ Conclusion：In a board review, camera finds positions, edit finds gaps, and the
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Before the review, give the DP… | A review is not a vote. Do not reject a panel with “it feels wrong”; name whether action, space or time is unclear |
-| Field conditions | Field practice: Give the DP a setup questio… | Do not redraw the whole board in review; three panels per round is what ships |
+| Core use | Summary and field note: Before the review, give the DP a camera-question list and the editor a gap list | A review is not a vote. Do not reject a panel with “it feels wrong”; name whether action, space or time is unclear |
+| Field conditions | Field practice: Give the DP a setup question list and the editor a gap list | Do not redraw the whole board in review; three panels per round is what ships |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>A review is not a vote. Do not reject a panel with “it feels wrong”; name whether action, space or time is unclear.</p>
@@ -74,22 +74,22 @@ Conditions: In a board review
 | Step | Operation | Observable result |
 |---|---|---|
 | 1 | Give the DP a setup question list and the editor a gap list | Camera and edit each arrive with a question list. |
-| 2 | Change only three panels in the meeting; log the rest for next round | Only three panels change in the meeting and the rest… |
+| 2 | Change only three panels in the meeting; log the rest for next round | Only three panels change in the meeting and the rest are logged |
 | 3 | The director decides last; nobody redraws the whole board at once | After the three changes, setups and edit gaps improve concretely. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| A review is not a vote. | Give the DP a setup question list and the editor… | Change only three panels in the meeting; log the rest… | Camera and edit each arrive with a question list. |
-| Do not redraw the whole board in review; three panels… | The director decides last; nobody redraws the whole board at… | Check 1 is only staged (“Camera and edit each arrive… | Only three panels change in the meeting and the rest… |
-| In a board review | Ask camera and edit each for one “how I would… | Do not redraw the whole board in review; three panels… | After the three changes, setups and edit gaps improve concretely. |
+| A review is not a vote. | Give the DP a setup question list and the editor a gap list | Change only three panels in the meeting; log the rest for the next pass | Camera and edit each arrive with a question list. |
+| Do not redraw the whole board in review; three panels per round is what ships | The director decides last; nobody redraws the whole board at once | Check 1 is only staged (“Camera and edit each arrive with a question list | Only three panels change in the meeting and the rest are logged |
+| In a board review | Ask camera and edit each for one “how I would shoot/cut this” question | Do not redraw the whole board in review; three panels per round is what ships | After the three changes, setups and edit gaps improve concretely. |
 
 ## Failure and fix
 
 <p>Do not redraw the whole board in review; three panels per round is what ships.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Camera and edit each arrive with a question li…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Only three panels change in the meeting and th…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not redraw the whole board in review; three panels per round is what ships.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Camera and edit each arrive with a question list”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Only three panels change in the meeting and the rest are logged”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not redraw the whole board in review; three panels per round is what ships.</li></ul>
 
 ## Reusable output
 

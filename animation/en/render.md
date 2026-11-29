@@ -44,7 +44,7 @@ sources:
 
 ## Start with the answer
 
-Task：Play three points after render: opening, mid action, end credits.…
+Task：Play three points after render: opening, mid action, end credits. Check black frames, freezes, audio dropouts and caption overflow
 
 Conclusion：Samples and noise come before resolution; unresolved noise at 4K is just bigger dirt.
 
@@ -67,8 +67,8 @@ Conclusion：Samples and noise come before resolution; unresolved noise at 4K is
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Render at 50 percent resolution… | Rendering is not delivery. A successful render proves the file exists, not that it is correct; QC is a separate pass |
-| Field conditions | Field practice: Render a 50% test first to… | Do not brute-force noise with total samples; without the source, render time burns |
+| Core use | Summary and field note: Render at 50 percent resolution with low samples to see where noise lives | Rendering is not delivery. A successful render proves the file exists, not that it is correct; QC is a separate pass |
+| Field conditions | Field practice: Render a 50% test first to confirm composition, materials and light | Do not brute-force noise with total samples; without the source, render time burns |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Rendering is not delivery. A successful render proves the file exists, not that it is correct; QC is a separate pass.</p>
@@ -85,24 +85,24 @@ Conditions: Samples and noise come before resolution;
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Render a 50% test first to confirm composition, materials and light. Do not wait for 4K to discover a problem | A 50 percent low-sample pass shows whether noise comes from… |
+| 1 | Render a 50% test first to confirm composition, materials and light. Do not wait for 4K to discover a problem | A 50 percent low-sample pass shows whether noise comes from light or material |
 | 2 | Double samples; noise should drop clearly. If it does not, the problem is lighting or materials, not samples | Light and material samples were adjusted separately. |
 | 3 | Save before/after denoise and compare pores, cloth and hair. If detail disappears, lower the strength | Final noise is traced to a specific source, not brute-forced. |
-| 4 | Output EXR with Beauty, Light, Reflection and Depth. Keep an adjustable version, not only the MP4 | A 50 percent low-sample pass shows whether noise comes from… |
+| 4 | Output EXR with Beauty, Light, Reflection and Depth. Keep an adjustable version, not only the MP4 | A 50 percent low-sample pass shows whether noise comes from light or material |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Rendering is not delivery. | Render at 50 percent resolution and low samples to see… | Adjust light samples and material samples separately. | A 50 percent low-sample pass shows whether noise comes from… |
-| Do not brute-force noise with total samples; without the source… | Do not only raise total samples; find which source causes… | Check 1 is only staged (“A 50 percent low-sample pass… | Light and material samples were adjusted separately. |
-| Samples and noise come before resolution; | Play three points after render: opening, mid action, end credits.… | Do not brute-force noise with total samples; without the source… | Final noise is traced to a specific source, not brute-forced. |
+| Rendering is not delivery. | Render at 50 percent resolution and low samples to see noise distribution | Adjust light samples and material samples separately. | A 50 percent low-sample pass shows whether noise comes from light or material |
+| Do not brute-force noise with total samples; without the source, render time burns | Do not only raise total samples; find which source causes the noise | Check 1 is only staged (“A 50 percent low-sample pass shows whether noise comes from light or material | Light and material samples were adjusted separately. |
+| Samples and noise come before resolution; | Play three points after render: opening, mid action, end credits. Check black frames, freezes, audio dropouts and caption overflow | Do not brute-force noise with total samples; without the source, render time burns | Final noise is traced to a specific source, not brute-forced. |
 
 ## Failure and fix
 
 <p>Do not brute-force noise with total samples; without the source, render time burns.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“A 50 percent low-sample pass shows whether noi…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Light and material samples were adjusted separ…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not brute-force noise with total samples; without the source, render time burns.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“A 50 percent low-sample pass shows whether noise comes from light or material”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Light and material samples were adjusted separately”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not brute-force noise with total samples; without the source, render time burns.</li></ul>
 
 ## Reusable output
 

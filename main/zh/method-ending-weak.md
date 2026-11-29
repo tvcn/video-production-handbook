@@ -15,7 +15,7 @@ canonical_path: /article/method-ending-weak/
 status: published
 diagram: /images/diagrams/zh/method-ending-weak.svg
 diagram_alt: 结尾没力的结构示意图。
-diagram_caption: 看“把结尾改成一个二选一，两个选项都要失…”和“让他做出选择，不要让别人替他解决”两处，判断症状能不能被复述成一句可观察的话。
+diagram_caption: 看“把结尾改成一个二选一，两个选项都要失去东西”和“让他做出选择，不要让别人替他解决”两处，判断症状能不能被复述成一句可观察的话。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -32,7 +32,7 @@ source_kind: experience
 <h2>图解</h2>
 <figure data-media-id="method-ending-weak-core">
   <img src="/images/diagrams/zh/method-ending-weak.svg" alt="结尾没力的结构示意图。">
-  <figcaption>看“把结尾改成一个二选一，两个选项都要失…”和“让他做出选择，不要让别人替他解决”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
+  <figcaption>看“把结尾改成一个二选一，两个选项都要失去东西”和“让他做出选择，不要让别人替他解决”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

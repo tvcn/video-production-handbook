@@ -54,8 +54,8 @@ Conclusion：Give actors verbs: slower, hold the anger, do not touch her. Never 
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Give one verb at a time, then w… | Do not perform it for them. A demonstration is allowed, but they must then do it their way; a copy puts a second director in the frame |
-| Field conditions | Field practice: Give one verb at a time, th… | Do not give three adjectives at once; the actor plays “confused,” not the character |
+| Core use | Summary and field note: Give one verb at a time, then watch the take | Do not perform it for them. A demonstration is allowed, but they must then do it their way; a copy puts a second director in the frame |
+| Field conditions | Field practice: Give one verb at a time, then watch the take | Do not give three adjectives at once; the actor plays “confused,” not the character |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Do not perform it for them. A demonstration is allowed, but they must then do it their way; a copy puts a second director in the frame.</p>
@@ -73,22 +73,22 @@ Conditions: Give actors verbs: slower
 | Step | Operation | Observable result |
 |---|---|---|
 | 1 | Give one verb at a time, then watch playback | Each adjustment gives one verb with no adjective stack. |
-| 2 | If it is still wrong, change the verb, not the adjective | Two takes differ by one variable and the difference can… |
+| 2 | If it is still wrong, change the verb, not the adjective | Two takes differ by one variable and the difference can be named |
 | 3 | If the actor asks why, say “do it first, we'll explain after.” | The actor can repeat their next action. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not perform it for them. | Give one verb at a time, then watch playback. | If it is still wrong, change the verb, not the… | Each adjustment gives one verb with no adjective stack. |
-| Do not give three adjectives at once; the actor plays… | If the actor asks why, say “do it first, we'll… | Check 1 is only staged (“Each adjustment gives one verb… | Two takes differ by one variable and the difference can… |
-| Give actors verbs: slower | Adjust one action at a time. | Do not give three adjectives at once; the actor plays… | The actor can repeat their next action. |
+| Do not perform it for them. | Give one verb at a time, then watch playback. | If it is still wrong, change the verb, not the adjective | Each adjustment gives one verb with no adjective stack. |
+| Do not give three adjectives at once; the actor plays “confused,” not the character | If the actor asks why, say “do it first, we'll explain after | Check 1 is only staged (“Each adjustment gives one verb with no adjective stack | Two takes differ by one variable and the difference can be named |
+| Give actors verbs: slower | Adjust one action at a time. | Do not give three adjectives at once; the actor plays “confused,” not the character | The actor can repeat their next action. |
 
 ## Failure and fix
 
 <p>Do not give three adjectives at once; the actor plays “confused,” not the character.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Each adjustment gives one verb with no adjecti…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Two takes differ by one variable and the diffe…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not give three adjectives at once; the actor plays “confused,” not the character.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Each adjustment gives one verb with no adjective stack”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Two takes differ by one variable and the difference can be named”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not give three adjectives at once; the actor plays “confused,” not the character.</li></ul>
 
 ## Reusable output
 

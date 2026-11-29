@@ -68,8 +68,8 @@ Conclusion：Coverage fails when every shot is one size; add wide, close, and in
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Add a wide, a close, an insert,… | This page only covers “You Have No Coverage”; it does not replace You Have No Lights, You Cannot Write a Script, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
-| Field conditions | Field practice: For each action, shoot at l… | Do not shoot one long take and wrap; you will have no alternatives in the edit |
+| Core use | Summary and field note: Add a wide, a close, an insert, and a reverse | This page only covers “You Have No Coverage”; it does not replace You Have No Lights, You Cannot Write a Script, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
+| Field conditions | Field practice: For each action, shoot at least a wide, a medium, and a close-up” is not the main problem, start with “Add inserts: hands, feet, props, the gap in a door” | Do not shoot one long take and wrap; you will have no alternatives in the edit |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -80,15 +80,15 @@ Conclusion：Coverage fails when every shot is one size; add wide, close, and in
 
 ## Worked example
 
-Reproduce once with this page's object: For each action, shoot at least a wide, a medium…
+Reproduce once with this page's object: For each action, shoot at least a wide, a medium, and a close-up” is not the main problem, start with “Add inserts: hands, feet, props, the gap in a door”
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “You Have No Coverage”; it does… | For each action, shoot at least a wide, a medium… | Add inserts: hands, feet, props, the gap in a door. | Each action has a wide, a medium, and a close-up. |
-| Do not shoot one long take and wrap; you will… | Leave three seconds of handle at the head and tail… | With “You Have No Coverage”, these three moves make it… | Inserts cover hands, feet, props, and door gaps. |
-| Coverage fails when every shot is one size; | For “You Have No Coverage”, check three directions first. | With “You Have No Coverage”, these three moves make it… | Every take has three seconds of handle and the edit… |
+| This page only covers “You Have No Coverage”; it does not replace You Have No Lights, You Cannot Write a Script, 16mm: Cinema Left the Theater | For each action, shoot at least a wide, a medium, and a close-up” is not the main problem, start with “Add inserts: hands, feet, props, the gap in a door” | Add inserts: hands, feet, props, the gap in a door. | Each action has a wide, a medium, and a close-up. |
+| Do not shoot one long take and wrap; you will have no alternatives in the edit | Leave three seconds of handle at the head and tail of every take | With “You Have No Coverage”, these three moves make it worse | Inserts cover hands, feet, props, and door gaps. |
+| Coverage fails when every shot is one size; | For “You Have No Coverage”, check three directions first. | With “You Have No Coverage”, these three moves make it worse | Every take has three seconds of handle and the edit has alternatives |
 
 ## Failure and fix
 

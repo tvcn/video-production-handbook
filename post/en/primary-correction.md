@@ -51,7 +51,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Order: normalize exposure, normalize white balance, normalize contrast, then check…
+Task：Order: normalize exposure, normalize white balance, normalize contrast, then check shot-to-shot jumps
 
 Conclusion：Primary correction fixes exposure and white balance first. Do not hide technical problems under a look.
 
@@ -62,8 +62,8 @@ Conclusion：Primary correction fixes exposure and white balance first. Do not h
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Shoot a grey or color card first:… | Primary is not “make every shot equally bright.” Different shot sizes and lighting may differ; unify the reference, not the emotion |
-| Field conditions | Field practice: Shoot a gray or color chart;… | Do not use a LUT to hide technical problems; it makes them look prettier |
+| Core use | Summary and field note: Shoot a grey or color card first: set black to 0 to 5 and white below 100 | Primary is not “make every shot equally bright.” Different shot sizes and lighting may differ; unify the reference, not the emotion |
+| Field conditions | Field practice: Shoot a gray or color chart; set black to 0 to 5 and white below 100 | Do not use a LUT to hide technical problems; it makes them look prettier |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Primary is not “make every shot equally bright.” Different shot sizes and lighting may differ; unify the reference, not the emotion.</p>
@@ -80,23 +80,23 @@ Conditions: Windows 11 (RTX 3060) + macOS 14 (M1); re-run in DaVinci Resolve 20 
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Shoot a gray or color chart; set black to 0 to 5 and white below 100 | Black and white levels match across the scene and cuts… |
-| 2 | Match every shot in the scene for exposure and white balance, then check the skin line | Skin sits on the same vector line with no green… |
-| 3 | Add contrast and style only after the technical problems are gone | Turn off the style LUT and the image still holds… |
+| 1 | Shoot a gray or color chart; set black to 0 to 5 and white below 100 | Black and white levels match across the scene and cuts do not jump |
+| 2 | Match every shot in the scene for exposure and white balance, then check the skin line | Skin sits on the same vector line with no green or red drift between shots |
+| 3 | Add contrast and style only after the technical problems are gone | Turn off the style LUT and the image still holds technically |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Primary is not “make every shot equally bright.” Different shot… | Shoot a gray or color chart; set black to 0… | Match every shot in the scene for exposure and white… | Black and white levels match across the scene and cuts… |
-| Do not use a LUT to hide technical problems; it… | Add contrast and style only after the technical problems are… | Check 1 is only staged (“Black and white levels match… | Skin sits on the same vector line with no green… |
-| Primary correction fixes exposure and white balance first. | Order: normalize exposure, normalize white balance, normalize contrast, then check… | Do not use a LUT to hide technical problems; it… | Turn off the style LUT and the image still holds… |
+| Primary is not “make every shot equally bright.” Different shot sizes and lighting may differ | Shoot a gray or color chart; set black to 0 to 5 and white below 100 | Match every shot in the scene for exposure and white balance, then check the skin line | Black and white levels match across the scene and cuts do not jump |
+| Do not use a LUT to hide technical problems; it makes them look prettier | Add contrast and style only after the technical problems are gone | Check 1 is only staged (“Black and white levels match across the scene and cuts do not jump | Skin sits on the same vector line with no green or red drift between shots |
+| Primary correction fixes exposure and white balance first. | Order: normalize exposure, normalize white balance, normalize contrast, then check shot-to-shot jumps | Do not use a LUT to hide technical problems; it makes them look prettier | Turn off the style LUT and the image still holds technically |
 
 ## Failure and fix
 
 <p>Do not use a LUT to hide technical problems; it makes them look prettier.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Black and white levels match across the scene…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Skin sits on the same vector line with no gree…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use a LUT to hide technical problems; it makes them look prettier.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Black and white levels match across the scene and cuts do not jump”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Skin sits on the same vector line with no green or red drift between shots”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use a LUT to hide technical problems; it makes them look prettier.</li></ul>
 
 ## Reusable output
 

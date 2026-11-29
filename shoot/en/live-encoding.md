@@ -44,7 +44,7 @@ sources:
 
 ## Start with the answer
 
-Task：Test ten minutes before: dropped frames, latency, audio sync, backup…
+Task：Test ten minutes before: dropped frames, latency, audio sync, backup network
 
 Conclusion：Calculate uplink before bitrate, and always keep a local recording as backup.
 
@@ -55,8 +55,8 @@ Conclusion：Calculate uplink before bitrate, and always keep a local recording 
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Measure upload speed first: you… | Live is not recorded. Post cannot fix it; state information once, prepare captions and graphics in advance |
-| Field conditions | Field practice: Measure upload speed; 1.5 t… | Do not run one path or treat the stream as one-shot; a dropout kills more than soft image quality |
+| Core use | Summary and field note: Measure upload speed first: you need 1 | Live is not recorded. Post cannot fix it; state information once, prepare captions and graphics in advance |
+| Field conditions | Field practice: Measure upload speed; 1.5 times the target bitrate is the safe margin | Do not run one path or treat the stream as one-shot; a dropout kills more than soft image quality |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Live is not recorded. Post cannot fix it; state information once, prepare captions and graphics in advance.</p>
@@ -73,23 +73,23 @@ Conditions: Calculate uplink before bitrate
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Measure upload speed; 1.5 times the target bitrate is the safe margin | Uplink is at least 1.5 times the target bitrate and… |
-| 2 | Set a primary stream, a hotspot backup, and a high-bitrate local recording | When the primary drops, the hotspot backup and local recording… |
-| 3 | Rehearse a disconnection and record the dropout time and recovery steps | The rehearsal log shows the dropout time, cause, and recovery… |
+| 1 | Measure upload speed; 1.5 times the target bitrate is the safe margin | Uplink is at least 1.5 times the target bitrate and the margin is recorded |
+| 2 | Set a primary stream, a hotspot backup, and a high-bitrate local recording | When the primary drops, the hotspot backup and local recording still run |
+| 3 | Rehearse a disconnection and record the dropout time and recovery steps | The rehearsal log shows the dropout time, cause, and recovery duration |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Live is not recorded. | Measure upload speed; 1.5 times the target bitrate is the… | Set a primary stream, a hotspot backup, and a high-bitrate… | Uplink is at least 1.5 times the target bitrate and… |
-| Do not run one path or treat the stream as… | Rehearse a disconnection and record the dropout time and recovery… | Check 1 is only staged (“Uplink is at least 1.5… | When the primary drops, the hotspot backup and local recording… |
-| Calculate uplink before bitrate | Test ten minutes before: dropped frames, latency, audio sync, backup… | Do not run one path or treat the stream as… | The rehearsal log shows the dropout time, cause, and recovery… |
+| Live is not recorded. | Measure upload speed; 1.5 times the target bitrate is the safe margin | Set a primary stream, a hotspot backup, and a high-bitrate local recording | Uplink is at least 1.5 times the target bitrate and the margin is recorded |
+| Do not run one path or treat the stream as one-shot | Rehearse a disconnection and record the dropout time and recovery steps | Check 1 is only staged (“Uplink is at least 1.5 times the target bitrate and the margin is recorded | When the primary drops, the hotspot backup and local recording still run |
+| Calculate uplink before bitrate | Test ten minutes before: dropped frames, latency, audio sync, backup network | Do not run one path or treat the stream as one-shot | The rehearsal log shows the dropout time, cause, and recovery duration |
 
 ## Failure and fix
 
 <p>Do not run one path or treat the stream as one-shot; a dropout kills more than soft image quality.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Uplink is at least 1.5 times the target bitrat…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“When the primary drops, the hotspot backup and…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not run one path or treat the stream as one-shot; a dropout kills more than soft image quality.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Uplink is at least 1.5 times the target bitrate and the margin is recorded”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“When the primary drops, the hotspot backup and local recording still run”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not run one path or treat the stream as one-shot; a dropout kills more than soft image quality.</li></ul>
 
 ## Reusable output
 

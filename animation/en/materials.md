@@ -43,7 +43,7 @@ sources:
 
 ## Start with the answer
 
-Task：Test with a gray ball and a grid: check reflection…
+Task：Test with a gray ball and a grid: check reflection, roughness and normal
 
 Conclusion：Roughness and specular decide plastic, wood, or metal before texture maps.
 
@@ -66,8 +66,8 @@ Conclusion：Roughness and specular decide plastic, wood, or metal before textur
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Under one light, test three sph… | Materials cannot save a model. Without thickness, seams and bevels, the best texture still looks like paper. Fix shape first |
-| Field conditions | Field practice: Place a known-size referenc… | Do not hide material with texture; wrong roughness looks like paper no matter the map |
+| Core use | Summary and field note: Under one light, test three spheres with roughness from 0 | Materials cannot save a model. Without thickness, seams and bevels, the best texture still looks like paper. Fix shape first |
+| Field conditions | Field practice: Place a known-size reference (coin, A4 sheet) in the scene and calibrate texture repeats first | Do not hide material with texture; wrong roughness looks like paper no matter the map |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Materials cannot save a model. Without thickness, seams and bevels, the best texture still looks like paper. Fix shape first.</p>
@@ -85,23 +85,23 @@ Conditions: Roughness and specular decide plastic
 | Step | Operation | Observable result |
 |---|---|---|
 | 1 | Place a known-size reference (coin, A4 sheet) in the scene and calibrate texture repeats first | Three spheres show clearly different highlight sizes under one light. |
-| 2 | Use a grayscale roughness map, not one value. Paint oil, dry and worn areas separately | The difference between 0.2 and 0.8 roughness is nameable, not… |
-| 3 | Start normal strength at 0.3 and add gradually; maxed-out normals darken edges | Texture is added after material approval and does not hide… |
+| 2 | Use a grayscale roughness map, not one value. Paint oil, dry and worn areas separately | The difference between 0.2 and 0.8 roughness is nameable, not just color |
+| 3 | Start normal strength at 0.3 and add gradually; maxed-out normals darken edges | Texture is added after material approval and does not hide highlight issues |
 | 4 | Judge materials under final lighting, not default HDRI. Change the light and the material reads differently | Three spheres show clearly different highlight sizes under one light. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Materials cannot save a model. | Test three spheres under one light with roughness from 0.2… | Compare highlight size and edge softness. | Three spheres show clearly different highlight sizes under one light. |
-| Do not hide material with texture; wrong roughness looks like… | Lock the material before adding texture. | Check 1 is only staged (“Three spheres show clearly different… | The difference between 0.2 and 0.8 roughness is nameable, not… |
-| Roughness and specular decide plastic | Test with a gray ball and a grid: check reflection… | Do not hide material with texture; wrong roughness looks like… | Texture is added after material approval and does not hide… |
+| Materials cannot save a model. | Test three spheres under one light with roughness from 0.2 to 0 | Compare highlight size and edge softness. | Three spheres show clearly different highlight sizes under one light. |
+| Do not hide material with texture; wrong roughness looks like paper no matter the map | Lock the material before adding texture. | Check 1 is only staged (“Three spheres show clearly different highlight sizes under one light | The difference between 0.2 and 0.8 roughness is nameable, not just color |
+| Roughness and specular decide plastic | Test with a gray ball and a grid: check reflection, roughness and normal | Do not hide material with texture; wrong roughness looks like paper no matter the map | Texture is added after material approval and does not hide highlight issues |
 
 ## Failure and fix
 
 <p>Do not hide material with texture; wrong roughness looks like paper no matter the map.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Three spheres show clearly different highlight…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The difference between 0.2 and 0.8 roughness i…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not hide material with texture; wrong roughness looks like paper no matter the map.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Three spheres show clearly different highlight sizes under one light”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The difference between 0.2 and 0.8 roughness is nameable, not just color”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not hide material with texture; wrong roughness looks like paper no matter the map.</li></ul>
 
 ## Reusable output
 

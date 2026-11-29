@@ -15,7 +15,7 @@ canonical_path: /article/method-line-flat/
 status: published
 diagram: /images/diagrams/zh/method-line-flat.svg
 diagram_alt: 台词像念稿的结构示意图。
-diagram_caption: 看“把解释性台词删掉，只留欲望和阻力”和“给每句台词配一个动作或对象：看谁、拿…”两处，判断症状能不能被复述成一句可观察的话。
+diagram_caption: 看“把解释性台词删掉，只留欲望和阻力”和“给每句台词配一个动作或对象：看谁、拿什么、走到哪”两处，判断症状能不能被复述成一句可观察的话。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -32,7 +32,7 @@ source_kind: experience
 <h2>图解</h2>
 <figure data-media-id="method-line-flat-core">
   <img src="/images/diagrams/zh/method-line-flat.svg" alt="台词像念稿的结构示意图。">
-  <figcaption>看“把解释性台词删掉，只留欲望和阻力”和“给每句台词配一个动作或对象：看谁、拿…”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
+  <figcaption>看“把解释性台词删掉，只留欲望和阻力”和“给每句台词配一个动作或对象：看谁、拿什么、走到哪”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

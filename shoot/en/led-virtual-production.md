@@ -42,7 +42,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each…
+Task：Follow the order and keep a checkable record at each step
 
 Conclusion：LED virtual production is not swapping a backdrop for a screen. It binds practical light, camera tracking, panel refresh, and color into one chain; if one link is loose, the light on the actor separates from the background.
 
@@ -76,7 +76,7 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Core use | Summary and field note: Confirm gear, scene and accepta… | This page only covers “LED Virtual Production: Wall, Tracking, Sync, and Color”; it does not replace LED Volume: Track First, Light Second, Focal Length: Decide How Close the Audience Stands, Color: Match First, Style Second. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Color: the wall is a light, not a monitor” section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “First decision: wall or green screen” section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
-| Field conditions | Field practice: The background the actor mu… | Conclusions may fail when conditions change |
+| Field conditions | Field practice: The background the actor must see is worth a wall | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -91,9 +91,9 @@ Reproduce once with this page's object: The background the actor must see is wor
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “LED Virtual Production: Wall, Tracking, Sync… | The background the actor must see is worth a wall | Tracking records camera, focal length, and distortion | The background the actor must see is worth a wall. |
-| This page only covers “LED Virtual Production: Wall, Tracking, Sync… | Latency is tested with a moving object and lip sync | A car ad set the wall bright for the background… | Tracking records camera, focal length, and distortion. |
-| LED virtual production is not swapping a backdrop for a… | Follow the order and keep a checkable record at each… | The fix was two stops down on the wall, a… | Latency is tested with a moving object and lip sync. |
+| This page only covers “LED Virtual Production: Wall, Tracking, Sync, and Color” | The background the actor must see is worth a wall | Tracking records camera, focal length, and distortion | The background the actor must see is worth a wall. |
+| This page only covers “LED Virtual Production: Wall, Tracking, Sync, and Color” | Latency is tested with a moving object and lip sync | A car ad set the wall bright for the background but did not fill the actor | Tracking records camera, focal length, and distortion. |
+| LED virtual production is not swapping a backdrop for a screen | Follow the order and keep a checkable record at each step | The fix was two stops down on the wall, a soft fill on the actor, and a re-shoot of the push-in | Latency is tested with a moving object and lip sync. |
 
 ## Failure and fix
 

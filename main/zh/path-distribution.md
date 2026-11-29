@@ -15,7 +15,7 @@ canonical_path: /article/path-distribution/
 status: published
 diagram: /images/diagrams/zh/path-distribution.svg
 diagram_alt: 发布与运营的结构示意图。
-diagram_caption: 看“第 1 步：母版 ：母版不改，平台版…”和“第 2 步：平台规格 ：不要凭记忆写…”两处，判断症状能不能被复述成一句可观察的话。
+diagram_caption: 看“第 1 步：母版 ：母版不改，平台版都从它派生”和“第 2 步：平台规格 ：不要凭记忆写规格，发布前打开平台帮助页核对”两处，判断症状能不能被复述成一句可观察的话。
 difficulty: beginner
 stage: field-note
 format: learning-path
@@ -31,7 +31,7 @@ source_kind: experience
 <h2>图解</h2>
 <figure data-media-id="path-distribution-core">
   <img src="/images/diagrams/zh/path-distribution.svg" alt="发布与运营的结构示意图。">
-  <figcaption>看“第 1 步：母版 ：母版不改，平台版…”和“第 2 步：平台规格 ：不要凭记忆写…”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
+  <figcaption>看“第 1 步：母版 ：母版不改，平台版都从它派生”和“第 2 步：平台规格 ：不要凭记忆写规格，发布前打开平台帮助页核对”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -58,7 +58,7 @@ source_kind: experience
 | 输入/条件 | 从哪里确认 | 不适用或常见错误 |
 |---|---|---|
 | 核心用途 | 摘要与现场说明：先确认设备、场景与验收条件 | 本页只解决一个具体问题，不替代其他页的判断 |
-| 现场条件 | 现场做法：第 1 步：母版 ：母版不改，平台版都从它派生。文件名写“… | 一版通投：平台不是管道，观众在里面的观看方式不一样。 发布当天才做封面：赶出来的封面没人点。 同一天改标题、封面、简介：数据动了也不知道为什么 |
+| 现场条件 | 现场做法：第 1 步：母版 ：母版不改，平台版都从它派生。文件名写“片名_master_日期” | 一版通投：平台不是管道，观众在里面的观看方式不一样。 发布当天才做封面：赶出来的封面没人点。 同一天改标题、封面、简介：数据动了也不知道为什么 |
 | 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
 
 ## 怎么做

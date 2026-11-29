@@ -15,7 +15,7 @@ canonical_path: /article/project-structure/
 status: published
 diagram: /images/diagrams/zh/project-structure.svg
 diagram_alt: 项目结构：文件夹比软件重要的结构示意图。
-diagram_caption: 看“根目录建 01_media、02_p…”和“文件名用日期_场次_机位，别用“最终…”两处，判断剪掉一个镜头后，节奏是更快还是更乱。
+diagram_caption: 看“根目录建 01_media、02_project、03_exports、04_docs”和“文件名用日期_场次_机位，别用“最终版”两处，判断剪掉一个镜头后，节奏是更快还是更乱。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -38,7 +38,7 @@ sources:
 <h2>图解</h2>
 <figure data-media-id="project-structure-core">
   <img src="/images/diagrams/zh/project-structure.svg" alt="项目结构：文件夹比软件重要的结构示意图。">
-  <figcaption>看“根目录建 01_media、02_p…”和“文件名用日期_场次_机位，别用“最终…”两处，判断剪掉一个镜头后，节奏是更快还是更乱。</figcaption>
+  <figcaption>看“根目录建 01_media、02_project、03_exports、04_docs”和“文件名用日期_场次_机位，别用“最终版”两处，判断剪掉一个镜头后，节奏是更快还是更乱。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -55,8 +55,8 @@ sources:
 
 | 输入/条件 | 从哪里确认 | 不适用或常见错误 |
 |---|---|---|
-| 核心用途 | 摘要与现场说明：根目录建 01_media、02_project、03_exp… | 结构不是给人看的装饰。别人拿到硬盘，能否在五分钟内找到原素材和最新工程，才是验收标准 |
-| 现场条件 | 现场做法：根目录建 01_media、02_project、03… | 别把素材放在桌面；系统重装就没了 |
+| 核心用途 | 摘要与现场说明：根目录建 01_media、02_project、03_exports、04_docs | 结构不是给人看的装饰。别人拿到硬盘，能否在五分钟内找到原素材和最新工程，才是验收标准 |
+| 现场条件 | 现场做法：根目录建 01_media、02_project、03_exports、04_docs | 别把素材放在桌面；系统重装就没了 |
 | 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
 
 <p>结构不是给人看的装饰。别人拿到硬盘，能否在五分钟内找到原素材和最新工程，才是验收标准。</p>
@@ -105,7 +105,7 @@ sources:
 
 ## 延伸
 
-<p><strong>10 分钟练习：</strong>拿一段 30 秒素材做 A/B，只改“根目录建 01_media、02_p…”；记下一个时间码和一处差异，再决定是否保留。</p>
+<p><strong>10 分钟练习：</strong>拿一段 30 秒素材做 A/B，只改“根目录建 01_media、02_project、03_exports、04_docs”；记下一个时间码和一处差异，再决定是否保留。</p>
 
 <!-- DEEP_DIVE_START -->
 ## 深读

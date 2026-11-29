@@ -44,7 +44,7 @@ sources:
 
 ## Start with the answer
 
-Task：For “Dual-System Sync: Clap and Timecode”, check three directions first.…
+Task：For “Dual-System Sync: Clap and Timecode”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows
 
 Conclusion：Clap first, then timecode; when both match, post does not have to listen to every take.
 
@@ -67,8 +67,8 @@ Conclusion：Clap first, then timecode; when both match, post does not have to l
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Clap three times and record it… | This page only covers “Dual-System Sync: Clap and Timecode”; it does not replace Export Failure Fix: Codec, Disk, Permission, H.264 Export: Bitrate and Compatibility, Dual-System Sound: Slate and Timecode. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S67] [IETF: RFC 8216 (HLS)](https://datatracker.ietf.org/doc/html/rfc8216) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Do this” section against HLS protocol spec, not live-operations advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
-| Field conditions | Field practice: Clap three times while the… | Do not clap only once; if it misses, there is no second reference |
+| Core use | Summary and field note: Clap three times and record it on the recorder | This page only covers “Dual-System Sync: Clap and Timecode”; it does not replace Export Failure Fix: Codec, Disk, Permission, H.264 Export: Bitrate and Compatibility, Dual-System Sound: Slate and Timecode. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S67] [IETF: RFC 8216 (HLS)](https://datatracker.ietf.org/doc/html/rfc8216) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Do this” section against HLS protocol spec, not live-operations advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
+| Field conditions | Field practice: Clap three times while the recorder runs | Do not clap only once; if it misses, there is no second reference |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -85,9 +85,9 @@ Reproduce once with this page's object: Clap three times while the recorder runs
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Dual-System Sync: Clap and Timecode”; it… | Clap three times while the recorder runs. | Sync by waveform, then by timecode. | Three claps are recorded by both camera and recorder. |
-| Do not clap only once; if it misses, there is… | Pass only under one frame of drift. | Check 1 is only staged (“Three claps are recorded by… | Waveform and timecode alignment are both performed. |
-| Clap first | For “Dual-System Sync: Clap and Timecode”, check three directions first.… | With “Dual-System Sync: Clap and Timecode”, these three moves make… | The two tracks drift under one frame. |
+| This page only covers “Dual-System Sync: Clap and Timecode”; it does not replace Export Failure Fix: Codec, Disk, Permission, H | Clap three times while the recorder runs. | Sync by waveform, then by timecode. | Three claps are recorded by both camera and recorder. |
+| Do not clap only once; if it misses, there is no second reference | Pass only under one frame of drift. | Check 1 is only staged (“Three claps are recorded by both camera and recorder | Waveform and timecode alignment are both performed. |
+| Clap first | For “Dual-System Sync: Clap and Timecode”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows | With “Dual-System Sync: Clap and Timecode”, these three moves make it worse | The two tracks drift under one frame. |
 
 ## Failure and fix
 
@@ -95,7 +95,7 @@ Reproduce once with this page's object: Clap three times while the recorder runs
 
 <p>With “Dual-System Sync: Clap and Timecode”, these three moves make it worse. Pick one replacement action and do not change three variables at once.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Failure</th><th>Why it gets worse</th><th>Replace with</th></tr></thead><tbody><tr><td>Align by ear</td><td>Two or three frames off reads as bad lip-sync</td><td>Clap/timecode</td></tr><tr><td>Check only the start</td><td>The head syncs and the tail drifts</td><td>Check the end</td></tr><tr><td>Ignore sample rate</td><td>Pitch rises or falls</td><td>Use 48kHz</td></tr></tbody></table></div>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Three claps are recorded by both camera and re…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Waveform and timecode alignment are both perfo…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not clap only once; if it misses, there is no second reference.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Three claps are recorded by both camera and recorder”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Waveform and timecode alignment are both performed”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not clap only once; if it misses, there is no second reference.</li></ul>
 
 ## Reusable output
 

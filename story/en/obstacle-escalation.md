@@ -39,7 +39,7 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：Keep a three-column sheet: the goal, what blocks it this…
+Task：Keep a three-column sheet: the goal, what blocks it this time, and what is lost if it fails
 
 Conclusion：Hit the same obstacle three times and raise the cost each time; only then does the character look cornered.
 
@@ -50,8 +50,8 @@ Conclusion：Hit the same obstacle three times and raise the cost each time; onl
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Put three obstacles in one scen… | In a 60–90 second short, two escalations are enough; a third usually squeezes out the ending. Do not replace “harder choice” with “worse luck.” |
-| Field conditions | Field practice: First refusal costs one sen… | Do not swap in a new obstacle each time; without escalation, pressure never accumulates |
+| Core use | Summary and field note: Put three obstacles in one scene: the first turns them back with a sentence, the second costs time, the third costs a relationship | In a 60–90 second short, two escalations are enough; a third usually squeezes out the ending. Do not replace “harder choice” with “worse luck.” |
+| Field conditions | Field practice: First refusal costs one sentence | Do not swap in a new obstacle each time; without escalation, pressure never accumulates |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>In a 60–90 second short, two escalations are enough; a third usually squeezes out the ending. Do not replace “harder choice” with “worse luck.”</p>
@@ -64,27 +64,27 @@ Conclusion：Hit the same obstacle three times and raise the cost each time; onl
 
 ## Worked example
 
-Conditions: Hit the same obstacle three times and raise the cost…
+Conditions: Hit the same obstacle three times and raise the cost each time
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | First refusal costs one sentence | All three refusals come from the same obstacle, not three… |
+| 1 | First refusal costs one sentence | All three refusals come from the same obstacle, not three new troubles |
 | 2 | Second costs time, such as a wasted day | Each cost is higher: a sentence, a day, a person. |
-| 3 | Third costs a person or a relationship and forces a choice | After the third, the character must choose and cannot go… |
+| 3 | Third costs a person or a relationship and forces a choice | After the third, the character must choose and cannot go back unchanged |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| In a 60–90 second short, two escalations are enough; a… | First refusal costs one sentence. | Second costs time, such as a wasted day. | All three refusals come from the same obstacle, not three… |
-| Do not swap in a new obstacle each time; without… | Third costs a person or a relationship and forces a… | Check 1 is only staged (“All three refusals come from… | Each cost is higher: a sentence, a day, a person. |
-| Hit the same obstacle three times and raise the cost… | Keep a three-column sheet: the goal, what blocks it this… | Do not swap in a new obstacle each time; without… | After the third, the character must choose and cannot go… |
+| In a 60–90 second short, two escalations are enough; a third usually squeezes out the ending | First refusal costs one sentence. | Second costs time, such as a wasted day. | All three refusals come from the same obstacle, not three new troubles |
+| Do not swap in a new obstacle each time; without escalation, pressure never accumulates | Third costs a person or a relationship and forces a choice | Check 1 is only staged (“All three refusals come from the same obstacle, not three new troubles | Each cost is higher: a sentence, a day, a person. |
+| Hit the same obstacle three times and raise the cost each time | Keep a three-column sheet: the goal, what blocks it this time, and what is lost if it fails | Do not swap in a new obstacle each time; without escalation, pressure never accumulates | After the third, the character must choose and cannot go back unchanged |
 
 ## Failure and fix
 
 <p>Do not swap in a new obstacle each time; without escalation, pressure never accumulates.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“All three refusals come from the same obstacle…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Each cost is higher: a sentence, a day, a pers…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not swap in a new obstacle each time; without escalation, pressure never accumulates.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“All three refusals come from the same obstacle, not three new troubles”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Each cost is higher: a sentence, a day, a person”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not swap in a new obstacle each time; without escalation, pressure never accumulates.</li></ul>
 
 ## Reusable output
 

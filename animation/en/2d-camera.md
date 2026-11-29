@@ -44,7 +44,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：For a push-in, decide whether to move the camera or…
+Task：For a push-in, decide whether to move the camera or scale the layer
 
 Conclusion：A 2D camera is not one big pan; multiple layers at different speeds create space.
 
@@ -66,8 +66,8 @@ Conclusion：A 2D camera is not one big pan; multiple layers at different speeds
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Split the background into far,… | A 2D camera cannot replace perspective. If layer scale is wrong, complex moves still look like paper; draw the space first |
-| Field conditions | Field practice: Build the background at twi… | Do not pan the whole image at one speed; equal layers flatten the space |
+| Core use | Summary and field note: Split the background into far, middle, and near layers and pan them at 1:2:4 speed | A 2D camera cannot replace perspective. If layer scale is wrong, complex moves still look like paper; draw the space first |
+| Field conditions | Field practice: Build the background at twice final size to give the camera room | Do not pan the whole image at one speed; equal layers flatten the space |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>A 2D camera cannot replace perspective. If layer scale is wrong, complex moves still look like paper; draw the space first.</p>
@@ -84,24 +84,24 @@ Conditions: A 2D camera is not one big pan;
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Build the background at twice final size to give the camera room. Do not push a final-size plate | Far, mid, and near layers move at different speeds near… |
-| 2 | Use two or three camera keyframes with ease in/out. Linear keys feel like a conveyor belt | The character layer is separate and does not slide with… |
+| 1 | Build the background at twice final size to give the camera room. Do not push a final-size plate | Far, mid, and near layers move at different speeds near 1:2:4 |
+| 2 | Use two or three camera keyframes with ease in/out. Linear keys feel like a conveyor belt | The character layer is separate and does not slide with the background |
 | 3 | Tune motion blur per layer and speed; foreground and background should not share one setting | One pan shows near-fast, far-slow parallax. |
-| 4 | Toggle each layer before output; check blank edges, seams and repeated texture | Far, mid, and near layers move at different speeds near… |
+| 4 | Toggle each layer before output; check blank edges, seams and repeated texture | Far, mid, and near layers move at different speeds near 1:2:4 |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| A 2D camera cannot replace perspective. | Split the background into far mountain, midground, near trees. | Pan at speeds of 1:2:4. | Far, mid, and near layers move at different speeds near… |
-| Do not pan the whole image at one speed; equal… | Keep the character on a separate layer, still or with… | Check 1 is only staged (“Far, mid, and near layers… | The character layer is separate and does not slide with… |
-| A 2D camera is not one big pan; | For a push-in, decide whether to move the camera or… | Do not pan the whole image at one speed; equal… | One pan shows near-fast, far-slow parallax. |
+| A 2D camera cannot replace perspective. | Split the background into far mountain, midground, near trees. | Pan at speeds of 1:2:4. | Far, mid, and near layers move at different speeds near 1:2:4 |
+| Do not pan the whole image at one speed; equal layers flatten the space | Keep the character on a separate layer, still or with a small follow | Check 1 is only staged (“Far, mid, and near layers move at different speeds near 1:2:4 | The character layer is separate and does not slide with the background |
+| A 2D camera is not one big pan; | For a push-in, decide whether to move the camera or scale the layer | Do not pan the whole image at one speed; equal layers flatten the space | One pan shows near-fast, far-slow parallax. |
 
 ## Failure and fix
 
 <p>Do not pan the whole image at one speed; equal layers flatten the space.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Far, mid, and near layers move at different sp…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The character layer is separate and does not s…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not pan the whole image at one speed; equal layers flatten the space.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Far, mid, and near layers move at different speeds near 1:2:4”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The character layer is separate and does not slide with the background”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not pan the whole image at one speed; equal layers flatten the space.</li></ul>
 
 ## Reusable output
 

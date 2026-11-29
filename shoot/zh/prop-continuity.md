@@ -15,7 +15,7 @@ canonical_path: /article/prop-continuity/
 status: published
 diagram: /images/diagrams/zh/prop-continuity.svg
 diagram_alt: 道具连贯：杯子放在哪的结构示意图。
-diagram_caption: 看“开机前拍桌面、手部和服装，记下杯柄朝…”和“每场结束再拍一次，和开机照并排对比”两处，判断高光、肤色和声音有没有被同时保住。
+diagram_caption: 看“开机前拍桌面、手部和服装，记下杯柄朝向”和“每场结束再拍一次，和开机照并排对比”两处，判断高光、肤色和声音有没有被同时保住。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -35,7 +35,7 @@ sources:
 <h2>图解</h2>
 <figure data-media-id="prop-continuity-core">
   <img src="/images/diagrams/zh/prop-continuity.svg" alt="道具连贯：杯子放在哪的结构示意图。">
-  <figcaption>看“开机前拍桌面、手部和服装，记下杯柄朝…”和“每场结束再拍一次，和开机照并排对比”两处，判断高光、肤色和声音有没有被同时保住。</figcaption>
+  <figcaption>看“开机前拍桌面、手部和服装，记下杯柄朝向”和“每场结束再拍一次，和开机照并排对比”两处，判断高光、肤色和声音有没有被同时保住。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -102,7 +102,7 @@ sources:
 
 ## 延伸
 
-<p><strong>10 分钟练习：</strong>用同一扇窗拍三条 10 秒，只改“开机前拍桌面、手部和服装，记下杯柄朝…”；比较高光、肤色和背景，选一条能直接剪的。</p>
+<p><strong>10 分钟练习：</strong>用同一扇窗拍三条 10 秒，只改“开机前拍桌面、手部和服装，记下杯柄朝向”；比较高光、肤色和背景，选一条能直接剪的。</p>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读

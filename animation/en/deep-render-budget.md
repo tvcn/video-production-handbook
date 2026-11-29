@@ -54,7 +54,7 @@ Conclusion: set the input with A 50 percent low-sample pass shows whether noise 
 |---|---|---|
 | Input for Render: Samples and Noise | Single page, material list and on-site record | Do not brute-force noise with total samples; without the source, … |
 | Intermediate result of Cloud Render: Cost and Transfer | Single page, sample or project file | Do not look at price per frame alone; uploading 10 GB can take lo… |
-| Hand-off gate of Asset Handoff: Names, Versions, Cache | Single page and a third review | Do not leave assets on a personal desktop; the next person cannot… |
+| Hand-off gate of Asset Handoff: Names, Versions, Cache | Single page and a third review | Do not leave assets on a personal desktop; the next person cannot repeat the result |
 | Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
 | Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
 
@@ -90,7 +90,7 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 |---|---|---|---|
 | Do not brute-force noise with total samples; without the source, … | Rewrite row one of the condition sheet as a tickable version of A 50 percent low-sample pass shows whether noise comes from light or material | Return to the single page Render: Samples and Noise | A third person can restate the input |
 | Do not look at price per frame alone; uploading 10 GB can take lo… | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
-| Do not leave assets on a personal desktop; the next person cannot… | Rewrite Final noise is traced to a specific source, not brute-forced as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
+| Do not leave assets on a personal desktop; the next person cannot repeat the result | Rewrite Final noise is traced to a specific source, not brute-forced as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
 | The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
 
 ## Failure and fix
@@ -99,7 +99,7 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 |---|---|---|
 | Do not brute-force noise with total samples; without the source, … | Input conditions were never written in a checkable form | Rewrite row one with A 50 percent low-sample pass shows whether noise comes from light or material |
 | Do not look at price per frame alone; uploading 10 GB can take lo… | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
-| Do not leave assets on a personal desktop; the next person cannot… | The acceptance line states a conclusion, not an observable signal | Rewrite Final noise is traced to a specific source, not brute-forced as a concrete action or state |
+| Do not leave assets on a personal desktop; the next person cannot repeat the result | The acceptance line states a conclusion, not an observable signal | Rewrite Final noise is traced to a specific source, not brute-forced as a concrete action or state |
 | Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
 
 ## Acceptance checklist

@@ -44,7 +44,7 @@ sources:
 
 ## Start with the answer
 
-Task：Test each lamp at pickup for color, output, flicker and…
+Task：Test each lamp at pickup for color, output, flicker and accessories
 
 Conclusion：List, test, and photograph the gear; one missing soft box costs an hour on set.
 
@@ -55,8 +55,8 @@ Conclusion：List, test, and photograph the gear; one missing soft box costs an 
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: List every light, softbox, stan… | More lamps is not better light. Two fighting from one position lose to one lamp and a diffusion frame. Get direction right, then quantity |
-| Field conditions | Field practice: List lights, softboxes, sta… | Do not count heads only; one missing softbox or mount stops the shoot |
+| Core use | Summary and field note: List every light, softbox, stand, sandbag, and cable | More lamps is not better light. Two fighting from one position lose to one lamp and a diffusion frame. Get direction right, then quantity |
+| Field conditions | Field practice: List lights, softboxes, stands, sandbags, cables, and gels | Do not count heads only; one missing softbox or mount stops the shoot |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>More lamps is not better light. Two fighting from one position lose to one lamp and a diffusion frame. Get direction right, then quantity.</p>
@@ -74,7 +74,7 @@ Conditions: and photograph the gear;
 | Step | Operation | Observable result |
 |---|---|---|
 | 1 | List lights, softboxes, stands, sandbags, cables, and gels | The list covers lights, softboxes, stands, sandbags, cables, and gels. |
-| 2 | Power up each unit and test color temperature and output | Every unit was powered up and tested for color temperature… |
+| 2 | Power up each unit and test color temperature and output | Every unit was powered up and tested for color temperature and output |
 | 3 | Video the condition and accessories; compare before returning | Condition and accessories are videoed and checked before return. |
 
 ## Decision table
@@ -82,14 +82,14 @@ Conditions: and photograph the gear;
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | More lamps is not better light. | List lights, softboxes, stands, sandbags, cables, and gels. | Power up each unit and test color temperature and output. | The list covers lights, softboxes, stands, sandbags, cables, and gels. |
-| Do not count heads only; one missing softbox or mount… | Video the condition and accessories; compare before returning. | Check 1 is only staged (“The list covers lights, softboxes… | Every unit was powered up and tested for color temperature… |
-| and photograph the gear; | Test each lamp at pickup for color, output, flicker and… | Do not count heads only; one missing softbox or mount… | Condition and accessories are videoed and checked before return. |
+| Do not count heads only; one missing softbox or mount stops the shoot | Video the condition and accessories; compare before returning. | Check 1 is only staged (“The list covers lights, softboxes, stands, sandbags, cables, and gels | Every unit was powered up and tested for color temperature and output |
+| and photograph the gear; | Test each lamp at pickup for color, output, flicker and accessories | Do not count heads only; one missing softbox or mount stops the shoot | Condition and accessories are videoed and checked before return. |
 
 ## Failure and fix
 
 <p>Do not count heads only; one missing softbox or mount stops the shoot.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The list covers lights, softboxes, stands, san…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Every unit was powered up and tested for color…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not count heads only; one missing softbox or mount stops the shoot.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The list covers lights, softboxes, stands, sandbags, cables, and gels”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Every unit was powered up and tested for color temperature and output”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not count heads only; one missing softbox or mount stops the shoot.</li></ul>
 
 ## Reusable output
 

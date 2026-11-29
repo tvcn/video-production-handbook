@@ -40,7 +40,7 @@ sources:
 
 ## Start with the answer
 
-Task：Fix three variables: four minutes, festival/art platform, and the goal…
+Task：Fix three variables: four minutes, festival/art platform, and the goal is “the viewer can name the rule and the break
 
 Conclusion：An eight-beat breakdown of a four-minute experimental film: pre-rule, rule, three repetitions, break, consequence, stop.
 
@@ -70,7 +70,7 @@ Conclusion：An eight-beat breakdown of a four-minute experimental film: pre-rul
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Core use | Summary and field note: Confirm gear, scene and accepta… | This page solves one concrete problem and does not replace other pages |
-| Field conditions | Field practice: 0:00–0:10 | Picture: before… | Conclusions may fail when conditions change |
+| Field conditions | Field practice: 0:00–0:10 | Picture: before the rule: an empty space, object, or preparation | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -92,13 +92,13 @@ Conditions: An eight-beat breakdown of a four-minute experimental film: pre-rule
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace… | 0:00–0:10 | 0:10–0:20 | The rule is established in the first twenty seconds. |
-| This page solves one concrete problem and does not replace… | 0:20–0:60 | This page solves one concrete problem and does not replace… | The first repetition is complete, not fragmented. |
-| An eight-beat breakdown of a four-minute experimental film: pre-rule | Fix three variables: four minutes, festival/art platform, and the goal… | The note covers listed conditions only, not a lab test | One variable changes per repetition. |
+| This page solves one concrete problem and does not replace other pages | 0:00–0:10 | 0:10–0:20 | The rule is established in the first twenty seconds. |
+| This page solves one concrete problem and does not replace other pages | 0:20–0:60 | This page solves one concrete problem and does not replace other pages | The first repetition is complete, not fragmented. |
+| An eight-beat breakdown of a four-minute experimental film: pre-rule | Fix three variables: four minutes, festival/art platform, and the goal is “the viewer can name the rule and the break | The note covers listed conditions only, not a lab test | One variable changes per repetition. |
 
 ## Failure and fix
 
-This page solves one concrete problem and does not replace…
+This page solves one concrete problem and does not replace other pages
 
 ## Reusable output
 

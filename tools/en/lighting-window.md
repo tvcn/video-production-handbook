@@ -39,7 +39,7 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：The closer the subject, the higher the contrast; to soften…
+Task：The closer the subject, the higher the contrast; to soften, move them back or add diffusion
 
 Conclusion：Place the reflector on the shadow side, not by the window; it fills shadow, not adds light.
 
@@ -55,7 +55,7 @@ Conclusion：Place the reflector on the shadow side, not by the window; it fills
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Put the reflector on the shadow… | Window light is beautiful and unstable. For long interviews, prepare fill; a cloud passing breaks shot-to-shot continuity |
+| Core use | Summary and field note: Put the reflector on the shadow side, one meter away at 45 degrees | Window light is beautiful and unstable. For long interviews, prepare fill; a cloud passing breaks shot-to-shot continuity |
 | Field conditions | Field practice: White is the general choice… | Do not put the reflector by the window; it brightens the bright side and leaves shadows black |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
@@ -73,7 +73,7 @@ Conditions: Place the reflector on the shadow side
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | White is the general choice; silver is harder and useful for an eye light without adding a lamp | The reflector sits on the shadow side, one meter away… |
+| 1 | White is the general choice; silver is harder and useful for an eye light without adding a lamp | The reflector sits on the shadow side, one meter away at about 45 degrees |
 | 2 | Keep the board below eye line so it does not light nostrils and chin. For softer fill, use a fabric surface or diffuser | Shadows lift without highlight clipping. |
 | 3 | Shoot one frame with window light only, then add the board. Compare whether shadow detail appears without milkiness | Before-and-after shows more shadow detail. |
 
@@ -81,15 +81,15 @@ Conditions: Place the reflector on the shadow side
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Window light is beautiful and unstable. | Place the reflector on the shadow side, one meter from… | Angle it at 45 degrees. | The reflector sits on the shadow side, one meter away… |
-| Do not put the reflector by the window; it brightens… | Check that shadows lift without blowing out. | Check 1 is only staged (“The reflector sits on the… | Shadows lift without highlight clipping. |
-| Place the reflector on the shadow side | The closer the subject, the higher the contrast; to soften… | Do not put the reflector by the window; it brightens… | Before-and-after shows more shadow detail. |
+| Window light is beautiful and unstable. | Place the reflector on the shadow side, one meter from the face | Angle it at 45 degrees. | The reflector sits on the shadow side, one meter away at about 45 degrees |
+| Do not put the reflector by the window; it brightens the bright side and leaves shadows black | Check that shadows lift without blowing out. | Check 1 is only staged (“The reflector sits on the shadow side, one meter away at about 45 degrees | Shadows lift without highlight clipping. |
+| Place the reflector on the shadow side | The closer the subject, the higher the contrast; to soften, move them back or add diffusion | Do not put the reflector by the window; it brightens the bright side and leaves shadows black | Before-and-after shows more shadow detail. |
 
 ## Failure and fix
 
 <p>Do not put the reflector by the window; it brightens the bright side and leaves shadows black.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The reflector sits on the shadow side, one met…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Shadows lift without highlight clipping”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not put the reflector by the window; it brightens the bright side and leaves shadows black.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The reflector sits on the shadow side, one meter away at about 45 degrees”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Shadows lift without highlight clipping”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not put the reflector by the window; it brightens the bright side and leaves shadows black.</li></ul>
 
 ## Reusable output
 

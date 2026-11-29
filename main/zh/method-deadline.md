@@ -15,7 +15,7 @@ canonical_path: /article/method-deadline/
 status: published
 diagram: /images/diagrams/zh/method-deadline.svg
 diagram_alt: 时间不够的结构示意图。
-diagram_caption: 看“把镜头表按“必须”和“想要”分两列…”和“合并场景和机位，减少转场”两处，判断症状能不能被复述成一句可观察的话。
+diagram_caption: 看“把镜头表按“必须”和“想要”分两列，先拍必须”和“合并场景和机位，减少转场”两处，判断症状能不能被复述成一句可观察的话。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -38,7 +38,7 @@ sources:
 <h2>图解</h2>
 <figure data-media-id="method-deadline-core">
   <img src="/images/diagrams/zh/method-deadline.svg" alt="时间不够的结构示意图。">
-  <figcaption>看“把镜头表按“必须”和“想要”分两列…”和“合并场景和机位，减少转场”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
+  <figcaption>看“把镜头表按“必须”和“想要”分两列，先拍必须”和“合并场景和机位，减少转场”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

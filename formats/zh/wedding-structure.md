@@ -15,7 +15,7 @@ canonical_path: /article/wedding-structure/
 status: published
 diagram: /images/diagrams/zh/wedding-structure.svg
 diagram_alt: 婚礼片结构：先保仪式，再谈风格的结构示意图。
-diagram_caption: 看“仪式用双机位：一台全景保流程，一台近…”和“誓言全程不切慢动作，先保完整”两处，判断前三秒给出的理由，能不能撑到结尾。
+diagram_caption: 看“仪式用双机位：一台全景保流程，一台近景拍手和戒指”和“誓言全程不切慢动作，先保完整”两处，判断前三秒给出的理由，能不能撑到结尾。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -39,7 +39,7 @@ source_kind: sourced
 <h2>图解</h2>
 <figure data-media-id="wedding-structure-core">
   <img src="/images/diagrams/zh/wedding-structure.svg" alt="婚礼片结构：先保仪式，再谈风格的结构示意图。">
-  <figcaption>看“仪式用双机位：一台全景保流程，一台近…”和“誓言全程不切慢动作，先保完整”两处，判断前三秒给出的理由，能不能撑到结尾。</figcaption>
+  <figcaption>看“仪式用双机位：一台全景保流程，一台近景拍手和戒指”和“誓言全程不切慢动作，先保完整”两处，判断前三秒给出的理由，能不能撑到结尾。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -106,7 +106,7 @@ source_kind: sourced
 
 ## 延伸
 
-<p><strong>10 分钟练习：</strong>拆一条 30 秒参考片，标出“仪式用双机位：一台全景保流程，一台近…”和“誓言全程不切慢动作，先保完整”的时间点；再写一句：如果删掉其中一个，片子还成立吗？</p>
+<p><strong>10 分钟练习：</strong>拆一条 30 秒参考片，标出“仪式用双机位：一台全景保流程，一台近景拍手和戒指”和“誓言全程不切慢动作，先保完整”的时间点；再写一句：如果删掉其中一个，片子还成立吗？</p>
 
 <!-- DEEP_DIVE_START -->
 ## 深读

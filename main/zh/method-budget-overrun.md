@@ -15,7 +15,7 @@ canonical_path: /article/method-budget-overrun/
 status: published
 diagram: /images/diagrams/zh/method-budget-overrun.svg
 diagram_alt: 预算超了的结构示意图。
-diagram_caption: 看“把支出按“已发生”和“待发生”列出来…”和“对比原预算，找出范围变化：多出的场景…”两处，判断症状能不能被复述成一句可观察的话。
+diagram_caption: 看“把支出按“已发生”和“待发生”列出来，先砍待发生的非必要项”和“对比原预算，找出范围变化：多出的场景、天数、修改轮次”两处，判断症状能不能被复述成一句可观察的话。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -31,7 +31,7 @@ source_kind: experience
 <h2>图解</h2>
 <figure data-media-id="method-budget-overrun-core">
   <img src="/images/diagrams/zh/method-budget-overrun.svg" alt="预算超了的结构示意图。">
-  <figcaption>看“把支出按“已发生”和“待发生”列出来…”和“对比原预算，找出范围变化：多出的场景…”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
+  <figcaption>看“把支出按“已发生”和“待发生”列出来，先砍待发生的非必要项”和“对比原预算，找出范围变化：多出的场景、天数、修改轮次”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -65,7 +65,7 @@ source_kind: experience
 | 输入/条件 | 从哪里确认 | 不适用或常见错误 |
 |---|---|---|
 | 核心用途 | 摘要与现场说明：停非必要设备，改范围；超支通常是范围变了，不是单价 | 本页只解决「预算超了」这一个问题；不替代 客户反复改、颜色偏了、16mm：电影从影院走到教室。如果现场问题属于后者，先读对应页，不要在本页继续加参数 |
-| 现场条件 | 现场做法：把支出按“已发生”和“待发生”列出来，先砍待发生的非必… | 别用低价补窟窿；下一单会更难 |
+| 现场条件 | 现场做法：把支出按“已发生”和“待发生”列出来，先砍待发生的非必要项”不是你的主问题，先做“对比原预算，找出范围变化：多出的场景、天数、修改轮次” | 别用低价补窟窿；下一单会更难 |
 | 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
 
 <p>本页只解决「预算超了」这一个问题；不替代 客户反复改、颜色偏了、16mm：电影从影院走到教室。如果现场问题属于后者，先读对应页，不要在本页继续加参数。</p>

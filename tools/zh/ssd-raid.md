@@ -15,7 +15,7 @@ canonical_path: /article/ssd-raid/
 status: published
 diagram: /images/diagrams/zh/ssd-raid.svg
 diagram_alt: SSD RAID：剪辑阵列的结构示意图。
-diagram_caption: 看“建 RAID 0 只放工作素材”和“另设 RAID 1 或 NAS 做备…”两处，判断这个参数能不能对应到一个具体的拍摄问题。
+diagram_caption: 看“建 RAID 0 只放工作素材”和“另设 RAID 1 或 NAS 做备份”两处，判断这个参数能不能对应到一个具体的拍摄问题。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -32,7 +32,7 @@ source_kind: experience
 <h2>图解</h2>
 <figure data-media-id="ssd-raid-core">
   <img src="/images/diagrams/zh/ssd-raid.svg" alt="SSD RAID：剪辑阵列的结构示意图。">
-  <figcaption>看“建 RAID 0 只放工作素材”和“另设 RAID 1 或 NAS 做备…”两处，判断这个参数能不能对应到一个具体的拍摄问题。</figcaption>
+  <figcaption>看“建 RAID 0 只放工作素材”和“另设 RAID 1 或 NAS 做备份”两处，判断这个参数能不能对应到一个具体的拍摄问题。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -55,7 +55,7 @@ source_kind: experience
 
 | 输入/条件 | 从哪里确认 | 不适用或常见错误 |
 |---|---|---|
-| 核心用途 | 摘要与现场说明：建 RAID 0 只放工作素材，另设 RAID 1 或 NAS… | 本页只解决一个具体问题，不替代其他页的判断 |
+| 核心用途 | 摘要与现场说明：建 RAID 0 只放工作素材，另设 RAID 1 或 NAS 做备份 | 本页只解决一个具体问题，不替代其他页的判断 |
 | 现场条件 | 现场做法：建 RAID 0 只放工作素材 | 别把 RAID 0 当唯一存储；一块盘坏，全部素材一起没 |
 | 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
 

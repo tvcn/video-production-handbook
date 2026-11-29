@@ -43,7 +43,7 @@ sources:
 
 ## Start with the answer
 
-Task：A three-year-old body: before the shoot the mount has a…
+Task：A three-year-old body: before the shoot the mount has a slight wobble, there is a fixed dust spot in the upper right of the sensor, and the battery reads 100% but drops to 40% at start
 
 Conclusion：Most gear failures are not sudden. They come from long neglect. Make inspection, cleaning, storage and records fixed habits instead of luck.
 
@@ -61,14 +61,14 @@ Conclusion：Most gear failures are not sudden. They come from long neglect. Mak
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Core use | Summary and field note: Confirm gear, scene and accepta… | This covers digital bodies, lenses, batteries and cards. It does not replace manufacturer service and is not for film or vintage mechanical cameras. If you are not confident with sensor cleaning, do not try it; a sensor costs far more than a cleaning. A body that has been wet or dropped goes straight to repair; do not power it on to test |
-| Field conditions | Field practice: Mount and lens seat: does t… | Conclusions may fail when conditions change |
+| Field conditions | Field practice: Mount and lens seat: does the lens wobble up and down after mounting | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>This covers digital bodies, lenses, batteries and cards. It does not replace manufacturer service and is not for film or vintage mechanical cameras. If you are not confident with sensor cleaning, do not try it; a sensor costs far more than a cleaning. A body that has been wet or dropped goes straight to repair; do not power it on to test.</p>
 
 ## Do this
 
-Mount and lens seat: does the lens wobble up and…
+Mount and lens seat: does the lens wobble up and down after mounting
 
 ## Worked example
 
@@ -76,18 +76,18 @@ Conditions: Most gear failures are not sudden.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Mount and lens seat: does the lens wobble up and down after mounting? If yes, stop shooting; do not tape it | The ten pre-call checks fit on one sheet and take… |
-| 2 | Sensor: shoot a white wall at f/16 and look for fixed spots; a spot that does not move with the lens is on the sensor | The sensor dust test is logged, with the last cleaning… |
+| 1 | Mount and lens seat: does the lens wobble up and down after mounting? If yes, stop shooting; do not tape it | The ten pre-call checks fit on one sheet and take under five minutes |
+| 2 | Sensor: shoot a white wall at f/16 and look for fixed spots; a spot that does not move with the lens is on the sensor | The sensor dust test is logged, with the last cleaning date |
 | 3 | Battery: a full battery that drops over 20% at start, or two batteries with a big voltage difference, are ageing | Batteries are stored at 40–60%, with health recorded. |
-| 4 | Firmware and storage: firmware version, card health and dropped frames; do not discover a card error on set | Body, lens and cards have unique IDs that match the… |
+| 4 | Firmware and storage: firmware version, card health and dropped frames; do not discover a card error on set | Body, lens and cards have unique IDs that match the maintenance log |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This covers digital bodies, lenses, batteries and cards. | Mount and lens seat: does the lens wobble up and… | Sensor: shoot a white wall at f/16 and look for… | The ten pre-call checks fit on one sheet and take… |
-| This covers digital bodies, lenses, batteries and cards. | Battery: a full battery that drops over 20% at start… | Wiping a lens with a shirttail: fibres and sand leave… | The sensor dust test is logged, with the last cleaning… |
-| Most gear failures are not sudden. | A three-year-old body: before the shoot the mount has a… | No cleaning after the coast: salt stays on the mount… | Batteries are stored at 40–60%, with health recorded. |
+| This covers digital bodies, lenses, batteries and cards. | Mount and lens seat: does the lens wobble up and down after mounting | Sensor: shoot a white wall at f/16 and look for fixed spots | The ten pre-call checks fit on one sheet and take under five minutes |
+| This covers digital bodies, lenses, batteries and cards. | Battery: a full battery that drops over 20% at start, or two batteries with a big voltage difference, are ageing | Wiping a lens with a shirttail: fibres and sand leave fine scratches | The sensor dust test is logged, with the last cleaning date |
+| Most gear failures are not sudden. | A three-year-old body: before the shoot the mount has a slight wobble, there is a fixed dust spot in the upper right of the sensor, and the battery reads 100% but drops to 40% at start | No cleaning after the coast: salt stays on the mount and screws and starts corroding within weeks | Batteries are stored at 40–60%, with health recorded. |
 
 ## Failure and fix
 

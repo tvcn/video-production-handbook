@@ -44,7 +44,7 @@ sources:
 
 ## Start with the answer
 
-Task：Write two lines: what extra loss it creates, and whether…
+Task：Write two lines: what extra loss it creates, and whether it makes the ending harder or easier
 
 Conclusion：A subplot is not extra noise; it must squeeze the main line at one specific point.
 
@@ -55,8 +55,8 @@ Conclusion：A subplot is not extra noise; it must squeeze the main line at one 
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: When the subplot first appears,… | A short film has no time for two independent stories. A subplot is pressure on the main line, not a second center |
-| Field conditions | Field practice: On first appearance, state… | Do not add a subplot for busyness; if it does not press the main line, it is delay |
+| Core use | Summary and field note: When the subplot first appears, write what it owes the main line: a favor, a message, a lever | A short film has no time for two independent stories. A subplot is pressure on the main line, not a second center |
+| Field conditions | Field practice: On first appearance, state what it owes the main line: a favor, a message, leverage | Do not add a subplot for busyness; if it does not press the main line, it is delay |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>A short film has no time for two independent stories. A subplot is pressure on the main line, not a second center.</p>
@@ -73,23 +73,23 @@ Conditions: A subplot is not extra noise;
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | On first appearance, state what it owes the main line: a favor, a message, leverage | The subplot states its debt to the main line on… |
+| 1 | On first appearance, state what it owes the main line: a favor, a message, leverage | The subplot states its debt to the main line on first appearance |
 | 2 | Every appearance adds pressure the main line cannot ignore | Each subplot appearance makes the main choice harder. |
-| 3 | If removing it leaves the main line unchanged, cut it | Remove it and the main line loses pressure; it does… |
+| 3 | If removing it leaves the main line unchanged, cut it | Remove it and the main line loses pressure; it does not stay unchanged |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| A short film has no time for two independent stories.… | On first appearance, state what it owes the main line… | Every appearance adds pressure the main line cannot ignore. | The subplot states its debt to the main line on… |
-| Do not add a subplot for busyness; if it does… | If removing it leaves the main line unchanged, cut it. | Check 1 is only staged (“The subplot states its debt… | Each subplot appearance makes the main choice harder. |
-| A subplot is not extra noise; | Write two lines: what extra loss it creates, and whether… | Do not add a subplot for busyness; if it does… | Remove it and the main line loses pressure; it does… |
+| A short film has no time for two independent stories. A subplot is pressure on the main line, not a second center | On first appearance, state what it owes the main line: a favor, a message, leverage | Every appearance adds pressure the main line cannot ignore. | The subplot states its debt to the main line on first appearance |
+| Do not add a subplot for busyness; if it does not press the main line, it is delay | If removing it leaves the main line unchanged, cut it. | Check 1 is only staged (“The subplot states its debt to the main line on first appearance | Each subplot appearance makes the main choice harder. |
+| A subplot is not extra noise; | Write two lines: what extra loss it creates, and whether it makes the ending harder or easier | Do not add a subplot for busyness; if it does not press the main line, it is delay | Remove it and the main line loses pressure; it does not stay unchanged |
 
 ## Failure and fix
 
 <p>Do not add a subplot for busyness; if it does not press the main line, it is delay.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The subplot states its debt to the main line o…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Each subplot appearance makes the main choice…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not add a subplot for busyness; if it does not press the main line, it is delay.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The subplot states its debt to the main line on first appearance”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Each subplot appearance makes the main choice harder”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not add a subplot for busyness; if it does not press the main line, it is delay.</li></ul>
 
 ## Reusable output
 

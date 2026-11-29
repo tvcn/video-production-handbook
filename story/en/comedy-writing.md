@@ -45,7 +45,7 @@ sources:
 
 ## Start with the answer
 
-Task：For “Comedy: Build the Expectation, Then Break It”, check three…
+Task：For “Comedy: Build the Expectation, Then Break It”, check three directions first
 
 Conclusion：Comedy lets the audience predict the next beat, then removes one crucial condition.
 
@@ -65,8 +65,8 @@ Conclusion：Comedy lets the audience predict the next beat, then removes one cr
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Write the three steps the audie… | This page only covers “Comedy: Build the Expectation, Then Break It”; it does not replace Conflict: Both Sides Need a Point, Coverage board: shot sheet to animatic, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Do this” section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
-| Field conditions | Field practice: Write the three steps the a… | Do not explain the joke; when the character laughs, the audience stops |
+| Core use | Summary and field note: Write the three steps the audience expects, then replace the second with something plausible but wrong | This page only covers “Comedy: Build the Expectation, Then Break It”; it does not replace Conflict: Both Sides Need a Point, Coverage board: shot sheet to animatic, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Do this” section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
+| Field conditions | Field practice: Write the three steps the audience expects, then replace the second with something plausible but wrong | Do not explain the joke; when the character laughs, the audience stops |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -83,9 +83,9 @@ Reproduce once with this page's object: Write the three steps the audience expec
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Comedy: Build the Expectation, Then Break… | Write the three steps the audience expects. | Replace step two with something logical but wrong. | The first two steps set a clear expectation and the… |
-| Do not explain the joke; when the character laughs, the… | Do not explain the joke; let the character keep treating… | Check 1 is only staged (“The first two steps set… | Only one condition breaks; the rest stays logical. |
-| Comedy lets the audience predict the next beat | For “Comedy: Build the Expectation, Then Break It”, check three… | With “Comedy: Build the Expectation, Then Break It”, these three… | The character neither explains nor laughs and keeps treating the… |
+| This page only covers “Comedy: Build the Expectation, Then Break It” | Write the three steps the audience expects. | Replace step two with something logical but wrong. | The first two steps set a clear expectation and the third is predictable |
+| Do not explain the joke; when the character laughs, the audience stops | Do not explain the joke; let the character keep treating it seriously | Check 1 is only staged (“The first two steps set a clear expectation and the third is predictable | Only one condition breaks; the rest stays logical. |
+| Comedy lets the audience predict the next beat | For “Comedy: Build the Expectation, Then Break It”, check three directions first | With “Comedy: Build the Expectation, Then Break It”, these three moves make it worse | The character neither explains nor laughs and keeps treating the error seriously |
 
 ## Failure and fix
 
@@ -93,7 +93,7 @@ Reproduce once with this page's object: Write the three steps the audience expec
 
 <p>With “Comedy: Build the Expectation, Then Break It”, these three moves make it worse. Pick one replacement action and do not change three variables at once.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Failure</th><th>Why it gets worse</th><th>Replace with</th></tr></thead><tbody><tr><td>Explain the joke</td><td>Telling the audience it is funny kills the laugh</td><td>Remove explanation and keep the action</td></tr><tr><td>Character performs funny</td><td>The audience watches the performance, not the person</td><td>Let them be serious</td></tr><tr><td>Long setup</td><td>Attention is gone by the payoff</td><td>Deliver the first change within three beats</td></tr></tbody></table></div>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The first two steps set a clear expectation an…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Only one condition breaks; the rest stays logi…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not explain the joke; when the character laughs, the audience stops.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The first two steps set a clear expectation and the third is predictable”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Only one condition breaks; the rest stays logical”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not explain the joke; when the character laughs, the audience stops.</li></ul>
 
 ## Reusable output
 

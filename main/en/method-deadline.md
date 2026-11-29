@@ -46,7 +46,7 @@ sources:
 
 ## Start with the answer
 
-Task：Write latest decision dates: if the location is not locked…
+Task：Write latest decision dates: if the location is not locked by then, switch
 
 Conclusion：Cut shots and locations, not sound or backup; post can be lean, media cannot.
 
@@ -81,8 +81,8 @@ Conclusion：Cut shots and locations, not sound or backup; post can be lean, med
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Cut shots and scenes, not sound… | Rushing does not mean cutting sound and QC. When time is short, cut scope, not acceptance; a film without sound and QC is not delivered |
-| Field conditions | Field practice: Shoot buffer: weather, loca… | Do not trade sleep or backup for time; a failure costs more. Boundary This page only covers “There Is No Time”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first |
+| Core use | Summary and field note: Cut shots and scenes, not sound and backup | Rushing does not mean cutting sound and QC. When time is short, cut scope, not acceptance; a film without sound and QC is not delivered |
+| Field conditions | Field practice: Shoot buffer: weather, location, late talent, two hours | Do not trade sleep or backup for time; a failure costs more. Boundary This page only covers “There Is No Time”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Rushing does not mean cutting sound and QC. When time is short, cut scope, not acceptance; a film without sound and QC is not delivered.</p>
@@ -99,7 +99,7 @@ Conditions: Cut shots and locations
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Shoot buffer: weather, location, late talent, two hours | The shot list is split into must-have and nice-to-have; must-have… |
+| 1 | Shoot buffer: weather, location, late talent, two hours | The shot list is split into must-have and nice-to-have; must-have is shot first |
 | 2 | Post buffer: software crash, media re-transcode, one day | Locations and setups are merged and moves reduced. |
 | 3 | Client buffer: approval delay, one day | Time for backup, meals, and wrap is protected. |
 
@@ -107,9 +107,9 @@ Conditions: Cut shots and locations
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Rushing does not mean cutting sound and QC. | Split the shot list into must-have and nice-to-have; shoot must-have… | Merge locations and camera setups to cut moves. | The shot list is split into must-have and nice-to-have; must-have… |
-| Do not trade sleep or backup for time; a failure… | Protect fixed time for backup, meals, and wrap; do not… | Do not trade sleep or backup for time; a failure… | Locations and setups are merged and moves reduced. |
-| Cut shots and locations | Write latest decision dates: if the location is not locked… | This page only covers “There Is No Time”; it does… | Time for backup, meals, and wrap is protected. |
+| Rushing does not mean cutting sound and QC. | Split the shot list into must-have and nice-to-have; shoot must-have first” is not the main problem, start with “Merge locations and camera setups to cut moves” | Merge locations and camera setups to cut moves. | The shot list is split into must-have and nice-to-have; must-have is shot first |
+| Do not trade sleep or backup for time; a failure costs more | Protect fixed time for backup, meals, and wrap; do not squeeze them | Do not trade sleep or backup for time; a failure costs more | Locations and setups are merged and moves reduced. |
+| Cut shots and locations | Write latest decision dates: if the location is not locked by then, switch | This page only covers “There Is No Time”; it does not replace The Ending Has No Force, How to Get the First Client, 16mm: Cinema Left the Theater | Time for backup, meals, and wrap is protected. |
 
 ## Failure and fix
 

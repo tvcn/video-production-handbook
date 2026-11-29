@@ -44,7 +44,7 @@ sources:
 
 ## Start with the answer
 
-Task：Give each person a continuous action—pour water, collect cups, flick…
+Task：Give each person a continuous action—pour water, collect cups, flick a lighter
 
 Conclusion：In an ensemble scene everyone has a task; only then does the space feel real instead of a row of waiting actors.
 
@@ -55,8 +55,8 @@ Conclusion：In an ensemble scene everyone has a task; only then does the space 
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: In an ensemble scene, give ever… | Ensemble is not equal dialogue. Someone can be silent the whole scene, but their reaction must change the pressure |
-| Field conditions | Field practice: Give each person an action… | Do not line up extras waiting for lines; an empty background makes the space fake |
+| Core use | Summary and field note: In an ensemble scene, give everyone an action and an objective: one looks for keys, one avoids a call, one waits for someone | Ensemble is not equal dialogue. Someone can be silent the whole scene, but their reaction must change the pressure |
+| Field conditions | Field practice: Give each person an action and a goal: find keys, avoid a call, wait for someone | Do not line up extras waiting for lines; an empty background makes the space fake |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Ensemble is not equal dialogue. Someone can be silent the whole scene, but their reaction must change the pressure.</p>
@@ -73,7 +73,7 @@ Conditions: In an ensemble scene everyone has a task;
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Give each person an action and a goal: find keys, avoid a call, wait for someone | Everyone in frame has an action and a goal; nobody… |
+| 1 | Give each person an action and a goal: find keys, avoid a call, wait for someone | Everyone in frame has an action and a goal; nobody stands empty |
 | 2 | Fill one page before rolling so nobody stands empty in the background | At least two actions interfere and a relationship becomes visible. |
 | 3 | Let the actions interfere so relationships appear | Remove any one action and the space visibly empties. |
 
@@ -81,15 +81,15 @@ Conditions: In an ensemble scene everyone has a task;
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Ensemble is not equal dialogue. | Give each person an action and a goal: find keys… | Fill one page before rolling so nobody stands empty in… | Everyone in frame has an action and a goal; nobody… |
-| Do not line up extras waiting for lines; an empty… | Let the actions interfere so relationships appear. | Check 1 is only staged (“Everyone in frame has an… | At least two actions interfere and a relationship becomes visible. |
-| In an ensemble scene everyone has a task; | Give each person a continuous action—pour water, collect cups, flick… | Do not line up extras waiting for lines; an empty… | Remove any one action and the space visibly empties. |
+| Ensemble is not equal dialogue. | Give each person an action and a goal: find keys, avoid a call, wait for someone | Fill one page before rolling so nobody stands empty in the background | Everyone in frame has an action and a goal; nobody stands empty |
+| Do not line up extras waiting for lines; an empty background makes the space fake | Let the actions interfere so relationships appear. | Check 1 is only staged (“Everyone in frame has an action and a goal | At least two actions interfere and a relationship becomes visible. |
+| In an ensemble scene everyone has a task; | Give each person a continuous action—pour water, collect cups, flick a lighter | Do not line up extras waiting for lines; an empty background makes the space fake | Remove any one action and the space visibly empties. |
 
 ## Failure and fix
 
 <p>Do not line up extras waiting for lines; an empty background makes the space fake.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Everyone in frame has an action and a goal; no…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“At least two actions interfere and a relations…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not line up extras waiting for lines; an empty background makes the space fake.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Everyone in frame has an action and a goal; nobody stands empty”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“At least two actions interfere and a relationship becomes visible”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not line up extras waiting for lines; an empty background makes the space fake.</li></ul>
 
 ## Reusable output
 

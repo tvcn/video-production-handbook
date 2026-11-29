@@ -41,7 +41,7 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：For “Short Drama: A Hook Every Thirty Seconds”, check three…
+Task：For “Short Drama: A Hook Every Thirty Seconds”, check three directions first
 
 Conclusion：Short drama runs on hook, turn, cliff: every thirty seconds something must change the board.
 
@@ -61,8 +61,8 @@ Conclusion：Short drama runs on hook, turn, cliff: every thirty seconds somethi
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: List a turn every 30 seconds: a… | This page only covers “Short Drama: A Hook Every Thirty Seconds”; it does not replace Short-Film Economy: Cut What You Cannot Shoot, Shot Sheet: Number, Framing, Action, Duration, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## Experience note Experience note:This page draws on 3 table reads, rehearsals or on-set reviews with one lead and a two-to-three-person crew; it covers the decisions and actions for “Short Drama: A Hook Every Thirty Seconds”, not an external laboratory test, multi-camera, union crews, stunts or high-risk sets |
-| Field conditions | Field practice: List one situation change e… | Do not let a character explain the reversal; it must happen on screen |
+| Core use | Summary and field note: List a turn every 30 seconds: an identity exposed, money taken, a door locked | This page only covers “Short Drama: A Hook Every Thirty Seconds”; it does not replace Short-Film Economy: Cut What You Cannot Shoot, Shot Sheet: Number, Framing, Action, Duration, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## Experience note Experience note:This page draws on 3 table reads, rehearsals or on-set reviews with one lead and a two-to-three-person crew; it covers the decisions and actions for “Short Drama: A Hook Every Thirty Seconds”, not an external laboratory test, multi-camera, union crews, stunts or high-risk sets |
+| Field conditions | Field practice: List one situation change every thirty seconds: identity exposed, money taken, door locked | Do not let a character explain the reversal; it must happen on screen |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -73,15 +73,15 @@ Conclusion：Short drama runs on hook, turn, cliff: every thirty seconds somethi
 
 ## Worked example
 
-Reproduce once with this page's object: List one situation change every thirty seconds: identity exposed, money…
+Reproduce once with this page's object: List one situation change every thirty seconds: identity exposed, money taken, door locked
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Short Drama: A Hook Every Thirty… | List one situation change every thirty seconds: identity exposed, money… | Write the change as an image, not a character explaining… | Every thirty seconds has a situation change that can be… |
-| Do not let a character explain the reversal; it must… | End on an unanswered question, not a summary, so the… | Check 1 is only staged (“Every thirty seconds has a… | The reversal is visible without a character explaining it. |
-| Short drama runs on hook | For “Short Drama: A Hook Every Thirty Seconds”, check three… | With “Short Drama: A Hook Every Thirty Seconds”, these three… | The ending stops on an unanswered question with no summary. |
+| This page only covers “Short Drama: A Hook Every Thirty Seconds” | List one situation change every thirty seconds: identity exposed, money taken, door locked | Write the change as an image, not a character explaining it | Every thirty seconds has a situation change that can be played as an image |
+| Do not let a character explain the reversal; it must happen on screen | End on an unanswered question, not a summary, so the next episode can connect | Check 1 is only staged (“Every thirty seconds has a situation change that can be played as an image | The reversal is visible without a character explaining it. |
+| Short drama runs on hook | For “Short Drama: A Hook Every Thirty Seconds”, check three directions first | With “Short Drama: A Hook Every Thirty Seconds”, these three moves make it worse | The ending stops on an unanswered question with no summary. |
 
 ## Failure and fix
 
@@ -89,7 +89,7 @@ Reproduce once with this page's object: List one situation change every thirty s
 
 <p>With “Short Drama: A Hook Every Thirty Seconds”, these three moves make it worse. Pick one replacement action and do not change three variables at once.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Failure</th><th>Why it gets worse</th><th>Replace with</th></tr></thead><tbody><tr><td>Hook with music</td><td>The music is loud but nothing happens</td><td>Write the event first</td></tr><tr><td>Turn every episode</td><td>The audience tires and turns lose weight</td><td>Alternate small changes and big turns</td></tr><tr><td>Summarise at the end</td><td>Narration explains the next episode</td><td>Stop on the question</td></tr></tbody></table></div>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Every thirty seconds has a situation change th…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The reversal is visible without a character ex…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not let a character explain the reversal; it must happen on screen.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Every thirty seconds has a situation change that can be played as an image”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The reversal is visible without a character explaining it”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not let a character explain the reversal; it must happen on screen.</li></ul>
 
 ## Reusable output
 

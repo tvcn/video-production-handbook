@@ -15,7 +15,7 @@ canonical_path: /article/music-editing/
 status: published
 diagram: /images/diagrams/zh/music-editing.svg
 diagram_alt: 配乐剪辑：让音乐跟着动作的结构示意图。
-diagram_caption: 看“先标动作点：开门、转身、落座”和“音乐在第一个动作点进，第二个点变，第…”两处，判断剪掉一个镜头后，节奏是更快还是更乱。
+diagram_caption: 看“先标动作点：开门、转身、落座”和“音乐在第一个动作点进，第二个点变，第三个点出”两处，判断剪掉一个镜头后，节奏是更快还是更乱。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -37,7 +37,7 @@ sources:
 <h2>图解</h2>
 <figure data-media-id="music-editing-core">
   <img src="/images/diagrams/zh/music-editing.svg" alt="配乐剪辑：让音乐跟着动作的结构示意图。">
-  <figcaption>看“先标动作点：开门、转身、落座”和“音乐在第一个动作点进，第二个点变，第…”两处，判断剪掉一个镜头后，节奏是更快还是更乱。</figcaption>
+  <figcaption>看“先标动作点：开门、转身、落座”和“音乐在第一个动作点进，第二个点变，第三个点出”两处，判断剪掉一个镜头后，节奏是更快还是更乱。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -54,7 +54,7 @@ sources:
 
 | 输入/条件 | 从哪里确认 | 不适用或常见错误 |
 |---|---|---|
-| 核心用途 | 摘要与现场说明：先标动作点：开门、转身、落座；音乐在第一个动作点进，第二个点变，第… | 音乐不是情绪的万能胶。画面没有变化，加再大的音乐也只是吵；先让动作成立 |
+| 核心用途 | 摘要与现场说明：先标动作点：开门、转身、落座；音乐在第一个动作点进，第二个点变，第三个点出 | 音乐不是情绪的万能胶。画面没有变化，加再大的音乐也只是吵；先让动作成立 |
 | 现场条件 | 现场做法：先标动作点：开门、转身、落座 | 别用音乐填满所有空白；没有退出，进入就没有力量 |
 | 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
 

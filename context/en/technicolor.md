@@ -42,7 +42,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each…
+Task：Follow the order and keep a checkable record at each step
 
 Conclusion：Technicolor was not natural color; it made color a spectacle worth buying a ticket for.
 
@@ -91,15 +91,15 @@ Conditions: Technicolor was not natural color;
 |---|---|---|
 | 1 | See how a beam splitter records three colors at once | [ ] The three-strip beam-splitter process is described |
 | 2 | Compare a red garment with skin tone | [ ] Red garment and skin tone are sampled separately |
-| 3 | Decide whether color serves spectacle or realism | [ ] A shot shows whether color serves spectacle or… |
+| 3 | Decide whether color serves spectacle or realism | [ ] A shot shows whether color serves spectacle or realism |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Do not equate high saturation with Technicolor. | See how a beam splitter records three colors at once. | Compare a red garment with skin tone. | [ ] The three-strip beam-splitter process is described |
-| Do not treat Technicolor as faithful reproduction; its red is… | Decide whether color serves spectacle or realism. | Do not treat Technicolor as faithful reproduction; its red is… | [ ] Red garment and skin tone are sampled separately |
-| Technicolor was not natural color; | Follow the order and keep a checkable record at each… | Write one thing it still cannot do today. | [ ] A shot shows whether color serves spectacle or… |
+| Do not treat Technicolor as faithful reproduction; its red is designed | Decide whether color serves spectacle or realism. | Do not treat Technicolor as faithful reproduction; its red is designed | [ ] Red garment and skin tone are sampled separately |
+| Technicolor was not natural color; | Follow the order and keep a checkable record at each step | Write one thing it still cannot do today. | [ ] A shot shows whether color serves spectacle or realism |
 
 ## Failure and fix
 

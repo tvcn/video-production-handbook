@@ -55,8 +55,8 @@ Conclusion：Fine cutting is not adding effects; it smooths every cut, breath, a
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Find three rough edges per scene:… | Shorter is not automatically better. Remove every breath and pause and the character becomes a machine; keep the pauses that carry relationship |
-| Field conditions | Field practice: Find three burrs per scene: a… | Do not hide structure problems with fancy transitions; a wipe cannot save a drag |
+| Core use | Summary and field note: Find three rough edges per scene: a cut half a frame early, overlapping breaths, an extra second of air | Shorter is not automatically better. Remove every breath and pause and the character becomes a machine; keep the pauses that carry relationship |
+| Field conditions | Field practice: Find three burrs per scene: a cut half a frame early, overlapping breath, an empty shot one second long | Do not hide structure problems with fancy transitions; a wipe cannot save a drag |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Shorter is not automatically better. Remove every breath and pause and the character becomes a machine; keep the pauses that carry relationship.</p>
@@ -73,23 +73,23 @@ Conditions: Fine cutting is not adding effects;
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Find three burrs per scene: a cut half a frame early, overlapping breath, an empty shot one second long | Each scene loses at least three specific burrs and cuts… |
-| 2 | Fix only those three categories without adding shots | Breaths and pauses connect without a line being cut in… |
-| 3 | Show a stranger and note when they check their phone; fix that second | The stranger checks the phone less, or you can name… |
+| 1 | Find three burrs per scene: a cut half a frame early, overlapping breath, an empty shot one second long | Each scene loses at least three specific burrs and cuts no longer bite |
+| 2 | Fix only those three categories without adding shots | Breaths and pauses connect without a line being cut in half |
+| 3 | Show a stranger and note when they check their phone; fix that second | The stranger checks the phone less, or you can name why the drag remains |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Shorter is not automatically better. | Find three burrs per scene: a cut half a frame… | Fix only those three categories without adding shots. | Each scene loses at least three specific burrs and cuts… |
-| Do not hide structure problems with fancy transitions; a wipe… | Show a stranger and note when they check their phone… | Check 1 is only staged (“Each scene loses at least… | Breaths and pauses connect without a line being cut in… |
-| Fine cutting is not adding effects; | After every cut ask what the audience knows less. | Do not hide structure problems with fancy transitions; a wipe… | The stranger checks the phone less, or you can name… |
+| Shorter is not automatically better. | Find three burrs per scene: a cut half a frame early, overlapping breath, an empty shot one second long | Fix only those three categories without adding shots. | Each scene loses at least three specific burrs and cuts no longer bite |
+| Do not hide structure problems with fancy transitions; a wipe cannot save a drag | Show a stranger and note when they check their phone… | Check 1 is only staged (“Each scene loses at least three specific burrs and cuts no longer bite | Breaths and pauses connect without a line being cut in half |
+| Fine cutting is not adding effects; | After every cut ask what the audience knows less. | Do not hide structure problems with fancy transitions; a wipe cannot save a drag | The stranger checks the phone less, or you can name why the drag remains |
 
 ## Failure and fix
 
 <p>Do not hide structure problems with fancy transitions; a wipe cannot save a drag.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Each scene loses at least three specific burrs…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Breaths and pauses connect without a line bein…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not hide structure problems with fancy transitions; a wipe cannot save a drag.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Each scene loses at least three specific burrs and cuts no longer bite”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Breaths and pauses connect without a line being cut in half”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not hide structure problems with fancy transitions; a wipe cannot save a drag.</li></ul>
 
 ## Reusable output
 

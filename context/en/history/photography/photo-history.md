@@ -48,7 +48,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each…
+Task：Follow the order and keep a checkable record at each step
 
 Conclusion：In 1839 you sat still for dozens of seconds. In 1888 Kodak handed the camera to ordinary people. In 1975 a sensor turned light into a file. In 2007 the phone made photographing the default.
 
@@ -107,15 +107,15 @@ Conditions: In 1839 you sat still for dozens of seconds.
 |---|---|---|
 | 1 | 1. Giving the invention to one person. The 1839 announcement sits on different lines of work by Daguerre, Niépce and Talbot; one name turns technical competition into a hero story | [ ] From Daguerreotype to Phone: Five Turns in Photography |
 | 2 | 2. Judging early processes by today's sharpness. Daguerreotype, calotype and wet plate each had material and exposure limits; modern pixel standards hide the real constraints | [ ] Source boundary and conditions are written down |
-| 3 | 3. Listing dates without materials or circulation. A process works only through its sensitive material, exposure time, viewing method and reproduction cost; drop one and the timeline becomes an empty shell | You can say what happened in 1839, 1888, 1925, 1975… |
+| 3 | 3. Listing dates without materials or circulation. A process works only through its sensitive material, exposure time, viewing method and reproduction cost; drop one and the timeline becomes an empty shell | You can say what happened in 1839, 1888, 1925, 1975, and 2007 |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “From Daguerreotype to Phone: Five Turns… | Giving the invention to one person. | Judging early processes by today's sharpness. | [ ] From Daguerreotype to Phone: Five Turns in Photography |
-| This page only covers “From Daguerreotype to Phone: Five Turns… | Listing dates without materials or circulation. | Giving the invention to one person. | [ ] Source boundary and conditions are written down |
-| In 1839 you sat still for dozens of seconds. | Follow the order and keep a checkable record at each… | Listing dates without materials or circulation. | You can say what happened in 1839, 1888, 1925, 1975… |
+| This page only covers “From Daguerreotype to Phone: Five Turns in Photography” | Giving the invention to one person. | Judging early processes by today's sharpness. | [ ] From Daguerreotype to Phone: Five Turns in Photography |
+| This page only covers “From Daguerreotype to Phone: Five Turns in Photography” | Listing dates without materials or circulation. | Giving the invention to one person. | [ ] Source boundary and conditions are written down |
+| In 1839 you sat still for dozens of seconds. | Follow the order and keep a checkable record at each step | Listing dates without materials or circulation. | You can say what happened in 1839, 1888, 1925, 1975, and 2007 |
 
 ## Failure and fix
 

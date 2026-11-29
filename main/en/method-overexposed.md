@@ -67,8 +67,8 @@ Conclusion：Stop down, add ND, kill unnecessary practicals; clipped pixels do n
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Cut a stop, add ND, and turn of… | This page only covers “The Highlights Are Gone”; it does not replace The Pacing Is Flat, You Only Have a Phone, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
-| Field conditions | Field practice: Use ND or close the iris un… | Do not expect post to recover highlights; pure white has no detail |
+| Core use | Summary and field note: Cut a stop, add ND, and turn off practicals in frame | This page only covers “The Highlights Are Gone”; it does not replace The Pacing Is Flat, You Only Have a Phone, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
+| Field conditions | Field practice: Use ND or close the iris until highlights sit inside the waveform” is not the main problem, start with “Turn off unneeded bulbs or windows in frame to reduce the ratio” | Do not expect post to recover highlights; pure white has no detail |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -79,15 +79,15 @@ Conclusion：Stop down, add ND, kill unnecessary practicals; clipped pixels do n
 
 ## Worked example
 
-Reproduce once with this page's object: Use ND or close the iris until highlights sit inside…
+Reproduce once with this page's object: Use ND or close the iris until highlights sit inside the waveform” is not the main problem, start with “Turn off unneeded bulbs or windows in frame to reduce the ratio”
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “The Highlights Are Gone”; it does… | Use ND or close the iris until highlights sit inside… | Turn off unneeded bulbs or windows in frame to reduce… | Highlights sit inside the waveform and the sky or window… |
-| Do not expect post to recover highlights; pure white has… | Check faces and sky with zebras or false color before… | With “The Highlights Are Gone”, these three moves make it… | Unneeded bulbs or windows are off and the ratio is… |
-| Stop down | For “The Highlights Are Gone”, check three directions first. | With “The Highlights Are Gone”, these three moves make it… | Face and sky are checked with zebras or false color. |
+| This page only covers “The Highlights Are Gone”; it does not replace The Pacing Is Flat, You Only Have a Phone, 16mm: Cinema Left the Theater | Use ND or close the iris until highlights sit inside the waveform” is not the main problem, start with “Turn off unneeded bulbs or windows in frame to reduce the ratio” | Turn off unneeded bulbs or windows in frame to reduce the ratio” | Highlights sit inside the waveform and the sky or window holds detail |
+| Do not expect post to recover highlights; pure white has no detail | Check faces and sky with zebras or false color before rolling | With “The Highlights Are Gone”, these three moves make it worse | Unneeded bulbs or windows are off and the ratio is lower) does not change, do not add gear or budget |
+| Stop down | For “The Highlights Are Gone”, check three directions first. | With “The Highlights Are Gone”, these three moves make it worse | Face and sky are checked with zebras or false color. |
 
 ## Failure and fix
 

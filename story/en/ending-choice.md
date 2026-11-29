@@ -45,7 +45,7 @@ sources:
 
 ## Start with the answer
 
-Task：In the last fifteen seconds, keep one action and one…
+Task：In the last fifteen seconds, keep one action and one reaction shot
 
 Conclusion：End after the choice. The sentence the audience supplies is stronger than a closing explanation.
 
@@ -56,8 +56,8 @@ Conclusion：End after the choice. The sentence the audience supplies is stronge
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: The last shot is the action aft… | An open ending is not a missing ending. The audience must be able to name what she chose; they just are not told what happens next |
-| Field conditions | Field practice: Make the last shot an actio… | Do not explain the ending; too much explanation kills the aftertaste |
+| Core use | Summary and field note: The last shot is the action after the choice: put down the key, close the door, walk away | An open ending is not a missing ending. The audience must be able to name what she chose; they just are not told what happens next |
+| Field conditions | Field practice: Make the last shot an action after the choice: keys down, door closed, walking away | Do not explain the ending; too much explanation kills the aftertaste |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>An open ending is not a missing ending. The audience must be able to name what she chose; they just are not told what happens next.</p>
@@ -74,23 +74,23 @@ Conditions: End after the choice.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Make the last shot an action after the choice: keys down, door closed, walking away | The final shot is an action after the choice with… |
-| 2 | Do not add voice-over explaining why | The audience can name what was chosen and what was… |
-| 3 | Cut two endings, one stopping on the action and one with ten extra seconds, and compare | The ten-second explanation version is weaker and the final cut… |
+| 1 | Make the last shot an action after the choice: keys down, door closed, walking away | The final shot is an action after the choice with no explanatory voice-over |
+| 2 | Do not add voice-over explaining why | The audience can name what was chosen and what was given up |
+| 3 | Cut two endings, one stopping on the action and one with ten extra seconds, and compare | The ten-second explanation version is weaker and the final cut stops on action |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| An open ending is not a missing ending. | Make the last shot an action after the choice: keys… | Do not add voice-over explaining why. | The final shot is an action after the choice with… |
-| Do not explain the ending; too much explanation kills the… | Cut two endings, one stopping on the action and one… | Check 1 is only staged (“The final shot is an… | The audience can name what was chosen and what was… |
-| End after the choice. | In the last fifteen seconds, keep one action and one… | Do not explain the ending; too much explanation kills the… | The ten-second explanation version is weaker and the final cut… |
+| An open ending is not a missing ending. | Make the last shot an action after the choice: keys down, door closed, walking away | Do not add voice-over explaining why. | The final shot is an action after the choice with no explanatory voice-over |
+| Do not explain the ending; too much explanation kills the aftertaste | Cut two endings, one stopping on the action and one with ten extra seconds, and compare | Check 1 is only staged (“The final shot is an action after the choice with no explanatory voice-over | The audience can name what was chosen and what was given up |
+| End after the choice. | In the last fifteen seconds, keep one action and one reaction shot | Do not explain the ending; too much explanation kills the aftertaste | The ten-second explanation version is weaker and the final cut stops on action |
 
 ## Failure and fix
 
 <p>Do not explain the ending; too much explanation kills the aftertaste.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The final shot is an action after the choice w…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The audience can name what was chosen and what…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not explain the ending; too much explanation kills the aftertaste.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The final shot is an action after the choice with no explanatory voice-over”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The audience can name what was chosen and what was given up”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not explain the ending; too much explanation kills the aftertaste.</li></ul>
 
 ## Reusable output
 

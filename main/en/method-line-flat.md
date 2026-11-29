@@ -67,8 +67,8 @@ Conclusion：Cut explanation, add action, and give them a listener; more adjecti
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Cut explanation, add action, an… | This page only covers “The Lines Sound Read”; it does not replace Music Covers the Dialogue, You Cannot Find Actors, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
-| Field conditions | Field practice: Delete lines that explain;… | Do not replace subtext with volume or a crying voice |
+| Core use | Summary and field note: Cut explanation, add action, and have the actor speak to one person | This page only covers “The Lines Sound Read”; it does not replace Music Covers the Dialogue, You Cannot Find Actors, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
+| Field conditions | Field practice: Delete lines that explain; keep only want and obstacle” is not the main problem, start with “Give every line an action or object: look at someone, pick something up, walk somewhere” | Do not replace subtext with volume or a crying voice |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -85,9 +85,9 @@ Reproduce once with this page's object: Delete lines that explain; keep only wan
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “The Lines Sound Read”; it does… | Delete lines that explain; keep only want and obstacle. | Give every line an action or object: look at someone… | Explanatory lines are gone; only want and obstacle remain. |
-| Do not replace subtext with volume or a crying voice. | Play the line to a real person, not to the… | With “The Lines Sound Read”, these three moves make it… | Every line has an action or a person to play… |
-| Cut explanation | For “The Lines Sound Read”, check three directions first. | With “The Lines Sound Read”, these three moves make it… | The actor speaks to a real person, not the air… |
+| This page only covers “The Lines Sound Read”; it does not replace Music Covers the Dialogue, You Cannot Find Actors, 16mm: Cinema Left the Theater | Delete lines that explain; keep only want and obstacle. | Give every line an action or object: look at someone, pick something up, walk somewhere” | Explanatory lines are gone; only want and obstacle remain. |
+| Do not replace subtext with volume or a crying voice. | Play the line to a real person, not to the air or the lens | With “The Lines Sound Read”, these three moves make it worse | Every line has an action or a person to play it to) does not change, do not add gear or budget |
+| Cut explanation | For “The Lines Sound Read”, check three directions first. | With “The Lines Sound Read”, these three moves make it worse | The actor speaks to a real person, not the air or the lens |
 
 ## Failure and fix
 

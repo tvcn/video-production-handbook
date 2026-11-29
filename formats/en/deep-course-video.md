@@ -43,7 +43,7 @@ sources:
 
 ## Start with the answer
 
-Task：A five-lesson photography course, twelve minutes each, covers exposure triangle…
+Task：A five-lesson photography course, twelve minutes each, covers exposure triangle, white balance, composition, sound and editing
 
 Conclusion：A course video is not a spoken textbook. It designs a change in ability: a doable goal, a doable exercise and a doable check.
 
@@ -61,14 +61,14 @@ Conclusion：A course video is not a spoken textbook. It designs a change in abi
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Core use | Summary and field note: Confirm gear, scene and accepta… | This structure suits skill courses: camera, editing, sound, software. It is not for pure theory, history or conceptual courses, which need argument and reading. A course video also cannot replace a full curriculum: it owns one action, not a semester of ability. Complex skills split into lessons, one action each |
-| Field conditions | Field practice: Doable goal: “understand ex… | Conclusions may fail when conditions change |
+| Field conditions | Field practice: Doable goal: “understand exposure” cannot be checked | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>This structure suits skill courses: camera, editing, sound, software. It is not for pure theory, history or conceptual courses, which need argument and reading. A course video also cannot replace a full curriculum: it owns one action, not a semester of ability. Complex skills split into lessons, one action each.</p>
 
 ## Do this
 
-Doable goal: “understand exposure” cannot be checked; “open the waveform…
+Doable goal: “understand exposure” cannot be checked; “open the waveform on your camera and adjust one stop” can
 
 ## Worked example
 
@@ -77,17 +77,17 @@ Conditions: A course video is not a spoken textbook.
 | Step | Operation | Observable result |
 |---|---|---|
 | 1 | Doable goal: “understand exposure” cannot be checked; “open the waveform on your camera and adjust one stop” can | Every learner can state the doable goal of the lesson. |
-| 2 | Practice inside the video: does the video ask the learner to pause and do it once? Without practice, information only passes through the eyes | The video contains at least one pause-and-practice moment, and the… |
-| 3 | Specific error demo: not “do not overexpose” but “when the highlight hits the top, which part of the waveform turns red” | The learner can judge pass or fail without asking the… |
-| 4 | Checkable result: the learner can say pass or fail without waiting for the teacher | The next lesson starts from where they got stuck, not… |
+| 2 | Practice inside the video: does the video ask the learner to pause and do it once? Without practice, information only passes through the eyes | The video contains at least one pause-and-practice moment, and the learner actually does it |
+| 3 | Specific error demo: not “do not overexpose” but “when the highlight hits the top, which part of the waveform turns red” | The learner can judge pass or fail without asking the teacher |
+| 4 | Checkable result: the learner can say pass or fail without waiting for the teacher | The next lesson starts from where they got stuck, not from page one |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This structure suits skill courses: camera, editing, sound, software. | Doable goal: “understand exposure” cannot be checked; “open the waveform… | Practice inside the video: does the video ask the learner… | Every learner can state the doable goal of the lesson. |
-| This structure suits skill courses: camera, editing, sound, software. | Specific error demo: not “do not overexpose” but “when the… | Reading slides: the teacher finishes the deck, the learner copies… | The video contains at least one pause-and-practice moment, and the… |
-| A course video is not a spoken textbook. | A five-lesson photography course, twelve minutes each, covers exposure triangle… | No error demo: only the right answer is shown, so… | The learner can judge pass or fail without asking the… |
+| This structure suits skill courses: camera, editing, sound, software. | Doable goal: “understand exposure” cannot be checked; “open the waveform on your camera and adjust one stop” can | Practice inside the video: does the video ask the learner to pause and do it once | Every learner can state the doable goal of the lesson. |
+| This structure suits skill courses: camera, editing, sound, software. | Specific error demo: not “do not overexpose” but “when the highlight hits the top, which part of the waveform turns red” | Reading slides: the teacher finishes the deck, the learner copies the concepts, nobody does anything once | The video contains at least one pause-and-practice moment, and the learner actually does it |
+| A course video is not a spoken textbook. | A five-lesson photography course, twelve minutes each, covers exposure triangle, white balance, composition, sound and editing | No error demo: only the right answer is shown, so the learner cannot locate a fault on their own device | The learner can judge pass or fail without asking the teacher |
 
 ## Failure and fix
 

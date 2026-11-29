@@ -41,7 +41,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each…
+Task：Follow the order and keep a checkable record at each step
 
 Conclusion：Smartphone video made the camera wearable; shooting moved from event to everyday.
 
@@ -90,15 +90,15 @@ Conditions: Smartphone video made the camera wearable;
 |---|---|---|
 | 1 | Shoot the same scene on a phone and a large-format camera | [ ] Phone and large-format footage cover the same scene |
 | 2 | Watch HDR, stabilization, and night-mode algorithm traces | [ ] Specific HDR, stabilization, or night-mode artifacts are named |
-| 3 | Do not copy large-format lighting; phones cannot hold that contrast | [ ] Phone lighting stays within its contrast range instead… |
+| 3 | Do not copy large-format lighting; phones cannot hold that contrast | [ ] Phone lighting stays within its contrast range instead of copying cinema |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not use “shot on phone” as an excuse for… | Shoot the same scene on a phone and a large-format… | Watch HDR, stabilization, and night-mode algorithm traces. | [ ] Phone and large-format footage cover the same scene |
-| Do not light a phone like a cinema camera; high… | Do not copy large-format lighting; phones cannot hold that contrast. | Do not light a phone like a cinema camera; high… | [ ] Specific HDR, stabilization, or night-mode artifacts are named |
-| Smartphone video made the camera wearable; | Follow the order and keep a checkable record at each… | Write one thing it still cannot do today. | [ ] Phone lighting stays within its contrast range instead… |
+| Do not use “shot on phone” as an excuse for low cost | Shoot the same scene on a phone and a large-format camera | Watch HDR, stabilization, and night-mode algorithm traces. | [ ] Phone and large-format footage cover the same scene |
+| Do not light a phone like a cinema camera; high contrast makes the algorithm smear | Do not copy large-format lighting; phones cannot hold that contrast. | Do not light a phone like a cinema camera; high contrast makes the algorithm smear | [ ] Specific HDR, stabilization, or night-mode artifacts are named |
+| Smartphone video made the camera wearable; | Follow the order and keep a checkable record at each step | Write one thing it still cannot do today. | [ ] Phone lighting stays within its contrast range instead of copying cinema |
 
 ## Failure and fix
 

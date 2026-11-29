@@ -51,7 +51,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：The middle needs at least one unplanned person or event…
+Task：The middle needs at least one unplanned person or event; the end needs a visible small change
 
 Conclusion：Give the place a reason before making it pretty; without reason, scenery is a screensaver.
 
@@ -62,8 +62,8 @@ Conclusion：Give the place a reason before making it pretty; without reason, sc
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Give a concrete reason in the f… | A vlog is not a diary. Every section must answer “why shoot this now.” If it cannot, cut it |
-| Field conditions | Field practice: Give a concrete reason in t… | Do not score the whole piece; ambient sound is the place. 20-second audio demo: one check point and the most common failure. Transcript and steps are in the article |
+| Core use | Summary and field note: Give a concrete reason in the first ten seconds, such as a friend waiting at this shop | A vlog is not a diary. Every section must answer “why shoot this now.” If it cannot, cut it |
+| Field conditions | Field practice: Give a concrete reason in the first ten seconds, such as a friend waiting at this shop | Do not score the whole piece; ambient sound is the place. 20-second audio demo: one check point and the most common failure. Transcript and steps are in the article |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>A vlog is not a diary. Every section must answer “why shoot this now.” If it cannot, cut it.</p>
@@ -81,22 +81,22 @@ Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iP
 | Step | Operation | Observable result |
 |---|---|---|
 | 1 | Give a concrete reason in the first ten seconds, such as a friend waiting at this shop | The first ten seconds name a concrete reason for visiting. |
-| 2 | Let one person do one specific thing instead of only flying drone shots | At least one person does a visible thing, not just… |
+| 2 | Let one person do one specific thing instead of only flying drone shots | At least one person does a visible thing, not just scenery |
 | 3 | Keep one quiet moment and let ambient sound speak | One stretch runs without score and lets location sound through. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| A vlog is not a diary. | Give a concrete reason in the first ten seconds, such… | Let one person do one specific thing instead of only… | The first ten seconds name a concrete reason for visiting. |
-| Do not score the whole piece; ambient sound is the… | Keep one quiet moment and let ambient sound speak. | Check 1 is only staged (“The first ten seconds name… | At least one person does a visible thing, not just… |
-| Give the place a reason before making it pretty; | The middle needs at least one unplanned person or event… | Do not score the whole piece; ambient sound is the… | One stretch runs without score and lets location sound through. |
+| A vlog is not a diary. | Give a concrete reason in the first ten seconds, such as a friend waiting at this shop | Let one person do one specific thing instead of only flying drone shots | The first ten seconds name a concrete reason for visiting. |
+| Do not score the whole piece; ambient sound is the place | Keep one quiet moment and let ambient sound speak. | Check 1 is only staged (“The first ten seconds name a concrete reason for visiting | At least one person does a visible thing, not just scenery |
+| Give the place a reason before making it pretty; | The middle needs at least one unplanned person or event… | Do not score the whole piece; ambient sound is the place | One stretch runs without score and lets location sound through. |
 
 ## Failure and fix
 
 <p>Do not score the whole piece; ambient sound is the place.</p><figure class="article-audio"><audio controls preload="none" src="../../../assets/audio/en/fmt-vlog.en.mp3"></audio><figcaption>20-second audio demo: one check point and the most common failure. Transcript and steps are in the article.</figcaption></figure>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The first ten seconds name a concrete reason f…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“At least one person does a visible thing, not…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not score the whole piece; ambient sound is the place.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The first ten seconds name a concrete reason for visiting”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“At least one person does a visible thing, not just scenery”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not score the whole piece; ambient sound is the place.</li></ul>
 
 ## Reusable output
 

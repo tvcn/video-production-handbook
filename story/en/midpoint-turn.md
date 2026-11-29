@@ -46,7 +46,7 @@ sources:
 
 ## Start with the answer
 
-Task：Test it by writing “what he plans to do” before…
+Task：Test it by writing “what he plans to do” before and after
 
 Conclusion：The midpoint is not a plot twist; it is the character changing methods to pursue the same want.
 
@@ -57,8 +57,8 @@ Conclusion：The midpoint is not a plot twist; it is the character changing meth
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: On one page, put the old method… | Do not let a new character or a new piece of information make the decision. The midpoint must turn on his own action, or the final choice has no weight |
-| Field conditions | Field practice: Use one A4: old method on t… | Do not make midpoint a twist; same goal, new method is the turn |
+| Core use | Summary and field note: On one page, put the old method on the left and the new method on the right | Do not let a new character or a new piece of information make the decision. The midpoint must turn on his own action, or the final choice has no weight |
+| Field conditions | Field practice: Use one A4: old method on the left, new method on the right, goal unchanged above | Do not make midpoint a twist; same goal, new method is the turn |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Do not let a new character or a new piece of information make the decision. The midpoint must turn on his own action, or the final choice has no weight.</p>
@@ -75,23 +75,23 @@ Conditions: The midpoint is not a plot twist;
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Use one A4: old method on the left, new method on the right, goal unchanged above | The goal line is identical before and after midpoint; it… |
-| 2 | Write three concrete actions per column that look different on screen | Each column has three filmable actions and the methods look… |
+| 1 | Use one A4: old method on the left, new method on the right, goal unchanged above | The goal line is identical before and after midpoint; it is not swapped |
+| 2 | Write three concrete actions per column that look different on screen | Each column has three filmable actions and the methods look different |
 | 3 | Shoot the difference so the audience sees the method change, not hears “I changed.” | Without dialogue, the audience can name what method changed. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not let a new character or a new piece… | Use one A4: old method on the left, new method… | Write three concrete actions per column that look different on… | The goal line is identical before and after midpoint; it… |
-| Do not make midpoint a twist; same goal, new method… | Shoot the difference so the audience sees the method change… | Check 1 is only staged (“The goal line is identical… | Each column has three filmable actions and the methods look… |
-| The midpoint is not a plot twist; | Test it by writing “what he plans to do” before… | Do not make midpoint a twist; same goal, new method… | Without dialogue, the audience can name what method changed. |
+| Do not let a new character or a new piece of information make the decision | Use one A4: old method on the left, new method on the right, goal unchanged above | Write three concrete actions per column that look different on screen | The goal line is identical before and after midpoint; it is not swapped |
+| Do not make midpoint a twist; same goal, new method is the turn | Shoot the difference so the audience sees the method change, not hears “I changed | Check 1 is only staged (“The goal line is identical before and after midpoint | Each column has three filmable actions and the methods look different |
+| The midpoint is not a plot twist; | Test it by writing “what he plans to do” before and after | Do not make midpoint a twist; same goal, new method is the turn | Without dialogue, the audience can name what method changed. |
 
 ## Failure and fix
 
 <p>Do not make midpoint a twist; same goal, new method is the turn.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The goal line is identical before and after mi…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Each column has three filmable actions and the…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not make midpoint a twist; same goal, new method is the turn.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The goal line is identical before and after midpoint”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Each column has three filmable actions and the methods look different”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not make midpoint a twist; same goal, new method is the turn.</li></ul>
 
 ## Reusable output
 

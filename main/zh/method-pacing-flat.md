@@ -15,7 +15,7 @@ canonical_path: /article/method-pacing-flat/
 status: published
 diagram: /images/diagrams/zh/method-pacing-flat.svg
 diagram_alt: 节奏平的结构示意图。
-diagram_caption: 看“把一场戏的镜头长度列出来，避免连续三…”和“在信息点前缩短，在反应点后留长”两处，判断症状能不能被复述成一句可观察的话。
+diagram_caption: 看“把一场戏的镜头长度列出来，避免连续三个一样长”和“在信息点前缩短，在反应点后留长”两处，判断症状能不能被复述成一句可观察的话。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -32,7 +32,7 @@ source_kind: experience
 <h2>图解</h2>
 <figure data-media-id="method-pacing-flat-core">
   <img src="/images/diagrams/zh/method-pacing-flat.svg" alt="节奏平的结构示意图。">
-  <figcaption>看“把一场戏的镜头长度列出来，避免连续三…”和“在信息点前缩短，在反应点后留长”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
+  <figcaption>看“把一场戏的镜头长度列出来，避免连续三个一样长”和“在信息点前缩短，在反应点后留长”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

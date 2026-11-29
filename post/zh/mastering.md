@@ -15,7 +15,7 @@ canonical_path: /article/mastering/
 status: published
 diagram: /images/diagrams/zh/mastering.svg
 diagram_alt: 母版：交付前定一个唯一版本的结构示意图。
-diagram_caption: 看“母版用最高质量 ProRes 或 D…”和“平台版、竖版、字幕版都从母版转，不反…”两处，判断剪掉一个镜头后，节奏是更快还是更乱。
+diagram_caption: 看“母版用最高质量 ProRes 或 DNxHR，命名写 master”和“平台版、竖版、字幕版都从母版转，不反向修改”两处，判断剪掉一个镜头后，节奏是更快还是更乱。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -36,7 +36,7 @@ sources:
 <h2>图解</h2>
 <figure data-media-id="mastering-core">
   <img src="/images/diagrams/zh/mastering.svg" alt="母版：交付前定一个唯一版本的结构示意图。">
-  <figcaption>看“母版用最高质量 ProRes 或 D…”和“平台版、竖版、字幕版都从母版转，不反…”两处，判断剪掉一个镜头后，节奏是更快还是更乱。</figcaption>
+  <figcaption>看“母版用最高质量 ProRes 或 DNxHR，命名写 master”和“平台版、竖版、字幕版都从母版转，不反向修改”两处，判断剪掉一个镜头后，节奏是更快还是更乱。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -53,8 +53,8 @@ sources:
 
 | 输入/条件 | 从哪里确认 | 不适用或常见错误 |
 |---|---|---|
-| 核心用途 | 摘要与现场说明：母版用最高质量 ProRes 或 DNxHR，命名写 mast… | 母版不是“最大文件”。码率超过平台和屏幕需要，只会增加存储；质量目标是“无可见压缩”，不是数字最大 |
-| 现场条件 | 现场做法：母版用最高质量 ProRes 或 DNxHR，命名写… | 别用“最新版”当文件名；交付要能追溯 |
+| 核心用途 | 摘要与现场说明：母版用最高质量 ProRes 或 DNxHR，命名写 master | 母版不是“最大文件”。码率超过平台和屏幕需要，只会增加存储；质量目标是“无可见压缩”，不是数字最大 |
+| 现场条件 | 现场做法：母版用最高质量 ProRes 或 DNxHR，命名写 master | 别用“最新版”当文件名；交付要能追溯 |
 | 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
 
 <p>母版不是“最大文件”。码率超过平台和屏幕需要，只会增加存储；质量目标是“无可见压缩”，不是数字最大。</p>
@@ -103,7 +103,7 @@ sources:
 
 ## 延伸
 
-<p><strong>10 分钟练习：</strong>拿一段 30 秒素材做 A/B，只改“母版用最高质量 ProRes 或 D…”；记下一个时间码和一处差异，再决定是否保留。</p>
+<p><strong>10 分钟练习：</strong>拿一段 30 秒素材做 A/B，只改“母版用最高质量 ProRes 或 DNxHR，命名写 master”；记下一个时间码和一处差异，再决定是否保留。</p>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读

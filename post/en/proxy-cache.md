@@ -44,7 +44,7 @@ sources:
 
 ## Start with the answer
 
-Task：Put proxies in a Proxy folder and cache in the…
+Task：Put proxies in a Proxy folder and cache in the software's cache directory
 
 Conclusion：Keep proxies and cache on a separate drive; a full edit drive drops frames.
 
@@ -55,8 +55,8 @@ Conclusion：Keep proxies and cache on a separate drive; a full edit drive drops
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Put proxies and cache on a seco… | Do not let a cleaner app delete “media cache” in one click. It may sweep proxies and originals. Confirm the path before deleting |
-| Field conditions | Field practice: Put proxies and cache on a… | Do not delete originals for space; cache can be rebuilt, media cannot |
+| Core use | Summary and field note: Put proxies and cache on a second SSD and keep 20 percent free on the system drive | Do not let a cleaner app delete “media cache” in one click. It may sweep proxies and originals. Confirm the path before deleting |
+| Field conditions | Field practice: Put proxies and cache on a second SSD and keep 20 percent free on the system drive | Do not delete originals for space; cache can be rebuilt, media cannot |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Do not let a cleaner app delete “media cache” in one click. It may sweep proxies and originals. Confirm the path before deleting.</p>
@@ -73,23 +73,23 @@ Conditions: Keep proxies and cache on a separate drive;
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Put proxies and cache on a second SSD | Proxies and cache sit on the second drive and the… |
-| 2 | Keep twenty percent free on the system drive and never let the edit drive go red | The system drive keeps at least twenty percent free with… |
+| 1 | Put proxies and cache on a second SSD | Proxies and cache sit on the second drive and the edit drive still has free space |
+| 2 | Keep twenty percent free on the system drive and never let the edit drive go red | The system drive keeps at least twenty percent free with no red warning |
 | 3 | When space runs out, clear cache first; never delete originals | After clearing cache, the project rebuilds and every original remains. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not let a cleaner app delete “media cache” in… | Put proxies and cache on a second SSD. | Keep twenty percent free on the system drive and never… | Proxies and cache sit on the second drive and the… |
-| Do not delete originals for space; cache can be rebuilt… | When space runs out, clear cache first; never delete originals. | Check 1 is only staged (“Proxies and cache sit on… | The system drive keeps at least twenty percent free with… |
-| Keep proxies and cache on a separate drive; | Put proxies in a Proxy folder and cache in the… | Do not delete originals for space; cache can be rebuilt… | After clearing cache, the project rebuilds and every original remains. |
+| Do not let a cleaner app delete “media cache” in one click | Put proxies and cache on a second SSD. | Keep twenty percent free on the system drive and never let the edit drive go red | Proxies and cache sit on the second drive and the edit drive still has free space |
+| Do not delete originals for space; cache can be rebuilt, media cannot | When space runs out, clear cache first; never delete originals. | Check 1 is only staged (“Proxies and cache sit on the second drive and the edit drive still has free space | The system drive keeps at least twenty percent free with no red warning |
+| Keep proxies and cache on a separate drive; | Put proxies in a Proxy folder and cache in the software's cache directory | Do not delete originals for space; cache can be rebuilt, media cannot | After clearing cache, the project rebuilds and every original remains. |
 
 ## Failure and fix
 
 <p>Do not delete originals for space; cache can be rebuilt, media cannot.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Proxies and cache sit on the second drive and…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The system drive keeps at least twenty percent…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not delete originals for space; cache can be rebuilt, media cannot.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Proxies and cache sit on the second drive and the edit drive still has free space”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The system drive keeps at least twenty percent free with no red warning”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not delete originals for space; cache can be rebuilt, media cannot.</li></ul>
 
 ## Reusable output
 

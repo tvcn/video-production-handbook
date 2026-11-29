@@ -63,8 +63,8 @@ Conclusion：If you cannot write a script, board eight shots with one action eac
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Draw eight panels, one action e… | This page only covers “You Cannot Write a Script”; it does not replace You Only Have One Room, The Highlights Are Gone, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
-| Field conditions | Field practice: Who: a specific person with… | Do not start with pages of dialogue; lines without action play like a reading on set |
+| Core use | Summary and field note: Draw eight panels, one action each, no dialogue | This page only covers “You Cannot Write a Script”; it does not replace You Only Have One Room, The Highlights Are Gone, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
+| Field conditions | Field practice: Who: a specific person with a job, an age or an action already in progress | Do not start with pages of dialogue; lines without action play like a reading on set |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -79,17 +79,17 @@ Conditions: If you cannot write a script
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Who: a specific person with a job, an age or an action already in progress | Each of the eight panels has one action and no… |
-| 2 | Want: a goal that can be completed today and seen on screen | Every panel has a location, prop, and time you can… |
-| 3 | Blocked by: a specific person, rule, deadline or their own fear | Read in order, cause and effect are clear and repeats… |
+| 1 | Who: a specific person with a job, an age or an action already in progress | Each of the eight panels has one action and no emotion adjectives” is not the main problem, start with “Every panel has a location, prop, and time you can shoot” |
+| 2 | Want: a goal that can be completed today and seen on screen | Every panel has a location, prop, and time you can shoot) does not change, do not add gear or budget |
+| 3 | Blocked by: a specific person, rule, deadline or their own fear | Read in order, cause and effect are clear and repeats are gone |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “You Cannot Write a Script”; it… | For each panel write “who does what,” with no emotion… | Give each panel a shootable location, prop, and time. | Each of the eight panels has one action and no… |
-| Do not start with pages of dialogue; lines without action… | Read the eight panels in order, cut repeated information, and… | Do not start with pages of dialogue; lines without action… | Every panel has a location, prop, and time you can… |
-| If you cannot write a script | Do not improvise without an ending. | Do not start with pages of dialogue; lines without action… | Read in order, cause and effect are clear and repeats… |
+| This page only covers “You Cannot Write a Script”; it does not replace You Only Have One Room, The Highlights Are Gone, 16mm: Cinema Left the Theater | For each panel write “who does what,” with no emotion or explanation | Give each panel a shootable location, prop, and time. | Each of the eight panels has one action and no emotion adjectives” is not the main problem, start with “Every panel has a location, prop, and time you can shoot” |
+| Do not start with pages of dialogue; lines without action play like a reading on set | Read the eight panels in order, cut repeated information, and add one action wherever cause and effect are missing | Do not start with pages of dialogue; lines without action play like a reading on set | Every panel has a location, prop, and time you can shoot) does not change, do not add gear or budget |
+| If you cannot write a script | Do not improvise without an ending. | Do not start with pages of dialogue; lines without action play like a reading on set | Read in order, cause and effect are clear and repeats are gone |
 
 ## Failure and fix
 

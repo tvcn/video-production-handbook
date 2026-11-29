@@ -57,8 +57,8 @@ Conclusion：Script format is not for a literary prize; it helps camera, sound, 
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Start each scene with interior… | A short film script does not need every shot, but every scene needs a want, an obstacle and a turn. Pretty format cannot save a scene with none of the three |
-| Field conditions | Field practice: Open every scene with inter… | Do not write a novel; if the crew cannot find scene numbers and sound cues, the set will miss them. Regional note for US / UK / EU readers This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Contracts, tax, insurance and consent rules differ by market; use the local currency and local counsel before signing or invoicing |
+| Core use | Summary and field note: Start each scene with interior or exterior, location, and time | A short film script does not need every shot, but every scene needs a want, an obstacle and a turn. Pretty format cannot save a scene with none of the three |
+| Field conditions | Field practice: Open every scene with interior or exterior, location, and time | Do not write a novel; if the crew cannot find scene numbers and sound cues, the set will miss them. Regional note for US / UK / EU readers This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Contracts, tax, insurance and consent rules differ by market; use the local currency and local counsel before signing or invoicing |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>A short film script does not need every shot, but every scene needs a want, an obstacle and a turn. Pretty format cannot save a scene with none of the three.</p>
@@ -75,23 +75,23 @@ Conditions: Script format is not for a literary prize;
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Open every scene with interior or exterior, location, and time | Every scene has interior or exterior, location, and time with… |
-| 2 | Keep action blocks under four lines; capitalize a character name on first appearance | Action blocks stay under four lines and first character names… |
-| 3 | Put door, phone, and footstep cues into the action so sound knows what to capture | Sound can mark at least three cues to record from… |
+| 1 | Open every scene with interior or exterior, location, and time | Every scene has interior or exterior, location, and time with continuous numbering |
+| 2 | Keep action blocks under four lines; capitalize a character name on first appearance | Action blocks stay under four lines and first character names are capitalized |
+| 3 | Put door, phone, and footstep cues into the action so sound knows what to capture | Sound can mark at least three cues to record from the script |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| A short film script does not need every shot, but… | Open every scene with interior or exterior, location, and time. | Keep action blocks under four lines; capitalize a character name… | Every scene has interior or exterior, location, and time with… |
-| Do not write a novel; if the crew cannot find… | Put door, phone, and footstep cues into the action so… | Check 1 is only staged (“Every scene has interior or… | Action blocks stay under four lines and first character names… |
-| Script format is not for a literary prize; | Do not put unfilmable psychology in dialogue. | Do not write a novel; if the crew cannot find… | Sound can mark at least three cues to record from… |
+| A short film script does not need every shot, but every scene needs a want, an obstacle and a turn | Open every scene with interior or exterior, location, and time. | Keep action blocks under four lines; capitalize a character name on first appearance | Every scene has interior or exterior, location, and time with continuous numbering |
+| Do not write a novel; if the crew cannot find scene numbers and sound cues, the set will miss them | Put door, phone, and footstep cues into the action so sound knows what to capture | Check 1 is only staged (“Every scene has interior or exterior, location, and time with continuous numbering | Action blocks stay under four lines and first character names are capitalized |
+| Script format is not for a literary prize; | Do not put unfilmable psychology in dialogue. | Do not write a novel; if the crew cannot find scene numbers and sound cues, the set will miss them | Sound can mark at least three cues to record from the script |
 
 ## Failure and fix
 
 <p>Do not write a novel; if the crew cannot find scene numbers and sound cues, the set will miss them.</p><aside class="regional-note"><p><strong>Regional note for US / UK / EU readers</strong></p><p>This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Contracts, tax, insurance and consent rules differ by market; use the local currency and local counsel before signing or invoicing.</p></aside>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Every scene has interior or exterior, location…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Action blocks stay under four lines and first…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not write a novel; if the crew cannot find scene numbers and sound cues, the set will miss them.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Every scene has interior or exterior, location, and time with continuous numbering”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Action blocks stay under four lines and first character names are capitalized”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not write a novel; if the crew cannot find scene numbers and sound cues, the set will miss them.</li></ul>
 
 ## Reusable output
 

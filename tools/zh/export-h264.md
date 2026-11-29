@@ -15,7 +15,7 @@ canonical_path: /article/export-h264/
 status: published
 diagram: /images/diagrams/zh/export-h264.svg
 diagram_alt: H.264 导出：码率与兼容的结构示意图。
-diagram_caption: 看“1080p 用 10 到 16 Mb…”和“两遍编码”两处，判断这个参数能不能对应到一个具体的拍摄问题。
+diagram_caption: 看“1080p 用 10 到 16 Mbps，4K 用 35 到 45 Mbps”和“两遍编码”两处，判断这个参数能不能对应到一个具体的拍摄问题。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -36,7 +36,7 @@ sources:
 <h2>图解</h2>
 <figure data-media-id="export-h264-core">
   <img src="/images/diagrams/zh/export-h264.svg" alt="H.264 导出：码率与兼容的结构示意图。">
-  <figcaption>看“1080p 用 10 到 16 Mb…”和“两遍编码”两处，判断这个参数能不能对应到一个具体的拍摄问题。</figcaption>
+  <figcaption>看“1080p 用 10 到 16 Mbps，4K 用 35 到 45 Mbps”和“两遍编码”两处，判断这个参数能不能对应到一个具体的拍摄问题。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -56,8 +56,8 @@ sources:
 
 | 输入/条件 | 从哪里确认 | 不适用或常见错误 |
 |---|---|---|
-| 核心用途 | 摘要与现场说明：平台 1080p 用 10 到 16 Mbps，4K 用 35… | 本页只解决一个具体问题，不替代其他页的判断 |
-| 现场条件 | 现场做法：1080p 用 10 到 16 Mbps，4K 用 3… | 现场条件变化时结论可能失效 |
+| 核心用途 | 摘要与现场说明：平台 1080p 用 10 到 16 Mbps，4K 用 35 到 45 Mbps | 本页只解决一个具体问题，不替代其他页的判断 |
+| 现场条件 | 现场做法：1080p 用 10 到 16 Mbps，4K 用 35 到 45 Mbps | 现场条件变化时结论可能失效 |
 | 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
 
 ## 怎么做
@@ -102,7 +102,7 @@ sources:
 
 ## 延伸
 
-<p><strong>10 分钟练习：</strong>用现有器材做 60 秒测试，只测“1080p 用 10 到 16 Mb…”；记下两个数字：一个是你需要的，一个是器材实际给出的。</p>
+<p><strong>10 分钟练习：</strong>用现有器材做 60 秒测试，只测“1080p 用 10 到 16 Mbps，4K 用 35 到 45 Mbps”；记下两个数字：一个是你需要的，一个是器材实际给出的。</p>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读

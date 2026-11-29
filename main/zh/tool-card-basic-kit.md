@@ -15,7 +15,7 @@ canonical_path: /article/tool-card-basic-kit/
 status: published
 diagram: /images/diagrams/zh/tool-card-basic-kit.svg
 diagram_alt: 最低设备组合的结构示意图。
-diagram_caption: 看“最低档： 一台可手动曝光的机身、一支…”和“工作档： 加一支定焦、一支枪麦加录音…”两处，判断症状能不能被复述成一句可观察的话。
+diagram_caption: 看“最低档： 一台可手动曝光的机身、一支等效 24–70mm 的镜头、一支领夹或机头麦、一块可调亮度的灯、两张卡和一块移动硬盘”和“工作档： 加一支定焦、一支枪麦加录音机、ND 滤镜和监视器”两处，判断症状能不能被复述成一句可观察的话。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -31,7 +31,7 @@ source_kind: experience
 <h2>图解</h2>
 <figure data-media-id="tool-card-basic-kit-core">
   <img src="/images/diagrams/zh/tool-card-basic-kit.svg" alt="最低设备组合的结构示意图。">
-  <figcaption>看“最低档： 一台可手动曝光的机身、一支…”和“工作档： 加一支定焦、一支枪麦加录音…”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
+  <figcaption>看“最低档： 一台可手动曝光的机身、一支等效 24–70mm 的镜头、一支领夹或机头麦、一块可调亮度的灯、两张卡和一块移动硬盘”和“工作档： 加一支定焦、一支枪麦加录音机、ND 滤镜和监视器”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -55,7 +55,7 @@ source_kind: experience
 | 输入/条件 | 从哪里确认 | 不适用或常见错误 |
 |---|---|---|
 | 核心用途 | 摘要与现场说明：机身、标准变焦、三脚架、领夹麦；总预算先留 20% 买存储和电池 | 本页只解决一个具体问题，不替代其他页的判断 |
-| 现场条件 | 现场做法：最低档： 一台可手动曝光的机身、一支等效 24–70m… | 别先选机身型号；先写它要完成哪四件事 |
+| 现场条件 | 现场做法：最低档： 一台可手动曝光的机身、一支等效 24–70mm 的镜头、一支领夹或机头麦、一块可调亮度的灯、两张卡和一块移动硬盘 | 别先选机身型号；先写它要完成哪四件事 |
 | 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
 
 ## 怎么做

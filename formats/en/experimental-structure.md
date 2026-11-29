@@ -50,7 +50,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Put the rule on paper and check after the shoot…
+Task：Put the rule on paper and check after the shoot: which shot broke it, and was that intentional or loss of control
 
 Conclusion：Set rules first: locked camera, repeated action, one color. Clear rules make stronger effects.
 
@@ -76,8 +76,8 @@ Conclusion：Set rules first: locked camera, repeated action, one color. Clear r
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Set one rule: a locked camera f… | Anti-narrative is not structureless. The viewer may not know the story, but something must accumulate or change, or after three minutes it is only noise |
-| Field conditions | Field practice: The rule must be one senten… | Do not use “unintelligible” as depth; an unclear rule means no rule. 20-second audio demo: one check point and the most common failure. Transcript and steps are in the article |
+| Core use | Summary and field note: Set one rule: a locked camera for ten minutes, one room, one color | Anti-narrative is not structureless. The viewer may not know the story, but something must accumulate or change, or after three minutes it is only noise |
+| Field conditions | Field practice: The rule must be one sentence: who, in what space, repeating what action | Do not use “unintelligible” as depth; an unclear rule means no rule. 20-second audio demo: one check point and the most common failure. Transcript and steps are in the article |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Anti-narrative is not structureless. The viewer may not know the story, but something must accumulate or change, or after three minutes it is only noise.</p>
@@ -96,16 +96,16 @@ Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iP
 |---|---|---|
 | 1 | The rule must be one sentence: who, in what space, repeating what action. If it cannot be written, do not shoot | The whole film&#x27;s rule fits one sentence. |
 | 2 | Repeat at least three times, changing one variable only: duration, sound, framing or action size | The rule breaks once at an identifiable point. |
-| 3 | Break once. A second break exhausts the viewer | The ending lands on sound or black, not an arbitrary… |
+| 3 | Break once. A second break exhausts the viewer | The ending lands on sound or black, not an arbitrary stop |
 | 4 | Aftermath returns to the rule without explanation. Explanation turns the experiment into a lecture | The whole film's rule fits one sentence. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Anti-narrative is not structureless. | Set one rule: locked camera for ten minutes, one room… | Break it once in the film. | The whole film&#x27;s rule fits one sentence. |
-| Do not use “unintelligible” as depth; an unclear rule means… | End on sound or black. | Check 1 is only staged (“The whole film&#x27;s rule fits… | The rule breaks once at an identifiable point. |
-| Set rules first: locked camera | Put the rule on paper and check after the shoot… | Do not use “unintelligible” as depth; an unclear rule means… | The ending lands on sound or black, not an arbitrary… |
+| Anti-narrative is not structureless. | Set one rule: locked camera for ten minutes, one room, one color | Break it once in the film. | The whole film&#x27;s rule fits one sentence. |
+| Do not use “unintelligible” as depth; an unclear rule means no rule | End on sound or black. | Check 1 is only staged (“The whole film&#x27;s rule fits one sentence”) | The rule breaks once at an identifiable point. |
+| Set rules first: locked camera | Put the rule on paper and check after the shoot: which shot broke it, and was that intentional or loss of control | Do not use “unintelligible” as depth; an unclear rule means no rule | The ending lands on sound or black, not an arbitrary stop |
 
 ## Failure and fix
 

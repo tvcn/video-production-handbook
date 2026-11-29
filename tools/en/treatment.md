@@ -43,7 +43,7 @@ sources:
 
 ## Start with the answer
 
-Task：One page: who the audience follows, what blocks them, and…
+Task：One page: who the audience follows, what blocks them, and what change is visible at the end
 
 Conclusion：A treatment does not decorate a script; it lets the client see the film's shape, tone, and limits before the shoot.
 
@@ -54,8 +54,8 @@ Conclusion：A treatment does not decorate a script; it lets the client see the 
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Use twelve pages: one sentence,… | A treatment is not literature. More adjectives leave the client less certain of what you will shoot; replace “warm” and “premium” with visible places and actions |
-| Field conditions | Field practice: Use twelve pages: one sente… | Do not use “premium, cinematic” as the plan; the client cannot see those words |
+| Core use | Summary and field note: Use twelve pages: one sentence, three reference frames, the shooting plan, and delivery limits | A treatment is not literature. More adjectives leave the client less certain of what you will shoot; replace “warm” and “premium” with visible places and actions |
+| Field conditions | Field practice: Use twelve pages: one sentence, three reference frames, the shooting plan, and delivery limits | Do not use “premium, cinematic” as the plan; the client cannot see those words |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>A treatment is not literature. More adjectives leave the client less certain of what you will shoot; replace “warm” and “premium” with visible places and actions.</p>
@@ -80,15 +80,15 @@ Conditions: A treatment does not decorate a script;
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| A treatment is not literature. | Use twelve pages: one sentence, three reference frames, shooting plan… | One idea per page. | Each of twelve pages carries one topic without text piles. |
-| Do not use “premium, cinematic” as the plan; the client… | By the last page the client can say what the… | Check 1 is only staged (“Each of twelve pages carries… | Three reference frames show look and tone. |
-| A treatment does not decorate a script; | One page: who the audience follows, what blocks them, and… | Do not use “premium, cinematic” as the plan; the client… | The client can repeat deliverables, dates, price, and exclusions. |
+| A treatment is not literature. | Use twelve pages: one sentence, three reference frames, shooting plan, delivery boundary | One idea per page. | Each of twelve pages carries one topic without text piles. |
+| Do not use “premium, cinematic” as the plan; the client cannot see those words | By the last page the client can say what the film looks like, what is delivered, and what is excluded | Check 1 is only staged (“Each of twelve pages carries one topic without text piles | Three reference frames show look and tone. |
+| A treatment does not decorate a script; | One page: who the audience follows, what blocks them, and what change is visible at the end | Do not use “premium, cinematic” as the plan; the client cannot see those words | The client can repeat deliverables, dates, price, and exclusions. |
 
 ## Failure and fix
 
 <p>Do not use “premium, cinematic” as the plan; the client cannot see those words.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Each of twelve pages carries one topic without…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Three reference frames show look and tone”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use “premium, cinematic” as the plan; the client cannot see those words.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Each of twelve pages carries one topic without text piles”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Three reference frames show look and tone”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use “premium, cinematic” as the plan; the client cannot see those words.</li></ul>
 
 ## Reusable output
 

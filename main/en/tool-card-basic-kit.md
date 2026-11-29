@@ -39,7 +39,7 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：If the bottleneck is script, blocking or editing, a fourth…
+Task：If the bottleneck is script, blocking or editing, a fourth lens will not help
 
 Conclusion：Minimum kit: a camera, one standard zoom, a tripod, and a mic that works.
 
@@ -56,8 +56,8 @@ Conclusion：Minimum kit: a camera, one standard zoom, a tripod, and a mic that 
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: A body, standard zoom, tripod,… | This page solves one concrete problem and does not replace other pages |
-| Field conditions | Field practice: Minimum: one camera with ma… | Do not pick a camera body first; write the four jobs it must do |
+| Core use | Summary and field note: A body, standard zoom, tripod, and lav | This page solves one concrete problem and does not replace other pages |
+| Field conditions | Field practice: Minimum: one camera with manual exposure, one 24–70mm-equivalent lens, one lav or on-camera mic, one dimmable light, two cards, one portable drive | Do not pick a camera body first; write the four jobs it must do |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -78,9 +78,9 @@ Conditions: Minimum kit: a camera
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace… | A body, standard zoom, tripod, and lav. | A body, standard zoom, tripod, and lav. | Each of four items maps to one named capability. |
-| Do not pick a camera body first; write the four… | A body, standard zoom, tripod, and lav. | Do not pick a camera body first; write the four… | Storage and batteries take about 20 percent of budget. |
-| Minimum kit: a camera | If the bottleneck is script, blocking or editing, a fourth… | Do not pick a camera body first; write the four… | Every missing item has a workable substitute. |
+| This page solves one concrete problem and does not replace other pages | A body, standard zoom, tripod, and lav. | A body, standard zoom, tripod, and lav. | Each of four items maps to one named capability. |
+| Do not pick a camera body first; write the four jobs it must do | A body, standard zoom, tripod, and lav. | Do not pick a camera body first; write the four jobs it must do | Storage and batteries take about 20 percent of budget. |
+| Minimum kit: a camera | If the bottleneck is script, blocking or editing, a fourth lens will not help | Do not pick a camera body first; write the four jobs it must do | Every missing item has a workable substitute. |
 
 ## Failure and fix
 

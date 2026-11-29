@@ -43,7 +43,7 @@ sources:
 
 ## Start with the answer
 
-Task：A two-minute short follows a mover who does not speak…
+Task：A two-minute short follows a mover who does not speak the local language
 
 Conclusion：Removing lines is not a silent scene. Silence needs want, action, obstacle and cost so information becomes a visible change.
 
@@ -61,14 +61,14 @@ Conclusion：Removing lines is not a silent scene. Silence needs want, action, o
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Core use | Summary and field note: Confirm gear, scene and accepta… | Silent scenes are not for every format. Information-heavy explainers, comedies built on verbal wit and passages needing complex backstory still need dialogue. Silence is not the absence of sound either: room tone, steps, doors and breath must be built, or the scene feels like it is missing a layer |
-| Field conditions | Field practice: The audience can name the w… | Conclusions may fail when conditions change |
+| Field conditions | Field practice: The audience can name the want: not “he is sad” but “he wants the coworker to accept him” or “he wants the call from home” | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Silent scenes are not for every format. Information-heavy explainers, comedies built on verbal wit and passages needing complex backstory still need dialogue. Silence is not the absence of sound either: room tone, steps, doors and breath must be built, or the scene feels like it is missing a layer.</p>
 
 ## Do this
 
-The audience can name the want: not “he is sad”…
+The audience can name the want: not “he is sad” but “he wants the coworker to accept him” or “he wants the call from home”
 
 ## Worked example
 
@@ -76,17 +76,17 @@ Conditions: Removing lines is not a silent scene.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | The audience can name the want: not “he is sad” but “he wants the coworker to accept him” or “he wants the call from home” | A stranger can say what the character wants after one… |
-| 2 | The action meets resistance: the lunchbox is taken, the phone does not ring, the name is painted over. Without resistance, the action is only a procedure | At least one visible obstacle exists, and the character tries… |
-| 3 | The ending changes: what he starts doing, he stops doing; the audience sees a decision, not a sequence of tasks | The ending has a change in action, not an emotional… |
+| 1 | The audience can name the want: not “he is sad” but “he wants the coworker to accept him” or “he wants the call from home” | A stranger can say what the character wants after one viewing |
+| 2 | The action meets resistance: the lunchbox is taken, the phone does not ring, the name is painted over. Without resistance, the action is only a procedure | At least one visible obstacle exists, and the character tries twice |
+| 3 | The ending changes: what he starts doing, he stops doing; the audience sees a decision, not a sequence of tasks | The ending has a change in action, not an emotional summary |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Silent scenes are not for every format. | The audience can name the want: not “he is sad”… | The action meets resistance: the lunchbox is taken, the phone… | A stranger can say what the character wants after one… |
-| Silent scenes are not for every format. | The ending changes: what he starts doing, he stops doing… | Explaining with titles or voice-over: the image has already played… | At least one visible obstacle exists, and the character tries… |
-| Removing lines is not a silent scene. | A two-minute short follows a mover who does not speak… | Expression instead of action: the actor looks sad and does… | The ending has a change in action, not an emotional… |
+| Silent scenes are not for every format. | The audience can name the want: not “he is sad” but “he wants the coworker to accept him” or “he wants the call from home” | The action meets resistance: the lunchbox is taken, the phone does not ring, the name is painted over | A stranger can say what the character wants after one viewing |
+| Silent scenes are not for every format. | The ending changes: what he starts doing, he stops doing… | Explaining with titles or voice-over: the image has already played, then a line says “he is lonely” | At least one visible obstacle exists, and the character tries twice |
+| Removing lines is not a silent scene. | A two-minute short follows a mover who does not speak the local language | Expression instead of action: the actor looks sad and does nothing | The ending has a change in action, not an emotional summary |
 
 ## Failure and fix
 

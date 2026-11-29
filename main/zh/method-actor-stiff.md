@@ -15,7 +15,7 @@ canonical_path: /article/method-actor-stiff/
 status: published
 diagram: /images/diagrams/zh/method-actor-stiff.svg
 diagram_alt: 演员很僵的结构示意图。
-diagram_caption: 看“把台词改成动作：找人、开门、递东西”和“让他真的做这个动作，不要“演”这个动…”两处，判断症状能不能被复述成一句可观察的话。
+diagram_caption: 看“把台词改成动作：找人、开门、递东西”和“让他真的做这个动作，不要“演”这个动作”两处，判断症状能不能被复述成一句可观察的话。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -32,7 +32,7 @@ source_kind: experience
 <h2>图解</h2>
 <figure data-media-id="method-actor-stiff-core">
   <img src="/images/diagrams/zh/method-actor-stiff.svg" alt="演员很僵的结构示意图。">
-  <figcaption>看“把台词改成动作：找人、开门、递东西”和“让他真的做这个动作，不要“演”这个动…”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
+  <figcaption>看“把台词改成动作：找人、开门、递东西”和“让他真的做这个动作，不要“演”这个动作”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

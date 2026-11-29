@@ -43,7 +43,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each…
+Task：Follow the order and keep a checkable record at each step
 
 Conclusion：HDR is not brightening SDR. It preserves one luminance relationship from capture through monitoring, grading, and delivery. Guess in SDR at any stage and the result is bright but flat.
 
@@ -74,7 +74,7 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Core use | Summary and field note: Confirm gear, scene and accepta… | This page solves one concrete problem and does not replace other pages |
-| Field conditions | Field practice: Platform and HDR standard a… | Conclusions may fail when conditions change |
+| Field conditions | Field practice: Platform and HDR standard are written down | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -89,9 +89,9 @@ Reproduce once with this page's object: Platform and HDR standard are written do
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace… | Platform and HDR standard are written down | Highlights are protected; grey and white cards exist per scene | Platform and HDR standard are written down. |
-| This page solves one concrete problem and does not replace… | HDR grade sets white point before highlight roll-off | A city night piece was shot for SDR with blown… | Highlights are protected; grey and white cards exist per scene. |
-| HDR is not brightening SDR. | Follow the order and keep a checkable record at each… | The only fix is the source: no highlight information means… | HDR grade sets white point before highlight roll-off. |
+| This page solves one concrete problem and does not replace other pages | Platform and HDR standard are written down | Highlights are protected; grey and white cards exist per scene | Platform and HDR standard are written down. |
+| This page solves one concrete problem and does not replace other pages | HDR grade sets white point before highlight roll-off | A city night piece was shot for SDR with blown windows, then brightened and contrasted and called HDR | Highlights are protected; grey and white cards exist per scene. |
+| HDR is not brightening SDR. | Follow the order and keep a checkable record at each step | The only fix is the source: no highlight information means no HDR | HDR grade sets white point before highlight roll-off. |
 
 ## Failure and fix
 

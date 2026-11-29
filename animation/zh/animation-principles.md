@@ -15,7 +15,7 @@ canonical_path: /article/animation-principles/
 status: published
 diagram: /images/diagrams/zh/animation-principles.svg
 diagram_alt: 十二原则：别一次全用的结构示意图。
-diagram_caption: 看“选一个动作：角色伸手拿杯”和“只用预备和缓入缓出，画 5 帧预备、…”两处，判断前景、中景、背景的速度差能不能在一次移动里看出来。
+diagram_caption: 看“选一个动作：角色伸手拿杯”和“只用预备和缓入缓出，画 5 帧预备、3 帧动作、4 帧缓冲”两处，判断前景、中景、背景的速度差能不能在一次移动里看出来。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -39,7 +39,7 @@ source_kind: sourced
 <h2>图解</h2>
 <figure data-media-id="animation-principles-core">
   <img src="/images/diagrams/zh/animation-principles.svg" alt="十二原则：别一次全用的结构示意图。">
-  <figcaption>看“选一个动作：角色伸手拿杯”和“只用预备和缓入缓出，画 5 帧预备、…”两处，判断前景、中景、背景的速度差能不能在一次移动里看出来。</figcaption>
+  <figcaption>看“选一个动作：角色伸手拿杯”和“只用预备和缓入缓出，画 5 帧预备、3 帧动作、4 帧缓冲”两处，判断前景、中景、背景的速度差能不能在一次移动里看出来。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -56,7 +56,7 @@ source_kind: sourced
 
 | 输入/条件 | 从哪里确认 | 不适用或常见错误 |
 |---|---|---|
-| 核心用途 | 摘要与现场说明：选一个动作：角色伸手拿杯；只用预备和缓入缓出，画 5 帧预备、… | 写实动画不需要夸张的挤压。原则服务重量和意图，不服务“看起来像动画” |
+| 核心用途 | 摘要与现场说明：选一个动作：角色伸手拿杯；只用预备和缓入缓出，画 5 帧预备、3 帧动作、4 帧缓冲 | 写实动画不需要夸张的挤压。原则服务重量和意图，不服务“看起来像动画” |
 | 现场条件 | 现场做法：选一个动作：角色伸手拿杯 | 别一次套十二原则；动作会变成抽筋 |
 | 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
 
@@ -100,7 +100,7 @@ source_kind: sourced
 
 ## 延伸
 
-<p><strong>10 分钟练习：</strong>用 24 fps 画 3 个关键帧，只改“只用预备和缓入缓出，画 5 帧预备、…”，导出 2 秒；如果重量仍读不出来，先加预备帧，不要加模糊。</p>
+<p><strong>10 分钟练习：</strong>用 24 fps 画 3 个关键帧，只改“只用预备和缓入缓出，画 5 帧预备、3 帧动作、4 帧缓冲”，导出 2 秒；如果重量仍读不出来，先加预备帧，不要加模糊。</p>
 
 ## 可复用产出
 

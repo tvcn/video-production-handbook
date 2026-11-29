@@ -39,7 +39,7 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：This page only covers “Wedding Template: Opening, Ceremony, Blessing”; it…
+Task：This page only covers “Wedding Template: Opening, Ceremony, Blessing”; it does not replace Brand Film: Make Them Believe One Sentence, Brand Film Breakdown: Build a World in Ninety Seconds, The One-Line Story: Who Wants What, and What Stands in the Way
 
 Conclusion：Opening, ceremony, blessing. The opening gives the day, not a dress close-up.
 
@@ -56,8 +56,8 @@ Conclusion：Opening, ceremony, blessing. The opening gives the day, not a dress
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Open with the feel of the day,… | This page only covers “Wedding Template: Opening, Ceremony, Blessing”; it does not replace Brand Film: Make Them Believe One Sentence, Brand Film Breakdown: Build a World in Ninety Seconds, The One-Line Story: Who Wants What, and What Stands in the Way. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## Experience note Experience note:This page draws on 5 format breakdowns of finished films, 30 seconds to five minutes, delivered to one platform; it covers the structure and decision order of “Wedding Template: Opening, Ceremony, Blessing”, not an external laboratory test, multi-camera live, cinema delivery or a long-form custom narrative |
-| Field conditions | Field practice: Feeling of the day: which a… | Do not open on dress close-ups; clothing does not say what happened that day |
+| Core use | Summary and field note: Open with the feel of the day, keep the ceremony complete, and leave one true sentence of blessing | This page only covers “Wedding Template: Opening, Ceremony, Blessing”; it does not replace Brand Film: Make Them Believe One Sentence, Brand Film Breakdown: Build a World in Ninety Seconds, The One-Line Story: Who Wants What, and What Stands in the Way. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## Experience note Experience note:This page draws on 5 format breakdowns of finished films, 30 seconds to five minutes, delivered to one platform; it covers the structure and decision order of “Wedding Template: Opening, Ceremony, Blessing”, not an external laboratory test, multi-camera live, cinema delivery or a long-form custom narrative |
+| Field conditions | Field practice: Feeling of the day: which action explains today | Do not open on dress close-ups; clothing does not say what happened that day |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -72,23 +72,23 @@ Conditions: Opening
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Feeling of the day: which action explains today? Not the dress | The opening is an action or sound, not a dress… |
+| 1 | Feeling of the day: which action explains today? Not the dress | The opening is an action or sound, not a dress still life |
 | 2 | Vow: which sentence must stay whole? Confirm audio early | The ceremony stays whole and vows are not chopped. |
-| 3 | True line: who will say one specific blessing? No stock phrase | The ending holds one specific true sentence, not “happily ever… |
+| 3 | True line: who will say one specific blessing? No stock phrase | The ending holds one specific true sentence, not “happily ever after |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Wedding Template: Opening, Ceremony, Blessing”; it… | Open with an action that sets the day, such as… | Keep the ceremony whole and vows uncut. | The opening is an action or sound, not a dress… |
-| Do not open on dress close-ups; clothing does not say… | Leave one true sentence in the blessing, not a stock… | Check 1 is only staged (“The opening is an action… | The ceremony stays whole and vows are not chopped. |
-| Opening | This page only covers “Wedding Template: Opening, Ceremony, Blessing”; it… | Do not open on dress close-ups; clothing does not say… | The ending holds one specific true sentence, not “happily ever… |
+| This page only covers “Wedding Template: Opening, Ceremony, Blessing”; it does not replace Brand Film: Make Them Believe One Sentence, Brand Film Breakdown: Build a World in Ninety Seconds, The One-Line Story: Who Wants What, and What Stands in the Way | Open with an action that sets the day, such as tying a tie in the morning | Keep the ceremony whole and vows uncut. | The opening is an action or sound, not a dress still life |
+| Do not open on dress close-ups; clothing does not say what happened that day | Leave one true sentence in the blessing, not a stock phrase | Check 1 is only staged (“The opening is an action or sound, not a dress still life | The ceremony stays whole and vows are not chopped. |
+| Opening | This page only covers “Wedding Template: Opening, Ceremony, Blessing”; it does not replace Brand Film: Make Them Believe One Sentence, Brand Film Breakdown: Build a World in Ninety Seconds, The One-Line Story: Who Wants What, and What Stands in the Way | Do not open on dress close-ups; clothing does not say what happened that day | The ending holds one specific true sentence, not “happily ever after |
 
 ## Failure and fix
 
 <p>Do not open on dress close-ups; clothing does not say what happened that day.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The opening is an action or sound, not a dress…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The ceremony stays whole and vows are not chop…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not open on dress close-ups; clothing does not say what happened that day.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The opening is an action or sound, not a dress still life”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The ceremony stays whole and vows are not chopped”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not open on dress close-ups; clothing does not say what happened that day.</li></ul>
 
 ## Check
 

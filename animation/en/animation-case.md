@@ -45,7 +45,7 @@ sources:
 
 ## Start with the answer
 
-Task：Then trace one action: how many frames, key poses, reused…
+Task：Then trace one action: how many frames, key poses, reused assets
 
 Conclusion：Review the case through board, animatic, layout, animation, lighting, and comp, not just the final.
 
@@ -64,21 +64,21 @@ Conclusion：Review the case through board, animatic, layout, animation, lightin
 
 ## Worked example
 
-Reproduce once with this page's object: Compare three board panels, animatic timing, layout camera, keyframes, light…
+Reproduce once with this page's object: Compare three board panels, animatic timing, layout camera, keyframes, light, comp
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not just save the image. | Compare three board panels, animatic timing, layout camera, keyframes, light… | Log one decision and one rework per stage. | All six stages are compared, not just final stills. |
-| Do not look only at the final; the final hides… | State what can be reused, not just “it looks good.” | Check 1 is only staged (“All six stages are compared… | Each stage logs one decision and one rework. |
-| Review the case through board | Then trace one action: how many frames, key poses, reused… | Do not look only at the final; the final hides… | At least one reusable step is written so another person… |
+| Do not just save the image. | Compare three board panels, animatic timing, layout camera, keyframes, light, comp | Log one decision and one rework per stage. | All six stages are compared, not just final stills. |
+| Do not look only at the final; the final hides the rework | State what can be reused, not just “it looks good.” | Check 1 is only staged (“All six stages are compared, not just final stills | Each stage logs one decision and one rework. |
+| Review the case through board | Then trace one action: how many frames, key poses, reused assets | Do not look only at the final; the final hides the rework | At least one reusable step is written so another person can follow it |
 
 ## Failure and fix
 
 <p>Do not look only at the final; the final hides the rework.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“All six stages are compared, not just final st…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Each stage logs one decision and one rework”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not look only at the final; the final hides the rework.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“All six stages are compared, not just final stills”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Each stage logs one decision and one rework”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not look only at the final; the final hides the rework.</li></ul>
 
 ## Reusable output
 

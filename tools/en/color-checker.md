@@ -39,7 +39,7 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：Use it to calibrate white balance and skin, then use…
+Task：Use it to calibrate white balance and skin, then use scopes to match shots
 
 Conclusion：Shoot the chart under scene light before the take; after the first setup, the light has changed.
 
@@ -55,8 +55,8 @@ Conclusion：Shoot the chart under scene light before the take; after the first 
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Shoot the color chart at the he… | A chart cannot fix mixed light. With two temperatures in one frame, it gives one reference; fix the light on set first, then shoot the chart |
-| Field conditions | Field practice: Shoot gray first, then the… | Do not shoot the chart at wrap; the light no longer matches the first take |
+| Core use | Summary and field note: Shoot the color chart at the head, filling a third of the frame | A chart cannot fix mixed light. With two temperatures in one frame, it gives one reference; fix the light on set first, then shoot the chart |
+| Field conditions | Field practice: Shoot gray first, then the chart | Do not shoot the chart at wrap; the light no longer matches the first take |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>A chart cannot fix mixed light. With two temperatures in one frame, it gives one reference; fix the light on set first, then shoot the chart.</p>
@@ -74,7 +74,7 @@ Conditions: Shoot the chart under scene light before the take;
 | Step | Operation | Observable result |
 |---|---|---|
 | 1 | Shoot gray first, then the chart. Expose gray to 50–60% on the waveform, not clipped | The chart is shot at the start under scene light. |
-| 2 | Reshoot for every scene or color-temperature change; one chart cannot cover the day | It fills about a third of frame with no glare… |
+| 2 | Reshoot for every scene or color-temperature change; one chart cannot cover the day | It fills about a third of frame with no glare on patches |
 | 3 | Match cameras first, then add the look. The style LUT goes after the match | Post matching uses the chart, not memory. |
 
 ## Decision table
@@ -82,14 +82,14 @@ Conditions: Shoot the chart under scene light before the take;
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | A chart cannot fix mixed light. | Shoot the chart at the start. | Fill about one third of the frame. | The chart is shot at the start under scene light. |
-| Do not shoot the chart at wrap; the light no… | Match in post from the chart, not memory. | Check 1 is only staged (“The chart is shot at… | It fills about a third of frame with no glare… |
-| Shoot the chart under scene light before the take; | Use it to calibrate white balance and skin, then use… | Do not shoot the chart at wrap; the light no… | Post matching uses the chart, not memory. |
+| Do not shoot the chart at wrap; the light no longer matches the first take | Match in post from the chart, not memory. | Check 1 is only staged (“The chart is shot at the start under scene light | It fills about a third of frame with no glare on patches |
+| Shoot the chart under scene light before the take; | Use it to calibrate white balance and skin, then use scopes to match shots | Do not shoot the chart at wrap; the light no longer matches the first take | Post matching uses the chart, not memory. |
 
 ## Failure and fix
 
 <p>Do not shoot the chart at wrap; the light no longer matches the first take.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The chart is shot at the start under scene lig…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“It fills about a third of frame with no glare…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not shoot the chart at wrap; the light no longer matches the first take.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The chart is shot at the start under scene light”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“It fills about a third of frame with no glare on patches”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not shoot the chart at wrap; the light no longer matches the first take.</li></ul>
 
 ## Reusable output
 

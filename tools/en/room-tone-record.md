@@ -39,7 +39,7 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：Room tone is not silence; it is the space's floor.…
+Task：Room tone is not silence; it is the space's floor. At each main setup, record thirty seconds with everyone still and quiet, same mic, same gain
 
 Conclusion：Record thirty seconds of room tone per location with everyone quiet; without it, dialogue cuts sound like a vacuum.
 
@@ -50,8 +50,8 @@ Conclusion：Record thirty seconds of room tone per location with everyone quiet
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Record thirty seconds per scene… | Room tone cannot fix noise inside dialogue. It supplies continuous floor; wind, echo or hum on the line needs a re-record or separate repair |
-| Field conditions | Field practice: Record thirty seconds per s… | Do not grab room tone during a move; footsteps and chatter come with it |
+| Core use | Summary and field note: Record thirty seconds per scene with the crew still | Room tone cannot fix noise inside dialogue. It supplies continuous floor; wind, echo or hum on the line needs a re-record or separate repair |
+| Field conditions | Field practice: Record thirty seconds per scene with the crew still | Do not grab room tone during a move; footsteps and chatter come with it |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Room tone cannot fix noise inside dialogue. It supplies continuous floor; wind, echo or hum on the line needs a re-record or separate repair.</p>
@@ -64,7 +64,7 @@ Conclusion：Record thirty seconds of room tone per location with everyone quiet
 
 ## Worked example
 
-Conditions: Record thirty seconds of room tone per location with everyone…
+Conditions: Record thirty seconds of room tone per location with everyone quiet
 
 | Step | Operation | Observable result |
 |---|---|---|
@@ -77,14 +77,14 @@ Conditions: Record thirty seconds of room tone per location with everyone…
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Room tone cannot fix noise inside dialogue. | Record thirty seconds per scene. | The whole crew stays still and silent. | Every scene has a thirty-second room-tone file. |
-| Do not grab room tone during a move; footsteps and… | Play back and confirm no air conditioner or refrigerator hum. | Check 1 is only staged (“Every scene has a thirty-second… | The crew stays still with no footsteps or chatter. |
-| Record thirty seconds of room tone per location with everyone… | Room tone is not silence; it is the space's floor.… | Do not grab room tone during a move; footsteps and… | Playback contains no sustained air-conditioner or fridge hum. |
+| Do not grab room tone during a move; footsteps and chatter come with it | Play back and confirm no air conditioner or refrigerator hum. | Check 1 is only staged (“Every scene has a thirty-second room-tone file”) | The crew stays still with no footsteps or chatter. |
+| Record thirty seconds of room tone per location with everyone quiet | Room tone is not silence; it is the space's floor. At each main setup, record thirty seconds with everyone still and quiet, same mic, same gain | Do not grab room tone during a move; footsteps and chatter come with it | Playback contains no sustained air-conditioner or fridge hum. |
 
 ## Failure and fix
 
 <p>Do not grab room tone during a move; footsteps and chatter come with it.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Every scene has a thirty-second room-tone file”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The crew stays still with no footsteps or chat…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not grab room tone during a move; footsteps and chatter come with it.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Every scene has a thirty-second room-tone file”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The crew stays still with no footsteps or chatter”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not grab room tone during a move; footsteps and chatter come with it.</li></ul>
 
 ## Reusable output
 

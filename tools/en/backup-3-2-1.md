@@ -45,7 +45,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Every copy must read: randomly play one file and check…
+Task：Every copy must read: randomly play one file and check name and duration
 
 Conclusion：Do 3-2-1 today: three copies, two media, one offsite; tomorrow the card may be gone.
 
@@ -56,8 +56,8 @@ Conclusion：Do 3-2-1 today: three copies, two media, one offsite; tomorrow the 
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Copy the card to an SSD, then t… | RAID is not backup, and a sync folder is not backup. A deletion syncs; ransomware encrypts the whole set. Keep at least one offline, read-only or versioned copy |
-| Field conditions | Field practice: Copy the card to SSD the sa… | Do not plan to back up tomorrow; if the card is lost, three copies never happen. 20-second audio demo: one check point and the most common failure. Transcript and steps are in the article |
+| Core use | Summary and field note: Copy the card to an SSD, then to another drive, then to NAS or cloud | RAID is not backup, and a sync folder is not backup. A deletion syncs; ransomware encrypts the whole set. Keep at least one offline, read-only or versioned copy |
+| Field conditions | Field practice: Copy the card to SSD the same day | Do not plan to back up tomorrow; if the card is lost, three copies never happen. 20-second audio demo: one check point and the most common failure. Transcript and steps are in the article |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>RAID is not backup, and a sync folder is not backup. A deletion syncs; ransomware encrypts the whole set. Keep at least one offline, read-only or versioned copy.</p>
@@ -82,15 +82,15 @@ Conditions: Do 3-2-1 today: three copies
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| RAID is not backup, and a sync folder is not… | Copy the card to SSD the same day. | Copy to a second drive. | Three copies complete the same day with matching file counts. |
-| Do not plan to back up tomorrow; if the card… | Upload to NAS or cloud, and format the card only… | Check 1 is only staged (“Three copies complete the same… | Two media types are used, one offsite or cloud. |
-| Do 3-2-1 today: three copies | Every copy must read: randomly play one file and check… | Do not plan to back up tomorrow; if the card… | The card is formatted only after all three are confirmed. |
+| RAID is not backup, and a sync folder is not backup | Copy the card to SSD the same day. | Copy to a second drive. | Three copies complete the same day with matching file counts. |
+| Do not plan to back up tomorrow; if the card is lost, three copies never happen | Upload to NAS or cloud, and format the card only after three copies | Check 1 is only staged (“Three copies complete the same day with matching file counts | Two media types are used, one offsite or cloud. |
+| Do 3-2-1 today: three copies | Every copy must read: randomly play one file and check name and duration | Do not plan to back up tomorrow; if the card is lost, three copies never happen | The card is formatted only after all three are confirmed. |
 
 ## Failure and fix
 
 <p>Do not plan to back up tomorrow; if the card is lost, three copies never happen.</p><figure class="article-audio"><audio controls preload="none" src="../../../assets/audio/en/tool-backup-3-2-1.en.mp3"></audio><figcaption>20-second audio demo: one check point and the most common failure. Transcript and steps are in the article.</figcaption></figure>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Three copies complete the same day with matchi…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Two media types are used, one offsite or cloud”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not plan to back up tomorrow; if the card is lost, three copies never happen.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Three copies complete the same day with matching file counts”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Two media types are used, one offsite or cloud”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not plan to back up tomorrow; if the card is lost, three copies never happen.</li></ul>
 
 ## Reusable output
 

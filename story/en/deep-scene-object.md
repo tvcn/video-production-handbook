@@ -43,7 +43,7 @@ sources:
 
 ## Start with the answer
 
-Task：A break-up scene in a kitchen runs three pages: why…
+Task：A break-up scene in a kitchen runs three pages: why don't you look at me, what have I done for us, can we try again
 
 Conclusion：A prop is not background. When a character uses it, it changes, and it remains in the frame, it can carry a line that would otherwise be explained.
 
@@ -61,14 +61,14 @@ Conclusion：A prop is not background. When a character uses it, it changes, and
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Core use | Summary and field note: Confirm gear, scene and accepta… | Not every scene needs a prop. A two-person confrontation, a verbal duel or a chase may not need a central object. A prop also cannot replace all dialogue functions; it shows a relationship changing, not exposition. Background still comes from setting, wardrobe, dialogue or an earlier scene |
-| Field conditions | Field practice: Active use: the prop is not… | Conclusions may fail when conditions change |
+| Field conditions | Field practice: Active use: the prop is not just placed in frame | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Not every scene needs a prop. A two-person confrontation, a verbal duel or a chase may not need a central object. A prop also cannot replace all dialogue functions; it shows a relationship changing, not exposition. Background still comes from setting, wardrobe, dialogue or an earlier scene.</p>
 
 ## Do this
 
-Active use: the prop is not just placed in frame…
+Active use: the prop is not just placed in frame; someone picks it up, puts it down or hands it over
 
 ## Worked example
 
@@ -76,17 +76,17 @@ Conditions: A prop is not background.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Active use: the prop is not just placed in frame; someone picks it up, puts it down or hands it over, and the action changes where the dialogue goes | The prop is actively used by at least one character… |
+| 1 | Active use: the prop is not just placed in frame; someone picks it up, puts it down or hands it over, and the action changes where the dialogue goes | The prop is actively used by at least one character, and the use changes where the dialogue goes |
 | 2 | Change: water spills, the cup cracks, the key changes hands; the change shows the relationship is no longer the same | The prop changes once in a visible way. |
-| 3 | Remains at the end: the prop does not need an explanation, but it stays on the table, in a pocket or by the door, and the audience completes the thought | The prop remains in frame at the end without being… |
+| 3 | Remains at the end: the prop does not need an explanation, but it stays on the table, in a pocket or by the door, and the audience completes the thought | The prop remains in frame at the end without being explained in dialogue |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Not every scene needs a prop. | Active use: the prop is not just placed in frame… | Change: water spills, the cup cracks, the key changes hands… | The prop is actively used by at least one character… |
-| Not every scene needs a prop. | Remains at the end: the prop does not need an… | Decorative props: ten objects sit on the table and none… | The prop changes once in a visible way. |
-| A prop is not background. | A break-up scene in a kitchen runs three pages: why… | Using the prop as an emotion mark: a character smashes… | The prop remains in frame at the end without being… |
+| Not every scene needs a prop. | Active use: the prop is not just placed in frame; someone picks it up, puts it down or hands it over | Change: water spills, the cup cracks, the key changes hands… | The prop is actively used by at least one character, and the use changes where the dialogue goes |
+| Not every scene needs a prop. | Remains at the end: the prop does not need an explanation, but it stays on the table, in a pocket or by the door, and the audience completes the thought | Decorative props: ten objects sit on the table and none is used | The prop changes once in a visible way. |
+| A prop is not background. | A break-up scene in a kitchen runs three pages: why don't you look at me, what have I done for us, can we try again | Using the prop as an emotion mark: a character smashes a cup and nothing follows | The prop remains in frame at the end without being explained in dialogue |
 
 ## Failure and fix
 

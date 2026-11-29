@@ -44,7 +44,7 @@ sources:
 
 ## Start with the answer
 
-Task：Use simple lines and temp sound to test whether actions…
+Task：Use simple lines and temp sound to test whether actions connect
 
 Conclusion：An animatic fixes shot length and cut points first; rough drawings are fine, wrong rhythm is not.
 
@@ -55,8 +55,8 @@ Conclusion：An animatic fixes shot length and cut points first; rough drawings 
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Record the lines on a phone and… | An animatic is not a final. It can be rough, but order, duration and action direction must be locked; changing them later is a rebuild |
-| Field conditions | Field practice: Record the dialogue on a ph… | Do not draw pretty frames before timing; wrong rhythm forces a redraw |
+| Core use | Summary and field note: Record the lines on a phone and time them at real speed | An animatic is not a final. It can be rough, but order, duration and action direction must be locked; changing them later is a rebuild |
+| Field conditions | Field practice: Record the dialogue on a phone and time it at real speaking speed | Do not draw pretty frames before timing; wrong rhythm forces a redraw |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>An animatic is not a final. It can be rough, but order, duration and action direction must be locked; changing them later is a rebuild.</p>
@@ -73,23 +73,23 @@ Conditions: An animatic fixes shot length and cut points first;
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Record the dialogue on a phone and time it at real speaking speed | Every shot duration comes from recorded speech at real speed… |
-| 2 | Write seconds into every panel, then draw | Each panel has a duration and total length stays within… |
-| 3 | Keep total length within 110 percent of the target | Playback at those seconds lines up with the intended cut… |
+| 1 | Record the dialogue on a phone and time it at real speaking speed | Every shot duration comes from recorded speech at real speed, not a guess |
+| 2 | Write seconds into every panel, then draw | Each panel has a duration and total length stays within 110 percent of target |
+| 3 | Keep total length within 110 percent of the target | Playback at those seconds lines up with the intended cut points |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| An animatic is not a final. | Record the dialogue on a phone and time it at… | Write seconds into every panel, then draw. | Every shot duration comes from recorded speech at real speed… |
-| Do not draw pretty frames before timing; wrong rhythm forces… | Keep total length within 110 percent of the target. | Check 1 is only staged (“Every shot duration comes from… | Each panel has a duration and total length stays within… |
-| An animatic fixes shot length and cut points first; | Use simple lines and temp sound to test whether actions… | Do not draw pretty frames before timing; wrong rhythm forces… | Playback at those seconds lines up with the intended cut… |
+| An animatic is not a final. | Record the dialogue on a phone and time it at real speaking speed | Write seconds into every panel, then draw. | Every shot duration comes from recorded speech at real speed, not a guess |
+| Do not draw pretty frames before timing; wrong rhythm forces a redraw | Keep total length within 110 percent of the target. | Check 1 is only staged (“Every shot duration comes from recorded speech at real speed, not a guess | Each panel has a duration and total length stays within 110 percent of target |
+| An animatic fixes shot length and cut points first; | Use simple lines and temp sound to test whether actions connect | Do not draw pretty frames before timing; wrong rhythm forces a redraw | Playback at those seconds lines up with the intended cut points |
 
 ## Failure and fix
 
 <p>Do not draw pretty frames before timing; wrong rhythm forces a redraw.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Every shot duration comes from recorded speech…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Each panel has a duration and total length sta…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not draw pretty frames before timing; wrong rhythm forces a redraw.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Every shot duration comes from recorded speech at real speed, not a guess”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Each panel has a duration and total length stays within 110 percent of target”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not draw pretty frames before timing; wrong rhythm forces a redraw.</li></ul>
 
 ## Reusable output
 

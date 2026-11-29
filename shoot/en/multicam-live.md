@@ -43,7 +43,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each…
+Task：Follow the order and keep a checkable record at each step
 
 Conclusion：Multicam is not more cameras. It is three cameras on one timeline, one return, and one audio plan. If any link lacks a backup, directing turns into guessing.
 
@@ -73,25 +73,25 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Run one full rehearsal before r… | This page only covers “Multicam and Live: Lock Timecode, Return, and Recording First”; it does not replace Multicam Sync: Timecode and a Camera Map, ND Filter: Wide Open in Daylight, Color: Match First, Style Second. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S67] [IETF: RFC 8216 (HLS)](https://datatracker.ietf.org/doc/html/rfc8216) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “First decision: when multicam is worth it” section against HLS protocol spec, not live-operations advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S28] [Netflix: Partner Help](https://partnerhelp.netflixstudios.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Signal chain: draw the interfaces before the frames” section against Netflix delivery help, not general platform rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Timecode and sync: put three cameras on one timeline” section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
-| Field conditions | Field practice: Every camera has one role,… | Conclusions may fail when conditions change |
+| Core use | Summary and field note: Run one full rehearsal before recording: the director calls “camera three standby,” every operator answers, tally lights, and return appears | This page only covers “Multicam and Live: Lock Timecode, Return, and Recording First”; it does not replace Multicam Sync: Timecode and a Camera Map, ND Filter: Wide Open in Daylight, Color: Match First, Style Second. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S67] [IETF: RFC 8216 (HLS)](https://datatracker.ietf.org/doc/html/rfc8216) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “First decision: when multicam is worth it” section against HLS protocol spec, not live-operations advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S28] [Netflix: Partner Help](https://partnerhelp.netflixstudios.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Signal chain: draw the interfaces before the frames” section against Netflix delivery help, not general platform rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Timecode and sync: put three cameras on one timeline” section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
+| Field conditions | Field practice: Every camera has one role, and at least one holds the wide | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
 
-Every camera has one role, and at least one holds…
+Every camera has one role, and at least one holds the wide
 
 ## Worked example
 
-Reproduce once with this page's object: Every camera has one role, and at least one holds…
+Reproduce once with this page's object: Every camera has one role, and at least one holds the wide
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Multicam and Live: Lock Timecode, Return… | Every camera has one role, and at least one holds… | All cameras share frame rate, shutter, and white balance | Every camera has one role, and at least one holds… |
-| This page only covers “Multicam and Live: Lock Timecode, Return… | Timecode or clap sync is proven in rehearsal | Run one full rehearsal before recording: the director calls “camera… | All cameras share frame rate, shutter, and white balance. |
-| Multicam is not more cameras. | Follow the order and keep a checkable record at each… | The real cost was not one timecode cable; it was… | Timecode or clap sync is proven in rehearsal. |
+| This page only covers “Multicam and Live: Lock Timecode, Return, and Recording First” | Every camera has one role, and at least one holds the wide | All cameras share frame rate, shutter, and white balance | Every camera has one role, and at least one holds the wide |
+| This page only covers “Multicam and Live: Lock Timecode, Return, and Recording First” | Timecode or clap sync is proven in rehearsal | Run one full rehearsal before recording: the director calls “camera three standby,” every operator answers, tally lights, and return appears | All cameras share frame rate, shutter, and white balance. |
+| Multicam is not more cameras. | Follow the order and keep a checkable record at each step | The real cost was not one timecode cable; it was three people aligning waveforms for two days | Timecode or clap sync is proven in rehearsal. |
 
 ## Failure and fix
 

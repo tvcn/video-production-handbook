@@ -40,7 +40,7 @@ sources:
 
 ## Start with the answer
 
-Task：Fix three variables: ninety seconds, brand film rather than product…
+Task：Fix three variables: ninety seconds, brand film rather than product ad, and one value made visible through action
 
 Conclusion：A nine-beat breakdown of a ninety-second brand film: world, character, want, obstacle, turn, action, resolve, line, hold.
 
@@ -73,7 +73,7 @@ Conclusion：A nine-beat breakdown of a ninety-second brand film: world, charact
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Core use | Summary and field note: Confirm gear, scene and accepta… | This page only covers “Brand Film Breakdown: Build a World in Ninety Seconds”; it does not replace Brand Film Template: Stance, Evidence, Landing, Corporate Video Breakdown: Six Beats in Practice, The One-Line Story: Who Wants What, and What Stands in the Way. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Fix Three Variables First” section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Timecode Breakdown: 9 Beats” section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
-| Field conditions | Field practice: 0:00–0:05 | Picture: a worl… | Conclusions may fail when conditions change |
+| Field conditions | Field practice: 0:00–0:05 | Picture: a world already running, no location title | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -86,7 +86,7 @@ Conditions: A nine-beat breakdown of a ninety-second brand film: world
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | 0:00–0:05 | Picture: a world already running, no location title. Sound: ambience before music. Job: let viewers enter before being told. Steal: one action establishes the world. Do not copy: a drone wide for “premium.” | An action is already happening in the first five seconds… |
+| 1 | 0:00–0:05 | Picture: a world already running, no location title. Sound: ambience before music. Job: let viewers enter before being told. Steal: one action establishes the world. Do not copy: a drone wide for “premium.” | An action is already happening in the first five seconds, not a drone |
 | 2 | 0:05–0:15 | Picture: one person doing one concrete task; wardrobe, hands, tool recognizable. Sound: action close. Job: attach the value to a person. Steal: person before brand. Do not copy: logo first | The want is one object or action. |
 | 3 | 0:15–0:25 | Picture: a concrete result he wants; the object is visible. Sound: one short line or breath. Job: establish want. Steal: want is an object or action. Do not copy: voice-over “we believe.” | Obstacle comes from the real world, not a fake villain. |
 | 4 | 0:25–0:40 | Picture: obstacle appears: time, weather, rules, relationships. Sound: room tightens, music still out. Job: give the value a cost. Steal: obstacle from the real world. Do not copy: invent a fake villain | Turn happens through action, not slogan. |
@@ -95,13 +95,13 @@ Conditions: A nine-beat breakdown of a ninety-second brand film: world
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Brand Film Breakdown: Build a World… | 0:00–0:05 | 0:05–0:15 | An action is already happening in the first five seconds… |
-| This page only covers “Brand Film Breakdown: Build a World… | 0:15–0:25 | This page only covers “Brand Film Breakdown: Build a World… | The want is one object or action. |
-| A nine-beat breakdown of a ninety-second brand film: world | Fix three variables: ninety seconds, brand film rather than product… | The note covers listed conditions only, not a lab test | Obstacle comes from the real world, not a fake villain. |
+| This page only covers “Brand Film Breakdown: Build a World in Ninety Seconds” | 0:00–0:05 | 0:05–0:15 | An action is already happening in the first five seconds, not a drone |
+| This page only covers “Brand Film Breakdown: Build a World in Ninety Seconds” | 0:15–0:25 | This page only covers “Brand Film Breakdown: Build a World in Ninety Seconds” | The want is one object or action. |
+| A nine-beat breakdown of a ninety-second brand film: world | Fix three variables: ninety seconds, brand film rather than product ad, and one value made visible through action | The note covers listed conditions only, not a lab test | Obstacle comes from the real world, not a fake villain. |
 
 ## Failure and fix
 
-This page only covers “Brand Film Breakdown: Build a World…
+This page only covers “Brand Film Breakdown: Build a World in Ninety Seconds”
 
 ## Check
 

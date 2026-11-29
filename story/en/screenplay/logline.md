@@ -93,7 +93,7 @@ One logline under 40 Chinese characters or 25 English words, plus three images t
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Core use | Summary and field note: Confirm gear, scene and accepta… | This page only covers “The One-Line Story: Who Wants What, and What Stands in the Way”; it does not replace Midpoint Turn: Change the Method, Not the Goal, Monologue: Give It a Listener and a Block, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Why this sentence comes first” section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Three parts” section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
-| Field conditions | Field practice: Write five “who wants what”… | Conclusions may fail when conditions change |
+| Field conditions | Field practice: Write five “who wants what” lines | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -106,18 +106,18 @@ Conditions: Windows 11 + Chrome; checked against public films, scripts and platf
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Write five “who wants what” lines | The sentence has a specific person, a specific want, and… |
+| 1 | Write five “who wants what” lines | The sentence has a specific person, a specific want, and a specific obstacle |
 | 2 | Give each one a specific obstacle | A stranger can repeat it after hearing it once. |
 | 3 | Delete four. Keep the one you most want to shoot | The sentence suggests at least three concrete images. |
-| 4 | Read it aloud to someone who has not seen your material. Ask them to repeat it | The sentence has a specific person, a specific want, and… |
+| 4 | Read it aloud to someone who has not seen your material. Ask them to repeat it | The sentence has a specific person, a specific want, and a specific obstacle |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “The One-Line Story: Who Wants What… | Write five “who wants what” lines | Give each one a specific obstacle | The sentence has a specific person, a specific want, and… |
-| This page only covers “The One-Line Story: Who Wants What… | Delete four. Keep the one you most want to shoot | **State without a want.** “A girl is lonely” is not… | A stranger can repeat it after hearing it once. |
-| Compress a vague idea into a shootable sentence: a specific… | A logline is not marketing copy. | **Too many obstacles.** A 60–90 second film needs one main… | The sentence suggests at least three concrete images. |
+| This page only covers “The One-Line Story: Who Wants What, and What Stands in the Way” | Write five “who wants what” lines | Give each one a specific obstacle | The sentence has a specific person, a specific want, and a specific obstacle |
+| This page only covers “The One-Line Story: Who Wants What, and What Stands in the Way” | Delete four. Keep the one you most want to shoot | **State without a want.** “A girl is lonely” is not a story, because there is no actionable want | A stranger can repeat it after hearing it once. |
+| Compress a vague idea into a shootable sentence: a specific person, a specific want, and a specific obstacle | A logline is not marketing copy. | **Too many obstacles.** A 60–90 second film needs one main obstacle | The sentence suggests at least three concrete images. |
 
 ## Failure and fix
 

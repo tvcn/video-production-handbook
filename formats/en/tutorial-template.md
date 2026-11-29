@@ -43,7 +43,7 @@ sources:
 
 ## Start with the answer
 
-Task：This page only covers “Tutorial Template: Goal, Steps, Check”; it…
+Task：This page only covers “Tutorial Template: Goal, Steps, Check”; it does not replace Vertical Drama: A Want in the First Three Seconds, Vlog Breakdown: One Discovery in Ninety Seconds, The One-Line Story: Who Wants What, and What Stands in the Way
 
 Conclusion：Goal, steps, check; every step needs an observable result.
 
@@ -60,8 +60,8 @@ Conclusion：Goal, steps, check; every step needs an observable result.
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Goal, three steps, check. Show… | This page only covers “Tutorial Template: Goal, Steps, Check”; it does not replace Vertical Drama: A Want in the First Three Seconds, Vlog Breakdown: One Discovery in Ninety Seconds, The One-Line Story: Who Wants What, and What Stands in the Way. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “A usable 60-second segment table” section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Fill three lines before rolling” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
-| Field conditions | Field practice: Result: what does the viewe… | Do not use “when done” as acceptance; viewers do not know what done means |
+| Core use | Summary and field note: Goal, three steps, check. Show the finished result before asking the viewer to follow | This page only covers “Tutorial Template: Goal, Steps, Check”; it does not replace Vertical Drama: A Want in the First Three Seconds, Vlog Breakdown: One Discovery in Ninety Seconds, The One-Line Story: Who Wants What, and What Stands in the Way. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “A usable 60-second segment table” section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Fill three lines before rolling” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
+| Field conditions | Field practice: Result: what does the viewer end with | Do not use “when done” as acceptance; viewers do not know what done means |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -77,22 +77,22 @@ Conditions: steps
 | Step | Operation | Observable result |
 |---|---|---|
 | 1 | Result: what does the viewer end with? A screenshot or file | The opening states what the viewer will have. |
-| 2 | Three steps: for each, write what proves it worked, not “click here.” | Each of three steps has an observable result, such as… |
+| 2 | Three steps: for each, write what proves it worked, not “click here.” | Each of three steps has an observable result, such as an on-screen prompt |
 | 3 | Failure: which step goes wrong most? Demonstrate it early | Acceptance can be self-checked, not felt. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Tutorial Template: Goal, Steps, Check”; it… | State the goal: what the viewer will have at the… | Split into three steps, each with an observable result. | The opening states what the viewer will have. |
-| Do not use “when done” as acceptance; viewers do not… | Give acceptance: how viewers know they did it right. | Check 1 is only staged (“The opening states what the… | Each of three steps has an observable result, such as… |
-| steps | This page only covers “Tutorial Template: Goal, Steps, Check”; it… | Do not use “when done” as acceptance; viewers do not… | Acceptance can be self-checked, not felt. |
+| This page only covers “Tutorial Template: Goal, Steps, Check”; it does not replace Vertical Drama: A Want in the First Three Seconds, Vlog Breakdown: One Discovery in Ninety Seconds, The One-Line Story: Who Wants What, and What Stands in the Way | State the goal: what the viewer will have at the end | Split into three steps, each with an observable result. | The opening states what the viewer will have. |
+| Do not use “when done” as acceptance; viewers do not know what done means | Give acceptance: how viewers know they did it right. | Check 1 is only staged (“The opening states what the viewer will have”) | Each of three steps has an observable result, such as an on-screen prompt |
+| steps | This page only covers “Tutorial Template: Goal, Steps, Check”; it does not replace Vertical Drama: A Want in the First Three Seconds, Vlog Breakdown: One Discovery in Ninety Seconds, The One-Line Story: Who Wants What, and What Stands in the Way | Do not use “when done” as acceptance; viewers do not know what done means | Acceptance can be self-checked, not felt. |
 
 ## Failure and fix
 
 <p>Do not use “when done” as acceptance; viewers do not know what done means.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The opening states what the viewer will have”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Each of three steps has an observable result…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use “when done” as acceptance; viewers do not know what done means.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The opening states what the viewer will have”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Each of three steps has an observable result, such as an on-screen prompt”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use “when done” as acceptance; viewers do not know what done means.</li></ul>
 
 ## Check
 

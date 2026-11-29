@@ -59,7 +59,7 @@ Conclusion：Scene first, verification second. Background first loses the viewer
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Scene at 0 to 5, verification at… | Unverified information does not get a confident tone. Put “alleged” and “being verified” on screen or in the voice; do not edit uncertainty into certainty |
+| Core use | Summary and field note: Scene at 0 to 5, verification at 5 to 15, context and impact at 15 to 30 | Unverified information does not get a confident tone. Put “alleged” and “being verified” on screen or in the voice; do not edit uncertainty into certainty |
 | Field conditions | Field practice: 0–5 seconds: the scene | Do not pass secondhand footage off as scene; it destroys credibility. 20-second audio demo: one check point and the most common failure. Transcript and steps are in the article |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
@@ -77,7 +77,7 @@ Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iP
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | 0–5 seconds: the scene | The first five seconds are scene footage or sound, not… |
+| 1 | 0–5 seconds: the scene | The first five seconds are scene footage or sound, not an anchor talking |
 | 2 | 5–15 seconds: verification | Verification names a source, time, and checkable record. |
 | 3 | 15–30 seconds: context and impact with source captions | Secondhand footage is corner-labeled so viewers can tell. |
 
@@ -85,15 +85,15 @@ Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iP
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Unverified information does not get a confident tone. | 0–5 seconds: the scene. | 5–15 seconds: verification. | The first five seconds are scene footage or sound, not… |
-| Do not pass secondhand footage off as scene; it destroys… | 15–30 seconds: context and impact with source captions. | Check 1 is only staged (“The first five seconds are… | Verification names a source, time, and checkable record. |
-| Scene first | Each section answers one audience question. | Do not pass secondhand footage off as scene; it destroys… | Secondhand footage is corner-labeled so viewers can tell. |
+| Unverified information does not get a confident tone. | 0–5 seconds: the scene. | 5–15 seconds: verification. | The first five seconds are scene footage or sound, not an anchor talking |
+| Do not pass secondhand footage off as scene; it destroys credibility | 15–30 seconds: context and impact with source captions. | Check 1 is only staged (“The first five seconds are scene footage or sound, not an anchor talking | Verification names a source, time, and checkable record. |
+| Scene first | Each section answers one audience question. | Do not pass secondhand footage off as scene; it destroys credibility | Secondhand footage is corner-labeled so viewers can tell. |
 
 ## Failure and fix
 
 <p>Do not pass secondhand footage off as scene; it destroys credibility.</p><figure class="article-audio"><audio controls preload="none" src="../../../assets/audio/en/fmt-news.en.mp3"></audio><figcaption>20-second audio demo: one check point and the most common failure. Transcript and steps are in the article.</figcaption></figure>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The first five seconds are scene footage or so…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Verification names a source, time, and checkab…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not pass secondhand footage off as scene; it destroys credibility.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The first five seconds are scene footage or sound, not an anchor talking”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Verification names a source, time, and checkable record”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not pass secondhand footage off as scene; it destroys credibility.</li></ul>
 
 ## Reusable output
 

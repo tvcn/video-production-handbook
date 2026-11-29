@@ -43,7 +43,7 @@ sources:
 
 ## Start with the answer
 
-Task：A 16mm home movie from 1968: scratched, red cast, no…
+Task：A 16mm home movie from 1968: scratched, red cast, no sound
 
 Conclusion：Archives are not neutral material. Restoration, alteration and credit all rewrite history; keep the original, the scope and the permission record.
 
@@ -60,15 +60,15 @@ Conclusion：Archives are not neutral material. Restoration, alteration and cred
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Confirm gear, scene and acceptanc… | This is an editorial ethics framework, not a substitute for copyright, privacy or archive licence terms. Permission for home archives must separate use from alteration; agreeing to use is not agreeing to change. News archives are more public, but that does not mean free editing; with minors, victims or privacy, protect the person before completeness |
-| Field conditions | Field practice: Is the original preserved: wa… | Conclusions may fail when conditions change |
+| Core use | Summary and field note: Confirm gear, scene and acceptance column | This is an editorial ethics framework, not a substitute for copyright, privacy or archive licence terms. Permission for home archives must separate use from alteration; agreeing to use is not agreeing to change. News archives are more public, but that does not mean free editing; with minors, victims or privacy, protect the person before completeness |
+| Field conditions | Field practice: Is the original preserved: was an unprocessed scan or file kept before restoration | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>This is an editorial ethics framework, not a substitute for copyright, privacy or archive licence terms. Permission for home archives must separate use from alteration; agreeing to use is not agreeing to change. News archives are more public, but that does not mean free editing; with minors, victims or privacy, protect the person before completeness.</p>
 
 ## Do this
 
-Is the original preserved: was an unprocessed scan or file…
+Is the original preserved: was an unprocessed scan or file kept before restoration
 
 ## Worked example
 
@@ -77,17 +77,17 @@ Conditions: Archives are not neutral material.
 | Step | Operation | Observable result |
 |---|---|---|
 | 1 | Is the original preserved: was an unprocessed scan or file kept before restoration? Without the original, restoration cannot be checked | Original, restoration copy and restoration log all exist. |
-| 2 | Is restoration scope stated: scratches only, or also speed, colour, framing and sound? The larger the scope, the more it needs explanation | The film has one clear on-screen note for restoration or… |
+| 2 | Is restoration scope stated: scratches only, or also speed, colour, framing and sound? The larger the scope, the more it needs explanation | The film has one clear on-screen note for restoration or alteration |
 | 3 | Is alteration labelled: removing an argument is an ethical decision and a historical edit; without a label, the audience misreads | Credit includes shooter, archive, restorer and licence number. |
-| 4 | Is credit complete: shooter, archive, restorer and licensor; missing one breaks the chain | Alteration has written approval from at least two parties, traceable… |
+| 4 | Is credit complete: shooter, archive, restorer and licensor; missing one breaks the chain | Alteration has written approval from at least two parties, traceable to a date |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This is an editorial ethics framework, not a substitute for… | Is the original preserved: was an unprocessed scan or file… | Is restoration scope stated: scratches only, or also speed, colour… | Original, restoration copy and restoration log all exist. |
-| This is an editorial ethics framework, not a substitute for… | Is alteration labelled: removing an argument is an ethical decision… | Treating restoration as the original: scratches removed, colour changed, frames… | The film has one clear on-screen note for restoration or… |
-| Archives are not neutral material. | A 16mm home movie from 1968: scratched, red cast, no… | No source: archive footage labelled only “file”; author, archive and… | Credit includes shooter, archive, restorer and licence number. |
+| This is an editorial ethics framework, not a substitute for copyright, privacy or archive licence terms | Is the original preserved: was an unprocessed scan or file kept before restoration | Is restoration scope stated: scratches only, or also speed, colour, framing and sound | Original, restoration copy and restoration log all exist. |
+| This is an editorial ethics framework, not a substitute for copyright, privacy or archive licence terms | Is alteration labelled: removing an argument is an ethical decision and a historical edit | Treating restoration as the original: scratches removed, colour changed, frames interpolated, no note | The film has one clear on-screen note for restoration or alteration |
+| Archives are not neutral material. | A 16mm home movie from 1968: scratched, red cast, no sound | No source: archive footage labelled only “file”; author, archive and licence all missing | Credit includes shooter, archive, restorer and licence number. |
 
 ## Failure and fix
 

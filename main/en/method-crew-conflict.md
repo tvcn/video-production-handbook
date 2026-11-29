@@ -40,7 +40,7 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：Before rolling, each lead states the most important shot, the…
+Task：Before rolling, each lead states the most important shot, the most likely failure and who they need
 
 Conclusion：Stop for ten minutes and write who is waiting on whom; do not assign blame in public.
 
@@ -81,8 +81,8 @@ Conclusion：Stop for ten minutes and write who is waiting on whom; do not assig
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Stop for ten minutes and write… | This page only covers “The Crew Is Fighting”; it does not replace The Shadows Are Dirty, There Is No Time, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
-| Field conditions | Field practice: Unclear ownership: two peop… | Do not smooth it over with “we all want the film to be good”; unresolved waiting starts the fight again |
+| Core use | Summary and field note: Stop for ten minutes and write who is waiting on whom | This page only covers “The Crew Is Fighting”; it does not replace The Shadows Are Dirty, There Is No Time, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
+| Field conditions | Field practice: Unclear ownership: two people direct the camera | Do not smooth it over with “we all want the film to be good”; unresolved waiting starts the fight again |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -93,21 +93,21 @@ Conclusion：Stop for ten minutes and write who is waiting on whom; do not assig
 
 ## Worked example
 
-Conditions: Stop for ten minutes and write who is waiting on…
+Conditions: Stop for ten minutes and write who is waiting on whom
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Unclear ownership: two people direct the camera. Write final authority for each department into the call sheet; keep one decision-maker on set | Each side wrote “what I am waiting for, where I… |
+| 1 | Unclear ownership: two people direct the camera. Write final authority for each department into the call sheet; keep one decision-maker on set | Each side wrote “what I am waiting for, where I am stuck |
 | 2 | Schedule pressure: falling behind turns into blame. Cut shots or change the plan; do not fix a schedule with overtime and temper | The problem became tasks and an order. |
-| 3 | Safety: someone sees a hazard but stays quiet. Safety veto outranks director and producer; anyone can call stop | One decision maker is named and the review happens after… |
+| 3 | Safety: someone sees a hazard but stays quiet. Safety veto outranks director and producer; anyone can call stop | One decision maker is named and the review happens after wrap |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “The Crew Is Fighting”; it does… | Have each side write one line: what I am waiting… | Turn it into tasks and order: who goes first, who… | Each side wrote “what I am waiting for, where I… |
-| Do not smooth it over with “we all want the… | Name one decision maker; everyone else executes. | Do not smooth it over with “we all want the… | The problem became tasks and an order. |
-| Stop for ten minutes and write who is waiting on… | Before rolling, each lead states the most important shot, the… | Do not smooth it over with “we all want the… | One decision maker is named and the review happens after… |
+| This page only covers “The Crew Is Fighting”; it does not replace The Shadows Are Dirty, There Is No Time, 16mm: Cinema Left the Theater | Have each side write one line: what I am waiting for, where I am stuck | Turn it into tasks and order: who goes first, who follows, by what time | Each side wrote “what I am waiting for, where I am stuck |
+| Do not smooth it over with “we all want the film to be good” | Name one decision maker; everyone else executes. | Do not smooth it over with “we all want the film to be good” | The problem became tasks and an order. |
+| Stop for ten minutes and write who is waiting on whom | Before rolling, each lead states the most important shot, the most likely failure and who they need | Do not smooth it over with “we all want the film to be good” | One decision maker is named and the review happens after wrap |
 
 ## Failure and fix
 

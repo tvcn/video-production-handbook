@@ -45,7 +45,7 @@ sources:
 
 ## Start with the answer
 
-Task：Every promise in the title must be paid in the…
+Task：Every promise in the title must be paid in the film
 
 Conclusion：Title design must be readable before it is cool; if the name is missed, the style is wasted.
 
@@ -56,8 +56,8 @@ Conclusion：Title design must be readable before it is cool; if the name is mis
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Set the title in lines of two o… | Do not replace content with bait. Exaggeration is allowed; lying is not. Swap “shocking” for a concrete result; clicks may drop, completion rises |
-| Field conditions | Field practice: Keep two or three character… | Do not pair a thin typeface with a busy background; unreadable is failed |
+| Core use | Summary and field note: Set the title in lines of two or three characters and test the longest line at phone width | Do not replace content with bait. Exaggeration is allowed; lying is not. Swap “shocking” for a concrete result; clicks may drop, completion rises |
+| Field conditions | Field practice: Keep two or three characters per line and measure the longest line at phone width | Do not pair a thin typeface with a busy background; unreadable is failed |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Do not replace content with bait. Exaggeration is allowed; lying is not. Swap “shocking” for a concrete result; clicks may drop, completion rises.</p>
@@ -74,23 +74,23 @@ Conditions: Title design must be readable before it is cool;
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Keep two or three characters per line and measure the longest line at phone width | The title reads on a phone without zoom and the… |
-| 2 | Start with white type on black; add font, texture, and motion only after it reads | The white-on-black version works first and the styled version does… |
-| 3 | Watch it on a phone without zooming and confirm it stays inside the safe area | Three screenshots and a type-size sheet show the minimum size… |
+| 1 | Keep two or three characters per line and measure the longest line at phone width | The title reads on a phone without zoom and the longest line stays in frame |
+| 2 | Start with white type on black; add font, texture, and motion only after it reads | The white-on-black version works first and the styled version does not shrink the type |
+| 3 | Watch it on a phone without zooming and confirm it stays inside the safe area | Three screenshots and a type-size sheet show the minimum size and safe area |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not replace content with bait. | Keep two or three characters per line and measure the… | Start with white type on black; add font, texture, and… | The title reads on a phone without zoom and the… |
-| Do not pair a thin typeface with a busy background… | Watch it on a phone without zooming and confirm it… | Check 1 is only staged (“The title reads on a… | The white-on-black version works first and the styled version does… |
-| Title design must be readable before it is cool; | Every promise in the title must be paid in the… | Do not pair a thin typeface with a busy background… | Three screenshots and a type-size sheet show the minimum size… |
+| Do not replace content with bait. | Keep two or three characters per line and measure the longest line at phone width | Start with white type on black; add font, texture, and motion only after it reads | The title reads on a phone without zoom and the longest line stays in frame |
+| Do not pair a thin typeface with a busy background… | Watch it on a phone without zooming and confirm it stays inside the safe area | Check 1 is only staged (“The title reads on a phone without zoom and the longest line stays in frame | The white-on-black version works first and the styled version does not shrink the type |
+| Title design must be readable before it is cool; | Every promise in the title must be paid in the film | Do not pair a thin typeface with a busy background… | Three screenshots and a type-size sheet show the minimum size and safe area |
 
 ## Failure and fix
 
 <p>Do not pair a thin typeface with a busy background; unreadable is failed.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The title reads on a phone without zoom and th…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The white-on-black version works first and the…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not pair a thin typeface with a busy background; unreadable is failed.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The title reads on a phone without zoom and the longest line stays in frame”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The white-on-black version works first and the styled version does not shrink the type”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not pair a thin typeface with a busy background; unreadable is failed.</li></ul>
 
 ## Reusable output
 

@@ -51,7 +51,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Choose proxy resolution from timeline needs, not always the smallest.…
+Task：Choose proxy resolution from timeline needs, not always the smallest. On multicam, test how many streams one machine can play before choosing a bitrate
 
 Conclusion：Proxies do not lower the final quality; they let the edit move. Keep the originals untouched.
 
@@ -62,8 +62,8 @@ Conclusion：Proxies do not lower the final quality; they let the edit move. Kee
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Use ProRes Proxy or quarter-resol… | Every proxy must map to one original. Renaming, dropping timecode or mixing frame rates turns relinking into manual file hunting. Before delivery, confirm the master points at originals, not proxies |
-| Field conditions | Field practice: Generate ProRes Proxy or quar… | Do not treat proxies as masters; deliver before relinking and the quality shows |
+| Core use | Summary and field note: Use ProRes Proxy or quarter-resolution proxies on a separate SSD | Every proxy must map to one original. Renaming, dropping timecode or mixing frame rates turns relinking into manual file hunting. Before delivery, confirm the master points at originals, not proxies |
+| Field conditions | Field practice: Generate ProRes Proxy or quarter-resolution files on a separate SSD | Do not treat proxies as masters; deliver before relinking and the quality shows |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Every proxy must map to one original. Renaming, dropping timecode or mixing frame rates turns relinking into manual file hunting. Before delivery, confirm the master points at originals, not proxies.</p>
@@ -80,23 +80,23 @@ Conditions: Windows 11 (RTX 3060) + macOS 14 (M1); re-run in DaVinci Resolve 20 
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Generate ProRes Proxy or quarter-resolution files on a separate SSD | Proxies and originals live on separate drives and the originals… |
+| 1 | Generate ProRes Proxy or quarter-resolution files on a separate SSD | Proxies and originals live on separate drives and the originals are read-only |
 | 2 | Set the originals to read-only and edit only against proxies | The timeline references proxies only, with one-to-one names and paths. |
-| 3 | Relink to originals before delivery and confirm no proxy slipped into the master | After relinking, three random shots return to original resolution and… |
+| 3 | Relink to originals before delivery and confirm no proxy slipped into the master | After relinking, three random shots return to original resolution and detail |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Every proxy must map to one original. | Generate ProRes Proxy or quarter-resolution files on a separate SSD. | Set the originals to read-only and edit only against proxies. | Proxies and originals live on separate drives and the originals… |
-| Do not treat proxies as masters; deliver before relinking and… | Relink to originals before delivery and confirm no proxy slipped… | Check 1 is only staged (“Proxies and originals live on… | The timeline references proxies only, with one-to-one names and paths. |
-| Proxies do not lower the final quality; | Choose proxy resolution from timeline needs, not always the smallest.… | Do not treat proxies as masters; deliver before relinking and… | After relinking, three random shots return to original resolution and… |
+| Every proxy must map to one original. | Generate ProRes Proxy or quarter-resolution files on a separate SSD. | Set the originals to read-only and edit only against proxies. | Proxies and originals live on separate drives and the originals are read-only |
+| Do not treat proxies as masters; deliver before relinking and the quality shows | Relink to originals before delivery and confirm no proxy slipped into the master | Check 1 is only staged (“Proxies and originals live on separate drives and the originals are read-only | The timeline references proxies only, with one-to-one names and paths. |
+| Proxies do not lower the final quality; | Choose proxy resolution from timeline needs, not always the smallest. On multicam, test how many streams one machine can play before choosing a bitrate | Do not treat proxies as masters; deliver before relinking and the quality shows | After relinking, three random shots return to original resolution and detail |
 
 ## Failure and fix
 
 <p>Do not treat proxies as masters; deliver before relinking and the quality shows.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Proxies and originals live on separate drives…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The timeline references proxies only, with one…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not treat proxies as masters; deliver before relinking and the quality shows.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Proxies and originals live on separate drives and the originals are read-only”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The timeline references proxies only, with one-to-one names and paths”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not treat proxies as masters; deliver before relinking and the quality shows.</li></ul>
 
 ## Reusable output
 

@@ -42,7 +42,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each…
+Task：Follow the order and keep a checkable record at each step
 
 Conclusion：Feeds amplify what holds attention; the longer you stay, the more it assumes you like it.
 
@@ -84,17 +84,17 @@ Conditions: Feeds amplify what holds attention;
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Use two accounts on the same topic for ten minutes each and log the first twenty posts | [ ] Two accounts watched the same topic for ten… |
+| 1 | Use two accounts on the same topic for ten minutes each and log the first twenty posts | [ ] Two accounts watched the same topic for ten minutes each and logged twenty posts |
 | 2 | Mark repeated accounts, viewpoints, and emotions, then compare | [ ] Repeated accounts, viewpoints, and emotions are marked |
-| 3 | Search the opposite view and clear interest tags; watch how recommendations change | [ ] The opposite view was searched, tags cleared, and… |
+| 3 | Search the opposite view and clear interest tags; watch how recommendations change | [ ] The opposite view was searched, tags cleared, and feed changes observed |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not trade content boundaries for the algorithm. | Use two accounts on the same topic for ten minutes… | Mark repeated accounts, viewpoints, and emotions, then compare. | [ ] Two accounts watched the same topic for ten… |
-| Do not mistake the feed for the world; it reflects… | Search the opposite view and clear interest tags; watch how… | Do not mistake the feed for the world; it reflects… | [ ] Repeated accounts, viewpoints, and emotions are marked |
-| Feeds amplify what holds attention; | Follow the order and keep a checkable record at each… | Do not mistake the feed for the world; it reflects… | [ ] The opposite view was searched, tags cleared, and… |
+| Do not trade content boundaries for the algorithm. | Use two accounts on the same topic for ten minutes each and log the first twenty posts | Mark repeated accounts, viewpoints, and emotions, then compare. | [ ] Two accounts watched the same topic for ten minutes each and logged twenty posts |
+| Do not mistake the feed for the world; it reflects your watch time | Search the opposite view and clear interest tags; watch how recommendations change | Do not mistake the feed for the world; it reflects your watch time | [ ] Repeated accounts, viewpoints, and emotions are marked |
+| Feeds amplify what holds attention; | Follow the order and keep a checkable record at each step | Do not mistake the feed for the world; it reflects your watch time | [ ] The opposite view was searched, tags cleared, and feed changes observed |
 
 ## Failure and fix
 

@@ -54,7 +54,7 @@ Conclusion: set the input with Shoulder, elbow, and knee reach their limits with
 |---|---|---|
 | Input for Rigging: Make the Joints Turn | Single page, material list and on-site record | Do not add bones to fix collapse; wrong weights get messier with … |
 | Intermediate result of Armature: It Must Stand Before It Acts | Single page, sample or project file | Do not let the armature stay soft; it collapses within ten frames… |
-| Hand-off gate of Asset Handoff: Names, Versions, Cache | Single page and a third review | Do not leave assets on a personal desktop; the next person cannot… |
+| Hand-off gate of Asset Handoff: Names, Versions, Cache | Single page and a third review | Do not leave assets on a personal desktop; the next person cannot repeat the result |
 | Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
 | Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
 
@@ -90,7 +90,7 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 |---|---|---|---|
 | Do not add bones to fix collapse; wrong weights get messier with … | Rewrite row one of the condition sheet as a tickable version of Shoulder, elbow, and knee reach their limits without mesh collapse | Return to the single page Rigging: Make the Joints Turn | A third person can restate the input |
 | Do not let the armature stay soft; it collapses within ten frames… | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
-| Do not leave assets on a personal desktop; the next person cannot… | Rewrite Ten-frame rotation playback shows no tearing or pinching as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
+| Do not leave assets on a personal desktop; the next person cannot repeat the result | Rewrite Ten-frame rotation playback shows no tearing or pinching as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
 | The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
 
 ## Failure and fix
@@ -99,7 +99,7 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 |---|---|---|
 | Do not add bones to fix collapse; wrong weights get messier with … | Input conditions were never written in a checkable form | Rewrite row one with Shoulder, elbow, and knee reach their limits without mesh collapse |
 | Do not let the armature stay soft; it collapses within ten frames… | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
-| Do not leave assets on a personal desktop; the next person cannot… | The acceptance line states a conclusion, not an observable signal | Rewrite Ten-frame rotation playback shows no tearing or pinching as a concrete action or state |
+| Do not leave assets on a personal desktop; the next person cannot repeat the result | The acceptance line states a conclusion, not an observable signal | Rewrite Ten-frame rotation playback shows no tearing or pinching as a concrete action or state |
 | Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
 
 ## Acceptance checklist

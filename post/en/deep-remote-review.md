@@ -43,7 +43,7 @@ sources:
 
 ## Start with the answer
 
-Task：A six-minute brand film has three client decision-makers: brand manager…
+Task：A six-minute brand film has three client decision-makers: brand manager, founder and platform operator
 
 Conclusion：Remote review is not sending a link. It makes versions, timecode, notes and turnaround traceable; otherwise every voice message becomes a rework.
 
@@ -61,14 +61,14 @@ Conclusion：Remote review is not sending a link. It makes versions, timecode, n
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Core use | Summary and field note: Confirm gear, scene and accepta… | This suits commercial projects with multiple decision-makers and versions. It is not for confidential unreleased material and does not replace a formal acceptance contract. For confidential footage use local encrypted review or a screening; do not put a link on a public cloud drive. If the client refuses the table, give them a three-line template first, not every field at once |
-| Field conditions | Field practice: Version is not unique: the… | Conclusions may fail when conditions change |
+| Field conditions | Field practice: Version is not unique: the link overwrites, the filename has no version, and the client is not watching what the editor is changing | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>This suits commercial projects with multiple decision-makers and versions. It is not for confidential unreleased material and does not replace a formal acceptance contract. For confidential footage use local encrypted review or a screening; do not put a link on a public cloud drive. If the client refuses the table, give them a three-line template first, not every field at once.</p>
 
 ## Do this
 
-Version is not unique: the link overwrites, the filename has…
+Version is not unique: the link overwrites, the filename has no version, and the client is not watching what the editor is changing
 
 ## Worked example
 
@@ -76,18 +76,18 @@ Conditions: Remote review is not sending a link.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Version is not unique: the link overwrites, the filename has no version, and the client is not watching what the editor is changing | Each review has one read-only link with version and date… |
+| 1 | Version is not unique: the link overwrites, the filename has no version, and the client is not watching what the editor is changing | Each review has one read-only link with version and date in the filename |
 | 2 | Notes have no timecode: “too slow here” has no minute and second, so the editor guesses across the whole film | Every note maps to a timecode and a version. |
-| 3 | No decision owner: three people can comment and nobody can say “this does not change” | There is one consolidated table signed off by a decision… |
-| 4 | No turnaround record: after the fix the editor only sends “done”; the client does not know which notes were addressed and raises them again | The turnaround table marks each note fixed, not fixed or… |
+| 3 | No decision owner: three people can comment and nobody can say “this does not change” | There is one consolidated table signed off by a decision owner |
+| 4 | No turnaround record: after the fix the editor only sends “done”; the client does not know which notes were addressed and raises them again | The turnaround table marks each note fixed, not fixed or why, with the next review time |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This suits commercial projects with multiple decision-makers and versions. | Version is not unique: the link overwrites, the filename has… | Notes have no timecode: “too slow here” has no minute… | Each review has one read-only link with version and date… |
-| This suits commercial projects with multiple decision-makers and versions. | No decision owner: three people can comment and nobody can… | File named `final`: three days later come `final2` and `final_really`… | Every note maps to a timecode and a version. |
-| Remote review is not sending a link. | A six-minute brand film has three client decision-makers: brand manager… | Multiple people edit: the brand manager asks for one change… | There is one consolidated table signed off by a decision… |
+| This suits commercial projects with multiple decision-makers and versions. | Version is not unique: the link overwrites, the filename has no version, and the client is not watching what the editor is changing | Notes have no timecode: “too slow here” has no minute and second, so the editor guesses across the whole film | Each review has one read-only link with version and date in the filename |
+| This suits commercial projects with multiple decision-makers and versions. | No decision owner: three people can comment and nobody can say “this does not change” | File named `final`: three days later come `final2` and `final_really`… | Every note maps to a timecode and a version. |
+| Remote review is not sending a link. | A six-minute brand film has three client decision-makers: brand manager, founder and platform operator | Multiple people edit: the brand manager asks for one change, the founder asks to reverse it | There is one consolidated table signed off by a decision owner |
 
 ## Failure and fix
 

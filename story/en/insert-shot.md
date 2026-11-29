@@ -43,7 +43,7 @@ sources:
 
 ## Start with the answer
 
-Task：Shoot five seconds of head and tail around the action…
+Task：Shoot five seconds of head and tail around the action; one second at the center leaves no room
 
 Conclusion：An insert can replace a line: a shaking hand, a cup rim, an open door.
 
@@ -54,8 +54,8 @@ Conclusion：An insert can replace a line: a shaking hand, a cup rim, an open do
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: List three shootable details pe… | Inserts cannot replace a missing master. If the space is unclear, ten close-ups will not explain it; protect the master first |
-| Field conditions | Field practice: List three filmable details… | Do not use an insert as decoration; if it carries no information, cut it |
+| Core use | Summary and field note: List three shootable details per scene: fingers, a cup rim, a door gap | Inserts cannot replace a missing master. If the space is unclear, ten close-ups will not explain it; protect the master first |
+| Field conditions | Field practice: List three filmable details per scene: fingers, cup rim, door gap | Do not use an insert as decoration; if it carries no information, cut it |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Inserts cannot replace a missing master. If the space is unclear, ten close-ups will not explain it; protect the master first.</p>
@@ -72,23 +72,23 @@ Conditions: An insert can replace a line: a shaking hand
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | List three filmable details per scene: fingers, cup rim, door gap | The insert carries a specific piece of information, not just… |
-| 2 | Cut one in one to two seconds before the key line | It runs one to two seconds and cuts before the… |
-| 3 | Do not add explanation; let the detail speak | Remove it and information goes missing, proving it replaced a… |
+| 1 | List three filmable details per scene: fingers, cup rim, door gap | The insert carries a specific piece of information, not just beauty |
+| 2 | Cut one in one to two seconds before the key line | It runs one to two seconds and cuts before the key line |
+| 3 | Do not add explanation; let the detail speak | Remove it and information goes missing, proving it replaced a line |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Inserts cannot replace a missing master. | List three filmable details per scene: fingers, cup rim, door… | Cut one in one to two seconds before the key… | The insert carries a specific piece of information, not just… |
-| Do not use an insert as decoration; if it carries… | Do not add explanation; let the detail speak. | Check 1 is only staged (“The insert carries a specific… | It runs one to two seconds and cuts before the… |
-| An insert can replace a line: a shaking hand | Shoot five seconds of head and tail around the action… | Do not use an insert as decoration; if it carries… | Remove it and information goes missing, proving it replaced a… |
+| Inserts cannot replace a missing master. | List three filmable details per scene: fingers, cup rim, door gap | Cut one in one to two seconds before the key line | The insert carries a specific piece of information, not just beauty |
+| Do not use an insert as decoration; if it carries no information, cut it | Do not add explanation; let the detail speak. | Check 1 is only staged (“The insert carries a specific piece of information, not just beauty | It runs one to two seconds and cuts before the key line |
+| An insert can replace a line: a shaking hand | Shoot five seconds of head and tail around the action… | Do not use an insert as decoration; if it carries no information, cut it | Remove it and information goes missing, proving it replaced a line |
 
 ## Failure and fix
 
 <p>Do not use an insert as decoration; if it carries no information, cut it.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The insert carries a specific piece of informa…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“It runs one to two seconds and cuts before the…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use an insert as decoration; if it carries no information, cut it.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The insert carries a specific piece of information, not just beauty”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“It runs one to two seconds and cuts before the key line”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use an insert as decoration; if it carries no information, cut it.</li></ul>
 
 ## Reusable output
 

@@ -61,8 +61,8 @@ Conclusion：Protect ceremony and vows before slow motion and grading; style can
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Cover the ceremony with two camer… | Do not write “happy forever” for them. A wedding film can be warm, but narration should not summarize their lives; leave one true line of their own |
-| Field conditions | Field practice: Use two cameras: a wide maste… | Do not use slow motion instead of emotion; slow is not deep. 20-second audio demo: one check point and the most common failure. Transcript and steps are in the article |
+| Core use | Summary and field note: Cover the ceremony with two cameras: a wide for the flow, a close for hands and rings | Do not write “happy forever” for them. A wedding film can be warm, but narration should not summarize their lives; leave one true line of their own |
+| Field conditions | Field practice: Use two cameras: a wide master for the flow, a close-up for hands and rings | Do not use slow motion instead of emotion; slow is not deep. 20-second audio demo: one check point and the most common failure. Transcript and steps are in the article |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Do not write “happy forever” for them. A wedding film can be warm, but narration should not summarize their lives; leave one true line of their own.</p>
@@ -81,21 +81,21 @@ Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iP
 |---|---|---|
 | 1 | Use two cameras: a wide master for the flow, a close-up for hands and rings | A wide master covers the ceremony without gaps. |
 | 2 | Keep vows complete without slow motion | Vows run complete without slow motion or music cuts. |
-| 3 | Then add one quiet reaction shot | At least one quiet reaction shot exists, not a posed… |
+| 3 | Then add one quiet reaction shot | At least one quiet reaction shot exists, not a posed smile |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not write “happy forever” for them. | Use two cameras: a wide master for the flow, a… | Keep vows complete without slow motion. | A wide master covers the ceremony without gaps. |
-| Do not use slow motion instead of emotion; slow is… | Then add one quiet reaction shot. | Check 1 is only staged (“A wide master covers the… | Vows run complete without slow motion or music cuts. |
-| Protect ceremony and vows before slow motion and grading; | Keep vows sync and pull the music back. | Do not use slow motion instead of emotion; slow is… | At least one quiet reaction shot exists, not a posed… |
+| Do not write “happy forever” for them. | Use two cameras: a wide master for the flow, a close-up for hands and rings | Keep vows complete without slow motion. | A wide master covers the ceremony without gaps. |
+| Do not use slow motion instead of emotion; slow is not deep | Then add one quiet reaction shot. | Check 1 is only staged (“A wide master covers the ceremony without gaps”) | Vows run complete without slow motion or music cuts. |
+| Protect ceremony and vows before slow motion and grading; | Keep vows sync and pull the music back. | Do not use slow motion instead of emotion; slow is not deep | At least one quiet reaction shot exists, not a posed smile |
 
 ## Failure and fix
 
 <p>Do not use slow motion instead of emotion; slow is not deep.</p><figure class="article-audio"><audio controls preload="none" src="../../../assets/audio/en/fmt-wedding.en.mp3"></audio><figcaption>20-second audio demo: one check point and the most common failure. Transcript and steps are in the article.</figcaption></figure>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“A wide master covers the ceremony without gaps”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Vows run complete without slow motion or music…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use slow motion instead of emotion; slow is not deep.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“A wide master covers the ceremony without gaps”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Vows run complete without slow motion or music cuts”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use slow motion instead of emotion; slow is not deep.</li></ul>
 
 ## Reusable output
 

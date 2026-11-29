@@ -47,7 +47,7 @@ sources:
 
 ## Start with the answer
 
-Task：Choose capture rate by the slowdown: 2x needs 48/50/60; 4x…
+Task：Choose capture rate by the slowdown: 2x needs 48/50/60; 4x needs 96/100/120
 
 Conclusion：Frame rate sets how motion feels; high speed does not slow time, it lets the eye study a moment.
 
@@ -58,7 +58,7 @@ Conclusion：Frame rate sets how motion feels; high speed does not slow time, it
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Shoot 25p for a 25p project. Fo… | High frame rate is not more cinematic. It makes action too smooth and weightless; narrative usually stays at 24/25, with slow motion only where needed |
+| Core use | Summary and field note: Shoot 25p for a 25p project. For a two-times slow motion, shoot 50p at 1/100 shutter and play back to check for flicker | High frame rate is not more cinematic. It makes action too smooth and weightless; narrative usually stays at 24/25, with slow motion only where needed |
 | Field conditions | Field practice: Shoot 25p for a 25p project… | Do not treat high-speed as a post slap-on; decide at the shoot, because stretching later stutters |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
@@ -76,23 +76,23 @@ Conditions: Frame rate sets how motion feels;
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Shoot 25p for a 25p project; keep footage and timeline matched | Timeline and footage frame rates match; 50p is not dropped… |
-| 2 | For two-times slow motion, shoot 50p at 1/100 shutter | The slow-motion shot uses 50p at 1/100 and shows no… |
-| 3 | Review for flicker and decide which second the slow-motion beat belongs to | Slow motion is used only where the instant matters, not… |
+| 1 | Shoot 25p for a 25p project; keep footage and timeline matched | Timeline and footage frame rates match; 50p is not dropped onto a 25p timeline as normal speed |
+| 2 | For two-times slow motion, shoot 50p at 1/100 shutter | The slow-motion shot uses 50p at 1/100 and shows no flicker |
+| 3 | Review for flicker and decide which second the slow-motion beat belongs to | Slow motion is used only where the instant matters, not as decoration |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| High frame rate is not more cinematic. | Shoot 25p for a 25p project; keep footage and timeline… | For two-times slow motion, shoot 50p at 1/100 shutter. | Timeline and footage frame rates match; 50p is not dropped… |
-| Do not treat high-speed as a post slap-on; decide at… | Review for flicker and decide which second the slow-motion beat… | Check 1 is only staged (“Timeline and footage frame rates… | The slow-motion shot uses 50p at 1/100 and shows no… |
-| Frame rate sets how motion feels; | Choose capture rate by the slowdown: 2x needs 48/50/60; 4x… | Do not treat high-speed as a post slap-on; decide at… | Slow motion is used only where the instant matters, not… |
+| High frame rate is not more cinematic. | Shoot 25p for a 25p project; keep footage and timeline matched | For two-times slow motion, shoot 50p at 1/100 shutter. | Timeline and footage frame rates match; 50p is not dropped onto a 25p timeline as normal speed |
+| Do not treat high-speed as a post slap-on; decide at the shoot, because stretching later stutters | Review for flicker and decide which second the slow-motion beat belongs to | Check 1 is only staged (“Timeline and footage frame rates match | The slow-motion shot uses 50p at 1/100 and shows no flicker |
+| Frame rate sets how motion feels; | Choose capture rate by the slowdown: 2x needs 48/50/60; 4x needs 96/100/120 | Do not treat high-speed as a post slap-on; decide at the shoot, because stretching later stutters | Slow motion is used only where the instant matters, not as decoration |
 
 ## Failure and fix
 
 <p>Do not treat high-speed as a post slap-on; decide at the shoot, because stretching later stutters.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Timeline and footage frame rates match; 50p is…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The slow-motion shot uses 50p at 1/100 and sho…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not treat high-speed as a post slap-on; decide at the shoot, because stretching later stutters.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Timeline and footage frame rates match; 50p is not dropped onto a 25p timeline as normal speed”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The slow-motion shot uses 50p at 1/100 and shows no flicker”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not treat high-speed as a post slap-on; decide at the shoot, because stretching later stutters.</li></ul>
 
 ## Reusable output
 

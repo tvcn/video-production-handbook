@@ -39,7 +39,7 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：If the scene changes neither character nor information, deleting it…
+Task：If the scene changes neither character nor information, deleting it is stronger than adding action
 
 Conclusion：If a scene changes nothing, cut it or let someone gain or lose something.
 
@@ -62,8 +62,8 @@ Conclusion：If a scene changes nothing, cut it or let someone gain or lose some
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Make someone gain or lose somet… | This page only covers “A Scene Has No Change”; it does not replace You Are Shooting Alone, The Opening Is Too Slow, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
-| Field conditions | Field practice: Goal: what does the charact… | Do not keep a static scene alive with “mood.” |
+| Core use | Summary and field note: Make someone gain or lose something | This page only covers “A Scene Has No Change”; it does not replace You Are Shooting Alone, The Opening Is Too Slow, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
+| Field conditions | Field practice: Goal: what does the character want in this scene | Do not keep a static scene alive with “mood.” |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -78,17 +78,17 @@ Conditions: If a scene changes nothing
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Goal: what does the character want in this scene? If you cannot say it, the scene is a transition | The start and end states are written down and they… |
+| 1 | Goal: what does the character want in this scene? If you cannot say it, the scene is a transition | The start and end states are written down and they differ |
 | 2 | Obstacle: who or what blocks them? The obstacle must be present, not only in dialogue | An object, a door, or a line changes the relationship. |
-| 3 | Turn: by the end, what the character knows, where they are or who they are to someone must change. If nothing changes, cut or merge it | If the state did not change, the scene is cut… |
+| 3 | Turn: by the end, what the character knows, where they are or who they are to someone must change. If nothing changes, cut or merge it | If the state did not change, the scene is cut or merged |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “A Scene Has No Change”; it… | Write the state at the start and the state at… | Take an object away, close a door, or say the… | The start and end states are written down and they… |
-| Do not keep a static scene alive with “mood.” | If the state is unchanged, cut the scene and fold… | Do not keep a static scene alive with “mood.” | An object, a door, or a line changes the relationship. |
-| If a scene changes nothing | If the scene changes neither character nor information, deleting it… | Do not keep a static scene alive with “mood.” | If the state did not change, the scene is cut… |
+| This page only covers “A Scene Has No Change”; it does not replace You Are Shooting Alone, The Opening Is Too Slow, 16mm: Cinema Left the Theater | Write the state at the start and the state at the end | Take an object away, close a door, or say the line that changes the relationship” | The start and end states are written down and they differ |
+| Do not keep a static scene alive with “mood.” | If the state is unchanged, cut the scene and fold its information into the next one | Do not keep a static scene alive with “mood.” | An object, a door, or a line changes the relationship. |
+| If a scene changes nothing | If the scene changes neither character nor information, deleting it is stronger than adding action | Do not keep a static scene alive with “mood.” | If the state did not change, the scene is cut or merged |
 
 ## Failure and fix
 

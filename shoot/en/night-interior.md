@@ -45,7 +45,7 @@ sources:
 
 ## Start with the answer
 
-Task：Turn off all off-screen sources to avoid mixed color and…
+Task：Turn off all off-screen sources to avoid mixed color and flicker
 
 Conclusion：Find a practical light the room can believe, then add one small face light. Do not flatten the whole room.
 
@@ -56,8 +56,8 @@ Conclusion：Find a practical light the room can believe, then add one small fac
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Let one practical lamp or wall… | Night is not blue moonlight. Interior night can mix warm lamps and cool windows; one uniform blue looks fake |
-| Field conditions | Field practice: Let a practical lamp or wal… | Do not turn on the ceiling light and flatten the room; night is not daylight dimmed down |
+| Core use | Summary and field note: Let one practical lamp or wall light sit in frame as the motive | Night is not blue moonlight. Interior night can mix warm lamps and cool windows; one uniform blue looks fake |
+| Field conditions | Field practice: Let a practical lamp or wall sconce motivate the scene and actually stay on | Do not turn on the ceiling light and flatten the room; night is not daylight dimmed down |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Night is not blue moonlight. Interior night can mix warm lamps and cool windows; one uniform blue looks fake.</p>
@@ -74,23 +74,23 @@ Conditions: Find a practical light the room can believe
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Let a practical lamp or wall sconce motivate the scene and actually stay on | The practical is visibly on and motivates why the face… |
-| 2 | Add a small light at 45 degrees to the face for an eye light and nose shape | The face has a nose shadow and an eye light… |
-| 3 | Keep the background dark and leave the ceiling light off so bright and dark zones separate | The background sits at least a stop darker than the… |
+| 1 | Let a practical lamp or wall sconce motivate the scene and actually stay on | The practical is visibly on and motivates why the face is lit |
+| 2 | Add a small light at 45 degrees to the face for an eye light and nose shape | The face has a nose shadow and an eye light, not a flat frontal wash |
+| 3 | Keep the background dark and leave the ceiling light off so bright and dark zones separate | The background sits at least a stop darker than the face and keeps shadow detail |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Night is not blue moonlight. | Let a practical lamp or wall sconce motivate the scene… | Add a small light at 45 degrees to the face… | The practical is visibly on and motivates why the face… |
-| Do not turn on the ceiling light and flatten the… | Keep the background dark and leave the ceiling light off… | Check 1 is only staged (“The practical is visibly on… | The face has a nose shadow and an eye light… |
-| Find a practical light the room can believe | Turn off all off-screen sources to avoid mixed color and… | Do not turn on the ceiling light and flatten the… | The background sits at least a stop darker than the… |
+| Night is not blue moonlight. | Let a practical lamp or wall sconce motivate the scene and actually stay on | Add a small light at 45 degrees to the face for an eye light and nose shape | The practical is visibly on and motivates why the face is lit |
+| Do not turn on the ceiling light and flatten the room | Keep the background dark and leave the ceiling light off so bright and dark zones separate | Check 1 is only staged (“The practical is visibly on and motivates why the face is lit | The face has a nose shadow and an eye light, not a flat frontal wash |
+| Find a practical light the room can believe | Turn off all off-screen sources to avoid mixed color and flicker | Do not turn on the ceiling light and flatten the room | The background sits at least a stop darker than the face and keeps shadow detail |
 
 ## Failure and fix
 
 <p>Do not turn on the ceiling light and flatten the room; night is not daylight dimmed down.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The practical is visibly on and motivates why…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The face has a nose shadow and an eye light, n…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not turn on the ceiling light and flatten the room; night is not daylight dimmed down.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The practical is visibly on and motivates why the face is lit”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The face has a nose shadow and an eye light, not a flat frontal wash”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not turn on the ceiling light and flatten the room; night is not daylight dimmed down.</li></ul>
 
 ## Reusable output
 

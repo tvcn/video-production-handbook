@@ -43,7 +43,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each…
+Task：Follow the order and keep a checkable record at each step
 
 Conclusion：Archiving is not dragging a folder onto a drive. It lets the next person open the project, find media, know the rights, and restore grade and sound. Reuse is indexed retrieval, not digging through old films.
 
@@ -77,7 +77,7 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Core use | Summary and field note: Confirm gear, scene and accepta… | This page only covers “Archive and Asset Reuse: Make the Next Film Faster”; it does not replace Audio Description: Say What Matters, Backup Recovery: Rehearse One Restore, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S70] [FFmpeg: Documentation](https://ffmpeg.org/documentation.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “First decision: what is worth archiving” section against FFmpeg codec/muxing documentation, not a delivery spec; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S35] [Avid: Resource Center](https://www.avid.com/resource-center) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Archive package: five parts, none optional” section against Avid resource center, not an independent review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Restore test: the pass line for an archive” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
-| Field conditions | Field practice: Reuse value is defined befo… | Conclusions may fail when conditions change |
+| Field conditions | Field practice: Reuse value is defined before archiving | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -92,9 +92,9 @@ Reproduce once with this page's object: Reuse value is defined before archiving
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Archive and Asset Reuse: Make the… | Reuse value is defined before archiving | Five parts present: project/media/LUT/rights/index | Reuse value is defined before archiving. |
-| This page only covers “Archive and Asset Reuse: Make the… | Project opens offline and media relinks | A brand project archived only the project and proxies; source… | Five parts present: project/media/LUT/rights/index. |
-| Archiving is not dragging a folder onto a drive. | Follow the order and keep a checkable record at each… | The fix is not a new drive; it is a… | Project opens offline and media relinks. |
+| This page only covers “Archive and Asset Reuse: Make the Next Film Faster” | Reuse value is defined before archiving | Five parts present: project/media/LUT/rights/index | Reuse value is defined before archiving. |
+| This page only covers “Archive and Asset Reuse: Make the Next Film Faster” | Project opens offline and media relinks | A brand project archived only the project and proxies; source stayed on an old drive | Five parts present: project/media/LUT/rights/index. |
+| Archiving is not dragging a folder onto a drive. | Follow the order and keep a checkable record at each step | The fix is not a new drive; it is a restore test at archive time | Project opens offline and media relinks. |
 
 ## Failure and fix
 

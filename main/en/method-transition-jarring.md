@@ -66,8 +66,8 @@ Conclusion：Find an action, sound, or shape match; white flashes and pushes wor
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Find an action, sound, or shape… | This page only covers “The Transition Is Jarring”; it does not replace Wind Noise Outside, Career & Clients, Media Literacy: Five Questions for Any Video. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
-| Field conditions | Field practice: Leave an action unfinished… | Do not use white flashes or spin wipes as universal glue; repeated, they pull the audience out |
+| Core use | Summary and field note: Find an action, sound, or shape match | This page only covers “The Transition Is Jarring”; it does not replace Wind Noise Outside, Career & Clients, Media Literacy: Five Questions for Any Video. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
+| Field conditions | Field practice: Leave an action unfinished at the end of one shot and pick it up in the next” is not the main problem, start with “Bring sound in early or let it linger to connect the two spaces” | Do not use white flashes or spin wipes as universal glue; repeated, they pull the audience out |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -78,15 +78,15 @@ Conclusion：Find an action, sound, or shape match; white flashes and pushes wor
 
 ## Worked example
 
-Reproduce once with this page's object: Leave an action unfinished at the end of one shot…
+Reproduce once with this page's object: Leave an action unfinished at the end of one shot and pick it up in the next” is not the main problem, start with “Bring sound in early or let it linger to connect the two spaces”
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “The Transition Is Jarring”; it does… | Leave an action unfinished at the end of one shot… | Bring sound in early or let it linger to connect… | An unfinished action ends one shot and continues in the… |
-| Do not use white flashes or spin wipes as universal… | Match a shape, color, or composition across the cut. | With “The Transition Is Jarring”, these three moves make it… | Sound arrives early or lingers to connect the spaces. |
-| Find an action | For “The Transition Is Jarring”, check three directions first. | With “The Transition Is Jarring”, these three moves make it… | The cut uses a shape, color, or composition match, not… |
+| This page only covers “The Transition Is Jarring”; it does not replace Wind Noise Outside, Career & Clients, Media Literacy: Five Questions for Any Video | Leave an action unfinished at the end of one shot and pick it up in the next” is not the main problem, start with “Bring sound in early or let it linger to connect the two spaces” | Bring sound in early or let it linger to connect the two spaces” | An unfinished action ends one shot and continues in the next |
+| Do not use white flashes or spin wipes as universal glue | Match a shape, color, or composition across the cut. | With “The Transition Is Jarring”, these three moves make it worse | Sound arrives early or lingers to connect the spaces. |
+| Find an action | For “The Transition Is Jarring”, check three directions first. | With “The Transition Is Jarring”, these three moves make it worse | The cut uses a shape, color, or composition match, not a white flash |
 
 ## Failure and fix
 

@@ -41,7 +41,7 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：If removing it breaks the character's motivation, the problem is…
+Task：If removing it breaks the character's motivation, the problem is structure, not length
 
 Conclusion：Find repetition: if one idea appears twice, cut the weaker instance.
 
@@ -64,8 +64,8 @@ Conclusion：Find repetition: if one idea appears twice, cut the weaker instance
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Find repeated information and c… | This page only covers “The Film Is Too Long”; it does not replace The Transition Is Jarring, Wind Noise Outside, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
-| Field conditions | Field practice: Story: the goal arrives lat… | Do not speed up or quick-cut your way through it; repeated information does not disappear when cut faster |
+| Core use | Summary and field note: Find repeated information and cut the weaker one | This page only covers “The Film Is Too Long”; it does not replace The Transition Is Jarring, Wind Noise Outside, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
+| Field conditions | Field practice: Story: the goal arrives late or there are too many subplots | Do not speed up or quick-cut your way through it; repeated information does not disappear when cut faster |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -80,7 +80,7 @@ Conditions: Find repetition: if one idea appears twice
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Story: the goal arrives late or there are too many subplots. Remove a subplot before speeding anything up | Every scene is labeled with its new information; scenes without… |
+| 1 | Story: the goal arrives late or there are too many subplots. Remove a subplot before speeding anything up | Every scene is labeled with its new information; scenes without any are cut |
 | 2 | Edit: every shot holds two seconds too long, or transitions repeat. Trim six frames from both ends of each shot and watch again | Characters and locations that do the same job are merged. |
 | 3 | Structure: the same information appears twice. Merge the scenes and keep the more specific one | Thirty more seconds came out after the test-screening attention dip. |
 
@@ -88,9 +88,9 @@ Conditions: Find repetition: if one idea appears twice
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “The Film Is Too Long”; it… | Label what new information each scene provides; cut the scenes… | Merge characters and locations that do the same job. | Every scene is labeled with its new information; scenes without… |
-| Do not speed up or quick-cut your way through it… | Run a test screening, note where attention drops, and cut… | Do not speed up or quick-cut your way through it… | Characters and locations that do the same job are merged. |
-| Find repetition: if one idea appears twice | If removing it breaks the character's motivation, the problem is… | Do not speed up or quick-cut your way through it… | Thirty more seconds came out after the test-screening attention dip. |
+| This page only covers “The Film Is Too Long”; it does not replace The Transition Is Jarring, Wind Noise Outside, 16mm: Cinema Left the Theater | Label what new information each scene provides; cut the scenes that provide none” is not the main problem, start with “Merge characters and locations that do the same job” | Merge characters and locations that do the same job. | Every scene is labeled with its new information; scenes without any are cut |
+| Do not speed up or quick-cut your way through it… | Run a test screening, note where attention drops, and cut thirty more seconds from there | Do not speed up or quick-cut your way through it… | Characters and locations that do the same job are merged. |
+| Find repetition: if one idea appears twice | If removing it breaks the character's motivation, the problem is structure, not length | Do not speed up or quick-cut your way through it… | Thirty more seconds came out after the test-screening attention dip. |
 
 ## Failure and fix
 

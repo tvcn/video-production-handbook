@@ -40,7 +40,7 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：Keep an untouched track; after processing, listen for muffled or…
+Task：Keep an untouched track; after processing, listen for muffled or metallic dialogue
 
 Conclusion：Start with the room: air conditioning, lights, outlet, cable; blame the mic last.
 
@@ -51,8 +51,8 @@ Conclusion：Start with the room: air conditioning, lights, outlet, cable; blame
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Turn off air conditioning, ligh… | Denoise cannot rescue unintelligible dialogue. If speech is mushy, re-record or dub; denoise makes mush more obvious |
-| Field conditions | Field practice: Turn off AC, fridge, and li… | Do not buy a new mic first; the noise may be power or the room |
+| Core use | Summary and field note: Turn off air conditioning, lights, and fans, then change outlets and cables | Denoise cannot rescue unintelligible dialogue. If speech is mushy, re-record or dub; denoise makes mush more obvious |
+| Field conditions | Field practice: Turn off AC, fridge, and lights | Do not buy a new mic first; the noise may be power or the room |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Denoise cannot rescue unintelligible dialogue. If speech is mushy, re-record or dub; denoise makes mush more obvious.</p>
@@ -69,23 +69,23 @@ Conditions: Start with the room: air conditioning
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Turn off AC, fridge, and lights; record thirty seconds of silence | Thirty seconds of silence was recorded with AC, fridge, and… |
-| 2 | Change outlets and cables, and put gain on the recorder | Outlets and cables were changed and gain sits on the… |
-| 3 | Move the subject closer and record room tone for a bed | The subject is close to the mic and room tone… |
+| 1 | Turn off AC, fridge, and lights; record thirty seconds of silence | Thirty seconds of silence was recorded with AC, fridge, and lights off |
+| 2 | Change outlets and cables, and put gain on the recorder | Outlets and cables were changed and gain sits on the recorder |
+| 3 | Move the subject closer and record room tone for a bed | The subject is close to the mic and room tone exists |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Denoise cannot rescue unintelligible dialogue. | Turn off AC, fridge, and lights; record thirty seconds of… | Change outlets and cables, and put gain on the recorder. | Thirty seconds of silence was recorded with AC, fridge, and… |
-| Do not buy a new mic first; the noise may… | Move the subject closer and record room tone for a… | Check 1 is only staged (“Thirty seconds of silence was… | Outlets and cables were changed and gain sits on the… |
-| Start with the room: air conditioning | Keep an untouched track; after processing, listen for muffled or… | Do not buy a new mic first; the noise may… | The subject is close to the mic and room tone… |
+| Denoise cannot rescue unintelligible dialogue. | Turn off AC, fridge, and lights; record thirty seconds of silence | Change outlets and cables, and put gain on the recorder. | Thirty seconds of silence was recorded with AC, fridge, and lights off |
+| Do not buy a new mic first; the noise may be power or the room | Move the subject closer and record room tone for a bed | Check 1 is only staged (“Thirty seconds of silence was recorded with AC, fridge, and lights off | Outlets and cables were changed and gain sits on the recorder |
+| Start with the room: air conditioning | Keep an untouched track; after processing, listen for muffled or metallic dialogue | Do not buy a new mic first; the noise may be power or the room | The subject is close to the mic and room tone exists |
 
 ## Failure and fix
 
 <p>Do not buy a new mic first; the noise may be power or the room.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Thirty seconds of silence was recorded with AC…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Outlets and cables were changed and gain sits…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not buy a new mic first; the noise may be power or the room.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Thirty seconds of silence was recorded with AC, fridge, and lights off”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Outlets and cables were changed and gain sits on the recorder”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not buy a new mic first; the noise may be power or the room.</li></ul>
 
 ## Reusable output
 

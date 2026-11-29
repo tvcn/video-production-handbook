@@ -43,7 +43,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each…
+Task：Follow the order and keep a checkable record at each step
 
 Conclusion：Consent to be filmed is not consent to be used commercially. Likeness, property, guardian consent for minors, and AI face/voice synthesis are four different clearances; a “consent to shoot” note will not save a paid ad.
 
@@ -99,9 +99,9 @@ Conditions: current China mainland statutes, platform rules and public cases; no
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page covers personality and location clearances for commercial shoots… | Likeness media/territory/term are written | Location is signed by owner/manager | [ ] Likeness media/territory/term are written |
-| This page covers personality and location clearances for commercial shoots… | Minor has written guardian consent | This page covers personality and location clearances for commercial shoots… | [ ] Location is signed by owner/manager |
-| Consent to be filmed is not consent to be used… | Follow the order and keep a checkable record at each… | The experience note covers listed conditions only, not a lab… | [ ] Minor has written guardian consent |
+| This page covers personality and location clearances for commercial shoots in China mainland | Likeness media/territory/term are written | Location is signed by owner/manager | [ ] Likeness media/territory/term are written |
+| This page covers personality and location clearances for commercial shoots in China mainland | Minor has written guardian consent | This page covers personality and location clearances for commercial shoots in China mainland | [ ] Location is signed by owner/manager |
+| Consent to be filmed is not consent to be used commercially | Follow the order and keep a checkable record at each step | The experience note covers listed conditions only, not a lab test | [ ] Minor has written guardian consent |
 
 ## Failure and fix
 

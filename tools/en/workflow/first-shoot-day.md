@@ -43,7 +43,7 @@ sources:
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each…
+Task：Follow the order and keep a checkable record at each step
 
 Conclusion：First shoots fall apart around time, place, ownership, shot order, backups, and when to stop. Put all six on one page.
 
@@ -90,9 +90,9 @@ Conditions: First shoots fall apart around time
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | 1. Batteries and cards are not labelled. You discover both batteries are flat and the card still holds last week's footage; label one battery and one card per body | [ ] Six Things to Write Down Before Your First… |
+| 1 | 1. Batteries and cards are not labelled. You discover both batteries are flat and the card still holds last week's footage; label one battery and one card per body | [ ] Six Things to Write Down Before Your First Shoot Day |
 | 2 | 2. Shooting the hardest shot first. You block the actor and props while the good light goes; shoot the natural-light-dependent shots first, then the controllable pickups | [ ] Source boundary and conditions are written down |
-| 3 | 3. Recording only the on-camera mic. No independent audio, no room tone, no second backup; when the dialogue is unusable in post, there is no rescue material | A driver can navigate to the address on the call… |
+| 3 | 3. Recording only the on-camera mic. No independent audio, no room tone, no second backup; when the dialogue is unusable in post, there is no rescue material | A driver can navigate to the address on the call sheet |
 
 ## Decision table
 

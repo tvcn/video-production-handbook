@@ -47,7 +47,7 @@ sources:
 
 ## Start with the answer
 
-Task：Walk a slow circle and listen for motor noise before…
+Task：Walk a slow circle and listen for motor noise before fast follow
 
 Conclusion：Balance each axis with the others locked; five minutes before power saves half an hour on set.
 
@@ -84,14 +84,14 @@ Conditions: Balance each axis with the others locked;
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Balance is not a substitute for walking. | Lock pan and adjust tilt. | Lock tilt and adjust roll. | Axes are locked and adjusted in pan, tilt, roll order. |
-| Do not loosen all three axes at once; everything moves… | Finally adjust pan, nudging after each to check centering. | Check 1 is only staged (“Axes are locked and adjusted… | Each axis returns to center after a nudge without drifting. |
-| Balance each axis with the others locked; | Walk a slow circle and listen for motor noise before… | Do not loosen all three axes at once; everything moves… | Balance completes before power-on and motors do not constantly correct. |
+| Do not loosen all three axes at once; everything moves and never balances | Finally adjust pan, nudging after each to check centering. | Check 1 is only staged (“Axes are locked and adjusted in pan, tilt, roll order | Each axis returns to center after a nudge without drifting. |
+| Balance each axis with the others locked; | Walk a slow circle and listen for motor noise before fast follow | Do not loosen all three axes at once; everything moves and never balances | Balance completes before power-on and motors do not constantly correct. |
 
 ## Failure and fix
 
 <p>Do not loosen all three axes at once; everything moves and never balances.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Axes are locked and adjusted in pan, tilt, rol…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Each axis returns to center after a nudge with…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not loosen all three axes at once; everything moves and never balances.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Axes are locked and adjusted in pan, tilt, roll order”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Each axis returns to center after a nudge without drifting”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not loosen all three axes at once; everything moves and never balances.</li></ul>
 
 ## Reusable output
 

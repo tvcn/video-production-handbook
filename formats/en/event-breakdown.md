@@ -40,7 +40,7 @@ sources:
 
 ## Start with the answer
 
-Task：Fix three variables: ninety seconds, Channels/institutional, and the goal is…
+Task：Fix three variables: ninety seconds, Channels/institutional, and the goal is “let people who were absent know what happened
 
 Conclusion：An eight-beat breakdown of a ninety-second event film: arrival, scale, key moment, detail, people, climax, aftermath, end card.
 
@@ -73,7 +73,7 @@ Conclusion：An eight-beat breakdown of a ninety-second event film: arrival, sca
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Core use | Summary and field note: Confirm gear, scene and accepta… | This page only covers “Event Breakdown: Make a Live Event Clear in Ninety Seconds”; it does not replace Event Film Structure: Result First, Process Second, Event Template: Open, Live, Close, Adjusting Actors: Give Verbs, Not Adjectives. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Fix Three Variables First” section against BFI archive material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Timecode Breakdown: 8 Beats” section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
-| Field conditions | Field practice: 0:00–0:05 | Picture: arriva… | Conclusions may fail when conditions change |
+| Field conditions | Field practice: 0:00–0:05 | Picture: arrival: door, check-in, first look | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -86,7 +86,7 @@ Conditions: An eight-beat breakdown of a ninety-second event film: arrival
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | 0:00–0:05 | Picture: arrival: door, check-in, first look. Sound: event ambience. Job: bring viewers into the space. Steal: enter through an action. Do not copy: drone wide | An arrival action in the first five seconds, not a… |
+| 1 | 0:00–0:05 | Picture: arrival: door, check-in, first look. Sound: event ambience. Job: bring viewers into the space. Steal: enter through an action. Do not copy: drone wide | An arrival action in the first five seconds, not a drone |
 | 2 | 0:05–0:15 | Picture: scale: three things show crowd/set/theme. Sound: ambience plus one line. Job: how big, what is it. Steal: three details. Do not copy: a statistics caption | Scale/theme clear within fifteen seconds. |
 | 3 | 0:15–0:30 | Picture: key moment: reveal, opening, first line. Sound: sync. Job: the main event. Steal: one action completes. Do not copy: five angles fragmented | One complete key moment. |
 | 4 | 0:30–0:45 | Picture: detail: hands, props, screen, table. Sound: detail sound. Job: make the event believable. Steal: three touchable details. Do not copy: stage only | At least three touchable details. |
@@ -95,13 +95,13 @@ Conditions: An eight-beat breakdown of a ninety-second event film: arrival
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Event Breakdown: Make a Live Event… | 0:00–0:05 | 0:05–0:15 | An arrival action in the first five seconds, not a… |
-| This page only covers “Event Breakdown: Make a Live Event… | 0:15–0:30 | This page only covers “Event Breakdown: Make a Live Event… | Scale/theme clear within fifteen seconds. |
-| An eight-beat breakdown of a ninety-second event film: arrival | Fix three variables: ninety seconds, Channels/institutional, and the goal is… | The note covers listed conditions only, not a lab test | One complete key moment. |
+| This page only covers “Event Breakdown: Make a Live Event Clear in Ninety Seconds” | 0:00–0:05 | 0:05–0:15 | An arrival action in the first five seconds, not a drone |
+| This page only covers “Event Breakdown: Make a Live Event Clear in Ninety Seconds” | 0:15–0:30 | This page only covers “Event Breakdown: Make a Live Event Clear in Ninety Seconds” | Scale/theme clear within fifteen seconds. |
+| An eight-beat breakdown of a ninety-second event film: arrival | Fix three variables: ninety seconds, Channels/institutional, and the goal is “let people who were absent know what happened | The note covers listed conditions only, not a lab test | One complete key moment. |
 
 ## Failure and fix
 
-This page only covers “Event Breakdown: Make a Live Event…
+This page only covers “Event Breakdown: Make a Live Event Clear in Ninety Seconds”
 
 ## Check
 

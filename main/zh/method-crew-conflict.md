@@ -15,7 +15,7 @@ canonical_path: /article/method-crew-conflict/
 status: published
 diagram: /images/diagrams/zh/method-crew-conflict.svg
 diagram_alt: 现场吵架的结构示意图。
-diagram_caption: 看“让双方各写一句“我在等什么、我卡在哪…”和“把问题改成任务和顺序：谁先做、谁后做…”两处，判断症状能不能被复述成一句可观察的话。
+diagram_caption: 看“让双方各写一句‘我在等什么、我卡在哪’”和“把问题改成任务和顺序：谁先做、谁后做、几点要”两处，判断吵架能不能被改写成任务和顺序。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -31,7 +31,7 @@ source_kind: experience
 <h2>图解</h2>
 <figure data-media-id="method-crew-conflict-core">
   <img src="/images/diagrams/zh/method-crew-conflict.svg" alt="现场吵架的结构示意图。">
-  <figcaption>看“让双方各写一句“我在等什么、我卡在哪…”和“把问题改成任务和顺序：谁先做、谁后做…”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
+  <figcaption>看“让双方各写一句‘我在等什么、我卡在哪’”和“把问题改成任务和顺序：谁先做、谁后做、几点要”两处，判断吵架能不能被改写成任务和顺序。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -54,7 +54,7 @@ source_kind: experience
 
 | 输入/条件 | 从哪里确认 | 不适用或常见错误 |
 |---|---|---|
-| 核心用途 | 摘要与现场说明：拍摄现场的冲突很少是脾气，多数是决策权不清楚：导演要镜头、客户… | 本页只解决「现场吵架」这一个问题；不替代 暗部很脏、时间不够、16mm：电影从影院走到教室。如果现场问题属于后者，先读对应页，不要在本页继续加参数 |
+| 核心用途 | 摘要与现场说明：拍摄现场的冲突很少是脾气，多数是决策权不清楚：导演要镜头、客户要产品、摄影要光、制片要时间，四个人都在做决定 | 本页只解决「现场吵架」这一个问题；不替代 暗部很脏、时间不够、16mm：电影从影院走到教室。如果现场问题属于后者，先读对应页，不要在本页继续加参数 |
 | 现场条件 | 现场做法：让双方各写一句“我在等什么、我卡在哪” | 别用“都是为片子好”压人；不解决等待，还会再吵 |
 | 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
 

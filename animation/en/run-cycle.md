@@ -45,7 +45,7 @@ sources:
 
 ## Start with the answer
 
-Task：Check in side view: head bounce, hip sway, arms opposing…
+Task：Check in side view: head bounce, hip sway, arms opposing legs
 
 Conclusion：Set the center of gravity and footfall order before arms; wrong feet make the whole body float.
 
@@ -56,8 +56,8 @@ Conclusion：Set the center of gravity and footfall order before arms; wrong fee
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Draw four key poses: contact, d… | Running is not fast walking. Walking always has a foot down; running has flight. Speed up a walk cycle and it becomes race-walking |
-| Field conditions | Field practice: Draw four key poses: contac… | Do not fix arms first; sliding feet make even smooth arms look floaty |
+| Core use | Summary and field note: Draw four key poses: contact, down, pass, and airborne | Running is not fast walking. Walking always has a foot down; running has flight. Speed up a walk cycle and it becomes race-walking |
+| Field conditions | Field practice: Draw four key poses: contact, down, pass, and airborne | Do not fix arms first; sliding feet make even smooth arms look floaty |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Running is not fast walking. Walking always has a foot down; running has flight. Speed up a walk cycle and it becomes race-walking.</p>
@@ -75,22 +75,22 @@ Conditions: Set the center of gravity and footfall order before arms;
 | Step | Operation | Observable result |
 |---|---|---|
 | 1 | Draw four key poses: contact, down, passing, airborne | All four key poses read: contact, down, passing, airborne. |
-| 2 | Roll the foot from heel to toe | The planted foot rolls heel to toe instead of sliding… |
-| 3 | Keep vertical travel within one head height, then fix arms | Vertical travel stays within one head and the loop does… |
+| 2 | Roll the foot from heel to toe | The planted foot rolls heel to toe instead of sliding flat |
+| 3 | Keep vertical travel within one head height, then fix arms | Vertical travel stays within one head and the loop does not float |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Running is not fast walking. | Draw four key poses: contact, down, passing, airborne. | Roll the foot from heel to toe. | All four key poses read: contact, down, passing, airborne. |
-| Do not fix arms first; sliding feet make even smooth… | Keep vertical travel within one head height, then fix arms. | Check 1 is only staged (“All four key poses read… | The planted foot rolls heel to toe instead of sliding… |
-| Set the center of gravity and footfall order before arms; | Check in side view: head bounce, hip sway, arms opposing… | Do not fix arms first; sliding feet make even smooth… | Vertical travel stays within one head and the loop does… |
+| Do not fix arms first; sliding feet make even smooth arms look floaty | Keep vertical travel within one head height, then fix arms. | Check 1 is only staged (“All four key poses read: contact, down, passing, airborne | The planted foot rolls heel to toe instead of sliding flat |
+| Set the center of gravity and footfall order before arms; | Check in side view: head bounce, hip sway, arms opposing legs | Do not fix arms first; sliding feet make even smooth arms look floaty | Vertical travel stays within one head and the loop does not float |
 
 ## Failure and fix
 
 <p>Do not fix arms first; sliding feet make even smooth arms look floaty.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“All four key poses read: contact, down, passin…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The planted foot rolls heel to toe instead of…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not fix arms first; sliding feet make even smooth arms look floaty.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“All four key poses read: contact, down, passing, airborne”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The planted foot rolls heel to toe instead of sliding flat”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not fix arms first; sliding feet make even smooth arms look floaty.</li></ul>
 
 ## Reusable output
 

@@ -44,7 +44,7 @@ sources:
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each…
+Task：Follow the order and keep a checkable record at each step
 
 Conclusion：A shot list says what comes first, how long it takes, and what happens if it fails. A wish list says everything at once.
 
@@ -90,9 +90,9 @@ Conditions: A shot list says what comes first
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Write a Shot List Someone Else… | Write a Shot List Someone Else Can Run | Write a Shot List Someone Else Can Run | [ ] Write a Shot List Someone Else Can Run |
-| This page only covers “Write a Shot List Someone Else… | Write a Shot List Someone Else Can Run | This page only covers “Write a Shot List Someone Else… | [ ] Source boundary and conditions are written down |
-| A shot list says what comes first | Follow the order and keep a checkable record at each… | The experience note covers listed conditions only, not a lab… | The list is grouped by camera and light, not script… |
+| This page only covers “Write a Shot List Someone Else Can Run” | Write a Shot List Someone Else Can Run | Write a Shot List Someone Else Can Run | [ ] Write a Shot List Someone Else Can Run |
+| This page only covers “Write a Shot List Someone Else Can Run” | Write a Shot List Someone Else Can Run | This page only covers “Write a Shot List Someone Else Can Run” | [ ] Source boundary and conditions are written down |
+| A shot list says what comes first | Follow the order and keep a checkable record at each step | The experience note covers listed conditions only, not a lab test | The list is grouped by camera and light, not script pages |
 
 ## Failure and fix
 

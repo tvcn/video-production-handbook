@@ -66,8 +66,8 @@ Conclusion：Check room, air conditioning, cables, and gain; replace the mic las
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Turn off the air conditioning,… | This page only covers “The Audio Has Hiss”; it does not replace You Crossed the Axis, The Budget Is Over, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
-| Field conditions | Field practice: Turn off AC, fridge, and li… | Do not buy a new mic first; the noise may be the room |
+| Core use | Summary and field note: Turn off the air conditioning, change cables, and lower gain to -12 dB | This page only covers “The Audio Has Hiss”; it does not replace You Crossed the Axis, The Budget Is Over, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
+| Field conditions | Field practice: Turn off AC, fridge, and lights | Do not buy a new mic first; the noise may be the room |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -78,15 +78,15 @@ Conclusion：Check room, air conditioning, cables, and gain; replace the mic las
 
 ## Worked example
 
-Reproduce once with this page's object: Turn off AC, fridge, and lights; record thirty seconds of…
+Reproduce once with this page's object: Turn off AC, fridge, and lights; record thirty seconds of silence and listen for the source” is not the main problem, start with “Change outlets and cables
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “The Audio Has Hiss”; it does… | Turn off AC, fridge, and lights; record thirty seconds of… | Change outlets and cables; put gain on the recorder, not… | Thirty seconds of silence was recorded with AC, fridge, and… |
-| Do not buy a new mic first; the noise may… | Move the subject closer to the mic and record room… | With “The Audio Has Hiss”, these three moves make it… | Outlets and cables were changed and gain sits on the… |
-| Check room | For “The Audio Has Hiss”, check three directions first. | With “The Audio Has Hiss”, these three moves make it… | The subject is close to the mic, dialogue is clear… |
+| This page only covers “The Audio Has Hiss”; it does not replace You Crossed the Axis, The Budget Is Over, 16mm: Cinema Left the Theater | Turn off AC, fridge, and lights; record thirty seconds of silence and listen for the source” is not the main problem, start with “Change outlets and cables | Change outlets and cables; put gain on the recorder, not the microphone” | Thirty seconds of silence was recorded with AC, fridge, and lights off |
+| Do not buy a new mic first; the noise may be the room | Move the subject closer to the mic and record room tone for a post bed | With “The Audio Has Hiss”, these three moves make it worse | Outlets and cables were changed and gain sits on the recorder) does not change, do not add gear or budget |
+| Check room | For “The Audio Has Hiss”, check three directions first. | With “The Audio Has Hiss”, these three moves make it worse | The subject is close to the mic, dialogue is clear, and room tone exists |
 
 ## Failure and fix
 

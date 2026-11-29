@@ -44,7 +44,7 @@ sources:
 
 ## Start with the answer
 
-Task：Check parade black and white balance, then vector skin line…
+Task：Check parade black and white balance, then vector skin line, then waveform highlights
 
 Conclusion：Scopes answer three things: dead blacks, clipped whites, and skin line drift.
 
@@ -55,8 +55,8 @@ Conclusion：Scopes answer three things: dead blacks, clipped whites, and skin l
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Keep black above 0 and white be… | Scopes are not creative judges. Stylized low contrast, night and backlight can look “wrong”; set intention before reading them |
-| Field conditions | Field practice: Keep black at or above 0 an… | Do not replace scopes with your eyes; an uncalibrated monitor lies too |
+| Core use | Summary and field note: Keep black above 0 and white below 100 | Scopes are not creative judges. Stylized low contrast, night and backlight can look “wrong”; set intention before reading them |
+| Field conditions | Field practice: Keep black at or above 0 and white at or below 100 | Do not replace scopes with your eyes; an uncalibrated monitor lies too |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Scopes are not creative judges. Stylized low contrast, night and backlight can look “wrong”; set intention before reading them.</p>
@@ -73,23 +73,23 @@ Conditions: Scopes answer three things: dead blacks
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Keep black at or above 0 and white at or below 100 | Black does not go below 0 and white does not… |
-| 2 | Put the skin line inside the vector scope's skin zone | The skin line sits in the skin zone without a… |
-| 3 | If it skews red, lower saturation or adjust white balance; do not guess by eye | Before-and-after scope grabs show a change that maps to a… |
+| 1 | Keep black at or above 0 and white at or below 100 | Black does not go below 0 and white does not exceed 100 |
+| 2 | Put the skin line inside the vector scope's skin zone | The skin line sits in the skin zone without a red or green shift |
+| 3 | If it skews red, lower saturation or adjust white balance; do not guess by eye | Before-and-after scope grabs show a change that maps to a specific parameter |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scopes are not creative judges. | Keep black at or above 0 and white at or… | Put the skin line inside the vector scope's skin zone. | Black does not go below 0 and white does not… |
-| Do not replace scopes with your eyes; an uncalibrated monitor… | If it skews red, lower saturation or adjust white balance… | Check 1 is only staged (“Black does not go below… | The skin line sits in the skin zone without a… |
-| Scopes answer three things: dead blacks | Check parade black and white balance, then vector skin line… | Do not replace scopes with your eyes; an uncalibrated monitor… | Before-and-after scope grabs show a change that maps to a… |
+| Scopes are not creative judges. | Keep black at or above 0 and white at or below 100 | Put the skin line inside the vector scope's skin zone. | Black does not go below 0 and white does not exceed 100 |
+| Do not replace scopes with your eyes; an uncalibrated monitor lies too | If it skews red, lower saturation or adjust white balance, then vector skin line, then waveform highlights | Check 1 is only staged (“Black does not go below 0 and white does not exceed 100 | The skin line sits in the skin zone without a red or green shift |
+| Scopes answer three things: dead blacks | Check parade black and white balance, then vector skin line, then waveform highlights | Do not replace scopes with your eyes; an uncalibrated monitor lies too | Before-and-after scope grabs show a change that maps to a specific parameter |
 
 ## Failure and fix
 
 <p>Do not replace scopes with your eyes; an uncalibrated monitor lies too.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Black does not go below 0 and white does not e…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The skin line sits in the skin zone without a…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not replace scopes with your eyes; an uncalibrated monitor lies too.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Black does not go below 0 and white does not exceed 100”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The skin line sits in the skin zone without a red or green shift”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not replace scopes with your eyes; an uncalibrated monitor lies too.</li></ul>
 
 ## Reusable output
 

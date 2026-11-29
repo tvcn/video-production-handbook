@@ -44,7 +44,7 @@ sources:
 
 ## Start with the answer
 
-Task：Keep it short, usually two to four frames; too long…
+Task：Keep it short, usually two to four frames; too long reads as hesitation, too short is invisible
 
 Conclusion：Anticipation tells the audience what is coming; without it, action feels pasted in.
 
@@ -60,8 +60,8 @@ Conclusion：Anticipation tells the audience what is coming; without it, action 
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Add four to six frames of rever… | Not every action needs anticipation. In fast consecutive action it drags; use it before key moves only |
-| Field conditions | Field practice: Press the shoulder three fr… | Do not replace anticipation with a cut; without prediction, the action has no force |
+| Core use | Summary and field note: Add four to six frames of reverse anticipation: the body moves five centimeters back before going forward | Not every action needs anticipation. In fast consecutive action it drags; use it before key moves only |
+| Field conditions | Field practice: Press the shoulder three frames before raising the arm | Do not replace anticipation with a cut; without prediction, the action has no force |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Not every action needs anticipation. In fast consecutive action it drags; use it before key moves only.</p>
@@ -78,23 +78,23 @@ Conditions: Anticipation tells the audience what is coming;
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Press the shoulder three frames before raising the arm; bend the knees four frames before a jump; move the eyes two frames before a head turn | Four to six frames of reverse action precede the main… |
-| 2 | The anticipation is smaller than the main action and moves the other way. Equal size turns it into two main actions | The body goes back before forward and the direction is… |
+| 1 | Press the shoulder three frames before raising the arm; bend the knees four frames before a jump; move the eyes two frames before a head turn | Four to six frames of reverse action precede the main move |
+| 2 | The anticipation is smaller than the main action and moves the other way. Equal size turns it into two main actions | The body goes back before forward and the direction is predictable |
 | 3 | In a fast cut, skip the anticipation and use sound or a glance instead | Remove anticipation and the action feels sudden, proving it worked. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Not every action needs anticipation. | Add four to six frames of reverse anticipation before the… | Move the body back five centimeters, then forward. | Four to six frames of reverse action precede the main… |
-| Do not replace anticipation with a cut; without prediction, the… | Let the audience predict direction instead of hiding it with… | Check 1 is only staged (“Four to six frames of… | The body goes back before forward and the direction is… |
-| Anticipation tells the audience what is coming; | Keep it short, usually two to four frames; too long… | Do not replace anticipation with a cut; without prediction, the… | Remove anticipation and the action feels sudden, proving it worked. |
+| Not every action needs anticipation. | Add four to six frames of reverse anticipation before the move | Move the body back five centimeters, then forward. | Four to six frames of reverse action precede the main move |
+| Do not replace anticipation with a cut; without prediction, the action has no force | Let the audience predict direction instead of hiding it with a cut | Check 1 is only staged (“Four to six frames of reverse action precede the main move | The body goes back before forward and the direction is predictable |
+| Anticipation tells the audience what is coming; | Keep it short, usually two to four frames; too long reads as hesitation, too short is invisible | Do not replace anticipation with a cut; without prediction, the action has no force | Remove anticipation and the action feels sudden, proving it worked. |
 
 ## Failure and fix
 
 <p>Do not replace anticipation with a cut; without prediction, the action has no force.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Four to six frames of reverse action precede t…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The body goes back before forward and the dire…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not replace anticipation with a cut; without prediction, the action has no force.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Four to six frames of reverse action precede the main move”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The body goes back before forward and the direction is predictable”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not replace anticipation with a cut; without prediction, the action has no force.</li></ul>
 
 ## Reusable output
 

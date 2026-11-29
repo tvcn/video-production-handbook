@@ -42,7 +42,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each…
+Task：Follow the order and keep a checkable record at each step
 
 Conclusion：A budget is not a cost list; it protects the line that would stop the shoot. A quote is not cost plus 20%; it prices scope, revisions, rights, and risk separately.
 
@@ -70,7 +70,7 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Core use | Summary and field note: Confirm gear, scene and accepta… | This page solves one concrete problem and does not replace other pages |
-| Field conditions | Field practice: Four stop-shoot lines are w… | Conclusions may fail when conditions change |
+| Field conditions | Field practice: Four stop-shoot lines are written | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this

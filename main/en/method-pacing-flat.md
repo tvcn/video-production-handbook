@@ -66,8 +66,8 @@ Conclusion：Vary shot length; three same-length shots in a row lose attention.
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: If three shots run the same len… | This page only covers “The Pacing Is Flat”; it does not replace You Only Have a Phone, The Platform Rejected It, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
-| Field conditions | Field practice: List the shot lengths in a… | Do not quick-cut the whole film; without breathing room, the audience tires |
+| Core use | Summary and field note: If three shots run the same length, change one: long, short, long | This page only covers “The Pacing Is Flat”; it does not replace You Only Have a Phone, The Platform Rejected It, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
+| Field conditions | Field practice: List the shot lengths in a scene and avoid three identical ones in a row” is not the main problem, start with “Shorten before information, hold longer after a reaction” | Do not quick-cut the whole film; without breathing room, the audience tires |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -78,15 +78,15 @@ Conclusion：Vary shot length; three same-length shots in a row lose attention.
 
 ## Worked example
 
-Reproduce once with this page's object: List the shot lengths in a scene and avoid three…
+Reproduce once with this page's object: List the shot lengths in a scene and avoid three identical ones in a row” is not the main problem, start with “Shorten before information, hold longer after a reaction”
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “The Pacing Is Flat”; it does… | List the shot lengths in a scene and avoid three… | Shorten before information, hold longer after a reaction. | No three consecutive shots share the same length. |
-| Do not quick-cut the whole film; without breathing room, the… | Build rhythm from action and sound, not a cut on… | With “The Pacing Is Flat”, these three moves make it… | Shots shorten before information and hold after a reaction. |
-| Vary shot length; | For “The Pacing Is Flat”, check three directions first. | With “The Pacing Is Flat”, these three moves make it… | Rhythm comes from action and sound, not a cut on… |
+| This page only covers “The Pacing Is Flat”; it does not replace You Only Have a Phone, The Platform Rejected It, 16mm: Cinema Left the Theater | List the shot lengths in a scene and avoid three identical ones in a row” is not the main problem, start with “Shorten before information, hold longer after a reaction” | Shorten before information, hold longer after a reaction. | No three consecutive shots share the same length. |
+| Do not quick-cut the whole film; without breathing room, the audience tires | Build rhythm from action and sound, not a cut on every music beat | With “The Pacing Is Flat”, these three moves make it worse | Shots shorten before information and hold after a reaction. |
+| Vary shot length; | For “The Pacing Is Flat”, check three directions first. | With “The Pacing Is Flat”, these three moves make it worse | Rhythm comes from action and sound, not a cut on every beat |
 
 ## Failure and fix
 

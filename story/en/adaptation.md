@@ -44,7 +44,7 @@ sources:
 
 ## Start with the answer
 
-Task：Choose one action that carries the theme and rebuild events…
+Task：Choose one action that carries the theme and rebuild events around it
 
 Conclusion：Adaptation is not retelling an event; it is finding a conflict that can be shot within two hours.
 
@@ -55,8 +55,8 @@ Conclusion：Adaptation is not retelling an event; it is finding a conflict that
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Take one shootable core from th… | Faithful does not mean line-by-line. Keep the author's judgment and change events; losing the judgment while keeping the plot is the real betrayal |
-| Field conditions | Field practice: Take one filmable core from… | Do not retell the event as a timeline; the audience needs a conflict, not an archive |
+| Core use | Summary and field note: Take one shootable core from the real event: one person makes one decision in one room | Faithful does not mean line-by-line. Keep the author's judgment and change events; losing the judgment while keeping the plot is the real betrayal |
+| Field conditions | Field practice: Take one filmable core from the real event: one person, one room, one decision | Do not retell the event as a timeline; the audience needs a conflict, not an archive |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Faithful does not mean line-by-line. Keep the author's judgment and change events; losing the judgment while keeping the plot is the real betrayal.</p>
@@ -74,22 +74,22 @@ Conditions: Adaptation is not retelling an event;
 | Step | Operation | Observable result |
 |---|---|---|
 | 1 | Take one filmable core from the real event: one person, one room, one decision | The adaptation keeps one core event and one character&#x27;s decision. |
-| 2 | Compress time to twenty-four hours and cut years of unfilmable backstory | Time is compressed to twenty-four hours and years of backstory… |
-| 3 | Build the film on one character, one space, one choice | The film can be described with one person, one space… |
+| 2 | Compress time to twenty-four hours and cut years of unfilmable backstory | Time is compressed to twenty-four hours and years of backstory are gone |
+| 3 | Build the film on one character, one space, one choice | The film can be described with one person, one space, and one choice |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Faithful does not mean line-by-line. | Take one filmable core from the real event: one person… | Compress time to twenty-four hours and cut years of unfilmable… | The adaptation keeps one core event and one character&#x27;s decision. |
-| Do not retell the event as a timeline; the audience… | Build the film on one character, one space, one choice. | Check 1 is only staged (“The adaptation keeps one core… | Time is compressed to twenty-four hours and years of backstory… |
-| Adaptation is not retelling an event; | Choose one action that carries the theme and rebuild events… | Do not retell the event as a timeline; the audience… | The film can be described with one person, one space… |
+| Faithful does not mean line-by-line. | Take one filmable core from the real event: one person, one room, one decision | Compress time to twenty-four hours and cut years of unfilmable backstory | The adaptation keeps one core event and one character&#x27;s decision. |
+| Do not retell the event as a timeline; the audience needs a conflict, not an archive | Build the film on one character, one space, one choice. | Check 1 is only staged (“The adaptation keeps one core event and one character's decision | Time is compressed to twenty-four hours and years of backstory are gone |
+| Adaptation is not retelling an event; | Choose one action that carries the theme and rebuild events around it | Do not retell the event as a timeline; the audience needs a conflict, not an archive | The film can be described with one person, one space, and one choice |
 
 ## Failure and fix
 
 <p>Do not retell the event as a timeline; the audience needs a conflict, not an archive.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The adaptation keeps one core event and one ch…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Time is compressed to twenty-four hours and ye…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not retell the event as a timeline; the audience needs a conflict, not an archive.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The adaptation keeps one core event and one character's decision”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Time is compressed to twenty-four hours and years of backstory are gone”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not retell the event as a timeline; the audience needs a conflict, not an archive.</li></ul>
 
 ## Reusable output
 

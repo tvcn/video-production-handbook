@@ -15,7 +15,7 @@ canonical_path: /article/dual-system-sound/
 status: published
 diagram: /images/diagrams/zh/dual-system-sound.svg
 diagram_alt: 双系统录音：合板不靠猜的结构示意图。
-diagram_caption: 看“开机时拍三次手，让摄影机和录音机都收…”和“让录音机对时间码，或每条结尾报一次场…”两处，判断高光、肤色和声音有没有被同时保住。
+diagram_caption: 看“开机时拍三次手，让摄影机和录音机都收到”和“让录音机对时间码，或每条结尾报一次场号和镜号”两处，判断高光、肤色和声音有没有被同时保住。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -36,7 +36,7 @@ source_kind: sourced
 <h2>图解</h2>
 <figure data-media-id="dual-system-sound-core">
   <img src="/images/diagrams/zh/dual-system-sound.svg" alt="双系统录音：合板不靠猜的结构示意图。">
-  <figcaption>看“开机时拍三次手，让摄影机和录音机都收…”和“让录音机对时间码，或每条结尾报一次场…”两处，判断高光、肤色和声音有没有被同时保住。</figcaption>
+  <figcaption>看“开机时拍三次手，让摄影机和录音机都收到”和“让录音机对时间码，或每条结尾报一次场号和镜号”两处，判断高光、肤色和声音有没有被同时保住。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -53,7 +53,7 @@ source_kind: sourced
 
 | 输入/条件 | 从哪里确认 | 不适用或常见错误 |
 |---|---|---|
-| 核心用途 | 摘要与现场说明：开机时拍三次手，或让录音机对时码。每条结尾报一次场号，后期就不… | 双系统不是“有两份声音”。如果外接麦没戴好、增益不对，干净声也会废；现场必须监听 |
+| 核心用途 | 摘要与现场说明：开机时拍三次手，或让录音机对时码。每条结尾报一次场号，后期就不用猜 | 双系统不是“有两份声音”。如果外接麦没戴好、增益不对，干净声也会废；现场必须监听 |
 | 现场条件 | 现场做法：开机时拍三次手，让摄影机和录音机都收到 | 别指望后期靠波形自动对齐；没有拍手或时码，漂移会越修越大 |
 | 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
 
@@ -103,7 +103,7 @@ source_kind: sourced
 
 ## 延伸
 
-<p><strong>10 分钟练习：</strong>用同一扇窗拍三条 10 秒，只改“开机时拍三次手，让摄影机和录音机都收…”；比较高光、肤色和背景，选一条能直接剪的。</p>
+<p><strong>10 分钟练习：</strong>用同一扇窗拍三条 10 秒，只改“开机时拍三次手，让摄影机和录音机都收到”；比较高光、肤色和背景，选一条能直接剪的。</p>
 
 <!-- DEEP_DIVE_START -->
 ## 深读

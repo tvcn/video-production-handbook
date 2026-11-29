@@ -42,7 +42,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each…
+Task：Follow the order and keep a checkable record at each step
 
 Conclusion：DSLR video put big sensors and interchangeable lenses in ordinary hands; the cinematic look went downmarket.
 
@@ -78,21 +78,21 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 
 ## Worked example
 
-Conditions: DSLR video put big sensors and interchangeable lenses in ordinary…
+Conditions: DSLR video put big sensors and interchangeable lenses in ordinary hands
 
 | Step | Operation | Observable result |
 |---|---|---|
 | 1 | Shoot shallow depth and low light on a 5D Mark II | [ ] Shallow depth and low-light performance are visible |
-| 2 | Whip pan to expose rolling shutter | [ ] Rolling shutter appears in a whip pan and… |
-| 3 | Shoot fine patterns for moiré and record audio separately | [ ] Fine patterns show moiré, and audio is recorded… |
+| 2 | Whip pan to expose rolling shutter | [ ] Rolling shutter appears in a whip pan and is recorded |
+| 3 | Shoot fine patterns for moiré and record audio separately | [ ] Fine patterns show moiré, and audio is recorded separately |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not mistake a blurred background for story depth. | Shoot shallow depth and low light on a 5D Mark… | Whip pan to expose rolling shutter. | [ ] Shallow depth and low-light performance are visible |
-| Do not look only at shallow depth; rolling shutter, moiré… | Shoot fine patterns for moiré and record audio separately. | Do not look only at shallow depth; rolling shutter, moiré… | [ ] Rolling shutter appears in a whip pan and… |
-| DSLR video put big sensors and interchangeable lenses in ordinary… | Follow the order and keep a checkable record at each… | Write one thing it still cannot do today. | [ ] Fine patterns show moiré, and audio is recorded… |
+| Do not mistake a blurred background for story depth. | Shoot shallow depth and low light on a 5D Mark II | Whip pan to expose rolling shutter. | [ ] Shallow depth and low-light performance are visible |
+| Do not look only at shallow depth; rolling shutter, moiré, and onboard audio are the cost | Shoot fine patterns for moiré and record audio separately. | Do not look only at shallow depth; rolling shutter, moiré, and onboard audio are the cost | [ ] Rolling shutter appears in a whip pan and is recorded |
+| DSLR video put big sensors and interchangeable lenses in ordinary hands | Follow the order and keep a checkable record at each step | Write one thing it still cannot do today. | [ ] Fine patterns show moiré, and audio is recorded separately |
 
 ## Failure and fix
 

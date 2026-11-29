@@ -40,7 +40,7 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：Shoot one per light position or color temperature; calibrate in…
+Task：Shoot one per light position or color temperature; calibrate in post, then fine-tune skin
 
 Conclusion：A gray card neutralizes mixed light; place it where the subject stands before reading.
 
@@ -51,8 +51,8 @@ Conclusion：A gray card neutralizes mixed light; place it where the subject sta
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Place the grey card where the s… | A gray card cannot turn two temperatures into one. With cool window and warm lamp, decide which to keep, then unify with fill or gel |
-| Field conditions | Field practice: Place the gray card at the… | Do not balance under a lamp and then shoot by the window; position changes the mix |
+| Core use | Summary and field note: Place the grey card where the subject stands and let the light hit it | A gray card cannot turn two temperatures into one. With cool window and warm lamp, decide which to keep, then unify with fill or gel |
+| Field conditions | Field practice: Place the gray card at the subject position with light falling on it | Do not balance under a lamp and then shoot by the window; position changes the mix |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>A gray card cannot turn two temperatures into one. With cool window and warm lamp, decide which to keep, then unify with fill or gel.</p>
@@ -69,7 +69,7 @@ Conditions: A gray card neutralizes mixed light;
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Place the gray card at the subject position with light falling on it | The gray card sits at the subject position, not under… |
+| 1 | Place the gray card at the subject position with light falling on it | The gray card sits at the subject position, not under the lamp |
 | 2 | Set manual white balance and shoot | A manual white-balance sample shows judgeable skin. |
 | 3 | Check skin for any cast | Mixed-light cast is removed or explicitly logged. |
 
@@ -77,15 +77,15 @@ Conditions: A gray card neutralizes mixed light;
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| A gray card cannot turn two temperatures into one. | Place the gray card at the subject position with light… | Set manual white balance and shoot. | The gray card sits at the subject position, not under… |
-| Do not balance under a lamp and then shoot by… | Check skin for any cast. | Check 1 is only staged (“The gray card sits at… | A manual white-balance sample shows judgeable skin. |
-| A gray card neutralizes mixed light; | Shoot one per light position or color temperature; calibrate in… | Do not balance under a lamp and then shoot by… | Mixed-light cast is removed or explicitly logged. |
+| A gray card cannot turn two temperatures into one. | Place the gray card at the subject position with light falling on it | Set manual white balance and shoot. | The gray card sits at the subject position, not under the lamp |
+| Do not balance under a lamp and then shoot by the window | Check skin for any cast. | Check 1 is only staged (“The gray card sits at the subject position, not under the lamp | A manual white-balance sample shows judgeable skin. |
+| A gray card neutralizes mixed light; | Shoot one per light position or color temperature; calibrate in post, then fine-tune skin | Do not balance under a lamp and then shoot by the window | Mixed-light cast is removed or explicitly logged. |
 
 ## Failure and fix
 
 <p>Do not balance under a lamp and then shoot by the window; position changes the mix.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The gray card sits at the subject position, no…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“A manual white-balance sample shows judgeable…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not balance under a lamp and then shoot by the window; position changes the mix.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The gray card sits at the subject position, not under the lamp”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“A manual white-balance sample shows judgeable skin”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not balance under a lamp and then shoot by the window; position changes the mix.</li></ul>
 
 ## Reusable output
 

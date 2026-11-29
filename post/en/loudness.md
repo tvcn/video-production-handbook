@@ -50,7 +50,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Targets differ by platform; check the current spec before delivery.…
+Task：Targets differ by platform; check the current spec before delivery. If one master goes to several platforms, export separate versions rather than one universal file
 
 Conclusion：Deliver to the platform's loudness target and leave true-peak headroom. Loud is not good.
 
@@ -61,8 +61,8 @@ Conclusion：Deliver to the platform's loudness target and leave true-peak headr
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Platforms often target -14 LUFS… | Louder is not better. Maxing music and relying on captions for dialogue may grab attention, but nobody finishes the film. If dialogue is unclear, go back to the mix, not the master fader |
-| Field conditions | Field practice: Mix to the platform target,… | Do not treat loudness as competition; a flattened limiter makes dialogue tiring |
+| Core use | Summary and field note: Platforms often target -14 LUFS with a -1 dB true peak | Louder is not better. Maxing music and relying on captions for dialogue may grab attention, but nobody finishes the film. If dialogue is unclear, go back to the mix, not the master fader |
+| Field conditions | Field practice: Mix to the platform target, commonly -14 LUFS | Do not treat loudness as competition; a flattened limiter makes dialogue tiring |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Louder is not better. Maxing music and relying on captions for dialogue may grab attention, but nobody finishes the film. If dialogue is unclear, go back to the mix, not the master fader.</p>
@@ -79,23 +79,23 @@ Conditions: Windows 11 (RTX 3060) + macOS 14 (M1); re-run in DaVinci Resolve 20 
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Mix to the platform target, commonly -14 LUFS | Integrated loudness sits near the platform target, not guessed by… |
-| 2 | Set true peak at -1 dB and leave another 0.5 to 1 dB of margin | True peak stays at or below -1 dB with no… |
-| 3 | Do not slam the limiter; go back to dialogue and dynamics | Dialogue stays clear and music or ambience does not flatten… |
+| 1 | Mix to the platform target, commonly -14 LUFS | Integrated loudness sits near the platform target, not guessed by ear |
+| 2 | Set true peak at -1 dB and leave another 0.5 to 1 dB of margin | True peak stays at or below -1 dB with no continuous red |
+| 3 | Do not slam the limiter; go back to dialogue and dynamics | Dialogue stays clear and music or ambience does not flatten the dynamics |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Louder is not better. | Mix to the platform target, commonly -14 LUFS. | Set true peak at -1 dB and leave another 0.5… | Integrated loudness sits near the platform target, not guessed by… |
-| Do not treat loudness as competition; a flattened limiter makes… | Do not slam the limiter; go back to dialogue and… | Check 1 is only staged (“Integrated loudness sits near the… | True peak stays at or below -1 dB with no… |
-| Deliver to the platform's loudness target and leave true-peak headroom. | Targets differ by platform; check the current spec before delivery.… | Do not treat loudness as competition; a flattened limiter makes… | Dialogue stays clear and music or ambience does not flatten… |
+| Louder is not better. | Mix to the platform target, commonly -14 LUFS. | Set true peak at -1 dB and leave another 0.5 to 1 dB of margin | Integrated loudness sits near the platform target, not guessed by ear |
+| Do not treat loudness as competition; a flattened limiter makes dialogue tiring | Do not slam the limiter; go back to dialogue and dynamics | Check 1 is only staged (“Integrated loudness sits near the platform target, not guessed by ear | True peak stays at or below -1 dB with no continuous red |
+| Deliver to the platform's loudness target and leave true-peak headroom. | Targets differ by platform; check the current spec before delivery. If one master goes to several platforms, export separate versions rather than one universal file | Do not treat loudness as competition; a flattened limiter makes dialogue tiring | Dialogue stays clear and music or ambience does not flatten the dynamics |
 
 ## Failure and fix
 
 <p>Do not treat loudness as competition; a flattened limiter makes dialogue tiring.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Integrated loudness sits near the platform tar…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“True peak stays at or below -1 dB with no cont…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not treat loudness as competition; a flattened limiter makes dialogue tiring.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Integrated loudness sits near the platform target, not guessed by ear”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“True peak stays at or below -1 dB with no continuous red”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not treat loudness as competition; a flattened limiter makes dialogue tiring.</li></ul>
 
 ## Reusable output
 

@@ -44,7 +44,7 @@ sources:
 
 ## Start with the answer
 
-Task：For fast action, use a global-shutter camera or slow the…
+Task：For fast action, use a global-shutter camera or slow the action
 
 Conclusion：Rolling shutter comes from slow readout and fast motion; change body or shutter before blaming the lens.
 
@@ -55,8 +55,8 @@ Conclusion：Rolling shutter comes from slow readout and fast motion; change bod
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Pan fast across a railing and c… | Mild skew is acceptable. The audience does not freeze-frame poles; if the action reads, do not reshoot everything |
-| Field conditions | Field practice: Pan across a railing or win… | Do not blame the lens; CMOS readout speed is the cause |
+| Core use | Summary and field note: Pan fast across a railing and check for bent lines | Mild skew is acceptable. The audience does not freeze-frame poles; if the action reads, do not reshoot everything |
+| Field conditions | Field practice: Pan across a railing or window and review whether straight lines bend | Do not blame the lens; CMOS readout speed is the cause |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Mild skew is acceptable. The audience does not freeze-frame poles; if the action reads, do not reshoot everything.</p>
@@ -73,23 +73,23 @@ Conditions: Rolling shutter comes from slow readout and fast motion;
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Pan across a railing or window and review whether straight lines bend | A pan across a railing or window was shot and… |
+| 1 | Pan across a railing or window and review whether straight lines bend | A pan across a railing or window was shot and straight lines reviewed |
 | 2 | Use a faster-readout camera or a global shutter | A faster-readout camera or global shutter is used. |
-| 3 | Reduce fast whips; use locked-off shots and slow pans | Fast whips are reduced; locked-off shots and slow pans replace… |
+| 3 | Reduce fast whips; use locked-off shots and slow pans | Fast whips are reduced; locked-off shots and slow pans replace them |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Mild skew is acceptable. | Pan across a railing or window and review whether straight… | Use a faster-readout camera or a global shutter. | A pan across a railing or window was shot and… |
-| Do not blame the lens; CMOS readout speed is the… | Reduce fast whips; use locked-off shots and slow pans. | Check 1 is only staged (“A pan across a railing… | A faster-readout camera or global shutter is used. |
-| Rolling shutter comes from slow readout and fast motion; | For fast action, use a global-shutter camera or slow the… | Do not blame the lens; CMOS readout speed is the… | Fast whips are reduced; locked-off shots and slow pans replace… |
+| Mild skew is acceptable. | Pan across a railing or window and review whether straight lines bend | Use a faster-readout camera or a global shutter. | A pan across a railing or window was shot and straight lines reviewed |
+| Do not blame the lens; CMOS readout speed is the cause | Reduce fast whips; use locked-off shots and slow pans. | Check 1 is only staged (“A pan across a railing or window was shot and straight lines reviewed | A faster-readout camera or global shutter is used. |
+| Rolling shutter comes from slow readout and fast motion; | For fast action, use a global-shutter camera or slow the action | Do not blame the lens; CMOS readout speed is the cause | Fast whips are reduced; locked-off shots and slow pans replace them |
 
 ## Failure and fix
 
 <p>Do not blame the lens; CMOS readout speed is the cause.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“A pan across a railing or window was shot and…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“A faster-readout camera or global shutter is u…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not blame the lens; CMOS readout speed is the cause.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“A pan across a railing or window was shot and straight lines reviewed”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“A faster-readout camera or global shutter is used”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not blame the lens; CMOS readout speed is the cause.</li></ul>
 
 ## Reusable output
 

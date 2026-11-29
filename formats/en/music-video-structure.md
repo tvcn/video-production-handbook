@@ -61,8 +61,8 @@ Conclusion：Follow the song: verses give space, chorus gives a memory image, br
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Mark verse, chorus, and bridge… | The image should not explain the lyric. “Leaving” does not require a door; a ticket in a hand may be more specific |
-| Field conditions | Field practice: Mark verse, chorus, and bri… | Do not illustrate every lyric; that is a slideshow, not an MV. 20-second audio demo: one check point and the most common failure. Transcript and steps are in the article |
+| Core use | Summary and field note: Mark verse, chorus, and bridge times | The image should not explain the lyric. “Leaving” does not require a door; a ticket in a hand may be more specific |
+| Field conditions | Field practice: Mark verse, chorus, and bridge times | Do not illustrate every lyric; that is a slideshow, not an MV. 20-second audio demo: one check point and the most common failure. Transcript and steps are in the article |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>The image should not explain the lyric. “Leaving” does not require a door; a ticket in a hand may be more specific.</p>
@@ -88,14 +88,14 @@ Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iP
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | The image should not explain the lyric. | Mark verse, chorus, and bridge times. | Use long takes in the verse to establish space. | Verse, chorus, and bridge times are marked on the timeline. |
-| Do not illustrate every lyric; that is a slideshow, not… | Cut to a memory action every four beats in the… | Check 1 is only staged (“Verse, chorus, and bridge times… | Verse shots run longer and chorus cuts denser. |
-| Follow the song: verses give space | Import the track, mark section boundaries, then place shots. | Do not illustrate every lyric; that is a slideshow, not… | The chorus has a repeatable memory action, not lyric subtitles. |
+| Do not illustrate every lyric; that is a slideshow, not an MV | Cut to a memory action every four beats in the chorus | Check 1 is only staged (“Verse, chorus, and bridge times are marked on the timeline | Verse shots run longer and chorus cuts denser. |
+| Follow the song: verses give space | Import the track, mark section boundaries, then place shots. | Do not illustrate every lyric; that is a slideshow, not an MV | The chorus has a repeatable memory action, not lyric subtitles. |
 
 ## Failure and fix
 
 <p>Do not illustrate every lyric; that is a slideshow, not an MV.</p><figure class="article-audio"><audio controls preload="none" src="../../../assets/audio/en/fmt-music-video.en.mp3"></audio><figcaption>20-second audio demo: one check point and the most common failure. Transcript and steps are in the article.</figcaption></figure>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Verse, chorus, and bridge times are marked on…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Verse shots run longer and chorus cuts denser”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not illustrate every lyric; that is a slideshow, not an MV.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Verse, chorus, and bridge times are marked on the timeline”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Verse shots run longer and chorus cuts denser”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not illustrate every lyric; that is a slideshow, not an MV.</li></ul>
 
 ## Reusable output
 

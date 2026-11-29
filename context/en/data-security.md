@@ -42,7 +42,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each…
+Task：Follow the order and keep a checkable record at each step
 
 Conclusion：Data security covers drives, cloud, chat, and forwarding; client privacy is not only the final cut.
 
@@ -84,17 +84,17 @@ Conditions: Data security covers drives
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Encrypt portable drives and set per-project cloud permissions | [ ] Portable drives are encrypted and cloud access is… |
-| 2 | Do not forward raw files in chat; send controlled links | [ ] Raw files are not forwarded in chat; controlled… |
-| 3 | Treat rushes and backups as client-private too | [ ] Rushes and backups follow the same privacy rules… |
+| 1 | Encrypt portable drives and set per-project cloud permissions | [ ] Portable drives are encrypted and cloud access is project-scoped |
+| 2 | Do not forward raw files in chat; send controlled links | [ ] Raw files are not forwarded in chat; controlled links are used |
+| 3 | Treat rushes and backups as client-private too | [ ] Rushes and backups follow the same privacy rules as the final cut |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Encryption is not magic. | Encrypt portable drives and set per-project cloud permissions. | Do not forward raw files in chat; send controlled links. | [ ] Portable drives are encrypted and cloud access is… |
-| Do not treat rushes as disposable; they contain client privacy… | Treat rushes and backups as client-private too. | Do not treat rushes as disposable; they contain client privacy… | [ ] Raw files are not forwarded in chat; controlled… |
-| Data security covers drives | Follow the order and keep a checkable record at each… | This English page keeps mainland-China examples where they are part… | [ ] Rushes and backups follow the same privacy rules… |
+| Encryption is not magic. | Encrypt portable drives and set per-project cloud permissions. | Do not forward raw files in chat; send controlled links. | [ ] Portable drives are encrypted and cloud access is project-scoped |
+| Do not treat rushes as disposable; they contain client privacy too | Treat rushes and backups as client-private too. | Do not treat rushes as disposable; they contain client privacy too | [ ] Raw files are not forwarded in chat; controlled links are used |
+| Data security covers drives | Follow the order and keep a checkable record at each step | This English page keeps mainland-China examples where they are part of the method | [ ] Rushes and backups follow the same privacy rules as the final cut |
 
 ## Failure and fix
 

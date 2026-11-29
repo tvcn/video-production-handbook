@@ -43,7 +43,7 @@ sources:
 
 ## Start with the answer
 
-Task：A thirty-second data explainer needs three numbers: 40% growth, 18%…
+Task：A thirty-second data explainer needs three numbers: 40% growth, 18% lower cost and a two-minute dwell time
 
 Conclusion：Motion graphics is not making every line move. It is a grammar of hierarchy, path, timing and pause, where one line carries one idea.
 
@@ -60,15 +60,15 @@ Conclusion：Motion graphics is not making every line move. It is a grammar of h
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Confirm gear, scene and acceptanc… | This grammar suits infographics, data explainers and product explainers. It is not for narrative titles, music videos or experimental film, which need conflict and surprise. Motion cannot replace graphic design either: if the hierarchy is unclear, motion only accelerates the confusion. Make a static version first; if it reads static, motion has meaning |
-| Field conditions | Field practice: One line, one idea: the main… | Conclusions may fail when conditions change |
+| Core use | Summary and field note: Confirm gear, scene and acceptance column | This grammar suits infographics, data explainers and product explainers. It is not for narrative titles, music videos or experimental film, which need conflict and surprise. Motion cannot replace graphic design either: if the hierarchy is unclear, motion only accelerates the confusion. Make a static version first; if it reads static, motion has meaning |
+| Field conditions | Field practice: One line, one idea: the main motion has one direction | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>This grammar suits infographics, data explainers and product explainers. It is not for narrative titles, music videos or experimental film, which need conflict and surprise. Motion cannot replace graphic design either: if the hierarchy is unclear, motion only accelerates the confusion. Make a static version first; if it reads static, motion has meaning.</p>
 
 ## Do this
 
-One line, one idea: the main motion has one direction…
+One line, one idea: the main motion has one direction; a second motion of equal strength splits attention
 
 ## Worked example
 
@@ -76,18 +76,18 @@ Conditions: Motion graphics is not making every line move.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | One line, one idea: the main motion has one direction; a second motion of equal strength splits attention | With sound off, a viewer can name the first, second… |
-| 2 | Consistent direction: everything moves left-to-right or bottom-to-top; opposite directions read as conflict | The film uses no more than three easings and one… |
+| 1 | One line, one idea: the main motion has one direction; a second motion of equal strength splits attention | With sound off, a viewer can name the first, second and third thing they see |
+| 2 | Consistent direction: everything moves left-to-right or bottom-to-top; opposite directions read as conflict | The film uses no more than three easings and one direction |
 | 3 | Enough pause: after a number lands, hold at least half a second; without a pause, the audience cannot finish reading | Each number holds at least half a second after landing. |
-| 4 | One easing family: the same easing set across the film; a different curve on every line makes the frame feel scattered | The final frame, frozen as a still, still communicates the… |
+| 4 | One easing family: the same easing set across the film; a different curve on every line makes the frame feel scattered | The final frame, frozen as a still, still communicates the information |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This grammar suits infographics, data explainers and product explainers. | One line, one idea: the main motion has one direction… | Consistent direction: everything moves left-to-right or bottom-to-top; opposite directions read… | With sound off, a viewer can name the first, second… |
-| This grammar suits infographics, data explainers and product explainers. | Enough pause: after a number lands, hold at least half… | Everything moves: background particles, title, numbers and icons all move… | The film uses no more than three easings and one… |
-| Motion graphics is not making every line move. | A thirty-second data explainer needs three numbers: 40% growth, 18%… | Text and graphics move together: the graphic competes while the… | Each number holds at least half a second after landing. |
+| This grammar suits infographics, data explainers and product explainers. | One line, one idea: the main motion has one direction; a second motion of equal strength splits attention | Consistent direction: everything moves left-to-right or bottom-to-top; opposite directions read as conflict | With sound off, a viewer can name the first, second and third thing they see |
+| This grammar suits infographics, data explainers and product explainers. | Enough pause: after a number lands, hold at least half a second | Everything moves: background particles, title, numbers and icons all move at once | The film uses no more than three easings and one direction |
+| Motion graphics is not making every line move. | A thirty-second data explainer needs three numbers: 40% growth, 18% lower cost and a two-minute dwell time | Text and graphics move together: the graphic competes while the audience reads, and by the time they finish, the graphic has left | Each number holds at least half a second after landing. |
 
 ## Failure and fix
 

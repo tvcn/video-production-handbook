@@ -54,8 +54,8 @@ Conclusion：An ND filter does not darken a picture; it lets you stay wide open 
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: At noon, f/2.8, ISO 100, start… | ND is not a substitute for stopping down. It matters when you need F1.4; at F8, stop the lens first and then consider ND |
-| Field conditions | Field practice: At noon, f/2.8, ISO 100, st… | Do not add ND and leave aperture or shutter uncorrected; do not crank a variable ND to its darkest setting |
+| Core use | Summary and field note: At noon, f/2.8, ISO 100, start with a 6-stop ND | ND is not a substitute for stopping down. It matters when you need F1.4; at F8, stop the lens first and then consider ND |
+| Field conditions | Field practice: At noon, f/2.8, ISO 100, start with a 6-stop ND | Do not add ND and leave aperture or shutter uncorrected; do not crank a variable ND to its darkest setting |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>ND is not a substitute for stopping down. It matters when you need F1.4; at F8, stop the lens first and then consider ND.</p>
@@ -72,7 +72,7 @@ Conditions: An ND filter does not darken a picture;
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | At noon, f/2.8, ISO 100, start with a 6-stop ND | At wide aperture in daylight, shutter stays near 1/50 and… |
+| 1 | At noon, f/2.8, ISO 100, start with a 6-stop ND | At wide aperture in daylight, shutter stays near 1/50 and depth of field is not sacrificed |
 | 2 | If shutter is still above 1/50, add 3 stops until it returns to target | The variable ND shows no cross pattern or color shift. |
 | 3 | With a variable ND, start at the lightest setting and increase gradually to avoid cross patterns | Highlights are protected without underexposing the whole frame. |
 
@@ -80,15 +80,15 @@ Conditions: An ND filter does not darken a picture;
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| ND is not a substitute for stopping down. | At noon, f/2.8, ISO 100, start with a 6-stop ND. | If shutter is still above 1/50, add 3 stops until… | At wide aperture in daylight, shutter stays near 1/50 and… |
-| Do not add ND and leave aperture or shutter uncorrected… | With a variable ND, start at the lightest setting and… | Check 1 is only staged (“At wide aperture in daylight… | The variable ND shows no cross pattern or color shift. |
+| ND is not a substitute for stopping down. | At noon, f/2.8, ISO 100, start with a 6-stop ND. | If shutter is still above 1/50, add 3 stops until it returns to target | At wide aperture in daylight, shutter stays near 1/50 and depth of field is not sacrificed |
+| Do not add ND and leave aperture or shutter uncorrected… | With a variable ND, start at the lightest setting and increase gradually to avoid cross patterns | Check 1 is only staged (“At wide aperture in daylight, shutter stays near 1/50 and depth of field is not sacrificed | The variable ND shows no cross pattern or color shift. |
 | An ND filter does not darken a picture; | ND is not a substitute for stopping down. | Do not add ND and leave aperture or shutter uncorrected… | Highlights are protected without underexposing the whole frame. |
 
 ## Failure and fix
 
 <p>Do not add ND and leave aperture or shutter uncorrected; do not crank a variable ND to its darkest setting.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“At wide aperture in daylight, shutter stays ne…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The variable ND shows no cross pattern or colo…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not add ND and leave aperture or shutter uncorrected; do not crank a variable ND to its darkest setting.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“At wide aperture in daylight, shutter stays near 1/50 and depth of field is not sacrificed”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The variable ND shows no cross pattern or color shift”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not add ND and leave aperture or shutter uncorrected; do not crank a variable ND to its darkest setting.</li></ul>
 
 ## Reusable output
 

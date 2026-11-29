@@ -66,8 +66,8 @@ Conclusion：Return to a wide or add a neutral shot; do not hard-cut reversed fa
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Return to a wide or add a neutr… | This page only covers “You Crossed the Axis”; it does not replace The Budget Is Over, The Client Keeps Revising, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
-| Field conditions | Field practice: Shoot a wide or neutral sho… | Do not gamble that the audience will not notice; once direction breaks, the space falls apart |
+| Core use | Summary and field note: Return to a wide or add a neutral shot | This page only covers “You Crossed the Axis”; it does not replace The Budget Is Over, The Client Keeps Revising, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
+| Field conditions | Field practice: Shoot a wide or neutral shot between the two people to re-establish the line” is not the main problem, start with “Keep the next setup on the same side | Do not gamble that the audience will not notice; once direction breaks, the space falls apart |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -78,15 +78,15 @@ Conclusion：Return to a wide or add a neutral shot; do not hard-cut reversed fa
 
 ## Worked example
 
-Reproduce once with this page's object: Shoot a wide or neutral shot between the two people…
+Reproduce once with this page's object: Shoot a wide or neutral shot between the two people to re-establish the line” is not the main problem, start with “Keep the next setup on the same side
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “You Crossed the Axis”; it does… | Shoot a wide or neutral shot between the two people… | Keep the next setup on the same side; do not… | A wide or neutral shot sits between the two people. |
-| Do not gamble that the audience will not notice; once… | If you already crossed, bridge with an insert or a… | With “You Crossed the Axis”, these three moves make it… | The next setup stays on the same side; the line… |
-| Return to a wide or add a neutral shot; | For “You Crossed the Axis”, check three directions first. | With “You Crossed the Axis”, these three moves make it… | Any crossing is bridged with an insert or a moving… |
+| This page only covers “You Crossed the Axis”; it does not replace The Budget Is Over, The Client Keeps Revising, 16mm: Cinema Left the Theater | Shoot a wide or neutral shot between the two people to re-establish the line” is not the main problem, start with “Keep the next setup on the same side | Keep the next setup on the same side; do not cross to the other side” | A wide or neutral shot sits between the two people. |
+| Do not gamble that the audience will not notice; once direction breaks, the space falls apart | If you already crossed, bridge with an insert or a moving shot | With “You Crossed the Axis”, these three moves make it worse | The next setup stays on the same side; the line is not crossed) does not change, do not add gear or budget |
+| Return to a wide or add a neutral shot; | For “You Crossed the Axis”, check three directions first. | With “You Crossed the Axis”, these three moves make it worse | Any crossing is bridged with an insert or a moving shot |
 
 ## Failure and fix
 

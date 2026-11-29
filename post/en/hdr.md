@@ -45,7 +45,7 @@ sources:
 
 ## Start with the answer
 
-Task：Check on the target display before delivery: an HDR master…
+Task：Check on the target display before delivery: an HDR master can look gray on a normal screen
 
 Conclusion：HDR is not a brighter SDR; capture, monitoring, and delivery must all support it.
 
@@ -61,8 +61,8 @@ Conclusion：HDR is not a brighter SDR; capture, monitoring, and delivery must a
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Confirm the monitor supports HD… | HDR is not a look filter. Without an HDR display and correct metadata, the audience may see worse than SDR. Confirm the delivery chain before shooting |
-| Field conditions | Field practice: Set monitor luminance to th… | Do not call a lifted SDR image HDR; the highlights are fake and shadows carry no information |
+| Core use | Summary and field note: Confirm the monitor supports HDR and the footage is 10-bit Log | HDR is not a look filter. Without an HDR display and correct metadata, the audience may see worse than SDR. Confirm the delivery chain before shooting |
+| Field conditions | Field practice: Set monitor luminance to the delivery standard, not the TV's “vivid” mode | Do not call a lifted SDR image HDR; the highlights are fake and shadows carry no information |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>HDR is not a look filter. Without an HDR display and correct metadata, the audience may see worse than SDR. Confirm the delivery chain before shooting.</p>
@@ -79,23 +79,23 @@ Conditions: HDR is not a brighter SDR;
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Set monitor luminance to the delivery standard, not the TV's “vivid” mode; keep room light low | Footage is 10-bit Log and the monitoring chain truly supports… |
+| 1 | Set monitor luminance to the delivery standard, not the TV's “vivid” mode; keep room light low | Footage is 10-bit Log and the monitoring chain truly supports HDR |
 | 2 | Grade highlights in PQ first, then make the SDR trim. Do not reverse-engineer HDR from SDR | The HDR pass is separate, not an SDR lift. |
-| 3 | Watch the SDR version on a normal TV before delivery; highlights should not glare and shadows should not crush | Watch both HDR and SDR versions; each holds its own… |
+| 3 | Watch the SDR version on a normal TV before delivery; highlights should not glare and shadows should not crush | Watch both HDR and SDR versions; each holds its own highlights and shadows |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| HDR is not a look filter. | Confirm the monitor supports HDR and the footage is 10-bit… | Make a separate pass for HDR10 or HLG delivery. | Footage is 10-bit Log and the monitoring chain truly supports… |
-| Do not call a lifted SDR image HDR; the highlights… | Do not lift an SDR version; preserve HDR highlights and… | Check 1 is only staged (“Footage is 10-bit Log and… | The HDR pass is separate, not an SDR lift. |
-| HDR is not a brighter SDR; | Check on the target display before delivery: an HDR master… | Do not call a lifted SDR image HDR; the highlights… | Watch both HDR and SDR versions; each holds its own… |
+| HDR is not a look filter. | Confirm the monitor supports HDR and the footage is 10-bit Log | Make a separate pass for HDR10 or HLG delivery. | Footage is 10-bit Log and the monitoring chain truly supports HDR |
+| Do not call a lifted SDR image HDR; the highlights are fake and shadows carry no information | Do not lift an SDR version; preserve HDR highlights and shadows | Check 1 is only staged (“Footage is 10-bit Log and the monitoring chain truly supports HDR | The HDR pass is separate, not an SDR lift. |
+| HDR is not a brighter SDR; | Check on the target display before delivery: an HDR master can look gray on a normal screen | Do not call a lifted SDR image HDR; the highlights are fake and shadows carry no information | Watch both HDR and SDR versions; each holds its own highlights and shadows |
 
 ## Failure and fix
 
 <p>Do not call a lifted SDR image HDR; the highlights are fake and shadows carry no information.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Footage is 10-bit Log and the monitoring chain…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The HDR pass is separate, not an SDR lift”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not call a lifted SDR image HDR; the highlights are fake and shadows carry no information.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Footage is 10-bit Log and the monitoring chain truly supports HDR”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The HDR pass is separate, not an SDR lift”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not call a lifted SDR image HDR; the highlights are fake and shadows carry no information.</li></ul>
 
 ## Reusable output
 

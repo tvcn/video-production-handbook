@@ -39,7 +39,7 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：Shoot a test and read the nose and jaw shadow…
+Task：Shoot a test and read the nose and jaw shadow; the shape tells the audience the mood
 
 Conclusion：Set direction first: 45 degrees, side, or backlight; then softness and intensity.
 
@@ -55,8 +55,8 @@ Conclusion：Set direction first: 45 degrees, side, or backlight; then softness 
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Place the light at 45 degrees,… | One light is not flat. Flag the other side to deepen contrast; do not shove the lamp straight on to save time, or the face goes flat |
-| Field conditions | Field practice: Turn off ambient light and… | Do not change softboxes first; without direction, every size is a different wrong. 20-second audio demo: one check point and the most common failure. Transcript and steps are in the article |
+| Core use | Summary and field note: Place the light at 45 degrees, one meter from the face | One light is not flat. Flag the other side to deepen contrast; do not shove the lamp straight on to save time, or the face goes flat |
+| Field conditions | Field practice: Turn off ambient light and use only the key | Do not change softboxes first; without direction, every size is a different wrong. 20-second audio demo: one check point and the most common failure. Transcript and steps are in the article |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>One light is not flat. Flag the other side to deepen contrast; do not shove the lamp straight on to save time, or the face goes flat.</p>
@@ -73,7 +73,7 @@ Conditions: Set direction first: 45 degrees
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Turn off ambient light and use only the key. Check that nose and chin shadows fall the same way | The light sits at 45 degrees, one meter away, with… |
+| 1 | Turn off ambient light and use only the key. Check that nose and chin shadows fall the same way | The light sits at 45 degrees, one meter away, with position logged |
 | 2 | Higher light deepens the eye sockets; do not go above the hairline or you get a ghost shadow | The nose shadow clearly shows light direction. |
 | 3 | Soften with a box or white cloth; the closer the size to the face, the softer. Do not bare-bulb the face | Softbox size is chosen after direction is confirmed. |
 
@@ -81,15 +81,15 @@ Conditions: Set direction first: 45 degrees
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| One light is not flat. | Place the light at 45 degrees, one meter from the… | Shoot one frame and watch the nose shadow. | The light sits at 45 degrees, one meter away, with… |
-| Do not change softboxes first; without direction, every size is… | Then decide the softbox size. | Check 1 is only staged (“The light sits at 45… | The nose shadow clearly shows light direction. |
-| Set direction first: 45 degrees | Shoot a test and read the nose and jaw shadow… | Do not change softboxes first; without direction, every size is… | Softbox size is chosen after direction is confirmed. |
+| One light is not flat. | Place the light at 45 degrees, one meter from the face | Shoot one frame and watch the nose shadow. | The light sits at 45 degrees, one meter away, with position logged |
+| Do not change softboxes first; without direction, every size is a different wrong | Then decide the softbox size. | Check 1 is only staged (“The light sits at 45 degrees, one meter away, with position logged | The nose shadow clearly shows light direction. |
+| Set direction first: 45 degrees | Shoot a test and read the nose and jaw shadow… | Do not change softboxes first; without direction, every size is a different wrong | Softbox size is chosen after direction is confirmed. |
 
 ## Failure and fix
 
 <p>Do not change softboxes first; without direction, every size is a different wrong.</p><figure class="article-audio"><audio controls preload="none" src="../../../assets/audio/en/tool-lighting-one-light.en.mp3"></audio><figcaption>20-second audio demo: one check point and the most common failure. Transcript and steps are in the article.</figcaption></figure>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The light sits at 45 degrees, one meter away…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The nose shadow clearly shows light direction”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not change softboxes first; without direction, every size is a different wrong.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The light sits at 45 degrees, one meter away, with position logged”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The nose shadow clearly shows light direction”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not change softboxes first; without direction, every size is a different wrong.</li></ul>
 
 ## Reusable output
 

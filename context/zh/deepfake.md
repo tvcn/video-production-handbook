@@ -15,7 +15,7 @@ canonical_path: /article/deepfake/
 status: published
 diagram: /images/diagrams/zh/deepfake.svg
 diagram_alt: 深伪识别：看脸之外看什么的结构示意图。
-diagram_caption: 看“逐帧看五秒：牙齿是否一排、耳朵是否对…”和“看背景文字、招牌和眼镜反光是否连贯”两处，判断它替代了什么旧办法，又新增了什么限制。
+diagram_caption: 看“逐帧看五秒：牙齿是否一排、耳朵是否对称、眨眼是否自然”和“看背景文字、招牌和眼镜反光是否连贯”两处，判断它替代了什么旧办法，又新增了什么限制。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -40,7 +40,7 @@ source_kind: sourced
 <h2>图解</h2>
 <figure data-media-id="deepfake-core">
   <img src="/images/diagrams/zh/deepfake.svg" alt="深伪识别：看脸之外看什么的结构示意图。">
-  <figcaption>看“逐帧看五秒：牙齿是否一排、耳朵是否对…”和“看背景文字、招牌和眼镜反光是否连贯”两处，判断它替代了什么旧办法，又新增了什么限制。</figcaption>
+  <figcaption>看“逐帧看五秒：牙齿是否一排、耳朵是否对称、眨眼是否自然”和“看背景文字、招牌和眼镜反光是否连贯”两处，判断它替代了什么旧办法，又新增了什么限制。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

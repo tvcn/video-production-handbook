@@ -88,19 +88,19 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not use dream or craftsmanship as the claim; without evidence … | Rewrite row one of the condition sheet as a tickable version of The claim can be opposed and a counterexample exists | Return to the single page Brand Film Template: Stance, Evidence, Landing | A third person can restate the input |
-| Only the result is kept, not the condition | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
-| A brand film is not a company profile; one selling point, one person and one remembered action beat ten departments. | Rewrite The ending lands on an action, not a slogan as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
-| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+| The opening is a logo or drone shot and the viewer does not know who is in the film | Open with an action already in progress and let one specific person carry the problem | Move the logo to the landing and give the opening to the person | With the brand name covered, a viewer can still say what the person wants |
+| The claim is dream or craftsmanship with no counterexample | Rewrite the claim as something someone could oppose and name one counterexample | Ship a fallback built only from product facts | A viewer can name who would object and what the counterexample is |
+| Evidence is a list of ten departments and nothing is remembered | Cut the evidence to one person and one action they complete on screen | Replace department descriptions with one real user using the product | With sound off, a viewer can say what the person did |
+| The ending is a slogan | Land on a visible action: press, hand over, open, walk away | Keep the slogan as a caption and leave the action on screen | The completed action is visible with sound off, without narration |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not use dream or craftsmanship as the claim; without evidence … | Input conditions were never written in a checkable form | Rewrite row one with The claim can be opposed and a counterexample exists |
-| Only the result is kept, not the condition | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
-| A brand film is not a company profile; one selling point, one person and one remembered action beat ten departments. | The acceptance line states a conclusion, not an observable signal | Rewrite The ending lands on an action, not a slogan as a concrete action or state |
-| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+| The ending reads like a company profile | The claim has no opponent and the evidence never reaches a person | Rewrite the claim and counterexample, then keep one person and one action |
+| The first five seconds show no person, only a drone | Brand symbols filled the opening and the person's problem never appeared | Open with a person acting and move the logo to the landing |
+| Narration keeps explaining the picture | The picture carries no information, so commentary has to fill it | Remove explanatory narration and reshoot an action that proves itself |
+| The ending is only a vision statement | The landing was written as a slogan with no visible action | Add one filmable completion action and keep the slogan as a caption |
 
 ## Acceptance checklist
 

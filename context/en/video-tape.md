@@ -42,7 +42,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each…
+Task：Follow the order and keep a checkable record at each step
 
 Conclusion：Video tape freed television from live-only and made recording, editing, and replay possible.
 
@@ -91,15 +91,15 @@ Conditions: Video tape freed television from live-only and made recording
 |---|---|---|
 | 1 | Edit linearly, without jumping back | [ ] The edit proceeds linearly with no jump back |
 | 2 | Log each hard cut | [ ] Every hard cut has a logged position |
-| 3 | Look for tape artifacts in old programs, such as wobble and color edges | [ ] At least one tape artifact is named, such… |
+| 3 | Look for tape artifacts in old programs, such as wobble and color edges | [ ] At least one tape artifact is named, such as wobble or color edging |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not treat tape softness and noise as a “retro… | Edit linearly, without jumping back. | Log each hard cut. | [ ] The edit proceeds linearly with no jump back |
-| Do not read tape with nonlinear assumptions; it cannot jump… | Look for tape artifacts in old programs, such as wobble… | Do not read tape with nonlinear assumptions; it cannot jump… | [ ] Every hard cut has a logged position |
-| Video tape freed television from live-only and made recording | Follow the order and keep a checkable record at each… | Write one thing it still cannot do today. | [ ] At least one tape artifact is named, such… |
+| Do not treat tape softness and noise as a “retro filter | Edit linearly, without jumping back. | Log each hard cut. | [ ] The edit proceeds linearly with no jump back |
+| Do not read tape with nonlinear assumptions; it cannot jump back, and one change re-records what follows | Look for tape artifacts in old programs, such as wobble and color edges | Do not read tape with nonlinear assumptions; it cannot jump back, and one change re-records what follows | [ ] Every hard cut has a logged position |
+| Video tape freed television from live-only and made recording | Follow the order and keep a checkable record at each step | Write one thing it still cannot do today. | [ ] At least one tape artifact is named, such as wobble or color edging |
 
 ## Failure and fix
 

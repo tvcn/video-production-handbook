@@ -43,7 +43,7 @@ sources:
 
 ## Start with the answer
 
-Task：Connect scenes with action, not captions: he closes a door…
+Task：Connect scenes with action, not captions: he closes a door and the next scene starts outside it
 
 Conclusion：One scene delivers one change; three scenes together move a sequence.
 
@@ -54,8 +54,8 @@ Conclusion：One scene delivers one change; three scenes together move a sequenc
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Split the sequence into three s… | If the story still works with a scene removed, that scene is atmosphere, not sequence. Cut it before discussing pacing |
-| Field conditions | Field practice: Scene one states the goal s… | Do not let three scenes repeat one piece of information; without changing conditions, the sequence stalls |
+| Core use | Summary and field note: Split the sequence into three scenes: the first names the goal, the second blocks it, the third forces a choice | If the story still works with a scene removed, that scene is atmosphere, not sequence. Cut it before discussing pacing |
+| Field conditions | Field practice: Scene one states the goal so the audience knows what is wanted | Do not let three scenes repeat one piece of information; without changing conditions, the sequence stalls |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>If the story still works with a scene removed, that scene is atmosphere, not sequence. Cut it before discussing pacing.</p>
@@ -72,23 +72,23 @@ Conditions: One scene delivers one change;
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Scene one states the goal so the audience knows what is wanted | Each of the three scenes has one change stated as… |
+| 1 | Scene one states the goal so the audience knows what is wanted | Each of the three scenes has one change stated as “from what to what |
 | 2 | Scene two blocks it and makes conditions worse | Every scene ending changes the conditions of the next. |
-| 3 | Scene three forces a choice and changes what the next scene can be | Remove any scene and the sequence breaks, not just loses… |
+| 3 | Scene three forces a choice and changes what the next scene can be | Remove any scene and the sequence breaks, not just loses color |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| If the story still works with a scene removed, that… | Scene one states the goal so the audience knows what… | Scene two blocks it and makes conditions worse. | Each of the three scenes has one change stated as… |
-| Do not let three scenes repeat one piece of information… | Scene three forces a choice and changes what the next… | Check 1 is only staged (“Each of the three scenes… | Every scene ending changes the conditions of the next. |
-| One scene delivers one change; | Connect scenes with action, not captions: he closes a door… | Do not let three scenes repeat one piece of information… | Remove any scene and the sequence breaks, not just loses… |
+| If the story still works with a scene removed, that scene is atmosphere, not sequence | Scene one states the goal so the audience knows what is wanted | Scene two blocks it and makes conditions worse. | Each of the three scenes has one change stated as “from what to what |
+| Do not let three scenes repeat one piece of information… | Scene three forces a choice and changes what the next scene can be | Check 1 is only staged (“Each of the three scenes has one change stated as “from what to what | Every scene ending changes the conditions of the next. |
+| One scene delivers one change; | Connect scenes with action, not captions: he closes a door and the next scene starts outside it | Do not let three scenes repeat one piece of information… | Remove any scene and the sequence breaks, not just loses color |
 
 ## Failure and fix
 
 <p>Do not let three scenes repeat one piece of information; without changing conditions, the sequence stalls.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Each of the three scenes has one change stated…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Every scene ending changes the conditions of t…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not let three scenes repeat one piece of information; without changing conditions, the sequence stalls.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Each of the three scenes has one change stated as “from what to what”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Every scene ending changes the conditions of the next”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not let three scenes repeat one piece of information; without changing conditions, the sequence stalls.</li></ul>
 
 ## Reusable output
 

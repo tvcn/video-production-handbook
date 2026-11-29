@@ -79,8 +79,8 @@ Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iP
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Corporate video is not a company profile. | A concrete problem | One person enters | Each of six beats is one clear sentence. |
-| Corporate video is not a company profile. | Old way fails | Logo/drone first : the viewer does not know whose story… | Beat one is a problem/action, not a logo. |
-| Corporate video is not a company profile. | Corporate video is not a company profile. | Logo/drone first : the viewer does not know whose story… | At least one primary shot per beat. |
+| Corporate video is not a company profile. | Old way fails | Logo/drone first : the viewer does not know whose story this is | Beat one is a problem/action, not a logo. |
+| Corporate video is not a company profile. | Corporate video is not a company profile. | Logo/drone first : the viewer does not know whose story this is | At least one primary shot per beat. |
 
 ## Failure and fix
 

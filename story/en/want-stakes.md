@@ -45,7 +45,7 @@ sources:
 
 ## Start with the answer
 
-Task：“Wants recognition” is abstract; “needs that signature by Friday” is…
+Task：“Wants recognition” is abstract; “needs that signature by Friday” is playable
 
 Conclusion：What a character wants matters less than what losing it costs.
 
@@ -56,8 +56,8 @@ Conclusion：What a character wants matters less than what losing it costs.
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Before writing a scene, fill tw… | Bigger stakes are not better. An ordinary person losing a job holds the audience more than a superhero losing Earth; scale must match the character |
-| Field conditions | Field practice: Write the specific thing th… | Do not replace the scene with a character biography; the audience sees only now |
+| Core use | Summary and field note: Before writing a scene, fill two boxes: the concrete thing they want, a key or a signature, and the concrete cost of losing it, no bed tonight or a lost job | Bigger stakes are not better. An ordinary person losing a job holds the audience more than a superhero losing Earth; scale must match the character |
+| Field conditions | Field practice: Write the specific thing they want in this scene: a key, a signature, one sentence | Do not replace the scene with a character biography; the audience sees only now |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Bigger stakes are not better. An ordinary person losing a job holds the audience more than a superhero losing Earth; scale must match the character.</p>
@@ -70,27 +70,27 @@ Conclusion：What a character wants matters less than what losing it costs.
 
 ## Worked example
 
-Conditions: What a character wants matters less than what losing it…
+Conditions: What a character wants matters less than what losing it costs
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Write the specific thing they want in this scene: a key, a signature, one sentence | Both boxes hold filmable nouns and actions, not abstractions like… |
-| 2 | Write the specific cost of losing it: no bed tonight, a lost job, a missed person | The want and the cost happen in the same scene… |
+| 1 | Write the specific thing they want in this scene: a key, a signature, one sentence | Both boxes hold filmable nouns and actions, not abstractions like dignity or security |
+| 2 | Write the specific cost of losing it: no bed tonight, a lost job, a missed person | The want and the cost happen in the same scene without voice-over |
 | 3 | Keep both boxes to nouns and actions, not dignity or security | Another reader can name exactly what the character fears losing. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Bigger stakes are not better. | Write the specific thing they want in this scene: a… | Write the specific cost of losing it: no bed tonight… | Both boxes hold filmable nouns and actions, not abstractions like… |
-| Do not replace the scene with a character biography; the… | Keep both boxes to nouns and actions, not dignity or… | Check 1 is only staged (“Both boxes hold filmable nouns… | The want and the cost happen in the same scene… |
-| What a character wants matters less than what losing it… | “Wants recognition” is abstract; “needs that signature by Friday” is… | Do not replace the scene with a character biography; the… | Another reader can name exactly what the character fears losing. |
+| Bigger stakes are not better. | Write the specific thing they want in this scene: a key, a signature, one sentence | Write the specific cost of losing it: no bed tonight, a lost job, a missed person | Both boxes hold filmable nouns and actions, not abstractions like dignity or security |
+| Do not replace the scene with a character biography; the audience sees only now | Keep both boxes to nouns and actions, not dignity or security | Check 1 is only staged (“Both boxes hold filmable nouns and actions, not abstractions like dignity or security | The want and the cost happen in the same scene without voice-over |
+| What a character wants matters less than what losing it costs | “Wants recognition” is abstract; “needs that signature by Friday” is playable | Do not replace the scene with a character biography; the audience sees only now | Another reader can name exactly what the character fears losing. |
 
 ## Failure and fix
 
 <p>Do not replace the scene with a character biography; the audience sees only now.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Both boxes hold filmable nouns and actions, no…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The want and the cost happen in the same scene…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not replace the scene with a character biography; the audience sees only now.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Both boxes hold filmable nouns and actions, not abstractions like dignity or security”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The want and the cost happen in the same scene without voice-over”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not replace the scene with a character biography; the audience sees only now.</li></ul>
 
 ## Reusable output
 

@@ -42,8 +42,8 @@ source_kind: experience
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Give a task: put the cup on the… | This page only covers “The Actor Is Stiff”; it does not replace AI Characters Drift, AI Rights Are Unclear, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
-| Field conditions | Field practice: Turn the line into an actio… | Do not tell them to relax; the more you say it, the stiffer they get |
+| Core use | Summary and field note: Give a task: put the cup on the table, then turn | This page only covers “The Actor Is Stiff”; it does not replace AI Characters Drift, AI Rights Are Unclear, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
+| Field conditions | Field practice: Turn the line into an action: look for someone, open a door, hand something over” is not the main problem, start with “Have them actually do it, not perform the idea of doing it” | Do not tell them to relax; the more you say it, the stiffer they get |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Reusable output

@@ -40,7 +40,7 @@ sources:
 
 ## Start with the answer
 
-Task：Fix three variables: three and a half minutes, music platform/Channels…
+Task：Fix three variables: three and a half minutes, music platform/Channels, and the goal is image escalating with the song
 
 Conclusion：A nine-beat breakdown of a three-and-a-half-minute music video: intro motif, verse, pre-chorus, chorus, verse two, bridge, final chorus, outro, hold.
 
@@ -70,7 +70,7 @@ Conclusion：A nine-beat breakdown of a three-and-a-half-minute music video: int
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Core use | Summary and field note: Confirm gear, scene and accepta… | This page solves one concrete problem and does not replace other pages |
-| Field conditions | Field practice: 0:00–0:10 | Picture: intro… | Conclusions may fail when conditions change |
+| Field conditions | Field practice: 0:00–0:10 | Picture: intro gives one visual motif, no plot | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -92,13 +92,13 @@ Conditions: A nine-beat breakdown of a three-and-a-half-minute music video: intr
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace… | 0:00–0:10 | 0:10–0:30 | A repeatable motif in the first ten seconds. |
-| This page solves one concrete problem and does not replace… | 0:30–0:50 | This page solves one concrete problem and does not replace… | Verse gives space, not a new location per line. |
-| A nine-beat breakdown of a three-and-a-half-minute music video: intro motif | Fix three variables: three and a half minutes, music platform/Channels… | The note covers listed conditions only, not a lab test | Pre-chorus narrows framing/space. |
+| This page solves one concrete problem and does not replace other pages | 0:00–0:10 | 0:10–0:30 | A repeatable motif in the first ten seconds. |
+| This page solves one concrete problem and does not replace other pages | 0:30–0:50 | This page solves one concrete problem and does not replace other pages | Verse gives space, not a new location per line. |
+| A nine-beat breakdown of a three-and-a-half-minute music video: intro motif | Fix three variables: three and a half minutes, music platform/Channels, and the goal is image escalating with the song | The note covers listed conditions only, not a lab test | Pre-chorus narrows framing/space. |
 
 ## Failure and fix
 
-This page solves one concrete problem and does not replace…
+This page solves one concrete problem and does not replace other pages
 
 ## Reusable output
 

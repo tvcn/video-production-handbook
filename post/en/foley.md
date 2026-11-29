@@ -46,7 +46,7 @@ sources:
 
 ## Start with the answer
 
-Task：Layer contact, movement and ambience separately and mix them independently…
+Task：Layer contact, movement and ambience separately and mix them independently; do not put everything on one track
 
 Conclusion：Foley does not add ambience; it rebuilds the sound of visible action: steps, cloth, handles.
 
@@ -62,8 +62,8 @@ Conclusion：Foley does not add ambience; it rebuilds the sound of visible actio
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Record footsteps, cloth rustle, a… | Foley is not “more sound equals richer.” Do not add actions the picture does not show; the audience feels the separation |
-| Field conditions | Field practice: Feet by surface: wood, concre… | Do not fill every quiet beat with Foley; silence has weight too |
+| Core use | Summary and field note: Record footsteps, cloth rustle, and a door handle after the shoot | Foley is not “more sound equals richer.” Do not add actions the picture does not show; the audience feels the separation |
+| Field conditions | Field practice: Feet by surface: wood, concrete, carpet | Do not fill every quiet beat with Foley; silence has weight too |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Foley is not “more sound equals richer.” Do not add actions the picture does not show; the audience feels the separation.</p>
@@ -80,23 +80,23 @@ Conditions: Foley does not add ambience;
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Feet by surface: wood, concrete, carpet. Record one foot at a time, not both | Footsteps, cloth, and door handles each land on a specific… |
-| 2 | Cloth only on visible movement, never a continuous bed; keep it 12–18dB under dialogue | With the picture muted, every action has a sound and… |
-| 3 | Door handles, cups and paper on a close mic, dry. Leave reverb to the mix | Under dialogue, words stay clear and Foley does not fight… |
+| 1 | Feet by surface: wood, concrete, carpet. Record one foot at a time, not both | Footsteps, cloth, and door handles each land on a specific action |
+| 2 | Cloth only on visible movement, never a continuous bed; keep it 12–18dB under dialogue | With the picture muted, every action has a sound and none arrives half a frame early |
+| 3 | Door handles, cups and paper on a close mic, dry. Leave reverb to the mix | Under dialogue, words stay clear and Foley does not fight the midrange |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Foley is not “more sound equals richer.” Do not add… | Record footsteps, cloth rub, and door handles after the shoot. | Mute the picture and sync each sound to the action. | Footsteps, cloth, and door handles each land on a specific… |
-| Do not fill every quiet beat with Foley; silence has… | Mix under ambience and dialogue; Foley must not mask words. | Check 1 is only staged (“Footsteps, cloth, and door handles… | With the picture muted, every action has a sound and… |
-| Foley does not add ambience; | Layer contact, movement and ambience separately and mix them independently… | Do not fill every quiet beat with Foley; silence has… | Under dialogue, words stay clear and Foley does not fight… |
+| Foley is not “more sound equals richer.” Do not add actions the picture does not show | Record footsteps, cloth rub, and door handles after the shoot. | Mute the picture and sync each sound to the action. | Footsteps, cloth, and door handles each land on a specific action |
+| Do not fill every quiet beat with Foley; silence has weight too | Mix under ambience and dialogue; Foley must not mask words. | Check 1 is only staged (“Footsteps, cloth, and door handles each land on a specific action | With the picture muted, every action has a sound and none arrives half a frame early |
+| Foley does not add ambience; | Layer contact, movement and ambience separately and mix them independently… | Do not fill every quiet beat with Foley; silence has weight too | Under dialogue, words stay clear and Foley does not fight the midrange |
 
 ## Failure and fix
 
 <p>Do not fill every quiet beat with Foley; silence has weight too.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Footsteps, cloth, and door handles each land o…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“With the picture muted, every action has a sou…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not fill every quiet beat with Foley; silence has weight too.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Footsteps, cloth, and door handles each land on a specific action”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“With the picture muted, every action has a sound and none arrives half a frame early”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not fill every quiet beat with Foley; silence has weight too.</li></ul>
 
 ## Reusable output
 

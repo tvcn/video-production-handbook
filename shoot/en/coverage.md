@@ -51,7 +51,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Before the shoot, list coverage as master–reverse–insert, and write what…
+Task：Before the shoot, list coverage as master–reverse–insert, and write what must be captured to pass
 
 Conclusion：Coverage is not more takes; it gives the edit different information: wide, close, insert, reverse.
 
@@ -62,8 +62,8 @@ Conclusion：Coverage is not more takes; it gives the edit different information
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Shoot four pieces of one scene:… | More angles do not equal an editable scene. Every angle must share the same action line; if the actor does something different in each take, more coverage makes the cut harder |
-| Field conditions | Field practice: Shoot a wide that explains… | Do not shoot the whole scene in one size; that is repetition, not coverage |
+| Core use | Summary and field note: Shoot four pieces of one scene: a wide for space, a medium for relationships, a close for reaction, and a hand insert for information | More angles do not equal an editable scene. Every angle must share the same action line; if the actor does something different in each take, more coverage makes the cut harder |
+| Field conditions | Field practice: Shoot a wide that explains the whole scene, at least two takes | Do not shoot the whole scene in one size; that is repetition, not coverage |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>More angles do not equal an editable scene. Every angle must share the same action line; if the actor does something different in each take, more coverage makes the cut harder.</p>
@@ -80,23 +80,23 @@ Conditions: Windows 11 workstation; Sony FX3 / Canon R5 public menus and samples
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Shoot a wide that explains the whole scene, at least two takes | Wide, medium, close-up, and insert all have at least one… |
-| 2 | Add medium, close-up, and hand inserts, at least two takes per size | The hand or prop insert carries a story beat without… |
+| 1 | Shoot a wide that explains the whole scene, at least two takes | Wide, medium, close-up, and insert all have at least one usable take |
+| 2 | Add medium, close-up, and hand inserts, at least two takes per size | The hand or prop insert carries a story beat without voice-over |
 | 3 | Shoot reverse angles and transitions, then review in order to confirm every beat has an alternative | Every information beat has two usable sizes on the timeline… |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| More angles do not equal an editable scene. | Shoot a wide that explains the whole scene, at least… | Add medium, close-up, and hand inserts, at least two takes… | Wide, medium, close-up, and insert all have at least one… |
-| Do not shoot the whole scene in one size; that… | Shoot reverse angles and transitions, then review in order to… | Check 1 is only staged (“Wide, medium, close-up, and insert… | The hand or prop insert carries a story beat without… |
-| Coverage is not more takes; | Before the shoot, list coverage as master–reverse–insert, and write what… | Do not shoot the whole scene in one size; that… | Every information beat has two usable sizes on the timeline… |
+| More angles do not equal an editable scene. | Shoot a wide that explains the whole scene, at least two takes | Add medium, close-up, and hand inserts, at least two takes per size | Wide, medium, close-up, and insert all have at least one usable take |
+| Do not shoot the whole scene in one size; that is repetition, not coverage | Shoot reverse angles and transitions, then review in order to confirm every beat has an alternative | Check 1 is only staged (“Wide, medium, close-up, and insert all have at least one usable take | The hand or prop insert carries a story beat without voice-over |
+| Coverage is not more takes; | Before the shoot, list coverage as master–reverse–insert, and write what must be captured to pass | Do not shoot the whole scene in one size; that is repetition, not coverage | Every information beat has two usable sizes on the timeline… |
 
 ## Failure and fix
 
 <p>Do not shoot the whole scene in one size; that is repetition, not coverage.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Wide, medium, close-up, and insert all have at…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The hand or prop insert carries a story beat w…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not shoot the whole scene in one size; that is repetition, not coverage.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Wide, medium, close-up, and insert all have at least one usable take”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The hand or prop insert carries a story beat without voice-over”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not shoot the whole scene in one size; that is repetition, not coverage.</li></ul>
 
 ## Reusable output
 

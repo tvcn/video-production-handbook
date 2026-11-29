@@ -43,7 +43,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each…
+Task：Follow the order and keep a checkable record at each step
 
 Conclusion：Conform is not opening the edit in another app. It verifies every cut returns to the original media, every clip has enough handles, and every version traces to one master.
 
@@ -77,7 +77,7 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Core use | Summary and field note: Confirm gear, scene and accepta… | This page only covers “Conform and Online: Relink, Round-Trip, and Master”; it does not replace Cut Points: Action, Eye Line, Sound, Asset management: structure, proxies, versions, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S28] [Netflix: Partner Help](https://partnerhelp.netflixstudios.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Master and versions: naming beats software” section against Netflix delivery help, not general platform rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “First decision: when Online is needed” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S13] [DCI: Digital Cinema System Specification](https://www.dcimovies.com/dci-specification/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Round-trip: EDL/XML is an address, not media” section against DCI digital-cinema specification, not streaming upload rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
-| Field conditions | Field practice: EDL/XML timecode, frame rat… | Conclusions may fail when conditions change |
+| Field conditions | Field practice: EDL/XML timecode, frame rate, and reel match | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -92,9 +92,9 @@ Reproduce once with this page's object: EDL/XML timecode, frame rate, and reel m
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Conform and Online: Relink, Round-Trip, and… | EDL/XML timecode, frame rate, and reel match | Every cut has at least 12 frames of handles | EDL/XML timecode, frame rate, and reel match. |
-| This page only covers “Conform and Online: Relink, Round-Trip, and… | Shot check covers source, in/out, speed, and transform | An ad edit used 120% speed changes and heavy nesting.… | Every cut has at least 12 frames of handles. |
-| Conform is not opening the edit in another app. | Follow the order and keep a checkable record at each… | The problem was not the software; speed and nests were… | Shot check covers source, in/out, speed, and transform. |
+| This page only covers “Conform and Online: Relink, Round-Trip, and Master” | EDL/XML timecode, frame rate, and reel match | Every cut has at least 12 frames of handles | EDL/XML timecode, frame rate, and reel match. |
+| This page only covers “Conform and Online: Relink, Round-Trip, and Master” | Shot check covers source, in/out, speed, and transform | An ad edit used 120% speed changes and heavy nesting. The XML opened in the grade with the right duration, but every speed change pulled the wrong frames and transitions stretched | Every cut has at least 12 frames of handles. |
+| Conform is not opening the edit in another app. | Follow the order and keep a checkable record at each step | The problem was not the software; speed and nests were not flattened and handles were missing | Shot check covers source, in/out, speed, and transform. |
 
 ## Failure and fix
 

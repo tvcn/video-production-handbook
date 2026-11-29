@@ -15,7 +15,7 @@ canonical_path: /article/vlog-structure/
 status: published
 diagram: /images/diagrams/zh/vlog-structure.svg
 diagram_alt: 旅拍 Vlog 结构：先给一个地方的理由的结构示意图。
-diagram_caption: 看“开头 10 秒给一个具体理由，比如朋…”和“让一个人做一件具体的事，不要只拍航拍…”两处，判断前三秒给出的理由，能不能撑到结尾。
+diagram_caption: 看“开头 10 秒给一个具体理由，比如朋友在这家店等我”和“让一个人做一件具体的事，不要只拍航拍空镜”两处，判断前三秒给出的理由，能不能撑到结尾。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -40,7 +40,7 @@ source_kind: sourced
 <h2>图解</h2>
 <figure data-media-id="vlog-structure-core">
   <img src="/images/diagrams/zh/vlog-structure.svg" alt="旅拍 Vlog 结构：先给一个地方的理由的结构示意图。">
-  <figcaption>看“开头 10 秒给一个具体理由，比如朋…”和“让一个人做一件具体的事，不要只拍航拍…”两处，判断前三秒给出的理由，能不能撑到结尾。</figcaption>
+  <figcaption>看“开头 10 秒给一个具体理由，比如朋友在这家店等我”和“让一个人做一件具体的事，不要只拍航拍空镜”两处，判断前三秒给出的理由，能不能撑到结尾。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -107,7 +107,7 @@ source_kind: sourced
 
 ## 延伸
 
-<p><strong>10 分钟练习：</strong>拆一条 30 秒参考片，标出“开头 10 秒给一个具体理由，比如朋…”和“让一个人做一件具体的事，不要只拍航拍…”的时间点；再写一句：如果删掉其中一个，片子还成立吗？</p>
+<p><strong>10 分钟练习：</strong>拆一条 30 秒参考片，标出“开头 10 秒给一个具体理由，比如朋友在这家店等我”和“让一个人做一件具体的事，不要只拍航拍空镜”的时间点；再写一句：如果删掉其中一个，片子还成立吗？</p>
 
 <!-- DEEP_DIVE_START -->
 ## 深读

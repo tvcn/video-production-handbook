@@ -43,7 +43,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each…
+Task：Follow the order and keep a checkable record at each step
 
 Conclusion：Composite sample: break live & podcast into six beats and read picture, sound, and the pass line beat by beat; illustrative numbers are not client data.
 
@@ -77,7 +77,7 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Core use | Summary and field note: Confirm gear, scene and accepta… | This page only covers “Live & Podcast Breakdown: Six Beats in Practice”; it does not replace Live & Podcast Structure: Six Beats, Live & Podcast Template: One Sheet to Shoot, Adjusting Actors: Give Verbs, Not Adjectives. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Sample note: not a real client” section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S15] [TikTok: Community Guidelines](https://www.tiktok.com/community-guidelines/en/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Beat by beat: five columns” section against TikTok community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Picture and sound: what to copy, what not” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
-| Field conditions | Field practice: Labeled composite, not a re… | Conclusions may fail when conditions change |
+| Field conditions | Field practice: Labeled composite, not a real client | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -99,13 +99,13 @@ Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iP
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Live & Podcast Breakdown: Six Beats… | Labeled composite, not a real client | Picture and sound serve the same job per beat | Labeled composite, not a real client. |
-| This page only covers “Live & Podcast Breakdown: Six Beats… | At least one before/after is checkable | This page only covers “Live & Podcast Breakdown: Six Beats… | Picture and sound serve the same job per beat. |
-| Composite sample: break live & podcast into six beats and… | Follow the order and keep a checkable record at each… | The note covers listed conditions only, not a lab test | At least one before/after is checkable. |
+| This page only covers “Live & Podcast Breakdown: Six Beats in Practice” | Labeled composite, not a real client | Picture and sound serve the same job per beat | Labeled composite, not a real client. |
+| This page only covers “Live & Podcast Breakdown: Six Beats in Practice” | At least one before/after is checkable | This page only covers “Live & Podcast Breakdown: Six Beats in Practice” | Picture and sound serve the same job per beat. |
+| Composite sample: break live & podcast into six beats and read picture, sound, and the pass line beat by beat | Follow the order and keep a checkable record at each step | The note covers listed conditions only, not a lab test | At least one before/after is checkable. |
 
 ## Failure and fix
 
-This page only covers “Live & Podcast Breakdown: Six Beats…
+This page only covers “Live & Podcast Breakdown: Six Beats in Practice”
 
 ## Check
 

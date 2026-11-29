@@ -46,7 +46,7 @@ sources:
 
 ## Start with the answer
 
-Task：Keep each paragraph to one or two actions and leave…
+Task：Keep each paragraph to one or two actions and leave room for the director and art department
 
 Conclusion：Describe only what the camera can see: light, action, objects, sound. Leave inner life to the actor.
 
@@ -57,8 +57,8 @@ Conclusion：Describe only what the camera can see: light, action, objects, soun
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Rewrite one page as only what c… | Shootable is not a list. Every object must do something—advance action, show relationship or block it. Purely decorative props go |
-| Field conditions | Field practice: Rewrite one page to visible… | Do not let the character speak the theme; once spoken, the scene dies |
+| Core use | Summary and field note: Rewrite one page as only what can be seen and heard: who sits where, what is in hand, what sound comes through the window | Shootable is not a list. Every object must do something—advance action, show relationship or block it. Purely decorative props go |
+| Field conditions | Field practice: Rewrite one page to visible and audible facts: who sits where, what is in hand, what sounds outside | Do not let the character speak the theme; once spoken, the scene dies |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Shootable is not a list. Every object must do something—advance action, show relationship or block it. Purely decorative props go.</p>
@@ -75,23 +75,23 @@ Conditions: Describe only what the camera can see: light
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Rewrite one page to visible and audible facts: who sits where, what is in hand, what sounds outside | Every description can be shot or recorded; no interior monologue… |
+| 1 | Rewrite one page to visible and audible facts: who sits where, what is in hand, what sounds outside | Every description can be shot or recorded; no interior monologue remains |
 | 2 | Delete “he is anxious” and replace it with an action: bouncing a leg, checking the door | States like anxiety or hesitation are replaced with concrete actions. |
-| 3 | Read it once and confirm every line can be captured by camera or recorder | A DP and a sound recordist can mark setups and… |
+| 3 | Read it once and confirm every line can be captured by camera or recorder | A DP and a sound recordist can mark setups and sounds from one page |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Shootable is not a list. | Rewrite one page to visible and audible facts: who sits… | Delete “he is anxious” and replace it with an action… | Every description can be shot or recorded; no interior monologue… |
-| Do not let the character speak the theme; once spoken… | Read it once and confirm every line can be captured… | Check 1 is only staged (“Every description can be shot… | States like anxiety or hesitation are replaced with concrete actions. |
-| Describe only what the camera can see: light | Keep each paragraph to one or two actions and leave… | Do not let the character speak the theme; once spoken… | A DP and a sound recordist can mark setups and… |
+| Shootable is not a list. | Rewrite one page to visible and audible facts: who sits where, what is in hand, what sounds outside | Delete “he is anxious” and replace it with an action: bouncing a leg, checking the door | Every description can be shot or recorded; no interior monologue remains |
+| Do not let the character speak the theme; once spoken, the scene dies | Read it once and confirm every line can be captured by camera or recorder | Check 1 is only staged (“Every description can be shot or recorded | States like anxiety or hesitation are replaced with concrete actions. |
+| Describe only what the camera can see: light | Keep each paragraph to one or two actions and leave room for the director and art department | Do not let the character speak the theme; once spoken, the scene dies | A DP and a sound recordist can mark setups and sounds from one page |
 
 ## Failure and fix
 
 <p>Do not let the character speak the theme; once spoken, the scene dies.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Every description can be shot or recorded; no…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“States like anxiety or hesitation are replaced…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not let the character speak the theme; once spoken, the scene dies.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Every description can be shot or recorded; no interior monologue remains”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“States like anxiety or hesitation are replaced with concrete actions”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not let the character speak the theme; once spoken, the scene dies.</li></ul>
 
 ## Reusable output
 

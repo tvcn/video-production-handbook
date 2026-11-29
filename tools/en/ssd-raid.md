@@ -40,7 +40,7 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：For “SSD RAID: Edit Array, Not Archive”, check three directions…
+Task：For “SSD RAID: Edit Array, Not Archive”, check three directions first
 
 Conclusion：SSD RAID is an edit workspace, not an archive; rebuilding costs more than backup.
 
@@ -63,8 +63,8 @@ Conclusion：SSD RAID is an edit workspace, not an archive; rebuilding costs mor
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Use RAID 0 only for working med… | This page solves one concrete problem and does not replace other pages |
-| Field conditions | Field practice: RAID 0: speed stacks, risk… | Do not make RAID 0 the only storage; one drive failure takes all media |
+| Core use | Summary and field note: Use RAID 0 only for working media and keep a RAID 1 or NAS as backup | This page solves one concrete problem and does not replace other pages |
+| Field conditions | Field practice: RAID 0: speed stacks, risk stacks | Do not make RAID 0 the only storage; one drive failure takes all media |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this

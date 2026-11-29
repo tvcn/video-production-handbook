@@ -42,7 +42,7 @@ sources:
 
 ## Start with the answer
 
-Task：Record a boom test before each setup to confirm it…
+Task：Record a boom test before each setup to confirm it clears lamps and bounce boards
 
 Conclusion：Follow the chest, not the mouth; the mouth turns, the chest stays in range.
 
@@ -58,8 +58,8 @@ Conclusion：Follow the chest, not the mouth; the mouth turns, the chest stays i
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Keep the boom tip on the actor'… | Closer is not better. Too close captures breath and cloth; too far sounds empty. Protect the line before hiding the pole |
-| Field conditions | Field practice: Keep the tip above frame an… | Do not chase the mouth with the boom; one head turn brings it into frame |
+| Core use | Summary and field note: Keep the boom tip on the actor's chest at forty to sixty centimeters | Closer is not better. Too close captures breath and cloth; too far sounds empty. Protect the line before hiding the pole |
+| Field conditions | Field practice: Keep the tip above frame and 30–60cm from the mouth | Do not chase the mouth with the boom; one head turn brings it into frame |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Closer is not better. Too close captures breath and cloth; too far sounds empty. Protect the line before hiding the pole.</p>
@@ -85,14 +85,14 @@ Conditions: Follow the chest
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Closer is not better. | Track the boom head to the chest. | Keep forty to sixty centimeters away. | The boom follows the chest, not the mouth. |
-| Do not chase the mouth with the boom; one head… | When the actor turns, keep the head above frame. | Check 1 is only staged (“The boom follows the chest… | Distance stays between forty and sixty centimeters. |
-| Follow the chest | Record a boom test before each setup to confirm it… | Do not chase the mouth with the boom; one head… | On a turn, the boom head stays out of frame. |
+| Do not chase the mouth with the boom; one head turn brings it into frame | When the actor turns, keep the head above frame. | Check 1 is only staged (“The boom follows the chest, not the mouth”) | Distance stays between forty and sixty centimeters. |
+| Follow the chest | Record a boom test before each setup to confirm it clears lamps and bounce boards | Do not chase the mouth with the boom; one head turn brings it into frame | On a turn, the boom head stays out of frame. |
 
 ## Failure and fix
 
 <p>Do not chase the mouth with the boom; one head turn brings it into frame.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The boom follows the chest, not the mouth”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Distance stays between forty and sixty centime…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not chase the mouth with the boom; one head turn brings it into frame.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The boom follows the chest, not the mouth”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Distance stays between forty and sixty centimeters”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not chase the mouth with the boom; one head turn brings it into frame.</li></ul>
 
 ## Reusable output
 

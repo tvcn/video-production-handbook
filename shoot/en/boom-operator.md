@@ -43,7 +43,7 @@ sources:
 
 ## Start with the answer
 
-Task：Record ten seconds of room tone and a boom test…
+Task：Record ten seconds of room tone and a boom test each scene
 
 Conclusion：The boom follows action, not lines. Lines stop; bodies keep moving.
 
@@ -54,8 +54,8 @@ Conclusion：The boom follows action, not lines. Lines stop; bodies keep moving.
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Follow the actor's hands and st… | Longer is not better. A long pole hits walls and tires arms in tight spaces; use the shortest that works. Protect the line over the pose |
-| Field conditions | Field practice: Follow the actor's hands an… | Do not swing the boom on every line; the tip will enter frame and the sound will shift |
+| Core use | Summary and field note: Follow the actor's hands and steps, not the lines | Longer is not better. A long pole hits walls and tires arms in tight spaces; use the shortest that works. Protect the line over the pose |
+| Field conditions | Field practice: Follow the actor's hands and footsteps instead of swinging on every line | Do not swing the boom on every line; the tip will enter frame and the sound will shift |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Longer is not better. A long pole hits walls and tires arms in tight spaces; use the shortest that works. Protect the line over the pose.</p>
@@ -72,23 +72,23 @@ Conditions: The boom follows action
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Follow the actor's hands and footsteps instead of swinging on every line | The boom tip never enters frame and casts no edge… |
+| 1 | Follow the actor's hands and footsteps instead of swinging on every line | The boom tip never enters frame and casts no edge shadow |
 | 2 | Stop when the actor stops and keep the tip above the head through turns | Dialogue level stays stable as the actor walks and turns. |
-| 3 | Review for the boom entering frame and dialogue masked by cloth or breath | The pole does not pump on every line and the… |
+| 3 | Review for the boom entering frame and dialogue masked by cloth or breath | The pole does not pump on every line and the voice does not shift direction |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Longer is not better. | Follow the actor's hands and footsteps instead of swinging on… | Stop when the actor stops and keep the tip above… | The boom tip never enters frame and casts no edge… |
-| Do not swing the boom on every line; the tip… | Review for the boom entering frame and dialogue masked by… | Check 1 is only staged (“The boom tip never enters… | Dialogue level stays stable as the actor walks and turns. |
-| The boom follows action | Record ten seconds of room tone and a boom test… | Do not swing the boom on every line; the tip… | The pole does not pump on every line and the… |
+| Longer is not better. | Follow the actor's hands and footsteps instead of swinging on every line | Stop when the actor stops and keep the tip above the head through turns | The boom tip never enters frame and casts no edge shadow |
+| Do not swing the boom on every line; the tip will enter frame and the sound will shift | Review for the boom entering frame and dialogue masked by cloth or breath | Check 1 is only staged (“The boom tip never enters frame and casts no edge shadow | Dialogue level stays stable as the actor walks and turns. |
+| The boom follows action | Record ten seconds of room tone and a boom test each scene | Do not swing the boom on every line; the tip will enter frame and the sound will shift | The pole does not pump on every line and the voice does not shift direction |
 
 ## Failure and fix
 
 <p>Do not swing the boom on every line; the tip will enter frame and the sound will shift.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The boom tip never enters frame and casts no e…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Dialogue level stays stable as the actor walks…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not swing the boom on every line; the tip will enter frame and the sound will shift.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The boom tip never enters frame and casts no edge shadow”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Dialogue level stays stable as the actor walks and turns”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not swing the boom on every line; the tip will enter frame and the sound will shift.</li></ul>
 
 ## Reusable output
 

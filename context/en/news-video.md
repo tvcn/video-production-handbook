@@ -42,7 +42,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each…
+Task：Follow the order and keep a checkable record at each step
 
 Conclusion：Separate scene, secondhand source, and verification; an unverified scene is just footage.
 
@@ -85,16 +85,16 @@ Conditions: Separate scene
 | Step | Operation | Observable result |
 |---|---|---|
 | 1 | Label which part is the reporter on scene and which is a user repost | [ ] Reporter footage and user reposts are labeled |
-| 2 | Find a second independent source, the original uploader, and the time and place | [ ] A second independent source, original uploader, time, and… |
-| 3 | Mark unverified images as unverified and do not attach a definite conclusion | [ ] Unverified images are marked unverified with no definite… |
+| 2 | Find a second independent source, the original uploader, and the time and place | [ ] A second independent source, original uploader, time, and place were sought |
+| 3 | Mark unverified images as unverified and do not attach a definite conclusion | [ ] Unverified images are marked unverified with no definite conclusion |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Unverified information does not get a certain tone or sentimental… | Label which part is the reporter on scene and which… | Find a second independent source, the original uploader, and the… | [ ] Reporter footage and user reposts are labeled |
-| Do not treat a repost as first-hand footage; show the… | Mark unverified images as unverified and do not attach a… | Do not treat a repost as first-hand footage; show the… | [ ] A second independent source, original uploader, time, and… |
-| Separate scene | Follow the order and keep a checkable record at each… | Do not treat a repost as first-hand footage; show the… | [ ] Unverified images are marked unverified with no definite… |
+| Unverified information does not get a certain tone or sentimental music | Label which part is the reporter on scene and which is a user repost | Find a second independent source, the original uploader, and the time and place | [ ] Reporter footage and user reposts are labeled |
+| Do not treat a repost as first-hand footage; show the source chain | Mark unverified images as unverified and do not attach a definite conclusion | Do not treat a repost as first-hand footage; show the source chain | [ ] A second independent source, original uploader, time, and place were sought |
+| Separate scene | Follow the order and keep a checkable record at each step | Do not treat a repost as first-hand footage; show the source chain | [ ] Unverified images are marked unverified with no definite conclusion |
 
 ## Failure and fix
 

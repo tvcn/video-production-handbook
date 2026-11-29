@@ -44,7 +44,7 @@ sources:
 
 ## Start with the answer
 
-Task：Keep one foreground object for blocking and one empty background…
+Task：Keep one foreground object for blocking and one empty background area to breathe
 
 Conclusion：Set dressing is not shopping for pretty objects; each prop answers why this person kept it.
 
@@ -55,8 +55,8 @@ Conclusion：Set dressing is not shopping for pretty objects; each prop answers 
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Write one origin line for every… | Dressing must not steal performance. Too much color or pattern and the audience watches the wall; calm the background first |
-| Field conditions | Field practice: Write one origin line per p… | Do not turn the set into a junk shop; too much information means none |
+| Core use | Summary and field note: Write one origin line for every prop: who bought it, how long it has been used, why it was kept | Dressing must not steal performance. Too much color or pattern and the audience watches the wall; calm the background first |
+| Field conditions | Field practice: Write one origin line per prop: who bought it, how long they kept it, why it stayed | Do not turn the set into a junk shop; too much information means none |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Dressing must not steal performance. Too much color or pattern and the audience watches the wall; calm the background first.</p>
@@ -73,23 +73,23 @@ Conditions: Set dressing is not shopping for pretty objects;
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Write one origin line per prop: who bought it, how long they kept it, why it stayed | Every prop left in frame has an origin line you… |
-| 2 | Shoot a wide plus details of the table, hands, and wardrobe before rolling | Wide and detail photos match and props do not drift… |
-| 3 | Remove props that neither move the action nor explain the character | At least one non-action decoration was removed so the frame… |
+| 1 | Write one origin line per prop: who bought it, how long they kept it, why it stayed | Every prop left in frame has an origin line you can say aloud |
+| 2 | Shoot a wide plus details of the table, hands, and wardrobe before rolling | Wide and detail photos match and props do not drift between setups |
+| 3 | Remove props that neither move the action nor explain the character | At least one non-action decoration was removed so the frame reads more clearly |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Dressing must not steal performance. | Write one origin line per prop: who bought it, how… | Shoot a wide plus details of the table, hands, and… | Every prop left in frame has an origin line you… |
-| Do not turn the set into a junk shop; too… | Remove props that neither move the action nor explain the… | Check 1 is only staged (“Every prop left in frame… | Wide and detail photos match and props do not drift… |
-| Set dressing is not shopping for pretty objects; | Keep one foreground object for blocking and one empty background… | Do not turn the set into a junk shop; too… | At least one non-action decoration was removed so the frame… |
+| Dressing must not steal performance. | Write one origin line per prop: who bought it, how long they kept it, why it stayed | Shoot a wide plus details of the table, hands, and wardrobe before rolling | Every prop left in frame has an origin line you can say aloud |
+| Do not turn the set into a junk shop; too much information means none | Remove props that neither move the action nor explain the character | Check 1 is only staged (“Every prop left in frame has an origin line you can say aloud | Wide and detail photos match and props do not drift between setups |
+| Set dressing is not shopping for pretty objects; | Keep one foreground object for blocking and one empty background area to breathe | Do not turn the set into a junk shop; too much information means none | At least one non-action decoration was removed so the frame reads more clearly |
 
 ## Failure and fix
 
 <p>Do not turn the set into a junk shop; too much information means none.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Every prop left in frame has an origin line yo…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Wide and detail photos match and props do not…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not turn the set into a junk shop; too much information means none.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Every prop left in frame has an origin line you can say aloud”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Wide and detail photos match and props do not drift between setups”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not turn the set into a junk shop; too much information means none.</li></ul>
 
 ## Reusable output
 

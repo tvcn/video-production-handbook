@@ -88,19 +88,19 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not make the bridge just a volume drop; without a visual turn… | Rewrite row one of the condition sheet as a tickable version of The verse establishes where the person is | Return to the single page Music Video Template: Verse, Chorus, Memory | A third person can restate the input |
-| Do not illustrate every lyric; that is a slideshow, not an MV. | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
-| Only the result is kept, not the condition | Rewrite The bridge changes space or relationship, not just volume as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
-| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+| The verse is shot as lyric illustration | Establish where the person is in the verse and film one repeatable action | Remove line-by-line illustration and keep only space and relationship | With sound off, a viewer can name the place and the person |
+| The chorus is only louder | Give the chorus one repeatable memory action and cut on the drum beat | Repeat the same action in three different spaces | A viewer can gesture the chorus action afterwards |
+| The bridge is only quieter | Change space or relationship in the bridge, not just the volume | Shoot the bridge as one leaving or approaching movement | The spatial relationship is clearly different before and after |
+| The cut follows dialogue | Cut on musical beats and section turns, not on lines | Put dialogue into captions and let the picture follow the beat | With vocals off, verse, chorus and bridge are still readable |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not make the bridge just a volume drop; without a visual turn… | Input conditions were never written in a checkable form | Rewrite row one with The verse establishes where the person is |
-| Do not illustrate every lyric; that is a slideshow, not an MV. | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
-| Only the result is kept, not the condition | The acceptance line states a conclusion, not an observable signal | Rewrite The bridge changes space or relationship, not just volume as a concrete action or state |
-| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+| It looks like a lyric slideshow | Each line was translated directly into a picture | Replace literal illustrations with space and character action |
+| The chorus is forgettable | There is no repeated action, only a volume change | Design one repeatable action and align it with the beat |
+| The bridge is ignored | Only the volume changed and there is no visual turn | Change space or relationship so the turn is visible |
+| The edit fights the music | It was cut to dialogue instead of section points | Re-cut to drum beats and section turns |
 
 ## Acceptance checklist
 

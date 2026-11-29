@@ -15,7 +15,7 @@ canonical_path: /article/keying/
 status: published
 diagram: /images/diagrams/zh/keying.svg
 diagram_alt: 抠像：先抠边缘，再调色的结构示意图。
-diagram_caption: 看“先看头发、手指、透明杯三类边缘”和“先粗后细抠两遍，边缘加 1 到 2 …”两处，判断剪掉一个镜头后，节奏是更快还是更乱。
+diagram_caption: 看“先看头发、手指、透明杯三类边缘”和“先先粗后细抠两遍，边缘加 1 到 2 像素羽化，再处理溢色”两处，判断剪掉一个镜头后，节奏是更快还是更乱。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -31,7 +31,7 @@ source_kind: experience
 <h2>图解</h2>
 <figure data-media-id="keying-core">
   <img src="/images/diagrams/zh/keying.svg" alt="抠像：先抠边缘，再调色的结构示意图。">
-  <figcaption>看“先看头发、手指、透明杯三类边缘”和“先粗后细抠两遍，边缘加 1 到 2 …”两处，判断剪掉一个镜头后，节奏是更快还是更乱。</figcaption>
+  <figcaption>看“先看头发、手指、透明杯三类边缘”和“先先粗后细抠两遍，边缘加 1 到 2 像素羽化，再处理溢色”两处，判断剪掉一个镜头后，节奏是更快还是更乱。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -54,7 +54,7 @@ source_kind: experience
 
 | 输入/条件 | 从哪里确认 | 不适用或常见错误 |
 |---|---|---|
-| 核心用途 | 摘要与现场说明：先看边缘：头发、手指、透明杯；先粗后细抠两遍，边缘加 1 到… | 本页只解决一个具体问题，不替代其他页的判断 |
+| 核心用途 | 摘要与现场说明：先看边缘：头发、手指、透明杯；先粗后细抠两遍，边缘加 1 到 2 像素羽化，再处理溢色 | 本页只解决一个具体问题，不替代其他页的判断 |
 | 现场条件 | 现场做法：先看头发、手指、透明杯三类边缘 | 现场条件变化时结论可能失效 |
 | 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
 

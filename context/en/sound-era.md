@@ -94,9 +94,9 @@ Conditions: Sound turned cinema from watching action to hearing people
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not cover unintelligible dialogue with music. | Watch The Jazz Singer and count minutes of synchronized dialogue… | Count how many title cards remain. | The Jazz Singer has only limited synchronized dialogue and song. |
-| Do not assume sound films talk throughout; early features still… | Note how microphones constrain camera and blocking. | Do not assume sound films talk throughout; early features still… | Remaining title-card passages are counted. |
-| Sound turned cinema from watching action to hearing people | Do not cover unintelligible dialogue with music. | Do not assume sound films talk throughout; early features still… | A specific microphone constraint on camera or blocking is named. |
+| Do not cover unintelligible dialogue with music. | Watch The Jazz Singer and count minutes of synchronized dialogue and song | Count how many title cards remain. | The Jazz Singer has only limited synchronized dialogue and song. |
+| Do not assume sound films talk throughout; early features still rely mostly on title cards | Note how microphones constrain camera and blocking. | Do not assume sound films talk throughout; early features still rely mostly on title cards | Remaining title-card passages are counted. |
+| Sound turned cinema from watching action to hearing people | Do not cover unintelligible dialogue with music. | Do not assume sound films talk throughout; early features still rely mostly on title cards | A specific microphone constraint on camera or blocking is named. |
 
 ## Failure and fix
 

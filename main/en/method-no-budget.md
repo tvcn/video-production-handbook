@@ -46,7 +46,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Spend on what the audience feels most: sound, actors, one…
+Task：Spend on what the audience feels most: sound, actors, one key prop
 
 Conclusion：Cut scale, not structure; a simple film you can finish beats a better one you cannot.
 
@@ -79,8 +79,8 @@ Conclusion：Cut scale, not structure; a simple film you can finish beats a bett
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Cut crowds, night exteriors, an… | Low cost is not roughness. The image can be simple, but sound must be audible and the story must change. Those are the floor, not budget lines |
-| Field conditions | Field practice: A commercial brand that say… | Do not hide behind “we will shoot it when we have money.” Make a version you can deliver now. Boundary This page only covers “Your Budget Is Zero”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first |
+| Core use | Summary and field note: Cut crowds, night exteriors, and vehicles | Low cost is not roughness. The image can be simple, but sound must be audible and the story must change. Those are the floor, not budget lines |
+| Field conditions | Field practice: A commercial brand that says “show us the result, then we'll talk money | Do not hide behind “we will shoot it when we have money.” Make a version you can deliver now. Boundary This page only covers “Your Budget Is Zero”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Low cost is not roughness. The image can be simple, but sound must be audible and the story must change. Those are the floor, not budget lines.</p>
@@ -98,16 +98,16 @@ Conditions: Cut scale
 | Step | Operation | Observable result |
 |---|---|---|
 | 1 | A commercial brand that says “show us the result, then we'll talk money.” That is a spec pitch, not a collaboration | Locations and characters are reduced to one or two. |
-| 2 | A project that asks you to front location, gear or talent costs. Zero budget is not zero cost | The film is finished with available light, existing rooms, a… |
-| 3 | Client owns all rights and asks for unlimited revisions. With no budget, lock scope even harder | Sound is clean, the crew ate, and the film can… |
+| 2 | A project that asks you to front location, gear or talent costs. Zero budget is not zero cost | The film is finished with available light, existing rooms, a phone, or borrowed gear) does not change, do not add gear or budget |
+| 3 | Client owns all rights and asks for unlimited revisions. With no budget, lock scope even harder | Sound is clean, the crew ate, and the film can be delivered |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Low cost is not roughness. | Reduce the script to one or two locations and one… | Use available light, existing rooms, a phone, or borrowed gear. | Locations and characters are reduced to one or two. |
-| Do not hide behind “we will shoot it when we… | Spend what is left on sound and a meal for… | Do not hide behind “we will shoot it when we… | The film is finished with available light, existing rooms, a… |
-| Cut scale | Spend on what the audience feels most: sound, actors, one… | This page only covers “Your Budget Is Zero”; it does… | Sound is clean, the crew ate, and the film can… |
+| Low cost is not roughness. | Reduce the script to one or two locations and one or two characters | Use available light, existing rooms, a phone, or borrowed gear. | Locations and characters are reduced to one or two. |
+| Do not hide behind “we will shoot it when we have money | Spend what is left on sound and a meal for the crew | Do not hide behind “we will shoot it when we have money | The film is finished with available light, existing rooms, a phone, or borrowed gear) does not change, do not add gear or budget |
+| Cut scale | Spend on what the audience feels most: sound, actors, one key prop | This page only covers “Your Budget Is Zero”; it does not replace You Have No Coverage, You Have No Lights, 16mm: Cinema Left the Theater | Sound is clean, the crew ate, and the film can be delivered |
 
 ## Failure and fix
 

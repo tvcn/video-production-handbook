@@ -56,8 +56,8 @@ Conclusion：Secondary correction changes one area: skin, sky, wardrobe. More ar
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Pick one area: face or sky. Fea… | Secondary is not a local filter. Feather the edge and track motion; hard edges and drifting masks read as fake immediately |
-| Field conditions | Field practice: Choose one region: face or… | Do not change five regions at once; every edge leaves a trace |
+| Core use | Summary and field note: Pick one area: face or sky. Feather the qualifier 10 to 20 pixels, keep the change under five percent, and toggle it off to check | Secondary is not a local filter. Feather the edge and track motion; hard edges and drifting masks read as fake immediately |
+| Field conditions | Field practice: Choose one region: face or sky | Do not change five regions at once; every edge leaves a trace |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Secondary is not a local filter. Feather the edge and track motion; hard edges and drifting masks read as fake immediately.</p>
@@ -76,21 +76,21 @@ Conditions: Secondary correction changes one area: skin
 |---|---|---|
 | 1 | Choose one region: face or sky | Only one region moved and neighboring colors are untouched. |
 | 2 | Feather the qualifier 10 to 20 pixels and keep the change under five percent | Feathering looks natural with no halo, jagged edge, or patch. |
-| 3 | Toggle the node and check for halo or color patch at the edge | With the node off, the audience cannot tell which area… |
+| 3 | Toggle the node and check for halo or color patch at the edge | With the node off, the audience cannot tell which area was isolated |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Secondary is not a local filter. | Choose one region: face or sky. | Feather the qualifier 10 to 20 pixels and keep the… | Only one region moved and neighboring colors are untouched. |
-| Do not change five regions at once; every edge leaves… | Toggle the node and check for halo or color patch… | Check 1 is only staged (“Only one region moved and… | Feathering looks natural with no halo, jagged edge, or patch. |
-| Secondary correction changes one area: skin | One node, one purpose, named clearly. | Do not change five regions at once; every edge leaves… | With the node off, the audience cannot tell which area… |
+| Secondary is not a local filter. | Choose one region: face or sky. | Feather the qualifier 10 to 20 pixels and keep the change under five percent | Only one region moved and neighboring colors are untouched. |
+| Do not change five regions at once; every edge leaves a trace | Toggle the node and check for halo or color patch at the edge | Check 1 is only staged (“Only one region moved and neighboring colors are untouched | Feathering looks natural with no halo, jagged edge, or patch. |
+| Secondary correction changes one area: skin | One node, one purpose, named clearly. | Do not change five regions at once; every edge leaves a trace | With the node off, the audience cannot tell which area was isolated |
 
 ## Failure and fix
 
 <p>Do not change five regions at once; every edge leaves a trace.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Only one region moved and neighboring colors a…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Feathering looks natural with no halo, jagged…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not change five regions at once; every edge leaves a trace.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Only one region moved and neighboring colors are untouched”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Feathering looks natural with no halo, jagged edge, or patch”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not change five regions at once; every edge leaves a trace.</li></ul>
 
 ## Reusable output
 

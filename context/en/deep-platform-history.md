@@ -43,7 +43,7 @@ sources:
 
 ## Start with the answer
 
-Task：A director puts the same three-minute short in three places…
+Task：A director puts the same three-minute short in three places: a late-night TV slot, a video-site front page and a short-video feed
 
 Conclusion：Platforms are not neutral containers. From channels to feeds, the entry, attention and duration changed, and so did the grammar of images.
 
@@ -60,15 +60,15 @@ Conclusion：Platforms are not neutral containers. From channels to feeds, the e
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Confirm gear, scene and acceptanc… | This is a framework for viewing conditions, not an industry study, and it does not replace the platform's current rules. Regions and platforms do not move in sync; the channel, site and feed timelines differ across China, the US and Europe. Mark region and period when writing platform history; do not flatten the world into one line |
-| Field conditions | Field practice: Where the entry is: does the… | Conclusions may fail when conditions change |
+| Core use | Summary and field note: Confirm gear, scene and acceptance column | This is a framework for viewing conditions, not an industry study, and it does not replace the platform's current rules. Regions and platforms do not move in sync; the channel, site and feed timelines differ across China, the US and Europe. Mark region and period when writing platform history; do not flatten the world into one line |
+| Field conditions | Field practice: Where the entry is: does the viewer open a channel, search a title or get pushed by a feed | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>This is a framework for viewing conditions, not an industry study, and it does not replace the platform's current rules. Regions and platforms do not move in sync; the channel, site and feed timelines differ across China, the US and Europe. Mark region and period when writing platform history; do not flatten the world into one line.</p>
 
 ## Do this
 
-Where the entry is: does the viewer open a channel…
+Where the entry is: does the viewer open a channel, search a title or get pushed by a feed
 
 ## Worked example
 
@@ -77,17 +77,17 @@ Conditions: Platforms are not neutral containers.
 | Step | Operation | Observable result |
 |---|---|---|
 | 1 | Where the entry is: does the viewer open a channel, search a title or get pushed by a feed? The entry decides the opening | Can name the entry for each of the three stages. |
-| 2 | What sets duration: a schedule gives a fixed slot, a site gives a progress bar, a feed gives the cost of swiping away | The same subject has three different openings, driven by entry… |
+| 2 | What sets duration: a schedule gives a fixed slot, a site gives a progress bar, a feed gives the cost of swiping away | The same subject has three different openings, driven by entry, not showing off |
 | 3 | Person or problem in the first three seconds: a feed with no person leaves the viewer unsure who they are watching | Platform rules are written as conditions, not as style. |
-| 4 | Whether the ending loops: a feed replays and the ending meets the opening; a channel does not | At least one long-tail version exists, not only the feed… |
+| 4 | Whether the ending loops: a feed replays and the ending meets the opening; a channel does not | At least one long-tail version exists, not only the feed cut |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This is a framework for viewing conditions, not an industry… | Where the entry is: does the viewer open a channel… | What sets duration: a schedule gives a fixed slot, a… | Can name the entry for each of the three stages. |
-| This is a framework for viewing conditions, not an industry… | Person or problem in the first three seconds: a feed… | Treating the algorithm as the work: cutting the film into… | The same subject has three different openings, driven by entry… |
-| Platforms are not neutral containers. | A director puts the same three-minute short in three places… | Ignoring distribution: releasing only in the feed, with no channel… | Platform rules are written as conditions, not as style. |
+| This is a framework for viewing conditions, not an industry study, and it does not replace the platform's current rules | Where the entry is: does the viewer open a channel, search a title or get pushed by a feed | What sets duration: a schedule gives a fixed slot, a site gives a progress bar, a feed gives the cost of swiping away | Can name the entry for each of the three stages. |
+| This is a framework for viewing conditions, not an industry study, and it does not replace the platform's current rules | Person or problem in the first three seconds: a feed with no person leaves the viewer unsure who they are watching | Treating the algorithm as the work: cutting the film into a reversal every three seconds for completion, until the story is gone | The same subject has three different openings, driven by entry, not showing off |
+| Platforms are not neutral containers. | A director puts the same three-minute short in three places: a late-night TV slot, a video-site front page and a short-video feed | Ignoring distribution: releasing only in the feed, with no channel or site version, so long-tail viewers cannot find it | Platform rules are written as conditions, not as style. |
 
 ## Failure and fix
 

@@ -54,8 +54,8 @@ Conclusion：Hard light is not ugly; shadows shape the space. The problem is usu
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Use the hard source as a side l… | Hard is not “no lighting.” It needs more precise placement and control; a wrong shadow direction looks like an accident |
-| Field conditions | Field practice: Place the hard source to th… | Do not fire hard light straight into the face; the shadow becomes a stain on the skin |
+| Core use | Summary and field note: Use the hard source as a side light and watch where the shadow lands | Hard is not “no lighting.” It needs more precise placement and control; a wrong shadow direction looks like an accident |
+| Field conditions | Field practice: Place the hard source to the side so the shadow falls on the wall or background | Do not fire hard light straight into the face; the shadow becomes a stain on the skin |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Hard is not “no lighting.” It needs more precise placement and control; a wrong shadow direction looks like an accident.</p>
@@ -72,23 +72,23 @@ Conditions: Hard light is not ugly;
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Place the hard source to the side so the shadow falls on the wall or background | The shadow falls on the background or wall and becomes… |
-| 2 | Watch whether the shadow cuts across an eye or the mouth | Eyes and mouth are not cut by shadow and features… |
-| 3 | If it hits a feature, move the lamp or actor ten centimeters and shoot again | The fix moved the lamp or actor ten centimeters instead… |
+| 1 | Place the hard source to the side so the shadow falls on the wall or background | The shadow falls on the background or wall and becomes part of the composition |
+| 2 | Watch whether the shadow cuts across an eye or the mouth | Eyes and mouth are not cut by shadow and features remain readable |
+| 3 | If it hits a feature, move the lamp or actor ten centimeters and shoot again | The fix moved the lamp or actor ten centimeters instead of swapping in a softbox |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Hard is not “no lighting.” It needs more precise placement… | Place the hard source to the side so the shadow… | Watch whether the shadow cuts across an eye or the… | The shadow falls on the background or wall and becomes… |
-| Do not fire hard light straight into the face; the… | If it hits a feature, move the lamp or actor… | Check 1 is only staged (“The shadow falls on the… | Eyes and mouth are not cut by shadow and features… |
-| Hard light is not ugly; | Hard light suits power, conflict and texture. | Do not fire hard light straight into the face; the… | The fix moved the lamp or actor ten centimeters instead… |
+| Hard is not “no lighting.” It needs more precise placement and control | Place the hard source to the side so the shadow falls on the wall or background | Watch whether the shadow cuts across an eye or the mouth | The shadow falls on the background or wall and becomes part of the composition |
+| Do not fire hard light straight into the face; the shadow becomes a stain on the skin | If it hits a feature, move the lamp or actor ten centimeters and shoot again | Check 1 is only staged (“The shadow falls on the background or wall and becomes part of the composition | Eyes and mouth are not cut by shadow and features remain readable |
+| Hard light is not ugly; | Hard light suits power, conflict and texture. | Do not fire hard light straight into the face; the shadow becomes a stain on the skin | The fix moved the lamp or actor ten centimeters instead of swapping in a softbox |
 
 ## Failure and fix
 
 <p>Do not fire hard light straight into the face; the shadow becomes a stain on the skin.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The shadow falls on the background or wall and…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Eyes and mouth are not cut by shadow and featu…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not fire hard light straight into the face; the shadow becomes a stain on the skin.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The shadow falls on the background or wall and becomes part of the composition”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Eyes and mouth are not cut by shadow and features remain readable”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not fire hard light straight into the face; the shadow becomes a stain on the skin.</li></ul>
 
 ## Reusable output
 

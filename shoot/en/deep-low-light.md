@@ -43,7 +43,7 @@ sources:
 
 ## Start with the answer
 
-Task：Ten at night, two people talk on a street corner.…
+Task：Ten at night, two people talk on a street corner. The only sources are a sodium lamp and a closed shop's light box
 
 Conclusion：Low light is not about raising ISO. Decide which blacks can stay black, then use practicals and shutter to buy back detail.
 
@@ -61,14 +61,14 @@ Conclusion：Low light is not about raising ISO. Decide which blacks can stay bl
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Core use | Summary and field note: Confirm gear, scene and accepta… | This works for documentary, street and night dialogue. It is not for commercials that need clean commercial images, and it does not replace lighting. Low light is not “the darker the better”: if the audience cannot see what the character is doing, dark is a failure. Safety counts too: check the route, power and exit before a night shoot |
-| Field conditions | Field practice: Highlights: signs, car wind… | Conclusions may fail when conditions change |
+| Field conditions | Field practice: Highlights: signs, car windows and street lamps should not clip | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>This works for documentary, street and night dialogue. It is not for commercials that need clean commercial images, and it does not replace lighting. Low light is not “the darker the better”: if the audience cannot see what the character is doing, dark is a failure. Safety counts too: check the route, power and exit before a night shoot.</p>
 
 ## Do this
 
-Highlights: signs, car windows and street lamps should not clip…
+Highlights: signs, car windows and street lamps should not clip; once they do, post cannot bring them back
 
 ## Worked example
 
@@ -77,17 +77,17 @@ Conditions: Low light is not about raising ISO.
 | Step | Operation | Observable result |
 |---|---|---|
 | 1 | Highlights: signs, car windows and street lamps should not clip; once they do, post cannot bring them back | Highlights have detail; signs and car windows are not clipped. |
-| 2 | Where noise sits: noise in the deep shadows is tolerable; noise on faces and clothing makes people look dirty | Face noise is acceptable and shadow noise does not pull… |
+| 2 | Where noise sits: noise in the deep shadows is tolerable; noise on faces and clothing makes people look dirty | Face noise is acceptable and shadow noise does not pull attention |
 | 3 | Shutter smear: hands and feet blur when people walk, which means the shutter is too slow, not the ISO too high | Hands and feet do not smear when people walk. |
-| 4 | Colour temperature: sodium orange, light-box green and phone blue split the face into three colours | At least one practical carries direction; the scene does not… |
+| 4 | Colour temperature: sodium orange, light-box green and phone blue split the face into three colours | At least one practical carries direction; the scene does not depend entirely on an added lamp |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This works for documentary, street and night dialogue. | Highlights: signs, car windows and street lamps should not clip… | Where noise sits: noise in the deep shadows is tolerable… | Highlights have detail; signs and car windows are not clipped. |
-| This works for documentary, street and night dialogue. | Shutter smear: hands and feet blur when people walk, which… | Max ISO: pushing to 12800 brightens the face but breaks… | Face noise is acceptable and shadow noise does not pull… |
-| Low light is not about raising ISO. | Ten at night, two people talk on a street corner.… | Street lamp as key: the lamp is overhead and the… | Hands and feet do not smear when people walk. |
+| This works for documentary, street and night dialogue. | Highlights: signs, car windows and street lamps should not clip; once they do, post cannot bring them back | Where noise sits: noise in the deep shadows is tolerable… | Highlights have detail; signs and car windows are not clipped. |
+| This works for documentary, street and night dialogue. | Shutter smear: hands and feet blur when people walk, which means the shutter is too slow, not the ISO too high | Max ISO: pushing to 12800 brightens the face but breaks colour and detail | Face noise is acceptable and shadow noise does not pull attention |
+| Low light is not about raising ISO. | Ten at night, two people talk on a street corner. The only sources are a sodium lamp and a closed shop's light box | Street lamp as key: the lamp is overhead and the eye sockets go black | Hands and feet do not smear when people walk. |
 
 ## Failure and fix
 

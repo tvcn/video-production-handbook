@@ -41,7 +41,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each…
+Task：Follow the order and keep a checkable record at each step
 
 Conclusion：A location release states hours, areas, disruption, damage, and footage rights.
 
@@ -85,15 +85,15 @@ Conditions: A location release states hours
 |---|---|---|
 | 1 | State dates, hours, and exact areas | [ ] The release states dates, hours, and exact areas |
 | 2 | State allowed disruption, such as how many passages may be closed | [ ] Disruption has numbers, such as passages closed |
-| 3 | State damage liability, footage use, and an on-site contact | [ ] Damage liability, footage use, and an on-site contact… |
+| 3 | State damage liability, footage use, and an on-site contact | [ ] Damage liability, footage use, and an on-site contact are present |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Verbal yes is not a permit. | State dates, hours, and exact areas. | State allowed disruption, such as how many passages may be… | [ ] The release states dates, hours, and exact areas |
-| Do not write only “permission to shoot”; without time, area… | State damage liability, footage use, and an on-site contact. | Do not write only “permission to shoot”; without time, area… | [ ] Disruption has numbers, such as passages closed |
-| A location release states hours | Follow the order and keep a checkable record at each… | This English page keeps mainland-China examples where they are part… | [ ] Damage liability, footage use, and an on-site contact… |
+| Verbal yes is not a permit. | State dates, hours, and exact areas. | State allowed disruption, such as how many passages may be closed | [ ] The release states dates, hours, and exact areas |
+| Do not write only “permission to shoot”; without time, area, and damage terms, the set argues | State damage liability, footage use, and an on-site contact. | Do not write only “permission to shoot”; without time, area, and damage terms, the set argues | [ ] Disruption has numbers, such as passages closed |
+| A location release states hours | Follow the order and keep a checkable record at each step | This English page keeps mainland-China examples where they are part of the method | [ ] Damage liability, footage use, and an on-site contact are present |
 
 ## Failure and fix
 

@@ -69,8 +69,8 @@ Conclusion：Drop music six dB, then ask whether the scene needs it at all.
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Lower the music by 6 dB and ask… | This page only covers “Music Covers the Dialogue”; it does not replace You Cannot Find Actors, Your Budget Is Zero, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
-| Field conditions | Field practice: Solo the dialogue and confi… | Do not fill every silence with music; quiet is also rhythm |
+| Core use | Summary and field note: Lower the music by 6 dB and ask whether it is needed at all | This page only covers “Music Covers the Dialogue”; it does not replace You Cannot Find Actors, Your Budget Is Zero, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
+| Field conditions | Field practice: Solo the dialogue and confirm every word is audible” is not the main problem, start with “Lower the music six to ten dB under dialogue, or use sidechain and automation” | Do not fill every silence with music; quiet is also rhythm |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -87,9 +87,9 @@ Reproduce once with this page's object: Solo the dialogue and confirm every word
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Music Covers the Dialogue”; it does… | Solo the dialogue and confirm every word is audible. | Lower the music six to ten dB under dialogue, or… | Soloed dialogue is intelligible word for word. |
-| Do not fill every silence with music; quiet is also… | If it still masks words, cut the music and let… | With “Music Covers the Dialogue”, these three moves make it… | Music under dialogue is down six to ten dB. |
-| Drop music six dB | For “Music Covers the Dialogue”, check three directions first. | With “Music Covers the Dialogue”, these three moves make it… | If it still masks words, the music is cut and… |
+| This page only covers “Music Covers the Dialogue”; it does not replace You Cannot Find Actors, Your Budget Is Zero, 16mm: Cinema Left the Theater | Solo the dialogue and confirm every word is audible. | Lower the music six to ten dB under dialogue, or use sidechain and automation” | Soloed dialogue is intelligible word for word. |
+| Do not fill every silence with music; quiet is also rhythm | If it still masks words, cut the music and let room tone carry the scene | With “Music Covers the Dialogue”, these three moves make it worse | Music under dialogue is down six to ten dB. |
+| Drop music six dB | For “Music Covers the Dialogue”, check three directions first. | With “Music Covers the Dialogue”, these three moves make it worse | If it still masks words, the music is cut and room tone carries the scene |
 
 ## Failure and fix
 

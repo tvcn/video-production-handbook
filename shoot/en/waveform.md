@@ -46,7 +46,7 @@ sources:
 
 ## Start with the answer
 
-Task：Use waveform with zebras and vectorscope: waveform for luma, vector…
+Task：Use waveform with zebras and vectorscope: waveform for luma, vector for color, zebra for a specific highlight range
 
 Conclusion：The waveform measures brightness, not beauty. Protect highlights first, then decide how much shadow to keep.
 
@@ -57,8 +57,8 @@ Conclusion：The waveform measures brightness, not beauty. Protect highlights fi
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Put the face at 55 to 65 IRE an… | The waveform is not a judge of composition or performance. Backlit silhouettes, night scenes and stylized low contrast can look “wrong” on the scope and still work. Play it back |
-| Field conditions | Field practice: Place the face between 55 a… | Do not let the waveform clip and plan to recover it later; clipped highlights are gone |
+| Core use | Summary and field note: Put the face at 55 to 65 IRE and keep the sky under 95 | The waveform is not a judge of composition or performance. Backlit silhouettes, night scenes and stylized low contrast can look “wrong” on the scope and still work. Play it back |
+| Field conditions | Field practice: Place the face between 55 and 65 IRE | Do not let the waveform clip and plan to recover it later; clipped highlights are gone |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>The waveform is not a judge of composition or performance. Backlit silhouettes, night scenes and stylized low contrast can look “wrong” on the scope and still work. Play it back.</p>
@@ -75,23 +75,23 @@ Conditions: The waveform measures brightness
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Place the face between 55 and 65 IRE | Skin sits between 55 and 65 IRE with no flat… |
-| 2 | Bring the sky or window below 95 IRE so detail survives | Sky or window still holds detail and the trace does… |
-| 3 | If the trace still clips, cut a stop of light or add ND; do not plan to recover it in post | When exposure clips, light or ND changes first; ISO is… |
+| 1 | Place the face between 55 and 65 IRE | Skin sits between 55 and 65 IRE with no flat white patch |
+| 2 | Bring the sky or window below 95 IRE so detail survives | Sky or window still holds detail and the trace does not sit on the ceiling |
+| 3 | If the trace still clips, cut a stop of light or add ND; do not plan to recover it in post | When exposure clips, light or ND changes first; ISO is not pushed to compensate |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| The waveform is not a judge of composition or performance.… | Place the face between 55 and 65 IRE. | Bring the sky or window below 95 IRE so detail… | Skin sits between 55 and 65 IRE with no flat… |
-| Do not let the waveform clip and plan to recover… | If the trace still clips, cut a stop of light… | Check 1 is only staged (“Skin sits between 55 and… | Sky or window still holds detail and the trace does… |
-| The waveform measures brightness | Use waveform with zebras and vectorscope: waveform for luma, vector… | Do not let the waveform clip and plan to recover… | When exposure clips, light or ND changes first; ISO is… |
+| The waveform is not a judge of composition or performance. Backlit silhouettes, night scenes and stylized low contrast can look “wrong” on the scope and still work | Place the face between 55 and 65 IRE. | Bring the sky or window below 95 IRE so detail survives | Skin sits between 55 and 65 IRE with no flat white patch |
+| Do not let the waveform clip and plan to recover it later | If the trace still clips, cut a stop of light or add ND | Check 1 is only staged (“Skin sits between 55 and 65 IRE with no flat white patch | Sky or window still holds detail and the trace does not sit on the ceiling |
+| The waveform measures brightness | Use waveform with zebras and vectorscope: waveform for luma, vector for color, zebra for a specific highlight range | Do not let the waveform clip and plan to recover it later | When exposure clips, light or ND changes first; ISO is not pushed to compensate |
 
 ## Failure and fix
 
 <p>Do not let the waveform clip and plan to recover it later; clipped highlights are gone.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Skin sits between 55 and 65 IRE with no flat w…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Sky or window still holds detail and the trace…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not let the waveform clip and plan to recover it later; clipped highlights are gone.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Skin sits between 55 and 65 IRE with no flat white patch”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Sky or window still holds detail and the trace does not sit on the ceiling”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not let the waveform clip and plan to recover it later; clipped highlights are gone.</li></ul>
 
 ## Reusable output
 

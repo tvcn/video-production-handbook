@@ -15,7 +15,7 @@ canonical_path: /article/method-dark-footage/
 status: published
 diagram: /images/diagrams/zh/method-dark-footage.svg
 diagram_alt: 暗部很脏的结构示意图。
-diagram_caption: 看“把 ISO 降到原生档，宁可画面暗一…”和“用一盏小灯或反光板给暗部补四分之一档…”两处，判断症状能不能被复述成一句可观察的话。
+diagram_caption: 看“把 ISO 降到原生档，宁可画面暗一点”和“用一盏小灯或反光板给暗部补四分之一档，不要正面打亮”两处，判断症状能不能被复述成一句可观察的话。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -32,7 +32,7 @@ source_kind: experience
 <h2>图解</h2>
 <figure data-media-id="method-dark-footage-core">
   <img src="/images/diagrams/zh/method-dark-footage.svg" alt="暗部很脏的结构示意图。">
-  <figcaption>看“把 ISO 降到原生档，宁可画面暗一…”和“用一盏小灯或反光板给暗部补四分之一档…”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
+  <figcaption>看“把 ISO 降到原生档，宁可画面暗一点”和“用一盏小灯或反光板给暗部补四分之一档，不要正面打亮”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

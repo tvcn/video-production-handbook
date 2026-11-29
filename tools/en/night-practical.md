@@ -45,7 +45,7 @@ sources:
 
 ## Start with the answer
 
-Task：Play back a take and check shadows for blocks and…
+Task：Play back a take and check shadows for blocks and flicker
 
 Conclusion：Make the lamp in frame believable, then add a small face light; a big ratio looks fake.
 
@@ -56,8 +56,8 @@ Conclusion：Make the lamp in frame believable, then add a small face light; a b
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Keep the practical in frame at… | Night is not a brighter image. Blacks must stay black and lamps must read; a uniformly gray frame stops being night |
-| Field conditions | Field practice: Keep the practical in frame… | Do not lift the whole street; a flat night kills the practical motivation |
+| Core use | Summary and field note: Keep the practical in frame at 30 percent brightness | Night is not a brighter image. Blacks must stay black and lamps must read; a uniformly gray frame stops being night |
+| Field conditions | Field practice: Keep the practical in frame at 30 percent brightness | Do not lift the whole street; a flat night kills the practical motivation |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Night is not a brighter image. Blacks must stay black and lamps must read; a uniformly gray frame stops being night.</p>
@@ -74,23 +74,23 @@ Conditions: Make the lamp in frame believable
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Keep the practical in frame at 30 percent brightness | The practical in frame sits near 30 percent without blowing… |
-| 2 | Fill the face from the side with a small light | The face is filled from the side, not flat frontal… |
+| 1 | Keep the practical in frame at 30 percent brightness | The practical in frame sits near 30 percent without blowing out |
+| 2 | Fill the face from the side with a small light | The face is filled from the side, not flat frontal light |
 | 3 | Keep the background dark instead of lifting everything | The background stays dark and does not become daytime. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Night is not a brighter image. | Keep the practical in frame at 30 percent brightness. | Fill the face from the side with a small light. | The practical in frame sits near 30 percent without blowing… |
-| Do not lift the whole street; a flat night kills… | Keep the background dark instead of lifting everything. | Check 1 is only staged (“The practical in frame sits… | The face is filled from the side, not flat frontal… |
-| Make the lamp in frame believable | Play back a take and check shadows for blocks and… | Do not lift the whole street; a flat night kills… | The background stays dark and does not become daytime. |
+| Night is not a brighter image. | Keep the practical in frame at 30 percent brightness. | Fill the face from the side with a small light. | The practical in frame sits near 30 percent without blowing out |
+| Do not lift the whole street; a flat night kills the practical motivation | Keep the background dark instead of lifting everything. | Check 1 is only staged (“The practical in frame sits near 30 percent without blowing out | The face is filled from the side, not flat frontal light |
+| Make the lamp in frame believable | Play back a take and check shadows for blocks and flicker | Do not lift the whole street; a flat night kills the practical motivation | The background stays dark and does not become daytime. |
 
 ## Failure and fix
 
 <p>Do not lift the whole street; a flat night kills the practical motivation.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The practical in frame sits near 30 percent wi…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The face is filled from the side, not flat fro…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not lift the whole street; a flat night kills the practical motivation.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The practical in frame sits near 30 percent without blowing out”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The face is filled from the side, not flat frontal light”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not lift the whole street; a flat night kills the practical motivation.</li></ul>
 
 ## Reusable output
 

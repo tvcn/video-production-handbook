@@ -15,7 +15,7 @@ canonical_path: /article/export-fail-fix/
 status: published
 diagram: /images/diagrams/zh/export-fail-fix.svg
 diagram_alt: 导出失败排查：编码、磁盘、权限的结构示意图。
-diagram_caption: 看“读报错原文，记录失败的时间点和百分比”和“开始时失败查编码、路径和权限；固定点…”两处，判断这个参数能不能对应到一个具体的拍摄问题。
+diagram_caption: 看“读报错原文，记录失败的时间点和百分比”和“开始时失败查编码、路径和权限；固定点失败查素材和字体”两处，判断这个参数能不能对应到一个具体的拍摄问题。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -37,7 +37,7 @@ sources:
 <h2>图解</h2>
 <figure data-media-id="export-fail-fix-core">
   <img src="/images/diagrams/zh/export-fail-fix.svg" alt="导出失败排查：编码、磁盘、权限的结构示意图。">
-  <figcaption>看“读报错原文，记录失败的时间点和百分比”和“开始时失败查编码、路径和权限；固定点…”两处，判断这个参数能不能对应到一个具体的拍摄问题。</figcaption>
+  <figcaption>看“读报错原文，记录失败的时间点和百分比”和“开始时失败查编码、路径和权限；固定点失败查素材和字体”两处，判断这个参数能不能对应到一个具体的拍摄问题。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

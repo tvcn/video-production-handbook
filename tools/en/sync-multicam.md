@@ -42,7 +42,7 @@ sources:
 
 ## Start with the answer
 
-Task：Match frame rate, shutter and audio sample rate before rolling.…
+Task：Match frame rate, shutter and audio sample rate before rolling. Mixed frame rates force speed changes that break sound sync
 
 Conclusion：Sync timecode first, clap as backup; with both, the edit can cut confidently.
 
@@ -58,8 +58,8 @@ Conclusion：Sync timecode first, clap as backup; with both, the edit can cut co
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Sync timecode and clap once mor… | Syncing once is not syncing forever. Long takes drift; re-sync every twenty to thirty minutes or use timecode |
-| Field conditions | Field practice: Set one frame rate and time… | Do not rely on timecode alone; one camera off-code throws the whole multicam group |
+| Core use | Summary and field note: Sync timecode and clap once more | Syncing once is not syncing forever. Long takes drift; re-sync every twenty to thirty minutes or use timecode |
+| Field conditions | Field practice: Set one frame rate and timecode before rolling | Do not rely on timecode alone; one camera off-code throws the whole multicam group |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Syncing once is not syncing forever. Long takes drift; re-sync every twenty to thirty minutes or use timecode.</p>
@@ -78,21 +78,21 @@ Conditions: Sync timecode first
 |---|---|---|
 | 1 | Set one frame rate and timecode before rolling. Do not mix frame rates on one timeline | All cameras share timecode with a clap backup. |
 | 2 | Clap three times, one second apart, on every camera. Align on the first clap in post | A multicam clip exists with the correct camera count. |
-| 3 | After sync, pick a random action and check each camera. One frame is acceptable; two or more means drift | Switching follows the camera map and every shot&#x27;s source is… |
+| 3 | After sync, pick a random action and check each camera. One frame is acceptable; two or more means drift | Switching follows the camera map and every shot&#x27;s source is nameable |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Syncing once is not syncing forever. | Sync timecode, then clap once more. | Build a multicam clip in the edit. | All cameras share timecode with a clap backup. |
-| Do not rely on timecode alone; one camera off-code throws… | Switch by the camera map, not memory. | Check 1 is only staged (“All cameras share timecode with… | A multicam clip exists with the correct camera count. |
-| Sync timecode first | Match frame rate, shutter and audio sample rate before rolling.… | Do not rely on timecode alone; one camera off-code throws… | Switching follows the camera map and every shot&#x27;s source is… |
+| Do not rely on timecode alone; one camera off-code throws the whole multicam group | Switch by the camera map, not memory. | Check 1 is only staged (“All cameras share timecode with a clap backup”) | A multicam clip exists with the correct camera count. |
+| Sync timecode first | Match frame rate, shutter and audio sample rate before rolling. Mixed frame rates force speed changes that break sound sync | Do not rely on timecode alone; one camera off-code throws the whole multicam group | Switching follows the camera map and every shot&#x27;s source is nameable |
 
 ## Failure and fix
 
 <p>Do not rely on timecode alone; one camera off-code throws the whole multicam group.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“All cameras share timecode with a clap backup”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“A multicam clip exists with the correct camera…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not rely on timecode alone; one camera off-code throws the whole multicam group.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“All cameras share timecode with a clap backup”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“A multicam clip exists with the correct camera count”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not rely on timecode alone; one camera off-code throws the whole multicam group.</li></ul>
 
 ## Reusable output
 

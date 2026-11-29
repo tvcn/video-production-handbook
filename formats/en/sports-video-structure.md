@@ -79,8 +79,8 @@ Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iP
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | A sports film is not a slow-motion highlight. | Before the start | First failure | Each of six beats is one clear sentence. |
-| A sports film is not a slow-motion highlight. | Repeat training | Logo/drone first : the viewer does not know whose story… | Beat one is a problem/action, not a logo. |
-| A sports film is not a slow-motion highlight. | A sports film is not a slow-motion highlight. | Logo/drone first : the viewer does not know whose story… | At least one primary shot per beat. |
+| A sports film is not a slow-motion highlight. | Repeat training | Logo/drone first : the viewer does not know whose story this is | Beat one is a problem/action, not a logo. |
+| A sports film is not a slow-motion highlight. | A sports film is not a slow-motion highlight. | Logo/drone first : the viewer does not know whose story this is | At least one primary shot per beat. |
 
 ## Failure and fix
 

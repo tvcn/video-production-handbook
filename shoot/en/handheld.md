@@ -44,7 +44,7 @@ sources:
 
 ## Start with the answer
 
-Task：Handheld works for walking with a subject, tight spaces and…
+Task：Handheld works for walking with a subject, tight spaces and reactive coverage
 
 Conclusion：Handheld is not random shake; it turns the operator's breath into rhythm. Steady the feet first.
 
@@ -61,8 +61,8 @@ Conclusion：Handheld is not random shake; it turns the operator's breath into r
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Stand with feet shoulder-width,… | This page solves one concrete problem and does not replace other pages |
-| Field conditions | Field practice: Stand feet shoulder-width a… | Do not shake for style; movement without reason steals the performance |
+| Core use | Summary and field note: Stand with feet shoulder-width, elbows against the ribs, and breathe between takes | This page solves one concrete problem and does not replace other pages |
+| Field conditions | Field practice: Stand feet shoulder-width apart and keep elbows against the ribs | Do not shake for style; movement without reason steals the performance |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -77,23 +77,23 @@ Conditions: Handheld is not random shake;
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Stand feet shoulder-width apart and keep elbows against the ribs; breathe between takes | Shoot 10-second three-step takes at 24mm and 50mm; horizon drift… |
-| 2 | Walk three steps in ten seconds and let the body carry the camera, not the arms | Keep the head near the upper third; vertical drift under… |
+| 1 | Stand feet shoulder-width apart and keep elbows against the ribs; breathe between takes | Shoot 10-second three-step takes at 24mm and 50mm; horizon drift under 2% of frame height |
+| 2 | Walk three steps in ten seconds and let the body carry the camera, not the arms | Keep the head near the upper third; vertical drift under 2% of frame height |
 | 3 | Review: it should feel like breathing, not an earthquake | Breath cycle every 3–4 seconds; no unexplained stop or acceleration. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace… | Stand feet shoulder-width apart and keep elbows against the ribs… | Walk three steps in ten seconds and let the body… | Shoot 10-second three-step takes at 24mm and 50mm; horizon drift… |
-| Do not shake for style; movement without reason steals the… | Review: it should feel like breathing, not an earthquake. | Check 1 is only staged (“Three steps in ten seconds… | Keep the head near the upper third; vertical drift under… |
-| Handheld is not random shake; | Handheld works for walking with a subject, tight spaces and… | Do not shake for style; movement without reason steals the… | Breath cycle every 3–4 seconds; no unexplained stop or acceleration. |
+| This page solves one concrete problem and does not replace other pages | Stand feet shoulder-width apart and keep elbows against the ribs, and breathe between takes | Walk three steps in ten seconds and let the body carry the camera, not the arms | Shoot 10-second three-step takes at 24mm and 50mm; horizon drift under 2% of frame height |
+| Do not shake for style; movement without reason steals the performance | Review: it should feel like breathing, not an earthquake. | Check 1 is only staged (“Three steps in ten seconds stays even with no sudden vertical jump | Keep the head near the upper third; vertical drift under 2% of frame height |
+| Handheld is not random shake; | Handheld works for walking with a subject, tight spaces and reactive coverage | Do not shake for style; movement without reason steals the performance | Breath cycle every 3–4 seconds; no unexplained stop or acceleration. |
 
 ## Failure and fix
 
 <p>Do not shake for style; movement without reason steals the performance.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Three steps in ten seconds stays even with no…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The breath comes from the body, not from arm s…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not shake for style; movement without reason steals the performance.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Three steps in ten seconds stays even with no sudden vertical jump”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The breath comes from the body, not from arm shaking”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not shake for style; movement without reason steals the performance.</li></ul>
 
 ## Reusable output
 

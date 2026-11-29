@@ -15,7 +15,7 @@ canonical_path: /article/method-quote-low/
 status: published
 diagram: /images/diagrams/zh/method-quote-low.svg
 diagram_alt: 报价太低的结构示意图。
-diagram_caption: 看“算保本价：天数乘日费，加设备、场地、…”和“加百分之十到二十的风险，写清修改轮次…”两处，判断症状能不能被复述成一句可观察的话。
+diagram_caption: 看“算保本价：天数乘日费，加设备、场地、后期和税”和“加百分之十到二十的风险，写清修改轮次和超时费”两处，判断症状能不能被复述成一句可观察的话。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -38,7 +38,7 @@ sources:
 <h2>图解</h2>
 <figure data-media-id="method-quote-low-core">
   <img src="/images/diagrams/zh/method-quote-low.svg" alt="报价太低的结构示意图。">
-  <figcaption>看“算保本价：天数乘日费，加设备、场地、…”和“加百分之十到二十的风险，写清修改轮次…”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
+  <figcaption>看“算保本价：天数乘日费，加设备、场地、后期和税”和“加百分之十到二十的风险，写清修改轮次和超时费”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

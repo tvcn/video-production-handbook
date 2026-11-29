@@ -15,7 +15,7 @@ canonical_path: /article/method-story-slow/
 status: published
 diagram: /images/diagrams/zh/method-story-slow.svg
 diagram_alt: 开头太慢的结构示意图。
-diagram_caption: 看“找到第一个“人物必须做点什么”的镜头…”和“把背景信息拆成两三条，塞进后面的动作…”两处，判断症状能不能被复述成一句可观察的话。
+diagram_caption: 看“找到第一个“人物必须做点什么”的镜头，从那里开场”和“把背景信息拆成两三条，塞进后面的动作里”两处，判断症状能不能被复述成一句可观察的话。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -31,7 +31,7 @@ source_kind: experience
 <h2>图解</h2>
 <figure data-media-id="method-story-slow-core">
   <img src="/images/diagrams/zh/method-story-slow.svg" alt="开头太慢的结构示意图。">
-  <figcaption>看“找到第一个“人物必须做点什么”的镜头…”和“把背景信息拆成两三条，塞进后面的动作…”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
+  <figcaption>看“找到第一个“人物必须做点什么”的镜头，从那里开场”和“把背景信息拆成两三条，塞进后面的动作里”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

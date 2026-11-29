@@ -40,7 +40,7 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：Six steps only: one line, want and stakes, three scenes…
+Task：Six steps only: one line, want and stakes, three scenes, eight to twelve shots, table read, rewrite
 
 Conclusion：Turn an idea into a repeatable line, three scenes that change, eight to twelve executable shots, and one table read that removes explanation.
 
@@ -63,13 +63,13 @@ Conclusion：Turn an idea into a repeatable line, three scenes that change, eigh
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Confirm gear, scene and acceptanc… | This page solves one concrete problem and does not replace other pages |
-| Field conditions | Field practice: One line: who wants what : Ea… | Conclusions may fail when conditions change |
+| Core use | Summary and field note: Confirm gear, scene and acceptance column | This page solves one concrete problem and does not replace other pages |
+| Field conditions | Field practice: One line: who wants what : Each line under forty Chinese characters with one concrete action and one obstacle | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
 
-One line: who wants what : Each line under forty…
+One line: who wants what : Each line under forty Chinese characters with one concrete action and one obstacle
 
 ## Worked example
 
@@ -86,9 +86,9 @@ Conditions: Turn an idea into a repeatable line
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace… | One line: who wants what : Each line under forty… | Want and stakes: what losing costs : The want must… | The line is repeatable and ends on an action. |
-| This page solves one concrete problem and does not replace… | Three scenes: one change each : Scene one sets the… | This page solves one concrete problem and does not replace… | Every scene changes; removing one breaks the story. |
-| Turn an idea into a repeatable line | Six steps only: one line, want and stakes, three scenes… | The note covers listed conditions only, not a lab test | One main action per shot. |
+| This page solves one concrete problem and does not replace other pages | One line: who wants what : Each line under forty Chinese characters with one concrete action and one obstacle | Want and stakes: what losing costs : The want must be concrete: a job, a room, a person turning around | The line is repeatable and ends on an action. |
+| This page solves one concrete problem and does not replace other pages | Three scenes: one change each : Scene one sets the want, scene two raises the same obstacle, scene three changes the approach | This page solves one concrete problem and does not replace other pages | Every scene changes; removing one breaks the story. |
+| Turn an idea into a repeatable line | Six steps only: one line, want and stakes, three scenes, eight to twelve shots, table read, rewrite | The note covers listed conditions only, not a lab test | One main action per shot. |
 
 ## Failure and fix
 

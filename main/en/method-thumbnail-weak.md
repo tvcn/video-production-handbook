@@ -37,7 +37,7 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each…
+Task：Follow the order and keep a checkable record at each step
 
 Conclusion：Weak thumbnails usually lack an action; show a face doing something.
 
@@ -87,18 +87,18 @@ Conditions: Weak thumbnails usually lack an action;
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Distribution: the platform did not show it to the right audience. Check publish time, title terms and first frame before redesigning the image | [ ] The thumbnail has a person, an action, and… |
-| 2 | Legibility: at 120px wide the subject disappears. Crop out the background; keep one face, one object or one action | [ ] The subject fills at least a third and… |
-| 3 | Mismatch: the thumbnail promises something the video does not deliver. Viewers leave immediately and the damage compounds | [ ] At phone size, three seconds is enough to… |
+| 1 | Distribution: the platform did not show it to the right audience. Check publish time, title terms and first frame before redesigning the image | [ ] The thumbnail has a person, an action, and contrast |
+| 2 | Legibility: at 120px wide the subject disappears. Crop out the background; keep one face, one object or one action | [ ] The subject fills at least a third and the background is darker |
+| 3 | Mismatch: the thumbnail promises something the video does not deliver. Viewers leave immediately and the damage compounds | [ ] At phone size, three seconds is enough to say who is doing what |
 | 4 | Contrast: face and background share a tone, or type sits on a busy pattern. Use a solid block or vignette to separate the subject | [ ] Source boundary and conditions are written down |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “The Thumbnail Gets No Clicks”; it… | Choose a frame with a person, an action, and contrast… | Scale the subject to at least a third of the… | [ ] The thumbnail has a person, an action, and… |
-| Do not pile on giant text and arrows; the thumbnail… | Shrink it to phone size and check in three seconds… | Do not pile on giant text and arrows; the thumbnail… | [ ] The subject fills at least a third and… |
-| Weak thumbnails usually lack an action; | Follow the order and keep a checkable record at each… | Do not pile on giant text and arrows; the thumbnail… | [ ] At phone size, three seconds is enough to… |
+| This page only covers “The Thumbnail Gets No Clicks”; it does not replace The Title Says Nothing, The Film Is Too Long, 16mm: Cinema Left the Theater | Choose a frame with a person, an action, and contrast… | Scale the subject to at least a third of the frame and darken the background” | [ ] The thumbnail has a person, an action, and contrast |
+| Do not pile on giant text and arrows; the thumbnail tells a story before it shows style | Shrink it to phone size and check in three seconds: can you say who is doing what | Do not pile on giant text and arrows; the thumbnail tells a story before it shows style | [ ] The subject fills at least a third and the background is darker |
+| Weak thumbnails usually lack an action; | Follow the order and keep a checkable record at each step | Do not pile on giant text and arrows; the thumbnail tells a story before it shows style | [ ] At phone size, three seconds is enough to say who is doing what |
 
 ## Failure and fix
 

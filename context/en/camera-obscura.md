@@ -45,7 +45,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each…
+Task：Follow the order and keep a checkable record at each step
 
 Conclusion：The camera obscura already knew light could form an image; what changed was turning sight into reproducible evidence.
 
@@ -92,17 +92,17 @@ Conditions: Windows 11 + Chrome; checked against public films, scripts and platf
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Build one from a shoebox: 0.5 mm pinhole, screen 15 cm from the hole | [ ] The shoebox projects an inverted image with a… |
-| 2 | Check that the image is inverted and measure its size | [ ] Image size is measured and related to hole… |
-| 3 | Double the pinhole and observe the trade between brightness and sharpness | [ ] Doubling the hole brightens but softens the image… |
+| 1 | Build one from a shoebox: 0.5 mm pinhole, screen 15 cm from the hole | [ ] The shoebox projects an inverted image with a 0 |
+| 2 | Check that the image is inverted and measure its size | [ ] Image size is measured and related to hole distance |
+| 3 | Double the pinhole and observe the trade between brightness and sharpness | [ ] Doubling the hole brightens but softens the image, and the trade is recorded |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not treat the camera obscura as a “retro filter.”… | Build one from a shoebox: 0.5 mm pinhole, screen 15… | Check that the image is inverted and measure its size. | [ ] The shoebox projects an inverted image with a… |
-| Do not call the camera obscura the invention of photography… | Double the pinhole and observe the trade between brightness and… | Do not call the camera obscura the invention of photography… | [ ] Image size is measured and related to hole… |
-| The camera obscura already knew light could form an image; | Follow the order and keep a checkable record at each… | Write one thing it still cannot do today. | [ ] Doubling the hole brightens but softens the image… |
+| Do not treat the camera obscura as a “retro filter.” It is an imaging principle, not a visual style | Build one from a shoebox: 0.5 mm pinhole, screen 15 cm from the hole | Check that the image is inverted and measure its size. | [ ] The shoebox projects an inverted image with a 0 |
+| Do not call the camera obscura the invention of photography… | Double the pinhole and observe the trade between brightness and sharpness | Do not call the camera obscura the invention of photography… | [ ] Image size is measured and related to hole distance |
+| The camera obscura already knew light could form an image; | Follow the order and keep a checkable record at each step | Write one thing it still cannot do today. | [ ] Doubling the hole brightens but softens the image, and the trade is recorded |
 
 ## Failure and fix
 

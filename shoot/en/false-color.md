@@ -44,7 +44,7 @@ sources:
 
 ## Start with the answer
 
-Task：False colour is not a universal standard: brands map 70–90%…
+Task：False colour is not a universal standard: brands map 70–90% luminance to different colours
 
 Conclusion：False color turns brightness into bands, so clipped skin or a dead sky is obvious at a glance.
 
@@ -64,8 +64,8 @@ Conclusion：False color turns brightness into bands, so clipped skin or a dead 
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Put the face in the skin patch… | This page solves one concrete problem and does not replace other pages |
-| Field conditions | Field practice: Put the face in the skin-to… | Do not treat false color as a look; red is a warning, not a style |
+| Core use | Summary and field note: Put the face in the skin patch and keep the sky out of red | This page solves one concrete problem and does not replace other pages |
+| Field conditions | Field practice: Put the face in the skin-tone zone with no red warning | Do not treat false color as a look; red is a warning, not a style |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -80,23 +80,23 @@ Conditions: False color turns brightness into bands
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Put the face in the skin-tone zone with no red warning | The face sits in the skin-tone band with no red… |
-| 2 | Keep the sky out of red so highlight detail survives | Windows, bulbs and white walls retain layers; highlights are not… |
-| 3 | Change light or add ND first; do not raise ISO to compensate | Black clothing still shows folds; shadows are not a single… |
+| 1 | Put the face in the skin-tone zone with no red warning | The face sits in the skin-tone band with no red patch |
+| 2 | Keep the sky out of red so highlight detail survives | Windows, bulbs and white walls retain layers; highlights are not a flat white block |
+| 3 | Change light or add ND first; do not raise ISO to compensate | Black clothing still shows folds; shadows are not a single black mass |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace… | Put the face in the skin-tone zone with no red… | Keep the sky out of red so highlight detail survives. | The face sits in the skin-tone band with no red… |
-| Do not treat false color as a look; red is… | Change light or add ND first; do not raise ISO… | Check 1 is only staged (“The face sits in the… | Windows, bulbs and white walls retain layers; highlights are not… |
-| False color turns brightness into bands | False colour is not a universal standard: brands map 70–90%… | Do not treat false color as a look; red is… | Black clothing still shows folds; shadows are not a single… |
+| This page solves one concrete problem and does not replace other pages | Put the face in the skin-tone zone with no red warning | Keep the sky out of red so highlight detail survives. | The face sits in the skin-tone band with no red patch |
+| Do not treat false color as a look; red is a warning, not a style | Change light or add ND first; do not raise ISO to compensate | Check 1 is only staged (“The face sits in the skin-tone band with no red patch | Windows, bulbs and white walls retain layers; highlights are not a flat white block |
+| False color turns brightness into bands | False colour is not a universal standard: brands map 70–90% luminance to different colours | Do not treat false color as a look; red is a warning, not a style | Black clothing still shows folds; shadows are not a single black mass |
 
 ## Failure and fix
 
 <p>Do not treat false color as a look; red is a warning, not a style.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The face sits in the skin zone with no red pat…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Sky and windows are not red and highlights ret…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not treat false color as a look; red is a warning, not a style.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The face sits in the skin zone with no red patch”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Sky and windows are not red and highlights retain gradation”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not treat false color as a look; red is a warning, not a style.</li></ul>
 
 ## Reusable output
 

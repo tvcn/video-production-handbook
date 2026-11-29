@@ -40,7 +40,7 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：Lock the master, derive platform cuts, then write titles and…
+Task：Lock the master, derive platform cuts, then write titles and covers
 
 Conclusion：Release is a pipeline, not an upload: master, platform specs, title and cover, captions, SEO, launch, and a forty-eight-hour review.
 
@@ -63,13 +63,13 @@ Conclusion：Release is a pipeline, not an upload: master, platform specs, title
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Confirm gear, scene and acceptanc… | This page solves one concrete problem and does not replace other pages |
-| Field conditions | Field practice: Step 1: Master : The master n… | Conclusions may fail when conditions change |
+| Core use | Summary and field note: Confirm gear, scene and acceptance column | This page solves one concrete problem and does not replace other pages |
+| Field conditions | Field practice: Step 1: Master : The master never changes | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
 
-Step 1: Master : The master never changes; every platform…
+Step 1: Master : The master never changes; every platform cut derives from it
 
 ## Worked example
 
@@ -86,9 +86,9 @@ Conditions: Release is a pipeline
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace… | Step 1: Master : The master never changes; every platform… | Step 2: Platform specs : Do not rely on memory… | One master; platform cuts trace back. |
-| This page solves one concrete problem and does not replace… | Step 3: Title and cover : The title promises only… | This page solves one concrete problem and does not replace… | Each platform has its own spec. |
-| Release is a pipeline | Lock the master, derive platform cuts, then write titles and… | The note covers listed conditions only, not a lab test | The title promises only what the film delivers. |
+| This page solves one concrete problem and does not replace other pages | Step 1: Master : The master never changes; every platform cut derives from it | Step 2: Platform specs : Do not rely on memory… | One master; platform cuts trace back. |
+| This page solves one concrete problem and does not replace other pages | Step 3: Title and cover : The title promises only what the film delivers: who, what happens, what result | This page solves one concrete problem and does not replace other pages | Each platform has its own spec. |
+| Release is a pipeline | Lock the master, derive platform cuts, then write titles and covers | The note covers listed conditions only, not a lab test | The title promises only what the film delivers. |
 
 ## Failure and fix
 

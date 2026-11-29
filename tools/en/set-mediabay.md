@@ -50,8 +50,8 @@ Conclusion：Offload, verify, name, and back up on set; organizing later doubles
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Set up one table with a reader,… | The media station is not an edit bay. Do not cut from the set drive; make copies and proxies first to avoid deletion and performance limits |
-| Field conditions | Field practice: Set a table with card reade… | Do not take cards back to the studio to sort; unnamed on-set media doubles post time |
+| Core use | Summary and field note: Set up one table with a reader, SSD, laptop, and labels | The media station is not an edit bay. Do not cut from the set drive; make copies and proxies first to avoid deletion and performance limits |
+| Field conditions | Field practice: Set a table with card reader, SSD, laptop, and labels | Do not take cards back to the studio to sort; unnamed on-set media doubles post time |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>The media station is not an edit bay. Do not cut from the set drive; make copies and proxies first to avoid deletion and performance limits.</p>
@@ -70,21 +70,21 @@ Conditions: Offload
 |---|---|---|
 | 1 | Set a table with card reader, SSD, laptop, and labels | An on-set table has reader, SSD, laptop, and labels. |
 | 2 | Verify checksum after copying | Every card copy gets a checksum verification. |
-| 3 | Name by scene and shot | Media is named by scene and shot and needs no… |
+| 3 | Name by scene and shot | Media is named by scene and shot and needs no later sorting |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | The media station is not an edit bay. | Set a table with card reader, SSD, laptop, and labels. | Verify checksum after copying. | An on-set table has reader, SSD, laptop, and labels. |
-| Do not take cards back to the studio to sort… | Name by scene and shot. | Check 1 is only staged (“An on-set table has reader… | Every card copy gets a checksum verification. |
-| Offload | The media station is not an edit bay. | Do not take cards back to the studio to sort… | Media is named by scene and shot and needs no… |
+| Do not take cards back to the studio to sort… | Name by scene and shot. | Check 1 is only staged (“An on-set table has reader, SSD, laptop, and labels | Every card copy gets a checksum verification. |
+| Offload | The media station is not an edit bay. | Do not take cards back to the studio to sort… | Media is named by scene and shot and needs no later sorting |
 
 ## Failure and fix
 
 <p>Do not take cards back to the studio to sort; unnamed on-set media doubles post time.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“An on-set table has reader, SSD, laptop, and l…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Every card copy gets a checksum verification”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not take cards back to the studio to sort; unnamed on-set media doubles post time.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“An on-set table has reader, SSD, laptop, and labels”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Every card copy gets a checksum verification”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not take cards back to the studio to sort; unnamed on-set media doubles post time.</li></ul>
 
 ## Reusable output
 

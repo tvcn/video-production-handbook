@@ -39,7 +39,7 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：Ask what relationship the move reveals: foreground blocking giving way…
+Task：Ask what relationship the move reveals: foreground blocking giving way to a face, one person's back to another's face, an empty chair to a doorway
 
 Conclusion：A slider shot needs a head, body, and tail: hold the start, move evenly, hold the end.
 
@@ -55,8 +55,8 @@ Conclusion：A slider shot needs a head, body, and tail: hold the start, move ev
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Hold one second at the start, m… | A slider is wrong for fast action and tight spaces. Uneven floors and cables cause shake; clear the path before laying track |
-| Field conditions | Field practice: Rehearse once and mark star… | Do not push the moment you roll; without a start hold, the editor cannot find an in-point |
+| Core use | Summary and field note: Hold one second at the start, move evenly for three, and hold one at the end | A slider is wrong for fast action and tight spaces. Uneven floors and cables cause shake; clear the path before laying track |
+| Field conditions | Field practice: Rehearse once and mark start and end | Do not push the moment you roll; without a start hold, the editor cannot find an in-point |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>A slider is wrong for fast action and tight spaces. Uneven floors and cables cause shake; clear the path before laying track.</p>
@@ -81,15 +81,15 @@ Conditions: A slider shot needs a head
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| A slider is wrong for fast action and tight spaces.… | Hold one second at the start. | Travel evenly for three seconds. | Start hold, three-second travel, and end hold are timecoded. |
-| Do not push the moment you roll; without a start… | Hold one second at the end and watch the monitor… | Check 1 is only staged (“Start hold, three-second travel, and… | The monitor shows no sudden acceleration or stop. |
-| A slider shot needs a head | Ask what relationship the move reveals: foreground blocking giving way… | Do not push the moment you roll; without a start… | Movement comes from the slider, not a forced wrist. |
+| A slider is wrong for fast action and tight spaces. Uneven floors and cables cause shake | Hold one second at the start. | Travel evenly for three seconds. | Start hold, three-second travel, and end hold are timecoded. |
+| Do not push the moment you roll; without a start hold, the editor cannot find an in-point | Hold one second at the end and watch the monitor, not your wrist | Check 1 is only staged (“Start hold, three-second travel, and end hold are timecoded | The monitor shows no sudden acceleration or stop. |
+| A slider shot needs a head | Ask what relationship the move reveals: foreground blocking giving way to a face, one person's back to another's face, an empty chair to a doorway | Do not push the moment you roll; without a start hold, the editor cannot find an in-point | Movement comes from the slider, not a forced wrist. |
 
 ## Failure and fix
 
 <p>Do not push the moment you roll; without a start hold, the editor cannot find an in-point.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Start hold, three-second travel, and end hold…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The monitor shows no sudden acceleration or st…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not push the moment you roll; without a start hold, the editor cannot find an in-point.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Start hold, three-second travel, and end hold are timecoded”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The monitor shows no sudden acceleration or stop”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not push the moment you roll; without a start hold, the editor cannot find an in-point.</li></ul>
 
 ## Reusable output
 

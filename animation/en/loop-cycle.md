@@ -54,8 +54,8 @@ Conclusion：The first and last frames must match, or the loop twitches every cy
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Draw the same frame at both end… | Loop length comes from the action, not the music. Cutting before a step completes makes the foot slide; finish the action, then match the beat |
-| Field conditions | Field practice: Draw the same pose at the h… | Do not leave a one-frame mismatch at the seam; repetition makes the hitch obvious |
+| Core use | Summary and field note: Draw the same frame at both ends with eight to twelve frames between | Loop length comes from the action, not the music. Cutting before a step completes makes the foot slide; finish the action, then match the beat |
+| Field conditions | Field practice: Draw the same pose at the head and tail | Do not leave a one-frame mismatch at the seam; repetition makes the hitch obvious |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Loop length comes from the action, not the music. Cutting before a step completes makes the foot slide; finish the action, then match the beat.</p>
@@ -72,23 +72,23 @@ Conditions: The first and last frames must match
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Draw the same pose at the head and tail | First and last frames are the same pose in position… |
-| 2 | Fill eight to twelve frames between them | Eight to twelve frames fill the middle at an even… |
-| 3 | Play on loop and check the last-to-first transition for a jump | Ten loops play with no hitch or stick at the… |
+| 1 | Draw the same pose at the head and tail | First and last frames are the same pose in position and shape |
+| 2 | Fill eight to twelve frames between them | Eight to twelve frames fill the middle at an even rhythm |
+| 3 | Play on loop and check the last-to-first transition for a jump | Ten loops play with no hitch or stick at the seam |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Loop length comes from the action, not the music. | Draw the same pose at the head and tail. | Fill eight to twelve frames between them. | First and last frames are the same pose in position… |
-| Do not leave a one-frame mismatch at the seam; repetition… | Play on loop and check the last-to-first transition for a… | Check 1 is only staged (“First and last frames are… | Eight to twelve frames fill the middle at an even… |
-| The first and last frames must match | A loop is not identical repetition. | Do not leave a one-frame mismatch at the seam; repetition… | Ten loops play with no hitch or stick at the… |
+| Loop length comes from the action, not the music. | Draw the same pose at the head and tail. | Fill eight to twelve frames between them. | First and last frames are the same pose in position and shape |
+| Do not leave a one-frame mismatch at the seam; repetition makes the hitch obvious | Play on loop and check the last-to-first transition for a jump | Check 1 is only staged (“First and last frames are the same pose in position and shape | Eight to twelve frames fill the middle at an even rhythm |
+| The first and last frames must match | A loop is not identical repetition. | Do not leave a one-frame mismatch at the seam; repetition makes the hitch obvious | Ten loops play with no hitch or stick at the seam |
 
 ## Failure and fix
 
 <p>Do not leave a one-frame mismatch at the seam; repetition makes the hitch obvious.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“First and last frames are the same pose in pos…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Eight to twelve frames fill the middle at an e…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not leave a one-frame mismatch at the seam; repetition makes the hitch obvious.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“First and last frames are the same pose in position and shape”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Eight to twelve frames fill the middle at an even rhythm”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not leave a one-frame mismatch at the seam; repetition makes the hitch obvious.</li></ul>
 
 ## Reusable output
 

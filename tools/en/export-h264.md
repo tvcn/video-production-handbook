@@ -44,7 +44,7 @@ sources:
 
 ## Start with the answer
 
-Task：For “H.264 Export: Bitrate and Compatibility”, check three directions first.…
+Task：For “H.264 Export: Bitrate and Compatibility”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows
 
 Conclusion：Set platform and bitrate before two-pass encoding; low bitrate destroys motion first.
 
@@ -61,8 +61,8 @@ Conclusion：Set platform and bitrate before two-pass encoding; low bitrate dest
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Use 10 to 16 Mbps for 1080p and… | This page solves one concrete problem and does not replace other pages |
-| Field conditions | Field practice: 1080p at 10 to 16 Mbps, 4K… | Do not upload 4K at 5 Mbps; any motion turns into blocks |
+| Core use | Summary and field note: Use 10 to 16 Mbps for 1080p and 35 to 45 Mbps for 4K | This page solves one concrete problem and does not replace other pages |
+| Field conditions | Field practice: 1080p at 10 to 16 Mbps, 4K at 35 to 45 Mbps | Do not upload 4K at 5 Mbps; any motion turns into blocks |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -73,7 +73,7 @@ Conclusion：Set platform and bitrate before two-pass encoding; low bitrate dest
 
 ## Worked example
 
-Reproduce once with this page's object: 1080p at 10 to 16 Mbps, 4K at 35 to…
+Reproduce once with this page's object: 1080p at 10 to 16 Mbps, 4K at 35 to 45 Mbps
 
 ## Decision table
 
@@ -89,7 +89,7 @@ Reproduce once with this page's object: 1080p at 10 to 16 Mbps, 4K at 35 to…
 
 <p>With “H.264 Export: Bitrate and Compatibility”, these three moves make it worse. Pick one replacement action and do not change three variables at once.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Failure</th><th>Why it gets worse</th><th>Replace with</th></tr></thead><tbody><tr><td>Watch file size only</td><td>The file is small and the detail and audio are broken</td><td>Test against platform spec</td></tr><tr><td>Deliver 4:4:4</td><td>The platform does not support it and recompresses or rejects</td><td>Deliver 4:2:0</td></tr><tr><td>Ignore colour tags</td><td>Colour looks grey or oversaturated on the platform</td><td>Write correct matrix/primaries</td></tr></tbody></table></div>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Resolution and bitrate sit in the recommended…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Encoding is two-pass, not single-pass rushed”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not upload 4K at 5 Mbps; any motion turns into blocks.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Resolution and bitrate sit in the recommended range”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Encoding is two-pass, not single-pass rushed”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not upload 4K at 5 Mbps; any motion turns into blocks.</li></ul>
 
 ## Reusable output
 

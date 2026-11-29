@@ -40,7 +40,7 @@ sources:
 
 ## Start with the answer
 
-Task：Fix three variables: three minutes, Bilibili/Channels, and the goal is…
+Task：Fix three variables: three minutes, Bilibili/Channels, and the goal is not “profile a person” but “see what changed
 
 Conclusion：An eight-beat breakdown of a three-minute documentary: action, person, want, obstacle, attempt, cost, change, after.
 
@@ -73,7 +73,7 @@ Conclusion：An eight-beat breakdown of a three-minute documentary: action, pers
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Core use | Summary and field note: Confirm gear, scene and accepta… | This page only covers “Documentary Breakdown: One Person, One Event, One Change”; it does not replace Documentary Template: One Person, One Thing, One Change, Event Breakdown: Make a Live Event Clear in Ninety Seconds, The One-Line Story: Who Wants What, and What Stands in the Way. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Fix Three Variables First” section against BFI archive material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Timecode Breakdown: 8 Beats” section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
-| Field conditions | Field practice: 0:00–0:10 | Picture: an act… | Conclusions may fail when conditions change |
+| Field conditions | Field practice: 0:00–0:10 | Picture: an action already in progress: hands, door, rain, tool | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -95,13 +95,13 @@ Conditions: An eight-beat breakdown of a three-minute documentary: action
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Documentary Breakdown: One Person, One Event… | 0:00–0:10 | 0:10–0:30 | An action is happening in the first ten seconds. |
-| This page only covers “Documentary Breakdown: One Person, One Event… | 0:30–0:55 | This page only covers “Documentary Breakdown: One Person, One Event… | Person, place, and task are clear within thirty seconds. |
-| An eight-beat breakdown of a three-minute documentary: action | Fix three variables: three minutes, Bilibili/Channels, and the goal is… | The note covers listed conditions only, not a lab test | Want is filmable, not abstract. |
+| This page only covers “Documentary Breakdown: One Person, One Event, One Change” | 0:00–0:10 | 0:10–0:30 | An action is happening in the first ten seconds. |
+| This page only covers “Documentary Breakdown: One Person, One Event, One Change” | 0:30–0:55 | This page only covers “Documentary Breakdown: One Person, One Event, One Change” | Person, place, and task are clear within thirty seconds. |
+| An eight-beat breakdown of a three-minute documentary: action | Fix three variables: three minutes, Bilibili/Channels, and the goal is not “profile a person” but “see what changed | The note covers listed conditions only, not a lab test | Want is filmable, not abstract. |
 
 ## Failure and fix
 
-This page only covers “Documentary Breakdown: One Person, One Event…
+This page only covers “Documentary Breakdown: One Person, One Event, One Change”
 
 ## Check
 

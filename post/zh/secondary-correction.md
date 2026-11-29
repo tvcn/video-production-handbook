@@ -15,7 +15,7 @@ canonical_path: /article/secondary-correction/
 status: published
 diagram: /images/diagrams/zh/secondary-correction.svg
 diagram_alt: 二级校正：只改一块颜色的结构示意图。
-diagram_caption: 看“只选一个区域：脸或天空”和“限定器羽化 10 到 20 像素，改…”两处，判断剪掉一个镜头后，节奏是更快还是更乱。
+diagram_caption: 看“只选一个区域：脸或天空”和“限定器羽化 10 到 20 像素，改动控制在 5% 以内，关掉看是否自然”两处，判断剪掉一个镜头后，节奏是更快还是更乱。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -36,7 +36,7 @@ sources:
 <h2>图解</h2>
 <figure data-media-id="secondary-correction-core">
   <img src="/images/diagrams/zh/secondary-correction.svg" alt="二级校正：只改一块颜色的结构示意图。">
-  <figcaption>看“只选一个区域：脸或天空”和“限定器羽化 10 到 20 像素，改…”两处，判断剪掉一个镜头后，节奏是更快还是更乱。</figcaption>
+  <figcaption>看“只选一个区域：脸或天空”和“限定器羽化 10 到 20 像素，改动控制在 5% 以内，关掉看是否自然”两处，判断剪掉一个镜头后，节奏是更快还是更乱。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -53,7 +53,7 @@ sources:
 
 | 输入/条件 | 从哪里确认 | 不适用或常见错误 |
 |---|---|---|
-| 核心用途 | 摘要与现场说明：只选一个区域：脸或天空；限定器羽化 10 到 20 像素，改动… | 二级不是“局部滤镜”。选区边缘要柔，运动镜头要跟踪；边缘硬、跟踪飘，观众第一眼就看到假 |
+| 核心用途 | 摘要与现场说明：只选一个区域：脸或天空；限定器羽化 10 到 20 像素，改动控制在 5% 以内，关掉看是否自然 | 二级不是“局部滤镜”。选区边缘要柔，运动镜头要跟踪；边缘硬、跟踪飘，观众第一眼就看到假 |
 | 现场条件 | 现场做法：只选一个区域：脸或天空 | 别一次改五个区域；每个边缘都会留下痕迹 |
 | 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
 

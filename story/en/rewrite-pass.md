@@ -45,7 +45,7 @@ sources:
 
 ## Start with the answer
 
-Task：For “Rewrite: Delete the Explanation, Add the Action”, check three…
+Task：For “Rewrite: Delete the Explanation, Add the Action”, check three directions first
 
 Conclusion：In a rewrite, delete the explanation and add a visible action; often they are the same fix.
 
@@ -65,8 +65,8 @@ Conclusion：In a rewrite, delete the explanation and add a visible action; ofte
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Search the draft for because, s… | This page only covers “Rewrite: Delete the Explanation, Add the Action”; it does not replace Scene Description: Only What the Camera Can See, A Sequence: Three Scenes, One Change, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Do this” section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
-| Field conditions | Field practice: Search for “because,” “so,”… | Do not patch holes with explanation; more explanation means fewer actions |
+| Core use | Summary and field note: Search the draft for because, so, and felt | This page only covers “Rewrite: Delete the Explanation, Add the Action”; it does not replace Scene Description: Only What the Camera Can See, A Sequence: Three Scenes, One Change, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Do this” section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
+| Field conditions | Field practice: Search for “because,” “so,” and “feels” | Do not patch holes with explanation; more explanation means fewer actions |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -83,9 +83,9 @@ Reproduce once with this page's object: Search for “because,” “so,” and 
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Rewrite: Delete the Explanation, Add the… | Search for “because,” “so,” and “feels”; delete every hit. | Replace the deleted information with an action or object. | The page has no “because,” “so,” or “feels” explaining the… |
-| Do not patch holes with explanation; more explanation means fewer… | Keep at most one explanatory line per page and let… | Check 1 is only staged (“The page has no “because,”… | Deleted information now appears as a filmable action or object. |
-| In a rewrite | For “Rewrite: Delete the Explanation, Add the Action”, check three… | With “Rewrite: Delete the Explanation, Add the Action”, these three… | At most one explanatory line remains per page; the image… |
+| This page only covers “Rewrite: Delete the Explanation, Add the Action” | Search for “because,” “so,” and “feels”; delete every hit. | Replace the deleted information with an action or object. | The page has no “because,” “so,” or “feels” explaining the action |
+| Do not patch holes with explanation; more explanation means fewer actions | Keep at most one explanatory line per page and let the image carry the rest | Check 1 is only staged (“The page has no “because,” “so,” or “feels” explaining the action | Deleted information now appears as a filmable action or object. |
+| In a rewrite | For “Rewrite: Delete the Explanation, Add the Action”, check three directions first | With “Rewrite: Delete the Explanation, Add the Action”, these three moves make it worse | At most one explanatory line remains per page; the image carries the rest |
 
 ## Failure and fix
 
@@ -93,7 +93,7 @@ Reproduce once with this page's object: Search for “because,” “so,” and 
 
 <p>With “Rewrite: Delete the Explanation, Add the Action”, these three moves make it worse. Pick one replacement action and do not change three variables at once.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Failure</th><th>Why it gets worse</th><th>Replace with</th></tr></thead><tbody><tr><td>Cut words only</td><td>The page is shorter and still unchanged</td><td>Check change per scene</td></tr><tr><td>Add more events</td><td>Events pile up but nobody chooses</td><td>Every event must force a choice</td></tr><tr><td>Turn explanation into voice-over</td><td>The information survives with a new mouth</td><td>Make it visible action</td></tr></tbody></table></div>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The page has no “because,” “so,” or “feels” ex…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Deleted information now appears as a filmable…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not patch holes with explanation; more explanation means fewer actions.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The page has no “because,” “so,” or “feels” explaining the action”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Deleted information now appears as a filmable action or object”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not patch holes with explanation; more explanation means fewer actions.</li></ul>
 
 ## Reusable output
 

@@ -36,7 +36,7 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：Fix three variables: thirty seconds, Douyin/Kuaishou, and the goal is…
+Task：Fix three variables: thirty seconds, Douyin/Kuaishou, and the goal is believe A for twenty-five seconds, accept B in five
 
 Conclusion：An eight-beat breakdown of a thirty-second short drama: image hook, claim, setup, escalation, false answer, clue, turn, reaction.
 
@@ -69,7 +69,7 @@ Conclusion：An eight-beat breakdown of a thirty-second short drama: image hook,
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Core use | Summary and field note: Confirm gear, scene and accepta… | This page only covers “Short Drama Breakdown: One Turn in Thirty Seconds”; it does not replace Short Drama Template: A Hook Every Thirty Seconds, Sports Film Breakdown: Six Beats in Practice, Short Drama: A Hook Every Thirty Seconds. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## Experience note Experience note:This page draws on 5 format breakdowns of finished films, 30 seconds to five minutes, delivered to one platform; it covers the structure and decision order of “Short Drama Breakdown: One Turn in Thirty Seconds”, not an external laboratory test, multi-camera live, cinema delivery or a long-form custom narrative |
-| Field conditions | Field practice: 0:00–0:02 | Picture: an odd… | Conclusions may fail when conditions change |
+| Field conditions | Field practice: 0:00–0:02 | Picture: an odd image/action, no explanation | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -91,13 +91,13 @@ Conditions: An eight-beat breakdown of a thirty-second short drama: image hook
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Short Drama Breakdown: One Turn in… | 0:00–0:02 | 0:02–0:05 | An odd action in the first two seconds. |
-| This page only covers “Short Drama Breakdown: One Turn in… | 0:05–0:10 | This page only covers “Short Drama Breakdown: One Turn in… | The first twenty-five seconds serve one false answer. |
-| An eight-beat breakdown of a thirty-second short drama: image hook | Fix three variables: thirty seconds, Douyin/Kuaishou, and the goal is… | The note covers listed conditions only, not a lab test | Setup uses three facts. |
+| This page only covers “Short Drama Breakdown: One Turn in Thirty Seconds” | 0:00–0:02 | 0:02–0:05 | An odd action in the first two seconds. |
+| This page only covers “Short Drama Breakdown: One Turn in Thirty Seconds” | 0:05–0:10 | This page only covers “Short Drama Breakdown: One Turn in Thirty Seconds” | The first twenty-five seconds serve one false answer. |
+| An eight-beat breakdown of a thirty-second short drama: image hook | Fix three variables: thirty seconds, Douyin/Kuaishou, and the goal is believe A for twenty-five seconds, accept B in five | The note covers listed conditions only, not a lab test | Setup uses three facts. |
 
 ## Failure and fix
 
-This page only covers “Short Drama Breakdown: One Turn in…
+This page only covers “Short Drama Breakdown: One Turn in Thirty Seconds”
 
 ## Check
 

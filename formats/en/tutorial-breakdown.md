@@ -40,7 +40,7 @@ sources:
 
 ## Start with the answer
 
-Task：Fix three variables: five minutes, Bilibili/Channels, and the goal is…
+Task：Fix three variables: five minutes, Bilibili/Channels, and the goal is the viewer can do it
 
 Conclusion：A ten-beat breakdown of a five-minute tutorial: result, materials, three steps, check, failure, recap, next, action.
 
@@ -73,7 +73,7 @@ Conclusion：A ten-beat breakdown of a five-minute tutorial: result, materials, 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Core use | Summary and field note: Confirm gear, scene and accepta… | This page only covers “Tutorial Breakdown: Teach in Five Minutes”; it does not replace Tutorial Structure: One Problem, One Skill, Tutorial Template: Goal, Steps, Check, Adjusting Actors: Give Verbs, Not Adjectives. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Fix Three Variables First” section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Timecode Breakdown: 10 Beats” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
-| Field conditions | Field practice: 0:00–0:10 | Picture: show t… | Conclusions may fail when conditions change |
+| Field conditions | Field practice: 0:00–0:10 | Picture: show the finished result, no table of contents | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -95,13 +95,13 @@ Conditions: A ten-beat breakdown of a five-minute tutorial: result
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Tutorial Breakdown: Teach in Five Minutes”… | 0:00–0:10 | 0:10–0:25 | Finished result in the first ten seconds. |
-| This page only covers “Tutorial Breakdown: Teach in Five Minutes”… | 0:25–0:55 | This page only covers “Tutorial Breakdown: Teach in Five Minutes”… | Materials fit in one frame. |
-| A ten-beat breakdown of a five-minute tutorial: result | Fix three variables: five minutes, Bilibili/Channels, and the goal is… | The note covers listed conditions only, not a lab test | Three steps, each a complete action. |
+| This page only covers “Tutorial Breakdown: Teach in Five Minutes”; use the matching page when the problem belongs elsewhere | 0:00–0:10 | 0:10–0:25 | Finished result in the first ten seconds. |
+| This page only covers “Tutorial Breakdown: Teach in Five Minutes”; use the matching page when the problem belongs elsewhere | 0:25–0:55 | This page only covers “Tutorial Breakdown: Teach in Five Minutes”; use the matching page when the problem belongs elsewhere | Materials fit in one frame. |
+| A ten-beat breakdown of a five-minute tutorial: result | Fix three variables: five minutes, Bilibili/Channels, and the goal is the viewer can do it | The note covers listed conditions only, not a lab test | Three steps, each a complete action. |
 
 ## Failure and fix
 
-This page only covers “Tutorial Breakdown: Teach in Five Minutes”…
+This page only covers “Tutorial Breakdown: Teach in Five Minutes”; use the matching page when the problem belongs elsewhere
 
 ## Check
 

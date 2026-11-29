@@ -53,7 +53,7 @@ Conclusion: set the input with The light sits at 45 degrees, one meter away, wit
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Input for One-Light Portrait: Direction First | Single page, material list and on-site record | Do not change softboxes first; without direction, every size is a… |
-| Intermediate result of Softbox: Size Decides Softness | Single page, sample or project file | Do not buy a pricier lamp for softness; moving the softbox closer… |
+| Intermediate result of Softbox: Size Decides Softness | Single page, sample or project file | Do not buy a pricier lamp for softness; moving the softbox closer and re-shoot changing only distance |
 | Hand-off gate of Reflector: Five Surfaces, One Job | Single page and a third review | Do not start with gold; warm skin is hard to pull back to neutral… |
 | Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
 | Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |

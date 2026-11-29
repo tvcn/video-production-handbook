@@ -40,7 +40,7 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：Fourteen days split into six stages: the first eight are…
+Task：Fourteen days split into six stages: the first eight are paper and prep, days nine to twelve shoot, the last two are post and delivery
 
 Conclusion：Take a 3–8 minute live-action short from scope to delivery in fourteen days with two to four people, one camera, and one mic.
 
@@ -63,22 +63,22 @@ Conclusion：Take a 3–8 minute live-action short from scope to delivery in fou
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Confirm gear, scene and acceptanc… | This page solves one concrete problem and does not replace other pages |
-| Field conditions | Field practice: Days 1–2: Set scope : Write w… | Conclusions may fail when conditions change |
+| Core use | Summary and field note: Confirm gear, scene and acceptance column | This page solves one concrete problem and does not replace other pages |
+| Field conditions | Field practice: Days 1–2: Set scope : Write who wants what and what blocks them | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
 
-Days 1–2: Set scope : Write who wants what and…
+Days 1–2: Set scope : Write who wants what and what blocks them
 
 ## Worked example
 
-Conditions: Take a 3–8 minute live-action short from scope to delivery…
+Conditions: Take a 3–8 minute live-action short from scope to delivery in fourteen days with two to four people, one camera, and one mic
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Days 1–2: Set scope : Write who wants what and what blocks them. List three things you cannot afford: crowds, children, animals, rain at night, underwater, multiple locations. Delete three. Set a three-to-eight minute target; if it runs longer, cut scenes before cutting sound. Output: One-line story, three limits, runtime target | The film runs three to eight minutes and has one… |
-| 2 | Days 3–4: Script and board : One change per scene: who gains or loses what. Board action before framing; one main action per shot. Draw a camera plan per scene with the axis, window light, and a backup position. Output: Three to five scenes, twelve to twenty shots, one camera plan per scene | Every shoot day has a safe master and a Plan… |
+| 1 | Days 1–2: Set scope : Write who wants what and what blocks them. List three things you cannot afford: crowds, children, animals, rain at night, underwater, multiple locations. Delete three. Set a three-to-eight minute target; if it runs longer, cut scenes before cutting sound. Output: One-line story, three limits, runtime target | The film runs three to eight minutes and has one clear change |
+| 2 | Days 3–4: Script and board : One change per scene: who gains or loses what. Board action before framing; one main action per shot. Draw a camera plan per scene with the axis, window light, and a backup position. Output: Three to five scenes, twelve to twenty shots, one camera plan per scene | Every shoot day has a safe master and a Plan B |
 | 3 | Days 5–6: Crew, location, permits : Confirm cast to the hour, not just the day. Confirm load-in, noise limits, load-out, and the nearest hospital. Ask for permits before shooting in public spaces, shops, transit, or parks. Every critical resource gets a backup and a contact. Output: Cast and location confirmations, permit list, backup contacts | Dialogue is audible without subtitles and ambience is continuous. |
 | 4 | Days 7–8: Budget and call sheet : Split the budget into people, gear, location, post, and contingency; contingency at least ten percent. Build the schedule backward from the shoot days: fittings, tech scout, and recce. The call sheet lists time, address, contact, parking, meals, nearest hospital, and load-out; send it a day early. Output: A five-block budget, a reverse schedule, a call sheet | Media has two copies and the project opens offline. |
 
@@ -86,9 +86,9 @@ Conditions: Take a 3–8 minute live-action short from scope to delivery…
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace… | Days 1–2: Set scope : Write who wants what and… | Days 3–4: Script and board : One change per scene… | The film runs three to eight minutes and has one… |
-| This page solves one concrete problem and does not replace… | Days 5–6: Crew, location, permits : Confirm cast to the… | This page solves one concrete problem and does not replace… | Every shoot day has a safe master and a Plan… |
-| Take a 3–8 minute live-action short from scope to delivery… | Fourteen days split into six stages: the first eight are… | The note covers listed conditions only, not a lab test | Dialogue is audible without subtitles and ambience is continuous. |
+| This page solves one concrete problem and does not replace other pages | Days 1–2: Set scope : Write who wants what and what blocks them | Days 3–4: Script and board : One change per scene: who gains or loses what | The film runs three to eight minutes and has one clear change |
+| This page solves one concrete problem and does not replace other pages | Days 5–6: Crew, location, permits : Confirm cast to the hour, not just the day | This page solves one concrete problem and does not replace other pages | Every shoot day has a safe master and a Plan B |
+| Take a 3–8 minute live-action short from scope to delivery in fourteen days with two to four people, one camera, and one mic | Fourteen days split into six stages: the first eight are paper and prep, days nine to twelve shoot, the last two are post and delivery | The note covers listed conditions only, not a lab test | Dialogue is audible without subtitles and ambience is continuous. |
 
 ## Failure and fix
 

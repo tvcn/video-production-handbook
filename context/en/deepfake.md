@@ -50,7 +50,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Put the history back into a job: archive, restoration, teaching…
+Task：Put the history back into a job: archive, restoration, teaching or a short film
 
 Conclusion：Look beyond the face: teeth, ears, blinks, background text, and light direction.
 
@@ -78,15 +78,15 @@ Conditions: Windows 11 + Chrome; checked against public films, scripts and platf
 |---|---|---|
 | 1 | Step through five seconds: are teeth a single row, ears symmetric, blinks natural? | Five seconds were stepped through for teeth, ears, and blinking. |
 | 2 | Check background text, signs, and reflections in glasses for continuity | Background text, signs, and glasses reflections were checked for continuity. |
-| 3 | Find the original source, a response from the person, or a second angle; if all three fail, treat it as high risk | Original source, a response from the person, and a second… |
+| 3 | Find the original source, a response from the person, or a second angle; if all three fail, treat it as high risk | Original source, a response from the person, and a second angle all fail |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not treat an AI artifact as proof of a… | Step through five seconds: are teeth a single row, ears… | Check background text, signs, and reflections in glasses for continuity. | Five seconds were stepped through for teeth, ears, and blinking. |
-| Do not conclude “it looks fake”; name the specific mismatches. | Find the original source, a response from the person, or… | Do not conclude “it looks fake”; name the specific mismatches. | Background text, signs, and glasses reflections were checked for continuity. |
-| Look beyond the face: teeth | Put the history back into a job: archive, restoration, teaching… | This English page keeps mainland-China examples where they are part… | Original source, a response from the person, and a second… |
+| Do not treat an AI artifact as proof of a fake | Step through five seconds: are teeth a single row, ears symmetric, blinks natural | Check background text, signs, and reflections in glasses for continuity. | Five seconds were stepped through for teeth, ears, and blinking. |
+| Do not conclude “it looks fake”; name the specific mismatches. | Find the original source, a response from the person, or a second angle | Do not conclude “it looks fake”; name the specific mismatches. | Background text, signs, and glasses reflections were checked for continuity. |
+| Look beyond the face: teeth | Put the history back into a job: archive, restoration, teaching or a short film | This English page keeps mainland-China examples where they are part of the method | Original source, a response from the person, and a second angle all fail |
 
 ## Failure and fix
 

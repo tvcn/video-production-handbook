@@ -43,7 +43,7 @@ sources:
 
 ## Start with the answer
 
-Task：Pick proxy resolution from timeline needs: multicam 4K can go…
+Task：Pick proxy resolution from timeline needs: multicam 4K can go to 1080p or 720p, but frame rate and color space must match the original
 
 Conclusion：Generate proxies to match timeline and delivery; full-res editing makes subtitles and framing wrong.
 
@@ -59,8 +59,8 @@ Conclusion：Generate proxies to match timeline and delivery; full-res editing m
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Make quarter-resolution ProRes… | A proxy is not delivery. Before the master, confirm the timeline points at originals; exporting from proxies loses a generation |
-| Field conditions | Field practice: Common: 1080p ProRes Proxy… | Do not export from proxies; relinking to originals shifts every subtitle |
+| Core use | Summary and field note: Make quarter-resolution ProRes Proxy files on a separate SSD | A proxy is not delivery. Before the master, confirm the timeline points at originals; exporting from proxies loses a generation |
+| Field conditions | Field practice: Common: 1080p ProRes Proxy or high-bitrate H | Do not export from proxies; relinking to originals shifts every subtitle |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>A proxy is not delivery. Before the master, confirm the timeline points at originals; exporting from proxies loses a generation.</p>
@@ -86,14 +86,14 @@ Conditions: Generate proxies to match timeline and delivery;
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | A proxy is not delivery. | Generate quarter-resolution ProRes Proxy. | Keep them on a separate SSD. | Proxies are quarter-resolution ProRes Proxy on a separate SSD. |
-| Do not export from proxies; relinking to originals shifts every… | On relink, check timecode and framing. | Check 1 is only staged (“Proxies are quarter-resolution ProRes Proxy… | Timeline and proxy names map back to originals. |
-| Generate proxies to match timeline and delivery; | Pick proxy resolution from timeline needs: multicam 4K can go… | Do not export from proxies; relinking to originals shifts every… | After relink, timecode and framing match the proxy cut. |
+| Do not export from proxies; relinking to originals shifts every subtitle | On relink, check timecode and framing. | Check 1 is only staged (“Proxies are quarter-resolution ProRes Proxy on a separate SSD | Timeline and proxy names map back to originals. |
+| Generate proxies to match timeline and delivery; | Pick proxy resolution from timeline needs: multicam 4K can go to 1080p or 720p, but frame rate and color space must match the original | Do not export from proxies; relinking to originals shifts every subtitle | After relink, timecode and framing match the proxy cut. |
 
 ## Failure and fix
 
 <p>Do not export from proxies; relinking to originals shifts every subtitle.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Proxies are quarter-resolution ProRes Proxy on…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Timeline and proxy names map back to originals”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not export from proxies; relinking to originals shifts every subtitle.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Proxies are quarter-resolution ProRes Proxy on a separate SSD”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Timeline and proxy names map back to originals”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not export from proxies; relinking to originals shifts every subtitle.</li></ul>
 
 ## Reusable output
 

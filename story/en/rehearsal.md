@@ -46,7 +46,7 @@ sources:
 
 ## Start with the answer
 
-Task：Walk camera and sound through too, checking positions, mic and…
+Task：Walk camera and sound through too, checking positions, mic and light
 
 Conclusion：Block first, scripts in hand. Once the body is in the right place, the lines have somewhere to land.
 
@@ -57,8 +57,8 @@ Conclusion：Block first, scripts in hand. Once the body is in the right place, 
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Spend the first 20 minutes on b… | Rehearsal is not a take. Do not use it as footage; the actor knows it is a rehearsal, and attention changes |
-| Field conditions | Field practice: Spend the first twenty minu… | Do not shout “be natural” from behind the monitor; the actor cannot execute that |
+| Core use | Summary and field note: Spend the first 20 minutes on blocking only: tape the door, the chair, and the camera | Rehearsal is not a take. Do not use it as footage; the actor knows it is a rehearsal, and attention changes |
+| Field conditions | Field practice: Spend the first twenty minutes on blocking only, taping door, chair, and camera | Do not shout “be natural” from behind the monitor; the actor cannot execute that |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Rehearsal is not a take. Do not use it as footage; the actor knows it is a rehearsal, and attention changes.</p>
@@ -75,7 +75,7 @@ Conditions: Block first
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Spend the first twenty minutes on blocking only, taping door, chair, and camera | The first two passes have no lines, only positions and… |
+| 1 | Spend the first twenty minutes on blocking only, taping door, chair, and camera | The first two passes have no lines, only positions and actions |
 | 2 | Walk the actor through three times without lines, only action and pauses | On the third pass, pauses still land on actions. |
 | 3 | Add lines on the third pass and confirm they land on established positions | The actor can state what they want throughout the scene. |
 
@@ -83,15 +83,15 @@ Conditions: Block first
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Rehearsal is not a take. | Spend the first twenty minutes on blocking only, taping door… | Walk the actor through three times without lines, only action… | The first two passes have no lines, only positions and… |
-| Do not shout “be natural” from behind the monitor; the… | Add lines on the third pass and confirm they land… | Check 1 is only staged (“The first two passes have… | On the third pass, pauses still land on actions. |
-| Block first | Walk camera and sound through too, checking positions, mic and… | Do not shout “be natural” from behind the monitor; the… | The actor can state what they want throughout the scene. |
+| Rehearsal is not a take. | Spend the first twenty minutes on blocking only, taping door, chair, and camera | Walk the actor through three times without lines, only action and pauses | The first two passes have no lines, only positions and actions |
+| Do not shout “be natural” from behind the monitor; the actor cannot execute that | Add lines on the third pass and confirm they land on established positions | Check 1 is only staged (“The first two passes have no lines, only positions and actions | On the third pass, pauses still land on actions. |
+| Block first | Walk camera and sound through too, checking positions, mic and light | Do not shout “be natural” from behind the monitor; the actor cannot execute that | The actor can state what they want throughout the scene. |
 
 ## Failure and fix
 
 <p>Do not shout “be natural” from behind the monitor; the actor cannot execute that.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The first two passes have no lines, only posit…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“On the third pass, pauses still land on action…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not shout “be natural” from behind the monitor; the actor cannot execute that.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The first two passes have no lines, only positions and actions”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“On the third pass, pauses still land on actions”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not shout “be natural” from behind the monitor; the actor cannot execute that.</li></ul>
 
 ## Reusable output
 

@@ -43,7 +43,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：For “Subtext: The Thing Under the Line”, check three directions…
+Task：For “Subtext: The Thing Under the Line”, check three directions first
 
 Conclusion：Subtext is saying A while needing B; the director's job is to let the audience see the B.
 
@@ -63,8 +63,8 @@ Conclusion：Subtext is saying A while needing B; the director's job is to let t
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Give every line a hidden action… | This page only covers “Subtext: The Thing Under the Line”; it does not replace Table Read: Listen for Three Problems Only, Theme Through Action, Not Speeches, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Do this” section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
-| Field conditions | Field practice: Give each line a hidden act… | Do not let the line speak the subtext; once said, it is no longer subtext |
+| Core use | Summary and field note: Give every line a hidden action: she says whatever, but closes the menu | This page only covers “Subtext: The Thing Under the Line”; it does not replace Table Read: Listen for Three Problems Only, Theme Through Action, Not Speeches, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Do this” section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
+| Field conditions | Field practice: Give each line a hidden action: she says “whatever” and closes the menu | Do not let the line speak the subtext; once said, it is no longer subtext |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -75,15 +75,15 @@ Conclusion：Subtext is saying A while needing B; the director's job is to let t
 
 ## Worked example
 
-Reproduce once with this page's object: Give each line a hidden action: she says “whatever” and…
+Reproduce once with this page's object: Give each line a hidden action: she says “whatever” and closes the menu
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Subtext: The Thing Under the Line”… | Give each line a hidden action: she says “whatever” and… | Let the actor play the hand, not the line. | Every key line has a contradicting or offsetting action. |
-| Do not let the line speak the subtext; once said… | Review that line and action contradict each other and B… | Check 1 is only staged (“Every key line has a… | The actor plays the hand and body, not the hidden… |
-| Subtext is saying A while needing B; | For “Subtext: The Thing Under the Line”, check three directions… | With “Subtext: The Thing Under the Line”, these three moves… | The audience can name what is said and what is… |
+| This page only covers “Subtext: The Thing Under the Line”, these three moves make it worse | Give each line a hidden action: she says “whatever” and closes the menu | Let the actor play the hand, not the line. | Every key line has a contradicting or offsetting action. |
+| Do not let the line speak the subtext; once said, it is no longer subtext | Review that line and action contradict each other and B reads | Check 1 is only staged (“Every key line has a contradicting or offsetting action | The actor plays the hand and body, not the hidden line aloud |
+| Subtext is saying A while needing B; | For “Subtext: The Thing Under the Line”, check three directions first | With “Subtext: The Thing Under the Line”, these three moves make it worse | The audience can name what is said and what is actually wanted |
 
 ## Failure and fix
 
@@ -91,7 +91,7 @@ Reproduce once with this page's object: Give each line a hidden action: she says
 
 <p>With “Subtext: The Thing Under the Line”, these three moves make it worse. Pick one replacement action and do not change three variables at once.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Failure</th><th>Why it gets worse</th><th>Replace with</th></tr></thead><tbody><tr><td>Let the character say the subtext</td><td>The moment the thought is spoken, subtext disappears</td><td>Keep the truth in action</td></tr><tr><td>Add music</td><td>The score feels for the audience and the lines get flatter</td><td>Change the line and resistance first</td></tr><tr><td>Hide everything</td><td>The scene becomes a puzzle</td><td>Keep the surface task clear</td></tr></tbody></table></div>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Every key line has a contradicting or offsetti…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The actor plays the hand and body, not the hid…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not let the line speak the subtext; once said, it is no longer subtext.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Every key line has a contradicting or offsetting action”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The actor plays the hand and body, not the hidden line aloud”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not let the line speak the subtext; once said, it is no longer subtext.</li></ul>
 
 ## Reusable output
 

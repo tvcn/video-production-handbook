@@ -88,19 +88,19 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not start with historical background; that is usually a thesis… | Rewrite row one of the condition sheet as a tickable version of The film has one person and one task in progress | Return to the single page Documentary Template: One Person, One Thing, One Change | A third person can restate the input |
-| Do not treat “he agreed” as ethical clearance; he may not know wh… | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
-| Only the result is kept, not the condition | Rewrite A visible change occurs, not only the subject saying so as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
-| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+| The film opens with historical background before any person appears | Show someone doing something in the first ten seconds; make person, place and task clear within thirty | Turn the background into one caption after the first action | With sound off, a viewer can say who is where and what they are doing |
+| Agreement is treated as ethical clearance | Write down who will see the film online and which shots need a second confirmation | Drop shots whose rights cannot be confirmed and keep the usable material | The rights log matches every shot that appears |
+| The subject says they changed but the picture shows nothing | Film a visible change: an object changes hands, a space changes, a relationship shifts | Keep a same-angle before and after instead of replacing it with an interview | The two time points can be compared side by side |
+| The interview opens the piece | Show the action first, then let the interview explain it | Split the interview into two lines and place them after the action | The first shot is an action in progress, not a talking head |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not start with historical background; that is usually a thesis… | Input conditions were never written in a checkable form | Rewrite row one with The film has one person and one task in progress |
-| Do not treat “he agreed” as ethical clearance; he may not know wh… | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
-| Only the result is kept, not the condition | The acceptance line states a conclusion, not an observable signal | Rewrite A visible change occurs, not only the subject saying so as a concrete action or state |
-| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+| The audience remembers the narration but not the person | Background material buried the person and no task was visible | Put the person's action first and move the background into a caption |
+| A shot has to be pulled after release | Agreement covered filming, not the release audience | Add a release-scope log and remove shots that cannot be confirmed |
+| The change exists only in the interview | No before-and-after action was filmed | Shoot matching angles and stop using a spoken conclusion as proof |
+| The piece opens with someone sitting down to talk | The template gave the opening to the interview instead of the action | Shoot the action first, then insert the interview |
 
 ## Acceptance checklist
 

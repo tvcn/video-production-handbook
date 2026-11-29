@@ -61,8 +61,8 @@ Conclusion：Rigging makes joints turn correctly before skin looks good; if the 
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Rotate shoulder, elbow, and knee… | Complexity is not professionalism. A simple skeleton that survives the shots beats a feature-rich rig that breaks every time |
-| Field conditions | Field practice: Rotate shoulder, elbow, and k… | Do not add bones to fix collapse; wrong weights get messier with more bones |
+| Core use | Summary and field note: Rotate shoulder, elbow, and knee for ten frames each | Complexity is not professionalism. A simple skeleton that survives the shots beats a feature-rich rig that breaks every time |
+| Field conditions | Field practice: Rotate shoulder, elbow, and knee for ten frames each | Do not add bones to fix collapse; wrong weights get messier with more bones |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Complexity is not professionalism. A simple skeleton that survives the shots beats a feature-rich rig that breaks every time.</p>
@@ -88,14 +88,14 @@ Conditions: Windows 11; public Blender 4.x / After Effects 2025 workflows; not e
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Complexity is not professionalism. | Rotate shoulder, elbow, and knee, ten frames each. | If the mesh collapses, fix weights before adding bones. | Shoulder, elbow, and knee reach their limits without mesh collapse. |
-| Do not add bones to fix collapse; wrong weights get… | Only animate after all three joints reach their limits. | Check 1 is only staged (“Shoulder, elbow, and knee reach… | Collapse was fixed with weights, not covered by extra bones. |
-| Rigging makes joints turn correctly before skin looks good; | Test extreme poses: arms overhead, deep squat, turn. | Do not add bones to fix collapse; wrong weights get… | Ten-frame rotation playback shows no tearing or pinching. |
+| Do not add bones to fix collapse; wrong weights get messier with more bones | Only animate after all three joints reach their limits. | Check 1 is only staged (“Shoulder, elbow, and knee reach their limits without mesh collapse | Collapse was fixed with weights, not covered by extra bones. |
+| Rigging makes joints turn correctly before skin looks good; | Test extreme poses: arms overhead, deep squat, turn. | Do not add bones to fix collapse; wrong weights get messier with more bones | Ten-frame rotation playback shows no tearing or pinching. |
 
 ## Failure and fix
 
 <p>Do not add bones to fix collapse; wrong weights get messier with more bones.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Shoulder, elbow, and knee reach their limits w…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Collapse was fixed with weights, not covered b…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not add bones to fix collapse; wrong weights get messier with more bones.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Shoulder, elbow, and knee reach their limits without mesh collapse”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Collapse was fixed with weights, not covered by extra bones”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not add bones to fix collapse; wrong weights get messier with more bones.</li></ul>
 
 ## Reusable output
 

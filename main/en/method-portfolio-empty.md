@@ -46,7 +46,7 @@ sources:
 
 ## Start with the answer
 
-Task：A portfolio is not a pile of films; it is…
+Task：A portfolio is not a pile of films; it is three lines: problem, action, result
 
 Conclusion：Make three 30-second proof films: a person, an object, a story.
 
@@ -79,8 +79,8 @@ Conclusion：Make three 30-second proof films: a person, an object, a story.
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Make three thirty-second films:… | Do not label exercises as commercial cases. Invented clients, fake data or claiming others' shots invalidates the whole portfolio once noticed |
-| Field conditions | Field practice: Problem: who hit what speci… | Do not use a travel montage as a portfolio; the client cannot see what you can do. Boundary This page only covers “You Have No Portfolio”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first |
+| Core use | Summary and field note: Make three thirty-second films: people, objects, and one story | Do not label exercises as commercial cases. Invented clients, fake data or claiming others' shots invalidates the whole portfolio once noticed |
+| Field conditions | Field practice: Problem: who hit what specific problem, in one sentence | Do not use a travel montage as a portfolio; the client cannot see what you can do. Boundary This page only covers “You Have No Portfolio”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Do not label exercises as commercial cases. Invented clients, fake data or claiming others' shots invalidates the whole portfolio once noticed.</p>
@@ -97,18 +97,18 @@ Conditions: Make three 30-second proof films: a person
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Problem: who hit what specific problem, in one sentence | Three thirty-second proof films: a person, an object, and a… |
+| 1 | Problem: who hit what specific problem, in one sentence | Three thirty-second proof films: a person, an object, and a story |
 | 2 | Constraint: budget, time, location, crew; at least two | They share one setting so quality is consistent. |
 | 3 | Action: the trade-off you made, not “I shot it.” | Each has a one-page breakdown: goal, method, result, failure. |
-| 4 | Result: a verifiable change, or an honest “not launched / not tested.” | Three thirty-second proof films: a person, an object, and a… |
+| 4 | Result: a verifiable change, or an honest “not launched / not tested.” | Three thirty-second proof films: a person, an object, and a story |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not label exercises as commercial cases. | Each film proves one skill: portrait interview, product texture, or… | Shoot with the same settings to show consistent quality. | Three thirty-second proof films: a person, an object, and a… |
-| Do not use a travel montage as a portfolio; the… | Add one page per film: goal, method, result, failure. | Do not use a travel montage as a portfolio; the… | They share one setting so quality is consistent. |
-| Make three 30-second proof films: a person | A portfolio is not a pile of films; it is… | This page only covers “You Have No Portfolio”; it does… | Each has a one-page breakdown: goal, method, result, failure. |
+| Do not label exercises as commercial cases. | Each film proves one skill: portrait interview, product texture, or narrative turn” is not the main problem, start with “Shoot with the same settings to show consistent quality” | Shoot with the same settings to show consistent quality. | Three thirty-second proof films: a person, an object, and a story |
+| Do not use a travel montage as a portfolio; the client cannot see what you can do | Add one page per film: goal, method, result, failure. | Do not use a travel montage as a portfolio; the client cannot see what you can do | They share one setting so quality is consistent. |
+| Make three 30-second proof films: a person | A portfolio is not a pile of films; it is three lines: problem, action, result | This page only covers “You Have No Portfolio”; it does not replace Your Quote Is Too Low, A Scene Has No Change, 16mm: Cinema Left the Theater | Each has a one-page breakdown: goal, method, result, failure. |
 
 ## Failure and fix
 

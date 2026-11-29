@@ -53,8 +53,8 @@ Conclusion: set the input with Latency and dropouts are logged across the set, r
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Input for Wireless Video: Latency and Interference | Single page, material list and on-site record | Do not share one wireless link between director and focus; one dr… |
-| Intermediate result of Video Assist: Playback on Set | Single page, sample or project file | Do not back up without marking; when the director asks for playba… |
-| Hand-off gate of Timecode: Sync Without Guessing | Single page and a third review | Do not jam once and shoot all day; drift shows up in the afternoo… |
+| Intermediate result of Video Assist: Playback on Set | Single page, sample or project file | Do not back up without marking; when the director asks for playback and the whole crew flips through cards |
+| Hand-off gate of Timecode: Sync Without Guessing | Single page and a third review | Do not jam once and shoot all day; drift shows up in the afternoon |
 | Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
 | Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
 

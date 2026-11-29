@@ -40,7 +40,7 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：Compare a gray ball and chart before comp; match CG…
+Task：Compare a gray ball and chart before comp; match CG reflection, shadow and grain to the plate
 
 Conclusion：CG integration matches light direction, shadow softness, and atmosphere before detail.
 
@@ -51,8 +51,8 @@ Conclusion：CG integration matches light direction, shadow softness, and atmosp
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Match three things first: key d… | CG cannot save a bad plate. Wrong motion blur or perspective makes effects look worse; shoot it right first |
-| Field conditions | Field practice: Match the key direction so… | Do not start with detail; if light and shadow are wrong, more detail looks faker |
+| Core use | Summary and field note: Match three things first: key direction, shadow softness, and atmospheric haze | CG cannot save a bad plate. Wrong motion blur or perspective makes effects look worse; shoot it right first |
+| Field conditions | Field practice: Match the key direction so CG and live plate receive the same light | Do not start with detail; if light and shadow are wrong, more detail looks faker |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>CG cannot save a bad plate. Wrong motion blur or perspective makes effects look worse; shoot it right first.</p>
@@ -69,23 +69,23 @@ Conditions: CG integration matches light direction
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Match the key direction so CG and live plate receive the same light | CG and plate share the key direction and shadows fall… |
-| 2 | Match shadow softness and atmospheric haze to set depth | Shadow softness and haze match so the layers do not… |
-| 3 | Match grain and lens distortion last, then add detail | Grain and distortion align and the CG boundary disappears at… |
+| 1 | Match the key direction so CG and live plate receive the same light | CG and plate share the key direction and shadows fall on the same side |
+| 2 | Match shadow softness and atmospheric haze to set depth | Shadow softness and haze match so the layers do not look pasted |
+| 3 | Match grain and lens distortion last, then add detail | Grain and distortion align and the CG boundary disappears at delivery size |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| CG cannot save a bad plate. | Match the key direction so CG and live plate receive… | Match shadow softness and atmospheric haze to set depth. | CG and plate share the key direction and shadows fall… |
-| Do not start with detail; if light and shadow are… | Match grain and lens distortion last, then add detail. | Check 1 is only staged (“CG and plate share the… | Shadow softness and haze match so the layers do not… |
-| CG integration matches light direction | Compare a gray ball and chart before comp; match CG… | Do not start with detail; if light and shadow are… | Grain and distortion align and the CG boundary disappears at… |
+| CG cannot save a bad plate. | Match the key direction so CG and live plate receive the same light | Match shadow softness and atmospheric haze to set depth. | CG and plate share the key direction and shadows fall on the same side |
+| Do not start with detail; if light and shadow are wrong, more detail looks faker | Match grain and lens distortion last, then add detail. | Check 1 is only staged (“CG and plate share the key direction and shadows fall on the same side | Shadow softness and haze match so the layers do not look pasted |
+| CG integration matches light direction | Compare a gray ball and chart before comp; match CG reflection, shadow and grain to the plate | Do not start with detail; if light and shadow are wrong, more detail looks faker | Grain and distortion align and the CG boundary disappears at delivery size |
 
 ## Failure and fix
 
 <p>Do not start with detail; if light and shadow are wrong, more detail looks faker.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“CG and plate share the key direction and shado…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Shadow softness and haze match so the layers d…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not start with detail; if light and shadow are wrong, more detail looks faker.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“CG and plate share the key direction and shadows fall on the same side”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Shadow softness and haze match so the layers do not look pasted”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not start with detail; if light and shadow are wrong, more detail looks faker.</li></ul>
 
 ## Reusable output
 

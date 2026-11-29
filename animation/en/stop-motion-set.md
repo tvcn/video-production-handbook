@@ -53,8 +53,8 @@ Conclusion：Set puppet scale first, then build to camera perspective. Wrong sca
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Build a paper maquette at 1:6 o… | More set is not better. Keep foreground for blocking and background empty so a hand fits; a packed set leaves no room even to focus |
-| Field conditions | Field practice: Shoot a ten-frame test: doe… | Do not build the set by feel; one door next to the puppet reveals the scale |
+| Core use | Summary and field note: Build a paper maquette at 1:6 or 1:12 first, checking camera, lamp and hand space | More set is not better. Keep foreground for blocking and background empty so a hand fits; a packed set leaves no room even to focus |
+| Field conditions | Field practice: Shoot a ten-frame test: does the hand block light or hit the set | Do not build the set by feel; one door next to the puppet reveals the scale |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>More set is not better. Keep foreground for blocking and background empty so a hand fits; a packed set leaves no room even to focus.</p>
@@ -85,23 +85,23 @@ Conditions: Set puppet scale first
 | Step | Operation | Observable result |
 |---|---|---|
 | 1 | Shoot a ten-frame test: does the hand block light or hit the set? | Puppet height and set size have a conversion record. |
-| 2 | Clamp every light and mark its position; after a move you must return to the same mark | One perspective line runs camera to background and key objects… |
-| 3 | Lock exposure and white balance in the capture software; disable camera automation | The puppet reads correctly beside door and table without hiding… |
+| 2 | Clamp every light and mark its position; after a move you must return to the same mark | One perspective line runs camera to background and key objects align |
+| 3 | Lock exposure and white balance in the capture software; disable camera automation | The puppet reads correctly beside door and table without hiding it |
 | 4 | Back up after every shot. One lost frame means reshooting the whole section | Puppet height and set size have a conversion record. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| More set is not better. | Shoot a ten-frame test: does the hand block light or… | Clamp every light and mark its position; after a move… | Puppet height and set size have a conversion record. |
-| Do not build the set by feel; one door next… | Lock exposure and white balance in the capture software; disable… | Check 1 is only staged (“Puppet height and set size… | One perspective line runs camera to background and key objects… |
-| Set puppet scale first | More set is not better. | Do not build the set by feel; one door next… | The puppet reads correctly beside door and table without hiding… |
+| More set is not better. | Shoot a ten-frame test: does the hand block light or hit the set | Clamp every light and mark its position; after a move you must return to the same mark | Puppet height and set size have a conversion record. |
+| Do not build the set by feel; one door next to the puppet reveals the scale | Lock exposure and white balance in the capture software; disable camera automation | Check 1 is only staged (“Puppet height and set size have a conversion record | One perspective line runs camera to background and key objects align |
+| Set puppet scale first | More set is not better. | Do not build the set by feel; one door next to the puppet reveals the scale | The puppet reads correctly beside door and table without hiding it |
 
 ## Failure and fix
 
 <p>Do not build the set by feel; one door next to the puppet reveals the scale.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Puppet height and set size have a conversion r…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“One perspective line runs camera to background…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not build the set by feel; one door next to the puppet reveals the scale.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Puppet height and set size have a conversion record”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“One perspective line runs camera to background and key objects align”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not build the set by feel; one door next to the puppet reveals the scale.</li></ul>
 
 ## Reusable output
 

@@ -44,7 +44,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Record 48 kHz/24-bit, keep raw WAV; no denoise or compression…
+Task：Record 48 kHz/24-bit, keep raw WAV; no denoise or compression on set
 
 Conclusion：Sync dual-system sound with a clap or timecode. With neither, post is guessing.
 
@@ -55,8 +55,8 @@ Conclusion：Sync dual-system sound with a clap or timecode. With neither, post 
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Clap three times at the head, o… | Dual system is not “two copies of sound.” If the lav is misplaced or gain is wrong, the clean track is also ruined; monitor on set |
-| Field conditions | Field practice: Clap three times at the hea… | Do not rely on waveform auto-align; without a clap or timecode, drift grows as you fix it |
+| Core use | Summary and field note: Clap three times at the head, or sync the recorder to timecode | Dual system is not “two copies of sound.” If the lav is misplaced or gain is wrong, the clean track is also ruined; monitor on set |
+| Field conditions | Field practice: Clap three times at the head so camera and recorder both capture it | Do not rely on waveform auto-align; without a clap or timecode, drift grows as you fix it |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Dual system is not “two copies of sound.” If the lav is misplaced or gain is wrong, the clean track is also ruined; monitor on set.</p>
@@ -74,22 +74,22 @@ Conditions: Sync dual-system sound with a clap or timecode.
 | Step | Operation | Observable result |
 |---|---|---|
 | 1 | Clap three times at the head so camera and recorder both capture it | Every take starts with three claps visible and audible. |
-| 2 | Jam timecode or announce the scene and take at the end of each run | Timecode or slate notes are complete enough for post to… |
+| 2 | Jam timecode or announce the scene and take at the end of each run | Timecode or slate notes are complete enough for post to match audio by scene |
 | 3 | Sync on the clap frame or timecode in post, then check each take for drift | After sync, playback stays in lip-sync from head to tail. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Dual system is not “two copies of sound.” If the… | Clap three times at the head so camera and recorder… | Jam timecode or announce the scene and take at the… | Every take starts with three claps visible and audible. |
-| Do not rely on waveform auto-align; without a clap or… | Sync on the clap frame or timecode in post, then… | Check 1 is only staged (“Every take starts with three… | Timecode or slate notes are complete enough for post to… |
-| Sync dual-system sound with a clap or timecode. | Record 48 kHz/24-bit, keep raw WAV; no denoise or compression… | Do not rely on waveform auto-align; without a clap or… | After sync, playback stays in lip-sync from head to tail. |
+| Dual system is not “two copies of sound.” If the lav is misplaced or gain is wrong, the clean track is also ruined | Clap three times at the head so camera and recorder both capture it | Jam timecode or announce the scene and take at the end of each run | Every take starts with three claps visible and audible. |
+| Do not rely on waveform auto-align; without a clap or timecode, drift grows as you fix it | Sync on the clap frame or timecode in post, then check each take for drift | Check 1 is only staged (“Every take starts with three claps visible and audible | Timecode or slate notes are complete enough for post to match audio by scene |
+| Sync dual-system sound with a clap or timecode. | Record 48 kHz/24-bit, keep raw WAV; no denoise or compression on set | Do not rely on waveform auto-align; without a clap or timecode, drift grows as you fix it | After sync, playback stays in lip-sync from head to tail. |
 
 ## Failure and fix
 
 <p>Do not rely on waveform auto-align; without a clap or timecode, drift grows as you fix it.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Every take starts with three claps visible and…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Timecode or slate notes are complete enough fo…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not rely on waveform auto-align; without a clap or timecode, drift grows as you fix it.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Every take starts with three claps visible and audible”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Timecode or slate notes are complete enough for post to match audio by scene”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not rely on waveform auto-align; without a clap or timecode, drift grows as you fix it.</li></ul>
 
 ## Reusable output
 

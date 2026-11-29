@@ -15,7 +15,7 @@ canonical_path: /article/proxy-create/
 status: published
 diagram: /images/diagrams/zh/proxy-create.svg
 diagram_alt: 代理生成：剪辑不卡的结构示意图。
-diagram_caption: 看“按四分之一分辨率生成 ProRes …”和“放独立 SSD”两处，判断这个参数能不能对应到一个具体的拍摄问题。
+diagram_caption: 看“按按四分之一分辨率生成 ProRes Proxy，放独立 SSD”和“放独立 SSD”两处，判断这个参数能不能对应到一个具体的拍摄问题。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -35,13 +35,13 @@ sources:
 <h2>图解</h2>
 <figure data-media-id="proxy-create-core">
   <img src="/images/diagrams/zh/proxy-create.svg" alt="代理生成：剪辑不卡的结构示意图。">
-  <figcaption>看“按四分之一分辨率生成 ProRes …”和“放独立 SSD”两处，判断这个参数能不能对应到一个具体的拍摄问题。</figcaption>
+  <figcaption>看“按按四分之一分辨率生成 ProRes Proxy，放独立 SSD”和“放独立 SSD”两处，判断这个参数能不能对应到一个具体的拍摄问题。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论
 
-任务：代理分辨率按时间线需要选：多机位 4K 可以降到 1…
+任务：代理分辨率按时间线需要选：多机位 4K 可以降到 1080p 或 720p，但帧率和色彩空间要跟原素材一致
 
 结论：代理按时间线和交付分辨率生成，别用完整分辨率硬剪；代理不对，字幕和构图会错。
 
@@ -85,7 +85,7 @@ sources:
 |---|---|---|---|
 | 代理不是交付。输出母版前确认时间线链接的是原素材 | 按四分之一分辨率生成 ProRes Proxy。 | 放独立 SSD。 | 代理是四分之一分辨率 ProRes Proxy |
 | 别用代理做最终导出；一换回原片，字幕位置全偏。 | 回套时检查时间码和构图。 | 只做到“代理是四分之一分辨率 ProRes Proxy | 时间线和代理命名能对应回原片。 |
-| 代理按时间线和交付分辨率生成 | 代理分辨率按时间线需要选：多机位 4K 可以降到 1… | 别用代理做最终导出；一换回原片，字幕位置全偏。 | 回套后时间码和构图与代理版一致。 |
+| 代理按时间线和交付分辨率生成 | 代理分辨率按时间线需要选：多机位 4K 可以降到 1080p 或 720p，但帧率和色彩空间要跟原素材一致 | 别用代理做最终导出；一换回原片，字幕位置全偏。 | 回套后时间码和构图与代理版一致。 |
 
 ## 失败与修复
 
@@ -107,7 +107,7 @@ sources:
 
 ## 延伸
 
-<p><strong>10 分钟练习：</strong>用现有器材做 60 秒测试，只测“按四分之一分辨率生成 ProRes …”；记下两个数字：一个是你需要的，一个是器材实际给出的。</p>
+<p><strong>10 分钟练习：</strong>用现有器材做 60 秒测试，只测“按按四分之一分辨率生成 ProRes Proxy，放独立 SSD”；记下两个数字：一个是你需要的，一个是器材实际给出的。</p>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读

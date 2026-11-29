@@ -42,7 +42,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each…
+Task：Follow the order and keep a checkable record at each step
 
 Conclusion：Disclose sponsorship before the recommendation, not in the last line of the description.
 
@@ -84,17 +84,17 @@ Conditions: Disclose sponsorship before the recommendation
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Say “this video is sponsored by X” in the first three seconds or the first line of voice-over | [ ] The first three seconds or first voice-over line… |
-| 2 | Add an on-screen label and repeat it in the first line of the description | [ ] An on-screen label and the first description line… |
-| 3 | State whether the sponsor reviewed or changed the content; do not hide the interest | [ ] It states whether the sponsor reviewed or changed… |
+| 1 | Say “this video is sponsored by X” in the first three seconds or the first line of voice-over | [ ] The first three seconds or first voice-over line discloses the sponsor |
+| 2 | Add an on-screen label and repeat it in the first line of the description | [ ] An on-screen label and the first description line repeat it |
+| 3 | State whether the sponsor reviewed or changed the content; do not hide the interest | [ ] It states whether the sponsor reviewed or changed the content |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Disclosure does not automatically destroy trust; hiding the relationship and… | Say “this video is sponsored by X” in the first… | Add an on-screen label and repeat it in the first… | [ ] The first three seconds or first voice-over line… |
-| Do not use “thanks for the support” instead of “sponsored”… | State whether the sponsor reviewed or changed the content; do… | Do not use “thanks for the support” instead of “sponsored”… | [ ] An on-screen label and the first description line… |
-| Disclose sponsorship before the recommendation | Follow the order and keep a checkable record at each… | Do not use “thanks for the support” instead of “sponsored”… | [ ] It states whether the sponsor reviewed or changed… |
+| Disclosure does not automatically destroy trust; hiding the relationship and being caught does | Say “this video is sponsored by X” in the first three seconds or the first line of voice-over | Add an on-screen label and repeat it in the first line of the description | [ ] The first three seconds or first voice-over line discloses the sponsor |
+| Do not use “thanks for the support” instead of “sponsored”… | State whether the sponsor reviewed or changed the content; do not hide the interest | Do not use “thanks for the support” instead of “sponsored”… | [ ] An on-screen label and the first description line repeat it |
+| Disclose sponsorship before the recommendation | Follow the order and keep a checkable record at each step | Do not use “thanks for the support” instead of “sponsored”… | [ ] It states whether the sponsor reviewed or changed the content |
 
 ## Failure and fix
 

@@ -40,7 +40,7 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：Client work is not “I can do everything”; it is…
+Task：Client work is not “I can do everything”; it is making one target client see which problem you solve in thirty seconds
 
 Conclusion：From portfolio, showreel, quote, contract, and delivery to repeat work: turn craft into a sustainable client practice.
 
@@ -63,13 +63,13 @@ Conclusion：From portfolio, showreel, quote, contract, and delivery to repeat w
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Confirm gear, scene and acceptanc… | This page solves one concrete problem and does not replace other pages |
-| Field conditions | Field practice: Step 1: Target client : Not “… | Conclusions may fail when conditions change |
+| Core use | Summary and field note: Confirm gear, scene and acceptance column | This page solves one concrete problem and does not replace other pages |
+| Field conditions | Field practice: Step 1: Target client : Not “brands” or “all companies | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
 
-Step 1: Target client : Not “brands” or “all companies.”…
+Step 1: Target client : Not “brands” or “all companies.” Write “a local coffee-shop owner who needs three vertical videos a month and has no shoot time
 
 ## Worked example
 
@@ -79,16 +79,16 @@ Conditions: From portfolio
 |---|---|---|
 | 1 | Step 1: Target client : Not “brands” or “all companies.” Write “a local coffee-shop owner who needs three vertical videos a month and has no shoot time.” Then three problems: no script, no on-camera comfort, no ad plan. The narrower the target, the easier the portfolio. Output: One client profile and three problems | The client profile names industry, budget range, and cadence. |
 | 2 | Step 2: Portfolio : A portfolio is not a pile; it is three proofs of “I solve this problem.” For each: client problem, your approach, your role, result. Do not include films you cannot show or roles you inflate. Output: Three pieces and three role notes | The portfolio reads in thirty seconds. |
-| 3 | Step 3: Showreel : A showreel is proof, not a trailer. Put the strongest action in the first ten seconds, then group by skill: people, product, space, motion. Label camera/edit/grade per shot; do not claim all the credit. Output: A sixty-second showreel and a role sheet | The showreel uses only your shots and does not inflate… |
+| 3 | Step 3: Showreel : A showreel is proof, not a trailer. Put the strongest action in the first ten seconds, then group by skill: people, product, space, motion. Label camera/edit/grade per shot; do not claim all the credit. Output: A sixty-second showreel and a role sheet | The showreel uses only your shots and does not inflate roles |
 | 4 | Step 4: Quote : A quote is not one number; it shows where money goes. Days: how many people, how many days. Gear: rented or owned. Post: edit, grade, captions, mix. Licensing: scope, term, platform. Revisions are a number, not “reasonable revisions.” Output: A four-part quote and a revision count | The quote has four parts and a numeric revision count. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace… | Step 1: Target client : Not “brands” or “all companies.”… | Step 2: Portfolio : A portfolio is not a pile… | The client profile names industry, budget range, and cadence. |
-| This page solves one concrete problem and does not replace… | Step 3: Showreel : A showreel is proof, not a… | This page solves one concrete problem and does not replace… | The portfolio reads in thirty seconds. |
-| From portfolio | Client work is not “I can do everything”; it is… | The note covers listed conditions only, not a lab test | The showreel uses only your shots and does not inflate… |
+| This page solves one concrete problem and does not replace other pages | Step 1: Target client : Not “brands” or “all companies.” Write “a local coffee-shop owner who needs three vertical videos a month and has no shoot time | Step 2: Portfolio : A portfolio is not a pile… | The client profile names industry, budget range, and cadence. |
+| This page solves one concrete problem and does not replace other pages | Step 3: Showreel : A showreel is proof, not a trailer | This page solves one concrete problem and does not replace other pages | The portfolio reads in thirty seconds. |
+| From portfolio | Client work is not “I can do everything”; it is making one target client see which problem you solve in thirty seconds | The note covers listed conditions only, not a lab test | The showreel uses only your shots and does not inflate roles |
 
 ## Failure and fix
 

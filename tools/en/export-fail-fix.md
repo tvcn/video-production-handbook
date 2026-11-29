@@ -45,7 +45,7 @@ sources:
 
 ## Start with the answer
 
-Task：Copy the project, export to a local disk with a…
+Task：Copy the project, export to a local disk with a short filename
 
 Conclusion：Check codec, disk space, and permissions; only then rebuild the project.
 
@@ -56,8 +56,8 @@ Conclusion：Check codec, disk space, and permissions; only then rebuild the pro
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Check the codec, disk space, pe… | A successful export is not a correct file. Open the result and play three points for black frames, freezes, audio dropouts and captions; a finished progress bar is not enough |
-| Field conditions | Field practice: Read the exact error and no… | Do not reinstall the software on the first failure; locate the variable first. Regional note for US / UK / EU readers This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Voltage, plug, warranty, import duty and radio certification differ by market; check the local spec sheet before ordering gear or batteries |
+| Core use | Summary and field note: Check the codec, disk space, permissions, and fonts | A successful export is not a correct file. Open the result and play three points for black frames, freezes, audio dropouts and captions; a finished progress bar is not enough |
+| Field conditions | Field practice: Read the exact error and note the time and percentage where it fails | Do not reinstall the software on the first failure; locate the variable first. Regional note for US / UK / EU readers This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Voltage, plug, warranty, import duty and radio certification differ by market; check the local spec sheet before ordering gear or batteries |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>A successful export is not a correct file. Open the result and play three points for black frames, freezes, audio dropouts and captions; a finished progress bar is not enough.</p>
@@ -76,21 +76,21 @@ Conditions: Check codec
 |---|---|---|
 | 1 | Read the exact error and note the time and percentage where it fails | The exact error and failure point are recorded. |
 | 2 | Failure at the start points to codec, path, or permissions; failure at a fixed point points to media or fonts | Codec, path, permissions, media, and fonts were checked as categories. |
-| 3 | Use a short English path, keep twice the space, and export in sections | A short English path, twice the space, and sectioned export… |
+| 3 | Use a short English path, keep twice the space, and export in sections | A short English path, twice the space, and sectioned export were tested |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| A successful export is not a correct file. | Read the exact error and note the time and percentage… | Failure at the start points to codec, path, or permissions… | The exact error and failure point are recorded. |
-| Do not reinstall the software on the first failure; locate… | Use a short English path, keep twice the space, and… | Check 1 is only staged (“The exact error and failure… | Codec, path, permissions, media, and fonts were checked as categories. |
-| Check codec | Copy the project, export to a local disk with a… | Do not reinstall the software on the first failure; locate… | A short English path, twice the space, and sectioned export… |
+| A successful export is not a correct file. | Read the exact error and note the time and percentage where it fails | Failure at the start points to codec, path, or permissions: do not write to the system root or a company share without write access | The exact error and failure point are recorded. |
+| Do not reinstall the software on the first failure; locate the variable first | Use a short English path, keep twice the space, and export in sections | Check 1 is only staged (“The exact error and failure point are recorded”) | Codec, path, permissions, media, and fonts were checked as categories. |
+| Check codec | Copy the project, export to a local disk with a short filename | Do not reinstall the software on the first failure; locate the variable first | A short English path, twice the space, and sectioned export were tested |
 
 ## Failure and fix
 
 <p>Do not reinstall the software on the first failure; locate the variable first.</p><aside class="regional-note"><p><strong>Regional note for US / UK / EU readers</strong></p><p>This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Voltage, plug, warranty, import duty and radio certification differ by market; check the local spec sheet before ordering gear or batteries.</p></aside>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The exact error and failure point are recorded”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Codec, path, permissions, media, and fonts wer…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not reinstall the software on the first failure; locate the variable first.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The exact error and failure point are recorded”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Codec, path, permissions, media, and fonts were checked as categories”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not reinstall the software on the first failure; locate the variable first.</li></ul>
 
 ## Reusable output
 

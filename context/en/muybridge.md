@@ -42,7 +42,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each…
+Task：Follow the order and keep a checkable record at each step
 
 Conclusion：Muybridge lined up cameras to split a horse's gait and showed a moment the eye could not catch.
 
@@ -78,21 +78,21 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 
 ## Worked example
 
-Conditions: Muybridge lined up cameras to split a horse's gait and…
+Conditions: Muybridge lined up cameras to split a horse's gait and showed a moment the eye could not catch
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Place 24 cameras along the track, each firing once | [ ] Twenty-four cameras line the track and each fires… |
-| 2 | Put a grid behind the subject to compare positions frame by frame | [ ] The background grid aligns leg positions frame by… |
-| 3 | View the 24 frames in order, not as one continuous camera | [ ] Sequential playback identifies when all four hooves leave… |
+| 1 | Place 24 cameras along the track, each firing once | [ ] Twenty-four cameras line the track and each fires once |
+| 2 | Put a grid behind the subject to compare positions frame by frame | [ ] The background grid aligns leg positions frame by frame |
+| 3 | View the 24 frames in order, not as one continuous camera | [ ] Sequential playback identifies when all four hooves leave the ground |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not treat frame-by-frame reference as a style filter. | Place 24 cameras along the track, each firing once. | Put a grid behind the subject to compare positions frame… | [ ] Twenty-four cameras line the track and each fires… |
-| Do not treat The Horse in Motion as one continuous… | View the 24 frames in order, not as one continuous… | Do not treat The Horse in Motion as one continuous… | [ ] The background grid aligns leg positions frame by… |
-| Muybridge lined up cameras to split a horse's gait and… | Follow the order and keep a checkable record at each… | Write one thing it still cannot do today. | [ ] Sequential playback identifies when all four hooves leave… |
+| Do not treat frame-by-frame reference as a style filter. | Place 24 cameras along the track, each firing once. | Put a grid behind the subject to compare positions frame by frame | [ ] Twenty-four cameras line the track and each fires once |
+| Do not treat The Horse in Motion as one continuous camera | View the 24 frames in order, not as one continuous camera | Do not treat The Horse in Motion as one continuous camera | [ ] The background grid aligns leg positions frame by frame |
+| Muybridge lined up cameras to split a horse's gait and showed a moment the eye could not catch | Follow the order and keep a checkable record at each step | Write one thing it still cannot do today. | [ ] Sequential playback identifies when all four hooves leave the ground |
 
 ## Failure and fix
 

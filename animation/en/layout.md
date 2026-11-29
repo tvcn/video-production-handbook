@@ -44,7 +44,7 @@ sources:
 
 ## Start with the answer
 
-Task：Block a playblast with simple boxes, check occlusion and silhouette…
+Task：Block a playblast with simple boxes, check occlusion and silhouette; do not add detail
 
 Conclusion：Layout locks camera, scale, and asset versions before animation. A vague handoff makes animators guess.
 
@@ -67,8 +67,8 @@ Conclusion：Layout locks camera, scale, and asset versions before animation. A 
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Lock three things before handof… | Layout is not the final shot. It can be rough, but camera, scale and timing must be locked; changing them later is the most expensive fix |
-| Field conditions | Field practice: Start with a grayscale bloc… | Do not leave the camera live in layout; changing it after animation starts is rework |
+| Core use | Summary and field note: Lock three things before handoff: camera, character scale, and asset version | Layout is not the final shot. It can be rough, but camera, scale and timing must be locked; changing them later is the most expensive fix |
+| Field conditions | Field practice: Start with a grayscale blockout | Do not leave the camera live in layout; changing it after animation starts is rework |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Layout is not the final shot. It can be rough, but camera, scale and timing must be locked; changing them later is the most expensive fix.</p>
@@ -86,8 +86,8 @@ Conditions: Layout locks camera
 | Step | Operation | Observable result |
 |---|---|---|
 | 1 | Start with a grayscale blockout. Confirm silhouette and space before detail | Camera, character scale, and asset version are locked and versioned. |
-| 2 | Mark camera move with three keys: start, middle, end. “Push in” is not a path | The file header shows version and dependencies so animators do… |
-| 3 | Mark foot contact with the ground; floating feet are the most common layout failure | Animation does not change the camera and the final shot… |
+| 2 | Mark camera move with three keys: start, middle, end. “Push in” is not a path | The file header shows version and dependencies so animators do not guess |
+| 3 | Mark foot contact with the ground; floating feet are the most common layout failure | Animation does not change the camera and the final shot matches layout |
 | 4 | Give animation, lighting and comp a shot-to-asset map so same-name assets do not overwrite each other | Camera, character scale, and asset version are locked and versioned. |
 
 ## Decision table
@@ -95,14 +95,14 @@ Conditions: Layout locks camera
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Layout is not the final shot. | Lock three things: camera, character scale, asset version. | Write the version number in the file header. | Camera, character scale, and asset version are locked and versioned. |
-| Do not leave the camera live in layout; changing it… | Animate to the layout without changing the camera. | Check 1 is only staged (“Camera, character scale, and asset… | The file header shows version and dependencies so animators do… |
-| Layout locks camera | Block a playblast with simple boxes, check occlusion and silhouette… | Do not leave the camera live in layout; changing it… | Animation does not change the camera and the final shot… |
+| Do not leave the camera live in layout; changing it after animation starts is rework | Animate to the layout without changing the camera. | Check 1 is only staged (“Camera, character scale, and asset version are locked and versioned | The file header shows version and dependencies so animators do not guess |
+| Layout locks camera | Block a playblast with simple boxes, check occlusion and silhouette… | Do not leave the camera live in layout; changing it after animation starts is rework | Animation does not change the camera and the final shot matches layout |
 
 ## Failure and fix
 
 <p>Do not leave the camera live in layout; changing it after animation starts is rework.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Camera, character scale, and asset version are…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The file header shows version and dependencies…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not leave the camera live in layout; changing it after animation starts is rework.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Camera, character scale, and asset version are locked and versioned”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The file header shows version and dependencies so animators do not guess”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not leave the camera live in layout; changing it after animation starts is rework.</li></ul>
 
 ## Reusable output
 

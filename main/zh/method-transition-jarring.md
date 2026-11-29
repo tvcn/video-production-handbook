@@ -15,7 +15,7 @@ canonical_path: /article/method-transition-jarring/
 status: published
 diagram: /images/diagrams/zh/method-transition-jarring.svg
 diagram_alt: 转场很硬的结构示意图。
-diagram_caption: 看“在上一镜末尾留一个未完成的动作，下一…”和“用声音先到或后到，把两个空间连起来”两处，判断症状能不能被复述成一句可观察的话。
+diagram_caption: 看“在上一镜末尾留一个未完成的动作，下一镜接后半段”和“用声音先到或后到，把两个空间连起来”两处，判断症状能不能被复述成一句可观察的话。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -32,7 +32,7 @@ source_kind: experience
 <h2>图解</h2>
 <figure data-media-id="method-transition-jarring-core">
   <img src="/images/diagrams/zh/method-transition-jarring.svg" alt="转场很硬的结构示意图。">
-  <figcaption>看“在上一镜末尾留一个未完成的动作，下一…”和“用声音先到或后到，把两个空间连起来”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
+  <figcaption>看“在上一镜末尾留一个未完成的动作，下一镜接后半段”和“用声音先到或后到，把两个空间连起来”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

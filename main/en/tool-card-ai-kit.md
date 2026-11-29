@@ -38,7 +38,7 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each…
+Task：Follow the order and keep a checkable record at each step
 
 Conclusion：AI workflow: script, reference, generator, upscale, comp, disclosure; every step reversible.
 
@@ -76,17 +76,17 @@ Conditions: AI workflow: script
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Minimum: one usable generator, a set of character references, an upscale/repair tool, an editor and a rights log | [ ] The same character across three angles keeps face… |
-| 2 | Working: character sheet, shot-prompt template, generated-asset IDs, compositing and grade, human check list | [ ] A continuous five-second move shows no warping, flicker… |
-| 3 | Insured: local backups, model/version records and a live-action fallback; a failed generation does not stop the project | [ ] Output files, model version, prompts and rights sources… |
+| 1 | Minimum: one usable generator, a set of character references, an upscale/repair tool, an editor and a rights log | [ ] The same character across three angles keeps face, hair, wardrobe and light direction |
+| 2 | Working: character sheet, shot-prompt template, generated-asset IDs, compositing and grade, human check list | [ ] A continuous five-second move shows no warping, flicker or limb fusion |
+| 3 | Insured: local backups, model/version records and a live-action fallback; a failed generation does not stop the project | [ ] Output files, model version, prompts and rights sources are all findable in the project record |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace… | Script, reference, generator, upscale, comp, and label. | Script, reference, generator, upscale, comp, and label. | [ ] The same character across three angles keeps face… |
-| Do not keep rerolling generations; without script and references, a… | Script, reference, generator, upscale, comp, and label. | Do not keep rerolling generations; without script and references, a… | [ ] A continuous five-second move shows no warping, flicker… |
-| AI workflow: script | Follow the order and keep a checkable record at each… | Do not keep rerolling generations; without script and references, a… | [ ] Output files, model version, prompts and rights sources… |
+| This page solves one concrete problem and does not replace other pages | Script, reference, generator, upscale, comp, and label. | Script, reference, generator, upscale, comp, and label. | [ ] The same character across three angles keeps face, hair, wardrobe and light direction |
+| Do not keep rerolling generations; without script and references, a good roll is still unusable | Script, reference, generator, upscale, comp, and label. | Do not keep rerolling generations; without script and references, a good roll is still unusable | [ ] A continuous five-second move shows no warping, flicker or limb fusion |
+| AI workflow: script | Follow the order and keep a checkable record at each step | Do not keep rerolling generations; without script and references, a good roll is still unusable | [ ] Output files, model version, prompts and rights sources are all findable in the project record |
 
 ## Failure and fix
 

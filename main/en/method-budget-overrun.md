@@ -79,8 +79,8 @@ Conclusion：Stop nonessential gear first; overruns usually come from scope, not
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Stop nonessential gear and chan… | This page only covers “The Budget Is Over”; it does not replace The Client Keeps Revising, The Color Is Off, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
-| Field conditions | Field practice: Prep: gear, location or cre… | Do not fill the hole with a lower price; the next job gets harder |
+| Core use | Summary and field note: Stop nonessential gear and change scope | This page only covers “The Budget Is Over”; it does not replace The Client Keeps Revising, The Color Is Off, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
+| Field conditions | Field practice: Prep: gear, location or crew days grew | Do not fill the hole with a lower price; the next job gets harder |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -95,7 +95,7 @@ Conditions: Stop nonessential gear first;
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Prep: gear, location or crew days grew. Cut scope, never insurance or safety | Spending is split into incurred and pending; pending nonessentials are… |
+| 1 | Prep: gear, location or crew days grew. Cut scope, never insurance or safety | Spending is split into incurred and pending; pending nonessentials are cut |
 | 2 | Shoot: losing one shot a day for three days sinks post. Re-rank the remaining shots by “can we deliver without it?” | The scope change is named: locations, days, or revision rounds. |
 | 3 | Post: unlimited revisions or more footage than budgeted. Put revision rounds in the contract and price them | The addition is quoted to the client, not absorbed. |
 
@@ -103,9 +103,9 @@ Conditions: Stop nonessential gear first;
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “The Budget Is Over”; it does… | List spending as incurred and pending; cut pending nonessentials first. | Compare with the original budget and name the scope change… | Spending is split into incurred and pending; pending nonessentials are… |
-| Do not fill the hole with a lower price; the… | Quote the addition to the client; do not absorb it… | Do not fill the hole with a lower price; the… | The scope change is named: locations, days, or revision rounds. |
-| Stop nonessential gear first; | Split the budget into prep, shoot, post and contingency. | Do not fill the hole with a lower price; the… | The addition is quoted to the client, not absorbed. |
+| This page only covers “The Budget Is Over”; it does not replace The Client Keeps Revising, The Color Is Off, 16mm: Cinema Left the Theater | List spending as incurred and pending; cut pending nonessentials first. | Compare with the original budget and name the scope change: extra locations, days, revision rounds” | Spending is split into incurred and pending; pending nonessentials are cut |
+| Do not fill the hole with a lower price; the next job gets harder | Quote the addition to the client; do not absorb it silently | Do not fill the hole with a lower price; the next job gets harder | The scope change is named: locations, days, or revision rounds. |
+| Stop nonessential gear first; | Split the budget into prep, shoot, post and contingency. | Do not fill the hole with a lower price; the next job gets harder | The addition is quoted to the client, not absorbed. |
 
 ## Failure and fix
 

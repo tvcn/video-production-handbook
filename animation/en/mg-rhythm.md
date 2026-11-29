@@ -44,7 +44,7 @@ sources:
 
 ## Start with the answer
 
-Task：Test at two, four and six seconds; if everything enters…
+Task：Test at two, four and six seconds; if everything enters on one beat, it looks like an explosion
 
 Conclusion：Land music hits on frames before easing. Miss the hit and smoothness is still chaos.
 
@@ -60,8 +60,8 @@ Conclusion：Land music hits on frames before easing. Miss the hit and smoothnes
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Put the music waveform on the t… | Faster is not better. With dense information, one beat of rest beats ten animations; the viewer needs time to read |
-| Field conditions | Field practice: One subject on the accent;… | Do not animate first and add music later; misaligned hits make even smooth easing messy |
+| Core use | Summary and field note: Put the music waveform on the timeline and mark eight downbeats | Faster is not better. With dense information, one beat of rest beats ten animations; the viewer needs time to read |
+| Field conditions | Field practice: One subject on the accent; weak beats use position or opacity, not scale | Do not animate first and add music later; misaligned hits make even smooth easing messy |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Faster is not better. With dense information, one beat of rest beats ten animations; the viewer needs time to read.</p>
@@ -79,22 +79,22 @@ Conditions: Land music hits on frames before easing.
 | Step | Operation | Observable result |
 |---|---|---|
 | 1 | One subject on the accent; weak beats use position or opacity, not scale | Eight accents are marked on the timeline with matching keyframes. |
-| 2 | Leave 4–6 frames of stillness after each move. More than two seconds of constant motion tires the eye | Animation changes land on the accents instead of music chasing… |
+| 2 | Leave 4–6 frames of stillness after each move. More than two seconds of constant motion tires the eye | Animation changes land on the accents instead of music chasing picture |
 | 3 | Match transitions by shape or position, not a plugin. The plugin steals the message | Muted playback still holds rhythm without relying on music. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Faster is not better. | Put the music waveform on the timeline and mark eight… | Place one keyframe on each accent. | Eight accents are marked on the timeline with matching keyframes. |
-| Do not animate first and add music later; misaligned hits… | Then adjust easing; do not animate first and hunt for… | Check 1 is only staged (“Eight accents are marked on… | Animation changes land on the accents instead of music chasing… |
-| Land music hits on frames before easing. | Test at two, four and six seconds; if everything enters… | Do not animate first and add music later; misaligned hits… | Muted playback still holds rhythm without relying on music. |
+| Faster is not better. | Put the music waveform on the timeline and mark eight downbeats | Place one keyframe on each accent. | Eight accents are marked on the timeline with matching keyframes. |
+| Do not animate first and add music later; misaligned hits make even smooth easing messy | Then adjust easing; do not animate first and hunt for music later | Check 1 is only staged (“Eight accents are marked on the timeline with matching keyframes | Animation changes land on the accents instead of music chasing picture |
+| Land music hits on frames before easing. | Test at two, four and six seconds; if everything enters on one beat, it looks like an explosion | Do not animate first and add music later; misaligned hits make even smooth easing messy | Muted playback still holds rhythm without relying on music. |
 
 ## Failure and fix
 
 <p>Do not animate first and add music later; misaligned hits make even smooth easing messy.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Eight accents are marked on the timeline with…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Animation changes land on the accents instead…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not animate first and add music later; misaligned hits make even smooth easing messy.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Eight accents are marked on the timeline with matching keyframes”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Animation changes land on the accents instead of music chasing picture”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not animate first and add music later; misaligned hits make even smooth easing messy.</li></ul>
 
 ## Reusable output
 

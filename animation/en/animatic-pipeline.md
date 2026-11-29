@@ -63,8 +63,8 @@ Conclusion：Lay temp voice, set duration, then revise the board. Without sound,
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Record the voice first and time… | An animatic is not a beauty preview. Do not chase image quality here, but shot length and action direction must already be locked |
-| Field conditions | Field practice: Voice: record a scratch tra… | Do not draw everything before voice; a pace change re-times every shot |
+| Core use | Summary and field note: Record the voice first and time it at real speed | An animatic is not a beauty preview. Do not chase image quality here, but shot length and action direction must already be locked |
+| Field conditions | Field practice: Voice: record a scratch track at real speaking pace, not read-aloud rhythm | Do not draw everything before voice; a pace change re-times every shot |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>An animatic is not a beauty preview. Do not chase image quality here, but shot length and action direction must already be locked.</p>
@@ -81,23 +81,23 @@ Conditions: Lay temp voice
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Voice: record a scratch track at real speaking pace, not read-aloud rhythm. Line length sets shot length | Voice is recorded at real speed and every shot duration… |
-| 2 | Timing: lay out at 24fps or the project rate, with in/out points per shot. “About three seconds” is not a timing | Total stays within 110 percent of target and timing is… |
+| 1 | Voice: record a scratch track at real speaking pace, not read-aloud rhythm. Line length sets shot length | Voice is recorded at real speed and every shot duration comes from it |
+| 2 | Timing: lay out at 24fps or the project rate, with in/out points per shot. “About three seconds” is not a timing | Total stays within 110 percent of target and timing is locked first |
 | 3 | Music: temp only, with marked pauses. Temp music cannot be delivered | Eyes closed, audio tells the story; muted, the picture does. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| An animatic is not a beauty preview. | Record voice and time it at real speaking speed. | Write seconds per shot and keep total within 110 percent… | Voice is recorded at real speed and every shot duration… |
-| Do not draw everything before voice; a pace change re-times… | Draw after timing is locked. | Check 1 is only staged (“Voice is recorded at real… | Total stays within 110 percent of target and timing is… |
-| Lay temp voice | Treat the animatic as a version allowed to fail. | Do not draw everything before voice; a pace change re-times… | Eyes closed, audio tells the story; muted, the picture does. |
+| An animatic is not a beauty preview. | Record voice and time it at real speaking speed. | Write seconds per shot and keep total within 110 percent of target | Voice is recorded at real speed and every shot duration comes from it |
+| Do not draw everything before voice; a pace change re-times every shot | Draw after timing is locked. | Check 1 is only staged (“Voice is recorded at real speed and every shot duration comes from it | Total stays within 110 percent of target and timing is locked first |
+| Lay temp voice | Treat the animatic as a version allowed to fail. | Do not draw everything before voice; a pace change re-times every shot | Eyes closed, audio tells the story; muted, the picture does. |
 
 ## Failure and fix
 
 <p>Do not draw everything before voice; a pace change re-times every shot.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Voice is recorded at real speed and every shot…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Total stays within 110 percent of target and t…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not draw everything before voice; a pace change re-times every shot.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Voice is recorded at real speed and every shot duration comes from it”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Total stays within 110 percent of target and timing is locked first”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not draw everything before voice; a pace change re-times every shot.</li></ul>
 
 ## Reusable output
 

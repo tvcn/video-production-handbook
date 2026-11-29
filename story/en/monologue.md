@@ -51,8 +51,8 @@ Conclusion：A monologue needs a listener who cannot easily leave and does not q
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Before the monologue, place a l… | A monologue is not a plot explanation. Cut every “because” and “so”; let pauses and actions carry cause |
-| Field conditions | Field practice: Place a listener: someone p… | Do not play the monologue to a mirror or empty air; without a listener it feels false |
+| Core use | Summary and field note: Before the monologue, place a listener: someone packing, a child facing away | A monologue is not a plot explanation. Cut every “because” and “so”; let pauses and actions carry cause |
+| Field conditions | Field practice: Place a listener: someone packing, a child with their back turned | Do not play the monologue to a mirror or empty air; without a listener it feels false |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>A monologue is not a plot explanation. Cut every “because” and “so”; let pauses and actions carry cause.</p>
@@ -65,27 +65,27 @@ Conclusion：A monologue needs a listener who cannot easily leave and does not q
 
 ## Worked example
 
-Conditions: A monologue needs a listener who cannot easily leave and…
+Conditions: A monologue needs a listener who cannot easily leave and does not quite want to hear it
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Place a listener: someone packing, a child with their back turned | A listener is trapped in frame and their reaction is… |
+| 1 | Place a listener: someone packing, a child with their back turned | A listener is trapped in frame and their reaction is visible |
 | 2 | Give the speaker an action that interrupts the speech | The speaker does an action that interrupts the speech. |
-| 3 | Keep the listener's reaction in frame; they are not background | Remove the listener and the monologue weakens, proving the relationship… |
+| 3 | Keep the listener's reaction in frame; they are not background | Remove the listener and the monologue weakens, proving the relationship matters |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| A monologue is not a plot explanation. | Place a listener: someone packing, a child with their back… | Give the speaker an action that interrupts the speech. | A listener is trapped in frame and their reaction is… |
-| Do not play the monologue to a mirror or empty… | Keep the listener's reaction in frame; they are not background. | Check 1 is only staged (“A listener is trapped in… | The speaker does an action that interrupts the speech. |
-| A monologue needs a listener who cannot easily leave and… | Save the most important line for after an action. | Do not play the monologue to a mirror or empty… | Remove the listener and the monologue weakens, proving the relationship… |
+| A monologue is not a plot explanation. | Place a listener: someone packing, a child with their back turned | Give the speaker an action that interrupts the speech. | A listener is trapped in frame and their reaction is visible |
+| Do not play the monologue to a mirror or empty air | Keep the listener's reaction in frame; they are not background. | Check 1 is only staged (“A listener is trapped in frame and their reaction is visible | The speaker does an action that interrupts the speech. |
+| A monologue needs a listener who cannot easily leave and does not quite want to hear it | Save the most important line for after an action. | Do not play the monologue to a mirror or empty air | Remove the listener and the monologue weakens, proving the relationship matters |
 
 ## Failure and fix
 
 <p>Do not play the monologue to a mirror or empty air; without a listener it feels false.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“A listener is trapped in frame and their react…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The speaker does an action that interrupts the…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not play the monologue to a mirror or empty air; without a listener it feels false.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“A listener is trapped in frame and their reaction is visible”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The speaker does an action that interrupts the speech”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not play the monologue to a mirror or empty air; without a listener it feels false.</li></ul>
 
 ## Reusable output
 

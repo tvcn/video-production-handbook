@@ -15,7 +15,7 @@ canonical_path: /article/nd-calculator/
 status: published
 diagram: /images/diagrams/zh/nd-calculator.svg
 diagram_alt: ND 计算器：换滤镜不靠猜的结构示意图。
-diagram_caption: 看“输入 1/50、f/2.8、ISO …”和“测环境 EV”两处，判断这个参数能不能对应到一个具体的拍摄问题。
+diagram_caption: 看“输输入 1/50、f/2.8、ISO 100，测环境 EV”和“测环境 EV”两处，判断这个参数能不能对应到一个具体的拍摄问题。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -31,7 +31,7 @@ source_kind: experience
 <h2>图解</h2>
 <figure data-media-id="nd-calculator-core">
   <img src="/images/diagrams/zh/nd-calculator.svg" alt="ND 计算器：换滤镜不靠猜的结构示意图。">
-  <figcaption>看“输入 1/50、f/2.8、ISO …”和“测环境 EV”两处，判断这个参数能不能对应到一个具体的拍摄问题。</figcaption>
+  <figcaption>看“输输入 1/50、f/2.8、ISO 100，测环境 EV”和“测环境 EV”两处，判断这个参数能不能对应到一个具体的拍摄问题。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -54,13 +54,13 @@ source_kind: experience
 <script src="/assets/calculators.js" defer></script>
 
 <p><strong>替代</strong></p>
-<p>如果“输入 1/50、f/2.8、ISO …”不是你的主问题，先用“测环境 EV”对应的基础做法；两项都成立再考虑升级。</p>
+<p>如果“输输入 1/50、f/2.8、ISO 100，测环境 EV”不是你的主问题，先用“测环境 EV”对应的基础做法；两项都成立再考虑升级。</p>
 
 ## 适用条件
 
 | 输入/条件 | 从哪里确认 | 不适用或常见错误 |
 |---|---|---|
-| 核心用途 | 摘要与现场说明：晴天想用 f/2.8、1/50、ISO 100 拍浅景深，但测… | 公式只算曝光，不算滤镜色偏、暗角和长曝光带来的热噪。换滤镜后仍要拍一条回放，不要只看计算器 |
+| 核心用途 | 摘要与现场说明：晴天想用 f/2.8、1/50、ISO 100 拍浅景深，但测光显示 1/1600 才不过曝：1/1600 ÷ 1/50 = 32 倍，log2(32)=5，需要 5 档 ND | 公式只算曝光，不算滤镜色偏、暗角和长曝光带来的热噪。换滤镜后仍要拍一条回放，不要只看计算器 |
 | 现场条件 | 现场做法：输入 1/50、f/2.8、ISO 100 | 别拿默认值当答案；默认值不是你的项目和光线 |
 | 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
 
@@ -104,7 +104,7 @@ source_kind: experience
 
 ## 验收
 
-<p>用现有器材按“输入 1/50、f/2.8、ISO …”做一次 60 秒测试，记下一个数字；数字没有变化，就不要加预算。</p>
+<p>用现有器材按“输输入 1/50、f/2.8、ISO 100，测环境 EV”做一次 60 秒测试，记下一个数字；数字没有变化，就不要加预算。</p>
 
 <ul><li>快门、光圈、ISO 三项输入与现场设置一致。</li><li>环境 EV 来自实测，不是猜的。</li><li>算出的 ND 档数与实际滤镜一致，曝光落在目标。</li></ul>
 

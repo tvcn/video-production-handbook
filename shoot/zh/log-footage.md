@@ -15,7 +15,7 @@ canonical_path: /article/log-footage/
 status: published
 diagram: /images/diagrams/zh/log-footage.svg
 diagram_alt: Log 素材：拍的时候想后期的结构示意图。
-diagram_caption: 看“让人脸曝光略高于中灰，用波形确认”和“把高光压在顶棚以下，不要为了亮把天空…”两处，判断高光、肤色和声音有没有被同时保住。
+diagram_caption: 看“让人脸曝光略高于中灰，用波形确认”和“把高光压在顶棚以下，不要为了亮把天空打爆”两处，判断高光、肤色和声音有没有被同时保住。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -36,7 +36,7 @@ sources:
 <h2>图解</h2>
 <figure data-media-id="log-footage-core">
   <img src="/images/diagrams/zh/log-footage.svg" alt="Log 素材：拍的时候想后期的结构示意图。">
-  <figcaption>看“让人脸曝光略高于中灰，用波形确认”和“把高光压在顶棚以下，不要为了亮把天空…”两处，判断高光、肤色和声音有没有被同时保住。</figcaption>
+  <figcaption>看“让人脸曝光略高于中灰，用波形确认”和“把高光压在顶棚以下，不要为了亮把天空打爆”两处，判断高光、肤色和声音有没有被同时保住。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -53,7 +53,7 @@ sources:
 
 | 输入/条件 | 从哪里确认 | 不适用或常见错误 |
 |---|---|---|
-| 核心用途 | 摘要与现场说明：人脸曝光略高于中灰，用波形把高光压在顶棚以下。开机前拍一张色卡… | Log 不是免费宽容度。高 ISO 下暗部噪声照样存在；能打灯就打灯，不要靠后期拉回 |
+| 核心用途 | 摘要与现场说明：人脸曝光略高于中灰，用波形把高光压在顶棚以下。开机前拍一张色卡，给后期留参考 | Log 不是免费宽容度。高 ISO 下暗部噪声照样存在；能打灯就打灯，不要靠后期拉回 |
 | 现场条件 | 现场做法：让人脸曝光略高于中灰，用波形确认 | 别把灰片当风格；曝光不对、没有色彩管理，Log 只会更难救 |
 | 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
 

@@ -40,7 +40,7 @@ sources:
 
 ## Start with the answer
 
-Task：Fix three variables: six minutes, private/RED, and the goal is…
+Task：Fix three variables: six minutes, private/RED, and the goal is see two people, not a schedule
 
 Conclusion：An eleven-beat breakdown of a six-minute wedding film: prep, arrival, ceremony, vows, rings, family, reception, dance, quiet, portraits, exit.
 
@@ -73,7 +73,7 @@ Conclusion：An eleven-beat breakdown of a six-minute wedding film: prep, arriva
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Core use | Summary and field note: Confirm gear, scene and accepta… | This page only covers “Wedding Breakdown: Six Minutes Without a Checklist”; it does not replace Wedding Film Structure: Ceremony Before Style, Wedding Template: Opening, Ceremony, Blessing, Adjusting Actors: Give Verbs, Not Adjectives. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Fix Three Variables First” section against BFI archive material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Timecode Breakdown: 11 Beats” section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
-| Field conditions | Field practice: 0:00–0:10 | Picture: small… | Conclusions may fail when conditions change |
+| Field conditions | Field practice: 0:00–0:10 | Picture: small prep actions: hands, clothing, doorway | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -95,13 +95,13 @@ Conditions: An eleven-beat breakdown of a six-minute wedding film: prep
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Wedding Breakdown: Six Minutes Without a… | 0:00–0:10 | 0:10–0:25 | Entrance, rings, and vows each have a safe camera. |
-| This page only covers “Wedding Breakdown: Six Minutes Without a… | 0:25–0:45 | This page only covers “Wedding Breakdown: Six Minutes Without a… | Vows have independent audio; music does not cover. |
-| An eleven-beat breakdown of a six-minute wedding film: prep | Fix three variables: six minutes, private/RED, and the goal is… | The note covers listed conditions only, not a lab test | Family reactions are not staged. |
+| This page only covers “Wedding Breakdown: Six Minutes Without a Checklist” | 0:00–0:10 | 0:10–0:25 | Entrance, rings, and vows each have a safe camera. |
+| This page only covers “Wedding Breakdown: Six Minutes Without a Checklist” | 0:25–0:45 | This page only covers “Wedding Breakdown: Six Minutes Without a Checklist” | Vows have independent audio; music does not cover. |
+| An eleven-beat breakdown of a six-minute wedding film: prep | Fix three variables: six minutes, private/RED, and the goal is see two people, not a schedule | The note covers listed conditions only, not a lab test | Family reactions are not staged. |
 
 ## Failure and fix
 
-This page only covers “Wedding Breakdown: Six Minutes Without a…
+This page only covers “Wedding Breakdown: Six Minutes Without a Checklist”
 
 ## Check
 

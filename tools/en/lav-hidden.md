@@ -43,7 +43,7 @@ sources:
 
 ## Start with the answer
 
-Task：Record the actor turning, raising an arm and sitting; play…
+Task：Record the actor turning, raising an arm and sitting; play back for rustle
 
 Conclusion：Try collar, then hair, then medical tape; every wardrobe change needs a new hide.
 
@@ -59,8 +59,8 @@ Conclusion：Try collar, then hair, then medical tape; every wardrobe change nee
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Try the collar first, then the… | Invisible is not audible. Too deep sounds hollow and distant; let the capsule show a little rather than lose the line |
-| Field conditions | Field practice: Mic head up, not under a bu… | Do not stuff the lav into a collar and stop; fabric rustle covers dialogue |
+| Core use | Summary and field note: Try the collar first, then the hair | Invisible is not audible. Too deep sounds hollow and distant; let the capsule show a little rather than lose the line |
+| Field conditions | Field practice: Mic head up, not under a button or zipper | Do not stuff the lav into a collar and stop; fabric rustle covers dialogue |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Invisible is not audible. Too deep sounds hollow and distant; let the capsule show a little rather than lose the line.</p>
@@ -86,14 +86,14 @@ Conditions: Try collar
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Invisible is not audible. | Try the collar, then the hair. | Use medical tape for shock isolation. | The lav tries collar then hair with positions logged. |
-| Do not stuff the lav into a collar and stop… | Do not use ordinary tape; it tears clothing and leaves… | Check 1 is only staged (“The lav tries collar then… | Medical tape secures it, not ordinary tape. |
-| Try collar | Record the actor turning, raising an arm and sitting; play… | Do not stuff the lav into a collar and stop… | After wardrobe changes the lav is re-hidden and rustle-tested. |
+| Do not stuff the lav into a collar and stop… | Do not use ordinary tape; it tears clothing and leaves residue | Check 1 is only staged (“The lav tries collar then hair with positions logged | Medical tape secures it, not ordinary tape. |
+| Try collar | Record the actor turning, raising an arm and sitting; play back for rustle | Do not stuff the lav into a collar and stop… | After wardrobe changes the lav is re-hidden and rustle-tested. |
 
 ## Failure and fix
 
 <p>Do not stuff the lav into a collar and stop; fabric rustle covers dialogue.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The lav tries collar then hair with positions…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Medical tape secures it, not ordinary tape”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not stuff the lav into a collar and stop; fabric rustle covers dialogue.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The lav tries collar then hair with positions logged”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Medical tape secures it, not ordinary tape”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not stuff the lav into a collar and stop; fabric rustle covers dialogue.</li></ul>
 
 ## Reusable output
 

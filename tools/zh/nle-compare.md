@@ -15,7 +15,7 @@ canonical_path: /article/nle-compare/
 status: published
 diagram: /images/diagrams/zh/nle-compare.svg
 diagram_alt: 剪辑软件怎么选：项目先定的结构示意图。
-diagram_caption: 看“用同一项目素材在三个软件里各剪 1 …”和“比较代理、协作、字幕和导出”两处，判断这个参数能不能对应到一个具体的拍摄问题。
+diagram_caption: 看“同一段素材在三个软件里各剪一分钟”和“比较代理、协作、字幕和导出”两处，判断参数差异能不能对应到一个具体的剪辑问题。
 difficulty: beginner
 stage: deep-guide
 depth: deep
@@ -33,7 +33,7 @@ source_kind: experience
 <h2>图解</h2>
 <figure data-media-id="nle-compare-core">
   <img src="/images/diagrams/zh/nle-compare.svg" alt="剪辑软件怎么选：项目先定的结构示意图。">
-  <figcaption>看“用同一项目素材在三个软件里各剪 1 …”和“比较代理、协作、字幕和导出”两处，判断这个参数能不能对应到一个具体的拍摄问题。</figcaption>
+  <figcaption>看“同一段素材在三个软件里各剪一分钟”和“比较代理、协作、字幕和导出”两处，判断参数差异能不能对应到一个具体的剪辑问题。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->

@@ -49,7 +49,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Shoot a wide and play it back: if the bodies…
+Task：Shoot a wide and play it back: if the bodies alone tell you who holds power, the blocking works
 
 Conclusion：Blocking is not pretty placement; it makes relationships visible in space: who approaches, who retreats, who blocks whom.
 
@@ -60,8 +60,8 @@ Conclusion：Blocking is not pretty placement; it makes relationships visible in
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Tape the door, the chair, and the… | Do not pose people into a poster. If the body does not move, the relationship does not move either |
-| Field conditions | Field practice: Tape the door, chair, and cam… | Do not pose people like a poster; a false body makes a false relationship |
+| Core use | Summary and field note: Tape the door, the chair, and the camera on the floor | Do not pose people into a poster. If the body does not move, the relationship does not move either |
+| Field conditions | Field practice: Tape the door, chair, and camera positions on the floor | Do not pose people like a poster; a false body makes a false relationship |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Do not pose people into a poster. If the body does not move, the relationship does not move either.</p>
@@ -78,23 +78,23 @@ Conditions: Windows 11 workstation; Sony FX3 / Canon R5 public menus and samples
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Tape the door, chair, and camera positions on the floor | In the wide, you can see who approaches, who retreats… |
-| 2 | Walk the actor from the door to the chair, stopping two seconds in frame, without lines | The actor takes an action path, not a pose; start… |
-| 3 | Shoot a wide first and review who blocks whom and whether the distance reads | A blocking diagram or phone video lets another person walk… |
+| 1 | Tape the door, chair, and camera positions on the floor | In the wide, you can see who approaches, who retreats, and who blocks whom without dialogue |
+| 2 | Walk the actor from the door to the chair, stopping two seconds in frame, without lines | The actor takes an action path, not a pose; start, turn, and end are visible in frame |
+| 3 | Shoot a wide first and review who blocks whom and whether the distance reads | A blocking diagram or phone video lets another person walk the same path |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not pose people into a poster. | Tape the door, chair, and camera positions on the floor. | Walk the actor from the door to the chair, stopping… | In the wide, you can see who approaches, who retreats… |
-| Do not pose people like a poster; a false body… | Shoot a wide first and review who blocks whom and… | Check 1 is only staged (“In the wide, you can… | The actor takes an action path, not a pose; start… |
-| Blocking is not pretty placement; | Shoot a wide and play it back: if the bodies… | Do not pose people like a poster; a false body… | A blocking diagram or phone video lets another person walk… |
+| Do not pose people into a poster. | Tape the door, chair, and camera positions on the floor. | Walk the actor from the door to the chair, stopping two seconds in frame, without lines | In the wide, you can see who approaches, who retreats, and who blocks whom without dialogue |
+| Do not pose people like a poster; a false body makes a false relationship | Shoot a wide first and review who blocks whom and whether the distance reads | Check 1 is only staged (“In the wide, you can see who approaches, who retreats, and who blocks whom without dialogue | The actor takes an action path, not a pose; start, turn, and end are visible in frame |
+| Blocking is not pretty placement; | Shoot a wide and play it back: if the bodies alone tell you who holds power, the blocking works | Do not pose people like a poster; a false body makes a false relationship | A blocking diagram or phone video lets another person walk the same path |
 
 ## Failure and fix
 
 <p>Do not pose people like a poster; a false body makes a false relationship.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“In the wide, you can see who approaches, who r…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The actor takes an action path, not a pose; st…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not pose people like a poster; a false body makes a false relationship.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“In the wide, you can see who approaches, who retreats, and who blocks whom without dialogue”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The actor takes an action path, not a pose; start, turn, and end are visible in frame”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not pose people like a poster; a false body makes a false relationship.</li></ul>
 
 ## Reusable output
 

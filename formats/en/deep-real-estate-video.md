@@ -43,7 +43,7 @@ sources:
 
 ## Start with the answer
 
-Task：A ninety-square-metre three-bedroom with good light and a long corridor.…
+Task：A ninety-square-metre three-bedroom with good light and a long corridor. The client asks for “high-end”
 
 Conclusion：A real estate video is not a room sweep. It shows a route through daily life: from the entry to the chair, how the space is used.
 
@@ -60,15 +60,15 @@ Conclusion：A real estate video is not a room sweep. It shows a route through d
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Confirm gear, scene and acceptanc… | A property video cannot replace listing facts: area, orientation, title and price come from text and the agent, not from images. It is not for commercial leasing or architectural documentary, which need fuller spatial analysis. Get owner or tenant permission before shooting, and do not show house numbers, plates or private photos |
-| Field conditions | Field practice: Clear route: the viewer can r… | Conclusions may fail when conditions change |
+| Core use | Summary and field note: Confirm gear, scene and acceptance column | A property video cannot replace listing facts: area, orientation, title and price come from text and the agent, not from images. It is not for commercial leasing or architectural documentary, which need fuller spatial analysis. Get owner or tenant permission before shooting, and do not show house numbers, plates or private photos |
+| Field conditions | Field practice: Clear route: the viewer can repeat entry, shoes, living room, kitchen, bedroom in order | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>A property video cannot replace listing facts: area, orientation, title and price come from text and the agent, not from images. It is not for commercial leasing or architectural documentary, which need fuller spatial analysis. Get owner or tenant permission before shooting, and do not show house numbers, plates or private photos.</p>
 
 ## Do this
 
-Clear route: the viewer can repeat entry, shoes, living room…
+Clear route: the viewer can repeat entry, shoes, living room, kitchen, bedroom in order
 
 ## Worked example
 
@@ -76,18 +76,18 @@ Conditions: A real estate video is not a room sweep.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Clear route: the viewer can repeat entry, shoes, living room, kitchen, bedroom in order | After one viewing the viewer can sketch the route without… |
+| 1 | Clear route: the viewer can repeat entry, shoes, living room, kitchen, bedroom in order | After one viewing the viewer can sketch the route without rewinding |
 | 2 | Credible scale: a person or a piece of furniture gives reference; wide angle alone makes rooms look falsely large | Each space has one use action, not an empty shot. |
 | 3 | Visible function: each space has at least one use action: sit, boil water, open a cabinet, look out | A person or furniture gives scale reference. |
-| 4 | Directional light: the viewer knows where light comes from; not every room is equally bright | The ending lands on a specific life scene, not a… |
+| 4 | Directional light: the viewer knows where light comes from; not every room is equally bright | The ending lands on a specific life scene, not a logo |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| A property video cannot replace listing facts: area, orientation, title… | Clear route: the viewer can repeat entry, shoes, living room… | Credible scale: a person or a piece of furniture gives… | After one viewing the viewer can sketch the route without… |
-| A property video cannot replace listing facts: area, orientation, title… | Visible function: each space has at least one use action… | Wide sweep: every room appears, the viewer remembers “big” and… | Each space has one use action, not an empty shot. |
-| A real estate video is not a room sweep. | A ninety-square-metre three-bedroom with good light and a long corridor.… | Empty rooms only: no person, no furniture in use; the… | A person or furniture gives scale reference. |
+| A property video cannot replace listing facts: area, orientation, title and price come from text and the agent, not from images | Clear route: the viewer can repeat entry, shoes, living room, kitchen, bedroom in order | Credible scale: a person or a piece of furniture gives reference | After one viewing the viewer can sketch the route without rewinding |
+| A property video cannot replace listing facts: area, orientation, title and price come from text and the agent, not from images | Visible function: each space has at least one use action: sit, boil water, open a cabinet, look out | Wide sweep: every room appears, the viewer remembers “big” and not the layout | Each space has one use action, not an empty shot. |
+| A real estate video is not a room sweep. | A ninety-square-metre three-bedroom with good light and a long corridor. The client asks for “high-end” | Empty rooms only: no person, no furniture in use; the space has no scale and no life | A person or furniture gives scale reference. |
 
 ## Failure and fix
 

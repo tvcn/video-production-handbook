@@ -15,7 +15,7 @@ canonical_path: /article/proxy-workflow/
 status: published
 diagram: /images/diagrams/zh/proxy-workflow.svg
 diagram_alt: 代理流程：先能剪，再谈画质的结构示意图。
-diagram_caption: 看“用 ProRes Proxy 或四分…”和“把原始素材设为只读，剪辑只碰代理”两处，判断剪掉一个镜头后，节奏是更快还是更乱。
+diagram_caption: 看“用 ProRes Proxy 或四分之一分辨率生成代理，放在独立 SSD”和“把原始素材设为只读，剪辑只碰代理”两处，判断剪掉一个镜头后，节奏是更快还是更乱。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -41,7 +41,7 @@ source_kind: sourced
 <h2>图解</h2>
 <figure data-media-id="proxy-workflow-core">
   <img src="/images/diagrams/zh/proxy-workflow.svg" alt="代理流程：先能剪，再谈画质的结构示意图。">
-  <figcaption>看“用 ProRes Proxy 或四分…”和“把原始素材设为只读，剪辑只碰代理”两处，判断剪掉一个镜头后，节奏是更快还是更乱。</figcaption>
+  <figcaption>看“用 ProRes Proxy 或四分之一分辨率生成代理，放在独立 SSD”和“把原始素材设为只读，剪辑只碰代理”两处，判断剪掉一个镜头后，节奏是更快还是更乱。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -59,7 +59,7 @@ source_kind: sourced
 | 输入/条件 | 从哪里确认 | 不适用或常见错误 |
 |---|---|---|
 | 核心用途 | 摘要与现场说明：代理用 ProRes Proxy 或四分之一分辨率，放独立 SSD… | 代理和原素材必须能一一对应。改名、丢时间码或混放不同帧率，会让回批变成手工找文件。交付前检查母版链接的是原素材，不是代理 |
-| 现场条件 | 现场做法：用 ProRes Proxy 或四分之一分辨率生成代理，放… | 别把代理当母版；回套前交付，画质会露馅 |
+| 现场条件 | 现场做法：用 ProRes Proxy 或四分之一分辨率生成代理，放在独立 SSD | 别把代理当母版；回套前交付，画质会露馅 |
 | 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
 
 <p>代理和原素材必须能一一对应。改名、丢时间码或混放不同帧率，会让回批变成手工找文件。交付前检查母版链接的是原素材，不是代理。</p>
@@ -108,7 +108,7 @@ source_kind: sourced
 
 ## 延伸
 
-<p><strong>10 分钟练习：</strong>拿一段 30 秒素材做 A/B，只改“用 ProRes Proxy 或四分…”；记下一个时间码和一处差异，再决定是否保留。</p>
+<p><strong>10 分钟练习：</strong>拿一段 30 秒素材做 A/B，只改“用 ProRes Proxy 或四分之一分辨率生成代理，放在独立 SSD”；记下一个时间码和一处差异，再决定是否保留。</p>
 
 <!-- DEEP_DIVE_START -->
 ## 深读

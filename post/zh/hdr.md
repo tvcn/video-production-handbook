@@ -15,7 +15,7 @@ canonical_path: /article/hdr/
 status: published
 diagram: /images/diagrams/zh/hdr.svg
 diagram_alt: HDR：先有 HDR 的素材和监看的结构示意图。
-diagram_caption: 看“确认监看支持 HDR，素材有 10-…”和“交付 HDR10 或 HLG 时单独…”两处，判断剪掉一个镜头后，节奏是更快还是更乱。
+diagram_caption: 看“确认监看支持 HDR，素材有 10-bit 和 Log”和“交付 HDR10 或 HLG 时单独做一版，不要从 SDR 拉”两处，判断剪掉一个镜头后，节奏是更快还是更乱。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -36,7 +36,7 @@ sources:
 <h2>图解</h2>
 <figure data-media-id="hdr-core">
   <img src="/images/diagrams/zh/hdr.svg" alt="HDR：先有 HDR 的素材和监看的结构示意图。">
-  <figcaption>看“确认监看支持 HDR，素材有 10-…”和“交付 HDR10 或 HLG 时单独…”两处，判断剪掉一个镜头后，节奏是更快还是更乱。</figcaption>
+  <figcaption>看“确认监看支持 HDR，素材有 10-bit 和 Log”和“交付 HDR10 或 HLG 时单独做一版，不要从 SDR 拉”两处，判断剪掉一个镜头后，节奏是更快还是更乱。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -58,7 +58,7 @@ sources:
 
 | 输入/条件 | 从哪里确认 | 不适用或常见错误 |
 |---|---|---|
-| 核心用途 | 摘要与现场说明：先确认监看支持 HDR、素材有 10-bit 和 Log；交付… | HDR 不是风格滤镜。没有 HDR 屏幕和正确元数据，观众看到的可能比 SDR 更差；先确认交付链，再决定拍不拍 |
+| 核心用途 | 摘要与现场说明：先确认监看支持 HDR、素材有 10-bit 和 Log；交付 HDR10 或 HLG 时单独做一版，不要从 SDR 拉 | HDR 不是风格滤镜。没有 HDR 屏幕和正确元数据，观众看到的可能比 SDR 更差；先确认交付链，再决定拍不拍 |
 | 现场条件 | 现场做法：确认监看支持 HDR，素材有 10-bit 和 Log | 别把 SDR 拉亮当 HDR；高光是假的，暗部也没有信息 |
 | 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
 
@@ -108,7 +108,7 @@ sources:
 
 ## 延伸
 
-<p><strong>10 分钟练习：</strong>拿一段 30 秒素材做 A/B，只改“确认监看支持 HDR，素材有 10-…”；记下一个时间码和一处差异，再决定是否保留。</p>
+<p><strong>10 分钟练习：</strong>拿一段 30 秒素材做 A/B，只改“确认监看支持 HDR，素材有 10-bit 和 Log”；记下一个时间码和一处差异，再决定是否保留。</p>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读

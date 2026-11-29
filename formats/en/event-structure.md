@@ -49,7 +49,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Pick three different highlights in the middle, one shot each.…
+Task：Pick three different highlights in the middle, one shot each. Do not give every guest speech equal time
 
 Conclusion：Result first, process second; the viewer needs to know what the event became.
 
@@ -74,8 +74,8 @@ Conclusion：Result first, process second; the viewer needs to know what the eve
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Give the result in ten seconds:… | An event film is neither news nor a brand ad. It can move fast, but it cannot invent a result; do not use music and slow motion to fill what did not happen |
-| Field conditions | Field practice: The opening did not show an… | Do not cut the event into a list of officials; viewers need to know what happened. 20-second audio demo: one check point and the most common failure. Transcript and steps are in the article. Regional note for US / UK / EU readers This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Platform names and monetisation rules differ by market; treat Douyin, Bilibili and Xiaohongshu as examples, then re-check TikTok, YouTube, Instagram or the local platform |
+| Core use | Summary and field note: Give the result in ten seconds: attendance, deals, or closing | An event film is neither news nor a brand ad. It can move fast, but it cannot invent a result; do not use music and slow motion to fill what did not happen |
+| Field conditions | Field practice: The opening did not show an empty hall | Do not cut the event into a list of officials; viewers need to know what happened. 20-second audio demo: one check point and the most common failure. Transcript and steps are in the article. Regional note for US / UK / EU readers This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Platform names and monetisation rules differ by market; treat Douyin, Bilibili and Xiaohongshu as examples, then re-check TikTok, YouTube, Instagram or the local platform |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>An event film is neither news nor a brand ad. It can move fast, but it cannot invent a result; do not use music and slow motion to fill what did not happen.</p>
@@ -88,21 +88,21 @@ Conclusion：Result first, process second; the viewer needs to know what the eve
 
 ## Worked example
 
-Reproduce once with this page's object: Give the result in the first ten seconds: attendance, sales…
+Reproduce once with this page's object: Give the result in the first ten seconds: attendance, sales, or closing
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| An event film is neither news nor a brand ad.… | Give the result in the first ten seconds: attendance, sales… | Then three on-site highlights. | The first ten seconds give a measurable or visible result. |
-| Do not cut the event into a list of officials… | End with time, place, and action. | Check 1 is only staged (“The first ten seconds give… | The middle has three on-site highlights, not speeches. |
-| Result first | Pick three different highlights in the middle, one shot each.… | Do not cut the event into a list of officials… | The ending states time, place, and how to join. |
+| An event film is neither news nor a brand ad. It can move fast, but it cannot invent a result | Give the result in the first ten seconds: attendance, sales, or closing | Then three on-site highlights. | The first ten seconds give a measurable or visible result. |
+| Do not cut the event into a list of officials… | End with time, place, and action. | Check 1 is only staged (“The first ten seconds give a measurable or visible result | The middle has three on-site highlights, not speeches. |
+| Result first | Pick three different highlights in the middle, one shot each. Do not give every guest speech equal time | Do not cut the event into a list of officials… | The ending states time, place, and how to join. |
 
 ## Failure and fix
 
 <p>Do not cut the event into a list of officials; viewers need to know what happened.</p><figure class="article-audio"><audio controls preload="none" src="../../../assets/audio/en/fmt-event.en.mp3"></audio><figcaption>20-second audio demo: one check point and the most common failure. Transcript and steps are in the article.</figcaption></figure><aside class="regional-note"><p><strong>Regional note for US / UK / EU readers</strong></p><p>This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Platform names and monetisation rules differ by market; treat Douyin, Bilibili and Xiaohongshu as examples, then re-check TikTok, YouTube, Instagram or the local platform.</p></aside>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The first ten seconds give a measurable or vis…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The middle has three on-site highlights, not s…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not cut the event into a list of officials; viewers need to know what happened.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The first ten seconds give a measurable or visible result”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The middle has three on-site highlights, not speeches”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not cut the event into a list of officials; viewers need to know what happened.</li></ul>
 
 ## Reusable output
 

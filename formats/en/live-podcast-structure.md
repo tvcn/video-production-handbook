@@ -80,8 +80,8 @@ Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iP
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Live/podcast is not uploading a long video. | Opening hook | One question | Each of six beats is one clear sentence. |
-| Live/podcast is not uploading a long video. | One story | Logo/drone first : the viewer does not know whose story… | Beat one is a problem/action, not a logo. |
-| Live/podcast is not uploading a long video. | Live/podcast is not uploading a long video. | Logo/drone first : the viewer does not know whose story… | At least one primary shot per beat. |
+| Live/podcast is not uploading a long video. | One story | Logo/drone first : the viewer does not know whose story this is | Beat one is a problem/action, not a logo. |
+| Live/podcast is not uploading a long video. | Live/podcast is not uploading a long video. | Logo/drone first : the viewer does not know whose story this is | At least one primary shot per beat. |
 
 ## Failure and fix
 

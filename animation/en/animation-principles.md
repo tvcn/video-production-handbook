@@ -61,8 +61,8 @@ Conclusion：The twelve principles are not filters. Use one to explain one actio
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Pick one action: a character re… | Realistic animation does not need exaggerated squash. Principles serve weight and intention, not “looking like animation.” |
-| Field conditions | Field practice: Choose one action: a charac… | Do not apply all twelve principles at once; the action becomes a spasm |
+| Core use | Summary and field note: Pick one action: a character reaches for a cup | Realistic animation does not need exaggerated squash. Principles serve weight and intention, not “looking like animation.” |
+| Field conditions | Field practice: Choose one action: a character reaches for a cup | Do not apply all twelve principles at once; the action becomes a spasm |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Realistic animation does not need exaggerated squash. Principles serve weight and intention, not “looking like animation.”</p>
@@ -79,23 +79,23 @@ Conditions: Windows 11; public Blender 4.x / After Effects 2025 workflows; not e
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Choose one action: a character reaches for a cup | One action uses one main principle and you can say… |
-| 2 | Use only anticipation and ease in/out: five frames of anticipation, three of action, four of settle | Anticipation, action, and settle have written frame counts, not random… |
-| 3 | Do not add squash and stretch at the same time; test one principle per pass | Remove the principle and the action reads worse, proving it… |
+| 1 | Choose one action: a character reaches for a cup | One action uses one main principle and you can say what it solves |
+| 2 | Use only anticipation and ease in/out: five frames of anticipation, three of action, four of settle | Anticipation, action, and settle have written frame counts, not random drawing |
+| 3 | Do not add squash and stretch at the same time; test one principle per pass | Remove the principle and the action reads worse, proving it mattered |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Realistic animation does not need exaggerated squash. | Choose one action: a character reaches for a cup. | Use only anticipation and ease in/out: five frames of anticipation… | One action uses one main principle and you can say… |
-| Do not apply all twelve principles at once; the action… | Do not add squash and stretch at the same time… | Check 1 is only staged (“One action uses one main… | Anticipation, action, and settle have written frame counts, not random… |
-| The twelve principles are not filters. | Fix the key pose before discussing follow-through and overlap. | Do not apply all twelve principles at once; the action… | Remove the principle and the action reads worse, proving it… |
+| Realistic animation does not need exaggerated squash. | Choose one action: a character reaches for a cup. | Use only anticipation and ease in/out: five frames of anticipation, three of action, four of settle | One action uses one main principle and you can say what it solves |
+| Do not apply all twelve principles at once; the action becomes a spasm | Do not add squash and stretch at the same time… | Check 1 is only staged (“One action uses one main principle and you can say what it solves | Anticipation, action, and settle have written frame counts, not random drawing |
+| The twelve principles are not filters. | Fix the key pose before discussing follow-through and overlap. | Do not apply all twelve principles at once; the action becomes a spasm | Remove the principle and the action reads worse, proving it mattered |
 
 ## Failure and fix
 
 <p>Do not apply all twelve principles at once; the action becomes a spasm.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“One action uses one main principle and you can…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Anticipation, action, and settle have written…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not apply all twelve principles at once; the action becomes a spasm.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“One action uses one main principle and you can say what it solves”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Anticipation, action, and settle have written frame counts, not random drawing”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not apply all twelve principles at once; the action becomes a spasm.</li></ul>
 
 ## Check
 

@@ -44,7 +44,7 @@ sources:
 
 ## Start with the answer
 
-Task：When a scene has both, let the actor play two…
+Task：When a scene has both, let the actor play two scales
 
 Conclusion：The closer the camera, the smaller the action; a gesture that works wide looks acted in a close-up.
 
@@ -55,8 +55,8 @@ Conclusion：The closer the camera, the smaller the action; a gesture that works
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Rehearse the wide with large ge… | “Cinematic” does not mean permanently restrained. What should be big must read in a wide; what should be small must not mug in a close |
-| Field conditions | Field practice: Rehearse the wide with larg… | Do not use one performance scale for every size; the close-up magnifies acting |
+| Core use | Summary and field note: Rehearse the wide with large gestures, then halve them for the close-up | “Cinematic” does not mean permanently restrained. What should be big must read in a wide; what should be small must not mug in a close |
+| Field conditions | Field practice: Rehearse the wide with large gestures, then halve them for the close-up | Do not use one performance scale for every size; the close-up magnifies acting |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>“Cinematic” does not mean permanently restrained. What should be big must read in a wide; what should be small must not mug in a close.</p>
@@ -75,21 +75,21 @@ Conditions: The closer the camera
 |---|---|---|
 | 1 | Rehearse the wide with larger actions so spatial relationships read | Wide and close actions differ visibly, with the close halved. |
 | 2 | Before the close-up, ask the actor to halve the action | The hand close-up looks natural in joints and pressure. |
-| 3 | Shoot a hand close-up first and confirm it does not look performed | Put the close action back into the wide and it… |
+| 3 | Shoot a hand close-up first and confirm it does not look performed | Put the close action back into the wide and it feels too small, proving the scale |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | “Cinematic” does not mean permanently restrained. | Rehearse the wide with larger actions so spatial relationships read. | Before the close-up, ask the actor to halve the action. | Wide and close actions differ visibly, with the close halved. |
-| Do not use one performance scale for every size; the… | Shoot a hand close-up first and confirm it does not… | Check 1 is only staged (“Wide and close actions differ… | The hand close-up looks natural in joints and pressure. |
-| The closer the camera | When a scene has both, let the actor play two… | Do not use one performance scale for every size; the… | Put the close action back into the wide and it… |
+| Do not use one performance scale for every size; the close-up magnifies acting | Shoot a hand close-up first and confirm it does not look performed | Check 1 is only staged (“Wide and close actions differ visibly, with the close halved | The hand close-up looks natural in joints and pressure. |
+| The closer the camera | When a scene has both, let the actor play two scales | Do not use one performance scale for every size; the close-up magnifies acting | Put the close action back into the wide and it feels too small, proving the scale |
 
 ## Failure and fix
 
 <p>Do not use one performance scale for every size; the close-up magnifies acting.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Wide and close actions differ visibly, with th…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The hand close-up looks natural in joints and…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use one performance scale for every size; the close-up magnifies acting.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Wide and close actions differ visibly, with the close halved”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The hand close-up looks natural in joints and pressure”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use one performance scale for every size; the close-up magnifies acting.</li></ul>
 
 ## Reusable output
 

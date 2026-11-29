@@ -15,7 +15,7 @@ canonical_path: /article/multicam-sync/
 status: published
 diagram: /images/diagrams/zh/multicam-sync.svg
 diagram_alt: 多机位同步：时间码与机位图的结构示意图。
-diagram_caption: 看“画一张俯视机位图，标清 A、B、C …”和“用时间码或拍手同步，确认三路都能对齐”两处，判断高光、肤色和声音有没有被同时保住。
+diagram_caption: 看“画画一张俯视机位图，标清 A、B、C 各拍什么景别”和“用时间码或拍手同步，确认三路都能对齐”两处，判断高光、肤色和声音有没有被同时保住。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -36,7 +36,7 @@ sources:
 <h2>图解</h2>
 <figure data-media-id="multicam-sync-core">
   <img src="/images/diagrams/zh/multicam-sync.svg" alt="多机位同步：时间码与机位图的结构示意图。">
-  <figcaption>看“画一张俯视机位图，标清 A、B、C …”和“用时间码或拍手同步，确认三路都能对齐”两处，判断高光、肤色和声音有没有被同时保住。</figcaption>
+  <figcaption>看“画画一张俯视机位图，标清 A、B、C 各拍什么景别”和“用时间码或拍手同步，确认三路都能对齐”两处，判断高光、肤色和声音有没有被同时保住。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -53,7 +53,7 @@ sources:
 
 | 输入/条件 | 从哪里确认 | 不适用或常见错误 |
 |---|---|---|
-| 核心用途 | 摘要与现场说明：画一张俯视机位图，标清 A、B、C 各拍什么。用时间码或拍手同… | 同步不是一次性。长时间录制会漂移，每 20–30 分钟重新对齐；重要场次用时间码发生器 |
+| 核心用途 | 摘要与现场说明：画一张俯视机位图，标清 A、B、C 各拍什么。用时间码或拍手同步，剪辑按这张图找条 | 同步不是一次性。长时间录制会漂移，每 20–30 分钟重新对齐；重要场次用时间码发生器 |
 | 现场条件 | 现场做法：画一张俯视机位图，标清 A、B、C 各拍什么景别 | 别让两台机器拍同一个景别；多机位不是重复机位 |
 | 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
 
@@ -103,7 +103,7 @@ sources:
 
 ## 延伸
 
-<p><strong>10 分钟练习：</strong>用同一扇窗拍三条 10 秒，只改“画一张俯视机位图，标清 A、B、C …”；比较高光、肤色和背景，选一条能直接剪的。</p>
+<p><strong>10 分钟练习：</strong>用同一扇窗拍三条 10 秒，只改“画画一张俯视机位图，标清 A、B、C 各拍什么景别”；比较高光、肤色和背景，选一条能直接剪的。</p>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读

@@ -44,7 +44,7 @@ sources:
 
 ## Start with the answer
 
-Task：Describe music in brackets by style and feeling, not just…
+Task：Describe music in brackets by style and feeling, not just “music
 
 Conclusion：SDH names speakers, ambience, and important effects; it does not just transcribe dialogue.
 
@@ -55,8 +55,8 @@ Conclusion：SDH names speakers, ambience, and important effects; it does not ju
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Mark the speaker: male, female,… | SDH is not a full sound list. Caption only what drives understanding or emotion; labeling every sound buries the image |
-| Field conditions | Field practice: Label speakers: male, femal… | Do not place captions over mouths or hands; the audience needs the performance |
+| Core use | Summary and field note: Mark the speaker: male, female, phone | SDH is not a full sound list. Caption only what drives understanding or emotion; labeling every sound buries the image |
+| Field conditions | Field practice: Label speakers: male, female, phone | Do not place captions over mouths or hands; the audience needs the performance |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>SDH is not a full sound list. Caption only what drives understanding or emotion; labeling every sound buries the image.</p>
@@ -73,23 +73,23 @@ Conditions: SDH names speakers
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Label speakers: male, female, phone | Each caption identifies the speaker and distinguishes phone or off-screen… |
-| 2 | Write ambience as [door], [rain], and music as [music] | Door, rain, music, and other key sounds appear in the… |
-| 3 | Check placement and reading speed; captions never cover mouths or hands | Captions stay off mouths and hands, within two lines, and… |
+| 1 | Label speakers: male, female, phone | Each caption identifies the speaker and distinguishes phone or off-screen voice |
+| 2 | Write ambience as [door], [rain], and music as [music] | Door, rain, music, and other key sounds appear in the captions |
+| 3 | Check placement and reading speed; captions never cover mouths or hands | Captions stay off mouths and hands, within two lines, and read at pace |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| SDH is not a full sound list. | Label speakers: male, female, phone. | Write ambience as [door], [rain], and music as [music]. | Each caption identifies the speaker and distinguishes phone or off-screen… |
-| Do not place captions over mouths or hands; the audience… | Check placement and reading speed; captions never cover mouths or… | Check 1 is only staged (“Each caption identifies the speaker… | Door, rain, music, and other key sounds appear in the… |
-| SDH names speakers | Describe music in brackets by style and feeling, not just… | Do not place captions over mouths or hands; the audience… | Captions stay off mouths and hands, within two lines, and… |
+| SDH is not a full sound list. | Label speakers: male, female, phone. | Write ambience as [door], [rain], and music as [music]. | Each caption identifies the speaker and distinguishes phone or off-screen voice |
+| Do not place captions over mouths or hands; the audience needs the performance | Check placement and reading speed; captions never cover mouths or hands | Check 1 is only staged (“Each caption identifies the speaker and distinguishes phone or off-screen voice | Door, rain, music, and other key sounds appear in the captions |
+| SDH names speakers | Describe music in brackets by style and feeling, not just “music | Do not place captions over mouths or hands; the audience needs the performance | Captions stay off mouths and hands, within two lines, and read at pace |
 
 ## Failure and fix
 
 <p>Do not place captions over mouths or hands; the audience needs the performance.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Each caption identifies the speaker and distin…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Door, rain, music, and other key sounds appear…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not place captions over mouths or hands; the audience needs the performance.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Each caption identifies the speaker and distinguishes phone or off-screen voice”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Door, rain, music, and other key sounds appear in the captions”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not place captions over mouths or hands; the audience needs the performance.</li></ul>
 
 ## Reusable output
 

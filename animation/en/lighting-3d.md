@@ -44,7 +44,7 @@ sources:
 
 ## Start with the answer
 
-Task：For every added light, name the real source it replaces…
+Task：For every added light, name the real source it replaces; if none, delete it
 
 Conclusion：Use key, fill, and rim to build structure, then HDRI for environment. Reverse the order and space flattens.
 
@@ -67,8 +67,8 @@ Conclusion：Use key, fill, and rim to build structure, then HDRI for environmen
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Turn off the HDRI and shape the… | HDRI is not universal. Interiors, night and hard directional light need manual lamps; an environment map alone goes flat and shadows scatter |
-| Field conditions | Field practice: Turn off all atmosphere and… | Do not start with HDRI; environment light hides the form |
+| Core use | Summary and field note: Turn off the HDRI and shape the form with the key only | HDRI is not universal. Interiors, night and hard directional light need manual lamps; an environment map alone goes flat and shadows scatter |
+| Field conditions | Field practice: Turn off all atmosphere and judge the silhouette on key light alone | Do not start with HDRI; environment light hides the form |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>HDRI is not universal. Interiors, night and hard directional light need manual lamps; an environment map alone goes flat and shadows scatter.</p>
@@ -87,7 +87,7 @@ Conditions: Use key
 |---|---|---|
 | 1 | Turn off all atmosphere and judge the silhouette on key light alone. If the silhouette fails, atmosphere cannot save it | With HDRI off, the key already defines form. |
 | 2 | Use one lighting rig across shots; record why a shot needs a special light | Fill and rim do their jobs without flattening the key. |
-| 3 | Render reflection and refraction as a separate pass so post can adjust. Baking them into beauty locks them | HDRI stays at 20 to 30 percent and does not… |
+| 3 | Render reflection and refraction as a separate pass so post can adjust. Baking them into beauty locks them | HDRI stays at 20 to 30 percent and does not take over |
 | 4 | Check 10% gray and skin, not “brightness”; expose for the midtones | With HDRI off, the key already defines form. |
 
 ## Decision table
@@ -95,14 +95,14 @@ Conditions: Use key
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | HDRI is not universal. | Turn off HDRI and shape with the key only. | Add fill and rim. | With HDRI off, the key already defines form. |
-| Do not start with HDRI; environment light hides the form. | Bring HDRI in at 20 to 30 percent to fill… | Check 1 is only staged (“With HDRI off, the key… | Fill and rim do their jobs without flattening the key. |
-| Use key | For every added light, name the real source it replaces… | Do not start with HDRI; environment light hides the form. | HDRI stays at 20 to 30 percent and does not… |
+| Do not start with HDRI; environment light hides the form. | Bring HDRI in at 20 to 30 percent to fill the environment | Check 1 is only staged (“With HDRI off, the key already defines form”) | Fill and rim do their jobs without flattening the key. |
+| Use key | For every added light, name the real source it replaces… | Do not start with HDRI; environment light hides the form. | HDRI stays at 20 to 30 percent and does not take over |
 
 ## Failure and fix
 
 <p>Do not start with HDRI; environment light hides the form.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“With HDRI off, the key already defines form”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Fill and rim do their jobs without flattening…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not start with HDRI; environment light hides the form.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“With HDRI off, the key already defines form”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Fill and rim do their jobs without flattening the key”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not start with HDRI; environment light hides the form.</li></ul>
 
 ## Reusable output
 

@@ -49,7 +49,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Enlarge the step that most often fails and show the…
+Task：Enlarge the step that most often fails and show the wrong result
 
 Conclusion：One problem, one skill. Three tricks in one tutorial means none is learned.
 
@@ -74,8 +74,8 @@ Conclusion：One problem, one skill. Three tricks in one tutorial means none is 
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Teach one action: import media… | A tutorial is not a feature list. Every step needs “what proves it worked”; without a check, the viewer is guessing |
-| Field conditions | Field practice: The first version walked th… | Do not ramble while operating; viewers are following along. 20-second audio demo: one check point and the most common failure. Transcript and steps are in the article. Regional note for US / UK / EU readers This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Platform names and monetisation rules differ by market; treat Douyin, Bilibili and Xiaohongshu as examples, then re-check TikTok, YouTube, Instagram or the local platform |
+| Core use | Summary and field note: Teach one action: import media and set proxies | A tutorial is not a feature list. Every step needs “what proves it worked”; without a check, the viewer is guessing |
+| Field conditions | Field practice: The first version walked through every menu item for eight minutes | Do not ramble while operating; viewers are following along. 20-second audio demo: one check point and the most common failure. Transcript and steps are in the article. Regional note for US / UK / EU readers This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Platform names and monetisation rules differ by market; treat Douyin, Bilibili and Xiaohongshu as examples, then re-check TikTok, YouTube, Instagram or the local platform |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>A tutorial is not a feature list. Every step needs “what proves it worked”; without a check, the viewer is guessing.</p>
@@ -95,14 +95,14 @@ Reproduce once with this page's object: Teach one action: import footage and set
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | A tutorial is not a feature list. | Teach one action: import footage and set proxies. | Show the finished result before breaking down steps. | The whole piece teaches one action named in the title. |
-| Do not ramble while operating; viewers are following along. | Do not also cover grading and subtitles. | Check 1 is only staged (“The whole piece teaches one… | The finished result appears before steps. |
-| One problem | Enlarge the step that most often fails and show the… | Do not ramble while operating; viewers are following along. | No second topic such as grading or subtitles interrupts. |
+| Do not ramble while operating; viewers are following along. | Do not also cover grading and subtitles. | Check 1 is only staged (“The whole piece teaches one action named in the title | The finished result appears before steps. |
+| One problem | Enlarge the step that most often fails and show the wrong result | Do not ramble while operating; viewers are following along. | No second topic such as grading or subtitles interrupts. |
 
 ## Failure and fix
 
 <p>Do not ramble while operating; viewers are following along.</p><figure class="article-audio"><audio controls preload="none" src="../../../assets/audio/en/fmt-tutorial.en.mp3"></audio><figcaption>20-second audio demo: one check point and the most common failure. Transcript and steps are in the article.</figcaption></figure><aside class="regional-note"><p><strong>Regional note for US / UK / EU readers</strong></p><p>This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Platform names and monetisation rules differ by market; treat Douyin, Bilibili and Xiaohongshu as examples, then re-check TikTok, YouTube, Instagram or the local platform.</p></aside>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The whole piece teaches one action named in th…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The finished result appears before steps”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not ramble while operating; viewers are following along.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The whole piece teaches one action named in the title”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The finished result appears before steps”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not ramble while operating; viewers are following along.</li></ul>
 
 ## Check
 

@@ -45,7 +45,7 @@ sources:
 
 ## Start with the answer
 
-Task：Generate a checksum manifest, keep two copies, one offline; restore-test…
+Task：Generate a checksum manifest, keep two copies, one offline; restore-test one package a year
 
 Conclusion：Archiving is not dragging files to a drive; it means findable, openable, and editable in three years.
 
@@ -56,8 +56,8 @@ Conclusion：Archiving is not dragging files to a drive; it means findable, open
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Archive three things: media, pr… | Archiving is not every version. Keep the final project and necessary media; store old versions separately or the package becomes too big to open |
-| Field conditions | Field practice: Archive three things: media… | Do not archive media without the project; in three years you have a pile of unopenable cards |
+| Core use | Summary and field note: Archive three things: media, project files, and documentation | Archiving is not every version. Keep the final project and necessary media; store old versions separately or the package becomes too big to open |
+| Field conditions | Field practice: Archive three things: media, project files, and documentation | Do not archive media without the project; in three years you have a pile of unopenable cards |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Archiving is not every version. Keep the final project and necessary media; store old versions separately or the package becomes too big to open.</p>
@@ -74,7 +74,7 @@ Conditions: Archiving is not dragging files to a drive;
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Archive three things: media, project files, and documentation | Media, project files, and documentation are all present with matching… |
+| 1 | Archive three things: media, project files, and documentation | Media, project files, and documentation are all present with matching paths |
 | 2 | Document software versions, plugins, LUTs, and recovery steps | The notes list software, plugins, LUTs, and recovery steps. |
 | 3 | Restore one random file to another machine and open it | A random file restores on another machine and opens successfully. |
 
@@ -82,15 +82,15 @@ Conditions: Archiving is not dragging files to a drive;
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Archiving is not every version. | Archive three things: media, project files, and documentation. | Document software versions, plugins, LUTs, and recovery steps. | Media, project files, and documentation are all present with matching… |
-| Do not archive media without the project; in three years… | Restore one random file to another machine and open it. | Check 1 is only staged (“Media, project files, and documentation… | The notes list software, plugins, LUTs, and recovery steps. |
-| Archiving is not dragging files to a drive; | Generate a checksum manifest, keep two copies, one offline; restore-test… | Do not archive media without the project; in three years… | A random file restores on another machine and opens successfully. |
+| Archiving is not every version. | Archive three things: media, project files, and documentation. | Document software versions, plugins, LUTs, and recovery steps. | Media, project files, and documentation are all present with matching paths |
+| Do not archive media without the project; in three years you have a pile of unopenable cards | Restore one random file to another machine and open it. | Check 1 is only staged (“Media, project files, and documentation are all present with matching paths | The notes list software, plugins, LUTs, and recovery steps. |
+| Archiving is not dragging files to a drive; | Generate a checksum manifest, keep two copies, one offline; restore-test one package a year | Do not archive media without the project; in three years you have a pile of unopenable cards | A random file restores on another machine and opens successfully. |
 
 ## Failure and fix
 
 <p>Do not archive media without the project; in three years you have a pile of unopenable cards.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Media, project files, and documentation are al…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The notes list software, plugins, LUTs, and re…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not archive media without the project; in three years you have a pile of unopenable cards.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Media, project files, and documentation are all present with matching paths”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The notes list software, plugins, LUTs, and recovery steps”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not archive media without the project; in three years you have a pile of unopenable cards.</li></ul>
 
 ## Reusable output
 

@@ -44,7 +44,7 @@ sources:
 
 ## Start with the answer
 
-Task：For “ND Calculation: Wide Open in Daylight”, check three directions…
+Task：For “ND Calculation: Wide Open in Daylight”, check three directions first
 
 Conclusion：Set shutter and aperture, then calculate stops; guessing the filter leaves you dark nine times out of ten.
 
@@ -64,7 +64,7 @@ Conclusion：Set shutter and aperture, then calculate stops; guessing the filter
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Set 1/50 and f/2.8, meter the s… | This page only covers “ND Calculation: Wide Open in Daylight”; it does not replace ND Calculator: Change Filters Without Guessing, Lighting Gel: CTO, CTB, ND, Cross the Line and the Room Disappears. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Do this” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
+| Core use | Summary and field note: Set 1/50 and f/2.8, meter the scene EV, then calculate the stops to cut and choose the ND | This page only covers “ND Calculation: Wide Open in Daylight”; it does not replace ND Calculator: Change Filters Without Guessing, Lighting Gel: CTO, CTB, ND, Cross the Line and the Room Disappears. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Do this” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
 | Field conditions | Field practice: Set 1/50 and f/2.8 | Do not swap ND by look; wrong stops put the face two stops under |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
@@ -82,9 +82,9 @@ Reproduce once with this page's object: Set 1/50 and f/2.8.
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “ND Calculation: Wide Open in Daylight”… | Set 1/50 and f/2.8. | Meter ambient EV with a meter or the camera. | Shutter 1/50 and aperture f/2.8 are locked first. |
-| Do not swap ND by look; wrong stops put the… | Calculate the stops needed and fit the matching ND. | Check 1 is only staged (“Shutter 1/50 and aperture f/2.8… | Ambient EV is metered, not estimated. |
-| Set shutter and aperture | For “ND Calculation: Wide Open in Daylight”, check three directions… | With “ND Calculation: Wide Open in Daylight”, these three moves… | Calculated stops match the ND used and exposure lands on… |
+| This page only covers “ND Calculation: Wide Open in Daylight”, these three moves make it worse | Set 1/50 and f/2.8. | Meter ambient EV with a meter or the camera. | Shutter 1/50 and aperture f/2.8 are locked first. |
+| Do not swap ND by look; wrong stops put the face two stops under | Calculate the stops needed and fit the matching ND. | Check 1 is only staged (“Shutter 1/50 and aperture f/2.8 are locked first | Ambient EV is metered, not estimated. |
+| Set shutter and aperture | For “ND Calculation: Wide Open in Daylight”, check three directions first | With “ND Calculation: Wide Open in Daylight”, these three moves make it worse | Calculated stops match the ND used and exposure lands on target |
 
 ## Failure and fix
 
@@ -92,7 +92,7 @@ Reproduce once with this page's object: Set 1/50 and f/2.8.
 
 <p>With “ND Calculation: Wide Open in Daylight”, these three moves make it worse. Pick one replacement action and do not change three variables at once.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Failure</th><th>Why it gets worse</th><th>Replace with</th></tr></thead><tbody><tr><td>Trust the marking</td><td>The filter is half a stop off and highlights still clip</td><td>Calibrate by shooting</td></tr><tr><td>Stack two filters for three stops</td><td>Vignetting and colour shift arrive together</td><td>Use a single variable ND or a larger diameter</td></tr><tr><td>Ignore shutter</td><td>Pushing shutter to 1/1000 makes motion hard</td><td>ND first, shutter second</td></tr></tbody></table></div>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Shutter 1/50 and aperture f/2.8 are locked fir…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Ambient EV is metered, not estimated”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not swap ND by look; wrong stops put the face two stops under.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Shutter 1/50 and aperture f/2.8 are locked first”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Ambient EV is metered, not estimated”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not swap ND by look; wrong stops put the face two stops under.</li></ul>
 
 ## Reusable output
 

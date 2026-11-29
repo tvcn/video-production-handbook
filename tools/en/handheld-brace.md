@@ -56,8 +56,8 @@ Conclusion：Find three contact points: chest, shoulder, elbow; three points sta
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Use three contact points: the c… | Handheld is not “as stable as possible.” A frozen frame looks like a tripod and loses presence; keep some breath, but no vertical bouncing |
-| Field conditions | Field practice: Feet shoulder-width, knees… | Do not hold the camera at arm's length; two contact points fail within ten seconds |
+| Core use | Summary and field note: Use three contact points: the chest against the body, elbows into the ribs, the left hand under the lens | Handheld is not “as stable as possible.” A frozen frame looks like a tripod and loses presence; keep some breath, but no vertical bouncing |
+| Field conditions | Field practice: Feet shoulder-width, knees soft | Do not hold the camera at arm's length; two contact points fail within ten seconds |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Handheld is not “as stable as possible.” A frozen frame looks like a tripod and loses presence; keep some breath, but no vertical bouncing.</p>
@@ -76,21 +76,21 @@ Conditions: Find three contact points: chest
 |---|---|---|
 | 1 | Feet shoulder-width, knees soft. When moving, step first and let the body follow; do not swing from the waist | Chest, elbow, and left hand all make contact. |
 | 2 | Hold your breath for the first 3–5 seconds, not the whole take; breathe between actions on a long shot | Ten static seconds show only slight breathing, no big sway. |
-| 3 | Wide is steadier than long. Without stabilization, stay under 35mm and at 1/50 or faster | Arms are not extended and the center of gravity stays… |
+| 3 | Wide is steadier than long. Without stabilization, stay under 35mm and at 1/50 or faster | Arms are not extended and the center of gravity stays close |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Handheld is not “as stable as possible.” A frozen frame… | Press the chest against the camera back and tuck the… | Support the lens with the left hand as the third… | Chest, elbow, and left hand all make contact. |
-| Do not hold the camera at arm's length; two contact… | Shoot ten static seconds and play back for breathing motion. | Check 1 is only staged (“Chest, elbow, and left hand… | Ten static seconds show only slight breathing, no big sway. |
-| Find three contact points: chest | Wide is steadier than long. | Do not hold the camera at arm&#x27;s length; two contact… | Arms are not extended and the center of gravity stays… |
+| Handheld is not “as stable as possible.” A frozen frame looks like a tripod and loses presence | Press the chest against the camera back and tuck the elbow to the ribs | Support the lens with the left hand as the third point | Chest, elbow, and left hand all make contact. |
+| Do not hold the camera at arm's length; two contact points fail within ten seconds | Shoot ten static seconds and play back for breathing motion. | Check 1 is only staged (“Chest, elbow, and left hand all make contact”) | Ten static seconds show only slight breathing, no big sway. |
+| Find three contact points: chest | Wide is steadier than long. | Do not hold the camera at arm&#x27;s length; two contact points fail within ten seconds | Arms are not extended and the center of gravity stays close |
 
 ## Failure and fix
 
 <p>Do not hold the camera at arm's length; two contact points fail within ten seconds.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Chest, elbow, and left hand all make contact”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Ten static seconds show only slight breathing…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not hold the camera at arm&#x27;s length; two contact points fail within ten seconds.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Chest, elbow, and left hand all make contact”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Ten static seconds show only slight breathing, no big sway”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not hold the camera at arm&#x27;s length; two contact points fail within ten seconds.</li></ul>
 
 ## Reusable output
 

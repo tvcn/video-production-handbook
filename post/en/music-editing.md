@@ -46,7 +46,7 @@ sources:
 
 ## Start with the answer
 
-Task：Do not cut picture to the beat from the start.…
+Task：Do not cut picture to the beat from the start. Make the story work, then lay the music
 
 Conclusion：Music does not run wall to wall; it enters, exits, and leaves space at the turn.
 
@@ -57,8 +57,8 @@ Conclusion：Music does not run wall to wall; it enters, exits, and leaves space
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Mark the action beats: door opens… | Music is not emotional glue. If the picture does not change, louder music is only noise; make the action work first |
-| Field conditions | Field practice: Mark action points: door open… | Do not fill every gap with music; without an exit, the entrance has no power |
+| Core use | Summary and field note: Mark the action beats: door opens, turn, sit | Music is not emotional glue. If the picture does not change, louder music is only noise; make the action work first |
+| Field conditions | Field practice: Mark action points: door opens, turn, sit down | Do not fill every gap with music; without an exit, the entrance has no power |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Music is not emotional glue. If the picture does not change, louder music is only noise; make the action work first.</p>
@@ -76,22 +76,22 @@ Conditions: Music does not run wall to wall;
 | Step | Operation | Observable result |
 |---|---|---|
 | 1 | Mark action points: door opens, turn, sit down | Music has at least one clear entrance, change, and exit. |
-| 2 | Bring music in at the first point, change at the second, and exit at the third | The three action points line up with musical changes instead… |
-| 3 | Leave one breath without music and let ambience take over | The silent passage works on ambience alone and does not… |
+| 2 | Bring music in at the first point, change at the second, and exit at the third | The three action points line up with musical changes instead of arbitrary beats |
+| 3 | Leave one breath without music and let ambience take over | The silent passage works on ambience alone and does not feel like a dropout |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Music is not emotional glue. | Mark action points: door opens, turn, sit down. | Bring music in at the first point, change at the… | Music has at least one clear entrance, change, and exit. |
-| Do not fill every gap with music; without an exit… | Leave one breath without music and let ambience take over. | Check 1 is only staged (“Music has at least one… | The three action points line up with musical changes instead… |
-| Music does not run wall to wall; | Do not cut picture to the beat from the start.… | Do not fill every gap with music; without an exit… | The silent passage works on ambience alone and does not… |
+| Music is not emotional glue. | Mark action points: door opens, turn, sit down. | Bring music in at the first point, change at the second, and exit at the third | Music has at least one clear entrance, change, and exit. |
+| Do not fill every gap with music; without an exit, the entrance has no power | Leave one breath without music and let ambience take over. | Check 1 is only staged (“Music has at least one clear entrance, change, and exit | The three action points line up with musical changes instead of arbitrary beats |
+| Music does not run wall to wall; | Do not cut picture to the beat from the start. Make the story work, then lay the music | Do not fill every gap with music; without an exit, the entrance has no power | The silent passage works on ambience alone and does not feel like a dropout |
 
 ## Failure and fix
 
 <p>Do not fill every gap with music; without an exit, the entrance has no power.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Music has at least one clear entrance, change…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The three action points line up with musical c…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not fill every gap with music; without an exit, the entrance has no power.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Music has at least one clear entrance, change, and exit”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The three action points line up with musical changes instead of arbitrary beats”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not fill every gap with music; without an exit, the entrance has no power.</li></ul>
 
 ## Reusable output
 

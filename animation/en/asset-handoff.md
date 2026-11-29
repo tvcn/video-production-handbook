@@ -45,7 +45,7 @@ sources:
 
 ## Start with the answer
 
-Task：A handoff must open on someone else's machine without you…
+Task：A handoff must open on someone else's machine without you: relative texture paths, versioned caches, filenames with scene and date
 
 Conclusion：Handoff states names, versions, cache, and dependencies. Miss one and the next person rebuilds.
 
@@ -56,8 +56,8 @@ Conclusion：Handoff states names, versions, cache, and dependencies. Miss one a
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Name assets project_asset_versi… | A handoff is not zipping the entire project. Deliver only assets and caches for the current shot; archive old versions, or the package becomes too big to touch |
-| Field conditions | Field practice: Name assets project_asset_v… | Do not leave assets on a personal desktop; the next person cannot find them |
+| Core use | Summary and field note: Name assets project_asset_version and deliver to a shared drive with a dependency list and cache path | A handoff is not zipping the entire project. Deliver only assets and caches for the current shot; archive old versions, or the package becomes too big to touch |
+| Field conditions | Field practice: Name assets project_asset_version and deliver to a shared drive with a dependency list and cache path | Do not leave assets on a personal desktop; the next person cannot find them |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>A handoff is not zipping the entire project. Deliver only assets and caches for the current shot; archive old versions, or the package becomes too big to touch.</p>
@@ -76,21 +76,21 @@ Conditions: Handoff states names
 |---|---|---|
 | 1 | Name assets project_asset_version | Asset names include project, asset, and version and sort cleanly. |
 | 2 | Deliver to a shared drive with a dependency list and cache path | The shared drive holds a dependency list and cache path. |
-| 3 | Have the next person open it once before taking over | The next person opens the asset from the list without… |
+| 3 | Have the next person open it once before taking over | The next person opens the asset from the list without asking the original artist |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| A handoff is not zipping the entire project. | Name assets project_asset_version. | Deliver to a shared drive with a dependency list and… | Asset names include project, asset, and version and sort cleanly. |
-| Do not leave assets on a personal desktop; the next… | Have the next person open it once before taking over. | Check 1 is only staged (“Asset names include project, asset… | The shared drive holds a dependency list and cache path. |
-| Handoff states names | A handoff must open on someone else's machine without you… | Do not leave assets on a personal desktop; the next… | The next person opens the asset from the list without… |
+| A handoff is not zipping the entire project. | Name assets project_asset_version. | Deliver to a shared drive with a dependency list and cache path | Asset names include project, asset, and version and sort cleanly. |
+| Do not leave assets on a personal desktop; the next person cannot find them | Have the next person open it once before taking over. | Check 1 is only staged (“Asset names include project, asset, and version and sort cleanly | The shared drive holds a dependency list and cache path. |
+| Handoff states names | A handoff must open on someone else's machine without you: relative texture paths, versioned caches, filenames with scene and date | Do not leave assets on a personal desktop; the next person cannot find them | The next person opens the asset from the list without asking the original artist |
 
 ## Failure and fix
 
 <p>Do not leave assets on a personal desktop; the next person cannot find them.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Asset names include project, asset, and versio…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The shared drive holds a dependency list and c…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not leave assets on a personal desktop; the next person cannot find them.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Asset names include project, asset, and version and sort cleanly”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The shared drive holds a dependency list and cache path”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not leave assets on a personal desktop; the next person cannot find them.</li></ul>
 
 ## Reusable output
 

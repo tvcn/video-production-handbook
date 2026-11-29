@@ -44,7 +44,7 @@ sources:
 
 ## Start with the answer
 
-Task：Match the LED wall refresh to the camera shutter before…
+Task：Match the LED wall refresh to the camera shutter before judging the image
 
 Conclusion：In LED volume work, lock tracking before lighting. If tracking drifts, no background will stick.
 
@@ -64,8 +64,8 @@ Conclusion：In LED volume work, lock tracking before lighting. If tracking drif
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Shoot a pan and a push-in first… | This page only covers “LED Volume: Track First, Light Second”; it does not replace Focal Length: Decide How Close the Audience Stands, Lighting Style: Soft, Hard, Natural, Color: Match First, Style Second. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Wall light and colour temperature” section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
-| Field conditions | Field practice: Shoot a pan and a push-in t… | Do not build the pretty background first; if tracking drifts, all of it is wasted |
+| Core use | Summary and field note: Shoot a pan and a push-in first and check background tracking | This page only covers “LED Volume: Track First, Light Second”; it does not replace Focal Length: Decide How Close the Audience Stands, Lighting Style: Soft, Hard, Natural, Color: Match First, Style Second. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Wall light and colour temperature” section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
+| Field conditions | Field practice: Shoot a pan and a push-in to check background tracking and latency | Do not build the pretty background first; if tracking drifts, all of it is wasted |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -80,17 +80,17 @@ Conditions: In LED volume work
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Shoot a pan and a push-in to check background tracking and latency | Ten-second pan and push-in: no lag, drift or frame jump… |
-| 2 | Match the on-set light direction to the background source before brightness | Actor at 1.5m from the wall: no visible green/blue spill… |
-| 3 | Grade last and confirm no scan lines, drift, or color shift in the background | No scan lines or moiré at delivery size; artefacts visible… |
+| 1 | Shoot a pan and a push-in to check background tracking and latency | Ten-second pan and push-in: no lag, drift or frame jump at the background edge |
+| 2 | Match the on-set light direction to the background source before brightness | Actor at 1.5m from the wall: no visible green/blue spill on the face |
+| 3 | Grade last and confirm no scan lines, drift, or color shift in the background | No scan lines or moiré at delivery size; artefacts visible only at 100% are not a failure |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “LED Volume: Track First, Light Second”… | Shoot a pan and a push-in to check background tracking… | Match the on-set light direction to the background source before… | Ten-second pan and push-in: no lag, drift or frame jump… |
-| Do not build the pretty background first; if tracking drifts… | Grade last and confirm no scan lines, drift, or color… | Tracking drift: the background looks like a sticker and slips… | Actor at 1.5m from the wall: no visible green/blue spill… |
-| In LED volume work | Match the LED wall refresh to the camera shutter before… | Do not build the pretty background first; if tracking drifts… | No scan lines or moiré at delivery size; artefacts visible… |
+| This page only covers “LED Volume: Track First, Light Second”… | Shoot a pan and a push-in to check background tracking and latency | Match the on-set light direction to the background source before brightness | Ten-second pan and push-in: no lag, drift or frame jump at the background edge |
+| Do not build the pretty background first; if tracking drifts, all of it is wasted | Grade last and confirm no scan lines, drift, or color shift in the background | Tracking drift: the background looks like a sticker and slips when the actor moves | Actor at 1.5m from the wall: no visible green/blue spill on the face |
+| In LED volume work | Match the LED wall refresh to the camera shutter before judging the image | Do not build the pretty background first; if tracking drifts, all of it is wasted | No scan lines or moiré at delivery size; artefacts visible only at 100% are not a failure |
 
 ## Failure and fix
 
@@ -98,7 +98,7 @@ Conditions: In LED volume work
 
 <ol><li>Tracking drift: the background looks like a sticker and slips when the actor moves. Recalibrate; do not fix it with post tracking.</li><li>Scan lines or moiré: shutter and refresh disagree. Change shutter or shooting distance.</li><li>Wall bounce: the face turns green. Lower wall brightness; add negative fill or a black flag.</li><li>Wrong perspective: horizon and floor do not meet. Adjust camera height and lens; do not stretch the background.</li></ol>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The background does not lag or drift during th…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Light direction on the subject matches the sou…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not build the pretty background first; if tracking drifts, all of it is wasted.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The background does not lag or drift during the pan and push-in”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Light direction on the subject matches the source inside the background”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not build the pretty background first; if tracking drifts, all of it is wasted.</li></ul>
 
 ## Check
 

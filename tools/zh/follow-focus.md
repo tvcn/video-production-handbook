@@ -15,7 +15,7 @@ canonical_path: /article/follow-focus/
 status: published
 diagram: /images/diagrams/zh/follow-focus.svg
 diagram_alt: 跟焦器：单手能跟的结构示意图。
-diagram_caption: 看“地面标 1 米、1.5 米、2 米三…”和“让助手走位，练 10 次跟焦”两处，判断这个参数能不能对应到一个具体的拍摄问题。
+diagram_caption: 看“地面标 1 米、1.5 米、2 米三个距离，作为可复核的跟焦目标”和“让助手走位，练 10 次跟焦”两处，判断这个参数能不能对应到一个具体的拍摄问题。
 difficulty: beginner
 stage: deep-guide
 depth: deep
@@ -33,7 +33,7 @@ source_kind: experience
 <h2>图解</h2>
 <figure data-media-id="follow-focus-core">
   <img src="/images/diagrams/zh/follow-focus.svg" alt="跟焦器：单手能跟的结构示意图。">
-  <figcaption>看“地面标 1 米、1.5 米、2 米三…”和“让助手走位，练 10 次跟焦”两处，判断这个参数能不能对应到一个具体的拍摄问题。</figcaption>
+  <figcaption>看“地面标 1 米、1.5 米、2 米三个距离，作为可复核的跟焦目标”和“让助手走位，练 10 次跟焦”两处，判断这个参数能不能对应到一个具体的拍摄问题。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->

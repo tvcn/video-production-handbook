@@ -67,8 +67,8 @@ Conclusion：Lower ISO, add ambient light, and do not lift shadows hard; lifted 
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Drop to native ISO, add a small… | This page only covers “The Shadows Are Dirty”; it does not replace There Is No Time, The Ending Has No Force, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
-| Field conditions | Field practice: Set ISO to its native base;… | Do not use “cinematic” as an excuse for underexposure; crushed shadows do not come back |
+| Core use | Summary and field note: Drop to native ISO, add a small ambient light, and do not lift the shadows hard | This page only covers “The Shadows Are Dirty”; it does not replace There Is No Time, The Ending Has No Force, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
+| Field conditions | Field practice: Set ISO to its native base; accept a slightly darker image” is not the main problem, start with “Add a quarter stop to the shadow with a small lamp or reflector | Do not use “cinematic” as an excuse for underexposure; crushed shadows do not come back |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -79,15 +79,15 @@ Conclusion：Lower ISO, add ambient light, and do not lift shadows hard; lifted 
 
 ## Worked example
 
-Reproduce once with this page's object: Set ISO to its native base; accept a slightly darker…
+Reproduce once with this page's object: Set ISO to its native base; accept a slightly darker image” is not the main problem, start with “Add a quarter stop to the shadow with a small lamp or reflector
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “The Shadows Are Dirty”; it does… | Set ISO to its native base; accept a slightly darker… | Add a quarter stop to the shadow with a small… | ISO is at its native base and shadows show no… |
-| Do not use “cinematic” as an excuse for underexposure; crushed… | Lift shadows only slightly in post and keep blacks black… | With “The Shadows Are Dirty”, these three moves make it… | The shadow got a little fill but blacks remain black. |
-| Lower ISO | For “The Shadows Are Dirty”, check three directions first. | With “The Shadows Are Dirty”, these three moves make it… | Post lifts shadows only slightly and does not excavate noise. |
+| This page only covers “The Shadows Are Dirty”; it does not replace There Is No Time, The Ending Has No Force, 16mm: Cinema Left the Theater | Set ISO to its native base; accept a slightly darker image” is not the main problem, start with “Add a quarter stop to the shadow with a small lamp or reflector | Add a quarter stop to the shadow with a small lamp or reflector | ISO is at its native base and shadows show no chroma noise |
+| Do not use “cinematic” as an excuse for underexposure; crushed shadows do not come back | Lift shadows only slightly in post and keep blacks black… | With “The Shadows Are Dirty”, these three moves make it worse | The shadow got a little fill but blacks remain black. |
+| Lower ISO | For “The Shadows Are Dirty”, check three directions first. | With “The Shadows Are Dirty”, these three moves make it worse | Post lifts shadows only slightly and does not excavate noise. |
 
 ## Failure and fix
 

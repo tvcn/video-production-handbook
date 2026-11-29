@@ -42,7 +42,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each…
+Task：Follow the order and keep a checkable record at each step
 
 Conclusion：Ask three things: does he know the consequence, can he withdraw, and can the film hurt him.
 
@@ -84,17 +84,17 @@ Conditions: Ask three things: does he know the consequence
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Explain in plain language who will see the film after release | [ ] Release scope and consequences are explained in plain… |
+| 1 | Explain in plain language who will see the film after release | [ ] Release scope and consequences are explained in plain language |
 | 2 | State in writing that they can withdraw at any time | [ ] Withdrawal is written and available at any time |
-| 3 | Predict possible harm after release; if unclear, do not shoot | [ ] At least one potential harm and response are… |
+| 3 | Predict possible harm after release; if unclear, do not shoot | [ ] At least one potential harm and response are written |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Real does not mean pushing the lens into a face.… | Explain in plain language who will see the film after… | State in writing that they can withdraw at any time. | [ ] Release scope and consequences are explained in plain… |
-| Do not treat “he agreed” as ethical clearance; he may… | Predict possible harm after release; if unclear, do not shoot. | Do not treat “he agreed” as ethical clearance; he may… | [ ] Withdrawal is written and available at any time |
-| Ask three things: does he know the consequence | Follow the order and keep a checkable record at each… | Do not treat “he agreed” as ethical clearance; he may… | [ ] At least one potential harm and response are… |
+| Real does not mean pushing the lens into a face. You can refuse to shoot, stop, or delete footage | Explain in plain language who will see the film after release | State in writing that they can withdraw at any time. | [ ] Release scope and consequences are explained in plain language |
+| Do not treat “he agreed” as ethical clearance; he may not know who sees it after release | Predict possible harm after release; if unclear, do not shoot. | Do not treat “he agreed” as ethical clearance; he may not know who sees it after release | [ ] Withdrawal is written and available at any time |
+| Ask three things: does he know the consequence | Follow the order and keep a checkable record at each step | Do not treat “he agreed” as ethical clearance; he may not know who sees it after release | [ ] At least one potential harm and response are written |
 
 ## Failure and fix
 

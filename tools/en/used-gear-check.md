@@ -47,8 +47,8 @@ Conclusion：Check shutter count, mount play, and sensor dead pixels before payi
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Check shutter count, mount play… | Too far below market usually has a reason. Do not bargain-hunt past the tests; one motherboard repair erases the savings |
-| Field conditions | Field practice: Check shutter count or hour… | Do not judge by cosmetics; shutter and sensor are the real cost |
+| Core use | Summary and field note: Check shutter count, mount play, and sensor dead pixels before paying | Too far below market usually has a reason. Do not bargain-hunt past the tests; one motherboard repair erases the savings |
+| Field conditions | Field practice: Check shutter count or hours and ask for repair history | Do not judge by cosmetics; shutter and sensor are the real cost |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Too far below market usually has a reason. Do not bargain-hunt past the tests; one motherboard repair erases the savings.</p>
@@ -73,15 +73,15 @@ Conditions: Check shutter count
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Too far below market usually has a reason. | Check shutter count or hours and ask for repair history. | Mount a lens and wiggle the mount; check play and… | Shutter count, hours, and repair history are known. |
-| Do not judge by cosmetics; shutter and sensor are the… | Shoot a white wall and the sky, then review for… | Check 1 is only staged (“Shutter count, hours, and repair… | Mount play and contacts are checked. |
-| Check shutter count | Too far below market usually has a reason. | Do not judge by cosmetics; shutter and sensor are the… | White-wall and sky frames show no dead pixels or vignetting. |
+| Too far below market usually has a reason. | Check shutter count or hours and ask for repair history. | Mount a lens and wiggle the mount; check play and contacts | Shutter count, hours, and repair history are known. |
+| Do not judge by cosmetics; shutter and sensor are the real cost | Shoot a white wall and the sky, then review for dead pixels and vignetting | Check 1 is only staged (“Shutter count, hours, and repair history are known | Mount play and contacts are checked. |
+| Check shutter count | Too far below market usually has a reason. | Do not judge by cosmetics; shutter and sensor are the real cost | White-wall and sky frames show no dead pixels or vignetting. |
 
 ## Failure and fix
 
 <p>Do not judge by cosmetics; shutter and sensor are the real cost.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Shutter count, hours, and repair history are k…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Mount play and contacts are checked”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not judge by cosmetics; shutter and sensor are the real cost.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Shutter count, hours, and repair history are known”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Mount play and contacts are checked”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not judge by cosmetics; shutter and sensor are the real cost.</li></ul>
 
 ## Reusable output
 

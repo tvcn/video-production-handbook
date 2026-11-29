@@ -15,7 +15,7 @@ canonical_path: /article/loudness/
 status: published
 diagram: /images/diagrams/zh/loudness.svg
 diagram_alt: 响度：平台目标与真峰值的结构示意图。
-diagram_caption: 看“先混到平台目标，常用 -14 LUF…”和“真峰值压到 -1 dB，再留 0.5…”两处，判断剪掉一个镜头后，节奏是更快还是更乱。
+diagram_caption: 看“先混到平台目标，常用 -14 LUFS、真峰值 -1 dB”和“真峰值压到 -1 dB，再留 0.5 到 1 dB 余量”两处，判断剪掉一个镜头后，节奏是更快还是更乱。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -40,7 +40,7 @@ source_kind: sourced
 <h2>图解</h2>
 <figure data-media-id="loudness-core">
   <img src="/images/diagrams/zh/loudness.svg" alt="响度：平台目标与真峰值的结构示意图。">
-  <figcaption>看“先混到平台目标，常用 -14 LUF…”和“真峰值压到 -1 dB，再留 0.5…”两处，判断剪掉一个镜头后，节奏是更快还是更乱。</figcaption>
+  <figcaption>看“先混到平台目标，常用 -14 LUFS、真峰值 -1 dB”和“真峰值压到 -1 dB，再留 0.5 到 1 dB 余量”两处，判断剪掉一个镜头后，节奏是更快还是更乱。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -57,7 +57,7 @@ source_kind: sourced
 
 | 输入/条件 | 从哪里确认 | 不适用或常见错误 |
 |---|---|---|
-| 核心用途 | 摘要与现场说明：平台常用 -14 LUFS、真峰值 -1 dB；先混到目标，再… | 响度不是越响越好。把音乐拉满、对白靠字幕，短期刺激，长期没人愿意听完。对白听不清时，先回混音，不要只加总增益 |
+| 核心用途 | 摘要与现场说明：平台常用 -14 LUFS、真峰值 -1 dB；先混到目标，再留 0 | 响度不是越响越好。把音乐拉满、对白靠字幕，短期刺激，长期没人愿意听完。对白听不清时，先回混音，不要只加总增益 |
 | 现场条件 | 现场做法：先混到平台目标，常用 -14 LUFS | 别把响度当竞争力；压限器压扁了，对白会更累 |
 | 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
 
@@ -107,7 +107,7 @@ source_kind: sourced
 
 ## 延伸
 
-<p><strong>10 分钟练习：</strong>拿一段 30 秒素材做 A/B，只改“先混到平台目标，常用 -14 LUF…”；记下一个时间码和一处差异，再决定是否保留。</p>
+<p><strong>10 分钟练习：</strong>拿一段 30 秒素材做 A/B，只改“先混到平台目标，常用 -14 LUFS”；记下一个时间码和一处差异，再决定是否保留。</p>
 
 <!-- DEEP_DIVE_START -->
 ## 深读

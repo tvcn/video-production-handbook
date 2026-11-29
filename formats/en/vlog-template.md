@@ -58,8 +58,8 @@ Conclusion：Go, meet, change. The change can be small, but it must happen.
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Reason to go, someone or someth… | This page solves one concrete problem and does not replace other pages |
-| Field conditions | Field practice: Reason: why this place, thi… | Do not put the change only in voiceover; if the picture does not change, viewers do not believe it |
+| Core use | Summary and field note: Reason to go, someone or something met, one small change | This page solves one concrete problem and does not replace other pages |
+| Field conditions | Field practice: Reason: why this place, this time | Do not put the change only in voiceover; if the picture does not change, viewers do not believe it |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -76,21 +76,21 @@ Conditions: change.
 |---|---|---|
 | 1 | Reason: why this place, this time? One line | The opening states why the trip happens before scenery. |
 | 2 | Unexpected: what might happen today? Write two options; do not force them | The middle includes an unplanned person or event. |
-| 3 | Change: what will the person do differently at the end? | The ending shows a visible small change without voiceover finishing… |
+| 3 | Change: what will the person do differently at the end? | The ending shows a visible small change without voiceover finishing it |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace… | Open with the reason for departure. | Capture the person or event encountered, letting surprise in. | The opening states why the trip happens before scenery. |
-| Do not put the change only in voiceover; if the… | Land on a small change, such as deciding to stay… | Check 1 is only staged (“The opening states why the… | The middle includes an unplanned person or event. |
-| change. | Reason: why this place, this time? One line. | Do not put the change only in voiceover; if the… | The ending shows a visible small change without voiceover finishing… |
+| This page solves one concrete problem and does not replace other pages | Open with the reason for departure. | Capture the person or event encountered, letting surprise in. | The opening states why the trip happens before scenery. |
+| Do not put the change only in voiceover; if the picture does not change, viewers do not believe it | Land on a small change, such as deciding to stay for a meal | Check 1 is only staged (“The opening states why the trip happens before scenery | The middle includes an unplanned person or event. |
+| change. | Reason: why this place, this time? One line. | Do not put the change only in voiceover; if the picture does not change, viewers do not believe it | The ending shows a visible small change without voiceover finishing it |
 
 ## Failure and fix
 
 <p>Do not put the change only in voiceover; if the picture does not change, viewers do not believe it.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The opening states why the trip happens before…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The middle includes an unplanned person or eve…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not put the change only in voiceover; if the picture does not change, viewers do not believe it.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The opening states why the trip happens before scenery”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The middle includes an unplanned person or event enters”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not put the change only in voiceover; if the picture does not change, viewers do not believe it.</li></ul>
 
 ## Check
 

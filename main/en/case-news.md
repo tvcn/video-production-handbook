@@ -77,7 +77,7 @@ Conditions: This is an anonymized composite review.
 
 ## Worked example
 
-Conditions: A ninety-second news feature made in a six-hour window: verify…
+Conditions: A ninety-second news feature made in a six-hour window: verify sources, shoot evidence, label archive, and leave the unknown on screen
 
 | Step | Operation | Observable result |
 |---|---|---|
@@ -90,9 +90,9 @@ Conditions: A ninety-second news feature made in a six-hour window: verify…
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This is an anonymized composite review. | Forty minutes in, the witness took a call and had… | Forty minutes in, the witness took a call and had… | Does every key fact carry a source? |
-| This is an anonymized composite review. | Forty minutes in, the witness took a call and had… | Waiting for the witness cost us the location's room tone… | Does the unknown appear on screen? |
-| A ninety-second news feature made in a six-hour window: verify… | This is an anonymized composite review. | This English page keeps mainland-China examples where they are part… | Is every archive shot dated and cleared? |
+| This is an anonymized composite review. | Forty minutes in, the witness took a call and had to leave | Forty minutes in, the witness took a call and had to leave | Does every key fact carry a source? |
+| This is an anonymized composite review. | Forty minutes in, the witness took a call and had to leave | Waiting for the witness cost us the location's room tone… | Does the unknown appear on screen? |
+| A ninety-second news feature made in a six-hour window: verify sources, shoot evidence, label archive, and leave the unknown on screen | This is an anonymized composite review. | This English page keeps mainland-China examples where they are part of the method | Is every archive shot dated and cleared? |
 
 ## Failure and fix
 

@@ -41,7 +41,7 @@ sources:
 
 ## Start with the answer
 
-Task：This page only covers “Brand Film Template: Stance, Evidence, Landing”…
+Task：This page only covers “Brand Film Template: Stance, Evidence, Landing”; use the matching page when the problem belongs elsewhere
 
 Conclusion：Stance, evidence, landing. The stance must be arguable and the evidence concrete.
 
@@ -58,8 +58,8 @@ Conclusion：Stance, evidence, landing. The stance must be arguable and the evid
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: The claim must be arguable, the… | This page only covers “Brand Film Template: Stance, Evidence, Landing”; it does not replace Corporate Video Breakdown: Six Beats in Practice, Corporate Video Structure: Six Beats, The One-Line Story: Who Wants What, and What Stands in the Way. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “A usable 45-second segment table” section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Fill three lines before rolling” section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
-| Field conditions | Field practice: Claim: write a sentence a c… | Do not use dream or craftsmanship as the claim; without evidence they are only words |
+| Core use | Summary and field note: The claim must be arguable, the proof must be one person, and the landing must be an action | This page only covers “Brand Film Template: Stance, Evidence, Landing”; it does not replace Corporate Video Breakdown: Six Beats in Practice, Corporate Video Structure: Six Beats, The One-Line Story: Who Wants What, and What Stands in the Way. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “A usable 45-second segment table” section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Fill three lines before rolling” section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
+| Field conditions | Field practice: Claim: write a sentence a counter-example could challenge | Do not use dream or craftsmanship as the claim; without evidence they are only words |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -83,14 +83,14 @@ Conditions: Stance
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | This page only covers “Brand Film Template: Stance, Evidence, Landing”… | Write a claim someone could oppose. | Prove it with one specific person. | The claim can be opposed and a counterexample exists. |
-| Do not use dream or craftsmanship as the claim; without… | Land on an action, not a slogan. | Check 1 is only staged (“The claim can be opposed… | Evidence is specific to one person and one action. |
-| Stance | This page only covers “Brand Film Template: Stance, Evidence, Landing”… | Do not use dream or craftsmanship as the claim; without… | The ending lands on an action, not a slogan. |
+| Do not use dream or craftsmanship as the claim; without evidence they are only words | Land on an action, not a slogan. | Check 1 is only staged (“The claim can be opposed and a counterexample exists | Evidence is specific to one person and one action. |
+| Stance | This page only covers “Brand Film Template: Stance, Evidence, Landing”… | Do not use dream or craftsmanship as the claim; without evidence they are only words | The ending lands on an action, not a slogan. |
 
 ## Failure and fix
 
 <p>Do not use dream or craftsmanship as the claim; without evidence they are only words.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The claim can be opposed and a counterexample…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Evidence is specific to one person and one act…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use dream or craftsmanship as the claim; without evidence they are only words.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The claim can be opposed and a counterexample exists”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Evidence is specific to one person and one action”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use dream or craftsmanship as the claim; without evidence they are only words.</li></ul>
 
 ## Check
 

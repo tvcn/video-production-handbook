@@ -39,7 +39,7 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：This page only covers “Interview Template: Person, Question, Scene”; it…
+Task：This page only covers “Interview Template: Person, Question, Scene”; it does not replace Live & Podcast Breakdown: Six Beats in Practice, Live & Podcast Structure: Six Beats, Stop Asking “How Did You Feel”: Ask for an Action
 
 Conclusion：Person, question, scene. Shoot where they act before sitting them down.
 
@@ -56,8 +56,8 @@ Conclusion：Person, question, scene. Shoot where they act before sitting them d
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Person, question, place. Shoot… | This page only covers “Interview Template: Person, Question, Scene”; it does not replace Live & Podcast Breakdown: Six Beats in Practice, Live & Podcast Structure: Six Beats, Stop Asking “How Did You Feel”: Ask for an Action. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## Experience note Experience note:This page draws on 7 format breakdowns of finished films, 30 seconds to five minutes, delivered to one platform; it covers the structure and decision order of “Interview Template: Person, Question, Scene”, not an external laboratory test, multi-camera live, cinema delivery or a long-form custom narrative |
-| Field conditions | Field practice: Place: where do they really… | Do not let the subject read a résumé; a résumé has no images |
+| Core use | Summary and field note: Person, question, place. Shoot where they can work before sitting them down | This page only covers “Interview Template: Person, Question, Scene”; it does not replace Live & Podcast Breakdown: Six Beats in Practice, Live & Podcast Structure: Six Beats, Stop Asking “How Did You Feel”: Ask for an Action. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## Experience note Experience note:This page draws on 7 format breakdowns of finished films, 30 seconds to five minutes, delivered to one platform; it covers the structure and decision order of “Interview Template: Person, Question, Scene”, not an external laboratory test, multi-camera live, cinema delivery or a long-form custom narrative |
+| Field conditions | Field practice: Place: where do they really work | Do not let the subject read a résumé; a résumé has no images |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -72,7 +72,7 @@ Conditions: Person
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Place: where do they really work? Why not a meeting room? | The scene is where they actually work, not an empty… |
+| 1 | Place: where do they really work? Why not a meeting room? | The scene is where they actually work, not an empty meeting room |
 | 2 | Action: what will you shoot first? It must be complete | One action is captured before the sit-down interview. |
 | 3 | Questions: all three circle that action; delete résumé questions | Questions center on the action, not birthplace or résumé. |
 
@@ -80,15 +80,15 @@ Conditions: Person
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Interview Template: Person, Question, Scene”; it… | Choose a place where they can do their work. | Shoot the work first, then sit for the interview. | The scene is where they actually work, not an empty… |
-| Do not let the subject read a résumé; a résumé… | Base questions on one concrete action, not a résumé. | Check 1 is only staged (“The scene is where they… | One action is captured before the sit-down interview. |
-| Person | This page only covers “Interview Template: Person, Question, Scene”; it… | Do not let the subject read a résumé; a résumé… | Questions center on the action, not birthplace or résumé. |
+| This page only covers “Interview Template: Person, Question, Scene”; it does not replace Live & Podcast Breakdown: Six Beats in Practice, Live & Podcast Structure: Six Beats, Stop Asking “How Did You Feel”: Ask for an Action | Choose a place where they can do their work. | Shoot the work first, then sit for the interview. | The scene is where they actually work, not an empty meeting room |
+| Do not let the subject read a résumé; a résumé has no images | Base questions on one concrete action, not a résumé. | Check 1 is only staged (“The scene is where they actually work, not an empty meeting room | One action is captured before the sit-down interview. |
+| Person | This page only covers “Interview Template: Person, Question, Scene”; it does not replace Live & Podcast Breakdown: Six Beats in Practice, Live & Podcast Structure: Six Beats, Stop Asking “How Did You Feel”: Ask for an Action | Do not let the subject read a résumé; a résumé has no images | Questions center on the action, not birthplace or résumé. |
 
 ## Failure and fix
 
 <p>Do not let the subject read a résumé; a résumé has no images.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The scene is where they actually work, not an…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“One action is captured before the sit-down int…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not let the subject read a résumé; a résumé has no images.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The scene is where they actually work, not an empty meeting room”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“One action is captured before the sit-down interview”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not let the subject read a résumé; a résumé has no images.</li></ul>
 
 ## Check
 

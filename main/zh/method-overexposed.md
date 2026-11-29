@@ -15,7 +15,7 @@ canonical_path: /article/method-overexposed/
 status: published
 diagram: /images/diagrams/zh/method-overexposed.svg
 diagram_alt: 高光爆了的结构示意图。
-diagram_caption: 看“用 ND 或收缩光圈把高光压回示波器…”和“关掉画面里不需要的灯泡或窗户，减少光…”两处，判断症状能不能被复述成一句可观察的话。
+diagram_caption: 看“用 ND 或收缩光圈把高光压回示波器范围以内”和“关掉画面里不需要的灯泡或窗户，减少光比”两处，判断症状能不能被复述成一句可观察的话。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -32,7 +32,7 @@ source_kind: experience
 <h2>图解</h2>
 <figure data-media-id="method-overexposed-core">
   <img src="/images/diagrams/zh/method-overexposed.svg" alt="高光爆了的结构示意图。">
-  <figcaption>看“用 ND 或收缩光圈把高光压回示波器…”和“关掉画面里不需要的灯泡或窗户，减少光…”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
+  <figcaption>看“用 ND 或收缩光圈把高光压回示波器范围以内”和“关掉画面里不需要的灯泡或窗户，减少光比”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -55,7 +55,7 @@ source_kind: experience
 
 | 输入/条件 | 从哪里确认 | 不适用或常见错误 |
 |---|---|---|
-| 核心用途 | 摘要与现场说明：降一档、上 ND、关掉画面里的 practical；高光爆了不… | 本页只解决「高光爆了」这一个问题；不替代 节奏平、只有手机、16mm：电影从影院走到教室。如果现场问题属于后者，先读对应页，不要在本页继续加参数 |
+| 核心用途 | 摘要与现场说明：降一档、上 ND、关掉画面里的 practical；高光爆了不能救 | 本页只解决「高光爆了」这一个问题；不替代 节奏平、只有手机、16mm：电影从影院走到教室。如果现场问题属于后者，先读对应页，不要在本页继续加参数 |
 | 现场条件 | 现场做法：用 ND 或收缩光圈把高光压回示波器范围以内 | 别指望后期拉回高光；纯白没有细节 |
 | 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
 

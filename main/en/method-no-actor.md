@@ -40,7 +40,7 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：Complex crying, long speeches, precise blocking or intimacy carry high…
+Task：Complex crying, long speeches, precise blocking or intimacy carry high risk with an untrained performer
 
 Conclusion：No actors? Shoot hands, backs, objects, and sound; a person can be complete without a face.
 
@@ -63,7 +63,7 @@ Conclusion：No actors? Shoot hands, backs, objects, and sound; a person can be 
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Shoot hands, backs, objects, an… | This page only covers “You Cannot Find Actors”; it does not replace Your Budget Is Zero, You Have No Coverage, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
+| Core use | Summary and field note: Shoot hands, backs, objects, and sound | This page only covers “You Cannot Find Actors”; it does not replace Your Budget Is Zero, You Have No Coverage, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
 | Field conditions | Field practice: Real: job, age, physicality… | Do not ask a non-actor to “play sad.” Ask them to find keys or wait for water to boil; emotion arrives on its own |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
@@ -80,16 +80,16 @@ Conditions: No actors?
 | Step | Operation | Observable result |
 |---|---|---|
 | 1 | Real: job, age, physicality. Casting an actual worker often reads truer than casting an actor | You have hands, back, profile, and shadow shots. |
-| 2 | Trained: sustained emotion and dialogue. Untrained performers do better with actions and short lines; do not hand them a long monologue | The non-actor performs a real task, not an emotion at… |
+| 2 | Trained: sustained emotion and dialogue. Untrained performers do better with actions and short lines; do not hand them a long monologue | The non-actor performs a real task, not an emotion at the lens) does not change, do not add gear or budget |
 | 3 | Controllable: time, consent, availability. A friend is easier to talk to, but familiarity does not replace a release form | Breath, footsteps, and room tone carry the character. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “You Cannot Find Actors”; it does… | Break the character into four shootable parts: hands, back, profile… | Find someone willing to do a real task: cook, repair… | You have hands, back, profile, and shadow shots. |
-| Do not ask a non-actor to “play sad.” Ask them… | Record breath, footsteps, and room tone while they work; let… | Do not ask a non-actor to “play sad.” Ask them… | The non-actor performs a real task, not an emotion at… |
-| No actors? | Complex crying, long speeches, precise blocking or intimacy carry high… | Do not ask a non-actor to “play sad.” Ask them… | Breath, footsteps, and room tone carry the character. |
+| This page only covers “You Cannot Find Actors”; it does not replace Your Budget Is Zero, You Have No Coverage, 16mm: Cinema Left the Theater | Break the character into four shootable parts: hands, back, profile, shadow | Find someone willing to do a real task: cook, repair, walk | You have hands, back, profile, and shadow shots. |
+| Do not ask a non-actor to “play sad.” Ask them to find keys or wait for water to boil | Record breath, footsteps, and room tone while they work; let sound fill in the person | Do not ask a non-actor to “play sad.” Ask them to find keys or wait for water to boil | The non-actor performs a real task, not an emotion at the lens) does not change, do not add gear or budget |
+| No actors? | Complex crying, long speeches, precise blocking or intimacy carry high risk with an untrained performer | Do not ask a non-actor to “play sad.” Ask them to find keys or wait for water to boil | Breath, footsteps, and room tone carry the character. |
 
 ## Failure and fix
 

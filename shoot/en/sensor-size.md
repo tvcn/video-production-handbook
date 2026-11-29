@@ -47,7 +47,7 @@ sources:
 
 ## Start with the answer
 
-Task：Crop modes change the real angle: the same lens becomes…
+Task：Crop modes change the real angle: the same lens becomes longer and depth changes with it
 
 Conclusion：Sensor size changes angle, depth, and low light, not 'cinematic feel' by itself.
 
@@ -58,8 +58,8 @@ Conclusion：Sensor size changes angle, depth, and low light, not 'cinematic fee
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Put the same lens on M4/3, S35,… | Do not sacrifice focus, cooling and lens cost for “full frame.” A small sensor with good light can be steadier than a large one with the wrong glass |
-| Field conditions | Field practice: Mount the same lens on M4/3… | Do not sell sensor size as a “cinematic” parameter; the look comes from light, lens, and blocking |
+| Core use | Summary and field note: Put the same lens on M4/3, S35, and full-frame bodies and shoot the same half-body frame | Do not sacrifice focus, cooling and lens cost for “full frame.” A small sensor with good light can be steadier than a large one with the wrong glass |
+| Field conditions | Field practice: Mount the same lens on M4/3, S35, and full-frame bodies and keep the same half-body framing | Do not sell sensor size as a “cinematic” parameter; the look comes from light, lens, and blocking |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Do not sacrifice focus, cooling and lens cost for “full frame.” A small sensor with good light can be steadier than a large one with the wrong glass.</p>
@@ -76,23 +76,23 @@ Conditions: Sensor size changes angle
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Mount the same lens on M4/3, S35, and full-frame bodies and keep the same half-body framing | The three half-body frames match closely enough to compare side… |
-| 2 | Compare background compression, depth of field, and shadow noise, not resolution alone | You can name the difference in compression, depth of field… |
-| 3 | Choose the body for the project, then check mount, recording format, and heat | The chosen body covers eighty percent of the project without… |
+| 1 | Mount the same lens on M4/3, S35, and full-frame bodies and keep the same half-body framing | The three half-body frames match closely enough to compare side by side |
+| 2 | Compare background compression, depth of field, and shadow noise, not resolution alone | You can name the difference in compression, depth of field, and shadow noise instead of saying “more cinematic |
+| 3 | Choose the body for the project, then check mount, recording format, and heat | The chosen body covers eighty percent of the project without adapter workarounds |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not sacrifice focus, cooling and lens cost for “full… | Mount the same lens on M4/3, S35, and full-frame bodies… | Compare background compression, depth of field, and shadow noise, not… | The three half-body frames match closely enough to compare side… |
-| Do not sell sensor size as a “cinematic” parameter; the… | Choose the body for the project, then check mount, recording… | Check 1 is only staged (“The three half-body frames match… | You can name the difference in compression, depth of field… |
-| Sensor size changes angle | Crop modes change the real angle: the same lens becomes… | Do not sell sensor size as a “cinematic” parameter; the… | The chosen body covers eighty percent of the project without… |
+| Do not sacrifice focus, cooling and lens cost for “full frame | Mount the same lens on M4/3, S35, and full-frame bodies and keep the same half-body framing | Compare background compression, depth of field, and shadow noise, not resolution alone | The three half-body frames match closely enough to compare side by side |
+| Do not sell sensor size as a “cinematic” parameter; the look comes from light, lens, and blocking | Choose the body for the project, then check mount, recording format, and heat | Check 1 is only staged (“The three half-body frames match closely enough to compare side by side | You can name the difference in compression, depth of field, and shadow noise instead of saying “more cinematic |
+| Sensor size changes angle | Crop modes change the real angle: the same lens becomes longer and depth changes with it | Do not sell sensor size as a “cinematic” parameter; the look comes from light, lens, and blocking | The chosen body covers eighty percent of the project without adapter workarounds |
 
 ## Failure and fix
 
 <p>Do not sell sensor size as a “cinematic” parameter; the look comes from light, lens, and blocking.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The three half-body frames match closely enoug…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“You can name the difference in compression, de…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not sell sensor size as a “cinematic” parameter; the look comes from light, lens, and blocking.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The three half-body frames match closely enough to compare side by side”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“You can name the difference in compression, depth of field, and shadow noise instead of saying “more cinematic”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not sell sensor size as a “cinematic” parameter; the look comes from light, lens, and blocking.</li></ul>
 
 ## Reusable output
 

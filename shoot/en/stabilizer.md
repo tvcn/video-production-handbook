@@ -53,8 +53,8 @@ Conclusion：Gimbals hate tiny steps. Soft knees, heel-first, even speed.
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Bend the knees slightly, land o… | Stabilization cannot fix motion blur or rolling shutter. Slow shutter and heavy skew become more visible; fix them on set |
-| Field conditions | Field practice: Bend the knees, land heel f… | Do not take tiny steps or twist the waist; a gimbal smooths micro-jitter, not footstep bounce |
+| Core use | Summary and field note: Bend the knees slightly, land on the heels, and walk a straight line | Stabilization cannot fix motion blur or rolling shutter. Slow shutter and heavy skew become more visible; fix them on set |
+| Field conditions | Field practice: Bend the knees, land heel first, and walk a straight line | Do not take tiny steps or twist the waist; a gimbal smooths micro-jitter, not footstep bounce |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Stabilization cannot fix motion blur or rolling shutter. Slow shutter and heavy skew become more visible; fix them on set.</p>
@@ -71,23 +71,23 @@ Conditions: Gimbals hate tiny steps.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Bend the knees, land heel first, and walk a straight line | The frame does not bounce with each footstep on a… |
+| 1 | Bend the knees, land heel first, and walk a straight line | The frame does not bounce with each footstep on a straight walk |
 | 2 | Walk twenty meters without the rig to find an even pace | Turns stay even with no sudden whip or lateral snap. |
-| 3 | Turn slowly with the feet, not by twisting the waist | The twenty-meter empty walk and the rig walk share the… |
+| 3 | Turn slowly with the feet, not by twisting the waist | The twenty-meter empty walk and the rig walk share the same rhythm |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Stabilization cannot fix motion blur or rolling shutter. | Bend the knees, land heel first, and walk a straight… | Walk twenty meters without the rig to find an even… | The frame does not bounce with each footstep on a… |
-| Do not take tiny steps or twist the waist; a… | Turn slowly with the feet, not by twisting the waist. | Check 1 is only staged (“The frame does not bounce… | Turns stay even with no sudden whip or lateral snap. |
-| Gimbals hate tiny steps. | Stabilization cannot fix motion blur or rolling shutter. | Do not take tiny steps or twist the waist; a… | The twenty-meter empty walk and the rig walk share the… |
+| Stabilization cannot fix motion blur or rolling shutter. | Bend the knees, land heel first, and walk a straight line | Walk twenty meters without the rig to find an even pace | The frame does not bounce with each footstep on a straight walk |
+| Do not take tiny steps or twist the waist; a gimbal smooths micro-jitter, not footstep bounce | Turn slowly with the feet, not by twisting the waist. | Check 1 is only staged (“The frame does not bounce with each footstep on a straight walk | Turns stay even with no sudden whip or lateral snap. |
+| Gimbals hate tiny steps. | Stabilization cannot fix motion blur or rolling shutter. | Do not take tiny steps or twist the waist; a gimbal smooths micro-jitter, not footstep bounce | The twenty-meter empty walk and the rig walk share the same rhythm |
 
 ## Failure and fix
 
 <p>Do not take tiny steps or twist the waist; a gimbal smooths micro-jitter, not footstep bounce.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The frame does not bounce with each footstep o…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Turns stay even with no sudden whip or lateral…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not take tiny steps or twist the waist; a gimbal smooths micro-jitter, not footstep bounce.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The frame does not bounce with each footstep on a straight walk”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Turns stay even with no sudden whip or lateral snap”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not take tiny steps or twist the waist; a gimbal smooths micro-jitter, not footstep bounce.</li></ul>
 
 ## Reusable output
 

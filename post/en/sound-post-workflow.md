@@ -42,7 +42,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each…
+Task：Follow the order and keep a checkable record at each step
 
 Conclusion：Sound post does not start with music. The order is: dialogue audible, ambience continuous, effects supporting, music last; each step has a checkable result.
 
@@ -73,7 +73,7 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Core use | Summary and field note: Confirm gear, scene and accepta… | This page solves one concrete problem and does not replace other pages |
-| Field conditions | Field practice: Dialogue is clear without c… | Conclusions may fail when conditions change |
+| Field conditions | Field practice: Dialogue is clear without captions | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -88,9 +88,9 @@ Reproduce once with this page's object: Dialogue is clear without captions
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace… | Dialogue is clear without captions | Ambience is continuous across every cut | Dialogue is clear without captions. |
-| This page solves one concrete problem and does not replace… | Effects match screen direction | A brand film laid full music in the rough cut… | Ambience is continuous across every cut. |
-| Sound post does not start with music. | Follow the order and keep a checkable record at each… | Music is not a cover-up. | Effects match screen direction. |
+| This page solves one concrete problem and does not replace other pages | Dialogue is clear without captions | Ambience is continuous across every cut | Dialogue is clear without captions. |
+| This page solves one concrete problem and does not replace other pages | Effects match screen direction | A brand film laid full music in the rough cut because the client “felt” it | Ambience is continuous across every cut. |
+| Sound post does not start with music. | Follow the order and keep a checkable record at each step | Music is not a cover-up. | Effects match screen direction. |
 
 ## Failure and fix
 

@@ -44,7 +44,7 @@ sources:
 
 ## Start with the answer
 
-Task：Put the latest decision moment on the call sheet: if…
+Task：Put the latest decision moment on the call sheet: if it is not solved by then, switch to Plan B without an on-set debate
 
 Conclusion：One page before rolling: who can get hurt, what can fall, who is in charge, and where the nearest hospital is.
 
@@ -55,8 +55,8 @@ Conclusion：One page before rolling: who can get hurt, what can fall, who is in
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Fill one page with four boxes:… | A risk sheet is not insurance. It cannot remove risk, only decide earlier; real safety still needs an on-set owner with stop-work authority |
-| Field conditions | Field practice: Fill four boxes: who can be… | Do not fill the form and lock it in a drawer; if nobody heard it, it was not done |
+| Core use | Summary and field note: Fill one page with four boxes: who can get hurt, what can fall, who is responsible, and the nearest hospital | A risk sheet is not insurance. It cannot remove risk, only decide earlier; real safety still needs an on-set owner with stop-work authority |
+| Field conditions | Field practice: Fill four boxes: who can be hurt, what can fall, who owns the risk, and the nearest hospital | Do not fill the form and lock it in a drawer; if nobody heard it, it was not done |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>A risk sheet is not insurance. It cannot remove risk, only decide earlier; real safety still needs an on-set owner with stop-work authority.</p>
@@ -74,22 +74,22 @@ Conditions: One page before rolling: who can get hurt
 | Step | Operation | Observable result |
 |---|---|---|
 | 1 | Fill four boxes: who can be hurt, what can fall, who owns the risk, and the nearest hospital | All four boxes contain specifics, not “be careful.” |
-| 2 | Read it aloud before rolling and assign an owner to each risk | Every risk has a named owner and crew can state… |
-| 3 | Update it when the set changes and confirm at wrap that nothing was missed | The sheet was updated after set changes and checked again… |
+| 2 | Read it aloud before rolling and assign an owner to each risk | Every risk has a named owner and crew can state their own item |
+| 3 | Update it when the set changes and confirm at wrap that nothing was missed | The sheet was updated after set changes and checked again at wrap |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| A risk sheet is not insurance. | Fill four boxes: who can be hurt, what can fall… | Read it aloud before rolling and assign an owner to… | All four boxes contain specifics, not “be careful.” |
-| Do not fill the form and lock it in a… | Update it when the set changes and confirm at wrap… | Check 1 is only staged (“All four boxes contain specifics… | Every risk has a named owner and crew can state… |
-| One page before rolling: who can get hurt | Put the latest decision moment on the call sheet: if… | Do not fill the form and lock it in a… | The sheet was updated after set changes and checked again… |
+| A risk sheet is not insurance. | Fill four boxes: who can be hurt, what can fall, who owns the risk, and the nearest hospital | Read it aloud before rolling and assign an owner to each risk | All four boxes contain specifics, not “be careful.” |
+| Do not fill the form and lock it in a drawer | Update it when the set changes and confirm at wrap that nothing was missed | Check 1 is only staged (“All four boxes contain specifics, not “be careful | Every risk has a named owner and crew can state their own item |
+| One page before rolling: who can get hurt | Put the latest decision moment on the call sheet: if it is not solved by then, switch to Plan B without an on-set debate | Do not fill the form and lock it in a drawer | The sheet was updated after set changes and checked again at wrap |
 
 ## Failure and fix
 
 <p>Do not fill the form and lock it in a drawer; if nobody heard it, it was not done.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“All four boxes contain specifics, not “be care…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Every risk has a named owner and crew can stat…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not fill the form and lock it in a drawer; if nobody heard it, it was not done.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“All four boxes contain specifics, not “be careful”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Every risk has a named owner and crew can state their own item”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not fill the form and lock it in a drawer; if nobody heard it, it was not done.</li></ul>
 
 ## Reusable output
 

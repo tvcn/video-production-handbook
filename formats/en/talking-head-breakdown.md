@@ -41,7 +41,7 @@ sources:
 
 ## Start with the answer
 
-Task：Fix three variables: sixty seconds, Douyin/Channels, and the goal is…
+Task：Fix three variables: sixty seconds, Douyin/Channels, and the goal is the viewer can repeat one conclusion
 
 Conclusion：An eight-beat breakdown of a sixty-second talking head: claim, reason, example one, example two, counter, proof, application, question.
 
@@ -74,7 +74,7 @@ Conclusion：An eight-beat breakdown of a sixty-second talking head: claim, reas
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Core use | Summary and field note: Confirm gear, scene and accepta… | This page only covers “Talking Head Breakdown: Hold Attention for Sixty Seconds”; it does not replace Talking Head Template: One Claim, Three Proofs, One Action, Does the Cover Still Read at 200 Pixels?, The One-Line Story: Who Wants What, and What Stands in the Way. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Fix Three Variables First” section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S15] [TikTok: Community Guidelines](https://www.tiktok.com/community-guidelines/en/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Timecode Breakdown: 8 Beats” section against TikTok community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Read the Structure” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
-| Field conditions | Field practice: 0:00–0:03 | Picture: the pe… | Conclusions may fail when conditions change |
+| Field conditions | Field practice: 0:00–0:03 | Picture: the person is already speaking | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -96,13 +96,13 @@ Conditions: An eight-beat breakdown of a sixty-second talking head: claim
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Talking Head Breakdown: Hold Attention for… | 0:00–0:03 | 0:03–0:10 | First line is the claim, not an intro. |
-| This page only covers “Talking Head Breakdown: Hold Attention for… | 0:10–0:18 | This page only covers “Talking Head Breakdown: Hold Attention for… | A reason lands within ten seconds. |
-| An eight-beat breakdown of a sixty-second talking head: claim | Fix three variables: sixty seconds, Douyin/Channels, and the goal is… | The note covers listed conditions only, not a lab test | Two examples each have one person/action/result. |
+| This page only covers “Talking Head Breakdown: Hold Attention for Sixty Seconds” | 0:00–0:03 | 0:03–0:10 | First line is the claim, not an intro. |
+| This page only covers “Talking Head Breakdown: Hold Attention for Sixty Seconds” | 0:10–0:18 | This page only covers “Talking Head Breakdown: Hold Attention for Sixty Seconds” | A reason lands within ten seconds. |
+| An eight-beat breakdown of a sixty-second talking head: claim | Fix three variables: sixty seconds, Douyin/Channels, and the goal is the viewer can repeat one conclusion | The note covers listed conditions only, not a lab test | Two examples each have one person/action/result. |
 
 ## Failure and fix
 
-This page only covers “Talking Head Breakdown: Hold Attention for…
+This page only covers “Talking Head Breakdown: Hold Attention for Sixty Seconds”
 
 ## Check
 

@@ -45,7 +45,7 @@ sources:
 
 ## Start with the answer
 
-Task：Separate three kinds: technical LUT (Log→Rec.709, colour-space conversion), creative LUT…
+Task：Separate three kinds: technical LUT (Log→Rec.709, colour-space conversion), creative LUT (a look) and calibration LUT (monitor or printer)
 
 Conclusion：A LUT is a start, not a finish. Return to primary correction and check blacks and highlights.
 
@@ -68,8 +68,8 @@ Conclusion：A LUT is a start, not a finish. Return to primary correction and ch
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Balance exposure and white bala… | This page only covers “LUT: A Starting Point, Not a Finish”; it does not replace Mastering: One File to Rule the Delivery, Mixing: Land the Dialogue Before the Music, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S24] [ACESCentral: ACES](https://acescentral.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against ACES color specification, not a grading tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S25] [ITU-R BT.709](https://www.itu.int/rec/R-REC-BT.709/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Do this” section against BT.709 HD television parameters, not on-set exposure advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S30] [DaVinci Resolve: Official Documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Node order” section against official Resolve product/documentation entry, not a third-party tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
-| Field conditions | Field practice: Balance exposure and white… | Do not use a LUT as a repair; it only tints the problem one color |
+| Core use | Summary and field note: Balance exposure and white balance before the LUT | This page only covers “LUT: A Starting Point, Not a Finish”; it does not replace Mastering: One File to Rule the Delivery, Mixing: Land the Dialogue Before the Music, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S24] [ACESCentral: ACES](https://acescentral.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against ACES color specification, not a grading tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S25] [ITU-R BT.709](https://www.itu.int/rec/R-REC-BT.709/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Do this” section against BT.709 HD television parameters, not on-set exposure advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S30] [DaVinci Resolve: Official Documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Node order” section against official Resolve product/documentation entry, not a third-party tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
+| Field conditions | Field practice: Balance exposure and white balance before the LUT | Do not use a LUT as a repair; it only tints the problem one color |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -85,22 +85,22 @@ Conditions: A LUT is a start
 | Step | Operation | Observable result |
 |---|---|---|
 | 1 | Balance exposure and white balance before the LUT | Before the LUT: exposure is correct and white balance neutral… |
-| 2 | Check whether blacks lifted or highlights picked up a cast | After the LUT: highlights are not visibly tinted and skin… |
-| 3 | Fix in primary and then decide how much LUT strength to keep | At 50% LUT strength the image still holds; that proves… |
+| 2 | Check whether blacks lifted or highlights picked up a cast | After the LUT: highlights are not visibly tinted and skin has not gone uniformly orange or green |
+| 3 | Fix in primary and then decide how much LUT strength to keep | At 50% LUT strength the image still holds; that proves the base grade is right |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “LUT: A Starting Point, Not a… | Balance exposure and white balance before the LUT. | Check whether blacks lifted or highlights picked up a cast. | Before the LUT: exposure is correct and white balance neutral… |
-| Do not use a LUT as a repair; it only… | Fix in primary and then decide how much LUT strength… | Check 1 is only staged (“The footage is correctly exposed… | After the LUT: highlights are not visibly tinted and skin… |
-| A LUT is a start | Separate three kinds: technical LUT (Log→Rec.709, colour-space conversion), creative LUT… | Do not use a LUT as a repair; it only… | At 50% LUT strength the image still holds; that proves… |
+| This page only covers “LUT: A Starting Point, Not a Finish” | Balance exposure and white balance before the LUT. | Check whether blacks lifted or highlights picked up a cast. | Before the LUT: exposure is correct and white balance neutral… |
+| Do not use a LUT as a repair; it only tints the problem one color | Fix in primary and then decide how much LUT strength to keep | Check 1 is only staged (“The footage is correctly exposed and neutral before the LUT | After the LUT: highlights are not visibly tinted and skin has not gone uniformly orange or green |
+| A LUT is a start | Separate three kinds: technical LUT (Log→Rec.709, colour-space conversion), creative LUT (a look) and calibration LUT (monitor or printer) | Do not use a LUT as a repair; it only tints the problem one color | At 50% LUT strength the image still holds; that proves the base grade is right |
 
 ## Failure and fix
 
 <p>Do not use a LUT as a repair; it only tints the problem one color.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The footage is correctly exposed and neutral b…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“After the LUT, blacks are not lifted and highl…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use a LUT as a repair; it only tints the problem one color.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The footage is correctly exposed and neutral before the LUT”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“After the LUT, blacks are not lifted and highlights show no obvious cast”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use a LUT as a repair; it only tints the problem one color.</li></ul>
 
 ## Reusable output
 

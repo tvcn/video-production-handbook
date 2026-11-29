@@ -43,7 +43,7 @@ sources:
 
 ## Start with the answer
 
-Task：Check flicker with phone slow motion; rolling bands mean change…
+Task：Check flicker with phone slow motion; rolling bands mean change the lamp or shutter
 
 Conclusion：A lamp in frame must actually turn on, off, or flicker, but it motivates light rather than lighting the face.
 
@@ -54,8 +54,8 @@ Conclusion：A lamp in frame must actually turn on, off, or flicker, but it moti
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Let the lamp in frame actually… | A practical is not a key light. It motivates and fills the background; the face still needs separate fill, or shadows go muddy |
-| Field conditions | Field practice: Keep the practical visibly… | Do not make the visible bulb the only key; it cannot light the face and will clip |
+| Core use | Summary and field note: Let the lamp in frame actually glow, but dim it to 20 or 30 percent | A practical is not a key light. It motivates and fills the background; the face still needs separate fill, or shadows go muddy |
+| Field conditions | Field practice: Keep the practical visibly on but dim it to 20 or 30 percent | Do not make the visible bulb the only key; it cannot light the face and will clip |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>A practical is not a key light. It motivates and fills the background; the face still needs separate fill, or shadows go muddy.</p>
@@ -72,23 +72,23 @@ Conditions: A lamp in frame must actually turn on
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Keep the practical visibly on but dim it to 20 or 30 percent | The practical is visibly on without clipping into a white… |
-| 2 | Light the face with a separate small lamp; the practical motivates the background | A separate lamp shapes the face while the practical motivates… |
-| 3 | Check that the bulb does not clip and does not light the whole room | Turn the practical off and the face is still supported… |
+| 1 | Keep the practical visibly on but dim it to 20 or 30 percent | The practical is visibly on without clipping into a white block |
+| 2 | Light the face with a separate small lamp; the practical motivates the background | A separate lamp shapes the face while the practical motivates the background |
+| 3 | Check that the bulb does not clip and does not light the whole room | Turn the practical off and the face is still supported by its key |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| A practical is not a key light. | Keep the practical visibly on but dim it to 20… | Light the face with a separate small lamp; the practical… | The practical is visibly on without clipping into a white… |
-| Do not make the visible bulb the only key; it… | Check that the bulb does not clip and does not… | Check 1 is only staged (“The practical is visibly on… | A separate lamp shapes the face while the practical motivates… |
-| A lamp in frame must actually turn on | Check flicker with phone slow motion; rolling bands mean change… | Do not make the visible bulb the only key; it… | Turn the practical off and the face is still supported… |
+| A practical is not a key light. | Keep the practical visibly on but dim it to 20 or 30 percent | Light the face with a separate small lamp; the practical motivates the background | The practical is visibly on without clipping into a white block |
+| Do not make the visible bulb the only key; it cannot light the face and will clip | Check that the bulb does not clip and does not light the whole room | Check 1 is only staged (“The practical is visibly on without clipping into a white block | A separate lamp shapes the face while the practical motivates the background |
+| A lamp in frame must actually turn on | Check flicker with phone slow motion; rolling bands mean change the lamp or shutter | Do not make the visible bulb the only key; it cannot light the face and will clip | Turn the practical off and the face is still supported by its key |
 
 ## Failure and fix
 
 <p>Do not make the visible bulb the only key; it cannot light the face and will clip.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The practical is visibly on without clipping i…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“A separate lamp shapes the face while the prac…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not make the visible bulb the only key; it cannot light the face and will clip.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The practical is visibly on without clipping into a white block”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“A separate lamp shapes the face while the practical motivates the background”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not make the visible bulb the only key; it cannot light the face and will clip.</li></ul>
 
 ## Reusable output
 

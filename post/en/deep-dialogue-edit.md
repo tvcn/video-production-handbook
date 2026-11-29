@@ -43,7 +43,7 @@ sources:
 
 ## Start with the answer
 
-Task：A kitchen argument, two angles, one overlap: the wife says…
+Task：A kitchen argument, two angles, one overlap: the wife says “you never listen” while the husband says “I did”
 
 Conclusion：Dialogue editing is not smoothing audio. It is choosing when the audience hears a reaction and when it hears silence.
 
@@ -60,15 +60,15 @@ Conclusion：Dialogue editing is not smoothing audio. It is choosing when the au
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Confirm gear, scene and acceptanc… | This suits performed dialogue with exchanges. It is not for fast commercial voice-over, and it does not replace the mix. Editing cannot save a performance: if the actor has no reaction, better cutting only moves the emptiness. Check whether the listener is on camera before designing pauses |
-| Field conditions | Field practice: Does the pause carry informat… | Conclusions may fail when conditions change |
+| Core use | Summary and field note: Confirm gear, scene and acceptance column | This suits performed dialogue with exchanges. It is not for fast commercial voice-over, and it does not replace the mix. Editing cannot save a performance: if the actor has no reaction, better cutting only moves the emptiness. Check whether the listener is on camera before designing pauses |
+| Field conditions | Field practice: Does the pause carry information: after the pause, the listener changes | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>This suits performed dialogue with exchanges. It is not for fast commercial voice-over, and it does not replace the mix. Editing cannot save a performance: if the actor has no reaction, better cutting only moves the emptiness. Check whether the listener is on camera before designing pauses.</p>
 
 ## Do this
 
-Does the pause carry information: after the pause, the listener…
+Does the pause carry information: after the pause, the listener changes
 
 ## Worked example
 
@@ -76,7 +76,7 @@ Conditions: Dialogue editing is not smoothing audio.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Does the pause carry information: after the pause, the listener changes; a pause with no change is only empty time | At least one overlap remains, and the audience can hear… |
+| 1 | Does the pause carry information: after the pause, the listener changes; a pause with no change is only empty time | At least one overlap remains, and the audience can hear who interrupts whom |
 | 2 | Enough reaction shots: the speaker can be off-screen, but the listener must be on; the audience needs to see where the line lands | Each exchange has a reaction shot, not only the speaker. |
 | 3 | Breath removed: every line butts against the next and the characters have no lungs; one breath gives the audience time to judge | The pause changes the character, not just the timing. |
 | 4 | Overlap flattened: real arguments interrupt; turning everything into turns lowers the conflict | With music off, the dialogue still works. |
@@ -85,9 +85,9 @@ Conditions: Dialogue editing is not smoothing audio.
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This suits performed dialogue with exchanges. | Does the pause carry information: after the pause, the listener… | Enough reaction shots: the speaker can be off-screen, but the… | At least one overlap remains, and the audience can hear… |
-| This suits performed dialogue with exchanges. | Breath removed: every line butts against the next and the… | Every line cut clean: the scene sounds like a news… | Each exchange has a reaction shot, not only the speaker. |
-| Dialogue editing is not smoothing audio. | A kitchen argument, two angles, one overlap: the wife says… | All breath removed: the characters sound like machines and the… | The pause changes the character, not just the timing. |
+| This suits performed dialogue with exchanges. | Does the pause carry information: after the pause, the listener changes | Enough reaction shots: the speaker can be off-screen, but the listener must be on | At least one overlap remains, and the audience can hear who interrupts whom |
+| This suits performed dialogue with exchanges. | Breath removed: every line butts against the next and the characters have no lungs | Every line cut clean: the scene sounds like a news read | Each exchange has a reaction shot, not only the speaker. |
+| Dialogue editing is not smoothing audio. | A kitchen argument, two angles, one overlap: the wife says “you never listen” while the husband says “I did” | All breath removed: the characters sound like machines and the audience holds its breath too | The pause changes the character, not just the timing. |
 
 ## Failure and fix
 

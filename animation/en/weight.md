@@ -45,7 +45,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Test with a box: empty versus full changes lean, breath…
+Task：Test with a box: empty versus full changes lean, breath and step rate
 
 Conclusion：Weight is not a pose; it is acceleration in the landing frames. Without it, everything floats.
 
@@ -56,8 +56,8 @@ Conclusion：Weight is not a pose; it is acceleration in the landing frames. Wit
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Accelerate two frames before impa… | Weight is not slow motion. Slowing everything looks underwater; weight lives in the acceleration and deceleration curves |
-| Field conditions | Field practice: Accelerate for two frames bef… | Do not draw the pose without acceleration; even a heavy pose lands like a balloon |
+| Core use | Summary and field note: Accelerate two frames before impact, hold two frames on contact, then settle for three | Weight is not slow motion. Slowing everything looks underwater; weight lives in the acceleration and deceleration curves |
+| Field conditions | Field practice: Accelerate for two frames before contact | Do not draw the pose without acceleration; even a heavy pose lands like a balloon |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Weight is not slow motion. Slowing everything looks underwater; weight lives in the acceleration and deceleration curves.</p>
@@ -75,22 +75,22 @@ Conditions: Weight is not a pose;
 | Step | Operation | Observable result |
 |---|---|---|
 | 1 | Accelerate for two frames before contact | The fall accelerates, then holds and rebounds after contact. |
-| 2 | Hold two frames after contact, then rebound for three | Heavy objects lag one or two frames longer than light… |
-| 3 | Add one or two frames of delay to heavy objects so weight lands after contact | Cover the pose and watch only the landing point; weight… |
+| 2 | Hold two frames after contact, then rebound for three | Heavy objects lag one or two frames longer than light ones |
+| 3 | Add one or two frames of delay to heavy objects so weight lands after contact | Cover the pose and watch only the landing point; weight still reads |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Weight is not slow motion. | Accelerate for two frames before contact. | Hold two frames after contact, then rebound for three. | The fall accelerates, then holds and rebounds after contact. |
-| Do not draw the pose without acceleration; even a heavy… | Add one or two frames of delay to heavy objects… | Check 1 is only staged (“The fall accelerates, then holds… | Heavy objects lag one or two frames longer than light… |
-| Weight is not a pose; | Test with a box: empty versus full changes lean, breath… | Do not draw the pose without acceleration; even a heavy… | Cover the pose and watch only the landing point; weight… |
+| Do not draw the pose without acceleration; even a heavy pose lands like a balloon | Add one or two frames of delay to heavy objects so weight lands after contact | Check 1 is only staged (“The fall accelerates, then holds and rebounds after contact | Heavy objects lag one or two frames longer than light ones |
+| Weight is not a pose; | Test with a box: empty versus full changes lean, breath and step rate | Do not draw the pose without acceleration; even a heavy pose lands like a balloon | Cover the pose and watch only the landing point; weight still reads |
 
 ## Failure and fix
 
 <p>Do not draw the pose without acceleration; even a heavy pose lands like a balloon.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The fall accelerates, then holds and rebounds…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Heavy objects lag one or two frames longer tha…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not draw the pose without acceleration; even a heavy pose lands like a balloon.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The fall accelerates, then holds and rebounds after contact”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Heavy objects lag one or two frames longer than light ones”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not draw the pose without acceleration; even a heavy pose lands like a balloon.</li></ul>
 
 ## Reusable output
 

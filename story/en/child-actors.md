@@ -43,7 +43,7 @@ sources:
 
 ## Start with the answer
 
-Task：Explain any content the child should not see in advance.…
+Task：Explain any content the child should not see in advance. Direct through games and concrete actions, not emotional manipulation like “imagine your mother died
 
 Conclusion：With children, give a task, not an instruction: hand me the cup beats 'look sad.'
 
@@ -54,8 +54,8 @@ Conclusion：With children, give a task, not an instruction: hand me the cup bea
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Give the child a concrete task… | A child's nod is not consent. The guardian can stop at any time; if the child becomes distressed later, delete the footage |
-| Field conditions | Field practice: Give a concrete task and a… | Do not ask a child to perform an emotion; a clear task produces the reaction |
+| Core use | Summary and field note: Give the child a concrete task and a time limit: put three things from the table into a bag in 30 seconds | A child's nod is not consent. The guardian can stop at any time; if the child becomes distressed later, delete the footage |
+| Field conditions | Field practice: Give a concrete task and a time limit: put three things in a bag in thirty seconds | Do not ask a child to perform an emotion; a clear task produces the reaction |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>A child's nod is not consent. The guardian can stop at any time; if the child becomes distressed later, delete the footage.</p>
@@ -72,23 +72,23 @@ Conditions: With children
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Give a concrete task and a time limit: put three things in a bag in thirty seconds | The child receives a concrete task and time limit, not… |
+| 1 | Give a concrete task and a time limit: put three things in a bag in thirty seconds | The child receives a concrete task and time limit, not an emotion direction |
 | 2 | Do not say “act natural”; state the task and the boundary | Nobody says “be natural” or “look sad” during the take. |
-| 3 | Give feedback right after the take and do not leave the child waiting | Feedback arrives right after the task and the child is… |
+| 3 | Give feedback right after the take and do not leave the child waiting | Feedback arrives right after the task and the child is not left waiting |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| A child's nod is not consent. | Give a concrete task and a time limit: put three… | Do not say “act natural”; state the task and the… | The child receives a concrete task and time limit, not… |
-| Do not ask a child to perform an emotion; a… | Give feedback right after the take and do not leave… | Check 1 is only staged (“The child receives a concrete… | Nobody says “be natural” or “look sad” during the take. |
-| With children | Explain any content the child should not see in advance.… | Do not ask a child to perform an emotion; a… | Feedback arrives right after the task and the child is… |
+| A child's nod is not consent. | Give a concrete task and a time limit: put three things in a bag in thirty seconds | Do not say “act natural”; state the task and the boundary | The child receives a concrete task and time limit, not an emotion direction |
+| Do not ask a child to perform an emotion; a clear task produces the reaction | Give feedback right after the take and do not leave the child waiting | Check 1 is only staged (“The child receives a concrete task and time limit, not an emotion direction | Nobody says “be natural” or “look sad” during the take. |
+| With children | Explain any content the child should not see in advance. Direct through games and concrete actions, not emotional manipulation like “imagine your mother died | Do not ask a child to perform an emotion; a clear task produces the reaction | Feedback arrives right after the task and the child is not left waiting |
 
 ## Failure and fix
 
 <p>Do not ask a child to perform an emotion; a clear task produces the reaction.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The child receives a concrete task and time li…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Nobody says “be natural” or “look sad” during…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not ask a child to perform an emotion; a clear task produces the reaction.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The child receives a concrete task and time limit, not an emotion direction”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Nobody says “be natural” or “look sad” during the take”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not ask a child to perform an emotion; a clear task produces the reaction.</li></ul>
 
 ## Reusable output
 

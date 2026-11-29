@@ -42,7 +42,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each…
+Task：Follow the order and keep a checkable record at each step
 
 Conclusion：Cross-border projects stall on “invoices”: a proforma invoice is not a tax invoice. Place of service, receiving entity, permanent establishment, and withholding decide the tax. Confirm the path before quoting.
 
@@ -98,9 +98,9 @@ Conditions: current China mainland statutes, platform rules and public cases; no
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page covers general billing/invoicing for China mainland producers serving… | Entity and place of service are written | Invoice type/rate confirmed | [ ] Entity and place of service are written |
-| This page covers general billing/invoicing for China mainland producers serving… | Tax inclusive/exclusive and withholding are written | This page covers general billing/invoicing for China mainland producers serving… | [ ] Invoice type/rate confirmed |
-| Cross-border projects stall on “invoices”: a proforma invoice is not… | Follow the order and keep a checkable record at each… | The experience note covers listed conditions only, not a lab… | [ ] Tax inclusive/exclusive and withholding are written |
+| This page covers general billing/invoicing for China mainland producers serving cross-border film/ad projects | Entity and place of service are written | Invoice type/rate confirmed | [ ] Entity and place of service are written |
+| This page covers general billing/invoicing for China mainland producers serving cross-border film/ad projects | Tax inclusive/exclusive and withholding are written | This page covers general billing/invoicing for China mainland producers serving cross-border film/ad projects | [ ] Invoice type/rate confirmed |
+| Cross-border projects stall on “invoices”: a proforma invoice is not a tax invoice | Follow the order and keep a checkable record at each step | The experience note covers listed conditions only, not a lab test | [ ] Tax inclusive/exclusive and withholding are written |
 
 ## Failure and fix
 

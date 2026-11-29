@@ -54,8 +54,8 @@ Conclusion：Cleanup removes the mistake, not the information the audience needs
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: List what must survive: faces,… | Do not erase story information. Removing a key prop or sign can change how the audience reads the space; confirm it is not load-bearing |
-| Field conditions | Field practice: List what must stay: faces,… | Do not erase information for cleanliness; lose a face or text and the shot is useless |
+| Core use | Summary and field note: List what must survive: faces, text, actions | Do not erase story information. Removing a key prop or sign can change how the audience reads the space; confirm it is not load-bearing |
+| Field conditions | Field practice: List what must stay: faces, text, action | Do not erase information for cleanliness; lose a face or text and the shot is useless |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Do not erase story information. Removing a key prop or sign can change how the audience reads the space; confirm it is not load-bearing.</p>
@@ -72,23 +72,23 @@ Conditions: Cleanup removes the mistake
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | List what must stay: faces, text, action | Faces, text, and action remain; only the error object is… |
-| 2 | Erase only the error object, not the background texture | The patch disappears at 100 and 50 percent and texture… |
-| 3 | Review at 100 and 50 percent to confirm the patch disappears | A before-and-after shows what was removed rather than a full… |
+| 1 | List what must stay: faces, text, action | Faces, text, and action remain; only the error object is gone |
+| 2 | Erase only the error object, not the background texture | The patch disappears at 100 and 50 percent and texture connects |
+| 3 | Review at 100 and 50 percent to confirm the patch disappears | A before-and-after shows what was removed rather than a full repaint |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not erase story information. | List what must stay: faces, text, action. | Erase only the error object, not the background texture. | Faces, text, and action remain; only the error object is… |
-| Do not erase information for cleanliness; lose a face or… | Review at 100 and 50 percent to confirm the patch… | Check 1 is only staged (“Faces, text, and action remain… | The patch disappears at 100 and 50 percent and texture… |
-| Cleanup removes the mistake | Match grain, noise and motion blur. | Do not erase information for cleanliness; lose a face or… | A before-and-after shows what was removed rather than a full… |
+| Do not erase story information. | List what must stay: faces, text, action. | Erase only the error object, not the background texture. | Faces, text, and action remain; only the error object is gone |
+| Do not erase information for cleanliness; lose a face or text and the shot is useless | Review at 100 and 50 percent to confirm the patch disappears | Check 1 is only staged (“Faces, text, and action remain… | The patch disappears at 100 and 50 percent and texture connects |
+| Cleanup removes the mistake | Match grain, noise and motion blur. | Do not erase information for cleanliness; lose a face or text and the shot is useless | A before-and-after shows what was removed rather than a full repaint |
 
 ## Failure and fix
 
 <p>Do not erase information for cleanliness; lose a face or text and the shot is useless.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Faces, text, and action remain; only the error…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The patch disappears at 100 and 50 percent and…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not erase information for cleanliness; lose a face or text and the shot is useless.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Faces, text, and action remain; only the error object is gone”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The patch disappears at 100 and 50 percent and texture connects”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not erase information for cleanliness; lose a face or text and the shot is useless.</li></ul>
 
 ## Reusable output
 

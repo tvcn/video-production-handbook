@@ -15,7 +15,7 @@ canonical_path: /article/method-audio-hiss/
 status: published
 diagram: /images/diagrams/zh/method-audio-hiss.svg
 diagram_alt: 底噪很大的结构示意图。
-diagram_caption: 看“关空调、冰箱和灯，录三十秒静音，听底…”和“换插座、换线，把增益放在录音机而不是…”两处，判断症状能不能被复述成一句可观察的话。
+diagram_caption: 看“关空调、冰箱和灯，录三十秒静音，听底噪从哪里来”和“换插座、换线，把增益放在录音机而不是麦克风”两处，判断症状能不能被复述成一句可观察的话。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -32,7 +32,7 @@ source_kind: experience
 <h2>图解</h2>
 <figure data-media-id="method-audio-hiss-core">
   <img src="/images/diagrams/zh/method-audio-hiss.svg" alt="底噪很大的结构示意图。">
-  <figcaption>看“关空调、冰箱和灯，录三十秒静音，听底…”和“换插座、换线，把增益放在录音机而不是…”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
+  <figcaption>看“关空调、冰箱和灯，录三十秒静音，听底噪从哪里来”和“换插座、换线，把增益放在录音机而不是麦克风”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

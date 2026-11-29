@@ -15,7 +15,7 @@ canonical_path: /article/exposure-check/
 status: published
 diagram: /images/diagrams/zh/exposure-check.svg
 diagram_alt: 开机曝光检查：波形、斑马、假色的结构示意图。
-diagram_caption: 看“开机前拍 10 秒测试”和“波形看高光，斑马 95% 看脸，伪色…”两处，判断这个参数能不能对应到一个具体的拍摄问题。
+diagram_caption: 看“开机前拍 10 秒测试”和“波形看高光，斑马 95% 看脸，伪色看天空”两处，判断这个参数能不能对应到一个具体的拍摄问题。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -31,7 +31,7 @@ source_kind: experience
 <h2>图解</h2>
 <figure data-media-id="exposure-check-core">
   <img src="/images/diagrams/zh/exposure-check.svg" alt="开机曝光检查：波形、斑马、假色的结构示意图。">
-  <figcaption>看“开机前拍 10 秒测试”和“波形看高光，斑马 95% 看脸，伪色…”两处，判断这个参数能不能对应到一个具体的拍摄问题。</figcaption>
+  <figcaption>看“开机前拍 10 秒测试”和“波形看高光，斑马 95% 看脸，伪色看天空”两处，判断这个参数能不能对应到一个具体的拍摄问题。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -48,7 +48,7 @@ source_kind: experience
 
 | 输入/条件 | 从哪里确认 | 不适用或常见错误 |
 |---|---|---|
-| 核心用途 | 摘要与现场说明：开机前拍 10 秒测试：波形看高光、斑马 95% 看脸、伪色看… | “正确曝光”不是单一数值。逆光、夜景、风格化低对比都有不同基准；先定意图，再定曝光 |
+| 核心用途 | 摘要与现场说明：开机前拍 10 秒测试：波形看高光、斑马 95% 看脸、伪色看天空 | “正确曝光”不是单一数值。逆光、夜景、风格化低对比都有不同基准；先定意图，再定曝光 |
 | 现场条件 | 现场做法：开机前拍 10 秒测试 | 别只看机内屏幕；高光一过，后期拉不回来 |
 | 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
 

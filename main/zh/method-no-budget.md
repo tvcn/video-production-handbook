@@ -15,7 +15,7 @@ canonical_path: /article/method-no-budget/
 status: published
 diagram: /images/diagrams/zh/method-no-budget.svg
 diagram_alt: 预算为零的结构示意图。
-diagram_caption: 看“把剧本的场景数压到一到两个，人物压到…”和“用自然光、现有房间、手机或借来的机器…”两处，判断症状能不能被复述成一句可观察的话。
+diagram_caption: 看“把剧本的场景数压到一到两个，人物压到一到两个”和“用自然光、现有房间、手机或借来的机器拍完”两处，判断症状能不能被复述成一句可观察的话。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -37,7 +37,7 @@ source_kind: sourced
 <h2>图解</h2>
 <figure data-media-id="method-no-budget-core">
   <img src="/images/diagrams/zh/method-no-budget.svg" alt="预算为零的结构示意图。">
-  <figcaption>看“把剧本的场景数压到一到两个，人物压到…”和“用自然光、现有房间、手机或借来的机器…”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
+  <figcaption>看“把剧本的场景数压到一到两个，人物压到一到两个”和“用自然光、现有房间、手机或借来的机器拍完”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

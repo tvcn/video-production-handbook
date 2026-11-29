@@ -47,7 +47,7 @@ sources:
 
 ## Start with the answer
 
-Task：Keep current and previous in the working folder, archive older…
+Task：Keep current and previous in the working folder, archive older ones
 
 Conclusion：Name versions by date, platform, duration, and change reason. Never 'final final.'
 
@@ -58,8 +58,8 @@ Conclusion：Name versions by date, platform, duration, and change reason. Never
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Name files date_platform_durati… | More versions is not better. One purpose per pass, name it immediately; ten versions a day means no version control |
-| Field conditions | Field practice: Name files date_platform_du… | Do not use “latest” as a filename; in three months nobody knows what it is latest over |
+| Core use | Summary and field note: Name files date_platform_duration_v3 and log every change: what changed, why, and who approved it | More versions is not better. One purpose per pass, name it immediately; ten versions a day means no version control |
+| Field conditions | Field practice: Name files date_platform_duration_v3 and log every change: what changed, why, and who approved it | Do not use “latest” as a filename; in three months nobody knows what it is latest over |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>More versions is not better. One purpose per pass, name it immediately; ten versions a day means no version control.</p>
@@ -76,23 +76,23 @@ Conditions: Name versions by date
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Name files date_platform_duration_v3, e.g. 20261122_web_60s_v3 | The filename contains date, platform, duration, and version and sorts… |
-| 2 | Log what changed, why, and who approved it | The log shows why each change happened and who approved… |
-| 3 | Keep one current delivery and archive the rest; do not rely on memory | Pick an old version and you can state how it… |
+| 1 | Name files date_platform_duration_v3, e.g. 20261122_web_60s_v3 | The filename contains date, platform, duration, and version and sorts cleanly |
+| 2 | Log what changed, why, and who approved it | The log shows why each change happened and who approved it |
+| 3 | Keep one current delivery and archive the rest; do not rely on memory | Pick an old version and you can state how it differs from the current one |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| More versions is not better. | Name files date_platform_duration_v3, e.g. 20261122_web_60s_v3. | Log what changed, why, and who approved it. | The filename contains date, platform, duration, and version and sorts… |
-| Do not use “latest” as a filename; in three months… | Keep one current delivery and archive the rest; do not… | Check 1 is only staged (“The filename contains date, platform… | The log shows why each change happened and who approved… |
-| Name versions by date | Keep current and previous in the working folder, archive older… | Do not use “latest” as a filename; in three months… | Pick an old version and you can state how it… |
+| More versions is not better. | Name files date_platform_duration_v3, e.g. 20261122_web_60s_v3. | Log what changed, why, and who approved it. | The filename contains date, platform, duration, and version and sorts cleanly |
+| Do not use “latest” as a filename; in three months nobody knows what it is latest over | Keep one current delivery and archive the rest; do not rely on memory | Check 1 is only staged (“The filename contains date, platform, duration, and version and sorts cleanly | The log shows why each change happened and who approved it |
+| Name versions by date | Keep current and previous in the working folder, archive older ones | Do not use “latest” as a filename; in three months nobody knows what it is latest over | Pick an old version and you can state how it differs from the current one |
 
 ## Failure and fix
 
 <p>Do not use “latest” as a filename; in three months nobody knows what it is latest over.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The filename contains date, platform, duration…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The log shows why each change happened and who…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use “latest” as a filename; in three months nobody knows what it is latest over.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The filename contains date, platform, duration, and version and sorts cleanly”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The log shows why each change happened and who approved it”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use “latest” as a filename; in three months nobody knows what it is latest over.</li></ul>
 
 ## Check
 

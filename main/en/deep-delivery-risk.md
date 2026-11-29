@@ -43,7 +43,7 @@ sources:
 
 ## Start with the answer
 
-Task：An eight-minute film needs four versions: landscape master, vertical 60-second…
+Task：An eight-minute film needs four versions: landscape master, vertical 60-second cut, platform 4K and a 1080p internal copy
 
 Conclusion：Delivery is not pressing export. It is a traceable chain from one master through platform specs and derived versions to a client receipt.
 
@@ -61,14 +61,14 @@ Conclusion：Delivery is not pressing export. It is a traceable chain from one m
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Core use | Summary and field note: Confirm gear, scene and accepta… | This applies to projects with a platform, a client and multiple versions. It does not replace the acceptance clause in the contract or the platform review. If the client insists on seeing it first, send a low-resolution review copy, label it as not for delivery, and include timecode and a watermark |
-| Field conditions | Field practice: The master is not unique: t… | Conclusions may fail when conditions change |
+| Field conditions | Field practice: The master is not unique: the project still holds `final_v4` and `final_v4_really` | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>This applies to projects with a platform, a client and multiple versions. It does not replace the acceptance clause in the contract or the platform review. If the client insists on seeing it first, send a low-resolution review copy, label it as not for delivery, and include timecode and a watermark.</p>
 
 ## Do this
 
-The master is not unique: the project still holds `final_v4`…
+The master is not unique: the project still holds `final_v4` and `final_v4_really`
 
 ## Worked example
 
@@ -76,17 +76,17 @@ Conditions: Delivery is not pressing export.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | The master is not unique: the project still holds `final_v4` and `final_v4_really`; nobody knows which is the delivery source | There is one master tag; every other file traces back… |
-| 2 | Specs live only in chat: resolution, bitrate, safe area and loudness have no sheet, so a platform rejection turns into guesswork | The spec sheet covers every delivery target and matches the… |
+| 1 | The master is not unique: the project still holds `final_v4` and `final_v4_really`; nobody knows which is the delivery source | There is one master tag; every other file traces back to it |
+| 2 | Specs live only in chat: resolution, bitrate, safe area and loudness have no sheet, so a platform rejection turns into guesswork | The spec sheet covers every delivery target and matches the actual files |
 | 3 | The receipt has no scope: the client says “received/OK” without saying whether they approved picture, dimensions, subtitles or music | The client receipt names each approved item, not just “received”. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This applies to projects with a platform, a client and… | The master is not unique: the project still holds `final_v4`… | Specs live only in chat: resolution, bitrate, safe area and… | There is one master tag; every other file traces back… |
-| This applies to projects with a platform, a client and… | The receipt has no scope: the client says “received/OK” without… | Sending only a link: the link points to a folder… | The spec sheet covers every delivery target and matches the… |
-| Delivery is not pressing export. | An eight-minute film needs four versions: landscape master, vertical 60-second… | Re-uploading after rejection: if the spec sheet is not fixed… | The client receipt names each approved item, not just “received”. |
+| This applies to projects with a platform, a client and multiple versions | The master is not unique: the project still holds `final_v4` and `final_v4_really` | Specs live only in chat: resolution, bitrate, safe area and loudness have no sheet, so a platform rejection turns into guesswork | There is one master tag; every other file traces back to it |
+| This applies to projects with a platform, a client and multiple versions | The receipt has no scope: the client says “received/OK” without saying whether they approved picture, dimensions, subtitles or music | Sending only a link: the link points to a folder that will be overwritten, so what the client saw yesterday is not what they download today | The spec sheet covers every delivery target and matches the actual files |
+| Delivery is not pressing export. | An eight-minute film needs four versions: landscape master, vertical 60-second cut, platform 4K and a 1080p internal copy | Re-uploading after rejection: if the spec sheet is not fixed first, the same error repeats on the next platform | The client receipt names each approved item, not just “received”. |
 
 ## Failure and fix
 

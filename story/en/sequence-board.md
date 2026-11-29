@@ -44,7 +44,7 @@ sources:
 
 ## Start with the answer
 
-Task：Use a landscape sheet: shot number on the left, cut…
+Task：Use a landscape sheet: shot number on the left, cut logic on the right
 
 Conclusion：A sequence board does not illustrate every line; it decides what the audience sees first.
 
@@ -55,8 +55,8 @@ Conclusion：A sequence board does not illustrate every line; it decides what th
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Draw three panels for one scene… | Panels do not need finish, but each must answer why it sits here rather than before or after |
-| Field conditions | Field practice: Draw three panels: what to… | Do not draw one panel per line; a board is information order, not illustration |
+| Core use | Summary and field note: Draw three panels for one scene: what the audience sees first, what is hidden, what is revealed last | Panels do not need finish, but each must answer why it sits here rather than before or after |
+| Field conditions | Field practice: Draw three panels: what to show first, what to hide, what to reveal last | Do not draw one panel per line; a board is information order, not illustration |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Panels do not need finish, but each must answer why it sits here rather than before or after.</p>
@@ -73,23 +73,23 @@ Conditions: A sequence board does not illustrate every line;
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Draw three panels: what to show first, what to hide, what to reveal last | The first three panels show what is shown, hidden, and… |
+| 1 | Draw three panels: what to show first, what to hide, what to reveal last | The first three panels show what is shown, hidden, and revealed last |
 | 2 | Fill the middle shots so information releases in order | Middle shots fill by information order, not line count. |
-| 3 | Board information, not one panel per line | A third person can repeat the release order from the… |
+| 3 | Board information, not one panel per line | A third person can repeat the release order from the board |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Panels do not need finish, but each must answer why… | Draw three panels: what to show first, what to hide… | Fill the middle shots so information releases in order. | The first three panels show what is shown, hidden, and… |
-| Do not draw one panel per line; a board is… | Board information, not one panel per line. | Check 1 is only staged (“The first three panels show… | Middle shots fill by information order, not line count. |
-| A sequence board does not illustrate every line; | Use a landscape sheet: shot number on the left, cut… | Do not draw one panel per line; a board is… | A third person can repeat the release order from the… |
+| Panels do not need finish, but each must answer why it sits here rather than before or after | Draw three panels: what to show first, what to hide, what to reveal last | Fill the middle shots so information releases in order. | The first three panels show what is shown, hidden, and revealed last |
+| Do not draw one panel per line; a board is information order, not illustration | Board information, not one panel per line. | Check 1 is only staged (“The first three panels show what is shown, hidden, and revealed last | Middle shots fill by information order, not line count. |
+| A sequence board does not illustrate every line; | Use a landscape sheet: shot number on the left, cut logic on the right | Do not draw one panel per line; a board is information order, not illustration | A third person can repeat the release order from the board |
 
 ## Failure and fix
 
 <p>Do not draw one panel per line; a board is information order, not illustration.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The first three panels show what is shown, hid…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Middle shots fill by information order, not li…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not draw one panel per line; a board is information order, not illustration.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The first three panels show what is shown, hidden, and revealed last”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Middle shots fill by information order, not line count”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not draw one panel per line; a board is information order, not illustration.</li></ul>
 
 ## Reusable output
 

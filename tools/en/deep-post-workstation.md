@@ -54,7 +54,7 @@ Conclusion: set the input with One minute is cut in three apps from the same foo
 |---|---|---|
 | Input for Choosing an NLE: Start With the Project | Single page, material list and on-site record | Do not choose by tutorial volume; if the project lacks collaborat… |
 | Intermediate result of Proxy Creation: Match the Timeline | Single page, sample or project file | Do not export from proxies; relinking to originals shifts every s… |
-| Hand-off gate of DaVinci Nodes: Nodes Are Not Filters | Single page and a third review | Do not stack twenty nodes; when something breaks, you cannot tell… |
+| Hand-off gate of DaVinci Nodes: Nodes Are Not Filters | Single page and a third review | Do not stack twenty nodes; when something breaks, you cannot tell which one broke it |
 | Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
 | Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
 

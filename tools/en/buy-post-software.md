@@ -85,7 +85,7 @@ Conclusion：Editing, grading, audio, encoding and review are five stages. Set t
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Core use | Summary and field note: Confirm gear, scene and accepta… | A subscription buys a tool, not judgment. Cut points, colour management, sound layers and delivery specs are learned film by film; the more tools you own, the more you need one fixed workflow. ## References and further reading - [S34] [Adobe: Premiere Pro Guide](https://helpx.adobe.com/premiere-pro/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Test scope: use the same 4K timeline” section against official Premiere Pro guide, not a verdict on workflow quality; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S60] [Apple: Final Cut Pro Guide](https://support.apple.com/guide/final-cut-pro/welcome/mac) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Workflow first: six stages, not six apps” section against official Final Cut Pro guide, not a verdict on workflow quality; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S35] [Avid: Resource Center](https://www.avid.com/resource-center) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Decision tree: project first, tool second” section against Avid resource center, not an independent review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
-| Field conditions | Field practice: Media: camera card → two ba… | Conclusions may fail when conditions change |
+| Field conditions | Field practice: Media: camera card → two backups → checksum | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -101,8 +101,8 @@ Reproduce once with this page's object: Media: camera card → two backups → c
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | A subscription buys a tool, not judgment. | Media: camera card → two backups → checksum. | Proxy: same frame rate and timecode; originals untouched. | The timeline references proxies; originals stay untouched. |
-| A subscription buys a tool, not judgment. | Edit: timeline uses proxies; all story decisions in week one. | Tool stacking is not a workflow. | Transform colour before grading; do not hide it with a… |
-| Editing | Post is not a pile of software. | The usual post failure is not a missing feature; it… | Dialogue is intelligible solo; music does not cover words. |
+| A subscription buys a tool, not judgment. | Edit: timeline uses proxies; all story decisions in week one. | Tool stacking is not a workflow. | Transform colour before grading; do not hide it with a LUT |
+| Editing | Post is not a pile of software. | The usual post failure is not a missing feature; it is a delivery that ignores the spec | Dialogue is intelligible solo; music does not cover words. |
 
 ## Failure and fix
 

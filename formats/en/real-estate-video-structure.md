@@ -79,8 +79,8 @@ Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iP
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Real-estate video is not a wide-angle building tour. | Doorway problem | Spatial route | Each of six beats is one clear sentence. |
-| Real-estate video is not a wide-angle building tour. | One function | Logo/drone first : the viewer does not know whose story… | Beat one is a problem/action, not a logo. |
-| Real-estate video is not a wide-angle building tour. | Real-estate video is not a wide-angle building tour. | Logo/drone first : the viewer does not know whose story… | At least one primary shot per beat. |
+| Real-estate video is not a wide-angle building tour. | One function | Logo/drone first : the viewer does not know whose story this is | Beat one is a problem/action, not a logo. |
+| Real-estate video is not a wide-angle building tour. | Real-estate video is not a wide-angle building tour. | Logo/drone first : the viewer does not know whose story this is | At least one primary shot per beat. |
 
 ## Failure and fix
 

@@ -47,7 +47,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each…
+Task：Follow the order and keep a checkable record at each step
 
 Conclusion：Platform limits are not magic: reposts, exaggerated promises, engagement bait, and sensitive images get throttled.
 
@@ -89,17 +89,17 @@ Conditions: Windows 11 + Chrome; checked against public films, scripts and platf
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Check for reposted or re-edited material; add your own narration, footage, or verifiable material | [ ] Reposted or re-edited material now carries narration, original… |
-| 2 | Remove absolute and promise-based claims; replace them with something testable | [ ] Absolute and promise-based claims are replaced with testable… |
-| 3 | Drop like-and-comment bait, and mask or explain sensitive images | [ ] Engagement bait is gone and sensitive images are… |
+| 1 | Check for reposted or re-edited material; add your own narration, footage, or verifiable material | [ ] Reposted or re-edited material now carries narration, original footage, or verifiable material |
+| 2 | Remove absolute and promise-based claims; replace them with something testable | [ ] Absolute and promise-based claims are replaced with testable statements |
+| 3 | Drop like-and-comment bait, and mask or explain sensitive images | [ ] Engagement bait is gone and sensitive images are masked or explained |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Rules change and enforcement varies. | Check for reposted or re-edited material; add your own narration… | Remove absolute and promise-based claims; replace them with something testable. | [ ] Reposted or re-edited material now carries narration, original… |
-| Do not change only the title; images and claims trigger… | Drop like-and-comment bait, and mask or explain sensitive images. | Do not change only the title; images and claims trigger… | [ ] Absolute and promise-based claims are replaced with testable… |
-| Platform limits are not magic: reposts | Follow the order and keep a checkable record at each… | Do not change only the title; images and claims trigger… | [ ] Engagement bait is gone and sensitive images are… |
+| Rules change and enforcement varies. | Check for reposted or re-edited material; add your own narration, footage, or verifiable material | Remove absolute and promise-based claims; replace them with something testable. | [ ] Reposted or re-edited material now carries narration, original footage, or verifiable material |
+| Do not change only the title; images and claims trigger limits too | Drop like-and-comment bait, and mask or explain sensitive images. | Do not change only the title; images and claims trigger limits too | [ ] Absolute and promise-based claims are replaced with testable statements |
+| Platform limits are not magic: reposts | Follow the order and keep a checkable record at each step | Do not change only the title; images and claims trigger limits too | [ ] Engagement bait is gone and sensitive images are masked or explained |
 
 ## Failure and fix
 

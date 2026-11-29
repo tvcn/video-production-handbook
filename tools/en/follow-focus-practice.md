@@ -42,7 +42,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Then add curves and occlusion, changing one variable at a…
+Task：Then add curves and occlusion, changing one variable at a time
 
 Conclusion：Three steps: mark the barrel, watch the chest, and keep breathing steady.
 
@@ -58,8 +58,8 @@ Conclusion：Three steps: mark the barrel, watch the chest, and keep breathing s
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Mark one, two, and three meters… | One autofocus hit is not mastery. Manual follow focus is judged across the whole take; half a second lost is a wasted shot in the edit |
-| Field conditions | Field practice: Mark start, middle and end… | Do not chase the mouth; it turns, while the chest does not disappear |
+| Core use | Summary and field note: Mark one, two, and three meters and have an assistant walk 1-2-3-2-1 | One autofocus hit is not mastery. Manual follow focus is judged across the whole take; half a second lost is a wasted shot in the edit |
+| Field conditions | Field practice: Mark start, middle and end with chalk or tape | Do not chase the mouth; it turns, while the chest does not disappear |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>One autofocus hit is not mastery. Manual follow focus is judged across the whole take; half a second lost is a wasted shot in the edit.</p>
@@ -85,14 +85,14 @@ Conditions: Three steps: mark the barrel
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | One autofocus hit is not mastery. | Mark one, two, and three meters. | Have the assistant walk 1-2-3-2-1. | One, two, and three meters are marked and walked 1-2-3-2-1. |
-| Do not chase the mouth; it turns, while the chest… | Do ten reps with focus error under five centimeters. | Check 1 is only staged (“One, two, and three meters… | At least eight of ten reps stay within five centimeters. |
-| Three steps: mark the barrel | Then add curves and occlusion, changing one variable at a… | Do not chase the mouth; it turns, while the chest… | Focus follows the chest, not the mouth. |
+| Do not chase the mouth; it turns, while the chest does not disappear | Do ten reps with focus error under five centimeters. | Check 1 is only staged (“One, two, and three meters are marked and walked 1-2-3-2-1 | At least eight of ten reps stay within five centimeters. |
+| Three steps: mark the barrel | Then add curves and occlusion, changing one variable at a time | Do not chase the mouth; it turns, while the chest does not disappear | Focus follows the chest, not the mouth. |
 
 ## Failure and fix
 
 <p>Do not chase the mouth; it turns, while the chest does not disappear.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“One, two, and three meters are marked and walk…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“At least eight of ten reps stay within five ce…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not chase the mouth; it turns, while the chest does not disappear.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“One, two, and three meters are marked and walked 1-2-3-2-1”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“At least eight of ten reps stay within five centimeters”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not chase the mouth; it turns, while the chest does not disappear.</li></ul>
 
 ## Reusable output
 

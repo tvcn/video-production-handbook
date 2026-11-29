@@ -43,7 +43,7 @@ sources:
 
 ## Start with the answer
 
-Task：This page only covers “Music Video Template: Verse, Chorus, Memory”…
+Task：This page only covers “Music Video Template: Verse, Chorus, Memory”; use the matching page when the problem belongs elsewhere
 
 Conclusion：Verse, chorus, memory. The memory can be one action or one image.
 
@@ -60,8 +60,8 @@ Conclusion：Verse, chorus, memory. The memory can be one action or one image.
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Verse gives space, chorus gives… | This page only covers “Music Video Template: Verse, Chorus, Memory”; it does not replace News Breakdown: Keep the Unknown in Ninety Seconds, News Structure: Scene First, Verification Second, The One-Line Story: Who Wants What, and What Stands in the Way. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “A usable 60-second segment table” section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Fill three lines before rolling” section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
-| Field conditions | Field practice: Motif: one action the audie… | Do not make the bridge just a volume drop; without a visual turn, it is forgotten |
+| Core use | Summary and field note: Verse gives space, chorus gives a remembered action, bridge gives a turn | This page only covers “Music Video Template: Verse, Chorus, Memory”; it does not replace News Breakdown: Keep the Unknown in Ninety Seconds, News Structure: Scene First, Verification Second, The One-Line Story: Who Wants What, and What Stands in the Way. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “A usable 60-second segment table” section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Fill three lines before rolling” section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
+| Field conditions | Field practice: Motif: one action the audience can copy, appearing at least twice | Do not make the bridge just a volume drop; without a visual turn, it is forgotten |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -85,14 +85,14 @@ Conditions: Verse
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | This page only covers “Music Video Template: Verse, Chorus, Memory”… | Let the verse establish space and location. | Give the chorus one repeatable memory action. | The verse establishes where the person is. |
-| Do not make the bridge just a volume drop; without… | Let the bridge turn by changing space or relationship. | Check 1 is only staged (“The verse establishes where the… | The chorus hook appears at least twice and is memorable. |
-| Verse | This page only covers “Music Video Template: Verse, Chorus, Memory”… | Do not make the bridge just a volume drop; without… | The bridge changes space or relationship, not just volume. |
+| Do not make the bridge just a volume drop; without a visual turn, it is forgotten | Let the bridge turn by changing space or relationship. | Check 1 is only staged (“The verse establishes where the person is”) | The chorus hook appears at least twice and is memorable. |
+| Verse | This page only covers “Music Video Template: Verse, Chorus, Memory”… | Do not make the bridge just a volume drop; without a visual turn, it is forgotten | The bridge changes space or relationship, not just volume. |
 
 ## Failure and fix
 
 <p>Do not make the bridge just a volume drop; without a visual turn, it is forgotten.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The verse establishes where the person is”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The chorus hook appears at least twice and is…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not make the bridge just a volume drop; without a visual turn, it is forgotten.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The verse establishes where the person is”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The chorus hook appears at least twice and is memorable”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not make the bridge just a volume drop; without a visual turn, it is forgotten.</li></ul>
 
 ## Check
 

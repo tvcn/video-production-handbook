@@ -40,7 +40,7 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：For “The Ending Has No Force”, check three directions first.…
+Task：For “The Ending Has No Force”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows
 
 Conclusion：Weak endings usually mean no cost; make the character choose, then stop.
 
@@ -66,8 +66,8 @@ Conclusion：Weak endings usually mean no cost; make the character choose, then 
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Make the character pay a price,… | This page only covers “The Ending Has No Force”; it does not replace How to Get the First Client, You Only Have a Vague Idea, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
-| Field conditions | Field practice: Turn the ending into a choi… | Do not push emotion with crying or music; the cost must be visible |
+| Core use | Summary and field note: Make the character pay a price, choose, and stop on the action after the choice | This page only covers “The Ending Has No Force”; it does not replace How to Get the First Client, You Only Have a Vague Idea, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
+| Field conditions | Field practice: Turn the ending into a choice where both options cost something” is not the main problem, start with “Let them make the choice | Do not push emotion with crying or music; the cost must be visible |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -78,15 +78,15 @@ Conclusion：Weak endings usually mean no cost; make the character choose, then 
 
 ## Worked example
 
-Reproduce once with this page's object: Turn the ending into a choice where both options cost…
+Reproduce once with this page's object: Turn the ending into a choice where both options cost something” is not the main problem, start with “Let them make the choice
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “The Ending Has No Force”; it… | Turn the ending into a choice where both options cost… | Let them make the choice; do not let someone else… | The ending is a choice where both options cost something. |
-| Do not push emotion with crying or music; the cost… | End on a concrete action: close the door, put down… | With “The Ending Has No Force”, these three moves make… | The character makes the choice; nobody solves it for them. |
-| Weak endings usually mean no cost; | For “The Ending Has No Force”, check three directions first.… | With “The Ending Has No Force”, these three moves make… | It ends on a concrete action, with no explanatory voice-over. |
+| This page only covers “The Ending Has No Force”; it does not replace How to Get the First Client, You Only Have a Vague Idea, 16mm: Cinema Left the Theater | Turn the ending into a choice where both options cost something” is not the main problem, start with “Let them make the choice | Let them make the choice; do not let someone else solve it” | The ending is a choice where both options cost something. |
+| Do not push emotion with crying or music; the cost must be visible | End on a concrete action: close the door, put down the key, walk away | With “The Ending Has No Force”, these three moves make it worse | The character makes the choice; nobody solves it for them. |
+| Weak endings usually mean no cost; | For “The Ending Has No Force”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows | With “The Ending Has No Force”, these three moves make it worse | It ends on a concrete action, with no explanatory voice-over. |
 
 ## Failure and fix
 

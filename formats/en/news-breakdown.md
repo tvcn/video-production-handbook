@@ -40,7 +40,7 @@ sources:
 
 ## Start with the answer
 
-Task：Fix three variables: ninety seconds, institutional/news platform, and the goal…
+Task：Fix three variables: ninety seconds, institutional/news platform, and the goal is separating known, unknown, and inferred
 
 Conclusion：An eight-beat breakdown of a ninety-second news feature: verified fact, scene, witness, archive, context, known/unknown, unresolved, next.
 
@@ -70,7 +70,7 @@ Conclusion：An eight-beat breakdown of a ninety-second news feature: verified f
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Core use | Summary and field note: Confirm gear, scene and accepta… | This page solves one concrete problem and does not replace other pages |
-| Field conditions | Field practice: 0:00–0:05 | Picture: one ve… | Conclusions may fail when conditions change |
+| Field conditions | Field practice: 0:00–0:05 | Picture: one verified fact/place, no emotional verdict | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -92,13 +92,13 @@ Conditions: An eight-beat breakdown of a ninety-second news feature: verified fa
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace… | 0:00–0:05 | 0:05–0:15 | The first five seconds are a verified fact. |
-| This page solves one concrete problem and does not replace… | 0:15–0:30 | This page solves one concrete problem and does not replace… | The place has three geographic details, not staging. |
-| An eight-beat breakdown of a ninety-second news feature: verified fact | Fix three variables: ninety seconds, institutional/news platform, and the goal… | The note covers listed conditions only, not a lab test | Witness is in sync, not concluded for. |
+| This page solves one concrete problem and does not replace other pages | 0:00–0:05 | 0:05–0:15 | The first five seconds are a verified fact. |
+| This page solves one concrete problem and does not replace other pages | 0:15–0:30 | This page solves one concrete problem and does not replace other pages | The place has three geographic details, not staging. |
+| An eight-beat breakdown of a ninety-second news feature: verified fact | Fix three variables: ninety seconds, institutional/news platform, and the goal is separating known, unknown, and inferred | The note covers listed conditions only, not a lab test | Witness is in sync, not concluded for. |
 
 ## Failure and fix
 
-This page solves one concrete problem and does not replace…
+This page solves one concrete problem and does not replace other pages
 
 ## Reusable output
 

@@ -46,7 +46,7 @@ sources:
 
 ## Start with the answer
 
-Task：The contract states revision rounds and scope per round; new…
+Task：The contract states revision rounds and scope per round; new requests outside scope get a separate quote
 
 Conclusion：Write the objective in one sentence and test every revision against it.
 
@@ -81,8 +81,8 @@ Conclusion：Write the objective in one sentence and test every revision against
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Write the goal in one sentence… | Do not hide scope creep behind “the client is always right.” Professionalism is showing the cost of each choice, not unlimited compliance |
-| Field conditions | Field practice: “By the way” requests: an e… | Do not accept every note under “the client is always right”; unlimited revisions sink the project. Boundary This page only covers “The Client Keeps Revising”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first |
+| Core use | Summary and field note: Write the goal in one sentence and check every revision against it | Do not hide scope creep behind “the client is always right.” Professionalism is showing the cost of each choice, not unlimited compliance |
+| Field conditions | Field practice: “By the way” requests: an extra product close-up, an English version, a BTS cut | Do not accept every note under “the client is always right”; unlimited revisions sink the project. Boundary This page only covers “The Client Keeps Revising”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Do not hide scope creep behind “the client is always right.” Professionalism is showing the cost of each choice, not unlimited compliance.</p>
@@ -95,11 +95,11 @@ Conclusion：Write the objective in one sentence and test every revision against
 
 ## Worked example
 
-Conditions: Write the objective in one sentence and test every revision…
+Conditions: Write the objective in one sentence and test every revision against it
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | “By the way” requests: an extra product close-up, an English version, a BTS cut | The brief contains one line: “makes whom do what,” confirmed… |
+| 1 | “By the way” requests: an extra product close-up, an English version, a BTS cut | The brief contains one line: “makes whom do what,” confirmed by both sides |
 | 2 | The decision-maker changes: the original contact no longer approves; a new leader restarts notes | Notes arrive in rounds, one category per round. |
 | 3 | Deliverables multiply: one film becomes three ratios, two languages and a social cut | Extra rounds are quoted; revisions are not unlimited. |
 
@@ -107,9 +107,9 @@ Conditions: Write the objective in one sentence and test every revision…
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not hide scope creep behind “the client is always… | Put one line in the brief: “this film makes whom… | Collect notes in rounds, one category per round; quote extra… | The brief contains one line: “makes whom do what,” confirmed… |
-| Do not accept every note under “the client is always… | After each change, ask whether it makes the goal clearer… | Do not accept every note under “the client is always… | Notes arrive in rounds, one category per round. |
-| Write the objective in one sentence and test every revision… | The contract states revision rounds and scope per round; new… | This page only covers “The Client Keeps Revising”; it does… | Extra rounds are quoted; revisions are not unlimited. |
+| Do not hide scope creep behind “the client is always right | Put one line in the brief: “this film makes whom do what,” and get both sides to confirm” is not the main problem, start with “Collect notes in rounds, one category per round | Collect notes in rounds, one category per round; quote extra rounds beyond the contract” | The brief contains one line: “makes whom do what,” confirmed by both sides |
+| Do not accept every note under “the client is always right” | After each change, ask whether it makes the goal clearer or fuzzier | Do not accept every note under “the client is always right” | Notes arrive in rounds, one category per round. |
+| Write the objective in one sentence and test every revision against it | The contract states revision rounds and scope per round; new requests outside scope get a separate quote | This page only covers “The Client Keeps Revising”; it does not replace The Color Is Off, Continuity Broke, 16mm: Cinema Left the Theater | Extra rounds are quoted; revisions are not unlimited. |
 
 ## Failure and fix
 

@@ -38,7 +38,7 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each…
+Task：Follow the order and keep a checkable record at each step
 
 Conclusion：Live kit: camera, capture card, wired network, hotspot backup, local recording; uptime first.
 
@@ -79,17 +79,17 @@ Conditions: Live kit: camera
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Minimum: one camera, one capture card, one laptop, wired network, one lav or console feed; run a 15-minute private test first | [ ] The stream runs wired and the backup hotspot… |
+| 1 | Minimum: one camera, one capture card, one laptop, wired network, one lav or console feed; run a 15-minute private test first | [ ] The stream runs wired and the backup hotspot is speed-tested |
 | 2 | Working: a second network path (hotspot or router), independent audio, backup recording, headphones and a waveform display; you can see drops and clipping | [ ] A complete local recording exists alongside the stream |
-| 3 | Insured: hardware encoder, UPS, second camera and independent backup recorder; a failed primary path can be switched | [ ] The disconnect drill logs switchover and recovers within… |
+| 3 | Insured: hardware encoder, UPS, second camera and independent backup recorder; a failed primary path can be switched | [ ] The disconnect drill logs switchover and recovers within ten seconds |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Live Streaming Kit”; it does not… | Camera, capture card, wired network, hotspot backup, and local recording.… | Camera, capture card, wired network, hotspot backup, and local recording.… | [ ] The stream runs wired and the backup hotspot… |
-| Do not rely on venue Wi-Fi alone; one drop erases… | Camera, capture card, wired network, hotspot backup, and local recording.… | Do not rely on venue Wi-Fi alone; one drop erases… | [ ] A complete local recording exists alongside the stream |
-| Live kit: camera | Follow the order and keep a checkable record at each… | Do not rely on venue Wi-Fi alone; one drop erases… | [ ] The disconnect drill logs switchover and recovers within… |
+| This page only covers “Live Streaming Kit”; it does not replace Backup Three-Piece Kit, Travel Kit, 16mm: Cinema Left the Theater | Camera, capture card, wired network, hotspot backup, and local recording. Rehearse one network drop | Camera, capture card, wired network, hotspot backup, and local recording. Rehearse one network drop | [ ] The stream runs wired and the backup hotspot is speed-tested |
+| Do not rely on venue Wi-Fi alone; one drop erases the stream | Camera, capture card, wired network, hotspot backup, and local recording. Rehearse one network drop | Do not rely on venue Wi-Fi alone; one drop erases the stream | [ ] A complete local recording exists alongside the stream |
+| Live kit: camera | Follow the order and keep a checkable record at each step | Do not rely on venue Wi-Fi alone; one drop erases the stream | [ ] The disconnect drill logs switchover and recovers within ten seconds |
 
 ## Failure and fix
 

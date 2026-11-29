@@ -15,7 +15,7 @@ canonical_path: /article/davinci-node/
 status: published
 diagram: /images/diagrams/zh/davinci-node.svg
 diagram_alt: 达芬奇节点：节点不是滤镜的结构示意图。
-diagram_caption: 看“建 5 个节点：曝光、白平衡、对比、…”和“每个节点关掉看变化”两处，判断这个参数能不能对应到一个具体的拍摄问题。
+diagram_caption: 看“建 5 个节点：曝光、白平衡、对比、风格、输出）搭一条可复查的调色链，逐个关闭验证每步作用，再判断问题是出在节点还是出在素材”和“每个节点关掉看变化”两处，判断这个参数能不能对应到一个具体的拍摄问题。
 difficulty: beginner
 stage: deep-guide
 depth: deep

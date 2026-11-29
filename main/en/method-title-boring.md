@@ -66,8 +66,8 @@ Conclusion：Write who meets what result; more adjectives, fewer clicks.
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Write who meets what result. Fe… | This page only covers “The Title Says Nothing”; it does not replace The Film Is Too Long, The Transition Is Jarring, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
-| Field conditions | Field practice: Write three titles using pe… | Do not trade an exaggerated promise for clicks; when the body cannot cash it, the audience leaves |
+| Core use | Summary and field note: Write who meets what result. Fewer adjectives | This page only covers “The Title Says Nothing”; it does not replace The Film Is Too Long, The Transition Is Jarring, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
+| Field conditions | Field practice: Write three titles using person plus action plus result or cost” is not the main problem, start with “Cut empty words such as “shocking,” “premium,” and “must-see | Do not trade an exaggerated promise for clicks; when the body cannot cash it, the audience leaves |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -78,15 +78,15 @@ Conclusion：Write who meets what result; more adjectives, fewer clicks.
 
 ## Worked example
 
-Reproduce once with this page's object: Write three titles using person plus action plus result or…
+Reproduce once with this page's object: Write three titles using person plus action plus result or cost” is not the main problem, start with “Cut empty words such as “shocking,” “premium,” and “must-see
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “The Title Says Nothing”; it does… | Write three titles using person plus action plus result or… | Cut empty words such as “shocking,” “premium,” and “must-see.” | The title contains person plus action plus result or cost. |
-| Do not trade an exaggerated promise for clicks; when the… | Choose one that matches the body exactly; do not bait. | With “The Title Says Nothing”, these three moves make it… | Empty words such as “shocking,” “premium,” and “must-see” are gone. |
-| Write who meets what result; | For “The Title Says Nothing”, check three directions first. | With “The Title Says Nothing”, these three moves make it… | The title matches the body exactly; there is no bait. |
+| This page only covers “The Title Says Nothing”; it does not replace The Film Is Too Long, The Transition Is Jarring, 16mm: Cinema Left the Theater | Write three titles using person plus action plus result or cost” is not the main problem, start with “Cut empty words such as “shocking,” “premium,” and “must-see | Cut empty words such as “shocking,” “premium,” and “must-see.” | The title contains person plus action plus result or cost. |
+| Do not trade an exaggerated promise for clicks; when the body cannot cash it, the audience leaves | Choose one that matches the body exactly; do not bait. | With “The Title Says Nothing”, these three moves make it worse | Empty words such as “shocking,” “premium,” and “must-see” are gone. |
+| Write who meets what result; | For “The Title Says Nothing”, check three directions first. | With “The Title Says Nothing”, these three moves make it worse | The title matches the body exactly; there is no bait. |
 
 ## Failure and fix
 

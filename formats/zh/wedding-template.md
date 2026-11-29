@@ -15,7 +15,7 @@ canonical_path: /article/wedding-template/
 status: published
 diagram: /images/diagrams/zh/wedding-template.svg
 diagram_alt: 婚礼模板：开场、仪式、祝福的结构示意图。
-diagram_caption: 看“开场用一个动作给一天的感觉，比如早晨…”和“仪式保完整，誓言不切碎”两处，判断前三秒给出的理由，能不能撑到结尾。
+diagram_caption: 看“开场用一个动作给一天的感觉，比如早晨系领带”和“仪式保完整，誓言不切碎”两处，判断前三秒给出的理由，能不能撑到结尾。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -31,7 +31,7 @@ source_kind: experience
 <h2>图解</h2>
 <figure data-media-id="wedding-template-core">
   <img src="/images/diagrams/zh/wedding-template.svg" alt="婚礼模板：开场、仪式、祝福的结构示意图。">
-  <figcaption>看“开场用一个动作给一天的感觉，比如早晨…”和“仪式保完整，誓言不切碎”两处，判断前三秒给出的理由，能不能撑到结尾。</figcaption>
+  <figcaption>看“开场用一个动作给一天的感觉，比如早晨系领带”和“仪式保完整，誓言不切碎”两处，判断前三秒给出的理由，能不能撑到结尾。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -98,7 +98,7 @@ source_kind: experience
 
 ## 延伸
 
-<p><strong>10 分钟练习：</strong>拆一条 30 秒参考片，标出“开场用一个动作给一天的感觉，比如早晨…”和“仪式保完整，誓言不切碎”的时间点；再写一句：如果删掉其中一个，片子还成立吗？</p>
+<p><strong>10 分钟练习：</strong>拆一条 30 秒参考片，标出“开场用一个动作给一天的感觉，比如早晨系领带”和“仪式保完整，誓言不切碎”的时间点；再写一句：如果删掉其中一个，片子还成立吗？</p>
 
 <!-- INTENT_SCOPE -->
 

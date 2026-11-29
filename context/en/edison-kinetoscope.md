@@ -42,7 +42,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each…
+Task：Follow the order and keep a checkable record at each step
 
 Conclusion：The Kinetoscope put moving images in a box for one viewer; cinema had not become a public space yet.
 
@@ -81,21 +81,21 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 
 ## Worked example
 
-Conditions: The Kinetoscope put moving images in a box for one…
+Conditions: The Kinetoscope put moving images in a box for one viewer
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Build a box model with a peephole | [ ] The model has a peephole and admits one… |
+| 1 | Build a box model with a peephole | [ ] The model has a peephole and admits one viewer at a time |
 | 2 | Keep the film around twenty seconds and loop it | [ ] The film runs about twenty seconds and loops |
-| 3 | Admit one viewer at a time and record the reaction | [ ] It differs from projection: no screen and no… |
+| 3 | Admit one viewer at a time and record the reaction | [ ] It differs from projection: no screen and no collective audience |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not force a modern short into a loop cabinet… | Build a box model with a peephole. | Keep the film around twenty seconds and loop it. | [ ] The model has a peephole and admits one… |
-| Do not describe it as projection; the Kinetoscope is a… | Admit one viewer at a time and record the reaction. | Do not describe it as projection; the Kinetoscope is a… | [ ] The film runs about twenty seconds and loops |
-| The Kinetoscope put moving images in a box for one… | Follow the order and keep a checkable record at each… | Write one thing it still cannot do today. | [ ] It differs from projection: no screen and no… |
+| Do not force a modern short into a loop cabinet for “retro” effect | Build a box model with a peephole. | Keep the film around twenty seconds and loop it. | [ ] The model has a peephole and admits one viewer at a time |
+| Do not describe it as projection; the Kinetoscope is a single-viewer peep box | Admit one viewer at a time and record the reaction. | Do not describe it as projection; the Kinetoscope is a single-viewer peep box | [ ] The film runs about twenty seconds and loops |
+| The Kinetoscope put moving images in a box for one viewer | Follow the order and keep a checkable record at each step | Write one thing it still cannot do today. | [ ] It differs from projection: no screen and no collective audience |
 
 ## Failure and fix
 

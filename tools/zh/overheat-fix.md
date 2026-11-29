@@ -15,7 +15,7 @@ canonical_path: /article/overheat-fix/
 status: published
 diagram: /images/diagrams/zh/overheat-fix.svg
 diagram_alt: 相机过热：降温与分段拍的结构示意图。
-diagram_caption: 看“降分辨率或码率，关掉机身防抖和长时间…”和“取下电池仓盖或加散热片，避免太阳直晒”两处，判断这个参数能不能对应到一个具体的拍摄问题。
+diagram_caption: 看“降分辨率或码率，关掉机身防抖和长时间监看”和“取下电池仓盖或加散热片，避免太阳直晒”两处，判断这个参数能不能对应到一个具体的拍摄问题。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -36,7 +36,7 @@ sources:
 <h2>图解</h2>
 <figure data-media-id="overheat-fix-core">
   <img src="/images/diagrams/zh/overheat-fix.svg" alt="相机过热：降温与分段拍的结构示意图。">
-  <figcaption>看“降分辨率或码率，关掉机身防抖和长时间…”和“取下电池仓盖或加散热片，避免太阳直晒”两处，判断这个参数能不能对应到一个具体的拍摄问题。</figcaption>
+  <figcaption>看“降分辨率或码率，关掉机身防抖和长时间监看”和“取下电池仓盖或加散热片，避免太阳直晒”两处，判断这个参数能不能对应到一个具体的拍摄问题。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -103,7 +103,7 @@ sources:
 
 ## 延伸
 
-<p><strong>10 分钟练习：</strong>用现有器材做 60 秒测试，只测“降分辨率或码率，关掉机身防抖和长时间…”；记下两个数字：一个是你需要的，一个是器材实际给出的。</p>
+<p><strong>10 分钟练习：</strong>用现有器材做 60 秒测试，只测“降分辨率或码率，关掉机身防抖和长时间监看”；记下两个数字：一个是你需要的，一个是器材实际给出的。</p>
 
 <!-- SOURCES_START -->
 ## 参考与延伸阅读

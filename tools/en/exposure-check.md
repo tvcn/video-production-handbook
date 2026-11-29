@@ -40,7 +40,7 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：Use false color or zebra for highlights and waveform for…
+Task：Use false color or zebra for highlights and waveform for skin
 
 Conclusion：Check exposure in order: waveform for distribution, zebra for highlights, false color for skin; roll only after all three.
 
@@ -51,8 +51,8 @@ Conclusion：Check exposure in order: waveform for distribution, zebra for highl
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Shoot a ten-second test: wavefo… | “Correct exposure” is not one number. Backlight, night and stylized low contrast have different references. Set intention before exposure |
-| Field conditions | Field practice: Waveform: skin at 60–75%, w… | Do not trust the onboard screen alone; clipped highlights do not come back in post |
+| Core use | Summary and field note: Shoot a ten-second test: waveform for highlights, zebra at 95 percent for the face, false color for the sky | “Correct exposure” is not one number. Backlight, night and stylized low contrast have different references. Set intention before exposure |
+| Field conditions | Field practice: Waveform: skin at 60–75%, white wall under 95% | Do not trust the onboard screen alone; clipped highlights do not come back in post |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>“Correct exposure” is not one number. Backlight, night and stylized low contrast have different references. Set intention before exposure.</p>
@@ -70,22 +70,22 @@ Conditions: Check exposure in order: waveform for distribution
 | Step | Operation | Observable result |
 |---|---|---|
 | 1 | Waveform: skin at 60–75%, white wall under 95%. Do not crush the whole frame to 50% | Waveform: skin at 60–75%, white wall under 95%. |
-| 2 | Zebra at 95%: if it appears, stop down a stop or add ND. Do not use zebra as a composition tool | Zebra at 95%: if it appears, stop down a stop… |
+| 2 | Zebra at 95%: if it appears, stop down a stop or add ND. Do not use zebra as a composition tool | Zebra at 95%: if it appears, stop down a stop or add ND |
 | 3 | False color: skin should sit in one color zone. Two colors means mixed light or a white-balance problem | False color: skin should sit in one color zone. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| “Correct exposure” is not one number. | Shoot a ten-second test before the first take. | Waveform for highlights, zebra at 95 percent for faces, false… | Waveform: skin at 60–75%, white wall under 95%. |
-| Do not trust the onboard screen alone; clipped highlights do… | Only roll the first take after all three pass. | Check 1 is only staged (“Waveform, zebra, and false color… | Zebra at 95%: if it appears, stop down a stop… |
-| Check exposure in order: waveform for distribution | Use false color or zebra for highlights and waveform for… | Do not trust the onboard screen alone; clipped highlights do… | False color: skin should sit in one color zone. |
+| “Correct exposure” is not one number. | Shoot a ten-second test before the first take. | Waveform for highlights, zebra at 95 percent for faces, false color for sky | Waveform: skin at 60–75%, white wall under 95%. |
+| Do not trust the onboard screen alone; clipped highlights do not come back in post | Only roll the first take after all three pass. | Check 1 is only staged (“Waveform, zebra, and false color are all checked in a ten-second test | Zebra at 95%: if it appears, stop down a stop or add ND |
+| Check exposure in order: waveform for distribution | Use false color or zebra for highlights and waveform for skin | Do not trust the onboard screen alone; clipped highlights do not come back in post | False color: skin should sit in one color zone. |
 
 ## Failure and fix
 
 <p>Do not trust the onboard screen alone; clipped highlights do not come back in post.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Waveform, zebra, and false color are all check…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Highlights stay below the waveform ceiling and…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not trust the onboard screen alone; clipped highlights do not come back in post.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Waveform, zebra, and false color are all checked in a ten-second test”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Highlights stay below the waveform ceiling and faces sit within 95 percent zebra”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not trust the onboard screen alone; clipped highlights do not come back in post.</li></ul>
 
 ## Reusable output
 

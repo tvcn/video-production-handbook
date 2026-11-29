@@ -43,7 +43,7 @@ sources:
 
 ## Start with the answer
 
-Task：Compress the must-get list to one page and delete every…
+Task：Compress the must-get list to one page and delete every “nice to have” shot before rolling
 
 Conclusion：On a first directing job, protect the performance and the scene before chasing more coverage.
 
@@ -54,8 +54,8 @@ Conclusion：On a first directing job, protect the performance and the scene bef
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: On day one, stage one scene onl… | Low budget is not an excuse. Fewer locations is not less content; spend the saved time on rehearsal and sound, not extra shots |
-| Field conditions | Field practice: Schedule only one scene on… | Do not schedule ten scenes on day one; more setups mean no complete performance |
+| Core use | Summary and field note: On day one, stage one scene only | Low budget is not an excuse. Fewer locations is not less content; spend the saved time on rehearsal and sound, not extra shots |
+| Field conditions | Field practice: Schedule only one scene on day one | Do not schedule ten scenes on day one; more setups mean no complete performance |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Low budget is not an excuse. Fewer locations is not less content; spend the saved time on rehearsal and sound, not extra shots.</p>
@@ -72,23 +72,23 @@ Conditions: On a first directing job
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Schedule only one scene on day one | Day one has one scene and the actor gets full… |
-| 2 | Shoot a wide and two close-ups so a full performance exists | A wide and two close-ups exist, so more than one… |
-| 3 | Simplify light and camera and leave time for rehearsal and another take | Light and setup count stay low enough to wrap on… |
+| 1 | Schedule only one scene on day one | Day one has one scene and the actor gets full rehearsal time |
+| 2 | Shoot a wide and two close-ups so a full performance exists | A wide and two close-ups exist, so more than one complete performance is usable |
+| 3 | Simplify light and camera and leave time for rehearsal and another take | Light and setup count stay low enough to wrap on time |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Low budget is not an excuse. | Schedule only one scene on day one. | Shoot a wide and two close-ups so a full performance… | Day one has one scene and the actor gets full… |
-| Do not schedule ten scenes on day one; more setups… | Simplify light and camera and leave time for rehearsal and… | Check 1 is only staged (“Day one has one scene… | A wide and two close-ups exist, so more than one… |
-| On a first directing job | Compress the must-get list to one page and delete every… | Do not schedule ten scenes on day one; more setups… | Light and setup count stay low enough to wrap on… |
+| Low budget is not an excuse. | Schedule only one scene on day one. | Shoot a wide and two close-ups so a full performance exists | Day one has one scene and the actor gets full rehearsal time |
+| Do not schedule ten scenes on day one; more setups mean no complete performance | Simplify light and camera and leave time for rehearsal and another take | Check 1 is only staged (“Day one has one scene and the actor gets full rehearsal time | A wide and two close-ups exist, so more than one complete performance is usable |
+| On a first directing job | Compress the must-get list to one page and delete every “nice to have” shot before rolling | Do not schedule ten scenes on day one; more setups mean no complete performance | Light and setup count stay low enough to wrap on time |
 
 ## Failure and fix
 
 <p>Do not schedule ten scenes on day one; more setups mean no complete performance.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Day one has one scene and the actor gets full…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“A wide and two close-ups exist, so more than o…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not schedule ten scenes on day one; more setups mean no complete performance.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Day one has one scene and the actor gets full rehearsal time”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“A wide and two close-ups exist, so more than one complete performance is usable”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not schedule ten scenes on day one; more setups mean no complete performance.</li></ul>
 
 ## Reusable output
 

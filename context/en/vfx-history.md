@@ -42,7 +42,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each…
+Task：Follow the order and keep a checkable record at each step
 
 Conclusion：VFX moved from glass paintings and miniatures to CG; tools changed, the problem stayed: make the fake believable.
 
@@ -82,17 +82,17 @@ Conditions: VFX moved from glass paintings and miniatures to CG;
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Build a timeline across glass painting, miniatures, optical compositing, CG | [ ] The timeline covers glass painting, miniatures, optical compositing… |
+| 1 | Build a timeline across glass painting, miniatures, optical compositing, CG | [ ] The timeline covers glass painting, miniatures, optical compositing, and CG |
 | 2 | Inspect Star Wars optical printer traces, such as matte lines | [ ] One optical-printer artifact in Star Wars is identified |
-| 3 | Log one problem each era could not solve and the next one did | [ ] Each era names a problem unsolved then and… |
+| 3 | Log one problem each era could not solve and the next one did | [ ] Each era names a problem unsolved then and solved later |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not bury a wrong plate under more layers. | Build a timeline across glass painting, miniatures, optical compositing, CG. | Inspect Star Wars optical printer traces, such as matte lines. | [ ] The timeline covers glass painting, miniatures, optical compositing… |
-| Do not write VFX history as software versions; the problem… | Log one problem each era could not solve and the… | Do not write VFX history as software versions; the problem… | [ ] One optical-printer artifact in Star Wars is identified |
-| VFX moved from glass paintings and miniatures to CG; | Follow the order and keep a checkable record at each… | Write one thing it still cannot do today. | [ ] Each era names a problem unsolved then and… |
+| Do not bury a wrong plate under more layers. | Build a timeline across glass painting, miniatures, optical compositing, CG. | Inspect Star Wars optical printer traces, such as matte lines. | [ ] The timeline covers glass painting, miniatures, optical compositing, and CG |
+| Do not write VFX history as software versions; the problem stayed, only tools changed | Log one problem each era could not solve and the next one did | Do not write VFX history as software versions; the problem stayed, only tools changed | [ ] One optical-printer artifact in Star Wars is identified |
+| VFX moved from glass paintings and miniatures to CG; | Follow the order and keep a checkable record at each step | Write one thing it still cannot do today. | [ ] Each era names a problem unsolved then and solved later |
 
 ## Failure and fix
 

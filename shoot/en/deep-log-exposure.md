@@ -15,7 +15,7 @@ canonical_path: /en/article/deep-log-exposure/
 status: published
 diagram: /images/diagrams/en/deep-log-exposure.svg
 diagram_alt: 'Decision map for Log and exposure: waveform, false colour, ND: conditions, three gates, same-condition comparison and acceptance.'
-diagram_caption: 'Read from Log Footage: Shoot for the Grade on the left: set the input with Skin sits slightly above middle gray, shadows are not crushed, and highlights are unclippe…, act with A color chart was shot for every setup and post can apply one transform, and accept with You can state the exposure intent of the Log take instead of “we''ll fix it later.”. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.'
+diagram_caption: 'Read from Log Footage: Shoot for the Grade on the left: set the input with Skin sits slightly above middle gray, shadows are not crushed, and highlights are unclipped, act with A color chart was shot for every setup and post can apply one transform, and accept with You can state the exposure intent of the Log take instead of “we''ll fix it later.”. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.'
 difficulty: intermediate
 stage: deep-guide
 depth: deep
@@ -39,7 +39,7 @@ source_kind: sourced
 
 <figure class="article-diagram" data-media-id="deep-log-exposure-core">
   <img src="/images/diagrams/en/deep-log-exposure.svg" width="1280" height="720" alt="Decision map for Log and exposure: waveform, false colour, ND: conditions, three gates, same-condition comparison and acceptance.">
-  <figcaption>Read from Log Footage: Shoot for the Grade on the left: set the input with Skin sits slightly above middle gray, shadows are not crushed, and highlights are unclippe…, act with A color chart was shot for every setup and post can apply one transform, and accept with You can state the exposure intent of the Log take instead of “we'll fix it later.”. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
+  <figcaption>Read from Log Footage: Shoot for the Grade on the left: set the input with Skin sits slightly above middle gray, shadows are not crushed, and highlights are unclipped, act with A color chart was shot for every setup and post can apply one transform, and accept with You can state the exposure intent of the Log take instead of “we'll fix it later.”. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -47,7 +47,7 @@ source_kind: sourced
 
 Task: in one working session, join Log Footage: Shoot for the Grade, False Color: Find the Clip at a Glance and ND Filter: Wide Open in Daylight into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
 
-Conclusion: set the input with Skin sits slightly above middle gray, shadows are not crushed, and highlights are unclippe…, run one minimal action with A color chart was shot for every setup and post can apply one transform, and judge hand-off with You can state the exposure intent of the Log take instead of “we'll fix it later.”. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+Conclusion: set the input with Skin sits slightly above middle gray, shadows are not crushed, and highlights are unclipped, run one minimal action with A color chart was shot for every setup and post can apply one transform, and judge hand-off with You can state the exposure intent of the Log take instead of “we'll fix it later.”. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
 
 ## Conditions
 
@@ -63,7 +63,7 @@ This page is for creators who know the three single pages and need to join them 
 
 ## How to do it
 
-1. Write material, environment and acceptance in three rows; copy Skin sits slightly above middle gray, shadows are not crushed, and highlights are unclippe… into the first row.
+1. Write material, environment and acceptance in three rows; copy Skin sits slightly above middle gray, shadows are not crushed, and highlights are unclipped into the first row.
 2. Run only Log Footage: Shoot for the Grade for 20 minutes. Do not add the method from False Color: Find the Clip at a Glance.
 3. Attach False Color: Find the Clip at a Glance: treat A color chart was shot for every setup and post can apply one transform as a mid-point gate and stop there if it fails.
 4. Use ND Filter: Wide Open in Daylight as a control and judge the visible change with You can state the exposure intent of the Log take instead of “we'll fix it later.”.
@@ -78,8 +78,8 @@ Conditions: a TVCN composite exercise, not a client case or a measurement. One 2
 
 | Step | Operation | Result and check |
 |---|---|---|
-| 1 | Write the condition sheet with Skin sits slightly above middle gray, shadows are not crushed, and highlights are unclippe… and lock material and equipment | Three rows complete; another person can restate the input |
-| 2 | Make version A using only Log Footage: Shoot for the Grade | Continue only when Skin sits slightly above middle gray, shadows are not crushed, and highlights are unclippe… holds |
+| 1 | Write the condition sheet with Skin sits slightly above middle gray, shadows are not crushed, and highlights are unclipped and lock material and equipment | Three rows complete; another person can restate the input |
+| 2 | Make version A using only Log Footage: Shoot for the Grade | Continue only when Skin sits slightly above middle gray, shadows are not crushed, and highlights are unclipped holds |
 | 3 | Make version B by adding False Color: Find the Clip at a Glance and checking A color chart was shot for every setup and post can apply one transform | The two versions differ in one variable |
 | 4 | Review with ND Filter: Wide Open in Daylight against You can state the exposure intent of the Log take instead of “we'll fix it later.” | Keep the change if a difference is observable; otherwise revert |
 
@@ -89,7 +89,7 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not treat a flat image as a style; without correct exposure an… | Rewrite row one of the condition sheet as a tickable version of Skin sits slightly above middle gray, shadows are not crushed, and highlights are unclippe… | Return to the single page Log Footage: Shoot for the Grade | A third person can restate the input |
+| Do not treat a flat image as a style; without correct exposure an… | Rewrite row one of the condition sheet as a tickable version of Skin sits slightly above middle gray, shadows are not crushed, and highlights are unclipped | Return to the single page Log Footage: Shoot for the Grade | A third person can restate the input |
 | Do not treat false color as a look; red is a warning, not a style… | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
 | Do not add ND and leave aperture or shutter uncorrected; do not c… | Rewrite You can state the exposure intent of the Log take instead of “we'll fix it later.” as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
 | The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
@@ -98,7 +98,7 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not treat a flat image as a style; without correct exposure an… | Input conditions were never written in a checkable form | Rewrite row one with Skin sits slightly above middle gray, shadows are not crushed, and highlights are unclippe… |
+| Do not treat a flat image as a style; without correct exposure an… | Input conditions were never written in a checkable form | Rewrite row one with Skin sits slightly above middle gray, shadows are not crushed, and highlights are unclipped |
 | Do not treat false color as a look; red is a warning, not a style… | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
 | Do not add ND and leave aperture or shutter uncorrected; do not c… | The acceptance line states a conclusion, not an observable signal | Rewrite You can state the exposure intent of the Log take instead of “we'll fix it later.” as a concrete action or state |
 | Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
@@ -111,7 +111,7 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 - [ ] The face sits in the skin zone with no red patch
 - [ ] Sky and windows are not red and highlights retain gradation
 - [ ] The fix came from light or ND, not from pushing ISO
-- [ ] All three gates (Skin sits slightly above middle gray, shadows are not crushed, and highlights are unclippe…; A color chart was shot for every setup and post can apply one transform; You can state the exposure intent of the Log take instead of “we'll fix it later.”) were checked and ticked in the record.
+- [ ] All three gates (Skin sits slightly above middle gray, shadows are not crushed, and highlights are unclipped; A color chart was shot for every setup and post can apply one transform; You can state the exposure intent of the Log take instead of “we'll fix it later.”) were checked and ticked in the record.
 - [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
 
 ## Reusable output

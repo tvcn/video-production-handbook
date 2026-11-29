@@ -46,7 +46,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each…
+Task：Follow the order and keep a checkable record at each step
 
 Conclusion：Montage cut unrelated shots together and let the audience build the cause.
 
@@ -93,17 +93,17 @@ Conditions: Windows 11 + Chrome; checked against public films, scripts and platf
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Take the Odessa Steps sequence and log each shot's duration and direction | [ ] Each shot's duration and direction are logged, not… |
-| 2 | Pair opposite directions and see whether causality reads | [ ] A pair of opposing directions is identified and… |
+| 1 | Take the Odessa Steps sequence and log each shot's duration and direction | [ ] Each shot's duration and direction are logged, not just the total count |
+| 2 | Pair opposite directions and see whether causality reads | [ ] A pair of opposing directions is identified and causality explained |
 | 3 | Do not watch only the violence; watch how editing organizes it | [ ] Analysis focuses on edit organization, not just violence |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not treat montage as “fast cutting.” Switches without cause… | Take the Odessa Steps sequence and log each shot's duration… | Pair opposite directions and see whether causality reads. | [ ] Each shot's duration and direction are logged, not… |
-| Do not count cuts alone; opposing directions are where causality… | Do not watch only the violence; watch how editing organizes… | Do not count cuts alone; opposing directions are where causality… | [ ] A pair of opposing directions is identified and… |
-| Montage cut unrelated shots together and let the audience build… | Follow the order and keep a checkable record at each… | Write one thing it still cannot do today. | [ ] Analysis focuses on edit organization, not just violence |
+| Do not treat montage as “fast cutting.” Switches without cause and point of view are just noise | Take the Odessa Steps sequence and log each shot's duration and direction | Pair opposite directions and see whether causality reads. | [ ] Each shot's duration and direction are logged, not just the total count |
+| Do not count cuts alone; opposing directions are where causality comes from | Do not watch only the violence; watch how editing organizes it | Do not count cuts alone; opposing directions are where causality comes from | [ ] A pair of opposing directions is identified and causality explained |
+| Montage cut unrelated shots together and let the audience build the cause | Follow the order and keep a checkable record at each step | Write one thing it still cannot do today. | [ ] Analysis focuses on edit organization, not just violence |
 
 ## Failure and fix
 

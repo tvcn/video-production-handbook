@@ -15,7 +15,7 @@ canonical_path: /article/led-panel/
 status: published
 diagram: /images/diagrams/zh/led-panel.svg
 diagram_alt: LED 面板灯：显色与亮度的结构示意图。
-diagram_caption: 看“灯调到 5600K、100%，拍白纸…”和“看手背是否发绿”两处，判断这个参数能不能对应到一个具体的拍摄问题。
+diagram_caption: 看“灯调到 5600K、100% 拍白纸和手背”和“看手背是否发绿”两处，判断这盏灯能不能当主光。
 difficulty: beginner
 stage: deep-guide
 depth: deep
@@ -33,7 +33,7 @@ source_kind: experience
 <h2>图解</h2>
 <figure data-media-id="led-panel-core">
   <img src="/images/diagrams/zh/led-panel.svg" alt="LED 面板灯：显色与亮度的结构示意图。">
-  <figcaption>看“灯调到 5600K、100%，拍白纸…”和“看手背是否发绿”两处，判断这个参数能不能对应到一个具体的拍摄问题。</figcaption>
+  <figcaption>看“灯调到 5600K、100% 拍白纸和手背”和“看手背是否发绿”两处，判断这盏灯能不能当主光。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->

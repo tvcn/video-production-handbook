@@ -15,7 +15,7 @@ canonical_path: /article/rotoscoping/
 status: published
 diagram: /images/diagrams/zh/rotoscoping.svg
 diagram_alt: 遮罩：一笔一笔跟的结构示意图。
-diagram_caption: 看“先做 5 帧测试：头发、手指、透明物…”和“每帧检查边缘，确认遮罩没有吃进主体”两处，判断剪掉一个镜头后，节奏是更快还是更乱。
+diagram_caption: 看“先做 5 帧测试：头发、手指、透明物时，只能一帧一帧修”和“每帧检查边缘，确认遮罩没有吃进主体”两处，判断剪掉一个镜头后，节奏是更快还是更乱。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -31,7 +31,7 @@ source_kind: experience
 <h2>图解</h2>
 <figure data-media-id="rotoscoping-core">
   <img src="/images/diagrams/zh/rotoscoping.svg" alt="遮罩：一笔一笔跟的结构示意图。">
-  <figcaption>看“先做 5 帧测试：头发、手指、透明物…”和“每帧检查边缘，确认遮罩没有吃进主体”两处，判断剪掉一个镜头后，节奏是更快还是更乱。</figcaption>
+  <figcaption>看“先做 5 帧测试：头发、手指、透明物时，只能一帧一帧修”和“每帧检查边缘，确认遮罩没有吃进主体”两处，判断剪掉一个镜头后，节奏是更快还是更乱。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -48,7 +48,7 @@ source_kind: experience
 
 | 输入/条件 | 从哪里确认 | 不适用或常见错误 |
 |---|---|---|
-| 核心用途 | 摘要与现场说明：先做 5 帧测试：头发、手指、透明物各一；每帧检查边缘，别等… | 转描不能替代表演。演员动作不清楚，描得再准也只是复制模糊；先拍清楚动作 |
+| 核心用途 | 摘要与现场说明：先做 5 帧测试：头发、手指、透明物各一；每帧检查边缘，别等 200 帧后才发现漂 | 转描不能替代表演。演员动作不清楚，描得再准也只是复制模糊；先拍清楚动作 |
 | 现场条件 | 现场做法：先做 5 帧测试：头发、手指、透明物各一 | 别用一张遮罩盖完整段；边缘一穿，后面每帧都要重做 |
 | 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
 
@@ -103,7 +103,7 @@ source_kind: experience
 
 ## 延伸
 
-<p><strong>10 分钟练习：</strong>拿一段 30 秒素材做 A/B，只改“先做 5 帧测试：头发、手指、透明物…”；记下一个时间码和一处差异，再决定是否保留。</p>
+<p><strong>10 分钟练习：</strong>拿一段 30 秒素材做 A/B，只改“先做 5 帧测试：头发、手指、透明物各一”；记下一个时间码和一处差异，再决定是否保留。</p>
 
 <!-- INTENT_SCOPE -->
 

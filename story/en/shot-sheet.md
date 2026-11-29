@@ -45,7 +45,7 @@ sources:
 
 ## Start with the answer
 
-Task：The sheet can change, but every change goes to camera…
+Task：The sheet can change, but every change goes to camera, sound and script supervisor
 
 Conclusion：Four columns are enough: number, framing, action, duration. If these are vague, the set will be chaos.
 
@@ -53,8 +53,8 @@ Conclusion：Four columns are enough: number, framing, action, duration. If thes
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Order by shoot sequence, not ed… | The sheet can change, but every change goes to camera, sound and script supervisor. Three people with three versions is worse than no sheet |
-| Field conditions | Field practice: Fill shots 1, 3, and 5 firs… | Do not draw what the camera cannot shoot; a board is not an illustration |
+| Core use | Summary and field note: Order by shoot sequence, not edit sequence, grouping the same camera and light to reduce moves | The sheet can change, but every change goes to camera, sound and script supervisor. Three people with three versions is worse than no sheet |
+| Field conditions | Field practice: Fill shots 1, 3, and 5 first, each with one verb and one duration | Do not draw what the camera cannot shoot; a board is not an illustration |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>The sheet can change, but every change goes to camera, sound and script supervisor. Three people with three versions is worse than no sheet.</p>
@@ -73,23 +73,23 @@ Conditions: Four columns are enough: number
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Fill shots 1, 3, and 5 first, each with one verb and one duration | Every shot has number, size, action, and seconds; no column… |
+| 1 | Fill shots 1, 3, and 5 first, each with one verb and one duration | Every shot has number, size, action, and seconds; no column is missing |
 | 2 | Cut or split any shot over eight seconds or without an action | No shot runs over eight seconds without an action. |
-| 3 | Read it aloud before rolling so camera and edit can repeat the order | A third person can repeat the shooting order from the… |
+| 3 | Read it aloud before rolling so camera and edit can repeat the order | A third person can repeat the shooting order from the sheet |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| The sheet can change, but every change goes to camera… | Fill shots 1, 3, and 5 first, each with one… | Cut or split any shot over eight seconds or without… | Every shot has number, size, action, and seconds; no column… |
-| Do not draw what the camera cannot shoot; a board… | Read it aloud before rolling so camera and edit can… | Check 1 is only staged (“Every shot has number, size… | No shot runs over eight seconds without an action. |
-| Four columns are enough: number | The sheet can change, but every change goes to camera… | Do not draw what the camera cannot shoot; a board… | A third person can repeat the shooting order from the… |
+| The sheet can change, but every change goes to camera, sound and script supervisor | Fill shots 1, 3, and 5 first, each with one verb and one duration | Cut or split any shot over eight seconds or without an action | Every shot has number, size, action, and seconds; no column is missing |
+| Do not draw what the camera cannot shoot; a board is not an illustration | Read it aloud before rolling so camera and edit can repeat the order | Check 1 is only staged (“Every shot has number, size, action, and seconds | No shot runs over eight seconds without an action. |
+| Four columns are enough: number | The sheet can change, but every change goes to camera, sound and script supervisor | Do not draw what the camera cannot shoot; a board is not an illustration | A third person can repeat the shooting order from the sheet |
 
 ## Failure and fix
 
 <p>Do not draw what the camera cannot shoot; a board is not an illustration.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Every shot has number, size, action, and secon…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“No shot runs over eight seconds without an act…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not draw what the camera cannot shoot; a board is not an illustration.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Every shot has number, size, action, and seconds”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“No shot runs over eight seconds without an action”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not draw what the camera cannot shoot; a board is not an illustration.</li></ul>
 
 ## Reusable output
 

@@ -15,7 +15,7 @@ canonical_path: /article/method-portfolio-empty/
 status: published
 diagram: /images/diagrams/zh/method-portfolio-empty.svg
 diagram_alt: 没有作品集的结构示意图。
-diagram_caption: 看“每条只展示一个能力：人物采访、产品质…”和“用同一套参数拍，保证质量稳定”两处，判断症状能不能被复述成一句可观察的话。
+diagram_caption: 看“每条只展示一个能力：人物采访、产品质感或叙事转折”和“用同一套参数拍，保证质量稳定”两处，判断症状能不能被复述成一句可观察的话。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -38,7 +38,7 @@ sources:
 <h2>图解</h2>
 <figure data-media-id="method-portfolio-empty-core">
   <img src="/images/diagrams/zh/method-portfolio-empty.svg" alt="没有作品集的结构示意图。">
-  <figcaption>看“每条只展示一个能力：人物采访、产品质…”和“用同一套参数拍，保证质量稳定”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
+  <figcaption>看“每条只展示一个能力：人物采访、产品质感或叙事转折”和“用同一套参数拍，保证质量稳定”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

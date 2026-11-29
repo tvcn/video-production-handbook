@@ -15,7 +15,7 @@ canonical_path: /article/fluid-head/
 status: published
 diagram: /images/diagrams/zh/fluid-head.svg
 diagram_alt: 液压云台：三脚架怎么跟的结构示意图。
-diagram_caption: 看“装完整机器，调好阻尼”和“做一次 3 秒起幅、5 秒横摇、3 …”两处，判断这个参数能不能对应到一个具体的拍摄问题。
+diagram_caption: 看“装完整机器，调好阻尼”和“做做一次 3 秒起幅、5 秒横摇、3 秒落幅，判断这台云台能不能摇得平顺、起停不顿”两处，判断这个参数能不能对应到一个具体的拍摄问题。
 difficulty: beginner
 stage: deep-guide
 depth: deep
@@ -32,7 +32,7 @@ source_kind: experience
 <!-- DIAGRAM_START -->
 <figure data-media-id="fluid-head-core">
   <img src="/images/diagrams/zh/fluid-head.svg" alt="液压云台：三脚架怎么跟的结构示意图。">
-  <figcaption>看“装完整机器，调好阻尼”和“做一次 3 秒起幅、5 秒横摇、3 …”两处，判断这个参数能不能对应到一个具体的拍摄问题。</figcaption>
+  <figcaption>看“装完整机器，调好阻尼”和“做做一次 3 秒起幅、5 秒横摇、3 秒落幅，判断这台云台能不能摇得平顺、起停不顿”两处，判断这个参数能不能对应到一个具体的拍摄问题。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->

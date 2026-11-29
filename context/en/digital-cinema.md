@@ -40,7 +40,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each…
+Task：Follow the order and keep a checkable record at each step
 
 Conclusion：Digital cinema removed film from projection; theaters began running from drives and servers.
 
@@ -87,17 +87,17 @@ Conditions: Digital cinema removed film from projection;
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Check whether the projector is DCI 2K or 4K | [ ] Projection resolution is identified as DCI 2K or… |
+| 1 | Check whether the projector is DCI 2K or 4K | [ ] Projection resolution is identified as DCI 2K or 4K |
 | 2 | Confirm P3 gamut and the server key's validity window | [ ] P3 gamut and key validity are recorded |
-| 3 | Note the absence of film weave but the presence of compression and key limits | [ ] One new digital failure point is named, such… |
+| 3 | Note the absence of film weave but the presence of compression and key limits | [ ] One new digital failure point is named, such as key or compression |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not hide a digital master's color-management error under a… | Check whether the projector is DCI 2K or 4K. | Confirm P3 gamut and the server key's validity window. | [ ] Projection resolution is identified as DCI 2K or… |
-| Do not assume digital projection has no limits; an expired… | Note the absence of film weave but the presence of… | Do not assume digital projection has no limits; an expired… | [ ] P3 gamut and key validity are recorded |
-| Digital cinema removed film from projection; | Follow the order and keep a checkable record at each… | Write one thing it still cannot do today. | [ ] One new digital failure point is named, such… |
+| Do not hide a digital master's color-management error under a film-grain preset | Check whether the projector is DCI 2K or 4K. | Confirm P3 gamut and the server key's validity window. | [ ] Projection resolution is identified as DCI 2K or 4K |
+| Do not assume digital projection has no limits; an expired key cancels the show | Note the absence of film weave but the presence of compression and key limits | Do not assume digital projection has no limits; an expired key cancels the show | [ ] P3 gamut and key validity are recorded |
+| Digital cinema removed film from projection; | Follow the order and keep a checkable record at each step | Write one thing it still cannot do today. | [ ] One new digital failure point is named, such as key or compression |
 
 ## Failure and fix
 

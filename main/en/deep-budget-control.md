@@ -43,7 +43,7 @@ sources:
 
 ## Start with the answer
 
-Task：A small team takes a three-minute brand film: four delivery…
+Task：A small team takes a three-minute brand film: four delivery versions, two shoot days, one actor and one location
 
 Conclusion：A budget is not one total. Separate the quote, the reserve and the change order so overruns have a place to show up.
 
@@ -60,15 +60,15 @@ Conclusion：A budget is not one total. Separate the quote, the reserve and the 
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Confirm gear, scene and acceptanc… | This works for custom projects with changes and multiple deliverables. It is not for fixed-price catalogue work, and it does not replace a contract, tax advice or insurance. If the client budget is fixed, cut scope before cutting the reserve; if scope cannot be cut, state in writing that changes are billed separately |
-| Field conditions | Field practice: Variables have no unit price:… | Conclusions may fail when conditions change |
+| Core use | Summary and field note: Confirm gear, scene and acceptance column | This works for custom projects with changes and multiple deliverables. It is not for fixed-price catalogue work, and it does not replace a contract, tax advice or insurance. If the client budget is fixed, cut scope before cutting the reserve; if scope cannot be cut, state in writing that changes are billed separately |
+| Field conditions | Field practice: Variables have no unit price: actor reschedule, extra location and extra versions have no number, so they become “we will figure it out later” | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>This works for custom projects with changes and multiple deliverables. It is not for fixed-price catalogue work, and it does not replace a contract, tax advice or insurance. If the client budget is fixed, cut scope before cutting the reserve; if scope cannot be cut, state in writing that changes are billed separately.</p>
 
 ## Do this
 
-Variables have no unit price: actor reschedule, extra location and…
+Variables have no unit price: actor reschedule, extra location and extra versions have no number, so they become “we will figure it out later”
 
 ## Worked example
 
@@ -76,17 +76,17 @@ Conditions: A budget is not one total.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Variables have no unit price: actor reschedule, extra location and extra versions have no number, so they become “we will figure it out later” | Every variable on the quote has a unit price and… |
-| 2 | Reserve below 10%: the problem is not thin margin; there is no slot for change, so the first change eats post | The risk reserve is at least 15% and has not… |
-| 3 | Payment and delivery milestones do not match: if 70% is collected only after delivery, the team has no leverage by the third revision | There are at least three payment milestones, each tied to… |
+| 1 | Variables have no unit price: actor reschedule, extra location and extra versions have no number, so they become “we will figure it out later” | Every variable on the quote has a unit price and a clear included/excluded note |
+| 2 | Reserve below 10%: the problem is not thin margin; there is no slot for change, so the first change eats post | The risk reserve is at least 15% and has not been scheduled away |
+| 3 | Payment and delivery milestones do not match: if 70% is collected only after delivery, the team has no leverage by the third revision | There are at least three payment milestones, each tied to an inspectable deliverable |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This works for custom projects with changes and multiple deliverables.… | Variables have no unit price: actor reschedule, extra location and… | Reserve below 10%: the problem is not thin margin; there… | Every variable on the quote has a unit price and… |
-| This works for custom projects with changes and multiple deliverables.… | Payment and delivery milestones do not match: if 70% is… | Sealing everything into one total: it feels simple to the… | The risk reserve is at least 15% and has not… |
-| A budget is not one total. | A small team takes a three-minute brand film: four delivery… | Shooting before the paper exists: once the scene is shot… | There are at least three payment milestones, each tied to… |
+| This works for custom projects with changes and multiple deliverables. It is not for fixed-price catalogue work, and it does not replace a contract, tax advice or insurance | Variables have no unit price: actor reschedule, extra location and extra versions have no number, so they become “we will figure it out later” | Reserve below 10%: the problem is not thin margin; there is no slot for change, so the first change eats post | Every variable on the quote has a unit price and a clear included/excluded note |
+| This works for custom projects with changes and multiple deliverables. It is not for fixed-price catalogue work, and it does not replace a contract, tax advice or insurance | Payment and delivery milestones do not match: if 70% is collected only after delivery, the team has no leverage by the third revision | Sealing everything into one total: it feels simple to the client and professional to the team | The risk reserve is at least 15% and has not been scheduled away |
+| A budget is not one total. | A small team takes a three-minute brand film: four delivery versions, two shoot days, one actor and one location | Shooting before the paper exists: once the scene is shot and the client says it was not included, the team has no evidence and concedes | There are at least three payment milestones, each tied to an inspectable deliverable |
 
 ## Failure and fix
 

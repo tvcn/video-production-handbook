@@ -90,9 +90,9 @@ Conditions: A six-minute wedding film with two cameras
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This is an anonymized composite review. | Thirty seconds before the vows, the lav was knocked off… | Thirty seconds before the vows, the lav was knocked off… | Do entrance, rings, and vows each have a safe camera? |
-| This is an anonymized composite review. | Thirty seconds before the vows, the lav was knocked off… | We forgot a dedicated mic for the officiant and relied… | Are vows on an independent recorder? |
-| A six-minute wedding film with two cameras | This is an anonymized composite review. | This English page keeps mainland-China examples where they are part… | Is the officiant mic'd? |
+| This is an anonymized composite review. | Thirty seconds before the vows, the lav was knocked off by the dress strap and the signal dropped | Thirty seconds before the vows, the lav was knocked off by the dress strap and the signal dropped | Do entrance, rings, and vows each have a safe camera? |
+| This is an anonymized composite review. | Thirty seconds before the vows, the lav was knocked off by the dress strap and the signal dropped | We forgot a dedicated mic for the officiant and relied on the room mic | Are vows on an independent recorder? |
+| A six-minute wedding film with two cameras | This is an anonymized composite review. | This English page keeps mainland-China examples where they are part of the method | Is the officiant mic'd? |
 
 ## Failure and fix
 

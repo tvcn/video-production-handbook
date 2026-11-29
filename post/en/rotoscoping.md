@@ -40,7 +40,7 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：Edge hardness follows the plate: live action has motion blur…
+Task：Edge hardness follows the plate: live action has motion blur, so keep some
 
 Conclusion：Rotoscoping is not one drag. Hair, fingers, and transparency need frame-by-frame work.
 
@@ -51,8 +51,8 @@ Conclusion：Rotoscoping is not one drag. Hair, fingers, and transparency need f
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Test five frames first: hair, f… | Rotoscoping cannot replace performance. If the action is unclear, accurate tracing copies the confusion; shoot it clearly first |
-| Field conditions | Field practice: Test five frames: hair, fin… | Do not use one mask for the whole shot; once the edge fails, every later frame needs rework |
+| Core use | Summary and field note: Test five frames first: hair, fingers, and something transparent | Rotoscoping cannot replace performance. If the action is unclear, accurate tracing copies the confusion; shoot it clearly first |
+| Field conditions | Field practice: Test five frames: hair, fingers, and a transparent object | Do not use one mask for the whole shot; once the edge fails, every later frame needs rework |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Rotoscoping cannot replace performance. If the action is unclear, accurate tracing copies the confusion; shoot it clearly first.</p>
@@ -69,23 +69,23 @@ Conditions: Rotoscoping is not one drag.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Test five frames: hair, fingers, and a transparent object | In the five-frame test, hair, fingers, and transparent edges are… |
-| 2 | Check each edge and confirm the mask does not eat the subject | The mask neither eats the subject nor leaves background on… |
-| 3 | Only then cover the full shot; do not discover drift at frame 200 | After covering the shot, three random frames show no sudden… |
+| 1 | Test five frames: hair, fingers, and a transparent object | In the five-frame test, hair, fingers, and transparent edges are clean |
+| 2 | Check each edge and confirm the mask does not eat the subject | The mask neither eats the subject nor leaves background on the edge |
+| 3 | Only then cover the full shot; do not discover drift at frame 200 | After covering the shot, three random frames show no sudden warp or drift |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Rotoscoping cannot replace performance. | Test five frames: hair, fingers, and a transparent object. | Check each edge and confirm the mask does not eat… | In the five-frame test, hair, fingers, and transparent edges are… |
-| Do not use one mask for the whole shot; once… | Only then cover the full shot; do not discover drift… | Check 1 is only staged (“In the five-frame test, hair… | The mask neither eats the subject nor leaves background on… |
-| Rotoscoping is not one drag. | Edge hardness follows the plate: live action has motion blur… | Do not use one mask for the whole shot; once… | After covering the shot, three random frames show no sudden… |
+| Rotoscoping cannot replace performance. | Test five frames: hair, fingers, and a transparent object. | Check each edge and confirm the mask does not eat the subject | In the five-frame test, hair, fingers, and transparent edges are clean |
+| Do not use one mask for the whole shot; once the edge fails, every later frame needs rework | Only then cover the full shot; do not discover drift at frame 200 | Check 1 is only staged (“In the five-frame test, hair, fingers, and transparent edges are clean | The mask neither eats the subject nor leaves background on the edge |
+| Rotoscoping is not one drag. | Edge hardness follows the plate: live action has motion blur, so keep some | Do not use one mask for the whole shot; once the edge fails, every later frame needs rework | After covering the shot, three random frames show no sudden warp or drift |
 
 ## Failure and fix
 
 <p>Do not use one mask for the whole shot; once the edge fails, every later frame needs rework.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“In the five-frame test, hair, fingers, and tra…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The mask neither eats the subject nor leaves b…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use one mask for the whole shot; once the edge fails, every later frame needs rework.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“In the five-frame test, hair, fingers, and transparent edges are clean”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The mask neither eats the subject nor leaves background on the edge”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use one mask for the whole shot; once the edge fails, every later frame needs rework.</li></ul>
 
 ## Reusable output
 

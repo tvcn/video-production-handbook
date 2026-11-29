@@ -45,7 +45,7 @@ sources:
 
 ## Start with the answer
 
-Task：Post blur follows motion direction and length; a uniform blur…
+Task：Post blur follows motion direction and length; a uniform blur over everything looks like fog
 
 Conclusion：Stop-motion blur comes from double exposure or post compositing, not a lower frame rate.
 
@@ -56,7 +56,7 @@ Conclusion：Stop-motion blur comes from double exposure or post compositing, no
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Shoot each pose twice and move… | Not every stop-motion shot needs blur. Frame-by-frame sharpness is also a style; choose the style before adding it |
+| Core use | Summary and field note: Shoot each pose twice and move the moving parts two or three millimeters on the second pass | Not every stop-motion shot needs blur. Frame-by-frame sharpness is also a style; choose the style before adding it |
 | Field conditions | Field practice: Shoot each pose twice | Do not lower the frame rate for blur; that creates stutter, not motion blur |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
@@ -74,7 +74,7 @@ Conditions: Stop-motion blur comes from double exposure or post compositing
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Shoot each pose twice | Each pose has two exposures and the second moves two… |
+| 1 | Shoot each pose twice | Each pose has two exposures and the second moves two to three millimeters |
 | 2 | Move the moving part two to three millimeters on the second pass | The blended blur has direction matching the motion. |
 | 3 | Blend the two frames in post for directional blur | No fake blur comes from a lower frame rate. |
 
@@ -82,15 +82,15 @@ Conditions: Stop-motion blur comes from double exposure or post compositing
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Not every stop-motion shot needs blur. | Shoot each pose twice. | Move the moving part two to three millimeters on the… | Each pose has two exposures and the second moves two… |
-| Do not lower the frame rate for blur; that creates… | Blend the two frames in post for directional blur. | Check 1 is only staged (“Each pose has two exposures… | The blended blur has direction matching the motion. |
-| Stop-motion blur comes from double exposure or post compositing | Post blur follows motion direction and length; a uniform blur… | Do not lower the frame rate for blur; that creates… | No fake blur comes from a lower frame rate. |
+| Not every stop-motion shot needs blur. | Shoot each pose twice. | Move the moving part two to three millimeters on the second pass | Each pose has two exposures and the second moves two to three millimeters |
+| Do not lower the frame rate for blur; that creates stutter, not motion blur | Blend the two frames in post for directional blur. | Check 1 is only staged (“Each pose has two exposures and the second moves two to three millimeters | The blended blur has direction matching the motion. |
+| Stop-motion blur comes from double exposure or post compositing | Post blur follows motion direction and length; a uniform blur over everything looks like fog | Do not lower the frame rate for blur; that creates stutter, not motion blur | No fake blur comes from a lower frame rate. |
 
 ## Failure and fix
 
 <p>Do not lower the frame rate for blur; that creates stutter, not motion blur.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Each pose has two exposures and the second mov…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The blended blur has direction matching the mo…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not lower the frame rate for blur; that creates stutter, not motion blur.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Each pose has two exposures and the second moves two to three millimeters”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The blended blur has direction matching the motion”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not lower the frame rate for blur; that creates stutter, not motion blur.</li></ul>
 
 ## Reusable output
 

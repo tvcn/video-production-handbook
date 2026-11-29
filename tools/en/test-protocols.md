@@ -43,7 +43,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：These ten protocols are for people with gear, not a…
+Task：These ten protocols are for people with gear, not a lab score sheet
 
 Conclusion：Reproducible steps, raw-data fields and pass lines for ten tests. Without gear, write “not measured”; do not invent numbers.
 
@@ -110,13 +110,13 @@ Conditions: Reproducible steps
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| These ten protocols are for people with gear, not a… | Change one variable at a time; lock everything else | Shoot a baseline first, then the variable; at least two… | [ ] Test Protocol Library: Ten Reproducible On-Set Tests |
-| These ten protocols are for people with gear, not a… | Record failures, not only successes | These ten protocols are for people with gear, not a… | [ ] Source boundary and conditions are written down |
-| Reproducible steps | These ten protocols are for people with gear, not a… | Example: 2026-11-23; test RS-01; body A7S3 / firmware 2.0; lens… | [ ] Test Protocol Library: Ten Reproducible On-Set Tests |
+| These ten protocols are for people with gear, not a lab score sheet | Change one variable at a time; lock everything else | Shoot a baseline first, then the variable; at least two takes per condition | [ ] Test Protocol Library: Ten Reproducible On-Set Tests |
+| These ten protocols are for people with gear, not a lab score sheet | Record failures, not only successes | These ten protocols are for people with gear, not a lab score sheet | [ ] Source boundary and conditions are written down |
+| Reproducible steps | These ten protocols are for people with gear, not a lab score sheet | Example: 2026-11-23; test RS-01; body A7S3 / firmware 2.0; lens 24mm | [ ] Test Protocol Library: Ten Reproducible On-Set Tests |
 
 ## Failure and fix
 
-These ten protocols are for people with gear, not a…
+These ten protocols are for people with gear, not a lab score sheet
 
 ## Check
 

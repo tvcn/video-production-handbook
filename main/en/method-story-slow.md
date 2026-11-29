@@ -40,7 +40,7 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：If the character is not established, speeding up only makes…
+Task：If the character is not established, speeding up only makes it less clear
 
 Conclusion：Cut the first thirty seconds and start where someone is already acting; context can wait.
 
@@ -63,8 +63,8 @@ Conclusion：Cut the first thirty seconds and start where someone is already act
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Cut the first thirty seconds an… | This page only covers “The Opening Is Too Slow”; it does not replace The Subtitles Are Hard to Read, The Thumbnail Gets No Clicks, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
-| Field conditions | Field practice: Only atmosphere: the openin… | Do not narrate the backstory in voice-over or titles; the audience came to watch action |
+| Core use | Summary and field note: Cut the first thirty seconds and start where the character is already doing something | This page only covers “The Opening Is Too Slow”; it does not replace The Subtitles Are Hard to Read, The Thumbnail Gets No Clicks, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
+| Field conditions | Field practice: Only atmosphere: the opening is a wide shot, titles and music, and nobody wants anything yet | Do not narrate the backstory in voice-over or titles; the audience came to watch action |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -75,21 +75,21 @@ Conclusion：Cut the first thirty seconds and start where someone is already act
 
 ## Worked example
 
-Conditions: Cut the first thirty seconds and start where someone is…
+Conditions: Cut the first thirty seconds and start where someone is already acting
 
 | Step | Operation | Observable result |
 |---|---|---|
 | 1 | Only atmosphere: the opening is a wide shot, titles and music, and nobody wants anything yet. Move the first person with a goal earlier | The film starts where the character is already doing something. |
 | 2 | Only explanation: narration explains backstory while nothing happens. Delete it and replace it with a visible action | The first thirty seconds hold one question and one action. |
-| 3 | Late conflict: the character meets the obstacle after 30 seconds. Put the obstacle in the first shot | Backstory is split into two or three beats inside later… |
+| 3 | Late conflict: the character meets the obstacle after 30 seconds. Put the obstacle in the first shot | Backstory is split into two or three beats inside later actions |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “The Opening Is Too Slow”; it… | Find the first shot where the character must act, and… | Split the backstory into two or three beats and hide… | The film starts where the character is already doing something. |
-| Do not narrate the backstory in voice-over or titles; the… | Keep only one question and one action in the first… | Do not narrate the backstory in voice-over or titles; the… | The first thirty seconds hold one question and one action. |
-| Cut the first thirty seconds and start where someone is… | If the character is not established, speeding up only makes… | Do not narrate the backstory in voice-over or titles; the… | Backstory is split into two or three beats inside later… |
+| This page only covers “The Opening Is Too Slow”; it does not replace The Subtitles Are Hard to Read, The Thumbnail Gets No Clicks, 16mm: Cinema Left the Theater | Find the first shot where the character must act, and start there | Split the backstory into two or three beats and hide them inside later actions | The film starts where the character is already doing something. |
+| Do not narrate the backstory in voice-over or titles; the audience came to watch action | Keep only one question and one action in the first thirty seconds | Do not narrate the backstory in voice-over or titles; the audience came to watch action | The first thirty seconds hold one question and one action. |
+| Cut the first thirty seconds and start where someone is already acting | If the character is not established, speeding up only makes it less clear | Do not narrate the backstory in voice-over or titles; the audience came to watch action | Backstory is split into two or three beats inside later actions |
 
 ## Failure and fix
 

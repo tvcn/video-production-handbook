@@ -41,7 +41,7 @@ sources:
 
 ## Start with the answer
 
-Task：Fix three variables: ninety seconds, RED/Douyin, and the goal is…
+Task：Fix three variables: ninety seconds, RED/Douyin, and the goal is one discovery
 
 Conclusion：An eight-beat breakdown of a ninety-second travel vlog: action, place, task, obstacle, failure, discovery, quiet, exit.
 
@@ -74,7 +74,7 @@ Conclusion：An eight-beat breakdown of a ninety-second travel vlog: action, pla
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Core use | Summary and field note: Confirm gear, scene and accepta… | This page only covers “Vlog Breakdown: One Discovery in Ninety Seconds”; it does not replace Vlog Structure: Give the Place a Reason, Vlog Template: Go, Meet, Change, Adjusting Actors: Give Verbs, Not Adjectives. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Fix Three Variables First” section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S15] [TikTok: Community Guidelines](https://www.tiktok.com/community-guidelines/en/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Timecode Breakdown: 8 Beats” section against TikTok community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Read the Structure” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
-| Field conditions | Field practice: 0:00–0:03 | Picture: an act… | Conclusions may fail when conditions change |
+| Field conditions | Field practice: 0:00–0:03 | Picture: an action already happening: running, opening a door, boarding | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -96,13 +96,13 @@ Conditions: An eight-beat breakdown of a ninety-second travel vlog: action
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Vlog Breakdown: One Discovery in Ninety… | 0:00–0:03 | 0:03–0:10 | Action in the first three seconds, not a drone. |
-| This page only covers “Vlog Breakdown: One Discovery in Ninety… | 0:10–0:25 | This page only covers “Vlog Breakdown: One Discovery in Ninety… | Within ten seconds: where, with whom, what for. |
-| An eight-beat breakdown of a ninety-second travel vlog: action | Fix three variables: ninety seconds, RED/Douyin, and the goal is… | The note covers listed conditions only, not a lab test | One thing per location. |
+| This page only covers “Vlog Breakdown: One Discovery in Ninety Seconds” | 0:00–0:03 | 0:03–0:10 | Action in the first three seconds, not a drone. |
+| This page only covers “Vlog Breakdown: One Discovery in Ninety Seconds” | 0:10–0:25 | This page only covers “Vlog Breakdown: One Discovery in Ninety Seconds” | Within ten seconds: where, with whom, what for. |
+| An eight-beat breakdown of a ninety-second travel vlog: action | Fix three variables: ninety seconds, RED/Douyin, and the goal is one discovery | The note covers listed conditions only, not a lab test | One thing per location. |
 
 ## Failure and fix
 
-This page only covers “Vlog Breakdown: One Discovery in Ninety…
+This page only covers “Vlog Breakdown: One Discovery in Ninety Seconds”
 
 ## Check
 

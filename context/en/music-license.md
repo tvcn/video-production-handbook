@@ -43,7 +43,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each…
+Task：Follow the order and keep a checkable record at each step
 
 Conclusion：“I bought the song” does not mean “I can use it commercially.” Film projects must separate sync (recording into the film), performance (public playback), mechanical (copying audio), and master rights.
 
@@ -96,9 +96,9 @@ Conditions: current China mainland statutes, platform rules and public cases; no
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page covers music clearance for commercial video in China… | Use, media, territory, term are written | Composition and master cleared separately | [ ] Music Licensing: Sync, Performance, and Platform Libraries |
-| This page covers music clearance for commercial video in China… | Platform library scope is confirmed | This page covers music clearance for commercial video in China… | [ ] Source boundary and conditions are written down |
-| “I bought the song” does not mean “I can use… | Follow the order and keep a checkable record at each… | The experience note covers listed conditions only, not a lab… | Use, media, territory, term are written. |
+| This page covers music clearance for commercial video in China mainland | Use, media, territory, term are written | Composition and master cleared separately | [ ] Music Licensing: Sync, Performance, and Platform Libraries |
+| This page covers music clearance for commercial video in China mainland | Platform library scope is confirmed | This page covers music clearance for commercial video in China mainland | [ ] Source boundary and conditions are written down |
+| “I bought the song” does not mean “I can use it commercially | Follow the order and keep a checkable record at each step | The experience note covers listed conditions only, not a lab test | Use, media, territory, term are written. |
 
 ## Failure and fix
 

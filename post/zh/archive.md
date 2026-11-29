@@ -15,7 +15,7 @@ canonical_path: /article/archive/
 status: published
 diagram: /images/diagrams/zh/archive.svg
 diagram_alt: 归档：三年后还能打开的结构示意图。
-diagram_caption: 看“归档三件：素材、项目文件、说明”和“说明写软件版本、插件、LUT 和恢复…”两处，判断剪掉一个镜头后，节奏是更快还是更乱。
+diagram_caption: 看“归档三件：素材、项目文件、说明”和“说明写软件版本、插件、LUT 和恢复步骤”两处，判断剪掉一个镜头后，节奏是更快还是更乱。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -36,7 +36,7 @@ sources:
 <h2>图解</h2>
 <figure data-media-id="archive-core">
   <img src="/images/diagrams/zh/archive.svg" alt="归档：三年后还能打开的结构示意图。">
-  <figcaption>看“归档三件：素材、项目文件、说明”和“说明写软件版本、插件、LUT 和恢复…”两处，判断剪掉一个镜头后，节奏是更快还是更乱。</figcaption>
+  <figcaption>看“归档三件：素材、项目文件、说明”和“说明写软件版本、插件、LUT 和恢复步骤”两处，判断剪掉一个镜头后，节奏是更快还是更乱。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -53,7 +53,7 @@ sources:
 
 | 输入/条件 | 从哪里确认 | 不适用或常见错误 |
 |---|---|---|
-| 核心用途 | 摘要与现场说明：归档三件：素材、项目文件、说明；说明写软件版本、插件、LUT、… | 归档不是把所有版本都塞进去。只留最终工程和必要素材；旧版本另存，否则包大到没人敢开 |
+| 核心用途 | 摘要与现场说明：归档三件：素材、项目文件、说明；说明写软件版本、插件、LUT、恢复步骤，抽一个文件试恢复 | 归档不是把所有版本都塞进去。只留最终工程和必要素材；旧版本另存，否则包大到没人敢开 |
 | 现场条件 | 现场做法：归档三件：素材、项目文件、说明 | 别只存素材不存项目；三年后你只有一堆打不开的卡 |
 | 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
 

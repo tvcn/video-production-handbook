@@ -15,7 +15,7 @@ canonical_path: /article/event-structure/
 status: published
 diagram: /images/diagrams/zh/event-structure.svg
 diagram_alt: 活动片结构：先给结果，再给过程的结构示意图。
-diagram_caption: 看“开场 10 秒给结果：人数、成交或落…”和“再给三个现场亮点”两处，判断前三秒给出的理由，能不能撑到结尾。
+diagram_caption: 看“开场 10 秒给结果：人数、成交或落幕”和“再给三个现场亮点”两处，判断前三秒给出的理由，能不能撑到结尾。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -39,7 +39,7 @@ source_kind: sourced
 <h2>图解</h2>
 <figure data-media-id="event-structure-core">
   <img src="/images/diagrams/zh/event-structure.svg" alt="活动片结构：先给结果，再给过程的结构示意图。">
-  <figcaption>看“开场 10 秒给结果：人数、成交或落…”和“再给三个现场亮点”两处，判断前三秒给出的理由，能不能撑到结尾。</figcaption>
+  <figcaption>看“开场 10 秒给结果：人数、成交或落幕”和“再给三个现场亮点”两处，判断前三秒给出的理由，能不能撑到结尾。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -108,7 +108,7 @@ source_kind: sourced
 
 ## 延伸
 
-<p><strong>10 分钟练习：</strong>拆一条 30 秒参考片，标出“开场 10 秒给结果：人数、成交或落…”和“再给三个现场亮点”的时间点；再写一句：如果删掉其中一个，片子还成立吗？</p>
+<p><strong>10 分钟练习：</strong>拆一条 30 秒参考片，标出“开场 10 秒给结果：人数、成交或落幕”和“再给三个现场亮点”的时间点；再写一句：如果删掉其中一个，片子还成立吗？</p>
 
 ## 可复用产出
 

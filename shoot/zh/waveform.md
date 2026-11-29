@@ -15,7 +15,7 @@ canonical_path: /article/waveform/
 status: published
 diagram: /images/diagrams/zh/waveform.svg
 diagram_alt: 波形图：看曝光，不靠感觉的结构示意图。
-diagram_caption: 看“先把人脸放进 55 到 65 IRE…”和“再把天空或窗户压到 95 IRE 以…”两处，判断高光、肤色和声音有没有被同时保住。
+diagram_caption: 看“先把人脸放进 55 到 65 IRE 的区间”和“再把天空或窗户压到 95 IRE 以下，保住细节”两处，判断高光、肤色和声音有没有被同时保住。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -38,7 +38,7 @@ sources:
 <h2>图解</h2>
 <figure data-media-id="waveform-core">
   <img src="/images/diagrams/zh/waveform.svg" alt="波形图：看曝光，不靠感觉的结构示意图。">
-  <figcaption>看“先把人脸放进 55 到 65 IRE…”和“再把天空或窗户压到 95 IRE 以…”两处，判断高光、肤色和声音有没有被同时保住。</figcaption>
+  <figcaption>看“先把人脸放进 55 到 65 IRE 的区间”和“再把天空或窗户压到 95 IRE 以下，保住细节”两处，判断高光、肤色和声音有没有被同时保住。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -55,7 +55,7 @@ sources:
 
 | 输入/条件 | 从哪里确认 | 不适用或常见错误 |
 |---|---|---|
-| 核心用途 | 摘要与现场说明：人脸放在 55 到 65 IRE，天空压在 95 以下。波形顶… | 波形不是构图和表演的裁判。逆光剪影、夜景和风格化低对比都可能“波形难看但画面成立”，最终仍要回放判断 |
+| 核心用途 | 摘要与现场说明：人脸放在 55 到 65 IRE，天空压在 95 以下。波形顶到天花板时，先减一档光或加 ND，不要指望后期拉回来 | 波形不是构图和表演的裁判。逆光剪影、夜景和风格化低对比都可能“波形难看但画面成立”，最终仍要回放判断 |
 | 现场条件 | 现场做法：先把人脸放进 55 到 65 IRE 的区间 | 别让波形顶到天花板还指望后期拉回来；高光一死就救不回 |
 | 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
 
@@ -105,7 +105,7 @@ sources:
 
 ## 延伸
 
-<p><strong>10 分钟练习：</strong>用同一扇窗拍三条 10 秒，只改“先把人脸放进 55 到 65 IRE…”；比较高光、肤色和背景，选一条能直接剪的。</p>
+<p><strong>10 分钟练习：</strong>用同一扇窗拍三条 10 秒，只改“先把人脸放进 55 到 65 IRE 的区间”；比较高光、肤色和背景，选一条能直接剪的。</p>
 
 <!-- DEEP_DIVE_START -->
 ## 深读

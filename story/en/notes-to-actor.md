@@ -40,7 +40,7 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：For “Notes to Actors: One Executable Sentence”, check three directions…
+Task：For “Notes to Actors: One Executable Sentence”, check three directions first
 
 Conclusion：One executable sentence is enough for an actor; three suggestions add up to none.
 
@@ -60,8 +60,8 @@ Conclusion：One executable sentence is enough for an actor; three suggestions a
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Write the note as one change fo… | This page only covers “Notes to Actors: One Executable Sentence”; it does not replace Escalation: Same Wall, Higher Cost, Performance Scale: Closer Camera, Smaller Action, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## Experience note Experience note:This page draws on 7 table reads, rehearsals or on-set reviews with one lead and a two-to-three-person crew; it covers the decisions and actions for “Notes to Actors: One Executable Sentence”, not an external laboratory test, multi-camera, union crews, stunts or high-risk sets |
-| Field conditions | Field practice: Write the next take as one… | Do not give three notes at once; the actor can execute one |
+| Core use | Summary and field note: Write the note as one change for the next take: walk half a beat slower, look at the cup before the person | This page only covers “Notes to Actors: One Executable Sentence”; it does not replace Escalation: Same Wall, Higher Cost, Performance Scale: Closer Camera, Smaller Action, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## Experience note Experience note:This page draws on 7 table reads, rehearsals or on-set reviews with one lead and a two-to-three-person crew; it covers the decisions and actions for “Notes to Actors: One Executable Sentence”, not an external laboratory test, multi-camera, union crews, stunts or high-risk sets |
+| Field conditions | Field practice: Write the next take as one change: walk half a beat slower | Do not give three notes at once; the actor can execute one |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -72,15 +72,15 @@ Conclusion：One executable sentence is enough for an actor; three suggestions a
 
 ## Worked example
 
-Reproduce once with this page's object: Write the next take as one change: walk half a…
+Reproduce once with this page's object: Write the next take as one change: walk half a beat slower
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Notes to Actors: One Executable Sentence”… | Write the next take as one change: walk half a… | Or eyes go to the cup first, then the person. | Each note contains one executable action. |
-| Do not give three notes at once; the actor can… | Say it, let the actor do it, and stop adding… | Check 1 is only staged (“Each note contains one executable… | The actor can do it immediately without asking “how exactly.” |
-| One executable sentence is enough for an actor; | For “Notes to Actors: One Executable Sentence”, check three directions… | With “Notes to Actors: One Executable Sentence”, these three moves… | The next take changes only that one thing and holds… |
+| This page only covers “Notes to Actors: One Executable Sentence”, not an external laboratory test, multi-camera, union crews, stunts or high-risk sets | Write the next take as one change: walk half a beat slower | Or eyes go to the cup first, then the person. | Each note contains one executable action. |
+| Do not give three notes at once; the actor can execute one | Say it, let the actor do it, and stop adding explanation | Check 1 is only staged (“Each note contains one executable action”) | The actor can do it immediately without asking “how exactly.” |
+| One executable sentence is enough for an actor; | For “Notes to Actors: One Executable Sentence”, check three directions first | With “Notes to Actors: One Executable Sentence”, these three moves make it worse | The next take changes only that one thing and holds the rest |
 
 ## Failure and fix
 
@@ -88,7 +88,7 @@ Reproduce once with this page's object: Write the next take as one change: walk 
 
 <p>With “Notes to Actors: One Executable Sentence”, these three moves make it worse. Pick one replacement action and do not change three variables at once.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Failure</th><th>Why it gets worse</th><th>Replace with</th></tr></thead><tbody><tr><td>Say “be more natural”</td><td>The actor does not know natural toward what</td><td>Give a concrete action</td></tr><tr><td>Give five notes</td><td>Only the last one survives</td><td>One at a time</td></tr><tr><td>Criticise in front of the crew</td><td>The actor defends and tightens</td><td>Give notes privately</td></tr></tbody></table></div>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Each note contains one executable action”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The actor can do it immediately without asking…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not give three notes at once; the actor can execute one.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Each note contains one executable action”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The actor can do it immediately without asking “how exactly”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not give three notes at once; the actor can execute one.</li></ul>
 
 ## Reusable output
 
