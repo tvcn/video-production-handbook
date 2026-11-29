@@ -36,7 +36,7 @@ sources:
 <p>A vlog template runs departure, encounter, change; the change can be small but must happen.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="vlog-template-core">
   <img src="/images/diagrams/en/vlog-template.svg" alt="Structure diagram for Vlog Template: Go, Meet, Change.">
   <figcaption>Watch “Open with the reason for departure.” and “Capture the person or event encountered, letting surprise”; judge whether the reason given in the first three seconds still holds at the end.</figcaption>
 </figure>
@@ -44,9 +44,15 @@ sources:
 
 ## Start with the answer
 
-Task: turn Vlog Template: Go, Meet, Change into one executable work judgement instead of staying at the level of specs or labels.
+Task：Reason: why this place, this time? One line.
 
-Conclusion: Go, meet, change. The change can be small, but it must happen. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Go, meet, change. The change can be small, but it must happen.
+
+<p><strong>A usable 60-second segment table</strong></p>
+<div class="table-wrap"><table class="template-table"><thead><tr><th>Segment</th><th>Time</th><th>Picture</th><th>Sound / pass line</th></tr></thead><tbody><tr><td>Reason</td><td>0–5s</td><td>The person is already moving, not an aerial landscape</td><td>One “why I came” line; no epic music</td></tr><tr><td>Departure</td><td>5–20s</td><td>First action: buy a ticket, board, open a door</td><td>Ambience; establish the space</td></tr><tr><td>Encounter</td><td>20–40s</td><td>An unplanned person or event enters</td><td>Keep the unexpected sync sound; no all-narration</td></tr><tr><td>Change</td><td>40–55s</td><td>A small decision produces a visible action</td><td>The change happens on screen, not in explanation</td></tr><tr><td>Look back</td><td>55–60s</td><td>The person pauses and looks at the space left behind</td><td>One true line; no life summary</td></tr></tbody></table></div>
+
+<p><strong>Fill three lines before rolling</strong></p>
+<ul><li><strong>Reason:</strong> why this place, this time? One line.</li><li><strong>Unexpected:</strong> what might happen today? Write two options; do not force them.</li><li><strong>Change:</strong> what will the person do differently at the end?</li></ul>
 
 ## Conditions
 
@@ -56,18 +62,51 @@ Conclusion: Go, meet, change. The change can be small, but it must happen. See t
 | Field conditions | Field practice: Reason: why this place, thi… | Do not put the change only in voiceover; if the picture does not change, viewers do not believe it |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+## Do this
+
+<p>Reason to go, someone or something met, one small change. The change can be deciding to stay for a meal.</p>
+
+<ol><li>Open with the reason for departure.</li><li>Capture the person or event encountered, letting surprise in.</li><li>Land on a small change, such as deciding to stay for a meal.</li></ol>
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: change.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Reason: why this place, this time? One line | The action can be restated and its basis identified |
-| 2 | Unexpected: what might happen today? Write two options; do not force them | The action can be restated and its basis identified |
-| 3 | Change: what will the person do differently at the end? | The action can be restated and its basis identified |
+| 1 | Reason: why this place, this time? One line | The opening states why the trip happens before scenery. |
+| 2 | Unexpected: what might happen today? Write two options; do not force them | The middle includes an unplanned person or event. |
+| 3 | Change: what will the person do differently at the end? | The ending shows a visible small change without voiceover finishing… |
 
-<section><h2 id="section-1">A usable 60-second segment table</h2><div class="table-wrap"><table class="template-table"><thead><tr><th>Segment</th><th>Time</th><th>Picture</th><th>Sound / pass line</th></tr></thead><tbody><tr><td>Reason</td><td>0–5s</td><td>The person is already moving, not an aerial landscape</td><td>One “why I came” line; no epic music</td></tr><tr><td>Departure</td><td>5–20s</td><td>First action: buy a ticket, board, open a door</td><td>Ambience; establish the space</td></tr><tr><td>Encounter</td><td>20–40s</td><td>An unplanned person or event enters</td><td>Keep the unexpected sync sound; no all-narration</td></tr><tr><td>Change</td><td>40–55s</td><td>A small decision produces a visible action</td><td>The change happens on screen, not in explanation</td></tr><tr><td>Look back</td><td>55–60s</td><td>The person pauses and looks at the space left behind</td><td>One true line; no life summary</td></tr></tbody></table></div><h2 id="section-2">Fill three lines before rolling</h2><ul><li><strong>Reason:</strong> why this place, this time? One line.</li><li><strong>Unexpected:</strong> what might happen today? Write two options; do not force them.</li><li><strong>Change:</strong> what will the person do differently at the end?</li></ul></section><section><h2 id="section-3">On set</h2><p>Reason to go, someone or something met, one small change. The change can be deciding to stay for a meal.</p></section><section><h2 id="section-4">Do this</h2><ol><li>Open with the reason for departure.</li><li>Capture the person or event encountered, letting surprise in.</li><li>Land on a small change, such as deciding to stay for a meal.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not put the change only in voiceover; if the picture does not change, viewers do not believe it.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The opening states why the trip happens before scenery.</li><li><strong>2.</strong> The middle includes an unplanned person or event.</li><li><strong>3.</strong> The ending shows a visible small change without voiceover finishing it.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The opening states why the trip happens before…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The middle includes an unplanned person or eve…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not put the change only in voiceover; if the picture does not change, viewers do not believe it.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Break down one 30-second reference, mark the timecodes for “Open with the reason for departure.” and “Capture the person or event encountered, letting surprise”, then answer: if one disappeared, would the film still hold?</p></section>
-<h2>Check</h2><ul><li>The opening states why the trip happens before scenery.</li><li>The middle includes an unplanned person or event.</li><li>The ending shows a visible small change without voiceover finishing it.</li></ul>
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| This page solves one concrete problem and does not replace… | Open with the reason for departure. | Capture the person or event encountered, letting surprise in. | The opening states why the trip happens before scenery. |
+| Do not put the change only in voiceover; if the… | Land on a small change, such as deciding to stay… | Check 1 is only staged (“The opening states why the… | The middle includes an unplanned person or event. |
+| change. | Reason: why this place, this time? One line. | Do not put the change only in voiceover; if the… | The ending shows a visible small change without voiceover finishing… |
+
+## Failure and fix
+
+<p>Do not put the change only in voiceover; if the picture does not change, viewers do not believe it.</p>
+
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The opening states why the trip happens before…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The middle includes an unplanned person or eve…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not put the change only in voiceover; if the picture does not change, viewers do not believe it.</li></ul>
+
+## Check
+
+<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The opening states why the trip happens before scenery.</li><li><strong>2.</strong> The middle includes an unplanned person or event.</li><li><strong>3.</strong> The ending shows a visible small change without voiceover finishing it.</li></ul>
+
+<ul><li>The opening states why the trip happens before scenery.</li><li>The middle includes an unplanned person or event.</li><li>The ending shows a visible small change without voiceover finishing it.</li></ul>
+
+## Extend
+
+<p><strong>10-minute exercise:</strong> Break down one 30-second reference, mark the timecodes for “Open with the reason for departure.” and “Capture the person or event encountered, letting surprise”, then answer: if one disappeared, would the film still hold?</p>
+
+## Reusable output
+
+<a href="../../assets/templates/vlog-template-record.en.md" download>Download the vlog template work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
 <!-- SOURCES_START -->
 ## References and further reading

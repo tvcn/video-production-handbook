@@ -38,9 +38,19 @@ source_kind: experience
 
 ## Start with the answer
 
-Task: turn Mirrorless for Video: Heat, Rolling Shutter, Crop into one executable work judgement instead of staying at the level of specs or labels.
+Task：Follow the order and keep a checkable record at each…
 
-Conclusion: Check three things: overheating, rolling shutter, and whether video crops the frame. Confirm the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Check three things: overheating, rolling shutter, and whether video crops the frame.
+
+<p><strong>Steps to run</strong></p>
+1. Heat and record limits: confirm real continuous runtime at room temperature, not the claim; summer and 4K high frame rates stop first
+2. Rolling shutter and readout: check whether fast pans and lateral motion skew; large sensors especially need readout speed
+3. Crop and ports: whether 4K crops, HDMI is clean, and external power works; these decide whether it fits a workflow
+
+Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
+
+<p><strong>What to compare first</strong></p>
+<ul><li><strong>Heat and record limits:</strong> confirm real continuous runtime at room temperature, not the claim; summer and 4K high frame rates stop first.</li><li><strong>Rolling shutter and readout:</strong> check whether fast pans and lateral motion skew; large sensors especially need readout speed.</li><li><strong>Crop and ports:</strong> whether 4K crops, HDMI is clean, and external power works; these decide whether it fits a workflow.</li></ul>
 
 ## Conditions
 
@@ -50,33 +60,33 @@ Conclusion: Check three things: overheating, rolling shutter, and whether video 
 | Field conditions | Field practice: Heat and record limits: confirm real continuous runtime at room temperature, not the claim; summer and 4K high frame rates stop first | Do not test for three minutes; overheating often appears around minute twenty |
 | Source boundary | Source block and original links | The experience note covers listed conditions only, not a lab test |
 
-## Steps to run
+## Do this
 
-1. Heat and record limits: confirm real continuous runtime at room temperature, not the claim; summer and 4K high frame rates stop first
-2. Rolling shutter and readout: check whether fast pans and lateral motion skew; large sensors especially need readout speed
-3. Crop and ports: whether 4K crops, HDMI is clean, and external power works; these decide whether it fits a workflow
+<p>Record thirty minutes of 4K 25p and watch for a heat warning. Pan across a railing for rolling shutter, then switch to 4K 60p and check the crop.</p>
 
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
+<p>A mirrorless video camera must answer three things: overheating, rolling shutter, and crop in video mode.</p><ol><li>Record thirty minutes of 4K 25p and watch for a heat warning.</li><li>Pan across a railing to see rolling shutter.</li><li>Switch to 4K 60p and check whether the angle narrows.</li></ol>
 
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: Check three things: overheating
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Heat and record limits: confirm real continuous runtime at room temperature, not the claim; summer and 4K high frame rates stop first | The action can be restated and its basis identified |
-| 2 | Rolling shutter and readout: check whether fast pans and lateral motion skew; large sensors especially need readout speed | The action can be restated and its basis identified |
-| 3 | Crop and ports: whether 4K crops, HDMI is clean, and external power works; these decide whether it fits a workflow | The action can be restated and its basis identified |
+| 1 | Heat and record limits: confirm real continuous runtime at room temperature, not the claim; summer and 4K high frame rates stop first | [ ] A thirty-minute 4K 25p run logs temperature or… |
+| 2 | Rolling shutter and readout: check whether fast pans and lateral motion skew; large sensors especially need readout speed | [ ] Rolling shutter on the railing is visible and… |
+| 3 | Crop and ports: whether 4K crops, HDMI is clean, and external power works; these decide whether it fits a workflow | [ ] The 4K 60p crop has a before-and-after angle… |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace other pages | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Do not test for three minutes; overheating often appears around minute twenty | Stop the analogy and confirm gear and scene | Move to a smaller observation point | Another person can restate the phenomenon |
-| Heat and record limits: confirm real continuous runtime at room temperature, not the claim; summer and 4K high frame rates stop first does not hold | Do Rolling shutter and readout: check whether fast pans and lateral motion skew; large sensors especially need readout speed first | Retest one setting lower | The checklist passes item by item |
+| This page solves one concrete problem and does not replace… | Record thirty minutes of 4K 25p and watch for a… | Pan across a railing to see rolling shutter. | [ ] A thirty-minute 4K 25p run logs temperature or… |
+| Do not test for three minutes; overheating often appears around… | Switch to 4K 60p and check whether the angle narrows. | Do not test for three minutes; overheating often appears around… | [ ] Rolling shutter on the railing is visible and… |
+| Check three things: overheating | Follow the order and keep a checkable record at each… | Do not test for three minutes; overheating often appears around… | [ ] The 4K 60p crop has a before-and-after angle… |
 
 ## Failure and fix
+
+<p>Do not test for three minutes; overheating often appears around minute twenty.</p>
 
 | Symptom | Real cause | Fix |
 |---|---|---|
@@ -84,24 +94,25 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 | This page solves one concrete problem and does not replace other pages | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
 | Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
 
-## Acceptance checklist
-
-- [ ] A thirty-minute 4K 25p run logs temperature or warnings
-- [ ] Rolling shutter on the railing is visible and described
-- [ ] The 4K 60p crop has a before-and-after angle comparison
-- [ ] Source boundary and conditions are written down
-
 ## Reusable output
 
 <a href="../../assets/templates/mirrorless-video-record.en.md" download>Download the Mirrorless for Video: Heat, Rolling Shutter, Crop work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">What to compare first</h2><ul><li><strong>Heat and record limits:</strong> confirm real continuous runtime at room temperature, not the claim; summer and 4K high frame rates stop first.</li><li><strong>Rolling shutter and readout:</strong> check whether fast pans and lateral motion skew; large sensors especially need readout speed.</li><li><strong>Crop and ports:</strong> whether 4K crops, HDMI is clean, and external power works; these decide whether it fits a workflow.</li></ul></section><section><h2 id="section-3">On set</h2><p>Record thirty minutes of 4K 25p and watch for a heat warning. Pan across a railing for rolling shutter, then switch to 4K 60p and check the crop.</p></section><section><h2 id="section-4">Do this</h2><p>A mirrorless video camera must answer three things: overheating, rolling shutter, and crop in video mode.</p><ol><li>Record thirty minutes of 4K 25p and watch for a heat warning.</li><li>Pan across a railing to see rolling shutter.</li><li>Switch to 4K 60p and check whether the angle narrows.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not test for three minutes; overheating often appears around minute twenty.</p></section>
-<h2>Check</h2><ul><li>A thirty-minute 4K 25p run logs temperature or warnings.</li><li>Rolling shutter on the railing is visible and described.</li><li>The 4K 60p crop has a before-and-after angle comparison.</li></ul>
+## Check
+
+- [ ] A thirty-minute 4K 25p run logs temperature or warnings
+- [ ] Rolling shutter on the railing is visible and described
+- [ ] The 4K 60p crop has a before-and-after angle comparison
+- [ ] Source boundary and conditions are written down
+
+<ul><li>A thirty-minute 4K 25p run logs temperature or warnings.</li><li>Rolling shutter on the railing is visible and described.</li><li>The 4K 60p crop has a before-and-after angle comparison.</li></ul>
 
 
 > Intent split: this page covers the practical details of “Mirrorless for Video: Heat, Rolling Shutter, Crop”; start with <a href="https://tools.tvcn.org/article/buy-camera-budget/">Buying a Camera: Budget Before Body</a> for the cluster-level judgement, then return here.
+
+<!-- INTENT_SCOPE -->
 
 <!-- INTENT_SCOPE -->
 

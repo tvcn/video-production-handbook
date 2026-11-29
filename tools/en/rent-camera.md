@@ -37,7 +37,7 @@ sources:
 <p>A cheap day rate with no backup, a long pickup and no insurance can cost more than the rental when the camera stops. Ask: same-model backup, early pickup, damage liability, tech support hours.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="rent-camera-core">
   <img src="/images/diagrams/en/rent-camera.svg" alt="Structure diagram for Renting a Camera: Insurance, Deposit, Check.">
   <figcaption>Watch “At pickup, shoot 4K video of all six” and “Test recording, autofocus, stabilization, ports, and batteries one”; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
@@ -45,9 +45,12 @@ sources:
 
 ## Start with the answer
 
-Task: turn Renting a Camera: Insurance, Deposit, Check into one executable work judgement instead of staying at the level of specs or labels.
+Task：Test card slots, sensor, audio and battery at pickup; do…
 
-Conclusion: Insurance, deposit, and a hands-on check; film scratches and dead pixels as evidence. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Insurance, deposit, and a hands-on check; film scratches and dead pixels as evidence.
+
+<p><strong>Rent by downtime cost, not day rate</strong></p>
+<p>Test card slots, sensor, audio and battery at pickup; do not discover it on set.</p>
 
 ## Conditions
 
@@ -57,23 +60,37 @@ Conclusion: Insurance, deposit, and a hands-on check; film scratches and dead pi
 | Field conditions | Field practice: At pickup, shoot 4K video o… | Do not rely on stills; video proves whether a mark was pre-existing or new |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>Do not save rent by taking an unfamiliar body. Learning the menu on set spends the crew's money on your lesson.</p>
+
+## Do this
+
+<p>Shoot a 4K video at pickup: six sides, mount, sensor, shutter. Repeat before returning it.</p>
+
+<p>Renting a camera: buy insurance, pay the deposit, and inspect it in person. Record scratches and dead pixels.</p><ol><li>At pickup, shoot 4K video of all six sides, mount, sensor, shutter, and screen.</li><li>Test recording, autofocus, stabilization, ports, and batteries one by one.</li><li>Shoot the same pass before returning and compare it with the pickup video.</li></ol>
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: Insurance
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | At pickup, shoot 4K video of all six sides, mount, sensor, shutter, and screen | The action can be restated and its basis identified |
-| 2 | Test recording, autofocus, stabilization, ports, and batteries one by one | The action can be restated and its basis identified |
-| 3 | Shoot the same pass before returning and compare it with the pickup video | The action can be restated and its basis identified |
+| 1 | At pickup, shoot 4K video of all six sides, mount, sensor, shutter, and screen | Pickup video covers six sides, mount, sensor, shutter, and screen… |
+| 2 | Test recording, autofocus, stabilization, ports, and batteries one by one | Recording, autofocus, stabilization, ports, and batteries were tested. |
+| 3 | Shoot the same pass before returning and compare it with the pickup video | The same pass is shot before return and compared. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+| Do not save rent by taking an unfamiliar body. | At pickup, shoot 4K video of all six sides, mount… | Test recording, autofocus, stabilization, ports, and batteries one by one. | Pickup video covers six sides, mount, sensor, shutter, and screen… |
+| Do not rely on stills; video proves whether a mark… | Shoot the same pass before returning and compare it with… | Check 1 is only staged (“Pickup video covers six sides… | Recording, autofocus, stabilization, ports, and batteries were tested. |
+| Insurance | Test card slots, sensor, audio and battery at pickup; do… | Do not rely on stills; video proves whether a mark… | The same pass is shot before return and compared. |
+
+## Failure and fix
+
+<p>Do not rely on stills; video proves whether a mark was pre-existing or new.</p>
+
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Pickup video covers six sides, mount, sensor…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Recording, autofocus, stabilization, ports, an…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not rely on stills; video proves whether a mark was pre-existing or new.</li></ul>
 
 ## Reusable output
 
@@ -81,8 +98,15 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">Rent by downtime cost, not day rate</h2><p>Test card slots, sensor, audio and battery at pickup; do not discover it on set.</p><h2 id="section-2">Limits</h2><p>Do not save rent by taking an unfamiliar body. Learning the menu on set spends the crew's money on your lesson.</p></section><section><h2 id="section-3">On set</h2><p>Shoot a 4K video at pickup: six sides, mount, sensor, shutter. Repeat before returning it.</p></section><section><h2 id="section-4">Do this</h2><p>Renting a camera: buy insurance, pay the deposit, and inspect it in person. Record scratches and dead pixels.</p><ol><li>At pickup, shoot 4K video of all six sides, mount, sensor, shutter, and screen.</li><li>Test recording, autofocus, stabilization, ports, and batteries one by one.</li><li>Shoot the same pass before returning and compare it with the pickup video.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not rely on stills; video proves whether a mark was pre-existing or new.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Pickup video covers six sides, mount, sensor, shutter, and screen in 4K.</li><li><strong>2.</strong> Recording, autofocus, stabilization, ports, and batteries were tested.</li><li><strong>3.</strong> The same pass is shot before return and compared.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Pickup video covers six sides, mount, sensor…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Recording, autofocus, stabilization, ports, an…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not rely on stills; video proves whether a mark was pre-existing or new.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “At pickup, shoot 4K video of all six”. Record two numbers: what you need and what the gear actually gives.</p></section>
-<h2>Check</h2><ul><li>Pickup video covers six sides, mount, sensor, shutter, and screen in 4K.</li><li>Recording, autofocus, stabilization, ports, and batteries were tested.</li><li>The same pass is shot before return and compared.</li></ul>
+## Check
+
+<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Pickup video covers six sides, mount, sensor, shutter, and screen in 4K.</li><li><strong>2.</strong> Recording, autofocus, stabilization, ports, and batteries were tested.</li><li><strong>3.</strong> The same pass is shot before return and compared.</li></ul>
+
+<ul><li>Pickup video covers six sides, mount, sensor, shutter, and screen in 4K.</li><li>Recording, autofocus, stabilization, ports, and batteries were tested.</li><li>The same pass is shot before return and compared.</li></ul>
+
+## Extend
+
+<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “At pickup, shoot 4K video of all six”. Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading

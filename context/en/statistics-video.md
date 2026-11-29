@@ -42,9 +42,25 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: turn Statistics Video: Did the Chart Lie? from a narrative or concept into one executable work judgement.
+Task：Follow the order and keep a checkable record at each…
 
-Conclusion: Check where the axis starts, what the total is, and whether the same group is compared. Confirm the old problem it solved, reproduce it once with the steps, then use the checklist to decide whether to borrow it.
+Conclusion：Check where the axis starts, what the total is, and whether the same group is compared.
+
+<p><strong>Steps to run</strong></p>
+1. See whether the vertical axis starts at zero; truncation exaggerates difference
+2. Find the denominator and sample size, and confirm the same definition across groups
+3. Redraw the chart yourself; if the numbers do not match, label it unverifiable
+
+Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
+
+<p><strong>Read the axis and sample before the conclusion</strong></p>
+<p>Animation must not invent a trend. A straight line between two points implies every day in between; draw the gap if there is one.</p>
+
+<p><strong>Use it today</strong></p>
+<p>Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit it inherited.</li><li>Find one condition it no longer needs and say why.</li><li>Write one thing it still cannot do today.</li></ul>
+
+<p><strong>Source boundary</strong></p>
+<p>This is interpretation, not a primary archive. Check years, people and statutes against the original links in <a href="../../about/">SOURCES.md</a>. A secondhand summary is a lead, not evidence.</p>
 
 ## Conditions
 
@@ -54,33 +70,35 @@ Conclusion: Check where the axis starts, what the total is, and whether the same
 | Field conditions | Check whether the axis starts at zero, the sample size, and who is being compared. Only compare the same group | Do not read only the bar heights; look at what the chart leaves out |
 | Source boundary | Source block and original links | A secondary account is a lead, not evidence |
 
-## Steps to run
+<p>Charts are not decoration. Do not change color, scale or add 3D for beauty; every visual choice must map to a data relationship.</p>
 
-1. See whether the vertical axis starts at zero; truncation exaggerates difference
-2. Find the denominator and sample size, and confirm the same definition across groups
-3. Redraw the chart yourself; if the numbers do not match, label it unverifiable
+## Do this
 
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
+<p>Check whether the axis starts at zero, the sample size, and who is being compared. Only compare the same group.</p>
+
+<p>Data videos: check the axis start, the total, and whether the groups are comparable.</p><ol><li>See whether the vertical axis starts at zero; truncation exaggerates difference.</li><li>Find the denominator and sample size, and confirm the same definition across groups.</li><li>Redraw the chart yourself; if the numbers do not match, label it unverifiable.</li></ol>
 
 ## Worked example
 
-Conditions: a TVCN teaching exercise using today's material to reproduce a historical or conceptual judgement. Not an archive record and not a measurement.
+Conditions: Check where the axis starts
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | See whether the vertical axis starts at zero; truncation exaggerates difference | The action can be restated and its basis identified |
-| 2 | Find the denominator and sample size, and confirm the same definition across groups | The action can be restated and its basis identified |
-| 3 | Redraw the chart yourself; if the numbers do not match, label it unverifiable | The action can be restated and its basis identified |
+| 1 | See whether the vertical axis starts at zero; truncation exaggerates difference | [ ] The vertical axis start is checked |
+| 2 | Find the denominator and sample size, and confirm the same definition across groups | [ ] Denominator, sample size, and definitions are confirmed |
+| 3 | Redraw the chart yourself; if the numbers do not match, label it unverifiable | [ ] The chart was redrawn; mismatches are labeled unverifiable |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Charts are not decoration. Do not change color, scale or add 3D for beauty; every visual choice must map to a data relationship | Check the definition against the source block | Quote only what can be confirmed | The boundary of the claim is explicit |
-| Do not read only the bar heights; look at what the chart leaves out | Stop the analogy and confirm material and scene | Move to a smaller observation point | Another person can restate the phenomenon |
-| A historical look is borrowed directly into today | Write down the old problem first | Borrow the method, not the conclusion | Today's output still passes the checklist |
+| Charts are not decoration. | See whether the vertical axis starts at zero; truncation exaggerates… | Find the denominator and sample size, and confirm the same… | [ ] The vertical axis start is checked |
+| Do not read only the bar heights; look at what… | Redraw the chart yourself; if the numbers do not match… | Do not read only the bar heights; look at what… | [ ] Denominator, sample size, and definitions are confirmed |
+| Check where the axis starts | Follow the order and keep a checkable record at each… | Do not read only the bar heights; look at what… | [ ] The chart was redrawn; mismatches are labeled unverifiable |
 
 ## Failure and fix
+
+<p>Do not read only the bar heights; look at what the chart leaves out.</p>
 
 | Symptom | Real cause | Fix |
 |---|---|---|
@@ -88,21 +106,20 @@ Conditions: a TVCN teaching exercise using today's material to reproduce a histo
 | Do not read only the bar heights; look at what the chart leaves out | Scene or material conditions were ignored | Record conditions and repeat once |
 | Style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
 
-## Acceptance checklist
-
-- [ ] The vertical axis start is checked
-- [ ] Denominator, sample size, and definitions are confirmed
-- [ ] The chart was redrawn; mismatches are labeled unverifiable
-- [ ] Source boundary and conditions are written down
-
 ## Reusable output
 
 <a href="../../../assets/templates/statistics-video-record.en.md" download>Download the Statistics Video: Did the Chart Lie? work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">Read the axis and sample before the conclusion</h2><p>Animation must not invent a trend. A straight line between two points implies every day in between; draw the gap if there is one.</p><h2 id="section-2">Limits</h2><p>Charts are not decoration. Do not change color, scale or add 3D for beauty; every visual choice must map to a data relationship.</p></section><section><h2 id="section-3">On set</h2><p>Check whether the axis starts at zero, the sample size, and who is being compared. Only compare the same group.</p></section><section><h2 id="section-4">Do this</h2><p>Data videos: check the axis start, the total, and whether the groups are comparable.</p><ol><li>See whether the vertical axis starts at zero; truncation exaggerates difference.</li><li>Find the denominator and sample size, and confirm the same definition across groups.</li><li>Redraw the chart yourself; if the numbers do not match, label it unverifiable.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not read only the bar heights; look at what the chart leaves out.</p></section><section><h2>Use it today</h2><p>Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit it inherited.</li><li>Find one condition it no longer needs and say why.</li><li>Write one thing it still cannot do today.</li></ul></section><section><h2>Source boundary</h2><p>This is interpretation, not a primary archive. Check years, people and statutes against the original links in <a href="../../about/">SOURCES.md</a>. A secondhand summary is a lead, not evidence.</p></section>
-<h2>Check</h2><ul><li>The vertical axis start is checked.</li><li>Denominator, sample size, and definitions are confirmed.</li><li>The chart was redrawn; mismatches are labeled unverifiable.</li></ul>
+## Check
+
+- [ ] The vertical axis start is checked
+- [ ] Denominator, sample size, and definitions are confirmed
+- [ ] The chart was redrawn; mismatches are labeled unverifiable
+- [ ] Source boundary and conditions are written down
+
+<ul><li>The vertical axis start is checked.</li><li>Denominator, sample size, and definitions are confirmed.</li><li>The chart was redrawn; mismatches are labeled unverifiable.</li></ul>
 
 <!-- SOURCES_START -->
 ## References and further reading

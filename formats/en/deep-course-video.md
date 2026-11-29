@@ -35,11 +35,26 @@ sources:
 <p>Course video easily mistakes “covered” for “learned”: the teacher talks for twelve minutes, the picture is clear, the subtitles are accurate, and the learner nods. The next day they shoot a frame and still cannot do it. The problem is not the amount of information; the course never designed what the learner does.</p>
 <!-- DIAGRAM_START -->
 <h2 id="diagram">Diagram</h2>
-<figure class="diagram">
+<figure class="diagram" data-media-id="deep-course-video-core">
   <img src="/images/diagrams/en/deep-course-video.svg" alt="Check whether goal, demonstration, practice and check all appear. A course that only talks lets the learner remember, not do.">
   <figcaption>Check whether goal, demonstration, practice and check all appear. A course that only talks lets the learner remember, not do.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task：A five-lesson photography course, twelve minutes each, covers exposure triangle…
+
+Conclusion：A course video is not a spoken textbook. It designs a change in ability: a doable goal, a doable exercise and a doable check.
+
+<p><strong>On location</strong></p>
+<p>A five-lesson photography course, twelve minutes each, covers exposure triangle, white balance, composition, sound and editing. The teacher is thorough and the slides are handsome. Learners finish and submit overexposed frames. Follow-up finds they know “protect the highlights” but do not know which button on their camera shows the waveform.</p>
+
+<p><strong>What to look for</strong></p>
+<ul><li><strong>Doable goal:</strong> “understand exposure” cannot be checked; “open the waveform on your camera and adjust one stop” can.</li><li><strong>Practice inside the video:</strong> does the video ask the learner to pause and do it once? Without practice, information only passes through the eyes.</li><li><strong>Specific error demo:</strong> not “do not overexpose” but “when the highlight hits the top, which part of the waveform turns red”.</li><li><strong>Checkable result:</strong> the learner can say pass or fail without waiting for the teacher.</li></ul>
+
+<p><strong>What to do</strong></p>
+<ol><li>Write one doable goal: after this lesson the learner can perform one action on their own device within ten minutes.</li><li>Demonstrate first: the first thirty seconds show the result done right; then explain why.</li><li>One action per lesson: exposure, sound and composition stay separate; do not pack three new concepts into one lesson.</li><li>Put practice inside: at the key moment, a caption says “pause and do it once”, with three checkpoints.</li><li>Give a check: a three-line table where the learner marks done, not done or stuck; the next lesson starts from stuck.</li></ol>
 
 ## Conditions
 
@@ -49,24 +64,34 @@ sources:
 | Field conditions | Field practice: Doable goal: “understand ex… | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>This structure suits skill courses: camera, editing, sound, software. It is not for pure theory, history or conceptual courses, which need argument and reading. A course video also cannot replace a full curriculum: it owns one action, not a semester of ability. Complex skills split into lessons, one action each.</p>
+
+## Do this
+
+Doable goal: “understand exposure” cannot be checked; “open the waveform…
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: A course video is not a spoken textbook.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Doable goal: “understand exposure” cannot be checked; “open the waveform on your camera and adjust one stop” can | The action can be restated and its basis identified |
-| 2 | Practice inside the video: does the video ask the learner to pause and do it once? Without practice, information only passes through the eyes | The action can be restated and its basis identified |
-| 3 | Specific error demo: not “do not overexpose” but “when the highlight hits the top, which part of the waveform turns red” | The action can be restated and its basis identified |
-| 4 | Checkable result: the learner can say pass or fail without waiting for the teacher | The action can be restated and its basis identified |
+| 1 | Doable goal: “understand exposure” cannot be checked; “open the waveform on your camera and adjust one stop” can | Every learner can state the doable goal of the lesson. |
+| 2 | Practice inside the video: does the video ask the learner to pause and do it once? Without practice, information only passes through the eyes | The video contains at least one pause-and-practice moment, and the… |
+| 3 | Specific error demo: not “do not overexpose” but “when the highlight hits the top, which part of the waveform turns red” | The learner can judge pass or fail without asking the… |
+| 4 | Checkable result: the learner can say pass or fail without waiting for the teacher | The next lesson starts from where they got stuck, not… |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+| This structure suits skill courses: camera, editing, sound, software. | Doable goal: “understand exposure” cannot be checked; “open the waveform… | Practice inside the video: does the video ask the learner… | Every learner can state the doable goal of the lesson. |
+| This structure suits skill courses: camera, editing, sound, software. | Specific error demo: not “do not overexpose” but “when the… | Reading slides: the teacher finishes the deck, the learner copies… | The video contains at least one pause-and-practice moment, and the… |
+| A course video is not a spoken textbook. | A five-lesson photography course, twelve minutes each, covers exposure triangle… | No error demo: only the right answer is shown, so… | The learner can judge pass or fail without asking the… |
+
+## Failure and fix
+
+<ul><li><strong>Reading slides:</strong> the teacher finishes the deck, the learner copies the concepts, nobody does anything once.</li><li><strong>Information overload:</strong> eight concepts in twelve minutes; the learner remembers the first and blurs the rest.</li><li><strong>No error demo:</strong> only the right answer is shown, so the learner cannot locate a fault on their own device.</li></ul>
 
 ## Reusable output
 
@@ -74,13 +99,10 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+## Check
 
-<section><h2 id="section-1">On location</h2><p>A five-lesson photography course, twelve minutes each, covers exposure triangle, white balance, composition, sound and editing. The teacher is thorough and the slides are handsome. Learners finish and submit overexposed frames. Follow-up finds they know “protect the highlights” but do not know which button on their camera shows the waveform.</p></section>
-<section><h2 id="section-2">What to look for</h2><ul><li><strong>Doable goal:</strong> “understand exposure” cannot be checked; “open the waveform on your camera and adjust one stop” can.</li><li><strong>Practice inside the video:</strong> does the video ask the learner to pause and do it once? Without practice, information only passes through the eyes.</li><li><strong>Specific error demo:</strong> not “do not overexpose” but “when the highlight hits the top, which part of the waveform turns red”.</li><li><strong>Checkable result:</strong> the learner can say pass or fail without waiting for the teacher.</li></ul></section>
-<section><h2 id="section-3">What to do</h2><ol><li>Write one doable goal: after this lesson the learner can perform one action on their own device within ten minutes.</li><li>Demonstrate first: the first thirty seconds show the result done right; then explain why.</li><li>One action per lesson: exposure, sound and composition stay separate; do not pack three new concepts into one lesson.</li><li>Put practice inside: at the key moment, a caption says “pause and do it once”, with three checkpoints.</li><li>Give a check: a three-line table where the learner marks done, not done or stuck; the next lesson starts from stuck.</li></ol></section>
-<section><h2 id="section-4">Failure modes</h2><ul><li><strong>Reading slides:</strong> the teacher finishes the deck, the learner copies the concepts, nobody does anything once.</li><li><strong>Information overload:</strong> eight concepts in twelve minutes; the learner remembers the first and blurs the rest.</li><li><strong>No error demo:</strong> only the right answer is shown, so the learner cannot locate a fault on their own device.</li></ul></section>
-<section><h2 id="section-5">Limits</h2><p>This structure suits skill courses: camera, editing, sound, software. It is not for pure theory, history or conceptual courses, which need argument and reading. A course video also cannot replace a full curriculum: it owns one action, not a semester of ability. Complex skills split into lessons, one action each.</p></section>
-<section><h2 id="section-6">Check</h2><ul><li>Every learner can state the doable goal of the lesson.</li><li>The video contains at least one pause-and-practice moment, and the learner actually does it.</li><li>The learner can judge pass or fail without asking the teacher.</li><li>The next lesson starts from where they got stuck, not from page one.</li></ul></section>
+<ul><li>Every learner can state the doable goal of the lesson.</li><li>The video contains at least one pause-and-practice moment, and the learner actually does it.</li><li>The learner can judge pass or fail without asking the teacher.</li><li>The next lesson starts from where they got stuck, not from page one.</li></ul>
+
 <!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 8 minutes.</strong> This section places the same judgement in two different conditions, then gives a counterexample and a reusable model. It does not repeat the page; it decides when to change the method.</p>

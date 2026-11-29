@@ -46,9 +46,9 @@ Conclusion: lock the task and constraints, record the failures in the timeline, 
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Limited resources | Reduce to one verifiable task | Use a smaller sample | Output can still be restated by a third person |
-| Event cannot be repeated | Get consent and record boundaries | Keep only safe material | Story works without a second take |
-| Weak result | Keep the failure and attribute it | Retry with one variable | Versions differ in one variable |
+| Three motifs stop tracking the song | Assign one motif to each song section | Cut to two motifs and repeat clearly | Every section names its motif |
+| The warehouse is available for one day | Shoot the hardest light and movement first | Complete the piece with one motif | Five shots link into one visual line |
+| There is no plot to lean on | Let motifs carry the emotional change | Add one narration line instead | The change reads with the sound off |
 
 ## Worked example
 

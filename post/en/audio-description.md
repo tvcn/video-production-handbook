@@ -36,7 +36,7 @@ sources:
 <p>Audio description is not narrating every image. Write three kinds: who does what, spatial relations, on-screen text. Do not repeat what characters already say.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="audio-description-core">
   <img src="/images/diagrams/en/audio-description.svg" alt="Structure diagram for Audio Description: Say What Matters.">
   <figcaption>Watch “Leave a gap every 20 to 30 seconds” and “Say who moves, where they go, and what”; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
 </figure>
@@ -44,9 +44,17 @@ sources:
 
 ## Start with the answer
 
-Task: turn Audio Description: Say What Matters into one executable work judgement instead of staying at the level of specs or labels.
+Task：Fit description into dialogue gaps and never cover a line.…
 
-Conclusion: Audio description says what is invisible but necessary: who moves, where, and what they hold. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Audio description says what is invisible but necessary: who moves, where, and what they hold.
+
+<p><strong>Describe what is unseen but necessary</strong></p>
+<p>Fit description into dialogue gaps and never cover a line. Time it first; if too long, cut adjectives, keep action and direction.</p>
+
+<p><strong>Audio description: who and where first, then what happens</strong></p>
+<p>Audio description is not shot-by-shot narration. It fills the gaps between dialogue with what cannot be seen. Order: who, where, doing what. Do not describe camera movement first.</p>
+<ol><li>One information point per gap; prioritize relationships, spatial position and key action.</li><li>Avoid dialogue and important sound. Speak 10% slower and leave a one-second margin.</li><li>Do not judge or spoil. Not “he looks sad”; write “he lowers his head, hand stops on the door handle.”</li></ol>
+<p>Acceptance: with the picture off, the story is still followable; with it on, the description does not fight the dialogue. Both must pass.</p>
 
 ## Conditions
 
@@ -56,23 +64,37 @@ Conclusion: Audio description says what is invisible but necessary: who moves, w
 | Field conditions | Field practice: One information point per g… | Do not say “he is sad”; let action and sound say it |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>Description is not commentary. Do not write “she is sad”; write “she looks down and turns the photo over.” Let the listener judge.</p>
+
+## Do this
+
+<p>Leave a gap every 20 to 30 seconds and say who moves, where they go, and what is in hand. Do not describe feelings.</p>
+
+<p>Audio description says only what cannot be seen but must be known: who moves, where, and what is in hand.</p><ol><li>Leave a gap every 20 to 30 seconds and never cover dialogue.</li><li>Say who moves, where they go, and what they hold.</li><li>Do not describe emotions; let performance and sound carry them.</li></ol>
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: Audio description says what is invisible but necessary: who moves
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | One information point per gap; prioritize relationships, spatial position and key action | The action can be restated and its basis identified |
-| 2 | Avoid dialogue and important sound. Speak 10% slower and leave a one-second margin | The action can be restated and its basis identified |
-| 3 | Do not judge or spoil. Not “he looks sad”; write “he lowers his head, hand stops on the door handle.” | The action can be restated and its basis identified |
+| 1 | One information point per gap; prioritize relationships, spatial position and key action | Description lands in dialogue gaps and never covers a key… |
+| 2 | Avoid dialogue and important sound. Speak 10% slower and leave a one-second margin | Each passage names who moves, where, and what is held. |
+| 3 | Do not judge or spoil. Not “he looks sad”; write “he lowers his head, hand stops on the door handle.” | No emotion is interpreted; the listener can judge from action… |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+| Description is not commentary. | Leave a gap every 20 to 30 seconds and never… | Say who moves, where they go, and what they hold. | Description lands in dialogue gaps and never covers a key… |
+| Do not say “he is sad”; let action and sound… | Do not describe emotions; let performance and sound carry them. | Check 1 is only staged (“Description lands in dialogue gaps… | Each passage names who moves, where, and what is held. |
+| Audio description says what is invisible but necessary: who moves | Fit description into dialogue gaps and never cover a line.… | Do not say “he is sad”; let action and sound… | No emotion is interpreted; the listener can judge from action… |
+
+## Failure and fix
+
+<p>Do not say “he is sad”; let action and sound say it.</p>
+
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Description lands in dialogue gaps and never c…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Each passage names who moves, where, and what…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not say “he is sad”; let action and sound say it.</li></ul>
 
 ## Reusable output
 
@@ -80,11 +102,15 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">Describe what is unseen but necessary</h2><p>Fit description into dialogue gaps and never cover a line. Time it first; if too long, cut adjectives, keep action and direction.</p><h2 id="section-2">Limits</h2><p>Description is not commentary. Do not write “she is sad”; write “she looks down and turns the photo over.” Let the listener judge.</p><h2 id="section-3">Audio description: who and where first, then what happens</h2>
-<p>Audio description is not shot-by-shot narration. It fills the gaps between dialogue with what cannot be seen. Order: who, where, doing what. Do not describe camera movement first.</p>
-<ol><li>One information point per gap; prioritize relationships, spatial position and key action.</li><li>Avoid dialogue and important sound. Speak 10% slower and leave a one-second margin.</li><li>Do not judge or spoil. Not “he looks sad”; write “he lowers his head, hand stops on the door handle.”</li></ol>
-<p>Acceptance: with the picture off, the story is still followable; with it on, the description does not fight the dialogue. Both must pass.</p></section><section><h2 id="section-4">On set</h2><p>Leave a gap every 20 to 30 seconds and say who moves, where they go, and what is in hand. Do not describe feelings.</p></section><section><h2 id="section-5">Do this</h2><p>Audio description says only what cannot be seen but must be known: who moves, where, and what is in hand.</p><ol><li>Leave a gap every 20 to 30 seconds and never cover dialogue.</li><li>Say who moves, where they go, and what they hold.</li><li>Do not describe emotions; let performance and sound carry them.</li></ol></section><section><h2 id="section-6">Avoid</h2><p>Do not say “he is sad”; let action and sound say it.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Description lands in dialogue gaps and never covers a key line.</li><li><strong>2.</strong> Each passage names who moves, where, and what is held.</li><li><strong>3.</strong> No emotion is interpreted; the listener can judge from action and sound.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Description lands in dialogue gaps and never c…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Each passage names who moves, where, and what…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not say “he is sad”; let action and sound say it.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only “Leave a gap every 20 to 30 seconds”. Note one timecode and one difference before keeping it.</p></section>
-<h2>Check</h2><ul><li>Description lands in dialogue gaps and never covers a key line.</li><li>Each passage names who moves, where, and what is held.</li><li>No emotion is interpreted; the listener can judge from action and sound.</li></ul>
+## Check
+
+<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Description lands in dialogue gaps and never covers a key line.</li><li><strong>2.</strong> Each passage names who moves, where, and what is held.</li><li><strong>3.</strong> No emotion is interpreted; the listener can judge from action and sound.</li></ul>
+
+<ul><li>Description lands in dialogue gaps and never covers a key line.</li><li>Each passage names who moves, where, and what is held.</li><li>No emotion is interpreted; the listener can judge from action and sound.</li></ul>
+
+## Extend
+
+<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only “Leave a gap every 20 to 30 seconds”. Note one timecode and one difference before keeping it.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading

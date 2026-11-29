@@ -39,7 +39,7 @@ sources:
 <p>Use v001, v002, never “final” or “final2.” Every export gets one line: which scene, which shot, why. Without a note, a version number is just a number.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="versioning-core">
   <img src="/images/diagrams/en/versioning.svg" alt="Structure diagram for Versioning: Never Name It Final.">
   <figcaption>Watch “Name files date_platform_duration_v3, e.g. 20261122_web_60s_v3.” and “Log what changed, why, and who approved it.”; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
 </figure>
@@ -47,9 +47,12 @@ sources:
 
 ## Start with the answer
 
-Task: turn Versioning: Never Name It Final into one executable work judgement instead of staying at the level of specs or labels.
+Task：Keep current and previous in the working folder, archive older…
 
-Conclusion: Name versions by date, platform, duration, and change reason. Never 'final final.' See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Name versions by date, platform, duration, and change reason. Never 'final final.'
+
+<p><strong>Version numbers only go up, with a change note</strong></p>
+<p>Keep current and previous in the working folder, archive older ones. State which version is the master at delivery so the client opens the right file.</p>
 
 ## Conditions
 
@@ -59,26 +62,53 @@ Conclusion: Name versions by date, platform, duration, and change reason. Never 
 | Field conditions | Field practice: Name files date_platform_du… | Do not use “latest” as a filename; in three months nobody knows what it is latest over |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>More versions is not better. One purpose per pass, name it immediately; ten versions a day means no version control.</p>
+
+## Do this
+
+<p>Name files date_platform_duration_v3 and log every change: what changed, why, and who approved it.</p>
+
+<p>Version names carry date, platform, duration, and reason, never “final really final.”</p><ol><li>Name files date_platform_duration_v3, e.g. 20261122_web_60s_v3.</li><li>Log what changed, why, and who approved it.</li><li>Keep one current delivery and archive the rest; do not rely on memory.</li></ol>
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: Name versions by date
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Name files date_platform_duration_v3, e.g. 20261122_web_60s_v3 | The action can be restated and its basis identified |
-| 2 | Log what changed, why, and who approved it | The action can be restated and its basis identified |
-| 3 | Keep one current delivery and archive the rest; do not rely on memory | The action can be restated and its basis identified |
+| 1 | Name files date_platform_duration_v3, e.g. 20261122_web_60s_v3 | The filename contains date, platform, duration, and version and sorts… |
+| 2 | Log what changed, why, and who approved it | The log shows why each change happened and who approved… |
+| 3 | Keep one current delivery and archive the rest; do not rely on memory | Pick an old version and you can state how it… |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+| More versions is not better. | Name files date_platform_duration_v3, e.g. 20261122_web_60s_v3. | Log what changed, why, and who approved it. | The filename contains date, platform, duration, and version and sorts… |
+| Do not use “latest” as a filename; in three months… | Keep one current delivery and archive the rest; do not… | Check 1 is only staged (“The filename contains date, platform… | The log shows why each change happened and who approved… |
+| Name versions by date | Keep current and previous in the working folder, archive older… | Do not use “latest” as a filename; in three months… | Pick an old version and you can state how it… |
 
-<section><h2 id="section-1">Version numbers only go up, with a change note</h2><p>Keep current and previous in the working folder, archive older ones. State which version is the master at delivery so the client opens the right file.</p><h2 id="section-2">Limits</h2><p>More versions is not better. One purpose per pass, name it immediately; ten versions a day means no version control.</p></section><section><h2 id="section-3">On set</h2><p>Name files date_platform_duration_v3 and log every change: what changed, why, and who approved it.</p></section><section><h2 id="section-4">Do this</h2><p>Version names carry date, platform, duration, and reason, never “final really final.”</p><ol><li>Name files date_platform_duration_v3, e.g. 20261122_web_60s_v3.</li><li>Log what changed, why, and who approved it.</li><li>Keep one current delivery and archive the rest; do not rely on memory.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not use “latest” as a filename; in three months nobody knows what it is latest over.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The filename contains date, platform, duration, and version and sorts cleanly.</li><li><strong>2.</strong> The log shows why each change happened and who approved it.</li><li><strong>3.</strong> Pick an old version and you can state how it differs from the current one.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The filename contains date, platform, duration…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The log shows why each change happened and who…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use “latest” as a filename; in three months nobody knows what it is latest over.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only “Name files date_platform_duration_v3, e.g. 20261122_web_60s_v3.”. Note one timecode and one difference before keeping it.</p></section>
-<h2>Check</h2><ul><li>The filename contains date, platform, duration, and version and sorts cleanly.</li><li>The log shows why each change happened and who approved it.</li><li>Pick an old version and you can state how it differs from the current one.</li></ul>
+## Failure and fix
+
+<p>Do not use “latest” as a filename; in three months nobody knows what it is latest over.</p>
+
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The filename contains date, platform, duration…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The log shows why each change happened and who…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use “latest” as a filename; in three months nobody knows what it is latest over.</li></ul>
+
+## Check
+
+<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The filename contains date, platform, duration, and version and sorts cleanly.</li><li><strong>2.</strong> The log shows why each change happened and who approved it.</li><li><strong>3.</strong> Pick an old version and you can state how it differs from the current one.</li></ul>
+
+<ul><li>The filename contains date, platform, duration, and version and sorts cleanly.</li><li>The log shows why each change happened and who approved it.</li><li>Pick an old version and you can state how it differs from the current one.</li></ul>
+
+## Extend
+
+<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only “Name files date_platform_duration_v3, e.g. 20261122_web_60s_v3.”. Note one timecode and one difference before keeping it.</p>
+
+## Reusable output
+
+<a href="../../assets/templates/versioning-record.en.md" download>Download the versioning work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

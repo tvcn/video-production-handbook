@@ -31,7 +31,7 @@ source_kind: experience
 <p>Room tone is not silence; it is the space&#x27;s floor. At each main setup, record thirty seconds with everyone still and quiet, same mic, same gain. Use it to fill gaps between lines so the sound does not die.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="room-tone-record-core">
   <img src="/images/diagrams/en/room-tone-record.svg" alt="Structure diagram for Room Tone: Thirty Seconds per Location.">
   <figcaption>Watch “Record thirty seconds per scene.” and “The whole crew stays still and silent.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
@@ -39,9 +39,12 @@ source_kind: experience
 
 ## Start with the answer
 
-Task: turn Room Tone: Thirty Seconds per Location into one executable work judgement instead of staying at the level of specs or labels.
+Task：Room tone is not silence; it is the space's floor.…
 
-Conclusion: Record thirty seconds of room tone per location with everyone quiet; without it, dialogue cuts sound like a vacuum. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Record thirty seconds of room tone per location with everyone quiet; without it, dialogue cuts sound like a vacuum.
+
+<p><strong>Record thirty seconds of empty room per space</strong></p>
+<p>Room tone is not silence; it is the space's floor. At each main setup, record thirty seconds with everyone still and quiet, same mic, same gain. Use it to fill gaps between lines so the sound does not die.</p><p>Re-record after changing room, mic position or gain; tones from different conditions cannot be mixed.</p>
 
 ## Conditions
 
@@ -51,23 +54,37 @@ Conclusion: Record thirty seconds of room tone per location with everyone quiet;
 | Field conditions | Field practice: Record thirty seconds per s… | Do not grab room tone during a move; footsteps and chatter come with it |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>Room tone cannot fix noise inside dialogue. It supplies continuous floor; wind, echo or hum on the line needs a re-record or separate repair.</p>
+
+## Do this
+
+<p>Record thirty seconds per scene with the crew still. Listen back for air conditioning and refrigerator noise.</p>
+
+<p>Record thirty seconds of room tone per scene with the crew silent; without it, dialogue cuts sound like a vacuum.</p><ol><li>Record thirty seconds per scene.</li><li>The whole crew stays still and silent.</li><li>Play back and confirm no air conditioner or refrigerator hum.</li></ol>
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: Record thirty seconds of room tone per location with everyone…
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Record thirty seconds per scene | The action can be restated and its basis identified |
-| 2 | The whole crew stays still and silent | The action can be restated and its basis identified |
-| 3 | Play back and confirm no air conditioner or refrigerator hum | The action can be restated and its basis identified |
+| 1 | Record thirty seconds per scene | Every scene has a thirty-second room-tone file. |
+| 2 | The whole crew stays still and silent | The crew stays still with no footsteps or chatter. |
+| 3 | Play back and confirm no air conditioner or refrigerator hum | Playback contains no sustained air-conditioner or fridge hum. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+| Room tone cannot fix noise inside dialogue. | Record thirty seconds per scene. | The whole crew stays still and silent. | Every scene has a thirty-second room-tone file. |
+| Do not grab room tone during a move; footsteps and… | Play back and confirm no air conditioner or refrigerator hum. | Check 1 is only staged (“Every scene has a thirty-second… | The crew stays still with no footsteps or chatter. |
+| Record thirty seconds of room tone per location with everyone… | Room tone is not silence; it is the space's floor.… | Do not grab room tone during a move; footsteps and… | Playback contains no sustained air-conditioner or fridge hum. |
+
+## Failure and fix
+
+<p>Do not grab room tone during a move; footsteps and chatter come with it.</p>
+
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Every scene has a thirty-second room-tone file”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The crew stays still with no footsteps or chat…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not grab room tone during a move; footsteps and chatter come with it.</li></ul>
 
 ## Reusable output
 
@@ -75,11 +92,20 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">Record thirty seconds of empty room per space</h2><p>Room tone is not silence; it is the space's floor. At each main setup, record thirty seconds with everyone still and quiet, same mic, same gain. Use it to fill gaps between lines so the sound does not die.</p><p>Re-record after changing room, mic position or gain; tones from different conditions cannot be mixed.</p><h2 id="section-2">Limits</h2><p>Room tone cannot fix noise inside dialogue. It supplies continuous floor; wind, echo or hum on the line needs a re-record or separate repair.</p></section><section><h2 id="section-3">On set</h2><p>Record thirty seconds per scene with the crew still. Listen back for air conditioning and refrigerator noise.</p></section><section><h2 id="section-4">Do this</h2><p>Record thirty seconds of room tone per scene with the crew silent; without it, dialogue cuts sound like a vacuum.</p><ol><li>Record thirty seconds per scene.</li><li>The whole crew stays still and silent.</li><li>Play back and confirm no air conditioner or refrigerator hum.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not grab room tone during a move; footsteps and chatter come with it.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Every scene has a thirty-second room-tone file.</li><li><strong>2.</strong> The crew stays still with no footsteps or chatter.</li><li><strong>3.</strong> Playback contains no sustained air-conditioner or fridge hum.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Every scene has a thirty-second room-tone file”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The crew stays still with no footsteps or chat…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not grab room tone during a move; footsteps and chatter come with it.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “Record thirty seconds per scene.”. Record two numbers: what you need and what the gear actually gives.</p></section>
-<h2>Check</h2><ul><li>Every scene has a thirty-second room-tone file.</li><li>The crew stays still with no footsteps or chatter.</li><li>Playback contains no sustained air-conditioner or fridge hum.</li></ul>
+## Check
+
+<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Every scene has a thirty-second room-tone file.</li><li><strong>2.</strong> The crew stays still with no footsteps or chatter.</li><li><strong>3.</strong> Playback contains no sustained air-conditioner or fridge hum.</li></ul>
+
+<ul><li>Every scene has a thirty-second room-tone file.</li><li>The crew stays still with no footsteps or chatter.</li><li>Playback contains no sustained air-conditioner or fridge hum.</li></ul>
 
 
 > Intent split: this page covers the practical details of “Room Tone: Thirty Seconds per Location”; start with <a href="https://tools.tvcn.org/article/lav-hidden/">Lav Hiding: Collar, Hair, Tape</a> for the cluster-level judgement, then return here.
+
+<!-- INTENT_SCOPE -->
+
+## Extend
+
+<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “Record thirty seconds per scene.”. Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- INTENT_SCOPE -->
 

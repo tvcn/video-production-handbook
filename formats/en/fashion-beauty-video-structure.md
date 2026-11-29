@@ -34,30 +34,57 @@ source_kind: sourced
 ---
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="fashion-beauty-video-structure-core">
   <img src="/images/diagrams/en/fashion-beauty-video-structure.svg" alt="Fashion &amp; Beauty structure diagram">
   <figcaption>Diagram: six beats in order; miss one and it becomes a pile of footage.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
+## Start with the answer
+
+Task：Fashion and beauty is not a runway clip.
+
+Conclusion：Fashion and beauty is not a runway clip. Define texture first—fabric, skin, light—and prove it with close-ups and action, not a beauty filter.
+
+<p><strong>First decision: when to use it</strong></p>
+<p>Fashion and beauty is not a runway clip. Define texture first—fabric, skin, light—and prove it with close-ups and action, not a beauty filter.</p><p>Use it when there is one clear subject, one action, and a visible change in the final film. Do not use it when there is only a slogan, no person, and no process to shoot; go back to the brief before rolling.</p>
+
+<p><strong>Six beats: one job per beat</strong></p>
+<p>Write the six beats as six sentences, each answering “what does the viewer know now.” Shoot in order, but cut out of order; do not add empty shots to fill the structure.</p><ol><li>Material close-up</li><li>Body movement</li><li>Product enters</li><li>Light shift</li><li>Detail proof</li><li>Attitude ending</li></ol>
+
+<p><strong>How to shoot it: six tasks</strong></p>
+<p>At least one primary shot per beat; do not shoot everything in one framing and rely on jump cuts. Shoot irreplaceable action first—hands, face, machine—then pickups.</p><ul><li>Material: fabric/skin macro, keep texture</li><li>Movement: turn/raise hand/look back</li><li>Product: hand use, no pack rotation</li><li>Light: same shot soft to hard</li><li>Proof: apply/blend/edge</li><li>End: look/leave, no slogan</li></ul>
+
+## Conditions
+
+Conditions: Fashion and beauty is not a runway clip.
+
+## Do this
+
+Material close-up
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iPhone 13; not one real client project.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Material close-up | The action can be restated and its basis identified |
-| 2 | Body movement | The action can be restated and its basis identified |
-| 3 | Product enters | The action can be restated and its basis identified |
-| 4 | Light shift | The action can be restated and its basis identified |
+| 1 | Material close-up | Each of six beats is one clear sentence. |
+| 2 | Body movement | Beat one is a problem/action, not a logo. |
+| 3 | Product enters | At least one primary shot per beat. |
+| 4 | Light shift | Result has before/after or third party. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+| Fashion and beauty is not a runway clip. | Material close-up | Body movement | Each of six beats is one clear sentence. |
+| Fashion and beauty is not a runway clip. | Product enters | Logo/drone first : the viewer does not know whose story… | Beat one is a problem/action, not a logo. |
+| Fashion and beauty is not a runway clip. | Fashion and beauty is not a runway clip. | Logo/drone first : the viewer does not know whose story… | At least one primary shot per beat. |
+
+## Failure and fix
+
+<p><strong>1. Logo/drone first</strong>: the viewer does not know whose story this is. Replace beat one with a problem or action. <strong>2. Narration in every beat</strong>: the images carry no information. Let one action speak. <strong>3. Unverifiable result</strong>: “more efficient” with no before/after or third party. Shoot something checkable.</p>
 
 ## Reusable output
 
@@ -65,7 +92,11 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<h2>First decision: when to use it</h2><p>Fashion and beauty is not a runway clip. Define texture first—fabric, skin, light—and prove it with close-ups and action, not a beauty filter.</p><p>Use it when there is one clear subject, one action, and a visible change in the final film. Do not use it when there is only a slogan, no person, and no process to shoot; go back to the brief before rolling.</p><h2>Six beats: one job per beat</h2><p>Write the six beats as six sentences, each answering “what does the viewer know now.” Shoot in order, but cut out of order; do not add empty shots to fill the structure.</p><ol><li>Material close-up</li><li>Body movement</li><li>Product enters</li><li>Light shift</li><li>Detail proof</li><li>Attitude ending</li></ol><h2>How to shoot it: six tasks</h2><p>At least one primary shot per beat; do not shoot everything in one framing and rely on jump cuts. Shoot irreplaceable action first—hands, face, machine—then pickups.</p><ul><li>Material: fabric/skin macro, keep texture</li><li>Movement: turn/raise hand/look back</li><li>Product: hand use, no pack rotation</li><li>Light: same shot soft to hard</li><li>Proof: apply/blend/edge</li><li>End: look/leave, no slogan</li></ul><h2>Common failures: three ways it collapses</h2><p><strong>1. Logo/drone first</strong>: the viewer does not know whose story this is. Replace beat one with a problem or action. <strong>2. Narration in every beat</strong>: the images carry no information. Let one action speak. <strong>3. Unverifiable result</strong>: “more efficient” with no before/after or third party. Shoot something checkable.</p><h2>Cost and check: can it be shot in a day</h2><p>Typically one shoot day plus two to three post days: half a day for primary shots, half for pickups; cut structure first, then sound. Check only three things: six beats complete, one primary shot per beat, result checkable. Do not accept “it feels premium.”</p><h2>Check</h2><ul><li>Each of six beats is one clear sentence.</li><li>Beat one is a problem/action, not a logo.</li><li>At least one primary shot per beat.</li><li>Result has before/after or third party.</li><li>At least one irreplaceable action captured.</li><li>Six beats survive the rough cut.</li></ul>
+## Check
+
+<p>Typically one shoot day plus two to three post days: half a day for primary shots, half for pickups; cut structure first, then sound. Check only three things: six beats complete, one primary shot per beat, result checkable. Do not accept “it feels premium.”</p>
+
+<ul><li>Each of six beats is one clear sentence.</li><li>Beat one is a problem/action, not a logo.</li><li>At least one primary shot per beat.</li><li>Result has before/after or third party.</li><li>At least one irreplaceable action captured.</li><li>Six beats survive the rough cut.</li></ul>
 
 <!-- SOURCES_START -->
 ## References and further reading

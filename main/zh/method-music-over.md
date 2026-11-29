@@ -30,7 +30,7 @@ source_kind: experience
 <p>音乐盖对白，先把音乐降六分贝，再检查是不是根本不需要。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
-<figure>
+<figure data-media-id="method-music-over-core">
   <img src="/images/diagrams/zh/method-music-over.svg" alt="音乐盖对白的结构示意图。">
   <figcaption>看“独奏对白，确认每个字都能听清”和“音乐在对白段落降六到十分贝，或加侧链…”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
 </figure>

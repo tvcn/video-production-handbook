@@ -36,7 +36,7 @@ sources:
 <p>Check the silhouette: fill the model black—can you still recognize the character? Then thickness: bevels at edges, volume at joints. If the silhouette fails, detail will not identify it.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="modeling-core">
   <img src="/images/diagrams/en/modeling.svg" alt="Structure diagram for Modeling: Silhouette Before Polygons.">
   <figcaption>Watch “Render the model black and check the silhouette.” and “Subdivide only after the outline identifies the character.”; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
@@ -44,36 +44,14 @@ sources:
 
 ## Start with the answer
 
-Task: turn Modeling: Silhouette Before Polygons into one executable work judgement instead of staying at the level of specs or labels.
+Task：Start with big planes, add edges gradually; do not begin…
 
-Conclusion: Read the silhouette before polygon count. A wrong outline stays wrong at any density. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Read the silhouette before polygon count. A wrong outline stays wrong at any density.
 
-## Conditions
+<p><strong>Modeling protects silhouette and thickness</strong></p>
+<p>Start with big planes, add edges gradually; do not begin with pores. Every detail pass returns to the silhouette check.</p>
 
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Check the silhouette first: ren… | Polygon count is not precision. Round what should be round, hard what should be hard; polygons in unseen places only slow render |
-| Field conditions | Field practice: Block out proportions and c… | Do not fix a silhouette with subdivision; more polygons will not make it recognizable |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
-
-## Worked example
-
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
-
-| Step | Operation | Observable result |
-|---|---|---|
-| 1 | Block out proportions and camera relationship before topology. Do not sculpt detail on wrong proportions | The action can be restated and its basis identified |
-| 2 | Use at least three edge loops at joints; test elbow, knee and shoulder separately instead of relying on a smooth modifier | The action can be restated and its basis identified |
-| 3 | Hide UV seams in less visible places; unify texel density with a checker; name multiple UV sets | The action can be restated and its basis identified |
-| 4 | Bevel late, but before baking. Bevel after baking and the normals no longer match | The action can be restated and its basis identified |
-
-## Reusable output
-
-<a href="../../assets/templates/modeling-record.en.md" download>Download the Modeling: Silhouette Before Polygons work record (Markdown)</a>
-
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
-<section><h2 id="section-1">Modeling protects silhouette and thickness</h2><p>Start with big planes, add edges gradually; do not begin with pores. Every detail pass returns to the silhouette check.</p><h2 id="section-2">Limits</h2><p>Polygon count is not precision. Round what should be round, hard what should be hard; polygons in unseen places only slow render.</p><h2 id="section-3">Modeling: silhouette, topology, UV — in that order</h2>
+<p><strong>Modeling: silhouette, topology, UV — in that order</strong></p>
 <p>The first acceptance test for a model is not polygon count; it is silhouette. Put it on a black background. If the outline does not tell you what it is, clean topology will not save it.</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th>Stage</th><th>Check</th><th>Cost to redo</th></tr></thead><tbody>
 <tr><td>Silhouette</td><td>Front, side, back</td><td>Low; adjust the big forms</td></tr>
@@ -83,8 +61,64 @@ The template has a condition sheet, step log, failure attribution and acceptance
 </tbody></table></div>
 <h3>Project-level checks</h3>
 <ol><li>Block out proportions and camera relationship before topology. Do not sculpt detail on wrong proportions.</li><li>Use at least three edge loops at joints; test elbow, knee and shoulder separately instead of relying on a smooth modifier.</li><li>Hide UV seams in less visible places; unify texel density with a checker; name multiple UV sets.</li><li>Bevel late, but before baking. Bevel after baking and the normals no longer match.</li></ol>
-<p>If a model appears for two seconds and is not in close-up, skip the full high-poly pipeline. Use a mid-poly model plus normal maps and give the time to the shot.</p></section><section><h2 id="section-4">On set</h2><p>Check the silhouette first: render the model black and see if the shape reads. Then subdivide and spend polygons by camera distance.</p></section><section><h2 id="section-5">Do this</h2><p>Modeling reads silhouette before polygon count; a wrong outline never looks right with more subdivisions.</p><ol><li>Render the model black and check the silhouette.</li><li>Subdivide only after the outline identifies the character.</li><li>Allocate polygons by shot distance: more close, fewer far.</li></ol></section><section><h2 id="section-6">Avoid</h2><p>Do not fix a silhouette with subdivision; more polygons will not make it recognizable.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The black silhouette identifies the character without color or texture.</li><li><strong>2.</strong> Subdivision happens after silhouette approval, not before.</li><li><strong>3.</strong> Close shots carry more polygons than wide shots by plan.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The black silhouette identifies the character…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Subdivision happens after silhouette approval…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not fix a silhouette with subdivision; more polygons will not make it recognizable.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “Subdivide only after the outline identifies the character.”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p></section>
-<h2>Check</h2><ul><li>The black silhouette identifies the character without color or texture.</li><li>Subdivision happens after silhouette approval, not before.</li><li>Close shots carry more polygons than wide shots by plan.</li></ul>
+<p>If a model appears for two seconds and is not in close-up, skip the full high-poly pipeline. Use a mid-poly model plus normal maps and give the time to the shot.</p>
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Check the silhouette first: ren… | Polygon count is not precision. Round what should be round, hard what should be hard; polygons in unseen places only slow render |
+| Field conditions | Field practice: Block out proportions and c… | Do not fix a silhouette with subdivision; more polygons will not make it recognizable |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+<p>Polygon count is not precision. Round what should be round, hard what should be hard; polygons in unseen places only slow render.</p>
+
+## Do this
+
+<p>Check the silhouette first: render the model black and see if the shape reads. Then subdivide and spend polygons by camera distance.</p>
+
+<p>Modeling reads silhouette before polygon count; a wrong outline never looks right with more subdivisions.</p><ol><li>Render the model black and check the silhouette.</li><li>Subdivide only after the outline identifies the character.</li><li>Allocate polygons by shot distance: more close, fewer far.</li></ol>
+
+## Worked example
+
+Conditions: Read the silhouette before polygon count.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Block out proportions and camera relationship before topology. Do not sculpt detail on wrong proportions | The black silhouette identifies the character without color or texture. |
+| 2 | Use at least three edge loops at joints; test elbow, knee and shoulder separately instead of relying on a smooth modifier | Subdivision happens after silhouette approval, not before. |
+| 3 | Hide UV seams in less visible places; unify texel density with a checker; name multiple UV sets | Close shots carry more polygons than wide shots by plan. |
+| 4 | Bevel late, but before baking. Bevel after baking and the normals no longer match | The black silhouette identifies the character without color or texture. |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Polygon count is not precision. | Render the model black and check the silhouette. | Subdivide only after the outline identifies the character. | The black silhouette identifies the character without color or texture. |
+| Do not fix a silhouette with subdivision; more polygons will… | Allocate polygons by shot distance: more close, fewer far. | Check 1 is only staged (“The black silhouette identifies the… | Subdivision happens after silhouette approval, not before. |
+| Read the silhouette before polygon count. | Start with big planes, add edges gradually; do not begin… | Do not fix a silhouette with subdivision; more polygons will… | Close shots carry more polygons than wide shots by plan. |
+
+## Failure and fix
+
+<p>Do not fix a silhouette with subdivision; more polygons will not make it recognizable.</p>
+
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The black silhouette identifies the character…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Subdivision happens after silhouette approval…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not fix a silhouette with subdivision; more polygons will not make it recognizable.</li></ul>
+
+## Reusable output
+
+<a href="../../assets/templates/modeling-record.en.md" download>Download the Modeling: Silhouette Before Polygons work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Check
+
+<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The black silhouette identifies the character without color or texture.</li><li><strong>2.</strong> Subdivision happens after silhouette approval, not before.</li><li><strong>3.</strong> Close shots carry more polygons than wide shots by plan.</li></ul>
+
+<ul><li>The black silhouette identifies the character without color or texture.</li><li>Subdivision happens after silhouette approval, not before.</li><li>Close shots carry more polygons than wide shots by plan.</li></ul>
+
+## Extend
+
+<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “Subdivide only after the outline identifies the character.”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading

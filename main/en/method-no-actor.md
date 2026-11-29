@@ -32,11 +32,32 @@ source_kind: experience
 <p>Ask for three actions: enter, look for something, hear bad news. Give verbs, not adjectives. Watch whether the response is natural and repeatable. Someone who cannot repeat it will consume the whole day on set.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="method-no-actor-core">
   <img src="/images/diagrams/en/method-no-actor.svg" alt="Structure diagram for You Cannot Find Actors.">
   <figcaption>Watch “Break the character into four shootable parts: hands,” and “Find someone willing to do a real task:”; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task：Complex crying, long speeches, precise blocking or intimacy carry high…
+
+Conclusion：No actors? Shoot hands, backs, objects, and sound; a person can be complete without a face.
+
+<p><strong>Do you need “real” or “trained”?</strong></p>
+<ul><li><strong>Real:</strong> job, age, physicality. Casting an actual worker often reads truer than casting an actor.</li><li><strong>Trained:</strong> sustained emotion and dialogue. Untrained performers do better with actions and short lines; do not hand them a long monologue.</li><li><strong>Controllable:</strong> time, consent, availability. A friend is easier to talk to, but familiarity does not replace a release form.</li></ul>
+
+<p><strong>When not to cast a non-actor</strong></p>
+<p>Complex crying, long speeches, precise blocking or intimacy carry high risk with an untrained performer. Rewrite the scene or cast someone trained; do not force it on set.</p>
+
+<p><strong>Boundary</strong></p>
+<p>This page only covers “You Cannot Find Actors”; it does not replace Your Budget Is Zero, You Have No Coverage, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
+
+<p><strong>Alternative</strong></p>
+<p>If “You have hands, back, profile, and shadow shots” is not the main problem, start with “The non-actor performs a real task, not an emotion at the lens”; only upgrade after both hold.</p>
+
+<p><strong>60-second test</strong></p>
+<p>Run one 60-second test against check 1: You have hands, back, profile, and shadow shots. If check 2 (The non-actor performs a real task, not an emotion at the lens) does not change, do not add gear or budget.</p>
 
 ## Conditions
 
@@ -46,25 +67,33 @@ source_kind: experience
 | Field conditions | Field practice: Real: job, age, physicality… | Do not ask a non-actor to “play sad.” Ask them to find keys or wait for water to boil; emotion arrives on its own |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+## Do this
+
+<p>Shoot hands, backs, objects, and sound. Use voice-over or titles; a character can exist without a face.</p>
+
+<p>If you cannot cast an actor, shoot hands, backs, objects, and sound. Give a real person a real task instead of asking for emotion.</p><ol><li>Break the character into four shootable parts: hands, back, profile, shadow.</li><li>Find someone willing to do a real task: cook, repair, walk. Give them a concrete job.</li><li>Record breath, footsteps, and room tone while they work; let sound fill in the person.</li></ol>
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: No actors?
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Real: job, age, physicality. Casting an actual worker often reads truer than casting an actor | The action can be restated and its basis identified |
-| 2 | Trained: sustained emotion and dialogue. Untrained performers do better with actions and short lines; do not hand them a long monologue | The action can be restated and its basis identified |
-| 3 | Controllable: time, consent, availability. A friend is easier to talk to, but familiarity does not replace a release form | The action can be restated and its basis identified |
+| 1 | Real: job, age, physicality. Casting an actual worker often reads truer than casting an actor | You have hands, back, profile, and shadow shots. |
+| 2 | Trained: sustained emotion and dialogue. Untrained performers do better with actions and short lines; do not hand them a long monologue | The non-actor performs a real task, not an emotion at… |
+| 3 | Controllable: time, consent, availability. A friend is easier to talk to, but familiarity does not replace a release form | Breath, footsteps, and room tone carry the character. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+| This page only covers “You Cannot Find Actors”; it does… | Break the character into four shootable parts: hands, back, profile… | Find someone willing to do a real task: cook, repair… | You have hands, back, profile, and shadow shots. |
+| Do not ask a non-actor to “play sad.” Ask them… | Record breath, footsteps, and room tone while they work; let… | Do not ask a non-actor to “play sad.” Ask them… | The non-actor performs a real task, not an emotion at… |
+| No actors? | Complex crying, long speeches, precise blocking or intimacy carry high… | Do not ask a non-actor to “play sad.” Ask them… | Breath, footsteps, and room tone carry the character. |
 
 ## Failure and fix
+
+<p>Do not ask a non-actor to “play sad.” Ask them to find keys or wait for water to boil; emotion arrives on its own.</p>
 
 | Symptom | Real cause | Fix |
 |---|---|---|
@@ -78,11 +107,9 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">Do you need “real” or “trained”?</h2>
-<ul><li><strong>Real:</strong> job, age, physicality. Casting an actual worker often reads truer than casting an actor.</li><li><strong>Trained:</strong> sustained emotion and dialogue. Untrained performers do better with actions and short lines; do not hand them a long monologue.</li><li><strong>Controllable:</strong> time, consent, availability. A friend is easier to talk to, but familiarity does not replace a release form.</li></ul>
-<h2 id="section-3">When not to cast a non-actor</h2>
-<p>Complex crying, long speeches, precise blocking or intimacy carry high risk with an untrained performer. Rewrite the scene or cast someone trained; do not force it on set.</p></section><section><h2 id="section-4">On set</h2><p>Shoot hands, backs, objects, and sound. Use voice-over or titles; a character can exist without a face.</p></section><section><h2 id="section-5">Do this</h2><p>If you cannot cast an actor, shoot hands, backs, objects, and sound. Give a real person a real task instead of asking for emotion.</p><ol><li>Break the character into four shootable parts: hands, back, profile, shadow.</li><li>Find someone willing to do a real task: cook, repair, walk. Give them a concrete job.</li><li>Record breath, footsteps, and room tone while they work; let sound fill in the person.</li></ol></section><section><h2 id="section-6">Avoid</h2><p>Do not ask a non-actor to “play sad.” Ask them to find keys or wait for water to boil; emotion arrives on its own.</p></section><section><h2>Boundary</h2><p>This page only covers “You Cannot Find Actors”; it does not replace Your Budget Is Zero, You Have No Coverage, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section><section><h2>Alternative</h2><p>If “You have hands, back, profile, and shadow shots” is not the main problem, start with “The non-actor performs a real task, not an emotion at the lens”; only upgrade after both hold.</p></section><section><h2>60-second test</h2><p>Run one 60-second test against check 1: You have hands, back, profile, and shadow shots. If check 2 (The non-actor performs a real task, not an emotion at the lens) does not change, do not add gear or budget.</p></section>
-<h2>Check</h2><ul><li>You have hands, back, profile, and shadow shots.</li><li>The non-actor performs a real task, not an emotion at the lens.</li><li>Breath, footsteps, and room tone carry the character.</li></ul>
+## Check
+
+<ul><li>You have hands, back, profile, and shadow shots.</li><li>The non-actor performs a real task, not an emotion at the lens.</li><li>Breath, footsteps, and room tone carry the character.</li></ul>
 
 <!-- SOURCES_START -->
 ## Experience note

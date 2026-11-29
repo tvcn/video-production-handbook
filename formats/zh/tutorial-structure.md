@@ -37,7 +37,7 @@ source_kind: sourced
 <p>教程前五秒必须出现“做完是什么样”，否则观众不知道要不要学。接着给起点和前提条件，再进入步骤；每一步只解决一个问题。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
-<figure>
+<figure data-media-id="tutorial-structure-core">
   <img src="/images/diagrams/zh/tutorial-structure.svg" alt="教程结构：一个问题只教一件事的结构示意图。">
   <figcaption>看“只教一个动作：如何把素材导入并设代理”和“先给完成后的结果，再拆步骤”两处，判断前三秒给出的理由，能不能撑到结尾。</figcaption>
 </figure>
@@ -64,6 +64,12 @@ source_kind: sourced
 <h3>可复用 / 不可照搬</h3>
 <ul><li>可复用：教程先给结果，再给最短路径；一个视频只教一个可验收动作。</li><li>不可照搬：软件版本会变，菜单名和界面必须按当前版本录；旧教程要标注适用版本。</li></ul></section><section><h2 id="section-4">现场</h2><p>只教一个动作：如何把素材导入并设代理；不要同时讲调色和字幕。</p></section><section><h2 id="section-5">怎么做</h2><ol><li>只教一个动作：如何把素材导入并设代理。</li><li>先给完成后的结果，再拆步骤。</li><li>不要同时讲调色和字幕。</li></ol></section><section><h2 id="section-6">别踩</h2><p>别边做边讲废话；观众要跟着做。</p></section><figure class="article-audio"><audio controls preload="none" src="../../assets/audio/zh/fmt-tutorial.zh.mp3"></audio><figcaption>20 秒语音演示：一个检查点和最常见的失败。文字稿与步骤在正文里。</figcaption></figure><section><h2>判断</h2><p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 全片只教一个动作，标题能说出它。</li><li><strong>2.</strong> 开头先给完成后的结果。</li><li><strong>3.</strong> 没有插入调色、字幕等第二个主题。</li></ul></section><section><h2>失败</h2><p>下面任一条出现，先停，不要靠后期补：</p><ul><li><strong>1.</strong> 只做到“全片只教一个动作，标题能说出它”的形式，换一个机位或场景就重现不了。</li><li><strong>2.</strong> 把“开头先给完成后的结果”留到后期或口头解释，现场没有留下能复查的记录。</li><li><strong>3.</strong> 别边做边讲废话；观众要跟着做。</li></ul></section><section><h2>延伸</h2><p><strong>10 分钟练习：</strong>拆一条 30 秒参考片，标出“只教一个动作：如何把素材导入并设代理”和“先给完成后的结果，再拆步骤”的时间点；再写一句：如果删掉其中一个，片子还成立吗？</p></section>
 <h2>验收</h2><ul><li>全片只教一个动作，标题能说出它。</li><li>开头先给完成后的结果。</li><li>没有插入调色、字幕等第二个主题。</li></ul>
+
+## 可复用产出
+
+<a href="../../assets/templates/tutorial-structure-record.zh.md" download>下载tutorial structure工作记录模板（Markdown）</a>
+
+模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
 
 <!-- DEEP_DIVE_START -->
 ## 深读

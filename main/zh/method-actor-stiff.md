@@ -30,7 +30,7 @@ source_kind: experience
 <p>针对“演员很僵”，先按三个方向排查；每次只改一个变量，改完录 30 秒对比，看变化跟着哪个环节走。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
-<figure>
+<figure data-media-id="method-actor-stiff-core">
   <img src="/images/diagrams/zh/method-actor-stiff.svg" alt="演员很僵的结构示意图。">
   <figcaption>看“把台词改成动作：找人、开门、递东西”和“让他真的做这个动作，不要“演”这个动…”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
 </figure>

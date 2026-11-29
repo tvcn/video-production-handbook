@@ -30,7 +30,7 @@ source_kind: experience
 <p>针对“台词像念稿”，先按三个方向排查；每次只改一个变量，改完录 30 秒对比，看变化跟着哪个环节走。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
-<figure>
+<figure data-media-id="method-line-flat-core">
   <img src="/images/diagrams/zh/method-line-flat.svg" alt="台词像念稿的结构示意图。">
   <figcaption>看“把解释性台词删掉，只留欲望和阻力”和“给每句台词配一个动作或对象：看谁、拿…”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
 </figure>

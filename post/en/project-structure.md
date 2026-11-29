@@ -39,7 +39,7 @@ sources:
 <p>The project root holds only three things: 01_media, 02_project, 03_delivery. Media sorts by date and scene; project by edit, grade and sound; delivery by platform and date. Every path should tell you which stage a file belongs to.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="project-structure-core">
   <img src="/images/diagrams/en/project-structure.svg" alt="Structure diagram for Project Structure: Folders Beat Software.">
   <figcaption>Watch “Create 01_media, 02_project, 03_exports, and 04_docs at the” and “Name files date_scene_camera, never “final”.”; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
 </figure>
@@ -47,9 +47,12 @@ sources:
 
 ## Start with the answer
 
-Task: turn Project Structure: Folders Beat Software into one executable work judgement instead of staying at the level of specs or labels.
+Task：Name files date_scene_shot_version, never “final” or “revised.” Version numbers only…
 
-Conclusion: Set folders and naming before software; if the app changes, the media still makes sense. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Set folders and naming before software; if the app changes, the media still makes sense.
+
+<p><strong>Three folders before any naming debate</strong></p>
+<p>Name files date_scene_shot_version, never “final” or “revised.” Version numbers only go up, so even the trash shows order.</p>
 
 ## Conditions
 
@@ -59,26 +62,47 @@ Conclusion: Set folders and naming before software; if the app changes, the medi
 | Field conditions | Field practice: Create 01_media, 02_project… | Do not leave media on the desktop; a system reinstall erases it |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>Structure is not decoration. The test is whether someone with the drive can find the original media and the latest project in five minutes.</p>
+
+## Do this
+
+<p>Create 01_media, 02_project, 03_exports, and 04_docs at the root. Name files date_scene_camera; never final version.</p>
+
+<p>Project structure fixes folders and names so the media survives a software change.</p><ol><li>Create 01_media, 02_project, 03_exports, and 04_docs at the root.</li><li>Name files date_scene_camera, never “final”.</li><li>Keep proxies and originals separate and back up the same day.</li></ol>
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: Set folders and naming before software;
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Create 01_media, 02_project, 03_exports, and 04_docs at the root | The action can be restated and its basis identified |
-| 2 | Name files date_scene_camera, never “final” | The action can be restated and its basis identified |
-| 3 | Keep proxies and originals separate and back up the same day | The action can be restated and its basis identified |
+| 1 | Create 01_media, 02_project, 03_exports, and 04_docs at the root | The four root folders exist and media, project, exports, and… |
+| 2 | Name files date_scene_camera, never “final” | Filenames carry date, scene, and camera and sort cleanly. |
+| 3 | Keep proxies and originals separate and back up the same day | On another machine or app, the path still leads to… |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+| Structure is not decoration. | Create 01_media, 02_project, 03_exports, and 04_docs at the root. | Name files date_scene_camera, never “final”. | The four root folders exist and media, project, exports, and… |
+| Do not leave media on the desktop; a system reinstall… | Keep proxies and originals separate and back up the same… | Check 1 is only staged (“The four root folders exist… | Filenames carry date, scene, and camera and sort cleanly. |
+| Set folders and naming before software; | Name files date_scene_shot_version, never “final” or “revised.” Version numbers only… | Do not leave media on the desktop; a system reinstall… | On another machine or app, the path still leads to… |
 
-<section><h2 id="section-1">Three folders before any naming debate</h2><p>Name files date_scene_shot_version, never “final” or “revised.” Version numbers only go up, so even the trash shows order.</p><h2 id="section-2">Limits</h2><p>Structure is not decoration. The test is whether someone with the drive can find the original media and the latest project in five minutes.</p></section><section><h2 id="section-3">On set</h2><p>Create 01_media, 02_project, 03_exports, and 04_docs at the root. Name files date_scene_camera; never final version.</p></section><section><h2 id="section-4">Do this</h2><p>Project structure fixes folders and names so the media survives a software change.</p><ol><li>Create 01_media, 02_project, 03_exports, and 04_docs at the root.</li><li>Name files date_scene_camera, never “final”.</li><li>Keep proxies and originals separate and back up the same day.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not leave media on the desktop; a system reinstall erases it.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The four root folders exist and media, project, exports, and docs each live in place.</li><li><strong>2.</strong> Filenames carry date, scene, and camera and sort cleanly.</li><li><strong>3.</strong> On another machine or app, the path still leads to the original media.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The four root folders exist and media, project…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Filenames carry date, scene, and camera and so…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not leave media on the desktop; a system reinstall erases it.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only “Create 01_media, 02_project, 03_exports, and 04_docs at the”. Note one timecode and one difference before keeping it.</p></section>
-<h2>Check</h2><ul><li>The four root folders exist and media, project, exports, and docs each live in place.</li><li>Filenames carry date, scene, and camera and sort cleanly.</li><li>On another machine or app, the path still leads to the original media.</li></ul>
+## Failure and fix
+
+<p>Do not leave media on the desktop; a system reinstall erases it.</p>
+
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The four root folders exist and media, project…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Filenames carry date, scene, and camera and so…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not leave media on the desktop; a system reinstall erases it.</li></ul>
+
+## Check
+
+<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The four root folders exist and media, project, exports, and docs each live in place.</li><li><strong>2.</strong> Filenames carry date, scene, and camera and sort cleanly.</li><li><strong>3.</strong> On another machine or app, the path still leads to the original media.</li></ul>
+
+<ul><li>The four root folders exist and media, project, exports, and docs each live in place.</li><li>Filenames carry date, scene, and camera and sort cleanly.</li><li>On another machine or app, the path still leads to the original media.</li></ul>
+
+## Extend
+
+<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only “Create 01_media, 02_project, 03_exports, and 04_docs at the”. Note one timecode and one difference before keeping it.</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

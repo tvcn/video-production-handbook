@@ -38,11 +38,20 @@ sources:
 <p>The midpoint is not a plot twist; it is the hero discovering that the old method fails and choosing a different approach. The goal remains, the cost rises, and the audience sees a choice rather than a writer pushing.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="midpoint-turn-core">
   <img src="/images/diagrams/en/midpoint-turn.svg" alt="Structure diagram for Midpoint Turn: Change the Method, Not the Goal.">
   <figcaption>Watch “Use one A4: old method on the left,” and “Write three concrete actions per column that look”; judge whether the want can be said with one visible action.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task：Test it by writing “what he plans to do” before…
+
+Conclusion：The midpoint is not a plot twist; it is the character changing methods to pursue the same want.
+
+<p><strong>Change the method, not the goal</strong></p>
+<p>Test it by writing “what he plans to do” before and after. If both lines say “try harder,” there is no turn. If the second line is a new action, the turn exists.</p>
 
 ## Conditions
 
@@ -52,23 +61,37 @@ sources:
 | Field conditions | Field practice: Use one A4: old method on t… | Do not make midpoint a twist; same goal, new method is the turn |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>Do not let a new character or a new piece of information make the decision. The midpoint must turn on his own action, or the final choice has no weight.</p>
+
+## Do this
+
+<p>On one page, put the old method on the left and the new method on the right; the goal line stays the same. Three concrete actions in each column so the change is visible.</p>
+
+<p>Midpoint is not a plot twist; the character changes method for the same goal.</p><ol><li>Use one A4: old method on the left, new method on the right, goal unchanged above.</li><li>Write three concrete actions per column that look different on screen.</li><li>Shoot the difference so the audience sees the method change, not hears “I changed.”</li></ol>
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: The midpoint is not a plot twist;
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Use one A4: old method on the left, new method on the right, goal unchanged above | The action can be restated and its basis identified |
-| 2 | Write three concrete actions per column that look different on screen | The action can be restated and its basis identified |
-| 3 | Shoot the difference so the audience sees the method change, not hears “I changed.” | The action can be restated and its basis identified |
+| 1 | Use one A4: old method on the left, new method on the right, goal unchanged above | The goal line is identical before and after midpoint; it… |
+| 2 | Write three concrete actions per column that look different on screen | Each column has three filmable actions and the methods look… |
+| 3 | Shoot the difference so the audience sees the method change, not hears “I changed.” | Without dialogue, the audience can name what method changed. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+| Do not let a new character or a new piece… | Use one A4: old method on the left, new method… | Write three concrete actions per column that look different on… | The goal line is identical before and after midpoint; it… |
+| Do not make midpoint a twist; same goal, new method… | Shoot the difference so the audience sees the method change… | Check 1 is only staged (“The goal line is identical… | Each column has three filmable actions and the methods look… |
+| The midpoint is not a plot twist; | Test it by writing “what he plans to do” before… | Do not make midpoint a twist; same goal, new method… | Without dialogue, the audience can name what method changed. |
+
+## Failure and fix
+
+<p>Do not make midpoint a twist; same goal, new method is the turn.</p>
+
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The goal line is identical before and after mi…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Each column has three filmable actions and the…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not make midpoint a twist; same goal, new method is the turn.</li></ul>
 
 ## Reusable output
 
@@ -76,8 +99,15 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">Change the method, not the goal</h2><p>Test it by writing “what he plans to do” before and after. If both lines say “try harder,” there is no turn. If the second line is a new action, the turn exists.</p><h2 id="section-2">Limits</h2><p>Do not let a new character or a new piece of information make the decision. The midpoint must turn on his own action, or the final choice has no weight.</p></section><section><h2 id="section-3">On set</h2><p>On one page, put the old method on the left and the new method on the right; the goal line stays the same. Three concrete actions in each column so the change is visible.</p></section><section><h2 id="section-4">Do this</h2><p>Midpoint is not a plot twist; the character changes method for the same goal.</p><ol><li>Use one A4: old method on the left, new method on the right, goal unchanged above.</li><li>Write three concrete actions per column that look different on screen.</li><li>Shoot the difference so the audience sees the method change, not hears “I changed.”</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not make midpoint a twist; same goal, new method is the turn.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The goal line is identical before and after midpoint; it is not swapped.</li><li><strong>2.</strong> Each column has three filmable actions and the methods look different.</li><li><strong>3.</strong> Without dialogue, the audience can name what method changed.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The goal line is identical before and after mi…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Each column has three filmable actions and the…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not make midpoint a twist; same goal, new method is the turn.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Write one 30-second scene with only “Use one A4: old method on the left,” and “Write three concrete actions per column that look”. Cut every explanation and ask one person to retell what the character wants.</p></section>
-<h2>Check</h2><ul><li>The goal line is identical before and after midpoint; it is not swapped.</li><li>Each column has three filmable actions and the methods look different.</li><li>Without dialogue, the audience can name what method changed.</li></ul>
+## Check
+
+<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The goal line is identical before and after midpoint; it is not swapped.</li><li><strong>2.</strong> Each column has three filmable actions and the methods look different.</li><li><strong>3.</strong> Without dialogue, the audience can name what method changed.</li></ul>
+
+<ul><li>The goal line is identical before and after midpoint; it is not swapped.</li><li>Each column has three filmable actions and the methods look different.</li><li>Without dialogue, the audience can name what method changed.</li></ul>
+
+## Extend
+
+<p><strong>10-minute exercise:</strong> Write one 30-second scene with only “Use one A4: old method on the left,” and “Write three concrete actions per column that look”. Cut every explanation and ask one person to retell what the character wants.</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

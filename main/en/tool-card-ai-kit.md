@@ -38,9 +38,25 @@ source_kind: experience
 
 ## Start with the answer
 
-Task: turn AI Workflow Kit into one executable work judgement instead of staying at the level of specs or labels.
+Task：Follow the order and keep a checkable record at each…
 
-Conclusion: AI workflow: script, reference, generator, upscale, comp, disclosure; every step reversible. Confirm the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：AI workflow: script, reference, generator, upscale, comp, disclosure; every step reversible.
+
+<p><strong>Steps to run</strong></p>
+1. Minimum: one usable generator, a set of character references, an upscale/repair tool, an editor and a rights log
+2. Working: character sheet, shot-prompt template, generated-asset IDs, compositing and grade, human check list
+3. Insured: local backups, model/version records and a live-action fallback; a failed generation does not stop the project
+
+Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
+
+<p><strong>Lock what must not change</strong></p>
+<ul><li><strong>Minimum:</strong> one usable generator, a set of character references, an upscale/repair tool, an editor and a rights log.</li><li><strong>Working:</strong> character sheet, shot-prompt template, generated-asset IDs, compositing and grade, human check list.</li><li><strong>Insured:</strong> local backups, model/version records and a live-action fallback; a failed generation does not stop the project.</li></ul>
+
+<p><strong>Use it where it is controllable</strong></p>
+<p>Start with inserts, backgrounds, concept frames and pickups; do not start with a hero close-up and long dialogue. Hands, text, fast motion, mirrors and complex occlusion remain high-risk.</p>
+
+<p><strong>When not to use it</strong></p>
+<p>News, documentary, testimony, real-person endorsement and projects requiring clear authorship must not use generated images as on-set evidence. Assets without a rights chain do not enter delivery.</p>
 
 ## Conditions
 
@@ -50,33 +66,31 @@ Conclusion: AI workflow: script, reference, generator, upscale, comp, disclosure
 | Field conditions | Field practice: Minimum: one usable generator, a set of character references, an upscale/repair tool, an editor and a rights log | Do not keep rerolling generations; without script and references, a good roll is still unusable |
 | Source boundary | Source block and original links | The experience note covers listed conditions only, not a lab test |
 
-## Steps to run
+## Do this
 
-1. Minimum: one usable generator, a set of character references, an upscale/repair tool, an editor and a rights log
-2. Working: character sheet, shot-prompt template, generated-asset IDs, compositing and grade, human check list
-3. Insured: local backups, model/version records and a live-action fallback; a failed generation does not stop the project
-
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
+<p>Script, reference, generator, upscale, comp, and label. Keep a rollback version at every step.</p>
 
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: AI workflow: script
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Minimum: one usable generator, a set of character references, an upscale/repair tool, an editor and a rights log | The action can be restated and its basis identified |
-| 2 | Working: character sheet, shot-prompt template, generated-asset IDs, compositing and grade, human check list | The action can be restated and its basis identified |
-| 3 | Insured: local backups, model/version records and a live-action fallback; a failed generation does not stop the project | The action can be restated and its basis identified |
+| 1 | Minimum: one usable generator, a set of character references, an upscale/repair tool, an editor and a rights log | [ ] The same character across three angles keeps face… |
+| 2 | Working: character sheet, shot-prompt template, generated-asset IDs, compositing and grade, human check list | [ ] A continuous five-second move shows no warping, flicker… |
+| 3 | Insured: local backups, model/version records and a live-action fallback; a failed generation does not stop the project | [ ] Output files, model version, prompts and rights sources… |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace other pages | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Do not keep rerolling generations; without script and references, a good roll is still unusable | Stop the analogy and confirm gear and scene | Move to a smaller observation point | Another person can restate the phenomenon |
-| Minimum: one usable generator, a set of character references, an upscale/repair tool, an editor and a rights log does not hold | Do Working: character sheet, shot-prompt template, generated-asset IDs, compositing and grade, human check list first | Retest one setting lower | The checklist passes item by item |
+| This page solves one concrete problem and does not replace… | Script, reference, generator, upscale, comp, and label. | Script, reference, generator, upscale, comp, and label. | [ ] The same character across three angles keeps face… |
+| Do not keep rerolling generations; without script and references, a… | Script, reference, generator, upscale, comp, and label. | Do not keep rerolling generations; without script and references, a… | [ ] A continuous five-second move shows no warping, flicker… |
+| AI workflow: script | Follow the order and keep a checkable record at each… | Do not keep rerolling generations; without script and references, a… | [ ] Output files, model version, prompts and rights sources… |
 
 ## Failure and fix
+
+<p>Do not keep rerolling generations; without script and references, a good roll is still unusable.</p>
 
 | Symptom | Real cause | Fix |
 |---|---|---|
@@ -84,29 +98,22 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 | This page solves one concrete problem and does not replace other pages | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
 | Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
 
-## Acceptance checklist
-
-- [ ] The same character across three angles keeps face, hair, wardrobe and light direction
-- [ ] A continuous five-second move shows no warping, flicker or limb fusion
-- [ ] Output files, model version, prompts and rights sources are all findable in the project record
-- [ ] Source boundary and conditions are written down
-
 ## Reusable output
 
 <a href="../../assets/templates/tool-card-ai-kit-record.en.md" download>Download the AI Workflow Kit work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">Lock what must not change</h2>
+## Check
 
-<ul><li><strong>Minimum:</strong> one usable generator, a set of character references, an upscale/repair tool, an editor and a rights log.</li><li><strong>Working:</strong> character sheet, shot-prompt template, generated-asset IDs, compositing and grade, human check list.</li><li><strong>Insured:</strong> local backups, model/version records and a live-action fallback; a failed generation does not stop the project.</li></ul>
-<h2 id="section-2">Use it where it is controllable</h2>
-<p>Start with inserts, backgrounds, concept frames and pickups; do not start with a hero close-up and long dialogue. Hands, text, fast motion, mirrors and complex occlusion remain high-risk.</p>
-<h2 id="section-3">Three checks</h2>
+- [ ] The same character across three angles keeps face, hair, wardrobe and light direction
+- [ ] A continuous five-second move shows no warping, flicker or limb fusion
+- [ ] Output files, model version, prompts and rights sources are all findable in the project record
+- [ ] Source boundary and conditions are written down
+
 <ol><li>The same character across three angles keeps face, hair, wardrobe and light direction.</li><li>A continuous five-second move shows no warping, flicker or limb fusion.</li><li>Output files, model version, prompts and rights sources are all findable in the project record.</li></ol>
-<h2 id="section-4">When not to use it</h2>
-<p>News, documentary, testimony, real-person endorsement and projects requiring clear authorship must not use generated images as on-set evidence. Assets without a rights chain do not enter delivery.</p></section><section><h2 id="section-5">On set</h2><p>Script, reference, generator, upscale, comp, and label. Keep a rollback version at every step.</p></section><section><h2 id="section-6">Avoid</h2><p>Do not keep rerolling generations; without script and references, a good roll is still unusable.</p></section>
-<h2>Check</h2><ul><li>Script and references exist before the first generation.</li><li>Generation, upscale, and comp each carry a rollback version.</li><li>The delivered version has an AI label and a traceable version chain.</li></ul>
+
+<ul><li>Script and references exist before the first generation.</li><li>Generation, upscale, and comp each carry a rollback version.</li><li>The delivered version has an AI label and a traceable version chain.</li></ul>
 
 <!-- SOURCES_START -->
 ## Experience note

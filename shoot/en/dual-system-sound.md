@@ -36,7 +36,7 @@ source_kind: sourced
 <p>The camera mic is scratch; the external recorder captures clean dialogue. Clap or slate before rolling so both files share a sync point; do not align by camera audio alone.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="dual-system-sound-core">
   <img src="/images/diagrams/en/dual-system-sound.svg" alt="Structure diagram for Dual-System Sound: Slate and Timecode.">
   <figcaption>Watch “Clap three times at the head so camera” and “Jam timecode or announce the scene and take”; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
@@ -44,9 +44,12 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: turn Dual-System Sound: Slate and Timecode into one executable work judgement instead of staying at the level of specs or labels.
+Task：Record 48 kHz/24-bit, keep raw WAV; no denoise or compression…
 
-Conclusion: Sync dual-system sound with a clap or timecode. With neither, post is guessing. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Sync dual-system sound with a clap or timecode. With neither, post is guessing.
+
+<p><strong>Dual system records scratch and clean sound</strong></p>
+<p>Record 48 kHz/24-bit, keep raw WAV; no denoise or compression on set.</p>
 
 ## Conditions
 
@@ -56,23 +59,37 @@ Conclusion: Sync dual-system sound with a clap or timecode. With neither, post i
 | Field conditions | Field practice: Clap three times at the hea… | Do not rely on waveform auto-align; without a clap or timecode, drift grows as you fix it |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>Dual system is not “two copies of sound.” If the lav is misplaced or gain is wrong, the clean track is also ruined; monitor on set.</p>
+
+## Do this
+
+<p>Clap three times at the head, or sync the recorder to timecode. Announce the scene number at the end of every take so post never has to guess.</p>
+
+<p>Dual-system sound needs a clap or timecode; without either, post is guessing. Leave a sync mark at the head and tail.</p><ol><li>Clap three times at the head so camera and recorder both capture it.</li><li>Jam timecode or announce the scene and take at the end of each run.</li><li>Sync on the clap frame or timecode in post, then check each take for drift.</li></ol>
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: Sync dual-system sound with a clap or timecode.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Clap three times at the head so camera and recorder both capture it | The action can be restated and its basis identified |
-| 2 | Jam timecode or announce the scene and take at the end of each run | The action can be restated and its basis identified |
-| 3 | Sync on the clap frame or timecode in post, then check each take for drift | The action can be restated and its basis identified |
+| 1 | Clap three times at the head so camera and recorder both capture it | Every take starts with three claps visible and audible. |
+| 2 | Jam timecode or announce the scene and take at the end of each run | Timecode or slate notes are complete enough for post to… |
+| 3 | Sync on the clap frame or timecode in post, then check each take for drift | After sync, playback stays in lip-sync from head to tail. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+| Dual system is not “two copies of sound.” If the… | Clap three times at the head so camera and recorder… | Jam timecode or announce the scene and take at the… | Every take starts with three claps visible and audible. |
+| Do not rely on waveform auto-align; without a clap or… | Sync on the clap frame or timecode in post, then… | Check 1 is only staged (“Every take starts with three… | Timecode or slate notes are complete enough for post to… |
+| Sync dual-system sound with a clap or timecode. | Record 48 kHz/24-bit, keep raw WAV; no denoise or compression… | Do not rely on waveform auto-align; without a clap or… | After sync, playback stays in lip-sync from head to tail. |
+
+## Failure and fix
+
+<p>Do not rely on waveform auto-align; without a clap or timecode, drift grows as you fix it.</p>
+
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Every take starts with three claps visible and…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Timecode or slate notes are complete enough fo…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not rely on waveform auto-align; without a clap or timecode, drift grows as you fix it.</li></ul>
 
 ## Reusable output
 
@@ -80,8 +97,15 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">Dual system records scratch and clean sound</h2><p>Record 48 kHz/24-bit, keep raw WAV; no denoise or compression on set.</p><h2 id="section-2">Limits</h2><p>Dual system is not “two copies of sound.” If the lav is misplaced or gain is wrong, the clean track is also ruined; monitor on set.</p></section><section><h2 id="section-3">On set</h2><p>Clap three times at the head, or sync the recorder to timecode. Announce the scene number at the end of every take so post never has to guess.</p></section><section><h2 id="section-4">Do this</h2><p>Dual-system sound needs a clap or timecode; without either, post is guessing. Leave a sync mark at the head and tail.</p><ol><li>Clap three times at the head so camera and recorder both capture it.</li><li>Jam timecode or announce the scene and take at the end of each run.</li><li>Sync on the clap frame or timecode in post, then check each take for drift.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not rely on waveform auto-align; without a clap or timecode, drift grows as you fix it.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Every take starts with three claps visible and audible.</li><li><strong>2.</strong> Timecode or slate notes are complete enough for post to match audio by scene.</li><li><strong>3.</strong> After sync, playback stays in lip-sync from head to tail.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Every take starts with three claps visible and…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Timecode or slate notes are complete enough fo…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not rely on waveform auto-align; without a clap or timecode, drift grows as you fix it.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only “Clap three times at the head so camera”. Compare highlights, skin and background; keep the one that is editable.</p></section>
-<h2>Check</h2><ul><li>Every take starts with three claps visible and audible.</li><li>Timecode or slate notes are complete enough for post to match audio by scene.</li><li>After sync, playback stays in lip-sync from head to tail.</li></ul>
+## Check
+
+<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Every take starts with three claps visible and audible.</li><li><strong>2.</strong> Timecode or slate notes are complete enough for post to match audio by scene.</li><li><strong>3.</strong> After sync, playback stays in lip-sync from head to tail.</li></ul>
+
+<ul><li>Every take starts with three claps visible and audible.</li><li>Timecode or slate notes are complete enough for post to match audio by scene.</li><li>After sync, playback stays in lip-sync from head to tail.</li></ul>
+
+## Extend
+
+<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only “Clap three times at the head so camera”. Compare highlights, skin and background; keep the one that is editable.</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

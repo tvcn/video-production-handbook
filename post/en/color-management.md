@@ -35,7 +35,7 @@ source_kind: sourced
 ---
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="color-management-core">
   <img src="/images/diagrams/en/color-management.svg" alt="Color-management node diagram">
   <figcaption>Diagram: every arrow is a transform. Putting a look LUT before the input transform crushes every source together.</figcaption>
 </figure>
@@ -43,20 +43,11 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: turn Color Management: Put the LUT in the Right Place into one executable work judgement instead of staying at the level of specs or labels.
+Task：Follow the order and keep a checkable record at each…
 
-Conclusion: Color management is not applying a cinematic LUT. It answers what the source space is, what the monitor is, and what delivery needs, then puts the transform on the right node. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Color management is not applying a cinematic LUT. It answers what the source space is, what the monitor is, and what delivery needs, then puts the transform on the right node.
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Confirm gear, scene and accepta… | This page solves one concrete problem and does not replace other pages |
-| Field conditions | Field practice: Every source has a named in… | Conclusions may fail when conditions change |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
-
-## Steps to run
-
+<p><strong>Steps to run</strong></p>
 1. Every source has a named input transform
 2. Working, display, and delivery spaces are written separately
 3. One creative LUT sits on the correct node
@@ -66,13 +57,45 @@ Conclusion: Color management is not applying a cinematic LUT. It answers what th
 
 Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
 
+<p><strong>Separate the four spaces</strong></p>
+<p>A film has at least four spaces: capture (S-Log3, LogC, RAW), working (ACES or DaVinci Wide Gamut), display (Rec.709, P3, HDR PQ), and delivery (platform Rec.709, HLG, PQ). Mix them and the LUT becomes a guess.</p><p>Match each source to the correct input transform: camera, gamut, gamma, matrix. If it is missing, shoot a grey card or color chart and build it manually; do not use a “close enough” LUT.</p>
+
+<p><strong>Where the LUT goes: three nodes, no stacking</strong></p>
+<p>The input transform creates the working space; the creative LUT sits inside it; the display transform sits before the monitor; the delivery transform sits before output. A common error is putting a Rec.709 look LUT on Log footage, then another display LUT, crushing highlights twice.</p><p>Each LUT answers one question: transform, look, or calibration. If it cannot answer, do not stack it. Name nodes input/look/display/delivery so the next artist can read the tree.</p>
+
+<p><strong>Monitor and calibration: trust the screen before the eye</strong></p>
+<p>Calibrate the monitor before grading: white point, gamma, gamut, luminance. Without calibration, every decision is true on this screen and false elsewhere. Check black, white, and skin with a grey ramp and color chart.</p><p>Do not judge on an office monitor; its contrast and gamut flatten shadows. Client review must use the same display transform, or “the client sees it differently” is usually a different screen, not a bad grade.</p>
+
+<p><strong>Handoff: deliver LUT, node tree, and references together</strong></p>
+<p>The handoff includes project file, LUTs, input-transform notes, display-transform notes, reference frames, and a limit list. Sending one LUT without its position is sending nothing.</p><p>Mark each reference “light” or “color”: light means direction, softness, ratio; color means white point, skin, saturation. Mixed references make the colorist guess.</p>
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Confirm gear, scene and accepta… | This page solves one concrete problem and does not replace other pages |
+| Field conditions | Field practice: Every source has a named in… | Conclusions may fail when conditions change |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Do this
+
+Every source has a named input transform
+
+## Worked example
+
+Reproduce once with this page's object: Every source has a named input transform
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+| This page solves one concrete problem and does not replace… | Every source has a named input transform | Working, display, and delivery spaces are written separately | Every source has a named input transform. |
+| This page solves one concrete problem and does not replace… | One creative LUT sits on the correct node | A three-camera interview used three camera models and one “film… | Working, display, and delivery spaces are written separately. |
+| Color management is not applying a cinematic LUT. | Follow the order and keep a checkable record at each… | The fix is per-camera input transforms into one working space… | One creative LUT sits on the correct node. |
+
+## Failure and fix
+
+<p>A three-camera interview used three camera models and one “film LUT” on all sources. A went green in skin, B went grey in highlights, C went red in shadows. The colorist blamed the lighting until realizing the input transforms were never separated.</p><p>The fix is per-camera input transforms into one working space, then one creative LUT. Multicam starts with correct transforms, not “looks the same.”</p>
 
 ## Reusable output
 
@@ -80,7 +103,11 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<h2>Separate the four spaces</h2><p>A film has at least four spaces: capture (S-Log3, LogC, RAW), working (ACES or DaVinci Wide Gamut), display (Rec.709, P3, HDR PQ), and delivery (platform Rec.709, HLG, PQ). Mix them and the LUT becomes a guess.</p><p>Match each source to the correct input transform: camera, gamut, gamma, matrix. If it is missing, shoot a grey card or color chart and build it manually; do not use a “close enough” LUT.</p><h2>Where the LUT goes: three nodes, no stacking</h2><p>The input transform creates the working space; the creative LUT sits inside it; the display transform sits before the monitor; the delivery transform sits before output. A common error is putting a Rec.709 look LUT on Log footage, then another display LUT, crushing highlights twice.</p><p>Each LUT answers one question: transform, look, or calibration. If it cannot answer, do not stack it. Name nodes input/look/display/delivery so the next artist can read the tree.</p><h2>Monitor and calibration: trust the screen before the eye</h2><p>Calibrate the monitor before grading: white point, gamma, gamut, luminance. Without calibration, every decision is true on this screen and false elsewhere. Check black, white, and skin with a grey ramp and color chart.</p><p>Do not judge on an office monitor; its contrast and gamut flatten shadows. Client review must use the same display transform, or “the client sees it differently” is usually a different screen, not a bad grade.</p><h2>Handoff: deliver LUT, node tree, and references together</h2><p>The handoff includes project file, LUTs, input-transform notes, display-transform notes, reference frames, and a limit list. Sending one LUT without its position is sending nothing.</p><p>Mark each reference “light” or “color”: light means direction, softness, ratio; color means white point, skin, saturation. Mixed references make the colorist guess.</p><h2>Failure case: one LUT on every camera</h2><p>A three-camera interview used three camera models and one “film LUT” on all sources. A went green in skin, B went grey in highlights, C went red in shadows. The colorist blamed the lighting until realizing the input transforms were never separated.</p><p>The fix is per-camera input transforms into one working space, then one creative LUT. Multicam starts with correct transforms, not “looks the same.”</p><h2>Cost and acceptance</h2><p>Low: input-transform cleanup and one display calibration, ¥2,000–6,000. Mid: full color management, node tree, handoff pack, ¥6,000–20,000. High: ACES pipeline, dual HDR versions, on-set DIT, ¥20,000–60,000+.</p><h2>Check</h2><ul><li>Every source has a named input transform.</li><li>Working, display, and delivery spaces are written separately.</li><li>One creative LUT sits on the correct node.</li><li>Monitor is calibrated; grey ramp and color chart pass.</li><li>References are marked light or color.</li><li>Handoff includes LUTs, node tree, and limits.</li></ul>
+## Check
+
+<p>Low: input-transform cleanup and one display calibration, ¥2,000–6,000. Mid: full color management, node tree, handoff pack, ¥6,000–20,000. High: ACES pipeline, dual HDR versions, on-set DIT, ¥20,000–60,000+.</p>
+
+<ul><li>Every source has a named input transform.</li><li>Working, display, and delivery spaces are written separately.</li><li>One creative LUT sits on the correct node.</li><li>Monitor is calibrated; grey ramp and color chart pass.</li><li>References are marked light or color.</li><li>Handoff includes LUTs, node tree, and limits.</li></ul>
 
 <!-- SOURCES_START -->
 ## References and further reading

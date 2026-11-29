@@ -35,7 +35,7 @@ sources:
 <p>The most common failure in information motion is that every element moves: the title flies in, icons rotate, numbers count, background particles drift. The audience sees a lot of motion and does not know where to look first. Motion is not decoration; it is the order of attention.</p>
 <!-- DIAGRAM_START -->
 <h2 id="diagram">Diagram</h2>
-<figure class="diagram">
+<figure class="diagram" data-media-id="deep-motion-graphics-core">
   <img src="/images/diagrams/en/deep-motion-graphics.svg" alt="Check hierarchy, path, timing and pause. If everything moves and stops together, the audience remembers the noise, not the information.">
   <figcaption>Check hierarchy, path, timing and pause. If everything moves and stops together, the audience remembers the noise, not the information.</figcaption>
 </figure>
@@ -43,9 +43,18 @@ sources:
 
 ## Start with the answer
 
-Task: turn Motion Graphics Systems: From One Line to a Grammar into one executable work judgement instead of staying at the level of specs or labels.
+Task：A thirty-second data explainer needs three numbers: 40% growth, 18%…
 
-Conclusion: Motion graphics is not making every line move. It is a grammar of hierarchy, path, timing and pause, where one line carries one idea. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Motion graphics is not making every line move. It is a grammar of hierarchy, path, timing and pause, where one line carries one idea.
+
+<p><strong>On location</strong></p>
+<p>A thirty-second data explainer needs three numbers: 40% growth, 18% lower cost and a two-minute dwell time. The designer gives all three bounce, rotation and particles; the client calls it “techy”. In a rough screening with five people, three remember only 40%, and nobody remembers the other two numbers.</p>
+
+<p><strong>What to look for</strong></p>
+<ul><li><strong>One line, one idea:</strong> the main motion has one direction; a second motion of equal strength splits attention.</li><li><strong>Consistent direction:</strong> everything moves left-to-right or bottom-to-top; opposite directions read as conflict.</li><li><strong>Enough pause:</strong> after a number lands, hold at least half a second; without a pause, the audience cannot finish reading.</li><li><strong>One easing family:</strong> the same easing set across the film; a different curve on every line makes the frame feel scattered.</li></ul>
+
+<p><strong>What to do</strong></p>
+<ol><li>Write the information hierarchy first: what the audience sees first, second and third. One sentence, not a storyboard.</li><li>Give each piece one main motion: enter, travel, land. Do not add rotation, scale and colour at the same time.</li><li>Use one easing family: ease-out for entrances, ease-in-out for travel, a slight rebound for landings; no more than three in the film.</li><li>Hold 0.5–1 second after landing. The pause is not empty frames; it is reading time.</li><li>Build a system: one rule each for colour, stroke width, corner radius, spacing and rhythm. The next frame applies the system instead of reinventing it.</li></ol>
 
 ## Conditions
 
@@ -55,24 +64,34 @@ Conclusion: Motion graphics is not making every line move. It is a grammar of hi
 | Field conditions | Field practice: One line, one idea: the main… | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>This grammar suits infographics, data explainers and product explainers. It is not for narrative titles, music videos or experimental film, which need conflict and surprise. Motion cannot replace graphic design either: if the hierarchy is unclear, motion only accelerates the confusion. Make a static version first; if it reads static, motion has meaning.</p>
+
+## Do this
+
+One line, one idea: the main motion has one direction…
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: Motion graphics is not making every line move.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | One line, one idea: the main motion has one direction; a second motion of equal strength splits attention | The action can be restated and its basis identified |
-| 2 | Consistent direction: everything moves left-to-right or bottom-to-top; opposite directions read as conflict | The action can be restated and its basis identified |
-| 3 | Enough pause: after a number lands, hold at least half a second; without a pause, the audience cannot finish reading | The action can be restated and its basis identified |
-| 4 | One easing family: the same easing set across the film; a different curve on every line makes the frame feel scattered | The action can be restated and its basis identified |
+| 1 | One line, one idea: the main motion has one direction; a second motion of equal strength splits attention | With sound off, a viewer can name the first, second… |
+| 2 | Consistent direction: everything moves left-to-right or bottom-to-top; opposite directions read as conflict | The film uses no more than three easings and one… |
+| 3 | Enough pause: after a number lands, hold at least half a second; without a pause, the audience cannot finish reading | Each number holds at least half a second after landing. |
+| 4 | One easing family: the same easing set across the film; a different curve on every line makes the frame feel scattered | The final frame, frozen as a still, still communicates the… |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Page steps do not match the set | Retest one setting lower | The checklist passes item by item |
+| This grammar suits infographics, data explainers and product explainers. | One line, one idea: the main motion has one direction… | Consistent direction: everything moves left-to-right or bottom-to-top; opposite directions read… | With sound off, a viewer can name the first, second… |
+| This grammar suits infographics, data explainers and product explainers. | Enough pause: after a number lands, hold at least half… | Everything moves: background particles, title, numbers and icons all move… | The film uses no more than three easings and one… |
+| Motion graphics is not making every line move. | A thirty-second data explainer needs three numbers: 40% growth, 18%… | Text and graphics move together: the graphic competes while the… | Each number holds at least half a second after landing. |
+
+## Failure and fix
+
+<ul><li><strong>Everything moves:</strong> background particles, title, numbers and icons all move at once; the audience has no entry point.</li><li><strong>Different easing on every line:</strong> one bounces, one slides, one flashes, like five designers working separately.</li><li><strong>Text and graphics move together:</strong> the graphic competes while the audience reads, and by the time they finish, the graphic has left.</li></ul>
 
 ## Reusable output
 
@@ -80,13 +99,10 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+## Check
 
-<section><h2 id="section-1">On location</h2><p>A thirty-second data explainer needs three numbers: 40% growth, 18% lower cost and a two-minute dwell time. The designer gives all three bounce, rotation and particles; the client calls it “techy”. In a rough screening with five people, three remember only 40%, and nobody remembers the other two numbers.</p></section>
-<section><h2 id="section-2">What to look for</h2><ul><li><strong>One line, one idea:</strong> the main motion has one direction; a second motion of equal strength splits attention.</li><li><strong>Consistent direction:</strong> everything moves left-to-right or bottom-to-top; opposite directions read as conflict.</li><li><strong>Enough pause:</strong> after a number lands, hold at least half a second; without a pause, the audience cannot finish reading.</li><li><strong>One easing family:</strong> the same easing set across the film; a different curve on every line makes the frame feel scattered.</li></ul></section>
-<section><h2 id="section-3">What to do</h2><ol><li>Write the information hierarchy first: what the audience sees first, second and third. One sentence, not a storyboard.</li><li>Give each piece one main motion: enter, travel, land. Do not add rotation, scale and colour at the same time.</li><li>Use one easing family: ease-out for entrances, ease-in-out for travel, a slight rebound for landings; no more than three in the film.</li><li>Hold 0.5–1 second after landing. The pause is not empty frames; it is reading time.</li><li>Build a system: one rule each for colour, stroke width, corner radius, spacing and rhythm. The next frame applies the system instead of reinventing it.</li></ol></section>
-<section><h2 id="section-4">Failure modes</h2><ul><li><strong>Everything moves:</strong> background particles, title, numbers and icons all move at once; the audience has no entry point.</li><li><strong>Different easing on every line:</strong> one bounces, one slides, one flashes, like five designers working separately.</li><li><strong>Text and graphics move together:</strong> the graphic competes while the audience reads, and by the time they finish, the graphic has left.</li></ul></section>
-<section><h2 id="section-5">Limits</h2><p>This grammar suits infographics, data explainers and product explainers. It is not for narrative titles, music videos or experimental film, which need conflict and surprise. Motion cannot replace graphic design either: if the hierarchy is unclear, motion only accelerates the confusion. Make a static version first; if it reads static, motion has meaning.</p></section>
-<section><h2 id="section-6">Check</h2><ul><li>With sound off, a viewer can name the first, second and third thing they see.</li><li>The film uses no more than three easings and one direction.</li><li>Each number holds at least half a second after landing.</li><li>The final frame, frozen as a still, still communicates the information.</li></ul></section>
+<ul><li>With sound off, a viewer can name the first, second and third thing they see.</li><li>The film uses no more than three easings and one direction.</li><li>Each number holds at least half a second after landing.</li><li>The final frame, frozen as a still, still communicates the information.</li></ul>
+
 <!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 8 minutes.</strong> This section places the same judgement in two different conditions, then gives a counterexample and a reusable model. It does not repeat the page; it decides when to change the method.</p>

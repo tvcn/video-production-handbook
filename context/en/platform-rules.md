@@ -47,9 +47,25 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: turn Platform Rules: What Gets Throttled from a narrative or concept into one executable work judgement.
+Task：Follow the order and keep a checkable record at each…
 
-Conclusion: Platform limits are not magic: reposts, exaggerated promises, engagement bait, and sensitive images get throttled. Confirm the old problem it solved, reproduce it once with the steps, then use the checklist to decide whether to borrow it.
+Conclusion：Platform limits are not magic: reposts, exaggerated promises, engagement bait, and sensitive images get throttled.
+
+<p><strong>Steps to run</strong></p>
+1. Check for reposted or re-edited material; add your own narration, footage, or verifiable material
+2. Remove absolute and promise-based claims; replace them with something testable
+3. Drop like-and-comment bait, and mask or explain sensitive images
+
+Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
+
+<p><strong>Read the community rules before the algorithm</strong></p>
+<p>Make a pre-publish sheet: title promise, cover image, music source, likeness release, sensitive terms, commercial disclosure. If any line says “probably fine,” the check is not finished.</p>
+
+<p><strong>Use it today</strong></p>
+<p>Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit it inherited.</li><li>Find one condition it no longer needs and say why.</li><li>Write one thing it still cannot do today.</li></ul>
+
+<p><strong>Source boundary</strong></p>
+<p>This is interpretation, not a primary archive. Check years, people and statutes against the original links in <a href="../../about/">SOURCES.md</a>. A secondhand summary is a lead, not evidence.</p>
 
 ## Conditions
 
@@ -59,33 +75,35 @@ Conclusion: Platform limits are not magic: reposts, exaggerated promises, engage
 | Field conditions | Check four things before posting: reused content, exaggerated promises, engagement bait, and sensitive images. Fix each item, not just the title | Do not change only the title; images and claims trigger limits too |
 | Source boundary | Source block and original links | A secondary account is a lead, not evidence |
 
-## Steps to run
+<p>Rules change and enforcement varies. “Someone else posted it” is not permission. Test on your own account with a small post and keep the appeal record.</p>
 
-1. Check for reposted or re-edited material; add your own narration, footage, or verifiable material
-2. Remove absolute and promise-based claims; replace them with something testable
-3. Drop like-and-comment bait, and mask or explain sensitive images
+## Do this
 
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
+<p>Check four things before posting: reused content, exaggerated promises, engagement bait, and sensitive images. Fix each item, not just the title.</p>
+
+<p>Platform limits usually come from four things: reposting, exaggerated promises, engagement bait, and sensitive imagery. Fix them one at a time, not just the title.</p><ol><li>Check for reposted or re-edited material; add your own narration, footage, or verifiable material.</li><li>Remove absolute and promise-based claims; replace them with something testable.</li><li>Drop like-and-comment bait, and mask or explain sensitive images.</li></ol>
 
 ## Worked example
 
-Conditions: a TVCN teaching exercise using today's material to reproduce a historical or conceptual judgement. Not an archive record and not a measurement.
+Conditions: Windows 11 + Chrome; checked against public films, scripts and platform pages; not frame-by-frame testing.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Check for reposted or re-edited material; add your own narration, footage, or verifiable material | The action can be restated and its basis identified |
-| 2 | Remove absolute and promise-based claims; replace them with something testable | The action can be restated and its basis identified |
-| 3 | Drop like-and-comment bait, and mask or explain sensitive images | The action can be restated and its basis identified |
+| 1 | Check for reposted or re-edited material; add your own narration, footage, or verifiable material | [ ] Reposted or re-edited material now carries narration, original… |
+| 2 | Remove absolute and promise-based claims; replace them with something testable | [ ] Absolute and promise-based claims are replaced with testable… |
+| 3 | Drop like-and-comment bait, and mask or explain sensitive images | [ ] Engagement bait is gone and sensitive images are… |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Rules change and enforcement varies. “Someone else posted it” is not permission. Test on your own account with a small post and keep the appeal record | Check the definition against the source block | Quote only what can be confirmed | The boundary of the claim is explicit |
-| Do not change only the title; images and claims trigger limits too | Stop the analogy and confirm material and scene | Move to a smaller observation point | Another person can restate the phenomenon |
-| A historical look is borrowed directly into today | Write down the old problem first | Borrow the method, not the conclusion | Today's output still passes the checklist |
+| Rules change and enforcement varies. | Check for reposted or re-edited material; add your own narration… | Remove absolute and promise-based claims; replace them with something testable. | [ ] Reposted or re-edited material now carries narration, original… |
+| Do not change only the title; images and claims trigger… | Drop like-and-comment bait, and mask or explain sensitive images. | Do not change only the title; images and claims trigger… | [ ] Absolute and promise-based claims are replaced with testable… |
+| Platform limits are not magic: reposts | Follow the order and keep a checkable record at each… | Do not change only the title; images and claims trigger… | [ ] Engagement bait is gone and sensitive images are… |
 
 ## Failure and fix
+
+<p>Do not change only the title; images and claims trigger limits too.</p>
 
 | Symptom | Real cause | Fix |
 |---|---|---|
@@ -93,21 +111,20 @@ Conditions: a TVCN teaching exercise using today's material to reproduce a histo
 | Do not change only the title; images and claims trigger limits too | Scene or material conditions were ignored | Record conditions and repeat once |
 | Style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
 
-## Acceptance checklist
-
-- [ ] Reposted or re-edited material now carries narration, original footage, or verifiable material
-- [ ] Absolute and promise-based claims are replaced with testable statements
-- [ ] Engagement bait is gone and sensitive images are masked or explained
-- [ ] Source boundary and conditions are written down
-
 ## Reusable output
 
 <a href="../../../assets/templates/platform-rules-record.en.md" download>Download the Platform Rules: What Gets Throttled work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">Read the community rules before the algorithm</h2><p>Make a pre-publish sheet: title promise, cover image, music source, likeness release, sensitive terms, commercial disclosure. If any line says “probably fine,” the check is not finished.</p><h2 id="section-2">Limits</h2><p>Rules change and enforcement varies. “Someone else posted it” is not permission. Test on your own account with a small post and keep the appeal record.</p></section><section><h2 id="section-3">On set</h2><p>Check four things before posting: reused content, exaggerated promises, engagement bait, and sensitive images. Fix each item, not just the title.</p></section><section><h2 id="section-4">Do this</h2><p>Platform limits usually come from four things: reposting, exaggerated promises, engagement bait, and sensitive imagery. Fix them one at a time, not just the title.</p><ol><li>Check for reposted or re-edited material; add your own narration, footage, or verifiable material.</li><li>Remove absolute and promise-based claims; replace them with something testable.</li><li>Drop like-and-comment bait, and mask or explain sensitive images.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not change only the title; images and claims trigger limits too.</p></section><section><h2>Use it today</h2><p>Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit it inherited.</li><li>Find one condition it no longer needs and say why.</li><li>Write one thing it still cannot do today.</li></ul></section><section><h2>Source boundary</h2><p>This is interpretation, not a primary archive. Check years, people and statutes against the original links in <a href="../../about/">SOURCES.md</a>. A secondhand summary is a lead, not evidence.</p></section>
-<h2>Check</h2><ul><li>Reposted or re-edited material now carries narration, original footage, or verifiable material.</li><li>Absolute and promise-based claims are replaced with testable statements.</li><li>Engagement bait is gone and sensitive images are masked or explained.</li></ul>
+## Check
+
+- [ ] Reposted or re-edited material now carries narration, original footage, or verifiable material
+- [ ] Absolute and promise-based claims are replaced with testable statements
+- [ ] Engagement bait is gone and sensitive images are masked or explained
+- [ ] Source boundary and conditions are written down
+
+<ul><li>Reposted or re-edited material now carries narration, original footage, or verifiable material.</li><li>Absolute and promise-based claims are replaced with testable statements.</li><li>Engagement bait is gone and sensitive images are masked or explained.</li></ul>
 
 <!-- SOURCES_START -->
 ## References and further reading

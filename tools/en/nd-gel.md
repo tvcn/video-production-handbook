@@ -38,9 +38,24 @@ source_kind: experience
 
 ## Start with the answer
 
-Task: turn Lighting Gel: CTO, CTB, ND into one executable work judgement instead of staying at the level of specs or labels.
+Task：Follow the order and keep a checkable record at each…
 
-Conclusion: Know CTO, CTB, and ND: warm, cool, and dim. The wrong gel changes the whole set. Confirm the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Know CTO, CTB, and ND: warm, cool, and dim. The wrong gel changes the whole set.
+
+<p><strong>Steps to run</strong></p>
+1. Density: shoot white paper and a gray card at the final light position with 1/4, 1/2 and full ND; compare color temperature and density
+2. Stacking: multiple ND gels add cast and vignetting; use one gel of the needed density where possible
+3. Heat: gels melt too close to a fixture; use a gel frame and distance, and check LED cooling too
+
+Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
+
+<p><strong>Test the color shift</strong></p>
+<ul><li><strong>Density:</strong> shoot white paper and a gray card at the final light position with 1/4, 1/2 and full ND; compare color temperature and density.</li><li><strong>Stacking:</strong> multiple ND gels add cast and vignetting; use one gel of the needed density where possible.</li><li><strong>Heat:</strong> gels melt too close to a fixture; use a gel frame and distance, and check LED cooling too.</li></ul>
+
+<p><strong>Do not stack more than two gels</strong></p>
+<p>CTO/CTB correct color temperature; ND lowers brightness. Stacking both shifts color, reduces sharpness and can add IR pollution. Decide whether you need a color shift before adding ND.</p>
+<ol><li>Daylight too blue: 1/4 CTO. Tungsten too warm: 1/4 CTB. Add a quarter at a time.</li><li>Put ND on the lens or window, not against the color gel. For deep cuts, use one strong ND, not three weak ones.</li><li>Set LED color and brightness first; gels are for trim, not for fixing a bad lamp.</li></ol>
+<p>Acceptance: white-balance and check white paper and skin, not the lamp. Green cast or vignette means remove a layer.</p>
 
 ## Conditions
 
@@ -50,33 +65,33 @@ Conclusion: Know CTO, CTB, and ND: warm, cool, and dim. The wrong gel changes th
 | Field conditions | Field practice: Density: shoot white paper and a gray card at the final light position with 1/4, 1/2 and full ND; compare color temperature and density | Do not sort gels by eye; CTO and ND can both look orange in the dark |
 | Source boundary | Source block and original links | The experience note covers listed conditions only, not a lab test |
 
-## Steps to run
+## Do this
 
-1. Density: shoot white paper and a gray card at the final light position with 1/4, 1/2 and full ND; compare color temperature and density
-2. Stacking: multiple ND gels add cast and vignetting; use one gel of the needed density where possible
-3. Heat: gels melt too close to a fixture; use a gel frame and distance, and check LED cooling too
+<p>Put CTO on the window and CTB on the lamp, then check the color temperature. ND gel only cuts brightness; it does not shift color.</p>
 
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
+<p>Lighting gels split into CTO, CTB, and ND: warm, cool, and dim; the wrong gel changes the whole set.</p><ol><li>CTO on a window, CTB on a lamp, shoot and read color temperature.</li><li>ND gel only dims without shifting color.</li><li>Label each gel with name and strength instead of judging by color.</li></ol>
 
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: Know CTO
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Density: shoot white paper and a gray card at the final light position with 1/4, 1/2 and full ND; compare color temperature and density | The action can be restated and its basis identified |
-| 2 | Stacking: multiple ND gels add cast and vignetting; use one gel of the needed density where possible | The action can be restated and its basis identified |
-| 3 | Heat: gels melt too close to a fixture; use a gel frame and distance, and check LED cooling too | The action can be restated and its basis identified |
+| 1 | Density: shoot white paper and a gray card at the final light position with 1/4, 1/2 and full ND; compare color temperature and density | [ ] CTO and CTB each have a comparable color-temperature… |
+| 2 | Stacking: multiple ND gels add cast and vignetting; use one gel of the needed density where possible | [ ] ND changes brightness without shifting color temperature |
+| 3 | Heat: gels melt too close to a fixture; use a gel frame and distance, and check LED cooling too | [ ] Each gel carries a name and strength label |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace other pages | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Do not sort gels by eye; CTO and ND can both look orange in the dark | Stop the analogy and confirm gear and scene | Move to a smaller observation point | Another person can restate the phenomenon |
-| Density: shoot white paper and a gray card at the final light position with 1/4, 1/2 and full ND; compare color temperature and density does not hold | Do Stacking: multiple ND gels add cast and vignetting; use one gel of the needed density where possible first | Retest one setting lower | The checklist passes item by item |
+| This page solves one concrete problem and does not replace… | CTO on a window, CTB on a lamp, shoot and… | ND gel only dims without shifting color. | [ ] CTO and CTB each have a comparable color-temperature… |
+| Do not sort gels by eye; CTO and ND can… | Label each gel with name and strength instead of judging… | Do not sort gels by eye; CTO and ND can… | [ ] ND changes brightness without shifting color temperature |
+| Know CTO | Follow the order and keep a checkable record at each… | Do not sort gels by eye; CTO and ND can… | [ ] Each gel carries a name and strength label |
 
 ## Failure and fix
+
+<p>Do not sort gels by eye; CTO and ND can both look orange in the dark.</p>
 
 | Symptom | Real cause | Fix |
 |---|---|---|
@@ -84,24 +99,20 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 | This page solves one concrete problem and does not replace other pages | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
 | Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
 
-## Acceptance checklist
-
-- [ ] CTO and CTB each have a comparable color-temperature sample
-- [ ] ND changes brightness without shifting color temperature
-- [ ] Each gel carries a name and strength label
-- [ ] Source boundary and conditions are written down
-
 ## Reusable output
 
 <a href="../../assets/templates/nd-gel-record.en.md" download>Download the Lighting Gel: CTO, CTB, ND work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">Test the color shift</h2><ul><li><strong>Density:</strong> shoot white paper and a gray card at the final light position with 1/4, 1/2 and full ND; compare color temperature and density.</li><li><strong>Stacking:</strong> multiple ND gels add cast and vignetting; use one gel of the needed density where possible.</li><li><strong>Heat:</strong> gels melt too close to a fixture; use a gel frame and distance, and check LED cooling too.</li></ul><h2 id="section-3">Do not stack more than two gels</h2>
-<p>CTO/CTB correct color temperature; ND lowers brightness. Stacking both shifts color, reduces sharpness and can add IR pollution. Decide whether you need a color shift before adding ND.</p>
-<ol><li>Daylight too blue: 1/4 CTO. Tungsten too warm: 1/4 CTB. Add a quarter at a time.</li><li>Put ND on the lens or window, not against the color gel. For deep cuts, use one strong ND, not three weak ones.</li><li>Set LED color and brightness first; gels are for trim, not for fixing a bad lamp.</li></ol>
-<p>Acceptance: white-balance and check white paper and skin, not the lamp. Green cast or vignette means remove a layer.</p></section><section><h2 id="section-4">On set</h2><p>Put CTO on the window and CTB on the lamp, then check the color temperature. ND gel only cuts brightness; it does not shift color.</p></section><section><h2 id="section-5">Do this</h2><p>Lighting gels split into CTO, CTB, and ND: warm, cool, and dim; the wrong gel changes the whole set.</p><ol><li>CTO on a window, CTB on a lamp, shoot and read color temperature.</li><li>ND gel only dims without shifting color.</li><li>Label each gel with name and strength instead of judging by color.</li></ol></section><section><h2 id="section-6">Avoid</h2><p>Do not sort gels by eye; CTO and ND can both look orange in the dark.</p></section>
-<h2>Check</h2><ul><li>CTO and CTB each have a comparable color-temperature sample.</li><li>ND changes brightness without shifting color temperature.</li><li>Each gel carries a name and strength label.</li></ul>
+## Check
+
+- [ ] CTO and CTB each have a comparable color-temperature sample
+- [ ] ND changes brightness without shifting color temperature
+- [ ] Each gel carries a name and strength label
+- [ ] Source boundary and conditions are written down
+
+<ul><li>CTO and CTB each have a comparable color-temperature sample.</li><li>ND changes brightness without shifting color temperature.</li><li>Each gel carries a name and strength label.</li></ul>
 
 <!-- SOURCES_START -->
 ## Experience note

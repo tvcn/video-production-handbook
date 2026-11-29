@@ -38,9 +38,22 @@ source_kind: experience
 
 ## Start with the answer
 
-Task: turn CFexpress: Speed and Heat into one executable work judgement instead of staying at the level of specs or labels.
+Task：Follow the order and keep a checkable record at each…
 
-Conclusion: Check sustained write and heat, not peak speed; on long takes, thermal throttling hurts before capacity. Confirm the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Check sustained write and heat, not peak speed; on long takes, thermal throttling hurts before capacity.
+
+<p><strong>Steps to run</strong></p>
+1. Sustained write: look at sustained, not peak; a card that throttles after a few minutes will stop a long take
+2. Heat: cards and readers get hot; a reader that slows or disconnects during a long copy lacks cooling
+3. Capacity and backup: calculate from one day's footage and dual-card backup, not the advertised “record time.”
+
+Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
+
+<p><strong>What to compare first</strong></p>
+<ul><li><strong>Sustained write:</strong> look at sustained, not peak; a card that throttles after a few minutes will stop a long take.</li><li><strong>Heat:</strong> cards and readers get hot; a reader that slows or disconnects during a long copy lacks cooling.</li><li><strong>Capacity and backup:</strong> calculate from one day's footage and dual-card backup, not the advertised “record time.”</li></ul>
+
+<p><strong>When not to use it</strong></p>
+<p>For low-bitrate stills or short clips, do not pay for the fastest spec. Once the card exceeds the camera's write ceiling, extra speed does not become image quality.</p>
 
 ## Conditions
 
@@ -50,33 +63,33 @@ Conclusion: Check sustained write and heat, not peak speed; on long takes, therm
 | Field conditions | Field practice: Sustained write: look at sustained, not peak; a card that throttles after a few minutes will stop a long take | Do not trust peak write; thermal throttling after ten minutes breaks long takes |
 | Source boundary | Source block and original links | The experience note covers listed conditions only, not a lab test |
 
-## Steps to run
+## Do this
 
-1. Sustained write: look at sustained, not peak; a card that throttles after a few minutes will stop a long take
-2. Heat: cards and readers get hot; a reader that slows or disconnects during a long copy lacks cooling
-3. Capacity and backup: calculate from one day's footage and dual-card backup, not the advertised “record time.”
+<p>Record ten minutes at the highest bitrate and feel the card temperature. Copy to an SSD and measure sustained write speed.</p>
 
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
+<p>CFexpress cards are judged by sustained write and heat, not peak speed; on long takes, thermal throttling hurts more than capacity.</p><ol><li>Record ten minutes at maximum bitrate and feel the card temperature.</li><li>Copy to SSD and measure sustained write for a drop.</li><li>If it drops, change card or lower bitrate.</li></ol>
 
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: Check sustained write and heat
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Sustained write: look at sustained, not peak; a card that throttles after a few minutes will stop a long take | The action can be restated and its basis identified |
-| 2 | Heat: cards and readers get hot; a reader that slows or disconnects during a long copy lacks cooling | The action can be restated and its basis identified |
-| 3 | Capacity and backup: calculate from one day's footage and dual-card backup, not the advertised “record time.” | The action can be restated and its basis identified |
+| 1 | Sustained write: look at sustained, not peak; a card that throttles after a few minutes will stop a long take | [ ] A ten-minute maximum-bitrate take completes and card temperature… |
+| 2 | Heat: cards and readers get hot; a reader that slows or disconnects during a long copy lacks cooling | [ ] Sustained copy to SSD shows no sharp drop |
+| 3 | Capacity and backup: calculate from one day's footage and dual-card backup, not the advertised “record time.” | [ ] A card change or bitrate reduction is prepared… |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace other pages | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Do not trust peak write; thermal throttling after ten minutes breaks long takes | Stop the analogy and confirm gear and scene | Move to a smaller observation point | Another person can restate the phenomenon |
-| Sustained write: look at sustained, not peak; a card that throttles after a few minutes will stop a long take does not hold | Do Heat: cards and readers get hot; a reader that slows or disconnects during a long copy lacks cooling first | Retest one setting lower | The checklist passes item by item |
+| This page solves one concrete problem and does not replace… | Record ten minutes at maximum bitrate and feel the card… | Copy to SSD and measure sustained write for a drop. | [ ] A ten-minute maximum-bitrate take completes and card temperature… |
+| Do not trust peak write; thermal throttling after ten minutes… | If it drops, change card or lower bitrate. | Do not trust peak write; thermal throttling after ten minutes… | [ ] Sustained copy to SSD shows no sharp drop |
+| Check sustained write and heat | Follow the order and keep a checkable record at each… | Do not trust peak write; thermal throttling after ten minutes… | [ ] A card change or bitrate reduction is prepared… |
 
 ## Failure and fix
+
+<p>Do not trust peak write; thermal throttling after ten minutes breaks long takes.</p>
 
 | Symptom | Real cause | Fix |
 |---|---|---|
@@ -84,21 +97,20 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 | This page solves one concrete problem and does not replace other pages | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
 | Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
 
-## Acceptance checklist
-
-- [ ] A ten-minute maximum-bitrate take completes and card temperature is logged
-- [ ] Sustained copy to SSD shows no sharp drop
-- [ ] A card change or bitrate reduction is prepared if it drops
-- [ ] Source boundary and conditions are written down
-
 ## Reusable output
 
 <a href="../../assets/templates/cfexpress-record.en.md" download>Download the CFexpress: Speed and Heat work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">What to compare first</h2><ul><li><strong>Sustained write:</strong> look at sustained, not peak; a card that throttles after a few minutes will stop a long take.</li><li><strong>Heat:</strong> cards and readers get hot; a reader that slows or disconnects during a long copy lacks cooling.</li><li><strong>Capacity and backup:</strong> calculate from one day's footage and dual-card backup, not the advertised “record time.”</li></ul><h2 id="section-2">When not to use it</h2><p>For low-bitrate stills or short clips, do not pay for the fastest spec. Once the card exceeds the camera's write ceiling, extra speed does not become image quality.</p></section><section><h2 id="section-3">On set</h2><p>Record ten minutes at the highest bitrate and feel the card temperature. Copy to an SSD and measure sustained write speed.</p></section><section><h2 id="section-4">Do this</h2><p>CFexpress cards are judged by sustained write and heat, not peak speed; on long takes, thermal throttling hurts more than capacity.</p><ol><li>Record ten minutes at maximum bitrate and feel the card temperature.</li><li>Copy to SSD and measure sustained write for a drop.</li><li>If it drops, change card or lower bitrate.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not trust peak write; thermal throttling after ten minutes breaks long takes.</p></section>
-<h2>Check</h2><ul><li>A ten-minute maximum-bitrate take completes and card temperature is logged.</li><li>Sustained copy to SSD shows no sharp drop.</li><li>A card change or bitrate reduction is prepared if it drops.</li></ul>
+## Check
+
+- [ ] A ten-minute maximum-bitrate take completes and card temperature is logged
+- [ ] Sustained copy to SSD shows no sharp drop
+- [ ] A card change or bitrate reduction is prepared if it drops
+- [ ] Source boundary and conditions are written down
+
+<ul><li>A ten-minute maximum-bitrate take completes and card temperature is logged.</li><li>Sustained copy to SSD shows no sharp drop.</li><li>A card change or bitrate reduction is prepared if it drops.</li></ul>
 
 <!-- SOURCES_START -->
 ## Experience note

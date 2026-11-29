@@ -34,7 +34,7 @@ source_kind: sourced
 ---
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="budget-quote-core">
   <img src="/images/diagrams/en/budget-quote.svg" alt="Five-block budget and quote diagram">
   <figcaption>Diagram: people, gear, location, post, and contingency each have a cap; quote revisions, rights, and rush separately.</figcaption>
 </figure>
@@ -42,20 +42,11 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: turn Budget and Quote: Put Risk into the Number into one executable work judgement instead of staying at the level of specs or labels.
+Task：Follow the order and keep a checkable record at each…
 
-Conclusion: A budget is not a cost list; it protects the line that would stop the shoot. A quote is not cost plus 20%; it prices scope, revisions, rights, and risk separately. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：A budget is not a cost list; it protects the line that would stop the shoot. A quote is not cost plus 20%; it prices scope, revisions, rights, and risk separately.
 
-## Conditions
-
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Confirm gear, scene and accepta… | This page solves one concrete problem and does not replace other pages |
-| Field conditions | Field practice: Four stop-shoot lines are w… | Conclusions may fail when conditions change |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
-
-## Steps to run
-
+<p><strong>Steps to run</strong></p>
 1. Four stop-shoot lines are written
 2. Five blocks each have a cap and cut order
 3. Contingency is 10–15%, not margin
@@ -65,15 +56,54 @@ Conclusion: A budget is not a cost list; it protects the line that would stop th
 
 Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
 
+<p><strong>Find the stop-shoot line before the total</strong></p>
+<p>The first number is not the total; it is the line that stops the shoot if exceeded. Cast dates, location permits, gear rental, and key crew time can each stop production. Write those four as hard limits before allocating anything else.</p><p>Contingency is not what is left over; it is 10–15% held before the shoot. A budget without contingency pushes risk onto the shoot day.</p>
+
+<p><strong>Five blocks: every block needs a cap</strong></p>
+<p>People, gear, location, post, and contingency each get a cap and a cut order. When a client cuts budget, do not subtract from the total; name the block, the days, or the versions removed. A quote that cannot show the cut returns as overtime and rework.</p><p>Gear is rental price, not purchase; location is per day with transport and restoration; post is per version without unlimited revisions. “Excludes” matters more than “includes.”</p>
+
+<p><strong>Quote: revisions, rights, and rush are separate lines</strong></p>
+<p>Four quote blocks: production, post, rights/materials, and rush/overtime. Revisions are numeric: two rough-cut rounds, one fine-cut, one caption pass; extra rounds are priced per day or version. Music, fonts, and footage are separate from production.</p><p>Confirm payment milestones before quoting: deposit, shoot, first cut, delivery. A quote without milestones is a document that can be delayed forever.</p>
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Confirm gear, scene and accepta… | This page solves one concrete problem and does not replace other pages |
+| Field conditions | Field practice: Four stop-shoot lines are w… | Conclusions may fail when conditions change |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Do this
+
+Four stop-shoot lines are written
+
+## Worked example
+
+Reproduce once with this page's object: Four stop-shoot lines are written
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+| This page solves one concrete problem and does not replace… | Four stop-shoot lines are written | Five blocks each have a cap and cut order | Four stop-shoot lines are written. |
+| This page solves one concrete problem and does not replace… | Contingency is 10–15%, not margin | A product film quoted three cuts, but the contract said… | Five blocks each have a cap and cut order. |
+| A budget is not a cost list; | Follow the order and keep a checkable record at each… | The fix is not an argument; it is version and… | Contingency is 10–15%, not margin. |
 
-<h2>Find the stop-shoot line before the total</h2><p>The first number is not the total; it is the line that stops the shoot if exceeded. Cast dates, location permits, gear rental, and key crew time can each stop production. Write those four as hard limits before allocating anything else.</p><p>Contingency is not what is left over; it is 10–15% held before the shoot. A budget without contingency pushes risk onto the shoot day.</p><h2>Five blocks: every block needs a cap</h2><p>People, gear, location, post, and contingency each get a cap and a cut order. When a client cuts budget, do not subtract from the total; name the block, the days, or the versions removed. A quote that cannot show the cut returns as overtime and rework.</p><p>Gear is rental price, not purchase; location is per day with transport and restoration; post is per version without unlimited revisions. “Excludes” matters more than “includes.”</p><h2>Quote: revisions, rights, and rush are separate lines</h2><p>Four quote blocks: production, post, rights/materials, and rush/overtime. Revisions are numeric: two rough-cut rounds, one fine-cut, one caption pass; extra rounds are priced per day or version. Music, fonts, and footage are separate from production.</p><p>Confirm payment milestones before quoting: deposit, shoot, first cut, delivery. A quote without milestones is a document that can be delayed forever.</p><h2>Failure case: one missing “re-cut excluded”</h2><p>A product film quoted three cuts, but the contract said only “post editing” with no revision count. The client changed seven versions, each adding a scene. The studio avoided charging and traded two weeks of free re-cuts for a verbal “we'll call you again.”</p><p>The fix is not an argument; it is version and revision terms in the next quote. Log every revision with date, content, and duration; stop beyond the contracted rounds and confirm a new quote before continuing.</p><h2>Cost and acceptance</h2><p>Budget templates by scale: small ¥3,000–15,000, mid ¥15,000–60,000, large ¥60,000–300,000+. Quote margin is often 15–30%, but contingency is not margin; it is the project’s own insurance.</p><h2>Check</h2><ul><li>Four stop-shoot lines are written.</li><li>Five blocks each have a cap and cut order.</li><li>Contingency is 10–15%, not margin.</li><li>Quote splits production, post, rights, and rush.</li><li>Revision rounds are numeric with overage pricing.</li><li>Payment milestones have dates.</li></ul>
+## Failure and fix
+
+<p>A product film quoted three cuts, but the contract said only “post editing” with no revision count. The client changed seven versions, each adding a scene. The studio avoided charging and traded two weeks of free re-cuts for a verbal “we'll call you again.”</p><p>The fix is not an argument; it is version and revision terms in the next quote. Log every revision with date, content, and duration; stop beyond the contracted rounds and confirm a new quote before continuing.</p>
+
+## Check
+
+<p>Budget templates by scale: small ¥3,000–15,000, mid ¥15,000–60,000, large ¥60,000–300,000+. Quote margin is often 15–30%, but contingency is not margin; it is the project’s own insurance.</p>
+
+<ul><li>Four stop-shoot lines are written.</li><li>Five blocks each have a cap and cut order.</li><li>Contingency is 10–15%, not margin.</li><li>Quote splits production, post, rights, and rush.</li><li>Revision rounds are numeric with overage pricing.</li><li>Payment milestones have dates.</li></ul>
+
+## Reusable output
+
+<a href="../../assets/templates/budget-quote-record.en.md" download>Download the budget quote work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
 <!-- SOURCES_START -->
 ## References and further reading

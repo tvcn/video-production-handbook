@@ -42,9 +42,32 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: turn Streaming: Watching Became a List from a narrative or concept into one executable work judgement.
+Task：Follow the order and keep a checkable record at each…
 
-Conclusion: Streaming turned viewing from a schedule into a list, and redesigned length and openings. Confirm the old problem it solved, reproduce it once with the steps, then use the checklist to decide whether to borrow it.
+Conclusion：Streaming turned viewing from a schedule into a list, and redesigned length and openings.
+
+<p><strong>Steps to run</strong></p>
+1. Compare runtimes for the same genre on streaming and TV
+2. Count what the first thirty seconds deliver
+3. See how list recommendation changes a first episode's opening
+
+Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
+
+<p><strong>How to use it now</strong></p>
+<ul><li>For platform delivery, confirm artwork, title, first frame, captions and multilingual metadata; do not deliver only a video file.</li><li>For series, design the first three seconds and the previous episode's ending as entry points, not an afterthought.</li><li>When studying streaming history, read recommendation, rights windows and production budgets together, not only convenience.</li></ul>
+
+<p><strong>Do not misread</strong></p>
+<p>Do not cut every film into the same opening for recommendations. The entry must be clear; not every film needs a three-second twist.</p>
+
+<p><strong>Streaming is not “upload the film”; it redistributes bitrate, caching and rights</strong></p>
+<p>Streaming turns delivery from one master into multiple bitrates, devices and regions. Viewers see adaptive bitrate, not your master; network, device and rights decide the final image.</p>
+<h3>Common misreading</h3>
+<p>“Upload 4K and viewers see 4K” is inaccurate. Platforms transcode by bandwidth and device; many viewers see 1080p or less. Another misreading says streaming has no schedule; review, subtitles and regional rights all affect launch.</p>
+<h3>One use today</h3>
+<p>Before delivery, watch on the platform's actual player, not only a local monitor. Check shadows, subtitles and the first five seconds; transcode breaks those first.</p>
+
+<p><strong>Source boundary</strong></p>
+<p>This is interpretation, not a primary archive. Check years, people and statutes against the original links in <a href="../../about/">SOURCES.md</a>. A secondhand summary is a lead, not evidence.</p>
 
 ## Conditions
 
@@ -54,33 +77,33 @@ Conclusion: Streaming turned viewing from a schedule into a list, and redesigned
 | Field conditions | Streaming recommends by list, and the first thirty seconds decide retention. Watch how length and openings changed | Do not open streaming like a theatrical film; viewers can swipe away at any second. Use it today Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do. Find one contemporary work and mark one old limit it inherited. Find one condition it no longer needs and say why. Write one thing it still cannot do today |
 | Source boundary | Source block and original links | A secondary account is a lead, not evidence |
 
-## Steps to run
+## Do this
 
-1. Compare runtimes for the same genre on streaming and TV
-2. Count what the first thirty seconds deliver
-3. See how list recommendation changes a first episode's opening
+<p>Streaming recommends by list, and the first thirty seconds decide retention. Watch how length and openings changed.</p>
 
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
+<p>Streaming turned viewing from a channel schedule into a list, redesigning episode length and openings.</p><ol><li>Compare runtimes for the same genre on streaming and TV.</li><li>Count what the first thirty seconds deliver.</li><li>See how list recommendation changes a first episode's opening.</li></ol>
 
 ## Worked example
 
-Conditions: a TVCN teaching exercise using today's material to reproduce a historical or conceptual judgement. Not an archive record and not a measurement.
+Conditions: Streaming turned viewing from a schedule into a list
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Compare runtimes for the same genre on streaming and TV | The action can be restated and its basis identified |
-| 2 | Count what the first thirty seconds deliver | The action can be restated and its basis identified |
-| 3 | See how list recommendation changes a first episode's opening | The action can be restated and its basis identified |
+| 1 | Compare runtimes for the same genre on streaming and TV | [ ] Runtime differences between streaming and TV are named |
+| 2 | Count what the first thirty seconds deliver | [ ] The first thirty seconds carry a hook, not… |
+| 3 | See how list recommendation changes a first episode's opening | [ ] One concrete effect of list recommendation on the… |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not cut every film into the same opening for recommendations. The entry must be clear; not every film needs a three-second twist | Check the definition against the source block | Quote only what can be confirmed | The boundary of the claim is explicit |
-| Do not open streaming like a theatrical film; viewers can swipe away at any second. Use it today Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do. Find one contemporary work and mark one old limit it inherited. Find one condition it no longer needs and say why. Write one thing it still cannot do today | Stop the analogy and confirm material and scene | Move to a smaller observation point | Another person can restate the phenomenon |
-| A historical look is borrowed directly into today | Write down the old problem first | Borrow the method, not the conclusion | Today's output still passes the checklist |
+| Do not cut every film into the same opening for… | Compare runtimes for the same genre on streaming and TV. | Count what the first thirty seconds deliver. | [ ] Runtime differences between streaming and TV are named |
+| Do not open streaming like a theatrical film; viewers can… | See how list recommendation changes a first episode's opening. | Do not open streaming like a theatrical film; viewers can… | [ ] The first thirty seconds carry a hook, not… |
+| Streaming turned viewing from a schedule into a list | Follow the order and keep a checkable record at each… | Write one thing it still cannot do today. | [ ] One concrete effect of list recommendation on the… |
 
 ## Failure and fix
+
+<p>Do not open streaming like a theatrical film; viewers can swipe away at any second.</p><p><strong>Use it today</strong></p><p>Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit it inherited.</li><li>Find one condition it no longer needs and say why.</li><li>Write one thing it still cannot do today.</li></ul>
 
 | Symptom | Real cause | Fix |
 |---|---|---|
@@ -88,26 +111,20 @@ Conditions: a TVCN teaching exercise using today's material to reproduce a histo
 | Do not open streaming like a theatrical film; viewers can swipe away at any second. Use it today Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do. Find one contemporary work and mark one old limit it inherited. Find one condition it no longer needs and say why. Write one thing it still cannot do today | Scene or material conditions were ignored | Record conditions and repeat once |
 | Style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
 
-## Acceptance checklist
-
-- [ ] Runtime differences between streaming and TV are named
-- [ ] The first thirty seconds carry a hook, not credits
-- [ ] One concrete effect of list recommendation on the opening is identified
-- [ ] Source boundary and conditions are written down
-
 ## Reusable output
 
 <a href="../../../assets/templates/streaming-record.en.md" download>Download the Streaming: Watching Became a List work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-2">How to use it now</h2><ul><li>For platform delivery, confirm artwork, title, first frame, captions and multilingual metadata; do not deliver only a video file.</li><li>For series, design the first three seconds and the previous episode's ending as entry points, not an afterthought.</li><li>When studying streaming history, read recommendation, rights windows and production budgets together, not only convenience.</li></ul><h2 id="section-3">Do not misread</h2><p>Do not cut every film into the same opening for recommendations. The entry must be clear; not every film needs a three-second twist.</p><h2 id="section-4">Streaming is not “upload the film”; it redistributes bitrate, caching and rights</h2>
-<p>Streaming turns delivery from one master into multiple bitrates, devices and regions. Viewers see adaptive bitrate, not your master; network, device and rights decide the final image.</p>
-<h3>Common misreading</h3>
-<p>“Upload 4K and viewers see 4K” is inaccurate. Platforms transcode by bandwidth and device; many viewers see 1080p or less. Another misreading says streaming has no schedule; review, subtitles and regional rights all affect launch.</p>
-<h3>One use today</h3>
-<p>Before delivery, watch on the platform's actual player, not only a local monitor. Check shadows, subtitles and the first five seconds; transcode breaks those first.</p></section><section><h2 id="section-5">On set</h2><p>Streaming recommends by list, and the first thirty seconds decide retention. Watch how length and openings changed.</p></section><section><h2 id="section-6">Do this</h2><p>Streaming turned viewing from a channel schedule into a list, redesigning episode length and openings.</p><ol><li>Compare runtimes for the same genre on streaming and TV.</li><li>Count what the first thirty seconds deliver.</li><li>See how list recommendation changes a first episode's opening.</li></ol></section><section><h2 id="section-7">Avoid</h2><p>Do not open streaming like a theatrical film; viewers can swipe away at any second.</p></section><section><p><strong>Use it today</strong></p><p>Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit it inherited.</li><li>Find one condition it no longer needs and say why.</li><li>Write one thing it still cannot do today.</li></ul></section><section><h2>Source boundary</h2><p>This is interpretation, not a primary archive. Check years, people and statutes against the original links in <a href="../../about/">SOURCES.md</a>. A secondhand summary is a lead, not evidence.</p></section>
-<h2>Check</h2><ul><li>Runtime differences between streaming and TV are named.</li><li>The first thirty seconds carry a hook, not credits.</li><li>One concrete effect of list recommendation on the opening is identified.</li></ul>
+## Check
+
+- [ ] Runtime differences between streaming and TV are named
+- [ ] The first thirty seconds carry a hook, not credits
+- [ ] One concrete effect of list recommendation on the opening is identified
+- [ ] Source boundary and conditions are written down
+
+<ul><li>Runtime differences between streaming and TV are named.</li><li>The first thirty seconds carry a hook, not credits.</li><li>One concrete effect of list recommendation on the opening is identified.</li></ul>
 
 <!-- SOURCES_START -->
 ## References and further reading

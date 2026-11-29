@@ -35,7 +35,7 @@ sources:
 <p>One page: who the audience follows, what blocks them, and what change is visible at the end. No shot list, no director&#x27;s statement; those belong to later steps.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="treatment-core">
   <img src="/images/diagrams/en/treatment.svg" alt="Structure diagram for Treatment: Make the Film Visible on Paper.">
   <figcaption>Watch “Use twelve pages: one sentence, three reference frames,” and “One idea per page.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
@@ -43,9 +43,12 @@ sources:
 
 ## Start with the answer
 
-Task: turn Treatment: Make the Film Visible on Paper into one executable work judgement instead of staying at the level of specs or labels.
+Task：One page: who the audience follows, what blocks them, and…
 
-Conclusion: A treatment does not decorate a script; it lets the client see the film's shape, tone, and limits before the shoot. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：A treatment does not decorate a script; it lets the client see the film's shape, tone, and limits before the shoot.
+
+<p><strong>A one-page treatment answers three questions</strong></p>
+<p>One page: who the audience follows, what blocks them, and what change is visible at the end. No shot list, no director's statement; those belong to later steps.</p><p>Write in the present tense, one action per paragraph. The treatment passes when the client can retell the story after one page.</p>
 
 ## Conditions
 
@@ -55,23 +58,37 @@ Conclusion: A treatment does not decorate a script; it lets the client see the f
 | Field conditions | Field practice: Use twelve pages: one sente… | Do not use “premium, cinematic” as the plan; the client cannot see those words |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>A treatment is not literature. More adjectives leave the client less certain of what you will shoot; replace “warm” and “premium” with visible places and actions.</p>
+
+## Do this
+
+<p>Use twelve pages: one sentence, three reference frames, the shooting plan, and delivery limits. One idea per page so the client can see the film.</p>
+
+<p>A treatment is not a script rewritten in fancy words; it lets the client see the film's look, tone, and boundary before the shoot.</p><ol><li>Use twelve pages: one sentence, three reference frames, shooting plan, delivery boundary.</li><li>One idea per page.</li><li>By the last page the client can say what the film looks like, what is delivered, and what is excluded.</li></ol>
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: A treatment does not decorate a script;
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Use twelve pages: one sentence, three reference frames, shooting plan, delivery boundary | The action can be restated and its basis identified |
-| 2 | One idea per page | The action can be restated and its basis identified |
-| 3 | By the last page the client can say what the film looks like, what is delivered, and what is excluded | The action can be restated and its basis identified |
+| 1 | Use twelve pages: one sentence, three reference frames, shooting plan, delivery boundary | Each of twelve pages carries one topic without text piles. |
+| 2 | One idea per page | Three reference frames show look and tone. |
+| 3 | By the last page the client can say what the film looks like, what is delivered, and what is excluded | The client can repeat deliverables, dates, price, and exclusions. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+| A treatment is not literature. | Use twelve pages: one sentence, three reference frames, shooting plan… | One idea per page. | Each of twelve pages carries one topic without text piles. |
+| Do not use “premium, cinematic” as the plan; the client… | By the last page the client can say what the… | Check 1 is only staged (“Each of twelve pages carries… | Three reference frames show look and tone. |
+| A treatment does not decorate a script; | One page: who the audience follows, what blocks them, and… | Do not use “premium, cinematic” as the plan; the client… | The client can repeat deliverables, dates, price, and exclusions. |
+
+## Failure and fix
+
+<p>Do not use “premium, cinematic” as the plan; the client cannot see those words.</p>
+
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Each of twelve pages carries one topic without…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Three reference frames show look and tone”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use “premium, cinematic” as the plan; the client cannot see those words.</li></ul>
 
 ## Reusable output
 
@@ -79,8 +96,15 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">A one-page treatment answers three questions</h2><p>One page: who the audience follows, what blocks them, and what change is visible at the end. No shot list, no director's statement; those belong to later steps.</p><p>Write in the present tense, one action per paragraph. The treatment passes when the client can retell the story after one page.</p><h2 id="section-2">Limits</h2><p>A treatment is not literature. More adjectives leave the client less certain of what you will shoot; replace “warm” and “premium” with visible places and actions.</p></section><section><h2 id="section-3">On set</h2><p>Use twelve pages: one sentence, three reference frames, the shooting plan, and delivery limits. One idea per page so the client can see the film.</p></section><section><h2 id="section-4">Do this</h2><p>A treatment is not a script rewritten in fancy words; it lets the client see the film's look, tone, and boundary before the shoot.</p><ol><li>Use twelve pages: one sentence, three reference frames, shooting plan, delivery boundary.</li><li>One idea per page.</li><li>By the last page the client can say what the film looks like, what is delivered, and what is excluded.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not use “premium, cinematic” as the plan; the client cannot see those words.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Each of twelve pages carries one topic without text piles.</li><li><strong>2.</strong> Three reference frames show look and tone.</li><li><strong>3.</strong> The client can repeat deliverables, dates, price, and exclusions.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Each of twelve pages carries one topic without…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Three reference frames show look and tone”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use “premium, cinematic” as the plan; the client cannot see those words.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “Use twelve pages: one sentence, three reference frames,”. Record two numbers: what you need and what the gear actually gives.</p></section>
-<h2>Check</h2><ul><li>Each of twelve pages carries one topic without text piles.</li><li>Three reference frames show look and tone.</li><li>The client can repeat deliverables, dates, price, and exclusions.</li></ul>
+## Check
+
+<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Each of twelve pages carries one topic without text piles.</li><li><strong>2.</strong> Three reference frames show look and tone.</li><li><strong>3.</strong> The client can repeat deliverables, dates, price, and exclusions.</li></ul>
+
+<ul><li>Each of twelve pages carries one topic without text piles.</li><li>Three reference frames show look and tone.</li><li>The client can repeat deliverables, dates, price, and exclusions.</li></ul>
+
+## Extend
+
+<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “Use twelve pages: one sentence, three reference frames,”. Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading

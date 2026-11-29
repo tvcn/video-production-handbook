@@ -42,9 +42,25 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: turn Clickbait: What the Title Promises, What the Body Gives from a narrative or concept into one executable work judgement.
+Task：Follow the order and keep a checkable record at each…
 
-Conclusion: Clickbait promises a strong result and delivers a weak example; summarize title and body separately. Confirm the old problem it solved, reproduce it once with the steps, then use the checklist to decide whether to borrow it.
+Conclusion：Clickbait promises a strong result and delivers a weak example; summarize title and body separately.
+
+<p><strong>Steps to run</strong></p>
+1. Rewrite the title as a promise and the body as evidence
+2. Check whether they describe the same thing and whether the evidence supports the promise
+3. If the title promises A and the body gives B, it is clickbait
+
+Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
+
+<p><strong>A hook points to a real moment in the film</strong></p>
+<p>Write the payoff at the same time: which second, what happens. If no payoff can be written, it is still a click trap.</p>
+
+<p><strong>Use it today</strong></p>
+<p>Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit it inherited.</li><li>Find one condition it no longer needs and say why.</li><li>Write one thing it still cannot do today.</li></ul>
+
+<p><strong>Source boundary</strong></p>
+<p>This is interpretation, not a primary archive. Check years, people and statutes against the original links in <a href="../../about/">SOURCES.md</a>. A secondhand summary is a lead, not evidence.</p>
 
 ## Conditions
 
@@ -54,33 +70,35 @@ Conclusion: Clickbait promises a strong result and delivers a weak example; summ
 | Field conditions | Write one sentence for the headline and one for the body. If the headline promises A and the body gives B, it is clickbait | Do not just call the title exaggerated; name the evidence the body is missing |
 | Source boundary | Source block and original links | A secondary account is a lead, not evidence |
 
-## Steps to run
+<p>A hook may create suspense, not false facts. If the title says “failed” and the film succeeds, that is not suspense; it is deception.</p>
 
-1. Rewrite the title as a promise and the body as evidence
-2. Check whether they describe the same thing and whether the evidence supports the promise
-3. If the title promises A and the body gives B, it is clickbait
+## Do this
 
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
+<p>Write one sentence for the headline and one for the body. If the headline promises A and the body gives B, it is clickbait.</p>
+
+<p>Clickbait promises a strong result and delivers a weak example. Write one sentence for the title and one for the body.</p><ol><li>Rewrite the title as a promise and the body as evidence.</li><li>Check whether they describe the same thing and whether the evidence supports the promise.</li><li>If the title promises A and the body gives B, it is clickbait.</li></ol>
 
 ## Worked example
 
-Conditions: a TVCN teaching exercise using today's material to reproduce a historical or conceptual judgement. Not an archive record and not a measurement.
+Conditions: Clickbait promises a strong result and delivers a weak example;
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Rewrite the title as a promise and the body as evidence | The action can be restated and its basis identified |
-| 2 | Check whether they describe the same thing and whether the evidence supports the promise | The action can be restated and its basis identified |
-| 3 | If the title promises A and the body gives B, it is clickbait | The action can be restated and its basis identified |
+| 1 | Rewrite the title as a promise and the body as evidence | [ ] The title is rewritten as a promise and… |
+| 2 | Check whether they describe the same thing and whether the evidence supports the promise | [ ] They describe the same thing and the evidence… |
+| 3 | If the title promises A and the body gives B, it is clickbait | [ ] You can name where the title promises A… |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| A hook may create suspense, not false facts. If the title says “failed” and the film succeeds, that is not suspense; it is deception | Check the definition against the source block | Quote only what can be confirmed | The boundary of the claim is explicit |
-| Do not just call the title exaggerated; name the evidence the body is missing | Stop the analogy and confirm material and scene | Move to a smaller observation point | Another person can restate the phenomenon |
-| A historical look is borrowed directly into today | Write down the old problem first | Borrow the method, not the conclusion | Today's output still passes the checklist |
+| A hook may create suspense, not false facts. | Rewrite the title as a promise and the body as… | Check whether they describe the same thing and whether the… | [ ] The title is rewritten as a promise and… |
+| Do not just call the title exaggerated; name the evidence… | If the title promises A and the body gives B… | Do not just call the title exaggerated; name the evidence… | [ ] They describe the same thing and the evidence… |
+| Clickbait promises a strong result and delivers a weak example; | Follow the order and keep a checkable record at each… | Do not just call the title exaggerated; name the evidence… | [ ] You can name where the title promises A… |
 
 ## Failure and fix
+
+<p>Do not just call the title exaggerated; name the evidence the body is missing.</p>
 
 | Symptom | Real cause | Fix |
 |---|---|---|
@@ -88,21 +106,20 @@ Conditions: a TVCN teaching exercise using today's material to reproduce a histo
 | Do not just call the title exaggerated; name the evidence the body is missing | Scene or material conditions were ignored | Record conditions and repeat once |
 | Style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
 
-## Acceptance checklist
-
-- [ ] The title is rewritten as a promise and the body as evidence
-- [ ] They describe the same thing and the evidence supports the promise
-- [ ] You can name where the title promises A and the body gives B
-- [ ] Source boundary and conditions are written down
-
 ## Reusable output
 
 <a href="../../../assets/templates/clickbait-record.en.md" download>Download the Clickbait: What the Title Promises, What the Body Gives work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">A hook points to a real moment in the film</h2><p>Write the payoff at the same time: which second, what happens. If no payoff can be written, it is still a click trap.</p><h2 id="section-2">Limits</h2><p>A hook may create suspense, not false facts. If the title says “failed” and the film succeeds, that is not suspense; it is deception.</p></section><section><h2 id="section-3">On set</h2><p>Write one sentence for the headline and one for the body. If the headline promises A and the body gives B, it is clickbait.</p></section><section><h2 id="section-4">Do this</h2><p>Clickbait promises a strong result and delivers a weak example. Write one sentence for the title and one for the body.</p><ol><li>Rewrite the title as a promise and the body as evidence.</li><li>Check whether they describe the same thing and whether the evidence supports the promise.</li><li>If the title promises A and the body gives B, it is clickbait.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not just call the title exaggerated; name the evidence the body is missing.</p></section><section><h2>Use it today</h2><p>Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit it inherited.</li><li>Find one condition it no longer needs and say why.</li><li>Write one thing it still cannot do today.</li></ul></section><section><h2>Source boundary</h2><p>This is interpretation, not a primary archive. Check years, people and statutes against the original links in <a href="../../about/">SOURCES.md</a>. A secondhand summary is a lead, not evidence.</p></section>
-<h2>Check</h2><ul><li>The title is rewritten as a promise and the body as evidence.</li><li>They describe the same thing and the evidence supports the promise.</li><li>You can name where the title promises A and the body gives B.</li></ul>
+## Check
+
+- [ ] The title is rewritten as a promise and the body as evidence
+- [ ] They describe the same thing and the evidence supports the promise
+- [ ] You can name where the title promises A and the body gives B
+- [ ] Source boundary and conditions are written down
+
+<ul><li>The title is rewritten as a promise and the body as evidence.</li><li>They describe the same thing and the evidence supports the promise.</li><li>You can name where the title promises A and the body gives B.</li></ul>
 
 <!-- SOURCES_START -->
 ## References and further reading

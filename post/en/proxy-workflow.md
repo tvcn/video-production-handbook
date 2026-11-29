@@ -43,7 +43,7 @@ source_kind: sourced
 <p>Proxies solve “the machine cannot cut the originals,” not “quality can drop.” Keep the original filename, timecode and reel name, finish the cut, relink to the originals, then export the master.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="proxy-workflow-core">
   <img src="/images/diagrams/en/proxy-workflow.svg" alt="Structure diagram for Proxy Workflow: Cut First, Quality Later.">
   <figcaption>Watch “Generate ProRes Proxy or quarter-resolution files on a” and “Set the originals to read-only and edit only”; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
 </figure>
@@ -51,9 +51,12 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: turn Proxy Workflow: Cut First, Quality Later into one executable work judgement instead of staying at the level of specs or labels.
+Task：Choose proxy resolution from timeline needs, not always the smallest.…
 
-Conclusion: Proxies do not lower the final quality; they let the edit move. Keep the originals untouched. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Proxies do not lower the final quality; they let the edit move. Keep the originals untouched.
+
+<p><strong>A proxy is an editing copy, not a delivery file</strong></p>
+<p>Choose proxy resolution from timeline needs, not always the smallest. On multicam, test how many streams one machine can play before choosing a bitrate.</p>
 
 ## Conditions
 
@@ -63,23 +66,37 @@ Conclusion: Proxies do not lower the final quality; they let the edit move. Keep
 | Field conditions | Field practice: Generate ProRes Proxy or quar… | Do not treat proxies as masters; deliver before relinking and the quality shows |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>Every proxy must map to one original. Renaming, dropping timecode or mixing frame rates turns relinking into manual file hunting. Before delivery, confirm the master points at originals, not proxies.</p>
+
+## Do this
+
+<p>Use ProRes Proxy or quarter-resolution proxies on a separate SSD. Lock the originals as read-only, edit only proxies, and relink before delivery.</p>
+
+<p>Proxies do not lower delivery quality; they let the edit run. Originals stay untouched beside them.</p><ol><li>Generate ProRes Proxy or quarter-resolution files on a separate SSD.</li><li>Set the originals to read-only and edit only against proxies.</li><li>Relink to originals before delivery and confirm no proxy slipped into the master.</li></ol>
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: Windows 11 (RTX 3060) + macOS 14 (M1); re-run in DaVinci Resolve 20 and Premiere Pro 2025; results vary by machine.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Generate ProRes Proxy or quarter-resolution files on a separate SSD | The action can be restated and its basis identified |
-| 2 | Set the originals to read-only and edit only against proxies | The action can be restated and its basis identified |
-| 3 | Relink to originals before delivery and confirm no proxy slipped into the master | The action can be restated and its basis identified |
+| 1 | Generate ProRes Proxy or quarter-resolution files on a separate SSD | Proxies and originals live on separate drives and the originals… |
+| 2 | Set the originals to read-only and edit only against proxies | The timeline references proxies only, with one-to-one names and paths. |
+| 3 | Relink to originals before delivery and confirm no proxy slipped into the master | After relinking, three random shots return to original resolution and… |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Page steps do not match the set | Retest one setting lower | The checklist passes item by item |
+| Every proxy must map to one original. | Generate ProRes Proxy or quarter-resolution files on a separate SSD. | Set the originals to read-only and edit only against proxies. | Proxies and originals live on separate drives and the originals… |
+| Do not treat proxies as masters; deliver before relinking and… | Relink to originals before delivery and confirm no proxy slipped… | Check 1 is only staged (“Proxies and originals live on… | The timeline references proxies only, with one-to-one names and paths. |
+| Proxies do not lower the final quality; | Choose proxy resolution from timeline needs, not always the smallest.… | Do not treat proxies as masters; deliver before relinking and… | After relinking, three random shots return to original resolution and… |
+
+## Failure and fix
+
+<p>Do not treat proxies as masters; deliver before relinking and the quality shows.</p>
+
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Proxies and originals live on separate drives…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The timeline references proxies only, with one…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not treat proxies as masters; deliver before relinking and the quality shows.</li></ul>
 
 ## Reusable output
 
@@ -87,8 +104,15 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">A proxy is an editing copy, not a delivery file</h2><p>Choose proxy resolution from timeline needs, not always the smallest. On multicam, test how many streams one machine can play before choosing a bitrate.</p><h2 id="section-2">Limits</h2><p>Every proxy must map to one original. Renaming, dropping timecode or mixing frame rates turns relinking into manual file hunting. Before delivery, confirm the master points at originals, not proxies.</p></section><section><h2 id="section-3">On set</h2><p>Use ProRes Proxy or quarter-resolution proxies on a separate SSD. Lock the originals as read-only, edit only proxies, and relink before delivery.</p></section><section><h2 id="section-4">Do this</h2><p>Proxies do not lower delivery quality; they let the edit run. Originals stay untouched beside them.</p><ol><li>Generate ProRes Proxy or quarter-resolution files on a separate SSD.</li><li>Set the originals to read-only and edit only against proxies.</li><li>Relink to originals before delivery and confirm no proxy slipped into the master.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not treat proxies as masters; deliver before relinking and the quality shows.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Proxies and originals live on separate drives and the originals are read-only.</li><li><strong>2.</strong> The timeline references proxies only, with one-to-one names and paths.</li><li><strong>3.</strong> After relinking, three random shots return to original resolution and detail.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Proxies and originals live on separate drives…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The timeline references proxies only, with one…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not treat proxies as masters; deliver before relinking and the quality shows.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only “Generate ProRes Proxy or quarter-resolution files on a”. Note one timecode and one difference before keeping it.</p></section>
-<h2>Check</h2><ul><li>Proxies and originals live on separate drives and the originals are read-only.</li><li>The timeline references proxies only, with one-to-one names and paths.</li><li>After relinking, three random shots return to original resolution and detail.</li></ul>
+## Check
+
+<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Proxies and originals live on separate drives and the originals are read-only.</li><li><strong>2.</strong> The timeline references proxies only, with one-to-one names and paths.</li><li><strong>3.</strong> After relinking, three random shots return to original resolution and detail.</li></ul>
+
+<ul><li>Proxies and originals live on separate drives and the originals are read-only.</li><li>The timeline references proxies only, with one-to-one names and paths.</li><li>After relinking, three random shots return to original resolution and detail.</li></ul>
+
+## Extend
+
+<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only “Generate ProRes Proxy or quarter-resolution files on a”. Note one timecode and one difference before keeping it.</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

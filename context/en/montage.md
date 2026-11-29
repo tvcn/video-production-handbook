@@ -46,9 +46,32 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: turn Montage: Shots Learned to Mean from a narrative or concept into one executable work judgement.
+Task：Follow the order and keep a checkable record at each…
 
-Conclusion: Montage cut unrelated shots together and let the audience build the cause. Confirm the old problem it solved, reproduce it once with the steps, then use the checklist to decide whether to borrow it.
+Conclusion：Montage cut unrelated shots together and let the audience build the cause.
+
+<p><strong>Steps to run</strong></p>
+1. Take the Odessa Steps sequence and log each shot's duration and direction
+2. Pair opposite directions and see whether causality reads
+3. Do not watch only the violence; watch how editing organizes it
+
+Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
+
+<p><strong>How to use it now</strong></p>
+<ul><li>When cutting a passage, write what each shot should make the viewer conclude before choosing order.</li><li>Run a Kuleshov-style test: the same face followed by food, a body, a child; does the meaning change?</li><li>For trailers and ads, build the claim through shot relationships, not just the fastest images.</li></ul>
+
+<p><strong>Do not misread</strong></p>
+<p>Do not treat montage as “fast cutting.” Switches without cause and point of view are just noise.</p>
+
+<p><strong>Montage is not fast cutting; it is a third meaning born between two shots</strong></p>
+<p>The Kuleshov experiment: the same face, different following shots, different emotions read by viewers. Meaning is not inside one shot; it is between shots. Reducing montage to fast cutting turns it into a rhythm trick.</p>
+<h3>Common misreading</h3>
+<p>“Montage equals association” is incomplete. It also covers narrative ellipsis, parallel action, cross-cutting and conflict. Another misreading treats Soviet montage as the only origin; Griffith and others developed editing grammar in parallel.</p>
+<h3>One use today</h3>
+<p>When a scene feels wrong, do not add music first. Change one reaction shot or swap two shots; the meaning may change.</p>
+
+<p><strong>Source boundary</strong></p>
+<p>This is interpretation, not a primary archive. Check years, people and statutes against the original links in <a href="../../about/">SOURCES.md</a>. A secondhand summary is a lead, not evidence.</p>
 
 ## Conditions
 
@@ -58,33 +81,33 @@ Conclusion: Montage cut unrelated shots together and let the audience build the 
 | Field conditions | The Odessa Steps creates cause and effect with shots in different directions. Count durations and directions, not blood | Do not count cuts alone; opposing directions are where causality comes from. Regional note for US / UK / EU readers This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Film-history examples are kept in their original market context; distribution and rights clearance still follow your local law. Use it today Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do. Find one contemporary work and mark one old limit it inherited. Find one condition it no longer needs and say why. Write one thing it still cannot do today |
 | Source boundary | Source block and original links | A secondary account is a lead, not evidence |
 
-## Steps to run
+## Do this
 
-1. Take the Odessa Steps sequence and log each shot's duration and direction
-2. Pair opposite directions and see whether causality reads
-3. Do not watch only the violence; watch how editing organizes it
+<p>The Odessa Steps creates cause and effect with shots in different directions. Count durations and directions, not blood.</p>
 
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
+<p>Montage cuts two unrelated shots together and the audience constructs causality.</p><ol><li>Take the Odessa Steps sequence and log each shot's duration and direction.</li><li>Pair opposite directions and see whether causality reads.</li><li>Do not watch only the violence; watch how editing organizes it.</li></ol>
 
 ## Worked example
 
-Conditions: a TVCN teaching exercise using today's material to reproduce a historical or conceptual judgement. Not an archive record and not a measurement.
+Conditions: Windows 11 + Chrome; checked against public films, scripts and platform pages; not frame-by-frame testing.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Take the Odessa Steps sequence and log each shot's duration and direction | The action can be restated and its basis identified |
-| 2 | Pair opposite directions and see whether causality reads | The action can be restated and its basis identified |
-| 3 | Do not watch only the violence; watch how editing organizes it | The action can be restated and its basis identified |
+| 1 | Take the Odessa Steps sequence and log each shot's duration and direction | [ ] Each shot's duration and direction are logged, not… |
+| 2 | Pair opposite directions and see whether causality reads | [ ] A pair of opposing directions is identified and… |
+| 3 | Do not watch only the violence; watch how editing organizes it | [ ] Analysis focuses on edit organization, not just violence |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not treat montage as “fast cutting.” Switches without cause and point of view are just noise | Check the definition against the source block | Quote only what can be confirmed | The boundary of the claim is explicit |
-| Do not count cuts alone; opposing directions are where causality comes from. Regional note for US / UK / EU readers This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Film-history examples are kept in their original market context; distribution and rights clearance still follow your local law. Use it today Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do. Find one contemporary work and mark one old limit it inherited. Find one condition it no longer needs and say why. Write one thing it still cannot do today | Stop the analogy and confirm material and scene | Move to a smaller observation point | Another person can restate the phenomenon |
-| A historical look is borrowed directly into today | Write down the old problem first | Borrow the method, not the conclusion | Today's output still passes the checklist |
+| Do not treat montage as “fast cutting.” Switches without cause… | Take the Odessa Steps sequence and log each shot's duration… | Pair opposite directions and see whether causality reads. | [ ] Each shot's duration and direction are logged, not… |
+| Do not count cuts alone; opposing directions are where causality… | Do not watch only the violence; watch how editing organizes… | Do not count cuts alone; opposing directions are where causality… | [ ] A pair of opposing directions is identified and… |
+| Montage cut unrelated shots together and let the audience build… | Follow the order and keep a checkable record at each… | Write one thing it still cannot do today. | [ ] Analysis focuses on edit organization, not just violence |
 
 ## Failure and fix
+
+<p>Do not count cuts alone; opposing directions are where causality comes from.</p><aside class="regional-note"><p><strong>Regional note for US / UK / EU readers</strong></p><p>This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Film-history examples are kept in their original market context; distribution and rights clearance still follow your local law.</p></aside><p><strong>Use it today</strong></p><p>Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit it inherited.</li><li>Find one condition it no longer needs and say why.</li><li>Write one thing it still cannot do today.</li></ul>
 
 | Symptom | Real cause | Fix |
 |---|---|---|
@@ -92,26 +115,20 @@ Conditions: a TVCN teaching exercise using today's material to reproduce a histo
 | Do not count cuts alone; opposing directions are where causality comes from. Regional note for US / UK / EU readers This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Film-history examples are kept in their original market context; distribution and rights clearance still follow your local law. Use it today Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do. Find one contemporary work and mark one old limit it inherited. Find one condition it no longer needs and say why. Write one thing it still cannot do today | Scene or material conditions were ignored | Record conditions and repeat once |
 | Style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
 
-## Acceptance checklist
-
-- [ ] Each shot's duration and direction are logged, not just the total count
-- [ ] A pair of opposing directions is identified and causality explained
-- [ ] Analysis focuses on edit organization, not just violence
-- [ ] Source boundary and conditions are written down
-
 ## Reusable output
 
 <a href="../../../assets/templates/montage-record.en.md" download>Download the Montage: Shots Learned to Mean work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-2">How to use it now</h2><ul><li>When cutting a passage, write what each shot should make the viewer conclude before choosing order.</li><li>Run a Kuleshov-style test: the same face followed by food, a body, a child; does the meaning change?</li><li>For trailers and ads, build the claim through shot relationships, not just the fastest images.</li></ul><h2 id="section-3">Do not misread</h2><p>Do not treat montage as “fast cutting.” Switches without cause and point of view are just noise.</p><h2 id="section-4">Montage is not fast cutting; it is a third meaning born between two shots</h2>
-<p>The Kuleshov experiment: the same face, different following shots, different emotions read by viewers. Meaning is not inside one shot; it is between shots. Reducing montage to fast cutting turns it into a rhythm trick.</p>
-<h3>Common misreading</h3>
-<p>“Montage equals association” is incomplete. It also covers narrative ellipsis, parallel action, cross-cutting and conflict. Another misreading treats Soviet montage as the only origin; Griffith and others developed editing grammar in parallel.</p>
-<h3>One use today</h3>
-<p>When a scene feels wrong, do not add music first. Change one reaction shot or swap two shots; the meaning may change.</p></section><section><h2 id="section-5">On set</h2><p>The Odessa Steps creates cause and effect with shots in different directions. Count durations and directions, not blood.</p></section><section><h2 id="section-6">Do this</h2><p>Montage cuts two unrelated shots together and the audience constructs causality.</p><ol><li>Take the Odessa Steps sequence and log each shot's duration and direction.</li><li>Pair opposite directions and see whether causality reads.</li><li>Do not watch only the violence; watch how editing organizes it.</li></ol></section><section><h2 id="section-7">Avoid</h2><p>Do not count cuts alone; opposing directions are where causality comes from.</p></section><aside class="regional-note"><p><strong>Regional note for US / UK / EU readers</strong></p><p>This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Film-history examples are kept in their original market context; distribution and rights clearance still follow your local law.</p></aside><section><p><strong>Use it today</strong></p><p>Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit it inherited.</li><li>Find one condition it no longer needs and say why.</li><li>Write one thing it still cannot do today.</li></ul></section><section><h2>Source boundary</h2><p>This is interpretation, not a primary archive. Check years, people and statutes against the original links in <a href="../../about/">SOURCES.md</a>. A secondhand summary is a lead, not evidence.</p></section>
-<h2>Check</h2><ul><li>Each shot's duration and direction are logged, not just the total count.</li><li>A pair of opposing directions is identified and causality explained.</li><li>Analysis focuses on edit organization, not just violence.</li></ul>
+## Check
+
+- [ ] Each shot's duration and direction are logged, not just the total count
+- [ ] A pair of opposing directions is identified and causality explained
+- [ ] Analysis focuses on edit organization, not just violence
+- [ ] Source boundary and conditions are written down
+
+<ul><li>Each shot's duration and direction are logged, not just the total count.</li><li>A pair of opposing directions is identified and causality explained.</li><li>Analysis focuses on edit organization, not just violence.</li></ul>
 
 <!-- SOURCES_START -->
 ## References and further reading

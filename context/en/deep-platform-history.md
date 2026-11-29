@@ -35,7 +35,7 @@ sources:
 <p>The same three-minute film should open differently on a TV channel, a video site and a feed. The audience did not change; the entry did. A channel relies on a schedule, a site on search and lists, a feed on the first three seconds. Platform history is not interface history; it is the history of viewing conditions.</p>
 <!-- DIAGRAM_START -->
 <h2 id="diagram">Diagram</h2>
-<figure class="diagram">
+<figure class="diagram" data-media-id="deep-platform-history-core">
   <img src="/images/diagrams/en/deep-platform-history.svg" alt="Check the entry shift across channel, site and feed. When the entry changes, the opening, duration and ending must be rewritten.">
   <figcaption>Check the entry shift across channel, site and feed. When the entry changes, the opening, duration and ending must be rewritten.</figcaption>
 </figure>
@@ -43,9 +43,18 @@ sources:
 
 ## Start with the answer
 
-Task: turn Platform History: From Channels to Feeds into one executable work judgement instead of staying at the level of specs or labels.
+Task：A director puts the same three-minute short in three places…
 
-Conclusion: Platforms are not neutral containers. From channels to feeds, the entry, attention and duration changed, and so did the grammar of images. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Platforms are not neutral containers. From channels to feeds, the entry, attention and duration changed, and so did the grammar of images.
+
+<p><strong>On location</strong></p>
+<p>A director puts the same three-minute short in three places: a late-night TV slot, a video-site front page and a short-video feed. The TV cut opens with twenty seconds of black and titles; the site cut opens with ten seconds of logo; the feed cut has no person in the first three seconds and completion is very low. The director says the film did not change; the platform says the audience did not wait.</p>
+
+<p><strong>What to look for</strong></p>
+<ul><li><strong>Where the entry is:</strong> does the viewer open a channel, search a title or get pushed by a feed? The entry decides the opening.</li><li><strong>What sets duration:</strong> a schedule gives a fixed slot, a site gives a progress bar, a feed gives the cost of swiping away.</li><li><strong>Person or problem in the first three seconds:</strong> a feed with no person leaves the viewer unsure who they are watching.</li><li><strong>Whether the ending loops:</strong> a feed replays and the ending meets the opening; a channel does not.</li></ul>
+
+<p><strong>What to do</strong></p>
+<ol><li>List the platform stages: channel, site, feed, and write one sentence for how the viewer finds the film in each.</li><li>Compare openings for the same subject: channel can be slow, site needs information, feed needs a person or conflict; do not use one opening everywhere.</li><li>Mark grammar changes: shot length, subtitle position, vertical safe area, sound-first or picture-first.</li><li>Treat platform rules as conditions, not aesthetics: “first three seconds” does not mean “explode in three seconds”.</li><li>Make two endings: a channel ending that closes, a feed ending with a loopable action or question.</li></ol>
 
 ## Conditions
 
@@ -55,24 +64,34 @@ Conclusion: Platforms are not neutral containers. From channels to feeds, the en
 | Field conditions | Field practice: Where the entry is: does the… | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>This is a framework for viewing conditions, not an industry study, and it does not replace the platform's current rules. Regions and platforms do not move in sync; the channel, site and feed timelines differ across China, the US and Europe. Mark region and period when writing platform history; do not flatten the world into one line.</p>
+
+## Do this
+
+Where the entry is: does the viewer open a channel…
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: Platforms are not neutral containers.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Where the entry is: does the viewer open a channel, search a title or get pushed by a feed? The entry decides the opening | The action can be restated and its basis identified |
-| 2 | What sets duration: a schedule gives a fixed slot, a site gives a progress bar, a feed gives the cost of swiping away | The action can be restated and its basis identified |
-| 3 | Person or problem in the first three seconds: a feed with no person leaves the viewer unsure who they are watching | The action can be restated and its basis identified |
-| 4 | Whether the ending loops: a feed replays and the ending meets the opening; a channel does not | The action can be restated and its basis identified |
+| 1 | Where the entry is: does the viewer open a channel, search a title or get pushed by a feed? The entry decides the opening | Can name the entry for each of the three stages. |
+| 2 | What sets duration: a schedule gives a fixed slot, a site gives a progress bar, a feed gives the cost of swiping away | The same subject has three different openings, driven by entry… |
+| 3 | Person or problem in the first three seconds: a feed with no person leaves the viewer unsure who they are watching | Platform rules are written as conditions, not as style. |
+| 4 | Whether the ending loops: a feed replays and the ending meets the opening; a channel does not | At least one long-tail version exists, not only the feed… |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Page steps do not match the set | Retest one setting lower | The checklist passes item by item |
+| This is a framework for viewing conditions, not an industry… | Where the entry is: does the viewer open a channel… | What sets duration: a schedule gives a fixed slot, a… | Can name the entry for each of the three stages. |
+| This is a framework for viewing conditions, not an industry… | Person or problem in the first three seconds: a feed… | Treating the algorithm as the work: cutting the film into… | The same subject has three different openings, driven by entry… |
+| Platforms are not neutral containers. | A director puts the same three-minute short in three places… | Ignoring distribution: releasing only in the feed, with no channel… | Platform rules are written as conditions, not as style. |
+
+## Failure and fix
+
+<ul><li><strong>Treating the algorithm as the work:</strong> cutting the film into a reversal every three seconds for completion, until the story is gone.</li><li><strong>Only seeing interfaces:</strong> mistaking app redesigns for platform history, missing the change in entry, attention and distribution.</li><li><strong>Ignoring distribution:</strong> releasing only in the feed, with no channel or site version, so long-tail viewers cannot find it.</li></ul>
 
 ## Reusable output
 
@@ -80,13 +99,10 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+## Check
 
-<section><h2 id="section-1">On location</h2><p>A director puts the same three-minute short in three places: a late-night TV slot, a video-site front page and a short-video feed. The TV cut opens with twenty seconds of black and titles; the site cut opens with ten seconds of logo; the feed cut has no person in the first three seconds and completion is very low. The director says the film did not change; the platform says the audience did not wait.</p></section>
-<section><h2 id="section-2">What to look for</h2><ul><li><strong>Where the entry is:</strong> does the viewer open a channel, search a title or get pushed by a feed? The entry decides the opening.</li><li><strong>What sets duration:</strong> a schedule gives a fixed slot, a site gives a progress bar, a feed gives the cost of swiping away.</li><li><strong>Person or problem in the first three seconds:</strong> a feed with no person leaves the viewer unsure who they are watching.</li><li><strong>Whether the ending loops:</strong> a feed replays and the ending meets the opening; a channel does not.</li></ul></section>
-<section><h2 id="section-3">What to do</h2><ol><li>List the platform stages: channel, site, feed, and write one sentence for how the viewer finds the film in each.</li><li>Compare openings for the same subject: channel can be slow, site needs information, feed needs a person or conflict; do not use one opening everywhere.</li><li>Mark grammar changes: shot length, subtitle position, vertical safe area, sound-first or picture-first.</li><li>Treat platform rules as conditions, not aesthetics: “first three seconds” does not mean “explode in three seconds”.</li><li>Make two endings: a channel ending that closes, a feed ending with a loopable action or question.</li></ol></section>
-<section><h2 id="section-4">Failure modes</h2><ul><li><strong>Treating the algorithm as the work:</strong> cutting the film into a reversal every three seconds for completion, until the story is gone.</li><li><strong>Only seeing interfaces:</strong> mistaking app redesigns for platform history, missing the change in entry, attention and distribution.</li><li><strong>Ignoring distribution:</strong> releasing only in the feed, with no channel or site version, so long-tail viewers cannot find it.</li></ul></section>
-<section><h2 id="section-5">Limits</h2><p>This is a framework for viewing conditions, not an industry study, and it does not replace the platform's current rules. Regions and platforms do not move in sync; the channel, site and feed timelines differ across China, the US and Europe. Mark region and period when writing platform history; do not flatten the world into one line.</p></section>
-<section><h2 id="section-6">Check</h2><ul><li>Can name the entry for each of the three stages.</li><li>The same subject has three different openings, driven by entry, not showing off.</li><li>Platform rules are written as conditions, not as style.</li><li>At least one long-tail version exists, not only the feed cut.</li></ul></section>
+<ul><li>Can name the entry for each of the three stages.</li><li>The same subject has three different openings, driven by entry, not showing off.</li><li>Platform rules are written as conditions, not as style.</li><li>At least one long-tail version exists, not only the feed cut.</li></ul>
+
 <!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 8 minutes.</strong> This section places the same judgement in two different conditions, then gives a counterexample and a reusable model. It does not repeat the page; it decides when to change the method.</p>

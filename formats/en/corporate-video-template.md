@@ -34,7 +34,7 @@ source_kind: sourced
 ---
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="corporate-video-template-core">
   <img src="/images/diagrams/en/corporate-video-template.svg" alt="Corporate Video template diagram">
   <figcaption>Diagram: six columns filled before rolling; a missing column makes the set guess.</figcaption>
 </figure>
@@ -56,6 +56,12 @@ source_kind: sourced
 <!-- INTENT_SCOPE -->
 
 <section><h2>Boundary</h2><p>This page only covers “Corporate Video Template: One Sheet to Shoot”; it does not replace Brand film: template, breakdown, corporate structure, Documentary: template, breakdown, ethics, The One-Line Story: Who Wants What, and What Stands in the Way. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section>
+## Reusable output
+
+<a href="../../assets/templates/corporate-video-template-record.en.md" download>Download the corporate video template work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <!-- SOURCES_START -->
 ## References and further reading
 

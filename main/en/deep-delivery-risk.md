@@ -35,7 +35,7 @@ sources:
 <p>The team relaxes when the cut is done; risk starts exactly there. Who holds the master, which version the platform wants, and whether “received” means approved — if any one is vague, rework lands in the last hour.</p>
 <!-- DIAGRAM_START -->
 <h2 id="diagram">Diagram</h2>
-<figure class="diagram">
+<figure class="diagram" data-media-id="deep-delivery-risk-core">
   <img src="/images/diagrams/en/deep-delivery-risk.svg" alt="Check whether master, specs, derivatives and receipt are separate. If any link depends on chat history, delivery is not complete.">
   <figcaption>Check whether master, specs, derivatives and receipt are separate. If any link depends on chat history, delivery is not complete.</figcaption>
 </figure>
@@ -43,9 +43,18 @@ sources:
 
 ## Start with the answer
 
-Task: turn Delivery Risk: From Master to Client Sign-Off into one executable work judgement instead of staying at the level of specs or labels.
+Task：An eight-minute film needs four versions: landscape master, vertical 60-second…
 
-Conclusion: Delivery is not pressing export. It is a traceable chain from one master through platform specs and derived versions to a client receipt. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Delivery is not pressing export. It is a traceable chain from one master through platform specs and derived versions to a client receipt.
+
+<p><strong>On location</strong></p>
+<p>An eight-minute film needs four versions: landscape master, vertical 60-second cut, platform 4K and a 1080p internal copy. The editor names the file `final_v3_ok.mp4` and sends it by chat; the client replies “received”. Two weeks later the platform rejects the vertical safe area, and the client says they approved content, not dimensions. The team re-exports and discovers the colourist has already changed the master.</p>
+
+<p><strong>What to look for</strong></p>
+<ul><li><strong>The master is not unique:</strong> the project still holds `final_v4` and `final_v4_really`; nobody knows which is the delivery source.</li><li><strong>Specs live only in chat:</strong> resolution, bitrate, safe area and loudness have no sheet, so a platform rejection turns into guesswork.</li><li><strong>The receipt has no scope:</strong> the client says “received/OK” without saying whether they approved picture, dimensions, subtitles or music.</li></ul>
+
+<p><strong>What to do</strong></p>
+<ol><li>Lock the master: tag the only version that passed QC with date, resolution, gamut, loudness and filename; label everything else as a derivative.</li><li>Build a spec sheet: one row for platform, client and internal each, with resolution, frame rate, bitrate, gamut, safe area, loudness and subtitle format.</li><li>Derive from the master, never from an old project; name each file with version, language, platform and date, for example `film_v1_zh_4k_20261126.mp4`.</li><li>Send a package manifest: files, matching specs, checksums, review link and expiry; the manifest also gets a version number.</li><li>Scope the receipt: ask the client to confirm or change picture, dimensions, subtitles, music and credit line item by item; do not accept one “OK”.</li></ol>
 
 ## Conditions
 
@@ -55,31 +64,38 @@ Conclusion: Delivery is not pressing export. It is a traceable chain from one ma
 | Field conditions | Field practice: The master is not unique: t… | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>This applies to projects with a platform, a client and multiple versions. It does not replace the acceptance clause in the contract or the platform review. If the client insists on seeing it first, send a low-resolution review copy, label it as not for delivery, and include timecode and a watermark.</p>
+
+## Do this
+
+The master is not unique: the project still holds `final_v4`…
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: Delivery is not pressing export.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | The master is not unique: the project still holds `final_v4` and `final_v4_really`; nobody knows which is the delivery source | The action can be restated and its basis identified |
-| 2 | Specs live only in chat: resolution, bitrate, safe area and loudness have no sheet, so a platform rejection turns into guesswork | The action can be restated and its basis identified |
-| 3 | The receipt has no scope: the client says “received/OK” without saying whether they approved picture, dimensions, subtitles or music | The action can be restated and its basis identified |
+| 1 | The master is not unique: the project still holds `final_v4` and `final_v4_really`; nobody knows which is the delivery source | There is one master tag; every other file traces back… |
+| 2 | Specs live only in chat: resolution, bitrate, safe area and loudness have no sheet, so a platform rejection turns into guesswork | The spec sheet covers every delivery target and matches the… |
+| 3 | The receipt has no scope: the client says “received/OK” without saying whether they approved picture, dimensions, subtitles or music | The client receipt names each approved item, not just “received”. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+| This applies to projects with a platform, a client and… | The master is not unique: the project still holds `final_v4`… | Specs live only in chat: resolution, bitrate, safe area and… | There is one master tag; every other file traces back… |
+| This applies to projects with a platform, a client and… | The receipt has no scope: the client says “received/OK” without… | Sending only a link: the link points to a folder… | The spec sheet covers every delivery target and matches the… |
+| Delivery is not pressing export. | An eight-minute film needs four versions: landscape master, vertical 60-second… | Re-uploading after rejection: if the spec sheet is not fixed… | The client receipt names each approved item, not just “received”. |
 
+## Failure and fix
 
-<section><h2 id="section-1">On location</h2><p>An eight-minute film needs four versions: landscape master, vertical 60-second cut, platform 4K and a 1080p internal copy. The editor names the file `final_v3_ok.mp4` and sends it by chat; the client replies “received”. Two weeks later the platform rejects the vertical safe area, and the client says they approved content, not dimensions. The team re-exports and discovers the colourist has already changed the master.</p></section>
-<section><h2 id="section-2">What to look for</h2><ul><li><strong>The master is not unique:</strong> the project still holds `final_v4` and `final_v4_really`; nobody knows which is the delivery source.</li><li><strong>Specs live only in chat:</strong> resolution, bitrate, safe area and loudness have no sheet, so a platform rejection turns into guesswork.</li><li><strong>The receipt has no scope:</strong> the client says “received/OK” without saying whether they approved picture, dimensions, subtitles or music.</li></ul></section>
-<section><h2 id="section-3">What to do</h2><ol><li>Lock the master: tag the only version that passed QC with date, resolution, gamut, loudness and filename; label everything else as a derivative.</li><li>Build a spec sheet: one row for platform, client and internal each, with resolution, frame rate, bitrate, gamut, safe area, loudness and subtitle format.</li><li>Derive from the master, never from an old project; name each file with version, language, platform and date, for example `film_v1_zh_4k_20261126.mp4`.</li><li>Send a package manifest: files, matching specs, checksums, review link and expiry; the manifest also gets a version number.</li><li>Scope the receipt: ask the client to confirm or change picture, dimensions, subtitles, music and credit line item by item; do not accept one “OK”.</li></ol></section>
-<section><h2 id="section-4">Failure modes</h2><ul><li><strong>Sending only a link:</strong> the link points to a folder that will be overwritten, so what the client saw yesterday is not what they download today.</li><li><strong>Treating chat as approval:</strong> “received” becomes “approved”, and there is no quotable confirmation when something fails.</li><li><strong>Re-uploading after rejection:</strong> if the spec sheet is not fixed first, the same error repeats on the next platform.</li></ul></section>
-<section><h2 id="section-5">Limits</h2><p>This applies to projects with a platform, a client and multiple versions. It does not replace the acceptance clause in the contract or the platform review. If the client insists on seeing it first, send a low-resolution review copy, label it as not for delivery, and include timecode and a watermark.</p></section>
-<section><h2 id="section-6">Check</h2><ul><li>There is one master tag; every other file traces back to it.</li><li>The spec sheet covers every delivery target and matches the actual files.</li><li>The client receipt names each approved item, not just “received”.</li><li>The package has a manifest, checksums and an expiry.</li></ul></section>
+<ul><li><strong>Sending only a link:</strong> the link points to a folder that will be overwritten, so what the client saw yesterday is not what they download today.</li><li><strong>Treating chat as approval:</strong> “received” becomes “approved”, and there is no quotable confirmation when something fails.</li><li><strong>Re-uploading after rejection:</strong> if the spec sheet is not fixed first, the same error repeats on the next platform.</li></ul>
+
+## Check
+
+<ul><li>There is one master tag; every other file traces back to it.</li><li>The spec sheet covers every delivery target and matches the actual files.</li><li>The client receipt names each approved item, not just “received”.</li><li>The package has a manifest, checksums and an expiry.</li></ul>
+
 <!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 8 minutes.</strong> This section places the same judgement in two different conditions, then gives a counterexample and a reusable model. It does not repeat the page; it decides when to change the method.</p>

@@ -39,7 +39,7 @@ source_kind: sourced
 <p>Sound film made dialogue central and tied the stage, recording gear and actor vocal training together. Cameras lost freedom because early microphones picked up machine noise; sound constrained the image before the image tamed sound.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="sound-era-core">
   <img src="/images/diagrams/en/sound-era.svg" alt="Structure diagram for Sound Era: The Voice Arrived.">
   <figcaption>Watch “Watch The Jazz Singer and count minutes of” and “Count how many title cards remain.”; judge what old problem it replaced and what new limit it added.</figcaption>
 </figure>
@@ -47,19 +47,60 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: turn Sound Era: The Voice Arrived into one executable work judgement instead of staying at the level of specs or labels.
+Task：Do not cover unintelligible dialogue with music.
 
-Conclusion: Sound turned cinema from watching action to hearing people, and forced studios to change how they shot. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Sound turned cinema from watching action to hearing people, and forced studios to change how they shot.
+
+<p><strong>How to use it now</strong></p>
+<ul><li>Read dialogue aloud and break lines by breath and pause; do not trust how it looks on paper.</li><li>On set, solve mic distance, direction and noise floor before thinking about music.</li><li>When studying early sound, note how technical limits shaped camera language, not only “the first time we heard it.”</li></ul>
+
+<p><strong>Do not misread</strong></p>
+<p>Do not cover unintelligible dialogue with music. Audiences accept silence; they do not accept guessing lines.</p>
+
+<p><strong>Sound film did not add sound to silent film; it rewrote how films were shot</strong></p>
+<p>After 1927, synchronized sound made cameras heavy, reduced setups, and made actors speak on blocking. Sound was not a post add-on; it changed staging, sets and performance.</p>
+<h3>Common misreading</h3>
+<p>“Silent film vanished the moment sound arrived” is inaccurate. The transition took years; many cinemas still showed silents, and some films were part-sound. Another misreading says early sound films were all stagey; some directors broke the stage with movement and framing quickly.</p>
+<h3>One use today</h3>
+<p>Decide before the shoot whether you need sync sound. If yes, design camera and blocking around sound. If no, do not ask actors to pretend they are speaking.</p>
+
+<p><strong>Timeline</strong></p>
+<p>Three nodes only; each needs one “replaced” and one “added” line.</p><ul><li>1927: return to the text and name one old problem it replaced and one new limit it added.</li></ul><p><strong>Use it today</strong></p><p>Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit it inherited.</li><li>Find one condition it no longer needs and say why.</li><li>Write one thing it still cannot do today.</li></ul>
+
+<p><strong>Source boundary</strong></p>
+<p>This is interpretation, not a primary archive. Check years, people and statutes against the original links in <a href="../../about/">SOURCES.md</a>. A secondhand summary is a lead, not evidence.</p>
+
+## Conditions
+
+Conditions: Do not cover unintelligible dialogue with music.
+
+## Do this
+
+<p>The Jazz Singer had only a few synchronized lines and songs. Most of it still used title cards; sound was the attraction, not the whole film.</p>
+
+<p>Sound cinema moved film from watching action to hearing people speak, and forced studios to change how they shot.</p><ol><li>Watch The Jazz Singer and count minutes of synchronized dialogue and song.</li><li>Count how many title cards remain.</li><li>Note how microphones constrain camera and blocking.</li></ol>
 
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: Sound turned cinema from watching action to hearing people
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Read dialogue aloud and break lines by breath and pause; do not trust how it looks on paper | The action can be restated and its basis identified |
-| 2 | On set, solve mic distance, direction and noise floor before thinking about music | The action can be restated and its basis identified |
-| 3 | When studying early sound, note how technical limits shaped camera language, not only “the first time we heard it.” | The action can be restated and its basis identified |
+| 1 | Read dialogue aloud and break lines by breath and pause; do not trust how it looks on paper | The Jazz Singer has only limited synchronized dialogue and song. |
+| 2 | On set, solve mic distance, direction and noise floor before thinking about music | Remaining title-card passages are counted. |
+| 3 | When studying early sound, note how technical limits shaped camera language, not only “the first time we heard it.” | A specific microphone constraint on camera or blocking is named. |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Do not cover unintelligible dialogue with music. | Watch The Jazz Singer and count minutes of synchronized dialogue… | Count how many title cards remain. | The Jazz Singer has only limited synchronized dialogue and song. |
+| Do not assume sound films talk throughout; early features still… | Note how microphones constrain camera and blocking. | Do not assume sound films talk throughout; early features still… | Remaining title-card passages are counted. |
+| Sound turned cinema from watching action to hearing people | Do not cover unintelligible dialogue with music. | Do not assume sound films talk throughout; early features still… | A specific microphone constraint on camera or blocking is named. |
+
+## Failure and fix
+
+<p>Do not assume sound films talk throughout; early features still rely mostly on title cards.</p>
 
 ## Reusable output
 
@@ -67,13 +108,9 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-2">How to use it now</h2><ul><li>Read dialogue aloud and break lines by breath and pause; do not trust how it looks on paper.</li><li>On set, solve mic distance, direction and noise floor before thinking about music.</li><li>When studying early sound, note how technical limits shaped camera language, not only “the first time we heard it.”</li></ul><h2 id="section-3">Do not misread</h2><p>Do not cover unintelligible dialogue with music. Audiences accept silence; they do not accept guessing lines.</p><h2 id="section-4">Sound film did not add sound to silent film; it rewrote how films were shot</h2>
-<p>After 1927, synchronized sound made cameras heavy, reduced setups, and made actors speak on blocking. Sound was not a post add-on; it changed staging, sets and performance.</p>
-<h3>Common misreading</h3>
-<p>“Silent film vanished the moment sound arrived” is inaccurate. The transition took years; many cinemas still showed silents, and some films were part-sound. Another misreading says early sound films were all stagey; some directors broke the stage with movement and framing quickly.</p>
-<h3>One use today</h3>
-<p>Decide before the shoot whether you need sync sound. If yes, design camera and blocking around sound. If no, do not ask actors to pretend they are speaking.</p></section><section><h2 id="section-5">On set</h2><p>The Jazz Singer had only a few synchronized lines and songs. Most of it still used title cards; sound was the attraction, not the whole film.</p></section><section><h2 id="section-6">Do this</h2><p>Sound cinema moved film from watching action to hearing people speak, and forced studios to change how they shot.</p><ol><li>Watch The Jazz Singer and count minutes of synchronized dialogue and song.</li><li>Count how many title cards remain.</li><li>Note how microphones constrain camera and blocking.</li></ol></section><section><h2 id="section-7">Avoid</h2><p>Do not assume sound films talk throughout; early features still rely mostly on title cards.</p></section><section><h2>Timeline</h2><p>Three nodes only; each needs one “replaced” and one “added” line.</p><ul><li>1927: return to the text and name one old problem it replaced and one new limit it added.</li></ul></section><section><p><strong>Use it today</strong></p><p>Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit it inherited.</li><li>Find one condition it no longer needs and say why.</li><li>Write one thing it still cannot do today.</li></ul></section><section><h2>Source boundary</h2><p>This is interpretation, not a primary archive. Check years, people and statutes against the original links in <a href="../../about/">SOURCES.md</a>. A secondhand summary is a lead, not evidence.</p></section>
-<h2>Check</h2><ul><li>The Jazz Singer has only limited synchronized dialogue and song.</li><li>Remaining title-card passages are counted.</li><li>A specific microphone constraint on camera or blocking is named.</li></ul>
+## Check
+
+<ul><li>The Jazz Singer has only limited synchronized dialogue and song.</li><li>Remaining title-card passages are counted.</li><li>A specific microphone constraint on camera or blocking is named.</li></ul>
 
 <!-- DEEP_DIVE_START -->
 <section class="editorial-depth">

@@ -38,7 +38,7 @@ sources:
 <p>Split the quote into four: days, gear, post, licensing. Low quotes count only the shoot day, missing prep, revisions, delivery and archiving—plus gear depreciation and software subscriptions.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="method-quote-low-core">
   <img src="/images/diagrams/en/method-quote-low.svg" alt="Structure diagram for Your Quote Is Too Low.">
   <figcaption>Watch “Calculate break-even: days times day rate plus gear,” and “Add ten to twenty percent risk, and state”; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
@@ -46,9 +46,34 @@ sources:
 
 ## Start with the answer
 
-Task: turn Your Quote Is Too Low into one executable work judgement instead of staying at the level of specs or labels.
+Task：Calculate the break-even line before profit.
 
-Conclusion: Price days, gear, post, and revisions; low quotes repel good clients. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Price days, gear, post, and revisions; low quotes repel good clients.
+
+<p><strong>Low quotes usually miss three costs</strong></p>
+<p>Calculate the break-even line before profit. A job below break-even costs more to take than refuse.</p>
+
+<p><strong>A quote is not a number; it is three levels of risk</strong></p>
+<p>The difference between ¥3,000 and ¥30,000 for the same 60-second film is not “expensive or cheap.” It is who absorbs changes, delays and rights. Split the quote into three tiers so the client knows what the money buys.</p>
+<div class="table-scroll"><table class="data-table"><thead><tr><th>Tier</th><th>Fits</th><th>Includes</th><th>Excludes</th></tr></thead><tbody>
+<tr><td>Execution</td><td>Locked script, one location, one shoot</td><td>One shoot day, one edit, basic subtitles</td><td>Script changes, pickups, voice-over, music rights</td></tr>
+<tr><td>Standard</td><td>Needs a proposal, two locations, two revisions</td><td>Treatment, storyboard, two shoot days, two revisions</td><td>Talent, location fees, specialty gear</td></tr>
+<tr><td>Full package</td><td>Brand needs multi-platform delivery in one go</td><td>Concept to delivery, rights clearance, three aspect ratios</td><td>Media spend, creators, platform fees</td></tr>
+</tbody></table></div>
+<h3>Find the break-even line before any discount</h3>
+<p>Add shoot days, post days, gear rental, travel, tax and a 10% contingency, then divide by deliverable days. That is the minimum you must recover per day. Below it, a discount is not generosity; it is borrowing from a future job. A discount can come out of profit, never out of cost.</p>
+<h3>Put payment milestones in the quote</h3>
+<ol><li>50% after script or storyboard approval, before the shoot. No money, no camera.</li><li>30% after rough-cut approval, 20% before final delivery. Final files leave only after the watermarked cut is approved.</li><li>Client-caused delays bill as extra shoot days; weather and force majeure are separate, not hidden inside “revisions.”</li></ol>
+<p>End the quote with one line: <strong>“Based on one script, two locations and two revisions; additional work is quoted separately.”</strong> That sentence does more than any verbal promise.</p></ol>
+
+<p><strong>Alternative</strong></p>
+<p>If “Calculate break-even: days times day rate plus gear, location, post, and tax” is not the main problem, start with “Add ten to twenty percent risk, and state revision rounds and overtime”; only upgrade after both hold.</p>
+
+<p><strong>60-second test</strong></p>
+<p>Run one 60-second test against check 1: Break-even is calculated: days times day rate plus gear, location, post, and tax. If check 2 (Ten to twenty percent risk is added, with revision rounds and overtime stated) does not change, do not add gear or budget.</p>
+
+<p><strong>When not to use</strong></p>
+<p>This page only covers “Your Quote Is Too Low”; it does not replace A Scene Has No Change, You Are Shooting Alone, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
 
 ## Conditions
 
@@ -58,17 +83,35 @@ Conclusion: Price days, gear, post, and revisions; low quotes repel good clients
 | Field conditions | Field practice: 50% after script or storyboar… | Do not say “let me win it first”; the low price becomes the new standard. Regional note for US / UK / EU readers This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Contracts, tax, insurance and consent rules differ by market; use the local currency and local counsel before signing or invoicing. Boundary This page only covers “Your Quote Is Too Low”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>Do not comfort yourself with “I will raise prices later.” The first client locks expectations at the low price; raising it later requires explaining value again, not sending a message.</p>
+
+## Do this
+
+<p>Price days, gear, post, and revisions. Low rates drive good clients away.</p>
+
+<p>A quote that is too low: count days, gear, post, and revisions. Low prices drive good clients away.</p><ol><li>Calculate break-even: days times day rate plus gear, location, post, and tax.</li><li>Add ten to twenty percent risk, and state revision rounds and overtime.</li><li>Offer three tiers: basic, standard, rush. Let the client choose scope, not cut the rate.</li></ol>
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: Price days
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | 50% after script or storyboard approval, before the shoot. No money, no camera | The action can be restated and its basis identified |
-| 2 | 30% after rough-cut approval, 20% before final delivery. Final files leave only after the watermarked cut is approved | The action can be restated and its basis identified |
-| 3 | Client-caused delays bill as extra shoot days; weather and force majeure are separate, not hidden inside “revisions.” | The action can be restated and its basis identified |
+| 1 | 50% after script or storyboard approval, before the shoot. No money, no camera | Break-even is calculated: days times day rate plus gear, location… |
+| 2 | 30% after rough-cut approval, 20% before final delivery. Final files leave only after the watermarked cut is approved | Ten to twenty percent risk is added, with revision rounds… |
+| 3 | Client-caused delays bill as extra shoot days; weather and force majeure are separate, not hidden inside “revisions.” | Three tiers let the client choose scope; the rate is… |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Do not comfort yourself with “I will raise prices later.”… | Calculate break-even: days times day rate plus gear, location, post… | Add ten to twenty percent risk, and state revision rounds… | Break-even is calculated: days times day rate plus gear, location… |
+| Do not say “let me win it first”; the low… | Offer three tiers: basic, standard, rush. | Do not say “let me win it first”; the low… | Ten to twenty percent risk is added, with revision rounds… |
+| Price days | Calculate the break-even line before profit. | This page only covers “Your Quote Is Too Low”; it… | Three tiers let the client choose scope; the rate is… |
 
 ## Failure and fix
+
+<p>Do not say “let me win it first”; the low price becomes the new standard.</p><aside class="regional-note"><p><strong>Regional note for US / UK / EU readers</strong></p><p>This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Contracts, tax, insurance and consent rules differ by market; use the local currency and local counsel before signing or invoicing.</p></aside><p><strong>Boundary</strong></p><p>This page only covers “Your Quote Is Too Low”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first.</p>
 
 | Symptom | Real cause | Fix |
 |---|---|---|
@@ -82,19 +125,9 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">Low quotes usually miss three costs</h2><p>Calculate the break-even line before profit. A job below break-even costs more to take than refuse.</p><h2 id="section-2">Limits</h2><p>Do not comfort yourself with “I will raise prices later.” The first client locks expectations at the low price; raising it later requires explaining value again, not sending a message.</p><h2 id="section-3">A quote is not a number; it is three levels of risk</h2>
-<p>The difference between ¥3,000 and ¥30,000 for the same 60-second film is not “expensive or cheap.” It is who absorbs changes, delays and rights. Split the quote into three tiers so the client knows what the money buys.</p>
-<div class="table-scroll"><table class="data-table"><thead><tr><th>Tier</th><th>Fits</th><th>Includes</th><th>Excludes</th></tr></thead><tbody>
-<tr><td>Execution</td><td>Locked script, one location, one shoot</td><td>One shoot day, one edit, basic subtitles</td><td>Script changes, pickups, voice-over, music rights</td></tr>
-<tr><td>Standard</td><td>Needs a proposal, two locations, two revisions</td><td>Treatment, storyboard, two shoot days, two revisions</td><td>Talent, location fees, specialty gear</td></tr>
-<tr><td>Full package</td><td>Brand needs multi-platform delivery in one go</td><td>Concept to delivery, rights clearance, three aspect ratios</td><td>Media spend, creators, platform fees</td></tr>
-</tbody></table></div>
-<h3>Find the break-even line before any discount</h3>
-<p>Add shoot days, post days, gear rental, travel, tax and a 10% contingency, then divide by deliverable days. That is the minimum you must recover per day. Below it, a discount is not generosity; it is borrowing from a future job. A discount can come out of profit, never out of cost.</p>
-<h3>Put payment milestones in the quote</h3>
-<ol><li>50% after script or storyboard approval, before the shoot. No money, no camera.</li><li>30% after rough-cut approval, 20% before final delivery. Final files leave only after the watermarked cut is approved.</li><li>Client-caused delays bill as extra shoot days; weather and force majeure are separate, not hidden inside “revisions.”</li></ul>
-<p>End the quote with one line: <strong>“Based on one script, two locations and two revisions; additional work is quoted separately.”</strong> That sentence does more than any verbal promise.</p></section><section><h2 id="section-4">On set</h2><p>Price days, gear, post, and revisions. Low rates drive good clients away.</p></section><section><h2 id="section-5">Do this</h2><p>A quote that is too low: count days, gear, post, and revisions. Low prices drive good clients away.</p><ol><li>Calculate break-even: days times day rate plus gear, location, post, and tax.</li><li>Add ten to twenty percent risk, and state revision rounds and overtime.</li><li>Offer three tiers: basic, standard, rush. Let the client choose scope, not cut the rate.</li></ol></section><section><h2 id="section-6">Avoid</h2><p>Do not say “let me win it first”; the low price becomes the new standard.</p></section><aside class="regional-note"><p><strong>Regional note for US / UK / EU readers</strong></p><p>This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Contracts, tax, insurance and consent rules differ by market; use the local currency and local counsel before signing or invoicing.</p></aside><section><p><strong>Boundary</strong></p><p>This page only covers “Your Quote Is Too Low”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first.</p></section><section><h2>Alternative</h2><p>If “Calculate break-even: days times day rate plus gear, location, post, and tax” is not the main problem, start with “Add ten to twenty percent risk, and state revision rounds and overtime”; only upgrade after both hold.</p></section><section><h2>60-second test</h2><p>Run one 60-second test against check 1: Break-even is calculated: days times day rate plus gear, location, post, and tax. If check 2 (Ten to twenty percent risk is added, with revision rounds and overtime stated) does not change, do not add gear or budget.</p></section><section><h2>When not to use</h2><p>This page only covers “Your Quote Is Too Low”; it does not replace A Scene Has No Change, You Are Shooting Alone, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section>
-<h2>Check</h2><ul><li>Break-even is calculated: days times day rate plus gear, location, post, and tax.</li><li>Ten to twenty percent risk is added, with revision rounds and overtime stated.</li><li>Three tiers let the client choose scope; the rate is not cut.</li></ul>
+## Check
+
+<ul><li>Break-even is calculated: days times day rate plus gear, location, post, and tax.</li><li>Ten to twenty percent risk is added, with revision rounds and overtime stated.</li><li>Three tiers let the client choose scope; the rate is not cut.</li></ul>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

@@ -42,7 +42,7 @@ source_kind: sourced
 <p>The twelve principles are diagnostic tools, not a checklist. Read weight, arc and timing first, then decide whether squash and stretch is needed. Using all of them turns the action into a rubber toy.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="animation-principles-core">
   <img src="/images/diagrams/en/animation-principles.svg" alt="Structure diagram for The Twelve Principles: Use One at a Time.">
   <figcaption>Watch “Choose one action: a character reaches for a” and “Use only anticipation and ease in/out: five frames”; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
@@ -50,9 +50,12 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: turn The Twelve Principles: Use One at a Time into one executable work judgement instead of staying at the level of specs or labels.
+Task：Fix the key pose before discussing follow-through and overlap.
 
-Conclusion: The twelve principles are not filters. Use one to explain one action; otherwise the audience sees noise. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：The twelve principles are not filters. Use one to explain one action; otherwise the audience sees noise.
+
+<p><strong>Use two or three principles at a time</strong></p>
+<p>Fix the key pose before discussing follow-through and overlap. If the pose is wrong, more principles only animate the error more smoothly.</p>
 
 ## Conditions
 
@@ -62,26 +65,53 @@ Conclusion: The twelve principles are not filters. Use one to explain one action
 | Field conditions | Field practice: Choose one action: a charac… | Do not apply all twelve principles at once; the action becomes a spasm |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>Realistic animation does not need exaggerated squash. Principles serve weight and intention, not “looking like animation.”</p>
+
+## Do this
+
+<p>Pick one action: a character reaches for a cup. Use anticipation and ease in and out only: five frames of anticipation, three of action, four of settle. Do not add squash and stretch at the same time.</p>
+
+<p>The twelve principles are not twelve filters; use one principle per action so the audience can read it.</p><ol><li>Choose one action: a character reaches for a cup.</li><li>Use only anticipation and ease in/out: five frames of anticipation, three of action, four of settle.</li><li>Do not add squash and stretch at the same time; test one principle per pass.</li></ol>
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: Windows 11; public Blender 4.x / After Effects 2025 workflows; not every version behaves the same.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Choose one action: a character reaches for a cup | The action can be restated and its basis identified |
-| 2 | Use only anticipation and ease in/out: five frames of anticipation, three of action, four of settle | The action can be restated and its basis identified |
-| 3 | Do not add squash and stretch at the same time; test one principle per pass | The action can be restated and its basis identified |
+| 1 | Choose one action: a character reaches for a cup | One action uses one main principle and you can say… |
+| 2 | Use only anticipation and ease in/out: five frames of anticipation, three of action, four of settle | Anticipation, action, and settle have written frame counts, not random… |
+| 3 | Do not add squash and stretch at the same time; test one principle per pass | Remove the principle and the action reads worse, proving it… |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+| Realistic animation does not need exaggerated squash. | Choose one action: a character reaches for a cup. | Use only anticipation and ease in/out: five frames of anticipation… | One action uses one main principle and you can say… |
+| Do not apply all twelve principles at once; the action… | Do not add squash and stretch at the same time… | Check 1 is only staged (“One action uses one main… | Anticipation, action, and settle have written frame counts, not random… |
+| The twelve principles are not filters. | Fix the key pose before discussing follow-through and overlap. | Do not apply all twelve principles at once; the action… | Remove the principle and the action reads worse, proving it… |
 
-<section><h2 id="section-1">Use two or three principles at a time</h2><p>Fix the key pose before discussing follow-through and overlap. If the pose is wrong, more principles only animate the error more smoothly.</p><h2 id="section-2">Limits</h2><p>Realistic animation does not need exaggerated squash. Principles serve weight and intention, not “looking like animation.”</p></section><section><h2 id="section-3">On set</h2><p>Pick one action: a character reaches for a cup. Use anticipation and ease in and out only: five frames of anticipation, three of action, four of settle. Do not add squash and stretch at the same time.</p></section><section><h2 id="section-4">Do this</h2><p>The twelve principles are not twelve filters; use one principle per action so the audience can read it.</p><ol><li>Choose one action: a character reaches for a cup.</li><li>Use only anticipation and ease in/out: five frames of anticipation, three of action, four of settle.</li><li>Do not add squash and stretch at the same time; test one principle per pass.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not apply all twelve principles at once; the action becomes a spasm.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> One action uses one main principle and you can say what it solves.</li><li><strong>2.</strong> Anticipation, action, and settle have written frame counts, not random drawing.</li><li><strong>3.</strong> Remove the principle and the action reads worse, proving it mattered.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“One action uses one main principle and you can…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Anticipation, action, and settle have written…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not apply all twelve principles at once; the action becomes a spasm.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “Use only anticipation and ease in/out: five frames”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p></section>
-<h2>Check</h2><ul><li>One action uses one main principle and you can say what it solves.</li><li>Anticipation, action, and settle have written frame counts, not random drawing.</li><li>Remove the principle and the action reads worse, proving it mattered.</li></ul>
+## Failure and fix
+
+<p>Do not apply all twelve principles at once; the action becomes a spasm.</p>
+
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“One action uses one main principle and you can…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Anticipation, action, and settle have written…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not apply all twelve principles at once; the action becomes a spasm.</li></ul>
+
+## Check
+
+<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> One action uses one main principle and you can say what it solves.</li><li><strong>2.</strong> Anticipation, action, and settle have written frame counts, not random drawing.</li><li><strong>3.</strong> Remove the principle and the action reads worse, proving it mattered.</li></ul>
+
+<ul><li>One action uses one main principle and you can say what it solves.</li><li>Anticipation, action, and settle have written frame counts, not random drawing.</li><li>Remove the principle and the action reads worse, proving it mattered.</li></ul>
+
+## Extend
+
+<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “Use only anticipation and ease in/out: five frames”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
+
+## Reusable output
+
+<a href="../../assets/templates/animation-principles-record.en.md" download>Download the animation principles work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

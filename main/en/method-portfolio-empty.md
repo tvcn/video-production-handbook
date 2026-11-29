@@ -38,7 +38,7 @@ sources:
 <p>Do not wait for a big project. Choose three films you can actually finish: a 60-second portrait, a 30-second product, a 15-second event. For each, state your role, gear and deliverable.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="method-portfolio-empty-core">
   <img src="/images/diagrams/en/method-portfolio-empty.svg" alt="Structure diagram for You Have No Portfolio.">
   <figcaption>Watch “Each film proves one skill: portrait interview, product” and “Shoot with the same settings to show consistent”; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
@@ -46,9 +46,34 @@ sources:
 
 ## Start with the answer
 
-Task: turn You Have No Portfolio into one executable work judgement instead of staying at the level of specs or labels.
+Task：A portfolio is not a pile of films; it is…
 
-Conclusion: Make three 30-second proof films: a person, an object, a story. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Make three 30-second proof films: a person, an object, a story.
+
+<p><strong>With no portfolio, make three small signed deliverables</strong></p>
+<p>A portfolio is not a pile of films; it is three lines: problem, action, result. Clients want to see whether you solve their problem.</p>
+
+<p><strong>A credible portfolio without clients</strong></p>
+<p>A portfolio is not a client list; it is evidence of the problems you can solve. Without commercial work, fill it with three types: self-initiated films, shot reconstructions and process records. Each proves a different capability.</p>
+<div class="table-scroll"><table class="data-table"><thead><tr><th>Type</th><th>Proves</th><th>Minimum delivery</th></tr></thead><tbody>
+<tr><td>Self-initiated short</td><td>Story, directing, editing</td><td>One 60-second film + one-page intent</td></tr>
+<tr><td>Shot reconstruction</td><td>Precision in camera, light, grade</td><td>Original frame + rebuilt frame + difference notes</td></tr>
+<tr><td>Process record</td><td>Reliability, communication, delivery</td><td>One-page timeline + risk sheet + finished film</td></tr>
+</tbody></table></div>
+<h3>Four blocks per project</h3>
+<ol><li>Problem: who hit what specific problem, in one sentence.</li><li>Constraint: budget, time, location, crew; at least two.</li><li>Action: the trade-off you made, not “I shot it.”</li><li>Result: a verifiable change, or an honest “not launched / not tested.”</li></ol>
+<h3>What not to include</h3>
+<ul><li>Client films without permission, clear faces of passersby, uncleared music.</li><li>A duty list that says “shot and edited” with no judgment.</li><li>Team work presented as solo; naming your role is more credible, not less.</li></ul>
+<p>Put three strongest projects on the first page, not twenty. Give each a reason to watch: a 30-second cut, a technical breakdown or a one-page review. Label self-initiated work as self-initiated; never imply a commercial commission.</p>
+
+<p><strong>Alternative</strong></p>
+<p>If “Each film proves one skill: portrait interview, product texture, or narrative turn” is not the main problem, start with “Shoot with the same settings to show consistent quality”; only upgrade after both hold.</p>
+
+<p><strong>60-second test</strong></p>
+<p>Run one 60-second test against check 1: Three thirty-second proof films: a person, an object, and a story. If check 2 (They share one setting so quality is consistent) does not change, do not add gear or budget.</p>
+
+<p><strong>When not to use</strong></p>
+<p>This page only covers “You Have No Portfolio”; it does not replace Your Quote Is Too Low, A Scene Has No Change, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
 
 ## Conditions
 
@@ -58,18 +83,36 @@ Conclusion: Make three 30-second proof films: a person, an object, a story. See 
 | Field conditions | Field practice: Problem: who hit what speci… | Do not use a travel montage as a portfolio; the client cannot see what you can do. Boundary This page only covers “You Have No Portfolio”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>Do not label exercises as commercial cases. Invented clients, fake data or claiming others' shots invalidates the whole portfolio once noticed.</p>
+
+## Do this
+
+<p>Make three thirty-second films: people, objects, and one story. One skill per film.</p>
+
+<p>No portfolio: make three thirty-second proof films. Show you can shoot a person, an object, and a story.</p><ol><li>Each film proves one skill: portrait interview, product texture, or narrative turn.</li><li>Shoot with the same settings to show consistent quality.</li><li>Add one page per film: goal, method, result, failure.</li></ol>
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: Make three 30-second proof films: a person
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Problem: who hit what specific problem, in one sentence | The action can be restated and its basis identified |
-| 2 | Constraint: budget, time, location, crew; at least two | The action can be restated and its basis identified |
-| 3 | Action: the trade-off you made, not “I shot it.” | The action can be restated and its basis identified |
-| 4 | Result: a verifiable change, or an honest “not launched / not tested.” | The action can be restated and its basis identified |
+| 1 | Problem: who hit what specific problem, in one sentence | Three thirty-second proof films: a person, an object, and a… |
+| 2 | Constraint: budget, time, location, crew; at least two | They share one setting so quality is consistent. |
+| 3 | Action: the trade-off you made, not “I shot it.” | Each has a one-page breakdown: goal, method, result, failure. |
+| 4 | Result: a verifiable change, or an honest “not launched / not tested.” | Three thirty-second proof films: a person, an object, and a… |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Do not label exercises as commercial cases. | Each film proves one skill: portrait interview, product texture, or… | Shoot with the same settings to show consistent quality. | Three thirty-second proof films: a person, an object, and a… |
+| Do not use a travel montage as a portfolio; the… | Add one page per film: goal, method, result, failure. | Do not use a travel montage as a portfolio; the… | They share one setting so quality is consistent. |
+| Make three 30-second proof films: a person | A portfolio is not a pile of films; it is… | This page only covers “You Have No Portfolio”; it does… | Each has a one-page breakdown: goal, method, result, failure. |
 
 ## Failure and fix
+
+<p>Do not use a travel montage as a portfolio; the client cannot see what you can do.</p><p><strong>Boundary</strong></p><p>This page only covers “You Have No Portfolio”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first.</p>
 
 | Symptom | Real cause | Fix |
 |---|---|---|
@@ -83,19 +126,9 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">With no portfolio, make three small signed deliverables</h2><p>A portfolio is not a pile of films; it is three lines: problem, action, result. Clients want to see whether you solve their problem.</p><h2 id="section-2">Limits</h2><p>Do not label exercises as commercial cases. Invented clients, fake data or claiming others' shots invalidates the whole portfolio once noticed.</p><h2 id="section-3">A credible portfolio without clients</h2>
-<p>A portfolio is not a client list; it is evidence of the problems you can solve. Without commercial work, fill it with three types: self-initiated films, shot reconstructions and process records. Each proves a different capability.</p>
-<div class="table-scroll"><table class="data-table"><thead><tr><th>Type</th><th>Proves</th><th>Minimum delivery</th></tr></thead><tbody>
-<tr><td>Self-initiated short</td><td>Story, directing, editing</td><td>One 60-second film + one-page intent</td></tr>
-<tr><td>Shot reconstruction</td><td>Precision in camera, light, grade</td><td>Original frame + rebuilt frame + difference notes</td></tr>
-<tr><td>Process record</td><td>Reliability, communication, delivery</td><td>One-page timeline + risk sheet + finished film</td></tr>
-</tbody></table></div>
-<h3>Four blocks per project</h3>
-<ol><li>Problem: who hit what specific problem, in one sentence.</li><li>Constraint: budget, time, location, crew; at least two.</li><li>Action: the trade-off you made, not “I shot it.”</li><li>Result: a verifiable change, or an honest “not launched / not tested.”</li></ol>
-<h3>What not to include</h3>
-<ul><li>Client films without permission, clear faces of passersby, uncleared music.</li><li>A duty list that says “shot and edited” with no judgment.</li><li>Team work presented as solo; naming your role is more credible, not less.</li></ul>
-<p>Put three strongest projects on the first page, not twenty. Give each a reason to watch: a 30-second cut, a technical breakdown or a one-page review. Label self-initiated work as self-initiated; never imply a commercial commission.</p></section><section><h2 id="section-4">On set</h2><p>Make three thirty-second films: people, objects, and one story. One skill per film.</p></section><section><h2 id="section-5">Do this</h2><p>No portfolio: make three thirty-second proof films. Show you can shoot a person, an object, and a story.</p><ol><li>Each film proves one skill: portrait interview, product texture, or narrative turn.</li><li>Shoot with the same settings to show consistent quality.</li><li>Add one page per film: goal, method, result, failure.</li></ol></section><section><h2 id="section-6">Avoid</h2><p>Do not use a travel montage as a portfolio; the client cannot see what you can do.</p></section><section><p><strong>Boundary</strong></p><p>This page only covers “You Have No Portfolio”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first.</p></section><section><h2>Alternative</h2><p>If “Each film proves one skill: portrait interview, product texture, or narrative turn” is not the main problem, start with “Shoot with the same settings to show consistent quality”; only upgrade after both hold.</p></section><section><h2>60-second test</h2><p>Run one 60-second test against check 1: Three thirty-second proof films: a person, an object, and a story. If check 2 (They share one setting so quality is consistent) does not change, do not add gear or budget.</p></section><section><h2>When not to use</h2><p>This page only covers “You Have No Portfolio”; it does not replace Your Quote Is Too Low, A Scene Has No Change, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section>
-<h2>Check</h2><ul><li>Three thirty-second proof films: a person, an object, and a story.</li><li>They share one setting so quality is consistent.</li><li>Each has a one-page breakdown: goal, method, result, failure.</li></ul>
+## Check
+
+<ul><li>Three thirty-second proof films: a person, an object, and a story.</li><li>They share one setting so quality is consistent.</li><li>Each has a one-page breakdown: goal, method, result, failure.</li></ul>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

@@ -35,7 +35,7 @@ sources:
 <p>When asked to write without dialogue, many writers add voice-over or ask the actor to “act” the feeling with the face. A silent scene is not an absence of sound; it is a scene where the audience knows what the character wants, who blocks it and what it costs without a line. Sound remains; it just is not carried by dialogue.</p>
 <!-- DIAGRAM_START -->
 <h2 id="diagram">Diagram</h2>
-<figure class="diagram">
+<figure class="diagram" data-media-id="deep-silent-scene-core">
   <img src="/images/diagrams/en/deep-silent-scene.svg" alt="Look for want, action, obstacle and cost in the image. A scene carried by expressions and voice-over is not a silent scene.">
   <figcaption>Look for want, action, obstacle and cost in the image. A scene carried by expressions and voice-over is not a silent scene.</figcaption>
 </figure>
@@ -43,9 +43,18 @@ sources:
 
 ## Start with the answer
 
-Task: turn The Silent Scene: Tell It Without Dialogue into one executable work judgement instead of staying at the level of specs or labels.
+Task：A two-minute short follows a mover who does not speak…
 
-Conclusion: Removing lines is not a silent scene. Silence needs want, action, obstacle and cost so information becomes a visible change. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Removing lines is not a silent scene. Silence needs want, action, obstacle and cost so information becomes a visible change.
+
+<p><strong>On location</strong></p>
+<p>A two-minute short follows a mover who does not speak the local language. The draft has eight voice-over lines explaining that he is lonely, wants to belong and misses his family. The director removes all of them and keeps three actions: he puts a coworker's lunchbox in the fridge, waits by the door for a call that will not come, writes his name on a box and rubs it out.</p>
+
+<p><strong>What to look for</strong></p>
+<ul><li><strong>The audience can name the want:</strong> not “he is sad” but “he wants the coworker to accept him” or “he wants the call from home”.</li><li><strong>The action meets resistance:</strong> the lunchbox is taken, the phone does not ring, the name is painted over. Without resistance, the action is only a procedure.</li><li><strong>The ending changes:</strong> what he starts doing, he stops doing; the audience sees a decision, not a sequence of tasks.</li></ul>
+
+<p><strong>What to do</strong></p>
+<ol><li>Write one sentence for the want, and make it shootable: get in, be kept, obtain the object, deliver the letter.</li><li>Cut dialogue to zero and keep action sentences: he picks up, puts down, waits, hides, rubs out.</li><li>Set a spatial obstacle: a locked door, a counter, language, time. The obstacle must be visible, not only inside the character.</li><li>Use shot size and eyeline instead of explanation: where he looks is where the audience looks; what he avoids looking at is the information.</li><li>End on an action that does not complete: a hand reaches and withdraws, a door opens halfway and closes. Leave the change in the action.</li></ol>
 
 ## Conditions
 
@@ -55,23 +64,33 @@ Conclusion: Removing lines is not a silent scene. Silence needs want, action, ob
 | Field conditions | Field practice: The audience can name the w… | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>Silent scenes are not for every format. Information-heavy explainers, comedies built on verbal wit and passages needing complex backstory still need dialogue. Silence is not the absence of sound either: room tone, steps, doors and breath must be built, or the scene feels like it is missing a layer.</p>
+
+## Do this
+
+The audience can name the want: not “he is sad”…
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: Removing lines is not a silent scene.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | The audience can name the want: not “he is sad” but “he wants the coworker to accept him” or “he wants the call from home” | The action can be restated and its basis identified |
-| 2 | The action meets resistance: the lunchbox is taken, the phone does not ring, the name is painted over. Without resistance, the action is only a procedure | The action can be restated and its basis identified |
-| 3 | The ending changes: what he starts doing, he stops doing; the audience sees a decision, not a sequence of tasks | The action can be restated and its basis identified |
+| 1 | The audience can name the want: not “he is sad” but “he wants the coworker to accept him” or “he wants the call from home” | A stranger can say what the character wants after one… |
+| 2 | The action meets resistance: the lunchbox is taken, the phone does not ring, the name is painted over. Without resistance, the action is only a procedure | At least one visible obstacle exists, and the character tries… |
+| 3 | The ending changes: what he starts doing, he stops doing; the audience sees a decision, not a sequence of tasks | The ending has a change in action, not an emotional… |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+| Silent scenes are not for every format. | The audience can name the want: not “he is sad”… | The action meets resistance: the lunchbox is taken, the phone… | A stranger can say what the character wants after one… |
+| Silent scenes are not for every format. | The ending changes: what he starts doing, he stops doing… | Explaining with titles or voice-over: the image has already played… | At least one visible obstacle exists, and the character tries… |
+| Removing lines is not a silent scene. | A two-minute short follows a mover who does not speak… | Expression instead of action: the actor looks sad and does… | The ending has a change in action, not an emotional… |
+
+## Failure and fix
+
+<ul><li><strong>Explaining with titles or voice-over:</strong> the image has already played, then a line says “he is lonely”; the audience is told twice and stops watching.</li><li><strong>Repeating actions:</strong> three boxes carried, two tables wiped; there is motion but no relationship changes.</li><li><strong>Expression instead of action:</strong> the actor looks sad and does nothing; the audience sees a mood, not a choice.</li></ul>
 
 ## Reusable output
 
@@ -79,13 +98,10 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+## Check
 
-<section><h2 id="section-1">On location</h2><p>A two-minute short follows a mover who does not speak the local language. The draft has eight voice-over lines explaining that he is lonely, wants to belong and misses his family. The director removes all of them and keeps three actions: he puts a coworker's lunchbox in the fridge, waits by the door for a call that will not come, writes his name on a box and rubs it out.</p></section>
-<section><h2 id="section-2">What to look for</h2><ul><li><strong>The audience can name the want:</strong> not “he is sad” but “he wants the coworker to accept him” or “he wants the call from home”.</li><li><strong>The action meets resistance:</strong> the lunchbox is taken, the phone does not ring, the name is painted over. Without resistance, the action is only a procedure.</li><li><strong>The ending changes:</strong> what he starts doing, he stops doing; the audience sees a decision, not a sequence of tasks.</li></ul></section>
-<section><h2 id="section-3">What to do</h2><ol><li>Write one sentence for the want, and make it shootable: get in, be kept, obtain the object, deliver the letter.</li><li>Cut dialogue to zero and keep action sentences: he picks up, puts down, waits, hides, rubs out.</li><li>Set a spatial obstacle: a locked door, a counter, language, time. The obstacle must be visible, not only inside the character.</li><li>Use shot size and eyeline instead of explanation: where he looks is where the audience looks; what he avoids looking at is the information.</li><li>End on an action that does not complete: a hand reaches and withdraws, a door opens halfway and closes. Leave the change in the action.</li></ol></section>
-<section><h2 id="section-4">Failure modes</h2><ul><li><strong>Explaining with titles or voice-over:</strong> the image has already played, then a line says “he is lonely”; the audience is told twice and stops watching.</li><li><strong>Repeating actions:</strong> three boxes carried, two tables wiped; there is motion but no relationship changes.</li><li><strong>Expression instead of action:</strong> the actor looks sad and does nothing; the audience sees a mood, not a choice.</li></ul></section>
-<section><h2 id="section-5">Limits</h2><p>Silent scenes are not for every format. Information-heavy explainers, comedies built on verbal wit and passages needing complex backstory still need dialogue. Silence is not the absence of sound either: room tone, steps, doors and breath must be built, or the scene feels like it is missing a layer.</p></section>
-<section><h2 id="section-6">Check</h2><ul><li>A stranger can say what the character wants after one viewing.</li><li>At least one visible obstacle exists, and the character tries twice.</li><li>The ending has a change in action, not an emotional summary.</li><li>The information still works with sound off; with sound on, room tone completes the space.</li></ul></section>
+<ul><li>A stranger can say what the character wants after one viewing.</li><li>At least one visible obstacle exists, and the character tries twice.</li><li>The ending has a change in action, not an emotional summary.</li><li>The information still works with sound off; with sound on, room tone completes the space.</li></ul>
+
 <!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 8 minutes.</strong> This section places the same judgement in two different conditions, then gives a counterexample and a reusable model. It does not repeat the page; it decides when to change the method.</p>

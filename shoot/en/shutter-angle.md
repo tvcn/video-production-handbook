@@ -37,7 +37,7 @@ sources:
 <p>1/50 at 25p or 1/48 at 24p approximates 180 degrees and film-like motion. A faster shutter sharpens the instant; a slower one lengthens blur but risks flicker and skew.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="shutter-angle-core">
   <img src="/images/diagrams/en/shutter-angle.svg" alt="Structure diagram for Shutter Angle: The Amount of Blur.">
   <figcaption>Watch “At 25p, use 180 degrees, which is 1/50.” and “Use 90 degrees for crisper action or 360”; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
@@ -45,9 +45,12 @@ sources:
 
 ## Start with the answer
 
-Task: turn Shutter Angle: The Amount of Blur into one executable work judgement instead of staying at the level of specs or labels.
+Task：Match mains: in 50Hz regions use 1/50 or 1/100, not…
 
-Conclusion: Shutter angle controls motion blur. 180 degrees is a default, not a rule. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Shutter angle controls motion blur. 180 degrees is a default, not a rule.
+
+<p><strong>180 degrees is a start, not a law</strong></p>
+<p>Match mains: in 50Hz regions use 1/50 or 1/100, not 1/60, to avoid rolling bands.</p>
 
 ## Conditions
 
@@ -57,23 +60,37 @@ Conclusion: Shutter angle controls motion blur. 180 degrees is a default, not a 
 | Field conditions | Field practice: At 25p, use 180 degrees, wh… | Do not use 180 degrees for every action, and do not let shutter fight 50Hz lighting |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>Shutter is not an exposure tool. If light is low, add light or open the iris; slow shutter turns action to mud.</p>
+
+## Do this
+
+<p>At 25p use a 180-degree shutter, which is 1/50. Use 90 degrees for crisper action or 360 for more blur, but never fight the mains frequency.</p>
+
+<p>Shutter angle controls motion blur. 180 degrees is a default, not the only answer. Calculate shutter from frame rate, then choose crisp or smeared.</p><ol><li>At 25p, use 180 degrees, which is 1/50.</li><li>Use 90 degrees for crisper action or 360 degrees for more smear.</li><li>Test under 50Hz lights and confirm there is no flicker or banding.</li></ol>
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: Shutter angle controls motion blur.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | At 25p, use 180 degrees, which is 1/50 | The action can be restated and its basis identified |
-| 2 | Use 90 degrees for crisper action or 360 degrees for more smear | The action can be restated and its basis identified |
-| 3 | Test under 50Hz lights and confirm there is no flicker or banding | The action can be restated and its basis identified |
+| 1 | At 25p, use 180 degrees, which is 1/50 | Shutter is calculated from frame rate and angle, not guessed. |
+| 2 | Use 90 degrees for crisper action or 360 degrees for more smear | Motion blur matches the choice: crisp action or softer smear. |
+| 3 | Test under 50Hz lights and confirm there is no flicker or banding | Playback under location lights shows no flicker, banding, or rolling… |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+| Shutter is not an exposure tool. | At 25p, use 180 degrees, which is 1/50. | Use 90 degrees for crisper action or 360 degrees for… | Shutter is calculated from frame rate and angle, not guessed. |
+| Do not use 180 degrees for every action, and do… | Test under 50Hz lights and confirm there is no flicker… | Check 1 is only staged (“Shutter is calculated from frame… | Motion blur matches the choice: crisp action or softer smear. |
+| Shutter angle controls motion blur. | Match mains: in 50Hz regions use 1/50 or 1/100, not… | Do not use 180 degrees for every action, and do… | Playback under location lights shows no flicker, banding, or rolling… |
+
+## Failure and fix
+
+<p>Do not use 180 degrees for every action, and do not let shutter fight 50Hz lighting.</p>
+
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Shutter is calculated from frame rate and angl…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Motion blur matches the choice: crisp action o…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use 180 degrees for every action, and do not let shutter fight 50Hz lighting.</li></ul>
 
 ## Reusable output
 
@@ -81,8 +98,15 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">180 degrees is a start, not a law</h2><p>Match mains: in 50Hz regions use 1/50 or 1/100, not 1/60, to avoid rolling bands.</p><h2 id="section-2">Limits</h2><p>Shutter is not an exposure tool. If light is low, add light or open the iris; slow shutter turns action to mud.</p></section><section><h2 id="section-3">On set</h2><p>At 25p use a 180-degree shutter, which is 1/50. Use 90 degrees for crisper action or 360 for more blur, but never fight the mains frequency.</p></section><section><h2 id="section-4">Do this</h2><p>Shutter angle controls motion blur. 180 degrees is a default, not the only answer. Calculate shutter from frame rate, then choose crisp or smeared.</p><ol><li>At 25p, use 180 degrees, which is 1/50.</li><li>Use 90 degrees for crisper action or 360 degrees for more smear.</li><li>Test under 50Hz lights and confirm there is no flicker or banding.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not use 180 degrees for every action, and do not let shutter fight 50Hz lighting.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Shutter is calculated from frame rate and angle, not guessed.</li><li><strong>2.</strong> Motion blur matches the choice: crisp action or softer smear.</li><li><strong>3.</strong> Playback under location lights shows no flicker, banding, or rolling bars.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Shutter is calculated from frame rate and angl…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Motion blur matches the choice: crisp action o…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use 180 degrees for every action, and do not let shutter fight 50Hz lighting.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only “At 25p, use 180 degrees, which is 1/50.”. Compare highlights, skin and background; keep the one that is editable.</p></section>
-<h2>Check</h2><ul><li>Shutter is calculated from frame rate and angle, not guessed.</li><li>Motion blur matches the choice: crisp action or softer smear.</li><li>Playback under location lights shows no flicker, banding, or rolling bars.</li></ul>
+## Check
+
+<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Shutter is calculated from frame rate and angle, not guessed.</li><li><strong>2.</strong> Motion blur matches the choice: crisp action or softer smear.</li><li><strong>3.</strong> Playback under location lights shows no flicker, banding, or rolling bars.</li></ul>
+
+<ul><li>Shutter is calculated from frame rate and angle, not guessed.</li><li>Motion blur matches the choice: crisp action or softer smear.</li><li>Playback under location lights shows no flicker, banding, or rolling bars.</li></ul>
+
+## Extend
+
+<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only “At 25p, use 180 degrees, which is 1/50.”. Compare highlights, skin and background; keep the one that is editable.</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

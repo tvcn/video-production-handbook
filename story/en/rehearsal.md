@@ -38,7 +38,7 @@ sources:
 <p>On-set rehearsal does three things: blocking, prop handoffs, cue points. Do not perform the scene start to finish and spend the emotion; save it for the take.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="rehearsal-core">
   <img src="/images/diagrams/en/rehearsal.svg" alt="Structure diagram for Rehearsal: Block First, Lines Later.">
   <figcaption>Watch “Spend the first twenty minutes on blocking only,” and “Walk the actor through three times without lines,”; judge whether the want can be said with one visible action.</figcaption>
 </figure>
@@ -46,9 +46,12 @@ sources:
 
 ## Start with the answer
 
-Task: turn Rehearsal: Block First, Lines Later into one executable work judgement instead of staying at the level of specs or labels.
+Task：Walk camera and sound through too, checking positions, mic and…
 
-Conclusion: Block first, scripts in hand. Once the body is in the right place, the lines have somewhere to land. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Block first, scripts in hand. Once the body is in the right place, the lines have somewhere to land.
+
+<p><strong>Rehearse blocking, not the whole performance</strong></p>
+<p>Walk camera and sound through too, checking positions, mic and light. Space problems found in rehearsal are worth more than performance notes.</p>
 
 ## Conditions
 
@@ -58,23 +61,37 @@ Conclusion: Block first, scripts in hand. Once the body is in the right place, t
 | Field conditions | Field practice: Spend the first twenty minu… | Do not shout “be natural” from behind the monitor; the actor cannot execute that |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>Rehearsal is not a take. Do not use it as footage; the actor knows it is a rehearsal, and attention changes.</p>
+
+## Do this
+
+<p>Spend the first 20 minutes on blocking only: tape the door, the chair, and the camera. Walk it three times without lines; add lines on the third pass.</p>
+
+<p>Rehearsal blocks first; lines can stay in hand. Once the body is in place, words have somewhere to land.</p><ol><li>Spend the first twenty minutes on blocking only, taping door, chair, and camera.</li><li>Walk the actor through three times without lines, only action and pauses.</li><li>Add lines on the third pass and confirm they land on established positions.</li></ol>
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: Block first
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Spend the first twenty minutes on blocking only, taping door, chair, and camera | The action can be restated and its basis identified |
-| 2 | Walk the actor through three times without lines, only action and pauses | The action can be restated and its basis identified |
-| 3 | Add lines on the third pass and confirm they land on established positions | The action can be restated and its basis identified |
+| 1 | Spend the first twenty minutes on blocking only, taping door, chair, and camera | The first two passes have no lines, only positions and… |
+| 2 | Walk the actor through three times without lines, only action and pauses | On the third pass, pauses still land on actions. |
+| 3 | Add lines on the third pass and confirm they land on established positions | The actor can state what they want throughout the scene. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+| Rehearsal is not a take. | Spend the first twenty minutes on blocking only, taping door… | Walk the actor through three times without lines, only action… | The first two passes have no lines, only positions and… |
+| Do not shout “be natural” from behind the monitor; the… | Add lines on the third pass and confirm they land… | Check 1 is only staged (“The first two passes have… | On the third pass, pauses still land on actions. |
+| Block first | Walk camera and sound through too, checking positions, mic and… | Do not shout “be natural” from behind the monitor; the… | The actor can state what they want throughout the scene. |
+
+## Failure and fix
+
+<p>Do not shout “be natural” from behind the monitor; the actor cannot execute that.</p>
+
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The first two passes have no lines, only posit…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“On the third pass, pauses still land on action…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not shout “be natural” from behind the monitor; the actor cannot execute that.</li></ul>
 
 ## Reusable output
 
@@ -82,8 +99,15 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">Rehearse blocking, not the whole performance</h2><p>Walk camera and sound through too, checking positions, mic and light. Space problems found in rehearsal are worth more than performance notes.</p><h2 id="section-2">Limits</h2><p>Rehearsal is not a take. Do not use it as footage; the actor knows it is a rehearsal, and attention changes.</p></section><section><h2 id="section-3">On set</h2><p>Spend the first 20 minutes on blocking only: tape the door, the chair, and the camera. Walk it three times without lines; add lines on the third pass.</p></section><section><h2 id="section-4">Do this</h2><p>Rehearsal blocks first; lines can stay in hand. Once the body is in place, words have somewhere to land.</p><ol><li>Spend the first twenty minutes on blocking only, taping door, chair, and camera.</li><li>Walk the actor through three times without lines, only action and pauses.</li><li>Add lines on the third pass and confirm they land on established positions.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not shout “be natural” from behind the monitor; the actor cannot execute that.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The first two passes have no lines, only positions and actions.</li><li><strong>2.</strong> On the third pass, pauses still land on actions.</li><li><strong>3.</strong> The actor can state what they want throughout the scene.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The first two passes have no lines, only posit…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“On the third pass, pauses still land on action…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not shout “be natural” from behind the monitor; the actor cannot execute that.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Write one 30-second scene with only “Spend the first twenty minutes on blocking only,” and “Walk the actor through three times without lines,”. Cut every explanation and ask one person to retell what the character wants.</p></section>
-<h2>Check</h2><ul><li>The first two passes have no lines, only positions and actions.</li><li>On the third pass, pauses still land on actions.</li><li>The actor can state what they want throughout the scene.</li></ul>
+## Check
+
+<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The first two passes have no lines, only positions and actions.</li><li><strong>2.</strong> On the third pass, pauses still land on actions.</li><li><strong>3.</strong> The actor can state what they want throughout the scene.</li></ul>
+
+<ul><li>The first two passes have no lines, only positions and actions.</li><li>On the third pass, pauses still land on actions.</li><li>The actor can state what they want throughout the scene.</li></ul>
+
+## Extend
+
+<p><strong>10-minute exercise:</strong> Write one 30-second scene with only “Spend the first twenty minutes on blocking only,” and “Walk the actor through three times without lines,”. Cut every explanation and ask one person to retell what the character wants.</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

@@ -43,9 +43,34 @@ sources:
 
 ## Start with the answer
 
-Task: turn Six Things to Write Down Before Your First Shoot Day into one executable work judgement instead of staying at the level of specs or labels.
+Task：Follow the order and keep a checkable record at each…
 
-Conclusion: First shoots fall apart around time, place, ownership, shot order, backups, and when to stop. Put all six on one page. Confirm the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：First shoots fall apart around time, place, ownership, shot order, backups, and when to stop. Put all six on one page.
+
+<p><strong>Steps to run</strong></p>
+1. 1. Batteries and cards are not labelled. You discover both batteries are flat and the card still holds last week's footage; label one battery and one card per body
+2. 2. Shooting the hardest shot first. You block the actor and props while the good light goes; shoot the natural-light-dependent shots first, then the controllable pickups
+3. 3. Recording only the on-camera mic. No independent audio, no room tone, no second backup; when the dialogue is unusable in post, there is no rescue material
+
+Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
+
+<p><strong>A call sheet that fits on one page</strong></p>
+A call sheet is not paperwork for the crew. It forces you to name what you are unsure about: call time, address, contact, lunch, parking, and the latest wrap time. Six lines will do. If you cannot write a street number, you have not scouted the location.
+
+Photograph it, send it to the group, and ask everyone to reply “in.” Anyone who does not reply is assumed absent. Calling them on the day is usually too late.
+
+<p><strong>Shoot the light before the scene</strong></p>
+Natural light will not wait. Shoot the window side, the backlight, and the dusk first; the sun moves every day. Dialogue you can pick up later goes in the afternoon. The sky you cannot recreate goes in the morning.
+
+Order shots by light and by the actor’s condition, not by script page. New directors often shoot scene one through the end in order, then discover the best dusk light has ten minutes left.
+
+<p><strong>Give each department one concrete question</strong></p>
+Camera: does this shot move? Sound: did we get room tone? Producer: when is lunch, and where do cars park? The director answers “what,” not every “how.”
+
+Keep ten minutes before wrap: play back the last take, make one backup, confirm tomorrow’s call time. Skip those ten minutes and you will likely reshoot the next day.
+
+<p><strong>Boundary</strong></p>
+<p>This page only covers “Six Things to Write Down Before Your First Shoot Day”; it does not replace Fluid Head: Pan and Tilt Need Drag, Follow Focus: One Hand Can Follow, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
 
 ## Conditions
 
@@ -55,31 +80,27 @@ Conclusion: First shoots fall apart around time, place, ownership, shot order, b
 | Field conditions | Field practice: 1. Batteries and cards are not labelled. You discover both batteries are flat and the card still holds last week's footage; label one battery and one card per body | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The experience note covers listed conditions only, not a lab test |
 
-## Steps to run
+## Do this
 
-1. 1. Batteries and cards are not labelled. You discover both batteries are flat and the card still holds last week's footage; label one battery and one card per body
-2. 2. Shooting the hardest shot first. You block the actor and props while the good light goes; shoot the natural-light-dependent shots first, then the controllable pickups
-3. 3. Recording only the on-camera mic. No independent audio, no room tone, no second backup; when the dialogue is unusable in post, there is no rescue material
-
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
+Batteries and cards are not labelled.
 
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: First shoots fall apart around time
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | 1. Batteries and cards are not labelled. You discover both batteries are flat and the card still holds last week's footage; label one battery and one card per body | The action can be restated and its basis identified |
-| 2 | 2. Shooting the hardest shot first. You block the actor and props while the good light goes; shoot the natural-light-dependent shots first, then the controllable pickups | The action can be restated and its basis identified |
-| 3 | 3. Recording only the on-camera mic. No independent audio, no room tone, no second backup; when the dialogue is unusable in post, there is no rescue material | The action can be restated and its basis identified |
+| 1 | 1. Batteries and cards are not labelled. You discover both batteries are flat and the card still holds last week's footage; label one battery and one card per body | [ ] Six Things to Write Down Before Your First… |
+| 2 | 2. Shooting the hardest shot first. You block the actor and props while the good light goes; shoot the natural-light-dependent shots first, then the controllable pickups | [ ] Source boundary and conditions are written down |
+| 3 | 3. Recording only the on-camera mic. No independent audio, no room tone, no second backup; when the dialogue is unusable in post, there is no rescue material | A driver can navigate to the address on the call… |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Six Things to Write Down Before Your First Shoot Day”; it does not replace Fluid Head: Pan and Tilt Need Drag, Follow Focus: One Hand Can Follow, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Conclusions may fail when conditions change | Stop the analogy and confirm gear and scene | Move to a smaller observation point | Another person can restate the phenomenon |
-| 1. Batteries and cards are not labelled. You discover both batteries are flat and the card still holds last week's footage; label one battery and one card per body does not hold | Do 2. Shooting the hardest shot first. You block the actor and props while the good light goes; shoot the natural-light-dependent shots first, then the controllable pickups first | Retest one setting lower | The checklist passes item by item |
+| This page only covers “Six Things to Write Down Before… | Batteries and cards are not labelled. | Shooting the hardest shot first. | [ ] Six Things to Write Down Before Your First… |
+| This page only covers “Six Things to Write Down Before… | Recording only the on-camera mic. | Batteries and cards are not labelled. | [ ] Source boundary and conditions are written down |
+| First shoots fall apart around time | Follow the order and keep a checkable record at each… | Recording only the on-camera mic. | A driver can navigate to the address on the call… |
 
 ## Failure and fix
 
@@ -89,10 +110,7 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 | This page only covers “Six Things to Write Down Before Your First Shoot Day”; it does not replace Fluid Head: Pan and Tilt Need Drag, Follow Focus: One Hand Can Follow, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
 | Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
 
-## Acceptance checklist
-
-- [ ] Six Things to Write Down Before Your First Shoot Day
-- [ ] Source boundary and conditions are written down
+<p>The three common first-shoot-day failures happen before the first take:</p><ul><li><strong>1. Batteries and cards are not labelled.</strong> You discover both batteries are flat and the card still holds last week's footage; label one battery and one card per body.</li><li><strong>2. Shooting the hardest shot first.</strong> You block the actor and props while the good light goes; shoot the natural-light-dependent shots first, then the controllable pickups.</li><li><strong>3. Recording only the on-camera mic.</strong> No independent audio, no room tone, no second backup; when the dialogue is unusable in post, there is no rescue material.</li></ul>
 
 ## Reusable output
 
@@ -100,26 +118,10 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+## Check
 
-## A call sheet that fits on one page
-
-A call sheet is not paperwork for the crew. It forces you to name what you are unsure about: call time, address, contact, lunch, parking, and the latest wrap time. Six lines will do. If you cannot write a street number, you have not scouted the location.
-
-Photograph it, send it to the group, and ask everyone to reply “in.” Anyone who does not reply is assumed absent. Calling them on the day is usually too late.
-
-## Shoot the light before the scene
-
-Natural light will not wait. Shoot the window side, the backlight, and the dusk first; the sun moves every day. Dialogue you can pick up later goes in the afternoon. The sky you cannot recreate goes in the morning.
-
-Order shots by light and by the actor’s condition, not by script page. New directors often shoot scene one through the end in order, then discover the best dusk light has ten minutes left.
-
-## Give each department one concrete question
-
-Camera: does this shot move? Sound: did we get room tone? Producer: when is lunch, and where do cars park? The director answers “what,” not every “how.”
-
-Keep ten minutes before wrap: play back the last take, make one backup, confirm tomorrow’s call time. Skip those ten minutes and you will likely reshoot the next day.
-
-## Three checks
+- [ ] Six Things to Write Down Before Your First Shoot Day
+- [ ] Source boundary and conditions are written down
 
 - A driver can navigate to the address on the call sheet.
 - The irreplaceable light is shot within two hours of rolling.
@@ -128,8 +130,8 @@ Keep ten minutes before wrap: play back the last take, make one backup, confirm 
 
 <!-- V11_DEEPEN -->
 
-<section><h2>Boundary</h2><p>This page only covers “Six Things to Write Down Before Your First Shoot Day”; it does not replace Fluid Head: Pan and Tilt Need Drag, Follow Focus: One Hand Can Follow, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section>
-<section><h2>Three failures</h2><p>The three common first-shoot-day failures happen before the first take:</p><ul><li><strong>1. Batteries and cards are not labelled.</strong> You discover both batteries are flat and the card still holds last week's footage; label one battery and one card per body.</li><li><strong>2. Shooting the hardest shot first.</strong> You block the actor and props while the good light goes; shoot the natural-light-dependent shots first, then the controllable pickups.</li><li><strong>3. Recording only the on-camera mic.</strong> No independent audio, no room tone, no second backup; when the dialogue is unusable in post, there is no rescue material.</li></ul></section>
+<!-- V11_DEEPEN -->
+
 <!-- SOURCES_START -->
 ## References and further reading
 

@@ -38,7 +38,7 @@ sources:
 <p>A waveform shows where brightness sits: black on the left, white on the right. Check whether skin sits slightly above the middle, then whether highlights touch the top and shadows pile at the bottom. A shot can average correctly and still leave the face in black.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="waveform-core">
   <img src="/images/diagrams/en/waveform.svg" alt="Structure diagram for Waveform: Exposure You Can Measure.">
   <figcaption>Watch “Place the face between 55 and 65 IRE.” and “Bring the sky or window below 95 IRE”; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
@@ -46,9 +46,12 @@ sources:
 
 ## Start with the answer
 
-Task: turn Waveform: Exposure You Can Measure into one executable work judgement instead of staying at the level of specs or labels.
+Task：Use waveform with zebras and vectorscope: waveform for luma, vector…
 
-Conclusion: The waveform measures brightness, not beauty. Protect highlights first, then decide how much shadow to keep. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：The waveform measures brightness, not beauty. Protect highlights first, then decide how much shadow to keep.
+
+<p><strong>Read the distribution, not one peak</strong></p>
+<p>Use waveform with zebras and vectorscope: waveform for luma, vector for color, zebra for a specific highlight range.</p>
 
 ## Conditions
 
@@ -58,23 +61,37 @@ Conclusion: The waveform measures brightness, not beauty. Protect highlights fir
 | Field conditions | Field practice: Place the face between 55 a… | Do not let the waveform clip and plan to recover it later; clipped highlights are gone |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>The waveform is not a judge of composition or performance. Backlit silhouettes, night scenes and stylized low contrast can look “wrong” on the scope and still work. Play it back.</p>
+
+## Do this
+
+<p>Put the face at 55 to 65 IRE and keep the sky under 95. If the trace hits the top, cut a stop of light or add ND instead of fixing it in post.</p>
+
+<p>A waveform shows luminance distribution. Protect highlights first, then decide how much shadow to keep. Put skin at 55 to 65 IRE and sky below 95; if the trace hits the ceiling, cut light or add ND.</p><ol><li>Place the face between 55 and 65 IRE.</li><li>Bring the sky or window below 95 IRE so detail survives.</li><li>If the trace still clips, cut a stop of light or add ND; do not plan to recover it in post.</li></ol>
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: The waveform measures brightness
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Place the face between 55 and 65 IRE | The action can be restated and its basis identified |
-| 2 | Bring the sky or window below 95 IRE so detail survives | The action can be restated and its basis identified |
-| 3 | If the trace still clips, cut a stop of light or add ND; do not plan to recover it in post | The action can be restated and its basis identified |
+| 1 | Place the face between 55 and 65 IRE | Skin sits between 55 and 65 IRE with no flat… |
+| 2 | Bring the sky or window below 95 IRE so detail survives | Sky or window still holds detail and the trace does… |
+| 3 | If the trace still clips, cut a stop of light or add ND; do not plan to recover it in post | When exposure clips, light or ND changes first; ISO is… |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+| The waveform is not a judge of composition or performance.… | Place the face between 55 and 65 IRE. | Bring the sky or window below 95 IRE so detail… | Skin sits between 55 and 65 IRE with no flat… |
+| Do not let the waveform clip and plan to recover… | If the trace still clips, cut a stop of light… | Check 1 is only staged (“Skin sits between 55 and… | Sky or window still holds detail and the trace does… |
+| The waveform measures brightness | Use waveform with zebras and vectorscope: waveform for luma, vector… | Do not let the waveform clip and plan to recover… | When exposure clips, light or ND changes first; ISO is… |
+
+## Failure and fix
+
+<p>Do not let the waveform clip and plan to recover it later; clipped highlights are gone.</p>
+
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Skin sits between 55 and 65 IRE with no flat w…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Sky or window still holds detail and the trace…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not let the waveform clip and plan to recover it later; clipped highlights are gone.</li></ul>
 
 ## Reusable output
 
@@ -82,8 +99,15 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">Read the distribution, not one peak</h2><p>Use waveform with zebras and vectorscope: waveform for luma, vector for color, zebra for a specific highlight range.</p><h2 id="section-2">Limits</h2><p>The waveform is not a judge of composition or performance. Backlit silhouettes, night scenes and stylized low contrast can look “wrong” on the scope and still work. Play it back.</p></section><section><h2 id="section-3">On set</h2><p>Put the face at 55 to 65 IRE and keep the sky under 95. If the trace hits the top, cut a stop of light or add ND instead of fixing it in post.</p></section><section><h2 id="section-4">Do this</h2><p>A waveform shows luminance distribution. Protect highlights first, then decide how much shadow to keep. Put skin at 55 to 65 IRE and sky below 95; if the trace hits the ceiling, cut light or add ND.</p><ol><li>Place the face between 55 and 65 IRE.</li><li>Bring the sky or window below 95 IRE so detail survives.</li><li>If the trace still clips, cut a stop of light or add ND; do not plan to recover it in post.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not let the waveform clip and plan to recover it later; clipped highlights are gone.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Skin sits between 55 and 65 IRE with no flat white patch.</li><li><strong>2.</strong> Sky or window still holds detail and the trace does not sit on the ceiling.</li><li><strong>3.</strong> When exposure clips, light or ND changes first; ISO is not pushed to compensate.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Skin sits between 55 and 65 IRE with no flat w…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Sky or window still holds detail and the trace…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not let the waveform clip and plan to recover it later; clipped highlights are gone.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only “Place the face between 55 and 65 IRE.”. Compare highlights, skin and background; keep the one that is editable.</p></section>
-<h2>Check</h2><ul><li>Skin sits between 55 and 65 IRE with no flat white patch.</li><li>Sky or window still holds detail and the trace does not sit on the ceiling.</li><li>When exposure clips, light or ND changes first; ISO is not pushed to compensate.</li></ul>
+## Check
+
+<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Skin sits between 55 and 65 IRE with no flat white patch.</li><li><strong>2.</strong> Sky or window still holds detail and the trace does not sit on the ceiling.</li><li><strong>3.</strong> When exposure clips, light or ND changes first; ISO is not pushed to compensate.</li></ul>
+
+<ul><li>Skin sits between 55 and 65 IRE with no flat white patch.</li><li>Sky or window still holds detail and the trace does not sit on the ceiling.</li><li>When exposure clips, light or ND changes first; ISO is not pushed to compensate.</li></ul>
+
+## Extend
+
+<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only “Place the face between 55 and 65 IRE.”. Compare highlights, skin and background; keep the one that is editable.</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

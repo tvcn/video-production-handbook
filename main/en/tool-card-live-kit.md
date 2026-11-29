@@ -38,9 +38,28 @@ source_kind: experience
 
 ## Start with the answer
 
-Task: turn Live Streaming Kit into one executable work judgement instead of staying at the level of specs or labels.
+Task：Follow the order and keep a checkable record at each…
 
-Conclusion: Live kit: camera, capture card, wired network, hotspot backup, local recording; uptime first. Confirm the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Live kit: camera, capture card, wired network, hotspot backup, local recording; uptime first.
+
+<p><strong>Steps to run</strong></p>
+1. Minimum: one camera, one capture card, one laptop, wired network, one lav or console feed; run a 15-minute private test first
+2. Working: a second network path (hotspot or router), independent audio, backup recording, headphones and a waveform display; you can see drops and clipping
+3. Insured: hardware encoder, UPS, second camera and independent backup recorder; a failed primary path can be switched
+
+Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
+
+<p><strong>Network and audio before image</strong></p>
+<ul><li><strong>Minimum:</strong> one camera, one capture card, one laptop, wired network, one lav or console feed; run a 15-minute private test first.</li><li><strong>Working:</strong> a second network path (hotspot or router), independent audio, backup recording, headphones and a waveform display; you can see drops and clipping.</li><li><strong>Insured:</strong> hardware encoder, UPS, second camera and independent backup recorder; a failed primary path can be switched.</li></ul>
+
+<p><strong>Pre-broadcast test</strong></p>
+<ol><li>Push a private stream for 15 minutes at the real bitrate; log dropped frames, latency and upload variation.</li><li>Have the host speak normally; confirm both the live feed and backup recording do not clip or drift.</li><li>Unplug the primary network, confirm the backup takes over, then plug it back and confirm no duplicate stream.</li></ol>
+
+<p><strong>Do not gamble on wireless</strong></p>
+<p>Use Ethernet whenever possible; wireless is backup only. Do not discover insufficient upload at showtime, and do not put backup recording on the same machine without independent power.</p>
+
+<p><strong>Boundary</strong></p>
+<p>This page only covers “Live Streaming Kit”; it does not replace Backup Three-Piece Kit, Travel Kit, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
 
 ## Conditions
 
@@ -50,33 +69,31 @@ Conclusion: Live kit: camera, capture card, wired network, hotspot backup, local
 | Field conditions | Field practice: Minimum: one camera, one capture card, one laptop, wired network, one lav or console feed; run a 15-minute private test first | Do not rely on venue Wi-Fi alone; one drop erases the stream |
 | Source boundary | Source block and original links | The experience note covers listed conditions only, not a lab test |
 
-## Steps to run
+## Do this
 
-1. Minimum: one camera, one capture card, one laptop, wired network, one lav or console feed; run a 15-minute private test first
-2. Working: a second network path (hotspot or router), independent audio, backup recording, headphones and a waveform display; you can see drops and clipping
-3. Insured: hardware encoder, UPS, second camera and independent backup recorder; a failed primary path can be switched
-
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
+<p>Camera, capture card, wired network, hotspot backup, and local recording. Rehearse one network drop.</p>
 
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: Live kit: camera
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Minimum: one camera, one capture card, one laptop, wired network, one lav or console feed; run a 15-minute private test first | The action can be restated and its basis identified |
-| 2 | Working: a second network path (hotspot or router), independent audio, backup recording, headphones and a waveform display; you can see drops and clipping | The action can be restated and its basis identified |
-| 3 | Insured: hardware encoder, UPS, second camera and independent backup recorder; a failed primary path can be switched | The action can be restated and its basis identified |
+| 1 | Minimum: one camera, one capture card, one laptop, wired network, one lav or console feed; run a 15-minute private test first | [ ] The stream runs wired and the backup hotspot… |
+| 2 | Working: a second network path (hotspot or router), independent audio, backup recording, headphones and a waveform display; you can see drops and clipping | [ ] A complete local recording exists alongside the stream |
+| 3 | Insured: hardware encoder, UPS, second camera and independent backup recorder; a failed primary path can be switched | [ ] The disconnect drill logs switchover and recovers within… |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Live Streaming Kit”; it does not replace Backup Three-Piece Kit, Travel Kit, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## Experience note Experience note:This page draws on 3 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for “Live Streaming Kit”, not an external laboratory test, multi-camera, union crews, stunts or high-risk sets | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Do not rely on venue Wi-Fi alone; one drop erases the stream | Stop the analogy and confirm gear and scene | Move to a smaller observation point | Another person can restate the phenomenon |
-| Minimum: one camera, one capture card, one laptop, wired network, one lav or console feed; run a 15-minute private test first does not hold | Do Working: a second network path (hotspot or router), independent audio, backup recording, headphones and a waveform display; you can see drops and clipping first | Retest one setting lower | The checklist passes item by item |
+| This page only covers “Live Streaming Kit”; it does not… | Camera, capture card, wired network, hotspot backup, and local recording.… | Camera, capture card, wired network, hotspot backup, and local recording.… | [ ] The stream runs wired and the backup hotspot… |
+| Do not rely on venue Wi-Fi alone; one drop erases… | Camera, capture card, wired network, hotspot backup, and local recording.… | Do not rely on venue Wi-Fi alone; one drop erases… | [ ] A complete local recording exists alongside the stream |
+| Live kit: camera | Follow the order and keep a checkable record at each… | Do not rely on venue Wi-Fi alone; one drop erases… | [ ] The disconnect drill logs switchover and recovers within… |
 
 ## Failure and fix
+
+<p>Do not rely on venue Wi-Fi alone; one drop erases the stream.</p>
 
 | Symptom | Real cause | Fix |
 |---|---|---|
@@ -84,29 +101,21 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 | This page only covers “Live Streaming Kit”; it does not replace Backup Three-Piece Kit, Travel Kit, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## Experience note Experience note:This page draws on 3 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for “Live Streaming Kit”, not an external laboratory test, multi-camera, union crews, stunts or high-risk sets | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
 | Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
 
-## Acceptance checklist
-
-- [ ] The stream runs wired and the backup hotspot is speed-tested
-- [ ] A complete local recording exists alongside the stream
-- [ ] The disconnect drill logs switchover and recovers within ten seconds
-- [ ] Source boundary and conditions are written down
-
 ## Reusable output
 
 <a href="../../assets/templates/tool-card-live-kit-record.en.md" download>Download the Live Streaming Kit work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">Network and audio before image</h2>
+## Check
 
-<ul><li><strong>Minimum:</strong> one camera, one capture card, one laptop, wired network, one lav or console feed; run a 15-minute private test first.</li><li><strong>Working:</strong> a second network path (hotspot or router), independent audio, backup recording, headphones and a waveform display; you can see drops and clipping.</li><li><strong>Insured:</strong> hardware encoder, UPS, second camera and independent backup recorder; a failed primary path can be switched.</li></ul>
-<h2 id="section-2">Pre-broadcast test</h2>
-<ol><li>Push a private stream for 15 minutes at the real bitrate; log dropped frames, latency and upload variation.</li><li>Have the host speak normally; confirm both the live feed and backup recording do not clip or drift.</li><li>Unplug the primary network, confirm the backup takes over, then plug it back and confirm no duplicate stream.</li></ol>
-<h2 id="section-3">Do not gamble on wireless</h2>
-<p>Use Ethernet whenever possible; wireless is backup only. Do not discover insufficient upload at showtime, and do not put backup recording on the same machine without independent power.</p></section><section><h2 id="section-4">On set</h2><p>Camera, capture card, wired network, hotspot backup, and local recording. Rehearse one network drop.</p></section><section><h2 id="section-5">Avoid</h2><p>Do not rely on venue Wi-Fi alone; one drop erases the stream.</p></section>
-<h2>Check</h2><ul><li>The stream runs wired and the backup hotspot is speed-tested.</li><li>A complete local recording exists alongside the stream.</li><li>The disconnect drill logs switchover and recovers within ten seconds.</li></ul>
+- [ ] The stream runs wired and the backup hotspot is speed-tested
+- [ ] A complete local recording exists alongside the stream
+- [ ] The disconnect drill logs switchover and recovers within ten seconds
+- [ ] Source boundary and conditions are written down
 
-<section><h2>Boundary</h2><p>This page only covers “Live Streaming Kit”; it does not replace Backup Three-Piece Kit, Travel Kit, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section>
+<ul><li>The stream runs wired and the backup hotspot is speed-tested.</li><li>A complete local recording exists alongside the stream.</li><li>The disconnect drill logs switchover and recovers within ten seconds.</li></ul>
+
 <!-- SOURCES_START -->
 ## Experience note
 

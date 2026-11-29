@@ -37,7 +37,7 @@ sources:
 <p>It is not a miniature landscape. Every adjustable position needs two fingers of access; walls, furniture and floor must come apart separately or one touch collapses the set.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="stop-motion-set-core">
   <img src="/images/diagrams/en/stop-motion-set.svg" alt="Structure diagram for Stop-Motion Set: Scale and Perspective.">
   <figcaption>Watch “Measure the puppet height.” and “Calculate set size from the shot perspective.”; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
@@ -45,9 +45,9 @@ sources:
 
 ## Start with the answer
 
-Task: turn Stop-Motion Set: Scale and Perspective into one executable work judgement instead of staying at the level of specs or labels.
+Task：More set is not better.
 
-Conclusion: Set puppet scale first, then build to camera perspective. Wrong scale looks fake in any light. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Set puppet scale first, then build to camera perspective. Wrong scale looks fake in any light.
 
 ## Conditions
 
@@ -57,24 +57,12 @@ Conclusion: Set puppet scale first, then build to camera perspective. Wrong scal
 | Field conditions | Field practice: Shoot a ten-frame test: doe… | Do not build the set by feel; one door next to the puppet reveals the scale |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
-## Worked example
+<p>More set is not better. Keep foreground for blocking and background empty so a hand fits; a packed set leaves no room even to focus.</p>
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+## Do this
 
-| Step | Operation | Observable result |
-|---|---|---|
-| 1 | Shoot a ten-frame test: does the hand block light or hit the set? | The action can be restated and its basis identified |
-| 2 | Clamp every light and mark its position; after a move you must return to the same mark | The action can be restated and its basis identified |
-| 3 | Lock exposure and white balance in the capture software; disable camera automation | The action can be restated and its basis identified |
-| 4 | Back up after every shot. One lost frame means reshooting the whole section | The action can be restated and its basis identified |
+<p>Build a paper maquette at 1:6 or 1:12 first, checking camera, lamp and hand space; do not start with detail.</p>
 
-## Reusable output
-
-<a href="../../assets/templates/stop-motion-set-record.en.md" download>Download the Stop-Motion Set: Scale and Perspective work record (Markdown)</a>
-
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
-<section><h2 id="section-1">A stop-motion set must fit a hand</h2><p>Build a paper maquette at 1:6 or 1:12 first, checking camera, lamp and hand space; do not start with detail.</p><h2 id="section-2">Limits</h2><p>More set is not better. Keep foreground for blocking and background empty so a hand fits; a packed set leaves no room even to focus.</p><h2 id="section-3">Stop-motion sets: scale first, light second</h2>
 <p>A stop-motion set is not a miniature real world. It is a workbench a hand must fit into. Scale, depth of field and light stability decide quality earlier than fine detail.</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th>Item</th><th>On-set practice</th><th>Failure signal</th></tr></thead><tbody>
 <tr><td>Scale</td><td>Choose 1:6 or 1:12; all props share it</td><td>Hand and prop scale disagree</td></tr>
@@ -84,8 +72,52 @@ The template has a condition sheet, step log, failure attribution and acceptance
 </tbody></table></div>
 <h3>Project-level checks</h3>
 <ol><li>Shoot a ten-frame test: does the hand block light or hit the set?</li><li>Clamp every light and mark its position; after a move you must return to the same mark.</li><li>Lock exposure and white balance in the capture software; disable camera automation.</li><li>Back up after every shot. One lost frame means reshooting the whole section.</li></ol>
-<p>If a hand enters frame, rehearse the move. The hand is the prop most likely to break the illusion.</p></section><section><h2 id="section-4">On set</h2><p>Measure the puppet height, then size the set to the lens perspective. Run one perspective line from camera to background and align everything to it.</p></section><section><h2 id="section-5">Do this</h2><p>Stop-motion sets scale from the puppet and shot perspective; wrong scale looks fake under any light.</p><ol><li>Measure the puppet height.</li><li>Calculate set size from the shot perspective.</li><li>Run one perspective line from camera to background and align everything.</li></ol></section><section><h2 id="section-6">Avoid</h2><p>Do not build the set by feel; one door next to the puppet reveals the scale.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Puppet height and set size have a conversion record.</li><li><strong>2.</strong> One perspective line runs camera to background and key objects align.</li><li><strong>3.</strong> The puppet reads correctly beside door and table without hiding it.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Puppet height and set size have a conversion r…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“One perspective line runs camera to background…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not build the set by feel; one door next to the puppet reveals the scale.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “Calculate set size from the shot perspective.”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p></section>
-<h2>Check</h2><ul><li>Puppet height and set size have a conversion record.</li><li>One perspective line runs camera to background and key objects align.</li><li>The puppet reads correctly beside door and table without hiding it.</li></ul>
+<p>If a hand enters frame, rehearse the move. The hand is the prop most likely to break the illusion.</p>
+
+<p>Measure the puppet height, then size the set to the lens perspective. Run one perspective line from camera to background and align everything to it.</p>
+
+<p>Stop-motion sets scale from the puppet and shot perspective; wrong scale looks fake under any light.</p><ol><li>Measure the puppet height.</li><li>Calculate set size from the shot perspective.</li><li>Run one perspective line from camera to background and align everything.</li></ol>
+
+## Worked example
+
+Conditions: Set puppet scale first
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Shoot a ten-frame test: does the hand block light or hit the set? | Puppet height and set size have a conversion record. |
+| 2 | Clamp every light and mark its position; after a move you must return to the same mark | One perspective line runs camera to background and key objects… |
+| 3 | Lock exposure and white balance in the capture software; disable camera automation | The puppet reads correctly beside door and table without hiding… |
+| 4 | Back up after every shot. One lost frame means reshooting the whole section | Puppet height and set size have a conversion record. |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| More set is not better. | Shoot a ten-frame test: does the hand block light or… | Clamp every light and mark its position; after a move… | Puppet height and set size have a conversion record. |
+| Do not build the set by feel; one door next… | Lock exposure and white balance in the capture software; disable… | Check 1 is only staged (“Puppet height and set size… | One perspective line runs camera to background and key objects… |
+| Set puppet scale first | More set is not better. | Do not build the set by feel; one door next… | The puppet reads correctly beside door and table without hiding… |
+
+## Failure and fix
+
+<p>Do not build the set by feel; one door next to the puppet reveals the scale.</p>
+
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Puppet height and set size have a conversion r…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“One perspective line runs camera to background…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not build the set by feel; one door next to the puppet reveals the scale.</li></ul>
+
+## Reusable output
+
+<a href="../../assets/templates/stop-motion-set-record.en.md" download>Download the Stop-Motion Set: Scale and Perspective work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Check
+
+<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Puppet height and set size have a conversion record.</li><li><strong>2.</strong> One perspective line runs camera to background and key objects align.</li><li><strong>3.</strong> The puppet reads correctly beside door and table without hiding it.</li></ul>
+
+<ul><li>Puppet height and set size have a conversion record.</li><li>One perspective line runs camera to background and key objects align.</li><li>The puppet reads correctly beside door and table without hiding it.</li></ul>
+
+## Extend
+
+<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “Calculate set size from the shot perspective.”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading

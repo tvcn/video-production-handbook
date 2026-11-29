@@ -31,7 +31,7 @@ source_kind: experience
 <p>Once a month, restore one random project to a different drive, open it, relink media and export ten seconds. If restore fails, the backup is not there.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="restore-test-core">
   <img src="/images/diagrams/en/restore-test.svg" alt="Structure diagram for Restore Test: Pick One Random File.">
   <figcaption>Watch “Pick one file at random.” and “Restore it to another machine.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
@@ -39,9 +39,17 @@ source_kind: experience
 
 ## Start with the answer
 
-Task: turn Restore Test: Pick One Random File into one executable work judgement instead of staying at the level of specs or labels.
+Task：Record restore time and missing files; if every restore needs…
 
-Conclusion: Restore one random file from backup; a backup that will not open does not exist. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Restore one random file from backup; a backup that will not open does not exist.
+
+<p><strong>A backup passes when it restores, not when it exists</strong></p>
+<p>Record restore time and missing files; if every restore needs manual hunting, the structure or checksum is broken.</p>
+
+<p><strong>Restore drill: pick a random file and actually restore it</strong></p>
+<p>A backup that has never been restored is not a backup. Run a 30-minute drill monthly: pick a random project file, restore to a clean disk, open it and compare the hash.</p>
+<ol><li>Pick at random, not “the most important,” so you do not only rehearse the familiar path.</li><li>Restore to a machine without the original; never overwrite in place.</li><li>Check size, hash and that it opens. Log the time; over two hours means change the plan.</li></ol>
+<p>Acceptance: the file opens, the timeline has no offline media and the hash matches. Missing one means the backup plan is not proven.</p>
 
 ## Conditions
 
@@ -51,23 +59,37 @@ Conclusion: Restore one random file from backup; a backup that will not open doe
 | Field conditions | Field practice: Pick at random, not “the mo… | Do not trust a green check in backup software; without a restore, you do not know it opens |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>RAID and sync folders are not backup. They sync deletions and encryption. Keep one offline, read-only or versioned copy and test restore regularly.</p>
+
+## Do this
+
+<p>Restore one random file to another machine and play it. If it fails, redo the backup.</p>
+
+<p>A restore drill pulls one random file from backup and opens it; a backup that will not open does not exist.</p><ol><li>Pick one file at random.</li><li>Restore it to another machine.</li><li>Open and play; if it fails, redo the backup.</li></ol>
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: Restore one random file from backup;
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Pick at random, not “the most important,” so you do not only rehearse the familiar path | The action can be restated and its basis identified |
-| 2 | Restore to a machine without the original; never overwrite in place | The action can be restated and its basis identified |
-| 3 | Check size, hash and that it opens. Log the time; over two hours means change the plan | The action can be restated and its basis identified |
+| 1 | Pick at random, not “the most important,” so you do not only rehearse the familiar path | A random file is chosen, not the most familiar one. |
+| 2 | Restore to a machine without the original; never overwrite in place | Restore goes to another machine, not the original path. |
+| 3 | Check size, hash and that it opens. Log the time; over two hours means change the plan | The file opens and plays; failures trigger a redo log. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+| RAID and sync folders are not backup. | Pick one file at random. | Restore it to another machine. | A random file is chosen, not the most familiar one. |
+| Do not trust a green check in backup software; without… | Open and play; if it fails, redo the backup. | Check 1 is only staged (“A random file is chosen… | Restore goes to another machine, not the original path. |
+| Restore one random file from backup; | Record restore time and missing files; if every restore needs… | Do not trust a green check in backup software; without… | The file opens and plays; failures trigger a redo log. |
+
+## Failure and fix
+
+<p>Do not trust a green check in backup software; without a restore, you do not know it opens.</p>
+
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“A random file is chosen, not the most familiar…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Restore goes to another machine, not the origi…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not trust a green check in backup software; without a restore, you do not know it opens.</li></ul>
 
 ## Reusable output
 
@@ -75,14 +97,20 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">A backup passes when it restores, not when it exists</h2><p>Record restore time and missing files; if every restore needs manual hunting, the structure or checksum is broken.</p><h2 id="section-2">Limits</h2><p>RAID and sync folders are not backup. They sync deletions and encryption. Keep one offline, read-only or versioned copy and test restore regularly.</p><h2 id="section-3">Restore drill: pick a random file and actually restore it</h2>
-<p>A backup that has never been restored is not a backup. Run a 30-minute drill monthly: pick a random project file, restore to a clean disk, open it and compare the hash.</p>
-<ol><li>Pick at random, not “the most important,” so you do not only rehearse the familiar path.</li><li>Restore to a machine without the original; never overwrite in place.</li><li>Check size, hash and that it opens. Log the time; over two hours means change the plan.</li></ol>
-<p>Acceptance: the file opens, the timeline has no offline media and the hash matches. Missing one means the backup plan is not proven.</p></section><section><h2 id="section-4">On set</h2><p>Restore one random file to another machine and play it. If it fails, redo the backup.</p></section><section><h2 id="section-5">Do this</h2><p>A restore drill pulls one random file from backup and opens it; a backup that will not open does not exist.</p><ol><li>Pick one file at random.</li><li>Restore it to another machine.</li><li>Open and play; if it fails, redo the backup.</li></ol></section><section><h2 id="section-6">Avoid</h2><p>Do not trust a green check in backup software; without a restore, you do not know it opens.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> A random file is chosen, not the most familiar one.</li><li><strong>2.</strong> Restore goes to another machine, not the original path.</li><li><strong>3.</strong> The file opens and plays; failures trigger a redo log.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“A random file is chosen, not the most familiar…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Restore goes to another machine, not the origi…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not trust a green check in backup software; without a restore, you do not know it opens.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “Pick one file at random.”. Record two numbers: what you need and what the gear actually gives.</p></section>
-<h2>Check</h2><ul><li>A random file is chosen, not the most familiar one.</li><li>Restore goes to another machine, not the original path.</li><li>The file opens and plays; failures trigger a redo log.</li></ul>
+## Check
+
+<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> A random file is chosen, not the most familiar one.</li><li><strong>2.</strong> Restore goes to another machine, not the original path.</li><li><strong>3.</strong> The file opens and plays; failures trigger a redo log.</li></ul>
+
+<ul><li>A random file is chosen, not the most familiar one.</li><li>Restore goes to another machine, not the original path.</li><li>The file opens and plays; failures trigger a redo log.</li></ul>
 
 
 > Intent split: this page covers the practical details of “Restore Test: Pick One Random File”; start with <a href="https://tools.tvcn.org/article/buy-storage/">Buying Project Storage: Speed, Capacity, and Backup</a> for the cluster-level judgement, then return here.
+
+<!-- INTENT_SCOPE -->
+
+## Extend
+
+<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “Pick one file at random.”. Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- INTENT_SCOPE -->
 

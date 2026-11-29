@@ -38,7 +38,7 @@ sources:
 <p>Fix the delivery date and immovable gates: client review, platform launch, event date. Then count back through post, shoot, prep and recce, leaving rework time—not “probably enough.”</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="method-deadline-core">
   <img src="/images/diagrams/en/method-deadline.svg" alt="Structure diagram for There Is No Time.">
   <figcaption>Watch “Split the shot list into must-have and nice-to-have;” and “Merge locations and camera setups to cut moves.”; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
@@ -46,37 +46,14 @@ sources:
 
 ## Start with the answer
 
-Task: turn There Is No Time into one executable work judgement instead of staying at the level of specs or labels.
+Task：Write latest decision dates: if the location is not locked…
 
-Conclusion: Cut shots and locations, not sound or backup; post can be lean, media cannot. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Cut shots and locations, not sound or backup; post can be lean, media cannot.
 
-## Conditions
+<p><strong>Schedule backward from delivery, not forward from the shoot</strong></p>
+<p>Write latest decision dates: if the location is not locked by then, switch; if cast is not confirmed, rewrite.</p>
 
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Cut shots and scenes, not sound… | Rushing does not mean cutting sound and QC. When time is short, cut scope, not acceptance; a film without sound and QC is not delivered |
-| Field conditions | Field practice: Shoot buffer: weather, loca… | Do not trade sleep or backup for time; a failure costs more. Boundary This page only covers “There Is No Time”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
-
-## Worked example
-
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
-
-| Step | Operation | Observable result |
-|---|---|---|
-| 1 | Shoot buffer: weather, location, late talent, two hours | The action can be restated and its basis identified |
-| 2 | Post buffer: software crash, media re-transcode, one day | The action can be restated and its basis identified |
-| 3 | Client buffer: approval delay, one day | The action can be restated and its basis identified |
-
-## Failure and fix
-
-| Symptom | Real cause | Fix |
-|---|---|---|
-| Do not trade sleep or backup for time; a failure costs more. Boundary This page only covers “There Is No Time”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first | A key condition was ignored | Record conditions and repeat once |
-| Rushing does not mean cutting sound and QC. When time is short, cut scope, not acceptance; a film without sound and QC is not delivered | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
-| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
-
-<section><h2 id="section-1">Schedule backward from delivery, not forward from the shoot</h2><p>Write latest decision dates: if the location is not locked by then, switch; if cast is not confirmed, rewrite.</p><h2 id="section-2">Limits</h2><p>Rushing does not mean cutting sound and QC. When time is short, cut scope, not acceptance; a film without sound and QC is not delivered.</p><h2 id="section-3">Back-planning is not squeezing the schedule; it is finding the critical path</h2>
+<p><strong>Back-planning is not squeezing the schedule; it is finding the critical path</strong></p>
 <p>“Next week” is usually not a date; it is anxiety. Ask for three dates: internal review, platform launch and the latest acceptable delivery. Once those exist, plan backwards; do not count days from today.</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th>Back-planned milestone</th><th>Minimum reserve</th><th>Cost of compressing it</th></tr></thead><tbody>
 <tr><td>Final delivery</td><td>2 days before launch</td><td>No revision or transcode buffer</td></tr>
@@ -89,8 +66,64 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 <p>Write the prerequisites for every task; the longest chain is the critical path. Compressing a non-critical task does not finish the project earlier; it only creates a longer wait. If the shoot on the critical path is one day, do not spend the budget on a second camera; protect that day first.</p>
 <h3>Name three buffers</h3>
 <ul><li>Shoot buffer: weather, location, late talent, two hours.</li><li>Post buffer: software crash, media re-transcode, one day.</li><li>Client buffer: approval delay, one day.</li></ul>
-<p>A buffer is not “if there is time.” Put it on the calendar and tell the client, “these days are protected; no new tasks.” An unnamed buffer will always be eaten by another meeting.</p></section><section><h2 id="section-4">On set</h2><p>Cut shots and scenes, not sound and backup. Post can be lean; media cannot be missing.</p></section><section><h2 id="section-5">Do this</h2><p>Short on time: cut shots and locations, not sound or backup. Post can be leaner; footage cannot be missing.</p><ol><li>Split the shot list into must-have and nice-to-have; shoot must-have first.</li><li>Merge locations and camera setups to cut moves.</li><li>Protect fixed time for backup, meals, and wrap; do not squeeze them.</li></ol></section><section><h2 id="section-6">Avoid</h2><p>Do not trade sleep or backup for time; a failure costs more.</p></section><section><p><strong>Boundary</strong></p><p>This page only covers “There Is No Time”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first.</p></section><section><h2>Alternative</h2><p>If “Split the shot list into must-have and nice-to-have; shoot must-have first” is not the main problem, start with “Merge locations and camera setups to cut moves”; only upgrade after both hold.</p></section><section><h2>60-second test</h2><p>Run one 60-second test against check 1: The shot list is split into must-have and nice-to-have; must-have is shot first. If check 2 (Locations and setups are merged and moves reduced) does not change, do not add gear or budget.</p></section><section><h2>When not to use</h2><p>This page only covers “There Is No Time”; it does not replace The Ending Has No Force, How to Get the First Client, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section>
-<h2>Check</h2><ul><li>The shot list is split into must-have and nice-to-have; must-have is shot first.</li><li>Locations and setups are merged and moves reduced.</li><li>Time for backup, meals, and wrap is protected.</li></ul>
+<p>A buffer is not “if there is time.” Put it on the calendar and tell the client, “these days are protected; no new tasks.” An unnamed buffer will always be eaten by another meeting.</p>
+
+<p><strong>Alternative</strong></p>
+<p>If “Split the shot list into must-have and nice-to-have; shoot must-have first” is not the main problem, start with “Merge locations and camera setups to cut moves”; only upgrade after both hold.</p>
+
+<p><strong>60-second test</strong></p>
+<p>Run one 60-second test against check 1: The shot list is split into must-have and nice-to-have; must-have is shot first. If check 2 (Locations and setups are merged and moves reduced) does not change, do not add gear or budget.</p>
+
+<p><strong>When not to use</strong></p>
+<p>This page only covers “There Is No Time”; it does not replace The Ending Has No Force, How to Get the First Client, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Cut shots and scenes, not sound… | Rushing does not mean cutting sound and QC. When time is short, cut scope, not acceptance; a film without sound and QC is not delivered |
+| Field conditions | Field practice: Shoot buffer: weather, loca… | Do not trade sleep or backup for time; a failure costs more. Boundary This page only covers “There Is No Time”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+<p>Rushing does not mean cutting sound and QC. When time is short, cut scope, not acceptance; a film without sound and QC is not delivered.</p>
+
+## Do this
+
+<p>Cut shots and scenes, not sound and backup. Post can be lean; media cannot be missing.</p>
+
+<p>Short on time: cut shots and locations, not sound or backup. Post can be leaner; footage cannot be missing.</p><ol><li>Split the shot list into must-have and nice-to-have; shoot must-have first.</li><li>Merge locations and camera setups to cut moves.</li><li>Protect fixed time for backup, meals, and wrap; do not squeeze them.</li></ol>
+
+## Worked example
+
+Conditions: Cut shots and locations
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Shoot buffer: weather, location, late talent, two hours | The shot list is split into must-have and nice-to-have; must-have… |
+| 2 | Post buffer: software crash, media re-transcode, one day | Locations and setups are merged and moves reduced. |
+| 3 | Client buffer: approval delay, one day | Time for backup, meals, and wrap is protected. |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Rushing does not mean cutting sound and QC. | Split the shot list into must-have and nice-to-have; shoot must-have… | Merge locations and camera setups to cut moves. | The shot list is split into must-have and nice-to-have; must-have… |
+| Do not trade sleep or backup for time; a failure… | Protect fixed time for backup, meals, and wrap; do not… | Do not trade sleep or backup for time; a failure… | Locations and setups are merged and moves reduced. |
+| Cut shots and locations | Write latest decision dates: if the location is not locked… | This page only covers “There Is No Time”; it does… | Time for backup, meals, and wrap is protected. |
+
+## Failure and fix
+
+<p>Do not trade sleep or backup for time; a failure costs more.</p><p><strong>Boundary</strong></p><p>This page only covers “There Is No Time”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first.</p>
+
+| Symptom | Real cause | Fix |
+|---|---|---|
+| Do not trade sleep or backup for time; a failure costs more. Boundary This page only covers “There Is No Time”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first | A key condition was ignored | Record conditions and repeat once |
+| Rushing does not mean cutting sound and QC. When time is short, cut scope, not acceptance; a film without sound and QC is not delivered | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
+| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+
+## Check
+
+<ul><li>The shot list is split into must-have and nice-to-have; must-have is shot first.</li><li>Locations and setups are merged and moves reduced.</li><li>Time for backup, meals, and wrap is protected.</li></ul>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

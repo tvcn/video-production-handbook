@@ -42,7 +42,7 @@ source_kind: sourced
 <p>A rig must first do three things: elbows and knees bend one way, shoulders lift, head turns. Limit each joint and test weights before adding dozens of controls.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="rigging-core">
   <img src="/images/diagrams/en/rigging.svg" alt="Structure diagram for Rigging: Make the Joints Turn.">
   <figcaption>Watch “Rotate shoulder, elbow, and knee, ten frames each.” and “If the mesh collapses, fix weights before adding”; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
@@ -50,9 +50,12 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: turn Rigging: Make the Joints Turn into one executable work judgement instead of staying at the level of specs or labels.
+Task：Test extreme poses: arms overhead, deep squat, turn.
 
-Conclusion: Rigging makes joints turn correctly before skin looks good; if the joint fails, weights cannot save it. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Rigging makes joints turn correctly before skin looks good; if the joint fails, weights cannot save it.
+
+<p><strong>The joint turns, the weights do not tear</strong></p>
+<p>Test extreme poses: arms overhead, deep squat, turn. Check armpits, knees and hips for tearing. Fix weights first, not with corrective shapes.</p>
 
 ## Conditions
 
@@ -62,23 +65,37 @@ Conclusion: Rigging makes joints turn correctly before skin looks good; if the j
 | Field conditions | Field practice: Rotate shoulder, elbow, and k… | Do not add bones to fix collapse; wrong weights get messier with more bones |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>Complexity is not professionalism. A simple skeleton that survives the shots beats a feature-rich rig that breaks every time.</p>
+
+## Do this
+
+<p>Rotate shoulder, elbow, and knee for ten frames each. If the mesh collapses, fix weights before adding bones.</p>
+
+<p>Rigging makes joints rotate correctly before skin deforms nicely; if it cannot turn, weights do not matter.</p><ol><li>Rotate shoulder, elbow, and knee, ten frames each.</li><li>If the mesh collapses, fix weights before adding bones.</li><li>Only animate after all three joints reach their limits.</li></ol>
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: Windows 11; public Blender 4.x / After Effects 2025 workflows; not every version behaves the same.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Rotate shoulder, elbow, and knee, ten frames each | The action can be restated and its basis identified |
-| 2 | If the mesh collapses, fix weights before adding bones | The action can be restated and its basis identified |
-| 3 | Only animate after all three joints reach their limits | The action can be restated and its basis identified |
+| 1 | Rotate shoulder, elbow, and knee, ten frames each | Shoulder, elbow, and knee reach their limits without mesh collapse. |
+| 2 | If the mesh collapses, fix weights before adding bones | Collapse was fixed with weights, not covered by extra bones. |
+| 3 | Only animate after all three joints reach their limits | Ten-frame rotation playback shows no tearing or pinching. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Page steps do not match the set | Retest one setting lower | The checklist passes item by item |
+| Complexity is not professionalism. | Rotate shoulder, elbow, and knee, ten frames each. | If the mesh collapses, fix weights before adding bones. | Shoulder, elbow, and knee reach their limits without mesh collapse. |
+| Do not add bones to fix collapse; wrong weights get… | Only animate after all three joints reach their limits. | Check 1 is only staged (“Shoulder, elbow, and knee reach… | Collapse was fixed with weights, not covered by extra bones. |
+| Rigging makes joints turn correctly before skin looks good; | Test extreme poses: arms overhead, deep squat, turn. | Do not add bones to fix collapse; wrong weights get… | Ten-frame rotation playback shows no tearing or pinching. |
+
+## Failure and fix
+
+<p>Do not add bones to fix collapse; wrong weights get messier with more bones.</p>
+
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Shoulder, elbow, and knee reach their limits w…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Collapse was fixed with weights, not covered b…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not add bones to fix collapse; wrong weights get messier with more bones.</li></ul>
 
 ## Reusable output
 
@@ -86,8 +103,15 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">The joint turns, the weights do not tear</h2><p>Test extreme poses: arms overhead, deep squat, turn. Check armpits, knees and hips for tearing. Fix weights first, not with corrective shapes.</p><h2 id="section-2">Limits</h2><p>Complexity is not professionalism. A simple skeleton that survives the shots beats a feature-rich rig that breaks every time.</p></section><section><h2 id="section-3">On set</h2><p>Rotate shoulder, elbow, and knee for ten frames each. If the mesh collapses, fix weights before adding bones.</p></section><section><h2 id="section-4">Do this</h2><p>Rigging makes joints rotate correctly before skin deforms nicely; if it cannot turn, weights do not matter.</p><ol><li>Rotate shoulder, elbow, and knee, ten frames each.</li><li>If the mesh collapses, fix weights before adding bones.</li><li>Only animate after all three joints reach their limits.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not add bones to fix collapse; wrong weights get messier with more bones.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Shoulder, elbow, and knee reach their limits without mesh collapse.</li><li><strong>2.</strong> Collapse was fixed with weights, not covered by extra bones.</li><li><strong>3.</strong> Ten-frame rotation playback shows no tearing or pinching.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Shoulder, elbow, and knee reach their limits w…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Collapse was fixed with weights, not covered b…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not add bones to fix collapse; wrong weights get messier with more bones.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “If the mesh collapses, fix weights before adding”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p></section>
-<h2>Check</h2><ul><li>Shoulder, elbow, and knee reach their limits without mesh collapse.</li><li>Collapse was fixed with weights, not covered by extra bones.</li><li>Ten-frame rotation playback shows no tearing or pinching.</li></ul>
+## Check
+
+<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Shoulder, elbow, and knee reach their limits without mesh collapse.</li><li><strong>2.</strong> Collapse was fixed with weights, not covered by extra bones.</li><li><strong>3.</strong> Ten-frame rotation playback shows no tearing or pinching.</li></ul>
+
+<ul><li>Shoulder, elbow, and knee reach their limits without mesh collapse.</li><li>Collapse was fixed with weights, not covered by extra bones.</li><li>Ten-frame rotation playback shows no tearing or pinching.</li></ul>
+
+## Extend
+
+<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “If the mesh collapses, fix weights before adding”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

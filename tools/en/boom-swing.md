@@ -34,7 +34,7 @@ sources:
 <p>The operator must know where the actor goes next: watch rehearsal, listen for cues, track feet. Keep the tip 40–60 cm above and ahead, out of the shadow; move around outside frame, never across the head.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="boom-swing-core">
   <img src="/images/diagrams/en/boom-swing.svg" alt="Structure diagram for Boom Swing: Follow the Chest.">
   <figcaption>Watch “Track the boom head to the chest.” and “Keep forty to sixty centimeters away.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
@@ -42,9 +42,17 @@ sources:
 
 ## Start with the answer
 
-Task: turn Boom Swing: Follow the Chest into one executable work judgement instead of staying at the level of specs or labels.
+Task：Record a boom test before each setup to confirm it…
 
-Conclusion: Follow the chest, not the mouth; the mouth turns, the chest stays in range. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Follow the chest, not the mouth; the mouth turns, the chest stays in range.
+
+<p><strong>The boom follows action without crossing frame</strong></p>
+<p>Record a boom test before each setup to confirm it clears lamps and bounce boards.</p>
+
+<p><strong>The boom follows lines, not bodies</strong></p>
+<p>The boom keeps the mic above the mouth; it does not chase the actor. Block the scene, mark the head position for each line, then plan the pole move.</p>
+<ol><li>Keep the tip above frame and 30–60cm from the mouth. Too far is thin; too close enters frame.</li><li>Move between lines, not during them. When the actor walks, reposition in the pause.</li><li>Wear headphones and listen for clipping and wind. Use a windshield; do not rely on post denoise.</li></ol>
+<p>Acceptance: playback for level jumps and pole shadows. If they appear, fix blocking or pole position before compression.</p>
 
 ## Conditions
 
@@ -54,23 +62,37 @@ Conclusion: Follow the chest, not the mouth; the mouth turns, the chest stays in
 | Field conditions | Field practice: Keep the tip above frame an… | Do not chase the mouth with the boom; one head turn brings it into frame |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>Closer is not better. Too close captures breath and cloth; too far sounds empty. Protect the line before hiding the pole.</p>
+
+## Do this
+
+<p>Keep the boom tip on the actor's chest at forty to sixty centimeters. When they turn, leave the tip above and outside the frame.</p>
+
+<p>The boom follows the actor's chest, not the mouth; the mouth turns, the chest does not vanish.</p><ol><li>Track the boom head to the chest.</li><li>Keep forty to sixty centimeters away.</li><li>When the actor turns, keep the head above frame.</li></ol>
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: Follow the chest
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Keep the tip above frame and 30–60cm from the mouth. Too far is thin; too close enters frame | The action can be restated and its basis identified |
-| 2 | Move between lines, not during them. When the actor walks, reposition in the pause | The action can be restated and its basis identified |
-| 3 | Wear headphones and listen for clipping and wind. Use a windshield; do not rely on post denoise | The action can be restated and its basis identified |
+| 1 | Keep the tip above frame and 30–60cm from the mouth. Too far is thin; too close enters frame | The boom follows the chest, not the mouth. |
+| 2 | Move between lines, not during them. When the actor walks, reposition in the pause | Distance stays between forty and sixty centimeters. |
+| 3 | Wear headphones and listen for clipping and wind. Use a windshield; do not rely on post denoise | On a turn, the boom head stays out of frame. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+| Closer is not better. | Track the boom head to the chest. | Keep forty to sixty centimeters away. | The boom follows the chest, not the mouth. |
+| Do not chase the mouth with the boom; one head… | When the actor turns, keep the head above frame. | Check 1 is only staged (“The boom follows the chest… | Distance stays between forty and sixty centimeters. |
+| Follow the chest | Record a boom test before each setup to confirm it… | Do not chase the mouth with the boom; one head… | On a turn, the boom head stays out of frame. |
+
+## Failure and fix
+
+<p>Do not chase the mouth with the boom; one head turn brings it into frame.</p>
+
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The boom follows the chest, not the mouth”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Distance stays between forty and sixty centime…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not chase the mouth with the boom; one head turn brings it into frame.</li></ul>
 
 ## Reusable output
 
@@ -78,11 +100,15 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">The boom follows action without crossing frame</h2><p>Record a boom test before each setup to confirm it clears lamps and bounce boards.</p><h2 id="section-2">Limits</h2><p>Closer is not better. Too close captures breath and cloth; too far sounds empty. Protect the line before hiding the pole.</p><h2 id="section-3">The boom follows lines, not bodies</h2>
-<p>The boom keeps the mic above the mouth; it does not chase the actor. Block the scene, mark the head position for each line, then plan the pole move.</p>
-<ol><li>Keep the tip above frame and 30–60cm from the mouth. Too far is thin; too close enters frame.</li><li>Move between lines, not during them. When the actor walks, reposition in the pause.</li><li>Wear headphones and listen for clipping and wind. Use a windshield; do not rely on post denoise.</li></ol>
-<p>Acceptance: playback for level jumps and pole shadows. If they appear, fix blocking or pole position before compression.</p></section><section><h2 id="section-4">On set</h2><p>Keep the boom tip on the actor's chest at forty to sixty centimeters. When they turn, leave the tip above and outside the frame.</p></section><section><h2 id="section-5">Do this</h2><p>The boom follows the actor's chest, not the mouth; the mouth turns, the chest does not vanish.</p><ol><li>Track the boom head to the chest.</li><li>Keep forty to sixty centimeters away.</li><li>When the actor turns, keep the head above frame.</li></ol></section><section><h2 id="section-6">Avoid</h2><p>Do not chase the mouth with the boom; one head turn brings it into frame.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The boom follows the chest, not the mouth.</li><li><strong>2.</strong> Distance stays between forty and sixty centimeters.</li><li><strong>3.</strong> On a turn, the boom head stays out of frame.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The boom follows the chest, not the mouth”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Distance stays between forty and sixty centime…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not chase the mouth with the boom; one head turn brings it into frame.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “Track the boom head to the chest.”. Record two numbers: what you need and what the gear actually gives.</p></section>
-<h2>Check</h2><ul><li>The boom follows the chest, not the mouth.</li><li>Distance stays between forty and sixty centimeters.</li><li>On a turn, the boom head stays out of frame.</li></ul>
+## Check
+
+<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The boom follows the chest, not the mouth.</li><li><strong>2.</strong> Distance stays between forty and sixty centimeters.</li><li><strong>3.</strong> On a turn, the boom head stays out of frame.</li></ul>
+
+<ul><li>The boom follows the chest, not the mouth.</li><li>Distance stays between forty and sixty centimeters.</li><li>On a turn, the boom head stays out of frame.</li></ul>
+
+## Extend
+
+<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “Track the boom head to the chest.”. Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading

@@ -38,7 +38,7 @@ sources:
 <p>Theme is not a voiceover line; it is an action that recurs with a different meaning each time. Someone wipes the table when nervous: first a habit, then a cover, then a goodbye. The audience reads the theme from the change.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="theme-through-action-core">
   <img src="/images/diagrams/en/theme-through-action.svg" alt="Structure diagram for Theme Through Action, Not Speeches.">
   <figcaption>Watch “Write one theme sentence the character will never” and “Design a choice: they give up B for”; judge whether the want can be said with one visible action.</figcaption>
 </figure>
@@ -46,9 +46,12 @@ sources:
 
 ## Start with the answer
 
-Task: turn Theme Through Action, Not Speeches into one executable work judgement instead of staying at the level of specs or labels.
+Task：After writing the theme sentence, ask which action proves it.…
 
-Conclusion: Do not let a character speak the theme; make them choose under pressure and reveal it. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Do not let a character speak the theme; make them choose under pressure and reveal it.
+
+<p><strong>Theme lands on a repeated action</strong></p>
+<p>After writing the theme sentence, ask which action proves it. If no action exists, it is still a concept.</p>
 
 ## Conditions
 
@@ -58,23 +61,37 @@ Conclusion: Do not let a character speak the theme; make them choose under press
 | Field conditions | Field practice: Write one theme sentence th… | Do not summarize the theme in dialogue; let the choice expose the stance |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>Do not let a character announce the theme. They can be wrong, contradict it, or fail to say it; the structure proves the theme, not a line.</p>
+
+## Do this
+
+<p>Write one theme sentence no character will say, then design a choice: they give up B for A. The camera only shows the hand reaching and stopping.</p>
+
+<p>Do not let the character state the theme; make them choose under pressure and expose their values.</p><ol><li>Write one theme sentence the character will never say.</li><li>Design a choice: they give up B for A.</li><li>Shoot the reach and the stop; let the audience read the theme.</li></ol>
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: Do not let a character speak the theme;
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Write one theme sentence the character will never say | The action can be restated and its basis identified |
-| 2 | Design a choice: they give up B for A | The action can be restated and its basis identified |
-| 3 | Shoot the reach and the stop; let the audience read the theme | The action can be restated and its basis identified |
+| 1 | Write one theme sentence the character will never say | Nobody speaks the theme sentence; the choice carries it. |
+| 2 | Design a choice: they give up B for A | The choice has a clear A and B so the… |
+| 3 | Shoot the reach and the stop; let the audience read the theme | The last action is a reach or a stop, not… |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+| Do not let a character announce the theme. | Write one theme sentence the character will never say. | Design a choice: they give up B for A. | Nobody speaks the theme sentence; the choice carries it. |
+| Do not summarize the theme in dialogue; let the choice… | Shoot the reach and the stop; let the audience read… | Check 1 is only staged (“Nobody speaks the theme sentence… | The choice has a clear A and B so the… |
+| Do not let a character speak the theme; | After writing the theme sentence, ask which action proves it.… | Do not summarize the theme in dialogue; let the choice… | The last action is a reach or a stop, not… |
+
+## Failure and fix
+
+<p>Do not summarize the theme in dialogue; let the choice expose the stance.</p>
+
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Nobody speaks the theme sentence; the choice c…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The choice has a clear A and B so the audience…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not summarize the theme in dialogue; let the choice expose the stance.</li></ul>
 
 ## Reusable output
 
@@ -82,8 +99,15 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">Theme lands on a repeated action</h2><p>After writing the theme sentence, ask which action proves it. If no action exists, it is still a concept.</p><h2 id="section-2">Limits</h2><p>Do not let a character announce the theme. They can be wrong, contradict it, or fail to say it; the structure proves the theme, not a line.</p></section><section><h2 id="section-3">On set</h2><p>Write one theme sentence no character will say, then design a choice: they give up B for A. The camera only shows the hand reaching and stopping.</p></section><section><h2 id="section-4">Do this</h2><p>Do not let the character state the theme; make them choose under pressure and expose their values.</p><ol><li>Write one theme sentence the character will never say.</li><li>Design a choice: they give up B for A.</li><li>Shoot the reach and the stop; let the audience read the theme.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not summarize the theme in dialogue; let the choice expose the stance.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Nobody speaks the theme sentence; the choice carries it.</li><li><strong>2.</strong> The choice has a clear A and B so the audience knows what was given up.</li><li><strong>3.</strong> The last action is a reach or a stop, not an explanatory line.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Nobody speaks the theme sentence; the choice c…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The choice has a clear A and B so the audience…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not summarize the theme in dialogue; let the choice expose the stance.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Write one 30-second scene with only “Write one theme sentence the character will never” and “Design a choice: they give up B for”. Cut every explanation and ask one person to retell what the character wants.</p></section>
-<h2>Check</h2><ul><li>Nobody speaks the theme sentence; the choice carries it.</li><li>The choice has a clear A and B so the audience knows what was given up.</li><li>The last action is a reach or a stop, not an explanatory line.</li></ul>
+## Check
+
+<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Nobody speaks the theme sentence; the choice carries it.</li><li><strong>2.</strong> The choice has a clear A and B so the audience knows what was given up.</li><li><strong>3.</strong> The last action is a reach or a stop, not an explanatory line.</li></ul>
+
+<ul><li>Nobody speaks the theme sentence; the choice carries it.</li><li>The choice has a clear A and B so the audience knows what was given up.</li><li>The last action is a reach or a stop, not an explanatory line.</li></ul>
+
+## Extend
+
+<p><strong>10-minute exercise:</strong> Write one 30-second scene with only “Write one theme sentence the character will never” and “Design a choice: they give up B for”. Cut every explanation and ask one person to retell what the character wants.</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

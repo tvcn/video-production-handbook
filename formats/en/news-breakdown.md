@@ -32,7 +32,7 @@ sources:
 ---
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="news-breakdown-core">
   <img src="/images/diagrams/en/news-breakdown.svg" alt="News Breakdown: Keep the Unknown in Ninety Seconds: timecode, structure, and budget worksheet">
   <figcaption>The diagram is an entry point: watch the timecodes, then use the checks at the end.</figcaption>
 </figure>
@@ -40,10 +40,30 @@ sources:
 
 ## Start with the answer
 
-Task: turn  into one executable work judgement instead of staying at the level of specs or labels.
+Task：Fix three variables: ninety seconds, institutional/news platform, and the goal…
 
-Conclusion:  See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：An eight-beat breakdown of a ninety-second news feature: verified fact, scene, witness, archive, context, known/unknown, unresolved, next.
 
+<p><strong>Fix Three Variables First</strong></p>
+<p>Fix three variables: ninety seconds, institutional/news platform, and the goal is separating known, unknown, and inferred. Do not watch for dramatic shots; watch for a source behind every fact.</p><blockquote><p><strong>Sample note:</strong> the timecodes below are a teaching sample for this format's usual length. They do not correspond to one specific film and are not frame-accurate analysis. Use the same positions on your own film; do not treat these beats as the only answer.</p></blockquote>
+
+<p><strong>Timecode Breakdown: 8 Beats</strong></p>
+<p>Watch in order; do not read commentary first. For each beat record four things: picture, sound, job, and steal or do-not-copy.</p><ol class="timecode-list"><li><strong>0:00–0:05</strong> | Picture: one verified fact/place, no emotional verdict. Sound: sync. Job: certainty first. Steal: open on a fact. Do not copy: open on viral footage.</li><li><strong>0:05–0:15</strong> | Picture: scene: signs, street, notice board. Sound: ambience. Job: give the fact a place. Steal: three geographic details. Do not copy: staged empties.</li><li><strong>0:15–0:30</strong> | Picture: witness/subject, no conclusion for them. Sound: sync. Job: give the story a person. Steal: ask what they saw. Do not copy: ask “are you angry.”</li><li><strong>0:30–0:45</strong> | Picture: archive, labeled date/source. Sound: voice reads facts only. Job: add time. Steal: label plus one source line. Do not copy: pass archive as firsthand.</li><li><strong>0:45–1:00</strong> | Picture: context: rules/timeline/what happened before. Sound: ambience lowers. Job: give the fact context. Steal: one timeline. Do not copy: a long narration.</li><li><strong>1:00–1:12</strong> | Picture: known/unknown two-column card. Sound: voice reads both columns. Job: show the boundary. Steal: two columns. Do not copy: fill the unknown with speculation.</li><li><strong>1:12–1:25</strong> | Picture: unresolved: unverified point/refused interview. Sound: sync/silence. Job: keep the unknown. Steal: say “we do not know.” Do not copy: music as conspiracy.</li><li><strong>1:25–1:30</strong> | Picture: next: how it will be checked/when updated. Sound: one closing line. Job: give an action. Steal: one concrete check. Do not copy: “stay tuned.”</li></ol>
+
+<p><strong>Read the Structure</strong></p>
+<p>The spine is fact, place, person, archive, context, known/unknown, unresolved, next. It need not tell a complete story; it must show what is certain and what is not.</p><p>Ask only three questions: what proof arrives in the first ten seconds; whether every ten to fifteen seconds adds information; whether the end lands one action, one change, or one question. If any is missing, a 90 sec film falls apart.</p>
+
+<p><strong>Budget Order of Magnitude</strong></p>
+<p>Budget is a rough mainland-China production range, excluding media spend; it is an order of magnitude, not a quote. At the same length, a stage, cast, effects, or music rights can each double the cost.</p><ul><li>Low: RMB 2,000–8,000, one to two people, single camera, one day.</li><li>Mid: RMB 8,000–30,000, three to five people, two cameras, sound, post, one to two days.</li><li>High: RMB 30,000–100,000+, reporter, camera, producer, legal, multiple locations, three to seven days.</li></ul>
+
+<p><strong>Three Structures You Can Steal</strong></p>
+<p>Steal structure, not images. These three still work when you change the subject.</p><ol><li>Open on one verified fact, not viral footage.</li><li>Make known/unknown a two-column card.</li><li>Label every archive shot with date and source.</li></ol>
+
+<p><strong>Three Reasons Not to Copy</strong></p>
+<p>Not “bad,” but built on different conditions; copying exposes your budget, platform, and audience.</p><ol><li>Do not copy breaking-news speed: without verification, speed amplifies error.</li><li>Do not copy emotional music: news is not a tearjerker; music implies a verdict.</li><li>Do not copy archive montage: without labels, archive becomes fake firsthand.</li></ol>
+
+<p><strong>Breakdown Exercises</strong></p>
+<p>Do them before shooting; do not just read. Do the three in order, and the third must become a fifteen-second file.</p><ol><li>Write known/unknown for one trending story; source every known.</li><li>Count labeled archive shots; mark any missing as unverified.</li><li>Compress to thirty seconds: fact, witness, unknown, next.</li></ol>
 
 ## Conditions
 
@@ -53,24 +73,32 @@ Conclusion:  See the problem it solves, reproduce it once with the steps, then u
 | Field conditions | Field practice: 0:00–0:05 | Picture: one ve… | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+## Do this
+
+0:00–0:05
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: An eight-beat breakdown of a ninety-second news feature: verified fact
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | 0:00–0:05 | Picture: one verified fact/place, no emotional verdict. Sound: sync. Job: certainty first. Steal: open on a fact. Do not copy: open on viral footage | The action can be restated and its basis identified |
-| 2 | 0:05–0:15 | Picture: scene: signs, street, notice board. Sound: ambience. Job: give the fact a place. Steal: three geographic details. Do not copy: staged empties | The action can be restated and its basis identified |
-| 3 | 0:15–0:30 | Picture: witness/subject, no conclusion for them. Sound: sync. Job: give the story a person. Steal: ask what they saw. Do not copy: ask “are you angry.” | The action can be restated and its basis identified |
-| 4 | 0:30–0:45 | Picture: archive, labeled date/source. Sound: voice reads facts only. Job: add time. Steal: label plus one source line. Do not copy: pass archive as firsthand | The action can be restated and its basis identified |
+| 1 | 0:00–0:05 | Picture: one verified fact/place, no emotional verdict. Sound: sync. Job: certainty first. Steal: open on a fact. Do not copy: open on viral footage | The first five seconds are a verified fact. |
+| 2 | 0:05–0:15 | Picture: scene: signs, street, notice board. Sound: ambience. Job: give the fact a place. Steal: three geographic details. Do not copy: staged empties | The place has three geographic details, not staging. |
+| 3 | 0:15–0:30 | Picture: witness/subject, no conclusion for them. Sound: sync. Job: give the story a person. Steal: ask what they saw. Do not copy: ask “are you angry.” | Witness is in sync, not concluded for. |
+| 4 | 0:30–0:45 | Picture: archive, labeled date/source. Sound: voice reads facts only. Job: add time. Steal: label plus one source line. Do not copy: pass archive as firsthand | Every archive shot has date and source. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+| This page solves one concrete problem and does not replace… | 0:00–0:05 | 0:05–0:15 | The first five seconds are a verified fact. |
+| This page solves one concrete problem and does not replace… | 0:15–0:30 | This page solves one concrete problem and does not replace… | The place has three geographic details, not staging. |
+| An eight-beat breakdown of a ninety-second news feature: verified fact | Fix three variables: ninety seconds, institutional/news platform, and the goal… | The note covers listed conditions only, not a lab test | Witness is in sync, not concluded for. |
+
+## Failure and fix
+
+This page solves one concrete problem and does not replace…
 
 ## Reusable output
 
@@ -78,8 +106,9 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<h2>Fix Three Variables First</h2><p>Fix three variables: ninety seconds, institutional/news platform, and the goal is separating known, unknown, and inferred. Do not watch for dramatic shots; watch for a source behind every fact.</p><blockquote><p><strong>Sample note:</strong> the timecodes below are a teaching sample for this format's usual length. They do not correspond to one specific film and are not frame-accurate analysis. Use the same positions on your own film; do not treat these beats as the only answer.</p></blockquote><h2>Timecode Breakdown: 8 Beats</h2><p>Watch in order; do not read commentary first. For each beat record four things: picture, sound, job, and steal or do-not-copy.</p><ol class="timecode-list"><li><strong>0:00–0:05</strong> | Picture: one verified fact/place, no emotional verdict. Sound: sync. Job: certainty first. Steal: open on a fact. Do not copy: open on viral footage.</li><li><strong>0:05–0:15</strong> | Picture: scene: signs, street, notice board. Sound: ambience. Job: give the fact a place. Steal: three geographic details. Do not copy: staged empties.</li><li><strong>0:15–0:30</strong> | Picture: witness/subject, no conclusion for them. Sound: sync. Job: give the story a person. Steal: ask what they saw. Do not copy: ask “are you angry.”</li><li><strong>0:30–0:45</strong> | Picture: archive, labeled date/source. Sound: voice reads facts only. Job: add time. Steal: label plus one source line. Do not copy: pass archive as firsthand.</li><li><strong>0:45–1:00</strong> | Picture: context: rules/timeline/what happened before. Sound: ambience lowers. Job: give the fact context. Steal: one timeline. Do not copy: a long narration.</li><li><strong>1:00–1:12</strong> | Picture: known/unknown two-column card. Sound: voice reads both columns. Job: show the boundary. Steal: two columns. Do not copy: fill the unknown with speculation.</li><li><strong>1:12–1:25</strong> | Picture: unresolved: unverified point/refused interview. Sound: sync/silence. Job: keep the unknown. Steal: say “we do not know.” Do not copy: music as conspiracy.</li><li><strong>1:25–1:30</strong> | Picture: next: how it will be checked/when updated. Sound: one closing line. Job: give an action. Steal: one concrete check. Do not copy: “stay tuned.”</li></ol><h2>Read the Structure</h2><p>The spine is fact, place, person, archive, context, known/unknown, unresolved, next. It need not tell a complete story; it must show what is certain and what is not.</p><p>Ask only three questions: what proof arrives in the first ten seconds; whether every ten to fifteen seconds adds information; whether the end lands one action, one change, or one question. If any is missing, a 90 sec film falls apart.</p><h2>Budget Order of Magnitude</h2><p>Budget is a rough mainland-China production range, excluding media spend; it is an order of magnitude, not a quote. At the same length, a stage, cast, effects, or music rights can each double the cost.</p><ul><li>Low: RMB 2,000–8,000, one to two people, single camera, one day.</li><li>Mid: RMB 8,000–30,000, three to five people, two cameras, sound, post, one to two days.</li><li>High: RMB 30,000–100,000+, reporter, camera, producer, legal, multiple locations, three to seven days.</li></ul><h2>Three Structures You Can Steal</h2><p>Steal structure, not images. These three still work when you change the subject.</p><ol><li>Open on one verified fact, not viral footage.</li><li>Make known/unknown a two-column card.</li><li>Label every archive shot with date and source.</li></ol><h2>Three Reasons Not to Copy</h2><p>Not “bad,” but built on different conditions; copying exposes your budget, platform, and audience.</p><ol><li>Do not copy breaking-news speed: without verification, speed amplifies error.</li><li>Do not copy emotional music: news is not a tearjerker; music implies a verdict.</li><li>Do not copy archive montage: without labels, archive becomes fake firsthand.</li></ol><h2>Breakdown Exercises</h2><p>Do them before shooting; do not just read. Do the three in order, and the third must become a fifteen-second file.</p><ol><li>Write known/unknown for one trending story; source every known.</li><li>Count labeled archive shots; mark any missing as unverified.</li><li>Compress to thirty seconds: fact, witness, unknown, next.</li></ol>
-<h2>Check</h2><ul><li>The first five seconds are a verified fact.</li><li>The place has three geographic details, not staging.</li><li>Witness is in sync, not concluded for.</li><li>Every archive shot has date and source.</li><li>Context is a timeline, not long narration.</li><li>Known/unknown two-column card appears.</li><li>The end names what is unknown and the next step.</li></ul>
+## Check
+
+<ul><li>The first five seconds are a verified fact.</li><li>The place has three geographic details, not staging.</li><li>Witness is in sync, not concluded for.</li><li>Every archive shot has date and source.</li><li>Context is a timeline, not long narration.</li><li>Known/unknown two-column card appears.</li><li>The end names what is unknown and the next step.</li></ul>
 
 <!-- SOURCES_START -->
 ## References and further reading

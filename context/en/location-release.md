@@ -41,9 +41,25 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: turn Location Release: What the Paper Says from a narrative or concept into one executable work judgement.
+Task：Follow the order and keep a checkable record at each…
 
-Conclusion: A location release states hours, areas, disruption, damage, and footage rights. Confirm the old problem it solved, reproduce it once with the steps, then use the checklist to decide whether to borrow it.
+Conclusion：A location release states hours, areas, disruption, damage, and footage rights.
+
+<p><strong>Steps to run</strong></p>
+1. State dates, hours, and exact areas
+2. State allowed disruption, such as how many passages may be closed
+3. State damage liability, footage use, and an on-site contact
+
+Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
+
+<p><strong>A location release names what, how long and who enters</strong></p>
+<p>Photograph the space before and after. Those two images are worth more than a verbal promise.</p>
+
+<p><strong>Use it today</strong></p>
+<p>Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit it inherited.</li><li>Find one condition it no longer needs and say why.</li><li>Write one thing it still cannot do today.</li></ul>
+
+<p><strong>Source boundary</strong></p>
+<p>This is interpretation, not a primary archive. Check years, people and statutes against the original links in <a href="../../about/">SOURCES.md</a>. A secondhand summary is a lead, not evidence.</p>
 
 ## Conditions
 
@@ -53,33 +69,35 @@ Conclusion: A location release states hours, areas, disruption, damage, and foot
 | Field conditions | Write time, area, disruption, damage liability, and film usage rights. Add a contact | Do not write only “permission to shoot”; without time, area, and damage terms, the set argues. Regional note for US / UK / EU readers This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Film-history examples are kept in their original market context; distribution and rights clearance still follow your local law |
 | Source boundary | Source block and original links | A secondary account is a lead, not evidence |
 
-## Steps to run
+<p>Verbal yes is not a permit. Landlord, property manager, shop owner and neighbors may hold different rights; “I know the owner” does not cover everyone.</p>
 
-1. State dates, hours, and exact areas
-2. State allowed disruption, such as how many passages may be closed
-3. State damage liability, footage use, and an on-site contact
+## Do this
 
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
+<p>Write time, area, disruption, damage liability, and film usage rights. Add a contact.</p>
+
+<p>A location release states shoot time, area, disruption, damage liability, and footage use.</p><ol><li>State dates, hours, and exact areas.</li><li>State allowed disruption, such as how many passages may be closed.</li><li>State damage liability, footage use, and an on-site contact.</li></ol>
 
 ## Worked example
 
-Conditions: a TVCN teaching exercise using today's material to reproduce a historical or conceptual judgement. Not an archive record and not a measurement.
+Conditions: A location release states hours
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | State dates, hours, and exact areas | The action can be restated and its basis identified |
-| 2 | State allowed disruption, such as how many passages may be closed | The action can be restated and its basis identified |
-| 3 | State damage liability, footage use, and an on-site contact | The action can be restated and its basis identified |
+| 1 | State dates, hours, and exact areas | [ ] The release states dates, hours, and exact areas |
+| 2 | State allowed disruption, such as how many passages may be closed | [ ] Disruption has numbers, such as passages closed |
+| 3 | State damage liability, footage use, and an on-site contact | [ ] Damage liability, footage use, and an on-site contact… |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Verbal yes is not a permit. Landlord, property manager, shop owner and neighbors may hold different rights; “I know the owner” does not cover everyone | Check the definition against the source block | Quote only what can be confirmed | The boundary of the claim is explicit |
-| Do not write only “permission to shoot”; without time, area, and damage terms, the set argues. Regional note for US / UK / EU readers This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Film-history examples are kept in their original market context; distribution and rights clearance still follow your local law | Stop the analogy and confirm material and scene | Move to a smaller observation point | Another person can restate the phenomenon |
-| A historical look is borrowed directly into today | Write down the old problem first | Borrow the method, not the conclusion | Today's output still passes the checklist |
+| Verbal yes is not a permit. | State dates, hours, and exact areas. | State allowed disruption, such as how many passages may be… | [ ] The release states dates, hours, and exact areas |
+| Do not write only “permission to shoot”; without time, area… | State damage liability, footage use, and an on-site contact. | Do not write only “permission to shoot”; without time, area… | [ ] Disruption has numbers, such as passages closed |
+| A location release states hours | Follow the order and keep a checkable record at each… | This English page keeps mainland-China examples where they are part… | [ ] Damage liability, footage use, and an on-site contact… |
 
 ## Failure and fix
+
+<p>Do not write only “permission to shoot”; without time, area, and damage terms, the set argues.</p><aside class="regional-note"><p><strong>Regional note for US / UK / EU readers</strong></p><p>This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Film-history examples are kept in their original market context; distribution and rights clearance still follow your local law.</p></aside>
 
 | Symptom | Real cause | Fix |
 |---|---|---|
@@ -87,21 +105,20 @@ Conditions: a TVCN teaching exercise using today's material to reproduce a histo
 | Do not write only “permission to shoot”; without time, area, and damage terms, the set argues. Regional note for US / UK / EU readers This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Film-history examples are kept in their original market context; distribution and rights clearance still follow your local law | Scene or material conditions were ignored | Record conditions and repeat once |
 | Style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
 
-## Acceptance checklist
-
-- [ ] The release states dates, hours, and exact areas
-- [ ] Disruption has numbers, such as passages closed
-- [ ] Damage liability, footage use, and an on-site contact are present
-- [ ] Source boundary and conditions are written down
-
 ## Reusable output
 
 <a href="../../../assets/templates/location-release-record.en.md" download>Download the Location Release: What the Paper Says work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">A location release names what, how long and who enters</h2><p>Photograph the space before and after. Those two images are worth more than a verbal promise.</p><h2 id="section-2">Limits</h2><p>Verbal yes is not a permit. Landlord, property manager, shop owner and neighbors may hold different rights; “I know the owner” does not cover everyone.</p></section><section><h2 id="section-3">On set</h2><p>Write time, area, disruption, damage liability, and film usage rights. Add a contact.</p></section><section><h2 id="section-4">Do this</h2><p>A location release states shoot time, area, disruption, damage liability, and footage use.</p><ol><li>State dates, hours, and exact areas.</li><li>State allowed disruption, such as how many passages may be closed.</li><li>State damage liability, footage use, and an on-site contact.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not write only “permission to shoot”; without time, area, and damage terms, the set argues.</p></section><aside class="regional-note"><p><strong>Regional note for US / UK / EU readers</strong></p><p>This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Film-history examples are kept in their original market context; distribution and rights clearance still follow your local law.</p></aside><section><h2>Use it today</h2><p>Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit it inherited.</li><li>Find one condition it no longer needs and say why.</li><li>Write one thing it still cannot do today.</li></ul></section><section><h2>Source boundary</h2><p>This is interpretation, not a primary archive. Check years, people and statutes against the original links in <a href="../../about/">SOURCES.md</a>. A secondhand summary is a lead, not evidence.</p></section>
-<h2>Check</h2><ul><li>The release states dates, hours, and exact areas.</li><li>Disruption has numbers, such as passages closed.</li><li>Damage liability, footage use, and an on-site contact are present.</li></ul>
+## Check
+
+- [ ] The release states dates, hours, and exact areas
+- [ ] Disruption has numbers, such as passages closed
+- [ ] Damage liability, footage use, and an on-site contact are present
+- [ ] Source boundary and conditions are written down
+
+<ul><li>The release states dates, hours, and exact areas.</li><li>Disruption has numbers, such as passages closed.</li><li>Damage liability, footage use, and an on-site contact are present.</li></ul>
 
 <!-- SOURCES_START -->
 ## References and further reading

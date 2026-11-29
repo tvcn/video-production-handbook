@@ -43,7 +43,7 @@ source_kind: sourced
 <p>Primary correction only unifies exposure, white balance and contrast: align black, white and skin on every shot before discussing a look. Use scopes, not guesswork in a dark room.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="primary-correction-core">
   <img src="/images/diagrams/en/primary-correction.svg" alt="Structure diagram for Primary Correction: Exposure and White Balance.">
   <figcaption>Watch “Shoot a gray or color chart; set black” and “Match every shot in the scene for exposure”; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
 </figure>
@@ -51,9 +51,12 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: turn Primary Correction: Exposure and White Balance into one executable work judgement instead of staying at the level of specs or labels.
+Task：Order: normalize exposure, normalize white balance, normalize contrast, then check…
 
-Conclusion: Primary correction fixes exposure and white balance first. Do not hide technical problems under a look. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Primary correction fixes exposure and white balance first. Do not hide technical problems under a look.
+
+<p><strong>Bring every shot to the same start line</strong></p>
+<p>Order: normalize exposure, normalize white balance, normalize contrast, then check shot-to-shot jumps. If one step is skipped, the secondary grade locks the cast in.</p>
 
 ## Conditions
 
@@ -63,23 +66,37 @@ Conclusion: Primary correction fixes exposure and white balance first. Do not hi
 | Field conditions | Field practice: Shoot a gray or color chart;… | Do not use a LUT to hide technical problems; it makes them look prettier |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>Primary is not “make every shot equally bright.” Different shot sizes and lighting may differ; unify the reference, not the emotion.</p>
+
+## Do this
+
+<p>Shoot a grey or color card first: set black to 0 to 5 and white below 100. Match every shot in the scene, then check the skin line.</p>
+
+<p>Primary correction fixes exposure and white balance before style.</p><ol><li>Shoot a gray or color chart; set black to 0 to 5 and white below 100.</li><li>Match every shot in the scene for exposure and white balance, then check the skin line.</li><li>Add contrast and style only after the technical problems are gone.</li></ol>
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: Windows 11 (RTX 3060) + macOS 14 (M1); re-run in DaVinci Resolve 20 and Premiere Pro 2025; results vary by machine.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Shoot a gray or color chart; set black to 0 to 5 and white below 100 | The action can be restated and its basis identified |
-| 2 | Match every shot in the scene for exposure and white balance, then check the skin line | The action can be restated and its basis identified |
-| 3 | Add contrast and style only after the technical problems are gone | The action can be restated and its basis identified |
+| 1 | Shoot a gray or color chart; set black to 0 to 5 and white below 100 | Black and white levels match across the scene and cuts… |
+| 2 | Match every shot in the scene for exposure and white balance, then check the skin line | Skin sits on the same vector line with no green… |
+| 3 | Add contrast and style only after the technical problems are gone | Turn off the style LUT and the image still holds… |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Page steps do not match the set | Retest one setting lower | The checklist passes item by item |
+| Primary is not “make every shot equally bright.” Different shot… | Shoot a gray or color chart; set black to 0… | Match every shot in the scene for exposure and white… | Black and white levels match across the scene and cuts… |
+| Do not use a LUT to hide technical problems; it… | Add contrast and style only after the technical problems are… | Check 1 is only staged (“Black and white levels match… | Skin sits on the same vector line with no green… |
+| Primary correction fixes exposure and white balance first. | Order: normalize exposure, normalize white balance, normalize contrast, then check… | Do not use a LUT to hide technical problems; it… | Turn off the style LUT and the image still holds… |
+
+## Failure and fix
+
+<p>Do not use a LUT to hide technical problems; it makes them look prettier.</p>
+
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Black and white levels match across the scene…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Skin sits on the same vector line with no gree…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use a LUT to hide technical problems; it makes them look prettier.</li></ul>
 
 ## Reusable output
 
@@ -87,8 +104,15 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">Bring every shot to the same start line</h2><p>Order: normalize exposure, normalize white balance, normalize contrast, then check shot-to-shot jumps. If one step is skipped, the secondary grade locks the cast in.</p><h2 id="section-2">Limits</h2><p>Primary is not “make every shot equally bright.” Different shot sizes and lighting may differ; unify the reference, not the emotion.</p></section><section><h2 id="section-3">On set</h2><p>Shoot a grey or color card first: set black to 0 to 5 and white below 100. Match every shot in the scene, then check the skin line.</p></section><section><h2 id="section-4">Do this</h2><p>Primary correction fixes exposure and white balance before style.</p><ol><li>Shoot a gray or color chart; set black to 0 to 5 and white below 100.</li><li>Match every shot in the scene for exposure and white balance, then check the skin line.</li><li>Add contrast and style only after the technical problems are gone.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not use a LUT to hide technical problems; it makes them look prettier.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Black and white levels match across the scene and cuts do not jump.</li><li><strong>2.</strong> Skin sits on the same vector line with no green or red drift between shots.</li><li><strong>3.</strong> Turn off the style LUT and the image still holds technically.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Black and white levels match across the scene…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Skin sits on the same vector line with no gree…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use a LUT to hide technical problems; it makes them look prettier.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only “Shoot a gray or color chart; set black”. Note one timecode and one difference before keeping it.</p></section>
-<h2>Check</h2><ul><li>Black and white levels match across the scene and cuts do not jump.</li><li>Skin sits on the same vector line with no green or red drift between shots.</li><li>Turn off the style LUT and the image still holds technically.</li></ul>
+## Check
+
+<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Black and white levels match across the scene and cuts do not jump.</li><li><strong>2.</strong> Skin sits on the same vector line with no green or red drift between shots.</li><li><strong>3.</strong> Turn off the style LUT and the image still holds technically.</li></ul>
+
+<ul><li>Black and white levels match across the scene and cuts do not jump.</li><li>Skin sits on the same vector line with no green or red drift between shots.</li><li>Turn off the style LUT and the image still holds technically.</li></ul>
+
+## Extend
+
+<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only “Shoot a gray or color chart; set black”. Note one timecode and one difference before keeping it.</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

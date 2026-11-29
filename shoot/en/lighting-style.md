@@ -42,7 +42,7 @@ source_kind: sourced
 <p>Lighting style is not a preset. Set the ratio—how many stops between face highlight and shadow; then direction—where the key comes from; then color—warm, cool or mixed. With those three, the style repeats.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="lighting-style-core">
   <img src="/images/diagrams/en/lighting-style.svg" alt="Structure diagram for Lighting Style: Soft, Hard, Natural.">
   <figcaption>Watch “Choose one reference: soft source, hard source, or” and “Shoot three intensities from that direction and compare”; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
@@ -50,9 +50,12 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: turn Lighting Style: Soft, Hard, Natural into one executable work judgement instead of staying at the level of specs or labels.
+Task：Read references for direction, shadow hardness and face brightness, not…
 
-Conclusion: Pick one direction first: soft, hard, or natural. All three at once means no attitude. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Pick one direction first: soft, hard, or natural. All three at once means no attitude.
+
+<p><strong>Style starts with ratio, then color</strong></p>
+<p>Read references for direction, shadow hardness and face brightness, not only tone. Tone can be graded; position cannot.</p>
 
 ## Conditions
 
@@ -62,23 +65,37 @@ Conclusion: Pick one direction first: soft, hard, or natural. All three at once 
 | Field conditions | Field practice: Choose one reference: soft… | Do not open three lamps at once; without direction, three lamps only make it brighter |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>Style is not a new look every scene. The film needs one ratio through-line; changing every scene reads as chaos.</p>
+
+## Do this
+
+<p>Pick one reference: soft, hard, or window light. Use one direction and shoot three versions at different strengths; choose the take where the face has the most shape.</p>
+
+<p>Pick one lighting direction first: soft, hard, or natural. Then adjust brightness. Wanting all three leaves the face without an attitude.</p><ol><li>Choose one reference: soft source, hard source, or window light, and use one direction only.</li><li>Shoot three intensities from that direction and compare facial structure.</li><li>Pick the take with the clearest structure, then decide whether the shadow needs fill.</li></ol>
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: Windows 11 workstation; Sony FX3 / Canon R5 public menus and samples; lens claims follow page labels, not every lens tested.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Choose one reference: soft source, hard source, or window light, and use one direction only | The action can be restated and its basis identified |
-| 2 | Shoot three intensities from that direction and compare facial structure | The action can be restated and its basis identified |
-| 3 | Pick the take with the clearest structure, then decide whether the shadow needs fill | The action can be restated and its basis identified |
+| 1 | Choose one reference: soft source, hard source, or window light, and use one direction only | All three stills share one key direction; three styles are… |
+| 2 | Shoot three intensities from that direction and compare facial structure | You can name the intensity with the clearest facial structure… |
+| 3 | Pick the take with the clearest structure, then decide whether the shadow needs fill | Shadows keep detail without being flattened by fill. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+| Style is not a new look every scene. | Choose one reference: soft source, hard source, or window light… | Shoot three intensities from that direction and compare facial structure. | All three stills share one key direction; three styles are… |
+| Do not open three lamps at once; without direction, three… | Pick the take with the clearest structure, then decide whether… | Check 1 is only staged (“All three stills share one… | You can name the intensity with the clearest facial structure… |
+| Pick one direction first: soft | Read references for direction, shadow hardness and face brightness, not… | Do not open three lamps at once; without direction, three… | Shadows keep detail without being flattened by fill. |
+
+## Failure and fix
+
+<p>Do not open three lamps at once; without direction, three lamps only make it brighter.</p>
+
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“All three stills share one key direction; thre…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“You can name the intensity with the clearest f…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not open three lamps at once; without direction, three lamps only make it brighter.</li></ul>
 
 ## Reusable output
 
@@ -86,8 +103,15 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">Style starts with ratio, then color</h2><p>Read references for direction, shadow hardness and face brightness, not only tone. Tone can be graded; position cannot.</p><h2 id="section-2">Limits</h2><p>Style is not a new look every scene. The film needs one ratio through-line; changing every scene reads as chaos.</p></section><section><h2 id="section-3">On set</h2><p>Pick one reference: soft, hard, or window light. Use one direction and shoot three versions at different strengths; choose the take where the face has the most shape.</p></section><section><h2 id="section-4">Do this</h2><p>Pick one lighting direction first: soft, hard, or natural. Then adjust brightness. Wanting all three leaves the face without an attitude.</p><ol><li>Choose one reference: soft source, hard source, or window light, and use one direction only.</li><li>Shoot three intensities from that direction and compare facial structure.</li><li>Pick the take with the clearest structure, then decide whether the shadow needs fill.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not open three lamps at once; without direction, three lamps only make it brighter.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> All three stills share one key direction; three styles are not mixed on one face.</li><li><strong>2.</strong> You can name the intensity with the clearest facial structure and say why.</li><li><strong>3.</strong> Shadows keep detail without being flattened by fill.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“All three stills share one key direction; thre…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“You can name the intensity with the clearest f…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not open three lamps at once; without direction, three lamps only make it brighter.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only “Choose one reference: soft source, hard source, or”. Compare highlights, skin and background; keep the one that is editable.</p></section>
-<h2>Check</h2><ul><li>All three stills share one key direction; three styles are not mixed on one face.</li><li>You can name the intensity with the clearest facial structure and say why.</li><li>Shadows keep detail without being flattened by fill.</li></ul>
+## Check
+
+<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> All three stills share one key direction; three styles are not mixed on one face.</li><li><strong>2.</strong> You can name the intensity with the clearest facial structure and say why.</li><li><strong>3.</strong> Shadows keep detail without being flattened by fill.</li></ul>
+
+<ul><li>All three stills share one key direction; three styles are not mixed on one face.</li><li>You can name the intensity with the clearest facial structure and say why.</li><li>Shadows keep detail without being flattened by fill.</li></ul>
+
+## Extend
+
+<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only “Choose one reference: soft source, hard source, or”. Compare highlights, skin and background; keep the one that is editable.</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

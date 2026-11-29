@@ -38,7 +38,7 @@ source_kind: sourced
 <p>Zero budget can shoot a small space, few characters, natural light, short runtime. Compress the script to one room, two people, one afternoon; do not keep five locations and call it low budget.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="method-no-budget-core">
   <img src="/images/diagrams/en/method-no-budget.svg" alt="Structure diagram for Your Budget Is Zero.">
   <figcaption>Watch “Reduce the script to one or two locations” and “Use available light, existing rooms, a phone, or”; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
@@ -46,9 +46,34 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: turn Your Budget Is Zero into one executable work judgement instead of staying at the level of specs or labels.
+Task：Spend on what the audience feels most: sound, actors, one…
 
-Conclusion: Cut scale, not structure; a simple film you can finish beats a better one you cannot. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Cut scale, not structure; a simple film you can finish beats a better one you cannot.
+
+<p><strong>With no budget, change scale, not standards</strong></p>
+<p>Spend on what the audience feels most: sound, actors, one key prop. Do not spread it evenly across gear.</p>
+
+<p><strong>Zero-budget projects start with what you will not do</strong></p>
+<p>Zero budget is not “free filming.” It is trading existing resources for a presentable result. Before starting, write three boundaries: no gear rental, no paid talent, no exterior; or keep only one. Clear boundaries make completion possible.</p>
+<div class="table-scroll"><table class="data-table"><thead><tr><th>Resource</th><th>What it trades for</th><th>Cost</th></tr></thead><tbody>
+<tr><td>Your skill</td><td>A 30-second film for the other side</td><td>Time, not cash</td></tr>
+<tr><td>Their location or product</td><td>A free set and props</td><td>A usable film in return</td></tr>
+<tr><td>Platform or community</td><td>Reach, cross-promotion, feedback</td><td>Not guaranteed clients</td></tr>
+</tbody></table></div>
+<h3>The right goal for zero budget</h3>
+<p>Not “a big film,” but “one complete process.” Cut scope to one location, one camera, one finished piece, one revision. Use a phone or the camera you own; do not chase specs. Spend the time on script, location sound and edit rhythm.</p>
+<h3>Three zero-budget jobs to refuse</h3>
+<ul><li>A commercial brand that says “show us the result, then we'll talk money.” That is a spec pitch, not a collaboration.</li><li>A project that asks you to front location, gear or talent costs. Zero budget is not zero cost.</li><li>Client owns all rights and asks for unlimited revisions. With no budget, lock scope even harder.</li></ul>
+<p>If you do it, sign a one-page memo: who contributes what, where the film can be used, how credit reads, and when it ends. A zero-budget project still needs a delivery date, or it never ends.</p>
+
+<p><strong>Alternative</strong></p>
+<p>If “Locations and characters are reduced to one or two” is not the main problem, start with “The film is finished with available light, existing rooms, a phone, or borrowed gear”; only upgrade after both hold.</p>
+
+<p><strong>60-second test</strong></p>
+<p>Run one 60-second test against check 1: Locations and characters are reduced to one or two. If check 2 (The film is finished with available light, existing rooms, a phone, or borrowed gear) does not change, do not add gear or budget.</p>
+
+<p><strong>When not to use</strong></p>
+<p>This page only covers “Your Budget Is Zero”; it does not replace You Have No Coverage, You Have No Lights, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
 
 ## Conditions
 
@@ -58,17 +83,35 @@ Conclusion: Cut scale, not structure; a simple film you can finish beats a bette
 | Field conditions | Field practice: A commercial brand that say… | Do not hide behind “we will shoot it when we have money.” Make a version you can deliver now. Boundary This page only covers “Your Budget Is Zero”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>Low cost is not roughness. The image can be simple, but sound must be audible and the story must change. Those are the floor, not budget lines.</p>
+
+## Do this
+
+<p>Cut crowds, night exteriors, and vehicles. Rewrite with one room, two people, one prop.</p>
+
+<p>With zero budget, cut scale, not structure. A simple story you can finish beats a better story you cannot afford to shoot.</p><ol><li>Reduce the script to one or two locations and one or two characters.</li><li>Use available light, existing rooms, a phone, or borrowed gear.</li><li>Spend what is left on sound and a meal for the crew; finishing is the priority.</li></ol>
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: Cut scale
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | A commercial brand that says “show us the result, then we'll talk money.” That is a spec pitch, not a collaboration | The action can be restated and its basis identified |
-| 2 | A project that asks you to front location, gear or talent costs. Zero budget is not zero cost | The action can be restated and its basis identified |
-| 3 | Client owns all rights and asks for unlimited revisions. With no budget, lock scope even harder | The action can be restated and its basis identified |
+| 1 | A commercial brand that says “show us the result, then we'll talk money.” That is a spec pitch, not a collaboration | Locations and characters are reduced to one or two. |
+| 2 | A project that asks you to front location, gear or talent costs. Zero budget is not zero cost | The film is finished with available light, existing rooms, a… |
+| 3 | Client owns all rights and asks for unlimited revisions. With no budget, lock scope even harder | Sound is clean, the crew ate, and the film can… |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Low cost is not roughness. | Reduce the script to one or two locations and one… | Use available light, existing rooms, a phone, or borrowed gear. | Locations and characters are reduced to one or two. |
+| Do not hide behind “we will shoot it when we… | Spend what is left on sound and a meal for… | Do not hide behind “we will shoot it when we… | The film is finished with available light, existing rooms, a… |
+| Cut scale | Spend on what the audience feels most: sound, actors, one… | This page only covers “Your Budget Is Zero”; it does… | Sound is clean, the crew ate, and the film can… |
 
 ## Failure and fix
+
+<p>Do not hide behind “we will shoot it when we have money.” Make a version you can deliver now.</p><p><strong>Boundary</strong></p><p>This page only covers “Your Budget Is Zero”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first.</p>
 
 | Symptom | Real cause | Fix |
 |---|---|---|
@@ -82,19 +125,9 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">With no budget, change scale, not standards</h2><p>Spend on what the audience feels most: sound, actors, one key prop. Do not spread it evenly across gear.</p><h2 id="section-2">Limits</h2><p>Low cost is not roughness. The image can be simple, but sound must be audible and the story must change. Those are the floor, not budget lines.</p><h2 id="section-3">Zero-budget projects start with what you will not do</h2>
-<p>Zero budget is not “free filming.” It is trading existing resources for a presentable result. Before starting, write three boundaries: no gear rental, no paid talent, no exterior; or keep only one. Clear boundaries make completion possible.</p>
-<div class="table-scroll"><table class="data-table"><thead><tr><th>Resource</th><th>What it trades for</th><th>Cost</th></tr></thead><tbody>
-<tr><td>Your skill</td><td>A 30-second film for the other side</td><td>Time, not cash</td></tr>
-<tr><td>Their location or product</td><td>A free set and props</td><td>A usable film in return</td></tr>
-<tr><td>Platform or community</td><td>Reach, cross-promotion, feedback</td><td>Not guaranteed clients</td></tr>
-</tbody></table></div>
-<h3>The right goal for zero budget</h3>
-<p>Not “a big film,” but “one complete process.” Cut scope to one location, one camera, one finished piece, one revision. Use a phone or the camera you own; do not chase specs. Spend the time on script, location sound and edit rhythm.</p>
-<h3>Three zero-budget jobs to refuse</h3>
-<ul><li>A commercial brand that says “show us the result, then we'll talk money.” That is a spec pitch, not a collaboration.</li><li>A project that asks you to front location, gear or talent costs. Zero budget is not zero cost.</li><li>Client owns all rights and asks for unlimited revisions. With no budget, lock scope even harder.</li></ul>
-<p>If you do it, sign a one-page memo: who contributes what, where the film can be used, how credit reads, and when it ends. A zero-budget project still needs a delivery date, or it never ends.</p></section><section><h2 id="section-4">On set</h2><p>Cut crowds, night exteriors, and vehicles. Rewrite with one room, two people, one prop.</p></section><section><h2 id="section-5">Do this</h2><p>With zero budget, cut scale, not structure. A simple story you can finish beats a better story you cannot afford to shoot.</p><ol><li>Reduce the script to one or two locations and one or two characters.</li><li>Use available light, existing rooms, a phone, or borrowed gear.</li><li>Spend what is left on sound and a meal for the crew; finishing is the priority.</li></ol></section><section><h2 id="section-6">Avoid</h2><p>Do not hide behind “we will shoot it when we have money.” Make a version you can deliver now.</p></section><section><p><strong>Boundary</strong></p><p>This page only covers “Your Budget Is Zero”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first.</p></section><section><h2>Alternative</h2><p>If “Locations and characters are reduced to one or two” is not the main problem, start with “The film is finished with available light, existing rooms, a phone, or borrowed gear”; only upgrade after both hold.</p></section><section><h2>60-second test</h2><p>Run one 60-second test against check 1: Locations and characters are reduced to one or two. If check 2 (The film is finished with available light, existing rooms, a phone, or borrowed gear) does not change, do not add gear or budget.</p></section><section><h2>When not to use</h2><p>This page only covers “Your Budget Is Zero”; it does not replace You Have No Coverage, You Have No Lights, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section>
-<h2>Check</h2><ul><li>Locations and characters are reduced to one or two.</li><li>The film is finished with available light, existing rooms, a phone, or borrowed gear.</li><li>Sound is clean, the crew ate, and the film can be delivered.</li></ul>
+## Check
+
+<ul><li>Locations and characters are reduced to one or two.</li><li>The film is finished with available light, existing rooms, a phone, or borrowed gear.</li><li>Sound is clean, the crew ate, and the film can be delivered.</li></ul>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

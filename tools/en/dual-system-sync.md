@@ -36,7 +36,7 @@ sources:
 <p>Dual-system sync claps first, then checks timecode; both must align before post stops listening shot by shot.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="dual-system-sync-core">
   <img src="/images/diagrams/en/dual-system-sync.svg" alt="Structure diagram for Dual-System Sync: Clap and Timecode.">
   <figcaption>Watch “Clap three times while the recorder runs.” and “Sync by waveform, then by timecode.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
@@ -44,9 +44,24 @@ sources:
 
 ## Start with the answer
 
-Task: turn Dual-System Sync: Clap and Timecode into one executable work judgement instead of staying at the level of specs or labels.
+Task：For “Dual-System Sync: Clap and Timecode”, check three directions first.…
 
-Conclusion: Clap first, then timecode; when both match, post does not have to listen to every take. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Clap first, then timecode; when both match, post does not have to listen to every take.
+
+<p><strong>Three causes</strong></p>
+<p>For “Dual-System Sync: Clap and Timecode”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Cause</th><th>Signal on set</th><th>Five-minute test</th></tr></thead><tbody><tr><td>No clap</td><td>Camera and recorder share no marker, so sync is a guess</td><td>Clap before rolling; capture it in picture and sound</td></tr><tr><td>Timecode not synced</td><td>Wrong jam or frame rate makes drift grow</td><td>Jam once before the shoot</td></tr><tr><td>Wrong sample rate</td><td>48kHz and 44.1kHz mixed together change pitch</td><td>Use 48kHz throughout</td></tr></tbody></table></div>
+
+<p><strong>On-set diagnosis</strong></p>
+<ol><li>Align the clap in the NLE and check whether the waveform peak meets the picture.</li><li>Check frame rate and sample rate before aligning; unify first.</li><li>Inspect the last section for drift; drift means timecode or clock trouble.</li></ol>
+
+<p><strong>Fix</strong></p>
+<p>Dual-system sync does not rely on ears; it relies on a shared marker. A clap is the cheapest timecode; a timecode box is the steadier version.</p><ol><li>Clap for three seconds before every take and keep it in picture and sound.</li><li>When using timecode, jam before the shoot and check again at wrap.</li><li>Use 48kHz/24-bit and record a camera reference track.</li><li>After syncing, check the whole take, especially the last section.</li></ol>
+
+<p><strong>One line for the set</strong></p>
+<p>No clap means no evidence; no timecode means no certainty.</p>
+
+<p><strong>Boundary</strong></p>
+<p>This page only covers “Dual-System Sync: Clap and Timecode”; it does not replace Export Failure Fix: Codec, Disk, Permission, H.264 Export: Bitrate and Compatibility, Dual-System Sound: Slate and Timecode. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
 
 ## Conditions
 
@@ -56,16 +71,50 @@ Conclusion: Clap first, then timecode; when both match, post does not have to li
 | Field conditions | Field practice: Clap three times while the… | Do not clap only once; if it misses, there is no second reference |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+## Do this
+
+<p>Clap three times and record it on the recorder. Sync by waveform, then timecode, and keep drift under one frame.</p>
+
+<ol><li>Clap three times while the recorder runs.</li><li>Sync by waveform, then by timecode.</li><li>Pass only under one frame of drift.</li></ol>
+
+## Worked example
+
+Reproduce once with this page's object: Clap three times while the recorder runs.
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| This page only covers “Dual-System Sync: Clap and Timecode”; it… | Clap three times while the recorder runs. | Sync by waveform, then by timecode. | Three claps are recorded by both camera and recorder. |
+| Do not clap only once; if it misses, there is… | Pass only under one frame of drift. | Check 1 is only staged (“Three claps are recorded by… | Waveform and timecode alignment are both performed. |
+| Clap first | For “Dual-System Sync: Clap and Timecode”, check three directions first.… | With “Dual-System Sync: Clap and Timecode”, these three moves make… | The two tracks drift under one frame. |
+
+## Failure and fix
+
+<p>Do not clap only once; if it misses, there is no second reference.</p>
+
+<p>With “Dual-System Sync: Clap and Timecode”, these three moves make it worse. Pick one replacement action and do not change three variables at once.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Failure</th><th>Why it gets worse</th><th>Replace with</th></tr></thead><tbody><tr><td>Align by ear</td><td>Two or three frames off reads as bad lip-sync</td><td>Clap/timecode</td></tr><tr><td>Check only the start</td><td>The head syncs and the tail drifts</td><td>Check the end</td></tr><tr><td>Ignore sample rate</td><td>Pitch rises or falls</td><td>Use 48kHz</td></tr></tbody></table></div>
+
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Three claps are recorded by both camera and re…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Waveform and timecode alignment are both perfo…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not clap only once; if it misses, there is no second reference.</li></ul>
+
 ## Reusable output
 
 <a href="../../assets/templates/dual-system-sync-record.en.md" download>Download the Dual-System Sync: Clap and Timecode work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">On set</h2><p>Clap three times and record it on the recorder. Sync by waveform, then timecode, and keep drift under one frame.</p></section><section><h2 id="section-2">Do this</h2><ol><li>Clap three times while the recorder runs.</li><li>Sync by waveform, then by timecode.</li><li>Pass only under one frame of drift.</li></ol></section><section><h2 id="section-3">Avoid</h2><p>Do not clap only once; if it misses, there is no second reference.</p></section><section><h2 id="section-4">Three causes</h2><p>For “Dual-System Sync: Clap and Timecode”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Cause</th><th>Signal on set</th><th>Five-minute test</th></tr></thead><tbody><tr><td>No clap</td><td>Camera and recorder share no marker, so sync is a guess</td><td>Clap before rolling; capture it in picture and sound</td></tr><tr><td>Timecode not synced</td><td>Wrong jam or frame rate makes drift grow</td><td>Jam once before the shoot</td></tr><tr><td>Wrong sample rate</td><td>48kHz and 44.1kHz mixed together change pitch</td><td>Use 48kHz throughout</td></tr></tbody></table></div></section><section><h2 id="section-5">On-set diagnosis</h2><ol><li>Align the clap in the NLE and check whether the waveform peak meets the picture.</li><li>Check frame rate and sample rate before aligning; unify first.</li><li>Inspect the last section for drift; drift means timecode or clock trouble.</li></ol></section><section><h2 id="section-6">Fix</h2><p>Dual-system sync does not rely on ears; it relies on a shared marker. A clap is the cheapest timecode; a timecode box is the steadier version.</p><ol><li>Clap for three seconds before every take and keep it in picture and sound.</li><li>When using timecode, jam before the shoot and check again at wrap.</li><li>Use 48kHz/24-bit and record a camera reference track.</li><li>After syncing, check the whole take, especially the last section.</li></ol></section><section><h2 id="section-7">Failure cases</h2><p>With “Dual-System Sync: Clap and Timecode”, these three moves make it worse. Pick one replacement action and do not change three variables at once.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Failure</th><th>Why it gets worse</th><th>Replace with</th></tr></thead><tbody><tr><td>Align by ear</td><td>Two or three frames off reads as bad lip-sync</td><td>Clap/timecode</td></tr><tr><td>Check only the start</td><td>The head syncs and the tail drifts</td><td>Check the end</td></tr><tr><td>Ignore sample rate</td><td>Pitch rises or falls</td><td>Use 48kHz</td></tr></tbody></table></div></section><section><h2 id="section-8">Acceptance table</h2><p>Acceptance is not “it feels better”; all four must be identifiable, playable and logged.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Log</th></tr></thead><tbody><tr><td>Clap</td><td>Every take has a shared marker</td><td>Footage check</td></tr><tr><td>Timecode</td><td>Start/end within one frame</td><td>Timecode readout</td></tr><tr><td>Sample rate</td><td>All 48kHz/24-bit</td><td>MediaInfo</td></tr><tr><td>Full length</td><td>The last section remains in sync</td><td>Play the end</td></tr></tbody></table></div></section><section><h2 id="section-9">One line for the set</h2><p>No clap means no evidence; no timecode means no certainty.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Three claps are recorded by both camera and recorder.</li><li><strong>2.</strong> Waveform and timecode alignment are both performed.</li><li><strong>3.</strong> The two tracks drift under one frame.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Three claps are recorded by both camera and re…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Waveform and timecode alignment are both perfo…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not clap only once; if it misses, there is no second reference.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “Clap three times while the recorder runs.”. Record two numbers: what you need and what the gear actually gives.</p></section>
-<h2>Check</h2><ul><li>Three claps are recorded by both camera and recorder.</li><li>Waveform and timecode alignment are both performed.</li><li>The two tracks drift under one frame.</li></ul>
+## Check
 
-<section><h2>Boundary</h2><p>This page only covers “Dual-System Sync: Clap and Timecode”; it does not replace Export Failure Fix: Codec, Disk, Permission, H.264 Export: Bitrate and Compatibility, Dual-System Sound: Slate and Timecode. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section>
+<p>Acceptance is not “it feels better”; all four must be identifiable, playable and logged.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Log</th></tr></thead><tbody><tr><td>Clap</td><td>Every take has a shared marker</td><td>Footage check</td></tr><tr><td>Timecode</td><td>Start/end within one frame</td><td>Timecode readout</td></tr><tr><td>Sample rate</td><td>All 48kHz/24-bit</td><td>MediaInfo</td></tr><tr><td>Full length</td><td>The last section remains in sync</td><td>Play the end</td></tr></tbody></table></div>
+
+<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Three claps are recorded by both camera and recorder.</li><li><strong>2.</strong> Waveform and timecode alignment are both performed.</li><li><strong>3.</strong> The two tracks drift under one frame.</li></ul>
+
+<ul><li>Three claps are recorded by both camera and recorder.</li><li>Waveform and timecode alignment are both performed.</li><li>The two tracks drift under one frame.</li></ul>
+
+## Extend
+
+<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “Clap three times while the recorder runs.”. Record two numbers: what you need and what the gear actually gives.</p>
+
 <!-- SOURCES_START -->
 ## References and further reading
 

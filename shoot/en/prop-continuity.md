@@ -36,7 +36,7 @@ sources:
 <p>Photograph the full prop layout before each scene: position, count, state—water level, ash, papers, wounds. Reset against the photo before every setup; do not rely on actor or script-supervisor memory.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="prop-continuity-core">
   <img src="/images/diagrams/en/prop-continuity.svg" alt="Structure diagram for Prop Continuity: Photograph the Table.">
   <figcaption>Watch “Photograph the table, hands, and wardrobe before the” and “Shoot the same frames at the end of”; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
@@ -44,9 +44,12 @@ sources:
 
 ## Start with the answer
 
-Task: turn Prop Continuity: Photograph the Table into one executable work judgement instead of staying at the level of specs or labels.
+Task：Keep doubles of consumables: food, drinks, cigarettes, breakables.
 
-Conclusion: Continuity lives in photos: shoot the table, hands, and wardrobe before and after the take. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Continuity lives in photos: shoot the table, hands, and wardrobe before and after the take.
+
+<p><strong>Prop continuity uses photos and a sheet, not memory</strong></p>
+<p>Keep doubles of consumables: food, drinks, cigarettes, breakables. Every take starts from the same state.</p>
 
 ## Conditions
 
@@ -56,23 +59,37 @@ Conclusion: Continuity lives in photos: shoot the table, hands, and wardrobe bef
 | Field conditions | Field practice: Photograph the table, hands… | Do not trust memory for cups and wardrobe; photos are more reliable |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>Continuity is not OCD. The audience will not count water level, but they feel “that changed.” Protect only what they notice.</p>
+
+## Do this
+
+<p>Photograph the tabletop, the hands, and the wardrobe before rolling. Repeat at the end of every scene, including which way the cup handle faces.</p>
+
+<p>Prop continuity lives in photos: shoot the table, hands, and wardrobe before rolling and again at wrap.</p><ol><li>Photograph the table, hands, and wardrobe before the take, noting the cup handle direction.</li><li>Shoot the same frames at the end of each scene and compare side by side.</li><li>If something moved, reset it or shoot an insert that hides the break.</li></ol>
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: Continuity lives in photos: shoot the table
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Photograph the table, hands, and wardrobe before the take, noting the cup handle direction | The action can be restated and its basis identified |
-| 2 | Shoot the same frames at the end of each scene and compare side by side | The action can be restated and its basis identified |
-| 3 | If something moved, reset it or shoot an insert that hides the break | The action can be restated and its basis identified |
+| 1 | Photograph the table, hands, and wardrobe before the take, noting the cup handle direction | Cup handle, collar, and table objects face the same way… |
+| 2 | Shoot the same frames at the end of each scene and compare side by side | Every scene has before-and-after continuity photos. |
+| 3 | If something moved, reset it or shoot an insert that hides the break | A break is either reset or covered by an insert… |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+| Continuity is not OCD. | Photograph the table, hands, and wardrobe before the take, noting… | Shoot the same frames at the end of each scene… | Cup handle, collar, and table objects face the same way… |
+| Do not trust memory for cups and wardrobe; photos are… | If something moved, reset it or shoot an insert that… | Check 1 is only staged (“Cup handle, collar, and table… | Every scene has before-and-after continuity photos. |
+| Continuity lives in photos: shoot the table | Keep doubles of consumables: food, drinks, cigarettes, breakables. | Do not trust memory for cups and wardrobe; photos are… | A break is either reset or covered by an insert… |
+
+## Failure and fix
+
+<p>Do not trust memory for cups and wardrobe; photos are more reliable.</p>
+
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Cup handle, collar, and table objects face the…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Every scene has before-and-after continuity ph…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not trust memory for cups and wardrobe; photos are more reliable.</li></ul>
 
 ## Reusable output
 
@@ -80,8 +97,15 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">Prop continuity uses photos and a sheet, not memory</h2><p>Keep doubles of consumables: food, drinks, cigarettes, breakables. Every take starts from the same state.</p><h2 id="section-2">Limits</h2><p>Continuity is not OCD. The audience will not count water level, but they feel “that changed.” Protect only what they notice.</p></section><section><h2 id="section-3">On set</h2><p>Photograph the tabletop, the hands, and the wardrobe before rolling. Repeat at the end of every scene, including which way the cup handle faces.</p></section><section><h2 id="section-4">Do this</h2><p>Prop continuity lives in photos: shoot the table, hands, and wardrobe before rolling and again at wrap.</p><ol><li>Photograph the table, hands, and wardrobe before the take, noting the cup handle direction.</li><li>Shoot the same frames at the end of each scene and compare side by side.</li><li>If something moved, reset it or shoot an insert that hides the break.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not trust memory for cups and wardrobe; photos are more reliable.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Cup handle, collar, and table objects face the same way across cuts.</li><li><strong>2.</strong> Every scene has before-and-after continuity photos.</li><li><strong>3.</strong> A break is either reset or covered by an insert, not ignored.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Cup handle, collar, and table objects face the…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Every scene has before-and-after continuity ph…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not trust memory for cups and wardrobe; photos are more reliable.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only “Photograph the table, hands, and wardrobe before the”. Compare highlights, skin and background; keep the one that is editable.</p></section>
-<h2>Check</h2><ul><li>Cup handle, collar, and table objects face the same way across cuts.</li><li>Every scene has before-and-after continuity photos.</li><li>A break is either reset or covered by an insert, not ignored.</li></ul>
+## Check
+
+<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Cup handle, collar, and table objects face the same way across cuts.</li><li><strong>2.</strong> Every scene has before-and-after continuity photos.</li><li><strong>3.</strong> A break is either reset or covered by an insert, not ignored.</li></ul>
+
+<ul><li>Cup handle, collar, and table objects face the same way across cuts.</li><li>Every scene has before-and-after continuity photos.</li><li>A break is either reset or covered by an insert, not ignored.</li></ul>
+
+## Extend
+
+<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only “Photograph the table, hands, and wardrobe before the”. Compare highlights, skin and background; keep the one that is editable.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading

@@ -32,7 +32,7 @@ sources:
 ---
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="event-breakdown-core">
   <img src="/images/diagrams/en/event-breakdown.svg" alt="Event Breakdown: Make a Live Event Clear in Ninety Seconds: timecode, structure, and budget worksheet">
   <figcaption>The diagram is an entry point: watch the timecodes, then use the checks at the end.</figcaption>
 </figure>
@@ -40,10 +40,33 @@ sources:
 
 ## Start with the answer
 
-Task: turn  into one executable work judgement instead of staying at the level of specs or labels.
+Task：Fix three variables: ninety seconds, Channels/institutional, and the goal is…
 
-Conclusion:  See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：An eight-beat breakdown of a ninety-second event film: arrival, scale, key moment, detail, people, climax, aftermath, end card.
 
+<p><strong>Fix Three Variables First</strong></p>
+<p>Fix three variables: ninety seconds, Channels/institutional, and the goal is “let people who were absent know what happened.” The trap is a schedule record; find the key moment, then reactions.</p><blockquote><p><strong>Sample note:</strong> the timecodes below are a teaching sample for this format's usual length. They do not correspond to one specific film and are not frame-accurate analysis. Use the same positions on your own film; do not treat these beats as the only answer.</p></blockquote>
+
+<p><strong>Timecode Breakdown: 8 Beats</strong></p>
+<p>Watch in order; do not read commentary first. For each beat record four things: picture, sound, job, and steal or do-not-copy.</p><ol class="timecode-list"><li><strong>0:00–0:05</strong> | Picture: arrival: door, check-in, first look. Sound: event ambience. Job: bring viewers into the space. Steal: enter through an action. Do not copy: drone wide.</li><li><strong>0:05–0:15</strong> | Picture: scale: three things show crowd/set/theme. Sound: ambience plus one line. Job: how big, what is it. Steal: three details. Do not copy: a statistics caption.</li><li><strong>0:15–0:30</strong> | Picture: key moment: reveal, opening, first line. Sound: sync. Job: the main event. Steal: one action completes. Do not copy: five angles fragmented.</li><li><strong>0:30–0:45</strong> | Picture: detail: hands, props, screen, table. Sound: detail sound. Job: make the event believable. Steal: three touchable details. Do not copy: stage only.</li><li><strong>0:45–1:00</strong> | Picture: people: audience reaction, crew, guest. Sound: real talk/laughter. Job: turn scale into people. Steal: one reactive face. Do not copy: staged group photo.</li><li><strong>1:00–1:15</strong> | Picture: climax: award, signing, performance, applause. Sound: live peak, music later. Job: emotional peak. Steal: let sync peak first. Do not copy: push with music.</li><li><strong>1:15–1:25</strong> | Picture: aftermath: exit, cleanup, empty venue. Sound: ambience falls. Job: give the event an end. Steal: empty room/chairs/cups. Do not copy: cut straight to logo.</li><li><strong>1:25–1:30</strong> | Picture: end card: theme/date/host, once. Sound: one closing line. Job: land the information. Steal: same frame as the empty venue. Do not copy: three lines of titles.</li></ol>
+
+<p><strong>Read the Structure</strong></p>
+<p>The spine is arrival, scale, key moment, detail, people, climax, aftermath, end card. It need not cover every schedule item; it must let absent viewers understand what happened and why it matters.</p><p>Ask only three questions: what proof arrives in the first ten seconds; whether every ten to fifteen seconds adds information; whether the end lands one action, one change, or one question. If any is missing, a 90 sec film falls apart.</p>
+
+<p><strong>Budget Order of Magnitude</strong></p>
+<p>Budget is a rough mainland-China production range, excluding media spend; it is an order of magnitude, not a quote. At the same length, a stage, cast, effects, or music rights can each double the cost.</p><ul><li>Low: RMB 3,000–10,000, one to two people, single camera, available light, one day.</li><li>Mid: RMB 10,000–40,000, three to five people, two cameras plus sound, one to two days.</li><li>High: RMB 40,000–150,000+, director, multi-camera, vision mixer, post, two to five days.</li></ul>
+
+<p><strong>Three Structures You Can Steal</strong></p>
+<p>Steal structure, not images. These three still work when you change the subject.</p><ol><li>Open on an entrance action, not a drone.</li><li>Three details show scale, not a statistics caption.</li><li>Let live sound reach the peak before music.</li></ol>
+
+<p><strong>Three Reasons Not to Copy</strong></p>
+<p>Not “bad,” but built on different conditions; copying exposes your budget, platform, and audience.</p><ol><li>Do not copy multi-camera switching without a vision mixer; five angles fragment.</li><li>Do not copy a schedule film: covering every item means no focus.</li><li>Do not copy “VIP first”: viewers recognize people, not titles.</li></ol>
+
+<p><strong>Breakdown Exercises</strong></p>
+<p>Do them before shooting; do not just read. Do the three in order, and the third must become a fifteen-second file.</p><ol><li>List three key moments and shoot only those.</li><li>Watch muted; can the picture explain how big and what it is?</li><li>Compress to thirty seconds: arrival, key moment, people, end card.</li></ol>
+
+<p><strong>Boundary</strong></p>
+<p>This page only covers “Event Breakdown: Make a Live Event Clear in Ninety Seconds”; it does not replace Event Film Structure: Result First, Process Second, Event Template: Open, Live, Close, Adjusting Actors: Give Verbs, Not Adjectives. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
 
 ## Conditions
 
@@ -53,29 +76,43 @@ Conclusion:  See the problem it solves, reproduce it once with the steps, then u
 | Field conditions | Field practice: 0:00–0:05 | Picture: arriva… | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+## Do this
+
+0:00–0:05
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: An eight-beat breakdown of a ninety-second event film: arrival
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | 0:00–0:05 | Picture: arrival: door, check-in, first look. Sound: event ambience. Job: bring viewers into the space. Steal: enter through an action. Do not copy: drone wide | The action can be restated and its basis identified |
-| 2 | 0:05–0:15 | Picture: scale: three things show crowd/set/theme. Sound: ambience plus one line. Job: how big, what is it. Steal: three details. Do not copy: a statistics caption | The action can be restated and its basis identified |
-| 3 | 0:15–0:30 | Picture: key moment: reveal, opening, first line. Sound: sync. Job: the main event. Steal: one action completes. Do not copy: five angles fragmented | The action can be restated and its basis identified |
-| 4 | 0:30–0:45 | Picture: detail: hands, props, screen, table. Sound: detail sound. Job: make the event believable. Steal: three touchable details. Do not copy: stage only | The action can be restated and its basis identified |
+| 1 | 0:00–0:05 | Picture: arrival: door, check-in, first look. Sound: event ambience. Job: bring viewers into the space. Steal: enter through an action. Do not copy: drone wide | An arrival action in the first five seconds, not a… |
+| 2 | 0:05–0:15 | Picture: scale: three things show crowd/set/theme. Sound: ambience plus one line. Job: how big, what is it. Steal: three details. Do not copy: a statistics caption | Scale/theme clear within fifteen seconds. |
+| 3 | 0:15–0:30 | Picture: key moment: reveal, opening, first line. Sound: sync. Job: the main event. Steal: one action completes. Do not copy: five angles fragmented | One complete key moment. |
+| 4 | 0:30–0:45 | Picture: detail: hands, props, screen, table. Sound: detail sound. Job: make the event believable. Steal: three touchable details. Do not copy: stage only | At least three touchable details. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+| This page only covers “Event Breakdown: Make a Live Event… | 0:00–0:05 | 0:05–0:15 | An arrival action in the first five seconds, not a… |
+| This page only covers “Event Breakdown: Make a Live Event… | 0:15–0:30 | This page only covers “Event Breakdown: Make a Live Event… | Scale/theme clear within fifteen seconds. |
+| An eight-beat breakdown of a ninety-second event film: arrival | Fix three variables: ninety seconds, Channels/institutional, and the goal is… | The note covers listed conditions only, not a lab test | One complete key moment. |
 
-<h2>Fix Three Variables First</h2><p>Fix three variables: ninety seconds, Channels/institutional, and the goal is “let people who were absent know what happened.” The trap is a schedule record; find the key moment, then reactions.</p><blockquote><p><strong>Sample note:</strong> the timecodes below are a teaching sample for this format's usual length. They do not correspond to one specific film and are not frame-accurate analysis. Use the same positions on your own film; do not treat these beats as the only answer.</p></blockquote><h2>Timecode Breakdown: 8 Beats</h2><p>Watch in order; do not read commentary first. For each beat record four things: picture, sound, job, and steal or do-not-copy.</p><ol class="timecode-list"><li><strong>0:00–0:05</strong> | Picture: arrival: door, check-in, first look. Sound: event ambience. Job: bring viewers into the space. Steal: enter through an action. Do not copy: drone wide.</li><li><strong>0:05–0:15</strong> | Picture: scale: three things show crowd/set/theme. Sound: ambience plus one line. Job: how big, what is it. Steal: three details. Do not copy: a statistics caption.</li><li><strong>0:15–0:30</strong> | Picture: key moment: reveal, opening, first line. Sound: sync. Job: the main event. Steal: one action completes. Do not copy: five angles fragmented.</li><li><strong>0:30–0:45</strong> | Picture: detail: hands, props, screen, table. Sound: detail sound. Job: make the event believable. Steal: three touchable details. Do not copy: stage only.</li><li><strong>0:45–1:00</strong> | Picture: people: audience reaction, crew, guest. Sound: real talk/laughter. Job: turn scale into people. Steal: one reactive face. Do not copy: staged group photo.</li><li><strong>1:00–1:15</strong> | Picture: climax: award, signing, performance, applause. Sound: live peak, music later. Job: emotional peak. Steal: let sync peak first. Do not copy: push with music.</li><li><strong>1:15–1:25</strong> | Picture: aftermath: exit, cleanup, empty venue. Sound: ambience falls. Job: give the event an end. Steal: empty room/chairs/cups. Do not copy: cut straight to logo.</li><li><strong>1:25–1:30</strong> | Picture: end card: theme/date/host, once. Sound: one closing line. Job: land the information. Steal: same frame as the empty venue. Do not copy: three lines of titles.</li></ol><h2>Read the Structure</h2><p>The spine is arrival, scale, key moment, detail, people, climax, aftermath, end card. It need not cover every schedule item; it must let absent viewers understand what happened and why it matters.</p><p>Ask only three questions: what proof arrives in the first ten seconds; whether every ten to fifteen seconds adds information; whether the end lands one action, one change, or one question. If any is missing, a 90 sec film falls apart.</p><h2>Budget Order of Magnitude</h2><p>Budget is a rough mainland-China production range, excluding media spend; it is an order of magnitude, not a quote. At the same length, a stage, cast, effects, or music rights can each double the cost.</p><ul><li>Low: RMB 3,000–10,000, one to two people, single camera, available light, one day.</li><li>Mid: RMB 10,000–40,000, three to five people, two cameras plus sound, one to two days.</li><li>High: RMB 40,000–150,000+, director, multi-camera, vision mixer, post, two to five days.</li></ul><h2>Three Structures You Can Steal</h2><p>Steal structure, not images. These three still work when you change the subject.</p><ol><li>Open on an entrance action, not a drone.</li><li>Three details show scale, not a statistics caption.</li><li>Let live sound reach the peak before music.</li></ol><h2>Three Reasons Not to Copy</h2><p>Not “bad,” but built on different conditions; copying exposes your budget, platform, and audience.</p><ol><li>Do not copy multi-camera switching without a vision mixer; five angles fragment.</li><li>Do not copy a schedule film: covering every item means no focus.</li><li>Do not copy “VIP first”: viewers recognize people, not titles.</li></ol><h2>Breakdown Exercises</h2><p>Do them before shooting; do not just read. Do the three in order, and the third must become a fifteen-second file.</p><ol><li>List three key moments and shoot only those.</li><li>Watch muted; can the picture explain how big and what it is?</li><li>Compress to thirty seconds: arrival, key moment, people, end card.</li></ol>
-<h2>Check</h2><ul><li>An arrival action in the first five seconds, not a drone.</li><li>Scale/theme clear within fifteen seconds.</li><li>One complete key moment.</li><li>At least three touchable details.</li><li>One real reaction face, not staged.</li><li>Live sound peaks before music at the climax.</li><li>An aftermath/empty venue before the end card.</li></ul>
+## Failure and fix
 
-<section><h2>Boundary</h2><p>This page only covers “Event Breakdown: Make a Live Event Clear in Ninety Seconds”; it does not replace Event Film Structure: Result First, Process Second, Event Template: Open, Live, Close, Adjusting Actors: Give Verbs, Not Adjectives. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section>
+This page only covers “Event Breakdown: Make a Live Event…
+
+## Check
+
+<ul><li>An arrival action in the first five seconds, not a drone.</li><li>Scale/theme clear within fifteen seconds.</li><li>One complete key moment.</li><li>At least three touchable details.</li><li>One real reaction face, not staged.</li><li>Live sound peaks before music at the climax.</li><li>An aftermath/empty venue before the end card.</li></ul>
+
+## Reusable output
+
+<a href="../../assets/templates/event-breakdown-record.en.md" download>Download the event breakdown work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <!-- SOURCES_START -->
 ## References and further reading
 

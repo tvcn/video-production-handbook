@@ -35,7 +35,7 @@ sources:
 <p>Remote review is exhausting not because of distance but because information scatters. The client is in three cities, notes live in chat, email, voice messages and screenshots; every time the editor opens the project, they have to guess which version and which minute a note refers to.</p>
 <!-- DIAGRAM_START -->
 <h2 id="diagram">Diagram</h2>
-<figure class="diagram">
+<figure class="diagram" data-media-id="deep-remote-review-core">
   <img src="/images/diagrams/en/deep-remote-review.svg" alt="Check whether version, note, consolidation and turnaround close the loop. If any link depends on voice messages, remote review becomes endless rework.">
   <figcaption>Check whether version, note, consolidation and turnaround close the loop. If any link depends on voice messages, remote review becomes endless rework.</figcaption>
 </figure>
@@ -43,9 +43,18 @@ sources:
 
 ## Start with the answer
 
-Task: turn Remote Review: Versions, Notes, Turnaround into one executable work judgement instead of staying at the level of specs or labels.
+Task：A six-minute brand film has three client decision-makers: brand manager…
 
-Conclusion: Remote review is not sending a link. It makes versions, timecode, notes and turnaround traceable; otherwise every voice message becomes a rework. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Remote review is not sending a link. It makes versions, timecode, notes and turnaround traceable; otherwise every voice message becomes a rework.
+
+<p><strong>On location</strong></p>
+<p>A six-minute brand film has three client decision-makers: brand manager, founder and platform operator. The editor sends a cloud link named `final.mp4`. Two days later come twenty-seven voice messages, nine screenshots and four emails; three notes contradict each other. By version four the founder says he has never seen this cut.</p>
+
+<p><strong>What to look for</strong></p>
+<ul><li><strong>Version is not unique:</strong> the link overwrites, the filename has no version, and the client is not watching what the editor is changing.</li><li><strong>Notes have no timecode:</strong> “too slow here” has no minute and second, so the editor guesses across the whole film.</li><li><strong>No decision owner:</strong> three people can comment and nobody can say “this does not change”.</li><li><strong>No turnaround record:</strong> after the fix the editor only sends “done”; the client does not know which notes were addressed and raises them again.</li></ul>
+
+<p><strong>What to do</strong></p>
+<ol><li>Lock the version: each review gets a read-only link with version, date and duration, for example `brand_v3_20261126_6m.mp4`.</li><li>Burn in timecode: the review copy shows TC, and notes use minute:second; screenshots must include TC.</li><li>One intake: only a table with timecode, problem, desired result and priority. Voice messages and private chats do not enter the change list.</li><li>One owner: the client names a decision-maker who merges the three parties' notes and rules on conflicts.</li><li>Turnaround: send a comparison table that marks each note fixed, not fixed or why, and set the next review. Unfixed items need client confirmation.</li></ol>
 
 ## Conditions
 
@@ -55,32 +64,45 @@ Conclusion: Remote review is not sending a link. It makes versions, timecode, no
 | Field conditions | Field practice: Version is not unique: the… | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>This suits commercial projects with multiple decision-makers and versions. It is not for confidential unreleased material and does not replace a formal acceptance contract. For confidential footage use local encrypted review or a screening; do not put a link on a public cloud drive. If the client refuses the table, give them a three-line template first, not every field at once.</p>
+
+## Do this
+
+Version is not unique: the link overwrites, the filename has…
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: Remote review is not sending a link.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Version is not unique: the link overwrites, the filename has no version, and the client is not watching what the editor is changing | The action can be restated and its basis identified |
-| 2 | Notes have no timecode: “too slow here” has no minute and second, so the editor guesses across the whole film | The action can be restated and its basis identified |
-| 3 | No decision owner: three people can comment and nobody can say “this does not change” | The action can be restated and its basis identified |
-| 4 | No turnaround record: after the fix the editor only sends “done”; the client does not know which notes were addressed and raises them again | The action can be restated and its basis identified |
+| 1 | Version is not unique: the link overwrites, the filename has no version, and the client is not watching what the editor is changing | Each review has one read-only link with version and date… |
+| 2 | Notes have no timecode: “too slow here” has no minute and second, so the editor guesses across the whole film | Every note maps to a timecode and a version. |
+| 3 | No decision owner: three people can comment and nobody can say “this does not change” | There is one consolidated table signed off by a decision… |
+| 4 | No turnaround record: after the fix the editor only sends “done”; the client does not know which notes were addressed and raises them again | The turnaround table marks each note fixed, not fixed or… |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+| This suits commercial projects with multiple decision-makers and versions. | Version is not unique: the link overwrites, the filename has… | Notes have no timecode: “too slow here” has no minute… | Each review has one read-only link with version and date… |
+| This suits commercial projects with multiple decision-makers and versions. | No decision owner: three people can comment and nobody can… | File named `final`: three days later come `final2` and `final_really`… | Every note maps to a timecode and a version. |
+| Remote review is not sending a link. | A six-minute brand film has three client decision-makers: brand manager… | Multiple people edit: the brand manager asks for one change… | There is one consolidated table signed off by a decision… |
 
+## Failure and fix
 
-<section><h2 id="section-1">On location</h2><p>A six-minute brand film has three client decision-makers: brand manager, founder and platform operator. The editor sends a cloud link named `final.mp4`. Two days later come twenty-seven voice messages, nine screenshots and four emails; three notes contradict each other. By version four the founder says he has never seen this cut.</p></section>
-<section><h2 id="section-2">What to look for</h2><ul><li><strong>Version is not unique:</strong> the link overwrites, the filename has no version, and the client is not watching what the editor is changing.</li><li><strong>Notes have no timecode:</strong> “too slow here” has no minute and second, so the editor guesses across the whole film.</li><li><strong>No decision owner:</strong> three people can comment and nobody can say “this does not change”.</li><li><strong>No turnaround record:</strong> after the fix the editor only sends “done”; the client does not know which notes were addressed and raises them again.</li></ul></section>
-<section><h2 id="section-3">What to do</h2><ol><li>Lock the version: each review gets a read-only link with version, date and duration, for example `brand_v3_20261126_6m.mp4`.</li><li>Burn in timecode: the review copy shows TC, and notes use minute:second; screenshots must include TC.</li><li>One intake: only a table with timecode, problem, desired result and priority. Voice messages and private chats do not enter the change list.</li><li>One owner: the client names a decision-maker who merges the three parties' notes and rules on conflicts.</li><li>Turnaround: send a comparison table that marks each note fixed, not fixed or why, and set the next review. Unfixed items need client confirmation.</li></ol></section>
-<section><h2 id="section-4">Failure modes</h2><ul><li><strong>File named `final`:</strong> three days later come `final2` and `final_really`; nobody knows which version was approved.</li><li><strong>Screenshots without TC:</strong> the client circles an area; the editor cannot tell 2:10 from 2:14 and changes the wrong spot.</li><li><strong>Multiple people edit:</strong> the brand manager asks for one change, the founder asks to reverse it; the editor becomes the battlefield.</li></ul></section>
-<section><h2 id="section-5">Limits</h2><p>This suits commercial projects with multiple decision-makers and versions. It is not for confidential unreleased material and does not replace a formal acceptance contract. For confidential footage use local encrypted review or a screening; do not put a link on a public cloud drive. If the client refuses the table, give them a three-line template first, not every field at once.</p></section>
-<section><h2 id="section-6">Check</h2><ul><li>Each review has one read-only link with version and date in the filename.</li><li>Every note maps to a timecode and a version.</li><li>There is one consolidated table signed off by a decision owner.</li><li>The turnaround table marks each note fixed, not fixed or why, with the next review time.</li></ul></section>
+<ul><li><strong>File named `final`:</strong> three days later come `final2` and `final_really`; nobody knows which version was approved.</li><li><strong>Screenshots without TC:</strong> the client circles an area; the editor cannot tell 2:10 from 2:14 and changes the wrong spot.</li><li><strong>Multiple people edit:</strong> the brand manager asks for one change, the founder asks to reverse it; the editor becomes the battlefield.</li></ul>
+
+## Check
+
+<ul><li>Each review has one read-only link with version and date in the filename.</li><li>Every note maps to a timecode and a version.</li><li>There is one consolidated table signed off by a decision owner.</li><li>The turnaround table marks each note fixed, not fixed or why, with the next review time.</li></ul>
+
+## Reusable output
+
+<a href="../../assets/templates/deep-remote-review-record.en.md" download>Download the deep remote review work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 8 minutes.</strong> This section places the same judgement in two different conditions, then gives a counterexample and a reusable model. It does not repeat the page; it decides when to change the method.</p>

@@ -37,7 +37,7 @@ source_kind: sourced
 <p>3-2-1 is not “upload to cloud and done.” On a shoot day make at least three copies: card/camera, on-set drive, and another offline drive or cloud. One copy sits in a different building.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="backup-3-2-1-core">
   <img src="/images/diagrams/en/backup-3-2-1.svg" alt="Structure diagram for 3-2-1 Backup: Finish It Today.">
   <figcaption>Watch “Copy the card to SSD the same day.” and “Copy to a second drive.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
@@ -45,9 +45,12 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: turn 3-2-1 Backup: Finish It Today into one executable work judgement instead of staying at the level of specs or labels.
+Task：Every copy must read: randomly play one file and check…
 
-Conclusion: Do 3-2-1 today: three copies, two media, one offsite; tomorrow the card may be gone. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Do 3-2-1 today: three copies, two media, one offsite; tomorrow the card may be gone.
+
+<p><strong>Three copies, two media, one off-site, same day</strong></p>
+<p>Every copy must read: randomly play one file and check name and duration. “Copy completed” is not a backup.</p>
 
 ## Conditions
 
@@ -57,23 +60,37 @@ Conclusion: Do 3-2-1 today: three copies, two media, one offsite; tomorrow the c
 | Field conditions | Field practice: Copy the card to SSD the sa… | Do not plan to back up tomorrow; if the card is lost, three copies never happen. 20-second audio demo: one check point and the most common failure. Transcript and steps are in the article |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>RAID is not backup, and a sync folder is not backup. A deletion syncs; ransomware encrypts the whole set. Keep at least one offline, read-only or versioned copy.</p>
+
+## Do this
+
+<p>Copy the card to an SSD, then to another drive, then to NAS or cloud. Format the card only after three copies exist.</p>
+
+<p>3-2-1 backup finishes the same day: three copies, two media types, one offsite; wait until tomorrow and the media may be gone.</p><ol><li>Copy the card to SSD the same day.</li><li>Copy to a second drive.</li><li>Upload to NAS or cloud, and format the card only after three copies.</li></ol>
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: Do 3-2-1 today: three copies
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Copy the card to SSD the same day | The action can be restated and its basis identified |
-| 2 | Copy to a second drive | The action can be restated and its basis identified |
-| 3 | Upload to NAS or cloud, and format the card only after three copies | The action can be restated and its basis identified |
+| 1 | Copy the card to SSD the same day | Three copies complete the same day with matching file counts. |
+| 2 | Copy to a second drive | Two media types are used, one offsite or cloud. |
+| 3 | Upload to NAS or cloud, and format the card only after three copies | The card is formatted only after all three are confirmed. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+| RAID is not backup, and a sync folder is not… | Copy the card to SSD the same day. | Copy to a second drive. | Three copies complete the same day with matching file counts. |
+| Do not plan to back up tomorrow; if the card… | Upload to NAS or cloud, and format the card only… | Check 1 is only staged (“Three copies complete the same… | Two media types are used, one offsite or cloud. |
+| Do 3-2-1 today: three copies | Every copy must read: randomly play one file and check… | Do not plan to back up tomorrow; if the card… | The card is formatted only after all three are confirmed. |
+
+## Failure and fix
+
+<p>Do not plan to back up tomorrow; if the card is lost, three copies never happen.</p><figure class="article-audio"><audio controls preload="none" src="../../../assets/audio/en/tool-backup-3-2-1.en.mp3"></audio><figcaption>20-second audio demo: one check point and the most common failure. Transcript and steps are in the article.</figcaption></figure>
+
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Three copies complete the same day with matchi…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Two media types are used, one offsite or cloud”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not plan to back up tomorrow; if the card is lost, three copies never happen.</li></ul>
 
 ## Reusable output
 
@@ -81,8 +98,15 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">Three copies, two media, one off-site, same day</h2><p>Every copy must read: randomly play one file and check name and duration. “Copy completed” is not a backup.</p><h2 id="section-2">Limits</h2><p>RAID is not backup, and a sync folder is not backup. A deletion syncs; ransomware encrypts the whole set. Keep at least one offline, read-only or versioned copy.</p></section><section><h2 id="section-3">On set</h2><p>Copy the card to an SSD, then to another drive, then to NAS or cloud. Format the card only after three copies exist.</p></section><section><h2 id="section-4">Do this</h2><p>3-2-1 backup finishes the same day: three copies, two media types, one offsite; wait until tomorrow and the media may be gone.</p><ol><li>Copy the card to SSD the same day.</li><li>Copy to a second drive.</li><li>Upload to NAS or cloud, and format the card only after three copies.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not plan to back up tomorrow; if the card is lost, three copies never happen.</p></section><figure class="article-audio"><audio controls preload="none" src="../../../assets/audio/en/tool-backup-3-2-1.en.mp3"></audio><figcaption>20-second audio demo: one check point and the most common failure. Transcript and steps are in the article.</figcaption></figure><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Three copies complete the same day with matching file counts.</li><li><strong>2.</strong> Two media types are used, one offsite or cloud.</li><li><strong>3.</strong> The card is formatted only after all three are confirmed.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Three copies complete the same day with matchi…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Two media types are used, one offsite or cloud”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not plan to back up tomorrow; if the card is lost, three copies never happen.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “Copy the card to SSD the same day.”. Record two numbers: what you need and what the gear actually gives.</p></section>
-<h2>Check</h2><ul><li>Three copies complete the same day with matching file counts.</li><li>Two media types are used, one offsite or cloud.</li><li>The card is formatted only after all three are confirmed.</li></ul>
+## Check
+
+<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Three copies complete the same day with matching file counts.</li><li><strong>2.</strong> Two media types are used, one offsite or cloud.</li><li><strong>3.</strong> The card is formatted only after all three are confirmed.</li></ul>
+
+<ul><li>Three copies complete the same day with matching file counts.</li><li>Two media types are used, one offsite or cloud.</li><li>The card is formatted only after all three are confirmed.</li></ul>
+
+## Extend
+
+<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “Copy the card to SSD the same day.”. Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

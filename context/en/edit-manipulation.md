@@ -42,9 +42,25 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: turn Edit Manipulation: Which Sentence Was Cut? from a narrative or concept into one executable work judgement.
+Task：Follow the order and keep a checkable record at each…
 
-Conclusion: Editing manipulation often removes one sentence; cut the premise and the conclusion changes. Confirm the old problem it solved, reproduce it once with the steps, then use the checklist to decide whether to borrow it.
+Conclusion：Editing manipulation often removes one sentence; cut the premise and the conclusion changes.
+
+<p><strong>Steps to run</strong></p>
+1. Find the unedited footage or full interview and watch ten seconds on each side
+2. Mark the removed premise, the opposing view, and the time gap
+3. Ask whether the conclusion changes without that line; if it does, it is manipulation
+
+Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
+
+<p><strong>Find the cuts, then ask what was removed</strong></p>
+<p>Then check speed: stretched audio waveform, unnatural motion, looping ambience. Editing can create cause and remove it.</p>
+
+<p><strong>Use it today</strong></p>
+<p>Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit it inherited.</li><li>Find one condition it no longer needs and say why.</li><li>Write one thing it still cannot do today.</li></ul>
+
+<p><strong>Source boundary</strong></p>
+<p>This is interpretation, not a primary archive. Check years, people and statutes against the original links in <a href="../../about/">SOURCES.md</a>. A secondhand summary is a lead, not evidence.</p>
 
 ## Conditions
 
@@ -54,33 +70,35 @@ Conclusion: Editing manipulation often removes one sentence; cut the premise and
 | Field conditions | Find the missing premise: watch ten seconds before and after the same interview and ask which cut changes the conclusion | Do not just say “it was edited”; name what was removed and how the meaning changed |
 | Source boundary | Source block and original links | A secondary account is a lead, not evidence |
 
-## Steps to run
+<p>A cut is not automatically deception. Normal editing removes time; the test is whether the removal changes meaning, not whether it was cut.</p>
 
-1. Find the unedited footage or full interview and watch ten seconds on each side
-2. Mark the removed premise, the opposing view, and the time gap
-3. Ask whether the conclusion changes without that line; if it does, it is manipulation
+## Do this
 
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
+<p>Find the missing premise: watch ten seconds before and after the same interview and ask which cut changes the conclusion.</p>
+
+<p>Editing manipulation often removes one sentence: take away the premise and the conclusion changes.</p><ol><li>Find the unedited footage or full interview and watch ten seconds on each side.</li><li>Mark the removed premise, the opposing view, and the time gap.</li><li>Ask whether the conclusion changes without that line; if it does, it is manipulation.</li></ol>
 
 ## Worked example
 
-Conditions: a TVCN teaching exercise using today's material to reproduce a historical or conceptual judgement. Not an archive record and not a measurement.
+Conditions: Editing manipulation often removes one sentence;
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Find the unedited footage or full interview and watch ten seconds on each side | The action can be restated and its basis identified |
-| 2 | Mark the removed premise, the opposing view, and the time gap | The action can be restated and its basis identified |
-| 3 | Ask whether the conclusion changes without that line; if it does, it is manipulation | The action can be restated and its basis identified |
+| 1 | Find the unedited footage or full interview and watch ten seconds on each side | [ ] The unedited footage or full interview was found… |
+| 2 | Mark the removed premise, the opposing view, and the time gap | [ ] The removed premise, opposing view, and time gap… |
+| 3 | Ask whether the conclusion changes without that line; if it does, it is manipulation | [ ] You can say whether the conclusion changes without… |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| A cut is not automatically deception. Normal editing removes time; the test is whether the removal changes meaning, not whether it was cut | Check the definition against the source block | Quote only what can be confirmed | The boundary of the claim is explicit |
-| Do not just say “it was edited”; name what was removed and how the meaning changed | Stop the analogy and confirm material and scene | Move to a smaller observation point | Another person can restate the phenomenon |
-| A historical look is borrowed directly into today | Write down the old problem first | Borrow the method, not the conclusion | Today's output still passes the checklist |
+| A cut is not automatically deception. | Find the unedited footage or full interview and watch ten… | Mark the removed premise, the opposing view, and the time… | [ ] The unedited footage or full interview was found… |
+| Do not just say “it was edited”; name what was… | Ask whether the conclusion changes without that line; if it… | Do not just say “it was edited”; name what was… | [ ] The removed premise, opposing view, and time gap… |
+| Editing manipulation often removes one sentence; | Follow the order and keep a checkable record at each… | Do not just say “it was edited”; name what was… | [ ] You can say whether the conclusion changes without… |
 
 ## Failure and fix
+
+<p>Do not just say “it was edited”; name what was removed and how the meaning changed.</p>
 
 | Symptom | Real cause | Fix |
 |---|---|---|
@@ -88,21 +106,20 @@ Conditions: a TVCN teaching exercise using today's material to reproduce a histo
 | Do not just say “it was edited”; name what was removed and how the meaning changed | Scene or material conditions were ignored | Record conditions and repeat once |
 | Style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
 
-## Acceptance checklist
-
-- [ ] The unedited footage or full interview was found and ten seconds on each side watched
-- [ ] The removed premise, opposing view, and time gap are marked
-- [ ] You can say whether the conclusion changes without that line
-- [ ] Source boundary and conditions are written down
-
 ## Reusable output
 
 <a href="../../../assets/templates/edit-manipulation-record.en.md" download>Download the Edit Manipulation: Which Sentence Was Cut? work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">Find the cuts, then ask what was removed</h2><p>Then check speed: stretched audio waveform, unnatural motion, looping ambience. Editing can create cause and remove it.</p><h2 id="section-2">Limits</h2><p>A cut is not automatically deception. Normal editing removes time; the test is whether the removal changes meaning, not whether it was cut.</p></section><section><h2 id="section-3">On set</h2><p>Find the missing premise: watch ten seconds before and after the same interview and ask which cut changes the conclusion.</p></section><section><h2 id="section-4">Do this</h2><p>Editing manipulation often removes one sentence: take away the premise and the conclusion changes.</p><ol><li>Find the unedited footage or full interview and watch ten seconds on each side.</li><li>Mark the removed premise, the opposing view, and the time gap.</li><li>Ask whether the conclusion changes without that line; if it does, it is manipulation.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not just say “it was edited”; name what was removed and how the meaning changed.</p></section><section><h2>Use it today</h2><p>Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit it inherited.</li><li>Find one condition it no longer needs and say why.</li><li>Write one thing it still cannot do today.</li></ul></section><section><h2>Source boundary</h2><p>This is interpretation, not a primary archive. Check years, people and statutes against the original links in <a href="../../about/">SOURCES.md</a>. A secondhand summary is a lead, not evidence.</p></section>
-<h2>Check</h2><ul><li>The unedited footage or full interview was found and ten seconds on each side watched.</li><li>The removed premise, opposing view, and time gap are marked.</li><li>You can say whether the conclusion changes without that line.</li></ul>
+## Check
+
+- [ ] The unedited footage or full interview was found and ten seconds on each side watched
+- [ ] The removed premise, opposing view, and time gap are marked
+- [ ] You can say whether the conclusion changes without that line
+- [ ] Source boundary and conditions are written down
+
+<ul><li>The unedited footage or full interview was found and ten seconds on each side watched.</li><li>The removed premise, opposing view, and time gap are marked.</li><li>You can say whether the conclusion changes without that line.</li></ul>
 
 <!-- SOURCES_START -->
 ## References and further reading

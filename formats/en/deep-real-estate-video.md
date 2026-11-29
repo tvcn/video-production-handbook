@@ -35,7 +35,7 @@ sources:
 <p>Real estate video easily becomes a wide-angle sweep: every room appears, and after it the viewer still does not know what living there feels like. The problem is not a wide enough lens; there is no route. The viewer sees square metres, not life.</p>
 <!-- DIAGRAM_START -->
 <h2 id="diagram">Diagram</h2>
-<figure class="diagram">
+<figure class="diagram" data-media-id="deep-real-estate-video-core">
   <img src="/images/diagrams/en/deep-real-estate-video.svg" alt="Check entry, route, function and decision. If the camera only sweeps rooms and nobody walks, the viewer will not remember the layout.">
   <figcaption>Check entry, route, function and decision. If the camera only sweeps rooms and nobody walks, the viewer will not remember the layout.</figcaption>
 </figure>
@@ -43,9 +43,18 @@ sources:
 
 ## Start with the answer
 
-Task: turn Real Estate Video: Turn a Floor Plan into a Route into one executable work judgement instead of staying at the level of specs or labels.
+Task：A ninety-square-metre three-bedroom with good light and a long corridor.…
 
-Conclusion: A real estate video is not a room sweep. It shows a route through daily life: from the entry to the chair, how the space is used. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：A real estate video is not a room sweep. It shows a route through daily life: from the entry to the chair, how the space is used.
+
+<p><strong>On location</strong></p>
+<p>A ninety-square-metre three-bedroom with good light and a long corridor. The client asks for “high-end”; the previous video sweeps from the entry to the main bedroom with a wide lens and piano music. The owner says it looks like a hotel, not a home. The agent says buyers cannot remember which room faces south.</p>
+
+<p><strong>What to look for</strong></p>
+<ul><li><strong>Clear route:</strong> the viewer can repeat entry, shoes, living room, kitchen, bedroom in order.</li><li><strong>Credible scale:</strong> a person or a piece of furniture gives reference; wide angle alone makes rooms look falsely large.</li><li><strong>Visible function:</strong> each space has at least one use action: sit, boil water, open a cabinet, look out.</li><li><strong>Directional light:</strong> the viewer knows where light comes from; not every room is equally bright.</li></ul>
+
+<p><strong>What to do</strong></p>
+<ol><li>Draw a route: start at the entry and walk in real living order; do not shoot by room number.</li><li>Set the entry first: the first shot is the first look through the door, at 24–28mm, not ultra-wide; the viewer must know where they are.</li><li>Move with a person: gimbal or slider at walking speed; each space is crossed once, not swept repeatedly.</li><li>Give function an action: sit, turn on a light, put down a bag, boil water; action turns space into life.</li><li>End on a decision: window, balcony or dining table; make the viewer ask whether they would sit here.</li></ol>
 
 ## Conditions
 
@@ -55,24 +64,34 @@ Conclusion: A real estate video is not a room sweep. It shows a route through da
 | Field conditions | Field practice: Clear route: the viewer can r… | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>A property video cannot replace listing facts: area, orientation, title and price come from text and the agent, not from images. It is not for commercial leasing or architectural documentary, which need fuller spatial analysis. Get owner or tenant permission before shooting, and do not show house numbers, plates or private photos.</p>
+
+## Do this
+
+Clear route: the viewer can repeat entry, shoes, living room…
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: A real estate video is not a room sweep.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Clear route: the viewer can repeat entry, shoes, living room, kitchen, bedroom in order | The action can be restated and its basis identified |
-| 2 | Credible scale: a person or a piece of furniture gives reference; wide angle alone makes rooms look falsely large | The action can be restated and its basis identified |
-| 3 | Visible function: each space has at least one use action: sit, boil water, open a cabinet, look out | The action can be restated and its basis identified |
-| 4 | Directional light: the viewer knows where light comes from; not every room is equally bright | The action can be restated and its basis identified |
+| 1 | Clear route: the viewer can repeat entry, shoes, living room, kitchen, bedroom in order | After one viewing the viewer can sketch the route without… |
+| 2 | Credible scale: a person or a piece of furniture gives reference; wide angle alone makes rooms look falsely large | Each space has one use action, not an empty shot. |
+| 3 | Visible function: each space has at least one use action: sit, boil water, open a cabinet, look out | A person or furniture gives scale reference. |
+| 4 | Directional light: the viewer knows where light comes from; not every room is equally bright | The ending lands on a specific life scene, not a… |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Page steps do not match the set | Retest one setting lower | The checklist passes item by item |
+| A property video cannot replace listing facts: area, orientation, title… | Clear route: the viewer can repeat entry, shoes, living room… | Credible scale: a person or a piece of furniture gives… | After one viewing the viewer can sketch the route without… |
+| A property video cannot replace listing facts: area, orientation, title… | Visible function: each space has at least one use action… | Wide sweep: every room appears, the viewer remembers “big” and… | Each space has one use action, not an empty shot. |
+| A real estate video is not a room sweep. | A ninety-square-metre three-bedroom with good light and a long corridor.… | Empty rooms only: no person, no furniture in use; the… | A person or furniture gives scale reference. |
+
+## Failure and fix
+
+<ul><li><strong>Wide sweep:</strong> every room appears, the viewer remembers “big” and not the layout.</li><li><strong>Too fast:</strong> three seconds per room; the viewer cannot see before the cut. It feels like a listing app, not a viewing.</li><li><strong>Empty rooms only:</strong> no person, no furniture in use; the space has no scale and no life.</li></ul>
 
 ## Reusable output
 
@@ -80,13 +99,10 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+## Check
 
-<section><h2 id="section-1">On location</h2><p>A ninety-square-metre three-bedroom with good light and a long corridor. The client asks for “high-end”; the previous video sweeps from the entry to the main bedroom with a wide lens and piano music. The owner says it looks like a hotel, not a home. The agent says buyers cannot remember which room faces south.</p></section>
-<section><h2 id="section-2">What to look for</h2><ul><li><strong>Clear route:</strong> the viewer can repeat entry, shoes, living room, kitchen, bedroom in order.</li><li><strong>Credible scale:</strong> a person or a piece of furniture gives reference; wide angle alone makes rooms look falsely large.</li><li><strong>Visible function:</strong> each space has at least one use action: sit, boil water, open a cabinet, look out.</li><li><strong>Directional light:</strong> the viewer knows where light comes from; not every room is equally bright.</li></ul></section>
-<section><h2 id="section-3">What to do</h2><ol><li>Draw a route: start at the entry and walk in real living order; do not shoot by room number.</li><li>Set the entry first: the first shot is the first look through the door, at 24–28mm, not ultra-wide; the viewer must know where they are.</li><li>Move with a person: gimbal or slider at walking speed; each space is crossed once, not swept repeatedly.</li><li>Give function an action: sit, turn on a light, put down a bag, boil water; action turns space into life.</li><li>End on a decision: window, balcony or dining table; make the viewer ask whether they would sit here.</li></ol></section>
-<section><h2 id="section-4">Failure modes</h2><ul><li><strong>Wide sweep:</strong> every room appears, the viewer remembers “big” and not the layout.</li><li><strong>Too fast:</strong> three seconds per room; the viewer cannot see before the cut. It feels like a listing app, not a viewing.</li><li><strong>Empty rooms only:</strong> no person, no furniture in use; the space has no scale and no life.</li></ul></section>
-<section><h2 id="section-5">Limits</h2><p>A property video cannot replace listing facts: area, orientation, title and price come from text and the agent, not from images. It is not for commercial leasing or architectural documentary, which need fuller spatial analysis. Get owner or tenant permission before shooting, and do not show house numbers, plates or private photos.</p></section>
-<section><h2 id="section-6">Check</h2><ul><li>After one viewing the viewer can sketch the route without rewinding.</li><li>Each space has one use action, not an empty shot.</li><li>A person or furniture gives scale reference.</li><li>The ending lands on a specific life scene, not a logo.</li></ul></section>
+<ul><li>After one viewing the viewer can sketch the route without rewinding.</li><li>Each space has one use action, not an empty shot.</li><li>A person or furniture gives scale reference.</li><li>The ending lands on a specific life scene, not a logo.</li></ul>
+
 <!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 8 minutes.</strong> This section places the same judgement in two different conditions, then gives a counterexample and a reusable model. It does not repeat the page; it decides when to change the method.</p>

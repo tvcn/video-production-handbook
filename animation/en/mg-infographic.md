@@ -35,7 +35,7 @@ sources:
 <p>An infographic is not big numbers plus arrows. Decide the relationship: comparison, trend, proportion, process; each maps to a chart form. Wrong relationship cannot be fixed by animation.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="mg-infographic-core">
   <img src="/images/diagrams/en/mg-infographic.svg" alt="Structure diagram for Infographic Animation: One Line, One Claim.">
   <figcaption>Watch “Each line carries one variable only.” and “Draw the line static first, then grow it”; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
@@ -43,9 +43,12 @@ sources:
 
 ## Start with the answer
 
-Task: turn Infographic Animation: One Line, One Claim into one executable work judgement instead of staying at the level of specs or labels.
+Task：Make a static version and ask a colleague to state…
 
-Conclusion: One line carries one claim. More lines mean less memory. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：One line carries one claim. More lines mean less memory.
+
+<p><strong>Draw the relationship before decoration</strong></p>
+<p>Make a static version and ask a colleague to state the conclusion in five seconds; if not, change the chart, not the motion.</p>
 
 ## Conditions
 
@@ -55,23 +58,37 @@ Conclusion: One line carries one claim. More lines mean less memory. See the pro
 | Field conditions | Field practice: Each line carries one varia… | Do not make one line tell three things; the audience remembers none |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>Decoration cannot replace data. A chart without sample, period and source is illustration; write those three first.</p>
+
+## Do this
+
+<p>One line carries one variable. Draw it static first, then grow it with the data; do not add labels and icons at the same time.</p>
+
+<p>One line in an infographic carries one idea; more lines mean less recall.</p><ol><li>Each line carries one variable only.</li><li>Draw the line static first, then grow it with data.</li><li>Do not add labels and icons at the same time; let the line speak.</li></ol>
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: One line carries one claim.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Each line carries one variable only | The action can be restated and its basis identified |
-| 2 | Draw the line static first, then grow it with data | The action can be restated and its basis identified |
-| 3 | Do not add labels and icons at the same time; let the line speak | The action can be restated and its basis identified |
+| 1 | Each line carries one variable only | Each line maps to one variable and its title names… |
+| 2 | Draw the line static first, then grow it with data | The line grows with the number instead of finishing before… |
+| 3 | Do not add labels and icons at the same time; let the line speak | Muted playback lets you repeat what each line says. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+| Decoration cannot replace data. | Each line carries one variable only. | Draw the line static first, then grow it with data. | Each line maps to one variable and its title names… |
+| Do not make one line tell three things; the audience… | Do not add labels and icons at the same time… | Check 1 is only staged (“Each line maps to one… | The line grows with the number instead of finishing before… |
+| One line carries one claim. | Make a static version and ask a colleague to state… | Do not make one line tell three things; the audience… | Muted playback lets you repeat what each line says. |
+
+## Failure and fix
+
+<p>Do not make one line tell three things; the audience remembers none.</p>
+
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Each line maps to one variable and its title n…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The line grows with the number instead of fini…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not make one line tell three things; the audience remembers none.</li></ul>
 
 ## Reusable output
 
@@ -79,8 +96,15 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">Draw the relationship before decoration</h2><p>Make a static version and ask a colleague to state the conclusion in five seconds; if not, change the chart, not the motion.</p><h2 id="section-2">Limits</h2><p>Decoration cannot replace data. A chart without sample, period and source is illustration; write those three first.</p></section><section><h2 id="section-3">On set</h2><p>One line carries one variable. Draw it static first, then grow it with the data; do not add labels and icons at the same time.</p></section><section><h2 id="section-4">Do this</h2><p>One line in an infographic carries one idea; more lines mean less recall.</p><ol><li>Each line carries one variable only.</li><li>Draw the line static first, then grow it with data.</li><li>Do not add labels and icons at the same time; let the line speak.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not make one line tell three things; the audience remembers none.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Each line maps to one variable and its title names it.</li><li><strong>2.</strong> The line grows with the number instead of finishing before data.</li><li><strong>3.</strong> Muted playback lets you repeat what each line says.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Each line maps to one variable and its title n…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The line grows with the number instead of fini…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not make one line tell three things; the audience remembers none.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “Draw the line static first, then grow it”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p></section>
-<h2>Check</h2><ul><li>Each line maps to one variable and its title names it.</li><li>The line grows with the number instead of finishing before data.</li><li>Muted playback lets you repeat what each line says.</li></ul>
+## Check
+
+<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Each line maps to one variable and its title names it.</li><li><strong>2.</strong> The line grows with the number instead of finishing before data.</li><li><strong>3.</strong> Muted playback lets you repeat what each line says.</li></ul>
+
+<ul><li>Each line maps to one variable and its title names it.</li><li>The line grows with the number instead of finishing before data.</li><li>Muted playback lets you repeat what each line says.</li></ul>
+
+## Extend
+
+<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “Draw the line static first, then grow it”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading

@@ -41,9 +41,32 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: turn Smartphone Video: Everyone Has a Camera from a narrative or concept into one executable work judgement.
+Task：Follow the order and keep a checkable record at each…
 
-Conclusion: Smartphone video made the camera wearable; shooting moved from event to everyday. Confirm the old problem it solved, reproduce it once with the steps, then use the checklist to decide whether to borrow it.
+Conclusion：Smartphone video made the camera wearable; shooting moved from event to everyday.
+
+<p><strong>Steps to run</strong></p>
+1. Shoot the same scene on a phone and a large-format camera
+2. Watch HDR, stabilization, and night-mode algorithm traces
+3. Do not copy large-format lighting; phones cannot hold that contrast
+
+Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
+
+<p><strong>How to use it now</strong></p>
+<ul><li>For vertical, compose around the subject's height; do not crop a horizontal frame into vertical.</li><li>For phone interviews, solve sound and exposure lock first; the image gap is usually smaller than the audio gap.</li><li>For social versions, design the first frame, captions and safe area separately; do not export the master as-is.</li></ul>
+
+<p><strong>Do not misread</strong></p>
+<p>Do not use “shot on phone” as an excuse for low cost. It still needs light, sound and blocking; only the device is smaller.</p>
+
+<p><strong>Smartphone video is not a small camera; it is a production system wired to platforms and viewers</strong></p>
+<p>The advantage is not only weight. You can shoot, edit, publish and get feedback in one loop. That forces aspect ratio, subtitles and safe area into the shoot from the start.</p>
+<h3>Common misreading</h3>
+<p>“Phone image quality is worse, so it does not matter” ignores viewing context. Most viewers are on phones and read subtitles before sound; composition and audio decide completion more than resolution. Another misreading says phones need no stabilization; light cameras shake more.</p>
+<h3>One use today</h3>
+<p>Shoot a 30-second test on the phone at final platform ratio and subtitle position. Only move to a larger camera after it passes. Do not replace an audience test with camera specs.</p>
+
+<p><strong>Source boundary</strong></p>
+<p>This is interpretation, not a primary archive. Check years, people and statutes against the original links in <a href="../../about/">SOURCES.md</a>. A secondhand summary is a lead, not evidence.</p>
 
 ## Conditions
 
@@ -53,33 +76,33 @@ Conclusion: Smartphone video made the camera wearable; shooting moved from event
 | Field conditions | Phone sensors rely on multi-frame processing. Watch HDR, stabilization, and low light; do not copy large-format lighting | Do not light a phone like a cinema camera; high contrast makes the algorithm smear. Use it today Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do. Find one contemporary work and mark one old limit it inherited. Find one condition it no longer needs and say why. Write one thing it still cannot do today |
 | Source boundary | Source block and original links | A secondary account is a lead, not evidence |
 
-## Steps to run
+## Do this
 
-1. Shoot the same scene on a phone and a large-format camera
-2. Watch HDR, stabilization, and night-mode algorithm traces
-3. Do not copy large-format lighting; phones cannot hold that contrast
+<p>Phone sensors rely on multi-frame processing. Watch HDR, stabilization, and low light; do not copy large-format lighting.</p>
 
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
+<p>Smartphone video made the camera a everyday object, turning shooting from event into daily act.</p><ol><li>Shoot the same scene on a phone and a large-format camera.</li><li>Watch HDR, stabilization, and night-mode algorithm traces.</li><li>Do not copy large-format lighting; phones cannot hold that contrast.</li></ol>
 
 ## Worked example
 
-Conditions: a TVCN teaching exercise using today's material to reproduce a historical or conceptual judgement. Not an archive record and not a measurement.
+Conditions: Smartphone video made the camera wearable;
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Shoot the same scene on a phone and a large-format camera | The action can be restated and its basis identified |
-| 2 | Watch HDR, stabilization, and night-mode algorithm traces | The action can be restated and its basis identified |
-| 3 | Do not copy large-format lighting; phones cannot hold that contrast | The action can be restated and its basis identified |
+| 1 | Shoot the same scene on a phone and a large-format camera | [ ] Phone and large-format footage cover the same scene |
+| 2 | Watch HDR, stabilization, and night-mode algorithm traces | [ ] Specific HDR, stabilization, or night-mode artifacts are named |
+| 3 | Do not copy large-format lighting; phones cannot hold that contrast | [ ] Phone lighting stays within its contrast range instead… |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not use “shot on phone” as an excuse for low cost. It still needs light, sound and blocking; only the device is smaller | Check the definition against the source block | Quote only what can be confirmed | The boundary of the claim is explicit |
-| Do not light a phone like a cinema camera; high contrast makes the algorithm smear. Use it today Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do. Find one contemporary work and mark one old limit it inherited. Find one condition it no longer needs and say why. Write one thing it still cannot do today | Stop the analogy and confirm material and scene | Move to a smaller observation point | Another person can restate the phenomenon |
-| A historical look is borrowed directly into today | Write down the old problem first | Borrow the method, not the conclusion | Today's output still passes the checklist |
+| Do not use “shot on phone” as an excuse for… | Shoot the same scene on a phone and a large-format… | Watch HDR, stabilization, and night-mode algorithm traces. | [ ] Phone and large-format footage cover the same scene |
+| Do not light a phone like a cinema camera; high… | Do not copy large-format lighting; phones cannot hold that contrast. | Do not light a phone like a cinema camera; high… | [ ] Specific HDR, stabilization, or night-mode artifacts are named |
+| Smartphone video made the camera wearable; | Follow the order and keep a checkable record at each… | Write one thing it still cannot do today. | [ ] Phone lighting stays within its contrast range instead… |
 
 ## Failure and fix
+
+<p>Do not light a phone like a cinema camera; high contrast makes the algorithm smear.</p><p><strong>Use it today</strong></p><p>Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit it inherited.</li><li>Find one condition it no longer needs and say why.</li><li>Write one thing it still cannot do today.</li></ul>
 
 | Symptom | Real cause | Fix |
 |---|---|---|
@@ -87,26 +110,20 @@ Conditions: a TVCN teaching exercise using today's material to reproduce a histo
 | Do not light a phone like a cinema camera; high contrast makes the algorithm smear. Use it today Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do. Find one contemporary work and mark one old limit it inherited. Find one condition it no longer needs and say why. Write one thing it still cannot do today | Scene or material conditions were ignored | Record conditions and repeat once |
 | Style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
 
-## Acceptance checklist
-
-- [ ] Phone and large-format footage cover the same scene
-- [ ] Specific HDR, stabilization, or night-mode artifacts are named
-- [ ] Phone lighting stays within its contrast range instead of copying cinema
-- [ ] Source boundary and conditions are written down
-
 ## Reusable output
 
 <a href="../../../assets/templates/smartphone-video-record.en.md" download>Download the Smartphone Video: Everyone Has a Camera work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-2">How to use it now</h2><ul><li>For vertical, compose around the subject's height; do not crop a horizontal frame into vertical.</li><li>For phone interviews, solve sound and exposure lock first; the image gap is usually smaller than the audio gap.</li><li>For social versions, design the first frame, captions and safe area separately; do not export the master as-is.</li></ul><h2 id="section-3">Do not misread</h2><p>Do not use “shot on phone” as an excuse for low cost. It still needs light, sound and blocking; only the device is smaller.</p><h2 id="section-4">Smartphone video is not a small camera; it is a production system wired to platforms and viewers</h2>
-<p>The advantage is not only weight. You can shoot, edit, publish and get feedback in one loop. That forces aspect ratio, subtitles and safe area into the shoot from the start.</p>
-<h3>Common misreading</h3>
-<p>“Phone image quality is worse, so it does not matter” ignores viewing context. Most viewers are on phones and read subtitles before sound; composition and audio decide completion more than resolution. Another misreading says phones need no stabilization; light cameras shake more.</p>
-<h3>One use today</h3>
-<p>Shoot a 30-second test on the phone at final platform ratio and subtitle position. Only move to a larger camera after it passes. Do not replace an audience test with camera specs.</p></section><section><h2 id="section-5">On set</h2><p>Phone sensors rely on multi-frame processing. Watch HDR, stabilization, and low light; do not copy large-format lighting.</p></section><section><h2 id="section-6">Do this</h2><p>Smartphone video made the camera a everyday object, turning shooting from event into daily act.</p><ol><li>Shoot the same scene on a phone and a large-format camera.</li><li>Watch HDR, stabilization, and night-mode algorithm traces.</li><li>Do not copy large-format lighting; phones cannot hold that contrast.</li></ol></section><section><h2 id="section-7">Avoid</h2><p>Do not light a phone like a cinema camera; high contrast makes the algorithm smear.</p></section><section><p><strong>Use it today</strong></p><p>Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit it inherited.</li><li>Find one condition it no longer needs and say why.</li><li>Write one thing it still cannot do today.</li></ul></section><section><h2>Source boundary</h2><p>This is interpretation, not a primary archive. Check years, people and statutes against the original links in <a href="../../about/">SOURCES.md</a>. A secondhand summary is a lead, not evidence.</p></section>
-<h2>Check</h2><ul><li>Phone and large-format footage cover the same scene.</li><li>Specific HDR, stabilization, or night-mode artifacts are named.</li><li>Phone lighting stays within its contrast range instead of copying cinema.</li></ul>
+## Check
+
+- [ ] Phone and large-format footage cover the same scene
+- [ ] Specific HDR, stabilization, or night-mode artifacts are named
+- [ ] Phone lighting stays within its contrast range instead of copying cinema
+- [ ] Source boundary and conditions are written down
+
+<ul><li>Phone and large-format footage cover the same scene.</li><li>Specific HDR, stabilization, or night-mode artifacts are named.</li><li>Phone lighting stays within its contrast range instead of copying cinema.</li></ul>
 
 <!-- SOURCES_START -->
 ## References and further reading

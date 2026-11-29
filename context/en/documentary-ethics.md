@@ -42,9 +42,25 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: turn Documentary Ethics: Filming Vulnerable People from a narrative or concept into one executable work judgement.
+Task：Follow the order and keep a checkable record at each…
 
-Conclusion: Ask three things: does he know the consequence, can he withdraw, and can the film hurt him. Confirm the old problem it solved, reproduce it once with the steps, then use the checklist to decide whether to borrow it.
+Conclusion：Ask three things: does he know the consequence, can he withdraw, and can the film hurt him.
+
+<p><strong>Steps to run</strong></p>
+1. Explain in plain language who will see the film after release
+2. State in writing that they can withdraw at any time
+3. Predict possible harm after release; if unclear, do not shoot
+
+Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
+
+<p><strong>Ask whether they can carry being seen</strong></p>
+<p>Judge “good for the audience” separately from “safe for the subject.” When they conflict, protect the person first.</p>
+
+<p><strong>Use it today</strong></p>
+<p>Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit it inherited.</li><li>Find one condition it no longer needs and say why.</li><li>Write one thing it still cannot do today.</li></ul>
+
+<p><strong>Source boundary</strong></p>
+<p>This is interpretation, not a primary archive. Check years, people and statutes against the original links in <a href="../../about/">SOURCES.md</a>. A secondhand summary is a lead, not evidence.</p>
 
 ## Conditions
 
@@ -54,33 +70,35 @@ Conclusion: Ask three things: does he know the consequence, can he withdraw, and
 | Field conditions | Ask three things: do they know the consequences, can they withdraw, and could the film hurt them? If unclear, do not shoot | Do not treat “he agreed” as ethical clearance; he may not know who sees it after release |
 | Source boundary | Source block and original links | A secondary account is a lead, not evidence |
 
-## Steps to run
+<p>Real does not mean pushing the lens into a face. You can refuse to shoot, stop, or delete footage. Documentary power is not bought with harm.</p>
 
-1. Explain in plain language who will see the film after release
-2. State in writing that they can withdraw at any time
-3. Predict possible harm after release; if unclear, do not shoot
+## Do this
 
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
+<p>Ask three things: do they know the consequences, can they withdraw, and could the film hurt them? If unclear, do not shoot.</p>
+
+<p>Filming vulnerable people starts with three questions: do they know the consequences, can they withdraw, could the film harm them.</p><ol><li>Explain in plain language who will see the film after release.</li><li>State in writing that they can withdraw at any time.</li><li>Predict possible harm after release; if unclear, do not shoot.</li></ol>
 
 ## Worked example
 
-Conditions: a TVCN teaching exercise using today's material to reproduce a historical or conceptual judgement. Not an archive record and not a measurement.
+Conditions: Ask three things: does he know the consequence
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Explain in plain language who will see the film after release | The action can be restated and its basis identified |
-| 2 | State in writing that they can withdraw at any time | The action can be restated and its basis identified |
-| 3 | Predict possible harm after release; if unclear, do not shoot | The action can be restated and its basis identified |
+| 1 | Explain in plain language who will see the film after release | [ ] Release scope and consequences are explained in plain… |
+| 2 | State in writing that they can withdraw at any time | [ ] Withdrawal is written and available at any time |
+| 3 | Predict possible harm after release; if unclear, do not shoot | [ ] At least one potential harm and response are… |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Real does not mean pushing the lens into a face. You can refuse to shoot, stop, or delete footage. Documentary power is not bought with harm | Check the definition against the source block | Quote only what can be confirmed | The boundary of the claim is explicit |
-| Do not treat “he agreed” as ethical clearance; he may not know who sees it after release | Stop the analogy and confirm material and scene | Move to a smaller observation point | Another person can restate the phenomenon |
-| A historical look is borrowed directly into today | Write down the old problem first | Borrow the method, not the conclusion | Today's output still passes the checklist |
+| Real does not mean pushing the lens into a face.… | Explain in plain language who will see the film after… | State in writing that they can withdraw at any time. | [ ] Release scope and consequences are explained in plain… |
+| Do not treat “he agreed” as ethical clearance; he may… | Predict possible harm after release; if unclear, do not shoot. | Do not treat “he agreed” as ethical clearance; he may… | [ ] Withdrawal is written and available at any time |
+| Ask three things: does he know the consequence | Follow the order and keep a checkable record at each… | Do not treat “he agreed” as ethical clearance; he may… | [ ] At least one potential harm and response are… |
 
 ## Failure and fix
+
+<p>Do not treat “he agreed” as ethical clearance; he may not know who sees it after release.</p>
 
 | Symptom | Real cause | Fix |
 |---|---|---|
@@ -88,21 +106,20 @@ Conditions: a TVCN teaching exercise using today's material to reproduce a histo
 | Do not treat “he agreed” as ethical clearance; he may not know who sees it after release | Scene or material conditions were ignored | Record conditions and repeat once |
 | Style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
 
-## Acceptance checklist
-
-- [ ] Release scope and consequences are explained in plain language
-- [ ] Withdrawal is written and available at any time
-- [ ] At least one potential harm and response are written; if unclear, no shoot
-- [ ] Source boundary and conditions are written down
-
 ## Reusable output
 
 <a href="../../../assets/templates/documentary-ethics-record.en.md" download>Download the Documentary Ethics: Filming Vulnerable People work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">Ask whether they can carry being seen</h2><p>Judge “good for the audience” separately from “safe for the subject.” When they conflict, protect the person first.</p><h2 id="section-2">Limits</h2><p>Real does not mean pushing the lens into a face. You can refuse to shoot, stop, or delete footage. Documentary power is not bought with harm.</p></section><section><h2 id="section-3">On set</h2><p>Ask three things: do they know the consequences, can they withdraw, and could the film hurt them? If unclear, do not shoot.</p></section><section><h2 id="section-4">Do this</h2><p>Filming vulnerable people starts with three questions: do they know the consequences, can they withdraw, could the film harm them.</p><ol><li>Explain in plain language who will see the film after release.</li><li>State in writing that they can withdraw at any time.</li><li>Predict possible harm after release; if unclear, do not shoot.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not treat “he agreed” as ethical clearance; he may not know who sees it after release.</p></section><section><h2>Use it today</h2><p>Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit it inherited.</li><li>Find one condition it no longer needs and say why.</li><li>Write one thing it still cannot do today.</li></ul></section><section><h2>Source boundary</h2><p>This is interpretation, not a primary archive. Check years, people and statutes against the original links in <a href="../../about/">SOURCES.md</a>. A secondhand summary is a lead, not evidence.</p></section>
-<h2>Check</h2><ul><li>Release scope and consequences are explained in plain language.</li><li>Withdrawal is written and available at any time.</li><li>At least one potential harm and response are written; if unclear, no shoot.</li></ul>
+## Check
+
+- [ ] Release scope and consequences are explained in plain language
+- [ ] Withdrawal is written and available at any time
+- [ ] At least one potential harm and response are written; if unclear, no shoot
+- [ ] Source boundary and conditions are written down
+
+<ul><li>Release scope and consequences are explained in plain language.</li><li>Withdrawal is written and available at any time.</li><li>At least one potential harm and response are written; if unclear, no shoot.</li></ul>
 
 <!-- SOURCES_START -->
 ## References and further reading

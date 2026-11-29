@@ -36,7 +36,7 @@ sources:
 <p>Callbacks should compare the same action, not new monologues.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="casting-callback-core">
   <img src="/images/diagrams/en/casting-callback.svg" alt="Structure diagram for Callback: Compare the Same Action.">
   <figcaption>Watch “Give the same thirty-second task: enter, search, notice” and “Use the same camera position and same lines”; judge whether the want can be said with one visible action.</figcaption>
 </figure>

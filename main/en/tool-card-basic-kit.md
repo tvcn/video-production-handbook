@@ -31,7 +31,7 @@ source_kind: experience
 <p>Sound first, light second, lenses last. Viewers forgive a flat image; they do not forgive dialogue they cannot hear. The body sets the ceiling; sound and lighting set the floor.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="tool-card-basic-kit-core">
   <img src="/images/diagrams/en/tool-card-basic-kit.svg" alt="Structure diagram for Minimum Kit.">
   <figcaption>Watch “Minimum: one camera with manual exposure, one 24–70mm-equivalent” and “Working: add a prime, a shotgun mic and”; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
@@ -39,9 +39,18 @@ source_kind: experience
 
 ## Start with the answer
 
-Task: turn Minimum Kit into one executable work judgement instead of staying at the level of specs or labels.
+Task：If the bottleneck is script, blocking or editing, a fourth…
 
-Conclusion: Minimum kit: a camera, one standard zoom, a tripod, and a mic that works. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Minimum kit: a camera, one standard zoom, a tripod, and a mic that works.
+
+<p><strong>Build backwards from the job</strong></p>
+<ul><li><strong>Minimum:</strong> one camera with manual exposure, one 24–70mm-equivalent lens, one lav or on-camera mic, one dimmable light, two cards, one portable drive. Finish a 30-second dialogue scene and ten shots first.</li><li><strong>Working:</strong> add a prime, a shotgun mic and recorder, ND filters, and a monitor. Independent sound and exposure are the entry ticket to style.</li><li><strong>Backup:</strong> a second body, a second audio chain, spare batteries, and a separate backup drive. A paid shoot should survive one failed link.</li></ul>
+
+<p><strong>Three tests before you shoot</strong></p>
+<ol><li>Record 30 seconds of dialogue, listen on headphones for noise and sibilance, then play it back without monitoring.</li><li>Shoot a frame with a bright window: check that highlights hold and shadows still carry detail.</li><li>Copy the test clip to the drive, eject the card, and play it back from the drive only.</li></ol>
+
+<p><strong>When not to upgrade</strong></p>
+<p>If the bottleneck is script, blocking or editing, a fourth lens will not help. Finish three complete short films with the current kit, then buy against a recorded failure.</p>
 
 ## Conditions
 
@@ -51,25 +60,31 @@ Conclusion: Minimum kit: a camera, one standard zoom, a tripod, and a mic that w
 | Field conditions | Field practice: Minimum: one camera with ma… | Do not pick a camera body first; write the four jobs it must do |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+## Do this
+
+<p>A body, standard zoom, tripod, and lav. Keep 20 percent of the budget for storage and batteries.</p>
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: Minimum kit: a camera
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Minimum: one camera with manual exposure, one 24–70mm-equivalent lens, one lav or on-camera mic, one dimmable light, two cards, one portable drive. Finish a 30-second dialogue scene and ten shots first | The action can be restated and its basis identified |
-| 2 | Working: add a prime, a shotgun mic and recorder, ND filters, and a monitor. Independent sound and exposure are the entry ticket to style | The action can be restated and its basis identified |
-| 3 | Backup: a second body, a second audio chain, spare batteries, and a separate backup drive. A paid shoot should survive one failed link | The action can be restated and its basis identified |
+| 1 | Minimum: one camera with manual exposure, one 24–70mm-equivalent lens, one lav or on-camera mic, one dimmable light, two cards, one portable drive. Finish a 30-second dialogue scene and ten shots first | Each of four items maps to one named capability. |
+| 2 | Working: add a prime, a shotgun mic and recorder, ND filters, and a monitor. Independent sound and exposure are the entry ticket to style | Storage and batteries take about 20 percent of budget. |
+| 3 | Backup: a second body, a second audio chain, spare batteries, and a separate backup drive. A paid shoot should survive one failed link | Every missing item has a workable substitute. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+| This page solves one concrete problem and does not replace… | A body, standard zoom, tripod, and lav. | A body, standard zoom, tripod, and lav. | Each of four items maps to one named capability. |
+| Do not pick a camera body first; write the four… | A body, standard zoom, tripod, and lav. | Do not pick a camera body first; write the four… | Storage and batteries take about 20 percent of budget. |
+| Minimum kit: a camera | If the bottleneck is script, blocking or editing, a fourth… | Do not pick a camera body first; write the four… | Every missing item has a workable substitute. |
 
 ## Failure and fix
+
+<p>Do not pick a camera body first; write the four jobs it must do.</p>
 
 | Symptom | Real cause | Fix |
 |---|---|---|
@@ -83,13 +98,9 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">Build backwards from the job</h2>
-<ul><li><strong>Minimum:</strong> one camera with manual exposure, one 24–70mm-equivalent lens, one lav or on-camera mic, one dimmable light, two cards, one portable drive. Finish a 30-second dialogue scene and ten shots first.</li><li><strong>Working:</strong> add a prime, a shotgun mic and recorder, ND filters, and a monitor. Independent sound and exposure are the entry ticket to style.</li><li><strong>Backup:</strong> a second body, a second audio chain, spare batteries, and a separate backup drive. A paid shoot should survive one failed link.</li></ul>
-<h2 id="section-3">Three tests before you shoot</h2>
-<ol><li>Record 30 seconds of dialogue, listen on headphones for noise and sibilance, then play it back without monitoring.</li><li>Shoot a frame with a bright window: check that highlights hold and shadows still carry detail.</li><li>Copy the test clip to the drive, eject the card, and play it back from the drive only.</li></ol>
-<h2 id="section-4">When not to upgrade</h2>
-<p>If the bottleneck is script, blocking or editing, a fourth lens will not help. Finish three complete short films with the current kit, then buy against a recorded failure.</p></section><section><h2 id="section-5">On set</h2><p>A body, standard zoom, tripod, and lav. Keep 20 percent of the budget for storage and batteries.</p></section><section><h2 id="section-6">Avoid</h2><p>Do not pick a camera body first; write the four jobs it must do.</p></section>
-<h2>Check</h2><ul><li>Each of four items maps to one named capability.</li><li>Storage and batteries take about 20 percent of budget.</li><li>Every missing item has a workable substitute.</li></ul>
+## Check
+
+<ul><li>Each of four items maps to one named capability.</li><li>Storage and batteries take about 20 percent of budget.</li><li>Every missing item has a workable substitute.</li></ul>
 
 <!-- SOURCES_START -->
 ## Experience note

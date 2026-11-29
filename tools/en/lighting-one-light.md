@@ -31,7 +31,7 @@ source_kind: experience
 <p>With one lamp, decide where it comes from: side-back for a rim, side-front for the face, top for pressure. Wrong direction cannot be saved by ten more lamps. Fill with a white wall, foam board or reflector, not a second lamp from the same side.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="lighting-one-light-core">
   <img src="/images/diagrams/en/lighting-one-light.svg" alt="Structure diagram for One-Light Portrait: Direction First.">
   <figcaption>Watch “Place the light at 45 degrees, one meter” and “Shoot one frame and watch the nose shadow.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
@@ -39,9 +39,17 @@ source_kind: experience
 
 ## Start with the answer
 
-Task: turn One-Light Portrait: Direction First into one executable work judgement instead of staying at the level of specs or labels.
+Task：Shoot a test and read the nose and jaw shadow…
 
-Conclusion: Set direction first: 45 degrees, side, or backlight; then softness and intensity. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Set direction first: 45 degrees, side, or backlight; then softness and intensity.
+
+<p><strong>One lamp sets direction; bounce fills</strong></p>
+<p>Shoot a test and read the nose and jaw shadow; the shape tells the audience the mood.</p>
+
+<p><strong>One-light portrait: direction first, brightness second</strong></p>
+<p>One lamp can have depth if direction and distance are right. Place it 45° to the subject's side, 1–1.5 meters away; fill the other side with a white wall or bounce, keeping about 2:1.</p>
+<ol><li>Turn off ambient light and use only the key. Check that nose and chin shadows fall the same way.</li><li>Higher light deepens the eye sockets; do not go above the hairline or you get a ghost shadow.</li><li>Soften with a box or white cloth; the closer the size to the face, the softer. Do not bare-bulb the face.</li></ol>
+<p>Acceptance: shadow should still hold skin texture. Dead black means not enough fill; flat means the key is too frontal. Shape lives between them.</p>
 
 ## Conditions
 
@@ -51,23 +59,37 @@ Conclusion: Set direction first: 45 degrees, side, or backlight; then softness a
 | Field conditions | Field practice: Turn off ambient light and… | Do not change softboxes first; without direction, every size is a different wrong. 20-second audio demo: one check point and the most common failure. Transcript and steps are in the article |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>One light is not flat. Flag the other side to deepen contrast; do not shove the lamp straight on to save time, or the face goes flat.</p>
+
+## Do this
+
+<p>Place the light at 45 degrees, one meter from the face. Shoot one frame to see the nose shadow, then choose the softbox size.</p>
+
+<p>One-light portraiture fixes direction first: 45 degrees, side, or back; then discuss softness and brightness.</p><ol><li>Place the light at 45 degrees, one meter from the face.</li><li>Shoot one frame and watch the nose shadow.</li><li>Then decide the softbox size.</li></ol>
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: Set direction first: 45 degrees
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Turn off ambient light and use only the key. Check that nose and chin shadows fall the same way | The action can be restated and its basis identified |
-| 2 | Higher light deepens the eye sockets; do not go above the hairline or you get a ghost shadow | The action can be restated and its basis identified |
-| 3 | Soften with a box or white cloth; the closer the size to the face, the softer. Do not bare-bulb the face | The action can be restated and its basis identified |
+| 1 | Turn off ambient light and use only the key. Check that nose and chin shadows fall the same way | The light sits at 45 degrees, one meter away, with… |
+| 2 | Higher light deepens the eye sockets; do not go above the hairline or you get a ghost shadow | The nose shadow clearly shows light direction. |
+| 3 | Soften with a box or white cloth; the closer the size to the face, the softer. Do not bare-bulb the face | Softbox size is chosen after direction is confirmed. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+| One light is not flat. | Place the light at 45 degrees, one meter from the… | Shoot one frame and watch the nose shadow. | The light sits at 45 degrees, one meter away, with… |
+| Do not change softboxes first; without direction, every size is… | Then decide the softbox size. | Check 1 is only staged (“The light sits at 45… | The nose shadow clearly shows light direction. |
+| Set direction first: 45 degrees | Shoot a test and read the nose and jaw shadow… | Do not change softboxes first; without direction, every size is… | Softbox size is chosen after direction is confirmed. |
+
+## Failure and fix
+
+<p>Do not change softboxes first; without direction, every size is a different wrong.</p><figure class="article-audio"><audio controls preload="none" src="../../../assets/audio/en/tool-lighting-one-light.en.mp3"></audio><figcaption>20-second audio demo: one check point and the most common failure. Transcript and steps are in the article.</figcaption></figure>
+
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The light sits at 45 degrees, one meter away…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The nose shadow clearly shows light direction”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not change softboxes first; without direction, every size is a different wrong.</li></ul>
 
 ## Reusable output
 
@@ -75,14 +97,20 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">One lamp sets direction; bounce fills</h2><p>Shoot a test and read the nose and jaw shadow; the shape tells the audience the mood.</p><h2 id="section-2">Limits</h2><p>One light is not flat. Flag the other side to deepen contrast; do not shove the lamp straight on to save time, or the face goes flat.</p><h2 id="section-3">One-light portrait: direction first, brightness second</h2>
-<p>One lamp can have depth if direction and distance are right. Place it 45° to the subject's side, 1–1.5 meters away; fill the other side with a white wall or bounce, keeping about 2:1.</p>
-<ol><li>Turn off ambient light and use only the key. Check that nose and chin shadows fall the same way.</li><li>Higher light deepens the eye sockets; do not go above the hairline or you get a ghost shadow.</li><li>Soften with a box or white cloth; the closer the size to the face, the softer. Do not bare-bulb the face.</li></ol>
-<p>Acceptance: shadow should still hold skin texture. Dead black means not enough fill; flat means the key is too frontal. Shape lives between them.</p></section><section><h2 id="section-4">On set</h2><p>Place the light at 45 degrees, one meter from the face. Shoot one frame to see the nose shadow, then choose the softbox size.</p></section><section><h2 id="section-5">Do this</h2><p>One-light portraiture fixes direction first: 45 degrees, side, or back; then discuss softness and brightness.</p><ol><li>Place the light at 45 degrees, one meter from the face.</li><li>Shoot one frame and watch the nose shadow.</li><li>Then decide the softbox size.</li></ol></section><section><h2 id="section-6">Avoid</h2><p>Do not change softboxes first; without direction, every size is a different wrong.</p></section><figure class="article-audio"><audio controls preload="none" src="../../../assets/audio/en/tool-lighting-one-light.en.mp3"></audio><figcaption>20-second audio demo: one check point and the most common failure. Transcript and steps are in the article.</figcaption></figure><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The light sits at 45 degrees, one meter away, with position logged.</li><li><strong>2.</strong> The nose shadow clearly shows light direction.</li><li><strong>3.</strong> Softbox size is chosen after direction is confirmed.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The light sits at 45 degrees, one meter away…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The nose shadow clearly shows light direction”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not change softboxes first; without direction, every size is a different wrong.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “Place the light at 45 degrees, one meter”. Record two numbers: what you need and what the gear actually gives.</p></section>
-<h2>Check</h2><ul><li>The light sits at 45 degrees, one meter away, with position logged.</li><li>The nose shadow clearly shows light direction.</li><li>Softbox size is chosen after direction is confirmed.</li></ul>
+## Check
+
+<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The light sits at 45 degrees, one meter away, with position logged.</li><li><strong>2.</strong> The nose shadow clearly shows light direction.</li><li><strong>3.</strong> Softbox size is chosen after direction is confirmed.</li></ul>
+
+<ul><li>The light sits at 45 degrees, one meter away, with position logged.</li><li>The nose shadow clearly shows light direction.</li><li>Softbox size is chosen after direction is confirmed.</li></ul>
 
 
 > Intent split: this page covers the practical details of “One-Light Portrait: Direction First”; start with <a href="https://tools.tvcn.org/article/buy-light-kit/">Buying a Light Kit: Soft Before Bright</a> for the cluster-level judgement, then return here.
+
+<!-- INTENT_SCOPE -->
+
+## Extend
+
+<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “Place the light at 45 degrees, one meter”. Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- INTENT_SCOPE -->
 

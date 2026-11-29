@@ -38,7 +38,7 @@ sources:
 <p>Scene description is not novelistic atmosphere. Write “one unwashed cup on the table, another soaking in the sink,” not “she feels her life out of control.” The first can be shot; the second can only be acted.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="scene-description-core">
   <img src="/images/diagrams/en/scene-description.svg" alt="Structure diagram for Scene Description: Only What the Camera Can See.">
   <figcaption>Watch “Rewrite one page to visible and audible facts:” and “Delete “he is anxious” and replace it with”; judge whether the want can be said with one visible action.</figcaption>
 </figure>
@@ -46,9 +46,12 @@ sources:
 
 ## Start with the answer
 
-Task: turn Scene Description: Only What the Camera Can See into one executable work judgement instead of staying at the level of specs or labels.
+Task：Keep each paragraph to one or two actions and leave…
 
-Conclusion: Describe only what the camera can see: light, action, objects, sound. Leave inner life to the actor. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Describe only what the camera can see: light, action, objects, sound. Leave inner life to the actor.
+
+<p><strong>Write only what the camera can see and hear</strong></p>
+<p>Keep each paragraph to one or two actions and leave room for the director and art department; do not decide wallpaper or focal length for them.</p>
 
 ## Conditions
 
@@ -58,23 +61,37 @@ Conclusion: Describe only what the camera can see: light, action, objects, sound
 | Field conditions | Field practice: Rewrite one page to visible… | Do not let the character speak the theme; once spoken, the scene dies |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>Shootable is not a list. Every object must do something—advance action, show relationship or block it. Purely decorative props go.</p>
+
+## Do this
+
+<p>Rewrite one page as only what can be seen and heard: who sits where, what is in hand, what sound comes through the window. Delete he is anxious; let the actor show it by bouncing a knee or checking a watch.</p>
+
+<p>Scene description writes only what the camera can see and the mic can hear: light, action, objects, sound. Psychology belongs to the actor.</p><ol><li>Rewrite one page to visible and audible facts: who sits where, what is in hand, what sounds outside.</li><li>Delete “he is anxious” and replace it with an action: bouncing a leg, checking the door.</li><li>Read it once and confirm every line can be captured by camera or recorder.</li></ol>
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: Describe only what the camera can see: light
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Rewrite one page to visible and audible facts: who sits where, what is in hand, what sounds outside | The action can be restated and its basis identified |
-| 2 | Delete “he is anxious” and replace it with an action: bouncing a leg, checking the door | The action can be restated and its basis identified |
-| 3 | Read it once and confirm every line can be captured by camera or recorder | The action can be restated and its basis identified |
+| 1 | Rewrite one page to visible and audible facts: who sits where, what is in hand, what sounds outside | Every description can be shot or recorded; no interior monologue… |
+| 2 | Delete “he is anxious” and replace it with an action: bouncing a leg, checking the door | States like anxiety or hesitation are replaced with concrete actions. |
+| 3 | Read it once and confirm every line can be captured by camera or recorder | A DP and a sound recordist can mark setups and… |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+| Shootable is not a list. | Rewrite one page to visible and audible facts: who sits… | Delete “he is anxious” and replace it with an action… | Every description can be shot or recorded; no interior monologue… |
+| Do not let the character speak the theme; once spoken… | Read it once and confirm every line can be captured… | Check 1 is only staged (“Every description can be shot… | States like anxiety or hesitation are replaced with concrete actions. |
+| Describe only what the camera can see: light | Keep each paragraph to one or two actions and leave… | Do not let the character speak the theme; once spoken… | A DP and a sound recordist can mark setups and… |
+
+## Failure and fix
+
+<p>Do not let the character speak the theme; once spoken, the scene dies.</p>
+
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Every description can be shot or recorded; no…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“States like anxiety or hesitation are replaced…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not let the character speak the theme; once spoken, the scene dies.</li></ul>
 
 ## Reusable output
 
@@ -82,8 +99,15 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">Write only what the camera can see and hear</h2><p>Keep each paragraph to one or two actions and leave room for the director and art department; do not decide wallpaper or focal length for them.</p><h2 id="section-2">Limits</h2><p>Shootable is not a list. Every object must do something—advance action, show relationship or block it. Purely decorative props go.</p></section><section><h2 id="section-3">On set</h2><p>Rewrite one page as only what can be seen and heard: who sits where, what is in hand, what sound comes through the window. Delete he is anxious; let the actor show it by bouncing a knee or checking a watch.</p></section><section><h2 id="section-4">Do this</h2><p>Scene description writes only what the camera can see and the mic can hear: light, action, objects, sound. Psychology belongs to the actor.</p><ol><li>Rewrite one page to visible and audible facts: who sits where, what is in hand, what sounds outside.</li><li>Delete “he is anxious” and replace it with an action: bouncing a leg, checking the door.</li><li>Read it once and confirm every line can be captured by camera or recorder.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not let the character speak the theme; once spoken, the scene dies.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Every description can be shot or recorded; no interior monologue remains.</li><li><strong>2.</strong> States like anxiety or hesitation are replaced with concrete actions.</li><li><strong>3.</strong> A DP and a sound recordist can mark setups and sounds from one page.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Every description can be shot or recorded; no…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“States like anxiety or hesitation are replaced…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not let the character speak the theme; once spoken, the scene dies.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Write one 30-second scene with only “Rewrite one page to visible and audible facts:” and “Delete “he is anxious” and replace it with”. Cut every explanation and ask one person to retell what the character wants.</p></section>
-<h2>Check</h2><ul><li>Every description can be shot or recorded; no interior monologue remains.</li><li>States like anxiety or hesitation are replaced with concrete actions.</li><li>A DP and a sound recordist can mark setups and sounds from one page.</li></ul>
+## Check
+
+<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Every description can be shot or recorded; no interior monologue remains.</li><li><strong>2.</strong> States like anxiety or hesitation are replaced with concrete actions.</li><li><strong>3.</strong> A DP and a sound recordist can mark setups and sounds from one page.</li></ul>
+
+<ul><li>Every description can be shot or recorded; no interior monologue remains.</li><li>States like anxiety or hesitation are replaced with concrete actions.</li><li>A DP and a sound recordist can mark setups and sounds from one page.</li></ul>
+
+## Extend
+
+<p><strong>10-minute exercise:</strong> Write one 30-second scene with only “Rewrite one page to visible and audible facts:” and “Delete “he is anxious” and replace it with”. Cut every explanation and ask one person to retell what the character wants.</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

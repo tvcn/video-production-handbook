@@ -36,7 +36,7 @@ sources:
 <p>Set bitrate at 70% of upload, keyframe every two seconds, audio 128–192 kbps. High resolution without bitrate turns motion into blocks; stable 720p beats stuttering 4K.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="live-encoding-core">
   <img src="/images/diagrams/en/live-encoding.svg" alt="Structure diagram for Live Encoding: Bitrate, Uplink, Backup.">
   <figcaption>Watch “Measure upload speed; 1.5 times the target bitrate” and “Set a primary stream, a hotspot backup, and”; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
@@ -44,9 +44,12 @@ sources:
 
 ## Start with the answer
 
-Task: turn Live Encoding: Bitrate, Uplink, Backup into one executable work judgement instead of staying at the level of specs or labels.
+Task：Test ten minutes before: dropped frames, latency, audio sync, backup…
 
-Conclusion: Calculate uplink before bitrate, and always keep a local recording as backup. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Calculate uplink before bitrate, and always keep a local recording as backup.
+
+<p><strong>Live starts with staying up, then looking good</strong></p>
+<p>Test ten minutes before: dropped frames, latency, audio sync, backup network. Do not discover upload limits after going live.</p>
 
 ## Conditions
 
@@ -56,23 +59,37 @@ Conclusion: Calculate uplink before bitrate, and always keep a local recording a
 | Field conditions | Field practice: Measure upload speed; 1.5 t… | Do not run one path or treat the stream as one-shot; a dropout kills more than soft image quality |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>Live is not recorded. Post cannot fix it; state information once, prepare captions and graphics in advance.</p>
+
+## Do this
+
+<p>Measure upload speed first: you need 1.5 times the target bitrate for headroom. Set a primary stream and a hotspot backup, and record a local high-bitrate copy.</p>
+
+<p>Live encoding starts with uplink bandwidth, then bitrate. Always keep a local recording as backup.</p><ol><li>Measure upload speed; 1.5 times the target bitrate is the safe margin.</li><li>Set a primary stream, a hotspot backup, and a high-bitrate local recording.</li><li>Rehearse a disconnection and record the dropout time and recovery steps.</li></ol>
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: Calculate uplink before bitrate
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Measure upload speed; 1.5 times the target bitrate is the safe margin | The action can be restated and its basis identified |
-| 2 | Set a primary stream, a hotspot backup, and a high-bitrate local recording | The action can be restated and its basis identified |
-| 3 | Rehearse a disconnection and record the dropout time and recovery steps | The action can be restated and its basis identified |
+| 1 | Measure upload speed; 1.5 times the target bitrate is the safe margin | Uplink is at least 1.5 times the target bitrate and… |
+| 2 | Set a primary stream, a hotspot backup, and a high-bitrate local recording | When the primary drops, the hotspot backup and local recording… |
+| 3 | Rehearse a disconnection and record the dropout time and recovery steps | The rehearsal log shows the dropout time, cause, and recovery… |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+| Live is not recorded. | Measure upload speed; 1.5 times the target bitrate is the… | Set a primary stream, a hotspot backup, and a high-bitrate… | Uplink is at least 1.5 times the target bitrate and… |
+| Do not run one path or treat the stream as… | Rehearse a disconnection and record the dropout time and recovery… | Check 1 is only staged (“Uplink is at least 1.5… | When the primary drops, the hotspot backup and local recording… |
+| Calculate uplink before bitrate | Test ten minutes before: dropped frames, latency, audio sync, backup… | Do not run one path or treat the stream as… | The rehearsal log shows the dropout time, cause, and recovery… |
+
+## Failure and fix
+
+<p>Do not run one path or treat the stream as one-shot; a dropout kills more than soft image quality.</p>
+
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Uplink is at least 1.5 times the target bitrat…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“When the primary drops, the hotspot backup and…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not run one path or treat the stream as one-shot; a dropout kills more than soft image quality.</li></ul>
 
 ## Reusable output
 
@@ -80,8 +97,15 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">Live starts with staying up, then looking good</h2><p>Test ten minutes before: dropped frames, latency, audio sync, backup network. Do not discover upload limits after going live.</p><h2 id="section-2">Limits</h2><p>Live is not recorded. Post cannot fix it; state information once, prepare captions and graphics in advance.</p></section><section><h2 id="section-3">On set</h2><p>Measure upload speed first: you need 1.5 times the target bitrate for headroom. Set a primary stream and a hotspot backup, and record a local high-bitrate copy.</p></section><section><h2 id="section-4">Do this</h2><p>Live encoding starts with uplink bandwidth, then bitrate. Always keep a local recording as backup.</p><ol><li>Measure upload speed; 1.5 times the target bitrate is the safe margin.</li><li>Set a primary stream, a hotspot backup, and a high-bitrate local recording.</li><li>Rehearse a disconnection and record the dropout time and recovery steps.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not run one path or treat the stream as one-shot; a dropout kills more than soft image quality.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Uplink is at least 1.5 times the target bitrate and the margin is recorded.</li><li><strong>2.</strong> When the primary drops, the hotspot backup and local recording still run.</li><li><strong>3.</strong> The rehearsal log shows the dropout time, cause, and recovery duration.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Uplink is at least 1.5 times the target bitrat…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“When the primary drops, the hotspot backup and…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not run one path or treat the stream as one-shot; a dropout kills more than soft image quality.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only “Measure upload speed; 1.5 times the target bitrate”. Compare highlights, skin and background; keep the one that is editable.</p></section>
-<h2>Check</h2><ul><li>Uplink is at least 1.5 times the target bitrate and the margin is recorded.</li><li>When the primary drops, the hotspot backup and local recording still run.</li><li>The rehearsal log shows the dropout time, cause, and recovery duration.</li></ul>
+## Check
+
+<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Uplink is at least 1.5 times the target bitrate and the margin is recorded.</li><li><strong>2.</strong> When the primary drops, the hotspot backup and local recording still run.</li><li><strong>3.</strong> The rehearsal log shows the dropout time, cause, and recovery duration.</li></ul>
+
+<ul><li>Uplink is at least 1.5 times the target bitrate and the margin is recorded.</li><li>When the primary drops, the hotspot backup and local recording still run.</li><li>The rehearsal log shows the dropout time, cause, and recovery duration.</li></ul>
+
+## Extend
+
+<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only “Measure upload speed; 1.5 times the target bitrate”. Compare highlights, skin and background; keep the one that is editable.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading

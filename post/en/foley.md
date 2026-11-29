@@ -38,7 +38,7 @@ sources:
 <p>Foley passes first on sync: the frame the foot lands, cloth rubs, cup meets table. Match the action, then add weight and material; out-of-sync Foley is worse than none.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="foley-core">
   <img src="/images/diagrams/en/foley.svg" alt="Structure diagram for Foley: Steps, Cloth, Doors.">
   <figcaption>Watch “Record footsteps, cloth rub, and door handles after” and “Mute the picture and sync each sound to”; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
 </figure>
@@ -46,9 +46,17 @@ sources:
 
 ## Start with the answer
 
-Task: turn Foley: Steps, Cloth, Doors into one executable work judgement instead of staying at the level of specs or labels.
+Task：Layer contact, movement and ambience separately and mix them independently…
 
-Conclusion: Foley does not add ambience; it rebuilds the sound of visible action: steps, cloth, handles. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Foley does not add ambience; it rebuilds the sound of visible action: steps, cloth, handles.
+
+<p><strong>Sync to action before getting creative</strong></p>
+<p>Layer contact, movement and ambience separately and mix them independently; do not put everything on one track.</p>
+
+<p><strong>Foley in three layers: feet, cloth, props</strong></p>
+<p>Foley is not “add sound effects”; it makes on-screen action carry audible weight. Feet first, cloth second, prop contact last. Record them separately so post can adjust.</p>
+<ol><li>Feet by surface: wood, concrete, carpet. Record one foot at a time, not both.</li><li>Cloth only on visible movement, never a continuous bed; keep it 12–18dB under dialogue.</li><li>Door handles, cups and paper on a close mic, dry. Leave reverb to the mix.</li></ol>
+<p>Acceptance: with music off, Foley and dialogue alone should tell you body weight and surface. If not, add feet first.</p>
 
 ## Conditions
 
@@ -58,23 +66,37 @@ Conclusion: Foley does not add ambience; it rebuilds the sound of visible action
 | Field conditions | Field practice: Feet by surface: wood, concre… | Do not fill every quiet beat with Foley; silence has weight too |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>Foley is not “more sound equals richer.” Do not add actions the picture does not show; the audience feels the separation.</p>
+
+## Do this
+
+<p>Record footsteps, cloth rustle, and a door handle after the shoot. Match them in silence, then mix under room tone without covering dialogue.</p>
+
+<p>Foley is not background sound; it rebuilds the action in the frame: steps, cloth, door handles.</p><ol><li>Record footsteps, cloth rub, and door handles after the shoot.</li><li>Mute the picture and sync each sound to the action.</li><li>Mix under ambience and dialogue; Foley must not mask words.</li></ol>
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: Foley does not add ambience;
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Feet by surface: wood, concrete, carpet. Record one foot at a time, not both | The action can be restated and its basis identified |
-| 2 | Cloth only on visible movement, never a continuous bed; keep it 12–18dB under dialogue | The action can be restated and its basis identified |
-| 3 | Door handles, cups and paper on a close mic, dry. Leave reverb to the mix | The action can be restated and its basis identified |
+| 1 | Feet by surface: wood, concrete, carpet. Record one foot at a time, not both | Footsteps, cloth, and door handles each land on a specific… |
+| 2 | Cloth only on visible movement, never a continuous bed; keep it 12–18dB under dialogue | With the picture muted, every action has a sound and… |
+| 3 | Door handles, cups and paper on a close mic, dry. Leave reverb to the mix | Under dialogue, words stay clear and Foley does not fight… |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Page steps do not match the set | Retest one setting lower | The checklist passes item by item |
+| Foley is not “more sound equals richer.” Do not add… | Record footsteps, cloth rub, and door handles after the shoot. | Mute the picture and sync each sound to the action. | Footsteps, cloth, and door handles each land on a specific… |
+| Do not fill every quiet beat with Foley; silence has… | Mix under ambience and dialogue; Foley must not mask words. | Check 1 is only staged (“Footsteps, cloth, and door handles… | With the picture muted, every action has a sound and… |
+| Foley does not add ambience; | Layer contact, movement and ambience separately and mix them independently… | Do not fill every quiet beat with Foley; silence has… | Under dialogue, words stay clear and Foley does not fight… |
+
+## Failure and fix
+
+<p>Do not fill every quiet beat with Foley; silence has weight too.</p>
+
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Footsteps, cloth, and door handles each land o…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“With the picture muted, every action has a sou…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not fill every quiet beat with Foley; silence has weight too.</li></ul>
 
 ## Reusable output
 
@@ -82,11 +104,15 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">Sync to action before getting creative</h2><p>Layer contact, movement and ambience separately and mix them independently; do not put everything on one track.</p><h2 id="section-2">Limits</h2><p>Foley is not “more sound equals richer.” Do not add actions the picture does not show; the audience feels the separation.</p><h2 id="section-3">Foley in three layers: feet, cloth, props</h2>
-<p>Foley is not “add sound effects”; it makes on-screen action carry audible weight. Feet first, cloth second, prop contact last. Record them separately so post can adjust.</p>
-<ol><li>Feet by surface: wood, concrete, carpet. Record one foot at a time, not both.</li><li>Cloth only on visible movement, never a continuous bed; keep it 12–18dB under dialogue.</li><li>Door handles, cups and paper on a close mic, dry. Leave reverb to the mix.</li></ol>
-<p>Acceptance: with music off, Foley and dialogue alone should tell you body weight and surface. If not, add feet first.</p></section><section><h2 id="section-4">On set</h2><p>Record footsteps, cloth rustle, and a door handle after the shoot. Match them in silence, then mix under room tone without covering dialogue.</p></section><section><h2 id="section-5">Do this</h2><p>Foley is not background sound; it rebuilds the action in the frame: steps, cloth, door handles.</p><ol><li>Record footsteps, cloth rub, and door handles after the shoot.</li><li>Mute the picture and sync each sound to the action.</li><li>Mix under ambience and dialogue; Foley must not mask words.</li></ol></section><section><h2 id="section-6">Avoid</h2><p>Do not fill every quiet beat with Foley; silence has weight too.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Footsteps, cloth, and door handles each land on a specific action.</li><li><strong>2.</strong> With the picture muted, every action has a sound and none arrives half a frame early.</li><li><strong>3.</strong> Under dialogue, words stay clear and Foley does not fight the midrange.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Footsteps, cloth, and door handles each land o…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“With the picture muted, every action has a sou…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not fill every quiet beat with Foley; silence has weight too.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only “Record footsteps, cloth rub, and door handles after”. Note one timecode and one difference before keeping it.</p></section>
-<h2>Check</h2><ul><li>Footsteps, cloth, and door handles each land on a specific action.</li><li>With the picture muted, every action has a sound and none arrives half a frame early.</li><li>Under dialogue, words stay clear and Foley does not fight the midrange.</li></ul>
+## Check
+
+<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Footsteps, cloth, and door handles each land on a specific action.</li><li><strong>2.</strong> With the picture muted, every action has a sound and none arrives half a frame early.</li><li><strong>3.</strong> Under dialogue, words stay clear and Foley does not fight the midrange.</li></ul>
+
+<ul><li>Footsteps, cloth, and door handles each land on a specific action.</li><li>With the picture muted, every action has a sound and none arrives half a frame early.</li><li>Under dialogue, words stay clear and Foley does not fight the midrange.</li></ul>
+
+## Extend
+
+<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only “Record footsteps, cloth rub, and door handles after”. Note one timecode and one difference before keeping it.</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

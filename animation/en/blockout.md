@@ -38,7 +38,7 @@ sources:
 <p>A blockout solves three things: character-to-set scale, camera placement and how long the action takes. Use spheres, boxes and simple props; do not add detail yet.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="blockout-core">
   <img src="/images/diagrams/en/blockout.svg" alt="Structure diagram for Blockout: Proportions and Camera First.">
   <figcaption>Watch “Use box figures to set head, chest, and” and “Lock the camera and a ten-second duration.”; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
@@ -46,9 +46,17 @@ sources:
 
 ## Start with the answer
 
-Task: turn Blockout: Proportions and Camera First into one executable work judgement instead of staying at the level of specs or labels.
+Task：Make a playblast with no materials or lights and check…
 
-Conclusion: Blockout sets scale, camera, and timing before detail. Get it wrong and everything is redone. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Blockout sets scale, camera, and timing before detail. Get it wrong and everything is redone.
+
+<p><strong>Lock scale, camera and timing first</strong></p>
+<p>Make a playblast with no materials or lights and check silhouette and composition. If it does not read now, detail will not make it read later.</p>
+
+<p><strong>Blockout watches only three things</strong></p>
+<p>Blockout is not a low-poly preview; it decides scale, camera and shot order. Use gray boxes or mannequins with no materials or lights. Get these three wrong and everything downstream redoes.</p>
+<ol><li>Scale: compare character and set height with a known measurement; do not eyeball it.</li><li>Camera: lock lens and height before motion; one shot solves one spatial relationship.</li><li>Order: cut by edit point, not by production convenience; build the version that tells the story.</li></ol>
+<p>Acceptance: play the blockout with all materials off. You should still understand who is where and what they are doing. If not, fix the camera before animation.</p>
 
 ## Conditions
 
@@ -58,23 +66,37 @@ Conclusion: Blockout sets scale, camera, and timing before detail. Get it wrong 
 | Field conditions | Field practice: Scale: compare character and… | Do not animate performance before the camera is locked; it will be reworked |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>Blockout is not a low-poly final. Do not fight over faces and cloth here; scale, weight and camera must already work.</p>
+
+## Do this
+
+<p>Block the figure with three boxes: head, chest, pelvis. Lock the camera and a ten-second duration before modeling.</p>
+
+<p>Blockout fixes proportion, camera, and duration before detail; a wrong blockout reworks everything.</p><ol><li>Use box figures to set head, chest, and pelvis proportions.</li><li>Lock the camera and a ten-second duration.</li><li>Only model after proportion and camera are approved.</li></ol>
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: Blockout sets scale
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Scale: compare character and set height with a known measurement; do not eyeball it | The action can be restated and its basis identified |
-| 2 | Camera: lock lens and height before motion; one shot solves one spatial relationship | The action can be restated and its basis identified |
-| 3 | Order: cut by edit point, not by production convenience; build the version that tells the story | The action can be restated and its basis identified |
+| 1 | Scale: compare character and set height with a known measurement; do not eyeball it | The box figure reads head, chest, and pelvis proportions. |
+| 2 | Camera: lock lens and height before motion; one shot solves one spatial relationship | Camera and ten-second duration are locked with screenshots and settings. |
+| 3 | Order: cut by edit point, not by production convenience; build the version that tells the story | The final shot matches the blockout camera without a composition… |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Page steps do not match the set | Retest one setting lower | The checklist passes item by item |
+| Blockout is not a low-poly final. | Use box figures to set head, chest, and pelvis proportions. | Lock the camera and a ten-second duration. | The box figure reads head, chest, and pelvis proportions. |
+| Do not animate performance before the camera is locked; it… | Only model after proportion and camera are approved. | Check 1 is only staged (“The box figure reads head… | Camera and ten-second duration are locked with screenshots and settings. |
+| Blockout sets scale | Make a playblast with no materials or lights and check… | Do not animate performance before the camera is locked; it… | The final shot matches the blockout camera without a composition… |
+
+## Failure and fix
+
+<p>Do not animate performance before the camera is locked; it will be reworked.</p>
+
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The box figure reads head, chest, and pelvis p…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Camera and ten-second duration are locked with…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not animate performance before the camera is locked; it will be reworked.</li></ul>
 
 ## Reusable output
 
@@ -82,11 +104,15 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">Lock scale, camera and timing first</h2><p>Make a playblast with no materials or lights and check silhouette and composition. If it does not read now, detail will not make it read later.</p><h2 id="section-2">Limits</h2><p>Blockout is not a low-poly final. Do not fight over faces and cloth here; scale, weight and camera must already work.</p><h2 id="section-3">Blockout watches only three things</h2>
-<p>Blockout is not a low-poly preview; it decides scale, camera and shot order. Use gray boxes or mannequins with no materials or lights. Get these three wrong and everything downstream redoes.</p>
-<ol><li>Scale: compare character and set height with a known measurement; do not eyeball it.</li><li>Camera: lock lens and height before motion; one shot solves one spatial relationship.</li><li>Order: cut by edit point, not by production convenience; build the version that tells the story.</li></ol>
-<p>Acceptance: play the blockout with all materials off. You should still understand who is where and what they are doing. If not, fix the camera before animation.</p></section><section><h2 id="section-4">On set</h2><p>Block the figure with three boxes: head, chest, pelvis. Lock the camera and a ten-second duration before modeling.</p></section><section><h2 id="section-5">Do this</h2><p>Blockout fixes proportion, camera, and duration before detail; a wrong blockout reworks everything.</p><ol><li>Use box figures to set head, chest, and pelvis proportions.</li><li>Lock the camera and a ten-second duration.</li><li>Only model after proportion and camera are approved.</li></ol></section><section><h2 id="section-6">Avoid</h2><p>Do not animate performance before the camera is locked; it will be reworked.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The box figure reads head, chest, and pelvis proportions.</li><li><strong>2.</strong> Camera and ten-second duration are locked with screenshots and settings.</li><li><strong>3.</strong> The final shot matches the blockout camera without a composition change.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The box figure reads head, chest, and pelvis p…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Camera and ten-second duration are locked with…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not animate performance before the camera is locked; it will be reworked.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “Lock the camera and a ten-second duration.”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p></section>
-<h2>Check</h2><ul><li>The box figure reads head, chest, and pelvis proportions.</li><li>Camera and ten-second duration are locked with screenshots and settings.</li><li>The final shot matches the blockout camera without a composition change.</li></ul>
+## Check
+
+<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The box figure reads head, chest, and pelvis proportions.</li><li><strong>2.</strong> Camera and ten-second duration are locked with screenshots and settings.</li><li><strong>3.</strong> The final shot matches the blockout camera without a composition change.</li></ul>
+
+<ul><li>The box figure reads head, chest, and pelvis proportions.</li><li>Camera and ten-second duration are locked with screenshots and settings.</li><li>The final shot matches the blockout camera without a composition change.</li></ul>
+
+## Extend
+
+<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “Lock the camera and a ten-second duration.”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

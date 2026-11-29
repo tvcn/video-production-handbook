@@ -43,7 +43,7 @@ source_kind: sourced
 <p>A vlog opens with “why I came here,” not an aerial landscape. State the reason in one line, then cut to the first action. Once the audience has a question, they tolerate the empty stretches of travel.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="vlog-structure-core">
   <img src="/images/diagrams/en/vlog-structure.svg" alt="Structure diagram for Vlog Structure: Give the Place a Reason.">
   <figcaption>Watch “Give a concrete reason in the first ten” and “Let one person do one specific thing instead”; judge whether the reason given in the first three seconds still holds at the end.</figcaption>
 </figure>
@@ -51,9 +51,12 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: turn Vlog Structure: Give the Place a Reason into one executable work judgement instead of staying at the level of specs or labels.
+Task：The middle needs at least one unplanned person or event…
 
-Conclusion: Give the place a reason before making it pretty; without reason, scenery is a screensaver. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Give the place a reason before making it pretty; without reason, scenery is a screensaver.
+
+<p><strong>Give the place a reason before the scenery</strong></p>
+<p>The middle needs at least one unplanned person or event; the end needs a visible small change, even deciding to stay for one meal. A change that only happens in narration is not believed.</p>
 
 ## Conditions
 
@@ -63,23 +66,37 @@ Conclusion: Give the place a reason before making it pretty; without reason, sce
 | Field conditions | Field practice: Give a concrete reason in t… | Do not score the whole piece; ambient sound is the place. 20-second audio demo: one check point and the most common failure. Transcript and steps are in the article |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>A vlog is not a diary. Every section must answer “why shoot this now.” If it cannot, cut it.</p>
+
+## Do this
+
+<p>Give a concrete reason in the first ten seconds: a friend is waiting at this shop. Do not open with drone footage.</p>
+
+<p>A travel vlog gives a reason for going before it looks pretty; without a reason, scenery is a screensaver.</p><ol><li>Give a concrete reason in the first ten seconds, such as a friend waiting at this shop.</li><li>Let one person do one specific thing instead of only flying drone shots.</li><li>Keep one quiet moment and let ambient sound speak.</li></ol>
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iPhone 13; not one real client project.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Give a concrete reason in the first ten seconds, such as a friend waiting at this shop | The action can be restated and its basis identified |
-| 2 | Let one person do one specific thing instead of only flying drone shots | The action can be restated and its basis identified |
-| 3 | Keep one quiet moment and let ambient sound speak | The action can be restated and its basis identified |
+| 1 | Give a concrete reason in the first ten seconds, such as a friend waiting at this shop | The first ten seconds name a concrete reason for visiting. |
+| 2 | Let one person do one specific thing instead of only flying drone shots | At least one person does a visible thing, not just… |
+| 3 | Keep one quiet moment and let ambient sound speak | One stretch runs without score and lets location sound through. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+| A vlog is not a diary. | Give a concrete reason in the first ten seconds, such… | Let one person do one specific thing instead of only… | The first ten seconds name a concrete reason for visiting. |
+| Do not score the whole piece; ambient sound is the… | Keep one quiet moment and let ambient sound speak. | Check 1 is only staged (“The first ten seconds name… | At least one person does a visible thing, not just… |
+| Give the place a reason before making it pretty; | The middle needs at least one unplanned person or event… | Do not score the whole piece; ambient sound is the… | One stretch runs without score and lets location sound through. |
+
+## Failure and fix
+
+<p>Do not score the whole piece; ambient sound is the place.</p><figure class="article-audio"><audio controls preload="none" src="../../../assets/audio/en/fmt-vlog.en.mp3"></audio><figcaption>20-second audio demo: one check point and the most common failure. Transcript and steps are in the article.</figcaption></figure>
+
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The first ten seconds name a concrete reason f…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“At least one person does a visible thing, not…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not score the whole piece; ambient sound is the place.</li></ul>
 
 ## Reusable output
 
@@ -87,8 +104,15 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">Give the place a reason before the scenery</h2><p>The middle needs at least one unplanned person or event; the end needs a visible small change, even deciding to stay for one meal. A change that only happens in narration is not believed.</p><h2 id="section-2">Limits</h2><p>A vlog is not a diary. Every section must answer “why shoot this now.” If it cannot, cut it.</p></section><section><h2 id="section-3">On set</h2><p>Give a concrete reason in the first ten seconds: a friend is waiting at this shop. Do not open with drone footage.</p></section><section><h2 id="section-4">Do this</h2><p>A travel vlog gives a reason for going before it looks pretty; without a reason, scenery is a screensaver.</p><ol><li>Give a concrete reason in the first ten seconds, such as a friend waiting at this shop.</li><li>Let one person do one specific thing instead of only flying drone shots.</li><li>Keep one quiet moment and let ambient sound speak.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not score the whole piece; ambient sound is the place.</p></section><figure class="article-audio"><audio controls preload="none" src="../../../assets/audio/en/fmt-vlog.en.mp3"></audio><figcaption>20-second audio demo: one check point and the most common failure. Transcript and steps are in the article.</figcaption></figure><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The first ten seconds name a concrete reason for visiting.</li><li><strong>2.</strong> At least one person does a visible thing, not just scenery.</li><li><strong>3.</strong> One stretch runs without score and lets location sound through.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The first ten seconds name a concrete reason f…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“At least one person does a visible thing, not…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not score the whole piece; ambient sound is the place.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Break down one 30-second reference, mark the timecodes for “Give a concrete reason in the first ten” and “Let one person do one specific thing instead”, then answer: if one disappeared, would the film still hold?</p></section>
-<h2>Check</h2><ul><li>The first ten seconds name a concrete reason for visiting.</li><li>At least one person does a visible thing, not just scenery.</li><li>One stretch runs without score and lets location sound through.</li></ul>
+## Check
+
+<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The first ten seconds name a concrete reason for visiting.</li><li><strong>2.</strong> At least one person does a visible thing, not just scenery.</li><li><strong>3.</strong> One stretch runs without score and lets location sound through.</li></ul>
+
+<ul><li>The first ten seconds name a concrete reason for visiting.</li><li>At least one person does a visible thing, not just scenery.</li><li>One stretch runs without score and lets location sound through.</li></ul>
+
+## Extend
+
+<p><strong>10-minute exercise:</strong> Break down one 30-second reference, mark the timecodes for “Give a concrete reason in the first ten” and “Let one person do one specific thing instead”, then answer: if one disappeared, would the film still hold?</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

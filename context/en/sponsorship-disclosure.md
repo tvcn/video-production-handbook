@@ -42,9 +42,25 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: turn Sponsorship Disclosure: Make the Ad Visible from a narrative or concept into one executable work judgement.
+Task：Follow the order and keep a checkable record at each…
 
-Conclusion: Disclose sponsorship before the recommendation, not in the last line of the description. Confirm the old problem it solved, reproduce it once with the steps, then use the checklist to decide whether to borrow it.
+Conclusion：Disclose sponsorship before the recommendation, not in the last line of the description.
+
+<p><strong>Steps to run</strong></p>
+1. Say “this video is sponsored by X” in the first three seconds or the first line of voice-over
+2. Add an on-screen label and repeat it in the first line of the description
+3. State whether the sponsor reviewed or changed the content; do not hide the interest
+
+Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
+
+<p><strong>The audience must know who paid</strong></p>
+<p>Be specific: who paid, what they paid, and whether they have final approval. “Partnership” is not disclosure.</p>
+
+<p><strong>Use it today</strong></p>
+<p>Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit it inherited.</li><li>Find one condition it no longer needs and say why.</li><li>Write one thing it still cannot do today.</li></ul>
+
+<p><strong>Source boundary</strong></p>
+<p>This is interpretation, not a primary archive. Check years, people and statutes against the original links in <a href="../../about/">SOURCES.md</a>. A secondhand summary is a lead, not evidence.</p>
 
 ## Conditions
 
@@ -54,33 +70,35 @@ Conclusion: Disclose sponsorship before the recommendation, not in the last line
 | Field conditions | Put the ad label in the first three seconds or the title, not the last line of the description | Do not use “thanks for the support” instead of “sponsored”; the audience needs to know who paid |
 | Source boundary | Source block and original links | A secondary account is a lead, not evidence |
 
-## Steps to run
+<p>Disclosure does not automatically destroy trust; hiding the relationship and being caught does. Do not stage an ad as an independent review; that is the fastest way to lose the audience.</p>
 
-1. Say “this video is sponsored by X” in the first three seconds or the first line of voice-over
-2. Add an on-screen label and repeat it in the first line of the description
-3. State whether the sponsor reviewed or changed the content; do not hide the interest
+## Do this
 
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
+<p>Put the ad label in the first three seconds or the title, not the last line of the description.</p>
+
+<ol><li>Say “this video is sponsored by X” in the first three seconds or the first line of voice-over.</li><li>Add an on-screen label and repeat it in the first line of the description.</li><li>State whether the sponsor reviewed or changed the content; do not hide the interest.</li></ol>
 
 ## Worked example
 
-Conditions: a TVCN teaching exercise using today's material to reproduce a historical or conceptual judgement. Not an archive record and not a measurement.
+Conditions: Disclose sponsorship before the recommendation
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Say “this video is sponsored by X” in the first three seconds or the first line of voice-over | The action can be restated and its basis identified |
-| 2 | Add an on-screen label and repeat it in the first line of the description | The action can be restated and its basis identified |
-| 3 | State whether the sponsor reviewed or changed the content; do not hide the interest | The action can be restated and its basis identified |
+| 1 | Say “this video is sponsored by X” in the first three seconds or the first line of voice-over | [ ] The first three seconds or first voice-over line… |
+| 2 | Add an on-screen label and repeat it in the first line of the description | [ ] An on-screen label and the first description line… |
+| 3 | State whether the sponsor reviewed or changed the content; do not hide the interest | [ ] It states whether the sponsor reviewed or changed… |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Disclosure does not automatically destroy trust; hiding the relationship and being caught does. Do not stage an ad as an independent review; that is the fastest way to lose the audience | Check the definition against the source block | Quote only what can be confirmed | The boundary of the claim is explicit |
-| Do not use “thanks for the support” instead of “sponsored”; the audience needs to know who paid | Stop the analogy and confirm material and scene | Move to a smaller observation point | Another person can restate the phenomenon |
-| A historical look is borrowed directly into today | Write down the old problem first | Borrow the method, not the conclusion | Today's output still passes the checklist |
+| Disclosure does not automatically destroy trust; hiding the relationship and… | Say “this video is sponsored by X” in the first… | Add an on-screen label and repeat it in the first… | [ ] The first three seconds or first voice-over line… |
+| Do not use “thanks for the support” instead of “sponsored”… | State whether the sponsor reviewed or changed the content; do… | Do not use “thanks for the support” instead of “sponsored”… | [ ] An on-screen label and the first description line… |
+| Disclose sponsorship before the recommendation | Follow the order and keep a checkable record at each… | Do not use “thanks for the support” instead of “sponsored”… | [ ] It states whether the sponsor reviewed or changed… |
 
 ## Failure and fix
+
+<p>Do not use “thanks for the support” instead of “sponsored”; the audience needs to know who paid.</p>
 
 | Symptom | Real cause | Fix |
 |---|---|---|
@@ -88,21 +106,20 @@ Conditions: a TVCN teaching exercise using today's material to reproduce a histo
 | Do not use “thanks for the support” instead of “sponsored”; the audience needs to know who paid | Scene or material conditions were ignored | Record conditions and repeat once |
 | Style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
 
-## Acceptance checklist
-
-- [ ] The first three seconds or first voice-over line discloses the sponsor
-- [ ] An on-screen label and the first description line repeat it
-- [ ] It states whether the sponsor reviewed or changed the content
-- [ ] Source boundary and conditions are written down
-
 ## Reusable output
 
 <a href="../../../assets/templates/sponsorship-disclosure-record.en.md" download>Download the Sponsorship Disclosure: Make the Ad Visible work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">The audience must know who paid</h2><p>Be specific: who paid, what they paid, and whether they have final approval. “Partnership” is not disclosure.</p><h2 id="section-2">Limits</h2><p>Disclosure does not automatically destroy trust; hiding the relationship and being caught does. Do not stage an ad as an independent review; that is the fastest way to lose the audience.</p></section><section><h2 id="section-3">On set</h2><p>Put the ad label in the first three seconds or the title, not the last line of the description.</p></section><section><h2 id="section-4">Do this</h2><ol><li>Say “this video is sponsored by X” in the first three seconds or the first line of voice-over.</li><li>Add an on-screen label and repeat it in the first line of the description.</li><li>State whether the sponsor reviewed or changed the content; do not hide the interest.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not use “thanks for the support” instead of “sponsored”; the audience needs to know who paid.</p></section><section><h2>Use it today</h2><p>Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit it inherited.</li><li>Find one condition it no longer needs and say why.</li><li>Write one thing it still cannot do today.</li></ul></section><section><h2>Source boundary</h2><p>This is interpretation, not a primary archive. Check years, people and statutes against the original links in <a href="../../about/">SOURCES.md</a>. A secondhand summary is a lead, not evidence.</p></section>
-<h2>Check</h2><ul><li>The first three seconds or first voice-over line discloses the sponsor.</li><li>An on-screen label and the first description line repeat it.</li><li>It states whether the sponsor reviewed or changed the content.</li></ul>
+## Check
+
+- [ ] The first three seconds or first voice-over line discloses the sponsor
+- [ ] An on-screen label and the first description line repeat it
+- [ ] It states whether the sponsor reviewed or changed the content
+- [ ] Source boundary and conditions are written down
+
+<ul><li>The first three seconds or first voice-over line discloses the sponsor.</li><li>An on-screen label and the first description line repeat it.</li><li>It states whether the sponsor reviewed or changed the content.</li></ul>
 
 <!-- SOURCES_START -->
 ## References and further reading

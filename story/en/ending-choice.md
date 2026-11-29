@@ -37,7 +37,7 @@ sources:
 <p>The ending does not explain the choice; it shows the first consequence. If she stays, show her setting down the bag. If she leaves, show the door closing behind her. Stop after the action and let the audience supply the sentence.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="ending-choice-core">
   <img src="/images/diagrams/en/ending-choice.svg" alt="Structure diagram for Ending: Stop After the Choice.">
   <figcaption>Watch “Make the last shot an action after the” and “Do not add voice-over explaining why.”; judge whether the want can be said with one visible action.</figcaption>
 </figure>
@@ -45,9 +45,12 @@ sources:
 
 ## Start with the answer
 
-Task: turn Ending: Stop After the Choice into one executable work judgement instead of staying at the level of specs or labels.
+Task：In the last fifteen seconds, keep one action and one…
 
-Conclusion: End after the choice. The sentence the audience supplies is stronger than a closing explanation. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：End after the choice. The sentence the audience supplies is stronger than a closing explanation.
+
+<p><strong>Stop after the choice</strong></p>
+<p>In the last fifteen seconds, keep one action and one reaction shot. No narration summary, no second twist.</p>
 
 ## Conditions
 
@@ -57,23 +60,37 @@ Conclusion: End after the choice. The sentence the audience supplies is stronger
 | Field conditions | Field practice: Make the last shot an actio… | Do not explain the ending; too much explanation kills the aftertaste |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>An open ending is not a missing ending. The audience must be able to name what she chose; they just are not told what happens next.</p>
+
+## Do this
+
+<p>The last shot is the action after the choice: put down the key, close the door, walk away. Do not add narration explaining why.</p>
+
+<p>End after the choice. Do not add an explanation; the line the audience supplies is stronger.</p><ol><li>Make the last shot an action after the choice: keys down, door closed, walking away.</li><li>Do not add voice-over explaining why.</li><li>Cut two endings, one stopping on the action and one with ten extra seconds, and compare.</li></ol>
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: End after the choice.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Make the last shot an action after the choice: keys down, door closed, walking away | The action can be restated and its basis identified |
-| 2 | Do not add voice-over explaining why | The action can be restated and its basis identified |
-| 3 | Cut two endings, one stopping on the action and one with ten extra seconds, and compare | The action can be restated and its basis identified |
+| 1 | Make the last shot an action after the choice: keys down, door closed, walking away | The final shot is an action after the choice with… |
+| 2 | Do not add voice-over explaining why | The audience can name what was chosen and what was… |
+| 3 | Cut two endings, one stopping on the action and one with ten extra seconds, and compare | The ten-second explanation version is weaker and the final cut… |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+| An open ending is not a missing ending. | Make the last shot an action after the choice: keys… | Do not add voice-over explaining why. | The final shot is an action after the choice with… |
+| Do not explain the ending; too much explanation kills the… | Cut two endings, one stopping on the action and one… | Check 1 is only staged (“The final shot is an… | The audience can name what was chosen and what was… |
+| End after the choice. | In the last fifteen seconds, keep one action and one… | Do not explain the ending; too much explanation kills the… | The ten-second explanation version is weaker and the final cut… |
+
+## Failure and fix
+
+<p>Do not explain the ending; too much explanation kills the aftertaste.</p>
+
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The final shot is an action after the choice w…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The audience can name what was chosen and what…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not explain the ending; too much explanation kills the aftertaste.</li></ul>
 
 ## Reusable output
 
@@ -81,8 +98,15 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">Stop after the choice</h2><p>In the last fifteen seconds, keep one action and one reaction shot. No narration summary, no second twist.</p><h2 id="section-2">Limits</h2><p>An open ending is not a missing ending. The audience must be able to name what she chose; they just are not told what happens next.</p></section><section><h2 id="section-3">On set</h2><p>The last shot is the action after the choice: put down the key, close the door, walk away. Do not add narration explaining why.</p></section><section><h2 id="section-4">Do this</h2><p>End after the choice. Do not add an explanation; the line the audience supplies is stronger.</p><ol><li>Make the last shot an action after the choice: keys down, door closed, walking away.</li><li>Do not add voice-over explaining why.</li><li>Cut two endings, one stopping on the action and one with ten extra seconds, and compare.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not explain the ending; too much explanation kills the aftertaste.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The final shot is an action after the choice with no explanatory voice-over.</li><li><strong>2.</strong> The audience can name what was chosen and what was given up.</li><li><strong>3.</strong> The ten-second explanation version is weaker and the final cut stops on action.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The final shot is an action after the choice w…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The audience can name what was chosen and what…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not explain the ending; too much explanation kills the aftertaste.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Write one 30-second scene with only “Make the last shot an action after the” and “Do not add voice-over explaining why.”. Cut every explanation and ask one person to retell what the character wants.</p></section>
-<h2>Check</h2><ul><li>The final shot is an action after the choice with no explanatory voice-over.</li><li>The audience can name what was chosen and what was given up.</li><li>The ten-second explanation version is weaker and the final cut stops on action.</li></ul>
+## Check
+
+<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The final shot is an action after the choice with no explanatory voice-over.</li><li><strong>2.</strong> The audience can name what was chosen and what was given up.</li><li><strong>3.</strong> The ten-second explanation version is weaker and the final cut stops on action.</li></ul>
+
+<ul><li>The final shot is an action after the choice with no explanatory voice-over.</li><li>The audience can name what was chosen and what was given up.</li><li>The ten-second explanation version is weaker and the final cut stops on action.</li></ul>
+
+## Extend
+
+<p><strong>10-minute exercise:</strong> Write one 30-second scene with only “Make the last shot an action after the” and “Do not add voice-over explaining why.”. Cut every explanation and ask one person to retell what the character wants.</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

@@ -39,7 +39,7 @@ sources:
 <p>An animatic uses temporary voice, simple drawings and exact durations to test whether shots connect and pacing works. Mark seconds per shot and record voice first; do not wait for finished animation.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="animatic-pipeline-core">
   <img src="/images/diagrams/en/animatic-pipeline.svg" alt="Structure diagram for Animatic Pipeline: Voice, Timing, Board.">
   <figcaption>Watch “Record voice and time it at real speaking” and “Write seconds per shot and keep total within”; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
@@ -47,9 +47,17 @@ sources:
 
 ## Start with the answer
 
-Task: turn Animatic Pipeline: Voice, Timing, Board into one executable work judgement instead of staying at the level of specs or labels.
+Task：Treat the animatic as a version allowed to fail.
 
-Conclusion: Lay temp voice, set duration, then revise the board. Without sound, timing is fiction. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Lay temp voice, set duration, then revise the board. Without sound, timing is fiction.
+
+<p><strong>Timing before detail</strong></p>
+<p>Treat the animatic as a version allowed to fail. If the story is unclear here, more drawings and effects will not rescue it.</p>
+
+<p><strong>Lock three things in the animatic before animation</strong></p>
+<p>The animatic is not for beauty; it locks duration, voice and shot order. If those are not locked, animation will be revised forever.</p>
+<ol><li>Voice: record a scratch track at real speaking pace, not read-aloud rhythm. Line length sets shot length.</li><li>Timing: lay out at 24fps or the project rate, with in/out points per shot. “About three seconds” is not a timing.</li><li>Music: temp only, with marked pauses. Temp music cannot be delivered.</li></ol>
+<p>Acceptance: show the animatic to someone outside the edit and ask where they want to fast-forward. Cut those places before layout.</p>
 
 ## Conditions
 
@@ -59,23 +67,37 @@ Conclusion: Lay temp voice, set duration, then revise the board. Without sound, 
 | Field conditions | Field practice: Voice: record a scratch tra… | Do not draw everything before voice; a pace change re-times every shot |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>An animatic is not a beauty preview. Do not chase image quality here, but shot length and action direction must already be locked.</p>
+
+## Do this
+
+<p>Record the voice first and time it at real speed. Write each shot's seconds and keep the total under 110 percent of target, then draw.</p>
+
+<p>Animatic starts with voice, then timing, then boards; without sound, timing is fake.</p><ol><li>Record voice and time it at real speaking speed.</li><li>Write seconds per shot and keep total within 110 percent of target.</li><li>Draw after timing is locked.</li></ol>
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: Lay temp voice
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Voice: record a scratch track at real speaking pace, not read-aloud rhythm. Line length sets shot length | The action can be restated and its basis identified |
-| 2 | Timing: lay out at 24fps or the project rate, with in/out points per shot. “About three seconds” is not a timing | The action can be restated and its basis identified |
-| 3 | Music: temp only, with marked pauses. Temp music cannot be delivered | The action can be restated and its basis identified |
+| 1 | Voice: record a scratch track at real speaking pace, not read-aloud rhythm. Line length sets shot length | Voice is recorded at real speed and every shot duration… |
+| 2 | Timing: lay out at 24fps or the project rate, with in/out points per shot. “About three seconds” is not a timing | Total stays within 110 percent of target and timing is… |
+| 3 | Music: temp only, with marked pauses. Temp music cannot be delivered | Eyes closed, audio tells the story; muted, the picture does. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+| An animatic is not a beauty preview. | Record voice and time it at real speaking speed. | Write seconds per shot and keep total within 110 percent… | Voice is recorded at real speed and every shot duration… |
+| Do not draw everything before voice; a pace change re-times… | Draw after timing is locked. | Check 1 is only staged (“Voice is recorded at real… | Total stays within 110 percent of target and timing is… |
+| Lay temp voice | Treat the animatic as a version allowed to fail. | Do not draw everything before voice; a pace change re-times… | Eyes closed, audio tells the story; muted, the picture does. |
+
+## Failure and fix
+
+<p>Do not draw everything before voice; a pace change re-times every shot.</p>
+
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Voice is recorded at real speed and every shot…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Total stays within 110 percent of target and t…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not draw everything before voice; a pace change re-times every shot.</li></ul>
 
 ## Reusable output
 
@@ -83,11 +105,15 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">Timing before detail</h2><p>Treat the animatic as a version allowed to fail. If the story is unclear here, more drawings and effects will not rescue it.</p><h2 id="section-2">Limits</h2><p>An animatic is not a beauty preview. Do not chase image quality here, but shot length and action direction must already be locked.</p><h2 id="section-3">Lock three things in the animatic before animation</h2>
-<p>The animatic is not for beauty; it locks duration, voice and shot order. If those are not locked, animation will be revised forever.</p>
-<ol><li>Voice: record a scratch track at real speaking pace, not read-aloud rhythm. Line length sets shot length.</li><li>Timing: lay out at 24fps or the project rate, with in/out points per shot. “About three seconds” is not a timing.</li><li>Music: temp only, with marked pauses. Temp music cannot be delivered.</li></ol>
-<p>Acceptance: show the animatic to someone outside the edit and ask where they want to fast-forward. Cut those places before layout.</p></section><section><h2 id="section-4">On set</h2><p>Record the voice first and time it at real speed. Write each shot's seconds and keep the total under 110 percent of target, then draw.</p></section><section><h2 id="section-5">Do this</h2><p>Animatic starts with voice, then timing, then boards; without sound, timing is fake.</p><ol><li>Record voice and time it at real speaking speed.</li><li>Write seconds per shot and keep total within 110 percent of target.</li><li>Draw after timing is locked.</li></ol></section><section><h2 id="section-6">Avoid</h2><p>Do not draw everything before voice; a pace change re-times every shot.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Voice is recorded at real speed and every shot duration comes from it.</li><li><strong>2.</strong> Total stays within 110 percent of target and timing is locked first.</li><li><strong>3.</strong> Eyes closed, audio tells the story; muted, the picture does.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Voice is recorded at real speed and every shot…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Total stays within 110 percent of target and t…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not draw everything before voice; a pace change re-times every shot.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “Write seconds per shot and keep total within”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p></section>
-<h2>Check</h2><ul><li>Voice is recorded at real speed and every shot duration comes from it.</li><li>Total stays within 110 percent of target and timing is locked first.</li><li>Eyes closed, audio tells the story; muted, the picture does.</li></ul>
+## Check
+
+<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Voice is recorded at real speed and every shot duration comes from it.</li><li><strong>2.</strong> Total stays within 110 percent of target and timing is locked first.</li><li><strong>3.</strong> Eyes closed, audio tells the story; muted, the picture does.</li></ul>
+
+<ul><li>Voice is recorded at real speed and every shot duration comes from it.</li><li>Total stays within 110 percent of target and timing is locked first.</li><li>Eyes closed, audio tells the story; muted, the picture does.</li></ul>
+
+## Extend
+
+<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “Write seconds per shot and keep total within”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

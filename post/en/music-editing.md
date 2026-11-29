@@ -38,7 +38,7 @@ sources:
 <p>Do not cut picture to the beat from the start. Make the story work, then lay the music; move the track&#x27;s sections when needed instead of chopping picture to fit.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="music-editing-core">
   <img src="/images/diagrams/en/music-editing.svg" alt="Structure diagram for Music Editing: Let the Music Follow the Action.">
   <figcaption>Watch “Mark action points: door opens, turn, sit down.” and “Bring music in at the first point, change”; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
 </figure>
@@ -46,9 +46,12 @@ sources:
 
 ## Start with the answer
 
-Task: turn Music Editing: Let the Music Follow the Action into one executable work judgement instead of staying at the level of specs or labels.
+Task：Do not cut picture to the beat from the start.…
 
-Conclusion: Music does not run wall to wall; it enters, exits, and leaves space at the turn. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Music does not run wall to wall; it enters, exits, and leaves space at the turn.
+
+<p><strong>Cut the story first, then the music</strong></p>
+<p>Do not cut picture to the beat from the start. Make the story work, then lay the music; move the track's sections when needed instead of chopping picture to fit.</p><p>Use phrases and rests as transitions: half a beat before the chorus, pull music before the bridge. Do not cut on every beat.</p>
 
 ## Conditions
 
@@ -58,23 +61,37 @@ Conclusion: Music does not run wall to wall; it enters, exits, and leaves space 
 | Field conditions | Field practice: Mark action points: door open… | Do not fill every gap with music; without an exit, the entrance has no power |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>Music is not emotional glue. If the picture does not change, louder music is only noise; make the action work first.</p>
+
+## Do this
+
+<p>Mark the action beats: door opens, turn, sit. Bring music in on the first, change it on the second, and take it out on the third.</p>
+
+<p>Music is not wall-to-wall; it enters, changes, and exits at action turns.</p><ol><li>Mark action points: door opens, turn, sit down.</li><li>Bring music in at the first point, change at the second, and exit at the third.</li><li>Leave one breath without music and let ambience take over.</li></ol>
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: Music does not run wall to wall;
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Mark action points: door opens, turn, sit down | The action can be restated and its basis identified |
-| 2 | Bring music in at the first point, change at the second, and exit at the third | The action can be restated and its basis identified |
-| 3 | Leave one breath without music and let ambience take over | The action can be restated and its basis identified |
+| 1 | Mark action points: door opens, turn, sit down | Music has at least one clear entrance, change, and exit. |
+| 2 | Bring music in at the first point, change at the second, and exit at the third | The three action points line up with musical changes instead… |
+| 3 | Leave one breath without music and let ambience take over | The silent passage works on ambience alone and does not… |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Page steps do not match the set | Retest one setting lower | The checklist passes item by item |
+| Music is not emotional glue. | Mark action points: door opens, turn, sit down. | Bring music in at the first point, change at the… | Music has at least one clear entrance, change, and exit. |
+| Do not fill every gap with music; without an exit… | Leave one breath without music and let ambience take over. | Check 1 is only staged (“Music has at least one… | The three action points line up with musical changes instead… |
+| Music does not run wall to wall; | Do not cut picture to the beat from the start.… | Do not fill every gap with music; without an exit… | The silent passage works on ambience alone and does not… |
+
+## Failure and fix
+
+<p>Do not fill every gap with music; without an exit, the entrance has no power.</p>
+
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Music has at least one clear entrance, change…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The three action points line up with musical c…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not fill every gap with music; without an exit, the entrance has no power.</li></ul>
 
 ## Reusable output
 
@@ -82,8 +99,15 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">Cut the story first, then the music</h2><p>Do not cut picture to the beat from the start. Make the story work, then lay the music; move the track's sections when needed instead of chopping picture to fit.</p><p>Use phrases and rests as transitions: half a beat before the chorus, pull music before the bridge. Do not cut on every beat.</p><h2 id="section-2">Limits</h2><p>Music is not emotional glue. If the picture does not change, louder music is only noise; make the action work first.</p></section><section><h2 id="section-3">On set</h2><p>Mark the action beats: door opens, turn, sit. Bring music in on the first, change it on the second, and take it out on the third.</p></section><section><h2 id="section-4">Do this</h2><p>Music is not wall-to-wall; it enters, changes, and exits at action turns.</p><ol><li>Mark action points: door opens, turn, sit down.</li><li>Bring music in at the first point, change at the second, and exit at the third.</li><li>Leave one breath without music and let ambience take over.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not fill every gap with music; without an exit, the entrance has no power.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Music has at least one clear entrance, change, and exit.</li><li><strong>2.</strong> The three action points line up with musical changes instead of arbitrary beats.</li><li><strong>3.</strong> The silent passage works on ambience alone and does not feel like a dropout.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Music has at least one clear entrance, change…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The three action points line up with musical c…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not fill every gap with music; without an exit, the entrance has no power.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only “Mark action points: door opens, turn, sit down.”. Note one timecode and one difference before keeping it.</p></section>
-<h2>Check</h2><ul><li>Music has at least one clear entrance, change, and exit.</li><li>The three action points line up with musical changes instead of arbitrary beats.</li><li>The silent passage works on ambience alone and does not feel like a dropout.</li></ul>
+## Check
+
+<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Music has at least one clear entrance, change, and exit.</li><li><strong>2.</strong> The three action points line up with musical changes instead of arbitrary beats.</li><li><strong>3.</strong> The silent passage works on ambience alone and does not feel like a dropout.</li></ul>
+
+<ul><li>Music has at least one clear entrance, change, and exit.</li><li>The three action points line up with musical changes instead of arbitrary beats.</li><li>The silent passage works on ambience alone and does not feel like a dropout.</li></ul>
+
+## Extend
+
+<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only “Mark action points: door opens, turn, sit down.”. Note one timecode and one difference before keeping it.</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

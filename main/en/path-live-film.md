@@ -32,7 +32,7 @@ source_kind: experience
 <p>Confirm a crew of two to four for two weeks, a camera that shoots 4K or 1080p, one working mic, one controllable location, and a backup for cast and location.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="path-live-film-core">
   <img src="/images/diagrams/en/path-live-film.svg" alt="Structure diagram for 14-Day Live-Action Short.">
   <figcaption>Watch “Days 1–2: Set scope : Write who wants” and “Days 3–4: Script and board : One change”; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
@@ -40,9 +40,24 @@ source_kind: experience
 
 ## Start with the answer
 
-Task: turn 14-Day Live-Action Short into one executable work judgement instead of staying at the level of specs or labels.
+Task：Fourteen days split into six stages: the first eight are…
 
-Conclusion: Take a 3–8 minute live-action short from scope to delivery in fourteen days with two to four people, one camera, and one mic. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Take a 3–8 minute live-action short from scope to delivery in fourteen days with two to four people, one camera, and one mic.
+
+<p><strong>How the path runs</strong></p>
+<p>Fourteen days split into six stages: the first eight are paper and prep, days nine to twelve shoot, the last two are post and delivery. Do not move on without the stage deliverable.</p><ol><li><strong>Days 1–2: Set scope</strong>: Write who wants what and what blocks them. List three things you cannot afford: crowds, children, animals, rain at night, underwater, multiple locations. Delete three. Set a three-to-eight minute target; if it runs longer, cut scenes before cutting sound. <em>Output: One-line story, three limits, runtime target.</em></li><li><strong>Days 3–4: Script and board</strong>: One change per scene: who gains or loses what. Board action before framing; one main action per shot. Draw a camera plan per scene with the axis, window light, and a backup position. <em>Output: Three to five scenes, twelve to twenty shots, one camera plan per scene.</em></li><li><strong>Days 5–6: Crew, location, permits</strong>: Confirm cast to the hour, not just the day. Confirm load-in, noise limits, load-out, and the nearest hospital. Ask for permits before shooting in public spaces, shops, transit, or parks. Every critical resource gets a backup and a contact. <em>Output: Cast and location confirmations, permit list, backup contacts.</em></li><li><strong>Days 7–8: Budget and call sheet</strong>: Split the budget into people, gear, location, post, and contingency; contingency at least ten percent. Build the schedule backward from the shoot days: fittings, tech scout, and recce. The call sheet lists time, address, contact, parking, meals, nearest hospital, and load-out; send it a day early. <em>Output: A five-block budget, a reverse schedule, a call sheet.</em></li><li><strong>Days 9–12: Shoot</strong>: Start each day with a wide and a master so the edit has coverage. On every new setup, check axis and light continuity. Record thirty seconds of room tone before dialogue scenes. Back up and reconcile the shot log before wrap; do not fix yesterday's gap today. <em>Output: Daily media backup, shot log, and a safe master.</em></li><li><strong>Days 13–14: Post and delivery</strong>: Cut structure, then clean dialogue, then grade; do not polish effects while the cut is moving. Lock one master: resolution, bitrate, subtitles, loudness, and filename on one delivery sheet. Check the export on a computer, a phone, and a speaker. <em>Output: A finished film, a delivery sheet, a project backup.</em></li></ol>
+
+<p><strong>Three exercises</strong></p>
+<ol><li><strong>Exercise 1: Scout twice</strong>: Visit the same location at midday and dusk. Take three photos and write three risks: noise, neighbors, load-out. <em>Output: Three scout photos and three risks.</em></li><li><strong>Exercise 2: One-page call sheet</strong>: Write one page for a six-person crew: time, address, contact, parking, meals, hospital, load-out. <em>Output: A call sheet ready to send.</em></li><li><strong>Exercise 3: Three-minute assembly</strong>: Cut three minutes from existing footage, keeping only story-moving shots; no music yet. <em>Output: A three-minute v1.</em></li></ol>
+
+<p><strong>Deliverables</strong></p>
+<ul><li>One-line story and three limits</li><li>Three to five scenes and twelve to twenty shots</li><li>Cast/location confirmations and permit list</li><li>Five-block budget, reverse schedule, call sheet</li><li>Daily backups and shot logs</li><li>A finished film, delivery sheet, and project backup</li></ul>
+
+<p><strong>Where it goes wrong</strong></p>
+<ul><li>Treating a full pipeline as a big crew: two people can finish if every stage has a deliverable.</li><li>Shooting an unlocked script: every on-set rewrite resets the board, call sheet, and budget.</li><li>Skipping backup: one lost card erases the fourteen days.</li></ul>
+
+<p><strong>Next step</strong></p>
+<p>Next, take path-producing to make reusable budget, schedule, and risk sheets, or path-post to deepen sound and delivery.</p>
 
 ## Conditions
 
@@ -52,24 +67,28 @@ Conclusion: Take a 3–8 minute live-action short from scope to delivery in four
 | Field conditions | Field practice: Days 1–2: Set scope : Write w… | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+## Do this
+
+Days 1–2: Set scope : Write who wants what and…
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: Take a 3–8 minute live-action short from scope to delivery…
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Days 1–2: Set scope : Write who wants what and what blocks them. List three things you cannot afford: crowds, children, animals, rain at night, underwater, multiple locations. Delete three. Set a three-to-eight minute target; if it runs longer, cut scenes before cutting sound. Output: One-line story, three limits, runtime target | The action can be restated and its basis identified |
-| 2 | Days 3–4: Script and board : One change per scene: who gains or loses what. Board action before framing; one main action per shot. Draw a camera plan per scene with the axis, window light, and a backup position. Output: Three to five scenes, twelve to twenty shots, one camera plan per scene | The action can be restated and its basis identified |
-| 3 | Days 5–6: Crew, location, permits : Confirm cast to the hour, not just the day. Confirm load-in, noise limits, load-out, and the nearest hospital. Ask for permits before shooting in public spaces, shops, transit, or parks. Every critical resource gets a backup and a contact. Output: Cast and location confirmations, permit list, backup contacts | The action can be restated and its basis identified |
-| 4 | Days 7–8: Budget and call sheet : Split the budget into people, gear, location, post, and contingency; contingency at least ten percent. Build the schedule backward from the shoot days: fittings, tech scout, and recce. The call sheet lists time, address, contact, parking, meals, nearest hospital, and load-out; send it a day early. Output: A five-block budget, a reverse schedule, a call sheet | The action can be restated and its basis identified |
+| 1 | Days 1–2: Set scope : Write who wants what and what blocks them. List three things you cannot afford: crowds, children, animals, rain at night, underwater, multiple locations. Delete three. Set a three-to-eight minute target; if it runs longer, cut scenes before cutting sound. Output: One-line story, three limits, runtime target | The film runs three to eight minutes and has one… |
+| 2 | Days 3–4: Script and board : One change per scene: who gains or loses what. Board action before framing; one main action per shot. Draw a camera plan per scene with the axis, window light, and a backup position. Output: Three to five scenes, twelve to twenty shots, one camera plan per scene | Every shoot day has a safe master and a Plan… |
+| 3 | Days 5–6: Crew, location, permits : Confirm cast to the hour, not just the day. Confirm load-in, noise limits, load-out, and the nearest hospital. Ask for permits before shooting in public spaces, shops, transit, or parks. Every critical resource gets a backup and a contact. Output: Cast and location confirmations, permit list, backup contacts | Dialogue is audible without subtitles and ambience is continuous. |
+| 4 | Days 7–8: Budget and call sheet : Split the budget into people, gear, location, post, and contingency; contingency at least ten percent. Build the schedule backward from the shoot days: fittings, tech scout, and recce. The call sheet lists time, address, contact, parking, meals, nearest hospital, and load-out; send it a day early. Output: A five-block budget, a reverse schedule, a call sheet | Media has two copies and the project opens offline. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Page steps do not match the set | Retest one setting lower | The checklist passes item by item |
+| This page solves one concrete problem and does not replace… | Days 1–2: Set scope : Write who wants what and… | Days 3–4: Script and board : One change per scene… | The film runs three to eight minutes and has one… |
+| This page solves one concrete problem and does not replace… | Days 5–6: Crew, location, permits : Confirm cast to the… | This page solves one concrete problem and does not replace… | Every shoot day has a safe master and a Plan… |
+| Take a 3–8 minute live-action short from scope to delivery… | Fourteen days split into six stages: the first eight are… | The note covers listed conditions only, not a lab test | Dialogue is audible without subtitles and ambience is continuous. |
 
 ## Failure and fix
 
@@ -85,8 +104,9 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section></section><section><h2 id="section-2">How the path runs</h2><p>Fourteen days split into six stages: the first eight are paper and prep, days nine to twelve shoot, the last two are post and delivery. Do not move on without the stage deliverable.</p><ol><li><strong>Days 1–2: Set scope</strong>: Write who wants what and what blocks them. List three things you cannot afford: crowds, children, animals, rain at night, underwater, multiple locations. Delete three. Set a three-to-eight minute target; if it runs longer, cut scenes before cutting sound. <em>Output: One-line story, three limits, runtime target.</em></li><li><strong>Days 3–4: Script and board</strong>: One change per scene: who gains or loses what. Board action before framing; one main action per shot. Draw a camera plan per scene with the axis, window light, and a backup position. <em>Output: Three to five scenes, twelve to twenty shots, one camera plan per scene.</em></li><li><strong>Days 5–6: Crew, location, permits</strong>: Confirm cast to the hour, not just the day. Confirm load-in, noise limits, load-out, and the nearest hospital. Ask for permits before shooting in public spaces, shops, transit, or parks. Every critical resource gets a backup and a contact. <em>Output: Cast and location confirmations, permit list, backup contacts.</em></li><li><strong>Days 7–8: Budget and call sheet</strong>: Split the budget into people, gear, location, post, and contingency; contingency at least ten percent. Build the schedule backward from the shoot days: fittings, tech scout, and recce. The call sheet lists time, address, contact, parking, meals, nearest hospital, and load-out; send it a day early. <em>Output: A five-block budget, a reverse schedule, a call sheet.</em></li><li><strong>Days 9–12: Shoot</strong>: Start each day with a wide and a master so the edit has coverage. On every new setup, check axis and light continuity. Record thirty seconds of room tone before dialogue scenes. Back up and reconcile the shot log before wrap; do not fix yesterday's gap today. <em>Output: Daily media backup, shot log, and a safe master.</em></li><li><strong>Days 13–14: Post and delivery</strong>: Cut structure, then clean dialogue, then grade; do not polish effects while the cut is moving. Lock one master: resolution, bitrate, subtitles, loudness, and filename on one delivery sheet. Check the export on a computer, a phone, and a speaker. <em>Output: A finished film, a delivery sheet, a project backup.</em></li></ol></section><section><h2 id="section-3">Three exercises</h2><ol><li><strong>Exercise 1: Scout twice</strong>: Visit the same location at midday and dusk. Take three photos and write three risks: noise, neighbors, load-out. <em>Output: Three scout photos and three risks.</em></li><li><strong>Exercise 2: One-page call sheet</strong>: Write one page for a six-person crew: time, address, contact, parking, meals, hospital, load-out. <em>Output: A call sheet ready to send.</em></li><li><strong>Exercise 3: Three-minute assembly</strong>: Cut three minutes from existing footage, keeping only story-moving shots; no music yet. <em>Output: A three-minute v1.</em></li></ol></section><section><h2 id="section-4">Deliverables</h2><ul><li>One-line story and three limits</li><li>Three to five scenes and twelve to twenty shots</li><li>Cast/location confirmations and permit list</li><li>Five-block budget, reverse schedule, call sheet</li><li>Daily backups and shot logs</li><li>A finished film, delivery sheet, and project backup</li></ul></section><section><h2 id="section-5">Where it goes wrong</h2><ul><li>Treating a full pipeline as a big crew: two people can finish if every stage has a deliverable.</li><li>Shooting an unlocked script: every on-set rewrite resets the board, call sheet, and budget.</li><li>Skipping backup: one lost card erases the fourteen days.</li></ul></section><section><h2 id="section-6">Next step</h2><p>Next, take path-producing to make reusable budget, schedule, and risk sheets, or path-post to deepen sound and delivery.</p></section>
-<h2>Check</h2><ul><li>The film runs three to eight minutes and has one clear change.</li><li>Every shoot day has a safe master and a Plan B.</li><li>Dialogue is audible without subtitles and ambience is continuous.</li><li>Media has two copies and the project opens offline.</li><li>Permits, insurance, and contacts are on the call sheet.</li><li>The master matches the delivery sheet: frame, loudness, captions, filename.</li></ul>
+## Check
+
+<ul><li>The film runs three to eight minutes and has one clear change.</li><li>Every shoot day has a safe master and a Plan B.</li><li>Dialogue is audible without subtitles and ambience is continuous.</li><li>Media has two copies and the project opens offline.</li><li>Permits, insurance, and contacts are on the call sheet.</li><li>The master matches the delivery sheet: frame, loudness, captions, filename.</li></ul>
 
 <!-- SOURCES_START -->
 ## Experience note

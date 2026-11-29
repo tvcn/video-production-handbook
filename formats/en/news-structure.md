@@ -40,7 +40,7 @@ source_kind: sourced
 <p>A news open shows what happened, then verification: who confirmed it, when, and what is still unknown. End with impact and next step. Keep only background needed to explain this event; do not start with a history lecture.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="news-structure-core">
   <img src="/images/diagrams/en/news-structure.svg" alt="Structure diagram for News Structure: Scene First, Verification Second.">
   <figcaption>Watch “0–5 seconds: the scene.” and “5–15 seconds: verification.”; judge whether the reason given in the first three seconds still holds at the end.</figcaption>
 </figure>
@@ -48,9 +48,12 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: turn News Structure: Scene First, Verification Second into one executable work judgement instead of staying at the level of specs or labels.
+Task：Each section answers one audience question.
 
-Conclusion: Scene first, verification second. Background first loses the viewer. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Scene first, verification second. Background first loses the viewer.
+
+<p><strong>Scene, verification, impact: one question per section</strong></p>
+<p>Each section answers one audience question. Separate “why it happened” from “what happens next” so the middle does not lose them.</p>
 
 ## Conditions
 
@@ -60,23 +63,37 @@ Conclusion: Scene first, verification second. Background first loses the viewer.
 | Field conditions | Field practice: 0–5 seconds: the scene | Do not pass secondhand footage off as scene; it destroys credibility. 20-second audio demo: one check point and the most common failure. Transcript and steps are in the article |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>Unverified information does not get a confident tone. Put “alleged” and “being verified” on screen or in the voice; do not edit uncertainty into certainty.</p>
+
+## Do this
+
+<p>Scene at 0 to 5, verification at 5 to 15, context and impact at 15 to 30. Label sources on screen.</p>
+
+<p>News structure gives the scene first, verification second; background first loses the audience.</p><ol><li>0–5 seconds: the scene.</li><li>5–15 seconds: verification.</li><li>15–30 seconds: context and impact with source captions.</li></ol>
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iPhone 13; not one real client project.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | 0–5 seconds: the scene | The action can be restated and its basis identified |
-| 2 | 5–15 seconds: verification | The action can be restated and its basis identified |
-| 3 | 15–30 seconds: context and impact with source captions | The action can be restated and its basis identified |
+| 1 | 0–5 seconds: the scene | The first five seconds are scene footage or sound, not… |
+| 2 | 5–15 seconds: verification | Verification names a source, time, and checkable record. |
+| 3 | 15–30 seconds: context and impact with source captions | Secondhand footage is corner-labeled so viewers can tell. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Page steps do not match the set | Retest one setting lower | The checklist passes item by item |
+| Unverified information does not get a confident tone. | 0–5 seconds: the scene. | 5–15 seconds: verification. | The first five seconds are scene footage or sound, not… |
+| Do not pass secondhand footage off as scene; it destroys… | 15–30 seconds: context and impact with source captions. | Check 1 is only staged (“The first five seconds are… | Verification names a source, time, and checkable record. |
+| Scene first | Each section answers one audience question. | Do not pass secondhand footage off as scene; it destroys… | Secondhand footage is corner-labeled so viewers can tell. |
+
+## Failure and fix
+
+<p>Do not pass secondhand footage off as scene; it destroys credibility.</p><figure class="article-audio"><audio controls preload="none" src="../../../assets/audio/en/fmt-news.en.mp3"></audio><figcaption>20-second audio demo: one check point and the most common failure. Transcript and steps are in the article.</figcaption></figure>
+
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The first five seconds are scene footage or so…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Verification names a source, time, and checkab…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not pass secondhand footage off as scene; it destroys credibility.</li></ul>
 
 ## Reusable output
 
@@ -84,8 +101,15 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">Scene, verification, impact: one question per section</h2><p>Each section answers one audience question. Separate “why it happened” from “what happens next” so the middle does not lose them.</p><h2 id="section-2">Limits</h2><p>Unverified information does not get a confident tone. Put “alleged” and “being verified” on screen or in the voice; do not edit uncertainty into certainty.</p></section><section><h2 id="section-3">On set</h2><p>Scene at 0 to 5, verification at 5 to 15, context and impact at 15 to 30. Label sources on screen.</p></section><section><h2 id="section-4">Do this</h2><p>News structure gives the scene first, verification second; background first loses the audience.</p><ol><li>0–5 seconds: the scene.</li><li>5–15 seconds: verification.</li><li>15–30 seconds: context and impact with source captions.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not pass secondhand footage off as scene; it destroys credibility.</p></section><figure class="article-audio"><audio controls preload="none" src="../../../assets/audio/en/fmt-news.en.mp3"></audio><figcaption>20-second audio demo: one check point and the most common failure. Transcript and steps are in the article.</figcaption></figure><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The first five seconds are scene footage or sound, not an anchor talking.</li><li><strong>2.</strong> Verification names a source, time, and checkable record.</li><li><strong>3.</strong> Secondhand footage is corner-labeled so viewers can tell.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The first five seconds are scene footage or so…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Verification names a source, time, and checkab…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not pass secondhand footage off as scene; it destroys credibility.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Break down one 30-second reference, mark the timecodes for “0–5 seconds: the scene.” and “5–15 seconds: verification.”, then answer: if one disappeared, would the film still hold?</p></section>
-<h2>Check</h2><ul><li>The first five seconds are scene footage or sound, not an anchor talking.</li><li>Verification names a source, time, and checkable record.</li><li>Secondhand footage is corner-labeled so viewers can tell.</li></ul>
+## Check
+
+<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The first five seconds are scene footage or sound, not an anchor talking.</li><li><strong>2.</strong> Verification names a source, time, and checkable record.</li><li><strong>3.</strong> Secondhand footage is corner-labeled so viewers can tell.</li></ul>
+
+<ul><li>The first five seconds are scene footage or sound, not an anchor talking.</li><li>Verification names a source, time, and checkable record.</li><li>Secondhand footage is corner-labeled so viewers can tell.</li></ul>
+
+## Extend
+
+<p><strong>10-minute exercise:</strong> Break down one 30-second reference, mark the timecodes for “0–5 seconds: the scene.” and “5–15 seconds: verification.”, then answer: if one disappeared, would the film still hold?</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

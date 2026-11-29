@@ -37,7 +37,7 @@ sources:
 <p>“Wants recognition” is abstract; “needs that signature by Friday” is playable. Loss must also be concrete: the job, the apartment, someone&#x27;s trust. Abstract desire cannot drive action; specific loss can.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="want-stakes-core">
   <img src="/images/diagrams/en/want-stakes.svg" alt="Structure diagram for Want and Stakes: What Does Losing Cost?.">
   <figcaption>Watch “Write the specific thing they want in this” and “Write the specific cost of losing it: no”; judge whether the want can be said with one visible action.</figcaption>
 </figure>
@@ -45,9 +45,12 @@ sources:
 
 ## Start with the answer
 
-Task: turn Want and Stakes: What Does Losing Cost? into one executable work judgement instead of staying at the level of specs or labels.
+Task：“Wants recognition” is abstract; “needs that signature by Friday” is…
 
-Conclusion: What a character wants matters less than what losing it costs. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：What a character wants matters less than what losing it costs.
+
+<p><strong>Make the want concrete and the loss visible</strong></p>
+<p>“Wants recognition” is abstract; “needs that signature by Friday” is playable. Loss must also be concrete: the job, the apartment, someone's trust. Abstract desire cannot drive action; specific loss can.</p><p>Write three columns: what they want, what they lose if they fail, what they will pay. All three must be playable in the same scene.</p>
 
 ## Conditions
 
@@ -57,23 +60,37 @@ Conclusion: What a character wants matters less than what losing it costs. See t
 | Field conditions | Field practice: Write the specific thing th… | Do not replace the scene with a character biography; the audience sees only now |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>Bigger stakes are not better. An ordinary person losing a job holds the audience more than a superhero losing Earth; scale must match the character.</p>
+
+## Do this
+
+<p>Before writing a scene, fill two boxes: the concrete thing they want, a key or a signature, and the concrete cost of losing it, no bed tonight or a lost job. Both must be nouns and actions, not dignity or security.</p>
+
+<p>What the character wants matters less than what losing it costs. Write a concrete object, then a concrete cost.</p><ol><li>Write the specific thing they want in this scene: a key, a signature, one sentence.</li><li>Write the specific cost of losing it: no bed tonight, a lost job, a missed person.</li><li>Keep both boxes to nouns and actions, not dignity or security.</li></ol>
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: What a character wants matters less than what losing it…
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Write the specific thing they want in this scene: a key, a signature, one sentence | The action can be restated and its basis identified |
-| 2 | Write the specific cost of losing it: no bed tonight, a lost job, a missed person | The action can be restated and its basis identified |
-| 3 | Keep both boxes to nouns and actions, not dignity or security | The action can be restated and its basis identified |
+| 1 | Write the specific thing they want in this scene: a key, a signature, one sentence | Both boxes hold filmable nouns and actions, not abstractions like… |
+| 2 | Write the specific cost of losing it: no bed tonight, a lost job, a missed person | The want and the cost happen in the same scene… |
+| 3 | Keep both boxes to nouns and actions, not dignity or security | Another reader can name exactly what the character fears losing. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+| Bigger stakes are not better. | Write the specific thing they want in this scene: a… | Write the specific cost of losing it: no bed tonight… | Both boxes hold filmable nouns and actions, not abstractions like… |
+| Do not replace the scene with a character biography; the… | Keep both boxes to nouns and actions, not dignity or… | Check 1 is only staged (“Both boxes hold filmable nouns… | The want and the cost happen in the same scene… |
+| What a character wants matters less than what losing it… | “Wants recognition” is abstract; “needs that signature by Friday” is… | Do not replace the scene with a character biography; the… | Another reader can name exactly what the character fears losing. |
+
+## Failure and fix
+
+<p>Do not replace the scene with a character biography; the audience sees only now.</p>
+
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Both boxes hold filmable nouns and actions, no…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The want and the cost happen in the same scene…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not replace the scene with a character biography; the audience sees only now.</li></ul>
 
 ## Reusable output
 
@@ -81,8 +98,15 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">Make the want concrete and the loss visible</h2><p>“Wants recognition” is abstract; “needs that signature by Friday” is playable. Loss must also be concrete: the job, the apartment, someone's trust. Abstract desire cannot drive action; specific loss can.</p><p>Write three columns: what they want, what they lose if they fail, what they will pay. All three must be playable in the same scene.</p><h2 id="section-2">Limits</h2><p>Bigger stakes are not better. An ordinary person losing a job holds the audience more than a superhero losing Earth; scale must match the character.</p></section><section><h2 id="section-3">On set</h2><p>Before writing a scene, fill two boxes: the concrete thing they want, a key or a signature, and the concrete cost of losing it, no bed tonight or a lost job. Both must be nouns and actions, not dignity or security.</p></section><section><h2 id="section-4">Do this</h2><p>What the character wants matters less than what losing it costs. Write a concrete object, then a concrete cost.</p><ol><li>Write the specific thing they want in this scene: a key, a signature, one sentence.</li><li>Write the specific cost of losing it: no bed tonight, a lost job, a missed person.</li><li>Keep both boxes to nouns and actions, not dignity or security.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not replace the scene with a character biography; the audience sees only now.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Both boxes hold filmable nouns and actions, not abstractions like dignity or security.</li><li><strong>2.</strong> The want and the cost happen in the same scene without voice-over.</li><li><strong>3.</strong> Another reader can name exactly what the character fears losing.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Both boxes hold filmable nouns and actions, no…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The want and the cost happen in the same scene…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not replace the scene with a character biography; the audience sees only now.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Write one 30-second scene with only “Write the specific thing they want in this” and “Write the specific cost of losing it: no”. Cut every explanation and ask one person to retell what the character wants.</p></section>
-<h2>Check</h2><ul><li>Both boxes hold filmable nouns and actions, not abstractions like dignity or security.</li><li>The want and the cost happen in the same scene without voice-over.</li><li>Another reader can name exactly what the character fears losing.</li></ul>
+## Check
+
+<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Both boxes hold filmable nouns and actions, not abstractions like dignity or security.</li><li><strong>2.</strong> The want and the cost happen in the same scene without voice-over.</li><li><strong>3.</strong> Another reader can name exactly what the character fears losing.</li></ul>
+
+<ul><li>Both boxes hold filmable nouns and actions, not abstractions like dignity or security.</li><li>The want and the cost happen in the same scene without voice-over.</li><li>Another reader can name exactly what the character fears losing.</li></ul>
+
+## Extend
+
+<p><strong>10-minute exercise:</strong> Write one 30-second scene with only “Write the specific thing they want in this” and “Write the specific cost of losing it: no”. Cut every explanation and ask one person to retell what the character wants.</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

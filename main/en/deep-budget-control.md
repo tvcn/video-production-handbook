@@ -35,7 +35,7 @@ sources:
 <p>Budgets rarely fail because one line is expensive. They fail because the quote turned several variables into a single total. On day three the client adds a location, money moves out of post, and nobody can reconstruct what the original number was meant to cover.</p>
 <!-- DIAGRAM_START -->
 <h2 id="diagram">Diagram</h2>
-<figure class="diagram">
+<figure class="diagram" data-media-id="deep-budget-control-core">
   <img src="/images/diagrams/en/deep-budget-control.svg" alt="Check whether quote, reserve and collection are separate gates. If one is swallowed by a single total, the overrun moves somewhere you cannot see.">
   <figcaption>Check whether quote, reserve and collection are separate gates. If one is swallowed by a single total, the overrun moves somewhere you cannot see.</figcaption>
 </figure>
@@ -43,9 +43,18 @@ sources:
 
 ## Start with the answer
 
-Task: turn Budget Control: Quote, Reserve, Overrun into one executable work judgement instead of staying at the level of specs or labels.
+Task：A small team takes a three-minute brand film: four delivery…
 
-Conclusion: A budget is not one total. Separate the quote, the reserve and the change order so overruns have a place to show up. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：A budget is not one total. Separate the quote, the reserve and the change order so overruns have a place to show up.
+
+<p><strong>On location</strong></p>
+<p>A small team takes a three-minute brand film: four delivery versions, two shoot days, one actor and one location. The producer quotes a flat 80,000 and writes zero reserve. On day three the client adds a night scene; 12,000 comes out of post. The film ships, one grade is skipped, and everyone still says they did not lose money.</p>
+
+<p><strong>What to look for</strong></p>
+<ul><li><strong>Variables have no unit price:</strong> actor reschedule, extra location and extra versions have no number, so they become “we will figure it out later”.</li><li><strong>Reserve below 10%:</strong> the problem is not thin margin; there is no slot for change, so the first change eats post.</li><li><strong>Payment and delivery milestones do not match:</strong> if 70% is collected only after delivery, the team has no leverage by the third revision.</li></ul>
+
+<p><strong>What to do</strong></p>
+<ol><li>Split the budget into four blocks: controlled cost, variable unit prices, risk reserve and management fee. Keep them separate; do not merge them into one total.</li><li>Price every variable: extra location 8,000, extra version 2,000, actor reschedule 3,000. State what is included and excluded.</li><li>Set the reserve at 15% first, then work backwards to shoot days. The reserve is not profit; do not touch it before wrap.</li><li>Bill by milestone: 30% on signing, 30% on first call, 25% on rough cut, 15% on delivery. Tie each milestone to an inspectable deliverable.</li><li>Put every addition on a change order: what changes, what it costs, how many days it adds, who approves. Verbal approval does not count.</li></ol>
 
 ## Conditions
 
@@ -55,23 +64,33 @@ Conclusion: A budget is not one total. Separate the quote, the reserve and the c
 | Field conditions | Field practice: Variables have no unit price:… | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>This works for custom projects with changes and multiple deliverables. It is not for fixed-price catalogue work, and it does not replace a contract, tax advice or insurance. If the client budget is fixed, cut scope before cutting the reserve; if scope cannot be cut, state in writing that changes are billed separately.</p>
+
+## Do this
+
+Variables have no unit price: actor reschedule, extra location and…
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: A budget is not one total.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Variables have no unit price: actor reschedule, extra location and extra versions have no number, so they become “we will figure it out later” | The action can be restated and its basis identified |
-| 2 | Reserve below 10%: the problem is not thin margin; there is no slot for change, so the first change eats post | The action can be restated and its basis identified |
-| 3 | Payment and delivery milestones do not match: if 70% is collected only after delivery, the team has no leverage by the third revision | The action can be restated and its basis identified |
+| 1 | Variables have no unit price: actor reschedule, extra location and extra versions have no number, so they become “we will figure it out later” | Every variable on the quote has a unit price and… |
+| 2 | Reserve below 10%: the problem is not thin margin; there is no slot for change, so the first change eats post | The risk reserve is at least 15% and has not… |
+| 3 | Payment and delivery milestones do not match: if 70% is collected only after delivery, the team has no leverage by the third revision | There are at least three payment milestones, each tied to… |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Page steps do not match the set | Retest one setting lower | The checklist passes item by item |
+| This works for custom projects with changes and multiple deliverables.… | Variables have no unit price: actor reschedule, extra location and… | Reserve below 10%: the problem is not thin margin; there… | Every variable on the quote has a unit price and… |
+| This works for custom projects with changes and multiple deliverables.… | Payment and delivery milestones do not match: if 70% is… | Sealing everything into one total: it feels simple to the… | The risk reserve is at least 15% and has not… |
+| A budget is not one total. | A small team takes a three-minute brand film: four delivery… | Shooting before the paper exists: once the scene is shot… | There are at least three payment milestones, each tied to… |
+
+## Failure and fix
+
+<ul><li><strong>Sealing everything into one total:</strong> it feels simple to the client and professional to the team; the first change becomes a favour, the second becomes free work.</li><li><strong>Spending the reserve:</strong> if the 15% is scheduled away, the real change can only borrow time from post.</li><li><strong>Shooting before the paper exists:</strong> once the scene is shot and the client says it was not included, the team has no evidence and concedes.</li></ul>
 
 ## Reusable output
 
@@ -79,13 +98,10 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+## Check
 
-<section><h2 id="section-1">On location</h2><p>A small team takes a three-minute brand film: four delivery versions, two shoot days, one actor and one location. The producer quotes a flat 80,000 and writes zero reserve. On day three the client adds a night scene; 12,000 comes out of post. The film ships, one grade is skipped, and everyone still says they did not lose money.</p></section>
-<section><h2 id="section-2">What to look for</h2><ul><li><strong>Variables have no unit price:</strong> actor reschedule, extra location and extra versions have no number, so they become “we will figure it out later”.</li><li><strong>Reserve below 10%:</strong> the problem is not thin margin; there is no slot for change, so the first change eats post.</li><li><strong>Payment and delivery milestones do not match:</strong> if 70% is collected only after delivery, the team has no leverage by the third revision.</li></ul></section>
-<section><h2 id="section-3">What to do</h2><ol><li>Split the budget into four blocks: controlled cost, variable unit prices, risk reserve and management fee. Keep them separate; do not merge them into one total.</li><li>Price every variable: extra location 8,000, extra version 2,000, actor reschedule 3,000. State what is included and excluded.</li><li>Set the reserve at 15% first, then work backwards to shoot days. The reserve is not profit; do not touch it before wrap.</li><li>Bill by milestone: 30% on signing, 30% on first call, 25% on rough cut, 15% on delivery. Tie each milestone to an inspectable deliverable.</li><li>Put every addition on a change order: what changes, what it costs, how many days it adds, who approves. Verbal approval does not count.</li></ol></section>
-<section><h2 id="section-4">Failure modes</h2><ul><li><strong>Sealing everything into one total:</strong> it feels simple to the client and professional to the team; the first change becomes a favour, the second becomes free work.</li><li><strong>Spending the reserve:</strong> if the 15% is scheduled away, the real change can only borrow time from post.</li><li><strong>Shooting before the paper exists:</strong> once the scene is shot and the client says it was not included, the team has no evidence and concedes.</li></ul></section>
-<section><h2 id="section-5">Limits</h2><p>This works for custom projects with changes and multiple deliverables. It is not for fixed-price catalogue work, and it does not replace a contract, tax advice or insurance. If the client budget is fixed, cut scope before cutting the reserve; if scope cannot be cut, state in writing that changes are billed separately.</p></section>
-<section><h2 id="section-6">Check</h2><ul><li>Every variable on the quote has a unit price and a clear included/excluded note.</li><li>The risk reserve is at least 15% and has not been scheduled away.</li><li>There are at least three payment milestones, each tied to an inspectable deliverable.</li><li>The most recent change has a signed change order.</li></ul></section>
+<ul><li>Every variable on the quote has a unit price and a clear included/excluded note.</li><li>The risk reserve is at least 15% and has not been scheduled away.</li><li>There are at least three payment milestones, each tied to an inspectable deliverable.</li><li>The most recent change has a signed change order.</li></ul>
+
 <!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 8 minutes.</strong> This section places the same judgement in two different conditions, then gives a counterexample and a reusable model. It does not repeat the page; it decides when to change the method.</p>

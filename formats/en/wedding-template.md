@@ -31,7 +31,7 @@ source_kind: experience
 <p>A wedding template runs opening, ceremony, blessing; the opening gives the feel of the day, not a dress close-up.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="wedding-template-core">
   <img src="/images/diagrams/en/wedding-template.svg" alt="Structure diagram for Wedding Template: Opening, Ceremony, Blessing.">
   <figcaption>Watch “Open with an action that sets the day,” and “Keep the ceremony whole and vows uncut.”; judge whether the reason given in the first three seconds still holds at the end.</figcaption>
 </figure>
@@ -39,9 +39,18 @@ source_kind: experience
 
 ## Start with the answer
 
-Task: turn Wedding Template: Opening, Ceremony, Blessing into one executable work judgement instead of staying at the level of specs or labels.
+Task：This page only covers “Wedding Template: Opening, Ceremony, Blessing”; it…
 
-Conclusion: Opening, ceremony, blessing. The opening gives the day, not a dress close-up. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Opening, ceremony, blessing. The opening gives the day, not a dress close-up.
+
+<p><strong>A usable 60-second segment table</strong></p>
+<div class="table-wrap"><table class="template-table"><thead><tr><th>Segment</th><th>Time</th><th>Picture</th><th>Sound / pass line</th></tr></thead><tbody><tr><td>Opening action</td><td>0–10s</td><td>A morning action: tie, shoes, closing a window</td><td>Ambience; not a dress still life</td></tr><tr><td>Preparation</td><td>10–25s</td><td>The two people prepare in separate spaces</td><td>Little dialogue; no sentimental score</td></tr><tr><td>Ceremony</td><td>25–45s</td><td>The ceremony happens whole, not in fragments</td><td>Keep vows sync; pull music back</td></tr><tr><td>Vow</td><td>45–55s</td><td>One face and the other person's reaction</td><td>One complete true line; do not cut it into quotes</td></tr><tr><td>Blessing</td><td>55–60s</td><td>The first embrace or exit after the ceremony</td><td>No “happy forever”; leave one concrete action</td></tr></tbody></table></div>
+
+<p><strong>Fill three lines before rolling</strong></p>
+<ul><li><strong>Feeling of the day:</strong> which action explains today? Not the dress.</li><li><strong>Vow:</strong> which sentence must stay whole? Confirm audio early.</li><li><strong>True line:</strong> who will say one specific blessing? No stock phrase.</li></ul>
+
+<p><strong>Boundary</strong></p>
+<p>This page only covers “Wedding Template: Opening, Ceremony, Blessing”; it does not replace Brand Film: Make Them Believe One Sentence, Brand Film Breakdown: Build a World in Ninety Seconds, The One-Line Story: Who Wants What, and What Stands in the Way. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
 
 ## Conditions
 
@@ -51,25 +60,59 @@ Conclusion: Opening, ceremony, blessing. The opening gives the day, not a dress 
 | Field conditions | Field practice: Feeling of the day: which a… | Do not open on dress close-ups; clothing does not say what happened that day |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+## Do this
+
+<p>Open with the feel of the day, keep the ceremony complete, and leave one true sentence of blessing. No wedding-dress close-up opener.</p>
+
+<ol><li>Open with an action that sets the day, such as tying a tie in the morning.</li><li>Keep the ceremony whole and vows uncut.</li><li>Leave one true sentence in the blessing, not a stock phrase.</li></ol>
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: Opening
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Feeling of the day: which action explains today? Not the dress | The action can be restated and its basis identified |
-| 2 | Vow: which sentence must stay whole? Confirm audio early | The action can be restated and its basis identified |
-| 3 | True line: who will say one specific blessing? No stock phrase | The action can be restated and its basis identified |
+| 1 | Feeling of the day: which action explains today? Not the dress | The opening is an action or sound, not a dress… |
+| 2 | Vow: which sentence must stay whole? Confirm audio early | The ceremony stays whole and vows are not chopped. |
+| 3 | True line: who will say one specific blessing? No stock phrase | The ending holds one specific true sentence, not “happily ever… |
 
-<section><h2 id="section-1">A usable 60-second segment table</h2><div class="table-wrap"><table class="template-table"><thead><tr><th>Segment</th><th>Time</th><th>Picture</th><th>Sound / pass line</th></tr></thead><tbody><tr><td>Opening action</td><td>0–10s</td><td>A morning action: tie, shoes, closing a window</td><td>Ambience; not a dress still life</td></tr><tr><td>Preparation</td><td>10–25s</td><td>The two people prepare in separate spaces</td><td>Little dialogue; no sentimental score</td></tr><tr><td>Ceremony</td><td>25–45s</td><td>The ceremony happens whole, not in fragments</td><td>Keep vows sync; pull music back</td></tr><tr><td>Vow</td><td>45–55s</td><td>One face and the other person's reaction</td><td>One complete true line; do not cut it into quotes</td></tr><tr><td>Blessing</td><td>55–60s</td><td>The first embrace or exit after the ceremony</td><td>No “happy forever”; leave one concrete action</td></tr></tbody></table></div><h2 id="section-2">Fill three lines before rolling</h2><ul><li><strong>Feeling of the day:</strong> which action explains today? Not the dress.</li><li><strong>Vow:</strong> which sentence must stay whole? Confirm audio early.</li><li><strong>True line:</strong> who will say one specific blessing? No stock phrase.</li></ul></section><section><h2 id="section-3">On set</h2><p>Open with the feel of the day, keep the ceremony complete, and leave one true sentence of blessing. No wedding-dress close-up opener.</p></section><section><h2 id="section-4">Do this</h2><ol><li>Open with an action that sets the day, such as tying a tie in the morning.</li><li>Keep the ceremony whole and vows uncut.</li><li>Leave one true sentence in the blessing, not a stock phrase.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not open on dress close-ups; clothing does not say what happened that day.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The opening is an action or sound, not a dress still life.</li><li><strong>2.</strong> The ceremony stays whole and vows are not chopped.</li><li><strong>3.</strong> The ending holds one specific true sentence, not “happily ever after.”</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The opening is an action or sound, not a dress…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The ceremony stays whole and vows are not chop…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not open on dress close-ups; clothing does not say what happened that day.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Break down one 30-second reference, mark the timecodes for “Open with an action that sets the day,” and “Keep the ceremony whole and vows uncut.”, then answer: if one disappeared, would the film still hold?</p></section>
-<h2>Check</h2><ul><li>The opening is an action or sound, not a dress still life.</li><li>The ceremony stays whole and vows are not chopped.</li><li>The ending holds one specific true sentence, not “happily ever after.”</li></ul>
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| This page only covers “Wedding Template: Opening, Ceremony, Blessing”; it… | Open with an action that sets the day, such as… | Keep the ceremony whole and vows uncut. | The opening is an action or sound, not a dress… |
+| Do not open on dress close-ups; clothing does not say… | Leave one true sentence in the blessing, not a stock… | Check 1 is only staged (“The opening is an action… | The ceremony stays whole and vows are not chopped. |
+| Opening | This page only covers “Wedding Template: Opening, Ceremony, Blessing”; it… | Do not open on dress close-ups; clothing does not say… | The ending holds one specific true sentence, not “happily ever… |
+
+## Failure and fix
+
+<p>Do not open on dress close-ups; clothing does not say what happened that day.</p>
+
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The opening is an action or sound, not a dress…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The ceremony stays whole and vows are not chop…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not open on dress close-ups; clothing does not say what happened that day.</li></ul>
+
+## Check
+
+<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The opening is an action or sound, not a dress still life.</li><li><strong>2.</strong> The ceremony stays whole and vows are not chopped.</li><li><strong>3.</strong> The ending holds one specific true sentence, not “happily ever after.”</li></ul>
+
+<ul><li>The opening is an action or sound, not a dress still life.</li><li>The ceremony stays whole and vows are not chopped.</li><li>The ending holds one specific true sentence, not “happily ever after.”</li></ul>
 
 
 > Intent split: this page covers the practical details of “Wedding Template: Opening, Ceremony, Blessing”; start with <a href="https://formats.tvcn.org/article/music-video-template/">Music Video Template: Verse, Chorus, Memory</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
 
-<section><h2>Boundary</h2><p>This page only covers “Wedding Template: Opening, Ceremony, Blessing”; it does not replace Brand Film: Make Them Believe One Sentence, Brand Film Breakdown: Build a World in Ninety Seconds, The One-Line Story: Who Wants What, and What Stands in the Way. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section>
+## Extend
+
+<p><strong>10-minute exercise:</strong> Break down one 30-second reference, mark the timecodes for “Open with an action that sets the day,” and “Keep the ceremony whole and vows uncut.”, then answer: if one disappeared, would the film still hold?</p>
+
+<!-- INTENT_SCOPE -->
+
+## Reusable output
+
+<a href="../../assets/templates/wedding-template-record.en.md" download>Download the wedding template work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <!-- SOURCES_START -->
 ## Experience note
 

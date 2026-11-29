@@ -35,7 +35,7 @@ sources:
 <p>Low-budget sets cut safety first: three lamps on one strip, a stand with no sandbag, cables across a walkway. Nothing happens and the shoot wraps, but that does not make it right; it only means nothing fell this time. Safety is not luck; it is lowering probability.</p>
 <!-- DIAGRAM_START -->
 <h2 id="diagram">Diagram</h2>
-<figure class="diagram">
+<figure class="diagram" data-media-id="deep-lighting-safety-core">
   <img src="/images/diagrams/en/deep-lighting-safety.svg" alt="Check power, heat, fall and load. Calculating wattage without counterweight still lets a stand fall.">
   <figcaption>Check power, heat, fall and load. Calculating wattage without counterweight still lets a stand fall.</figcaption>
 </figure>
@@ -43,9 +43,18 @@ sources:
 
 ## Start with the answer
 
-Task: turn Lighting Safety: Power, Heat, Falls, Load into one executable work judgement instead of staying at the level of specs or labels.
+Task：A small room, three 300W LEDs on one power strip…
 
-Conclusion: Lighting safety is not “be careful”. It is calculating power, heat, falls and load. If any one exceeds the limit, the lamp should not go on. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Lighting safety is not “be careful”. It is calculating power, heat, falls and load. If any one exceeds the limit, the lamp should not go on.
+
+<p><strong>On location</strong></p>
+<p>A small room, three 300W LEDs on one power strip, stands by the door, a carpet on the floor. No sandbags, an arm extended 1.2 metres, cables running from the door to the window. Mid-shoot someone trips on a cable; the stand wobbles and does not fall. The team laughs and keeps shooting.</p>
+
+<p><strong>What to look for</strong></p>
+<ul><li><strong>Power and circuits:</strong> three 300W lamps plus other gear exceed the safe margin of one 10A/220V circuit; a warm power strip is a signal.</li><li><strong>Heat:</strong> the lamp head, softbox and cable connectors feel hot; LEDs heat too, do not assume otherwise.</li><li><strong>Fall:</strong> the longer the arm, the more counterweight; no sandbag, uneven floor and foot traffic are all fall conditions.</li><li><strong>Load:</strong> arm rating, rigging point and stand legs locked; nobody stands under the arm.</li></ul>
+
+<p><strong>What to do</strong></p>
+<ol><li>Calculate total power: add every lamp's rating, keep 20% headroom; if it exceeds one circuit, split across circuits, do not chain strips.</li><li>Check heat: after ten minutes touch the lamp head, softbox and cable connectors; if hot, lower power, increase distance or move.</li><li>Counterweight: at least two sandbags per stand, more for a longer arm; hang them at the centre of the legs, not the end of the arm.</li><li>Cable management: run cables along walls or in cable ramps; no cable across a walkway; connectors face down, not up.</li><li>Power down at wrap: lamps off, then strip, then cables; do not pack a hot lamp.</li></ol>
 
 ## Conditions
 
@@ -55,32 +64,45 @@ Conclusion: Lighting safety is not “be careful”. It is calculating power, he
 | Field conditions | Field practice: Power and circuits: three 3… | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>This checklist is for small interior and exterior shoots. It does not replace a licensed electrician, a studio safety officer or a large rigging plan. Above 5kW, overhead work, generators or wet conditions require a professional. A fallen stand, damaged cable or burnt plug is retired, not repaired and reused.</p>
+
+## Do this
+
+Power and circuits: three 300W lamps plus other gear exceed…
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: Lighting safety is not “be careful”.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Power and circuits: three 300W lamps plus other gear exceed the safe margin of one 10A/220V circuit; a warm power strip is a signal | The action can be restated and its basis identified |
-| 2 | Heat: the lamp head, softbox and cable connectors feel hot; LEDs heat too, do not assume otherwise | The action can be restated and its basis identified |
-| 3 | Fall: the longer the arm, the more counterweight; no sandbag, uneven floor and foot traffic are all fall conditions | The action can be restated and its basis identified |
-| 4 | Load: arm rating, rigging point and stand legs locked; nobody stands under the arm | The action can be restated and its basis identified |
+| 1 | Power and circuits: three 300W lamps plus other gear exceed the safe margin of one 10A/220V circuit; a warm power strip is a signal | Total power is calculated and split across circuits, not chained… |
+| 2 | Heat: the lamp head, softbox and cable connectors feel hot; LEDs heat too, do not assume otherwise | Each stand has at least two sandbags and nobody stands… |
+| 3 | Fall: the longer the arm, the more counterweight; no sandbag, uneven floor and foot traffic are all fall conditions | No cable crosses a walkway and connectors face down. |
+| 4 | Load: arm rating, rigging point and stand legs locked; nobody stands under the arm | Power-down order is followed and lamps cool before packing. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+| This checklist is for small interior and exterior shoots. | Power and circuits: three 300W lamps plus other gear exceed… | Heat: the lamp head, softbox and cable connectors feel hot… | Total power is calculated and split across circuits, not chained… |
+| This checklist is for small interior and exterior shoots. | Fall: the longer the arm, the more counterweight; no sandbag… | Everything on one strip: the strip overheats and connectors melt… | Each stand has at least two sandbags and nobody stands… |
+| Lighting safety is not “be careful”. | A small room, three 300W LEDs on one power strip… | Cables trip people: a line across a walkway is invisible… | No cable crosses a walkway and connectors face down. |
 
+## Failure and fix
 
-<section><h2 id="section-1">On location</h2><p>A small room, three 300W LEDs on one power strip, stands by the door, a carpet on the floor. No sandbags, an arm extended 1.2 metres, cables running from the door to the window. Mid-shoot someone trips on a cable; the stand wobbles and does not fall. The team laughs and keeps shooting.</p></section>
-<section><h2 id="section-2">What to look for</h2><ul><li><strong>Power and circuits:</strong> three 300W lamps plus other gear exceed the safe margin of one 10A/220V circuit; a warm power strip is a signal.</li><li><strong>Heat:</strong> the lamp head, softbox and cable connectors feel hot; LEDs heat too, do not assume otherwise.</li><li><strong>Fall:</strong> the longer the arm, the more counterweight; no sandbag, uneven floor and foot traffic are all fall conditions.</li><li><strong>Load:</strong> arm rating, rigging point and stand legs locked; nobody stands under the arm.</li></ul></section>
-<section><h2 id="section-3">What to do</h2><ol><li>Calculate total power: add every lamp's rating, keep 20% headroom; if it exceeds one circuit, split across circuits, do not chain strips.</li><li>Check heat: after ten minutes touch the lamp head, softbox and cable connectors; if hot, lower power, increase distance or move.</li><li>Counterweight: at least two sandbags per stand, more for a longer arm; hang them at the centre of the legs, not the end of the arm.</li><li>Cable management: run cables along walls or in cable ramps; no cable across a walkway; connectors face down, not up.</li><li>Power down at wrap: lamps off, then strip, then cables; do not pack a hot lamp.</li></ol></section>
-<section><h2 id="section-4">Failure modes</h2><ul><li><strong>Everything on one strip:</strong> the strip overheats and connectors melt; it only feels “a bit warm” at first.</li><li><strong>No counterweight:</strong> the arm extends and the base is light; a passer-by touches it and the lamp falls.</li><li><strong>Cables trip people:</strong> a line across a walkway is invisible to someone carrying a camera; the person falls and the gear falls.</li></ul></section>
-<section><h2 id="section-5">Limits</h2><p>This checklist is for small interior and exterior shoots. It does not replace a licensed electrician, a studio safety officer or a large rigging plan. Above 5kW, overhead work, generators or wet conditions require a professional. A fallen stand, damaged cable or burnt plug is retired, not repaired and reused.</p></section>
-<section><h2 id="section-6">Check</h2><ul><li>Total power is calculated and split across circuits, not chained on one strip.</li><li>Each stand has at least two sandbags and nobody stands under the arm.</li><li>No cable crosses a walkway and connectors face down.</li><li>Power-down order is followed and lamps cool before packing.</li></ul></section>
+<ul><li><strong>Everything on one strip:</strong> the strip overheats and connectors melt; it only feels “a bit warm” at first.</li><li><strong>No counterweight:</strong> the arm extends and the base is light; a passer-by touches it and the lamp falls.</li><li><strong>Cables trip people:</strong> a line across a walkway is invisible to someone carrying a camera; the person falls and the gear falls.</li></ul>
+
+## Check
+
+<ul><li>Total power is calculated and split across circuits, not chained on one strip.</li><li>Each stand has at least two sandbags and nobody stands under the arm.</li><li>No cable crosses a walkway and connectors face down.</li><li>Power-down order is followed and lamps cool before packing.</li></ul>
+
+## Reusable output
+
+<a href="../../assets/templates/deep-lighting-safety-record.en.md" download>Download the deep lighting safety work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 8 minutes.</strong> This section places the same judgement in two different conditions, then gives a counterexample and a reusable model. It does not repeat the page; it decides when to change the method.</p>

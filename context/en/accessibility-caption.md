@@ -46,9 +46,25 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: turn Accessible Captions: Let People Who Cannot Hear Follow into one executable work judgement instead of staying at the level of specs or labels.
+Task：Follow the order and keep a checkable record at each…
 
-Conclusion: Accessible captions tell Deaf viewers who speaks, what happens, and how it sounds, not just the words. Confirm the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Accessible captions tell Deaf viewers who speaks, what happens, and how it sounds, not just the words.
+
+<p><strong>Steps to run</strong></p>
+1. Label speakers and name them when voices change
+2. Write key sounds as [door slam], [footsteps approaching]
+3. Keep under nine characters per second and mark tone in words
+
+Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
+
+<p><strong>Captions must be readable before pretty</strong></p>
+<p>Describe important visual information in text, but do not cover the key action; move the block with the composition.</p>
+
+<p><strong>Use it today</strong></p>
+<p>Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit it inherited.</li><li>Find one condition it no longer needs and say why.</li><li>Write one thing it still cannot do today.</li></ul>
+
+<p><strong>Source boundary</strong></p>
+<p>This is interpretation, not a primary archive. Check years, people and statutes against the original links in <a href="../../about/">SOURCES.md</a>. A secondhand summary is a lead, not evidence.</p>
 
 ## Conditions
 
@@ -58,33 +74,35 @@ Conclusion: Accessible captions tell Deaf viewers who speaks, what happens, and 
 | Field conditions | Field practice: Label speakers and name them when voices change | Do not caption dialogue only; missing door slams, footsteps, and tone breaks the story for deaf viewers |
 | Source boundary | Source block and original links | The experience note covers listed conditions only, not a lab test |
 
-## Steps to run
+<p>Auto captions do not go live unchecked. Names, numbers and negation fail most; proofread at least once before delivery.</p>
 
-1. Label speakers and name them when voices change
-2. Write key sounds as [door slam], [footsteps approaching]
-3. Keep under nine characters per second and mark tone in words
+## Do this
 
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
+<p>Label speakers, effects, and tone. Keep under nine characters per second and write [door] for important sounds, not only dialogue.</p>
+
+<p>Accessible captions tell deaf viewers who speaks, what happens, and what tone; dialogue alone is not enough.</p><ol><li>Label speakers and name them when voices change.</li><li>Write key sounds as [door slam], [footsteps approaching].</li><li>Keep under nine characters per second and mark tone in words.</li></ol>
 
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: Windows 11 + Chrome; checked against public films, scripts and platform pages; not frame-by-frame testing.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Label speakers and name them when voices change | The action can be restated and its basis identified |
-| 2 | Write key sounds as [door slam], [footsteps approaching] | The action can be restated and its basis identified |
-| 3 | Keep under nine characters per second and mark tone in words | The action can be restated and its basis identified |
+| 1 | Label speakers and name them when voices change | [ ] Speaker labels appear when voices change |
+| 2 | Write key sounds as [door slam], [footsteps approaching] | [ ] At least three key sounds are bracketed |
+| 3 | Keep under nine characters per second and mark tone in words | [ ] Rate stays under nine characters per second and… |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This is interpretation, not a primary archive. Check years, people and statutes against the original links in SOURCES.md . A secondhand summary is a lead, not evidence | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Do not caption dialogue only; missing door slams, footsteps, and tone breaks the story for deaf viewers | Stop the analogy and confirm gear and scene | Move to a smaller observation point | Another person can restate the phenomenon |
-| Label speakers and name them when voices change does not hold | Do Write key sounds as [door slam], [footsteps approaching] first | Retest one setting lower | The checklist passes item by item |
+| Auto captions do not go live unchecked. | Label speakers and name them when voices change. | Write key sounds as [door slam], [footsteps approaching]. | [ ] Speaker labels appear when voices change |
+| Do not caption dialogue only; missing door slams, footsteps, and… | Keep under nine characters per second and mark tone in… | Do not caption dialogue only; missing door slams, footsteps, and… | [ ] At least three key sounds are bracketed |
+| Accessible captions tell Deaf viewers who speaks | Follow the order and keep a checkable record at each… | Do not caption dialogue only; missing door slams, footsteps, and… | [ ] Rate stays under nine characters per second and… |
 
 ## Failure and fix
+
+<p>Do not caption dialogue only; missing door slams, footsteps, and tone breaks the story for deaf viewers.</p>
 
 | Symptom | Real cause | Fix |
 |---|---|---|
@@ -92,21 +110,20 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 | This is interpretation, not a primary archive. Check years, people and statutes against the original links in SOURCES.md . A secondhand summary is a lead, not evidence | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
 | Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
 
-## Acceptance checklist
-
-- [ ] Speaker labels appear when voices change
-- [ ] At least three key sounds are bracketed
-- [ ] Rate stays under nine characters per second and tone is written
-- [ ] Source boundary and conditions are written down
-
 ## Reusable output
 
 <a href="../../assets/templates/accessibility-caption-record.en.md" download>Download the Accessible Captions: Let People Who Cannot Hear Follow work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">Captions must be readable before pretty</h2><p>Describe important visual information in text, but do not cover the key action; move the block with the composition.</p><h2 id="section-2">Limits</h2><p>Auto captions do not go live unchecked. Names, numbers and negation fail most; proofread at least once before delivery.</p></section><section><h2>On set</h2><p>Label speakers, effects, and tone. Keep under nine characters per second and write [door] for important sounds, not only dialogue.</p></section><section><h2 id="section-3">Do this</h2><p>Accessible captions tell deaf viewers who speaks, what happens, and what tone; dialogue alone is not enough.</p><ol><li>Label speakers and name them when voices change.</li><li>Write key sounds as [door slam], [footsteps approaching].</li><li>Keep under nine characters per second and mark tone in words.</li></ol></section><section><h2 id="section-4">Avoid</h2><p>Do not caption dialogue only; missing door slams, footsteps, and tone breaks the story for deaf viewers.</p></section><section><h2>Use it today</h2><p>Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit it inherited.</li><li>Find one condition it no longer needs and say why.</li><li>Write one thing it still cannot do today.</li></ul></section><section><h2>Source boundary</h2><p>This is interpretation, not a primary archive. Check years, people and statutes against the original links in <a href="../../about/">SOURCES.md</a>. A secondhand summary is a lead, not evidence.</p></section>
-<h2>Check</h2><ul><li>Speaker labels appear when voices change.</li><li>At least three key sounds are bracketed.</li><li>Rate stays under nine characters per second and tone is written.</li></ul>
+## Check
+
+- [ ] Speaker labels appear when voices change
+- [ ] At least three key sounds are bracketed
+- [ ] Rate stays under nine characters per second and tone is written
+- [ ] Source boundary and conditions are written down
+
+<ul><li>Speaker labels appear when voices change.</li><li>At least three key sounds are bracketed.</li><li>Rate stays under nine characters per second and tone is written.</li></ul>
 
 <!-- SOURCES_START -->
 ## References and further reading

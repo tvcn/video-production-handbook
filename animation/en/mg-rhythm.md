@@ -36,7 +36,7 @@ sources:
 <p>Motion graphics is not every element moving at once. Group main information, support lines and background; each gets its own entrance and rest. The viewer reads main, then support, then background.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="mg-rhythm-core">
   <img src="/images/diagrams/en/mg-rhythm.svg" alt="Structure diagram for Motion Rhythm: Music Beats and Frames.">
   <figcaption>Watch “Put the music waveform on the timeline and” and “Place one keyframe on each accent.”; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
@@ -44,9 +44,17 @@ sources:
 
 ## Start with the answer
 
-Task: turn Motion Rhythm: Music Beats and Frames into one executable work judgement instead of staying at the level of specs or labels.
+Task：Test at two, four and six seconds; if everything enters…
 
-Conclusion: Land music hits on frames before easing. Miss the hit and smoothness is still chaos. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Land music hits on frames before easing. Miss the hit and smoothness is still chaos.
+
+<p><strong>Rhythm comes from grouping, not constant motion</strong></p>
+<p>Test at two, four and six seconds; if everything enters on one beat, it looks like an explosion.</p>
+
+<p><strong>Motion rhythm: map the music, then choose what moves</strong></p>
+<p>MG is not “every beat moves.” Split the track into 4–8 bars, mark accents and pauses, then choose one element. If everything moves, nothing reads.</p>
+<ol><li>One subject on the accent; weak beats use position or opacity, not scale.</li><li>Leave 4–6 frames of stillness after each move. More than two seconds of constant motion tires the eye.</li><li>Match transitions by shape or position, not a plugin. The plugin steals the message.</li></ol>
+<p>Acceptance: watch with sound off; the rhythm should still read. Turn sound on; motion should not fight the lyrics. Both must pass.</p>
 
 ## Conditions
 
@@ -56,23 +64,37 @@ Conclusion: Land music hits on frames before easing. Miss the hit and smoothness
 | Field conditions | Field practice: One subject on the accent;… | Do not animate first and add music later; misaligned hits make even smooth easing messy |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>Faster is not better. With dense information, one beat of rest beats ten animations; the viewer needs time to read.</p>
+
+## Do this
+
+<p>Put the music waveform on the timeline and mark eight downbeats. Each downbeat gets one keyframe, then adjust easing.</p>
+
+<p>Motion rhythm aligns music hits to frames before easing; if hits are off, smoothness still feels messy.</p><ol><li>Put the music waveform on the timeline and mark eight accents.</li><li>Place one keyframe on each accent.</li><li>Then adjust easing; do not animate first and hunt for music later.</li></ol>
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: Land music hits on frames before easing.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | One subject on the accent; weak beats use position or opacity, not scale | The action can be restated and its basis identified |
-| 2 | Leave 4–6 frames of stillness after each move. More than two seconds of constant motion tires the eye | The action can be restated and its basis identified |
-| 3 | Match transitions by shape or position, not a plugin. The plugin steals the message | The action can be restated and its basis identified |
+| 1 | One subject on the accent; weak beats use position or opacity, not scale | Eight accents are marked on the timeline with matching keyframes. |
+| 2 | Leave 4–6 frames of stillness after each move. More than two seconds of constant motion tires the eye | Animation changes land on the accents instead of music chasing… |
+| 3 | Match transitions by shape or position, not a plugin. The plugin steals the message | Muted playback still holds rhythm without relying on music. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+| Faster is not better. | Put the music waveform on the timeline and mark eight… | Place one keyframe on each accent. | Eight accents are marked on the timeline with matching keyframes. |
+| Do not animate first and add music later; misaligned hits… | Then adjust easing; do not animate first and hunt for… | Check 1 is only staged (“Eight accents are marked on… | Animation changes land on the accents instead of music chasing… |
+| Land music hits on frames before easing. | Test at two, four and six seconds; if everything enters… | Do not animate first and add music later; misaligned hits… | Muted playback still holds rhythm without relying on music. |
+
+## Failure and fix
+
+<p>Do not animate first and add music later; misaligned hits make even smooth easing messy.</p>
+
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Eight accents are marked on the timeline with…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Animation changes land on the accents instead…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not animate first and add music later; misaligned hits make even smooth easing messy.</li></ul>
 
 ## Reusable output
 
@@ -80,11 +102,15 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">Rhythm comes from grouping, not constant motion</h2><p>Test at two, four and six seconds; if everything enters on one beat, it looks like an explosion.</p><h2 id="section-2">Limits</h2><p>Faster is not better. With dense information, one beat of rest beats ten animations; the viewer needs time to read.</p><h2 id="section-3">Motion rhythm: map the music, then choose what moves</h2>
-<p>MG is not “every beat moves.” Split the track into 4–8 bars, mark accents and pauses, then choose one element. If everything moves, nothing reads.</p>
-<ol><li>One subject on the accent; weak beats use position or opacity, not scale.</li><li>Leave 4–6 frames of stillness after each move. More than two seconds of constant motion tires the eye.</li><li>Match transitions by shape or position, not a plugin. The plugin steals the message.</li></ol>
-<p>Acceptance: watch with sound off; the rhythm should still read. Turn sound on; motion should not fight the lyrics. Both must pass.</p></section><section><h2 id="section-4">On set</h2><p>Put the music waveform on the timeline and mark eight downbeats. Each downbeat gets one keyframe, then adjust easing.</p></section><section><h2 id="section-5">Do this</h2><p>Motion rhythm aligns music hits to frames before easing; if hits are off, smoothness still feels messy.</p><ol><li>Put the music waveform on the timeline and mark eight accents.</li><li>Place one keyframe on each accent.</li><li>Then adjust easing; do not animate first and hunt for music later.</li></ol></section><section><h2 id="section-6">Avoid</h2><p>Do not animate first and add music later; misaligned hits make even smooth easing messy.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Eight accents are marked on the timeline with matching keyframes.</li><li><strong>2.</strong> Animation changes land on the accents instead of music chasing picture.</li><li><strong>3.</strong> Muted playback still holds rhythm without relying on music.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Eight accents are marked on the timeline with…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Animation changes land on the accents instead…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not animate first and add music later; misaligned hits make even smooth easing messy.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “Place one keyframe on each accent.”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p></section>
-<h2>Check</h2><ul><li>Eight accents are marked on the timeline with matching keyframes.</li><li>Animation changes land on the accents instead of music chasing picture.</li><li>Muted playback still holds rhythm without relying on music.</li></ul>
+## Check
+
+<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Eight accents are marked on the timeline with matching keyframes.</li><li><strong>2.</strong> Animation changes land on the accents instead of music chasing picture.</li><li><strong>3.</strong> Muted playback still holds rhythm without relying on music.</li></ul>
+
+<ul><li>Eight accents are marked on the timeline with matching keyframes.</li><li>Animation changes land on the accents instead of music chasing picture.</li><li>Muted playback still holds rhythm without relying on music.</li></ul>
+
+## Extend
+
+<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “Place one keyframe on each accent.”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading

@@ -39,7 +39,7 @@ sources:
 <p>Balance order: lock axes, mount camera, adjust fore-aft and left-right, check that all three axes rest at any angle. Rebalance after every lens or filter change; an unbalanced motor drains power, heats and jitters.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="gimbal-balance-core">
   <img src="/images/diagrams/en/gimbal-balance.svg" alt="Structure diagram for Gimbal Balance: Five Minutes Before Power.">
   <figcaption>Watch “Lock pan and adjust tilt.” and “Lock tilt and adjust roll.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
@@ -47,19 +47,51 @@ sources:
 
 ## Start with the answer
 
-Task: turn Gimbal Balance: Five Minutes Before Power into one executable work judgement instead of staying at the level of specs or labels.
+Task：Walk a slow circle and listen for motor noise before…
 
-Conclusion: Balance each axis with the others locked; five minutes before power saves half an hour on set. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Balance each axis with the others locked; five minutes before power saves half an hour on set.
+
+<p><strong>Power off, balance, then mount the lens</strong></p>
+<p>Walk a slow circle and listen for motor noise before fast follow.</p>
+
+<p><strong>Balance order: lock axes, then power on</strong></p>
+<p>Gimbal balance is not “turn it on and auto-calibrate.” Balance mechanically first, then power. Wrong order makes the motors fight and the image shake.</p>
+<ol><li>Lock tilt, roll and pan. Adjust tilt front/back first, then roll left/right, then pan.</li><li>Tilt each axis 45° by hand; the camera should stay. If it falls, move the center of gravity.</li><li>Power on and auto-calibrate. Rebalance after a lens or battery change.</li></ol>
+<p>Acceptance: powered off, the camera should hold at any angle you release it. If it falls one way, do not let the motors hold it.</p>
+
+## Conditions
+
+<p>Balance is not a substitute for walking. The gimbal saves only part of vertical bounce; practice heel-first, soft-knee steps.</p>
+
+## Do this
+
+<p>Lock tilt to set roll, lock roll to set pan, and set pan last. Push the gimbal after each adjustment to check for centering.</p>
+
+<p>Gimbal balance goes axis by axis, locking one before adjusting the next; five minutes before power-on saves half an hour on set.</p><ol><li>Lock pan and adjust tilt.</li><li>Lock tilt and adjust roll.</li><li>Finally adjust pan, nudging after each to check centering.</li></ol>
 
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: Balance each axis with the others locked;
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Lock tilt, roll and pan. Adjust tilt front/back first, then roll left/right, then pan | The action can be restated and its basis identified |
-| 2 | Tilt each axis 45° by hand; the camera should stay. If it falls, move the center of gravity | The action can be restated and its basis identified |
-| 3 | Power on and auto-calibrate. Rebalance after a lens or battery change | The action can be restated and its basis identified |
+| 1 | Lock tilt, roll and pan. Adjust tilt front/back first, then roll left/right, then pan | Axes are locked and adjusted in pan, tilt, roll order. |
+| 2 | Tilt each axis 45° by hand; the camera should stay. If it falls, move the center of gravity | Each axis returns to center after a nudge without drifting. |
+| 3 | Power on and auto-calibrate. Rebalance after a lens or battery change | Balance completes before power-on and motors do not constantly correct. |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Balance is not a substitute for walking. | Lock pan and adjust tilt. | Lock tilt and adjust roll. | Axes are locked and adjusted in pan, tilt, roll order. |
+| Do not loosen all three axes at once; everything moves… | Finally adjust pan, nudging after each to check centering. | Check 1 is only staged (“Axes are locked and adjusted… | Each axis returns to center after a nudge without drifting. |
+| Balance each axis with the others locked; | Walk a slow circle and listen for motor noise before… | Do not loosen all three axes at once; everything moves… | Balance completes before power-on and motors do not constantly correct. |
+
+## Failure and fix
+
+<p>Do not loosen all three axes at once; everything moves and never balances.</p>
+
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Axes are locked and adjusted in pan, tilt, rol…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Each axis returns to center after a nudge with…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not loosen all three axes at once; everything moves and never balances.</li></ul>
 
 ## Reusable output
 
@@ -67,11 +99,15 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">Power off, balance, then mount the lens</h2><p>Walk a slow circle and listen for motor noise before fast follow.</p><h2 id="section-2">Limits</h2><p>Balance is not a substitute for walking. The gimbal saves only part of vertical bounce; practice heel-first, soft-knee steps.</p><h2 id="section-3">Balance order: lock axes, then power on</h2>
-<p>Gimbal balance is not “turn it on and auto-calibrate.” Balance mechanically first, then power. Wrong order makes the motors fight and the image shake.</p>
-<ol><li>Lock tilt, roll and pan. Adjust tilt front/back first, then roll left/right, then pan.</li><li>Tilt each axis 45° by hand; the camera should stay. If it falls, move the center of gravity.</li><li>Power on and auto-calibrate. Rebalance after a lens or battery change.</li></ol>
-<p>Acceptance: powered off, the camera should hold at any angle you release it. If it falls one way, do not let the motors hold it.</p></section><section><h2 id="section-4">On set</h2><p>Lock tilt to set roll, lock roll to set pan, and set pan last. Push the gimbal after each adjustment to check for centering.</p></section><section><h2 id="section-5">Do this</h2><p>Gimbal balance goes axis by axis, locking one before adjusting the next; five minutes before power-on saves half an hour on set.</p><ol><li>Lock pan and adjust tilt.</li><li>Lock tilt and adjust roll.</li><li>Finally adjust pan, nudging after each to check centering.</li></ol></section><section><h2 id="section-6">Avoid</h2><p>Do not loosen all three axes at once; everything moves and never balances.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Axes are locked and adjusted in pan, tilt, roll order.</li><li><strong>2.</strong> Each axis returns to center after a nudge without drifting.</li><li><strong>3.</strong> Balance completes before power-on and motors do not constantly correct.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Axes are locked and adjusted in pan, tilt, rol…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Each axis returns to center after a nudge with…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not loosen all three axes at once; everything moves and never balances.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “Lock pan and adjust tilt.”. Record two numbers: what you need and what the gear actually gives.</p></section>
-<h2>Check</h2><ul><li>Axes are locked and adjusted in pan, tilt, roll order.</li><li>Each axis returns to center after a nudge without drifting.</li><li>Balance completes before power-on and motors do not constantly correct.</li></ul>
+## Check
+
+<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Axes are locked and adjusted in pan, tilt, roll order.</li><li><strong>2.</strong> Each axis returns to center after a nudge without drifting.</li><li><strong>3.</strong> Balance completes before power-on and motors do not constantly correct.</li></ul>
+
+<ul><li>Axes are locked and adjusted in pan, tilt, roll order.</li><li>Each axis returns to center after a nudge without drifting.</li><li>Balance completes before power-on and motors do not constantly correct.</li></ul>
+
+## Extend
+
+<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “Lock pan and adjust tilt.”. Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- DEEP_DIVE_START -->
 <section class="editorial-depth">

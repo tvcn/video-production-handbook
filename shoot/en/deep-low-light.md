@@ -35,7 +35,7 @@ sources:
 <p>Low-light shooting easily becomes a loop: the image is dark, raise ISO; noise appears, denoise; detail disappears, sharpen; the frame ends up dirty and fake. The problem is not the camera; nobody decided before the shot which blacks needed to be visible.</p>
 <!-- DIAGRAM_START -->
 <h2 id="diagram">Diagram</h2>
-<figure class="diagram">
+<figure class="diagram" data-media-id="deep-low-light-core">
   <img src="/images/diagrams/en/deep-low-light.svg" alt="Check baseline, practicals, fill and test. A night scene carried by ISO alone turns blacks into mush and leaves the subject without direction.">
   <figcaption>Check baseline, practicals, fill and test. A night scene carried by ISO alone turns blacks into mush and leaves the subject without direction.</figcaption>
 </figure>
@@ -43,9 +43,18 @@ sources:
 
 ## Start with the answer
 
-Task: turn Low-Light Shooting: Noise, Shutter, Practicals into one executable work judgement instead of staying at the level of specs or labels.
+Task：Ten at night, two people talk on a street corner.…
 
-Conclusion: Low light is not about raising ISO. Decide which blacks can stay black, then use practicals and shutter to buy back detail. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Low light is not about raising ISO. Decide which blacks can stay black, then use practicals and shutter to buy back detail.
+
+<p><strong>On location</strong></p>
+<p>Ten at night, two people talk on a street corner. The only sources are a sodium lamp and a closed shop's light box. The director does not want a big lamp and asks for “real”. The camera is at ISO 3200, shutter 1/50; highlights hold, but faces are noisy and the shop sign clips.</p>
+
+<p><strong>What to look for</strong></p>
+<ul><li><strong>Highlights:</strong> signs, car windows and street lamps should not clip; once they do, post cannot bring them back.</li><li><strong>Where noise sits:</strong> noise in the deep shadows is tolerable; noise on faces and clothing makes people look dirty.</li><li><strong>Shutter smear:</strong> hands and feet blur when people walk, which means the shutter is too slow, not the ISO too high.</li><li><strong>Colour temperature:</strong> sodium orange, light-box green and phone blue split the face into three colours.</li></ul>
+
+<p><strong>What to do</strong></p>
+<ol><li>Set a baseline: use waveform or false colour to protect highlights and let shadows fall to 10–20 IRE; do not brighten the whole frame first.</li><li>Make practicals work: change bulbs, adjust the light box, turn a phone screen toward the subject. In-frame sources are more believable than an added lamp.</li><li>Add one face light: a small LED or reflector lifts the eye socket and nose bridge half a stop; do not light the whole background.</li><li>Use shutter for motion: keep 1/50 when people walk; static dialogue can go to 1/40, but not below 1/30.</li><li>Shoot a ten-second test: review face, shadows, highlights and motion. Noise cannot be fixed in post; change the angle or add a practical first.</li></ol>
 
 ## Conditions
 
@@ -55,24 +64,34 @@ Conclusion: Low light is not about raising ISO. Decide which blacks can stay bla
 | Field conditions | Field practice: Highlights: signs, car wind… | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>This works for documentary, street and night dialogue. It is not for commercials that need clean commercial images, and it does not replace lighting. Low light is not “the darker the better”: if the audience cannot see what the character is doing, dark is a failure. Safety counts too: check the route, power and exit before a night shoot.</p>
+
+## Do this
+
+Highlights: signs, car windows and street lamps should not clip…
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: Low light is not about raising ISO.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Highlights: signs, car windows and street lamps should not clip; once they do, post cannot bring them back | The action can be restated and its basis identified |
-| 2 | Where noise sits: noise in the deep shadows is tolerable; noise on faces and clothing makes people look dirty | The action can be restated and its basis identified |
-| 3 | Shutter smear: hands and feet blur when people walk, which means the shutter is too slow, not the ISO too high | The action can be restated and its basis identified |
-| 4 | Colour temperature: sodium orange, light-box green and phone blue split the face into three colours | The action can be restated and its basis identified |
+| 1 | Highlights: signs, car windows and street lamps should not clip; once they do, post cannot bring them back | Highlights have detail; signs and car windows are not clipped. |
+| 2 | Where noise sits: noise in the deep shadows is tolerable; noise on faces and clothing makes people look dirty | Face noise is acceptable and shadow noise does not pull… |
+| 3 | Shutter smear: hands and feet blur when people walk, which means the shutter is too slow, not the ISO too high | Hands and feet do not smear when people walk. |
+| 4 | Colour temperature: sodium orange, light-box green and phone blue split the face into three colours | At least one practical carries direction; the scene does not… |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+| This works for documentary, street and night dialogue. | Highlights: signs, car windows and street lamps should not clip… | Where noise sits: noise in the deep shadows is tolerable… | Highlights have detail; signs and car windows are not clipped. |
+| This works for documentary, street and night dialogue. | Shutter smear: hands and feet blur when people walk, which… | Max ISO: pushing to 12800 brightens the face but breaks… | Face noise is acceptable and shadow noise does not pull… |
+| Low light is not about raising ISO. | Ten at night, two people talk on a street corner.… | Street lamp as key: the lamp is overhead and the… | Hands and feet do not smear when people walk. |
+
+## Failure and fix
+
+<ul><li><strong>Max ISO:</strong> pushing to 12800 brightens the face but breaks colour and detail; denoise turns skin into plastic.</li><li><strong>Slow shutter:</strong> dropping to 1/25 for brightness smears hands and feet as soon as anyone moves.</li><li><strong>Street lamp as key:</strong> the lamp is overhead and the eye sockets go black; the audience cannot see who the character is looking at.</li></ul>
 
 ## Reusable output
 
@@ -80,13 +99,10 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+## Check
 
-<section><h2 id="section-1">On location</h2><p>Ten at night, two people talk on a street corner. The only sources are a sodium lamp and a closed shop's light box. The director does not want a big lamp and asks for “real”. The camera is at ISO 3200, shutter 1/50; highlights hold, but faces are noisy and the shop sign clips.</p></section>
-<section><h2 id="section-2">What to look for</h2><ul><li><strong>Highlights:</strong> signs, car windows and street lamps should not clip; once they do, post cannot bring them back.</li><li><strong>Where noise sits:</strong> noise in the deep shadows is tolerable; noise on faces and clothing makes people look dirty.</li><li><strong>Shutter smear:</strong> hands and feet blur when people walk, which means the shutter is too slow, not the ISO too high.</li><li><strong>Colour temperature:</strong> sodium orange, light-box green and phone blue split the face into three colours.</li></ul></section>
-<section><h2 id="section-3">What to do</h2><ol><li>Set a baseline: use waveform or false colour to protect highlights and let shadows fall to 10–20 IRE; do not brighten the whole frame first.</li><li>Make practicals work: change bulbs, adjust the light box, turn a phone screen toward the subject. In-frame sources are more believable than an added lamp.</li><li>Add one face light: a small LED or reflector lifts the eye socket and nose bridge half a stop; do not light the whole background.</li><li>Use shutter for motion: keep 1/50 when people walk; static dialogue can go to 1/40, but not below 1/30.</li><li>Shoot a ten-second test: review face, shadows, highlights and motion. Noise cannot be fixed in post; change the angle or add a practical first.</li></ol></section>
-<section><h2 id="section-4">Failure modes</h2><ul><li><strong>Max ISO:</strong> pushing to 12800 brightens the face but breaks colour and detail; denoise turns skin into plastic.</li><li><strong>Slow shutter:</strong> dropping to 1/25 for brightness smears hands and feet as soon as anyone moves.</li><li><strong>Street lamp as key:</strong> the lamp is overhead and the eye sockets go black; the audience cannot see who the character is looking at.</li></ul></section>
-<section><h2 id="section-5">Limits</h2><p>This works for documentary, street and night dialogue. It is not for commercials that need clean commercial images, and it does not replace lighting. Low light is not “the darker the better”: if the audience cannot see what the character is doing, dark is a failure. Safety counts too: check the route, power and exit before a night shoot.</p></section>
-<section><h2 id="section-6">Check</h2><ul><li>Highlights have detail; signs and car windows are not clipped.</li><li>Face noise is acceptable and shadow noise does not pull attention.</li><li>Hands and feet do not smear when people walk.</li><li>At least one practical carries direction; the scene does not depend entirely on an added lamp.</li></ul></section>
+<ul><li>Highlights have detail; signs and car windows are not clipped.</li><li>Face noise is acceptable and shadow noise does not pull attention.</li><li>Hands and feet do not smear when people walk.</li><li>At least one practical carries direction; the scene does not depend entirely on an added lamp.</li></ul>
+
 <!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 8 minutes.</strong> This section places the same judgement in two different conditions, then gives a counterexample and a reusable model. It does not repeat the page; it decides when to change the method.</p>

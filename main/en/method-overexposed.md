@@ -33,7 +33,7 @@ source_kind: experience
 <p>Clipped highlights: stop down a stop, add ND, and kill unnecessary practicals. Blown pixels do not return.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="method-overexposed-core">
   <img src="/images/diagrams/en/method-overexposed.svg" alt="Structure diagram for The Highlights Are Gone.">
   <figcaption>Watch “Use ND or close the iris until highlights” and “Turn off unneeded bulbs or windows in frame”; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
@@ -41,9 +41,27 @@ source_kind: experience
 
 ## Start with the answer
 
-Task: turn The Highlights Are Gone into one executable work judgement instead of staying at the level of specs or labels.
+Task：For “The Highlights Are Gone”, check three directions first.
 
-Conclusion: Stop down, add ND, kill unnecessary practicals; clipped pixels do not come back. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Stop down, add ND, kill unnecessary practicals; clipped pixels do not come back.
+
+<p><strong>Three causes</strong></p>
+<p>For “The Highlights Are Gone”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Cause</th><th>Signal on set</th><th>Five-minute test</th></tr></thead><tbody><tr><td>No ND</td><td>At a wide aperture in daylight the shutter is maxed and highlights clip</td><td>Add 2–4 stops of ND</td></tr><tr><td>Specular highlights</td><td>Lamps, windows and metal reflect straight into the lens</td><td>Change the angle or diffuse/polarize</td></tr><tr><td>Overexposed Log</td><td>“Expose right” without a ceiling leaves no highlight detail</td><td>Keep highlights below 95%</td></tr></tbody></table></div>
+
+<p><strong>On-set diagnosis</strong></p>
+<ol><li>Turn on 95% zebras and look for large blinking areas; confirm with false colour.</li><li>Check whether the histogram is pinned at the right edge; clipped areas cannot be recovered.</li><li>Shoot the same shot one stop down and compare highlight texture with shadow noise.</li></ol>
+
+<p><strong>Fix</strong></p>
+<p>Clipped highlights are not a post fix. Cut light first, then decide which highlight must survive; you cannot keep all of them.</p><ol><li>Add ND or stop down; keep the shutter near 1/50 at 25p.</li><li>Change the angle on windows, tubes and metal, or diffuse the source.</li><li>Expose to the right with a third-stop margin; keep peaks below 95%.</li><li>If the highlight is the subject, underexpose the shadows a little and keep the texture.</li></ol>
+
+<p><strong>Boundary</strong></p>
+<p>This page only covers “The Highlights Are Gone”; it does not replace The Pacing Is Flat, You Only Have a Phone, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
+
+<p><strong>Alternative</strong></p>
+<p>If “Use ND or close the iris until highlights sit inside the waveform” is not the main problem, start with “Turn off unneeded bulbs or windows in frame to reduce the ratio”; only upgrade after both hold.</p>
+
+<p><strong>60-second test</strong></p>
+<p>Run one 60-second test against check 1: Highlights sit inside the waveform and the sky or window holds detail. If check 2 (Unneeded bulbs or windows are off and the ratio is lower) does not change, do not add gear or budget.</p>
 
 ## Conditions
 
@@ -53,14 +71,41 @@ Conclusion: Stop down, add ND, kill unnecessary practicals; clipped pixels do no
 | Field conditions | Field practice: Use ND or close the iris un… | Do not expect post to recover highlights; pure white has no detail |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+## Do this
+
+<p>Cut a stop, add ND, and turn off practicals in frame. Clipped highlights cannot be saved.</p>
+
+<ol><li>Use ND or close the iris until highlights sit inside the waveform.</li><li>Turn off unneeded bulbs or windows in frame to reduce the ratio.</li><li>Check faces and sky with zebras or false color before rolling.</li></ol>
+
+## Worked example
+
+Reproduce once with this page's object: Use ND or close the iris until highlights sit inside…
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| This page only covers “The Highlights Are Gone”; it does… | Use ND or close the iris until highlights sit inside… | Turn off unneeded bulbs or windows in frame to reduce… | Highlights sit inside the waveform and the sky or window… |
+| Do not expect post to recover highlights; pure white has… | Check faces and sky with zebras or false color before… | With “The Highlights Are Gone”, these three moves make it… | Unneeded bulbs or windows are off and the ratio is… |
+| Stop down | For “The Highlights Are Gone”, check three directions first. | With “The Highlights Are Gone”, these three moves make it… | Face and sky are checked with zebras or false color. |
+
+## Failure and fix
+
+<p>Do not expect post to recover highlights; pure white has no detail.</p>
+
+<p>With “The Highlights Are Gone”, these three moves make it worse. Pick one replacement action and do not change three variables at once.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Failure</th><th>Why it gets worse</th><th>Replace with</th></tr></thead><tbody><tr><td>Pull highlights in post</td><td>They turn dead white with halos</td><td>Reduce light on set</td></tr><tr><td>Darken the whole image</td><td>Midtones die and the frame looks muddy</td><td>Lower highlights only</td></tr><tr><td>Add contrast</td><td>Highlights get harder and detail disappears</td><td>Recover highlights before contrast</td></tr></tbody></table></div>
+
 ## Reusable output
 
 <a href="../../assets/templates/method-overexposed-record.en.md" download>Download the The Highlights Are Gone work record (Markdown)</a>
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">On set</h2><p>Cut a stop, add ND, and turn off practicals in frame. Clipped highlights cannot be saved.</p></section><section><h2 id="section-2">Do this</h2><ol><li>Use ND or close the iris until highlights sit inside the waveform.</li><li>Turn off unneeded bulbs or windows in frame to reduce the ratio.</li><li>Check faces and sky with zebras or false color before rolling.</li></ol></section><section><h2 id="section-3">Avoid</h2><p>Do not expect post to recover highlights; pure white has no detail.</p></section><section><h2 id="section-4">Three causes</h2><p>For “The Highlights Are Gone”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Cause</th><th>Signal on set</th><th>Five-minute test</th></tr></thead><tbody><tr><td>No ND</td><td>At a wide aperture in daylight the shutter is maxed and highlights clip</td><td>Add 2–4 stops of ND</td></tr><tr><td>Specular highlights</td><td>Lamps, windows and metal reflect straight into the lens</td><td>Change the angle or diffuse/polarize</td></tr><tr><td>Overexposed Log</td><td>“Expose right” without a ceiling leaves no highlight detail</td><td>Keep highlights below 95%</td></tr></tbody></table></div></section><section><h2 id="section-5">On-set diagnosis</h2><ol><li>Turn on 95% zebras and look for large blinking areas; confirm with false colour.</li><li>Check whether the histogram is pinned at the right edge; clipped areas cannot be recovered.</li><li>Shoot the same shot one stop down and compare highlight texture with shadow noise.</li></ol></section><section><h2 id="section-6">Fix</h2><p>Clipped highlights are not a post fix. Cut light first, then decide which highlight must survive; you cannot keep all of them.</p><ol><li>Add ND or stop down; keep the shutter near 1/50 at 25p.</li><li>Change the angle on windows, tubes and metal, or diffuse the source.</li><li>Expose to the right with a third-stop margin; keep peaks below 95%.</li><li>If the highlight is the subject, underexpose the shadows a little and keep the texture.</li></ol></section><section><h2 id="section-7">Failure cases</h2><p>With “The Highlights Are Gone”, these three moves make it worse. Pick one replacement action and do not change three variables at once.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Failure</th><th>Why it gets worse</th><th>Replace with</th></tr></thead><tbody><tr><td>Pull highlights in post</td><td>They turn dead white with halos</td><td>Reduce light on set</td></tr><tr><td>Darken the whole image</td><td>Midtones die and the frame looks muddy</td><td>Lower highlights only</td></tr><tr><td>Add contrast</td><td>Highlights get harder and detail disappears</td><td>Recover highlights before contrast</td></tr></tbody></table></div></section><section><h2 id="section-8">Acceptance table</h2><p>Acceptance is not “it feels better”; all four must be identifiable, playable and logged.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Log</th></tr></thead><tbody><tr><td>Highlights</td><td>Lamps and windows have texture, not pure white</td><td>Zebra/false colour</td></tr><tr><td>Shutter</td><td>Motion blur is natural, no flicker</td><td>25p at 1/50</td></tr><tr><td>Skin</td><td>The face is not overexposed</td><td>Waveform 60–75%</td></tr><tr><td>Shadows</td><td>Usable detail remains</td><td>Review the shadow side</td></tr></tbody></table></div></section><section><h2>Boundary</h2><p>This page only covers “The Highlights Are Gone”; it does not replace The Pacing Is Flat, You Only Have a Phone, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section><section><h2>Alternative</h2><p>If “Use ND or close the iris until highlights sit inside the waveform” is not the main problem, start with “Turn off unneeded bulbs or windows in frame to reduce the ratio”; only upgrade after both hold.</p></section><section><h2>60-second test</h2><p>Run one 60-second test against check 1: Highlights sit inside the waveform and the sky or window holds detail. If check 2 (Unneeded bulbs or windows are off and the ratio is lower) does not change, do not add gear or budget.</p></section>
-<h2>Check</h2><ul><li>Highlights sit inside the waveform and the sky or window holds detail.</li><li>Unneeded bulbs or windows are off and the ratio is lower.</li><li>Face and sky are checked with zebras or false color.</li></ul>
+## Check
+
+<p>Acceptance is not “it feels better”; all four must be identifiable, playable and logged.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Log</th></tr></thead><tbody><tr><td>Highlights</td><td>Lamps and windows have texture, not pure white</td><td>Zebra/false colour</td></tr><tr><td>Shutter</td><td>Motion blur is natural, no flicker</td><td>25p at 1/50</td></tr><tr><td>Skin</td><td>The face is not overexposed</td><td>Waveform 60–75%</td></tr><tr><td>Shadows</td><td>Usable detail remains</td><td>Review the shadow side</td></tr></tbody></table></div>
+
+<ul><li>Highlights sit inside the waveform and the sky or window holds detail.</li><li>Unneeded bulbs or windows are off and the ratio is lower.</li><li>Face and sky are checked with zebras or false color.</li></ul>
 
 <!-- SOURCES_START -->
 ## Experience note

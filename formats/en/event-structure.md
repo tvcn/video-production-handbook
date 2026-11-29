@@ -41,7 +41,7 @@ source_kind: sourced
 <p>The common event-film mistake is chronological coverage from check-in to load-out. The audience wants “what happened here,” so open on the hottest second or the finished room, then return to arrival and process.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="event-structure-core">
   <img src="/images/diagrams/en/event-structure.svg" alt="Structure diagram for Event Film Structure: Result First, Process Second.">
   <figcaption>Watch “Give the result in the first ten seconds:” and “Then three on-site highlights.”; judge whether the reason given in the first three seconds still holds at the end.</figcaption>
 </figure>
@@ -49,25 +49,15 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: turn Event Film Structure: Result First, Process Second into one executable work judgement instead of staying at the level of specs or labels.
+Task：Pick three different highlights in the middle, one shot each.…
 
-Conclusion: Result first, process second; the viewer needs to know what the event became. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Result first, process second; the viewer needs to know what the event became.
 
-## Conditions
+<p><strong>Result first, process second</strong></p>
+<p>Pick three different highlights in the middle, one shot each. Do not give every guest speech equal time.</p>
 
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Give the result in ten seconds:… | An event film is neither news nor a brand ad. It can move fast, but it cannot invent a result; do not use music and slow motion to fill what did not happen |
-| Field conditions | Field practice: The opening did not show an… | Do not cut the event into a list of officials; viewers need to know what happened. 20-second audio demo: one check point and the most common failure. Transcript and steps are in the article. Regional note for US / UK / EU readers This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Platform names and monetisation rules differ by market; treat Douyin, Bilibili and Xiaohongshu as examples, then re-check TikTok, YouTube, Instagram or the local platform |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
-
-## Reusable output
-
-<a href="../../assets/templates/event-structure-record.en.md" download>Download the Event Film Structure: Result First, Process Second work record (Markdown)</a>
-
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
-<section><h2 id="section-1">Result first, process second</h2><p>Pick three different highlights in the middle, one shot each. Do not give every guest speech equal time.</p><h2 id="section-2">Limits</h2><p>An event film is neither news nor a brand ad. It can move fast, but it cannot invent a result; do not use music and slow motion to fill what did not happen.</p><h2 id="section-3">Case: a 90-second event recap that leads with the result</h2><p class="case-disclosure">Case note: an anonymised composite of several similar projects. Figures are ranges; people, places and clients are withheld. It does not represent one real client job.</p>
+<p><strong>Case: a 90-second event recap that leads with the result</strong></p>
+<p class="case-disclosure">Case note: an anonymised composite of several similar projects. Figures are ranges; people, places and clients are withheld. It does not represent one real client job.</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th>Project</th><th>Constraint</th><th>Result</th></tr></thead><tbody>
 <tr><td>90-second event recap</td><td>One venue, one shoot day, two people</td><td>Shot today, delivered tomorrow</td></tr>
 <tr><td>Budget band</td><td>¥2,000–6,000</td><td>No rehearsal, no staged setups</td></tr>
@@ -78,8 +68,57 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <h3>The trade-off</h3>
 <p>We dropped the full program and multiple interviews for one result, three proofs and one next step. Location audio was unreliable, so key lines became subtitle cards, but two seconds of real room tone stayed so it still feels live.</p>
 <h3>Reusable / not transferable</h3>
-<ul><li>Reusable: event films lead with the result, then the process; one visible action per highlight.</li><li>Not transferable: launches can involve unannounced products or guest likeness. Check the organizer's clearance list before publishing; “it happened live” is not consent.</li></ul></section><section><h2 id="section-4">On set</h2><p>Give the result in ten seconds: attendance, deals, or closing. Then return to the process.</p></section><section><h2 id="section-5">Do this</h2><p>An event film gives the result before the process; viewers need to know what the event became.</p><ol><li>Give the result in the first ten seconds: attendance, sales, or closing.</li><li>Then three on-site highlights.</li><li>End with time, place, and action.</li></ol></section><section><h2 id="section-6">Avoid</h2><p>Do not cut the event into a list of officials; viewers need to know what happened.</p></section><figure class="article-audio"><audio controls preload="none" src="../../../assets/audio/en/fmt-event.en.mp3"></audio><figcaption>20-second audio demo: one check point and the most common failure. Transcript and steps are in the article.</figcaption></figure><aside class="regional-note"><p><strong>Regional note for US / UK / EU readers</strong></p><p>This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Platform names and monetisation rules differ by market; treat Douyin, Bilibili and Xiaohongshu as examples, then re-check TikTok, YouTube, Instagram or the local platform.</p></aside><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The first ten seconds give a measurable or visible result.</li><li><strong>2.</strong> The middle has three on-site highlights, not speeches.</li><li><strong>3.</strong> The ending states time, place, and how to join.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The first ten seconds give a measurable or vis…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The middle has three on-site highlights, not s…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not cut the event into a list of officials; viewers need to know what happened.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Break down one 30-second reference, mark the timecodes for “Give the result in the first ten seconds:” and “Then three on-site highlights.”, then answer: if one disappeared, would the film still hold?</p></section>
-<h2>Check</h2><ul><li>The first ten seconds give a measurable or visible result.</li><li>The middle has three on-site highlights, not speeches.</li><li>The ending states time, place, and how to join.</li></ul>
+<ul><li>Reusable: event films lead with the result, then the process; one visible action per highlight.</li><li>Not transferable: launches can involve unannounced products or guest likeness. Check the organizer's clearance list before publishing; “it happened live” is not consent.</li></ul>
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Give the result in ten seconds:… | An event film is neither news nor a brand ad. It can move fast, but it cannot invent a result; do not use music and slow motion to fill what did not happen |
+| Field conditions | Field practice: The opening did not show an… | Do not cut the event into a list of officials; viewers need to know what happened. 20-second audio demo: one check point and the most common failure. Transcript and steps are in the article. Regional note for US / UK / EU readers This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Platform names and monetisation rules differ by market; treat Douyin, Bilibili and Xiaohongshu as examples, then re-check TikTok, YouTube, Instagram or the local platform |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+<p>An event film is neither news nor a brand ad. It can move fast, but it cannot invent a result; do not use music and slow motion to fill what did not happen.</p>
+
+## Do this
+
+<p>Give the result in ten seconds: attendance, deals, or closing. Then return to the process.</p>
+
+<p>An event film gives the result before the process; viewers need to know what the event became.</p><ol><li>Give the result in the first ten seconds: attendance, sales, or closing.</li><li>Then three on-site highlights.</li><li>End with time, place, and action.</li></ol>
+
+## Worked example
+
+Reproduce once with this page's object: Give the result in the first ten seconds: attendance, sales…
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| An event film is neither news nor a brand ad.… | Give the result in the first ten seconds: attendance, sales… | Then three on-site highlights. | The first ten seconds give a measurable or visible result. |
+| Do not cut the event into a list of officials… | End with time, place, and action. | Check 1 is only staged (“The first ten seconds give… | The middle has three on-site highlights, not speeches. |
+| Result first | Pick three different highlights in the middle, one shot each.… | Do not cut the event into a list of officials… | The ending states time, place, and how to join. |
+
+## Failure and fix
+
+<p>Do not cut the event into a list of officials; viewers need to know what happened.</p><figure class="article-audio"><audio controls preload="none" src="../../../assets/audio/en/fmt-event.en.mp3"></audio><figcaption>20-second audio demo: one check point and the most common failure. Transcript and steps are in the article.</figcaption></figure><aside class="regional-note"><p><strong>Regional note for US / UK / EU readers</strong></p><p>This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Platform names and monetisation rules differ by market; treat Douyin, Bilibili and Xiaohongshu as examples, then re-check TikTok, YouTube, Instagram or the local platform.</p></aside>
+
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The first ten seconds give a measurable or vis…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The middle has three on-site highlights, not s…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not cut the event into a list of officials; viewers need to know what happened.</li></ul>
+
+## Reusable output
+
+<a href="../../assets/templates/event-structure-record.en.md" download>Download the Event Film Structure: Result First, Process Second work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Check
+
+<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The first ten seconds give a measurable or visible result.</li><li><strong>2.</strong> The middle has three on-site highlights, not speeches.</li><li><strong>3.</strong> The ending states time, place, and how to join.</li></ul>
+
+<ul><li>The first ten seconds give a measurable or visible result.</li><li>The middle has three on-site highlights, not speeches.</li><li>The ending states time, place, and how to join.</li></ul>
+
+## Extend
+
+<p><strong>10-minute exercise:</strong> Break down one 30-second reference, mark the timecodes for “Give the result in the first ten seconds:” and “Then three on-site highlights.”, then answer: if one disappeared, would the film still hold?</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

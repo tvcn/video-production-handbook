@@ -46,9 +46,9 @@ Conclusion: lock the task and constraints, record the failures in the timeline, 
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Limited resources | Reduce to one verifiable task | Use a smaller sample | Output can still be restated by a third person |
-| Event cannot be repeated | Get consent and record boundaries | Keep only safe material | Story works without a second take |
-| Weak result | Keep the failure and attribute it | Retry with one variable | Versions differ in one variable |
+| Rain breaks the original plan | Make the rain part of the search | Move the search indoors | The target action survives the rain |
+| One person and two days | Film the search for one object | Cut wide plates to protect the line | The 90 seconds hold one discovery |
+| Drone footage looks good but does nothing | Remove shots that do not serve the search | Keep three seconds of drone at the open | Viewers can restate what was found |
 
 ## Worked example
 

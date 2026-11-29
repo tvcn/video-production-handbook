@@ -32,7 +32,7 @@ source_kind: experience
 <p>A stiff actor needs a concrete task and a reason to move. Once the body works, the lines loosen.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="method-actor-stiff-core">
   <img src="/images/diagrams/en/method-actor-stiff.svg" alt="Structure diagram for The Actor Is Stiff.">
   <figcaption>Watch “Turn the line into an action: look for” and “Have them actually do it, not perform the”; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>

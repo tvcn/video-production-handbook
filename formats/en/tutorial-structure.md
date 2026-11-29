@@ -41,7 +41,7 @@ source_kind: sourced
 <p>The first five seconds must show what “finished” looks like, or the viewer cannot decide whether to learn. Then state the starting point and prerequisites before step one; each step solves one problem.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="tutorial-structure-core">
   <img src="/images/diagrams/en/tutorial-structure.svg" alt="Structure diagram for Tutorial Structure: One Problem, One Skill.">
   <figcaption>Watch “Teach one action: import footage and set proxies.” and “Show the finished result before breaking down steps.”; judge whether the reason given in the first three seconds still holds at the end.</figcaption>
 </figure>
@@ -49,27 +49,15 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: turn Tutorial Structure: One Problem, One Skill into one executable work judgement instead of staying at the level of specs or labels.
+Task：Enlarge the step that most often fails and show the…
 
-Conclusion: One problem, one skill. Three tricks in one tutorial means none is learned. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：One problem, one skill. Three tricks in one tutorial means none is learned.
 
-## Conditions
+<p><strong>Show the result before the steps</strong></p>
+<p>Enlarge the step that most often fails and show the wrong result. Viewers do not forget the correct step; they do not know what wrong looks like.</p>
 
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Teach one action: import media… | A tutorial is not a feature list. Every step needs “what proves it worked”; without a check, the viewer is guessing |
-| Field conditions | Field practice: The first version walked th… | Do not ramble while operating; viewers are following along. 20-second audio demo: one check point and the most common failure. Transcript and steps are in the article. Regional note for US / UK / EU readers This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Platform names and monetisation rules differ by market; treat Douyin, Bilibili and Xiaohongshu as examples, then re-check TikTok, YouTube, Instagram or the local platform |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
-
-<section><h2 id="section-1">Show the result before the steps</h2><p>Enlarge the step that most often fails and show the wrong result. Viewers do not forget the correct step; they do not know what wrong looks like.</p><h2 id="section-2">Limits</h2><p>A tutorial is not a feature list. Every step needs “what proves it worked”; without a check, the viewer is guessing.</p><h2 id="section-3">Case: a five-minute tutorial cut down to three steps</h2><p class="case-disclosure">Case note: an anonymised composite of several similar projects. Figures are ranges; people, places and clients are withheld. It does not represent one real client job.</p>
+<p><strong>Case: a five-minute tutorial cut down to three steps</strong></p>
+<p class="case-disclosure">Case note: an anonymised composite of several similar projects. Figures are ranges; people, places and clients are withheld. It does not represent one real client job.</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th>Project</th><th>Constraint</th><th>Result</th></tr></thead><tbody>
 <tr><td>Five-minute software tutorial</td><td>One screen recording, one narrator, no on-camera</td><td>Three steps to one testable result</td></tr>
 <tr><td>Budget band</td><td>¥0–1,000</td><td>Recorded at home</td></tr>
@@ -80,8 +68,51 @@ Conclusion: One problem, one skill. Three tricks in one tutorial means none is l
 <h3>The trade-off</h3>
 <p>We did not chase “all features,” only one path that works. The mouse path is uncut so viewers can follow; narration is 10% slower and each step gets one second of silence. The end card is a three-item check, so viewers can judge their own result.</p>
 <h3>Reusable / not transferable</h3>
-<ul><li>Reusable: show the result first, then the shortest path; one tutorial teaches one testable action.</li><li>Not transferable: software changes. Record the current menu names and mark the version; old tutorials need a version warning.</li></ul></section><section><h2 id="section-4">On set</h2><p>Teach one action: import media and set proxies. Do not also teach grading and subtitles.</p></section><section><h2 id="section-5">Do this</h2><p>A tutorial teaches one thing; three tips at once means the viewer learns none.</p><ol><li>Teach one action: import footage and set proxies.</li><li>Show the finished result before breaking down steps.</li><li>Do not also cover grading and subtitles.</li></ol></section><section><h2 id="section-6">Avoid</h2><p>Do not ramble while operating; viewers are following along.</p></section><figure class="article-audio"><audio controls preload="none" src="../../../assets/audio/en/fmt-tutorial.en.mp3"></audio><figcaption>20-second audio demo: one check point and the most common failure. Transcript and steps are in the article.</figcaption></figure><aside class="regional-note"><p><strong>Regional note for US / UK / EU readers</strong></p><p>This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Platform names and monetisation rules differ by market; treat Douyin, Bilibili and Xiaohongshu as examples, then re-check TikTok, YouTube, Instagram or the local platform.</p></aside><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The whole piece teaches one action named in the title.</li><li><strong>2.</strong> The finished result appears before steps.</li><li><strong>3.</strong> No second topic such as grading or subtitles interrupts.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The whole piece teaches one action named in th…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The finished result appears before steps”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not ramble while operating; viewers are following along.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Break down one 30-second reference, mark the timecodes for “Teach one action: import footage and set proxies.” and “Show the finished result before breaking down steps.”, then answer: if one disappeared, would the film still hold?</p></section>
-<h2>Check</h2><ul><li>The whole piece teaches one action named in the title.</li><li>The finished result appears before steps.</li><li>No second topic such as grading or subtitles interrupts.</li></ul>
+<ul><li>Reusable: show the result first, then the shortest path; one tutorial teaches one testable action.</li><li>Not transferable: software changes. Record the current menu names and mark the version; old tutorials need a version warning.</li></ul>
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Teach one action: import media… | A tutorial is not a feature list. Every step needs “what proves it worked”; without a check, the viewer is guessing |
+| Field conditions | Field practice: The first version walked th… | Do not ramble while operating; viewers are following along. 20-second audio demo: one check point and the most common failure. Transcript and steps are in the article. Regional note for US / UK / EU readers This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Platform names and monetisation rules differ by market; treat Douyin, Bilibili and Xiaohongshu as examples, then re-check TikTok, YouTube, Instagram or the local platform |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+<p>A tutorial is not a feature list. Every step needs “what proves it worked”; without a check, the viewer is guessing.</p>
+
+## Do this
+
+<p>Teach one action: import media and set proxies. Do not also teach grading and subtitles.</p>
+
+<p>A tutorial teaches one thing; three tips at once means the viewer learns none.</p><ol><li>Teach one action: import footage and set proxies.</li><li>Show the finished result before breaking down steps.</li><li>Do not also cover grading and subtitles.</li></ol>
+
+## Worked example
+
+Reproduce once with this page's object: Teach one action: import footage and set proxies.
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| A tutorial is not a feature list. | Teach one action: import footage and set proxies. | Show the finished result before breaking down steps. | The whole piece teaches one action named in the title. |
+| Do not ramble while operating; viewers are following along. | Do not also cover grading and subtitles. | Check 1 is only staged (“The whole piece teaches one… | The finished result appears before steps. |
+| One problem | Enlarge the step that most often fails and show the… | Do not ramble while operating; viewers are following along. | No second topic such as grading or subtitles interrupts. |
+
+## Failure and fix
+
+<p>Do not ramble while operating; viewers are following along.</p><figure class="article-audio"><audio controls preload="none" src="../../../assets/audio/en/fmt-tutorial.en.mp3"></audio><figcaption>20-second audio demo: one check point and the most common failure. Transcript and steps are in the article.</figcaption></figure><aside class="regional-note"><p><strong>Regional note for US / UK / EU readers</strong></p><p>This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Platform names and monetisation rules differ by market; treat Douyin, Bilibili and Xiaohongshu as examples, then re-check TikTok, YouTube, Instagram or the local platform.</p></aside>
+
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The whole piece teaches one action named in th…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The finished result appears before steps”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not ramble while operating; viewers are following along.</li></ul>
+
+## Check
+
+<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The whole piece teaches one action named in the title.</li><li><strong>2.</strong> The finished result appears before steps.</li><li><strong>3.</strong> No second topic such as grading or subtitles interrupts.</li></ul>
+
+<ul><li>The whole piece teaches one action named in the title.</li><li>The finished result appears before steps.</li><li>No second topic such as grading or subtitles interrupts.</li></ul>
+
+## Extend
+
+<p><strong>10-minute exercise:</strong> Break down one 30-second reference, mark the timecodes for “Teach one action: import footage and set proxies.” and “Show the finished result before breaking down steps.”, then answer: if one disappeared, would the film still hold?</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

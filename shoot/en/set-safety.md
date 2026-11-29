@@ -41,7 +41,7 @@ source_kind: sourced
 <p>Walk the set before rolling: cable paths that trip, stands without sandbags, heights without tie-offs, roads without closure and hi-vis. Give every risk an owner and a stop-work condition.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="set-safety-core">
   <img src="/images/diagrams/en/set-safety.svg" alt="Structure diagram for Set Safety: Cables, Heights, Roads.">
   <figcaption>Watch “Tape cables flat across walkways and sandbag every” and “Put a person on high stands and wear”; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
@@ -49,9 +49,12 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: turn Set Safety: Cables, Heights, Roads into one executable work judgement instead of staying at the level of specs or labels.
+Task：Put the must-get list and the safety list on the…
 
-Conclusion: Cables, heights, traffic: check those three before anything else on set. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Cables, heights, traffic: check those three before anything else on set.
+
+<p><strong>People before the shot</strong></p>
+<p>Put the must-get list and the safety list on the same call sheet. If any safety condition fails, stop first; do not “finish the shot and deal with it later.”</p>
 
 ## Conditions
 
@@ -61,23 +64,37 @@ Conclusion: Cables, heights, traffic: check those three before anything else on 
 | Field conditions | Field practice: Tape cables flat across wal… | Do not let one person carry a light stand; if it falls, nobody catches it |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>Safety is not paperwork, and it is not a reason to let untrained people take risks. Use qualified electricians, traffic control or riggers. “We always did it this way” is not a permit.</p>
+
+## Do this
+
+<p>Walk the set before rolling: tape cables flat across walkways, sandbag every stand, put a hand on high rigs, and wear a reflective vest near roads.</p>
+
+<p>Check three things before rolling: cables that trip, heights that fall, and roads with traffic. Walk the set and fix the risk, not just write it down.</p><ol><li>Tape cables flat across walkways and sandbag every light stand.</li><li>Put a person on high stands and wear hi-vis near roads.</li><li>Put the nearest hospital, assembly point, and contact in the call sheet and read them to the crew.</li></ol>
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: Windows 11 workstation; Sony FX3 / Canon R5 public menus and samples; lens claims follow page labels, not every lens tested.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Tape cables flat across walkways and sandbag every light stand | The action can be restated and its basis identified |
-| 2 | Put a person on high stands and wear hi-vis near roads | The action can be restated and its basis identified |
-| 3 | Put the nearest hospital, assembly point, and contact in the call sheet and read them to the crew | The action can be restated and its basis identified |
+| 1 | Tape cables flat across walkways and sandbag every light stand | No cable crosses a walkway untaped and every stand is… |
+| 2 | Put a person on high stands and wear hi-vis near roads | High stands have a spotter and everyone near the road… |
+| 3 | Put the nearest hospital, assembly point, and contact in the call sheet and read them to the crew | Any crew member can name the nearest hospital, assembly point… |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+| Safety is not paperwork, and it is not a reason… | Tape cables flat across walkways and sandbag every light stand. | Put a person on high stands and wear hi-vis near… | No cable crosses a walkway untaped and every stand is… |
+| Do not let one person carry a light stand; if… | Put the nearest hospital, assembly point, and contact in the… | Check 1 is only staged (“No cable crosses a walkway… | High stands have a spotter and everyone near the road… |
+| Cables | Put the must-get list and the safety list on the… | Do not let one person carry a light stand; if… | Any crew member can name the nearest hospital, assembly point… |
+
+## Failure and fix
+
+<p>Do not let one person carry a light stand; if it falls, nobody catches it.</p>
+
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“No cable crosses a walkway untaped and every s…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“High stands have a spotter and everyone near t…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not let one person carry a light stand; if it falls, nobody catches it.</li></ul>
 
 ## Reusable output
 
@@ -85,8 +102,15 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">People before the shot</h2><p>Put the must-get list and the safety list on the same call sheet. If any safety condition fails, stop first; do not “finish the shot and deal with it later.”</p><h2 id="section-2">Limits</h2><p>Safety is not paperwork, and it is not a reason to let untrained people take risks. Use qualified electricians, traffic control or riggers. “We always did it this way” is not a permit.</p></section><section><h2 id="section-3">On set</h2><p>Walk the set before rolling: tape cables flat across walkways, sandbag every stand, put a hand on high rigs, and wear a reflective vest near roads.</p></section><section><h2 id="section-4">Do this</h2><p>Check three things before rolling: cables that trip, heights that fall, and roads with traffic. Walk the set and fix the risk, not just write it down.</p><ol><li>Tape cables flat across walkways and sandbag every light stand.</li><li>Put a person on high stands and wear hi-vis near roads.</li><li>Put the nearest hospital, assembly point, and contact in the call sheet and read them to the crew.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not let one person carry a light stand; if it falls, nobody catches it.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> No cable crosses a walkway untaped and every stand is sandbagged.</li><li><strong>2.</strong> High stands have a spotter and everyone near the road wears hi-vis.</li><li><strong>3.</strong> Any crew member can name the nearest hospital, assembly point, and on-set contact.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“No cable crosses a walkway untaped and every s…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“High stands have a spotter and everyone near t…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not let one person carry a light stand; if it falls, nobody catches it.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only “Tape cables flat across walkways and sandbag every”. Compare highlights, skin and background; keep the one that is editable.</p></section>
-<h2>Check</h2><ul><li>No cable crosses a walkway untaped and every stand is sandbagged.</li><li>High stands have a spotter and everyone near the road wears hi-vis.</li><li>Any crew member can name the nearest hospital, assembly point, and on-set contact.</li></ul>
+## Check
+
+<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> No cable crosses a walkway untaped and every stand is sandbagged.</li><li><strong>2.</strong> High stands have a spotter and everyone near the road wears hi-vis.</li><li><strong>3.</strong> Any crew member can name the nearest hospital, assembly point, and on-set contact.</li></ul>
+
+<ul><li>No cable crosses a walkway untaped and every stand is sandbagged.</li><li>High stands have a spotter and everyone near the road wears hi-vis.</li><li>Any crew member can name the nearest hospital, assembly point, and on-set contact.</li></ul>
+
+## Extend
+
+<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only “Tape cables flat across walkways and sandbag every”. Compare highlights, skin and background; keep the one that is editable.</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

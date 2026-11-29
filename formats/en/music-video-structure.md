@@ -42,7 +42,7 @@ source_kind: sourced
 <p>Music-video structure starts from lyrics and sections: verse establishes space, chorus gives a repeatable motif, bridge changes relationship or location. Each section carries one job; do not tell the story and show off in the same section.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="music-video-structure-core">
   <img src="/images/diagrams/en/music-video-structure.svg" alt="Structure diagram for Music Video Structure: The Song Is the Timeline.">
   <figcaption>Watch “Mark verse, chorus, and bridge times.” and “Use long takes in the verse to establish”; judge whether the reason given in the first three seconds still holds at the end.</figcaption>
 </figure>
@@ -50,9 +50,12 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: turn Music Video Structure: The Song Is the Timeline into one executable work judgement instead of staying at the level of specs or labels.
+Task：Import the track, mark section boundaries, then place shots.
 
-Conclusion: Follow the song: verses give space, chorus gives a memory image, bridge gives the turn. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Follow the song: verses give space, chorus gives a memory image, bridge gives the turn.
+
+<p><strong>Cut action to the beat, not cuts to the beat</strong></p>
+<p>Import the track, mark section boundaries, then place shots. Shot length comes from the action, not “cut every two seconds.”</p>
 
 ## Conditions
 
@@ -62,23 +65,37 @@ Conclusion: Follow the song: verses give space, chorus gives a memory image, bri
 | Field conditions | Field practice: Mark verse, chorus, and bri… | Do not illustrate every lyric; that is a slideshow, not an MV. 20-second audio demo: one check point and the most common failure. Transcript and steps are in the article |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>The image should not explain the lyric. “Leaving” does not require a door; a ticket in a hand may be more specific.</p>
+
+## Do this
+
+<p>Mark verse, chorus, and bridge times. Use long takes in the verse to build space; in the chorus cut a remembered action every four beats.</p>
+
+<p>An MV follows the song: verse gives space, chorus gives a memory hook, bridge turns.</p><ol><li>Mark verse, chorus, and bridge times.</li><li>Use long takes in the verse to establish space.</li><li>Cut to a memory action every four beats in the chorus.</li></ol>
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iPhone 13; not one real client project.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Mark verse, chorus, and bridge times | The action can be restated and its basis identified |
-| 2 | Use long takes in the verse to establish space | The action can be restated and its basis identified |
-| 3 | Cut to a memory action every four beats in the chorus | The action can be restated and its basis identified |
+| 1 | Mark verse, chorus, and bridge times | Verse, chorus, and bridge times are marked on the timeline. |
+| 2 | Use long takes in the verse to establish space | Verse shots run longer and chorus cuts denser. |
+| 3 | Cut to a memory action every four beats in the chorus | The chorus has a repeatable memory action, not lyric subtitles. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+| The image should not explain the lyric. | Mark verse, chorus, and bridge times. | Use long takes in the verse to establish space. | Verse, chorus, and bridge times are marked on the timeline. |
+| Do not illustrate every lyric; that is a slideshow, not… | Cut to a memory action every four beats in the… | Check 1 is only staged (“Verse, chorus, and bridge times… | Verse shots run longer and chorus cuts denser. |
+| Follow the song: verses give space | Import the track, mark section boundaries, then place shots. | Do not illustrate every lyric; that is a slideshow, not… | The chorus has a repeatable memory action, not lyric subtitles. |
+
+## Failure and fix
+
+<p>Do not illustrate every lyric; that is a slideshow, not an MV.</p><figure class="article-audio"><audio controls preload="none" src="../../../assets/audio/en/fmt-music-video.en.mp3"></audio><figcaption>20-second audio demo: one check point and the most common failure. Transcript and steps are in the article.</figcaption></figure>
+
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Verse, chorus, and bridge times are marked on…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Verse shots run longer and chorus cuts denser”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not illustrate every lyric; that is a slideshow, not an MV.</li></ul>
 
 ## Reusable output
 
@@ -86,8 +103,15 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">Cut action to the beat, not cuts to the beat</h2><p>Import the track, mark section boundaries, then place shots. Shot length comes from the action, not “cut every two seconds.”</p><h2 id="section-2">Limits</h2><p>The image should not explain the lyric. “Leaving” does not require a door; a ticket in a hand may be more specific.</p></section><section><h2 id="section-3">On set</h2><p>Mark verse, chorus, and bridge times. Use long takes in the verse to build space; in the chorus cut a remembered action every four beats.</p></section><section><h2 id="section-4">Do this</h2><p>An MV follows the song: verse gives space, chorus gives a memory hook, bridge turns.</p><ol><li>Mark verse, chorus, and bridge times.</li><li>Use long takes in the verse to establish space.</li><li>Cut to a memory action every four beats in the chorus.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not illustrate every lyric; that is a slideshow, not an MV.</p></section><figure class="article-audio"><audio controls preload="none" src="../../../assets/audio/en/fmt-music-video.en.mp3"></audio><figcaption>20-second audio demo: one check point and the most common failure. Transcript and steps are in the article.</figcaption></figure><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Verse, chorus, and bridge times are marked on the timeline.</li><li><strong>2.</strong> Verse shots run longer and chorus cuts denser.</li><li><strong>3.</strong> The chorus has a repeatable memory action, not lyric subtitles.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Verse, chorus, and bridge times are marked on…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Verse shots run longer and chorus cuts denser”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not illustrate every lyric; that is a slideshow, not an MV.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Break down one 30-second reference, mark the timecodes for “Mark verse, chorus, and bridge times.” and “Use long takes in the verse to establish”, then answer: if one disappeared, would the film still hold?</p></section>
-<h2>Check</h2><ul><li>Verse, chorus, and bridge times are marked on the timeline.</li><li>Verse shots run longer and chorus cuts denser.</li><li>The chorus has a repeatable memory action, not lyric subtitles.</li></ul>
+## Check
+
+<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Verse, chorus, and bridge times are marked on the timeline.</li><li><strong>2.</strong> Verse shots run longer and chorus cuts denser.</li><li><strong>3.</strong> The chorus has a repeatable memory action, not lyric subtitles.</li></ul>
+
+<ul><li>Verse, chorus, and bridge times are marked on the timeline.</li><li>Verse shots run longer and chorus cuts denser.</li><li>The chorus has a repeatable memory action, not lyric subtitles.</li></ul>
+
+## Extend
+
+<p><strong>10-minute exercise:</strong> Break down one 30-second reference, mark the timecodes for “Mark verse, chorus, and bridge times.” and “Use long takes in the verse to establish”, then answer: if one disappeared, would the film still hold?</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

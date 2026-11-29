@@ -37,7 +37,7 @@ sources:
 <p>Test three moves: standing without wobble, raising an arm without sag, sitting without collapse. Use a metal armature with silicone pads and enlarge the feet; do not start with fingers before the center of gravity and knees are stable.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="armature-core">
   <img src="/images/diagrams/en/armature.svg" alt="Structure diagram for Armature: It Must Stand Before It Acts.">
   <figcaption>Watch “Stand the puppet for ten seconds without wobble.” and “Walk three steps without collapse.”; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
@@ -45,44 +45,14 @@ sources:
 
 ## Start with the answer
 
-Task: turn Armature: It Must Stand Before It Acts into one executable work judgement instead of staying at the level of specs or labels.
+Task：Before touching the puppet each frame, ask whether it will…
 
-Conclusion: A stop-motion puppet must stand, walk, and repeat before acting. A soft armature collapses in ten frames. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：A stop-motion puppet must stand, walk, and repeat before acting. A soft armature collapses in ten frames.
 
-## Conditions
+<p><strong>The armature must stand before it performs</strong></p>
+<p>Before touching the puppet each frame, ask whether it will fall; shoot a test and check the pivot frame by frame.</p>
 
-| Input or condition | Where to confirm | Not applicable / common error |
-|---|---|---|
-| Core use | Summary and field note: Make the puppet stand for ten s… | Harder is not better. Too rigid looks robotic; leave softness where it bends and stiffness where it carries weight |
-| Field conditions | Field practice: Standardize controller name… | Do not let the armature stay soft; it collapses within ten frames |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
-
-## Worked example
-
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
-
-| Step | Operation | Observable result |
-|---|---|---|
-| 1 | Standardize controller names: left/right, FK/IK, mirror rules on one page. Animators should not guess | The action can be restated and its basis identified |
-| 2 | Lock axes that should not move and hide unused controls. A rig that can be bumped will be bumped | The action can be restated and its basis identified |
-| 3 | Save a screenshot of every extreme pose as the rig acceptance record. “It works” is not evidence | The action can be restated and its basis identified |
-| 4 | Weight joints before muscles; a full-body weight pass hides problems inside other problems | The action can be restated and its basis identified |
-
-## Decision table
-
-| Situation | Preferred action | Alternative | Verification |
-|---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
-
-## Reusable output
-
-<a href="../../assets/templates/armature-record.en.md" download>Download the Armature: It Must Stand Before It Acts work record (Markdown)</a>
-
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
-
-<section><h2 id="section-1">The armature must stand before it performs</h2><p>Before touching the puppet each frame, ask whether it will fall; shoot a test and check the pivot frame by frame.</p><h2 id="section-2">Limits</h2><p>Harder is not better. Too rigid looks robotic; leave softness where it bends and stiffness where it carries weight.</p><h2 id="section-3">Rigging: run extreme-pose tests before animation</h2>
+<p><strong>Rigging: run extreme-pose tests before animation</strong></p>
 <p>A rig is not done when bones are connected. Problems appear when an animator pulls: elbow collapse, knee inversion, shoulder intersections. Before handoff, run extreme-pose tests; do not start animation until they pass.</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th>Test</th><th>Pose</th><th>Pass condition</th></tr></thead><tbody>
 <tr><td>Shoulder</td><td>Arm raised 180°</td><td>No armpit collapse, no cloth intersection</td></tr>
@@ -92,8 +62,64 @@ The template has a condition sheet, step log, failure attribution and acceptance
 </tbody></table></div>
 <h3>Project-level checks</h3>
 <ol><li>Standardize controller names: left/right, FK/IK, mirror rules on one page. Animators should not guess.</li><li>Lock axes that should not move and hide unused controls. A rig that can be bumped will be bumped.</li><li>Save a screenshot of every extreme pose as the rig acceptance record. “It works” is not evidence.</li><li>Weight joints before muscles; a full-body weight pass hides problems inside other problems.</li></ol>
-<p>If the schedule is under three days, do not build film-level facial rigging. Use simplified facial controls and spend the time on performance and rendering.</p></section><section><h2 id="section-4">On set</h2><p>Make the puppet stand for ten seconds without wobble, then walk three steps without collapsing. Use a metal armature and weight the feet.</p></section><section><h2 id="section-5">Do this</h2><p>A stop-motion puppet must stand, walk, and repeat before performance; a soft armature collapses in ten frames.</p><ol><li>Stand the puppet for ten seconds without wobble.</li><li>Walk three steps without collapse.</li><li>Use a metal armature and add weight to the feet.</li></ol></section><section><h2 id="section-6">Avoid</h2><p>Do not let the armature stay soft; it collapses within ten frames.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The puppet stands ten seconds without wobble and the feet are weighted.</li><li><strong>2.</strong> Three steps hold without collapse or sudden joint lock.</li><li><strong>3.</strong> Ten frames of one pose show no positional drift.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The puppet stands ten seconds without wobble a…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Three steps hold without collapse or sudden jo…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not let the armature stay soft; it collapses within ten frames.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “Walk three steps without collapse.”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p></section>
-<h2>Check</h2><ul><li>The puppet stands ten seconds without wobble and the feet are weighted.</li><li>Three steps hold without collapse or sudden joint lock.</li><li>Ten frames of one pose show no positional drift.</li></ul>
+<p>If the schedule is under three days, do not build film-level facial rigging. Use simplified facial controls and spend the time on performance and rendering.</p>
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Make the puppet stand for ten s… | Harder is not better. Too rigid looks robotic; leave softness where it bends and stiffness where it carries weight |
+| Field conditions | Field practice: Standardize controller name… | Do not let the armature stay soft; it collapses within ten frames |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+<p>Harder is not better. Too rigid looks robotic; leave softness where it bends and stiffness where it carries weight.</p>
+
+## Do this
+
+<p>Make the puppet stand for ten seconds without wobble, then walk three steps without collapsing. Use a metal armature and weight the feet.</p>
+
+<p>A stop-motion puppet must stand, walk, and repeat before performance; a soft armature collapses in ten frames.</p><ol><li>Stand the puppet for ten seconds without wobble.</li><li>Walk three steps without collapse.</li><li>Use a metal armature and add weight to the feet.</li></ol>
+
+## Worked example
+
+Conditions: A stop-motion puppet must stand
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Standardize controller names: left/right, FK/IK, mirror rules on one page. Animators should not guess | The puppet stands ten seconds without wobble and the feet… |
+| 2 | Lock axes that should not move and hide unused controls. A rig that can be bumped will be bumped | Three steps hold without collapse or sudden joint lock. |
+| 3 | Save a screenshot of every extreme pose as the rig acceptance record. “It works” is not evidence | Ten frames of one pose show no positional drift. |
+| 4 | Weight joints before muscles; a full-body weight pass hides problems inside other problems | The puppet stands ten seconds without wobble and the feet… |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Harder is not better. | Stand the puppet for ten seconds without wobble. | Walk three steps without collapse. | The puppet stands ten seconds without wobble and the feet… |
+| Do not let the armature stay soft; it collapses within… | Use a metal armature and add weight to the feet. | Check 1 is only staged (“The puppet stands ten seconds… | Three steps hold without collapse or sudden joint lock. |
+| A stop-motion puppet must stand | Before touching the puppet each frame, ask whether it will… | Do not let the armature stay soft; it collapses within… | Ten frames of one pose show no positional drift. |
+
+## Failure and fix
+
+<p>Do not let the armature stay soft; it collapses within ten frames.</p>
+
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The puppet stands ten seconds without wobble a…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Three steps hold without collapse or sudden jo…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not let the armature stay soft; it collapses within ten frames.</li></ul>
+
+## Reusable output
+
+<a href="../../assets/templates/armature-record.en.md" download>Download the Armature: It Must Stand Before It Acts work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
+## Check
+
+<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The puppet stands ten seconds without wobble and the feet are weighted.</li><li><strong>2.</strong> Three steps hold without collapse or sudden joint lock.</li><li><strong>3.</strong> Ten frames of one pose show no positional drift.</li></ul>
+
+<ul><li>The puppet stands ten seconds without wobble and the feet are weighted.</li><li>Three steps hold without collapse or sudden joint lock.</li><li>Ten frames of one pose show no positional drift.</li></ul>
+
+## Extend
+
+<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “Walk three steps without collapse.”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading

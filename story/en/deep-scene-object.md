@@ -35,7 +35,7 @@ sources:
 <p>Many scenes stall because the character keeps announcing how they feel. Take that line away and give them something they can hold, put down, hand over or break. The audience cannot see psychology, but they can see a cup go from full to empty.</p>
 <!-- DIAGRAM_START -->
 <h2 id="diagram">Diagram</h2>
-<figure class="diagram">
+<figure class="diagram" data-media-id="deep-scene-object-core">
   <img src="/images/diagrams/en/deep-scene-object.svg" alt="Check whether the prop is actively used, whether it changes and whether it remains at the end. Only a used prop carries story; a decorative one does not.">
   <figcaption>Check whether the prop is actively used, whether it changes and whether it remains at the end. Only a used prop carries story; a decorative one does not.</figcaption>
 </figure>
@@ -43,9 +43,18 @@ sources:
 
 ## Start with the answer
 
-Task: turn Object Storytelling: Let a Prop Carry the Line into one executable work judgement instead of staying at the level of specs or labels.
+Task：A break-up scene in a kitchen runs three pages: why…
 
-Conclusion: A prop is not background. When a character uses it, it changes, and it remains in the frame, it can carry a line that would otherwise be explained. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：A prop is not background. When a character uses it, it changes, and it remains in the frame, it can carry a line that would otherwise be explained.
+
+<p><strong>On location</strong></p>
+<p>A break-up scene in a kitchen runs three pages: why don't you look at me, what have I done for us, can we try again. After two rehearsals the actors sound like a debate. On the third pass the director puts an unwashed cup between them and gives one action: one wipes it, the other takes it away.</p>
+
+<p><strong>What to look for</strong></p>
+<ul><li><strong>Active use:</strong> the prop is not just placed in frame; someone picks it up, puts it down or hands it over, and the action changes where the dialogue goes.</li><li><strong>Change:</strong> water spills, the cup cracks, the key changes hands; the change shows the relationship is no longer the same.</li><li><strong>Remains at the end:</strong> the prop does not need an explanation, but it stays on the table, in a pocket or by the door, and the audience completes the thought.</li></ul>
+
+<p><strong>What to do</strong></p>
+<ol><li>Delete one explanatory line and choose an everyday object tied to it: a cup, keys, a pill box, a delivery slip.</li><li>Give the prop a starting point: who brings it in, where it sits, what state it is in when the audience first sees it.</li><li>Have the other person block one use: take it, hold it down, refuse to take it. The first refusal creates resistance.</li><li>Change the prop once in the scene: empty it, break it, mislabel it, pass it on. The change must be visible on camera, not spoken.</li><li>Do not explain at the end. Leave a position: whose hand is the prop near, and who does not reach for it.</li></ol>
 
 ## Conditions
 
@@ -55,23 +64,33 @@ Conclusion: A prop is not background. When a character uses it, it changes, and 
 | Field conditions | Field practice: Active use: the prop is not… | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>Not every scene needs a prop. A two-person confrontation, a verbal duel or a chase may not need a central object. A prop also cannot replace all dialogue functions; it shows a relationship changing, not exposition. Background still comes from setting, wardrobe, dialogue or an earlier scene.</p>
+
+## Do this
+
+Active use: the prop is not just placed in frame…
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: A prop is not background.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Active use: the prop is not just placed in frame; someone picks it up, puts it down or hands it over, and the action changes where the dialogue goes | The action can be restated and its basis identified |
-| 2 | Change: water spills, the cup cracks, the key changes hands; the change shows the relationship is no longer the same | The action can be restated and its basis identified |
-| 3 | Remains at the end: the prop does not need an explanation, but it stays on the table, in a pocket or by the door, and the audience completes the thought | The action can be restated and its basis identified |
+| 1 | Active use: the prop is not just placed in frame; someone picks it up, puts it down or hands it over, and the action changes where the dialogue goes | The prop is actively used by at least one character… |
+| 2 | Change: water spills, the cup cracks, the key changes hands; the change shows the relationship is no longer the same | The prop changes once in a visible way. |
+| 3 | Remains at the end: the prop does not need an explanation, but it stays on the table, in a pocket or by the door, and the audience completes the thought | The prop remains in frame at the end without being… |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+| Not every scene needs a prop. | Active use: the prop is not just placed in frame… | Change: water spills, the cup cracks, the key changes hands… | The prop is actively used by at least one character… |
+| Not every scene needs a prop. | Remains at the end: the prop does not need an… | Decorative props: ten objects sit on the table and none… | The prop changes once in a visible way. |
+| A prop is not background. | A break-up scene in a kitchen runs three pages: why… | Using the prop as an emotion mark: a character smashes… | The prop remains in frame at the end without being… |
+
+## Failure and fix
+
+<ul><li><strong>Decorative props:</strong> ten objects sit on the table and none is used; the audience sees art direction, not character.</li><li><strong>Too many props:</strong> cup, phone and photo all carry meaning at once, so the audience does not know where to look.</li><li><strong>Using the prop as an emotion mark:</strong> a character smashes a cup and nothing follows; the action is punctuation, not story.</li></ul>
 
 ## Reusable output
 
@@ -79,13 +98,10 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
+## Check
 
-<section><h2 id="section-1">On location</h2><p>A break-up scene in a kitchen runs three pages: why don't you look at me, what have I done for us, can we try again. After two rehearsals the actors sound like a debate. On the third pass the director puts an unwashed cup between them and gives one action: one wipes it, the other takes it away.</p></section>
-<section><h2 id="section-2">What to look for</h2><ul><li><strong>Active use:</strong> the prop is not just placed in frame; someone picks it up, puts it down or hands it over, and the action changes where the dialogue goes.</li><li><strong>Change:</strong> water spills, the cup cracks, the key changes hands; the change shows the relationship is no longer the same.</li><li><strong>Remains at the end:</strong> the prop does not need an explanation, but it stays on the table, in a pocket or by the door, and the audience completes the thought.</li></ul></section>
-<section><h2 id="section-3">What to do</h2><ol><li>Delete one explanatory line and choose an everyday object tied to it: a cup, keys, a pill box, a delivery slip.</li><li>Give the prop a starting point: who brings it in, where it sits, what state it is in when the audience first sees it.</li><li>Have the other person block one use: take it, hold it down, refuse to take it. The first refusal creates resistance.</li><li>Change the prop once in the scene: empty it, break it, mislabel it, pass it on. The change must be visible on camera, not spoken.</li><li>Do not explain at the end. Leave a position: whose hand is the prop near, and who does not reach for it.</li></ol></section>
-<section><h2 id="section-4">Failure modes</h2><ul><li><strong>Decorative props:</strong> ten objects sit on the table and none is used; the audience sees art direction, not character.</li><li><strong>Too many props:</strong> cup, phone and photo all carry meaning at once, so the audience does not know where to look.</li><li><strong>Using the prop as an emotion mark:</strong> a character smashes a cup and nothing follows; the action is punctuation, not story.</li></ul></section>
-<section><h2 id="section-5">Limits</h2><p>Not every scene needs a prop. A two-person confrontation, a verbal duel or a chase may not need a central object. A prop also cannot replace all dialogue functions; it shows a relationship changing, not exposition. Background still comes from setting, wardrobe, dialogue or an earlier scene.</p></section>
-<section><h2 id="section-6">Check</h2><ul><li>The prop is actively used by at least one character, and the use changes where the dialogue goes.</li><li>The prop changes once in a visible way.</li><li>The prop remains in frame at the end without being explained in dialogue.</li><li>The deleted explanatory line can be reconstructed from the action by a viewer.</li></ul></section>
+<ul><li>The prop is actively used by at least one character, and the use changes where the dialogue goes.</li><li>The prop changes once in a visible way.</li><li>The prop remains in frame at the end without being explained in dialogue.</li><li>The deleted explanatory line can be reconstructed from the action by a viewer.</li></ul>
+
 <!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 8 minutes.</strong> This section places the same judgement in two different conditions, then gives a counterexample and a reusable model. It does not repeat the page; it decides when to change the method.</p>

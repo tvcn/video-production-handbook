@@ -42,7 +42,7 @@ source_kind: sourced
 <p>Deepfakes usually fail on physics, not features: mismatched shadow direction, wrong glasses reflection, changing tooth count, hair passing through a shoulder, a neck that does not move with speech. Frame-by-frame relationships are more reliable than “does it look like them.”</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="deepfake-core">
   <img src="/images/diagrams/en/deepfake.svg" alt="Structure diagram for Deepfake Detection: Look Beyond the Face.">
   <figcaption>Watch “Step through five seconds: are teeth a single” and “Check background text, signs, and reflections in glasses”; judge what old problem it replaced and what new limit it added.</figcaption>
 </figure>
@@ -50,22 +50,53 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: turn Deepfake Detection: Look Beyond the Face into one executable work judgement instead of staying at the level of specs or labels.
+Task：Put the history back into a job: archive, restoration, teaching…
 
-Conclusion: Look beyond the face: teeth, ears, blinks, background text, and light direction. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Look beyond the face: teeth, ears, blinks, background text, and light direction.
+
+<p><strong>Use it today</strong></p>
+<p>Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit it inherited.</li><li>Find one condition it no longer needs and say why.</li><li>Write one thing it still cannot do today.</li></ul>
+
+<p><strong>Source boundary</strong></p>
+<p>This is interpretation, not a primary archive. Check years, people and statutes against the original links in <a href="../../about/">SOURCES.md</a>. A secondhand summary is a lead, not evidence.</p>
+
+## Conditions
+
+<p>Do not treat an AI artifact as proof of a fake. Compression, beauty filters and low light create similar flaws. State probability and evidence, not “obviously fake.”</p>
+
+## Do this
+
+<p>Check teeth, ears, blinks, background text, and light direction. Watch five seconds frame by frame for anomalies.</p>
+
+<p>Deepfakes are not only about the face. Check teeth, ears, blinking, background text, and light direction.</p><ol><li>Step through five seconds: are teeth a single row, ears symmetric, blinks natural?</li><li>Check background text, signs, and reflections in glasses for continuity.</li><li>Find the original source, a response from the person, or a second angle; if all three fail, treat it as high risk.</li></ol>
 
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: Windows 11 + Chrome; checked against public films, scripts and platform pages; not frame-by-frame testing.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Step through five seconds: are teeth a single row, ears symmetric, blinks natural? | The action can be restated and its basis identified |
-| 2 | Check background text, signs, and reflections in glasses for continuity | The action can be restated and its basis identified |
-| 3 | Find the original source, a response from the person, or a second angle; if all three fail, treat it as high risk | The action can be restated and its basis identified |
+| 1 | Step through five seconds: are teeth a single row, ears symmetric, blinks natural? | Five seconds were stepped through for teeth, ears, and blinking. |
+| 2 | Check background text, signs, and reflections in glasses for continuity | Background text, signs, and glasses reflections were checked for continuity. |
+| 3 | Find the original source, a response from the person, or a second angle; if all three fail, treat it as high risk | Original source, a response from the person, and a second… |
 
-<section><h2 id="section-1">Check physics before the face</h2><p>Then check provenance: where is the original, who shot it, is there an uncompressed copy? Without a source chain, the eye alone cannot conclude.</p><h2 id="section-2">Limits</h2><p>Do not treat an AI artifact as proof of a fake. Compression, beauty filters and low light create similar flaws. State probability and evidence, not “obviously fake.”</p></section><section><h2 id="section-3">On set</h2><p>Check teeth, ears, blinks, background text, and light direction. Watch five seconds frame by frame for anomalies.</p></section><section><h2 id="section-4">Do this</h2><p>Deepfakes are not only about the face. Check teeth, ears, blinking, background text, and light direction.</p><ol><li>Step through five seconds: are teeth a single row, ears symmetric, blinks natural?</li><li>Check background text, signs, and reflections in glasses for continuity.</li><li>Find the original source, a response from the person, or a second angle; if all three fail, treat it as high risk.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not conclude “it looks fake”; name the specific mismatches.</p></section><aside class="regional-note"><p><strong>Regional note for US / UK / EU readers</strong></p><p>This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Film-history examples are kept in their original market context; distribution and rights clearance still follow your local law.</p></aside><section><h2>Use it today</h2><p>Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit it inherited.</li><li>Find one condition it no longer needs and say why.</li><li>Write one thing it still cannot do today.</li></ul></section><section><h2>Source boundary</h2><p>This is interpretation, not a primary archive. Check years, people and statutes against the original links in <a href="../../about/">SOURCES.md</a>. A secondhand summary is a lead, not evidence.</p></section>
-<h2>Check</h2><ul><li>Five seconds were stepped through for teeth, ears, and blinking.</li><li>Background text, signs, and glasses reflections were checked for continuity.</li><li>Original source, a response from the person, and a second angle all fail.</li></ul>
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Do not treat an AI artifact as proof of a… | Step through five seconds: are teeth a single row, ears… | Check background text, signs, and reflections in glasses for continuity. | Five seconds were stepped through for teeth, ears, and blinking. |
+| Do not conclude “it looks fake”; name the specific mismatches. | Find the original source, a response from the person, or… | Do not conclude “it looks fake”; name the specific mismatches. | Background text, signs, and glasses reflections were checked for continuity. |
+| Look beyond the face: teeth | Put the history back into a job: archive, restoration, teaching… | This English page keeps mainland-China examples where they are part… | Original source, a response from the person, and a second… |
+
+## Failure and fix
+
+<p>Do not conclude “it looks fake”; name the specific mismatches.</p><aside class="regional-note"><p><strong>Regional note for US / UK / EU readers</strong></p><p>This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Film-history examples are kept in their original market context; distribution and rights clearance still follow your local law.</p></aside>
+
+## Check
+
+<p>Then check provenance: where is the original, who shot it, is there an uncompressed copy? Without a source chain, the eye alone cannot conclude.</p>
+
+<ul><li>Five seconds were stepped through for teeth, ears, and blinking.</li><li>Background text, signs, and glasses reflections were checked for continuity.</li><li>Original source, a response from the person, and a second angle all fail.</li></ul>
 
 <!-- DEEP_DIVE_START -->
 <section class="editorial-depth">

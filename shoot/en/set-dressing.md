@@ -36,7 +36,7 @@ sources:
 <p>Props are not abundance. Write three habits: where shoes go, where the cup sits, what stays on the wall. Each habit leaves a visible trace; the audience reads life from traces, not quantity.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
+<figure data-media-id="set-dressing-core">
   <img src="/images/diagrams/en/set-dressing.svg" alt="Structure diagram for Set Dressing: Props Tell the Character.">
   <figcaption>Watch “Write one origin line per prop: who bought” and “Shoot a wide plus details of the table,”; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
@@ -44,9 +44,12 @@ sources:
 
 ## Start with the answer
 
-Task: turn Set Dressing: Props Tell the Character into one executable work judgement instead of staying at the level of specs or labels.
+Task：Keep one foreground object for blocking and one empty background…
 
-Conclusion: Set dressing is not shopping for pretty objects; each prop answers why this person kept it. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：Set dressing is not shopping for pretty objects; each prop answers why this person kept it.
+
+<p><strong>Dressing answers who lives here</strong></p>
+<p>Keep one foreground object for blocking and one empty background area to breathe; the person belongs in between.</p>
 
 ## Conditions
 
@@ -56,23 +59,37 @@ Conclusion: Set dressing is not shopping for pretty objects; each prop answers w
 | Field conditions | Field practice: Write one origin line per p… | Do not turn the set into a junk shop; too much information means none |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
+<p>Dressing must not steal performance. Too much color or pattern and the audience watches the wall; calm the background first.</p>
+
+## Do this
+
+<p>Write one origin line for every prop: who bought it, how long it has been used, why it was kept. Shoot a wide before the take and check it after wrap.</p>
+
+<p>Set dressing is not a pile of nice objects; every prop answers why this person kept it.</p><ol><li>Write one origin line per prop: who bought it, how long they kept it, why it stayed.</li><li>Shoot a wide plus details of the table, hands, and wardrobe before rolling.</li><li>Remove props that neither move the action nor explain the character.</li></ol>
+
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: Set dressing is not shopping for pretty objects;
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Write one origin line per prop: who bought it, how long they kept it, why it stayed | The action can be restated and its basis identified |
-| 2 | Shoot a wide plus details of the table, hands, and wardrobe before rolling | The action can be restated and its basis identified |
-| 3 | Remove props that neither move the action nor explain the character | The action can be restated and its basis identified |
+| 1 | Write one origin line per prop: who bought it, how long they kept it, why it stayed | Every prop left in frame has an origin line you… |
+| 2 | Shoot a wide plus details of the table, hands, and wardrobe before rolling | Wide and detail photos match and props do not drift… |
+| 3 | Remove props that neither move the action nor explain the character | At least one non-action decoration was removed so the frame… |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
-| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+| Dressing must not steal performance. | Write one origin line per prop: who bought it, how… | Shoot a wide plus details of the table, hands, and… | Every prop left in frame has an origin line you… |
+| Do not turn the set into a junk shop; too… | Remove props that neither move the action nor explain the… | Check 1 is only staged (“Every prop left in frame… | Wide and detail photos match and props do not drift… |
+| Set dressing is not shopping for pretty objects; | Keep one foreground object for blocking and one empty background… | Do not turn the set into a junk shop; too… | At least one non-action decoration was removed so the frame… |
+
+## Failure and fix
+
+<p>Do not turn the set into a junk shop; too much information means none.</p>
+
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Every prop left in frame has an origin line yo…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Wide and detail photos match and props do not…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not turn the set into a junk shop; too much information means none.</li></ul>
 
 ## Reusable output
 
@@ -80,8 +97,15 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
-<section><h2 id="section-1">Dressing answers who lives here</h2><p>Keep one foreground object for blocking and one empty background area to breathe; the person belongs in between.</p><h2 id="section-2">Limits</h2><p>Dressing must not steal performance. Too much color or pattern and the audience watches the wall; calm the background first.</p></section><section><h2 id="section-3">On set</h2><p>Write one origin line for every prop: who bought it, how long it has been used, why it was kept. Shoot a wide before the take and check it after wrap.</p></section><section><h2 id="section-4">Do this</h2><p>Set dressing is not a pile of nice objects; every prop answers why this person kept it.</p><ol><li>Write one origin line per prop: who bought it, how long they kept it, why it stayed.</li><li>Shoot a wide plus details of the table, hands, and wardrobe before rolling.</li><li>Remove props that neither move the action nor explain the character.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not turn the set into a junk shop; too much information means none.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Every prop left in frame has an origin line you can say aloud.</li><li><strong>2.</strong> Wide and detail photos match and props do not drift between setups.</li><li><strong>3.</strong> At least one non-action decoration was removed so the frame reads more clearly.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Every prop left in frame has an origin line yo…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Wide and detail photos match and props do not…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not turn the set into a junk shop; too much information means none.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only “Write one origin line per prop: who bought”. Compare highlights, skin and background; keep the one that is editable.</p></section>
-<h2>Check</h2><ul><li>Every prop left in frame has an origin line you can say aloud.</li><li>Wide and detail photos match and props do not drift between setups.</li><li>At least one non-action decoration was removed so the frame reads more clearly.</li></ul>
+## Check
+
+<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Every prop left in frame has an origin line you can say aloud.</li><li><strong>2.</strong> Wide and detail photos match and props do not drift between setups.</li><li><strong>3.</strong> At least one non-action decoration was removed so the frame reads more clearly.</li></ul>
+
+<ul><li>Every prop left in frame has an origin line you can say aloud.</li><li>Wide and detail photos match and props do not drift between setups.</li><li>At least one non-action decoration was removed so the frame reads more clearly.</li></ul>
+
+## Extend
+
+<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only “Write one origin line per prop: who bought”. Compare highlights, skin and background; keep the one that is editable.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading

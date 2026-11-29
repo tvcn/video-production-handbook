@@ -43,9 +43,29 @@ sources:
 
 ## Start with the answer
 
-Task: turn Budget: Four Buckets, One Decision into one executable work judgement instead of staying at the level of specs or labels.
+Task：Follow the order and keep a checkable record at each…
 
-Conclusion: A budget is not a column of numbers. It is four buckets: what must be paid, what will be seen, what can be swapped, and what will blow up. Keep the film shootable before you make it pretty. Confirm the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+Conclusion：A budget is not a column of numbers. It is four buckets: what must be paid, what will be seen, what can be swapped, and what will blow up. Keep the film shootable before you make it pretty.
+
+<p><strong>Steps to run</strong></p>
+1. Budget: Four Buckets, One Decision
+
+Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
+
+<p><strong>Four buckets: must-pay, on-screen, swappable, buffer</strong></p>
+Must-pay: people, location, insurance, meals, transport. If this stops, the shoot stops. On-screen: art, wardrobe, gear, props. What the audience actually sees. Swappable: what can be borrowed, rented, simplified, or cut. Buffer: 10–15%, and do not touch it.
+
+Set the proportions before you fill in the details. Do not start with “what I want to buy.” Start with “which bucket cannot stop.”
+
+<p><strong>Spend inside the frame and inside the ear</strong></p>
+The audience will not notice the extra assistant. They will notice the lead's coat and hear the dialogue. Protect what is on screen and what is in the ear. A great location beats expensive gear; a good microphone in a quiet room beats a fancy one in a bad room.
+
+If it can be borrowed, write borrowed. If it can be rented, write rented. If it is yours, write yours. A zero still needs a reason, or it becomes a new cost on set.
+
+<p><strong>Every line gets a fallback</strong></p>
+Add a “cheaper option” column to every expense: borrow, rent, reduce, replace, cut. Update the sheet as reality changes, one change at a time, and leave the buffer alone. Reconcile at wrap each day, not after the money is gone.
+
+A budget is not for the accountant. It is for the decisions on set. Write down which line can be cut on the day and which line stops the shoot if cut.
 
 ## Conditions
 
@@ -55,27 +75,25 @@ Conclusion: A budget is not a column of numbers. It is four buckets: what must b
 | Field conditions | Field practice: Budget: Four Buckets, One Decision | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The experience note covers listed conditions only, not a lab test |
 
-## Steps to run
+## Do this
 
-1. Budget: Four Buckets, One Decision
-
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
+Budget: Four Buckets, One Decision
 
 ## Worked example
 
-Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+Conditions: A budget is not a column of numbers.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Budget: Four Buckets, One Decision | The action can be restated and its basis identified |
+| 1 | Budget: Four Buckets, One Decision | [ ] Budget: Four Buckets, One Decision |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace other pages | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
-| Conclusions may fail when conditions change | Stop the analogy and confirm gear and scene | Move to a smaller observation point | Another person can restate the phenomenon |
-| Budget: Four Buckets, One Decision does not hold | Do Budget: Four Buckets, One Decision first | Retest one setting lower | The checklist passes item by item |
+| This page solves one concrete problem and does not replace… | Budget: Four Buckets, One Decision | Budget: Four Buckets, One Decision | [ ] Budget: Four Buckets, One Decision |
+| This page solves one concrete problem and does not replace… | Budget: Four Buckets, One Decision | This page solves one concrete problem and does not replace… | [ ] Source boundary and conditions are written down |
+| A budget is not a column of numbers. | Follow the order and keep a checkable record at each… | The experience note covers listed conditions only, not a lab… | The four buckets have proportions, and the buffer has not… |
 
 ## Failure and fix
 
@@ -84,11 +102,6 @@ Conditions: a TVCN teaching exercise reproducing one judgement with available ma
 | Conclusions may fail when conditions change | A key condition was ignored | Record conditions and repeat once |
 | This page solves one concrete problem and does not replace other pages | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
 | Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
-
-## Acceptance checklist
-
-- [ ] Budget: Four Buckets, One Decision
-- [ ] Source boundary and conditions are written down
 
 ## Reusable output
 
@@ -99,30 +112,17 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 A budget is not a column of numbers. It is four buckets. Keep the film shootable before you make it pretty.
 
-## Four buckets: must-pay, on-screen, swappable, buffer
+## Check
 
-Must-pay: people, location, insurance, meals, transport. If this stops, the shoot stops. On-screen: art, wardrobe, gear, props. What the audience actually sees. Swappable: what can be borrowed, rented, simplified, or cut. Buffer: 10–15%, and do not touch it.
-
-Set the proportions before you fill in the details. Do not start with “what I want to buy.” Start with “which bucket cannot stop.”
-
-## Spend inside the frame and inside the ear
-
-The audience will not notice the extra assistant. They will notice the lead's coat and hear the dialogue. Protect what is on screen and what is in the ear. A great location beats expensive gear; a good microphone in a quiet room beats a fancy one in a bad room.
-
-If it can be borrowed, write borrowed. If it can be rented, write rented. If it is yours, write yours. A zero still needs a reason, or it becomes a new cost on set.
-
-## Every line gets a fallback
-
-Add a “cheaper option” column to every expense: borrow, rent, reduce, replace, cut. Update the sheet as reality changes, one change at a time, and leave the buffer alone. Reconcile at wrap each day, not after the money is gone.
-
-A budget is not for the accountant. It is for the decisions on set. Write down which line can be cut on the day and which line stops the shoot if cut.
-
-## Checks
+- [ ] Budget: Four Buckets, One Decision
+- [ ] Source boundary and conditions are written down
 
 - The four buckets have proportions, and the buffer has not been raided.
 - Every line has a cheaper option, not just a total.
 - Actuals are updated daily, so overspend is visible before it happens.
 
+
+<!-- V11_DEEPEN -->
 
 <!-- V11_DEEPEN -->
 
