@@ -20,11 +20,11 @@ tools: [media, budget, camera]
 authors: ["TVCN Tools Desk"]
 reviewers: [technical-reviewer]
 cover: /images/tools/first-shoot-day.webp
-diagram: /images/diagrams/en/first-shoot-day.png
-diagram_alt: "First shoot day: six things on one page"
-diagram_caption: "Time, place, owner, first shot, backup plan, wrap standard. One page someone else can follow beats memory."
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+diagram: /images/diagrams/en/first-shoot-day.svg
+diagram_alt: 'Work map for Six Things to Write Down Before Your First Shoot Day: answer, steps and acceptance.'
+diagram_caption: 'Read from the answer: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not a lab test or vendor claim.'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 source_kind: sourced
 related: [tools.capability.fluid-head, tools.capability.follow-focus, shoot.camera.composition]
 sources:
@@ -35,11 +35,71 @@ sources:
 <!-- DIAGRAM_START -->
 ## Diagram
 
-<figure>
-  <img src="/images/diagrams/en/first-shoot-day.png" alt="First shoot day: six things on one page">
-  <figcaption>Time, place, owner, first shot, backup plan, wrap standard. One page someone else can follow beats memory.</figcaption>
+<figure class="article-diagram" data-media-id="first-shoot-day-core">
+  <img src="/images/diagrams/en/first-shoot-day.svg" width="1280" height="700" alt="Work map for Six Things to Write Down Before Your First Shoot Day: answer, steps and acceptance.">
+  <figcaption>Read from the answer: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not a lab test or vendor claim.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Six Things to Write Down Before Your First Shoot Day into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: First shoots fall apart around time, place, ownership, shot order, backups, and when to stop. Put all six on one page. Confirm the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Confirm gear, scene and acceptance first | This page only covers “Six Things to Write Down Before Your First Shoot Day”; it does not replace Fluid Head: Pan and Tilt Need Drag, Follow Focus: One Hand Can Follow, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
+| Field conditions | Field practice: 1. Batteries and cards are not labelled. You discover both batteries are flat and the card still holds last week's footage; label one battery and one card per body | Conclusions may fail when conditions change |
+| Source boundary | Source block and original links | The experience note covers listed conditions only, not a lab test |
+
+## Steps to run
+
+1. 1. Batteries and cards are not labelled. You discover both batteries are flat and the card still holds last week's footage; label one battery and one card per body
+2. 2. Shooting the hardest shot first. You block the actor and props while the good light goes; shoot the natural-light-dependent shots first, then the controllable pickups
+3. 3. Recording only the on-camera mic. No independent audio, no room tone, no second backup; when the dialogue is unusable in post, there is no rescue material
+
+Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | 1. Batteries and cards are not labelled. You discover both batteries are flat and the card still holds last week's footage; label one battery and one card per body | The action can be restated and its basis identified |
+| 2 | 2. Shooting the hardest shot first. You block the actor and props while the good light goes; shoot the natural-light-dependent shots first, then the controllable pickups | The action can be restated and its basis identified |
+| 3 | 3. Recording only the on-camera mic. No independent audio, no room tone, no second backup; when the dialogue is unusable in post, there is no rescue material | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| This page only covers “Six Things to Write Down Before Your First Shoot Day”; it does not replace Fluid Head: Pan and Tilt Need Drag, Follow Focus: One Hand Can Follow, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Conclusions may fail when conditions change | Stop the analogy and confirm gear and scene | Move to a smaller observation point | Another person can restate the phenomenon |
+| 1. Batteries and cards are not labelled. You discover both batteries are flat and the card still holds last week's footage; label one battery and one card per body does not hold | Do 2. Shooting the hardest shot first. You block the actor and props while the good light goes; shoot the natural-light-dependent shots first, then the controllable pickups first | Retest one setting lower | The checklist passes item by item |
+
+## Failure and fix
+
+| Symptom | Real cause | Fix |
+|---|---|---|
+| Conclusions may fail when conditions change | A key condition was ignored | Record conditions and repeat once |
+| This page only covers “Six Things to Write Down Before Your First Shoot Day”; it does not replace Fluid Head: Pan and Tilt Need Drag, Follow Focus: One Hand Can Follow, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
+| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+
+## Acceptance checklist
+
+- [ ] Six Things to Write Down Before Your First Shoot Day
+- [ ] Source boundary and conditions are written down
+
+## Reusable output
+
+<a href="../../assets/templates/first-shoot-day-record.en.md" download>Download the Six Things to Write Down Before Your First Shoot Day work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 
 ## A call sheet that fits on one page
 

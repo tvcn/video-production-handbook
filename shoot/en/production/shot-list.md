@@ -20,11 +20,11 @@ tools: []
 authors: ["TVCN Shoot Desk"]
 reviewers: [technical-reviewer]
 cover: /images/shoot/shot-list.webp
-diagram: /images/diagrams/en/shot-list.png
-diagram_alt: "Shot list: someone else can execute it"
-diagram_caption: "A shot list says what comes first, how long it takes, and what to do if it cannot be shot. Listing every dream shot makes the day unexecutable."
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+diagram: /images/diagrams/en/shot-list.svg
+diagram_alt: 'Work map for Write a Shot List Someone Else Can Run: answer, steps and acceptance.'
+diagram_caption: 'Read from the answer: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not a lab test or vendor claim.'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 source_kind: sourced
 related: [shoot.camera.shot-size, shoot.camera.shutter-angle, post.color.color]
 sources:
@@ -36,11 +36,67 @@ sources:
 <!-- DIAGRAM_START -->
 ## Diagram
 
-<figure>
-  <img src="/images/diagrams/en/shot-list.png" alt="Shot list: someone else can execute it">
-  <figcaption>A shot list says what comes first, how long it takes, and what to do if it cannot be shot. Listing every dream shot makes the day unexecutable.</figcaption>
+<figure class="article-diagram" data-media-id="shot-list-core">
+  <img src="/images/diagrams/en/shot-list.svg" width="1280" height="700" alt="Work map for Write a Shot List Someone Else Can Run: answer, steps and acceptance.">
+  <figcaption>Read from the answer: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not a lab test or vendor claim.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Write a Shot List Someone Else Can Run into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: A shot list says what comes first, how long it takes, and what happens if it fails. A wish list says everything at once. Confirm the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Confirm gear, scene and acceptance first | This page only covers “Write a Shot List Someone Else Can Run”; it does not replace Shot Size: Decide How Much the Audience Sees, Shutter Angle: The Amount of Blur, Color: Match First, Style Second. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Order by camera and light” section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Give every row a fallback” section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Check the list before wrap” section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
+| Field conditions | Field practice: Write a Shot List Someone Else Can Run | Conclusions may fail when conditions change |
+| Source boundary | Source block and original links | The experience note covers listed conditions only, not a lab test |
+
+## Steps to run
+
+1. Write a Shot List Someone Else Can Run
+
+Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Write a Shot List Someone Else Can Run | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| This page only covers “Write a Shot List Someone Else Can Run”; it does not replace Shot Size: Decide How Much the Audience Sees, Shutter Angle: The Amount of Blur, Color: Match First, Style Second. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Order by camera and light” section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Give every row a fallback” section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Check the list before wrap” section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Conclusions may fail when conditions change | Stop the analogy and confirm gear and scene | Move to a smaller observation point | Another person can restate the phenomenon |
+| Write a Shot List Someone Else Can Run does not hold | Do Write a Shot List Someone Else Can Run first | Retest one setting lower | The checklist passes item by item |
+
+## Failure and fix
+
+| Symptom | Real cause | Fix |
+|---|---|---|
+| Conclusions may fail when conditions change | A key condition was ignored | Record conditions and repeat once |
+| This page only covers “Write a Shot List Someone Else Can Run”; it does not replace Shot Size: Decide How Much the Audience Sees, Shutter Angle: The Amount of Blur, Color: Match First, Style Second. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Order by camera and light” section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Give every row a fallback” section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Check the list before wrap” section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
+| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+
+## Acceptance checklist
+
+- [ ] Write a Shot List Someone Else Can Run
+- [ ] Source boundary and conditions are written down
+
+## Reusable output
+
+<a href="../../assets/templates/shot-list-record.en.md" download>Download the Write a Shot List Someone Else Can Run work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 
 The first shot list usually follows the script: scene one, scene two. Then you get to set and the lights have to move, the wardrobe has to change, and the sun is already gone.
 

@@ -5358,7 +5358,7 @@
       "slug": "shot-list",
       "canonical_path": "/article/shot-list/",
       "status": "published",
-      "diagram": "/images/diagrams/zh/shot-list.png",
+      "diagram": "/images/diagrams/zh/shot-list.svg",
       "depth": "",
       "deep_minutes": "",
       "file": "shoot/zh/production/shot-list.md"
@@ -5374,7 +5374,7 @@
       "slug": "shot-list",
       "canonical_path": "/en/article/shot-list/",
       "status": "published",
-      "diagram": "/images/diagrams/en/shot-list.png",
+      "diagram": "/images/diagrams/en/shot-list.svg",
       "depth": "",
       "deep_minutes": "",
       "file": "shoot/en/production/shot-list.md"
@@ -12174,7 +12174,7 @@
       "slug": "budget-map",
       "canonical_path": "/article/budget-map/",
       "status": "published",
-      "diagram": "/images/diagrams/zh/budget-map.png",
+      "diagram": "/images/diagrams/zh/budget-map.svg",
       "depth": "",
       "deep_minutes": "",
       "file": "tools/zh/producing/budget-map.md"
@@ -12190,7 +12190,7 @@
       "slug": "budget-map",
       "canonical_path": "/en/article/budget-map/",
       "status": "published",
-      "diagram": "/images/diagrams/en/budget-map.png",
+      "diagram": "/images/diagrams/en/budget-map.svg",
       "depth": "",
       "deep_minutes": "",
       "file": "tools/en/producing/budget-map.md"
@@ -13166,7 +13166,7 @@
       "slug": "first-shoot-day",
       "canonical_path": "/article/first-shoot-day/",
       "status": "published",
-      "diagram": "/images/diagrams/zh/first-shoot-day.png",
+      "diagram": "/images/diagrams/zh/first-shoot-day.svg",
       "depth": "",
       "deep_minutes": "",
       "file": "tools/zh/workflow/first-shoot-day.md"
@@ -13182,7 +13182,7 @@
       "slug": "first-shoot-day",
       "canonical_path": "/en/article/first-shoot-day/",
       "status": "published",
-      "diagram": "/images/diagrams/en/first-shoot-day.png",
+      "diagram": "/images/diagrams/en/first-shoot-day.svg",
       "depth": "",
       "deep_minutes": "",
       "file": "tools/en/workflow/first-shoot-day.md"
@@ -14990,7 +14990,7 @@
       "slug": "photo-history",
       "canonical_path": "/article/photo-history/",
       "status": "published",
-      "diagram": "/images/diagrams/zh/photo-history.png",
+      "diagram": "/images/diagrams/zh/photo-history.svg",
       "depth": "",
       "deep_minutes": "",
       "file": "context/zh/history/photography/photo-history.md"
@@ -15006,7 +15006,7 @@
       "slug": "photo-history",
       "canonical_path": "/en/article/photo-history/",
       "status": "published",
-      "diagram": "/images/diagrams/en/photo-history.png",
+      "diagram": "/images/diagrams/en/photo-history.svg",
       "depth": "",
       "deep_minutes": "",
       "file": "context/en/history/photography/photo-history.md"

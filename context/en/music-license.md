@@ -14,15 +14,15 @@ canonical_site: context
 canonical_path: /en/article/music-license/
 status: published
 diagram: /images/diagrams/en/music-license.svg
-diagram_alt: Music licensing diagram
-diagram_caption: 'Diagram: composition, master, sync, and public performance are licensed separately.'
+diagram_alt: 'Work map for Music Licensing: Sync, Performance, and Platform Libraries: answer, steps and acceptance.'
+diagram_caption: 'Read from the answer: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not a lab test or vendor claim.'
 difficulty: intermediate
 stage: handbook
 format: law
 authors:
 - TVCN Research Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 sources:
 - S02
 - S03
@@ -35,11 +35,75 @@ source_kind: sourced
 ---
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure>
-  <img src="/images/diagrams/en/music-license.svg" alt="Music licensing diagram">
-  <figcaption>Diagram: composition, master, sync, and public performance are licensed separately.</figcaption>
+<figure class="article-diagram" data-media-id="music-license-core">
+  <img src="/images/diagrams/en/music-license.svg" width="1280" height="700" alt="Work map for Music Licensing: Sync, Performance, and Platform Libraries: answer, steps and acceptance.">
+  <figcaption>Read from the answer: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not a lab test or vendor claim.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Music Licensing: Sync, Performance, and Platform Libraries into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: “I bought the song” does not mean “I can use it commercially.” Film projects must separate sync (recording into the film), performance (public playback), mechanical (copying audio), and master rights. Confirm the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Confirm gear, scene and acceptance first | This page covers music clearance for commercial video in China mainland; it is not legal advice. Confirm by territory, platform, duration, and paid media; overseas distribution involves local collecting societies |
+| Field conditions | Field practice: Use, media, territory, term are written | Conclusions may fail when conditions change |
+| Source boundary | Source block and original links | The experience note covers listed conditions only, not a lab test |
+
+## Steps to run
+
+1. Use, media, territory, term are written
+2. Composition and master cleared separately
+3. Platform library scope is confirmed
+4. Adaptation/paid/overseas checked separately
+5. Credit matches contract
+6. License archived with delivery
+
+Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Use, media, territory, term are written | The action can be restated and its basis identified |
+| 2 | Composition and master cleared separately | The action can be restated and its basis identified |
+| 3 | Platform library scope is confirmed | The action can be restated and its basis identified |
+| 4 | Adaptation/paid/overseas checked separately | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| This page covers music clearance for commercial video in China mainland; it is not legal advice. Confirm by territory, platform, duration, and paid media; overseas distribution involves local collecting societies | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Conclusions may fail when conditions change | Stop the analogy and confirm gear and scene | Move to a smaller observation point | Another person can restate the phenomenon |
+| Use, media, territory, term are written does not hold | Do Composition and master cleared separately first | Retest one setting lower | The checklist passes item by item |
+
+## Failure and fix
+
+| Symptom | Real cause | Fix |
+|---|---|---|
+| Conclusions may fail when conditions change | A key condition was ignored | Record conditions and repeat once |
+| This page covers music clearance for commercial video in China mainland; it is not legal advice. Confirm by territory, platform, duration, and paid media; overseas distribution involves local collecting societies | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
+| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+
+## Acceptance checklist
+
+- [ ] Music Licensing: Sync, Performance, and Platform Libraries
+- [ ] Source boundary and conditions are written down
+
+## Reusable output
+
+<a href="../../assets/templates/music-license-record.en.md" download>Download the Music Licensing: Sync, Performance, and Platform Libraries work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <h2>Scope</h2><p>This page covers music clearance for commercial video in China mainland; it is not legal advice. Confirm by territory, platform, duration, and paid media; overseas distribution involves local collecting societies.</p><h2>Key terms: four rights</h2><p><strong>Sync</strong>: combining composition/master with picture; clear with the writer/rightsholder or collective. <strong>Performance</strong>: public venue or platform playback; the platform/venue may settle, but the producer still confirms. <strong>Mechanical</strong>: copying audio to DVD/download/master. <strong>Master</strong>: using the original recording needs a separate license. Ads often need adaptation and online communication rights too.</p><h2>Process: from track selection to archive</h2><p>Confirm use (film/ad/paid/overseas), then choose. Prefer platform libraries or paid libraries; save license ID, invoice, and scope screenshot. For a popular original, allow 4–8 weeks and contact composition and master holders separately; do not just contact the artist/manager. Credit as contracted and archive the license with the delivery package.</p><h2>Common disputes: three risks</h2><p><strong>“CC0/free commercial”</strong>: many sites claim free use but the uploader lacks rights; check provenance and license text. <strong>“Platform library”</strong>: usually covers use inside that platform; ads/offline may exceed it. <strong>“Change a few notes”</strong>: substantial similarity can still infringe; adaptation needs clearance. AI music also needs training-source and platform terms; do not assume no risk.</p><h2>Template: license checklist</h2><p>Title/version/ISRC; writer and composition holder; master holder; use (sync/ad/paid/overseas); media and territory; term; exclusive/non-exclusive; adaptation; credit; fee/payment; liability; license ID. Do not start without these.</p><h2>Check</h2><ul><li>Use, media, territory, term are written.</li><li>Composition and master cleared separately.</li><li>Platform library scope is confirmed.</li><li>Adaptation/paid/overseas checked separately.</li><li>Credit matches contract.</li><li>License archived with delivery.</li></ul>
 
 <!-- SOURCES_START -->
