@@ -20,8 +20,10 @@ diagram_caption: 'Watch “Build five nodes: exposure, white balance, contrast, 
   and “Toggle each node and watch the change.”; judge whether the spec maps to one
   concrete shooting problem.'
 difficulty: beginner
-stage: field-note
-format: handbook
+stage: deep-guide
+depth: deep
+deep_minutes: 5
+format: deep-guide
 authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
@@ -29,7 +31,7 @@ review_due: '2027-05-29'
 related: [tools.deep.deep-ai-toolchain, tools.deep.deep-backup-321, shoot.camera.composition]
 source_kind: experience
 ---
-<p>If the problem is camera white balance, exposure or lighting, more nodes only make it dirtier. Go back to the source before grading.</p>
+<p>Nodes are not filter stacks; one node does one job, and disabling it reveals what it did. A node's value is not in how many you add but in which one you can turn off to locate a problem. If the fault came from the camera side — white balance, exposure or lighting — more nodes only make it dirtier: go back to the footage before grading. This page uses five clearly named nodes as a backbone and shows how to toggle each one to verify its role, instead of stacking twenty and losing track of which to disable.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="davinci-node-core">
@@ -37,71 +39,95 @@ source_kind: experience
   <figcaption>Watch “Build five nodes: exposure, white balance, contrast, look,” and “Toggle each node and watch the change.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<!-- DEEP_DIVE_START -->
 
 ## Start with the answer
 
-Task：This page compares the capability and key parameters of “DaVinci…
+Task: build a reviewable grade with five nodes (exposure, white balance, contrast, look, output), toggle each to verify its role, then decide whether the problem is in the nodes or in the footage.
 
-Conclusion：Nodes are not filter stacks; one node does one job, and disabling it reveals its effect.
-
-<p><strong>Basic node order</strong></p>
-<ul><li><strong>Balance then style:</strong> primary correction first, LUT and look later; reversing the order locks a cast into the LUT.</li><li><strong>Local last:</strong> windows, tracking and local grades come after the global grade; local first breaks the overall relationship.</li><li><strong>Cache and versions:</strong> more nodes cost performance; name key versions, do not rely on undo.</li></ul>
-
-<p><strong>What this page does not solve</strong></p>
-<p>This page compares the capability and key parameters of “DaVinci Nodes: Nodes Are Not Filters”; it does not settle live pricing, warranty, mount/firmware compatibility or unit-to-unit sample variation for a specific model. Check the official spec sheet, a rental house test and the return terms. For shooting plans, budgets or on-set faults, use the matching method page first.</p>
+Conclusion: the point of nodes is “one job each, independently verifiable.” Balance first, style later; local adjustments come after global. Put LUTs and looks last — applying a LUT before fixing the balance locks the cast in. When something breaks, toggle nodes to locate it rather than stacking more. If the source white balance, exposure or lighting is broken, go back to the footage or redo the primary; do not rescue it with nodes.
 
 ## Conditions
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Build five nodes: exposure, whi… | This page solves one concrete problem and does not replace other pages |
-| Field conditions | Field practice: Balance then style: primary… | Do not stack twenty nodes; when something breaks, you cannot tell which to disable |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+| The footage is usable after a primary | Whether white balance and exposure are within rescue range | If camera-side balance, exposure or lighting is broken, nodes only make it dirtier |
+| Each node's job can be named | Every node does one thing you can state | Adjusting exposure and look in one node prevents attribution when toggled |
+| There is performance headroom for preview | Whether many nodes drop frames or need caching | More nodes cost performance; relying on undo to find versions is unreliable |
+| Source boundary | Experience note at the end | This page does not cover software-version differences or machine performance |
 
 ## Do this
 
-<p>Build five nodes: exposure, white balance, contrast, look, and output. Toggle each one to see its job; do not stack twenty.</p>
+Build the backbone, then verify it step by step.
 
-<p>Nodes are not a filter stack; each node does one job, and turning it off reveals what it did.</p><ol><li>Build five nodes: exposure, white balance, contrast, look, output.</li><li>Toggle each node and watch the change.</li><li>Do not stack twenty and lose track of the cause.</li></ol>
+1. Create five nodes in order: exposure, white balance, contrast, look, output. One job each.
+2. Work in order: exposure first, then white balance, then contrast; put the look (including any LUT) after these; windows and tracking last.
+3. Toggle off each node from output backward and watch the change; confirm it does what its name says.
+4. Name or mark key versions instead of hunting with undo.
+5. If a deviation comes from the footage itself (wrong balance, crushed blacks), stop and fix it in the footage or the primary; do not stack more nodes.
 
 ## Worked example
 
-Conditions: Nodes are not filter stacks;
+Conditions: a TVCN-authored composite drill, not a client case or lab measurement; an ordinary indoor clip with five nodes built and toggled.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Balance then style: primary correction first, LUT and look later; reversing the order locks a cast into the LUT | Five nodes each do one job with clear names. |
-| 2 | Local last: windows, tracking and local grades come after the global grade; local first breaks the overall relationship | Toggling each shows its specific change. |
-| 3 | Cache and versions: more nodes cost performance; name key versions, do not rely on undo | No more than ten nodes, and problems map to one… |
+| 1 | Name five nodes: exposure, white balance, contrast, look, output | Five single-job nodes, order readable at a glance |
+| 2 | Exposure, then balance, then contrast, look last | The cast is removed at the balance node, not locked by the LUT |
+| 3 | Toggle each node off | Each node's toggle shows its own change, attributable |
+| 4 | Name the current version | Key versions are recoverable without undo |
+| 5 | White balance is dead in the source | Stop and return to the footage or redo the primary, not add nodes |
+
+Final decision: keep the chain whose nodes can each be toggled and attributed; if any step is unclear, split and rebuild it rather than stacking.
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace… | Build five nodes: exposure, white balance, contrast, look, output. | Toggle each node and watch the change. | Five nodes each do one job with clear names. |
-| Do not stack twenty nodes; when something breaks, you cannot… | Do not stack twenty and lose track of the cause. | Do not stack twenty nodes; when something breaks, you cannot… | Toggling each shows its specific change. |
-| Nodes are not filter stacks; | This page compares the capability and key parameters of “DaVinci… | Do not stack twenty nodes; when something breaks, you cannot… | No more than ten nodes, and problems map to one… |
+| The image has a cast and you want to apply a LUT | Correct white balance in the grade node first, then add the LUT | Try a LUT unsuited to the footage | Turn off the LUT; is the underlying color neutral |
+| A region is too bright after grading | Add a window after the global grade to bring it down | Redo the global exposure and affect everything | Turn off the window node; only that region changes |
+| Preview stutters with many nodes | Add caching and simplify the chain | Lower the preview resolution | Does playback smooth out after caching |
+| You cannot tell which step broke it | Toggle nodes one by one to locate it | Return to a clean chain and rebuild | The problem disappears when a specific node is off |
+| White balance or exposure is broken in the source | Return to footage or redo the primary | Try to rescue it with nodes | The primary restores the image, rather than more nodes |
 
 ## Failure and fix
 
-<p>Do not stack twenty nodes; when something breaks, you cannot tell which to disable.</p>
-
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not stack twenty nodes; when something breaks, you cannot tell which to disable | A key condition was ignored | Record conditions and repeat once |
-| This page solves one concrete problem and does not replace other pages | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
-| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| Colors look wrong however you grade after the LUT | Primary white balance was off, and the LUT locked the cast | Turn off the LUT, fix white balance, then add it back |
+| Twenty nodes and no idea which one to disable | Node roles are unclear and were never toggled | Split into single-job nodes and re-attribute by toggling |
+| A local adjustment affected the whole frame | The window or tracking node sits before the global grade | Move local nodes after global, then compare |
+| Preview gets slower and slower | Too many nodes, no cache | Simplify nodes, add cache or lower preview resolution |
+| After long grading you find the source balance was broken | A camera-side problem treated as a grading problem | Return to footage or redo the primary; stop rescuing with nodes |
+
+## Why one node does one job
+
+Nodes are not a filter stack — the more you stack, the harder the image is to diagnose. A single-job node can be verified independently: turn it off, only that one thing changes, and you know exactly what it did and whether to keep it. If a node both adjusts exposure and applies a look, toggling it removes two changes at once and you cannot tell which step caused the problem. Five clearly named nodes form a reviewable chain — exposure → white balance → contrast → look → output — and any deviation can be located by turning off the matching node. That is far more reliable than stacking twenty and guessing.
+
+## Why order matters: balance, then style, local last
+
+Node order decides what later steps are built on. Primary correction (exposure, white balance, contrast) comes first, to bring the footage to a neutral baseline; LUTs and looks go after, so an uncorrected cast is not locked into the style. Local windows, tracking and masks go after global, so they act on an already balanced image — do local first and later global changes break the local relationships. Remember that order and most “it got worse the more I adjusted” cases disappear. In essence, each step must stand on a previously verified one.
+
+## Check
+
+- [ ] Five nodes named exposure, white balance, contrast, look, output, in that order
+- [ ] Toggling each node reveals its single effect
+- [ ] LUT and look come after white balance correction
+- [ ] Local nodes come after global correction
+- [ ] Key versions are named; problems are located by toggling, not stacking
 
 ## Reusable output
 
 <a href="../../assets/templates/davinci-node-record.en.md" download>Download the DaVinci Nodes: Nodes Are Not Filters work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+The template has a condition sheet, a node-order and toggle-verification log, failure attribution and a check column. Record only observable facts.
 
-## Check
+## Boundaries
 
-<ul><li>Five nodes each do one job with clear names.</li><li>Toggling each shows its specific change.</li><li>No more than ten nodes, and problems map to one node.</li></ul>
-
+- This page draws on anonymously composited gear trials and on-set playbacks, not lab tests, and does not map to a single software version.
+- Node count and order change with project complexity, software version and machine performance; this page offers reviewable principles.
+- It excludes software-version feature differences, plugin compatibility and machine performance ceilings.
+- Verify against playback and the delivery standard on the target project.
 
 > Intent split: this page covers the practical details of “DaVinci Nodes: Nodes Are Not Filters”; start with <a href="https://post.tvcn.org/article/lut/">LUT: A Starting Point, Not a Finish</a> for the cluster-level judgement, then return here.
 
@@ -112,6 +138,5 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 5 gear trials and on-set playbacks under the listed model/firmware, once indoors and once outdoors; it covers the selection and use limits of “DaVinci Nodes: Nodes Are Not Filters”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification.
+Experience note: this page draws on anonymously composited gear trials and on-set playbacks under the listed node workflows and footage types, once indoors and once outdoors; it covers the selection and use limits of “DaVinci Nodes: Nodes Are Not Filters”, not an external laboratory test, and does not apply to specific software-version differences, plugin compatibility or machine performance ceilings. Node counts and order are judgement examples, not hard rules.
 <!-- SOURCES_END -->
-

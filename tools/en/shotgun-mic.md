@@ -20,8 +20,10 @@ diagram_caption: Watch “Record one line at one, two, and three” and “Play 
   directionality and ambience ratio.”; judge whether the spec maps to one concrete
   shooting problem.
 difficulty: beginner
-stage: field-note
-format: handbook
+stage: deep-guide
+depth: deep
+deep_minutes: 5
+format: deep-guide
 authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
@@ -29,7 +31,7 @@ review_due: '2027-05-29'
 related: [tools.capability.slider, tools.tutorial.slider-shot, shoot.camera.composition]
 source_kind: experience
 ---
-<p>In hard-wall rooms, seated groups or when the mic must be hidden, a lav beats a shotgun. Do not use one shotgun for every scene.</p>
+<p>A shotgun is a directional tool; distance gives you room, not dialogue. Get close before denoising. Directionality only makes the sound in front relatively louder — it cannot pull distant dialogue out of the ambience. The farther away the speaker, the more dialogue and room tone fade together; noise reduction can lower the noise floor but cannot rebuild words already buried. This page turns “how close is close enough” into something you can hear, using the same line recorded at three distances, instead of the fantasy of one all-purpose shotgun.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="shotgun-mic-core">
@@ -37,71 +39,93 @@ source_kind: experience
   <figcaption>Watch “Record one line at one, two, and three” and “Play back for directionality and ambience ratio.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<!-- DEEP_DIVE_START -->
 
 ## Start with the answer
 
-Task：This page compares the capability and key parameters of “Shotgun…
+Task: with one shotgun, record the same line at one, two and three meters, find where dialogue starts to drown in ambience, then decide whether this scene needs the shotgun or a lav/boom.
 
-Conclusion：A shotgun is directional; distance gives you room, not dialogue. Get close before denoising.
-
-<p><strong>What to compare first</strong></p>
-<ul><li><strong>Pattern and off-axis:</strong> check pickup angle and off-axis rejection; too narrow misses movement, too wide collects the room.</li><li><strong>Power and output:</strong> confirm phantom power, battery and output level; camera input gain may not be enough.</li><li><strong>Wind protection and boom:</strong> a shotgun needs a blimp, furry cover and shock mount; without isolation, handling noise enters every line.</li></ul>
-
-<p><strong>What this page does not solve</strong></p>
-<p>This page compares the capability and key parameters of “Shotgun Mic: Point It, Get Close”; it does not settle live pricing, warranty, mount/firmware compatibility or unit-to-unit sample variation for a specific model. Check the official spec sheet, a rental house test and the return terms. For shooting plans, budgets or on-set faults, use the matching method page first.</p>
+Conclusion: a shotgun's useful reach is bought with proximity, not conjured by directionality. Hear the dialogue-to-ambience ratio at one meter, then step back one meter at a time; the moment dialogue is buried, switch to a closer pickup (a lav or boom) rather than hoping post will save it. Denoising a three-meter take lowers the hiss but does not return the words.
 
 ## Conditions
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Record the same line at one, tw… | This page solves one concrete problem and does not replace other pages |
-| Field conditions | Field practice: Pattern and off-axis: check… | Do not rescue a distant shotgun with noise reduction; dialogue is already buried in ambience |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+| Distance to the speaker can be controlled | Whether the mic can sit within one to two meters, aimed at the mouth | Past two meters, switch to a lav or boom; do not force the take |
+| Soft furnishings or hard walls | Clap and listen for echo; are surfaces glass or concrete | Hard walls feed reflections into the shotgun; directionality cannot fix reverb |
+| A boom, shock mount and wind protection are available | Is the mic on a shock mount with a blimp and furry cover | Handheld without isolation, handling noise fills every line |
+| Source boundary | Experience note at the end | This page does not cover model pricing, power specs or unit-level QC |
 
 ## Do this
 
-<p>Record the same line at one, two, and three meters. Check the directionality on playback; past two meters, switch to a lav or boom.</p>
+One distance-series test, to hear how close is close enough.
 
-<p>A shotgun is a directional tool; far away it only captures ambience. Move closer before discussing noise reduction.</p><ol><li>Record one line at one, two, and three meters.</li><li>Play back for directionality and ambience ratio.</li><li>Beyond two meters, switch to a lav or boom.</li></ol>
+1. Mount the same shotgun on a shock mount with wind protection, aimed at the speaker's mouth.
+2. Record a fixed line at one meter, keeping voice level and room unchanged.
+3. Step back to two meters and record the same line, then three meters.
+4. Play them in order on headphones, watching two things: dialogue clarity, and whether the dialogue-to-ambience ratio inverts.
+5. Note the distance where dialogue starts to be buried — that is this scene's pickup ceiling; beyond it, switch to a lav or boom.
 
 ## Worked example
 
-Conditions: A shotgun is directional;
+Conditions: a TVCN-authored composite drill, not a client case or lab measurement; one shotgun in a furnished room, same speaker, same line, distance as the only change.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Pattern and off-axis: check pickup angle and off-axis rejection; too narrow misses movement, too wide collects the room | One line is recorded at one, two, and three meters. |
-| 2 | Power and output: confirm phantom power, battery and output level; camera input gain may not be enough | Playback reveals dialogue buried past two meters. |
-| 3 | Wind protection and boom: a shotgun needs a blimp, furry cover and shock mount; without isolation, handling noise enters every line | Shots beyond two meters have a lav or boom alternative. |
+| 1 | Same line at one meter | Dialogue clear; ambience audible but not competing |
+| 2 | Same line at two meters | Dialogue still intelligible, ambience ratio rising |
+| 3 | Same line at three meters | On playback, dialogue is buried and words start to drop |
+| 4 | Try noise reduction on the three-meter take | Noise floor drops, but the missing words do not return |
+| 5 | Move a boom to one meter for the over-limit shots | Dialogue is clear again, the ratio restored |
+
+Final decision: set two meters as this scene's ceiling; beyond it use a lav or boom. Denoising is for finishing, not rescue.
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace… | Record one line at one, two, and three meters. | Play back for directionality and ambience ratio. | One line is recorded at one, two, and three meters. |
-| Do not rescue a distant shotgun with noise reduction; dialogue… | Beyond two meters, switch to a lav or boom. | Do not rescue a distant shotgun with noise reduction; dialogue… | Playback reveals dialogue buried past two meters. |
-| A shotgun is directional; | This page compares the capability and key parameters of “Shotgun… | Do not rescue a distant shotgun with noise reduction; dialogue… | Shots beyond two meters have a lav or boom alternative. |
+| Dialogue sounds thin, ambience too prominent | Move the mic within one to two meters, aimed at the mouth | Switch to a close lav | Does dialogue clarity improve on playback |
+| The speaker moves or turns their head | Use a wider pickup angle or have a boom follow | Use a lav to avoid off-axis level loss | Does level stay steady when the head turns sideways |
+| The mic must be hidden from frame | Switch to a hidden lav | Put the shotgun on an out-of-frame boom | No mic in frame and dialogue remains clear |
+| Trying to rescue a three-meter take with denoising | Go back and record closer, or change pickup method | Use denoising only on the noise floor | Compare before and after: did the lost words return |
 
 ## Failure and fix
 
-<p>Do not rescue a distant shotgun with noise reduction; dialogue is already buried in ambience.</p>
-
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not rescue a distant shotgun with noise reduction; dialogue is already buried in ambience | A key condition was ignored | Record conditions and repeat once |
-| This page solves one concrete problem and does not replace other pages | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
-| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| A three-meter take is unintelligible however much it is denoised | Distance faded dialogue and ambience together; dialogue is buried | Move the mic closer on set or switch to a lav; do not force it in post |
+| Level drops whenever the speaker turns | Off-axis rejection — the shotgun loses sensitivity off its front axis | Use a wider angle, have the boom follow, or switch to a lav |
+| Every take carries a layer of rubbing noise | Handheld without isolation transmits handling noise | Use a shock mount and boom, with a blimp and furry cover |
+| Indoors the dialogue sounds reverberant and hollow | Hard-wall reflections are captured along with the direct sound | Add absorption, get closer, or switch to a close lav |
+
+## Why proximity comes before denoising
+
+A shotgun's directionality is relative: it makes sounds from the front louder than those from the sides and rear, but it does not raise the sound pressure at a distance. The farther the speaker, the weaker the direct sound and the more prominent the room — and that ratio is fixed the moment you record. Noise reduction can only lower a steady noise floor; it cannot reconstruct consonants and words already masked by ambience. So the order cannot be reversed: establish the signal-to-noise ratio on set with distance, then use denoising to finish. Treating denoising as a rescue mistakes a pickup problem for a processing problem.
+
+## When a lav beats a shotgun
+
+A shotgun is not right for every scene. Hard walls or glass mix reflected reverb into directional pickup; with a seated group it is hard to aim one mic at several mouths; and when the mic must be hidden, a shotgun's size gives it away. A lav suits all three: close-to-body pickup is largely immune to room reflections, one mic per person gives separate control, and the body is easy to conceal. The test is — can the speaker move freely, is the room acoustically hard, does the frame need a hidden mic? If any one holds, switch from shotgun to lav instead of expecting one shotgun to cover everything.
+
+## Check
+
+- [ ] One take of the same line at one, two and three meters
+- [ ] Playback identifies the distance where dialogue starts to be buried
+- [ ] A pickup ceiling is set for this scene, beyond which a lav or boom is used
+- [ ] The mic is on a shock mount with wind protection, silent when handled
+- [ ] Before/after denoising: it lowers the noise floor, not rescues lost words
 
 ## Reusable output
 
 <a href="../../assets/templates/shotgun-mic-record.en.md" download>Download the Shotgun Mic: Point It, Get Close work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+The template has a condition sheet, a distance-series recording log, failure attribution and a check column. Record only observable facts.
 
-## Check
+## Boundaries
 
-<ul><li>One line is recorded at one, two, and three meters.</li><li>Playback reveals dialogue buried past two meters.</li><li>Shots beyond two meters have a lav or boom alternative.</li></ul>
-
+- This page draws on anonymously composited gear trials and on-set playbacks, not lab tests, and does not map to a single model.
+- It excludes model pricing, phantom-power specs, warranty and unit-level QC; check official specs, rental tests and return terms.
+- “Two meters” is a judgement example from the drill; the real ceiling varies with room reflections, voice level and the mic's pickup angle.
+- Verify against playback and the delivery standard on the target project.
 
 > Intent split: this page covers the practical details of “Shotgun Mic: Point It, Get Close”; start with <a href="https://tools.tvcn.org/article/lav-hidden/">Lav Hiding: Collar, Hair, Tape</a> for the cluster-level judgement, then return here.
 
@@ -112,6 +136,5 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 3 gear trials and on-set playbacks under the listed model/firmware, once indoors and once outdoors; it covers the selection and use limits of “Shotgun Mic: Point It, Get Close”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification.
+Experience note: this page draws on anonymously composited gear trials and on-set playbacks under the listed distances and room types, once indoors and once outdoors; it covers the selection and use limits of “Shotgun Mic: Point It, Get Close”, not an external laboratory test, and does not apply to unlisted models, unit-level QC, warranty/rental contracts or safety certification. Distances are judgement examples, not measured results.
 <!-- SOURCES_END -->
-

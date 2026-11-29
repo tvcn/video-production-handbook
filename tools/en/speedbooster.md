@@ -20,8 +20,10 @@ diagram_caption: Watch “Same position and lens, shoot with and without” and 
   angle, exposure, and corner sharpness.”; judge whether the spec maps to one concrete
   shooting problem.
 difficulty: beginner
-stage: field-note
-format: handbook
+stage: deep-guide
+depth: deep
+deep_minutes: 5
+format: deep-guide
 authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
@@ -29,7 +31,7 @@ review_due: '2027-05-29'
 related: [tools.capability.ssd-raid, tools.workflow.storage, shoot.camera.composition]
 source_kind: experience
 ---
-<p>For native autofocus, stabilization or low weight, buy the correct mount lens. A speed booster is an adapter solution, not a free upgrade.</p>
+<p>A speed booster squeezes a full-frame lens onto a smaller sensor: wider view, about one stop faster, softer edges. It is an adapter solution, not a free upgrade — the extra stop of light is paid for with edge sharpness, vignetting and possible autofocus compromise. This page uses same-position, same-lens frames with and without the adapter to measure all three gains and costs separately: how much wider the view gets, whether the light gain is really a stop, and whether the corners soften. Then decide if the adapter deserves a place in the bag.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="speedbooster-core">
@@ -37,71 +39,95 @@ source_kind: experience
   <figcaption>Watch “Same position and lens, shoot with and without” and “Compare angle, exposure, and corner sharpness.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<!-- DEEP_DIVE_START -->
 
 ## Start with the answer
 
-Task：This page compares the capability and key parameters of “Speed…
+Task: with the same position, lens and in-camera settings, shoot once with and once without the booster; compare angle, light gain and corner sharpness separately, then decide whether the adapter is worth using.
 
-Conclusion：A speed booster squeezes a full-frame lens onto a smaller sensor: wider view, about one stop faster, softer edges.
-
-<p><strong>What to compare first</strong></p>
-<ul><li><strong>Format and ratio:</strong> confirm the full-frame to APS-C/M43 ratio and sensor coverage; the wrong ratio vignettes.</li><li><strong>Aperture and focus:</strong> the booster changes effective aperture and depth; test AF speed and compatibility.</li><li><strong>Mount and clearance:</strong> check the lens rear does not hit the element; some wide lenses cannot be used.</li></ul>
-
-<p><strong>What this page does not solve</strong></p>
-<p>This page compares the capability and key parameters of “Speed Booster: Wider Angle, Faster Aperture”; it does not settle live pricing, warranty, mount/firmware compatibility or unit-to-unit sample variation for a specific model. Check the official spec sheet, a rental house test and the return terms. For shooting plans, budgets or on-set faults, use the matching method page first.</p>
+Conclusion: a booster's gain (wider view, about one stop) and its cost (soft edges, vignetting, focus compatibility) must be judged apart. Paired with a fast lens wide open, the edge cost is most visible; if corners soften, stop down rather than forcing wide open. If what you actually need is native autofocus, stabilization or low weight, buy a lens for the correct mount instead.
 
 ## Conditions
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: From the same position, shoot w… | This page solves one concrete problem and does not replace other pages |
-| Field conditions | Field practice: Format and ratio: confirm t… | Do not treat a speed booster as free aperture; soft corners and vignetting are the bill |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+| The full-frame lens covers the smaller sensor at the right ratio | Image circle versus adapter ratio | The wrong ratio vignettes; a booster is not a universal adapter |
+| The lens rear does not touch the booster element | Check rear clearance before mounting | Some wide lenses protrude and simply will not fit |
+| Autofocus and stabilization work in a real test | Shoot after mounting and check AF speed and stabilization | Do not trust specs alone; compatibility varies by firmware |
+| Source boundary | Experience note at the end | This page does not cover model pricing, mount compatibility or unit-level QC |
 
 ## Do this
 
-<p>From the same position, shoot with and without the adapter. Compare angle, light gain, and corner sharpness; stop down if the edges soften.</p>
+One same-position comparison, measuring gain and cost separately.
 
-<p>A speed booster compresses a full-frame lens onto a smaller sensor, widening the angle and gaining about a stop, but edges may soften.</p><ol><li>Same position and lens, shoot with and without the adapter.</li><li>Compare angle, exposure, and corner sharpness.</li><li>If corners soften, stop down instead of forcing wide open.</li></ol>
+1. Fix camera position, focal length and in-camera settings; shoot without the booster.
+2. Mount the booster without moving position or settings; shoot again.
+3. Compare angle: how much wider is the framing?
+4. Compare light: use a histogram or waveform to confirm the gain is close to one stop, not “it looks brighter.”
+5. Compare corner sharpness: zoom in on the corners for softening or vignetting; if soft, stop down one stop and shoot a comparison.
 
 ## Worked example
 
-Conditions: A speed booster squeezes a full-frame lens onto a smaller…
+Conditions: a TVCN-authored composite drill, not a client case or lab measurement; one full-frame prime, one smaller-sensor body, shot from the same position with and without the adapter.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Format and ratio: confirm the full-frame to APS-C/M43 ratio and sensor coverage; the wrong ratio vignettes | With and without the adapter are compared from the same… |
-| 2 | Aperture and focus: the booster changes effective aperture and depth; test AF speed and compatibility | Wider angle and extra exposure are visible. |
-| 3 | Mount and clearance: check the lens rear does not hit the element; some wide lenses cannot be used | Corners are checked and a stopped-down comparison exists if soft. |
+| 1 | Without the booster, fixed position | Baseline framing and exposure |
+| 2 | With the booster, position and settings unchanged | Framing widens and exposure rises |
+| 3 | Compare the two exposures on a histogram | Gain is close to one stop and measurable, not a feeling |
+| 4 | Zoom into corners for sharpness and vignetting | Corner softening or vignetting can be pointed out |
+| 5 | If soft, stop down and reshoot | A before/after at the stopped-down aperture to decide which to use |
+
+Final decision: if edges and vignetting are acceptable and focus compatibility works, use the booster for angle and light; if the edge cost is too high, stop down or drop the adapter for a native lens.
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace… | Same position and lens, shoot with and without the adapter. | Compare angle, exposure, and corner sharpness. | With and without the adapter are compared from the same… |
-| Do not treat a speed booster as free aperture; soft… | If corners soften, stop down instead of forcing wide open. | Do not treat a speed booster as free aperture; soft… | Wider angle and extra exposure are visible. |
-| A speed booster squeezes a full-frame lens onto a smaller… | This page compares the capability and key parameters of “Speed… | Do not treat a speed booster as free aperture; soft… | Corners are checked and a stopped-down comparison exists if soft. |
+| You want a wider angle and more light | Mount the booster, compare angle and exposure at the same position | Use a shorter native wide lens | Histogram confirms the light gain is near the stated stop |
+| Corners soften, vignetting shows | Stop down one stop and compare | Use a lens with better coverage, or no adapter | Zoom into corners; soft and firm are distinguishable |
+| Autofocus slows or fails | Test AF speed; if unacceptable, switch to a native lens | Use manual focus and give up stabilization expectations | AF tracks the subject in a real take |
+| Lens rear hits the booster element | Stop; check the compatibility list | Use a lens with a recessed rear | Check clearance before mounting; do not force it |
+| You need light weight and reliable IBIS | Buy a native lens for the mount | Use the adapter only with specific lenses | Weight and focus behavior meet the need |
 
 ## Failure and fix
 
-<p>Do not treat a speed booster as free aperture; soft corners and vignetting are the bill.</p>
-
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not treat a speed booster as free aperture; soft corners and vignetting are the bill | A key condition was ignored | Record conditions and repeat once |
-| This page solves one concrete problem and does not replace other pages | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
-| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| Corners are soft with a dark ring | The booster's edge optics and image-circle coverage are insufficient | Stop down or use a lens with better coverage; do not treat the booster as free |
+| It will not mount, or binds halfway | The lens rear protrudes into the booster element | Stop and check the compatibility list; change lens |
+| Autofocus hunts or fails | Poor adapter focus compatibility, firmware or lens mismatch | After testing, switch to a native lens or use manual focus |
+| Advertised as one stop, but the histogram barely moves | Exposure judged by eye, or the lens is already at its limit | Quantify with a histogram and confirm the actual gain |
+| IBIS stops working after adapting | The booster alters focal length and stabilization metadata transfer | Accept the loss of IBIS or use a native lens |
+
+## Why gains and costs must be measured apart
+
+A booster changes three things at once: angle, light and edge quality. Seen together, it is easy to remember only “brighter and wider.” Angle and light can be quantified with a same-position comparison and a histogram; edge softening and vignetting vary with lens, aperture and image-circle coverage, with no universal number. Measuring them apart gives the decision a basis: if the edge cost is invisible at your delivery standard, the extra stop is worth it; if the corners are clearly soft, stop down or change lens — rather than declaring broadly that “boosters ruin quality” or “have no effect.”
+
+## When a native lens is more reliable
+
+A booster's value is reusing full-frame lenses on a smaller body, saving the cost of new glass. But if the problems a booster cannot solve — native autofocus speed, IBIS integration, low weight — are exactly your core needs, then adapting saves money here and pays it elsewhere. The test: does this shoot depend most on “cheaply reusing my lenses,” or on “fast focus, working stabilization, light kit”? For the latter, buy a native lens for the mount. A booster is a tool for a specific need, not magic that makes old lenses better.
+
+## Check
+
+- [ ] One frame each with and without the booster, same position, lens and settings
+- [ ] Wider angle and light gain quantified, not judged by eye
+- [ ] Corner sharpness and vignetting inspected zoomed in
+- [ ] If soft, a before/after at a stopped-down aperture
+- [ ] Autofocus and stabilization confirmed in a real test
 
 ## Reusable output
 
 <a href="../../assets/templates/speedbooster-record.en.md" download>Download the Speed Booster: Wider Angle, Faster Aperture work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+The template has a condition sheet, a with/without comparison log, failure attribution and a check column. Record only observable facts.
 
-## Check
+## Boundaries
 
-<ul><li>With and without the adapter are compared from the same position.</li><li>Wider angle and extra exposure are visible.</li><li>Corners are checked and a stopped-down comparison exists if soft.</li></ul>
-
+- This page draws on anonymously composited gear trials and on-set playbacks, not lab tests, and does not map to a single model.
+- It excludes model pricing, warranty, mount/firmware compatibility and unit-level QC; check official specs, rental tests and return terms.
+- Ratio, stop gain and edge behavior change with body, lens and aperture; this page offers a measurement method.
+- Verify against playback and the delivery standard on the target project.
 
 > Intent split: this page covers the practical details of “Speed Booster: Wider Angle, Faster Aperture”; start with <a href="https://tools.tvcn.org/article/buy-lens-first/">Buy the Lens First: Focal Length, Aperture, Breathing</a> for the cluster-level judgement, then return here.
 
@@ -112,6 +138,5 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 4 gear trials and on-set playbacks under the listed model/firmware, once indoors and once outdoors; it covers the selection and use limits of “Speed Booster: Wider Angle, Faster Aperture”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification.
+Experience note: this page draws on anonymously composited gear trials and on-set playbacks under the listed lens and body combinations, once indoors and once outdoors; it covers the selection and use limits of “Speed Booster: Wider Angle, Faster Aperture”, not an external laboratory test, and does not apply to unlisted models, unit-level QC, warranty/rental contracts or safety certification. Ratios and stop counts are judgement examples, not measured results.
 <!-- SOURCES_END -->
-

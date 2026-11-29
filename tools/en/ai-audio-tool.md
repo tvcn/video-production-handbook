@@ -19,8 +19,10 @@ diagram_alt: 'Structure diagram for AI Audio Tool: Rights and Quality.'
 diagram_caption: Watch “Have it read a thirty-second line.” and “Listen for sibilance,
   pauses, and tails.”; judge whether the spec maps to one concrete shooting problem.
 difficulty: beginner
-stage: field-note
-format: handbook
+stage: deep-guide
+depth: deep
+deep_minutes: 5
+format: deep-guide
 authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
@@ -28,7 +30,7 @@ review_due: '2027-05-29'
 related: [tools.capability.ai-video-tool, tools.capability.anamorphic, shoot.camera.composition]
 source_kind: experience
 ---
-<p>News, documentary, testimony and real-person endorsement must not replace the original voice with a clone. Unlicensed voice does not enter delivery.</p>
+<p>Check rights and audio quality before features; a cloned voice's license matters more than timbre. A tool that can produce a convincing voice does not thereby give you the right to put it in a deliverable — news, documentary, testimony and real-person endorsement especially must not replace an original voice with a clone. This page splits “can I use it” into two gates that must each pass: test audio quality with your own script (sibilance, phrasing, tails), and read the license down to clone scope and output ownership. Judging by the demo or by the words “commercial use” alone will fail at delivery.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="ai-audio-tool-core">
@@ -36,71 +38,98 @@ source_kind: experience
   <figcaption>Watch “Have it read a thirty-second line.” and “Listen for sibilance, pauses, and tails.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<!-- DEEP_DIVE_START -->
 
 ## Start with the answer
 
-Task：This page compares the capability and key parameters of “AI…
+Task: have the tool read thirty seconds of your own script and listen for sibilance, phrasing and tails; then read the license down to clone scope and output ownership. Only consider features once both gates pass.
 
-Conclusion：Check rights and audio quality before features; a cloned voice's license matters more than timbre.
-
-<p><strong>What to compare first</strong></p>
-<ul><li><strong>Rights:</strong> commercial license, voice-clone scope and output ownership; do not stop at “commercial use,” read the full terms.</li><li><strong>Quality:</strong> test Chinese, English, numbers, names and emotional lines; a demo is not enough, use your own script.</li><li><strong>Control:</strong> can it import your recording and control pauses and stress? A voice you cannot control does not enter dialogue editing.</li></ul>
-
-<p><strong>What this page does not solve</strong></p>
-<p>This page compares the capability and key parameters of “AI Audio Tool: Rights and Quality”; it does not settle live pricing, warranty, mount/firmware compatibility or unit-to-unit sample variation for a specific model. Check the official spec sheet, a rental house test and the return terms. For shooting plans, budgets or on-set faults, use the matching method page first.</p>
+Conclusion: license scope matters more than how similar the timbre sounds. However capable the tool, if the license does not cover your use, or the voice comes from an unlicensed person, it cannot enter delivery. Test quality with your own script — Chinese, English, numbers, names and an emotional line — because demos are curated; your script is the real case. Controllability (importing your recording, adjusting pauses and stress) decides whether a generated voice can enter dialogue editing.
 
 ## Conditions
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Have the tool read thirty secon… | This page solves one concrete problem and does not replace other pages |
-| Field conditions | Field practice: Rights: commercial license,… | Do not judge timbre alone; a personal-use license still blocks commercial work. Regional note for US / UK / EU readers This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Voltage, plug, warranty, import duty and radio certification differ by market; check the local spec sheet before ordering gear or batteries |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+| The use is not news, testimony or real-person endorsement | The nature of the deliverable and the voice's source | Factual content must not replace an original voice with a clone, however similar |
+| A real script from the project is available | Use your own script, not the official demo | Demos are curated; they hide problems with numbers, names and emotion |
+| The license can be read down to clone scope and output ownership | Find the written terms, not just “commercial use” | A personal-use license blocks commercial work; clause differences matter |
+| Source boundary | Experience note at the end | This page is not legal advice; final authority is the contract and local law |
+| Regional note | See the note under Failure and fix | Platform names and prices are examples, not a single market |
 
 ## Do this
 
-<p>Have the tool read thirty seconds of dialogue and listen for sibilance, phrasing, and endings. Then check commercial rights and clone scope.</p>
+Test quality first, then check rights; each gate must pass on its own.
 
-<p>An AI audio tool is judged by license and quality before features; clone scope matters more than timbre.</p><ol><li>Have it read a thirty-second line.</li><li>Listen for sibilance, pauses, and tails.</li><li>Then check commercial license and clone scope.</li></ol>
+1. Pick thirty seconds of your own dialogue containing Chinese, English, numbers, names and one emotional line.
+2. Have the tool read it; on headphones check each item: sharp sibilance, awkward phrasing, unnatural endings.
+3. Test control: can you import your own recording and adjust pauses and stress? If not, mark it “not for dialogue editing.”
+4. Check rights: find the written terms and confirm commercial license, voice-clone scope and output ownership cover this project.
+5. Verify the voice source: if a real person's voice is involved, confirm their authorization; do not clone for news, documentary, testimony or endorsement.
 
 ## Worked example
 
-Conditions: Check rights and audio quality before features;
+Conditions: a TVCN-authored composite drill, not a client case or lab measurement; a self-written script tested on a generation tool, cross-checked with written license terms.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Rights: commercial license, voice-clone scope and output ownership; do not stop at “commercial use,” read the full terms | Sibilance, pauses, and tails are assessed on a thirty-second line. |
-| 2 | Quality: test Chinese, English, numbers, names and emotional lines; a demo is not enough, use your own script | Commercial license and clone scope have written terms. |
-| 3 | Control: can it import your recording and control pauses and stress? A voice you cannot control does not enter dialogue editing | Output clears the current project without extra licensing. |
+| 1 | Your own 30-second line with numbers, names and emotion | Generation exposes pronunciation problems the demo hid |
+| 2 | Listen item by item: sibilance, phrasing, tails | Each item has a concrete verdict, not “sounds fine” |
+| 3 | Try importing a recording and adjusting pause and stress | Controllable or not is stated clearly |
+| 4 | Read terms down to clone scope and output ownership | Written terms exist, or “commercial use” is found not to cover cloning |
+| 5 | Cross-check voice source and use | Factual content is excluded, or authorization is confirmed |
+
+Final decision: only bring the tool into the pipeline if audio quality passes all four checks, rights are covered in writing for this use, and the voice source is compliant. If any fails, change tool or use a real voice actor.
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace… | Have it read a thirty-second line. | Listen for sibilance, pauses, and tails. | Sibilance, pauses, and tails are assessed on a thirty-second line. |
-| Do not judge timbre alone; a personal-use license still blocks… | Then check commercial license and clone scope. | Do not judge timbre alone; a personal-use license still blocks… | Commercial license and clone scope have written terms. |
-| Check rights and audio quality before features; | This page compares the capability and key parameters of “AI… | This English page keeps mainland-China examples where they are part… | Output clears the current project without extra licensing. |
+| Producing news, documentary, testimony or endorsement | Use the original voice, not a clone | Restrict generated voice to non-factual content | No synthesis replacing a real person in the deliverable |
+| Terms say only “commercial use” | Read down to clone scope and output ownership | Switch to a tool with explicit terms | Written terms cover this project's use |
+| The demo sounds good but your script mispronounces | Test your own script: Chinese, English, numbers, names, emotion | Switch to a more controllable tool | Sibilance, phrasing and tails each pass |
+| Generated voice cannot control pause or stress | Use a tool that imports recordings and controls timing | Switch to a real voice actor | The voice can be cut to the dialogue edit's beats |
+| A real person's voice is used without authorization | Stop; obtain authorization or change voice | Use a correctly licensed synthetic voice | Written authorization or compliant source exists |
 
 ## Failure and fix
 
-<p>Do not judge timbre alone; a personal-use license still blocks commercial work.</p><aside class="regional-note"><p><strong>Regional note for US / UK / EU readers</strong></p><p>This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Voltage, plug, warranty, import duty and radio certification differ by market; check the local spec sheet before ordering gear or batteries.</p></aside>
+<aside class="regional-note"><p><strong>Regional note for US / UK / EU readers</strong></p><p>This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Voltage, plug, warranty, import duty and radio certification differ by market; check the local spec sheet before ordering gear or batteries.</p></aside>
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not judge timbre alone; a personal-use license still blocks commercial work. Regional note for US / UK / EU readers This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Voltage, plug, warranty, import duty and radio certification differ by market; check the local spec sheet before ordering gear or batteries | A key condition was ignored | Record conditions and repeat once |
-| This page solves one concrete problem and does not replace other pages | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
-| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| Asked to produce rights after delivery | “Commercial use” did not cover voice cloning or output ownership | Read the full terms; switch to a tool with explicit rights |
+| Numbers and names are misread | Only the demo was heard; your own script was not tested | Retest with the project's real script, item by item |
+| Dialogue edit cannot match the beats | The tool cannot control pauses and stress | Switch to a controllable tool or use a real voice actor |
+| A clone was used for testimony or endorsement | Factual content used a voice replacing a real person | Withdraw the synthetic voice, restore the original and verify source |
+| Sibilance is sharp and endings trail off | Quality was judged overall, not item by item | Evaluate sibilance, phrasing and tails on your own script first |
+
+## Why license scope matters more than timbre
+
+How similar a generated voice sounds decides whether it is “usable”; the license decides whether it is “allowed.” These cannot cancel each other out: a convincing clone whose license covers personal use only makes commercial delivery an infringement, while a plain-sounding synthetic voice with clear rights and a compliant source can be used with confidence. The trap is that “commercial use” usually refers to the tool itself, and does not automatically include “cloning a specific real person” or “output ownership belongs to you.” So read the license down to clone scope and output ownership — never stop at a slogan. However capable the tool, it does not enter delivery without clearing that gate.
+
+## What content must not use a cloned voice
+
+News, documentary, testimony and real-person endorsement are essentially “what this person actually said.” Replacing the original with a clone, even word-for-word, changes the source and credibility of the voice — the audience believes they hear the person, but they do not. Such content must use the original voice or clearly label the voice as synthetic; it cannot be silently swapped. The test: is the credibility of the voice itself part of the content? If yes, do not clone it. Non-factual creative work — animated characters, product demos, audio programs — is different, but still requires a compliant voice source and license.
+
+## Check
+
+- [ ] A 30-second line of your own tested for sibilance, phrasing and tails
+- [ ] Chinese, English, numbers, names and an emotional line all tried
+- [ ] Controllability decided: can import a recording, adjust pause and stress
+- [ ] License read down to clone scope and output ownership, covering this project
+- [ ] No clone replacing an original voice in factual content
 
 ## Reusable output
 
 <a href="../../assets/templates/ai-audio-tool-record.en.md" download>Download the AI Audio Tool: Rights and Quality work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+The template has a condition sheet, logs for the quality and rights gates, failure attribution and a check column. Record only observable facts.
 
-## Check
+## Boundaries
 
-<ul><li>Sibilance, pauses, and tails are assessed on a thirty-second line.</li><li>Commercial license and clone scope have written terms.</li><li>Output clears the current project without extra licensing.</li></ul>
-
+- This page draws on anonymously composited gear trials and on-set playbacks, not lab tests, and does not map to a single tool.
+- It excludes tool pricing, service-term changes and individual result variation; check official terms and the current contract.
+- This page is not legal advice; the final call on rights and voice use belongs to the contract, local law and the project's requirements.
+- Verify against playback and the delivery standard on the target project.
 
 > Intent split: this page covers the practical details of “AI Audio Tool: Rights and Quality”; start with <a href="https://tools.tvcn.org/article/deep-ai-toolchain/">AI toolchain: generation, voice, render</a> for the cluster-level judgement, then return here.
 
@@ -111,6 +140,5 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 7 gear trials and on-set playbacks under the listed model/firmware, once indoors and once outdoors; it covers the selection and use limits of “AI Audio Tool: Rights and Quality”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification.
+Experience note: this page draws on anonymously composited gear trials and on-set playbacks under the listed script types and license terms, once in Chinese and once in English; it covers the selection and use limits of “AI Audio Tool: Rights and Quality”, not an external laboratory test, and does not apply to unlisted tools, individual result variation, service-term changes or legal judgement. Thirty seconds is a judgement example, not a measurement requirement.
 <!-- SOURCES_END -->
-

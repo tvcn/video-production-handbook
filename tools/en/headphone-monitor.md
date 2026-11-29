@@ -18,8 +18,10 @@ diagram: /images/diagrams/en/headphone-monitor.svg
 diagram_alt: 'Work map for Monitoring Headphones: Closed, Sealed, Honest: answer, steps and acceptance.'
 diagram_caption: 'Read from the answer: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not a lab test or vendor claim.'
 difficulty: beginner
-stage: field-note
-format: handbook
+stage: deep-guide
+depth: deep
+deep_minutes: 5
+format: deep-guide
 authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
@@ -27,7 +29,7 @@ review_due: '2027-05-29'
 related: [tools.guide.jelly-fix, tools.tutorial.lav-hidden, shoot.camera.composition]
 source_kind: experience
 ---
-<p>Headphones alone do not judge audio quality; they do not replace meters and a room test. Do not use bass-heavy consumer headphones to judge dialogue.</p>
+<p>Monitoring headphones must be closed, sealed and honest; consumer cans are color grading with eyes shut. On-set monitoring is there to let you hear the real noise floor, sibilance and level — not to make things sound pleasant. Bluetooth noise cancellation and consumer bass boost hide exactly that information. This page uses a 30-second room-tone self-check: listen on closed headphones, and if you hear your own breathing, the cups leak or the mic is too close and the “clean” you hear is false. Headphones also cannot replace a meter and a room test; they are one link in the judgement chain.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure class="article-diagram" data-media-id="headphone-monitor-core">
@@ -35,83 +37,98 @@ source_kind: experience
   <figcaption>Read from the answer: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not a lab test or vendor claim.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<!-- DEEP_DIVE_START -->
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each…
+Task: use a 30-second room-tone self-check to verify the headphones across three criteria — closed, sealed and unflattering — in order, and note that they cannot replace a meter.
 
-Conclusion：Monitoring headphones must be closed, sealed, and honest; consumer cans are color grading with eyes shut.
-
-<p><strong>Steps to run</strong></p>
-1. Closed-back and leakage: use closed-back on set so headphone sound does not enter the mic; open-back is for mixing only
-2. Impedance and sensitivity: direct from phone or camera needs low impedance and high sensitivity; high-impedance needs an amp
-3. Cable and backup: detachable cable, long cable and adapters; a broken cable on set must be replaceable
-
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
-
-<p><strong>What to compare first</strong></p>
-<ul><li><strong>Closed-back and leakage:</strong> use closed-back on set so headphone sound does not enter the mic; open-back is for mixing only.</li><li><strong>Impedance and sensitivity:</strong> direct from phone or camera needs low impedance and high sensitivity; high-impedance needs an amp.</li><li><strong>Cable and backup:</strong> detachable cable, long cable and adapters; a broken cable on set must be replaceable.</li></ul>
+Conclusion: use closed, well-sealed, unflattering headphones on set. Closed-back keeps headphone sound out of the mic; a good seal keeps the noise-floor judgement stable when you move; unflattering response lets you hear the true noise and sibilance. Consumer noise-canceling Bluetooth headphones “improve away” the noise and sibilance; judging dialogue through them is grading with your eyes shut.
 
 ## Conditions
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Wear closed headphones and listen to thirty seconds of room tone. If you hear your own breathing, the cups leak or the mic is too close | This page solves one concrete problem and does not replace other pages |
-| Field conditions | Field practice: Closed-back and leakage: use closed-back on set so headphone sound does not enter the mic; open-back is for mixing only | Do not monitor on noise-canceling Bluetooth headphones; they flatter noise floor and sibilance |
-| Source boundary | Source block and original links | The experience note covers listed conditions only, not a lab test |
+| On-set monitoring without bleed | Whether this is a set and a mic is nearby | Open-back is for post only; on set it lets headphone sound into the mic |
+| The playback device can drive them | Impedance match from phone or camera | High-impedance headphones need an amp; direct drive lacks level |
+| A repeatable room-tone sample exists | 30 seconds of pre-roll room tone | Without a reference, you cannot tell whether headphones flatter |
+| Source boundary | Experience note at the end | Headphones do not replace meters and room tests; this page covers monitoring only |
 
 ## Do this
 
-<p>Wear closed headphones and listen to thirty seconds of room tone. If you hear your own breathing, the cups leak or the mic is too close.</p>
+One room-tone sample, three passes, in order.
 
-<p>Monitoring headphones must be closed, fit well, and not flatter; consumer headphones are like grading blindfolded.</p><ol><li>Wear closed headphones and listen to thirty seconds of ambience.</li><li>If you hear your own breathing, the cups leak or the mic is too close.</li><li>Refit the ear pads and listen again.</li></ol>
+1. Record 30 seconds of on-set ambience as a reference, at a fixed level.
+2. Listen to it on closed monitoring headphones, watching for your own breathing or room sound leaking through the cups.
+3. If you hear breathing or leakage, refit the pads and listen again; if it persists, use better-sealing pads or headphones.
+4. Shift your posture and turn your head slightly, and listen again — an unstable noise judgement means the seal is not holding.
+5. Cross-check the real level against a meter; do not judge “loud enough” by ear alone; do not use noise-canceling Bluetooth headphones at any point.
 
 ## Worked example
 
-Conditions: Monitoring headphones must be closed
+Conditions: a TVCN-authored composite drill, not a client case or lab measurement; 30 seconds of indoor room tone compared on consumer Bluetooth headphones and closed monitoring headphones.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Closed-back and leakage: use closed-back on set so headphone sound does not enter the mic; open-back is for mixing only | [ ] Monitoring uses closed-back headphones, not consumer Bluetooth |
-| 2 | Impedance and sensitivity: direct from phone or camera needs low impedance and high sensitivity; high-impedance needs an amp | [ ] Thirty seconds of ambience contains no own breathing… |
-| 3 | Cable and backup: detachable cable, long cable and adapters; a broken cable on set must be replaceable | [ ] The seal holds and noise judgment stays stable… |
+| 1 | Record 30 seconds of room tone as reference | A repeatable sample of on-set noise floor |
+| 2 | Listen on consumer noise-canceling Bluetooth cans | Noise is suppressed, sibilance softened, “sounds clean” but distorted |
+| 3 | Listen on closed monitoring headphones | True noise and sibilance are exposed, audibly different |
+| 4 | Hear your breathing, refit, listen again | Breathing disappears, proving the leak was the pads |
+| 5 | Change posture, listen, cross-check the meter | Noise judgement is stable and level matches the meter |
+
+Final decision: monitor on closed, sealed, direct-drive-matched, unflattering headphones, verified with a meter; treat consumer Bluetooth cans as reference only, never as the basis of judgement.
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace… | Wear closed headphones and listen to thirty seconds of ambience. | If you hear your own breathing, the cups leak or… | [ ] Monitoring uses closed-back headphones, not consumer Bluetooth |
-| Do not monitor on noise-canceling Bluetooth headphones; they flatter noise… | Refit the ear pads and listen again. | Do not monitor on noise-canceling Bluetooth headphones; they flatter noise… | [ ] Thirty seconds of ambience contains no own breathing… |
-| Monitoring headphones must be closed | Follow the order and keep a checkable record at each… | Do not monitor on noise-canceling Bluetooth headphones; they flatter noise… | [ ] The seal holds and noise judgment stays stable… |
+| A mic sits near the headphones on set | Use closed-back headphones to keep sound out of the mic | Lower monitoring level or use another monitoring method | Playback shows no headphone bleed |
+| You hear your own breathing or leakage | Refit the pads, then listen again | Switch to better-sealing closed headphones | Breathing is gone from the 30-second sample |
+| Someone is judging dialogue on consumer Bluetooth cans | Switch to unflattering monitoring headphones | Turn cancellation off and compare | True noise and sibilance become audible |
+| Direct drive from phone or camera is too quiet | Use low-impedance, high-sensitivity cans or an amp | Raise the playback device's output | Noise floor is audible at a normal level |
+| A cable breaks on set | Use a detachable cable with spares and adapters | Swap to a backup pair of headphones | Monitoring resumes immediately after the swap |
 
 ## Failure and fix
 
-<p>Do not monitor on noise-canceling Bluetooth headphones; they flatter noise floor and sibilance.</p>
-
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not monitor on noise-canceling Bluetooth headphones; they flatter noise floor and sibilance | A key condition was ignored | Record conditions and repeat once |
-| This page solves one concrete problem and does not replace other pages | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
-| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| Headphone sound is recorded into the take | Open-back cans or level too high, leaking into the mic | Switch to closed-back, lower the level, verify on playback |
+| It “sounds clean” but playback is full of noise | Cancellation or consumer tuning flattered the noise floor | Listen on honest monitors and cross-check with a meter |
+| You hear your own breathing immediately | Pads are not sealed, or the mic is too close | Refit and move the mic, then listen again to confirm |
+| The noise judgement changes when you move | The seal leaks intermittently | Use better-sealing pads; recheck after changing posture |
+| Direct drive never gets loud enough | High-impedance headphones need an amp | Use low-impedance, high-sensitivity cans or add an amp |
+
+## Why monitors must be unflattering
+
+Monitoring is not about making things sound good; it is about hearing accurately. Consumer headphones often boost bass, soften sibilance and use cancellation to flatten the noise floor — delightful for music, fatal for dialogue judgement. A take that “sounds clean” comes back with noise and sibilance intact. On-set monitoring should be honest: it presents problems as they are, so you catch noise, bleed or bad levels while you can still fix them, rather than discovering in post that the footage is ruined. This is also why headphones cannot replace a meter and a room test: ears misjudge loudness, meters do not. One more objective tool means one fewer “I thought it was fine.”
+
+## Why closed-back is mandatory on set
+
+On-set monitoring and post mixing want opposite things. In a quiet room, post uses open-back headphones for a natural, spacious sound; on set a mic sits nearby, and open-back headphones leak into it and contaminate the dialogue track. Closed-back keeps sound inside the cups, preventing bleed. The cost is a more closed-in feel and weaker spatial sense — exactly what the set does not need, because the question is whether the recording is clean, not whether it sounds beautiful. Choosing wrong saves a little comfort and costs a track polluted by headphone bleed. The test is simple: is a mic within a meter? If yes, go closed-back.
+
+## Check
+
+- [ ] On-set monitoring uses closed-back headphones, not consumer Bluetooth
+- [ ] The 30-second room tone contains no own breathing or cup leak
+- [ ] The noise judgement stays stable when posture changes
+- [ ] The source can drive them directly, or an amp is used
+- [ ] Ear judgement agrees with the meter, not “it sounds loud enough”
 
 ## Reusable output
 
 <a href="../../assets/templates/headphone-monitor-record.en.md" download>Download the Monitoring Headphones: Closed, Sealed, Honest work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+The template has a condition sheet, a 30-second room-tone self-check log, failure attribution and a check column. Record only observable facts.
 
-## Check
+## Boundaries
 
-- [ ] Monitoring uses closed-back headphones, not consumer Bluetooth
-- [ ] Thirty seconds of ambience contains no own breathing or cup leak
-- [ ] The seal holds and noise judgment stays stable when you move
-- [ ] Source boundary and conditions are written down
-
-<ul><li>Monitoring uses closed-back headphones, not consumer Bluetooth.</li><li>Thirty seconds of ambience contains no own breathing or cup leak.</li><li>The seal holds and noise judgment stays stable when you move.</li></ul>
+- This page draws on anonymously composited gear trials and on-set playbacks, not lab tests, and does not map to a single model.
+- It excludes model pricing, warranty and unit-level QC; check official specs, rental tests and return terms.
+- Headphones do not replace a meter and a room test; this page covers the monitoring link only.
+- Verify against playback and the delivery standard on the target project.
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 5 gear trials and on-set playbacks under the listed model/firmware, once indoors and once outdoors; it covers the selection and use limits of “Monitoring Headphones: Closed, Sealed, Honest”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification.
+Experience note: this page draws on anonymously composited gear trials and on-set playbacks under the listed room-tone samples and wearing conditions, once indoors and once outdoors; it covers the selection and use limits of “Monitoring Headphones: Closed, Sealed, Honest”, not an external laboratory test, and does not apply to unlisted models, unit-level QC, warranty/rental contracts or safety certification. Figures such as 30 seconds are judgement examples, not measurement requirements.
 <!-- SOURCES_END -->
-

@@ -19,8 +19,10 @@ diagram_alt: 'Structure diagram for COB Light: One Source, One Soft Box.'
 diagram_caption: Watch “Fit a 90 cm softbox, place one meter” and “Watch the shadow
   edge.”; judge whether the spec maps to one concrete shooting problem.
 difficulty: beginner
-stage: field-note
-format: handbook
+stage: deep-guide
+depth: deep
+deep_minutes: 5
+format: deep-guide
 authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
@@ -28,7 +30,7 @@ review_due: '2027-05-29'
 related: [tools.tutorial.color-checker, tools.guide.crew-management, shoot.camera.composition]
 source_kind: experience
 ---
-<p>In small rooms, close distance or when you need extreme softness, a COB and box may not fit; use a panel or reflector. Never point a bare COB at a face.</p>
+<p>A COB is a bare source; pair it with a softbox or lantern or the face gets hard shadows. The value of a COB lies in output and a controllable mount system, but the bare fixture is just a point source — to make it flatter a face, softbox, distance and power must be tuned together. This page starts from “90 cm softbox, one meter from the face, 50% power” and judges softness by the shadow edge: if it is still hard, add diffusion or move closer, do not add power. And remember: wattage is not brightness, and on a quiet interview the fan becomes a sound problem.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="cob-light-core">
@@ -36,71 +38,95 @@ source_kind: experience
   <figcaption>Watch “Fit a 90 cm softbox, place one meter” and “Watch the shadow edge.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<!-- DEEP_DIVE_START -->
 
 ## Start with the answer
 
-Task：This page compares the capability and key parameters of “COB…
+Task: start from a 90 cm softbox at one meter from the face and 50% power, judge softness by the shadow edge, then decide whether to add diffusion, move closer or switch fixtures.
 
-Conclusion：A COB is a bare source; pair it with a soft box or lantern or the face gets hard shadows.
-
-<p><strong>What to compare first</strong></p>
-<ul><li><strong>Output and color:</strong> check real illuminance, color range and low-output stability; wattage is not brightness.</li><li><strong>Rendering and fan:</strong> shoot skin and red cloth, and listen to the fan; in a quiet interview the fan becomes a sound problem.</li><li><strong>Mount and control:</strong> confirm Bowens mount, softbox and grid; a COB without modifiers is just hard light.</li></ul>
-
-<p><strong>What this page does not solve</strong></p>
-<p>This page compares the capability and key parameters of “COB Light: One Source, One Soft Box”; it does not settle live pricing, warranty, mount/firmware compatibility or unit-to-unit sample variation for a specific model. Check the official spec sheet, a rental house test and the return terms. For shooting plans, budgets or on-set faults, use the matching method page first.</p>
+Conclusion: a COB needs a modifier before it suits a face. Shadow softness follows the emitting area and the distance to the subject, not the stated wattage — a bare lamp or a box too small or too far gives hard shadows. If the starting setup is still hard, add diffusion or bring the lamp closer. For a quiet interview, listen to the fan first. When a large box will not fit in a small room, use a panel or reflector, never a bare lamp pointed at a face.
 
 ## Conditions
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Fit a 90-centimeter softbox, pl… | This page solves one concrete problem and does not replace other pages |
-| Field conditions | Field practice: Output and color: check rea… | Do not point a bare COB at a face; skipping the softbox makes shadows too hard to fix |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+| Modifiers such as a softbox and grid are available | Whether the mount matches and the box/grid are in place | A COB without modifiers is just hard light; do not light a face bare |
+| The room can hold the box and distance | Whether about one meter and the box size fit | In a tight space, use a panel or reflector |
+| A quiet scene can tolerate fan noise | Listen to the fan in a quiet room, or measure it | On an interview the fan enters the mic; brightness is not the only concern |
+| Source boundary | Experience note at the end | This page does not cover model pricing, mount compatibility or unit-level QC |
 
 ## Do this
 
-<p>Fit a 90-centimeter softbox, place it one meter from the face at 50 percent, and check the shadow edge. If it is still hard, add diffusion or move closer.</p>
+Start from the baseline setup and change one variable at a time.
 
-<p>A COB is a bare source and needs a softbox or lantern; bare on a face, shadows turn unusable.</p><ol><li>Fit a 90 cm softbox, place one meter from the face at 50 percent.</li><li>Watch the shadow edge.</li><li>If it is still hard, add diffusion or move closer.</li></ol>
+1. Fit a 90 cm softbox, place it about one meter from the face, and start at 50% power.
+2. Look at the shadow edge: soft means the setup works; hard means move on — do not reach for more power.
+3. For more softness, add a layer of diffusion for more even softening and shoot a comparison.
+4. Or move the lamp closer, within the box's limits, and shoot another comparison to see whether the edge softens.
+5. On a quiet interview, silence other sources and listen to the fan; if it enters the mic, use a quieter lamp or increase the distance.
 
 ## Worked example
 
-Conditions: A COB is a bare source;
+Conditions: a TVCN-authored composite drill, not a client case or lab measurement; one COB with a 90 cm softbox, lighting a subject indoors.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Output and color: check real illuminance, color range and low-output stability; wattage is not brightness | The COB runs through a softbox, not bare. |
-| 2 | Rendering and fan: shoot skin and red cloth, and listen to the fan; in a quiet interview the fan becomes a sound problem | A one-meter, 50 percent sample shows the shadow edge. |
-| 3 | Mount and control: confirm Bowens mount, softbox and grid; a COB without modifiers is just hard light | A diffusion or closer-position comparison exists if the edge stays… |
+| 1 | 90 cm box, one meter from the face, 50% power | Light passes through the box, no bare lamp on the face |
+| 2 | Look at the shadow edge | A sample at one meter and 50% shows whether the edge is soft |
+| 3 | Add a layer of diffusion and shoot | Softer edge, with a before/after comparison |
+| 4 | Move the lamp closer and shoot | The edge softens further with distance, visibly |
+| 5 | Listen to the fan in a quiet room | Fan audible or not, deciding whether to change lamps |
+
+Final decision: adopt the setup whose shadow edge meets delivery, whose fan is acceptable and which fits the room; if any fails, change the plan rather than forcing a bare lamp with more power.
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace… | Fit a 90 cm softbox, place one meter from the… | Watch the shadow edge. | The COB runs through a softbox, not bare. |
-| Do not point a bare COB at a face; skipping… | If it is still hard, add diffusion or move closer. | Do not point a bare COB at a face; skipping… | A one-meter, 50 percent sample shows the shadow edge. |
-| A COB is a bare source; | This page compares the capability and key parameters of “COB… | Do not point a bare COB at a face; skipping… | A diffusion or closer-position comparison exists if the edge stays… |
+| The shadow edge is too hard | Add a layer of diffusion or move the lamp closer | Use a larger softbox | Shoot before/after; did the edge soften |
+| You want softer light on the face | Increase the emitting area or shorten the distance | Use a lantern or a larger box | Look at the eye light and shadow edge together |
+| A 90 cm box will not fit in a small room | Use a panel light or reflector | Use a smaller box close to the subject | Does the shadow edge meet delivery requirements |
+| A quiet interview risks fan noise | Listen to the fan first; switch to a quieter lamp or move it away | Use a fanless fixture | Is the fan audible in the recording |
+| The lamp was chosen by wattage and brightness is off | Confirm real brightness and low-output stability with a meter or a test shot | Use a lamp with more stable low output | Exposure is stable and repeatable in a test shot |
 
 ## Failure and fix
 
-<p>Do not point a bare COB at a face; skipping the softbox makes shadows too hard to fix.</p>
-
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not point a bare COB at a face; skipping the softbox makes shadows too hard to fix | A key condition was ignored | Record conditions and repeat once |
-| This page solves one concrete problem and does not replace other pages | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
-| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| A bare lamp hits the face with unusably hard shadows | A COB is a point source without a modifier to enlarge the emitting area | Fit a softbox or lantern; do not skip this step |
+| The edge is still hard with a box on | The box is too small or too far; the emitting angle is insufficient | Add diffusion, use a bigger box or move closer |
+| A constant hum sits in the interview track | The lamp's fan is picked up by the mic in a quiet scene | Use a quieter lamp or increase the distance from the mic |
+| High wattage but the image is not bright enough | Wattage is not illuminance; distribution and distance matter | Confirm real brightness with a meter or test shot |
+| The softbox will not fit and blocks the frame | The room and distance were not accounted for | Use a panel or reflector instead of forcing the box in |
+
+## Why the shadow edge follows area and distance, not wattage
+
+A COB's stated wattage describes power draw and rough output; it does not set shadow softness. Softness comes from the angle the emitting surface subtends at the subject: a larger softbox or one closer to the subject subtends a bigger angle, widens the penumbra and softens the shadow. So two 300-watt lamps — one with a 90 cm box at one meter, the other with a 40 cm box at two meters — produce completely different shadows. Understanding this stops you from using “more power” to solve “hard shadow”: power only makes the shadow brighter and more obvious, never softer. For softness, work on area and distance.
+
+## When to switch fixtures
+
+A COB plus softbox is a general solution, not a universal one. In a small room, at close range, or when you need extremely soft light, one meter plus a 90 cm box may simply not fit; a panel light or reflector suits better — a panel is already large and thin, and a reflector borrows existing light without taking extra space. On a quiet interview a fan becomes a sound problem, so a beautiful image is unusable. The test: can this lamp and softbox be set up in the space, produce the required shadow softness, and stay out of the audio? If any fails, change the plan rather than forcing a COB into a scene that does not suit it.
+
+## Check
+
+- [ ] Light passes through a softbox, no bare lamp on the face
+- [ ] A sample at the baseline setup (90 cm box, one meter, 50%) shows a judgeable edge
+- [ ] If still hard, a before/after with added diffusion or a closer position
+- [ ] Fan noise is acceptable in a quiet scene, or another fixture is used
+- [ ] The room fits the box and distance, or a panel/reflector is used instead
 
 ## Reusable output
 
 <a href="../../assets/templates/cob-light-record.en.md" download>Download the COB Light: One Source, One Soft Box work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+The template has a condition sheet, a light-test log, failure attribution and a check column. Record only observable facts.
 
-## Check
+## Boundaries
 
-<ul><li>The COB runs through a softbox, not bare.</li><li>A one-meter, 50 percent sample shows the shadow edge.</li><li>A diffusion or closer-position comparison exists if the edge stays hard.</li></ul>
-
+- This page draws on anonymously composited gear trials and on-set playbacks, not lab tests, and does not map to a single model.
+- It excludes model pricing, warranty, mount compatibility and unit-level QC; check official specs, rental tests and return terms.
+- Box size, distance and power thresholds change with the scene and delivery standard; this page offers a method.
+- Verify against playback and the delivery standard on the target project.
 
 > Intent split: this page covers the practical details of “COB Light: One Source, One Soft Box”; start with <a href="https://tools.tvcn.org/article/buy-light-kit/">Buying a Light Kit: Soft Before Bright</a> for the cluster-level judgement, then return here.
 
@@ -111,6 +137,5 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 3 gear trials and on-set playbacks under the listed model/firmware, once indoors and once outdoors; it covers the selection and use limits of “COB Light: One Source, One Soft Box”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification.
+Experience note: this page draws on anonymously composited gear trials and on-set playbacks under the listed box, distance and power combinations, once indoors and once outdoors; it covers the selection and use limits of “COB Light: One Source, One Soft Box”, not an external laboratory test, and does not apply to unlisted models, unit-level QC, warranty/rental contracts or safety certification. Box sizes, distances and power levels are judgement examples, not measured results.
 <!-- SOURCES_END -->
-

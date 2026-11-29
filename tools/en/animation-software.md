@@ -20,8 +20,10 @@ diagram_caption: Watch “Take the same five-second action and test it” and �
   pipeline reaches a watchable result fastest.”; judge whether the spec maps to one
   concrete shooting problem.
 difficulty: beginner
-stage: field-note
-format: handbook
+stage: deep-guide
+depth: deep
+deep_minutes: 5
+format: deep-guide
 authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
@@ -29,7 +31,7 @@ review_due: '2027-05-29'
 related: [tools.calculator.aspect-calculator, tools.capability.audio-interface, shoot.camera.composition]
 source_kind: experience
 ---
-<p>For a small project with a fluent team, switching costs more than it returns. Fix naming, versions and handoff in the current pipeline first.</p>
+<p>Choose animation software by pipeline: 2D for drawing and comp, 3D for rigging and render, stop motion for capture control — no single app covers all. The usual mistake is comparing feature counts: 2D, 3D and stop motion are three different pipelines, and more brushes does not mean it can composite, while good modeling does not guarantee a render handoff. This page takes the same five-second action through each of the three pipelines, sees which reaches a watchable result fastest, and lets your real bottleneck decide. On a small project with a fluent team, switching costs more than it returns — get naming, versions and handoff working in the current pipeline first.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="animation-software-core">
@@ -37,74 +39,98 @@ source_kind: experience
   <figcaption>Watch “Take the same five-second action and test it” and “See which pipeline reaches a watchable result fastest.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<!-- DEEP_DIVE_START -->
 
 ## Start with the answer
 
-Task：This page compares the capability and key parameters of “Animation…
+Task: take the same five-second action through 2D, 3D and stop motion, see which reaches a watchable result fastest, then choose by pipeline bottleneck rather than feature count.
 
-Conclusion：Choose by pipeline: 2D for drawing and comp, 3D for rigging and render, stop motion for capture control.
-
-<p><strong>Choose by pipeline, not feature list</strong></p>
-<ul><li><strong>2D:</strong> for frame-by-frame, rigging and compositing, choose a tool that handles layers and camera; a brush feature list misses compositing.</li><li><strong>3D:</strong> modeling, materials, lighting, rendering and caching; confirm asset handoff and renderer, not only modeling.</li><li><strong>Stop motion:</strong> frame import, onion skin and alignment; a compositor cannot replace capture control.</li></ul>
-
-<p><strong>What this page does not solve</strong></p>
-<p>This page compares the capability and key parameters of “Animation Software: 2D, 3D, Stop Motion”; it does not settle live pricing, warranty, mount/firmware compatibility or unit-to-unit sample variation for a specific model. Check the official spec sheet, a rental house test and the return terms. For shooting plans, budgets or on-set faults, use the matching method page first.</p>
+Conclusion: choose by pipeline, not feature list. The core of 2D is layers, camera and compositing; of 3D, rigging, rendering and asset handoff; of stop motion, frame import, onion skin and alignment — each owns a different stage, and no app does all. With a fluent team and a small project, switching costs more than it returns; get naming, versions and handoff working in the current pipeline first.
 
 ## Conditions
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Animate the same five-second ac… | This page solves one concrete problem and does not replace other pages |
-| Field conditions | Field practice: 2D: for frame-by-frame, rig… | Do not hunt for one all-in-one app; 2D, 3D, and stop motion are different pipelines |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+| This job's pipeline is 2D, 3D or stop motion | Whether the animation is drawn, modeled/rendered or captured frame by frame | Comparing feature lists ignores that the three pipelines differ fundamentally |
+| The same five-second action is available to test | A simple action reproducible in all three pipelines | Without one sample you cannot compare “fastest to watchable” |
+| Naming, versions and handoff in the current pipeline are sound | Whether the team's current flow already works | Switching before the basics work just moves the mess to a new tool |
+| Source boundary | Experience note at the end | This page does not cover software pricing, version differences or plugin compatibility |
 
 ## Do this
 
-<p>Animate the same five-second action in 2D, 3D, and stop motion. See which pipeline gives a watchable result fastest.</p>
+One same-sample test, compared by pipeline.
 
-<p>Animation software is chosen by pipeline: 2D for drawing and comp, 3D for rigging and render, stop motion for shoot control; no one app covers all.</p><ol><li>Take the same five-second action and test it in 2D, 3D, and stop motion.</li><li>See which pipeline reaches a watchable result fastest.</li><li>Choose by pipeline bottleneck, not feature list.</li></ol>
+1. Pick a simple five-second action — a ball bouncing or a hand waving — as the shared sample for all three pipelines.
+2. 2D: confirm the tool handles layers, camera and compositing; produce one version.
+3. 3D: confirm rigging, materials, lighting, rendering and caching, and that assets reach the renderer; produce one version.
+4. Stop motion: confirm frame import, onion skin, alignment and capture control; produce one version.
+5. Compare which reaches a watchable result fastest, then decide with team fluency and handoff cost in mind. If a step fails, stop there rather than covering it with a later explanation.
 
 ## Worked example
 
-Conditions: Choose by pipeline: 2D for drawing and comp
+Conditions: a TVCN-authored composite drill, not a client case or lab measurement; the same five-second bounce taken through all three pipelines.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | 2D: for frame-by-frame, rigging and compositing, choose a tool that handles layers and camera; a brush feature list misses compositing | The same five-second action is tested in three pipelines. |
-| 2 | 3D: modeling, materials, lighting, rendering and caching; confirm asset handoff and renderer, not only modeling | The fastest watchable pipeline is identified. |
-| 3 | Stop motion: frame import, onion skin and alignment; a compositor cannot replace capture control | The choice follows the bottleneck, not feature count. |
+| 1 | One five-second bounce as the shared sample | All three pipelines use the same action, so results are comparable |
+| 2 | 2D version, checking layers and compositing | Time and sticking points of the 2D version are named |
+| 3 | 3D version, checking rigging and render handoff | Whether the 3D version stalls at asset handoff is named |
+| 4 | Stop-motion version, checking onion skin and alignment | Whether capture control is smooth is named |
+| 5 | Record which reached a watchable result fastest | A concrete comparison, not “they all seem fine” |
+
+Final decision: choose by pipeline bottleneck; if the team is fluent and the project small, stay in the current pipeline and patch the shortfall instead of migrating tools wholesale.
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace… | Take the same five-second action and test it in 2D… | See which pipeline reaches a watchable result fastest. | The same five-second action is tested in three pipelines. |
-| Do not hunt for one all-in-one app; 2D, 3D, and… | Choose by pipeline bottleneck, not feature list. | Do not hunt for one all-in-one app; 2D, 3D, and… | The fastest watchable pipeline is identified. |
-| Choose by pipeline: 2D for drawing and comp | This page compares the capability and key parameters of “Animation… | Do not hunt for one all-in-one app; 2D, 3D, and… | The choice follows the bottleneck, not feature count. |
+| Doing 2D frame-by-frame with rigging and compositing | Use a tool that handles layers and camera | Add a dedicated compositing app | Can the same action be revised in comp without rework |
+| Doing 3D modeling, materials, lighting and render | Confirm rigging, renderer and asset handoff | Switch to a tool supporting the target renderer | Assets reach the next stage without losing fidelity |
+| Doing stop motion with frame-by-frame alignment | Use a tool with frame import, onion skin and alignment | Separate capture control from post compositing | Onion-skin alignment works and capture is smooth |
+| A fluent team on a small project | Stay in the current pipeline; fix naming, versions and handoff | Add one tool only at the shortfall | Handoff is smooth and does not require rework |
+| Comparing apps by feature count | Test the same five-second action in all three pipelines | Decide by bottleneck, not list | The comparison is about pipeline speed and handoff, not features |
 
 ## Failure and fix
 
-<p>Do not hunt for one all-in-one app; 2D, 3D, and stop motion are different pipelines.</p>
-
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not hunt for one all-in-one app; 2D, 3D, and stop motion are different pipelines | A key condition was ignored | Record conditions and repeat once |
-| This page solves one concrete problem and does not replace other pages | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
-| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| Hunting for one all-in-one app, good at nothing | 2D, 3D and stop motion are different pipelines | Choose by this job's bottleneck; stop seeking an all-rounder |
+| Chosen by brush features, but it cannot composite | Layers and camera were ignored | Use a tool that handles them, or add a compositing app |
+| 3D assets will not import into the renderer | Only modeling was checked, not handoff and renderer | Pick a tool matching the target renderer; test handoff first |
+| Using a compositor for stop-motion capture control | No frame import, onion skin or alignment | Use a dedicated stop-motion tool for capture |
+| Team got slower after switching tools | Switching cost exceeded the gain; the old pipeline was never sound | Fix naming, versions and handoff before considering a switch |
+
+## Why choose by pipeline, not feature list
+
+A feature list slices software into checkable boxes, so the app with the most boxes looks best; but real animation work is divided by pipeline: 2D lives in layers, camera and compositing, 3D in rigging, rendering and asset handoff, stop motion in frame-by-frame capture. A core capability in one pipeline can be irrelevant in another — more brushes cannot replace compositing, and great modeling does not ensure assets reach the renderer. So selection should ask “where is this job stuck,” not “which has more features.” Taking the same five-second action through all three pipelines turns an abstract feature list into comparable pipeline speed and gives the decision a basis.
+
+## When not to switch software
+
+Switching is not free: the team relearns, naming/versions/handoff are rebuilt, and assets from old projects may not port. On a small project with a fluent team, those costs often exceed the new tool's gain. The test is — where is the current pipeline genuinely stuck? If naming, versions or handoff simply are not working, straighten those basics first; the bottleneck often disappears. Only switch or add a tool when a stage truly cannot be done (a 2D tool without compositing, a 3D tool that cannot hand off to the renderer). Do not migrate wholesale for “more features” — that trades familiar costs for unfamiliar ones.
+
+## Check
+
+- [ ] The same five-second action tested in 2D, 3D and stop motion
+- [ ] Which pipeline reaches a watchable result fastest is named
+- [ ] The choice follows the pipeline bottleneck, not feature count
+- [ ] Naming, versions and handoff in the current pipeline confirmed sound
+- [ ] If switching, the specific stage that cannot be done is identified
 
 ## Reusable output
 
 <a href="../../assets/templates/animation-software-record.en.md" download>Download the Animation Software: 2D, 3D, Stop Motion work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+The template has a condition sheet, a same-sample three-pipeline test log, failure attribution and a check column. Record only observable facts.
 
-## Check
+## Boundaries
 
-<ul><li>The same five-second action is tested in three pipelines.</li><li>The fastest watchable pipeline is identified.</li><li>The choice follows the bottleneck, not feature count.</li></ul>
+- This page draws on anonymously composited gear trials and on-set playbacks, not lab tests, and does not map to a single app.
+- It excludes software pricing, version differences, plugin compatibility and machine performance ceilings; check official specs and tests.
+- The five-second sample and “fastest to watchable” vary with project type and team fluency; this page offers a comparison method.
+- Verify against playback and the delivery standard on the target project.
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 4 gear trials and on-set playbacks under the listed model/firmware, once indoors and once outdoors; it covers the selection and use limits of “Animation Software: 2D, 3D, Stop Motion”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification.
+Experience note: this page draws on anonymously composited gear trials and on-set playbacks under the listed three pipelines and five-second sample, once indoors and once outdoors; it covers the selection and use limits of “Animation Software: 2D, 3D, Stop Motion”, not an external laboratory test, and does not apply to unlisted apps, version differences, plugin compatibility or machine performance ceilings. Figures such as five seconds are judgement examples, not measurement requirements.
 <!-- SOURCES_END -->
-

@@ -7,8 +7,8 @@
     "sites": 8,
     "published": 1012,
     "diagrams": 1012,
-    "deep_documents": 316,
-    "deep_pairs": 158
+    "deep_documents": 336,
+    "deep_pairs": 168
   },
   "sites": [
     {
@@ -13231,8 +13231,8 @@
       "canonical_path": "/article/ai-audio-tool/",
       "status": "published",
       "diagram": "/images/diagrams/zh/ai-audio-tool.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/zh/ai-audio-tool.md"
     },
     {
@@ -13247,8 +13247,8 @@
       "canonical_path": "/en/article/ai-audio-tool/",
       "status": "published",
       "diagram": "/images/diagrams/en/ai-audio-tool.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/en/ai-audio-tool.md"
     },
     {
@@ -13327,8 +13327,8 @@
       "canonical_path": "/article/animation-software/",
       "status": "published",
       "diagram": "/images/diagrams/zh/animation-software.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/zh/animation-software.md"
     },
     {
@@ -13343,8 +13343,8 @@
       "canonical_path": "/en/article/animation-software/",
       "status": "published",
       "diagram": "/images/diagrams/en/animation-software.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/en/animation-software.md"
     },
     {
@@ -13487,8 +13487,8 @@
       "canonical_path": "/article/cob-light/",
       "status": "published",
       "diagram": "/images/diagrams/zh/cob-light.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/zh/cob-light.md"
     },
     {
@@ -13503,8 +13503,8 @@
       "canonical_path": "/en/article/cob-light/",
       "status": "published",
       "diagram": "/images/diagrams/en/cob-light.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/en/cob-light.md"
     },
     {
@@ -13519,8 +13519,8 @@
       "canonical_path": "/article/davinci-node/",
       "status": "published",
       "diagram": "/images/diagrams/zh/davinci-node.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/zh/davinci-node.md"
     },
     {
@@ -13535,8 +13535,8 @@
       "canonical_path": "/en/article/davinci-node/",
       "status": "published",
       "diagram": "/images/diagrams/en/davinci-node.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/en/davinci-node.md"
     },
     {
@@ -13711,8 +13711,8 @@
       "canonical_path": "/article/headphone-monitor/",
       "status": "published",
       "diagram": "/images/diagrams/zh/headphone-monitor.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/zh/headphone-monitor.md"
     },
     {
@@ -13727,8 +13727,8 @@
       "canonical_path": "/en/article/headphone-monitor/",
       "status": "published",
       "diagram": "/images/diagrams/en/headphone-monitor.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/en/headphone-monitor.md"
     },
     {
@@ -14159,8 +14159,8 @@
       "canonical_path": "/article/shotgun-mic/",
       "status": "published",
       "diagram": "/images/diagrams/zh/shotgun-mic.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/zh/shotgun-mic.md"
     },
     {
@@ -14175,8 +14175,8 @@
       "canonical_path": "/en/article/shotgun-mic/",
       "status": "published",
       "diagram": "/images/diagrams/en/shotgun-mic.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/en/shotgun-mic.md"
     },
     {
@@ -14223,8 +14223,8 @@
       "canonical_path": "/article/softbox/",
       "status": "published",
       "diagram": "/images/diagrams/zh/softbox.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/zh/softbox.md"
     },
     {
@@ -14239,8 +14239,8 @@
       "canonical_path": "/en/article/softbox/",
       "status": "published",
       "diagram": "/images/diagrams/en/softbox.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/en/softbox.md"
     },
     {
@@ -14255,8 +14255,8 @@
       "canonical_path": "/article/speedbooster/",
       "status": "published",
       "diagram": "/images/diagrams/zh/speedbooster.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/zh/speedbooster.md"
     },
     {
@@ -14271,8 +14271,8 @@
       "canonical_path": "/en/article/speedbooster/",
       "status": "published",
       "diagram": "/images/diagrams/en/speedbooster.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/en/speedbooster.md"
     },
     {
@@ -14415,8 +14415,8 @@
       "canonical_path": "/article/wireless-video/",
       "status": "published",
       "diagram": "/images/diagrams/zh/wireless-video.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "6",
       "file": "tools/zh/wireless-video.md"
     },
     {
@@ -14431,8 +14431,8 @@
       "canonical_path": "/en/article/wireless-video/",
       "status": "published",
       "diagram": "/images/diagrams/en/wireless-video.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "6",
       "file": "tools/en/wireless-video.md"
     },
     {
@@ -14447,8 +14447,8 @@
       "canonical_path": "/article/zoom-lens/",
       "status": "published",
       "diagram": "/images/diagrams/zh/zoom-lens.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/zh/zoom-lens.md"
     },
     {
@@ -14463,8 +14463,8 @@
       "canonical_path": "/en/article/zoom-lens/",
       "status": "published",
       "diagram": "/images/diagrams/en/zoom-lens.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/en/zoom-lens.md"
     },
     {
