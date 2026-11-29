@@ -24,8 +24,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Post Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [post.color.lut, post.delivery.mastering, shoot.camera.composition]
 depth: deep
 deep_minutes: 5
@@ -47,6 +47,45 @@ source_kind: sourced
   <figcaption>Watch “Mix to the platform target, commonly -14 LUFS.” and “Set true peak at -1 dB and leave”; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Loudness: Platform Target and True Peak into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Deliver to the platform's loudness target and leave true-peak headroom. Loud is not good. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Platforms often target -14 LUFS… | Louder is not better. Maxing music and relying on captions for dialogue may grab attention, but nobody finishes the film. If dialogue is unclear, go back to the mix, not the master fader |
+| Field conditions | Field practice: Mix to the platform target,… | Do not treat loudness as competition; a flattened limiter makes dialogue tiring |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Mix to the platform target, commonly -14 LUFS | The action can be restated and its basis identified |
+| 2 | Set true peak at -1 dB and leave another 0.5 to 1 dB of margin | The action can be restated and its basis identified |
+| 3 | Do not slam the limiter; go back to dialogue and dynamics | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/loudness-record.en.md" download>Download the Loudness: Platform Target and True Peak work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">Dialogue first, platform target, true-peak headroom</h2><p>Targets differ by platform; check the current spec before delivery. If one master goes to several platforms, export separate versions rather than one universal file.</p><h2 id="section-2">Limits</h2><p>Louder is not better. Maxing music and relying on captions for dialogue may grab attention, but nobody finishes the film. If dialogue is unclear, go back to the mix, not the master fader.</p></section><section><h2 id="section-3">On set</h2><p>Platforms often target -14 LUFS with a -1 dB true peak. Mix to the target, leave 0.5 to 1 dB headroom, and do not slam the limiter.</p></section><section><h2 id="section-4">Do this</h2><p>Deliver to the platform loudness target and leave true-peak headroom. Loud is not better.</p><ol><li>Mix to the platform target, commonly -14 LUFS.</li><li>Set true peak at -1 dB and leave another 0.5 to 1 dB of margin.</li><li>Do not slam the limiter; go back to dialogue and dynamics.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not treat loudness as competition; a flattened limiter makes dialogue tiring.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Integrated loudness sits near the platform target, not guessed by ear.</li><li><strong>2.</strong> True peak stays at or below -1 dB with no continuous red.</li><li><strong>3.</strong> Dialogue stays clear and music or ambience does not flatten the dynamics.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Integrated loudness sits near the platform tar…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“True peak stays at or below -1 dB with no cont…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not treat loudness as competition; a flattened limiter makes dialogue tiring.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only “Mix to the platform target, commonly -14 LUFS.”. Note one timecode and one difference before keeping it.</p></section>
 <h2>Check</h2><ul><li>Integrated loudness sits near the platform target, not guessed by ear.</li><li>True peak stays at or below -1 dB with no continuous red.</li><li>Dialogue stays clear and music or ambience does not flatten the dynamics.</li></ul>
 

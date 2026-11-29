@@ -23,8 +23,8 @@ depth: deep
 deep_minutes: 8
 authors:
 - TVCN Editorial
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [story.deep.deep-scene-engine, story.screenplay.monologue, shoot.movement.handheld]
 verified: 2026-11-26
 source_kind: sourced
@@ -40,6 +40,45 @@ sources:
   <figcaption>Look for want, action, obstacle and cost in the image. A scene carried by expressions and voice-over is not a silent scene.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn The Silent Scene: Tell It Without Dialogue into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Removing lines is not a silent scene. Silence needs want, action, obstacle and cost so information becomes a visible change. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Confirm gear, scene and accepta… | Silent scenes are not for every format. Information-heavy explainers, comedies built on verbal wit and passages needing complex backstory still need dialogue. Silence is not the absence of sound either: room tone, steps, doors and breath must be built, or the scene feels like it is missing a layer |
+| Field conditions | Field practice: The audience can name the w… | Conclusions may fail when conditions change |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | The audience can name the want: not “he is sad” but “he wants the coworker to accept him” or “he wants the call from home” | The action can be restated and its basis identified |
+| 2 | The action meets resistance: the lunchbox is taken, the phone does not ring, the name is painted over. Without resistance, the action is only a procedure | The action can be restated and its basis identified |
+| 3 | The ending changes: what he starts doing, he stops doing; the audience sees a decision, not a sequence of tasks | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/deep-silent-scene-record.en.md" download>Download the The Silent Scene: Tell It Without Dialogue work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 
 <section><h2 id="section-1">On location</h2><p>A two-minute short follows a mover who does not speak the local language. The draft has eight voice-over lines explaining that he is lonely, wants to belong and misses his family. The director removes all of them and keeps three actions: he puts a coworker's lunchbox in the fridge, waits by the door for a call that will not come, writes his name on a box and rubs it out.</p></section>
 <section><h2 id="section-2">What to look for</h2><ul><li><strong>The audience can name the want:</strong> not “he is sad” but “he wants the coworker to accept him” or “he wants the call from home”.</li><li><strong>The action meets resistance:</strong> the lunchbox is taken, the phone does not ring, the name is painted over. Without resistance, the action is only a procedure.</li><li><strong>The ending changes:</strong> what he starts doing, he stops doing; the audience sees a decision, not a sequence of tasks.</li></ul></section>

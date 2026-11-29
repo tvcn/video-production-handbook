@@ -23,8 +23,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Shoot Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [shoot.virtual-production.led-virtual-production, shoot.virtual-production.led-volume, post.color.color]
 source_kind: sourced
 sources:
@@ -40,6 +40,45 @@ sources:
   <figcaption>Watch “Place the hard source to the side so” and “Watch whether the shadow cuts across an eye”; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Hard Light: The Shadow Is the Shape into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Hard light is not ugly; shadows shape the space. The problem is usually that the shadow lands in the wrong place. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Use the hard source as a side l… | Hard is not “no lighting.” It needs more precise placement and control; a wrong shadow direction looks like an accident |
+| Field conditions | Field practice: Place the hard source to th… | Do not fire hard light straight into the face; the shadow becomes a stain on the skin |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Place the hard source to the side so the shadow falls on the wall or background | The action can be restated and its basis identified |
+| 2 | Watch whether the shadow cuts across an eye or the mouth | The action can be restated and its basis identified |
+| 3 | If it hits a feature, move the lamp or actor ten centimeters and shoot again | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/hard-light-record.en.md" download>Download the Hard Light: The Shadow Is the Shape work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">Hard light is read at the shadow edge</h2><p>Hard light suits power, conflict and texture. On faces, watch nose and eye-socket shadows; use a small bounce if needed.</p><h2 id="section-2">Limits</h2><p>Hard is not “no lighting.” It needs more precise placement and control; a wrong shadow direction looks like an accident.</p></section><section><h2 id="section-3">On set</h2><p>Use the hard source as a side light and watch where the shadow lands. If it cuts across an eye or the mouth, move the lamp or the actor by ten centimeters.</p></section><section><h2 id="section-4">Do this</h2><p>Hard light is not “ugly”; it divides space with shadow. The usual problem is a shadow in the wrong place. Use it as side light and watch the edge.</p><ol><li>Place the hard source to the side so the shadow falls on the wall or background.</li><li>Watch whether the shadow cuts across an eye or the mouth.</li><li>If it hits a feature, move the lamp or actor ten centimeters and shoot again.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not fire hard light straight into the face; the shadow becomes a stain on the skin.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The shadow falls on the background or wall and becomes part of the composition.</li><li><strong>2.</strong> Eyes and mouth are not cut by shadow and features remain readable.</li><li><strong>3.</strong> The fix moved the lamp or actor ten centimeters instead of swapping in a softbox.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The shadow falls on the background or wall and…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Eyes and mouth are not cut by shadow and featu…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not fire hard light straight into the face; the shadow becomes a stain on the skin.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only “Place the hard source to the side so”. Compare highlights, skin and background; keep the one that is editable.</p></section>
 <h2>Check</h2><ul><li>The shadow falls on the background or wall and becomes part of the composition.</li><li>Eyes and mouth are not cut by shadow and features remain readable.</li><li>The fix moved the lamp or actor ten centimeters instead of swapping in a softbox.</li></ul>
 

@@ -24,8 +24,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Tools Desk
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [tools.capability.headphone-monitor, tools.guide.jelly-fix, shoot.movement.handheld]
 source_kind: experience
 ---
@@ -37,6 +37,45 @@ source_kind: experience
   <figcaption>Watch “Press the chest against the camera back and” and “Support the lens with the left hand as”; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Handheld Brace: Three Contact Points into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Find three contact points: chest, shoulder, elbow; three points stabilize the frame. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Use three contact points: the c… | Handheld is not “as stable as possible.” A frozen frame looks like a tripod and loses presence; keep some breath, but no vertical bouncing |
+| Field conditions | Field practice: Feet shoulder-width, knees… | Do not hold the camera at arm's length; two contact points fail within ten seconds |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Feet shoulder-width, knees soft. When moving, step first and let the body follow; do not swing from the waist | The action can be restated and its basis identified |
+| 2 | Hold your breath for the first 3–5 seconds, not the whole take; breathe between actions on a long shot | The action can be restated and its basis identified |
+| 3 | Wide is steadier than long. Without stabilization, stay under 35mm and at 1/50 or faster | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/handheld-brace-record.en.md" download>Download the Handheld Brace: Three Contact Points work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">Lock the elbows before discussing breath</h2><p>Wide is steadier than long. With a long lens, brace on a wall, table or knee rather than muscle.</p><h2 id="section-2">Limits</h2><p>Handheld is not “as stable as possible.” A frozen frame looks like a tripod and loses presence; keep some breath, but no vertical bouncing.</p><h2 id="section-3">Three contact points for handheld</h2>
 <p>Handheld instability is usually not arm strength; it is the absence of a triangle. Tuck both elbows against the ribs, rest the camera on the chest, and tension the strap as the third point.</p>
 <ol><li>Feet shoulder-width, knees soft. When moving, step first and let the body follow; do not swing from the waist.</li><li>Hold your breath for the first 3–5 seconds, not the whole take; breathe between actions on a long shot.</li><li>Wide is steadier than long. Without stabilization, stay under 35mm and at 1/50 or faster.</li></ol>

@@ -24,8 +24,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Animation Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [animation.stop-motion.stop-motion, animation.stop-motion.stop-motion-motion-blur, formats.documentary.documentary-template]
 source_kind: sourced
 sources:
@@ -42,6 +42,45 @@ sources:
   <figcaption>Watch “Draw four key poses: contact, down, passing, airborne.” and “Roll the foot from heel to toe.”; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Run Cycle: Feet and Center of Gravity into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Set the center of gravity and footfall order before arms; wrong feet make the whole body float. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Draw four key poses: contact, d… | Running is not fast walking. Walking always has a foot down; running has flight. Speed up a walk cycle and it becomes race-walking |
+| Field conditions | Field practice: Draw four key poses: contac… | Do not fix arms first; sliding feet make even smooth arms look floaty |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Draw four key poses: contact, down, passing, airborne | The action can be restated and its basis identified |
+| 2 | Roll the foot from heel to toe | The action can be restated and its basis identified |
+| 3 | Keep vertical travel within one head height, then fix arms | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/run-cycle-record.en.md" download>Download the Run Cycle: Feet and Center of Gravity work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">Run cycles start at the contact frame</h2><p>Check in side view: head bounce, hip sway, arms opposing legs. If one is wrong, the cycle is unstable.</p><h2 id="section-2">Limits</h2><p>Running is not fast walking. Walking always has a foot down; running has flight. Speed up a walk cycle and it becomes race-walking.</p></section><section><h2 id="section-3">On set</h2><p>Draw four key poses: contact, down, pass, and airborne. Roll the foot heel to toe and keep the hips within one head height.</p></section><section><h2 id="section-4">Do this</h2><p>A run cycle fixes weight and foot contact before arms; wrong feet make the whole body float.</p><ol><li>Draw four key poses: contact, down, passing, airborne.</li><li>Roll the foot from heel to toe.</li><li>Keep vertical travel within one head height, then fix arms.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not fix arms first; sliding feet make even smooth arms look floaty.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> All four key poses read: contact, down, passing, airborne.</li><li><strong>2.</strong> The planted foot rolls heel to toe instead of sliding flat.</li><li><strong>3.</strong> Vertical travel stays within one head and the loop does not float.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“All four key poses read: contact, down, passin…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The planted foot rolls heel to toe instead of…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not fix arms first; sliding feet make even smooth arms look floaty.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “Roll the foot from heel to toe.”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p></section>
 <h2>Check</h2><ul><li>All four key poses read: contact, down, passing, airborne.</li><li>The planted foot rolls heel to toe instead of sliding flat.</li><li>Vertical travel stays within one head and the loop does not float.</li></ul>
 

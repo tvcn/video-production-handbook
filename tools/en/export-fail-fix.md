@@ -23,8 +23,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Tools Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [tools.tutorial.export-h264, tools.tutorial.export-prores, shoot.camera.axis-line]
 depth: deep
 deep_minutes: 7
@@ -42,6 +42,45 @@ sources:
   <figcaption>Watch “Read the exact error and note the time” and “Failure at the start points to codec, path,”; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Export Failure Fix: Codec, Disk, Permission into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Check codec, disk space, and permissions; only then rebuild the project. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Check the codec, disk space, pe… | A successful export is not a correct file. Open the result and play three points for black frames, freezes, audio dropouts and captions; a finished progress bar is not enough |
+| Field conditions | Field practice: Read the exact error and no… | Do not reinstall the software on the first failure; locate the variable first. Regional note for US / UK / EU readers This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Voltage, plug, warranty, import duty and radio certification differ by market; check the local spec sheet before ordering gear or batteries |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Read the exact error and note the time and percentage where it fails | The action can be restated and its basis identified |
+| 2 | Failure at the start points to codec, path, or permissions; failure at a fixed point points to media or fonts | The action can be restated and its basis identified |
+| 3 | Use a short English path, keep twice the space, and export in sections | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/export-fail-fix-record.en.md" download>Download the Export Failure Fix: Codec, Disk, Permission work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">Find the failing step before reinstalling</h2><p>Copy the project, export to a local disk with a short filename. If it passes, the issue is path or permission, not the project.</p><h2 id="section-2">Limits</h2><p>A successful export is not a correct file. Open the result and play three points for black frames, freezes, audio dropouts and captions; a finished progress bar is not enough.</p></section><section><h2 id="section-3">On set</h2><p>Check the codec, disk space, permissions, and fonts. Change the output path, rebuild the project, and eliminate one item at a time.</p></section><section><h2 id="section-4">Do this</h2><p>Export failure: classify it as codec, disk, permission, media, or resources. Change one variable at a time.</p><ol><li>Read the exact error and note the time and percentage where it fails.</li><li>Failure at the start points to codec, path, or permissions; failure at a fixed point points to media or fonts.</li><li>Use a short English path, keep twice the space, and export in sections.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not reinstall the software on the first failure; locate the variable first.</p></section><aside class="regional-note"><p><strong>Regional note for US / UK / EU readers</strong></p><p>This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Voltage, plug, warranty, import duty and radio certification differ by market; check the local spec sheet before ordering gear or batteries.</p></aside><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The exact error and failure point are recorded.</li><li><strong>2.</strong> Codec, path, permissions, media, and fonts were checked as categories.</li><li><strong>3.</strong> A short English path, twice the space, and sectioned export were tested.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The exact error and failure point are recorded”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Codec, path, permissions, media, and fonts wer…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not reinstall the software on the first failure; locate the variable first.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “Read the exact error and note the time”. Record two numbers: what you need and what the gear actually gives.</p></section>
 <h2>Check</h2><ul><li>The exact error and failure point are recorded.</li><li>Codec, path, permissions, media, and fonts were checked as categories.</li><li>A short English path, twice the space, and sectioned export were tested.</li></ul>
 

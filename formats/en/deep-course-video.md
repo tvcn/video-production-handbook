@@ -23,8 +23,8 @@ depth: deep
 deep_minutes: 8
 authors:
 - TVCN Editorial
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [formats.tutorial.tutorial-structure, formats.tutorial.tutorial-breakdown, story.story.short-film-economy]
 verified: 2026-11-26
 source_kind: sourced
@@ -40,6 +40,40 @@ sources:
   <figcaption>Check whether goal, demonstration, practice and check all appear. A course that only talks lets the learner remember, not do.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Confirm gear, scene and accepta… | This structure suits skill courses: camera, editing, sound, software. It is not for pure theory, history or conceptual courses, which need argument and reading. A course video also cannot replace a full curriculum: it owns one action, not a semester of ability. Complex skills split into lessons, one action each |
+| Field conditions | Field practice: Doable goal: “understand ex… | Conclusions may fail when conditions change |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Doable goal: “understand exposure” cannot be checked; “open the waveform on your camera and adjust one stop” can | The action can be restated and its basis identified |
+| 2 | Practice inside the video: does the video ask the learner to pause and do it once? Without practice, information only passes through the eyes | The action can be restated and its basis identified |
+| 3 | Specific error demo: not “do not overexpose” but “when the highlight hits the top, which part of the waveform turns red” | The action can be restated and its basis identified |
+| 4 | Checkable result: the learner can say pass or fail without waiting for the teacher | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/deep-course-video-record.en.md" download>Download the Course Video: Make Them Learn, Not Just Finish work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 
 <section><h2 id="section-1">On location</h2><p>A five-lesson photography course, twelve minutes each, covers exposure triangle, white balance, composition, sound and editing. The teacher is thorough and the slides are handsome. Learners finish and submit overexposed frames. Follow-up finds they know “protect the highlights” but do not know which button on their camera shows the waveform.</p></section>
 <section><h2 id="section-2">What to look for</h2><ul><li><strong>Doable goal:</strong> “understand exposure” cannot be checked; “open the waveform on your camera and adjust one stop” can.</li><li><strong>Practice inside the video:</strong> does the video ask the learner to pause and do it once? Without practice, information only passes through the eyes.</li><li><strong>Specific error demo:</strong> not “do not overexpose” but “when the highlight hits the top, which part of the waveform turns red”.</li><li><strong>Checkable result:</strong> the learner can say pass or fail without waiting for the teacher.</li></ul></section>

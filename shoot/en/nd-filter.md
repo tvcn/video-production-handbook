@@ -23,8 +23,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Shoot Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [shoot.lighting.night-interior, shoot.safety.permit, post.color.color]
 depth: deep
 deep_minutes: 5
@@ -43,6 +43,45 @@ sources:
   <figcaption>Watch “At noon, f/2.8, ISO 100, start with a” and “If shutter is still above 1/50, add 3”; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn ND Filter: Wide Open in Daylight into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: An ND filter does not darken a picture; it lets you stay wide open in daylight and keep your depth. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: At noon, f/2.8, ISO 100, start… | ND is not a substitute for stopping down. It matters when you need F1.4; at F8, stop the lens first and then consider ND |
+| Field conditions | Field practice: At noon, f/2.8, ISO 100, st… | Do not add ND and leave aperture or shutter uncorrected; do not crank a variable ND to its darkest setting |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | At noon, f/2.8, ISO 100, start with a 6-stop ND | The action can be restated and its basis identified |
+| 2 | If shutter is still above 1/50, add 3 stops until it returns to target | The action can be restated and its basis identified |
+| 3 | With a variable ND, start at the lightest setting and increase gradually to avoid cross patterns | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/nd-filter-record.en.md" download>Download the ND Filter: Wide Open in Daylight work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">Calculate ND stops, then check IR</h2><p>Strong ND can cause IR cast, turning black fabric purple. Use IR-suppressed ND or shoot a color chart comparison.</p><h2 id="section-2">Limits</h2><p>ND is not a substitute for stopping down. It matters when you need F1.4; at F8, stop the lens first and then consider ND.</p></section><section><h2 id="section-3">On set</h2><p>At noon, f/2.8, ISO 100, start with a 6-stop ND. If the shutter is still above 1/50, add 3 stops. On a variable ND, twist to the lightest setting first to avoid the cross pattern.</p></section><section><h2 id="section-4">Do this</h2><p>ND is not about darkening the image; it lets you hold a wide aperture and shallow depth in daylight. Set shutter and aperture first, then calculate the stops.</p><ol><li>At noon, f/2.8, ISO 100, start with a 6-stop ND.</li><li>If shutter is still above 1/50, add 3 stops until it returns to target.</li><li>With a variable ND, start at the lightest setting and increase gradually to avoid cross patterns.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not add ND and leave aperture or shutter uncorrected; do not crank a variable ND to its darkest setting.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> At wide aperture in daylight, shutter stays near 1/50 and depth of field is not sacrificed.</li><li><strong>2.</strong> The variable ND shows no cross pattern or color shift.</li><li><strong>3.</strong> Highlights are protected without underexposing the whole frame.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“At wide aperture in daylight, shutter stays ne…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The variable ND shows no cross pattern or colo…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not add ND and leave aperture or shutter uncorrected; do not crank a variable ND to its darkest setting.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only “At noon, f/2.8, ISO 100, start with a”. Compare highlights, skin and background; keep the one that is editable.</p></section>
 <h2>Check</h2><ul><li>At wide aperture in daylight, shutter stays near 1/50 and depth of field is not sacrificed.</li><li>The variable ND shows no cross pattern or color shift.</li><li>Highlights are protected without underexposing the whole frame.</li></ul>
 

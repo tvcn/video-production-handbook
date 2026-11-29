@@ -23,8 +23,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Tools Desk
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [tools.tutorial.slider-shot, tools.capability.softbox, shoot.camera.composition]
 source_kind: experience
 ---
@@ -36,6 +36,47 @@ source_kind: experience
   <figcaption>Watch “Put a cup of water on the slider” and “Play back for wheel noise.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Put a cup of water on the slide… | This page solves one concrete problem and does not replace other pages |
+| Field conditions | Field practice: Length and payload: choose… | Do not shove the slider with your wrist; a sharp start moves both cup and frame |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Length and payload: choose by the heaviest rig; longer rails are harder to level. Confirm the shot distance, do not buy the longest | The action can be restated and its basis identified |
+| 2 | Start, stop and friction: it should start evenly and stop without shake; too much or too little drag makes the move look wrong | The action can be restated and its basis identified |
+| 3 | Noise and setup: joints, wheels and legs must be quiet; on an interior dialogue scene, slider noise gets recorded | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Failure and fix
+
+| Symptom | Real cause | Fix |
+|---|---|---|
+| Do not shove the slider with your wrist; a sharp start moves both cup and frame | A key condition was ignored | Record conditions and repeat once |
+| This page solves one concrete problem and does not replace other pages | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
+| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+
+## Reusable output
+
+<a href="../../assets/templates/slider-record.en.md" download>Download the Slider: Start and Stop Quietly work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">What to compare first</h2><ul><li><strong>Length and payload:</strong> choose by the heaviest rig; longer rails are harder to level. Confirm the shot distance, do not buy the longest.</li><li><strong>Start, stop and friction:</strong> it should start evenly and stop without shake; too much or too little drag makes the move look wrong.</li><li><strong>Noise and setup:</strong> joints, wheels and legs must be quiet; on an interior dialogue scene, slider noise gets recorded.</li></ul></section><section><h2 id="section-3">On set</h2><p>Put a cup of water on the slider and start and stop slowly. Listen for wheel noise; if it reaches dialogue, add a towel or silent wheels.</p></section><section><h2 id="section-4">Do this</h2><p>A slider exposes starts and stops; ease in, travel evenly, ease out, and keep wheel noise out of dialogue.</p><ol><li>Put a cup of water on the slider and start and stop slowly.</li><li>Play back for wheel noise.</li><li>If it reaches dialogue, lay a towel or switch to silent wheels.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not shove the slider with your wrist; a sharp start moves both cup and frame.</p></section>
 <h2>Check</h2><ul><li>The cup test shows no spill or visible jolt at start and stop.</li><li>Playback reveals whether wheel noise reaches dialogue.</li><li>A towel or silent wheels are used with a comparison when noise exists.</li></ul>
 

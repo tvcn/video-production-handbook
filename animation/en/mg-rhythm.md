@@ -24,8 +24,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Animation Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [animation.motion-graphics.mg-transition, animation.motion-graphics.mg-typography, formats.brand.brand-film]
 source_kind: sourced
 sources:
@@ -41,6 +41,45 @@ sources:
   <figcaption>Watch “Put the music waveform on the timeline and” and “Place one keyframe on each accent.”; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Motion Rhythm: Music Beats and Frames into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Land music hits on frames before easing. Miss the hit and smoothness is still chaos. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Put the music waveform on the t… | Faster is not better. With dense information, one beat of rest beats ten animations; the viewer needs time to read |
+| Field conditions | Field practice: One subject on the accent;… | Do not animate first and add music later; misaligned hits make even smooth easing messy |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | One subject on the accent; weak beats use position or opacity, not scale | The action can be restated and its basis identified |
+| 2 | Leave 4–6 frames of stillness after each move. More than two seconds of constant motion tires the eye | The action can be restated and its basis identified |
+| 3 | Match transitions by shape or position, not a plugin. The plugin steals the message | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/mg-rhythm-record.en.md" download>Download the Motion Rhythm: Music Beats and Frames work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">Rhythm comes from grouping, not constant motion</h2><p>Test at two, four and six seconds; if everything enters on one beat, it looks like an explosion.</p><h2 id="section-2">Limits</h2><p>Faster is not better. With dense information, one beat of rest beats ten animations; the viewer needs time to read.</p><h2 id="section-3">Motion rhythm: map the music, then choose what moves</h2>
 <p>MG is not “every beat moves.” Split the track into 4–8 bars, mark accents and pauses, then choose one element. If everything moves, nothing reads.</p>
 <ol><li>One subject on the accent; weak beats use position or opacity, not scale.</li><li>Leave 4–6 frames of stillness after each move. More than two seconds of constant motion tires the eye.</li><li>Match transitions by shape or position, not a plugin. The plugin steals the message.</li></ol>

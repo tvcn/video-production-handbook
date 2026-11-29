@@ -21,8 +21,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN 工具组
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [tools.tutorial.sync-multicam, tools.test.test-protocols, shoot.camera.composition]
 verified: 2026-11-23
 source_kind: sourced
@@ -39,6 +39,28 @@ sources:
   <figcaption>看“存 UTF-8”和“时间轴精确到毫秒”两处，判断这个参数能不能对应到一个具体的拍摄问题。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## 先看结论
+
+任务：把「」转成一次可执行的工作判断，而不是停留在参数或名词。
+
+结论： 先看它解决什么问题，再按步骤复现一次，最后用验收清单判断是否可用。
+
+
+## 适用条件
+
+| 输入/条件 | 从哪里确认 | 不适用或常见错误 |
+|---|---|---|
+| 核心用途 | 摘要与现场说明：存 UTF-8，时间轴精确到毫秒；每条不超过 2 行、每行 1… | 本页只解决「SRT 字幕：编码、时间轴、标点」这一个问题；不替代 多机位同步：时间码与手动、测试协议库：十项现场可复现测试、构图：先让观众知道看哪里。如果现场问题属于后者，先读对应页，不要在本页继续加参数。 ## 参考与延伸阅读 - [S68] [W3C：WebVTT](https://www.w3.org/TR/webvtt1/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（WebVTT 字幕格式，不是平台审核规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 - [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171) — 2026-11-26 访问。用于核对「怎么做」一节的术语/方法/规则（YouTube 上传编码建议，不是创作标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试 |
+| 现场条件 | 现场做法：存 UTF-8 | 现场条件变化时结论可能失效 |
+| 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
+
+## 可复用产出
+
+<a href="../../assets/templates/subtitle-srt-record.zh.md" download>下载SRT 字幕：编码、时间轴、标点工作记录模板（Markdown）</a>
+
+模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
+
 <section><h2 id="section-1">现场</h2><p>存 UTF-8，时间轴精确到毫秒；每条不超过 2 行、每行 16 字。</p></section><section><h2 id="section-2">怎么做</h2><ol><li>存 UTF-8。</li><li>时间轴精确到毫秒。</li><li>每条不超过 2 行、每行 16 字。</li></ol></section><section></section><section><h2 id="section-4">三种原因</h2><p>针对“SRT 字幕：编码、时间轴、标点”，先按三个方向排查；每次只改一个变量，改完录 30 秒对比，看变化跟着哪个环节走。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>原因</th><th>现场信号</th><th>5 分钟验证</th></tr></thead><tbody><tr><td>编码不对</td><td>UTF-8 被保存成 GBK，平台显示乱码</td><td>用 UTF-8 无 BOM 导出</td></tr><tr><td>时间轴漂移</td><td>帧率或起始时间错，越到后面越不同步</td><td>按帧率换算并用播放器核对</td></tr><tr><td>行长/标点</td><td>一行太长、标点全角/半角混用，读起来断气</td><td>每行 12–16 字，最多两行</td></tr></tbody></table></div></section><section><h2 id="section-5">现场诊断</h2><ol><li>用文本编辑器确认编码是 UTF-8，不要用系统默认。</li><li>在目标播放器里从头到尾看一遍，记录第一处漂移。</li><li>把最长一行数出来；超过 16 字就拆。</li></ol></section><section><h2 id="section-6">修法</h2><p>SRT 是最简单的字幕格式，也最容易在编码、帧率和行长上翻车。先保证能读，再谈翻译。</p><ol><li>统一 UTF-8 无 BOM；不要用 Word 保存。</li><li>时间轴按项目帧率换算，首句和末句都要核。</li><li>每行 12–16 字，最多两行；一行不要断在词中间。</li><li>标点用中文全角或英文半角统一，不要混。</li></ol></section><section><h2 id="section-7">失败案例</h2><p>处理“SRT 字幕：编码、时间轴、标点”时，下面三种做法会更糟；先选一个替换动作，别同时改三个变量。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>失败做法</th><th>为什么会更糟</th><th>替换动作</th></tr></thead><tbody><tr><td>机翻直接上</td><td>语序和术语错，观众读不懂</td><td>至少人工过一遍</td></tr><tr><td>一行塞满</td><td>观众读不完，字幕挡住画面</td><td>拆成两行</td></tr><tr><td>时间轴重叠</td><td>两条字幕同时出现</td><td>检查起止时间</td></tr></tbody></table></div></section><section><h2 id="section-8">验收表</h2><p>验收不是“感觉好了”，是这四项都能指认、能回放、能记录。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>验收项</th><th>通过线</th><th>记录</th></tr></thead><tbody><tr><td>编码</td><td>UTF-8 无 BOM，平台不乱码</td><td>文本编辑器</td></tr><tr><td>同步</td><td>首句/末句误差不超过 1 帧</td><td>播放器核对</td></tr><tr><td>行长</td><td>每行不超过 16 字，最多两行</td><td>最长行统计</td></tr><tr><td>标点</td><td>全角/半角统一</td><td>通读</td></tr></tbody></table></div></section><section><h2>判断</h2><p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 文件是 UTF-8，中文在播放器里正常显示。</li><li><strong>2.</strong> 时间轴精确到毫秒，首尾没有重叠。</li><li><strong>3.</strong> 每条不超过 2 行、每行 16 字，标点完整。</li></ul></section><section><h2>失败</h2><p>下面任一条出现，先停，不要靠后期补：</p><ul><li><strong>1.</strong> 只做到“文件是 UTF-8，中文在播放器里正常显示”的形式，换一个机位或场景就重现不了。</li><li><strong>2.</strong> 把“时间轴精确到毫秒，首尾没有重叠”留到后期或口头解释，现场没有留下能复查的记录。</li><li><strong>3.</strong> 第 3 条验收“每条不超过 2 行、每行 16 字，标点完整”没人复核，交片时才发现。</li></ul></section><section><h2>延伸</h2><p><strong>10 分钟练习：</strong>用现有器材做 60 秒测试，只测“存 UTF-8”；记下两个数字：一个是你需要的，一个是器材实际给出的。</p></section>
 <h2>验收</h2><ul><li>文件是 UTF-8，中文在播放器里正常显示。</li><li>时间轴精确到毫秒，首尾没有重叠。</li><li>每条不超过 2 行、每行 16 字，标点完整。</li></ul>
 

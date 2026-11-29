@@ -24,8 +24,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Animation Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [animation.case.animation-case, animation.2d.animation-lip-sync, formats.documentary.documentary-template]
 depth: deep
 deep_minutes: 6
@@ -44,6 +44,45 @@ sources:
   <figcaption>Watch “Record voice and time it at real speaking” and “Write seconds per shot and keep total within”; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Animatic Pipeline: Voice, Timing, Board into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Lay temp voice, set duration, then revise the board. Without sound, timing is fiction. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Record the voice first and time… | An animatic is not a beauty preview. Do not chase image quality here, but shot length and action direction must already be locked |
+| Field conditions | Field practice: Voice: record a scratch tra… | Do not draw everything before voice; a pace change re-times every shot |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Voice: record a scratch track at real speaking pace, not read-aloud rhythm. Line length sets shot length | The action can be restated and its basis identified |
+| 2 | Timing: lay out at 24fps or the project rate, with in/out points per shot. “About three seconds” is not a timing | The action can be restated and its basis identified |
+| 3 | Music: temp only, with marked pauses. Temp music cannot be delivered | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/animatic-pipeline-record.en.md" download>Download the Animatic Pipeline: Voice, Timing, Board work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">Timing before detail</h2><p>Treat the animatic as a version allowed to fail. If the story is unclear here, more drawings and effects will not rescue it.</p><h2 id="section-2">Limits</h2><p>An animatic is not a beauty preview. Do not chase image quality here, but shot length and action direction must already be locked.</p><h2 id="section-3">Lock three things in the animatic before animation</h2>
 <p>The animatic is not for beauty; it locks duration, voice and shot order. If those are not locked, animation will be revised forever.</p>
 <ol><li>Voice: record a scratch track at real speaking pace, not read-aloud rhythm. Line length sets shot length.</li><li>Timing: lay out at 24fps or the project rate, with in/out points per shot. “About three seconds” is not a timing.</li><li>Music: temp only, with marked pauses. Temp music cannot be delivered.</li></ol>

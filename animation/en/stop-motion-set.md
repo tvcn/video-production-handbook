@@ -24,8 +24,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Animation Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [animation.principles.weight, animation.2d.2d-animation, formats.documentary.documentary-template]
 source_kind: sourced
 sources:
@@ -42,6 +42,38 @@ sources:
   <figcaption>Watch “Measure the puppet height.” and “Calculate set size from the shot perspective.”; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Stop-Motion Set: Scale and Perspective into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Set puppet scale first, then build to camera perspective. Wrong scale looks fake in any light. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Build a paper maquette at 1:6 o… | More set is not better. Keep foreground for blocking and background empty so a hand fits; a packed set leaves no room even to focus |
+| Field conditions | Field practice: Shoot a ten-frame test: doe… | Do not build the set by feel; one door next to the puppet reveals the scale |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Shoot a ten-frame test: does the hand block light or hit the set? | The action can be restated and its basis identified |
+| 2 | Clamp every light and mark its position; after a move you must return to the same mark | The action can be restated and its basis identified |
+| 3 | Lock exposure and white balance in the capture software; disable camera automation | The action can be restated and its basis identified |
+| 4 | Back up after every shot. One lost frame means reshooting the whole section | The action can be restated and its basis identified |
+
+## Reusable output
+
+<a href="../../assets/templates/stop-motion-set-record.en.md" download>Download the Stop-Motion Set: Scale and Perspective work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">A stop-motion set must fit a hand</h2><p>Build a paper maquette at 1:6 or 1:12 first, checking camera, lamp and hand space; do not start with detail.</p><h2 id="section-2">Limits</h2><p>More set is not better. Keep foreground for blocking and background empty so a hand fits; a packed set leaves no room even to focus.</p><h2 id="section-3">Stop-motion sets: scale first, light second</h2>
 <p>A stop-motion set is not a miniature real world. It is a workbench a hand must fit into. Scale, depth of field and light stability decide quality earlier than fine detail.</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th>Item</th><th>On-set practice</th><th>Failure signal</th></tr></thead><tbody>

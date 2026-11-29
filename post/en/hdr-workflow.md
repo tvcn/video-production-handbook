@@ -21,8 +21,8 @@ stage: handbook
 format: workflow
 authors:
 - TVCN Post Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 sources:
 - S24
 - S25
@@ -40,6 +40,46 @@ source_kind: sourced
   <figcaption>Diagram: every HDR stage needs a luminance anchor. Brightening the master at the end destroys highlights and skin together.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn HDR End to End: Do Not Just Brighten at the End into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: HDR is not brightening SDR. It preserves one luminance relationship from capture through monitoring, grading, and delivery. Guess in SDR at any stage and the result is bright but flat. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Confirm gear, scene and accepta… | This page solves one concrete problem and does not replace other pages |
+| Field conditions | Field practice: Platform and HDR standard a… | Conclusions may fail when conditions change |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Steps to run
+
+1. Platform and HDR standard are written down
+2. Highlights are protected; grey and white cards exist per scene
+3. HDR grade sets white point before highlight roll-off
+4. SDR trim happens after the HDR master is locked
+5. HDR and SDR subtitles are checked separately
+6. QC runs on three viewing devices
+
+Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/hdr-workflow-record.en.md" download>Download the HDR End to End: Do Not Just Brighten at the End work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <h2>First decision: does this film need HDR</h2><p>HDR usually needs usable highlight detail: windows, neon, fire, metal reflections, plus a platform that supports HDR. A film with no highlight information, watched mostly on a phone, often just gets brighter midtones.</p><p>Ask delivery first: PQ or HLG, is an SDR version required, which standard for the master. If you cannot answer, do not grade HDR first; the SDR trim will cost another pass.</p><h2>Capture and monitoring: protect highlights before brightness</h2><p>Shoot Log or RAW and expose to protect highlights; do not crush white to make the monitor look like SDR. On-set monitors can load an HDR transform LUT, but that LUT is for framing and exposure, not the final grade.</p><p>Anchor with an 18% grey card and a white card: grey sets midtones, white sets headroom. Shoot both at every scene change so post knows where each section starts.</p><h2>Grade: HDR first, then the SDR trim</h2><p>Set the HDR white point first: SDR white is not 100% in HDR and usually sits lower; then shape the highlight roll-off so windows and lamps have layers instead of clipping. Read skin on scopes, not by “brightness.”</p><p>Lock the HDR master, then trim SDR: do not just compress the curve. Check midtone relationships per scene, then lift highlights separately. SDR is not a smaller HDR; it needs its own contrast judgment.</p><h2>Delivery: platform, master, captions, and QC</h2><p>Write a delivery sheet: PQ or HLG for HDR, what peak, Rec.709 for SDR, subtitle luminance, platform transcode rules. Do not use 100% white for HDR subtitles; they glare in dark scenes. Check SDR subtitles separately.</p><p>QC at least three times: HDR reference monitor, SDR reference monitor, and a normal phone. Each pass checks clipped highlights, skin shift, shadow detail, and subtitle readability.</p><h2>Failure case: brightening SDR and calling it HDR</h2><p>A city night piece was shot for SDR with blown windows, then brightened and contrasted and called HDR. Neon had no color, the sky had no layers, and faces were too bright. After platform transcode, highlights clipped and HDR looked like SDR.</p><p>The only fix is the source: no highlight information means no HDR. Re-shoot the windows or make the best SDR contrast; do not hide capture limits behind an HDR label.</p><h2>Cost and acceptance</h2><p>Low: borrowed HDR monitor, one HDR grade, one SDR trim, ¥5,000–15,000. Mid: HDR suite for two to three days, SDR version, QC, ¥15,000–40,000. High: multi-platform delivery, Dolby Vision/HLG dual masters, ¥40,000–100,000+.</p><h2>Check</h2><ul><li>Platform and HDR standard are written down.</li><li>Highlights are protected; grey and white cards exist per scene.</li><li>HDR grade sets white point before highlight roll-off.</li><li>SDR trim happens after the HDR master is locked.</li><li>HDR and SDR subtitles are checked separately.</li><li>QC runs on three viewing devices.</li></ul>
 
 <!-- SOURCES_START -->

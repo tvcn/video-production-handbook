@@ -23,8 +23,8 @@ depth: deep
 deep_minutes: 8
 authors:
 - TVCN Editorial
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [shoot.lighting.window-light, shoot.lighting.ratio, story.interview.interview-questions]
 verified: 2026-11-26
 source_kind: sourced
@@ -40,6 +40,45 @@ sources:
   <figcaption>Check direction, ratio, fill and background. If the face and background are equally bright and there is no catchlight, the subject becomes a passport photo.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Interview Lighting: Window, Single Lamp, Mixed Light into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Interview lighting is not about brightening a face. It makes the subject willing to talk and gives the edit reactions; set direction first, then ratio, then add lamps. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Confirm gear, scene and accepta… | This setup suits single-subject interviews, two-person conversations and small documentaries. It is not for dramatic scenes that need theatrical shadow, and it does not replace sound. In an interview, sound ruins a film faster than light: fix the lav and room tone before chasing a catchlight |
+| Field conditions | Field practice: Catchlight: there is a stab… | Conclusions may fail when conditions change |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Catchlight: there is a stable point of light in the eyes; without it, the subject looks lifeless | The action can be restated and its basis identified |
+| 2 | Face-to-background ratio: the face is 1.5–2 stops brighter than the background; equal brightness flattens the person against the wall | The action can be restated and its basis identified |
+| 3 | Mixed colour temperature: daylight at 5600K and room lamps at 3200K; if half the face is cool and half warm, post cannot fully fix it | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/deep-interview-light-record.en.md" download>Download the Interview Lighting: Window, Single Lamp, Mixed Light work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 
 <section><h2 id="section-1">On location</h2><p>A small room at three in the afternoon, one west-facing window, one subject, two cameras. The window light moves from side-front to side-back, the background is a white wall. The director wants “natural, as if no light was used”, but the interview will run ninety minutes and cannot stop.</p></section>
 <section><h2 id="section-2">What to look for</h2><ul><li><strong>Catchlight:</strong> there is a stable point of light in the eyes; without it, the subject looks lifeless.</li><li><strong>Face-to-background ratio:</strong> the face is 1.5–2 stops brighter than the background; equal brightness flattens the person against the wall.</li><li><strong>Mixed colour temperature:</strong> daylight at 5600K and room lamps at 3200K; if half the face is cool and half warm, post cannot fully fix it.</li></ul></section>

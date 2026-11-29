@@ -21,8 +21,8 @@ stage: handbook
 format: protocol
 authors:
 - TVCN Tools Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 sources:
 - S23
 - S31
@@ -40,6 +40,29 @@ source_kind: sourced
   <figcaption>The record structure: condition, reading, failure.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Test Protocol Library: Ten Reproducible On-Set Tests into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Reproducible steps, raw-data fields and pass lines for ten tests. Without gear, write “not measured”; do not invent numbers. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Change one variable at a time; lock everything else | The action can be restated and its basis identified |
+| 2 | Shoot a baseline first, then the variable; at least two takes per condition | The action can be restated and its basis identified |
+| 3 | Record failures, not only successes | The action can be restated and its basis identified |
+| 4 | Never overwrite originals; name by date and condition | The action can be restated and its basis identified |
+
+## Acceptance checklist
+
+- [ ] Test Protocol Library: Ten Reproducible On-Set Tests
+- [ ] Source boundary and conditions are written down
+
 <h2>How to use: say “not measured” when it is not measured</h2>
 <p>These ten protocols are for people with gear, not a lab score sheet. Each record includes machine, firmware, lens, software version, environment, method, raw data, failure condition and cost. Without gear, write public specs and steps, not numbers. “Not measured” is a boundary, not a flaw.</p><ol><li>Change one variable at a time; lock everything else.</li><li>Shoot a baseline first, then the variable; at least two takes per condition.</li><li>Record failures, not only successes.</li><li>Never overwrite originals; name by date and condition.</li></ol>
 <h2>Raw data sheet: one row per test</h2>

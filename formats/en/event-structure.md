@@ -23,8 +23,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Formats Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [formats.event.event-template, formats.experimental.experimental-breakdown, story.screenplay.logline]
 depth: deep
 deep_minutes: 6
@@ -46,6 +46,27 @@ source_kind: sourced
   <figcaption>Watch “Give the result in the first ten seconds:” and “Then three on-site highlights.”; judge whether the reason given in the first three seconds still holds at the end.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Event Film Structure: Result First, Process Second into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Result first, process second; the viewer needs to know what the event became. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Give the result in ten seconds:… | An event film is neither news nor a brand ad. It can move fast, but it cannot invent a result; do not use music and slow motion to fill what did not happen |
+| Field conditions | Field practice: The opening did not show an… | Do not cut the event into a list of officials; viewers need to know what happened. 20-second audio demo: one check point and the most common failure. Transcript and steps are in the article. Regional note for US / UK / EU readers This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Platform names and monetisation rules differ by market; treat Douyin, Bilibili and Xiaohongshu as examples, then re-check TikTok, YouTube, Instagram or the local platform |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Reusable output
+
+<a href="../../assets/templates/event-structure-record.en.md" download>Download the Event Film Structure: Result First, Process Second work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">Result first, process second</h2><p>Pick three different highlights in the middle, one shot each. Do not give every guest speech equal time.</p><h2 id="section-2">Limits</h2><p>An event film is neither news nor a brand ad. It can move fast, but it cannot invent a result; do not use music and slow motion to fill what did not happen.</p><h2 id="section-3">Case: a 90-second event recap that leads with the result</h2><p class="case-disclosure">Case note: an anonymised composite of several similar projects. Figures are ranges; people, places and clients are withheld. It does not represent one real client job.</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th>Project</th><th>Constraint</th><th>Result</th></tr></thead><tbody>
 <tr><td>90-second event recap</td><td>One venue, one shoot day, two people</td><td>Shot today, delivered tomorrow</td></tr>

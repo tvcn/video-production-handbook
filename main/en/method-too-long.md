@@ -25,8 +25,8 @@ deep_minutes: 8
 depth: deep
 authors:
 - TVCN Editorial
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [main.method.method-transition-jarring, main.method.method-wind-noise, context.history.16mm]
 source_kind: experience
 ---
@@ -38,6 +38,47 @@ source_kind: experience
   <figcaption>Watch “Label what new information each scene provides; cut” and “Merge characters and locations that do the same”; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Find repeated information and c… | This page only covers “The Film Is Too Long”; it does not replace The Transition Is Jarring, Wind Noise Outside, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
+| Field conditions | Field practice: Story: the goal arrives lat… | Do not speed up or quick-cut your way through it; repeated information does not disappear when cut faster |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Story: the goal arrives late or there are too many subplots. Remove a subplot before speeding anything up | The action can be restated and its basis identified |
+| 2 | Edit: every shot holds two seconds too long, or transitions repeat. Trim six frames from both ends of each shot and watch again | The action can be restated and its basis identified |
+| 3 | Structure: the same information appears twice. Merge the scenes and keep the more specific one | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Failure and fix
+
+| Symptom | Real cause | Fix |
+|---|---|---|
+| Do not speed up or quick-cut your way through it; repeated information does not disappear when cut faster | A key condition was ignored | Record conditions and repeat once |
+| This page only covers “The Film Is Too Long”; it does not replace The Transition Is Jarring, Wind Noise Outside, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
+| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+
+## Reusable output
+
+<a href="../../assets/templates/method-too-long-record.en.md" download>Download the The Film Is Too Long work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">Is the story long or the edit long?</h2>
 <ul><li><strong>Story:</strong> the goal arrives late or there are too many subplots. Remove a subplot before speeding anything up.</li><li><strong>Edit:</strong> every shot holds two seconds too long, or transitions repeat. Trim six frames from both ends of each shot and watch again.</li><li><strong>Structure:</strong> the same information appears twice. Merge the scenes and keep the more specific one.</li></ul>
 <h2 id="section-3">When not to cut shorter</h2>

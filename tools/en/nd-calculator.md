@@ -23,8 +23,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Tools Desk
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [tools.capability.nd-gel, tools.tutorial.night-practical, shoot.camera.nd-filter]
 source_kind: experience
 ---
@@ -36,6 +36,43 @@ source_kind: experience
   <figcaption>Watch “Enter 1/50, f/2.8, ISO 100.” and “Meter ambient EV.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn ND Calculator: Change Filters Without Guessing into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: The ND calculator puts shutter, aperture, ISO, and target exposure in one formula; calculate before swapping. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Enter 1/50, f/2.8, ISO 100 and… | The formula only covers exposure, not color cast, vignetting or long-exposure heat noise. Shoot a test clip after changing the filter; do not trust the calculator alone |
+| Field conditions | Field practice: 1 stop = 1/2 light, 2 stops… | Do not use defaults as the answer; they are not your project or light |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Failure and fix
+
+| Symptom | Real cause | Fix |
+|---|---|---|
+| Do not use defaults as the answer; they are not your project or light | A key condition was ignored | Record conditions and repeat once |
+| The formula only covers exposure, not color cast, vignetting or long-exposure heat noise. Shoot a test clip after changing the filter; do not trust the calculator alone | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
+| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+
+## Reusable output
+
+<a href="../../assets/templates/nd-calculator-record.en.md" download>Download the ND Calculator: Change Filters Without Guessing work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">Formula and stops</h2><p>Fix aperture and ISO, then slow the shutter to the target; the needed reduction is <strong>ND stops = log2(current shutter ÷ target shutter)</strong>. From 1/50 to 1/200 is four times less light, so two stops.</p><ul><li>1 stop = 1/2 light, 2 stops = 1/4, 3 stops = 1/8, 10 stops = 1/1024.</li><li>Common markings: ND0.3≈1 stop, ND0.6≈2, ND0.9≈3, ND1.8≈6, ND3.0≈10.</li><li>Stacked filters add stops, not factors; two 3-stop filters equal 6 stops.</li></ul><h2 id="section-2">A worked example</h2><p>On a sunny day you want f/2.8, 1/50, ISO 100 for shallow depth, but the meter says 1/1600 to avoid clipping: 1/1600 ÷ 1/50 = 32, log2(32)=5, so you need 5 stops. Fit ND1.5 (5 stops), return to 1/50, and exposure is back.</p><h2 id="section-3">Limits</h2><p>The formula only covers exposure, not color cast, vignetting or long-exposure heat noise. Shoot a test clip after changing the filter; do not trust the calculator alone.</p></section><section><h2 id="section-4">On set</h2><p>Enter 1/50, f/2.8, ISO 100 and meter the scene EV. Calculate the ND stops before changing filters.</p></section><section><h2 id="section-5">Do this</h2><p>An ND calculator puts shutter, aperture, ISO, and target exposure into one formula; calculate before changing the filter.</p><ol><li>Enter 1/50, f/2.8, ISO 100.</li><li>Meter ambient EV.</li><li>Calculate ND stops, then fit the filter.</li></ol></section><section><h2 id="section-6">Avoid</h2><p>Do not use defaults as the answer; they are not your project or light.</p></section><section class="calc-widget" data-calculator="nd-calculator">
 <h2 id="section-7">ND calculator</h2>
 <p class="calc-lede">Enter current and target shutter denominators to get stops and the nearest standard ND.</p>

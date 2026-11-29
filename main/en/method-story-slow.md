@@ -24,8 +24,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Editorial
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [main.method.method-subtitle-bad, main.method.method-thumbnail-weak, context.history.16mm]
 source_kind: experience
 ---
@@ -37,6 +37,54 @@ source_kind: experience
   <figcaption>Watch “Find the first shot where the character must” and “Split the backstory into two or three beats”; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn  into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion:  See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Cut the first thirty seconds an… | This page only covers “The Opening Is Too Slow”; it does not replace The Subtitles Are Hard to Read, The Thumbnail Gets No Clicks, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
+| Field conditions | Field practice: Only atmosphere: the openin… | Do not narrate the backstory in voice-over or titles; the audience came to watch action |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Only atmosphere: the opening is a wide shot, titles and music, and nobody wants anything yet. Move the first person with a goal earlier | The action can be restated and its basis identified |
+| 2 | Only explanation: narration explains backstory while nothing happens. Delete it and replace it with a visible action | The action can be restated and its basis identified |
+| 3 | Late conflict: the character meets the obstacle after 30 seconds. Put the obstacle in the first shot | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Failure and fix
+
+| Symptom | Real cause | Fix |
+|---|---|---|
+| Do not narrate the backstory in voice-over or titles; the audience came to watch action | A key condition was ignored | Record conditions and repeat once |
+| This page only covers “The Opening Is Too Slow”; it does not replace The Subtitles Are Hard to Read, The Thumbnail Gets No Clicks, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
+| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+
+## Reusable output
+
+<a href="../../assets/templates/method-story-slow-record.en.md" download>Download the The Opening Is Too Slow work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">What happens in the first eight seconds?</h2>
 <ul><li><strong>Only atmosphere:</strong> the opening is a wide shot, titles and music, and nobody wants anything yet. Move the first person with a goal earlier.</li><li><strong>Only explanation:</strong> narration explains backstory while nothing happens. Delete it and replace it with a visible action.</li><li><strong>Late conflict:</strong> the character meets the obstacle after 30 seconds. Put the obstacle in the first shot.</li></ul>
 <h2 id="section-3">When not to speed up</h2>

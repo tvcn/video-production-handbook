@@ -23,8 +23,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Tools Desk
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [tools.tutorial.gimbal-balance, tools.tutorial.handheld-brace, shoot.camera.composition]
 source_kind: experience
 ---
@@ -36,6 +36,47 @@ source_kind: experience
   <figcaption>Watch “Balance all three axes and listen for motor” and “Walk a ten-meter straight line.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Balance all three axes and list… | This page solves one concrete problem and does not replace other pages |
+| Field conditions | Field practice: Payload and balance: calcul… | Do not let motors correct imbalance; constant effort makes the image shakier |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Payload and balance: calculate the full rig; lens length changes tilt balance, and a payload rating is not a promise of balance | The action can be restated and its basis identified |
+| 2 | Axis locks and plate: three axes lock and the plate returns repeatably; otherwise every lens change means rebalancing | The action can be restated and its basis identified |
+| 3 | Follow and latency: check follow speed, deadband and motor noise; too responsive chases footsteps, too slow loses the subject | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Failure and fix
+
+| Symptom | Real cause | Fix |
+|---|---|---|
+| Do not let motors correct imbalance; constant effort makes the image shakier | A key condition was ignored | Record conditions and repeat once |
+| This page solves one concrete problem and does not replace other pages | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
+| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+
+## Reusable output
+
+<a href="../../assets/templates/gimbal-record.en.md" download>Download the Gimbal: Balance Before Power work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">What to compare first</h2><ul><li><strong>Payload and balance:</strong> calculate the full rig; lens length changes tilt balance, and a payload rating is not a promise of balance.</li><li><strong>Axis locks and plate:</strong> three axes lock and the plate returns repeatably; otherwise every lens change means rebalancing.</li><li><strong>Follow and latency:</strong> check follow speed, deadband and motor noise; too responsive chases footsteps, too slow loses the subject.</li></ul></section><section><h2 id="section-3">On set</h2><p>Balance all three axes and listen for motor noise. Walk ten meters straight and check for vertical bounce.</p></section><section><h2 id="section-4">Do this</h2><p>A gimbal must be balanced before power-on; motors constantly correcting imbalance cause shake and drain battery.</p><ol><li>Balance all three axes and listen for motor noise at power-on.</li><li>Walk a ten-meter straight line.</li><li>Play back and check vertical bounce.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not let motors correct imbalance; constant effort makes the image shakier.</p></section>
 <h2>Check</h2><ul><li>Three axes balance and motors do not hum constantly at power-on.</li><li>A ten-meter walk shows no vertical bounce.</li><li>Footage exists before and after balancing for comparison.</li></ul>
 

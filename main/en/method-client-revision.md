@@ -23,8 +23,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Editorial
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [main.method.method-color-cast, main.method.method-continuity-break, context.history.16mm]
 depth: deep
 deep_minutes: 6
@@ -43,6 +43,45 @@ sources:
   <figcaption>Watch “Put one line in the brief: “this film” and “Collect notes in rounds, one category per round;”; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn The Client Keeps Revising into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Write the objective in one sentence and test every revision against it. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Write the goal in one sentence… | Do not hide scope creep behind “the client is always right.” Professionalism is showing the cost of each choice, not unlimited compliance |
+| Field conditions | Field practice: “By the way” requests: an e… | Do not accept every note under “the client is always right”; unlimited revisions sink the project. Boundary This page only covers “The Client Keeps Revising”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | “By the way” requests: an extra product close-up, an English version, a BTS cut | The action can be restated and its basis identified |
+| 2 | The decision-maker changes: the original contact no longer approves; a new leader restarts notes | The action can be restated and its basis identified |
+| 3 | Deliverables multiply: one film becomes three ratios, two languages and a social cut | The action can be restated and its basis identified |
+
+## Failure and fix
+
+| Symptom | Real cause | Fix |
+|---|---|---|
+| Do not accept every note under “the client is always right”; unlimited revisions sink the project. Boundary This page only covers “The Client Keeps Revising”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first | A key condition was ignored | Record conditions and repeat once |
+| Do not hide scope creep behind “the client is always right.” Professionalism is showing the cost of each choice, not unlimited compliance | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
+| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+
+## Reusable output
+
+<a href="../../assets/templates/method-client-revision-record.en.md" download>Download the The Client Keeps Revising work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">Turn revisions into options, not infinity</h2><p>The contract states revision rounds and scope per round; new requests outside scope get a separate quote.</p><h2 id="section-2">Limits</h2><p>Do not hide scope creep behind “the client is always right.” Professionalism is showing the cost of each choice, not unlimited compliance.</p><h2 id="section-3">Write revisions as enforceable terms, not feelings</h2>
 <p>When a client says “it doesn't feel right,” it is usually not taste. It is the absence of a shared test. Revision terms must answer three things: what changes, how many rounds, and when it is done.</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th>Stage</th><th>Can change</th><th>Cannot change</th><th>Approval</th></tr></thead><tbody>

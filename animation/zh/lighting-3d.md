@@ -21,8 +21,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN 动画组
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [animation.2d.loop-cycle, animation.3d.materials, formats.documentary.documentary-template]
 source_kind: sourced
 sources:
@@ -38,6 +38,37 @@ sources:
   <figcaption>看“先关 HDRI，只用主光看形体”和“再加补光和轮廓光”两处，判断前景、中景、背景的速度差能不能在一次移动里看出来。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## 先看结论
+
+任务：把「三维灯光：三点与 HDRI」转成一次可执行的工作判断，而不是停留在参数或名词。
+
+结论：三维灯光先用主光、补光、轮廓光定结构，再用 HDRI 补环境；顺序反了，空间会平。 先看它解决什么问题，再按步骤复现一次，最后用验收清单判断是否可用。
+
+## 适用条件
+
+| 输入/条件 | 从哪里确认 | 不适用或常见错误 |
+|---|---|---|
+| 核心用途 | 摘要与现场说明：先关 HDRI，只用主光看形体；再加补光、轮廓光；最后开 HD… | HDRI 不是万能。室内、夜景和强方向光需要手动补灯；只靠环境贴图，画面会平、影子会散 |
+| 现场条件 | 现场做法：先关 HDRI，只用主光看形体 | 别一上来就开 HDRI；环境光一盖，形体就看不清了 |
+| 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
+
+## 完整例子
+
+条件：TVCN 教学复盘，用现有材料复现一次判断；不是实验室测试，也不是厂商宣称。
+
+| 步骤 | 操作 | 可观察结果 |
+|---|---|---|
+| 1 | 先关 HDRI，只用主光看形体 | 能复述动作并指出判断依据 |
+| 2 | 再加补光和轮廓光 | 能复述动作并指出判断依据 |
+| 3 | 最后开 HDRI 到 20% 到 30% 补环境 | 能复述动作并指出判断依据 |
+
+## 可复用产出
+
+<a href="../../assets/templates/lighting-3d-record.zh.md" download>下载三维灯光：三点与 HDRI工作记录模板（Markdown）</a>
+
+模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
+
 <section><h2 id="section-1">3D 灯光先定“主光方向”，再谈材质</h2><p>每加一盏灯，问它替代了现实里的什么光源；答不出，就删。灯光层要能单独关闭，方便对比。</p><h2 id="section-2">边界</h2><p>HDRI 不是万能。室内、夜景和强方向光需要手动补灯；只靠环境贴图，画面会平、影子会散。</p><h2 id="section-3">三维灯光：先定主光，再谈氛围</h2>
 <p>三维灯光最常见的错误是“先加 atmosphere，再补主光”。体积雾、辉光和景深会把方向感吃掉。顺序应该是：主光 → 补光 → 轮廓 → 环境 → 氛围。</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th>层</th><th>作用</th><th>检查</th></tr></thead><tbody>

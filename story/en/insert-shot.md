@@ -23,8 +23,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Story Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [story.interview.interview-questions, story.screenplay.logline, shoot.camera.composition]
 source_kind: sourced
 sources:
@@ -40,6 +40,45 @@ sources:
   <figcaption>Watch “List three filmable details per scene: fingers, cup” and “Cut one in one to two seconds before”; judge whether the want can be said with one visible action.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Insert Shot: One Detail Beats One Line into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: An insert can replace a line: a shaking hand, a cup rim, an open door. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: List three shootable details pe… | Inserts cannot replace a missing master. If the space is unclear, ten close-ups will not explain it; protect the master first |
+| Field conditions | Field practice: List three filmable details… | Do not use an insert as decoration; if it carries no information, cut it |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | List three filmable details per scene: fingers, cup rim, door gap | The action can be restated and its basis identified |
+| 2 | Cut one in one to two seconds before the key line | The action can be restated and its basis identified |
+| 3 | Do not add explanation; let the detail speak | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/insert-shot-record.en.md" download>Download the Insert Shot: One Detail Beats One Line work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">Inserts are the edit's breath, not random scenery</h2><p>Shoot five seconds of head and tail around the action; one second at the center leaves no room.</p><h2 id="section-2">Limits</h2><p>Inserts cannot replace a missing master. If the space is unclear, ten close-ups will not explain it; protect the master first.</p></section><section><h2 id="section-3">On set</h2><p>List three shootable details per scene: fingers, a cup rim, a door gap. Cut to one for 1 to 2 seconds before the key line, with no explanation.</p></section><section><h2 id="section-4">Do this</h2><p>An insert can replace a line: a shaking hand, a cup rim, an unclosed door says more than explanation.</p><ol><li>List three filmable details per scene: fingers, cup rim, door gap.</li><li>Cut one in one to two seconds before the key line.</li><li>Do not add explanation; let the detail speak.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not use an insert as decoration; if it carries no information, cut it.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The insert carries a specific piece of information, not just beauty.</li><li><strong>2.</strong> It runs one to two seconds and cuts before the key line.</li><li><strong>3.</strong> Remove it and information goes missing, proving it replaced a line.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The insert carries a specific piece of informa…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“It runs one to two seconds and cuts before the…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use an insert as decoration; if it carries no information, cut it.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Write one 30-second scene with only “List three filmable details per scene: fingers, cup” and “Cut one in one to two seconds before”. Cut every explanation and ask one person to retell what the character wants.</p></section>
 <h2>Check</h2><ul><li>The insert carries a specific piece of information, not just beauty.</li><li>It runs one to two seconds and cuts before the key line.</li><li>Remove it and information goes missing, proving it replaced a line.</li></ul>
 

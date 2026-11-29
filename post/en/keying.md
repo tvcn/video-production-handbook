@@ -24,8 +24,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Post Desk
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [post.sound.loudness, post.color.lut, shoot.camera.composition]
 source_kind: experience
 ---
@@ -37,6 +37,45 @@ source_kind: experience
   <figcaption>Watch “Check hair, fingers, and a transparent glass edge.” and “Do a rough and then a fine pass,”; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Keying: Edge First, Color Second into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Keying checks edges before color. If the edge is mush, grading cannot save it. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Check the edge first: hair, fin… | This page solves one concrete problem and does not replace other pages |
+| Field conditions | Field practice: Check hair, fingers, and a… | Do not fix flaws at 400 percent that nobody sees at delivery size |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Check hair, fingers, and a transparent glass edge | The action can be restated and its basis identified |
+| 2 | Do a rough and then a fine pass, adding one to two pixels of feather | The action can be restated and its basis identified |
+| 3 | Fix spill and review at delivery size, not at 400 percent | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/keying-record.en.md" download>Download the Keying: Edge First, Color Second work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">On set</h2><p>Check the edge first: hair, fingers, a clear cup. Key coarse then fine, feather one or two pixels, and fix spill last.</p></section><section><h2 id="section-2">Do this</h2><ol><li>Check hair, fingers, and a transparent glass edge.</li><li>Do a rough and then a fine pass, adding one to two pixels of feather.</li><li>Fix spill and review at delivery size, not at 400 percent.</li></ol></section><section><h2 id="section-3">Avoid</h2><p>Do not fix flaws at 400 percent that nobody sees at delivery size.</p></section><section><h2 id="section-4">Get it right on set</h2><p>Light the green screen evenly. Keep the subject 1.5–2m from it and keep shadows off the screen. Light the background first, then the subject; add an edge or rim light to separate hair and shoulders.</p><p>Do not push the shutter too high: 1/50 keeps natural motion blur. For heavy keying, 1/100 reduces edge smear but hardens motion. Test one take before committing; do not use one setting for the whole day.</p></section><section><h2 id="section-5">Keying node order</h2><ol><li>Do a primary grade first and even out the screen’s brightness and colour cast. Do not key a badly underexposed plate.</li><li>Key coarse to fine: get the large matte, then fix edges, hair and transparent objects.</li><li>Add 1–2px edge blur, then spill suppression; finish with light wrap so background light returns to the edge.</li></ol><p>Do not force one keyer on glass, gauze and smoke. Split layers; keep the practical element when you can.</p></section><section><h2 id="section-6">Edge failures</h2><ol><li>Hair becomes a hard block: raise matte detail, do not just lower tolerance; roto the fine strands separately.</li><li>Edges chatter in motion: check shutter and motion blur; fix per frame, not with overall blur.</li><li>Green spill on the face: lower screen brightness first, then suppress spill; do not desaturate the whole face.</li><li>Transparent objects vanish: split the layer and keep refraction and edge highlights.</li></ol></section><section><h2 id="section-7">Keying acceptance log</h2><ul><li>At delivery size, hair, fingers and transparent objects have no hard cut, jagged edge or black line.</li><li>Edges track the subject in motion; no frame jumps or sticks.</li><li>No green bounce on face and shoulders; a white collar stays white.</li><li>Log keyer, node order, edge blur and spill strength; redo after a lens or screen change.</li></ul></section><section><h2 id="section-8">Keying log</h2><p>For every green-screen setup log screen type, subject distance, shutter, ISO, edge-light position, keyer and edge blur. After a screen or lens change, shoot a 10-second test before the take.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Hair, fingers, and transparent edges show no hard cut or jagged line.</li><li><strong>2.</strong> The edge tracks through motion without jitter or drift.</li><li><strong>3.</strong> At delivery size there is no green spill or black fringe.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Hair, fingers, and transparent edges show no h…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The edge tracks through motion without jitter…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not fix flaws at 400 percent that nobody sees at delivery size.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only “Check hair, fingers, and a transparent glass edge.”. Note one timecode and one difference before keeping it.</p></section>
 <h2>Check</h2><ul><li>Hair, fingers, and transparent edges show no hard cut or jagged line.</li><li>The edge tracks through motion without jitter or drift.</li><li>At delivery size there is no green spill or black fringe.</li></ul>
 

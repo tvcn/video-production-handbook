@@ -24,8 +24,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Animation Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [animation.2d.loop-cycle, animation.3d.materials, formats.documentary.documentary-template]
 source_kind: sourced
 sources:
@@ -41,6 +41,46 @@ sources:
   <figcaption>Watch “Turn off HDRI and shape with the key” and “Add fill and rim.”; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn 3D Lighting: Three Points and HDRI into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Use key, fill, and rim to build structure, then HDRI for environment. Reverse the order and space flattens. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Turn off the HDRI and shape the… | HDRI is not universal. Interiors, night and hard directional light need manual lamps; an environment map alone goes flat and shadows scatter |
+| Field conditions | Field practice: Turn off all atmosphere and… | Do not start with HDRI; environment light hides the form |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Turn off all atmosphere and judge the silhouette on key light alone. If the silhouette fails, atmosphere cannot save it | The action can be restated and its basis identified |
+| 2 | Use one lighting rig across shots; record why a shot needs a special light | The action can be restated and its basis identified |
+| 3 | Render reflection and refraction as a separate pass so post can adjust. Baking them into beauty locks them | The action can be restated and its basis identified |
+| 4 | Check 10% gray and skin, not “brightness”; expose for the midtones | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/lighting-3d-record.en.md" download>Download the 3D Lighting: Three Points and HDRI work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">3D lighting starts with key direction, then materials</h2><p>For every added light, name the real source it replaces; if none, delete it. Keep light layers separable for comparison.</p><h2 id="section-2">Limits</h2><p>HDRI is not universal. Interiors, night and hard directional light need manual lamps; an environment map alone goes flat and shadows scatter.</p><h2 id="section-3">3D lighting: key light first, atmosphere later</h2>
 <p>The most common 3D lighting mistake is adding atmosphere before the key. Volumetrics, glow and depth of field erase direction. The order is key → fill → rim → environment → atmosphere.</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th>Layer</th><th>Role</th><th>Check</th></tr></thead><tbody>

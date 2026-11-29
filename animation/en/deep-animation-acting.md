@@ -23,8 +23,8 @@ depth: deep
 deep_minutes: 8
 authors:
 - TVCN Editorial
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [animation.principles.anticipation, animation.principles.weight, story.directing.actor-adjustment]
 verified: 2026-11-26
 source_kind: sourced
@@ -40,6 +40,46 @@ sources:
   <figcaption>Check intention, anticipation, action and reaction. If the character only moves from A to B with no want, smooth motion is still mechanical.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Animation Acting: Give the Character an Intention into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: A character that moves is not necessarily acting. Give it an intention, then anticipation, action and reaction, and the audience will believe it thinks. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Confirm gear, scene and accepta… | This suits character shots, narrative animation and performance-led 3D or 2D. It is not for pure physical cycles such as walk or run, or effects simulation, which depend more on curves and physics. Acting cannot replace rigging either: if a body part has no controller, no intention can be animated. Check the rig before discussing performance |
+| Field conditions | Field practice: Visible intention: the audi… | Conclusions may fail when conditions change |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Visible intention: the audience can say what the character wants before the door opens: enter, escape, check if someone is inside | The action can be restated and its basis identified |
+| 2 | Anticipation: the body first goes the other way or holds, then acts; without it, the motion feels pushed | The action can be restated and its basis identified |
+| 3 | Eyes have a target: the eyes reach the handle, the gap or the peephole before the hand; eyes and hand arriving together look fake | The action can be restated and its basis identified |
+| 4 | Reaction changes the body: after the door opens, weight, breath or hand position changes; without reaction, the action is only completed | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/deep-animation-acting-record.en.md" download>Download the Animation Acting: Give the Character an Intention work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 
 <section><h2 id="section-1">On location</h2><p>A 3D short shot: the character walks to a door, stops, opens it and enters the dark. The animator keys four poses: stand, reach, pull, step. The motion is smooth; the director says it looks like a robot. The character does not hesitate, listen or decide anything before opening.</p></section>
 <section><h2 id="section-2">What to look for</h2><ul><li><strong>Visible intention:</strong> the audience can say what the character wants before the door opens: enter, escape, check if someone is inside.</li><li><strong>Anticipation:</strong> the body first goes the other way or holds, then acts; without it, the motion feels pushed.</li><li><strong>Eyes have a target:</strong> the eyes reach the handle, the gap or the peephole before the hand; eyes and hand arriving together look fake.</li><li><strong>Reaction changes the body:</strong> after the door opens, weight, breath or hand position changes; without reaction, the action is only completed.</li></ul></section>

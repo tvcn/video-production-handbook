@@ -31,8 +31,8 @@ sources:
 - S10
 - S11
 - S50
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [context.literacy.source-check, context.literacy.sponsorship-disclosure, formats.documentary.documentary-template]
 source_kind: sourced
 ---
@@ -44,6 +44,29 @@ source_kind: sourced
   <figcaption>Watch “Watch The Jazz Singer and count minutes of” and “Count how many title cards remain.”; judge what old problem it replaced and what new limit it added.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Sound Era: The Voice Arrived into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Sound turned cinema from watching action to hearing people, and forced studios to change how they shot. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Read dialogue aloud and break lines by breath and pause; do not trust how it looks on paper | The action can be restated and its basis identified |
+| 2 | On set, solve mic distance, direction and noise floor before thinking about music | The action can be restated and its basis identified |
+| 3 | When studying early sound, note how technical limits shaped camera language, not only “the first time we heard it.” | The action can be restated and its basis identified |
+
+## Reusable output
+
+<a href="../../assets/templates/sound-era-record.en.md" download>Download the Sound Era: The Voice Arrived work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-2">How to use it now</h2><ul><li>Read dialogue aloud and break lines by breath and pause; do not trust how it looks on paper.</li><li>On set, solve mic distance, direction and noise floor before thinking about music.</li><li>When studying early sound, note how technical limits shaped camera language, not only “the first time we heard it.”</li></ul><h2 id="section-3">Do not misread</h2><p>Do not cover unintelligible dialogue with music. Audiences accept silence; they do not accept guessing lines.</p><h2 id="section-4">Sound film did not add sound to silent film; it rewrote how films were shot</h2>
 <p>After 1927, synchronized sound made cameras heavy, reduced setups, and made actors speak on blocking. Sound was not a post add-on; it changed staging, sets and performance.</p>
 <h3>Common misreading</h3>

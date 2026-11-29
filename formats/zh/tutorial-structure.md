@@ -21,8 +21,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN 片型组
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [formats.tutorial.tutorial-template, formats.drama.vertical-drama, story.screenplay.logline]
 depth: deep
 deep_minutes: 6
@@ -42,6 +42,15 @@ source_kind: sourced
   <figcaption>看“只教一个动作：如何把素材导入并设代理”和“先给完成后的结果，再拆步骤”两处，判断前三秒给出的理由，能不能撑到结尾。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## 适用条件
+
+| 输入/条件 | 从哪里确认 | 不适用或常见错误 |
+|---|---|---|
+| 核心用途 | 摘要与现场说明：只教一个动作：如何把素材导入并设代理；不要同时讲调色和字幕 | 教程不是功能罗列。每个步骤都要有“看到什么算过”；没有验收标准的步骤，观众只能靠猜 |
+| 现场条件 | 现场做法：只教一个动作：如何把素材导入并设代理 | 别边做边讲废话；观众要跟着做。 20 秒语音演示：一个检查点和最常见的失败。文字稿与步骤在正文里 |
+| 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
+
 <section><h2 id="section-1">先给成品，再给步骤</h2><p>最容易错的一步要单独放大，并演示错误结果。观众不是记不住正确步骤，是不知道错了长什么样。</p><h2 id="section-2">边界</h2><p>教程不是功能罗列。每个步骤都要有“看到什么算过”；没有验收标准的步骤，观众只能靠猜。</p><h2 id="section-3">案例：5 分钟教程，删到 3 步才有人跟着做</h2><p class="case-disclosure">案例说明：匿名复合复盘，来自多个同类型项目的合并与改写；金额为区间，人物、地点与客户信息已隐去，不对应单一真实客户。</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th>项目</th><th>约束</th><th>结果</th></tr></thead><tbody>
 <tr><td>5 分钟软件教程</td><td>1 个录屏、1 个讲解人、无出镜</td><td>3 步完成一个可验收结果</td></tr>

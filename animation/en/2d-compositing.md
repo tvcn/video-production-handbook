@@ -21,8 +21,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Animation Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [animation.3d.3d-pipeline, animation.pipeline.animatic-pipeline, formats.documentary.documentary-template]
 source_kind: sourced
 sources:
@@ -39,6 +39,46 @@ sources:
   <figcaption>Watch “Use four layers: background, character, foreground, light effect.” and “Grade each layer separately and keep shadows off”; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn 2D Compositing: Separate Background, Character, Light into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Separate background, character, and light. Flattened layers force a full redraw for one change. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Use four layers: background, ch… | Compositing is not adding effects. No amount of effects fixes misaligned lines; align the base layers first |
+| Field conditions | Field practice: Toggle every element and ma… | Do not draw everything on one layer; one change forces a full redraw |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Toggle every element and make a list. One missing shadow or contact shadow makes the layer float | The action can be restated and its basis identified |
+| 2 | Use the smallest edge setting, several light passes. One maxed-out pass eats detail | The action can be restated and its basis identified |
+| 3 | Match color on neutral gray first, then skin. Eyes alone drift on a colored background | The action can be restated and its basis identified |
+| 4 | Put the light pass on top but mask it behind foreground objects; otherwise light goes through walls | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/2d-compositing-record.en.md" download>Download the 2D Compositing: Separate Background, Character, Light work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">2D compositing aligns line and color first</h2><p>Check with a comparison frame: foreground and background blacks and whites must match; if not, it looks pasted on.</p><h2 id="section-2">Limits</h2><p>Compositing is not adding effects. No amount of effects fixes misaligned lines; align the base layers first.</p><h2 id="section-3">2D compositing: fix edges, then color, then light</h2>
 <p>Compositing problems are usually order problems, not “not enough effect.” Color before edge work magnifies edge fringes. Light before edge work covers seams. The order is: clean plate → edge → color match → light → output.</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th>Step</th><th>Check</th><th>Failure signal</th></tr></thead><tbody>

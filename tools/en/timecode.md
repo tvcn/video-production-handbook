@@ -23,8 +23,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Tools Desk
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [tools.proposal.treatment, tools.capability.tripod, shoot.camera.composition]
 source_kind: experience
 ---
@@ -36,6 +36,47 @@ source_kind: experience
   <figcaption>Watch “Jam the recorder and camera to the same” and “Shoot a ten-second test.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Jam the recorder and camera to… | This page solves one concrete problem and does not replace other pages |
+| Field conditions | Field practice: Sync method: confirm jam sy… | Do not jam once and shoot all day; drift shows up in the afternoon |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Sync method: confirm jam sync, wireless sync or audio timecode; different cameras support different modes | The action can be restated and its basis identified |
+| 2 | Drift: record 30 minutes and compare again; syncing only at start is not a test | The action can be restated and its basis identified |
+| 3 | Backup: timecode does not replace a clap; cameras without timecode still need manual sync | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Failure and fix
+
+| Symptom | Real cause | Fix |
+|---|---|---|
+| Do not jam once and shoot all day; drift shows up in the afternoon | A key condition was ignored | Record conditions and repeat once |
+| This page solves one concrete problem and does not replace other pages | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
+| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+
+## Reusable output
+
+<a href="../../assets/templates/timecode-record.en.md" download>Download the Timecode: Sync Without Guessing work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">What to compare first</h2><ul><li><strong>Sync method:</strong> confirm jam sync, wireless sync or audio timecode; different cameras support different modes.</li><li><strong>Drift:</strong> record 30 minutes and compare again; syncing only at start is not a test.</li><li><strong>Backup:</strong> timecode does not replace a clap; cameras without timecode still need manual sync.</li></ul><h2 id="section-3">Multi-camera sync: jam before the shoot, compare after wrap</h2>
 <p>Timecode is not “set once.” Jam sync before the first take and compare before wrap; battery changes and sleep can drift.</p>
 <ol><li>Choose one master camera and jam the others; log the jam time.</li><li>Each camera films a clap or hand clap with timecode as a backup sync point.</li><li>Before wrap, compare head and tail timecode. If drift exceeds one frame, align by clap in post, not by timecode.</li></ol>

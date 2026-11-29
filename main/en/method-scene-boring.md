@@ -23,8 +23,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Editorial
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [main.method.method-shoot-alone, main.method.method-story-slow, context.history.16mm]
 source_kind: experience
 ---
@@ -36,6 +36,47 @@ source_kind: experience
   <figcaption>Watch “Write the state at the start and the” and “Take an object away, close a door, or”; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Make someone gain or lose somet… | This page only covers “A Scene Has No Change”; it does not replace You Are Shooting Alone, The Opening Is Too Slow, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
+| Field conditions | Field practice: Goal: what does the charact… | Do not keep a static scene alive with “mood.” |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Goal: what does the character want in this scene? If you cannot say it, the scene is a transition | The action can be restated and its basis identified |
+| 2 | Obstacle: who or what blocks them? The obstacle must be present, not only in dialogue | The action can be restated and its basis identified |
+| 3 | Turn: by the end, what the character knows, where they are or who they are to someone must change. If nothing changes, cut or merge it | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Failure and fix
+
+| Symptom | Real cause | Fix |
+|---|---|---|
+| Do not keep a static scene alive with “mood.” | A key condition was ignored | Record conditions and repeat once |
+| This page only covers “A Scene Has No Change”; it does not replace You Are Shooting Alone, The Opening Is Too Slow, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
+| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+
+## Reusable output
+
+<a href="../../assets/templates/method-scene-boring-record.en.md" download>Download the A Scene Has No Change work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">Does the scene change anything?</h2>
 <ul><li><strong>Goal:</strong> what does the character want in this scene? If you cannot say it, the scene is a transition.</li><li><strong>Obstacle:</strong> who or what blocks them? The obstacle must be present, not only in dialogue.</li><li><strong>Turn:</strong> by the end, what the character knows, where they are or who they are to someone must change. If nothing changes, cut or merge it.</li></ul>
 <h2 id="section-3">When not to add a scene</h2>

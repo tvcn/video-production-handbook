@@ -23,8 +23,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Tools Desk
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [tools.tutorial.room-tone-record, tools.capability.scope-monitor, shoot.camera.composition]
 source_kind: experience
 ---
@@ -36,6 +36,45 @@ source_kind: experience
   <figcaption>Watch “Pick one file at random.” and “Restore it to another machine.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Restore Test: Pick One Random File into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Restore one random file from backup; a backup that will not open does not exist. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Restore one random file to anot… | RAID and sync folders are not backup. They sync deletions and encryption. Keep one offline, read-only or versioned copy and test restore regularly |
+| Field conditions | Field practice: Pick at random, not “the mo… | Do not trust a green check in backup software; without a restore, you do not know it opens |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Pick at random, not “the most important,” so you do not only rehearse the familiar path | The action can be restated and its basis identified |
+| 2 | Restore to a machine without the original; never overwrite in place | The action can be restated and its basis identified |
+| 3 | Check size, hash and that it opens. Log the time; over two hours means change the plan | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/restore-test-record.en.md" download>Download the Restore Test: Pick One Random File work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">A backup passes when it restores, not when it exists</h2><p>Record restore time and missing files; if every restore needs manual hunting, the structure or checksum is broken.</p><h2 id="section-2">Limits</h2><p>RAID and sync folders are not backup. They sync deletions and encryption. Keep one offline, read-only or versioned copy and test restore regularly.</p><h2 id="section-3">Restore drill: pick a random file and actually restore it</h2>
 <p>A backup that has never been restored is not a backup. Run a 30-minute drill monthly: pick a random project file, restore to a clean disk, open it and compare the hash.</p>
 <ol><li>Pick at random, not “the most important,” so you do not only rehearse the familiar path.</li><li>Restore to a machine without the original; never overwrite in place.</li><li>Check size, hash and that it opens. Log the time; over two hours means change the plan.</li></ol>

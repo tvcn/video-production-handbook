@@ -24,8 +24,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Editorial
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [main.method.method-no-coverage, main.method.method-no-light, context.history.16mm]
 depth: deep
 deep_minutes: 6
@@ -43,6 +43,45 @@ source_kind: sourced
   <figcaption>Watch “Reduce the script to one or two locations” and “Use available light, existing rooms, a phone, or”; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Your Budget Is Zero into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Cut scale, not structure; a simple film you can finish beats a better one you cannot. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Cut crowds, night exteriors, an… | Low cost is not roughness. The image can be simple, but sound must be audible and the story must change. Those are the floor, not budget lines |
+| Field conditions | Field practice: A commercial brand that say… | Do not hide behind “we will shoot it when we have money.” Make a version you can deliver now. Boundary This page only covers “Your Budget Is Zero”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | A commercial brand that says “show us the result, then we'll talk money.” That is a spec pitch, not a collaboration | The action can be restated and its basis identified |
+| 2 | A project that asks you to front location, gear or talent costs. Zero budget is not zero cost | The action can be restated and its basis identified |
+| 3 | Client owns all rights and asks for unlimited revisions. With no budget, lock scope even harder | The action can be restated and its basis identified |
+
+## Failure and fix
+
+| Symptom | Real cause | Fix |
+|---|---|---|
+| Do not hide behind “we will shoot it when we have money.” Make a version you can deliver now. Boundary This page only covers “Your Budget Is Zero”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first | A key condition was ignored | Record conditions and repeat once |
+| Low cost is not roughness. The image can be simple, but sound must be audible and the story must change. Those are the floor, not budget lines | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
+| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+
+## Reusable output
+
+<a href="../../assets/templates/method-no-budget-record.en.md" download>Download the Your Budget Is Zero work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">With no budget, change scale, not standards</h2><p>Spend on what the audience feels most: sound, actors, one key prop. Do not spread it evenly across gear.</p><h2 id="section-2">Limits</h2><p>Low cost is not roughness. The image can be simple, but sound must be audible and the story must change. Those are the floor, not budget lines.</p><h2 id="section-3">Zero-budget projects start with what you will not do</h2>
 <p>Zero budget is not “free filming.” It is trading existing resources for a presentable result. Before starting, write three boundaries: no gear rental, no paid talent, no exterior; or keep only one. Clear boundaries make completion possible.</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th>Resource</th><th>What it trades for</th><th>Cost</th></tr></thead><tbody>

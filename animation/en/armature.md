@@ -24,8 +24,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Animation Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [animation.pipeline.asset-handoff, animation.3d.blockout, formats.documentary.documentary-template]
 source_kind: sourced
 sources:
@@ -42,6 +42,46 @@ sources:
   <figcaption>Watch “Stand the puppet for ten seconds without wobble.” and “Walk three steps without collapse.”; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Armature: It Must Stand Before It Acts into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: A stop-motion puppet must stand, walk, and repeat before acting. A soft armature collapses in ten frames. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Make the puppet stand for ten s… | Harder is not better. Too rigid looks robotic; leave softness where it bends and stiffness where it carries weight |
+| Field conditions | Field practice: Standardize controller name… | Do not let the armature stay soft; it collapses within ten frames |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Standardize controller names: left/right, FK/IK, mirror rules on one page. Animators should not guess | The action can be restated and its basis identified |
+| 2 | Lock axes that should not move and hide unused controls. A rig that can be bumped will be bumped | The action can be restated and its basis identified |
+| 3 | Save a screenshot of every extreme pose as the rig acceptance record. “It works” is not evidence | The action can be restated and its basis identified |
+| 4 | Weight joints before muscles; a full-body weight pass hides problems inside other problems | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/armature-record.en.md" download>Download the Armature: It Must Stand Before It Acts work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">The armature must stand before it performs</h2><p>Before touching the puppet each frame, ask whether it will fall; shoot a test and check the pivot frame by frame.</p><h2 id="section-2">Limits</h2><p>Harder is not better. Too rigid looks robotic; leave softness where it bends and stiffness where it carries weight.</p><h2 id="section-3">Rigging: run extreme-pose tests before animation</h2>
 <p>A rig is not done when bones are connected. Problems appear when an animator pulls: elbow collapse, knee inversion, shoulder intersections. Before handoff, run extreme-pose tests; do not start animation until they pass.</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th>Test</th><th>Pose</th><th>Pass condition</th></tr></thead><tbody>

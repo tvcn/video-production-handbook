@@ -23,8 +23,8 @@ depth: deep
 deep_minutes: 8
 authors:
 - TVCN Editorial
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [tools.capability.light-stand, tools.guide.buy-light-led, shoot.deep.deep-set-safety]
 verified: 2026-11-26
 source_kind: sourced
@@ -40,6 +40,40 @@ sources:
   <figcaption>Check power, heat, fall and load. Calculating wattage without counterweight still lets a stand fall.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Lighting Safety: Power, Heat, Falls, Load into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Lighting safety is not “be careful”. It is calculating power, heat, falls and load. If any one exceeds the limit, the lamp should not go on. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Confirm gear, scene and accepta… | This checklist is for small interior and exterior shoots. It does not replace a licensed electrician, a studio safety officer or a large rigging plan. Above 5kW, overhead work, generators or wet conditions require a professional. A fallen stand, damaged cable or burnt plug is retired, not repaired and reused |
+| Field conditions | Field practice: Power and circuits: three 3… | Conclusions may fail when conditions change |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Power and circuits: three 300W lamps plus other gear exceed the safe margin of one 10A/220V circuit; a warm power strip is a signal | The action can be restated and its basis identified |
+| 2 | Heat: the lamp head, softbox and cable connectors feel hot; LEDs heat too, do not assume otherwise | The action can be restated and its basis identified |
+| 3 | Fall: the longer the arm, the more counterweight; no sandbag, uneven floor and foot traffic are all fall conditions | The action can be restated and its basis identified |
+| 4 | Load: arm rating, rigging point and stand legs locked; nobody stands under the arm | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
 
 <section><h2 id="section-1">On location</h2><p>A small room, three 300W LEDs on one power strip, stands by the door, a carpet on the floor. No sandbags, an arm extended 1.2 metres, cables running from the door to the window. Mid-shoot someone trips on a cable; the stand wobbles and does not fall. The team laughs and keeps shooting.</p></section>
 <section><h2 id="section-2">What to look for</h2><ul><li><strong>Power and circuits:</strong> three 300W lamps plus other gear exceed the safe margin of one 10A/220V circuit; a warm power strip is a signal.</li><li><strong>Heat:</strong> the lamp head, softbox and cable connectors feel hot; LEDs heat too, do not assume otherwise.</li><li><strong>Fall:</strong> the longer the arm, the more counterweight; no sandbag, uneven floor and foot traffic are all fall conditions.</li><li><strong>Load:</strong> arm rating, rigging point and stand legs locked; nobody stands under the arm.</li></ul></section>

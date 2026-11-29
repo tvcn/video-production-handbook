@@ -22,8 +22,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Tools Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [tools.calculators.fov, tools.capability.gimbal, shoot.camera.composition]
 sources:
 - S31
@@ -39,6 +39,45 @@ source_kind: sourced
   <figcaption>Watch “Mark one, two, and three meters.” and “Have the assistant walk 1-2-3-2-1.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Follow Focus Practice: Mark, Watch, Breathe into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Three steps: mark the barrel, watch the chest, and keep breathing steady. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Mark one, two, and three meters… | One autofocus hit is not mastery. Manual follow focus is judged across the whole take; half a second lost is a wasted shot in the edit |
+| Field conditions | Field practice: Mark start, middle and end… | Do not chase the mouth; it turns, while the chest does not disappear |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Mark start, middle and end with chalk or tape; each point maps to a lens mark | The action can be restated and its basis identified |
+| 2 | Rehearse by hand, watching the image, not the scale. On the take, trim by the marks | The action can be restated and its basis identified |
+| 3 | Watch edges: eyes and hairline tell the truth. The center can look sharp while the edge is soft | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/follow-focus-practice-record.en.md" download>Download the Follow Focus Practice: Mark, Watch, Breathe work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">Practice not losing focus before making it pretty</h2><p>Then add curves and occlusion, changing one variable at a time. Three consecutive passes on the eye means the position is cleared.</p><h2 id="section-2">Limits</h2><p>One autofocus hit is not mastery. Manual follow focus is judged across the whole take; half a second lost is a wasted shot in the edit.</p><h2 id="section-3">Follow focus in three steps: marks, rehearsal, edges</h2>
 <p>Follow focus is not “turn by feel.” Mark A/B focus positions on the floor, rehearse the walk, then judge the edge of the monitor, not the center.</p>
 <ol><li>Mark start, middle and end with chalk or tape; each point maps to a lens mark.</li><li>Rehearse by hand, watching the image, not the scale. On the take, trim by the marks.</li><li>Watch edges: eyes and hairline tell the truth. The center can look sharp while the edge is soft.</li></ol>

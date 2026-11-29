@@ -24,8 +24,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Shoot Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [shoot.movement.handheld, shoot.lighting.hard-light, post.color.color]
 depth: deep
 deep_minutes: 5
@@ -44,6 +44,45 @@ sources:
   <figcaption>Watch “Shoot 25p for a 25p project; keep footage” and “For two-times slow motion, shoot 50p at 1/100”; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Frame Rate: Motion and Slow Motion into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Frame rate sets how motion feels; high speed does not slow time, it lets the eye study a moment. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Shoot 25p for a 25p project. Fo… | High frame rate is not more cinematic. It makes action too smooth and weightless; narrative usually stays at 24/25, with slow motion only where needed |
+| Field conditions | Field practice: Shoot 25p for a 25p project… | Do not treat high-speed as a post slap-on; decide at the shoot, because stretching later stutters |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Shoot 25p for a 25p project; keep footage and timeline matched | The action can be restated and its basis identified |
+| 2 | For two-times slow motion, shoot 50p at 1/100 shutter | The action can be restated and its basis identified |
+| 3 | Review for flicker and decide which second the slow-motion beat belongs to | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/frame-rate-record.en.md" download>Download the Frame Rate: Motion and Slow Motion work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">Set the project rate before slow motion</h2><p>Choose capture rate by the slowdown: 2x needs 48/50/60; 4x needs 96/100/120.</p><h2 id="section-2">Limits</h2><p>High frame rate is not more cinematic. It makes action too smooth and weightless; narrative usually stays at 24/25, with slow motion only where needed.</p></section><section><h2 id="section-3">On set</h2><p>Shoot 25p for a 25p project. For a two-times slow motion, shoot 50p at 1/100 shutter and play back to check for flicker.</p></section><section><h2 id="section-4">Do this</h2><p>Frame rate decides how action feels in time. High-speed is not “slow”; it lets the audience see one instant. Decide the timeline and slow-motion factor before rolling.</p><ol><li>Shoot 25p for a 25p project; keep footage and timeline matched.</li><li>For two-times slow motion, shoot 50p at 1/100 shutter.</li><li>Review for flicker and decide which second the slow-motion beat belongs to.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not treat high-speed as a post slap-on; decide at the shoot, because stretching later stutters.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Timeline and footage frame rates match; 50p is not dropped onto a 25p timeline as normal speed.</li><li><strong>2.</strong> The slow-motion shot uses 50p at 1/100 and shows no flicker.</li><li><strong>3.</strong> Slow motion is used only where the instant matters, not as decoration.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Timeline and footage frame rates match; 50p is…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The slow-motion shot uses 50p at 1/100 and sho…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not treat high-speed as a post slap-on; decide at the shoot, because stretching later stutters.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only “Shoot 25p for a 25p project; keep footage”. Compare highlights, skin and background; keep the one that is editable.</p></section>
 <h2>Check</h2><ul><li>Timeline and footage frame rates match; 50p is not dropped onto a 25p timeline as normal speed.</li><li>The slow-motion shot uses 50p at 1/100 and shows no flicker.</li><li>Slow motion is used only where the instant matters, not as decoration.</li></ul>
 

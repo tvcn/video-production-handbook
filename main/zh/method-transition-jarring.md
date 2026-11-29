@@ -21,8 +21,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN 编辑部
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [main.method.method-wind-noise, main.path.path-career, context.literacy.media-literacy]
 verified: 2026-11-23
 source_kind: experience
@@ -35,6 +35,27 @@ source_kind: experience
   <figcaption>看“在上一镜末尾留一个未完成的动作，下一…”和“用声音先到或后到，把两个空间连起来”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## 先看结论
+
+任务：把「转场很硬」转成一次可执行的工作判断，而不是停留在参数或名词。
+
+结论：转场硬先找动作、声音或形状的接点；白闪和推拉只能救一次。 先看它解决什么问题，再按步骤复现一次，最后用验收清单判断是否可用。
+
+## 适用条件
+
+| 输入/条件 | 从哪里确认 | 不适用或常见错误 |
+|---|---|---|
+| 核心用途 | 摘要与现场说明：找动作、声音或形状的接点；白闪只能救一次 | 本页只解决「转场很硬」这一个问题；不替代 外景风噪、职业与接单、媒介素养：一条视频的五个问题。如果现场问题属于后者，先读对应页，不要在本页继续加参数 |
+| 现场条件 | 现场做法：在上一镜末尾留一个未完成的动作，下一镜接后半段 | 现场条件变化时结论可能失效 |
+| 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
+
+## 可复用产出
+
+<a href="../../assets/templates/method-transition-jarring-record.zh.md" download>下载转场很硬工作记录模板（Markdown）</a>
+
+模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
+
 <section><h2 id="section-1">现场</h2><p>找动作、声音或形状的接点；白闪只能救一次。</p></section><section><h2 id="section-2">怎么做</h2><ol><li>在上一镜末尾留一个未完成的动作，下一镜接后半段。</li><li>用声音先到或后到，把两个空间连起来。</li><li>找相同形状、颜色或构图做匹配剪辑。</li></ol></section><section></section><section><h2 id="section-4">三种原因</h2><p>针对“转场很硬”，先按三个方向排查；每次只改一个变量，改完录 30 秒对比，看变化跟着哪个环节走。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>原因</th><th>现场信号</th><th>5 分钟验证</th></tr></thead><tbody><tr><td>只有硬切</td><td>每个转场都是 cut，时间/空间没有桥</td><td>给转场加一个动作或声音桥</td></tr><tr><td>前后信息不接</td><td>上一场结束在 A，下一场突然到 B</td><td>让结尾和开头共享一个对象</td></tr><tr><td>音乐硬切</td><td>画面切了，音乐还在上一段</td><td>让音乐在转场前收或延</td></tr></tbody></table></div></section><section><h2 id="section-5">现场诊断</h2><ol><li>把每个转场前后各 3 秒单独放，写下观众已知和未知。</li><li>检查转场前后是否有同一个动作、物件或声音。</li><li>关掉音乐，看画面本身是否还能过渡。</li></ol></section><section><h2 id="section-6">修法</h2><p>转场不是遮住时间，是交代时间。先找到一个共同的锚点：动作、物件、声音或视线。</p><ol><li>用动作匹配：上一场关门，下一场开门。</li><li>用声音桥：上一场的环境声延续到下一场开头。</li><li>用视线匹配：人物看某物，下一场切到那个物件。</li><li>留 2 秒 tail/head，让剪辑有呼吸；不要每个转场都加特效。</li></ol></section><section><h2 id="section-7">失败案例</h2><p>处理“转场很硬”时，下面三种做法会更糟；先选一个替换动作，别同时改三个变量。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>失败做法</th><th>为什么会更糟</th><th>替换动作</th></tr></thead><tbody><tr><td>滥用叠化</td><td>叠化让时间变慢，和叙事速度打架</td><td>只在时间跳跃时用</td></tr><tr><td>加 whoosh</td><td>音效遮住了逻辑，观众还是不知道到了哪里</td><td>先建立空间/时间锚点</td></tr><tr><td>每场都淡入淡出</td><td>片子像 PPT</td><td>保留硬切，只修信息断点</td></tr></tbody></table></div></section><section><h2 id="section-8">验收表</h2><p>验收不是“感觉好了”，是这四项都能指认、能回放、能记录。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>验收项</th><th>通过线</th><th>记录</th></tr></thead><tbody><tr><td>锚点</td><td>每个转场有一个共同动作/物件/声音</td><td>逐场标记</td></tr><tr><td>时间</td><td>观众知道过了多久</td><td>问未看过的人</td></tr><tr><td>空间</td><td>观众知道到了哪里</td><td>看建立镜头</td></tr><tr><td>把手</td><td>转场前后有 2 秒干净画面</td><td>检查 tail/head</td></tr></tbody></table></div></section><section><h2>边界</h2><p>本页只解决「转场很硬」这一个问题；不替代 外景风噪、职业与接单、媒介素养：一条视频的五个问题。如果现场问题属于后者，先读对应页，不要在本页继续加参数。</p></section><section><h2>替代</h2><p>如果“在上一镜末尾留一个未完成的动作，下一镜接后半段”不是你的主问题，先做“用声音先到或后到，把两个空间连起来”；两项都成立，再考虑升级。</p></section><section><h2>60 秒自测</h2><p>按验收第 1 条做一次 60 秒测试：上一镜留了未完成动作，下一镜接后半段。如果第 2 条“声音先到或后到，把两个空间连起来”没有变化，就不要加设备或预算。</p></section>
 <h2>验收</h2><ul><li>上一镜留了未完成动作，下一镜接后半段。</li><li>声音先到或后到，把两个空间连起来。</li><li>用了形状、颜色或构图匹配，不是白闪。</li></ul>
 

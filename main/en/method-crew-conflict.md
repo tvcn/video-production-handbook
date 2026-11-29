@@ -24,8 +24,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Editorial
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [main.method.method-dark-footage, main.method.method-deadline, context.history.16mm]
 source_kind: experience
 ---
@@ -37,6 +37,39 @@ source_kind: experience
   <figcaption>Watch “Have each side write one line: what I” and “Turn it into tasks and order: who goes”; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Stop for ten minutes and write… | This page only covers “The Crew Is Fighting”; it does not replace The Shadows Are Dirty, There Is No Time, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
+| Field conditions | Field practice: Unclear ownership: two peop… | Do not smooth it over with “we all want the film to be good”; unresolved waiting starts the fight again |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Unclear ownership: two people direct the camera. Write final authority for each department into the call sheet; keep one decision-maker on set | The action can be restated and its basis identified |
+| 2 | Schedule pressure: falling behind turns into blame. Cut shots or change the plan; do not fix a schedule with overtime and temper | The action can be restated and its basis identified |
+| 3 | Safety: someone sees a hazard but stays quiet. Safety veto outranks director and producer; anyone can call stop | The action can be restated and its basis identified |
+
+## Failure and fix
+
+| Symptom | Real cause | Fix |
+|---|---|---|
+| Do not smooth it over with “we all want the film to be good”; unresolved waiting starts the fight again | A key condition was ignored | Record conditions and repeat once |
+| This page only covers “The Crew Is Fighting”; it does not replace The Shadows Are Dirty, There Is No Time, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
+| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+
+## Reusable output
+
+<a href="../../assets/templates/method-crew-conflict-record.en.md" download>Download the The Crew Is Fighting work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">Name the conflict type</h2>
 <ul><li><strong>Unclear ownership:</strong> two people direct the camera. Write final authority for each department into the call sheet; keep one decision-maker on set.</li><li><strong>Schedule pressure:</strong> falling behind turns into blame. Cut shots or change the plan; do not fix a schedule with overtime and temper.</li><li><strong>Safety:</strong> someone sees a hazard but stays quiet. Safety veto outranks director and producer; anyone can call stop.</li></ul>
 <h2 id="section-2">A five-minute stand-up</h2>

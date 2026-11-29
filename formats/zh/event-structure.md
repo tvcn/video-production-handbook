@@ -21,8 +21,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN 片型组
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [formats.event.event-template, formats.experimental.experimental-breakdown, story.screenplay.logline]
 depth: deep
 deep_minutes: 6
@@ -42,6 +42,21 @@ source_kind: sourced
   <figcaption>看“开场 10 秒给结果：人数、成交或落…”和“再给三个现场亮点”两处，判断前三秒给出的理由，能不能撑到结尾。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## 先看结论
+
+任务：把「活动片结构：先给结果，再给过程」转成一次可执行的工作判断，而不是停留在参数或名词。
+
+结论：活动片先给结果，再给过程；观众要知道这场活动成了什么。 先看它解决什么问题，再按步骤复现一次，最后用验收清单判断是否可用。
+
+## 适用条件
+
+| 输入/条件 | 从哪里确认 | 不适用或常见错误 |
+|---|---|---|
+| 核心用途 | 摘要与现场说明：开场 10 秒给结果：人数、成交或落幕；再回到过程 | 活动片不是新闻片，也不是宣传片。它可以让节奏快，但不能编造结果；没有发生的事，不要用音乐和慢动作补 |
+| 现场条件 | 现场做法：开场 10 秒给结果：人数、成交或落幕 | 别把活动片剪成领导名单；观众要知道发生了什么。 20 秒语音演示：一个检查点和最常见的失败。文字稿与步骤在正文里 |
+| 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
+
 <section><h2 id="section-1">先给结果，再给流程</h2><p>中段只选三个不同亮点，每个用一个镜头说明；不要把所有嘉宾讲话平均剪一遍。</p><h2 id="section-2">边界</h2><p>活动片不是新闻片，也不是宣传片。它可以让节奏快，但不能编造结果；没有发生的事，不要用音乐和慢动作补。</p><h2 id="section-3">案例：90 秒活动回顾，先给结果再给过程</h2><p class="case-disclosure">案例说明：匿名复合复盘，来自多个同类型项目的合并与改写；金额为区间，人物、地点与客户信息已隐去，不对应单一真实客户。</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th>项目</th><th>约束</th><th>结果</th></tr></thead><tbody>
 <tr><td>90 秒活动回顾</td><td>1 个会场、1 个拍摄日、2 人</td><td>当天拍，次日交</td></tr>

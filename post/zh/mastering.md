@@ -21,8 +21,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN 后期组
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [post.editing.mix-dialogue, post.accessibility.multilingual-subtitles, shoot.camera.composition]
 source_kind: sourced
 sources:
@@ -39,6 +39,39 @@ sources:
   <figcaption>看“母版用最高质量 ProRes 或 D…”和“平台版、竖版、字幕版都从母版转，不反…”两处，判断剪掉一个镜头后，节奏是更快还是更乱。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## 适用条件
+
+| 输入/条件 | 从哪里确认 | 不适用或常见错误 |
+|---|---|---|
+| 核心用途 | 摘要与现场说明：母版用最高质量 ProRes 或 DNxHR，命名写 mast… | 母版不是“最大文件”。码率超过平台和屏幕需要，只会增加存储；质量目标是“无可见压缩”，不是数字最大 |
+| 现场条件 | 现场做法：母版用最高质量 ProRes 或 DNxHR，命名写… | 别用“最新版”当文件名；交付要能追溯 |
+| 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
+
+## 完整例子
+
+条件：TVCN 教学复盘，用现有材料复现一次判断；不是实验室测试，也不是厂商宣称。
+
+| 步骤 | 操作 | 可观察结果 |
+|---|---|---|
+| 1 | 母版用最高质量 ProRes 或 DNxHR，命名写 master | 能复述动作并指出判断依据 |
+| 2 | 平台版、竖版、字幕版都从母版转，不反向修改 | 能复述动作并指出判断依据 |
+| 3 | 交付前确认母版能打开、能播放、能回套 | 能复述动作并指出判断依据 |
+
+## 决策表
+
+| 现场情况 | 优先动作 | 替代动作 | 验证方法 |
+|---|---|---|---|
+| 结论适用范围不清 | 回到来源块核对适用边界 | 只引用可确认的部分 | 能说出结论的适用范围 |
+| 现场条件变化时 | 停止类比，先确认设备与场景 | 换一个更小的观察点 | 现象可以被第二个人复述 |
+| 关键判据无法复现 | 核对设备与场景再重测 | 降低一档配置重测 | 验收清单逐条通过 |
+
+## 可复用产出
+
+<a href="../../assets/templates/mastering-record.zh.md" download>下载母版：交付前定一个唯一版本工作记录模板（Markdown）</a>
+
+模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
+
 <section><h2 id="section-1">母版只做一次，平台版从母版派生</h2><p>母版文件名带日期、版本和项目名；存两份，一份离线。以后重发、改字幕、做合集，都从母版开始。</p><h2 id="section-2">边界</h2><p>母版不是“最大文件”。码率超过平台和屏幕需要，只会增加存储；质量目标是“无可见压缩”，不是数字最大。</p></section><section><h2 id="section-3">现场</h2><p>母版用最高质量 ProRes 或 DNxHR，命名写 master；平台版、竖版、字幕版都从它转。</p></section><section><h2 id="section-4">怎么做</h2><ol><li>母版用最高质量 ProRes 或 DNxHR，命名写 master。</li><li>平台版、竖版、字幕版都从母版转，不反向修改。</li><li>交付前确认母版能打开、能播放、能回套。</li></ol></section><section><h2 id="section-5">别踩</h2><p>别用“最新版”当文件名；交付要能追溯。</p></section><section><h2>判断</h2><p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 母版是最高质量格式，文件名明确写 master。</li><li><strong>2.</strong> 所有平台版都能追溯到同一个母版，没有反向覆盖。</li><li><strong>3.</strong> 母版在干净机器上能打开、播放和回套项目。</li></ul></section><section><h2>失败</h2><p>下面任一条出现，先停，不要靠后期补：</p><ul><li><strong>1.</strong> 只做到“母版是最高质量格式，文件名明确写 master”的形式，换一个机位或场景就重现不了。</li><li><strong>2.</strong> 把“所有平台版都能追溯到同一个母版，没有反向覆盖”留到后期或口头解释，现场没有留下能复查的记录。</li><li><strong>3.</strong> 别用“最新版”当文件名；交付要能追溯。</li></ul></section><section><h2>延伸</h2><p><strong>10 分钟练习：</strong>拿一段 30 秒素材做 A/B，只改“母版用最高质量 ProRes 或 D…”；记下一个时间码和一处差异，再决定是否保留。</p></section>
 <h2>验收</h2><ul><li>母版是最高质量格式，文件名明确写 master。</li><li>所有平台版都能追溯到同一个母版，没有反向覆盖。</li><li>母版在干净机器上能打开、播放和回套项目。</li></ul>
 

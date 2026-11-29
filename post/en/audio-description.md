@@ -24,8 +24,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Post Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [post.assets.backup-recovery, post.vfx.cg-integration, shoot.camera.composition]
 source_kind: sourced
 sources:
@@ -41,6 +41,45 @@ sources:
   <figcaption>Watch “Leave a gap every 20 to 30 seconds” and “Say who moves, where they go, and what”; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Audio Description: Say What Matters into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Audio description says what is invisible but necessary: who moves, where, and what they hold. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Leave a gap every 20 to 30 seco… | Description is not commentary. Do not write “she is sad”; write “she looks down and turns the photo over.” Let the listener judge |
+| Field conditions | Field practice: One information point per g… | Do not say “he is sad”; let action and sound say it |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | One information point per gap; prioritize relationships, spatial position and key action | The action can be restated and its basis identified |
+| 2 | Avoid dialogue and important sound. Speak 10% slower and leave a one-second margin | The action can be restated and its basis identified |
+| 3 | Do not judge or spoil. Not “he looks sad”; write “he lowers his head, hand stops on the door handle.” | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/audio-description-record.en.md" download>Download the Audio Description: Say What Matters work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">Describe what is unseen but necessary</h2><p>Fit description into dialogue gaps and never cover a line. Time it first; if too long, cut adjectives, keep action and direction.</p><h2 id="section-2">Limits</h2><p>Description is not commentary. Do not write “she is sad”; write “she looks down and turns the photo over.” Let the listener judge.</p><h2 id="section-3">Audio description: who and where first, then what happens</h2>
 <p>Audio description is not shot-by-shot narration. It fills the gaps between dialogue with what cannot be seen. Order: who, where, doing what. Do not describe camera movement first.</p>
 <ol><li>One information point per gap; prioritize relationships, spatial position and key action.</li><li>Avoid dialogue and important sound. Speak 10% slower and leave a one-second margin.</li><li>Do not judge or spoil. Not “he looks sad”; write “he lowers his head, hand stops on the door handle.”</li></ol>

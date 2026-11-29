@@ -24,8 +24,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Editorial
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [main.method.method-client-revision, main.method.method-color-cast, context.history.16mm]
 source_kind: experience
 ---
@@ -37,6 +37,45 @@ source_kind: experience
   <figcaption>Watch “List spending as incurred and pending; cut pending” and “Compare with the original budget and name the”; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn The Budget Is Over into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Stop nonessential gear first; overruns usually come from scope, not unit price. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Stop nonessential gear and chan… | This page only covers “The Budget Is Over”; it does not replace The Client Keeps Revising, The Color Is Off, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
+| Field conditions | Field practice: Prep: gear, location or cre… | Do not fill the hole with a lower price; the next job gets harder |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Prep: gear, location or crew days grew. Cut scope, never insurance or safety | The action can be restated and its basis identified |
+| 2 | Shoot: losing one shot a day for three days sinks post. Re-rank the remaining shots by “can we deliver without it?” | The action can be restated and its basis identified |
+| 3 | Post: unlimited revisions or more footage than budgeted. Put revision rounds in the contract and price them | The action can be restated and its basis identified |
+
+## Failure and fix
+
+| Symptom | Real cause | Fix |
+|---|---|---|
+| Do not fill the hole with a lower price; the next job gets harder | A key condition was ignored | Record conditions and repeat once |
+| This page only covers “The Budget Is Over”; it does not replace The Client Keeps Revising, The Color Is Off, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
+| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+
+## Reusable output
+
+<a href="../../assets/templates/method-budget-overrun-record.en.md" download>Download the The Budget Is Over work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">Find which bucket is over</h2>
 <ul><li><strong>Prep:</strong> gear, location or crew days grew. Cut scope, never insurance or safety.</li><li><strong>Shoot:</strong> losing one shot a day for three days sinks post. Re-rank the remaining shots by “can we deliver without it?”</li><li><strong>Post:</strong> unlimited revisions or more footage than budgeted. Put revision rounds in the contract and price them.</li></ul>
 <h2 id="section-2">A ten-minute table</h2>

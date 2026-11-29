@@ -24,8 +24,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Tools Desk
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [tools.capability.slider, tools.tutorial.slider-shot, shoot.camera.composition]
 source_kind: experience
 ---
@@ -37,6 +37,47 @@ source_kind: experience
   <figcaption>Watch “Record one line at one, two, and three” and “Play back for directionality and ambience ratio.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Record the same line at one, tw… | This page solves one concrete problem and does not replace other pages |
+| Field conditions | Field practice: Pattern and off-axis: check… | Do not rescue a distant shotgun with noise reduction; dialogue is already buried in ambience |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Pattern and off-axis: check pickup angle and off-axis rejection; too narrow misses movement, too wide collects the room | The action can be restated and its basis identified |
+| 2 | Power and output: confirm phantom power, battery and output level; camera input gain may not be enough | The action can be restated and its basis identified |
+| 3 | Wind protection and boom: a shotgun needs a blimp, furry cover and shock mount; without isolation, handling noise enters every line | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Failure and fix
+
+| Symptom | Real cause | Fix |
+|---|---|---|
+| Do not rescue a distant shotgun with noise reduction; dialogue is already buried in ambience | A key condition was ignored | Record conditions and repeat once |
+| This page solves one concrete problem and does not replace other pages | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
+| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+
+## Reusable output
+
+<a href="../../assets/templates/shotgun-mic-record.en.md" download>Download the Shotgun Mic: Point It, Get Close work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">What to compare first</h2><ul><li><strong>Pattern and off-axis:</strong> check pickup angle and off-axis rejection; too narrow misses movement, too wide collects the room.</li><li><strong>Power and output:</strong> confirm phantom power, battery and output level; camera input gain may not be enough.</li><li><strong>Wind protection and boom:</strong> a shotgun needs a blimp, furry cover and shock mount; without isolation, handling noise enters every line.</li></ul></section><section><h2 id="section-3">On set</h2><p>Record the same line at one, two, and three meters. Check the directionality on playback; past two meters, switch to a lav or boom.</p></section><section><h2 id="section-4">Do this</h2><p>A shotgun is a directional tool; far away it only captures ambience. Move closer before discussing noise reduction.</p><ol><li>Record one line at one, two, and three meters.</li><li>Play back for directionality and ambience ratio.</li><li>Beyond two meters, switch to a lav or boom.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not rescue a distant shotgun with noise reduction; dialogue is already buried in ambience.</p></section>
 <h2>Check</h2><ul><li>One line is recorded at one, two, and three meters.</li><li>Playback reveals dialogue buried past two meters.</li><li>Shots beyond two meters have a lav or boom alternative.</li></ul>
 

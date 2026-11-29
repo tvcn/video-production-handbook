@@ -23,8 +23,8 @@ depth: deep
 deep_minutes: 8
 authors:
 - TVCN Editorial
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [main.method.method-client-revision, main.method.method-deadline, post.deep.deep-master-delivery]
 verified: 2026-11-26
 source_kind: sourced
@@ -40,6 +40,39 @@ sources:
   <figcaption>Check whether master, specs, derivatives and receipt are separate. If any link depends on chat history, delivery is not complete.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Delivery Risk: From Master to Client Sign-Off into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Delivery is not pressing export. It is a traceable chain from one master through platform specs and derived versions to a client receipt. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Confirm gear, scene and accepta… | This applies to projects with a platform, a client and multiple versions. It does not replace the acceptance clause in the contract or the platform review. If the client insists on seeing it first, send a low-resolution review copy, label it as not for delivery, and include timecode and a watermark |
+| Field conditions | Field practice: The master is not unique: t… | Conclusions may fail when conditions change |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | The master is not unique: the project still holds `final_v4` and `final_v4_really`; nobody knows which is the delivery source | The action can be restated and its basis identified |
+| 2 | Specs live only in chat: resolution, bitrate, safe area and loudness have no sheet, so a platform rejection turns into guesswork | The action can be restated and its basis identified |
+| 3 | The receipt has no scope: the client says “received/OK” without saying whether they approved picture, dimensions, subtitles or music | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
 
 <section><h2 id="section-1">On location</h2><p>An eight-minute film needs four versions: landscape master, vertical 60-second cut, platform 4K and a 1080p internal copy. The editor names the file `final_v3_ok.mp4` and sends it by chat; the client replies “received”. Two weeks later the platform rejects the vertical safe area, and the client says they approved content, not dimensions. The team re-exports and discovers the colourist has already changed the master.</p></section>
 <section><h2 id="section-2">What to look for</h2><ul><li><strong>The master is not unique:</strong> the project still holds `final_v4` and `final_v4_really`; nobody knows which is the delivery source.</li><li><strong>Specs live only in chat:</strong> resolution, bitrate, safe area and loudness have no sheet, so a platform rejection turns into guesswork.</li><li><strong>The receipt has no scope:</strong> the client says “received/OK” without saying whether they approved picture, dimensions, subtitles or music.</li></ul></section>

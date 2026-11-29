@@ -21,8 +21,8 @@ stage: handbook
 format: workflow
 authors:
 - TVCN Post Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 sources:
 - S70
 - S35
@@ -40,6 +40,46 @@ source_kind: sourced
   <figcaption>Diagram: checksum, backup locations, proxy paths, and script notes belong in one handoff report.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn DIT and Data Handoff: The First Handoff from Set to Post into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: DIT is not card copying. It guarantees checksums, three copies, filenames that trace to the log, and proxies that match source. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Three copies are not three driv… | This page solves one concrete problem and does not replace other pages |
+| Field conditions | Field practice: Every card copy has a check… | Conclusions may fail when conditions change |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Steps to run
+
+1. Every card copy has a checksum manifest
+2. At least three copies, not in one physical location
+3. Original folders kept; renames logged
+4. Proxies match source frame rate, timecode, and filename
+5. Handoff report lists cards, clips, duration, anomalies
+6. Written confirmation before any card is formatted
+
+Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/dit-data-handoff-record.en.md" download>Download the DIT and Data Handoff: The First Handoff from Set to Post work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <h2>First decision: who owns the media</h2><p>The first DIT job is not inserting a card; it is assigning responsibility: who copies, who verifies, who transports, who receives. “Media is backed up” is not enough; write where, when, and who confirmed. If there is no DIT, the camera assistant can cover, but the duty goes on the call sheet.</p><p>Before any card is formatted, at least two complete copies must exist off the same computer or drive. Formatting after one copy is the least forgivable set error.</p><h2>Copy and verify: checksums are not optional</h2><p>Use software that verifies and generate an MD5/xxHash manifest. Do not judge by file count; run the checksum. If it fails, copy again; do not “try once more and hope.” Keep the card’s original folder structure; do not rename during copy.</p><p>Rename after copy: project_date_camera_card_clip. Log the rename so it stays traceable. Keep the original card until wrap; do not reuse early.</p><h2>Three copies: two on set, one off set</h2><p>Three copies are not three drives in one bag. At least one lives in a different physical location or goes back to the office that day. Do not format before backup; do not format immediately after either—wait for next-day confirmation.</p><p>Label each copy: project, date, contents, checksum filename. Avoid “primary/secondary”; write the location and the owner.</p><h2>Proxies and handoff: make the edit open ready</h2><p>Proxies must match source frame rate, timecode, and filename or the round-trip fails. Choose proxy resolution for the edit machine, 1080p or 720p; too low a bitrate makes the editor misjudge noise.</p><p>Handoff: source, proxies, checksum manifest, script notes, audio, LUTs, report. The report lists card numbers, clip counts, total duration, and anomalies (bad frames, dropped frames, audio gaps).</p><h2>Failure case: three backups in one room</h2><p>On a location shoot, the DIT made three copies, all in one hotel room: two drives and a laptop. The next day the room lost power, the laptop drained, and both drives were soaked in the same bag. All three copies failed together.</p><p>The only fix was a re-shoot. Real three-copy backup separates locations: one carried, one in the hotel safe, one shipped or uploaded that day. Backup is location, not count.</p><h2>Cost and acceptance</h2><p>Low: camera assistant doubles as DIT, two SSDs plus checksum software, ¥1,000–3,000/day. Mid: dedicated DIT, three copies, proxies, report, ¥3,000–8,000/day. High: multicam, on-set grade/comp, LTO archive, ¥8,000–20,000/day.</p><h2>Check</h2><ul><li>Every card copy has a checksum manifest.</li><li>At least three copies, not in one physical location.</li><li>Original folders kept; renames logged.</li><li>Proxies match source frame rate, timecode, and filename.</li><li>Handoff report lists cards, clips, duration, anomalies.</li><li>Written confirmation before any card is formatted.</li></ul>
 
 <!-- SOURCES_START -->

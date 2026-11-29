@@ -23,8 +23,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Tools Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [tools.delivery.publish-checklist, tools.capability.reflector, shoot.camera.composition]
 source_kind: sourced
 sources:
@@ -40,6 +40,45 @@ sources:
   <figcaption>Watch “Generate quarter-resolution ProRes Proxy.” and “Keep them on a separate SSD.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Proxy Creation: Match the Timeline into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Generate proxies to match timeline and delivery; full-res editing makes subtitles and framing wrong. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Make quarter-resolution ProRes… | A proxy is not delivery. Before the master, confirm the timeline points at originals; exporting from proxies loses a generation |
+| Field conditions | Field practice: Common: 1080p ProRes Proxy… | Do not export from proxies; relinking to originals shifts every subtitle |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Common: 1080p ProRes Proxy or high-bitrate H.264, same frame rate as source, audio kept | The action can be restated and its basis identified |
+| 2 | Add _proxy to the filename; do not change reel names. Relink against the original media path | The action can be restated and its basis identified |
+| 3 | Keep originals separate from the proxy project. Never grade the proxy as final | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/proxy-create-record.en.md" download>Download the Proxy Creation: Match the Timeline work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">Proxies keep names, timecode and reel</h2><p>Pick proxy resolution from timeline needs: multicam 4K can go to 1080p or 720p, but frame rate and color space must match the original.</p><h2 id="section-2">Limits</h2><p>A proxy is not delivery. Before the master, confirm the timeline points at originals; exporting from proxies loses a generation.</p><h2 id="section-3">Proxy specs: editable, relinkable, never the master</h2>
 <p>A proxy is not “just a small file.” It must relink at the same timecode, frame rate and filename, or the cut shifts when you return to the original.</p>
 <ol><li>Common: 1080p ProRes Proxy or high-bitrate H.264, same frame rate as source, audio kept.</li><li>Add <code>_proxy</code> to the filename; do not change reel names. Relink against the original media path.</li><li>Keep originals separate from the proxy project. Never grade the proxy as final.</li></ol>

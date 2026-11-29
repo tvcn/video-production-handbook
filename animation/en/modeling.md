@@ -24,8 +24,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Animation Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [animation.3d.render, animation.3d.rigging, formats.documentary.documentary-template]
 source_kind: sourced
 sources:
@@ -41,6 +41,38 @@ sources:
   <figcaption>Watch “Render the model black and check the silhouette.” and “Subdivide only after the outline identifies the character.”; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Modeling: Silhouette Before Polygons into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Read the silhouette before polygon count. A wrong outline stays wrong at any density. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Check the silhouette first: ren… | Polygon count is not precision. Round what should be round, hard what should be hard; polygons in unseen places only slow render |
+| Field conditions | Field practice: Block out proportions and c… | Do not fix a silhouette with subdivision; more polygons will not make it recognizable |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Block out proportions and camera relationship before topology. Do not sculpt detail on wrong proportions | The action can be restated and its basis identified |
+| 2 | Use at least three edge loops at joints; test elbow, knee and shoulder separately instead of relying on a smooth modifier | The action can be restated and its basis identified |
+| 3 | Hide UV seams in less visible places; unify texel density with a checker; name multiple UV sets | The action can be restated and its basis identified |
+| 4 | Bevel late, but before baking. Bevel after baking and the normals no longer match | The action can be restated and its basis identified |
+
+## Reusable output
+
+<a href="../../assets/templates/modeling-record.en.md" download>Download the Modeling: Silhouette Before Polygons work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">Modeling protects silhouette and thickness</h2><p>Start with big planes, add edges gradually; do not begin with pores. Every detail pass returns to the silhouette check.</p><h2 id="section-2">Limits</h2><p>Polygon count is not precision. Round what should be round, hard what should be hard; polygons in unseen places only slow render.</p><h2 id="section-3">Modeling: silhouette, topology, UV — in that order</h2>
 <p>The first acceptance test for a model is not polygon count; it is silhouette. Put it on a black background. If the outline does not tell you what it is, clean topology will not save it.</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th>Stage</th><th>Check</th><th>Cost to redo</th></tr></thead><tbody>

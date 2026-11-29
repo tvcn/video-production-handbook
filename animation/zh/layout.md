@@ -21,8 +21,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN 动画组
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [animation.3d.lighting-3d, animation.2d.loop-cycle, formats.documentary.documentary-template]
 source_kind: sourced
 sources:
@@ -38,6 +38,37 @@ sources:
   <figcaption>看“交付前锁三样：机位、角色比例、资产版…”和“在文件头写版本号”两处，判断前景、中景、背景的速度差能不能在一次移动里看出来。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## 先看结论
+
+任务：把「Layout：镜头与资产交接」转成一次可执行的工作判断，而不是停留在参数或名词。
+
+结论：Layout 把机位、比例、资产版本锁死，再交给动画；交接不清，动画师只能猜。 先看它解决什么问题，再按步骤复现一次，最后用验收清单判断是否可用。
+
+## 适用条件
+
+| 输入/条件 | 从哪里确认 | 不适用或常见错误 |
+|---|---|---|
+| 核心用途 | 摘要与现场说明：交付前锁三样：机位、角色比例、资产版本；在文件头写版本号，动画… | Layout 不是最终镜头。它允许粗糙，但摄影机、比例和时间必须已经定下；这三项后面改，成本最高 |
+| 现场条件 | 现场做法：交付前锁三样：机位、角色比例、资产版本 | 别在 layout 里留活机位；动画一开做，改机位就是返工 |
+| 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
+
+## 完整例子
+
+条件：TVCN 教学复盘，用现有材料复现一次判断；不是实验室测试，也不是厂商宣称。
+
+| 步骤 | 操作 | 可观察结果 |
+|---|---|---|
+| 1 | 交付前锁三样：机位、角色比例、资产版本 | 能复述动作并指出判断依据 |
+| 2 | 在文件头写版本号 | 能复述动作并指出判断依据 |
+| 3 | 动画师按 layout 做，不自行改机位 | 能复述动作并指出判断依据 |
+
+## 可复用产出
+
+<a href="../../assets/templates/layout-record.zh.md" download>下载Layout：镜头与资产交接工作记录模板（Markdown）</a>
+
+模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。
+
 <section><h2 id="section-1">Layout 先定“摄影机与地面”</h2><p>用简单方块做一版 playblast，检查遮挡和剪影；不要先做细节。</p><h2 id="section-2">边界</h2><p>Layout 不是最终镜头。它允许粗糙，但摄影机、比例和时间必须已经定下；这三项后面改，成本最高。</p><h2 id="section-3">Layout：把“镜头”变成可交接的空间</h2>
 <p>Layout 不是摆好看，而是确定摄影机、角色站位、比例和运动路线，让后面的人不用猜。一个合格的 layout 镜头，换一个动画师也能接上。</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th>交付</th><th>必须写清</th><th>常见缺失</th></tr></thead><tbody>

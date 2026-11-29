@@ -23,8 +23,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Tools Desk
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [tools.guide.crew-management, tools.capability.davinci-node, shoot.camera.composition]
 source_kind: experience
 ---
@@ -36,6 +36,45 @@ source_kind: experience
   <figcaption>Watch “Shoot the chart at the start.” and “Fill about one third of the frame.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Color Checker: Shoot It Before the Scene into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Shoot the chart under scene light before the take; after the first setup, the light has changed. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Shoot the color chart at the he… | A chart cannot fix mixed light. With two temperatures in one frame, it gives one reference; fix the light on set first, then shoot the chart |
+| Field conditions | Field practice: Shoot gray first, then the… | Do not shoot the chart at wrap; the light no longer matches the first take |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Shoot gray first, then the chart. Expose gray to 50–60% on the waveform, not clipped | The action can be restated and its basis identified |
+| 2 | Reshoot for every scene or color-temperature change; one chart cannot cover the day | The action can be restated and its basis identified |
+| 3 | Match cameras first, then add the look. The style LUT goes after the match | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/color-checker-record.en.md" download>Download the Color Checker: Shoot It Before the Scene work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">Shoot a color chart every time the light changes</h2><p>Use it to calibrate white balance and skin, then use scopes to match shots. The chart does not replace creative judgment.</p><h2 id="section-2">Limits</h2><p>A chart cannot fix mixed light. With two temperatures in one frame, it gives one reference; fix the light on set first, then shoot the chart.</p><h2 id="section-3">A color chart is a coordinate, not a ceremony</h2>
 <p>Place the chart where the subject stands, in the same light, for 3–5 seconds. If the light changes, the chart is invalid. In post, use the neutral patch for white balance, then trim with skin.</p>
 <ol><li>Shoot gray first, then the chart. Expose gray to 50–60% on the waveform, not clipped.</li><li>Reshoot for every scene or color-temperature change; one chart cannot cover the day.</li><li>Match cameras first, then add the look. The style LUT goes after the match.</li></ol>

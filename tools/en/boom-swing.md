@@ -22,8 +22,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Tools Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [tools.calculator.budget-calculator, tools.producing.budget-contingency, shoot.sound.boom-operator]
 source_kind: sourced
 sources:
@@ -39,6 +39,45 @@ sources:
   <figcaption>Watch “Track the boom head to the chest.” and “Keep forty to sixty centimeters away.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Boom Swing: Follow the Chest into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Follow the chest, not the mouth; the mouth turns, the chest stays in range. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Keep the boom tip on the actor'… | Closer is not better. Too close captures breath and cloth; too far sounds empty. Protect the line before hiding the pole |
+| Field conditions | Field practice: Keep the tip above frame an… | Do not chase the mouth with the boom; one head turn brings it into frame |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Keep the tip above frame and 30–60cm from the mouth. Too far is thin; too close enters frame | The action can be restated and its basis identified |
+| 2 | Move between lines, not during them. When the actor walks, reposition in the pause | The action can be restated and its basis identified |
+| 3 | Wear headphones and listen for clipping and wind. Use a windshield; do not rely on post denoise | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/boom-swing-record.en.md" download>Download the Boom Swing: Follow the Chest work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">The boom follows action without crossing frame</h2><p>Record a boom test before each setup to confirm it clears lamps and bounce boards.</p><h2 id="section-2">Limits</h2><p>Closer is not better. Too close captures breath and cloth; too far sounds empty. Protect the line before hiding the pole.</p><h2 id="section-3">The boom follows lines, not bodies</h2>
 <p>The boom keeps the mic above the mouth; it does not chase the actor. Block the scene, mark the head position for each line, then plan the pole move.</p>
 <ol><li>Keep the tip above frame and 30–60cm from the mouth. Too far is thin; too close enters frame.</li><li>Move between lines, not during them. When the actor walks, reposition in the pause.</li><li>Wear headphones and listen for clipping and wind. Use a windshield; do not rely on post denoise.</li></ol>

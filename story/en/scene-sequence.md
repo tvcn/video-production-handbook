@@ -21,8 +21,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Story Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [story.screenplay.scene-transition-writing, story.screenplay.script-format, shoot.production.scene-space]
 depth: deep
 deep_minutes: 6
@@ -40,6 +40,39 @@ sources:
   <figcaption>Watch “Scene one states the goal so the audience” and “Scene two blocks it and makes conditions worse.”; judge whether the want can be said with one visible action.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Split the sequence into three s… | If the story still works with a scene removed, that scene is atmosphere, not sequence. Cut it before discussing pacing |
+| Field conditions | Field practice: Scene one states the goal s… | Do not let three scenes repeat one piece of information; without changing conditions, the sequence stalls |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Scene one states the goal so the audience knows what is wanted | The action can be restated and its basis identified |
+| 2 | Scene two blocks it and makes conditions worse | The action can be restated and its basis identified |
+| 3 | Scene three forces a choice and changes what the next scene can be | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/scene-sequence-record.en.md" download>Download the A Sequence: Three Scenes, One Change work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">One change per scene</h2><p>Connect scenes with action, not captions: he closes a door and the next scene starts outside it; she sets down a cup and the next scene has someone else holding it.</p><h2 id="section-2">Limits</h2><p>If the story still works with a scene removed, that scene is atmosphere, not sequence. Cut it before discussing pacing.</p></section><section><h2 id="section-3">On set</h2><p>Split the sequence into three scenes: the first names the goal, the second blocks it, the third forces a choice. Each ending must change the conditions of the next scene.</p></section><section><h2 id="section-4">Do this</h2><p>One scene carries one change; three scenes move a sequence.</p><ol><li>Scene one states the goal so the audience knows what is wanted.</li><li>Scene two blocks it and makes conditions worse.</li><li>Scene three forces a choice and changes what the next scene can be.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not let three scenes repeat one piece of information; without changing conditions, the sequence stalls.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Each of the three scenes has one change stated as “from what to what.”</li><li><strong>2.</strong> Every scene ending changes the conditions of the next.</li><li><strong>3.</strong> Remove any scene and the sequence breaks, not just loses color.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Each of the three scenes has one change stated…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Every scene ending changes the conditions of t…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not let three scenes repeat one piece of information; without changing conditions, the sequence stalls.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Write one 30-second scene with only “Scene one states the goal so the audience” and “Scene two blocks it and makes conditions worse.”. Cut every explanation and ask one person to retell what the character wants.</p></section>
 <h2>Check</h2><ul><li>Each of the three scenes has one change stated as “from what to what.”</li><li>Every scene ending changes the conditions of the next.</li><li>Remove any scene and the sequence breaks, not just loses color.</li></ul>
 

@@ -24,8 +24,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Shoot Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [shoot.lighting.hard-light, shoot.virtual-production.led-virtual-production, post.color.color]
 source_kind: sourced
 sources:
@@ -41,6 +41,45 @@ sources:
   <figcaption>Watch “Stand feet shoulder-width apart and keep elbows against” and “Walk three steps in ten seconds and let”; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Handheld: Let Breathing Into the Frame into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Handheld is not random shake; it turns the operator's breath into rhythm. Steady the feet first. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Stand with feet shoulder-width,… | This page solves one concrete problem and does not replace other pages |
+| Field conditions | Field practice: Stand feet shoulder-width a… | Do not shake for style; movement without reason steals the performance |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Stand feet shoulder-width apart and keep elbows against the ribs; breathe between takes | The action can be restated and its basis identified |
+| 2 | Walk three steps in ten seconds and let the body carry the camera, not the arms | The action can be restated and its basis identified |
+| 3 | Review: it should feel like breathing, not an earthquake | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/handheld-record.en.md" download>Download the Handheld: Let Breathing Into the Frame work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">On set</h2><p>Stand with feet shoulder-width, elbows against the ribs, and breathe between takes. Walk three steps in ten seconds and play it back: it should feel like breathing, not an earthquake.</p></section><section><h2 id="section-2">Do this</h2><p>Handheld is not random shake; it turns the operator's breath into rhythm. Stabilize the feet first, then allow movement.</p><ol><li>Stand feet shoulder-width apart and keep elbows against the ribs; breathe between takes.</li><li>Walk three steps in ten seconds and let the body carry the camera, not the arms.</li><li>Review: it should feel like breathing, not an earthquake.</li></ol></section><section><h2 id="section-3">Avoid</h2><p>Do not shake for style; movement without reason steals the performance.</p></section><section><h2 id="section-4">When not to handhold</h2><p>Handheld works for walking with a subject, tight spaces and reactive coverage. It does not work for long lenses, low light, repeatable track moves, or product close-ups where the viewer must read small text.</p><p>Three hard limits: focal length over 85mm, shutter slower than 1/50, or a shot that must hold readable text. If any applies, use a tripod, slider or gimbal. “Breathing” is not an excuse for shake.</p></section><section><h2 id="section-5">Stance and settings</h2><p>Use 24–50mm, 1/50 at 25p; do not go below 1/50 if you want natural motion blur. Set stabilisation to standard; for a pan, switch to vertical-only so it does not fight your horizontal move.</p><ol><li>Feet shoulder-width, left foot slightly forward, knees soft. Wrap the strap around your wrist; right hand on the grip, left hand under the lens.</li><li>Stand still for 10 seconds and find the steadiest part of your breath. Roll at half-exhale, not at the top of an inhale.</li><li>Walk three steps and pause. Land heel first; let the body carry the camera. Turn the foot first, then the waist; do not swing the arms.</li></ol></section><section><h2 id="section-6">Moves that ruin the take</h2><ol><li>Arm swing: the frame sways and the subject looks seasick. Move the weight instead.</li><li>Walking too fast: steps outrun the breath and the frame bobs. Stretch three steps over 10 seconds.</li><li>Holding the breath: hands shake and the take ends with a gasp. Breathe normally, just smaller.</li><li>Never stopping: no pause means no edit point. Leave one steady beat every three steps.</li></ol><p>If the shot follows a running actor, shoot a locked-off reference first. Do not use handheld to rescue blocking.</p></section><section><h2 id="section-7">Handheld acceptance log</h2><ul><li>Shoot 10-second three-step takes at 24mm and 50mm; horizon drift under 2% of frame height.</li><li>Keep the head near the upper third; vertical drift under 2% of frame height.</li><li>Breath cycle every 3–4 seconds; no unexplained stop or acceleration.</li><li>Log body, lens, focal length, frame rate, shutter and stabilisation mode; another operator can repeat the rhythm.</li></ul></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Three steps in ten seconds stays even with no sudden vertical jump.</li><li><strong>2.</strong> The breath comes from the body, not from arm shaking.</li><li><strong>3.</strong> The horizon and the actor&#x27;s head do not drift continuously.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Three steps in ten seconds stays even with no…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The breath comes from the body, not from arm s…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not shake for style; movement without reason steals the performance.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only “Stand feet shoulder-width apart and keep elbows against”. Compare highlights, skin and background; keep the one that is editable.</p></section>
 <h2>Check</h2><ul><li>Three steps in ten seconds stays even with no sudden vertical jump.</li><li>The breath comes from the body, not from arm shaking.</li><li>The horizon and the actor's head do not drift continuously.</li></ul>
 

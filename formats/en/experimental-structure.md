@@ -24,8 +24,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Formats Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [formats.fashion.fashion-beauty-video-breakdown, formats.fashion.fashion-beauty-video-structure, story.screenplay.logline]
 depth: deep
 deep_minutes: 6
@@ -47,6 +47,40 @@ source_kind: sourced
   <figcaption>Watch “Set one rule: locked camera for ten minutes,” and “Break it once in the film.”; judge whether the reason given in the first three seconds still holds at the end.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Experimental Structure: Rules Before Effects into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Set rules first: locked camera, repeated action, one color. Clear rules make stronger effects. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Set one rule: a locked camera f… | Anti-narrative is not structureless. The viewer may not know the story, but something must accumulate or change, or after three minutes it is only noise |
+| Field conditions | Field practice: The rule must be one senten… | Do not use “unintelligible” as depth; an unclear rule means no rule. 20-second audio demo: one check point and the most common failure. Transcript and steps are in the article |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | The rule must be one sentence: who, in what space, repeating what action. If it cannot be written, do not shoot | The action can be restated and its basis identified |
+| 2 | Repeat at least three times, changing one variable only: duration, sound, framing or action size | The action can be restated and its basis identified |
+| 3 | Break once. A second break exhausts the viewer | The action can be restated and its basis identified |
+| 4 | Aftermath returns to the rule without explanation. Explanation turns the experiment into a lecture | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
 <section><h2 id="section-1">Experimental can be strange, but it needs a traceable rule</h2><p>Put the rule on paper and check after the shoot: which shot broke it, and was that intentional or loss of control? Those answers decide whether it stays.</p><h2 id="section-2">Limits</h2><p>Anti-narrative is not structureless. The viewer may not know the story, but something must accumulate or change, or after three minutes it is only noise.</p><h2 id="section-3">Experimental film template: one rule, three repeats, one break</h2>
 <p>Experimental film is not “shoot whatever.” A usable template needs a rule the viewer can recognize, repetition to build expectation, and one controlled break to create change. Without a rule, the break means nothing.</p>
 <div class="table-scroll"><table class="template-table"><thead><tr><th>Segment</th><th>Duration</th><th>Image</th><th>Sound</th><th>Viewer expectation</th></tr></thead><tbody>

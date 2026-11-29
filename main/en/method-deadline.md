@@ -23,8 +23,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Editorial
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [main.method.method-ending-weak, main.method.method-first-client, context.history.16mm]
 depth: deep
 deep_minutes: 6
@@ -43,6 +43,39 @@ sources:
   <figcaption>Watch “Split the shot list into must-have and nice-to-have;” and “Merge locations and camera setups to cut moves.”; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn There Is No Time into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Cut shots and locations, not sound or backup; post can be lean, media cannot. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Cut shots and scenes, not sound… | Rushing does not mean cutting sound and QC. When time is short, cut scope, not acceptance; a film without sound and QC is not delivered |
+| Field conditions | Field practice: Shoot buffer: weather, loca… | Do not trade sleep or backup for time; a failure costs more. Boundary This page only covers “There Is No Time”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Shoot buffer: weather, location, late talent, two hours | The action can be restated and its basis identified |
+| 2 | Post buffer: software crash, media re-transcode, one day | The action can be restated and its basis identified |
+| 3 | Client buffer: approval delay, one day | The action can be restated and its basis identified |
+
+## Failure and fix
+
+| Symptom | Real cause | Fix |
+|---|---|---|
+| Do not trade sleep or backup for time; a failure costs more. Boundary This page only covers “There Is No Time”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first | A key condition was ignored | Record conditions and repeat once |
+| Rushing does not mean cutting sound and QC. When time is short, cut scope, not acceptance; a film without sound and QC is not delivered | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
+| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+
 <section><h2 id="section-1">Schedule backward from delivery, not forward from the shoot</h2><p>Write latest decision dates: if the location is not locked by then, switch; if cast is not confirmed, rewrite.</p><h2 id="section-2">Limits</h2><p>Rushing does not mean cutting sound and QC. When time is short, cut scope, not acceptance; a film without sound and QC is not delivered.</p><h2 id="section-3">Back-planning is not squeezing the schedule; it is finding the critical path</h2>
 <p>“Next week” is usually not a date; it is anxiety. Ask for three dates: internal review, platform launch and the latest acceptable delivery. Once those exist, plan backwards; do not count days from today.</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th>Back-planned milestone</th><th>Minimum reserve</th><th>Cost of compressing it</th></tr></thead><tbody>

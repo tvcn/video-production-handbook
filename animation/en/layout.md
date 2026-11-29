@@ -24,8 +24,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Animation Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [animation.3d.lighting-3d, animation.2d.loop-cycle, formats.documentary.documentary-template]
 source_kind: sourced
 sources:
@@ -41,6 +41,46 @@ sources:
   <figcaption>Watch “Lock three things: camera, character scale, asset version.” and “Write the version number in the file header.”; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Layout: Camera and Asset Handoff into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Layout locks camera, scale, and asset versions before animation. A vague handoff makes animators guess. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Lock three things before handof… | Layout is not the final shot. It can be rough, but camera, scale and timing must be locked; changing them later is the most expensive fix |
+| Field conditions | Field practice: Start with a grayscale bloc… | Do not leave the camera live in layout; changing it after animation starts is rework |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Start with a grayscale blockout. Confirm silhouette and space before detail | The action can be restated and its basis identified |
+| 2 | Mark camera move with three keys: start, middle, end. “Push in” is not a path | The action can be restated and its basis identified |
+| 3 | Mark foot contact with the ground; floating feet are the most common layout failure | The action can be restated and its basis identified |
+| 4 | Give animation, lighting and comp a shot-to-asset map so same-name assets do not overwrite each other | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/layout-record.en.md" download>Download the Layout: Camera and Asset Handoff work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">Layout starts with camera and ground</h2><p>Block a playblast with simple boxes, check occlusion and silhouette; do not add detail.</p><h2 id="section-2">Limits</h2><p>Layout is not the final shot. It can be rough, but camera, scale and timing must be locked; changing them later is the most expensive fix.</p><h2 id="section-3">Layout: turn a shot into a handoffable space</h2>
 <p>Layout is not pretty composition. It fixes camera, blocking, scale and motion path so the next person does not guess. A usable layout shot can be picked up by another animator.</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th>Delivery</th><th>Must state</th><th>Common gap</th></tr></thead><tbody>

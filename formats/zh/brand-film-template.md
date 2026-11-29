@@ -21,8 +21,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN 片型组
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [formats.corporate.corporate-video-breakdown, formats.corporate.corporate-video-structure, story.screenplay.logline]
 source_kind: sourced
 sources:
@@ -38,6 +38,31 @@ sources:
   <figcaption>看“写一句能被反对的立场”和“用一个具体的人证明它”两处，判断前三秒给出的理由，能不能撑到结尾。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## 先看结论
+
+任务：把「品牌片模板：主张、证据、落点」转成一次可执行的工作判断，而不是停留在参数或名词。
+
+结论：品牌片模板立场、证据、落点；立场要能被反对，证据要具体。 先看它解决什么问题，再按步骤复现一次，最后用验收清单判断是否可用。
+
+## 适用条件
+
+| 输入/条件 | 从哪里确认 | 不适用或常见错误 |
+|---|---|---|
+| 核心用途 | 摘要与现场说明：主张要能反对，证据要具体到一个人，落点要是一个动作；不要用梦想… | 本页只解决「品牌片模板：主张、证据、落点」这一个问题；不替代 企业宣传拉片：六个段落怎么落地、企业宣传结构：六个拍点、一句话故事：谁想要什么，被什么挡住。如果现场问题属于后者，先读对应页，不要在本页继续加参数。 ## 参考与延伸阅读 - [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「可套用的 45 秒分段表」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 - [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「开机前先填三行」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试 |
+| 现场条件 | 现场做法：写一句能被反对的立场 | 现场条件变化时结论可能失效 |
+| 来源边界 | 文末来源块与原始链接 | 经验说明只覆盖所列条件，不替代实测 |
+
+## 完整例子
+
+条件：TVCN 教学复盘，用现有材料复现一次判断；不是实验室测试，也不是厂商宣称。
+
+| 步骤 | 操作 | 可观察结果 |
+|---|---|---|
+| 1 | 写一句能被反对的立场 | 能复述动作并指出判断依据 |
+| 2 | 用一个具体的人证明它 | 能复述动作并指出判断依据 |
+| 3 | 落在一个动作上，不要落在口号上 | 能复述动作并指出判断依据 |
+
 <section><h2 id="section-1">可套用的 45 秒分段表</h2><div class="table-wrap"><table class="template-table"><thead><tr><th>段落</th><th>时间</th><th>画面</th><th>声音/通过线</th></tr></thead><tbody><tr><td>主张</td><td>0–5 秒</td><td>一个具体场景，先不出现 logo</td><td>一句能被反对的话，不超过 15 字</td></tr><tr><td>证据 1</td><td>5–15 秒</td><td>一个人在做一件具体的事</td><td>动作声；不靠“匠心”旁白</td></tr><tr><td>证据 2</td><td>15–25 秒</td><td>困难出现，人物没有退</td><td>一句代价；不喊口号</td></tr><tr><td>反例</td><td>25–35 秒</td><td>另一种做法失败或不被选择</td><td>不嘲笑对手；只呈现差别</td></tr><tr><td>落点</td><td>35–45 秒</td><td>人物做一个动作，品牌最后才出现</td><td>动作收尾；不落在口号上</td></tr></tbody></table></div><h2 id="section-2">开机前先填三行</h2><ul><li><strong>主张：</strong>写一句反例能成立的话；不能反对就不是主张。</li><li><strong>证据：</strong>具体到一个人和一个动作，不写“团队精神”。</li><li><strong>落点：</strong>观众离开时记住的动作是什么？</li></ul></section><section><h2 id="section-3">现场</h2><p>主张要能反对，证据要具体到一个人，落点要是一个动作；不要用梦想、匠心。</p></section><section><h2 id="section-4">怎么做</h2><ol><li>写一句能被反对的立场。</li><li>用一个具体的人证明它。</li><li>落在一个动作上，不要落在口号上。</li></ol></section><section></section><section><h2>判断</h2><p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 立场能被反对，能举出一个反例。</li><li><strong>2.</strong> 证据具体到一个人和一个动作。</li><li><strong>3.</strong> 结尾落在一个动作，没有用口号收尾。</li></ul></section><section><h2>失败</h2><p>下面任一条出现，先停，不要靠后期补：</p><ul><li><strong>1.</strong> 只做到“立场能被反对，能举出一个反例”的形式，换一个机位或场景就重现不了。</li><li><strong>2.</strong> 把“证据具体到一个人和一个动作”留到后期或口头解释，现场没有留下能复查的记录。</li><li><strong>3.</strong> 第 3 条验收“结尾落在一个动作，没有用口号收尾”没人复核，交片时才发现。</li></ul></section><section><h2>延伸</h2><p><strong>10 分钟练习：</strong>拆一条 30 秒参考片，标出“写一句能被反对的立场”和“用一个具体的人证明它”的时间点；再写一句：如果删掉其中一个，片子还成立吗？</p></section>
 <h2>验收</h2><ul><li>立场能被反对，能举出一个反例。</li><li>证据具体到一个人和一个动作。</li><li>结尾落在一个动作，没有用口号收尾。</li></ul>
 

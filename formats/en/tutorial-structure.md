@@ -23,8 +23,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Formats Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [formats.tutorial.tutorial-template, formats.drama.vertical-drama, story.screenplay.logline]
 depth: deep
 deep_minutes: 6
@@ -46,6 +46,29 @@ source_kind: sourced
   <figcaption>Watch “Teach one action: import footage and set proxies.” and “Show the finished result before breaking down steps.”; judge whether the reason given in the first three seconds still holds at the end.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Tutorial Structure: One Problem, One Skill into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: One problem, one skill. Three tricks in one tutorial means none is learned. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Teach one action: import media… | A tutorial is not a feature list. Every step needs “what proves it worked”; without a check, the viewer is guessing |
+| Field conditions | Field practice: The first version walked th… | Do not ramble while operating; viewers are following along. 20-second audio demo: one check point and the most common failure. Transcript and steps are in the article. Regional note for US / UK / EU readers This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Platform names and monetisation rules differ by market; treat Douyin, Bilibili and Xiaohongshu as examples, then re-check TikTok, YouTube, Instagram or the local platform |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
 <section><h2 id="section-1">Show the result before the steps</h2><p>Enlarge the step that most often fails and show the wrong result. Viewers do not forget the correct step; they do not know what wrong looks like.</p><h2 id="section-2">Limits</h2><p>A tutorial is not a feature list. Every step needs “what proves it worked”; without a check, the viewer is guessing.</p><h2 id="section-3">Case: a five-minute tutorial cut down to three steps</h2><p class="case-disclosure">Case note: an anonymised composite of several similar projects. Figures are ranges; people, places and clients are withheld. It does not represent one real client job.</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th>Project</th><th>Constraint</th><th>Result</th></tr></thead><tbody>
 <tr><td>Five-minute software tutorial</td><td>One screen recording, one narrator, no on-camera</td><td>Three steps to one testable result</td></tr>

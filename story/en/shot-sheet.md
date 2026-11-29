@@ -23,8 +23,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Story Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [story.storyboard.storyboard, story.story.subplot, shoot.production.shot-list]
 depth: deep
 deep_minutes: 5
@@ -42,6 +42,45 @@ sources:
   <figcaption>Watch “Fill shots 1, 3, and 5 first, each” and “Cut or split any shot over eight seconds”; judge whether the want can be said with one visible action.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Shot Sheet: Number, Framing, Action, Duration into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Four columns are enough: number, framing, action, duration. If these are vague, the set will be chaos. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Order by shoot sequence, not ed… | The sheet can change, but every change goes to camera, sound and script supervisor. Three people with three versions is worse than no sheet |
+| Field conditions | Field practice: Fill shots 1, 3, and 5 firs… | Do not draw what the camera cannot shoot; a board is not an illustration |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Fill shots 1, 3, and 5 first, each with one verb and one duration | The action can be restated and its basis identified |
+| 2 | Cut or split any shot over eight seconds or without an action | The action can be restated and its basis identified |
+| 3 | Read it aloud before rolling so camera and edit can repeat the order | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/shot-sheet-record.en.md" download>Download the Shot Sheet: Number, Framing, Action, Duration work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">A shot sheet must be executable on set</h2><p>Order by shoot sequence, not edit sequence, grouping the same camera and light to reduce moves.</p><h2 id="section-2">Limits</h2><p>The sheet can change, but every change goes to camera, sound and script supervisor. Three people with three versions is worse than no sheet.</p></section><section><h2 id="section-3">On set</h2><p>Fill shots 1, 3, and 5 first: one verb and one duration each. Read the sheet before rolling; if a shot runs past 8 seconds or has no action, cut it or split it.</p></section><section><h2 id="section-4">Do this</h2><p>A shot sheet needs four columns: number, size, action, duration. If these are unclear, the set will be chaos.</p><ol><li>Fill shots 1, 3, and 5 first, each with one verb and one duration.</li><li>Cut or split any shot over eight seconds or without an action.</li><li>Read it aloud before rolling so camera and edit can repeat the order.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not draw what the camera cannot shoot; a board is not an illustration.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Every shot has number, size, action, and seconds; no column is missing.</li><li><strong>2.</strong> No shot runs over eight seconds without an action.</li><li><strong>3.</strong> A third person can repeat the shooting order from the sheet.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Every shot has number, size, action, and secon…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“No shot runs over eight seconds without an act…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not draw what the camera cannot shoot; a board is not an illustration.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Write one 30-second scene with only “Fill shots 1, 3, and 5 first, each” and “Cut or split any shot over eight seconds”. Cut every explanation and ask one person to retell what the character wants.</p></section>
 <h2>Check</h2><ul><li>Every shot has number, size, action, and seconds; no column is missing.</li><li>No shot runs over eight seconds without an action.</li><li>A third person can repeat the shooting order from the sheet.</li></ul>
 

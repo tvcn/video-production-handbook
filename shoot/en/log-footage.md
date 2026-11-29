@@ -24,8 +24,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Shoot Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [shoot.lighting.mixed-light, shoot.multicam.multicam-live, post.color.color]
 source_kind: sourced
 sources:
@@ -42,6 +42,45 @@ sources:
   <figcaption>Watch “Expose the face slightly above middle gray and” and “Keep highlights below the ceiling; do not blow”; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Log Footage: Shoot for the Grade into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Log is not 'flat looks pro'; it preserves highlights and shadows for post, if exposure and color are handled. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Expose the face slightly above… | Log is not free latitude. Noise still exists at high ISO; light the scene rather than lifting in post |
+| Field conditions | Field practice: Expose the face slightly ab… | Do not treat a flat image as a style; without correct exposure and color management, Log is harder to rescue |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Expose the face slightly above middle gray and confirm on the waveform | The action can be restated and its basis identified |
+| 2 | Keep highlights below the ceiling; do not blow the sky for a brighter face | The action can be restated and its basis identified |
+| 3 | Shoot a color chart before rolling to give post a transform reference | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/log-footage-record.en.md" download>Download the Log Footage: Shoot for the Grade work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">Log protects highlights, then midtones</h2><p>Apply the conversion LUT first, then primary and look. Do not use one LUT across different cameras and ISOs.</p><h2 id="section-2">Limits</h2><p>Log is not free latitude. Noise still exists at high ISO; light the scene rather than lifting in post.</p></section><section><h2 id="section-3">On set</h2><p>Expose the face slightly above middle grey and use the waveform to keep highlights off the ceiling. Shoot a color chart before the take so post has a reference.</p></section><section><h2 id="section-4">Do this</h2><p>Log is not a “flat look”; it reserves highlight and shadow range for post, provided exposure and color management are right. Shoot for the grade.</p><ol><li>Expose the face slightly above middle gray and confirm on the waveform.</li><li>Keep highlights below the ceiling; do not blow the sky for a brighter face.</li><li>Shoot a color chart before rolling to give post a transform reference.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not treat a flat image as a style; without correct exposure and color management, Log is harder to rescue.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Skin sits slightly above middle gray, shadows are not crushed, and highlights are unclipped.</li><li><strong>2.</strong> A color chart was shot for every setup and post can apply one transform.</li><li><strong>3.</strong> You can state the exposure intent of the Log take instead of “we&#x27;ll fix it later.”</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Skin sits slightly above middle gray, shadows…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“A color chart was shot for every setup and pos…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not treat a flat image as a style; without correct exposure and color management, Log is harder to rescue.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only “Expose the face slightly above middle gray and”. Compare highlights, skin and background; keep the one that is editable.</p></section>
 <h2>Check</h2><ul><li>Skin sits slightly above middle gray, shadows are not crushed, and highlights are unclipped.</li><li>A color chart was shot for every setup and post can apply one transform.</li><li>You can state the exposure intent of the Log take instead of “we'll fix it later.”</li></ul>
 

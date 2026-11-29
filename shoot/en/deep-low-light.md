@@ -23,8 +23,8 @@ depth: deep
 deep_minutes: 8
 authors:
 - TVCN Editorial
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [shoot.lighting.night-interior, shoot.exposure.false-color, tools.tutorial.night-practical]
 verified: 2026-11-26
 source_kind: sourced
@@ -40,6 +40,46 @@ sources:
   <figcaption>Check baseline, practicals, fill and test. A night scene carried by ISO alone turns blacks into mush and leaves the subject without direction.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Low-Light Shooting: Noise, Shutter, Practicals into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Low light is not about raising ISO. Decide which blacks can stay black, then use practicals and shutter to buy back detail. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Confirm gear, scene and accepta… | This works for documentary, street and night dialogue. It is not for commercials that need clean commercial images, and it does not replace lighting. Low light is not “the darker the better”: if the audience cannot see what the character is doing, dark is a failure. Safety counts too: check the route, power and exit before a night shoot |
+| Field conditions | Field practice: Highlights: signs, car wind… | Conclusions may fail when conditions change |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Highlights: signs, car windows and street lamps should not clip; once they do, post cannot bring them back | The action can be restated and its basis identified |
+| 2 | Where noise sits: noise in the deep shadows is tolerable; noise on faces and clothing makes people look dirty | The action can be restated and its basis identified |
+| 3 | Shutter smear: hands and feet blur when people walk, which means the shutter is too slow, not the ISO too high | The action can be restated and its basis identified |
+| 4 | Colour temperature: sodium orange, light-box green and phone blue split the face into three colours | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/deep-low-light-record.en.md" download>Download the Low-Light Shooting: Noise, Shutter, Practicals work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 
 <section><h2 id="section-1">On location</h2><p>Ten at night, two people talk on a street corner. The only sources are a sodium lamp and a closed shop's light box. The director does not want a big lamp and asks for “real”. The camera is at ISO 3200, shutter 1/50; highlights hold, but faces are noisy and the shop sign clips.</p></section>
 <section><h2 id="section-2">What to look for</h2><ul><li><strong>Highlights:</strong> signs, car windows and street lamps should not clip; once they do, post cannot bring them back.</li><li><strong>Where noise sits:</strong> noise in the deep shadows is tolerable; noise on faces and clothing makes people look dirty.</li><li><strong>Shutter smear:</strong> hands and feet blur when people walk, which means the shutter is too slow, not the ISO too high.</li><li><strong>Colour temperature:</strong> sodium orange, light-box green and phone blue split the face into three colours.</li></ul></section>

@@ -23,8 +23,8 @@ depth: deep
 deep_minutes: 8
 authors:
 - TVCN Editorial
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [post.editing.versioning, post.delivery.platform-deliverables, main.method.method-client-revision]
 verified: 2026-11-26
 source_kind: sourced
@@ -40,6 +40,40 @@ sources:
   <figcaption>Check whether version, note, consolidation and turnaround close the loop. If any link depends on voice messages, remote review becomes endless rework.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Remote Review: Versions, Notes, Turnaround into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Remote review is not sending a link. It makes versions, timecode, notes and turnaround traceable; otherwise every voice message becomes a rework. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Confirm gear, scene and accepta… | This suits commercial projects with multiple decision-makers and versions. It is not for confidential unreleased material and does not replace a formal acceptance contract. For confidential footage use local encrypted review or a screening; do not put a link on a public cloud drive. If the client refuses the table, give them a three-line template first, not every field at once |
+| Field conditions | Field practice: Version is not unique: the… | Conclusions may fail when conditions change |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Version is not unique: the link overwrites, the filename has no version, and the client is not watching what the editor is changing | The action can be restated and its basis identified |
+| 2 | Notes have no timecode: “too slow here” has no minute and second, so the editor guesses across the whole film | The action can be restated and its basis identified |
+| 3 | No decision owner: three people can comment and nobody can say “this does not change” | The action can be restated and its basis identified |
+| 4 | No turnaround record: after the fix the editor only sends “done”; the client does not know which notes were addressed and raises them again | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
 
 <section><h2 id="section-1">On location</h2><p>A six-minute brand film has three client decision-makers: brand manager, founder and platform operator. The editor sends a cloud link named `final.mp4`. Two days later come twenty-seven voice messages, nine screenshots and four emails; three notes contradict each other. By version four the founder says he has never seen this cut.</p></section>
 <section><h2 id="section-2">What to look for</h2><ul><li><strong>Version is not unique:</strong> the link overwrites, the filename has no version, and the client is not watching what the editor is changing.</li><li><strong>Notes have no timecode:</strong> “too slow here” has no minute and second, so the editor guesses across the whole film.</li><li><strong>No decision owner:</strong> three people can comment and nobody can say “this does not change”.</li><li><strong>No turnaround record:</strong> after the fix the editor only sends “done”; the client does not know which notes were addressed and raises them again.</li></ul></section>

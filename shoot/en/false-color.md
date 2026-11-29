@@ -23,8 +23,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Shoot Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [shoot.camera.frame-rate, shoot.movement.handheld, post.color.color]
 source_kind: sourced
 sources:
@@ -41,6 +41,45 @@ sources:
   <figcaption>Watch “Put the face in the skin-tone zone with” and “Keep the sky out of red so highlight”; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn False Color: Find the Clip at a Glance into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: False color turns brightness into bands, so clipped skin or a dead sky is obvious at a glance. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Put the face in the skin patch… | This page solves one concrete problem and does not replace other pages |
+| Field conditions | Field practice: Put the face in the skin-to… | Do not treat false color as a look; red is a warning, not a style |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Put the face in the skin-tone zone with no red warning | The action can be restated and its basis identified |
+| 2 | Keep the sky out of red so highlight detail survives | The action can be restated and its basis identified |
+| 3 | Change light or add ND first; do not raise ISO to compensate | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/false-color-record.en.md" download>Download the False Color: Find the Clip at a Glance work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">On set</h2><p>Put the face in the skin patch and keep the sky out of red. Change the light first, not the ISO.</p></section><section><h2 id="section-2">Do this</h2><ol><li>Put the face in the skin-tone zone with no red warning.</li><li>Keep the sky out of red so highlight detail survives.</li><li>Change light or add ND first; do not raise ISO to compensate.</li></ol></section><section><h2 id="section-3">Avoid</h2><p>Do not treat false color as a look; red is a warning, not a style.</p></section><section><h2 id="section-4">Calibrate the monitor first</h2><p>False colour is not a universal standard: brands map 70–90% luminance to different colours. Confirm the skin-tone band, highlight warning and overexposure red on your monitor. Never judge from the camera LCD.</p><p>Set zebra to 95%: false colour shows distribution, the waveform shows values. When they disagree, trust the waveform and the Log/Raw headroom. False colour is a locator, not a meter.</p></section><section><h2 id="section-5">Lighting order</h2><ol><li>Set the key light first and put the face in the skin-tone band. Do not raise ISO to brighten the background.</li><li>Then treat windows and practicals: add ND, change bulbs or draw curtains so highlights leave the red.</li><li>Check the shadows last: keep some texture in black clothing; do not crush the dark side to save the highlight.</li></ol><p>Without ND, change the light position or camera angle first. ISO is for the last third of a stop, not for rescuing three stops of overexposure.</p></section><section><h2 id="section-6">False-colour misreads</h2><ol><li>Treating red as a look: red is a warning, not a LUT. Lower the highlight first, then talk about tone.</li><li>Checking the face but not the window: the face is fine, the window is pure white and cannot be recovered.</li><li>Judging on the camera LCD: its brightness changes with the room. Use an external monitor or the waveform.</li><li>Assuming every camera maps colour the same: confirm each body’s false-colour scale.</li></ol></section><section><h2 id="section-7">Exposure acceptance log</h2><ul><li>The face sits in the skin-tone band with no red patch; nose and forehead are not the first to clip.</li><li>Windows, bulbs and white walls retain layers; highlights are not a flat white block.</li><li>Black clothing still shows folds; shadows are not a single black mass.</li><li>Log EI, ND setting, light position and monitor model; recheck after a lens change.</li></ul></section><section><h2 id="section-8">Exposure log</h2><p>One line per setup: body, EI, ND, key position, monitor model, brightest window reading and the face’s false-colour band. Recheck after a lens or window change; do not reuse the previous setup’s exposure.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The face sits in the skin zone with no red patch.</li><li><strong>2.</strong> Sky and windows are not red and highlights retain gradation.</li><li><strong>3.</strong> The fix came from light or ND, not from pushing ISO.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The face sits in the skin zone with no red pat…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Sky and windows are not red and highlights ret…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not treat false color as a look; red is a warning, not a style.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only “Put the face in the skin-tone zone with”. Compare highlights, skin and background; keep the one that is editable.</p></section>
 <h2>Check</h2><ul><li>The face sits in the skin zone with no red patch.</li><li>Sky and windows are not red and highlights retain gradation.</li><li>The fix came from light or ND, not from pushing ISO.</li></ul>
 

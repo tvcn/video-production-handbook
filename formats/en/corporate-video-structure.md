@@ -21,8 +21,8 @@ stage: handbook
 format: format
 authors:
 - TVCN Formats Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 sources:
 - S16
 - S42
@@ -39,6 +39,32 @@ source_kind: sourced
   <figcaption>Diagram: six beats in order; miss one and it becomes a pile of footage.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | A concrete problem | The action can be restated and its basis identified |
+| 2 | One person enters | The action can be restated and its basis identified |
+| 3 | Old way fails | The action can be restated and its basis identified |
+| 4 | Company intervenes | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/corporate-video-structure-record.en.md" download>Download the Corporate Video Structure: Six Beats work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <h2>First decision: when to use it</h2><p>Corporate video is not a company profile. Write a question the viewer wants answered, then prove with one person and one action that the company solves it.</p><p>Use it when there is one clear subject, one action, and a visible change in the final film. Do not use it when there is only a slogan, no person, and no process to shoot; go back to the brief before rolling.</p><h2>Six beats: one job per beat</h2><p>Write the six beats as six sentences, each answering “what does the viewer know now.” Shoot in order, but cut out of order; do not add empty shots to fill the structure.</p><ol><li>A concrete problem</li><li>One person enters</li><li>Old way fails</li><li>Company intervenes</li><li>Verifiable result</li><li>One next step</li></ol><h2>How to shoot it: six tasks</h2><p>At least one primary shot per beat; do not shoot everything in one framing and rely on jump cuts. Shoot irreplaceable action first—hands, face, machine—then pickups.</p><ul><li>Problem: hands/desk close-up, no logo</li><li>Person: medium, act before talking</li><li>Failure: repeat the action, slow the cut</li><li>Intervention: product/process in one shot</li><li>Result: before/after or third-party proof</li><li>End: person leaves, one action remains</li></ul><h2>Common failures: three ways it collapses</h2><p><strong>1. Logo/drone first</strong>: the viewer does not know whose story this is. Replace beat one with a problem or action. <strong>2. Narration in every beat</strong>: the images carry no information. Let one action speak. <strong>3. Unverifiable result</strong>: “more efficient” with no before/after or third party. Shoot something checkable.</p><h2>Cost and check: can it be shot in a day</h2><p>Typically one shoot day plus two to three post days: half a day for primary shots, half for pickups; cut structure first, then sound. Check only three things: six beats complete, one primary shot per beat, result checkable. Do not accept “it feels premium.”</p><h2>Check</h2><ul><li>Each of six beats is one clear sentence.</li><li>Beat one is a problem/action, not a logo.</li><li>At least one primary shot per beat.</li><li>Result has before/after or third party.</li><li>At least one irreplaceable action captured.</li><li>Six beats survive the rough cut.</li></ul>
 
 <!-- SOURCES_START -->

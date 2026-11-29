@@ -23,8 +23,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Tools Desk
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [tools.capability.matte-box, tools.capability.mirrorless-video, shoot.camera.composition]
 source_kind: experience
 ---
@@ -36,6 +36,47 @@ source_kind: experience
   <figcaption>Watch “Time a 1 TB restore from LTO to” and “If it exceeds the project cycle, it cannot”; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Calculate restore time: how lon… | This page solves one concrete problem and does not replace other pages |
+| Field conditions | Field practice: Generation compatibility: c… | Do not use LTO as an editing disk; a 1 TB restore takes hours and today's cut will not finish |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Generation compatibility: confirm which LTO generation the drive and tapes read and write; a new drive usually reads one generation back, never forward | The action can be restated and its basis identified |
+| 2 | Software and index: LTO without a catalog and checksums is just a tape; a restore needs to know which volume and partition holds the file | The action can be restated and its basis identified |
+| 3 | Environment and rotation: tape dislikes humidity, dust and temperature swings; keep at least two copies off-site and plan migration to new media | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Failure and fix
+
+| Symptom | Real cause | Fix |
+|---|---|---|
+| Do not use LTO as an editing disk; a 1 TB restore takes hours and today's cut will not finish | A key condition was ignored | Record conditions and repeat once |
+| This page solves one concrete problem and does not replace other pages | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
+| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+
+## Reusable output
+
+<a href="../../assets/templates/lto-archive-record.en.md" download>Download the LTO Archive: Cold, Cheap, Slow work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">What to compare first</h2><ul><li><strong>Generation compatibility:</strong> confirm which LTO generation the drive and tapes read and write; a new drive usually reads one generation back, never forward.</li><li><strong>Software and index:</strong> LTO without a catalog and checksums is just a tape; a restore needs to know which volume and partition holds the file.</li><li><strong>Environment and rotation:</strong> tape dislikes humidity, dust and temperature swings; keep at least two copies off-site and plan migration to new media.</li></ul></section><section><h2 id="section-3">On set</h2><p>Calculate restore time: how long to copy 1 TB from LTO to disk. If it exceeds the project window, do not use it as a working drive.</p></section><section><h2 id="section-4">Do this</h2><p>LTO suits long-term cold archive, not same-day editing; calculate restore time before cost per TB.</p><ol><li>Time a 1 TB restore from LTO to disk.</li><li>If it exceeds the project cycle, it cannot be a work disk.</li><li>Then calculate cost per TB and storage conditions.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not use LTO as an editing disk; a 1 TB restore takes hours and today's cut will not finish.</p></section>
 <h2>Check</h2><ul><li>A 1 TB restore is timed.</li><li>Restore time is compared with the project cycle and a conclusion is stated.</li><li>Cost per TB and storage conditions are recorded.</li></ul>
 

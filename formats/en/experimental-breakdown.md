@@ -21,8 +21,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Formats Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [formats.experimental.experimental-structure, formats.fashion.fashion-beauty-video-breakdown, story.screenplay.logline]
 source_kind: sourced
 sources:
@@ -37,6 +37,47 @@ sources:
   <figcaption>The diagram is an entry point: watch the timecodes, then use the checks at the end.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn  into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion:  See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Confirm gear, scene and accepta… | This page solves one concrete problem and does not replace other pages |
+| Field conditions | Field practice: 0:00–0:10 | Picture: before… | Conclusions may fail when conditions change |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | 0:00–0:10 | Picture: before the rule: an empty space, object, or preparation. Sound: ambience, no music. Job: quiet the viewer. Steal: open on a still frame. Do not copy: fast montage | The action can be restated and its basis identified |
+| 2 | 0:10–0:20 | Picture: rule established: locked frame, left to right, one action. Sound: the action sound complete for the first time. Job: signal repetition. Steal: first pass complete. Do not copy: fragment the first pass | The action can be restated and its basis identified |
+| 3 | 0:20–0:60 | Picture: repetition one: change one variable (light/slow/bright). Sound: same action sound. Job: build expectation. Steal: make the variable visible. Do not copy: change three variables | The action can be restated and its basis identified |
+| 4 | 1:00–1:40 | Picture: repetition two: the variable intensifies (heavy/fast/dark). Sound: action grows. Job: give repetition direction. Steal: use weight/speed. Do not copy: narrate it | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/experimental-breakdown-record.en.md" download>Download the Experimental Breakdown: Rule, Repetition, Break work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <h2>Fix Three Variables First</h2><p>Fix three variables: four minutes, festival/art platform, and the goal is “the viewer can name the rule and the break.” Experimental is not random; it needs a rule more than narrative. Find the rule, then the variable in repetition.</p><blockquote><p><strong>Sample note:</strong> the timecodes below are a teaching sample for this format's usual length. They do not correspond to one specific film and are not frame-accurate analysis. Use the same positions on your own film; do not treat these beats as the only answer.</p></blockquote><h2>Timecode Breakdown: 8 Beats</h2><p>Watch in order; do not read commentary first. For each beat record four things: picture, sound, job, and steal or do-not-copy.</p><ol class="timecode-list"><li><strong>0:00–0:10</strong> | Picture: before the rule: an empty space, object, or preparation. Sound: ambience, no music. Job: quiet the viewer. Steal: open on a still frame. Do not copy: fast montage.</li><li><strong>0:10–0:20</strong> | Picture: rule established: locked frame, left to right, one action. Sound: the action sound complete for the first time. Job: signal repetition. Steal: first pass complete. Do not copy: fragment the first pass.</li><li><strong>0:20–0:60</strong> | Picture: repetition one: change one variable (light/slow/bright). Sound: same action sound. Job: build expectation. Steal: make the variable visible. Do not copy: change three variables.</li><li><strong>1:00–1:40</strong> | Picture: repetition two: the variable intensifies (heavy/fast/dark). Sound: action grows. Job: give repetition direction. Steal: use weight/speed. Do not copy: narrate it.</li><li><strong>1:40–2:20</strong> | Picture: repetition three: variable at limit; the person begins not to finish. Sound: breath close. Job: make expectation about to fail. Steal: almost complete the action. Do not copy: break immediately.</li><li><strong>2:20–3:00</strong> | Picture: break: camera still locked, action/person exits. Sound: remaining sound in the empty space. Job: make the rule fail. Steal: break once. Do not copy: break three times.</li><li><strong>3:00–3:40</strong> | Picture: consequence: empty space/object/trace remains. Sound: ambience. Job: the break costs something. Steal: stay on the consequence. Do not copy: cut to black.</li><li><strong>3:40–4:00</strong> | Picture: stop: no return to normal, no explanation. Sound: silence. Job: let viewers carry it out. Steal: stop unfinished. Do not copy: add a summary title.</li></ol><h2>Read the Structure</h2><p>The spine is rule, repetition, variable, limit, break, consequence, stop. The clearer the rule, the more tension repetition creates; break once, and leave the consequence on screen.</p><p>Ask only three questions: what proof arrives in the first ten seconds; whether every ten to fifteen seconds adds information; whether the end lands one action, one change, or one question. If any is missing, a 4 min film falls apart.</p><h2>Budget Order of Magnitude</h2><p>Budget is a rough mainland-China production range, excluding media spend; it is an order of magnitude, not a quote. At the same length, a stage, cast, effects, or music rights can each double the cost.</p><ul><li>Low: RMB 1,000–5,000, one to two people, one space, natural light, one day.</li><li>Mid: RMB 5,000–20,000, two to four people, controlled light/sound, two to three days.</li><li>High: RMB 20,000–80,000+, director, camera, sound, art, set or post, five to ten days.</li></ul><h2>Three Structures You Can Steal</h2><p>Steal structure, not images. These three still work when you change the subject.</p><ol><li>Make the first pass complete so the rule is clear.</li><li>Change one variable per repetition.</li><li>Stay on the consequence after the break; do not cut to black.</li></ol><h2>Three Reasons Not to Copy</h2><p>Not “bad,” but built on different conditions; copying exposes your budget, platform, and audience.</p><ol><li>Do not copy “long take equals experimental”: without a rule, long is just slow.</li><li>Do not copy “no narrative equals high art”: without expectation, a break is an accident.</li><li>Do not copy narration: explanation kills the viewer's own discovery.</li></ol><h2>Breakdown Exercises</h2><p>Do them before shooting; do not just read. Do the three in order, and the third must become a fifteen-second file.</p><ol><li>Write the film's rule in one sentence.</li><li>Count repetitions and variables; more than one variable per pass means recut.</li><li>Watch muted; can the picture build expectation?</li></ol>
 <h2>Check</h2><ul><li>The rule is established in the first twenty seconds.</li><li>The first repetition is complete, not fragmented.</li><li>One variable changes per repetition.</li><li>The third repetition brings expectation close to failure.</li><li>The break happens once.</li><li>The consequence holds for at least ten seconds.</li><li>No narration explains.</li></ul>
 

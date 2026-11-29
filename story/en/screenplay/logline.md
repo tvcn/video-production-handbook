@@ -23,8 +23,8 @@ cover: /images/story/logline.webp
 diagram: /images/diagrams/en/logline.png
 diagram_alt: "Four gates of a one-line story"
 diagram_caption: "All four slots must be shootable: one person, one thing, one obstacle, one action. If any slot is an adjective, the line is not ready."
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 source_kind: sourced
 related: [story.story.midpoint-turn, story.screenplay.monologue, shoot.camera.composition]
 sources:
@@ -42,6 +42,46 @@ verified: 2026-11-22
   <figcaption>All four slots must be shootable: one person, one thing, one obstacle, one action. If any slot is an adjective, the line is not ready.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn The One-Line Story: Who Wants What, and What Stands in the Way into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Compress a vague idea into a shootable sentence: a specific person, a specific want, and a specific obstacle. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Confirm gear, scene and accepta… | This page only covers “The One-Line Story: Who Wants What, and What Stands in the Way”; it does not replace Midpoint Turn: Change the Method, Not the Goal, Monologue: Give It a Listener and a Block, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Why this sentence comes first” section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Three parts” section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
+| Field conditions | Field practice: Write five “who wants what”… | Conclusions may fail when conditions change |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Write five “who wants what” lines | The action can be restated and its basis identified |
+| 2 | Give each one a specific obstacle | The action can be restated and its basis identified |
+| 3 | Delete four. Keep the one you most want to shoot | The action can be restated and its basis identified |
+| 4 | Read it aloud to someone who has not seen your material. Ask them to repeat it | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/logline-record.en.md" download>Download the The One-Line Story: Who Wants What, and What Stands in the Way work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 
 ## Why this sentence comes first
 

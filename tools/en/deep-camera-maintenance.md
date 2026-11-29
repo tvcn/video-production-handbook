@@ -23,8 +23,8 @@ depth: deep
 deep_minutes: 8
 authors:
 - TVCN Editorial
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [tools.guide.overheat-fix, tools.guide.jelly-fix, post.assets.backup-recovery]
 verified: 2026-11-26
 source_kind: sourced
@@ -40,6 +40,46 @@ sources:
   <figcaption>Check before call, after wrap and in storage. If you only act when it breaks, maintenance has become repair.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Gear Maintenance: Before Call, After Wrap, In Storage into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Most gear failures are not sudden. They come from long neglect. Make inspection, cleaning, storage and records fixed habits instead of luck. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Confirm gear, scene and accepta… | This covers digital bodies, lenses, batteries and cards. It does not replace manufacturer service and is not for film or vintage mechanical cameras. If you are not confident with sensor cleaning, do not try it; a sensor costs far more than a cleaning. A body that has been wet or dropped goes straight to repair; do not power it on to test |
+| Field conditions | Field practice: Mount and lens seat: does t… | Conclusions may fail when conditions change |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Mount and lens seat: does the lens wobble up and down after mounting? If yes, stop shooting; do not tape it | The action can be restated and its basis identified |
+| 2 | Sensor: shoot a white wall at f/16 and look for fixed spots; a spot that does not move with the lens is on the sensor | The action can be restated and its basis identified |
+| 3 | Battery: a full battery that drops over 20% at start, or two batteries with a big voltage difference, are ageing | The action can be restated and its basis identified |
+| 4 | Firmware and storage: firmware version, card health and dropped frames; do not discover a card error on set | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/deep-camera-maintenance-record.en.md" download>Download the Gear Maintenance: Before Call, After Wrap, In Storage work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 
 <section><h2 id="section-1">On location</h2><p>A three-year-old body: before the shoot the mount has a slight wobble, there is a fixed dust spot in the upper right of the sensor, and the battery reads 100% but drops to 40% at start. The team wipes the lens with a shirttail, swaps a battery and keeps shooting. Three months later the mount fails completely; the repair quote is close to half the used price.</p></section>
 <section><h2 id="section-2">What to look for</h2><ul><li><strong>Mount and lens seat:</strong> does the lens wobble up and down after mounting? If yes, stop shooting; do not tape it.</li><li><strong>Sensor:</strong> shoot a white wall at f/16 and look for fixed spots; a spot that does not move with the lens is on the sensor.</li><li><strong>Battery:</strong> a full battery that drops over 20% at start, or two batteries with a big voltage difference, are ageing.</li><li><strong>Firmware and storage:</strong> firmware version, card health and dropped frames; do not discover a card error on set.</li></ul></section>

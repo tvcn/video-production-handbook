@@ -24,8 +24,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Editorial
-last_verified: '2026-11-26'
-review_due: '2027-05-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [main.method.method-no-budget, main.method.method-no-coverage, context.history.16mm]
 source_kind: experience
 ---
@@ -37,6 +37,47 @@ source_kind: experience
   <figcaption>Watch “Break the character into four shootable parts: hands,” and “Find someone willing to do a real task:”; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Shoot hands, backs, objects, an… | This page only covers “You Cannot Find Actors”; it does not replace Your Budget Is Zero, You Have No Coverage, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
+| Field conditions | Field practice: Real: job, age, physicality… | Do not ask a non-actor to “play sad.” Ask them to find keys or wait for water to boil; emotion arrives on its own |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Real: job, age, physicality. Casting an actual worker often reads truer than casting an actor | The action can be restated and its basis identified |
+| 2 | Trained: sustained emotion and dialogue. Untrained performers do better with actions and short lines; do not hand them a long monologue | The action can be restated and its basis identified |
+| 3 | Controllable: time, consent, availability. A friend is easier to talk to, but familiarity does not replace a release form | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Failure and fix
+
+| Symptom | Real cause | Fix |
+|---|---|---|
+| Do not ask a non-actor to “play sad.” Ask them to find keys or wait for water to boil; emotion arrives on its own | A key condition was ignored | Record conditions and repeat once |
+| This page only covers “You Cannot Find Actors”; it does not replace Your Budget Is Zero, You Have No Coverage, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
+| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+
+## Reusable output
+
+<a href="../../assets/templates/method-no-actor-record.en.md" download>Download the You Cannot Find Actors work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">Do you need “real” or “trained”?</h2>
 <ul><li><strong>Real:</strong> job, age, physicality. Casting an actual worker often reads truer than casting an actor.</li><li><strong>Trained:</strong> sustained emotion and dialogue. Untrained performers do better with actions and short lines; do not hand them a long monologue.</li><li><strong>Controllable:</strong> time, consent, availability. A friend is easier to talk to, but familiarity does not replace a release form.</li></ul>
 <h2 id="section-3">When not to cast a non-actor</h2>

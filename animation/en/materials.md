@@ -23,8 +23,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Animation Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [animation.motion-graphics.mg-infographic, animation.motion-graphics.mg-rhythm, formats.documentary.documentary-template]
 source_kind: sourced
 sources:
@@ -40,6 +40,46 @@ sources:
   <figcaption>Watch “Test three spheres under one light with roughness” and “Compare highlight size and edge softness.”; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Materials: Roughness and Specular into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Roughness and specular decide plastic, wood, or metal before texture maps. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Under one light, test three sph… | Materials cannot save a model. Without thickness, seams and bevels, the best texture still looks like paper. Fix shape first |
+| Field conditions | Field practice: Place a known-size referenc… | Do not hide material with texture; wrong roughness looks like paper no matter the map |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Place a known-size reference (coin, A4 sheet) in the scene and calibrate texture repeats first | The action can be restated and its basis identified |
+| 2 | Use a grayscale roughness map, not one value. Paint oil, dry and worn areas separately | The action can be restated and its basis identified |
+| 3 | Start normal strength at 0.3 and add gradually; maxed-out normals darken edges | The action can be restated and its basis identified |
+| 4 | Judge materials under final lighting, not default HDRI. Change the light and the material reads differently | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/materials-record.en.md" download>Download the Materials: Roughness and Specular work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">Ask what the surface does before naming it</h2><p>Test with a gray ball and a grid: check reflection, roughness and normal; set those three before color.</p><h2 id="section-2">Limits</h2><p>Materials cannot save a model. Without thickness, seams and bevels, the best texture still looks like paper. Fix shape first.</p><h2 id="section-3">Materials: scale first, roughness second</h2>
 <p>A material looks fake not because the texture is low resolution, but because its scale is wrong. Wood grain at one meter and at ten centimeters is not the same image. Without a scale reference, roughness is also wrong.</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th>Material</th><th>Define first</th><th>Common error</th></tr></thead><tbody>

@@ -23,8 +23,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Shoot Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [shoot.safety.permit, shoot.lighting.practical-light, post.color.color]
 depth: deep
 deep_minutes: 6
@@ -42,6 +42,45 @@ sources:
   <figcaption>Watch “Let a practical lamp or wall sconce motivate” and “Add a small light at 45 degrees to”; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Night Interior: One Practical Can Carry a Room into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Find a practical light the room can believe, then add one small face light. Do not flatten the whole room. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Let one practical lamp or wall… | Night is not blue moonlight. Interior night can mix warm lamps and cool windows; one uniform blue looks fake |
+| Field conditions | Field practice: Let a practical lamp or wal… | Do not turn on the ceiling light and flatten the room; night is not daylight dimmed down |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Let a practical lamp or wall sconce motivate the scene and actually stay on | The action can be restated and its basis identified |
+| 2 | Add a small light at 45 degrees to the face for an eye light and nose shape | The action can be restated and its basis identified |
+| 3 | Keep the background dark and leave the ceiling light off so bright and dark zones separate | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/night-interior-record.en.md" download>Download the Night Interior: One Practical Can Carry a Room work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">Interior night needs one believable source</h2><p>Turn off all off-screen sources to avoid mixed color and flicker; darken windows with curtains if needed.</p><h2 id="section-2">Limits</h2><p>Night is not blue moonlight. Interior night can mix warm lamps and cool windows; one uniform blue looks fake.</p></section><section><h2 id="section-3">On set</h2><p>Let one practical lamp or wall light sit in frame as the motive. Add a small light at 45 degrees for the face and leave the background dark; do not turn on the ceiling.</p></section><section><h2 id="section-4">Do this</h2><p>A night interior needs a practical light the audience believes, then one small lamp on the face. Do not flatten the room.</p><ol><li>Let a practical lamp or wall sconce motivate the scene and actually stay on.</li><li>Add a small light at 45 degrees to the face for an eye light and nose shape.</li><li>Keep the background dark and leave the ceiling light off so bright and dark zones separate.</li></ol></section><section><h2 id="section-5">Avoid</h2><p>Do not turn on the ceiling light and flatten the room; night is not daylight dimmed down.</p></section><section><h2>Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The practical is visibly on and motivates why the face is lit.</li><li><strong>2.</strong> The face has a nose shadow and an eye light, not a flat frontal wash.</li><li><strong>3.</strong> The background sits at least a stop darker than the face and keeps shadow detail.</li></ul></section><section><h2>Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The practical is visibly on and motivates why…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The face has a nose shadow and an eye light, n…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not turn on the ceiling light and flatten the room; night is not daylight dimmed down.</li></ul></section><section><h2>Extend</h2><p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only “Let a practical lamp or wall sconce motivate”. Compare highlights, skin and background; keep the one that is editable.</p></section>
 <h2>Check</h2><ul><li>The practical is visibly on and motivates why the face is lit.</li><li>The face has a nose shadow and an eye light, not a flat frontal wash.</li><li>The background sits at least a stop darker than the face and keeps shadow detail.</li></ul>
 

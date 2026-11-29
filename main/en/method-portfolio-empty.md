@@ -23,8 +23,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Editorial
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [main.method.method-quote-low, main.method.method-scene-boring, context.history.16mm]
 depth: deep
 deep_minutes: 7
@@ -43,6 +43,46 @@ sources:
   <figcaption>Watch “Each film proves one skill: portrait interview, product” and “Shoot with the same settings to show consistent”; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn You Have No Portfolio into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Make three 30-second proof films: a person, an object, a story. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Make three thirty-second films:… | Do not label exercises as commercial cases. Invented clients, fake data or claiming others' shots invalidates the whole portfolio once noticed |
+| Field conditions | Field practice: Problem: who hit what speci… | Do not use a travel montage as a portfolio; the client cannot see what you can do. Boundary This page only covers “You Have No Portfolio”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Problem: who hit what specific problem, in one sentence | The action can be restated and its basis identified |
+| 2 | Constraint: budget, time, location, crew; at least two | The action can be restated and its basis identified |
+| 3 | Action: the trade-off you made, not “I shot it.” | The action can be restated and its basis identified |
+| 4 | Result: a verifiable change, or an honest “not launched / not tested.” | The action can be restated and its basis identified |
+
+## Failure and fix
+
+| Symptom | Real cause | Fix |
+|---|---|---|
+| Do not use a travel montage as a portfolio; the client cannot see what you can do. Boundary This page only covers “You Have No Portfolio”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first | A key condition was ignored | Record conditions and repeat once |
+| Do not label exercises as commercial cases. Invented clients, fake data or claiming others' shots invalidates the whole portfolio once noticed | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
+| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+
+## Reusable output
+
+<a href="../../assets/templates/method-portfolio-empty-record.en.md" download>Download the You Have No Portfolio work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">With no portfolio, make three small signed deliverables</h2><p>A portfolio is not a pile of films; it is three lines: problem, action, result. Clients want to see whether you solve their problem.</p><h2 id="section-2">Limits</h2><p>Do not label exercises as commercial cases. Invented clients, fake data or claiming others' shots invalidates the whole portfolio once noticed.</p><h2 id="section-3">A credible portfolio without clients</h2>
 <p>A portfolio is not a client list; it is evidence of the problems you can solve. Without commercial work, fill it with three types: self-initiated films, shot reconstructions and process records. Each proves a different capability.</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th>Type</th><th>Proves</th><th>Minimum delivery</th></tr></thead><tbody>

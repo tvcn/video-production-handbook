@@ -21,8 +21,8 @@ stage: handbook
 format: guide
 authors:
 - TVCN Tools Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 sources:
 - S34
 - S60
@@ -41,6 +41,27 @@ source_kind: sourced
   <figcaption>A process diagram, not a software ad.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Post Software and Delivery: Workflow Before Tools into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Editing, grading, audio, encoding and review are five stages. Set the workflow before choosing subscriptions. Do not buy all at once. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Confirm gear, scene and accepta… | A subscription buys a tool, not judgment. Cut points, colour management, sound layers and delivery specs are learned film by film; the more tools you own, the more you need one fixed workflow. ## References and further reading - [S34] [Adobe: Premiere Pro Guide](https://helpx.adobe.com/premiere-pro/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Test scope: use the same 4K timeline” section against official Premiere Pro guide, not a verdict on workflow quality; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S60] [Apple: Final Cut Pro Guide](https://support.apple.com/guide/final-cut-pro/welcome/mac) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Workflow first: six stages, not six apps” section against official Final Cut Pro guide, not a verdict on workflow quality; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S35] [Avid: Resource Center](https://www.avid.com/resource-center) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Decision tree: project first, tool second” section against Avid resource center, not an independent review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test |
+| Field conditions | Field practice: Media: camera card → two ba… | Conclusions may fail when conditions change |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Reusable output
+
+<a href="../../assets/templates/buy-post-software-record.en.md" download>Download the Post Software and Delivery: Workflow Before Tools work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <h2>Workflow first: six stages, not six apps</h2>
 <p>Post is not a pile of software. A film moves through six fixed stages: backup/transcode, proxy edit, fine cut, grade, sound, encode/deliver. Each stage needs one primary tool; the rest fill gaps. Write the workflow before buying subscriptions.</p><ol><li>Media: camera card → two backups → checksum.</li><li>Proxy: same frame rate and timecode; originals untouched.</li><li>Edit: timeline uses proxies; all story decisions in week one.</li><li>Grade: return to originals, transform first, style second.</li><li>Sound: dialogue, music and ambience on separate tracks; dialogue first.</li><li>Delivery: H.264 for platforms; ProRes/originals for archive.</li></ol>
 <h2>Decision tree: project first, tool second</h2>

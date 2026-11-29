@@ -24,8 +24,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Animation Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [animation.2d.2d-compositing, animation.3d.3d-pipeline, formats.documentary.documentary-template]
 sources:
 - S63
@@ -41,6 +41,46 @@ source_kind: sourced
   <figcaption>Watch “Split the background into far mountain, midground, near” and “Pan at speeds of 1:2:4.”; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn 2D Camera: Pan and Multiplane into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: A 2D camera is not one big pan; multiple layers at different speeds create space. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Split the background into far,… | A 2D camera cannot replace perspective. If layer scale is wrong, complex moves still look like paper; draw the space first |
+| Field conditions | Field practice: Build the background at twi… | Do not pan the whole image at one speed; equal layers flatten the space |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Build the background at twice final size to give the camera room. Do not push a final-size plate | The action can be restated and its basis identified |
+| 2 | Use two or three camera keyframes with ease in/out. Linear keys feel like a conveyor belt | The action can be restated and its basis identified |
+| 3 | Tune motion blur per layer and speed; foreground and background should not share one setting | The action can be restated and its basis identified |
+| 4 | Toggle each layer before output; check blank edges, seams and repeated texture | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/2d-camera-record.en.md" download>Download the 2D Camera: Pan and Multiplane work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">A 2D camera is a stage, not a 3D scene</h2><p>For a push-in, decide whether to move the camera or scale the layer; scaling softens, camera movement stays sharp.</p><h2 id="section-2">Limits</h2><p>A 2D camera cannot replace perspective. If layer scale is wrong, complex moves still look like paper; draw the space first.</p><h2 id="section-3">A 2D camera is not a zoom; it is layered parallax</h2>
 <p>The point of a 2D camera move is not to push the whole image closer, but to move foreground, midground and background at different speeds. The speed difference creates space. Without layers, even a large move looks like a flat image scaling.</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th>Layer</th><th>Speed</th><th>Common error</th></tr></thead><tbody>

@@ -26,8 +26,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Tools Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [tools.tutorial.handheld-brace, tools.capability.headphone-monitor, shoot.camera.composition]
 source_kind: sourced
 sources:
@@ -44,6 +44,29 @@ sources:
   <figcaption>Watch “Lock pan and adjust tilt.” and “Lock tilt and adjust roll.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Gimbal Balance: Five Minutes Before Power into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Balance each axis with the others locked; five minutes before power saves half an hour on set. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Lock tilt, roll and pan. Adjust tilt front/back first, then roll left/right, then pan | The action can be restated and its basis identified |
+| 2 | Tilt each axis 45° by hand; the camera should stay. If it falls, move the center of gravity | The action can be restated and its basis identified |
+| 3 | Power on and auto-calibrate. Rebalance after a lens or battery change | The action can be restated and its basis identified |
+
+## Reusable output
+
+<a href="../../assets/templates/gimbal-balance-record.en.md" download>Download the Gimbal Balance: Five Minutes Before Power work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">Power off, balance, then mount the lens</h2><p>Walk a slow circle and listen for motor noise before fast follow.</p><h2 id="section-2">Limits</h2><p>Balance is not a substitute for walking. The gimbal saves only part of vertical bounce; practice heel-first, soft-knee steps.</p><h2 id="section-3">Balance order: lock axes, then power on</h2>
 <p>Gimbal balance is not “turn it on and auto-calibrate.” Balance mechanically first, then power. Wrong order makes the motors fight and the image shake.</p>
 <ol><li>Lock tilt, roll and pan. Adjust tilt front/back first, then roll left/right, then pan.</li><li>Tilt each axis 45° by hand; the camera should stay. If it falls, move the center of gravity.</li><li>Power on and auto-calibrate. Rebalance after a lens or battery change.</li></ol>

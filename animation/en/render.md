@@ -24,8 +24,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Animation Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [animation.3d.rigging, animation.2d.run-cycle, formats.documentary.documentary-template]
 source_kind: sourced
 sources:
@@ -41,6 +41,46 @@ sources:
   <figcaption>Watch “Render at 50 percent resolution and low samples” and “Adjust light samples and material samples separately.”; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Render: Samples and Noise into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Samples and noise come before resolution; unresolved noise at 4K is just bigger dirt. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Render at 50 percent resolution… | Rendering is not delivery. A successful render proves the file exists, not that it is correct; QC is a separate pass |
+| Field conditions | Field practice: Render a 50% test first to… | Do not brute-force noise with total samples; without the source, render time burns |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Render a 50% test first to confirm composition, materials and light. Do not wait for 4K to discover a problem | The action can be restated and its basis identified |
+| 2 | Double samples; noise should drop clearly. If it does not, the problem is lighting or materials, not samples | The action can be restated and its basis identified |
+| 3 | Save before/after denoise and compare pores, cloth and hair. If detail disappears, lower the strength | The action can be restated and its basis identified |
+| 4 | Output EXR with Beauty, Light, Reflection and Depth. Keep an adjustable version, not only the MP4 | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/render-record.en.md" download>Download the Render: Samples and Noise work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">Lock the timeline, then the settings</h2><p>Play three points after render: opening, mid action, end credits. Check black frames, freezes, audio dropouts and caption overflow. Verify size and duration.</p><h2 id="section-2">Limits</h2><p>Rendering is not delivery. A successful render proves the file exists, not that it is correct; QC is a separate pass.</p><h2 id="section-3">Rendering: lock samples before denoising</h2>
 <p>Render noise is not something denoise “wipes away.” With too few samples, denoise flattens detail. With enough samples, denoise is the last 10%. Stabilize samples and light bounces first, then denoise.</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th>Setting</th><th>Tune first</th><th>Symptom</th></tr></thead><tbody>

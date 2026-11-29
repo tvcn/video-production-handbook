@@ -24,8 +24,8 @@ stage: field-note
 format: handbook
 authors:
 - TVCN Animation Desk
-last_verified: '2026-11-26'
-review_due: '2027-02-26'
+last_verified: '2026-11-29'
+review_due: '2027-05-29'
 related: [animation.3d.modeling, animation.3d.render, formats.documentary.documentary-template]
 sources:
 - S59
@@ -45,6 +45,46 @@ source_kind: sourced
   <figcaption>Watch “Make a static version and check it at” and “Animate a six-frame entrance using only position and”; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+## Start with the answer
+
+Task: turn Motion Typography: Read, Then Move into one executable work judgement instead of staying at the level of specs or labels.
+
+Conclusion: Type must read at rest before it moves; reading while moving cuts comprehension in half. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.
+
+## Conditions
+
+| Input or condition | Where to confirm | Not applicable / common error |
+|---|---|---|
+| Core use | Summary and field note: Make a still version that reads… | Type is not decoration. Readability first: contrast, size, leading. Use display faces for titles, not long sentences |
+| Field conditions | Field practice: Check the font license for… | Do not use white flashes and pushes as universal transitions; unreadable type wastes the motion. Regional note for US / UK / EU readers This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Contracts, tax, insurance and consent rules differ by market; use the local currency and local counsel before signing or invoicing |
+| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+
+## Worked example
+
+Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.
+
+| Step | Operation | Observable result |
+|---|---|---|
+| 1 | Check the font license for commercial use. Display and body fonts are licensed separately; “downloadable” is not “usable.” | The action can be restated and its basis identified |
+| 2 | Use two or three motions only: position, mask, weight change. Do not fly every letter | The action can be restated and its basis identified |
+| 3 | In mixed Chinese/English, set English at 80–90% of the Chinese size on the same baseline | The action can be restated and its basis identified |
+| 4 | Review at phone size; minimum type is 24px at 1080 width | The action can be restated and its basis identified |
+
+## Decision table
+
+| Situation | Preferred action | Alternative | Verification |
+|---|---|---|---|
+| Scope of the claim is unclear | Check the boundary against the source block | Quote only what can be confirmed | The scope of the claim is explicit |
+| Field conditions change | Confirm gear and scene before analogy | Move to a smaller observation point | Another person can restate the phenomenon |
+| Key check cannot be reproduced | Recheck gear and scene, then retest | Retest one setting lower | The checklist passes item by item |
+
+## Reusable output
+
+<a href="../../assets/templates/mg-typography-record.en.md" download>Download the Motion Typography: Read, Then Move work record (Markdown)</a>
+
+The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+
 <section><h2 id="section-1">Type animation is readable before beautiful</h2><p>One move per line: fade, rise or mask, not three at once.</p><h2 id="section-2">Limits</h2><p>Type is not decoration. Readability first: contrast, size, leading. Use display faces for titles, not long sentences.</p><h2 id="section-3">MG typography: grid first, animation second</h2>
 <p>Type animation looks messy not because of the animation, but because there is no grid. Set baseline, tracking and safe area first, then move the type. Without a grid, more motion means more mess.</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th>Define first</th><th>Value</th><th>Purpose</th></tr></thead><tbody>
