@@ -91,9 +91,9 @@ Reproduce once with this page's object: Call sheet 24 hours ahead with address, 
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Crew Management: Call Sheet, Sign-In, Wrap… | Call sheet 24 hours ahead with address, contact, hospital, weather… | Every risk has a name and backup | Call sheet 24 hours ahead with address, contact, hospital, weather… |
-| This page only covers “Crew Management: Call Sheet, Sign-In, Wrap… | Key roles have backups | A six-person cafe shoot called everyone at 8. | Every risk has a name and backup. |
-| Crew management is not sending a call sheet. | Follow the order and keep a checkable record at each… | The fix is not overtime; it is a staggered call… | Key roles have backups. |
+| The call sheet just says “all at 8” and everyone waits on each other | Write a separate call time per role and send it 24 hours ahead | Name a person and a backup for every risk | Camera, lighting, makeup and talent arrive at their own times with no idle waiting |
+| Someone drops out and nobody knows who covers | Keep backups for key roles and log insurance status on the sign-in sheet | The change sheet states affected shots and who approved | Any key role can be covered immediately by a backup |
+| The call sheet changed verbally and versions are confused | Issue a new sheet an hour ahead and state “use the latest version” in the group | The fix is not overtime; it is a staggered call — camera 7:30 | Only the latest sheet is used and the wrap report matches the day's changes |
 
 ## Failure and fix
 

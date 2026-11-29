@@ -98,17 +98,17 @@ Conditions: First shoots fall apart around time
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Six Things to Write Down Before… | Batteries and cards are not labelled. | Shooting the hardest shot first. | [ ] Six Things to Write Down Before Your First… |
-| This page only covers “Six Things to Write Down Before… | Recording only the on-camera mic. | Batteries and cards are not labelled. | [ ] Source boundary and conditions are written down |
-| First shoots fall apart around time | Follow the order and keep a checkable record at each… | Recording only the on-camera mic. | A driver can navigate to the address on the call… |
+| First shoot day: time, location and ownership live only in people's heads | Put time, location, ownership, first shot, fallback and wrap standard on one page | Fill a ready-made checklist line by line | All six items are written down; nobody asks on set who should be where |
+| The driver cannot find the address on the call sheet | Write a navigable address and a contact number | Send a pin in advance | The driver navigates directly without calling for directions |
+| When the set gets chaotic, nobody knows what to shoot first | Set the first shot and a fallback before rolling | Switch to the fallback when weather or location changes | Anyone reading the sheet knows which scene to shoot first and which plan to use if it changes |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Conclusions may fail when conditions change | A key condition was ignored | Record conditions and repeat once |
-| This page only covers “Six Things to Write Down Before Your First Shoot Day”; it does not replace Fluid Head: Pan and Tilt Need Drag, Follow Focus: One Hand Can Follow, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
-| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| The crew waited around because nobody knew who was responsible | The six items were never written down; ownership lived only in people's heads | Before rolling, write time, location, ownership and the other three items on one page |
+| The driver could not find the location and the start slipped | The call sheet address was too vague | Write a navigable address and contact, and send the pin in advance |
+| A weather or venue change stopped the whole crew | No fallback was prepared | Set the first shot and the fallback before rolling; switch to it immediately when conditions change |
 
 <p>The three common first-shoot-day failures happen before the first take:</p><ul><li><strong>1. Batteries and cards are not labelled.</strong> You discover both batteries are flat and the card still holds last week's footage; label one battery and one card per body.</li><li><strong>2. Shooting the hardest shot first.</strong> You block the actor and props while the good light goes; shoot the natural-light-dependent shots first, then the controllable pickups.</li><li><strong>3. Recording only the on-camera mic.</strong> No independent audio, no room tone, no second backup; when the dialogue is unusable in post, there is no rescue material.</li></ul>
 

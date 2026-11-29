@@ -91,17 +91,17 @@ Conditions: A budget is not a column of numbers.
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace… | Budget: Four Buckets, One Decision | Budget: Four Buckets, One Decision | [ ] Budget: Four Buckets, One Decision |
-| This page solves one concrete problem and does not replace… | Budget: Four Buckets, One Decision | This page solves one concrete problem and does not replace… | [ ] Source boundary and conditions are written down |
-| A budget is not a column of numbers. | Follow the order and keep a checkable record at each… | The experience note covers listed conditions only, not a lab… | The four buckets have proportions, and the buffer has not… |
+| You listed costs but cannot say which to protect first | Split money into four buckets: must-spend, on-screen, replaceable and likely-to-blow-up | Protect finishing the film before making it prettier | The four buckets have proportions rather than one column of numbers |
+| The buffer got spent filling other overruns | Keep the buffer separate; do not use it to plug other holes | Cut replaceable items from the on-screen bucket first | The four buckets have proportions and the buffer is untouched |
+| Conditions changed and the budget lost control | Rebalance the four buckets, protecting must-spend first | Log the change and who approved it | Each bucket has an adjustment record and the source boundary is written down |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Conclusions may fail when conditions change | A key condition was ignored | Record conditions and repeat once |
-| This page solves one concrete problem and does not replace other pages | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
-| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| The shoot ran out of money halfway through | Must-spend was not protected; the money went to on-screen items first | Rebalance the four buckets; protect finishing the film before making it prettier |
+| The buffer is gone and the overrun is still open | The buffer was used to plug unrelated holes and lost its emergency role | Keep the buffer separate and untouched; cut replaceable items to cover the overrun |
+| Someone used this budget sheet for another project | The four-bucket proportions were calculated for this project and are not universal | Record the conditions and applicable boundary; recalculate for the new project |
 
 ## Reusable output
 

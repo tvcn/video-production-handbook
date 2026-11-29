@@ -5,10 +5,10 @@
 
 本页由 `build/make-content-index.py` 生成；不要手改。机器可读版本见 [`index.json`](index.json)，仓库说明见 [`README.md`](README.md)。
 
-## 深读 / Deep dives（186 对 / pairs）
+## 深读 / Deep dives（187 对 / pairs）
 
-> 186 对中英文章带 `depth: deep` 与 `<!-- DEEP_DIVE_START -->` 深读块，共 372 个文件；阅读时间与站点长文一致。
-> 186 bilingual pairs carry a `depth: deep` frontmatter and a `<!-- DEEP_DIVE_START -->` block, 372 files total; reading minutes match the site long reads.
+> 187 对中英文章带 `depth: deep` 与 `<!-- DEEP_DIVE_START -->` 深读块，共 374 个文件；阅读时间与站点长文一致。
+> 187 bilingual pairs carry a `depth: deep` frontmatter and a `<!-- DEEP_DIVE_START -->` block, 374 files total; reading minutes match the site long reads.
 
 | 站点 / Site | 中文标题 / Chinese | English | 分钟 / Min | 中文文件 / ZH | English file |
 | --- | --- | --- | ---: | --- | --- |
@@ -157,6 +157,7 @@
 | 工具 / Tools | [NAS：团队共享](tools/zh/nas.md) | [NAS: Shared Storage, Shared Rules](tools/en/nas.md) | 5 | [nas.md](tools/zh/nas.md) | [nas.md](tools/en/nas.md) |
 | 工具 / Tools | [灯光色纸：CTO、CTB、ND](tools/zh/nd-gel.md) | [Lighting Gel: CTO, CTB, ND](tools/en/nd-gel.md) | 5 | [nd-gel.md](tools/zh/nd-gel.md) | [nd-gel.md](tools/en/nd-gel.md) |
 | 工具 / Tools | [剪辑软件怎么选：项目先定](tools/zh/nle-compare.md) | [Choosing an NLE: Start With the Project](tools/en/nle-compare.md) | 5 | [nle-compare.md](tools/zh/nle-compare.md) | [nle-compare.md](tools/en/nle-compare.md) |
+| 工具 / Tools | [实用灯泡：色温与调光](tools/zh/practical-bulb.md) | [Practical Bulb: Color Temperature and Dimming](tools/en/practical-bulb.md) | 5 | [practical-bulb.md](tools/zh/practical-bulb.md) | [practical-bulb.md](tools/en/practical-bulb.md) |
 | 工具 / Tools | [定焦镜头：先走动，再变焦](tools/zh/prime-lens.md) | [Prime Lens: Move Your Feet](tools/en/prime-lens.md) | 5 | [prime-lens.md](tools/zh/prime-lens.md) | [prime-lens.md](tools/en/prime-lens.md) |
 | 工具 / Tools | [反光板：五合一怎么用](tools/zh/reflector.md) | [Reflector: Five Surfaces, One Job](tools/en/reflector.md) | 5 | [reflector.md](tools/zh/reflector.md) | [reflector.md](tools/en/reflector.md) |
 | 工具 / Tools | [枪麦：指向性与离轴](tools/zh/shotgun-mic.md) | [Shotgun Mic: Point It, Get Close](tools/en/shotgun-mic.md) | 5 | [shotgun-mic.md](tools/zh/shotgun-mic.md) | [shotgun-mic.md](tools/en/shotgun-mic.md) |

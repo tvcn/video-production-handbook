@@ -79,9 +79,9 @@ Reproduce once with this page's object: 1080p at 10 to 16 Mbps, 4K at 35 to…
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace… | 1080p at 10 to 16 Mbps, 4K at 35 to… | Use two-pass encoding. | Resolution and bitrate sit in the recommended range. |
-| Do not upload 4K at 5 Mbps; any motion turns… | Audio AAC at 192 kbps. | Check 1 is only staged (“Resolution and bitrate sit in… | Encoding is two-pass, not single-pass rushed. |
-| Set platform and bitrate before two-pass encoding; | For “H.264 Export: Bitrate and Compatibility”, check three directions first.… | With “H.264 Export: Bitrate and Compatibility”, these three moves make… | Audio is AAC 192 kbps and stays in sync. |
+| Exporting 1080p for a platform with no bitrate floor | Use 10–16 Mbps for 1080p and 35 Mbps or more for 4K | Audio AAC at 192 kbps | MediaInfo shows the bitrate in the recommended range |
+| You crushed the file size and detail and audio both suffered | Encode in two passes and deliver 4:2:0 | Test against the platform spec, not file size | MediaInfo shows two-pass, 4:2:0, not single-pass rushed |
+| Colours look grey or oversaturated after upload | Write the correct matrix/primaries colour tags | Trial-upload to one platform and compare | Trial playback matches local colour and audio stays in sync |
 
 ## Failure and fix
 

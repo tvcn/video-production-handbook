@@ -7,8 +7,8 @@
     "sites": 8,
     "published": 1012,
     "diagrams": 1012,
-    "deep_documents": 372,
-    "deep_pairs": 186
+    "deep_documents": 374,
+    "deep_pairs": 187
   },
   "sites": [
     {
@@ -14031,8 +14031,8 @@
       "canonical_path": "/article/practical-bulb/",
       "status": "published",
       "diagram": "/images/diagrams/zh/practical-bulb.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/zh/practical-bulb.md"
     },
     {
@@ -14047,8 +14047,8 @@
       "canonical_path": "/en/article/practical-bulb/",
       "status": "published",
       "diagram": "/images/diagrams/en/practical-bulb.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/en/practical-bulb.md"
     },
     {

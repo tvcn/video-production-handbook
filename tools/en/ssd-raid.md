@@ -81,9 +81,9 @@ Reproduce once with this page's object: Build RAID 0 for working media only.
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace… | Build RAID 0 for working media only. | Set RAID 1 or NAS for backup. | RAID 0 holds working media only and originals are backed… |
-| Do not make RAID 0 the only storage; one drive… | Fill the drive and measure the speed drop. | With “SSD RAID: Edit Array, Not Archive”, these three moves… | A RAID 1 or NAS backup job runs. |
-| SSD RAID is an edit workspace | For “SSD RAID: Edit Array, Not Archive”, check three directions… | With “SSD RAID: Edit Array, Not Archive”, these three moves… | A full-drive test logs the write-speed drop. |
+| RAID 0 is the only array and one drive failure takes everything | Keep working media only on RAID 0; back up to RAID 1 or NAS | Store originals on two other media | Pull one drive and originals still open from backup |
+| The rated speed is high but editing stutters | Run a 30-minute full-drive test and measure sustained write | Connect directly to the host, not through a USB hub | Sustained write stays above twice the project bitrate, no halving |
+| The array thermally throttles under sustained write | Check cooling and reduce the number of drives writing at once | Spread writes across drives in rotation | Temperature stays stable and the full-drive test logs the drop |
 
 ## Failure and fix
 

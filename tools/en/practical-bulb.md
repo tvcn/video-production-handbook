@@ -15,11 +15,13 @@ canonical_site: tools
 canonical_path: /en/article/practical-bulb/
 status: published
 diagram: /images/diagrams/en/practical-bulb.svg
-diagram_alt: 'Work map for Practical Bulb: Color Temperature and Dimming: answer, steps and acceptance.'
-diagram_caption: 'Read from the answer: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not a lab test or vendor claim.'
+diagram_alt: 'Structure diagram for Practical Bulb: Color Temperature and Dimming.'
+diagram_caption: 'Watch “whether low dimming flickers or shifts colour” and “whether colour matches the key within half a stop”; judge whether the lamp in frame can be a motivated source.'
 difficulty: beginner
-stage: field-note
-format: handbook
+stage: deep-guide
+depth: deep
+deep_minutes: 5
+format: deep-guide
 authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
@@ -27,96 +29,103 @@ review_due: '2027-05-29'
 related: [tools.capability.prime-lens, tools.tutorial.proxy-create, shoot.lighting.practical-light]
 source_kind: experience
 ---
-<p>For repeatable output, long shoots or mixing with film lights, do not use an uncontrolled household bulb. It works as an in-frame practical, not as a key light.</p>
+<p>For repeatable output, long shoots or mixing with film lights, do not use an uncontrolled household bulb. It works as an in-frame practical, not as a key light. This page turns “can I use this bulb” into three observable checks: dimming, colour temperature and rendering.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure class="article-diagram" data-media-id="practical-bulb-core">
-  <img src="/images/diagrams/en/practical-bulb.svg" width="1280" height="700" alt="Work map for Practical Bulb: Color Temperature and Dimming: answer, steps and acceptance.">
-  <figcaption>Read from the answer: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not a lab test or vendor claim.</figcaption>
+<figure data-media-id="practical-bulb-core">
+  <img src="/images/diagrams/en/practical-bulb.svg" alt="Structure diagram for Practical Bulb: Color Temperature and Dimming.">
+  <figcaption>Watch “whether low dimming flickers or shifts colour” and “whether colour matches the key within half a stop”; judge whether the lamp in frame can be a motivated source.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<!-- DEEP_DIVE_START -->
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each…
+Task: set the bulb to 3200K, dim it to 30% with a dimmer, shoot ten seconds and play back for flicker and whether it works as a motivated source.
 
-Conclusion：A practical must dim and shift color temperature, or it is only a prop, not a source.
-
-<p><strong>Steps to run</strong></p>
-1. Dimming: take it from 100% to 10% and watch for flicker, color shift or steps; cheap LEDs often fail at low output
-2. Color temperature: compare with a gray card and camera white balance; confirm whether the claimed 3200K/5600K is real
-3. Color rendering: shoot skin and a red cloth, not only a white wall; poor rendering makes skin gray and red muddy
-
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
-
-<p><strong>Test three things</strong></p>
-<ul><li><strong>Dimming:</strong> take it from 100% to 10% and watch for flicker, color shift or steps; cheap LEDs often fail at low output.</li><li><strong>Color temperature:</strong> compare with a gray card and camera white balance; confirm whether the claimed 3200K/5600K is real.</li><li><strong>Color rendering:</strong> shoot skin and a red cloth, not only a white wall; poor rendering makes skin gray and red muddy.</li></ul>
-
-<p><strong>Practical bulbs: dim first, then color</strong></p>
-<p>A table lamp or wall sconce is not “turn it on.” Mains bulbs flicker, drift in color and cannot be dimmed. Replace with dimmable LED or add a dimmer before the shoot.</p>
-<ol><li>Look through the viewfinder for flicker; banding means change the bulb or set shutter to a multiple of local mains frequency.</li><li>Use 2700K or 3200K, within half a stop of the key. A big mismatch reads as two rooms.</li><li>Dim it below clipping; shape the pool with a flag, not with post.</li></ol>
-<p>Acceptance: shoot ten seconds and check flicker around the bulb and green skin. Flicker means change the lamp, not fix it in post.</p>
+Conclusion: a practical must dim and shift colour temperature, or the lamp in frame is only a prop, not a source. A non-dimmable household bulb blows out the moment it is on and belongs to the set dressing; a dimmable LED must be tested for flicker and colour shift at low output. It should sit within half a stop of the key light's colour temperature, or the room will look like two different spaces.
 
 ## Conditions
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Use a tunable bulb at 3200K on a dimmer at 30 percent and check whether it still reads as the motive | This page solves one concrete problem and does not replace other pages |
-| Field conditions | Field practice: Dimming: take it from 100% to 10% and watch for flicker, color shift or steps; cheap LEDs often fail at low output | Do not use a fixed household bulb; it blows out and becomes a prop only |
-| Source boundary | Source block and original links | The experience note covers listed conditions only, not a lab test |
+| Dimmable and colour-tunable | The bulb reaches 3200K and a dimmer takes it to 30% | A non-dimmable household bulb blows out and is only a prop |
+| Flicker and low-output behaviour | Look for bars in the viewfinder; step 100%→10% watching for flicker or shift | Cheap LEDs fail at low output; post cannot fully remove flicker |
+| Colour, rendering and key match | Grey card for colour; shoot skin and red cloth; within half a stop of the key | Judging only a white wall hides grey skin and dirty reds |
+| Source boundary | Experience note at the end | No brands, pricing, QC or safety certification here |
 
 ## Do this
 
-<p>Use a tunable bulb at 3200K on a dimmer at 30 percent and check whether it still reads as the motive.</p>
+Test in order, one frame as evidence each:
 
-<p>A practical bulb must dim and shift color, or the lamp in frame is only a prop, not a source.</p><ol><li>Use a tunable bulb and set it to 3200K.</li><li>Put it on a dimmer at 30 percent.</li><li>Shoot and see whether it still motivates the light in frame.</li></ol>
+1. Fit a colour-tunable bulb, set 3200K (or 2700K), within half a stop of the key.
+2. Add a dimmer and step from 100% to 10%, watching for flicker, colour shift or stepping; bars in the viewfinder mean it is flickering.
+3. Dim to the point it no longer blows out in frame (e.g. 30%); add a flag for a pool of light rather than fixing it in post.
+4. Shoot skin and red cloth for rendering, then ten seconds and play back for flicker and green skin.
 
 ## Worked example
 
-Conditions: A practical must dim and shift color temperature
+Conditions: a TVCN composite drill, not a client case or lab test; one indoor table-lamp scene.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Dimming: take it from 100% to 10% and watch for flicker, color shift or steps; cheap LEDs often fail at low output | [ ] The bulb reaches 3200K and runs on a… |
-| 2 | Color temperature: compare with a gray card and camera white balance; confirm whether the claimed 3200K/5600K is real | [ ] At 30 percent the lamp in frame does… |
-| 3 | Color rendering: shoot skin and a red cloth, not only a white wall; poor rendering makes skin gray and red muddy | [ ] It motivates the nearby key light |
+| 1 | Set the bulb to 3200K and compare with the key | Colour is within half a stop, not two different spaces |
+| 2 | Dim to 30% | The lamp in frame no longer blows out and still reads as a motivated source |
+| 3 | Shoot each step from 100% to 10% | No shift or flicker at low output, or the failing steps are identified |
+| 4 | Shoot skin and red cloth | Skin is not grey and red stays clean; rendering is acceptable |
+| 5 | Shoot ten seconds and play back | No rolling bars around the bulb and skin is not green |
+
+Final decision: a bulb that stays steady at low output, matches the key and renders skin well is a motivated source; fail any item and change the bulb or set the shutter to a multiple of the local mains frequency.
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace… | Use a tunable bulb and set it to 3200K. | Put it on a dimmer at 30 percent. | [ ] The bulb reaches 3200K and runs on a… |
-| Do not use a fixed household bulb; it blows out… | Shoot and see whether it still motivates the light in… | Do not use a fixed household bulb; it blows out… | [ ] At 30 percent the lamp in frame does… |
-| A practical must dim and shift color temperature | Follow the order and keep a checkable record at each… | Do not use a fixed household bulb; it blows out… | [ ] It motivates the nearby key light |
+| Bars in the viewfinder and flicker on playback | Use a flicker-free bulb, or set the shutter to a multiple of the local mains frequency | Make it a film light as the key and keep the bulb only in frame | Ten seconds play back with no bars |
+| The lamp blows out the moment it is on | Add a dimmer and lower it below clipping | Use a lower-wattage bulb | Around 30% the lamp no longer clips in frame |
+| The bulb shifts colour or steps at low output | Avoid the failing low steps; use a better dimmable LED | Use only its stable mid range | Stepping 100%→10% shows no colour-shift steps in use |
+| The practical's colour is far from the key | Set 2700K/3200K, within half a stop of the key | Unify colour temperature across the set | Grey-card check shows the two sources are the same space |
 
 ## Failure and fix
 
-<p>Do not use a fixed household bulb; it blows out and becomes a prop only.</p>
-
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not use a fixed household bulb; it blows out and becomes a prop only | A key condition was ignored | Record conditions and repeat once |
-| This page solves one concrete problem and does not replace other pages | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
-| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| The bulb flickers with bars on playback | Mains bulb or cheap LED flicker | Use a flicker-free bulb, or set shutter to a multiple of the mains frequency |
+| The lamp blows out and becomes a prop | A non-dimmable bulb was used | Fit a dimmable bulb and lower it below clipping |
+| Colour changed at low dimming | A cheap LED failed at low output | Avoid low steps and use a stable dimmable LED |
+| The table lamp looks green and unlike the key | Colour was not matched and rendering is poor | Set within half a stop of the key and check skin and red cloth |
+
+## Why a motivated source is more than “is it on”
+
+The lamp in frame is not simply switched on — it has to explain where the key light comes from, so it must look like the same family: within half a stop of the key, clean rendering, no flicker or shift when dimmed. A non-dimmable household bulb clips to a white blob and nobody believes it is a source; a cheap LED that shifts at low output gives itself away the moment the camera moves. Treat it as a light to be tested, not set dressing, and the frame holds together. The tests are simple: a grey card, skin and red cloth, and a ten-second playback anyone can do on set.
+
+## When not to use a household bulb
+
+For precise repeats, long shoots or mixing with film lights, a household bulb's flicker, colour drift and low-output stepping cause problem after problem; a colour-tunable film light is steadier. One test: is the money saved by a household bulb worth more than the flicker, colour correction and re-shoots it causes? If not, use a film light.
+
+## Check
+
+- [ ] The bulb reaches 3200K and a dimmer takes it to 30%
+- [ ] At 30% the lamp in frame no longer clips
+- [ ] Stepping 100%→10% shows no flicker or colour shift, or failing steps are excluded
+- [ ] Colour is within half a stop of the key; skin is not grey and red stays clean
+- [ ] Ten seconds play back with no bars and no green skin
 
 ## Reusable output
 
 <a href="../../assets/templates/practical-bulb-record.en.md" download>Download the Practical Bulb: Color Temperature and Dimming work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+The template has a dimming and colour log, flicker and rendering tests, failure attribution and an acceptance column. Record only observable facts, not spec labels.
 
-## Check
+## Limits
 
-- [ ] The bulb reaches 3200K and runs on a dimmer
-- [ ] At 30 percent the lamp in frame does not blow out
-- [ ] It motivates the nearby key light
-- [ ] Source boundary and conditions are written down
-
-<ul><li>The bulb reaches 3200K and runs on a dimmer.</li><li>At 30 percent the lamp in frame does not blow out.</li><li>It motivates the nearby key light.</li></ul>
+- This page draws on anonymous composite gear trials and on-set playbacks, not a lab test, and does not match any single brand.
+- No pricing, warranty, unit-level QC or safety certification; check official specs and rental-house tests.
+- Dimming, colour and rendering are three independent judgements; each has its own test here and one conclusion is not transferred to another.
+- Mains frequency and bulb type shift flicker behaviour; acceptance is always on the target set's playback.
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 7 gear trials and on-set playbacks under the listed model/firmware, once indoors and once outdoors; it covers the selection and use limits of “Practical Bulb: Color Temperature and Dimming”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification.
+Experience note: this page draws on anonymous composite gear trials and on-set playbacks under the listed bulb, dimmer and one indoor table-lamp scene; it covers the selection and use limits of “Practical Bulb: Color Temperature and Dimming”, not an external laboratory test, unlisted brands, unit-level QC, warranty/rental contracts or safety certification. The 3200K, 30% and half-stop figures are example criteria, not measurements.
 <!-- SOURCES_END -->
-

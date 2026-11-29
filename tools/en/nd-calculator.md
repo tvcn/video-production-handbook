@@ -87,9 +87,9 @@ Shutter, aperture, and ISO match the on-set settings.
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| The formula only covers exposure, not color cast, vignetting or… | Enter 1/50, f/2.8, ISO 100. | Meter ambient EV. | Shutter, aperture, and ISO match the on-set settings. |
-| Do not use defaults as the answer; they are not… | Calculate ND stops, then fit the filter. | Do not use defaults as the answer; they are not… | Ambient EV is measured, not guessed. |
-| The ND calculator puts shutter | Fix aperture and ISO, then slow the shutter to the… | Do not use defaults as the answer; they are not… | Calculated ND stops match the filter and exposure lands on… |
+| After fitting ND the frame has a colour cast, vignette or long-exposure noise | Treat the number as a starting point; shoot a test clip for cast and vignette | Drop one stop of ND or trim with aperture | Playback shows acceptable exposure, colour and corners, not just a correct number |
+| You copied the calculator default of 50→25 | Enter your own shutter, aperture, ISO and a metered EV | For f/2.8 at 1/50 shallow depth, calculate from that set | Inputs match on-set settings and EV is measured |
+| You must slow from 1/1600 to 1/50 for shallow depth | Fix aperture and ISO; compute log2(1600÷50)=5 stops | Stack two 3-stop filters (stops add to 6) | With the ND fitted, shutter returns to 1/50 and exposure lands on target |
 
 ## Failure and fix
 
@@ -97,9 +97,9 @@ Shutter, aperture, and ISO match the on-set settings.
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not use defaults as the answer; they are not your project or light | A key condition was ignored | Record conditions and repeat once |
-| The formula only covers exposure, not color cast, vignetting or long-exposure heat noise. Shoot a test clip after changing the filter; do not trust the calculator alone | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
-| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| You swapped the filter by the default and exposure does not match the set | Your own shutter, aperture, ISO and metered EV were not entered | Recalculate from on-set settings and meter the ambient EV once |
+| The exposure number is right but the frame has a cast and vignette | The formula covers exposure only, not cast, vignette or long-exposure heat noise | Shoot a test clip after changing the filter and check colour and corners; drop a stop if needed |
+| Two 3-stop filters were calculated as six times the light | Factor and stops were confused; stacked filters add stops | Recalculate as two 3-stop filters = 6 stops, not factors added |
 
 ## Reusable output
 
