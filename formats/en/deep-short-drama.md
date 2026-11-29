@@ -53,9 +53,9 @@ Conclusion: set the input with 0–5, 5–35, and 35–60 each add new informati
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Input for Short Drama Template: A Hook Every Thirty Seconds | Single page, material list and on-site record | Do not rescue every segment with a new character; if the person d… |
-| Intermediate result of Short Drama Breakdown: One Turn in Thirty Seconds | Single page, sample or project file | Do not let a character explain the reversal; it must happen on sc… |
-| Hand-off gate of Short Drama: A Hook Every Thirty Seconds | Single page and a third review | Only the result is kept, not the condition |
+| Input for Short Drama Template: A Hook Every Thirty Seconds | Single page, material list and on-site record | No odd action in the first two seconds, so the hook never lands |
+| Intermediate result of Short Drama Breakdown: One Turn in Thirty Seconds | Single page, sample or project file | The reversal is explained in dialogue instead of changing on screen |
+| Hand-off gate of Short Drama: A Hook Every Thirty Seconds | Single page and a third review | The final question has no setup in the previous minute |
 | Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
 | Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
 
@@ -89,19 +89,19 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not rescue every segment with a new character; if the person d… | Rewrite row one of the condition sheet as a tickable version of 0–5, 5–35, and 35–60 each add new information or an obstacle | Return to the single page Short Drama Template: A Hook Every Thirty Seconds | A third person can restate the input |
-| Do not let a character explain the reversal; it must happen on sc… | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
-| Only the result is kept, not the condition | Rewrite The final question is grounded in the previous minute as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
-| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+| No odd action in the first two seconds, so the viewer scrolls before the hook lands | Move the strangest image into second one and push identity details later | Re-cut only the opening frame; leave the other 55 seconds unchanged | With sound off, a viewer can name the odd moment after two seconds |
+| Several threads are planted in the first 25 seconds and the viewer guesses the false answer | Cut the extra clues so those 25 seconds serve one false answer | Advance only one of the three setup facts | Ask "who do you think wins"; answers converge on one person |
+| The reversal is spoken by a character while the image stays the same | Set the information gap in the first five seconds: the viewer knows first, the character later | Re-shoot only the reversal beat, leaving the dialogue intact | Watch 30 seconds muted; it is still clear who was kept in the dark |
+| The final question has no basis in the previous minute | Add one setup beat in seconds 35–60 that can answer it | Add one fact only; do not introduce a fourth setup | Rewind to second 40 and the viewer can point to the setup shot |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not rescue every segment with a new character; if the person d… | Input conditions were never written in a checkable form | Rewrite row one with 0–5, 5–35, and 35–60 each add new information or an obstacle |
-| Do not let a character explain the reversal; it must happen on sc… | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
-| Only the result is kept, not the condition | The acceptance line states a conclusion, not an observable signal | Rewrite The final question is grounded in the previous minute as a concrete action or state |
-| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+| One of the three stretches is only a transition, with no new fact or obstacle | A transition was treated as pacing, as if filling 60 seconds were enough | Cut the pure exposition so that stretch advances one relationship or task |
+| Every gap is patched with a new character, pushing setup past three people | New characters are used to fix logic and the viewer loses track of who is who | Return to three setup facts and fold the new character into an existing one |
+| Both the hook and the reversal changed, so it is unclear which one worked | Information-gap setup and final setup were changed at once | Keep the hook as the only difference and reuse the same reversal for a second cut |
+| Viewers say "good twist" but cannot say who did not know what | A feeling replaced the observable information gap | Rewrite the check as two concrete columns: "by second 5 the viewer knows X, the character does not" |
 
 ## Acceptance checklist
 
