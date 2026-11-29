@@ -5,10 +5,10 @@
 
 本页由 `build/make-content-index.py` 生成；不要手改。机器可读版本见 [`index.json`](index.json)，仓库说明见 [`README.md`](README.md)。
 
-## 深读 / Deep dives（176 对 / pairs）
+## 深读 / Deep dives（182 对 / pairs）
 
-> 176 对中英文章带 `depth: deep` 与 `<!-- DEEP_DIVE_START -->` 深读块，共 352 个文件；阅读时间与站点长文一致。
-> 176 bilingual pairs carry a `depth: deep` frontmatter and a `<!-- DEEP_DIVE_START -->` block, 352 files total; reading minutes match the site long reads.
+> 182 对中英文章带 `depth: deep` 与 `<!-- DEEP_DIVE_START -->` 深读块，共 364 个文件；阅读时间与站点长文一致。
+> 182 bilingual pairs carry a `depth: deep` frontmatter and a `<!-- DEEP_DIVE_START -->` block, 364 files total; reading minutes match the site long reads.
 
 | 站点 / Site | 中文标题 / Chinese | English | 分钟 / Min | 中文文件 / ZH | English file |
 | --- | --- | --- | ---: | --- | --- |
@@ -138,16 +138,22 @@
 | 工具 / Tools | [动画软件：2D、3D、定格](tools/zh/animation-software.md) | [Animation Software: 2D, 3D, Stop Motion](tools/en/animation-software.md) | 5 | [animation-software.md](tools/zh/animation-software.md) | [animation-software.md](tools/en/animation-software.md) |
 | 工具 / Tools | [音频接口：输入与增益](tools/zh/audio-interface.md) | [Audio Interface: Inputs and Gain](tools/en/audio-interface.md) | 5 | [audio-interface.md](tools/zh/audio-interface.md) | [audio-interface.md](tools/en/audio-interface.md) |
 | 工具 / Tools | [CFexpress 卡：速度与发热](tools/zh/cfexpress.md) | [CFexpress: Speed and Heat](tools/en/cfexpress.md) | 5 | [cfexpress.md](tools/zh/cfexpress.md) | [cfexpress.md](tools/en/cfexpress.md) |
+| 工具 / Tools | [电影机：传感器、卡口、录制](tools/zh/cine-camera.md) | [Cine Camera: Sensor, Mount, Codec](tools/en/cine-camera.md) | 5 | [cine-camera.md](tools/zh/cine-camera.md) | [cine-camera.md](tools/en/cine-camera.md) |
 | 工具 / Tools | [云渲染：成本与传输](tools/zh/cloud-render.md) | [Cloud Render: Cost and Transfer](tools/en/cloud-render.md) | 5 | [cloud-render.md](tools/zh/cloud-render.md) | [cloud-render.md](tools/en/cloud-render.md) |
 | 工具 / Tools | [COB 灯：一盏灯加柔光箱](tools/zh/cob-light.md) | [COB Light: One Source, One Soft Box](tools/en/cob-light.md) | 5 | [cob-light.md](tools/zh/cob-light.md) | [cob-light.md](tools/en/cob-light.md) |
 | 工具 / Tools | [达芬奇节点：节点不是滤镜](tools/zh/davinci-node.md) | [DaVinci Nodes: Nodes Are Not Filters](tools/en/davinci-node.md) | 5 | [davinci-node.md](tools/zh/davinci-node.md) | [davinci-node.md](tools/en/davinci-node.md) |
+| 工具 / Tools | [监视器：亮度、波形、LUT](tools/zh/field-monitor.md) | [Field Monitor: Brightness, Scopes, LUT](tools/en/field-monitor.md) | 5 | [field-monitor.md](tools/zh/field-monitor.md) | [field-monitor.md](tools/en/field-monitor.md) |
+| 工具 / Tools | [录音机：32-bit 浮点](tools/zh/field-recorder.md) | [Field Recorder: 32-Bit Is Not Magic](tools/en/field-recorder.md) | 5 | [field-recorder.md](tools/zh/field-recorder.md) | [field-recorder.md](tools/en/field-recorder.md) |
 | 工具 / Tools | [液压云台：三脚架怎么跟](tools/zh/fluid-head.md) | [Fluid Head: Pan and Tilt Need Drag](tools/en/fluid-head.md) | 5 | [fluid-head.md](tools/zh/fluid-head.md) | [fluid-head.md](tools/en/fluid-head.md) |
 | 工具 / Tools | [跟焦器：单手能跟](tools/zh/follow-focus.md) | [Follow Focus: One Hand Can Follow](tools/en/follow-focus.md) | 5 | [follow-focus.md](tools/zh/follow-focus.md) | [follow-focus.md](tools/en/follow-focus.md) |
 | 工具 / Tools | [稳定器：平衡与步伐](tools/zh/gimbal.md) | [Gimbal: Balance Before Power](tools/en/gimbal.md) | 5 | [gimbal.md](tools/zh/gimbal.md) | [gimbal.md](tools/en/gimbal.md) |
 | 工具 / Tools | [监听耳机：闭耳与漏音](tools/zh/headphone-monitor.md) | [Monitoring Headphones: Closed, Sealed, Honest](tools/en/headphone-monitor.md) | 5 | [headphone-monitor.md](tools/zh/headphone-monitor.md) | [headphone-monitor.md](tools/en/headphone-monitor.md) |
+| 工具 / Tools | [无线领夹系统：频段与备份](tools/zh/lav-system.md) | [Wireless Lav: Frequency and Backup](tools/en/lav-system.md) | 5 | [lav-system.md](tools/zh/lav-system.md) | [lav-system.md](tools/en/lav-system.md) |
 | 工具 / Tools | [LED 面板灯：显色与亮度](tools/zh/led-panel.md) | [LED Panel: CRI and Brightness](tools/en/led-panel.md) | 5 | [led-panel.md](tools/zh/led-panel.md) | [led-panel.md](tools/en/led-panel.md) |
+| 工具 / Tools | [灯架与沙袋：安全第一](tools/zh/light-stand.md) | [Light Stand: Sandbag Everything](tools/en/light-stand.md) | 5 | [light-stand.md](tools/zh/light-stand.md) | [light-stand.md](tools/en/light-stand.md) |
 | 工具 / Tools | [LTO 归档：长期冷备](tools/zh/lto-archive.md) | [LTO Archive: Cold, Cheap, Slow](tools/en/lto-archive.md) | 5 | [lto-archive.md](tools/zh/lto-archive.md) | [lto-archive.md](tools/en/lto-archive.md) |
 | 工具 / Tools | [遮光斗：滤镜与漏光](tools/zh/matte-box.md) | [Matte Box: Filters and Stray Light](tools/en/matte-box.md) | 5 | [matte-box.md](tools/zh/matte-box.md) | [matte-box.md](tools/en/matte-box.md) |
+| 工具 / Tools | [微单拍视频：过热、果冻、裁切](tools/zh/mirrorless-video.md) | [Mirrorless for Video: Heat, Rolling Shutter, Crop](tools/en/mirrorless-video.md) | 5 | [mirrorless-video.md](tools/zh/mirrorless-video.md) | [mirrorless-video.md](tools/en/mirrorless-video.md) |
 | 工具 / Tools | [剪辑软件怎么选：项目先定](tools/zh/nle-compare.md) | [Choosing an NLE: Start With the Project](tools/en/nle-compare.md) | 5 | [nle-compare.md](tools/zh/nle-compare.md) | [nle-compare.md](tools/en/nle-compare.md) |
 | 工具 / Tools | [反光板：五合一怎么用](tools/zh/reflector.md) | [Reflector: Five Surfaces, One Job](tools/en/reflector.md) | 5 | [reflector.md](tools/zh/reflector.md) | [reflector.md](tools/en/reflector.md) |
 | 工具 / Tools | [枪麦：指向性与离轴](tools/zh/shotgun-mic.md) | [Shotgun Mic: Point It, Get Close](tools/en/shotgun-mic.md) | 5 | [shotgun-mic.md](tools/zh/shotgun-mic.md) | [shotgun-mic.md](tools/en/shotgun-mic.md) |

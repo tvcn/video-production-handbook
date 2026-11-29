@@ -15,11 +15,13 @@ canonical_site: tools
 canonical_path: /en/article/light-stand/
 status: published
 diagram: /images/diagrams/en/light-stand.svg
-diagram_alt: 'Work map for Light Stand: Sandbag Everything: answer, steps and acceptance.'
-diagram_caption: 'Read from the answer: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not a lab test or vendor claim.'
+diagram_alt: 'Structure diagram for Light Stand: Sandbag Everything.'
+diagram_caption: 'Watch “hang two sandbags before raising the light” and “push gently at full height and it springs back”; judge whether this stand can go on set safely.'
 difficulty: beginner
-stage: field-note
-format: handbook
+stage: deep-guide
+depth: deep
+deep_minutes: 5
+format: deep-guide
 authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
@@ -27,106 +29,107 @@ review_due: '2027-05-29'
 related: [tools.tutorial.lighting-one-light, tools.tutorial.lighting-window, shoot.camera.composition]
 source_kind: experience
 ---
-<p>For a large softbox or height above a person&#x27;s head, a small stand tips; use a heavy stand or truss. Do not use a backpack as a sandbag.</p>
+<p>For a large softbox or height above a person's head, a small stand tips; use a heavy stand or truss. Do not use a backpack as a sandbag. This page turns “is the stand stable” into two repeatable actions: weight it first, then verify with a push.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
-<figure class="article-diagram" data-media-id="light-stand-core">
-  <img src="/images/diagrams/en/light-stand.svg" width="1280" height="700" alt="Work map for Light Stand: Sandbag Everything: answer, steps and acceptance.">
-  <figcaption>Read from the answer: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not a lab test or vendor claim.</figcaption>
+<figure data-media-id="light-stand-core">
+  <img src="/images/diagrams/en/light-stand.svg" alt="Structure diagram for Light Stand: Sandbag Everything.">
+  <figcaption>Watch “hang two sandbags before raising the light” and “push gently at full height and it springs back”; judge whether this stand can go on set safely.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<!-- DEEP_DIVE_START -->
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each…
+Task: hang two sandbags on every stand, push gently at full height, and power on only if it springs back; if it keeps falling, lower it or add weight.
 
-Conclusion：Sandbag the stand before raising the light; an unweighted stand costs more than the lamp when it falls.
-
-<p><strong>Steps to run</strong></p>
-1. Payload and height: calculate light plus softbox plus sandbag, not the head alone; the center changes as it rises
-2. Legs and locks: legs lock without slipping and offer leveling; it must stand on uneven ground
-3. Sandbags and tie-downs: at least one sandbag per stand; outdoors it must take weight and rope, not rely on legs alone
-
-Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
-
-<p><strong>What to compare first</strong></p>
-<ul><li><strong>Payload and height:</strong> calculate light plus softbox plus sandbag, not the head alone; the center changes as it rises.</li><li><strong>Legs and locks:</strong> legs lock without slipping and offer leveling; it must stand on uneven ground.</li><li><strong>Sandbags and tie-downs:</strong> at least one sandbag per stand; outdoors it must take weight and rope, not rely on legs alone.</li></ul>
-
-<p><strong>When not to use it</strong></p>
-<p>For a large softbox or height above a person's head, a small stand tips; use a heavy stand or truss. Do not use a backpack as a sandbag.</p>
-
-<p><strong>Light stand safety: sandbags at least twice the fixture weight</strong></p>
-<p>A falling stand is worse than a dim lamp. Put at least two sandbags on every stand, total weight at least twice the fixture. When a boom arm extends, counterweight the other side.</p>
-<ol><li>Hang bags at the base tripod, not at the end of the arm; end weight increases tipping torque.</li><li>Tie cables along the stand and leave a trip loop. Do not cross a walkway.</li><li>Lock casters before raising, lock the arm after. At wrap, lower the lamp before removing bags.</li></ol>
-<p>Acceptance: push the stand lightly; it should spring back, not keep falling. If it keeps falling, add weight or lower it.</p>
+Conclusion: sandbag the stand before raising the light — an unweighted stand costs more than the lamp when it falls. Total bag weight should be at least twice the fixture, hung at the base tripod rather than the end of the boom. Raising the light before finding sandbags means nobody can hold it at full height. Springing back is the test of stability; continuing to fall means lower it or add weight.
 
 ## Conditions
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Hang two sandbags on every stand and push it gently at full height. If it moves, lower it before rolling | This page solves one concrete problem and does not replace other pages |
-| Field conditions | Field practice: Payload and height: calculate light plus softbox plus sandbag, not the head alone; the center changes as it rises | Do not raise the light before finding sandbags; at full height it is already unmanageable |
-| Source boundary | Source block and original links | The experience note covers listed conditions only, not a lab test |
+| Total weight and height of light + softbox + bags | Rate the payload on the whole rig, not the head alone; the center shifts as it rises | A small stand tips under a large softbox or above head height; use a heavy stand or truss |
+| Bag weight and hanging point | At least two bags per stand, total at least twice the fixture, hung at the base tripod | Hanging at the boom end increases tipping torque; a backpack is not a sandbag |
+| Legs, ground and cable | Legs lock without slipping and offer leveling; cables tied along the stand with a trip loop | An unlevelled stand or a cable across a walkway is a set hazard |
+| Source boundary | Experience note at the end | No model-specific load certification or unit-level QC here |
 
 ## Do this
 
-<p>Hang two sandbags on every stand and push it gently at full height. If it moves, lower it before rolling.</p>
+In this safety order, never reversed:
 
-<p>Sandbag the stand before raising the light; an unweighted stand costs more when it falls than the lamp did.</p><ol><li>Hang two sandbags on each stand.</li><li>Raise to full height and push gently.</li><li>Only power on if it does not wobble; otherwise lower it or add weight.</li></ol>
+1. Hang two sandbags at the base tripod of each stand, total at least twice the fixture; counterweight the far side when a boom extends.
+2. Tie cables along the stand and leave a trip loop; never cross a walkway.
+3. Lock the casters before raising, lock the arm at full height, then push gently once.
+4. Power on only if it springs back; if it keeps falling, lower it or add bags. At wrap, lower the lamp before removing bags.
 
 ## Worked example
 
-Conditions: Sandbag the stand before raising the light;
+Conditions: a TVCN composite drill, not a client case or lab test; one stand, one lamp and a softbox.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Payload and height: calculate light plus softbox plus sandbag, not the head alone; the center changes as it rises | [ ] Each stand carries two sandbags with recorded weight |
-| 2 | Legs and locks: legs lock without slipping and offer leveling; it must stand on uneven ground | [ ] A gentle push at full height does not… |
-| 3 | Sandbags and tie-downs: at least one sandbag per stand; outdoors it must take weight and rope, not rely on legs alone | [ ] Any wobbling stand is lowered or weighted before… |
+| 1 | Hang two sandbags at the base tripod | Bag weight is logged and total is at least twice the fixture |
+| 2 | Lock the casters, raise to full height, lock the arm | Legs do not slip and the arm is locked |
+| 3 | Push the stand gently once | It springs back rather than continuing to fall |
+| 4 | Tie the cable along the stand with a trip loop | No cable crosses the walkway |
+| 5 | At wrap, lower the lamp before removing bags | The lamp is already down when weights come off |
+
+Final decision: power on stands that spring back; lower and re-weight any that keep falling, never run a compromised stand.
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace… | Hang two sandbags on each stand. | Raise to full height and push gently. | [ ] Each stand carries two sandbags with recorded weight |
-| Do not raise the light before finding sandbags; at full… | Only power on if it does not wobble; otherwise lower… | Do not raise the light before finding sandbags; at full… | [ ] A gentle push at full height does not… |
-| Sandbag the stand before raising the light; | Follow the order and keep a checkable record at each… | Do not raise the light before finding sandbags; at full… | [ ] Any wobbling stand is lowered or weighted before… |
+| The stand keeps falling when pushed at full height | Lower it and add bags to twice the fixture weight | Switch to a heavy stand or truss | After re-weighting, a gentle push springs back |
+| You need to raise the light before you can hang sandbags | Stop; hang the bags first, then raise | Have someone hold the stand while adding weight | Weight is in place before raising; nobody holds it alone |
+| A large softbox or above-head height is needed | Use a heavy stand with sufficient payload | Lower the height and use a smaller softbox | Rate the whole rig, then confirm spring-back with a push |
+| A boom extends with the pivot on the far side | Counterweight the side opposite the pivot | Shorten the boom reach | Push the boom end; the stand does not tip about the pivot |
 
 ## Failure and fix
 
-<p>Do not raise the light before finding sandbags; at full height it is already unmanageable.</p>
-
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not raise the light before finding sandbags; at full height it is already unmanageable | A key condition was ignored | Record conditions and repeat once |
-| This page solves one concrete problem and does not replace other pages | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
-| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| The stand keeps falling when pushed at full height | No or insufficient weight; the center is above the support base | Lower to a safe height and add bags to twice the fixture before raising again |
+| Bags hung at the boom end make the stand tip more easily | Wrong hanging point; end weight increases tipping torque | Move bags to the base tripod and counterweight the boom separately |
+| The stand wobbles on uneven ground | Legs are not levelled and locks are loose | Level and lock the legs, or move to flat ground |
+| Someone tripped over a cable on set | Cable crossed a walkway with no trip loop | Tie the cable along the stand, leave a loop and keep it out of walkways |
+
+## Why sandbags belong at the base tripod
+
+A falling stand is a safety and equipment problem, not a question of brightness. What decides whether it falls is the center of gravity relative to the support base: the higher it rises and the farther the boom extends, the further out that center moves. Bags at the base pull the center back inside the support; bags at the boom end push it further out and make a tip more likely. So “two sandbags hung” is not enough — where they hang and how much they weigh matter too. The gentle push is the final check: it turns a calculation into an observable fact anyone can do on set.
+
+## When not to use a small stand
+
+Under a large softbox, above head height, or in outdoor wind, a small stand lacks the support base and payload; use a heavy stand or truss and tie it down where needed. Do not substitute a backpack for sandbags — with no attachment point, a falling backpack is more dangerous than no weight at all. One test: is the damage from a falling stand worth more than the time and effort of a heavy stand? If so, use the heavy stand.
+
+## Check
+
+- [ ] Two sandbags on every stand, total at least twice the fixture, bag weight logged
+- [ ] A gentle push makes it spring back rather than keep falling
+- [ ] The far side is counterweighted when a boom extends
+- [ ] Legs levelled and locked, cable tied along the stand with a trip loop
+- [ ] The lamp is lowered before bags are removed at wrap
 
 ## Reusable output
 
 <a href="../../assets/templates/light-stand-record.en.md" download>Download the Light Stand: Sandbag Everything work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+The template has a condition sheet, a weighting and push-test log, failure attribution and an acceptance column. Record only observable facts, not spec labels.
 
-## Check
+## Limits
 
-- [ ] Each stand carries two sandbags with recorded weight
-- [ ] A gentle push at full height does not wobble
-- [ ] Any wobbling stand is lowered or weighted before power-on
-- [ ] Source boundary and conditions are written down
-
-<ul><li>Each stand carries two sandbags with recorded weight.</li><li>A gentle push at full height does not wobble.</li><li>Any wobbling stand is lowered or weighted before power-on.</li></ul>
-
+- This page draws on anonymous composite gear trials and on-set playbacks, not a lab test, and does not match any single model.
+- No model-specific load certification, warranty or unit-level QC; check official specs and the rental house's safety terms.
+- Weighting, levelling and cable management are three independent judgements; each has its own check here and one conclusion is not transferred to another.
+- Venue, wind and rigging shift the thresholds; the on-set safety judgment is final, and the gentle push is a mandatory check.
 
 > Intent split: this page covers the practical details of “Light Stand: Sandbag Everything”; start with <a href="https://tools.tvcn.org/article/buy-light-kit/">Buying a Light Kit: Soft Before Bright</a> for the cluster-level judgement, then return here.
-
-<!-- INTENT_SCOPE -->
 
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 3 gear trials and on-set playbacks under the listed model/firmware, once indoors and once outdoors; it covers the selection and use limits of “Light Stand: Sandbag Everything”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification.
+Experience note: this page draws on anonymous composite gear trials and on-set playbacks under the listed stand, lamp and sandbag configuration once each; it covers the selection and use limits of “Light Stand: Sandbag Everything”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Bag count and the twice-weight figure are example criteria, not measurements or load certification.
 <!-- SOURCES_END -->
-

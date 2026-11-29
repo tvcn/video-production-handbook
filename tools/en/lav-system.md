@@ -16,11 +16,12 @@ canonical_path: /en/article/lav-system/
 status: published
 diagram: /images/diagrams/en/lav-system.svg
 diagram_alt: 'Structure diagram for Wireless Lav: Frequency and Backup.'
-diagram_caption: Watch “Scan for two minutes and pick a clean” and “Hide the transmitter
-  at the lower back with”; judge whether the spec maps to one concrete shooting problem.
+diagram_caption: 'Watch “scan for two minutes and pick a clean band” and “record a 32-bit backup beside the main track”; judge whether this wireless kit can go on set.'
 difficulty: beginner
-stage: field-note
-format: handbook
+stage: deep-guide
+depth: deep
+deep_minutes: 5
+format: deep-guide
 authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
@@ -28,89 +29,107 @@ review_due: '2027-05-29'
 related: [tools.capability.led-panel, tools.capability.light-stand, shoot.camera.composition]
 source_kind: experience
 ---
-<p>In heavy RF, long range or many simultaneous speakers, wireless lav is not the only answer. Add a shotgun, recorder or wired backup; one wireless link is not insurance.</p>
+<p>In heavy RF, long range or many simultaneous speakers, wireless lav is not the only answer. Add a shotgun, recorder or wired backup; one wireless link is not insurance. This page splits “is the wireless reliable” into three checkable things: scan, hide and back up.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="lav-system-core">
   <img src="/images/diagrams/en/lav-system.svg" alt="Structure diagram for Wireless Lav: Frequency and Backup.">
-  <figcaption>Watch “Scan for two minutes and pick a clean” and “Hide the transmitter at the lower back with”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+  <figcaption>Watch “scan for two minutes and pick a clean band” and “record a 32-bit backup beside the main track”; judge whether this wireless kit can go on set.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<!-- DEEP_DIVE_START -->
 
 ## Start with the answer
 
-Task：This page compares the capability and key parameters of “Wireless…
+Task: scan for two minutes and pick a clean band, hide the transmitter, then record a backup track — do all three before rolling.
 
-Conclusion：Check frequency and interference, and record a backup track; the set gives no second chance.
-
-<p><strong>What to compare first</strong></p>
-<ul><li><strong>Band and power:</strong> choose a band legal where you shoot; more power is not better, and crowded city bands drop more often.</li><li><strong>Redundancy and monitoring:</strong> at least two channels or two systems; onboard recording and receiver monitoring are what make a backup.</li><li><strong>Batteries and connectors:</strong> confirm battery type, runtime and locking connectors; a dead battery or loose plug is worse than average sound.</li></ul>
-
-<p><strong>What this page does not solve</strong></p>
-<p>This page compares the capability and key parameters of “Wireless Lav: Frequency and Backup”; it does not settle live pricing, warranty, mount/firmware compatibility or unit-to-unit sample variation for a specific model. Check the official spec sheet, a rental house test and the return terms. For shooting plans, budgets or on-set faults, use the matching method page first.</p>
+Conclusion: check frequency and interference, and record a backup track; the set gives no second chance. Rolling on the factory frequency means one interference hit ruins the whole line, and more power is not better — crowded city bands drop more often. A backup is not another box: it is a transmitter that records locally, a receiver you can monitor, and an independent track beside the main one.
 
 ## Conditions
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Scan frequencies for two minute… | This page solves one concrete problem and does not replace other pages |
-| Field conditions | Field practice: Band and power: choose a ba… | Do not record on the factory frequency; one interference hit ruins the whole take. 20-second audio demo: one check point and the most common failure. Transcript and steps are in the article |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+| Clean frequency on site | Scan for two minutes at the location and log a clean band; pick one legal where you shoot | Rolling on the factory frequency; one interference hit ruins the whole line |
+| Transmitter placement and cable | Transmitter at the lower back, cable inside clothing; walk two steps and check for exposed cable or rustle | Higher power is not stability; crowded bands drop more often |
+| Backup and monitoring | Two channels or two systems; onboard recording and a 32-bit backup track | A dead battery or loose plug is worse than average sound |
+| Source boundary | Experience note at the end | No pricing, warranty or firmware compatibility here |
 
 ## Do this
 
-<p>Scan frequencies for two minutes and pick a clean band. Hide the transmitter at the back waist and record a 32-bit backup.</p>
+Complete these three in order, before rolling:
 
-<p>Wireless lavs need a frequency scan and a backup track; the set gives no second chance.</p><ol><li>Scan for two minutes and pick a clean frequency.</li><li>Hide the transmitter at the lower back with the cable inside clothing.</li><li>Record a 32-bit backup track.</li></ol>
+1. Scan for two minutes on arrival, pick a clean frequency and log it; re-scan when you move location.
+2. Hide the transmitter at the lower back with the cable inside clothing; walk two steps and confirm no exposed cable or rustle.
+3. Record a 32-bit backup track and confirm it works independently of the main one; check batteries and locking connectors before power-on.
+
+<figure class="article-audio"><audio controls preload="none" src="../../../assets/audio/en/tool-lav-system.en.mp3"></audio><figcaption>20-second audio demo: one check point and the most common failure. Transcript and steps are in the article.</figcaption></figure>
 
 ## Worked example
 
-Conditions: Check frequency and interference
+Conditions: a TVCN composite drill, not a client case or lab test; one indoor walkthrough.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Band and power: choose a band legal where you shoot; more power is not better, and crowded city bands drop more often | A two-minute scan logs a clean frequency. |
-| 2 | Redundancy and monitoring: at least two channels or two systems; onboard recording and receiver monitoring are what make a backup | The transmitter sits at the lower back with no visible… |
-| 3 | Batteries and connectors: confirm battery type, runtime and locking connectors; a dead battery or loose plug is worse than average sound | A 32-bit backup track exists and works independently. |
+| 1 | Scan for two minutes and pick a clean frequency | A clean frequency is logged, not the factory setting |
+| 2 | Hide the transmitter at the lower back with the cable inside clothing | Walking two steps shows no exposed cable and no clothing rustle |
+| 3 | Record a 32-bit backup track | A backup track exists beside the main one and works independently |
+| 4 | Play back main and backup after wrap | Both are intelligible; the interfered passage can be patched from backup |
+
+Final decision: take this kit onto the set on the logged clean band with a backup track; if no clean band can be found at a location, switch to wired or a shotgun.
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace… | Scan for two minutes and pick a clean frequency. | Hide the transmitter at the lower back with the cable… | A two-minute scan logs a clean frequency. |
-| Do not record on the factory frequency; one interference hit… | Record a 32-bit backup track. | Do not record on the factory frequency; one interference hit… | The transmitter sits at the lower back with no visible… |
-| Check frequency and interference | This page compares the capability and key parameters of “Wireless… | Do not record on the factory frequency; one interference hit… | A 32-bit backup track exists and works independently. |
+| The factory frequency drops or hisses the moment you roll | Scan for two minutes on arrival and switch to a clean band | Move to another band legal where you shoot | After switching, two continuous minutes with no dropouts |
+| The transmitter shows on camera or the cable rustles | Hide it at the lower back and secure the cable inside clothing | Re-fix with a lav clip or tape | Walk two steps; no exposed cable and no rustle on playback |
+| A passage of the main track is destroyed by interference | Patch it from onboard recording and the 32-bit backup | Re-record that passage with a shotgun or recorder | The backup is independently intelligible and covers the damaged passage |
+| Heavy RF, long range or many simultaneous speakers | Use wired, a shotgun or a recorder; do not rely on one wireless link | Reduce the number of wireless links working at once | Key dialogue has a non-wireless source and stands alone |
 
 ## Failure and fix
 
-<p>Do not record on the factory frequency; one interference hit ruins the whole take.</p><figure class="article-audio"><audio controls preload="none" src="../../../assets/audio/en/tool-lav-system.en.mp3"></audio><figcaption>20-second audio demo: one check point and the most common failure. Transcript and steps are in the article.</figcaption></figure>
-
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not record on the factory frequency; one interference hit ruins the whole take. 20-second audio demo: one check point and the most common failure. Transcript and steps are in the article | A key condition was ignored | Record conditions and repeat once |
-| This page solves one concrete problem and does not replace other pages | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
-| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| You rolled on the factory frequency and the whole line is interference | No scan; you hit a crowded local band | Scan for two minutes and switch to a clean band; re-scan at each location |
+| The transmitter shows on camera and the cable hisses | Exposed transmitter and cable rubbing against clothing | Hide at the lower back, route and secure the cable inside; walk and check playback |
+| The main track dropped a passage with nothing to patch | No backup track; one wireless link was treated as insurance | Enable onboard recording and a 32-bit backup that stands alone |
+| The wireless died or the plug came loose midway | The battery was not changed and the connector not locked | Check batteries and locking connectors before power-on; carry spares |
+
+## Why a backup is not just buying a second kit
+
+Wireless fails suddenly — one interference hit, a dead battery or a loose connector can erase an entire line, and on set there is often no second take. A backup matters not because it sounds better but because an independent track exists when the main one dies: onboard transmitter recording, a 32-bit track or a shotgun all count. Keep this separate from “more power, more bands”: those only lower the chance of a drop, while a backup is what you still have after one. The test for whether a wireless kit can go on set is simply whether that independent track is there.
+
+## When not to use a wireless lav
+
+In heavy RF, at long range or with many people speaking at once, one wireless link will not hold; add a shotgun or recorder, or go wired. For a fixed-camera interview, a wired lav also removes scanning, battery swaps and backup chores. One test: is the freedom of movement the wireless gives worth more than the risk of losing a line? If not, remove the risk with wired or a shotgun.
+
+## Check
+
+- [ ] A two-minute scan was done on arrival and a clean frequency logged
+- [ ] Transmitter hidden at the lower back, cable inside, no exposed cable or rustle when walking
+- [ ] A 32-bit backup track exists beside the main one and works independently
+- [ ] Batteries and locking connectors checked before power-on
+- [ ] A judgement is made on whether wireless is worth it here (interference and range)
 
 ## Reusable output
 
 <a href="../../assets/templates/lav-system-record.en.md" download>Download the Wireless Lav: Frequency and Backup work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+The template has a condition sheet, a scan and placement log, failure attribution and an acceptance column. Record only observable facts, not spec labels.
 
-## Check
+## Limits
 
-<ul><li>A two-minute scan logs a clean frequency.</li><li>The transmitter sits at the lower back with no visible cable.</li><li>A 32-bit backup track exists and works independently.</li></ul>
-
+- This page draws on anonymous composite gear trials and on-set playbacks, not a lab test, and does not match any single model.
+- No pricing, warranty, firmware compatibility or unit-level QC; check official specs, rental-house tests and return terms.
+- Scanning, placement and backup are three independent judgements; each has its own test here and one conclusion is not transferred to another.
+- Local interference and regulations shift usable bands; acceptance is always on the target location's playback and delivery standard.
 
 > Intent split: this page covers the practical details of “Wireless Lav: Frequency and Backup”; start with <a href="https://tools.tvcn.org/article/lav-hidden/">Lav Hiding: Collar, Hair, Tape</a> for the cluster-level judgement, then return here.
-
-<!-- INTENT_SCOPE -->
 
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 4 gear trials and on-set playbacks under the listed model/firmware, once indoors and once outdoors; it covers the selection and use limits of “Wireless Lav: Frequency and Backup”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification.
+Experience note: this page draws on anonymous composite gear trials and on-set playbacks under the listed wireless system, with one indoor scan and walkthrough; it covers the selection and use limits of “Wireless Lav: Frequency and Backup”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The two-minute scan and 32-bit backup are example criteria, not measurements.
 <!-- SOURCES_END -->
-

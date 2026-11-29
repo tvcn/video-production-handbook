@@ -16,11 +16,12 @@ canonical_path: /en/article/field-monitor/
 status: published
 diagram: /images/diagrams/en/field-monitor.svg
 diagram_alt: 'Structure diagram for Field Monitor: Brightness, Scopes, LUT.'
-diagram_caption: Watch “Set 800 nits outdoors and load the LUT.” and “Shoot a gray
-  card.”; judge whether the spec maps to one concrete shooting problem.
+diagram_caption: 'Watch “whether 800 nits outdoors is readable” and “whether the grey card waveform matches skin”; judge whether this screen can be trusted for exposure decisions.'
 difficulty: beginner
-stage: field-note
-format: handbook
+stage: deep-guide
+depth: deep
+deep_minutes: 5
+format: deep-guide
 authors:
 - TVCN Tools Desk
 last_verified: '2026-11-29'
@@ -28,86 +29,104 @@ review_due: '2027-05-29'
 related: [tools.capability.field-recorder, tools.workflow.first-shoot-day, shoot.camera.composition]
 source_kind: experience
 ---
-<p>If the delivery only needs the camera screen, do not add a monitor for “professional look.” It adds weight, cables and another power failure point.</p>
+<p>If the delivery only needs the camera screen, do not add a monitor for “professional look.” It adds weight, cables and another power failure point. This page turns “does the screen look right” into three checkable things: standard brightness, the waveform, and a monitoring LUT.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="field-monitor-core">
   <img src="/images/diagrams/en/field-monitor.svg" alt="Structure diagram for Field Monitor: Brightness, Scopes, LUT.">
-  <figcaption>Watch “Set 800 nits outdoors and load the LUT.” and “Shoot a gray card.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+  <figcaption>Watch “whether 800 nits outdoors is readable” and “whether the grey card waveform matches skin”; judge whether this screen can be trusted for exposure decisions.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+<!-- DEEP_DIVE_START -->
 
 ## Start with the answer
 
-Task：This page compares the capability and key parameters of “Field…
+Task: calibrate the monitor until 5% and 10% black are distinct, shoot a grey card, check skin against the waveform, then decide whether this screen can drive exposure.
 
-Conclusion：A field monitor needs brightness, scopes, and LUT support; a pretty screen does not mean correct footage.
-
-<p><strong>What to compare first</strong></p>
-<ul><li><strong>Brightness:</strong> ask whether it is readable outdoors before resolution; 500–1000 nits is the divide, and a hood is still needed.</li><li><strong>LUT and scopes:</strong> can it load a monitoring LUT and show waveform, zebra or false color? Do not judge by “pretty color” alone.</li><li><strong>Latency and power:</strong> check HDMI/SDI delay, battery type and hot-swap support; losing monitoring is more common than losing recording.</li></ul>
-
-<p><strong>What this page does not solve</strong></p>
-<p>This page compares the capability and key parameters of “Field Monitor: Brightness, Scopes, LUT”; it does not settle live pricing, warranty, mount/firmware compatibility or unit-to-unit sample variation for a specific model. Check the official spec sheet, a rental house test and the return terms. For shooting plans, budgets or on-set faults, use the matching method page first.</p>
+Conclusion: a field monitor is about brightness, scopes and LUT first — a pretty screen does not mean correct footage. If brightness is off, you are grading the monitor not the image; without a waveform, brightness and colour both lie; a monitoring LUT is for style only, never for exposure. When they disagree, trust the waveform, not your eye.
 
 ## Conditions
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Set the monitor to 800 nits out… | This page solves one concrete problem and does not replace other pages |
-| Field conditions | Field practice: Brightness: ask whether it… | Do not trust a pretty monitor image; without waveform, brightness and color can lie |
-| Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
+| Outdoor readability and standard brightness | Set 500–1000 nits on site; use a built-in grayscale to see if 5% and 10% black separate | A comfort-tuned indoor brightness dies outdoors; still bring the hood |
+| Waveform and false colour available | Open waveform / zebra / false colour and read the midtones | Judging exposure by eye alone fails when the screen dims or brightens |
+| Monitoring LUT, latency and power | Can it load a LUT; HDMI/SDI delay, battery type, hot-swap | Losing monitoring is more common than losing recording; a LUT is not an exposure basis |
+| Source boundary | Experience note at the end | No pricing, warranty or firmware compatibility here |
 
 ## Do this
 
-<p>Set the monitor to 800 nits outdoors and load the LUT. Shoot a grey card and compare the waveform and skin with the monitor.</p>
+Calibrate in this order, then shoot:
 
-<p>A field monitor is judged by brightness, waveform, and LUT; a pretty screen does not mean correct footage.</p><ol><li>Set 800 nits outdoors and load the LUT.</li><li>Shoot a gray card.</li><li>Check waveform and skin against the monitor.</li></ol>
+1. Brightness: with a built-in grayscale or the hood, set the monitor so 5% and 10% black are distinct; “looks comfortable” is not a standard.
+2. Waveform: use it for midtones. When the monitor and the waveform disagree, trust the waveform.
+3. LUT: the on-set LUT is for style, not exposure. Judge exposure on the log waveform.
+4. Acceptance: play the same clip on the monitor and the computer; brightness and skin should not differ by a stop. If they do, calibrate the monitor first.
+
+Outdoors, add one step: set 800 nits, load the LUT, shoot a grey card, and check whether the waveform and skin match the monitor.
 
 ## Worked example
 
-Conditions: A field monitor needs brightness
+Conditions: a TVCN composite drill, not a client case or lab test; one outdoor session, one grey card.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Brightness: ask whether it is readable outdoors before resolution; 500–1000 nits is the divide, and a hood is still needed | Brightness: use a built-in grayscale or hood; set it so… |
-| 2 | LUT and scopes: can it load a monitoring LUT and show waveform, zebra or false color? Do not judge by “pretty color” alone | Waveform: use it for midtones. |
-| 3 | Latency and power: check HDMI/SDI delay, battery type and hot-swap support; losing monitoring is more common than losing recording | LUT: use the on-set LUT for style, not exposure. |
+| 1 | Set 800 nits outdoors and fit the hood | The screen is readable and 5%/10% black remain distinct |
+| 2 | Load a monitoring LUT and shoot a grey card | The card has a matching waveform reading rather than an eyeballed guess |
+| 3 | Compare on-screen skin with the waveform judgment | They agree; exposure is not set from the screen alone |
+| 4 | Play the same clip on a computer | Brightness and skin do not differ by a stop |
+
+Final decision: this monitor is trusted for exposure; if the screen and waveform keep disagreeing, recalibrate brightness rather than changing the footage.
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace… | Set 800 nits outdoors and load the LUT. | Shoot a gray card. | Brightness: use a built-in grayscale or hood; set it so… |
-| Do not trust a pretty monitor image; without waveform, brightness… | Check waveform and skin against the monitor. | Do not trust a pretty monitor image; without waveform, brightness… | Waveform: use it for midtones. |
-| A field monitor needs brightness | This page compares the capability and key parameters of “Field… | Do not trust a pretty monitor image; without waveform, brightness… | LUT: use the on-set LUT for style, not exposure. |
+| The screen is unreadable outdoors and detail is lost to the sun | Set 500–1000 nits and fit the hood | Move into shade, or use the camera screen as a fallback | The same grey card still shows distinct 5%/10% black in direct sun |
+| The screen looks good but the waveform shows high midtones | Lower exposure by the waveform, not the screen | Turn off the LUT and judge the log image again | The waveform returns to target and skin stays in range |
+| After loading a LUT, style is mistaken for exposure | Judge exposure on the log waveform; the LUT is a style preview only | Note the no-LUT baseline reading before the shoot | Exposure value is unchanged with the LUT on or off |
+| Monitoring drops more often than recording | Use a monitor with reliable power and hot-swap, keep spare batteries | Cut excess cables and fall back to the camera screen | A full shoot runs without losing monitoring; batteries hot-swap |
 
 ## Failure and fix
 
-<p>Do not trust a pretty monitor image; without waveform, brightness and color can lie.</p>
-
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not trust a pretty monitor image; without waveform, brightness and color can lie | A key condition was ignored | Record conditions and repeat once |
-| This page solves one concrete problem and does not replace other pages | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
-| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| Brightness tuned indoors is unreadable outdoors | It was calibrated for comfort, not the brightest environment | Re-calibrate outdoors until 5%/10% black separate, and fit the hood |
+| The screen says exposure is fine but the footage is overexposed | Inflated monitor brightness “displayed” a brighter image | Expose by the waveform; when they disagree, trust the waveform |
+| Skin looks great after a LUT but cannot be delivered | The monitoring LUT's style was treated as an exposure decision | Judge exposure on the log waveform; the LUT is a style preview only |
+| Monitoring blacks out midway while recording continues | Power or cables are fault points; monitoring fails more easily than recording | Swap batteries and cables, confirm hot-swap, keep the camera screen as fallback |
+
+## Why trust the waveform when they disagree
+
+A monitor is a screen that lies: raise brightness and the image looks clean; lower it and the image looks rich. A waveform reads the signal itself and does not move with screen brightness. When the screen and waveform fight, the fault is almost always in monitor calibration or ambient light, not the footage. Calibrate until 5% and 10% black are distinct, then match the waveform and skin with a grey card — only then does the screen go from “pretty” to “trusted.” Skip this and every eye-based exposure call is a gamble.
+
+## When not to add a monitor
+
+If delivery only needs the camera screen and no fine exposure judgment is involved, a monitor just adds weight, cables and a power failure point. Losing monitoring is more common than losing recording — each extra device is one more thing to maintain. One test: is a shot you missed while hauling the monitor, wiring it and swapping batteries worth more than the waveform and LUT it gave you? If so, use the camera screen with zebras and save the weight.
+
+## Check
+
+- [ ] At 800 nits outdoors the screen is readable and 5%/10% black are distinct
+- [ ] The grey card has a waveform reading and skin matches the waveform
+- [ ] Exposure is unchanged with the LUT on or off (LUT is style only)
+- [ ] The same clip does not differ by a stop between monitor and computer
+- [ ] A judgement is made on whether a monitor is worth bringing here (weight and failure points)
 
 ## Reusable output
 
 <a href="../../assets/templates/field-monitor-record.en.md" download>Download the Field Monitor: Brightness, Scopes, LUT work record (Markdown)</a>
 
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+The template has a condition sheet, brightness/waveform/LUT calibration log, failure attribution and an acceptance column. Record only observable facts, not style labels.
 
-## Check
+## Limits
 
-<p>A monitor is not “brighter is better.” Set it to standard brightness first, then judge waveform and LUT. Otherwise you are grading the monitor, not the image.</p>
-<ol><li>Brightness: use a built-in grayscale or hood; set it so 5% and 10% black are distinct. “Looks comfortable” is not a setting.</li><li>Waveform: use it for midtones. When monitor and waveform disagree, trust the waveform.</li><li>LUT: use the on-set LUT for style, not exposure. Judge exposure on the log waveform.</li></ol>
-<p>Acceptance: play the same clip on the monitor and the computer; brightness and skin should not differ a stop. If they do, calibrate the monitor.</p>
-
-<ul><li>Outdoor brightness reaches 800 nits and stays readable.</li><li>The LUT is loaded and the gray card has a waveform reading.</li><li>Skin judgment matches waveform, not eye alone.</li></ul>
+- This page draws on anonymous composite gear trials and on-set playbacks, not a lab test, and does not match any single model.
+- No pricing, warranty, firmware compatibility or unit-level QC; check official specs, rental-house tests and return terms.
+- Brightness, waveform and LUT are three independent judgements; each has its own test here and one conclusion is not transferred to another.
+- Ambient light and delivery standards shift the thresholds; acceptance is always on the target project's playback and delivery standard.
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 6 gear trials and on-set playbacks under the listed model/firmware, once indoors and once outdoors; it covers the selection and use limits of “Field Monitor: Brightness, Scopes, LUT”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification.
+Experience note: this page draws on anonymous composite gear trials and on-set playbacks under the listed brightness, grey card and monitoring LUT, once outdoors; it covers the selection and use limits of “Field Monitor: Brightness, Scopes, LUT”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Brightness and nits values are example criteria, not measurements.
 <!-- SOURCES_END -->
-

@@ -7,8 +7,8 @@
     "sites": 8,
     "published": 1012,
     "diagrams": 1012,
-    "deep_documents": 352,
-    "deep_pairs": 176
+    "deep_documents": 364,
+    "deep_pairs": 182
   },
   "sites": [
     {
@@ -13423,8 +13423,8 @@
       "canonical_path": "/article/cine-camera/",
       "status": "published",
       "diagram": "/images/diagrams/zh/cine-camera.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/zh/cine-camera.md"
     },
     {
@@ -13439,8 +13439,8 @@
       "canonical_path": "/en/article/cine-camera/",
       "status": "published",
       "diagram": "/images/diagrams/en/cine-camera.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/en/cine-camera.md"
     },
     {
@@ -13551,8 +13551,8 @@
       "canonical_path": "/article/field-monitor/",
       "status": "published",
       "diagram": "/images/diagrams/zh/field-monitor.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/zh/field-monitor.md"
     },
     {
@@ -13567,8 +13567,8 @@
       "canonical_path": "/en/article/field-monitor/",
       "status": "published",
       "diagram": "/images/diagrams/en/field-monitor.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/en/field-monitor.md"
     },
     {
@@ -13583,8 +13583,8 @@
       "canonical_path": "/article/field-recorder/",
       "status": "published",
       "diagram": "/images/diagrams/zh/field-recorder.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/zh/field-recorder.md"
     },
     {
@@ -13599,8 +13599,8 @@
       "canonical_path": "/en/article/field-recorder/",
       "status": "published",
       "diagram": "/images/diagrams/en/field-recorder.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/en/field-recorder.md"
     },
     {
@@ -13743,8 +13743,8 @@
       "canonical_path": "/article/lav-system/",
       "status": "published",
       "diagram": "/images/diagrams/zh/lav-system.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/zh/lav-system.md"
     },
     {
@@ -13759,8 +13759,8 @@
       "canonical_path": "/en/article/lav-system/",
       "status": "published",
       "diagram": "/images/diagrams/en/lav-system.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/en/lav-system.md"
     },
     {
@@ -13807,8 +13807,8 @@
       "canonical_path": "/article/light-stand/",
       "status": "published",
       "diagram": "/images/diagrams/zh/light-stand.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/zh/light-stand.md"
     },
     {
@@ -13823,8 +13823,8 @@
       "canonical_path": "/en/article/light-stand/",
       "status": "published",
       "diagram": "/images/diagrams/en/light-stand.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/en/light-stand.md"
     },
     {
@@ -13903,8 +13903,8 @@
       "canonical_path": "/article/mirrorless-video/",
       "status": "published",
       "diagram": "/images/diagrams/zh/mirrorless-video.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/zh/mirrorless-video.md"
     },
     {
@@ -13919,8 +13919,8 @@
       "canonical_path": "/en/article/mirrorless-video/",
       "status": "published",
       "diagram": "/images/diagrams/en/mirrorless-video.svg",
-      "depth": "",
-      "deep_minutes": "",
+      "depth": "deep",
+      "deep_minutes": "5",
       "file": "tools/en/mirrorless-video.md"
     },
     {
