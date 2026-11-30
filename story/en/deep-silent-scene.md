@@ -68,17 +68,25 @@ Conclusion:Removing lines is not a silent scene. Silence needs want, action, obs
 
 ## Do this
 
-The audience can name the want: not "he is sad" but "he wants the coworker to accept him" or "he wants the call from home"
+<p>Cutting 8 narration lines to zero is not yet a silent scene. The want must be filmable: be kept, get the lunchbox, be called by name. Make action hit 1 visible obstacle and add 4 kinds of room sound.</p>
+
+<ol><li>Cut 8 narration lines to 0 and write 1 filmable want</li><li>Give the want 1 action each: place the lunchbox, wait for the phone, write the name</li><li>Set 1 visible obstacle: a counter blocks him or the lunchbox is taken</li><li>Replace explanation with gaze: he looks at the door and the audience looks too</li><li>Add 4 environment sounds: steps, fridge door, silent phone and breath</li><li>End with an action change: the name is erased and never written again</li></ol>
 
 ## Worked example
 
-Conditions: Removing lines is not a silent scene.
+Conditions: a composite drill of a 2-minute short, 8 narration lines cut to 0, 3 actions, 1 visible obstacle, 2 attempts, 4 environment sounds and 1 viewer watching once, not a client case.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | The audience can name the want: not "he is sad" but "he wants the coworker to accept him" or "he wants the call from home" | A stranger can say what the character wants after one viewing |
-| 2 | The action meets resistance: the lunchbox is taken, the phone does not ring, the name is painted over. Without resistance, the action is only a procedure | At least one visible obstacle exists, and the character tries twice |
-| 3 | The ending changes: what he starts doing, he stops doing; the audience sees a decision, not a sequence of tasks | The ending has a change in action, not an emotional summary |
+| 1 | Cut 8 narration lines to 0 and write 1 filmable want | 1 filmable goal with 0 explanatory lines |
+| 2 | Give the want 1 action each: place the lunchbox, wait for the phone, write the name | 3 actions with 0 interior states |
+| 3 | Set 1 visible obstacle: a counter blocks him or the lunchbox is taken | 1 obstacle with 2 attempts meeting resistance |
+| 4 | Replace explanation with gaze: he looks at the door and the audience looks too | 2 gaze cues with 0 narration |
+| 5 | Add 4 environment sounds: steps, fridge door, silent phone and breath | 4 sound types audible with 0 missing layer |
+| 6 | End with an action change: the name is erased and never written again | 1 action change with 1 viewer naming the want |
+
+Failure contrast: if step 3 shows 3 box moves that change nothing, the actions are procedure. Make the lunchbox get taken once and let him try again.
+Final decision: 0 lines, 1 filmable want, 1 visible obstacle, 4 sound types and 1 viewer naming the want after one pass; dense explanation still needs dialogue.
 
 ## Decision table
 
@@ -90,7 +98,7 @@ Conditions: Removing lines is not a silent scene.
 
 ## Failure and fix
 
-<ul><li><strong>Explaining with titles or voice-over:</strong> the image has already played, then a line says "he is lonely"; the audience is told twice and stops watching.</li><li><strong>Repeating actions:</strong> three boxes carried, two tables wiped; there is motion but no relationship changes.</li><li><strong>Expression instead of action:</strong> the actor looks sad and does nothing; the audience sees a mood, not a choice.</li></ul>
+<ul><li><strong>Captions repeat the picture:</strong>the story is already shown and the caption says it again; cut the line and keep the action.</li><li><strong>Repeated actions:</strong>3 box moves change 0 relationships; let 1 lunchbox get taken and add a second try.</li><li><strong>Expression instead of action:</strong>the actor looks sad but does nothing; turn the state into writing a name and erasing it.</li></ul>
 
 ## Reusable output
 

@@ -65,19 +65,25 @@ Conclusion:The midpoint is not a plot twist; it is the character changing method
 
 ## Do this
 
-<p>On one page, put the old method on the left and the new method on the right; the goal line stays the same. Three concrete actions in each column so the change is visible.</p>
+<p>The midpoint changes the method, not the goal. One A4 page: 1 goal line unchanged, 3 filmable actions in the old column and 3 in the new column. A silent viewer should name the change in one pass.</p>
 
-<p>Midpoint is not a plot twist; the character changes method for the same goal.</p><ol><li>Use one A4: old method on the left, new method on the right, goal unchanged above.</li><li>Write three concrete actions per column that look different on screen.</li><li>Shoot the difference so the audience sees the method change, not hears "I changed."</li></ol>
+<ol><li>Write 1 goal line on A4 and keep it identical across the midpoint</li><li>Fill the old column with 3 actions: wait, message, reread old photos</li><li>Fill the new column with 3 actions: return the keys, switch off the phone, leave</li><li>Let the protagonist perform the turn alone without a new character or fact</li><li>Show it silently once and ask a viewer to name the method change</li><li>Trace the ending choice back to this turn</li></ol>
 
 ## Worked example
 
-Conditions: The midpoint is not a plot twist;
+Conditions: a composite drill of 1 A4 sheet, 1 unchanged goal line, 3 filmable actions per column, 1 turn performed by the protagonist alone and 1 silent viewer, not a client case.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Use one A4: old method on the left, new method on the right, goal unchanged above | The goal line is identical before and after midpoint; it is not swapped |
-| 2 | Write three concrete actions per column that look different on screen | Each column has three filmable actions and the methods look different |
-| 3 | Shoot the difference so the audience sees the method change, not hears "I changed." | Without dialogue, the audience can name what method changed. |
+| 1 | Write 1 goal line on A4 and keep it identical across the midpoint | 1 goal line with 0 changes across 2 copies |
+| 2 | Fill the old column with 3 actions: wait, message, reread old photos | 3 actions with 0 abstract words |
+| 3 | Fill the new column with 3 actions: return the keys, switch off the phone, leave | 3 actions with 0 overlap with the old column |
+| 4 | Let the protagonist perform the turn alone without a new character or fact | 1 action triggers the turn with 0 outside help |
+| 5 | Show it silently once and ask a viewer to name the method change | 1 viewer names it with 0 I changed lines |
+| 6 | Trace the ending choice back to this turn | 1 cause-and-effect chain with 0 unmotivated decisions |
+
+Failure contrast: if step 2 fills both columns with trying harder, all 3 actions intensify the same method and 0 turn occurs. Replace the new column with 3 new actions and shoot 1 more pass.
+Final decision: 1 unchanged goal, 3 filmable actions per column, 0 outside help and a silent viewer naming the new method; otherwise the midpoint has not turned.
 
 ## Decision table
 
@@ -89,9 +95,7 @@ Conditions: The midpoint is not a plot twist;
 
 ## Failure and fix
 
-<p>Do not make midpoint a twist; same goal, new method is the turn.</p>
-
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The goal line is identical before and after midpoint"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Each column has three filmable actions and the methods look different"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not make midpoint a twist; same goal, new method is the turn.</li></ul>
+<ul><li><strong>Trying harder:</strong>both columns intensify 1 method and 0 turn occurs; replace the new column with 3 new actions.</li><li><strong>A new character decides:</strong>the turn comes from outside and the ending choice has no weight; give the protagonist 1 action.</li><li><strong>Dialogue announces it:</strong>viewers hear I changed instead of seeing it; delete the line and replay once silently.</li></ul>
 
 ## Reusable output
 

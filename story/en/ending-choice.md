@@ -64,19 +64,25 @@ Conclusion:End after the choice. The sentence the audience supplies is stronger 
 
 ## Do this
 
-<p>The last shot is the action after the choice: put down the key, close the door, walk away. Do not add narration explaining why.</p>
+<p>End after the choice: one action putting down the keys, one 3-second reaction shot, 15 seconds total. Cut A stops on the action, B adds 10 seconds of explanation; 3 viewers will tell you which one holds.</p>
 
-<p>End after the choice. Do not add an explanation; the line the audience supplies is stronger.</p><ol><li>Make the last shot an action after the choice: keys down, door closed, walking away.</li><li>Do not add voice-over explaining why.</li><li>Cut two endings, one stopping on the action and one with ten extra seconds, and compare.</li></ol>
+<ol><li>Make the last shot the action after the choice: put the keys down</li><li>Keep 1 reaction shot lasting 3 seconds</li><li>Cut version A stopping on the action and version B adding 10 seconds</li><li>Ask 3 viewers to watch once and name what she chose</li><li>Drop the voice-over and second twist; keep version A</li><li>Keep 1 caption line that does not explain the future</li></ol>
 
 ## Worked example
 
-Conditions: End after the choice.
+Conditions: a composite drill of a 15-second ending, 2 shots (action plus reaction), A/B versions differing by 10 seconds and 3 viewers watching once each, not a client case.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Make the last shot an action after the choice: keys down, door closed, walking away | The final shot is an action after the choice with no explanatory voice-over |
-| 2 | Do not add voice-over explaining why | The audience can name what was chosen and what was given up |
-| 3 | Cut two endings, one stopping on the action and one with ten extra seconds, and compare | The ten-second explanation version is weaker and the final cut stops on action |
+| 1 | Make the last shot the action after the choice: put the keys down | 1 action with 0 explanatory voice-over |
+| 2 | Keep 1 reaction shot lasting 3 seconds | 2 shots total 15 seconds with 0 second twist |
+| 3 | Cut version A stopping on the action and version B adding 10 seconds | 2 versions differ by 10 seconds |
+| 4 | Ask 3 viewers to watch once and name what she chose | 3 viewers name the same choice with 0 why questions |
+| 5 | Drop the voice-over and second twist; keep version A | 1 version with 0 voice-over lines and 0 extra twists |
+| 6 | Keep 1 caption line that does not explain the future | 1 caption line with 0 what-happens-next sentences |
+
+Failure contrast: if step 3 picks version B with 10 extra seconds, 2 of 3 viewers say the ending loses force. Return to A, stop on the keys and hold the reaction for 3 seconds.
+Final decision: 15 seconds in 2 shots, 3 viewers naming the choice, 0 explanatory lines and 0 second twists; an open ending is still an ending.
 
 ## Decision table
 
@@ -88,9 +94,7 @@ Conditions: End after the choice.
 
 ## Failure and fix
 
-<p>Do not explain the ending; too much explanation kills the aftertaste.</p>
-
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The final shot is an action after the choice with no explanatory voice-over"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The audience can name what was chosen and what was given up"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not explain the ending; too much explanation kills the aftertaste.</li></ul>
+<ul><li><strong>10 extra seconds:</strong>2 of 3 viewers feel the ending weaken; return to version A and stop on the action.</li><li><strong>Second twist:</strong>viewers wait for the next change and the choice loses weight; keep 2 shots with 0 extra turns.</li><li><strong>Caption explains the future:</strong>a what-happens-next line consumes the aftertaste; keep 1 line with 0 prediction.</li></ul>
 
 ## Reusable output
 

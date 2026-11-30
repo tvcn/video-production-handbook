@@ -68,17 +68,25 @@ Conclusion:A prop is not background. When a character uses it, it changes, and i
 
 ## Do this
 
-Active use: the prop is not just placed in frame; someone picks it up, puts it down or hands it over
+<p>Three pages of breakup dialogue keep turning into a debate. Cut one explanatory line and choose one cup: who brought it, who wipes it, who takes it away, where the water spills and whose side it ends on.</p>
+
+<ol><li>Cut 1 explanatory line and choose 1 cup as the centre object</li><li>Give the cup a start: who brought it, where it sits, how much water is in it</li><li>A wipes the cup while B holds it down and refuses to take it</li><li>Change the cup once: water spills on the table and nobody wipes it</li><li>End without explanation: the cup stays by A and B never reaches for it</li><li>Ask 1 stranger to watch silently once and name the relationship change</li></ol>
 
 ## Worked example
 
-Conditions: A prop is not background.
+Conditions: a composite drill of 1 kitchen breakup scene, 3 pages of dialogue with 1 explanation cut, 1 cup, 1 active action per character, 1 visible change, 1 final position and 1 silent viewer, not a client case.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Active use: the prop is not just placed in frame; someone picks it up, puts it down or hands it over, and the action changes where the dialogue goes | The prop is actively used by at least one character, and the use changes where the dialogue goes |
-| 2 | Change: water spills, the cup cracks, the key changes hands; the change shows the relationship is no longer the same | The prop changes once in a visible way. |
-| 3 | Remains at the end: the prop does not need an explanation, but it stays on the table, in a pocket or by the door, and the audience completes the thought | The prop remains in frame at the end without being explained in dialogue |
+| 1 | Cut 1 explanatory line and choose 1 cup as the centre object | 1 line cut with 1 object chosen and 0 decorative props |
+| 2 | Give the cup a start: who brought it, where it sits, how much water is in it | 3 starting facts logged and visible in 1 glance |
+| 3 | A wipes the cup while B holds it down and refuses to take it | 2 characters each perform 1 action with the first refusal visible |
+| 4 | Change the cup once: water spills on the table and nobody wipes it | 1 visible change with 0 lines explaining it |
+| 5 | End without explanation: the cup stays by A and B never reaches for it | 1 final position with the relationship readable from 2 people |
+| 6 | Ask 1 stranger to watch silently once and name the relationship change | 1 viewer names it with 0 captions needed |
+
+Failure contrast: if step 4 puts 10 props on the table to carry meaning, viewers cannot tell which cup matters. Keep 1 cup, remove 9 decorations and restage the 2 actions.
+Final decision: 1 centre object, 1 active use per character, 1 visible change and 1 final position; background still comes from scene and dialogue.
 
 ## Decision table
 
@@ -90,7 +98,7 @@ Conditions: A prop is not background.
 
 ## Failure and fix
 
-<ul><li><strong>Decorative props:</strong> ten objects sit on the table and none is used; the audience sees art direction, not character.</li><li><strong>Too many props:</strong> cup, phone and photo all carry meaning at once, so the audience does not know where to look.</li><li><strong>Using the prop as an emotion mark:</strong> a character smashes a cup and nothing follows; the action is punctuation, not story.</li></ul>
+<ul><li><strong>Decorative props:</strong>10 objects sit unused on the table; keep 1 cup and remove 9.</li><li><strong>Too many props:</strong>cup, phone and photo all carry meaning and viewers look at 0 of them clearly; merge into 1 object.</li><li><strong>Smash with no follow-up:</strong>breaking a cup is punctuation, not story; let it change once and stay in the final frame.</li></ul>
 
 ## Reusable output
 

@@ -65,19 +65,25 @@ Conclusion:Describe only what the camera can see: light, action, objects, sound.
 
 ## Do this
 
-<p>Rewrite one page as only what can be seen and heard: who sits where, what is in hand, what sound comes through the window. Delete he is anxious; let the actor show it by bouncing a knee or checking a watch.</p>
+<p>Describe only what camera can see and sound can record. One or two actions per paragraph; replace he is anxious with a bouncing leg or a look at the door. A DP and a recordist should each mark the page once.</p>
 
-<p>Scene description writes only what the camera can see and the mic can hear: light, action, objects, sound. Psychology belongs to the actor.</p><ol><li>Rewrite one page to visible and audible facts: who sits where, what is in hand, what sounds outside.</li><li>Delete "he is anxious" and replace it with an action: bouncing a leg, checking the door.</li><li>Read it once and confirm every line can be captured by camera or recorder.</li></ol>
+<ol><li>Rewrite 1 page as visible and audible facts: who sits where, what is in hand, what is outside</li><li>Keep 1-2 actions per paragraph and delete pure decoration</li><li>Delete he is anxious and replace it with a bouncing leg or a look at the door</li><li>Give each remaining object 1 use: advance, relationship or obstacle</li><li>Let camera and sound each read the page once and mark setups and sounds</li><li>Confirm nobody speaks the theme out loud</li></ol>
 
 ## Worked example
 
-Conditions: Describe only what the camera can see: light
+Conditions: a composite drill of 1 scene page, 1-2 actions per paragraph, 1 state turned into an action, 2 objects with 1 use each and 1 read by camera plus 1 by sound, not a client case.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Rewrite one page to visible and audible facts: who sits where, what is in hand, what sounds outside | Every description can be shot or recorded; no interior monologue remains |
-| 2 | Delete "he is anxious" and replace it with an action: bouncing a leg, checking the door | States like anxiety or hesitation are replaced with concrete actions. |
-| 3 | Read it once and confirm every line can be captured by camera or recorder | A DP and a sound recordist can mark setups and sounds from one page |
+| 1 | Rewrite 1 page as visible and audible facts: who sits where, what is in hand, what is outside | 1 page with 0 interior-state sentences |
+| 2 | Keep 1-2 actions per paragraph and delete pure decoration | 3 paragraphs with 1-2 actions each and 0 decorative props |
+| 3 | Delete he is anxious and replace it with a bouncing leg or a look at the door | 1 state becomes 1 action with 0 adjectives |
+| 4 | Give each remaining object 1 use: advance, relationship or obstacle | 2 objects each with 1 use and 0 set dressing |
+| 5 | Let camera and sound each read the page once and mark setups and sounds | 2 departments reading 1 pass each with 3 marks |
+| 6 | Confirm nobody speaks the theme out loud | 0 theme lines with the theme carried by actions |
+
+Failure contrast: if step 3 leaves he is anxious on the page, the actor has 0 actions to play. Replace it with a bouncing leg and a look at the door, then read once more for 0 interior states.
+Final decision: 1 visible-and-audible page, 1-2 actions per paragraph, 2 objects with a use each and 2 departments marking setups and sounds; the theme is never spoken.
 
 ## Decision table
 
@@ -89,9 +95,7 @@ Conditions: Describe only what the camera can see: light
 
 ## Failure and fix
 
-<p>Do not let the character speak the theme; once spoken, the scene dies.</p>
-
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Every description can be shot or recorded; no interior monologue remains"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("States like anxiety or hesitation are replaced with concrete actions"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not let the character speak the theme; once spoken, the scene dies.</li></ul>
+<ul><li><strong>Interior state on the page:</strong>the actor has 0 actions to play; replace it with a bouncing leg and a look at the door.</li><li><strong>List of things:</strong>5 objects per paragraph advance 0 actions; keep 1-2 actions in each.</li><li><strong>Theme spoken:</strong>the theme said aloud kills the scene; delete the line and let action carry it.</li></ul>
 
 ## Reusable output
 

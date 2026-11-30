@@ -65,19 +65,25 @@ Conclusion:Block first, scripts in hand. Once the body is in the right place, th
 
 ## Do this
 
-<p>Spend the first 20 minutes on blocking only: tape the door, the chair, and the camera. Walk it three times without lines; add lines on the third pass.</p>
+<p>Spend the first 20 minutes on blocking only: 3 tape marks for door, chair and camera. Walk twice without lines and add them on the third pass. Camera and sound walk together once to check 3 blockers; no rehearsal take goes into the cut.</p>
 
-<p>Rehearsal blocks first; lines can stay in hand. Once the body is in place, words have somewhere to land.</p><ol><li>Spend the first twenty minutes on blocking only, taping door, chair, and camera.</li><li>Walk the actor through three times without lines, only action and pauses.</li><li>Add lines on the third pass and confirm they land on established positions.</li></ol>
+<ol><li>Spend 20 minutes on blocking and tape door, chair and camera at 3 marks</li><li>Walk the actor twice without lines, only actions and pauses</li><li>Add lines on the third pass and confirm they land on established positions</li><li>Walk camera and sound together once to check 3 blockers: frame, mic and light</li><li>Keep 0 rehearsal takes in the cut and keep 1 blocking diagram</li><li>Ask the actor for 1 sentence on what the character wants all scene</li></ol>
 
 ## Worked example
 
-Conditions: Block first
+Conditions: a composite drill of 20 minutes of blocking, 3 tape marks, 2 passes without lines plus a third with lines, 1 joint camera-and-sound walk checking 3 blockers and 0 rehearsal takes in the cut, not a client case.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Spend the first twenty minutes on blocking only, taping door, chair, and camera | The first two passes have no lines, only positions and actions |
-| 2 | Walk the actor through three times without lines, only action and pauses | On the third pass, pauses still land on actions. |
-| 3 | Add lines on the third pass and confirm they land on established positions | The actor can state what they want throughout the scene. |
+| 1 | Spend 20 minutes on blocking and tape door, chair and camera at 3 marks | 3 marks with 0 lines in the first 20 minutes |
+| 2 | Walk the actor twice without lines, only actions and pauses | 2 passes without words with pauses landing on actions |
+| 3 | Add lines on the third pass and confirm they land on established positions | 3 passes with lines only on the third and 0 restaging |
+| 4 | Walk camera and sound together once to check 3 blockers: frame, mic and light | 2 departments walking 1 pass with 0 blockers in 3 checks |
+| 5 | Keep 0 rehearsal takes in the cut and keep 1 blocking diagram | 0 takes misused with 1 diagram another person can follow |
+| 6 | Ask the actor for 1 sentence on what the character wants all scene | 1 sentence with 0 vague notes like be more natural |
+
+Failure contrast: if step 4 leaves sound out of the walk, the mic gets blocked on the real take. Walk camera and sound together once and remark the 3 positions before rolling.
+Final decision: 3 floor marks, 2 wordless passes plus a third with lines, 1 joint department walk and 0 rehearsal takes used; otherwise the rehearsal is not done.
 
 ## Decision table
 
@@ -89,9 +95,7 @@ Conditions: Block first
 
 ## Failure and fix
 
-<p>Do not shout "be natural" from behind the monitor; the actor cannot execute that.</p>
-
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The first two passes have no lines, only positions and actions"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("On the third pass, pauses still land on actions"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not shout "be natural" from behind the monitor; the actor cannot execute that.</li></ul>
+<ul><li><strong>Sound did not walk:</strong>the mic is blocked on the real take; do 1 joint walk and remark 3 positions.</li><li><strong>Rehearsal take in the cut:</strong>the actor knows it was a rehearsal and the energy changes; keep 0 rehearsal takes.</li><li><strong>Vague note:</strong>be more natural gives the actor 0 actions; ask for 1 sentence about the scene want.</li></ul>
 
 ## Reusable output
 
