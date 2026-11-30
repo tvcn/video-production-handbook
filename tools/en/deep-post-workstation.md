@@ -44,9 +44,8 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: in one working session, join Choosing an NLE: Start With the Project, Proxy Creation: Match the Timeline and DaVinci Nodes: Nodes Are Not Filters into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
 
-Conclusion: set the input with One minute is cut in three apps from the same footage, run one minimal action with Proxies, collaboration, subtitles, and export are compared, and judge hand-off with The choice follows the project's weakest need, not popularity. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+Task: try a post workflow on one shared clip and leave a timeline record another person can reproduce. Conclusion: set the input with one minute cut in three apps from the same footage, run one minimal action with proxies, collaboration, subtitles and export compared, and judge hand-off with the choice following the project's weakest need rather than popularity. If a check fails, repair that one point on its own page; do not hide it inside the longer chain.
 
 ## Conditions
 
@@ -62,27 +61,29 @@ This page is for creators who know the three single pages and need to join them 
 
 ## How to do it
 
-1. Write material, environment and acceptance in three rows; copy One minute is cut in three apps from the same footage into the first row.
-2. Run only Choosing an NLE: Start With the Project for 20 minutes. Do not add the method from Proxy Creation: Match the Timeline.
-3. Attach Proxy Creation: Match the Timeline: treat Proxies, collaboration, subtitles, and export are compared as a mid-point gate and stop there if it fails.
-4. Use DaVinci Nodes: Nodes Are Not Filters as a control and judge the visible change with The choice follows the project's weakest need, not popularity.
-5. Change one variable per round; archive the failed and successful versions together.
-6. Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.
 
-This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.
+1. Take one minute of shared footage and cut the same ten-second segment in three candidate apps.
+2. Record for each app whether proxies play smoothly, collaboration conflicts, subtitles align and export needs a relink.
+3. Write down the project's weakest need, collaboration, colour or speed, and use it as the selection reason.
+4. Cut with quarter-resolution ProRes Proxy on a separate SSD and name the timeline so it maps back to originals.
+5. Relink to originals and check timecode and framing against the proxy version; recheck subtitle position on the originals.
+6. Split nodes so each has one task, switch them off one at a time to locate the one that introduced a problem, then archive the order.
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.
 
-| Step | Operation | Result and check |
+Conditions: a TVCN exercise, not a client case or a measurement. The object is one minute of the same footage in 3 apps, with quarter-resolution ProRes Proxy on a separate SSD.
+
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Write the condition sheet with One minute is cut in three apps from the same footage and lock material and equipment | Three rows complete; another person can restate the input |
-| 2 | Make version A using only Choosing an NLE: Start With the Project | Continue only when One minute is cut in three apps from the same footage holds |
-| 3 | Make version B by adding Proxy Creation: Match the Timeline and checking Proxies, collaboration, subtitles, and export are compared | The two versions differ in one variable |
-| 4 | Review with DaVinci Nodes: Nodes Are Not Filters against The choice follows the project's weakest need, not popularity | Keep the change if a difference is observable; otherwise revert |
+| 1 | Cut the same 10 s segment in 3 apps | 3 results can sit side by side with identical input footage |
+| 2 | Log proxies, collaboration, subtitles and export item by item | 4 checkable conclusions, not all fine |
+| 3 | Name the project's weakest need and use it as the reason | No mention of tutorial count or app popularity |
+| 4 | Cut on quarter-resolution proxy, names mapping back to originals | Every timeline can be traced to its source media |
+| 5 | Relink to originals; check timecode, framing and 1 subtitle position | Timecode and framing match the proxy version and subtitles did not shift |
+| 6 | Give each node 1 task and switch them off in turn | You can name the step that introduced the problem; someone else reproduces the timeline |
 
-Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.
+Failure contrast: if subtitles shift after relinking at step 5, return to proxies and export matching subtitle positions. Recheck 1 subtitle position on the originals and log the offset. Do not keep exporting from proxies, because the shift appears as soon as you relink to originals.
 
 ## Decision table
 
@@ -110,14 +111,12 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 - [ ] Proxies are quarter-resolution ProRes Proxy on a separate SSD
 - [ ] Timeline and proxy names map back to originals
 - [ ] After relink, timecode and framing match the proxy cut
-- [ ] All three gates (One minute is cut in three apps from the same footage; Proxies, collaboration, subtitles, and export are compared; The choice follows the project's weakest need, not popularity) were checked and ticked in the record.
-- [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
+- [ ] Each gate and drill result is ticked in the record; app version, proxy settings, subtitle check and node order are archived with the failure reason traceable.
 
 ## Reusable output
 
-<a href="../../../assets/templates/deep-post-workstation-record.en.md" download>Download the Post workstation: NLE, proxies, nodes record template (Markdown)</a>
 
-The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.
+<a href="../../../assets/templates/deep-post-workstation-record.en.md" download>Download the Post workstation: NLE, proxies, nodes record template (Markdown)</a> The template carries this page's own fields: four-item comparison of three apps on one minute of footage, the project's weakest need, quarter-resolution ProRes Proxy and separate SSD, timecode and subtitle position after relink, and a one-task-per-node breakdown. Copy one per session and record only observable facts.
 
 ## Boundaries
 

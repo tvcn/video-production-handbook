@@ -45,9 +45,8 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: in one working session, join Mirrorless for Video: Heat, Rolling Shutter, Crop, Prime Lens: Move Your Feet and Zoom Lens: Convenience Has a Cost into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
 
-Conclusion: set the input with A thirty-minute 4K 25p run logs temperature or warnings, run one minimal action with Rolling shutter on the railing is visible and described, and judge hand-off with The 4K 60p crop has a before-and-after angle comparison. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+Task: settle the camera-and-lens combination before the shoot, and leave a record another person can use to build the same framing. Conclusion: set the input with a thirty-minute 4K 25p run logging temperature or warnings, run one minimal action with rolling shutter on the railing visible and described, and judge hand-off with a before-and-after angle comparison at 4K 60p. If a check fails, repair that one point on its own page; do not hide it inside the longer chain.
 
 ## Conditions
 
@@ -63,27 +62,29 @@ This page is for creators who know the three single pages and need to join them 
 
 ## How to do it
 
-1. Write material, environment and acceptance in three rows; copy A thirty-minute 4K 25p run logs temperature or warnings into the first row.
-2. Run only Mirrorless for Video: Heat, Rolling Shutter, Crop for 20 minutes. Do not add the method from Prime Lens: Move Your Feet.
-3. Attach Prime Lens: Move Your Feet: treat Rolling shutter on the railing is visible and described as a mid-point gate and stop there if it fails.
-4. Use Zoom Lens: Convenience Has a Cost as a control and judge the visible change with The 4K 60p crop has a before-and-after angle comparison.
-5. Change one variable per round; archive the failed and successful versions together.
-6. Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.
 
-This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.
+1. Record 4K 25p continuously for thirty minutes and check temperature or warnings every five minutes.
+2. Pan across a railing once and describe the rolling shutter in observable terms, for example vertical bars slanting in the middle, not a slight wobble.
+3. Record ten seconds at 4K 25p and ten at 4K 60p from the same position; compare what disappears at each edge.
+4. Put the tripod away and shoot the same person from two positions two metres apart at the same focal length; describe the change in background and perspective.
+5. Shoot the zoom at its widest setting and against light; adopt it only if the edges hold up.
+6. Archive the body, lenses, format, crop and any overheat time so the next person can build the same combination.
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.
 
-| Step | Operation | Result and check |
+Conditions: a TVCN exercise, not a client case or a measurement. The object is one body, one prime and one zoom, recorded at 4K 25p and 4K 60p for a continuous 30 min, with a two-metre change of position.
+
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Write the condition sheet with A thirty-minute 4K 25p run logs temperature or warnings and lock material and equipment | Three rows complete; another person can restate the input |
-| 2 | Make version A using only Mirrorless for Video: Heat, Rolling Shutter, Crop | Continue only when A thirty-minute 4K 25p run logs temperature or warnings holds |
-| 3 | Make version B by adding Prime Lens: Move Your Feet and checking Rolling shutter on the railing is visible and described | The two versions differ in one variable |
-| 4 | Review with Zoom Lens: Convenience Has a Cost against The 4K 60p crop has a before-and-after angle comparison | Keep the change if a difference is observable; otherwise revert |
+| 1 | Record 4K 25p for 30 min, logging temperature or warnings every 5 min | The full run completes; if it stops, the stop time and settings are logged |
+| 2 | Pan a railing and replay the same segment | You can write vertical bars slant in the middle rather than it wobbles a bit |
+| 3 | Record 10 s each at 25p and 60p from the same position | The 2 frames show what each edge lost; the crop has a before-and-after |
+| 4 | Shoot the same person from positions 2 m apart, same focal length | The background and perspective change is described; the 24 or 50 choice is written down |
+| 5 | Shoot the zoom wide open and against light | The edges are acceptable before the lens is adopted; centre sharpness alone is not enough |
+| 6 | Archive body, lens, format, crop and overheat time; have someone rebuild it | They build the same combination and get the same framing |
 
-Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.
+Failure contrast: if the recording stops around minute twenty at step 1, return to a thirty-minute 4K 25p run logging temperature or warnings. Log the stop time and settings, change one variable such as format or recording interval, then run the full 30 min again. Do not move on to lens testing after merely surviving minute twenty, or every later comparison rests on an unreliable body.
 
 ## Decision table
 
@@ -111,14 +112,12 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 - [ ] At least three positions cover the same person at one focal length
 - [ ] The background and perspective change from two meters of walking is described
 - [ ] The 24 vs 50 decision comes from walking, not review videos
-- [ ] All three gates (A thirty-minute 4K 25p run logs temperature or warnings; Rolling shutter on the railing is visible and described; The 4K 60p crop has a before-and-after angle comparison) were checked and ticked in the record.
-- [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
+- [ ] Each gate and drill result is ticked in the record; body, lens, format, crop and overheat settings are archived with the failure reason traceable.
 
 ## Reusable output
 
-<a href="../../../assets/templates/deep-camera-lens-kit-record.en.md" download>Download the Camera and lens kit: one body, three lenses record template (Markdown)</a>
 
-The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.
+<a href="../../../assets/templates/deep-camera-lens-kit-record.en.md" download>Download the Camera and lens kit: one body, three lenses record template (Markdown)</a> The template carries this page's own fields: temperature and warning times across a thirty-minute run, the observed railing description, a 25p versus 60p edge comparison, two frames two metres apart, wide-angle and backlit edge checks, and the body-lens-format configuration. Copy one per session and record only observable facts.
 
 ## Boundaries
 

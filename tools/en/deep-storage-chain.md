@@ -45,9 +45,8 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: in one working session, join storage, SSD RAID: Edit Array, Not Archive and 3-2-1 Backup: Finish It Today into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
 
-Conclusion: set the input with RAID 0 holds working media only and originals are backed up elsewhere, run one minimal action with A RAID 1 or NAS backup job runs, and judge hand-off with A full-drive test logs the write-speed drop. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+Task: join card, working array, offsite copy and archive into a storage chain where media can always be found, and leave a record another person can follow. Conclusion: set the input with three copies completed the same day and matching file counts, run one minimal action with two media types and one copy offsite or in the cloud, and judge hand-off with the card formatted only after all three are confirmed. If a check fails, repair that one point on its own page; do not hide it inside the longer chain.
 
 ## Conditions
 
@@ -63,27 +62,29 @@ This page is for creators who know the three single pages and need to join them 
 
 ## How to do it
 
-1. Write material, environment and acceptance in three rows; copy RAID 0 holds working media only and originals are backed up elsewhere into the first row.
-2. Run only storage for 20 minutes. Do not add the method from SSD RAID: Edit Array, Not Archive.
-3. Attach SSD RAID: Edit Array, Not Archive: treat A RAID 1 or NAS backup job runs as a mid-point gate and stop there if it fails.
-4. Use 3-2-1 Backup: Finish It Today as a control and judge the visible change with A full-drive test logs the write-speed drop.
-5. Change one variable per round; archive the failed and successful versions together.
-6. Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.
 
-This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.
+1. Count the card files as N and play back one sample; RAID 0 is a working disk only, never the sole store.
+2. Make three copies the same day: the SSD RAID array, a second disk, and an offsite or cloud copy; count each.
+3. Continue only when all three counts equal N; if one is short, restore the missing file and count again.
+4. Confirm at least two media types with one offsite or in the cloud; log capacity, media, speed and location for each copy.
+5. Have the next person pick any copy, find it and open one file; keep the 1 TB LTO for long-term archive.
+6. Format the card only after three confirmations and archive the location log with any failed attempt.
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.
 
-| Step | Operation | Result and check |
+Conditions: a TVCN exercise, not a client case or a measurement. The object is one 1 TB card, one SSD RAID working array and 1 offsite copy; the file count N comes from an actual count on site.
+
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Write the condition sheet with RAID 0 holds working media only and originals are backed up elsewhere and lock material and equipment | Three rows complete; another person can restate the input |
-| 2 | Make version A using only storage | Continue only when RAID 0 holds working media only and originals are backed up elsewhere holds |
-| 3 | Make version B by adding SSD RAID: Edit Array, Not Archive and checking A RAID 1 or NAS backup job runs | The two versions differ in one variable |
-| 4 | Review with 3-2-1 Backup: Finish It Today against A full-drive test logs the write-speed drop | Keep the change if a difference is observable; otherwise revert |
+| 1 | Count card files as N and play back 1 sample; confirm RAID 0 is working media only | N is recorded, the sample decodes, and RAID is not the only store |
+| 2 | Copy to SSD RAID, a second disk and offsite or cloud the same day; count each | 3 separate file counts are recorded |
+| 3 | Compare all 3 counts with N | All 3 equal N; a short copy is repaired before continuing |
+| 4 | Confirm media types and log capacity, media, speed and location for each | At least 2 media types with 1 offsite; another person can find each copy |
+| 5 | Have someone open 1 file from any copy; reserve LTO for archive | The file opens; any 1 TB LTO restore time is logged outside today's edit time |
+| 6 | Format the card after 3 confirmations; archive location and failure logs | They find all 3 copies and count N files in each |
 
-Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.
+Failure contrast: if the working array copy is short of N at step 2, return to 3 copies completed the same day with matching file counts. Restore only the missing file and count all 3 again. Do not treat two disks inside a RAID as two backups: a RAID 0 failure loses all media on that array.
 
 ## Decision table
 
@@ -111,14 +112,12 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 - [ ] Three copies complete the same day with matching file counts
 - [ ] Two media types are used, one offsite or cloud
 - [ ] The card is formatted only after all three are confirmed
-- [ ] All three gates (RAID 0 holds working media only and originals are backed up elsewhere; A RAID 1 or NAS backup job runs; A full-drive test logs the write-speed drop) were checked and ticked in the record.
-- [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
+- [ ] Each gate and drill result is ticked in the record; the location, capacity, media and speed of all three copies and the failure record are archived with the reason traceable.
 
 ## Reusable output
 
-<a href="../../../assets/templates/deep-storage-chain-record.en.md" download>Download the Storage chain: card, SSD, NAS and LTO record template (Markdown)</a>
 
-The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.
+<a href="../../../assets/templates/deep-storage-chain-record.en.md" download>Download the Storage chain: card, SSD, NAS and LTO record template (Markdown)</a> The template carries this page's own fields: the card file count N, each copy's file count, confirmation that RAID 0 is working media only, media types and offsite flag, capacity and speed per copy, 1 TB LTO restore time and the moment the card was formatted. Copy one per session and record only observable facts.
 
 ## Boundaries
 

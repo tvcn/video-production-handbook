@@ -44,9 +44,8 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: in one working session, join AI Video Tool: Controllability First, AI Audio Tool: Rights and Quality and Cloud Render: Cost and Transfer into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
 
-Conclusion: set the input with The same prompt keeps the character consistent across three shots, run one minimal action with Camera motion and duration respond to specific controls, and judge hand-off with Failure cases are saved and the boundary is known. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+Task: take one thirty-second line across three ten-second shots, from generation through voice to render, and leave a record another person can repeat. Conclusion: set the input with the same prompt keeping the character consistent across three shots, run one minimal action with camera motion and duration responding to specific controls, and judge hand-off with failure cases saved and the boundary known. If a check fails, repair that one point on its own page; do not hide it inside the longer chain.
 
 ## Conditions
 
@@ -62,27 +61,29 @@ This page is for creators who know the three single pages and need to join them 
 
 ## How to do it
 
-1. Write material, environment and acceptance in three rows; copy The same prompt keeps the character consistent across three shots into the first row.
-2. Run only AI Video Tool: Controllability First for 20 minutes. Do not add the method from AI Audio Tool: Rights and Quality.
-3. Attach AI Audio Tool: Rights and Quality: treat Camera motion and duration respond to specific controls as a mid-point gate and stop there if it fails.
-4. Use Cloud Render: Cost and Transfer as a control and judge the visible change with Failure cases are saved and the boundary is known.
-5. Change one variable per round; archive the failed and successful versions together.
-6. Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.
 
-This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.
+1. Write three condition rows: the character reference and seed, a thirty-second line split into three ten-second shots, and the commercial licence scope this project needs.
+2. Generate three ten-second shots from one prompt; record only whether hairstyle, glasses and jacket colour match.
+3. Change camera motion alone, from locked to a lateral move, keeping the duration at ten seconds; export both versions.
+4. Switch to a source with commercial terms and listen through the thirty-second line for sibilance, pauses and tails; mark any line that needs a re-take.
+5. Log the upload speed for the 10 GB package and add upload, render and download time into one total before comparing prices.
+6. Archive the failed version, the successful version and the variable log; ask the next person to repeat from the record for ten minutes.
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.
 
-| Step | Operation | Result and check |
+Conditions: a TVCN exercise, not a client case or a measurement. The object is one thirty-second line in 3 shots of 10 s, with a 10 GB media package. Every number below is a condition you can check while executing it, not a claimed measurement.
+
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Write the condition sheet with The same prompt keeps the character consistent across three shots and lock material and equipment | Three rows complete; another person can restate the input |
-| 2 | Make version A using only AI Video Tool: Controllability First | Continue only when The same prompt keeps the character consistent across three shots holds |
-| 3 | Make version B by adding AI Audio Tool: Rights and Quality and checking Camera motion and duration respond to specific controls | The two versions differ in one variable |
-| 4 | Review with Cloud Render: Cost and Transfer against Failure cases are saved and the boundary is known | Keep the change if a difference is observable; otherwise revert |
+| 1 | Write the character reference and seed, 3 shots of 10 s, and the commercial licence scope | 3 rows with checkable objects; another person can restate the input |
+| 2 | Generate 3 shots from one prompt; check hairstyle, glasses and jacket colour item by item | All 3 match across the shots; stop here if one does not |
+| 3 | Change motion from locked to lateral only, keep 10 s, export both versions | You can say which version moves and where; both durations are equal |
+| 4 | Use a commercially licensed source and listen for sibilance, pauses and tails across the 30 s line | Written terms cover this project; each listening item has a tick or a re-take mark |
+| 5 | Log upload speed for 10 GB and add upload, render and download time | One total duration exists, rather than a price per frame alone |
+| 6 | Archive both versions and the variable log; have someone repeat for 10 minutes | They restate the order and the 3 checks, and get the same shots and voice |
 
-Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.
+Failure contrast: if the commercial source still has a harsh sibilance on one line at step 4, return to the written commercial licence scope. Do not switch to the personal-use source just because its timbre is closer. Re-record that single line yourself, replace only that line, then listen to all three items across the same thirty-second line again.
 
 ## Decision table
 
@@ -110,14 +111,12 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 - [ ] Sibilance, pauses, and tails are assessed on a thirty-second line
 - [ ] Commercial license and clone scope have written terms
 - [ ] Output clears the current project without extra licensing
-- [ ] All three gates (The same prompt keeps the character consistent across three shots; Camera motion and duration respond to specific controls; Failure cases are saved and the boundary is known) were checked and ticked in the record.
-- [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
+- [ ] Each gate and drill result is ticked in the record; the failed version, the successful version and the variable log are archived with the failure reason traceable.
 
 ## Reusable output
 
-<a href="../../../assets/templates/deep-ai-toolchain-record.en.md" download>Download the AI toolchain: generation, voice, render record template (Markdown)</a>
 
-The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.
+<a href="../../../assets/templates/deep-ai-toolchain-record.en.md" download>Download the AI toolchain: generation, voice, render record template (Markdown)</a> The template carries this page's own fields: character reference and seed, item-by-item checks across three shots, the ten-second duration and motion parameter, three listening points on a thirty-second line, upload speed and three time segments for 10 GB, and the written commercial licence scope. Copy one per session and record only observable facts.
 
 ## Boundaries
 

@@ -45,9 +45,8 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: in one working session, join 3-2-1 Backup: Finish It Today, NAS: Shared Storage, Shared Rules and LTO Archive: Cold, Cheap, Slow into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
 
-Conclusion: set the input with Three copies complete the same day with matching file counts, run one minimal action with Two media types are used, one offsite or cloud, and judge hand-off with The card is formatted only after all three are confirmed. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+Task: turn one day's card into three copies you can find and count before wrap, and leave a record another person can follow. Conclusion: set the input with three copies completed the same day and matching file counts, run one minimal action with two media types and one copy offsite or in the cloud, and judge hand-off with the card formatted only after all three are confirmed. If a check fails, repair that one point on its own page; do not hide it inside the longer chain.
 
 ## Conditions
 
@@ -63,27 +62,29 @@ This page is for creators who know the three single pages and need to join them 
 
 ## How to do it
 
-1. Write material, environment and acceptance in three rows; copy Three copies complete the same day with matching file counts into the first row.
-2. Run only 3-2-1 Backup: Finish It Today for 20 minutes. Do not add the method from NAS: Shared Storage, Shared Rules.
-3. Attach NAS: Shared Storage, Shared Rules: treat Two media types are used, one offsite or cloud as a mid-point gate and stop there if it fails.
-4. Use LTO Archive: Cold, Cheap, Slow as a control and judge the visible change with The card is formatted only after all three are confirmed.
-5. Change one variable per round; archive the failed and successful versions together.
-6. Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.
 
-This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.
+1. Count the files on the card as N and play back one sample; do not format the card until N is written down.
+2. Make three copies the same day: one working disk, one second disk, one offsite or cloud copy; count files on each.
+3. Continue only when all three counts equal N; if one is short, find the missing file and count all three again.
+4. Check that the three copies span at least two media types and one is offsite or in the cloud; three copies on one NAS do not count.
+5. Give write access to one maintainer and make the rest read-only; keep today's edit media on NAS or SSD.
+6. Use the 1 TB LTO only for long-term archive; format the card only after three confirmations and let the next person find all three copies.
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.
 
-| Step | Operation | Result and check |
+Conditions: a TVCN exercise, not a client case or a measurement. The object is one 1 TB card; the file count is N, taken from an actual count on site rather than assumed.
+
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Write the condition sheet with Three copies complete the same day with matching file counts and lock material and equipment | Three rows complete; another person can restate the input |
-| 2 | Make version A using only 3-2-1 Backup: Finish It Today | Continue only when Three copies complete the same day with matching file counts holds |
-| 3 | Make version B by adding NAS: Shared Storage, Shared Rules and checking Two media types are used, one offsite or cloud | The two versions differ in one variable |
-| 4 | Review with LTO Archive: Cold, Cheap, Slow against The card is formatted only after all three are confirmed | Keep the change if a difference is observable; otherwise revert |
+| 1 | Count card files as N and play back 1 sample | N is recorded and the sample decodes normally |
+| 2 | Copy to a working disk, a second disk and offsite or cloud the same day; count each | 3 separate file counts are recorded |
+| 3 | Compare each of the 3 counts with N | All 3 equal N; a short copy is repaired before moving on |
+| 4 | Check media types and storage locations | At least 2 media types, 1 offsite or in the cloud |
+| 5 | Remove unnecessary write access; keep today's media on NAS or SSD | No 2 people overwrite the same file; the 1 TB LTO is not used for today's edit |
+| 6 | Format the card after 3 confirmations; ask the next person to find all 3 | They independently find 3 copies and count N files in each |
 
-Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.
+Failure contrast: if the cloud copy is one file short of N at step 3, return to 3 copies completed the same day with matching file counts. Restore only that missing file, then count all 3 again. Do not format the card while one copy is short, and do not count the LTO archive as the third copy: restoring 1 TB from LTO takes hours and cannot stand in for a copy usable today.
 
 ## Decision table
 
@@ -111,14 +112,12 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 - [ ] Confirm the card plays back before copying
 - [ ] Copy to the first working drive
 - [ ] Verify file count and decode with a checksum tool
-- [ ] All three gates (Three copies complete the same day with matching file counts; Two media types are used, one offsite or cloud; The card is formatted only after all three are confirmed) were checked and ticked in the record.
-- [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
+- [ ] Each gate and drill result is ticked in the record; the location, media and file count of all three copies and the failure record are archived with the reason traceable.
 
 ## Reusable output
 
-<a href="../../../assets/templates/deep-backup-321-record.en.md" download>Download the 3-2-1 backup: from card to off-site record template (Markdown)</a>
 
-The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.
+<a href="../../../assets/templates/deep-backup-321-record.en.md" download>Download the 3-2-1 backup: from card to off-site record template (Markdown)</a> The template carries this page's own fields: the card file count N, the file count and location of each of the three copies, media types, the offsite or cloud flag, write-access assignment and the moment the card was formatted. Copy one per session and record only observable facts.
 
 ## Boundaries
 

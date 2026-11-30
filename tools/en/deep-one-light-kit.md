@@ -44,9 +44,8 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: in one working session, join One-Light Portrait: Direction First, Softbox: Size Decides Softness and Reflector: Five Surfaces, One Job into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
 
-Conclusion: set the input with The light sits at 45 degrees, one meter away, with position logged, run one minimal action with The nose shadow clearly shows light direction, and judge hand-off with Softbox size is chosen after direction is confirmed. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+Task: set a single-light portrait and leave a record another person can use to reproduce the same shadow direction. Conclusion: set the input with the light at 45 degrees and one metre from the face with its position logged, run one minimal action with the nose shadow clearly showing light direction, and judge hand-off with softbox size chosen only after direction is confirmed. If a check fails, repair that one point on its own page; do not hide it inside the longer chain.
 
 ## Conditions
 
@@ -62,27 +61,27 @@ This page is for creators who know the three single pages and need to join them 
 
 ## How to do it
 
-1. Write material, environment and acceptance in three rows; copy The light sits at 45 degrees, one meter away, with position logged into the first row.
-2. Run only One-Light Portrait: Direction First for 20 minutes. Do not add the method from Softbox: Size Decides Softness.
-3. Attach Softbox: Size Decides Softness: treat The nose shadow clearly shows light direction as a mid-point gate and stop there if it fails.
-4. Use Reflector: Five Surfaces, One Job as a control and judge the visible change with Softbox size is chosen after direction is confirmed.
-5. Change one variable per round; archive the failed and successful versions together.
-6. Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.
 
-This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.
+1. Place the light at 45 degrees and one metre from the face, sketch the position in the record, and do not change the softbox yet.
+2. Shoot one frame and check whether the nose shadow shows a clear direction; if not, move the light only.
+3. With direction confirmed, shoot the same softbox at 0.8 m and at 1.5 m so the two frames differ only in distance.
+4. Fill the shadow side with a white reflector at one white balance; only after skin returns to neutral should you try gold and shoot a comparison.
+5. Archive the angle, distance, softbox size and reflector surface so the next person can place the light.
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.
 
-| Step | Operation | Result and check |
+Conditions: a TVCN exercise, not a client case or a measurement. The light stays at 45 degrees and one metre from the face; the same softbox shoots once at 0.8 m and once at 1.5 m, with white reflector first and gold second.
+
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Write the condition sheet with The light sits at 45 degrees, one meter away, with position logged and lock material and equipment | Three rows complete; another person can restate the input |
-| 2 | Make version A using only One-Light Portrait: Direction First | Continue only when The light sits at 45 degrees, one meter away, with position logged holds |
-| 3 | Make version B by adding Softbox: Size Decides Softness and checking The nose shadow clearly shows light direction | The two versions differ in one variable |
-| 4 | Review with Reflector: Five Surfaces, One Job against Softbox size is chosen after direction is confirmed | Keep the change if a difference is observable; otherwise revert |
+| 1 | Place the light at 45 degrees and one metre away, log it, shoot one frame | Angle and distance are in the record; the nose shadow has a clear direction |
+| 2 | If the direction is wrong, move the light only and shoot again | You can see where the light comes from; only the position changed |
+| 3 | Shoot the same softbox at 0.8 m and 1.5 m | The closer frame has softer shadow edges and a larger catchlight; distance is the only difference |
+| 4 | Fill with white, shoot, then switch to gold and shoot again | Both frames share one white balance; any warming on the gold frame can be pointed out |
+| 5 | Archive angle, distance, softbox size and reflector surface; have someone place the light | They reproduce the same shadow direction and edge softness |
 
-Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.
+Failure contrast: if the gold frame leaves skin too warm to neutralise at step 4, return to confirming colour temperature with white first and re-shoot the same frame with white. Do not swap in a larger softbox before direction is settled, trying to hide a colour problem with softness.
 
 ## Decision table
 
@@ -110,14 +109,12 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 - [ ] 0.8 m and 1.5 m samples use the same light
 - [ ] The closer frame has visibly softer shadow edges
 - [ ] Eye-light size changes with distance and is compared
-- [ ] All three gates (The light sits at 45 degrees, one meter away, with position logged; The nose shadow clearly shows light direction; Softbox size is chosen after direction is confirmed) were checked and ticked in the record.
-- [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
+- [ ] Each gate and drill result is ticked in the record; light position, distance and reflector choice are archived with the failure reason traceable.
 
 ## Reusable output
 
-<a href="../../../assets/templates/deep-one-light-kit-record.en.md" download>Download the One-light kit: softbox, reflector, colour record template (Markdown)</a>
 
-The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.
+<a href="../../../assets/templates/deep-one-light-kit-record.en.md" download>Download the One-light kit: softbox, reflector, colour record template (Markdown)</a> The template carries this page's own fields: the 45-degree position and one-metre baseline, the observed nose-shadow direction, two frames at 0.8 m and 1.5 m, catchlight size change, and the white versus gold white-balance record. Copy one per session and record only observable facts.
 
 ## Boundaries
 

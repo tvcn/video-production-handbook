@@ -44,9 +44,8 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: in one working session, join Wireless Video: Latency and Interference, Video Assist: Playback on Set and Timecode: Sync Without Guessing into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
 
-Conclusion: set the input with Latency and dropouts are logged across the set, run one minimal action with Director and focus monitoring use two separate links, and judge hand-off with Dropout spots have a response, such as antennas or channel change. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+Task: join wireless video, monitoring and timecode into a link that works on set, and leave a record another person can rebuild. Conclusion: set the input with latency and dropouts logged across the set, run one minimal action with director and focus monitoring on two separate links, and judge hand-off with each dropout spot having a response such as antennas or a channel change. If a check fails, repair that one point on its own page; do not hide it inside the longer chain.
 
 ## Conditions
 
@@ -62,27 +61,29 @@ This page is for creators who know the three single pages and need to join them 
 
 ## How to do it
 
-1. Write material, environment and acceptance in three rows; copy Latency and dropouts are logged across the set into the first row.
-2. Run only Wireless Video: Latency and Interference for 20 minutes. Do not add the method from Video Assist: Playback on Set.
-3. Attach Video Assist: Playback on Set: treat Director and focus monitoring use two separate links as a mid-point gate and stop there if it fails.
-4. Use Timecode: Sync Without Guessing as a control and judge the visible change with Dropout spots have a response, such as antennas or channel change.
-5. Change one variable per round; archive the failed and successful versions together.
-6. Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.
 
-This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.
+1. Walk every shooting position and log latency seconds and dropout locations.
+2. Split director monitoring and focus monitoring into two independent links; one may fail while the other still shows picture.
+3. At each logged dropout spot add an antenna or change channel, one change at a time, then walk the set again.
+4. Between takes tag every clip good or bad with scene and shot number; back up and tag together.
+5. Recheck timecode at noon and again in the afternoon; wrap only when all cameras still match in the afternoon.
+6. Archive the wireless, monitoring, timecode and backup settings so the next person can rebuild the link.
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.
 
-| Step | Operation | Result and check |
+Conditions: a TVCN exercise, not a client case or a measurement. The object is several cameras and shooting positions in one session. A director's pick must be retrievable 1 clip within 30 s, and timecode is checked at noon and again in the afternoon.
+
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Write the condition sheet with Latency and dropouts are logged across the set and lock material and equipment | Three rows complete; another person can restate the input |
-| 2 | Make version A using only Wireless Video: Latency and Interference | Continue only when Latency and dropouts are logged across the set holds |
-| 3 | Make version B by adding Video Assist: Playback on Set and checking Director and focus monitoring use two separate links | The two versions differ in one variable |
-| 4 | Review with Timecode: Sync Without Guessing against Dropout spots have a response, such as antennas or channel change | Keep the change if a difference is observable; otherwise revert |
+| 1 | Walk every shooting position and record latency seconds and dropout locations | Each position has a row; dropouts are named by place, not sometimes drops |
+| 2 | Run 2 links separately and break 1 link | The other still shows picture; a shared receiver fails this step |
+| 3 | Add an antenna or change channel at each dropout spot, one change per spot, then walk again | The former dropout no longer occurs and you can say which change fixed it |
+| 4 | Tag clips good or bad with scene and shot number between takes, and back them up | The director's pick is on screen 1 clip within 30 s |
+| 5 | Recheck 2 cameras at noon and in the afternoon | Afternoon media still has matching timecode across 2 cameras |
+| 6 | Archive wireless, monitoring, timecode and backup settings; have someone rebuild it | They rebuild the link independently and retrieve the same clip |
 
-Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.
+Failure contrast: if one camera's timecode has drifted by the afternoon check at step 5, return to all cameras still matching in the afternoon. Add a continuous timecode generator to that camera alone and check again. Do not simply reset the timecode once and shoot through to wrap, because the drift will appear again in the afternoon.
 
 ## Decision table
 
@@ -110,14 +111,12 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 - [ ] Every take carries good/bad, scene, and shot marks
 - [ ] Cards are backed up between takes with verification
 - [ ] A requested take plays within thirty seconds
-- [ ] All three gates (Latency and dropouts are logged across the set; Director and focus monitoring use two separate links; Dropout spots have a response, such as antennas or channel change) were checked and ticked in the record.
-- [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
+- [ ] Each gate and drill result is ticked in the record; wireless, monitoring, timecode and backup settings are archived with the failure reason traceable.
 
 ## Reusable output
 
-<a href="../../../assets/templates/deep-live-stream-chain-record.en.md" download>Download the Live chain: wireless, monitoring, timecode record template (Markdown)</a>
 
-The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.
+<a href="../../../assets/templates/deep-live-stream-chain-record.en.md" download>Download the Live chain: wireless, monitoring, timecode record template (Markdown)</a> The template carries this page's own fields: latency seconds and dropout locations per shooting position, confirmation of two independent monitoring links, antenna or channel changes at each dropout spot, clip tags with a thirty-second retrieval timer, and two timecode checks at noon and in the afternoon. Copy one per session and record only observable facts.
 
 ## Boundaries
 
