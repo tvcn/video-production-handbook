@@ -45,9 +45,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: in one working session, join Food & Table Template: One Sheet to Shoot, Food & Table Structure: Six Beats and Food & Table Breakdown: Six Beats in Practice into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
+Task: connect the tabletop template, its shot points and a breakdown in one session, and deliver a sheet with a 30-second action order, a sound list and failure timecodes.
 
-Conclusion: set the input with The condition from Food & Table Template: One Sheet to Shoot fits on one line and can be repeated by someone else, run one minimal action with Only one variable changes and the other page's result still reproduces, and judge hand-off with A failure is recorded as condition, action and result, not a feeling. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+Conclusion: write the one-table conditions in 1 line someone else can retell; keep ingredient states continuous with no stand-in cuts; write failures in 3 lines of condition, action and result with 1 timecode. Changing 1 variable must leave the other page reproducible.
 
 ## Conditions
 
@@ -63,27 +63,27 @@ This page is for creators who know the three single pages and need to join them 
 
 ## How to do it
 
-1. Write material, environment and acceptance in three rows; copy The condition from Food & Table Template: One Sheet to Shoot fits on one line and can be repeated by someone else into the first row.
-2. Run only Food & Table Template: One Sheet to Shoot for 20 minutes. Do not add the method from Food & Table Structure: Six Beats.
-3. Attach Food & Table Structure: Six Beats: treat Only one variable changes and the other page's result still reproduces as a mid-point gate and stop there if it fails.
-4. Use Food & Table Breakdown: Six Beats in Practice as a control and judge the visible change with A failure is recorded as condition, action and result, not a feeling.
-5. Change one variable per round; archive the failed and successful versions together.
-6. Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.
-
-This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.
+1. Write the one-table conditions in 1 line and ask for 1 retelling.
+2. Shoot 3 parts, prep, pan and finish, for 30 seconds with 1 result each.
+3. Record 3 sound types separately: chop, pan and bite; watch 1 muted pass.
+4. Make a 2nd version changing only 1 variable and compare the other page.
+5. Re-shoot 1 continuous action with real ingredients and keep the original file.
+6. Write failures in 3 lines of condition, action and result with 1 timecode.
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.
+Conditions: TVCN-written drill, not a client case or a field test. 3 action parts run 30 seconds, 3 sound types are recorded separately, version 2 changes 1 variable, and failures take 3 lines with 1 timecode.
 
-| Step | Operation | Result and check |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Write the condition sheet with The condition from Food & Table Template: One Sheet to Shoot fits on one line and can be repeated by someone else and lock material and equipment | Three rows complete; another person can restate the input |
-| 2 | Make version A using only Food & Table Template: One Sheet to Shoot | Continue only when The condition from Food & Table Template: One Sheet to Shoot fits on one line and can be repeated by someone else holds |
-| 3 | Make version B by adding Food & Table Structure: Six Beats and checking Only one variable changes and the other page's result still reproduces | The two versions differ in one variable |
-| 4 | Review with Food & Table Breakdown: Six Beats in Practice against A failure is recorded as condition, action and result, not a feeling | Keep the change if a difference is observable; otherwise revert |
+| 1 | One-table conditions in 1 line; ask for 1 retelling | Conditions and 3 parts retold without prompts |
+| 2 | Shoot prep, pan and finish, 1 part each, 30 seconds total | Viewers name the order without captions; 3 results are visible |
+| 3 | Record 3 sounds, chop, pan and bite; watch 1 muted pass | Eyes closed, listeners name the current step |
+| 4 | Version 2 changes only 1 ingredient state | 2 versions match in steps and results except that variable |
+| 5 | Re-shoot 1 continuous action with real ingredients; keep original | Ingredient states are continuous with 0 stand-in cuts |
+| 6 | Failure in 3 lines, condition, action, result, plus 1 timecode | All 3 lines exist and the source frame is findable |
 
-Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.
+Failure contrast: if a failure in step 6 is only "it did not look tasty", return to 3 lines and add 1 timecode. Do not put stand-in shots into the acceptance sequence: once the ingredient state jumps, the 30-second steps no longer match.
 
 ## Decision table
 
@@ -105,18 +105,16 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 ## Acceptance checklist
 
-- [ ] The condition from Food & Table Template: One Sheet to Shoot fits on one line and can be repeated by someone else
-- [ ] Only one variable changes and the other page's result still reproduces
-- [ ] A failure is recorded as condition, action and result, not a feeling
-- [ ] A colleague can reproduce the same version without asking you
-- [ ] All three gates (The condition from Food & Table Template: One Sheet to Shoot fits on one line and can be repeated by someone else; Only one variable changes and the other page's result still reproduces; A failure is recorded as condition, action and result, not a feeling) were checked and ticked in the record.
-- [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
+- [ ] One-table conditions fit in 1 line and can be retold
+- [ ] Prep, pan and finish make 3 parts in 30 seconds with 1 result each
+- [ ] 3 sound types are recorded separately and identify the step by ear
+- [ ] Version 2 changes 1 variable and the other page still reproduces
+- [ ] Real ingredients stay continuous with 0 stand-in cuts and originals kept
+- [ ] Failures have 3 lines and 1 timecode; failed versions are archived.
 
 ## Reusable output
 
-<a href="../../../assets/templates/deep-food-tabletop-record.en.md" download>Download the Food tabletop: template, structure, breakdown record template (Markdown)</a>
-
-The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.
+<a href="../../assets/templates/deep-food-tabletop-record.en.md" download>Download the tabletop record template (Markdown)</a> Page-specific fields: 1 line of one-table conditions, 3 parts in 30 seconds, 3 separately recorded sound types, 2 versions differing in 1 variable, ingredient continuity check, and 3 failure lines with 1 timecode. Record only observable facts, not "tasty".
 
 ## Boundaries
 

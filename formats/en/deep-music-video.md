@@ -44,9 +44,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: in one working session, join Music Video Template: Verse, Chorus, Memory, Music Video Structure: The Song Is the Timeline and Music Video Breakdown: Map Song Structure to Image into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
+Task: connect verse, chorus and bridge in one session, and deliver a sheet with 3 section timecodes, a repeated gesture count and the bridge space change.
 
-Conclusion: set the input with The verse establishes where the person is, run one minimal action with The chorus hook appears at least twice and is memorable, and judge hand-off with The bridge changes space or relationship, not just volume. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+Conclusion: the verse shows where the person is; the chorus gesture appears at least twice and can be mimed; the bridge changes space or relationship rather than volume. The 3 sections still read with vocals off.
 
 ## Conditions
 
@@ -62,27 +62,27 @@ This page is for creators who know the three single pages and need to join them 
 
 ## How to do it
 
-1. Write material, environment and acceptance in three rows; copy The verse establishes where the person is into the first row.
-2. Run only Music Video Template: Verse, Chorus, Memory for 20 minutes. Do not add the method from Music Video Structure: The Song Is the Timeline.
-3. Attach Music Video Structure: The Song Is the Timeline: treat The chorus hook appears at least twice and is memorable as a mid-point gate and stop there if it fails.
-4. Use Music Video Breakdown: Map Song Structure to Image as a control and judge the visible change with The bridge changes space or relationship, not just volume.
-5. Change one variable per round; archive the failed and successful versions together.
-6. Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.
-
-This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.
+1. Build the verse around 1 space and 1 repeatable gesture; watch 1 muted pass.
+2. Mark 3 section timecodes on the timeline: verse, chorus and bridge.
+3. Repeat the chorus gesture 3 times in different spaces, cutting on drum hits.
+4. Keep verse shots longer and double the chorus cut density.
+5. Change 1 space or relationship in the bridge without lowering volume.
+6. Watch 1 pass without vocals and ask for a 3-section retelling.
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.
+Conditions: TVCN-written drill, not a client case or a field test. 3 section timecodes sit on the timeline, the chorus gesture repeats 3 times, the bridge changes 1 space or relationship, and 1 pass is watched with vocals off.
 
-| Step | Operation | Result and check |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Write the condition sheet with The verse establishes where the person is and lock material and equipment | Three rows complete; another person can restate the input |
-| 2 | Make version A using only Music Video Template: Verse, Chorus, Memory | Continue only when The verse establishes where the person is holds |
-| 3 | Make version B by adding Music Video Structure: The Song Is the Timeline and checking The chorus hook appears at least twice and is memorable | The two versions differ in one variable |
-| 4 | Review with Music Video Breakdown: Map Song Structure to Image against The bridge changes space or relationship, not just volume | Keep the change if a difference is observable; otherwise revert |
+| 1 | Verse uses 1 space and 1 repeatable gesture; watch 1 muted pass | Viewers name place and person, not lyric illustrations |
+| 2 | Mark 3 timecodes for verse, chorus and bridge | All 3 points have positions and can be checked |
+| 3 | Repeat gesture 3 times in different spaces on drum hits | Viewers mime the gesture; volume alone is not the hook |
+| 4 | Verse shots stay longer; chorus cuts are twice as dense | 2 sections differ visibly in pace |
+| 5 | Bridge changes 1 space or relationship; volume unchanged | Spatial relationship before and after is clearly different |
+| 6 | Watch without vocals; ask for a 3-section retelling | All 3 sections read without lyric captions |
 
-Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.
+Failure contrast: if the chorus only raises volume in step 3, return to a repeatable gesture and perform it once in each of 2 spaces on the beat. Do not illustrate lyrics line by line; muted verse then loses its space.
 
 ## Decision table
 
@@ -104,20 +104,16 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 ## Acceptance checklist
 
-- [ ] The verse establishes where the person is
-- [ ] The chorus hook appears at least twice and is memorable
-- [ ] The bridge changes space or relationship, not just volume
-- [ ] Verse, chorus, and bridge times are marked on the timeline
-- [ ] Verse shots run longer and chorus cuts denser
-- [ ] The chorus has a repeatable memory action, not lyric subtitles
-- [ ] All three gates (The verse establishes where the person is; The chorus hook appears at least twice and is memorable; The bridge changes space or relationship, not just volume) were checked and ticked in the record.
-- [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
+- [ ] Verse shows which space the person is in
+- [ ] Chorus gesture appears at least twice and viewers can mime it
+- [ ] 3 section timecodes are marked on the timeline
+- [ ] Verse shots are longer and chorus cuts are twice as dense
+- [ ] Bridge changes space or relationship, not just volume
+- [ ] 3 sections still read with vocals off; failures are archived.
 
 ## Reusable output
 
-<a href="../../../assets/templates/deep-music-video-record.en.md" download>Download the Music video: template, structure, breakdown record template (Markdown)</a>
-
-The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.
+<a href="../../assets/templates/deep-music-video-record.en.md" download>Download the music-video structure record (Markdown)</a> Page-specific fields: 1 verse space and gesture, 3 section timecodes, 3 chorus repetitions, verse/chorus cut-density comparison, 1 bridge space change, and 1 vocals-off retelling. Record only observable facts, not "epic".
 
 ## Boundaries
 

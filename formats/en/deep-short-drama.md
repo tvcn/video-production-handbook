@@ -45,9 +45,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: in one working session, join Short Drama Template: A Hook Every Thirty Seconds, Short Drama Breakdown: One Turn in Thirty Seconds and Short Drama: A Hook Every Thirty Seconds into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
+Task: connect the 30-second hook, the reversal and the information gap in one session, and deliver a sheet with 3 timeline sections, the first-5-second gap and the payoff location.
 
-Conclusion: set the input with 0–5, 5–35, and 35–60 each add new information or an obstacle, run one minimal action with The information gap is set in the first five seconds, and judge hand-off with The final question is grounded in the previous minute. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+Conclusion: 0-5, 5-35 and 35-60 each carry 1 new fact or obstacle; the gap is set in the first 5 seconds so viewers know what a character does not; the closing question has evidence in the previous minute. Version 2 changes only the hook.
 
 ## Conditions
 
@@ -63,27 +63,29 @@ This page is for creators who know the three single pages and need to join them 
 
 ## How to do it
 
-1. Write material, environment and acceptance in three rows; copy 0–5, 5–35, and 35–60 each add new information or an obstacle into the first row.
-2. Run only Short Drama Template: A Hook Every Thirty Seconds for 20 minutes. Do not add the method from Short Drama Breakdown: One Turn in Thirty Seconds.
-3. Attach Short Drama Breakdown: One Turn in Thirty Seconds: treat The information gap is set in the first five seconds as a mid-point gate and stop there if it fails.
-4. Use Short Drama: A Hook Every Thirty Seconds as a control and judge the visible change with The final question is grounded in the previous minute.
-5. Change one variable per round; archive the failed and successful versions together.
-6. Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.
-
-This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.
+1. Write 1 new fact or obstacle for each of 3 sections: 0-5, 5-35 and 35-60.
+2. Move the strangest image to second 1 and recut 1 version by changing only the first frame.
+3. Write 2 columns for the first 5 seconds: what viewers know and what the character does not.
+4. Keep only 1 false answer in the first 25 seconds and delete extra clues.
+5. Hold to 3 pieces of setup and show the reversal in picture, not dialogue.
+6. Add 1 planted detail in 35-60 and check it by rewinding to second 40.
+7. Change only the hook in version 2 and compare 1 pass with the same reversal.
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.
+Conditions: TVCN-written drill, not a client case or a field test. 3 sections each carry 1 new fact, the first 2 seconds hold an unusual action, 3 setup items are allowed, and version 2 changes only the hook.
 
-| Step | Operation | Result and check |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Write the condition sheet with 0–5, 5–35, and 35–60 each add new information or an obstacle and lock material and equipment | Three rows complete; another person can restate the input |
-| 2 | Make version A using only Short Drama Template: A Hook Every Thirty Seconds | Continue only when 0–5, 5–35, and 35–60 each add new information or an obstacle holds |
-| 3 | Make version B by adding Short Drama Breakdown: One Turn in Thirty Seconds and checking The information gap is set in the first five seconds | The two versions differ in one variable |
-| 4 | Review with Short Drama: A Hook Every Thirty Seconds against The final question is grounded in the previous minute | Keep the change if a difference is observable; otherwise revert |
+| 1 | 1 new fact or obstacle in each of 3 sections | No section is pure transition |
+| 2 | Strangest image moves to second 1; recut only the first frame | Muted first 2 seconds are retold by viewers |
+| 3 | First 5 seconds get 2 gap columns: viewer and character | Both columns hold concrete facts, no vague "suspense" |
+| 4 | First 25 seconds keep 1 false answer; extra clues removed | Viewers name the same 1 likely winner |
+| 5 | 3 setup items only; reversal shown in picture | Muted 30 seconds still show who was kept in the dark |
+| 6 | 1 planted detail in 35-60; rewind to second 40 | Viewers point to the 1 shot holding the payoff |
+| 7 | Version 2 changes hook only; 1 comparison pass | Difference is traced to the hook in 1 place |
 
-Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.
+Failure contrast: if the closing question has no evidence in the first minute at step 6, add 1 planted detail in 35-60 and rewind to second 40 once. Do not add a character for every plot hole; past 3 setup items viewers lose track of who is who.
 
 ## Decision table
 
@@ -105,20 +107,16 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 ## Acceptance checklist
 
-- [ ] 0–5, 5–35, and 35–60 each add new information or an obstacle
-- [ ] The information gap is set in the first five seconds
-- [ ] The final question is grounded in the previous minute
-- [ ] An odd action in the first two seconds
-- [ ] The first twenty-five seconds serve one false answer
-- [ ] Setup uses three facts
-- [ ] All three gates (0–5, 5–35, and 35–60 each add new information or an obstacle; The information gap is set in the first five seconds; The final question is grounded in the previous minute) were checked and ticked in the record.
-- [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
+- [ ] 3 sections each carry 1 new fact or obstacle
+- [ ] First 2 seconds hold a retellable unusual action
+- [ ] First 5 seconds name what viewers know and the character does not
+- [ ] First 25 seconds serve 1 false answer with no more than 3 setup items
+- [ ] Reversal reads in picture with sound off for 30 seconds
+- [ ] Closing question has a planted detail in the previous minute; version 2 changes only the hook.
 
 ## Reusable output
 
-<a href="../../../assets/templates/deep-short-drama-record.en.md" download>Download the Short drama: template, breakdown, script record template (Markdown)</a>
-
-The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.
+<a href="../../assets/templates/deep-short-drama-record.en.md" download>Download the short-drama hook record (Markdown)</a> Page-specific fields: 1 new fact per timeline section, unusual action in the first 2 seconds, 2 gap columns for first 5 seconds, 1 false answer in first 25 seconds, 3-item setup limit, planted detail checked at second 40, and 2 versions differing only in the hook. Record only observable facts, not "twisty".
 
 ## Boundaries
 
