@@ -49,26 +49,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task:Pick three different highlights in the middle, one shot each. Do not give every guest speech equal time
+Task: cut a 90-second event recap into one result, 3 highlights and one next step, and deliver a sheet with the opening result, 3 highlight lengths and the closing information.
 
-Conclusion:Result first, process second; the viewer needs to know what the event became.
-
-<p><strong>Result first, process second</strong></p>
-<p>Pick three different highlights in the middle, one shot each. Do not give every guest speech equal time.</p>
-
-<p><strong>Case: a 90-second event recap that leads with the result</strong></p>
-<p class="case-disclosure">Case note: an anonymised composite of several similar projects. Figures are ranges; people, places and clients are withheld. It does not represent one real client job.</p>
-<div class="table-scroll"><table class="data-table"><thead><tr><th>Project</th><th>Constraint</th><th>Result</th></tr></thead><tbody>
-<tr><td>90-second event recap</td><td>One venue, one shoot day, two people</td><td>Shot today, delivered tomorrow</td></tr>
-<tr><td>Budget band</td><td>¥2,000–6,000</td><td>No rehearsal, no staged setups</td></tr>
-<tr><td>Purpose</td><td>Tell absent people what happened</td><td>Not a full record of the program</td></tr>
-</tbody></table></div>
-<h3>What happened</h3>
-<ol><li>The opening did not show an empty hall. It showed the first sentence and first action of a guest arriving, so viewers knew what the day was about.</li><li>The middle kept three highlights, no longer than eight seconds each. Executive speeches kept one sentence that could stand alone, not the full talk.</li><li>The ending gave the next event's date and action, not a "success" title card.</li></ol>
-<h3>The trade-off</h3>
-<p>We dropped the full program and multiple interviews for one result, three proofs and one next step. Location audio was unreliable, so key lines became subtitle cards, but two seconds of real room tone stayed so it still feels live.</p>
-<h3>Reusable / not transferable</h3>
-<ul><li>Reusable: event films lead with the result, then the process; one visible action per highlight.</li><li>Not transferable: launches can involve unannounced products or guest likeness. Check the organizer's clearance list before publishing; "it happened live" is not consent.</li></ul>
+Conclusion: give 1 measurable result in the first 10 seconds; take 1 highlight each from people, action and space at 5-8 seconds each; put 1 piece of information on each closing frame. The cut is done when someone who missed the event answers 3 questions after 1 muted pass.
 
 ## Conditions
 
@@ -82,13 +65,27 @@ Conclusion:Result first, process second; the viewer needs to know what the event
 
 ## Do this
 
-<p>Give the result in ten seconds: attendance, deals, or closing. Then return to the process.</p>
-
-<p>An event film gives the result before the process; viewers need to know what the event became.</p><ol><li>Give the result in the first ten seconds: attendance, sales, or closing.</li><li>Then three on-site highlights.</li><li>End with time, place, and action.</li></ol>
+1. Open with 1 busy moment in 3 seconds and put time, place and attendance in a subtitle.
+2. Pick 1 highlight each from people, action and space, 5-8 seconds each.
+3. Give each highlight 1 piece of live sound or 1 interview line that stands alone.
+4. Keep 1 line from the official speech and drop the full run.
+5. Put 1 item per closing frame: time, place or how to join.
+6. Cut the film to 15-60 seconds and ask 1 person who missed the event to watch muted once.
 
 ## Worked example
 
-Reproduce once with this page's object: Give the result in the first ten seconds: attendance, sales, or closing
+Conditions: TVCN-written drill, not a client case or a field test. 1 venue, 1 shoot day, 2 people, a 90-second cut; 1 result in 10 seconds, 3 highlights at 5-8 seconds, and 1 closing item per frame.
+
+| Step | Input and action | Observable result |
+|---|---|---|
+| 1 | Open with 1 busy moment in 3 seconds; subtitle time, place and attendance | Muted first 10 seconds name what the event became |
+| 2 | Take 1 highlight each from people, action and space, 5-8 seconds each | 3 highlights use 3 shots, not a speech list |
+| 3 | Add 1 live sound or 1 stand-alone interview line per highlight | Listening with eyes closed names the current section |
+| 4 | Keep 1 line of the official speech and drop the rest | 3 highlights run no more than 24 seconds together |
+| 5 | Put 1 item per closing frame: time, place or how to join | A newcomer answers 3 questions with 0 "success" slogans |
+| 6 | Cut to 15-60 seconds; 1 newcomer watches 1 muted pass | They retell all 3 items without a verbal prompt |
+
+Failure contrast: if the middle becomes a list of officials in step 4, return to 1 highlight each from people, action and space and re-pick 3 shots. Do not use music and slow motion to fill what did not happen; when 3 questions go unanswered, drop 1 highlight and put the information on screen.
 
 ## Decision table
 
@@ -106,15 +103,16 @@ Reproduce once with this page's object: Give the result in the first ten seconds
 
 ## Reusable output
 
-<a href="../../assets/templates/event-structure-record.en.md" download>Download the Event Film Structure: Result First, Process Second work record (Markdown)</a>
-
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+<a href="../../assets/templates/event-structure-record.en.md" download>Download the event-film structure record (Markdown)</a> Page-specific fields: 1 opening result, 3 highlights from people/action/space at 5-8 seconds, 1 stand-alone interview line, 1 item per closing frame, a 15-60-second cut and 3 questions after 1 muted pass. Record only observable facts, not "a great success".
 
 ## Check
 
-<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The first ten seconds give a measurable or visible result.</li><li><strong>2.</strong> The middle has three on-site highlights, not speeches.</li><li><strong>3.</strong> The ending states time, place, and how to join.</li></ul>
-
-<ul><li>The first ten seconds give a measurable or visible result.</li><li>The middle has three on-site highlights, not speeches.</li><li>The ending states time, place, and how to join.</li></ul>
+- [ ] 1 measurable result appears in the first 10 seconds
+- [ ] 3 highlights come from people, action and space at 5-8 seconds each
+- [ ] Each highlight has live sound or a stand-alone interview line, not narration
+- [ ] Only 1 line of the official speech remains; 3 highlights run under 24 seconds
+- [ ] 1 item per closing frame covers time, place and how to join
+- [ ] A muted pass lets a newcomer answer 3 questions; failures are archived.
 
 ## Extend
 

@@ -42,27 +42,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task:For "You Have No Coverage", check three directions first.
+Task: fix "no coverage" by logging 1 dialogue scene by cut points and adding wides, mediums, inserts and reactions, then deliver a sheet with the usable angles per dialogue beat.
 
-Conclusion:Coverage fails when every shot is one size; add wide, close, and insert.
-
-<p><strong>Three causes</strong></p>
-<p>For "You Have No Coverage", check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Cause</th><th>Signal on set</th><th>Five-minute test</th></tr></thead><tbody><tr><td>Master only</td><td>One wide runs from start to finish; by the second line there is nothing to cut to</td><td>Split every dialogue beat into two angles</td></tr><tr><td>No inserts</td><td>Action detail lives only in performance and cannot be cut</td><td>Shoot hands, doors, cups, phone screens</td></tr><tr><td>No reactions</td><td>The cut only shows the speaker, never the listener</td><td>Add one reaction per exchange</td></tr></tbody></table></div>
-
-<p><strong>On-set diagnosis</strong></p>
-<ol><li>List every line as a cut point: who speaks, who listens, what the hands do.</li><li>Play the scene on a timeline and count usable angles per dialogue beat.</li><li>Write the gaps as a pickup list: missing wide, insert or reaction.</li></ol>
-
-<p><strong>Fix</strong></p>
-<p>Coverage is not more footage; it is one shot for each relationship, action and reaction the cut needs. Secure two angles per beat before chasing beauty.</p><ol><li>Shoot one wide per scene to hold positions and spatial relations.</li><li>Shoot two mediums per dialogue beat: one favoring the speaker, one the listener.</li><li>Add three inserts: hands, prop, environment; one action each.</li><li>Add one reaction per exchange with two seconds of handle before and after.</li><li>Shoot two clean seconds of tail and head for every transition.</li></ol>
-
-<p><strong>Boundary</strong></p>
-<p>This page only covers "You Have No Coverage"; it does not replace You Have No Lights, You Cannot Write a Script, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
-
-<p><strong>Alternative</strong></p>
-<p>If "For each action, shoot at least a wide, a medium, and a close-up" is not the main problem, start with "Add inserts: hands, feet, props, the gap in a door"; only upgrade after both hold.</p>
-
-<p><strong>60-second test</strong></p>
-<p>Run one 60-second test against check 1: Each action has a wide, a medium, and a close-up. If check 2 (Inserts cover hands, feet, props, and door gaps) does not change, do not add gear or budget.</p>
+Conclusion: check 3 causes first - master only, no insert, no reaction; shoot a wide, medium and close of each action and add 1 reaction per exchange. Coverage is not more shots; it is an alternative at every cut point.
 
 ## Conditions
 
@@ -74,13 +56,27 @@ Conclusion:Coverage fails when every shot is one size; add wide, close, and inse
 
 ## Do this
 
-<p>Add a wide, a close, an insert, and a reverse. Get at least two takes of each.</p>
-
-<ol><li>For each action, shoot at least a wide, a medium, and a close-up.</li><li>Add inserts: hands, feet, props, the gap in a door.</li><li>Leave three seconds of handle at the head and tail of every take.</li></ol>
+1. List 1 dialogue scene by line as cut points; mark speaker, listener and hand action.
+2. Shoot a wide, medium and close of each action, 3 angles in total.
+3. Add 3 inserts - hands, prop and door gap - with 1 action each.
+4. Add 1 reaction per exchange with 2 clean seconds before and after.
+5. Play 1 empty-timeline pass and count usable angles per dialogue beat.
+6. Leave 2 clean seconds on each side of a transition and check 3-second handles.
 
 ## Worked example
 
-Reproduce once with this page's object: For each action, shoot at least a wide, a medium, and a close-up" is not the main problem, start with "Add inserts: hands, feet, props, the gap in a door"
+Conditions: TVCN-written drill, not a client case or a field test. 1 dialogue scene is logged by line, each action has 3 sizes, 3 inserts and 1 reaction per exchange, with 3-second handles on each take.
+
+| Step | Input and action | Observable result |
+|---|---|---|
+| 1 | List cut points by line with 3 items: speaker, listener, hand action | All 3 items are filled; no line says only "talks" |
+| 2 | Shoot wide, medium and close of each action | 3 angles can be cut together, not 1 master throughout |
+| 3 | Add 3 inserts: hands, prop and door gap, 1 action each | Each insert advances information when cut in |
+| 4 | Add 1 reaction per exchange with 2 clean seconds each side | Listener changes visibly and both ends are clean |
+| 5 | Play 1 empty-timeline pass and count angles per beat | Every beat has 2 usable angles and 0 repeated close-ups |
+| 6 | Leave 2 clean seconds at each transition; check 3-second handles | The edit has alternatives without crossing the axis |
+
+Failure contrast: if 5 angles all show the speaker in step 5, the missing shot is the listener, not another angle; add 1 reaction and play once more. Do not repeat the wide: time stops advancing. Do not cross the line for coverage: the space flips.
 
 ## Decision table
 
@@ -98,17 +94,17 @@ Reproduce once with this page's object: For each action, shoot at least a wide, 
 
 ## Reusable output
 
-<a href="../../assets/templates/method-no-coverage-record.en.md" download>Download the You Have No Coverage work record (Markdown)</a>
-
-The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
+<a href="../../assets/templates/method-no-coverage-record.en.md" download>Download the no-coverage record template (Markdown)</a> Page-specific fields: 3 items per cut point, 3 sizes per action, 3 inserts, 1 reaction with 2-second handles per exchange, usable-angle count from 1 empty timeline, and 2-second transition handles. Record only observable facts, not "it feels short".
 
 ## Check
 
-<p>Acceptance is not "it feels better"; all four must be identifiable, playable and logged.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Log</th></tr></thead><tbody><tr><td>Angles per beat</td><td>Every beat has a usable wide and medium</td><td>Mark the timeline</td></tr><tr><td>Inserts</td><td>Each action detail has its own shot</td><td>Pickup list</td></tr><tr><td>Reactions</td><td>Every exchange has a listener reaction</td><td>Review dialogue block</td></tr><tr><td>Handles</td><td>Two clean seconds around each transition</td><td>Inspect tail/head</td></tr></tbody></table></div>
+- [ ] Every dialogue beat has 2 usable angles with a named wide and medium
+- [ ] Each action has 1 wide, 1 medium and 1 close
+- [ ] 3 inserts cover hands, prop and door gap as separate shots
+- [ ] Every exchange has 1 reaction with 2 clean seconds each side
+- [ ] Each transition has 2 clean seconds and each take a 3-second handle
+- [ ] Empty timeline shows 0 repeated close-ups; failures are archived.
 
-<ul><li>Each action has a wide, a medium, and a close-up.</li><li>Inserts cover hands, feet, props, and door gaps.</li><li>Every take has three seconds of handle and the edit has alternatives.</li></ul>
-
-<!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 8 minutes.</strong> This section does not repeat the method above. It adds three things: two conditions, a counterexample and a reusable model, so you can decide when to change the method.</p>
 ### Condition A: narrative scene
