@@ -42,6 +42,11 @@ sources:
   <img src="/images/diagrams/en/nd-filter.svg" alt="Structure diagram for ND Filter: Wide Open in Daylight.">
   <figcaption>Watch "At noon, f/2.8, ISO 100, start with a" and "If shutter is still above 1/50, add 3"; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="exposure-core">
+  <img src="/images/diagrams/en/exposure.svg" width="1280" height="720" alt="Comparison diagram of ND Filter: Wide Open in Daylight and The Exposure Triangle: Protect the Highlights First.">
+  <figcaption>Compare <a href="https://shoot.tvcn.org/en/article/exposure/">The Exposure Triangle: Protect the Highlights First</a>: check whether Five steps: lock frame rate and shutter, then verify An ND filter does not darken a picture here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

@@ -42,6 +42,11 @@ sources:
   <img src="/images/diagrams/en/midpoint-turn.svg" alt="Structure diagram for Midpoint Turn: Change the Method, Not the Goal.">
   <figcaption>Watch "Use one A4: old method on the left," and "Write three concrete actions per column that look"; judge whether the want can be said with one visible action.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="three-act-core">
+  <img src="/images/diagrams/en/three-act.svg" width="1280" height="720" alt="Comparison diagram of Midpoint Turn: Change the Method, Not the Goal and Three Acts: Put the Character Against a Wall.">
+  <figcaption>Compare <a href="https://story.tvcn.org/en/article/three-act/">Three Acts: Put the Character Against a Wall</a>: check whether Act one establishes goal and trigger, then verify The midpoint is not a plot twist here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

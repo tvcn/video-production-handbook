@@ -38,6 +38,11 @@ known_failures: "Water release, light colour, display colour and microphone plac
   <img src="/images/diagrams/en/case-food-composite.svg" width="1280" height="720" alt="Food-production decision diagram: side-backlight and a white card control dark sauce, a 45-degree camera places action on the left third, three actions fill 30 seconds, and separate sound is backed up twice.">
   <figcaption>Read the light setup and composition first, then the three-action timeline; test light before preparing food, time every batch and place the close microphone before rolling. Original TVCN teaching diagram, not a location photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="method-shoot-alone-core">
+  <img src="/images/diagrams/en/method-shoot-alone.svg" width="1280" height="720" alt="Comparison diagram of Food case: colour, freshness and thirty seconds and You Are Shooting Alone.">
+  <figcaption>Compare <a href="https://tvcn.org/en/article/method-shoot-alone/">You Are Shooting Alone</a>: check whether In the plan view, then verify Practise colour references here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Task and deliverables

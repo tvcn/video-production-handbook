@@ -41,6 +41,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/deep-multicam.svg" width="1280" height="720" alt="Decision map for Multicam: sync, coverage, blocking: conditions, three gates, same-condition comparison and acceptance.">
   <figcaption>Read from Multicam Sync: Timecode and a Camera Map on the left: set the input with The map shows what A, B, and C each cover with no duplicate size, act with All three angles align frame-accurately on the timeline, and accept with Each angle offers different information, so cuts have a reason. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="lens-distance-core">
+  <img src="/images/diagrams/en/lens-distance.svg" width="1280" height="720" alt="Comparison diagram of Multicam: sync, coverage, blocking and Focal Length: Decide How Close the Audience Stands.">
+  <figcaption>Compare <a href="https://shoot.tvcn.org/en/article/lens-distance/">Focal Length: Decide How Close the Audience Stands</a>: check whether The left setup uses a full-frame 50mm lens at 3 metres, then verify Multicam is not more cameras here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

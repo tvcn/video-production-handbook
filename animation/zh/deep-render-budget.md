@@ -40,6 +40,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/deep-render-budget.svg" width="1280" height="720" alt="渲染预算：先算，再渲 决策图：从条件经三道门槛到同条件对照与验收。">
   <figcaption>从左侧「渲染：采样与噪点」向右看：先用「50% 低采样下能看出噪点集中在灯光还是材质」定输入，再用「灯光采样和材质采样分开调整过」做动作，最后用「最终噪点来自具体一项，不是靠无脑拉高总采样」验收；任一门槛不成立就回到对应单页。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-motion-graphics-core">
+  <img src="/images/diagrams/zh/deep-motion-graphics.svg" width="1280" height="720" alt="渲染预算：先算，再渲与动效系统：从一条线到一套语法的对照示意图。">
+  <figcaption>对照<a href="https://animation.tvcn.org/article/deep-motion-graphics/">动效系统：从一条线到一套语法</a>：看“动效语法的四层 结构图：看各步之间的顺序与判断点 层级：谁先出现 路径：从哪到哪 时间：多久、何时停 停顿：让观众读完”，再回本页核“渲染时间不是最后才出现的问题”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

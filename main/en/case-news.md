@@ -35,6 +35,11 @@ source_kind: experience
   <img src="/images/diagrams/en/case-news.svg" alt="Structure diagram for News Case: Verify Before You Roll.">
   <figcaption>Watch "Format: ninety-second news feature" and "Crew: two (reporter + camera)"; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="method-ai-rights-core">
+  <img src="/images/diagrams/en/method-ai-rights.svg" width="1280" height="720" alt="Comparison diagram of News Case: Verify Before You Roll and AI Asset and Commercial-Rights Checks.">
+  <figcaption>Compare <a href="https://tvcn.org/en/article/method-ai-rights/">AI Asset and Commercial-Rights Checks</a>: check whether This is a process check, then verify A ninety-second news feature made in a six-hour window: verify s here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

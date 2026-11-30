@@ -40,6 +40,11 @@ known_failures: "Verbal needs can expand; contract, deposit, tax and rights rule
   <img src="/images/diagrams/en/method-first-client.svg" width="1280" height="720" alt="Five gates turn an idea into a project: Move on only when the current gate has inspectable evidence; Evidence at each gate protects the relationship; a stop condition pauses work.">
   <figcaption>Read evidence at each of five gates: brief, scope, payment, production and acceptance. When a stop condition fires, pause; never let the next gate paper over the previous gap. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="method-ai-rights-core">
+  <img src="/images/diagrams/en/method-ai-rights.svg" width="1280" height="720" alt="Comparison diagram of How to Get the First Client and AI Asset and Commercial-Rights Checks.">
+  <figcaption>Compare <a href="https://tvcn.org/en/article/method-ai-rights/">AI Asset and Commercial-Rights Checks</a>: check whether This is a process check, then verify Keep the first job to one scene here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Task and answer

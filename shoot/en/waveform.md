@@ -42,6 +42,11 @@ sources:
   <img src="/images/diagrams/en/waveform.svg" alt="Structure diagram for Waveform: Exposure You Can Measure.">
   <figcaption>Watch "Place the face between 55 and 65 IRE." and "Bring the sky or window below 95 IRE"; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="exposure-core">
+  <img src="/images/diagrams/en/exposure.svg" width="1280" height="720" alt="Comparison diagram of Waveform: Exposure You Can Measure and The Exposure Triangle: Protect the Highlights First.">
+  <figcaption>Compare <a href="https://shoot.tvcn.org/en/article/exposure/">The Exposure Triangle: Protect the Highlights First</a>: check whether Five steps: lock frame rate and shutter, then verify The waveform measures brightness, not beauty here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

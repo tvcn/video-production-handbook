@@ -35,6 +35,11 @@ source_kind: experience
   <img src="/images/diagrams/en/case-wedding.svg" alt="Structure diagram for Wedding Case: Vows Cannot Be Reshot.">
   <figcaption>Watch "Format: six-minute wedding film" and "Crew: two (two cameras + sound)"; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="case-vertical-series-composite-core">
+  <img src="/images/diagrams/en/case-vertical-series-composite.svg" width="1280" height="720" alt="Comparison diagram of Wedding Case: Vows Cannot Be Reshot and Vertical series case: twelve episodes in one room.">
+  <figcaption>Compare <a href="https://tvcn.org/en/article/case-vertical-series-composite/">Vertical series case: twelve episodes in one room</a>: check whether Each episode must alter control through a visible action before , then verify A six-minute wedding film with two cameras here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

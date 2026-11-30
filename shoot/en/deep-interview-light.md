@@ -39,6 +39,11 @@ sources:
   <img src="/images/diagrams/en/deep-interview-light.svg" alt="Check direction, ratio, fill and background. If the face and background are equally bright and there is no catchlight, the subject becomes a passport photo.">
   <figcaption>Check direction, ratio, fill and background. If the face and background are equally bright and there is no catchlight, the subject becomes a passport photo.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="exposure-core">
+  <img src="/images/diagrams/en/exposure.svg" width="1280" height="720" alt="Comparison diagram of Interview Lighting: Window, Single Lamp, Mixed Light and The Exposure Triangle: Protect the Highlights First.">
+  <figcaption>Compare <a href="https://shoot.tvcn.org/en/article/exposure/">The Exposure Triangle: Protect the Highlights First</a>: check whether Five steps: lock frame rate and shutter, then verify Interview lighting is not about brightening a face here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

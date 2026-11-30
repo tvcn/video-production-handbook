@@ -38,6 +38,11 @@ known_failures: "Event moments cannot be replayed and weather, spectators and at
   <img src="/images/diagrams/en/case-sports-composite.svg" width="1280" height="720" alt="It cannot be reshot; fix the positions: Start, ridge and turn each carry a job; the long lens only captures identifiable detail; Each clip traces to position, time, name and rights; if safety triggers, withdraw first.">
   <figcaption>Read start, ridge and turn as three fixed positions with separate jobs; the long lens only adds identifiable detail. If a clip cannot be traced to position, time, name and rights, or the safety line triggers, withdraw first. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="case-short-drama-composite-core">
+  <img src="/images/diagrams/en/case-short-drama-composite.svg" width="1280" height="720" alt="Comparison diagram of Sports case: unrepeatable moments, telephoto and safety and Short drama case: three days, one hook, one cost.">
+  <figcaption>Compare <a href="https://tvcn.org/en/article/case-short-drama-composite/">Short drama case: three days, one hook, one cost</a>: check whether One visible action must prove the conflict before vertical frami, then verify Turn unrepeatable sports moments into traceable here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Task and deliverables

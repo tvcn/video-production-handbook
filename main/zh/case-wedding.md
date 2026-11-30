@@ -33,6 +33,11 @@ source_kind: experience
   <img src="/images/diagrams/zh/case-wedding.svg" alt="婚礼案例：誓言不能补拍的结构示意图。">
   <figcaption>看“片型：6 分钟婚礼短片”和“团队：2 人（双机 + 收音）”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="case-vertical-series-composite-core">
+  <img src="/images/diagrams/zh/case-vertical-series-composite.svg" width="1280" height="720" alt="婚礼案例：誓言不能补拍与竖屏系列案例：同一场景拍十二集的对照示意图。">
+  <figcaption>对照<a href="https://tvcn.org/article/case-vertical-series-composite/">竖屏系列案例：同一场景拍十二集</a>：看“单集在一个可见动作后改变控制关系，四天按视觉阶段批拍 每集都有开场和结尾控制差”，再回本页核“一场 6 分钟婚礼片，两个机位、12 小时、低照度”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

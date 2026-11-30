@@ -40,6 +40,11 @@ sources:
   <img src="/images/diagrams/zh/sensor-size.svg" alt="传感器尺寸：画幅决定什么的结构示意图。">
   <figcaption>看“把把同一支镜头装到 M4/3、S35 和全画幅机身上，保持同一个半身构图”和“比较背景压缩、景深和暗部噪点，不要只看分辨率”两处，判断高光、肤色和声音有没有被同时保住。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="lens-distance-core">
+  <img src="/images/diagrams/zh/lens-distance.svg" width="1280" height="720" alt="传感器尺寸：画幅决定什么与焦距：先决定观众站多远的对照示意图。">
+  <figcaption>对照<a href="https://shoot.tvcn.org/article/lens-distance/">焦距：先决定观众站多远</a>：看“左侧为全画幅 50mm、机位 3 米的较远观看位置，右侧为 30mm、机位 1.8 米的近观看位置”，再回本页核“传感器尺寸改变的是视角、景深和低光，不是“电影感”本身”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

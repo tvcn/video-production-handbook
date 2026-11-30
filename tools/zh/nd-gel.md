@@ -35,6 +35,11 @@ source_kind: experience
   <img src="/images/diagrams/zh/nd-gel.svg" alt="灯光色纸：CTO、CTB、ND的结构示意图。">
   <figcaption>看“CTO 贴窗、CTB 贴灯拍一张看色温”和“ND 前后色温是否不变”两处，判断这张色纸该不该贴。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="buy-monitor-hdr-core">
+  <img src="/images/diagrams/zh/buy-monitor-hdr.svg" width="1280" height="720" alt="灯光色纸：CTO、CTB、ND与购买 HDR 监视器：把五种用途分开验收的对照示意图。">
+  <figcaption>对照<a href="https://tools.tvcn.org/article/buy-monitor-hdr/">购买 HDR 监视器：把五种用途分开验收</a>：看“峰值亮度高不能代替用途、信号、元数据、校准和预算 五门任一缺失，只记录缺口与复测时间，不按单一大数字下单”，再回本页核“灯光色纸先分清 CTO、CTB、ND：一个加暖、一个加冷、一个减亮”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
 

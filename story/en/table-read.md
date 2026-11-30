@@ -42,6 +42,11 @@ sources:
   <img src="/images/diagrams/en/table-read.svg" alt="Structure diagram for Table Read: Listen for Three Problems Only.">
   <figcaption>Watch "Use three sticky notes: blue for confusing, red" and "Discuss at most three notes per act; do"; judge whether the want can be said with one visible action.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="dialogue-core">
+  <img src="/images/diagrams/en/dialogue.svg" width="1280" height="720" alt="Comparison diagram of Table Read: Listen for Three Problems Only and Dialogue: Let Them Fight with Words, Not Explain.">
+  <figcaption>Compare <a href="https://story.tvcn.org/en/article/dialogue/">Dialogue: Let Them Fight with Words, Not Explain</a>: check whether Opposing wants sit on the left, then verify A table read tracks three problems only: unclear here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

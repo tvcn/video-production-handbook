@@ -40,6 +40,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/deep-rig-handoff.svg" width="1280" height="720" alt="Decision map for Rig handoff: from movable to deliverable: conditions, three gates, same-condition comparison and acceptance.">
   <figcaption>Read from Rigging: Make the Joints Turn on the left: set the input with Shoulder, elbow, and knee reach their limits without mesh collapse, act with Collapse was fixed with weights, not covered by extra bones, and accept with Ten-frame rotation playback shows no tearing or pinching. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-animation-qc-core">
+  <img src="/images/diagrams/en/deep-animation-qc.svg" width="1280" height="720" alt="Comparison diagram of Rig handoff: from movable to deliverable and Animation QC: from shot to asset.">
+  <figcaption>Compare <a href="https://animation.tvcn.org/en/article/deep-animation-qc/">Animation QC: from shot to asset</a>: check whether Lock versions, then verify A rig is delivered when extreme poses here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

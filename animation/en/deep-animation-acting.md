@@ -39,6 +39,11 @@ sources:
   <img src="/images/diagrams/en/deep-animation-acting.svg" alt="Check intention, anticipation, action and reaction. If the character only moves from A to B with no want, smooth motion is still mechanical.">
   <figcaption>Check intention, anticipation, action and reaction. If the character only moves from A to B with no want, smooth motion is still mechanical.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="2d-animation-core">
+  <img src="/images/diagrams/en/2d-animation.svg" width="1280" height="720" alt="Comparison diagram of Animation Acting: Give the Character an Intention and 2D Animation: Keyframes, Breakdowns, Loops.">
+  <figcaption>Compare <a href="https://animation.tvcn.org/en/article/2d-animation/">2D Animation: Keyframes, Breakdowns, Loops</a>: check whether Five key poses state the beginning, then verify A character that moves is not necessarily acting here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

@@ -41,6 +41,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/deep-loop-cycle-design.svg" width="1280" height="720" alt="Decision map for Loop design: walk, run and breathing: conditions, three gates, same-condition comparison and acceptance.">
   <figcaption>Read from Loop Cycle: Match the First and Last Frame on the left: set the input with First and last frames are the same pose in position and shape, act with Eight to twelve frames fill the middle at an even rhythm, and accept with Ten loops play with no hitch or stick at the seam. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="animation-walk-core">
+  <img src="/images/diagrams/en/animation-walk.svg" width="1280" height="720" alt="Comparison diagram of Loop design: walk, run and breathing and The Walk Cycle: The Foot Plant.">
+  <figcaption>Compare <a href="https://animation.tvcn.org/en/article/animation-walk/">The Walk Cycle: The Foot Plant</a>: check whether Contact, down, passing and up make a half-step, repeated left an, then verify A loop is not a matching first and last frame here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

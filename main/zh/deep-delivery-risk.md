@@ -39,6 +39,11 @@ sources:
   <img src="/images/diagrams/zh/deep-delivery-risk.svg" alt="看母版、规格、派生和回执是否分开；任何一段靠聊天记录补，交付就没有真正完成。">
   <figcaption>看母版、规格、派生和回执是否分开；任何一段靠聊天记录补，交付就没有真正完成。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="path-post-core">
+  <img src="/images/diagrams/zh/path-post.svg" width="1280" height="720" alt="交付风险：从母版到客户回执与剪辑、调色与声音的对照示意图。">
+  <figcaption>对照<a href="https://tvcn.org/article/path-post/">剪辑、调色与声音</a>：看“整理、组装、粗剪、声音、调色、QC 和交付七道门按顺序推进”，再回本页核“交付不是按导出键，是把唯一母版、平台规格、派生版本和客户回执串成一条可追踪的链”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

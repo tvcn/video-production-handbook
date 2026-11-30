@@ -41,6 +41,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/deep-compositing-2d3d.svg" width="1280" height="720" alt="Decision map for 2D/3D compositing: depth, edge and motion: conditions, three gates, same-condition comparison and acceptance.">
   <figcaption>Read from 2D Compositing: Separate Background, Character, Light on the left: set the input with Background, character, foreground, and light are separate layers with clear structure, act with Shadows live on their own layer, not baked into the character, and accept with Changing an action moves only the character layer; background and light stay. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-motion-graphics-core">
+  <img src="/images/diagrams/en/deep-motion-graphics.svg" width="1280" height="720" alt="Comparison diagram of 2D/3D compositing: depth, edge and motion and Motion Graphics Systems: From One Line to a Grammar.">
+  <figcaption>Compare <a href="https://animation.tvcn.org/en/article/deep-motion-graphics/">Motion Graphics Systems: From One Line to a Grammar</a>: check whether Four layers of motion grammar Structure diagram: follow the orde, then verify Compositing is not layering here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

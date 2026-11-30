@@ -39,6 +39,11 @@ sources:
   <img src="/images/diagrams/en/deep-motion-graphics.svg" alt="Check hierarchy, path, timing and pause. If everything moves and stops together, the audience remembers the noise, not the information.">
   <figcaption>Check hierarchy, path, timing and pause. If everything moves and stops together, the audience remembers the noise, not the information.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="animation-timing-core">
+  <img src="/images/diagrams/en/animation-timing.svg" width="1280" height="720" alt="Comparison diagram of Motion Graphics Systems: From One Line to a Grammar and Timing in Animation: The Weight Lives Between Two Keys.">
+  <figcaption>Compare <a href="https://animation.tvcn.org/en/article/animation-timing/">Timing in Animation: The Weight Lives Between Two Keys</a>: check whether Two timing tracks share the same distance and sampled frames, then verify Motion graphics is not making every line move here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

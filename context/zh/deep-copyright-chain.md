@@ -41,6 +41,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/deep-copyright-chain.svg" width="1280" height="720" alt="版权链：版权、合同、音乐 决策图：从条件经三道门槛到同条件对照与验收。">
   <figcaption>从左侧「copyright」向右看：先用「交付物有数量、时长、比例、语言」定输入，再用「修改轮次与超范围单价写明」做动作，最后用「验收标准与审片人唯一」验收；任一门槛不成立就回到对应单页。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="copyright-core">
+  <img src="/images/diagrams/zh/copyright.svg" width="1280" height="720" alt="版权链：版权、合同、音乐与版权核查：把地区、期限和证据写进发布决定的对照示意图。">
+  <figcaption>对照<a href="https://context.tvcn.org/article/copyright/">版权核查：把地区、期限和证据写进发布决定</a>：看“顶部固定地区、核查日期和发布用途”，再回本页核“版权不是一句“已授权””；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

@@ -40,6 +40,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/deep-sound-mix.svg" width="1280" height="720" alt="声音混音：对白、响度、拟音 决策图：从条件经三道门槛到同条件对照与验收。">
   <figcaption>从左侧「声音后期：从对白到终混的顺序」向右看：先用「整片积分响度落在平台目标附近，不是凭耳朵猜」定输入，再用「真峰值不超过 -1 dB，没有连续红区」做动作，最后用「对白仍然清楚，音乐和环境没有把动态压死」验收；任一门槛不成立就回到对应单页。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-dialogue-edit-core">
+  <img src="/images/diagrams/zh/deep-dialogue-edit.svg" width="1280" height="720" alt="声音混音：对白、响度、拟音与对白剪辑：让停顿说话的对照示意图。">
+  <figcaption>对照<a href="https://post.tvcn.org/article/deep-dialogue-edit/">对白剪辑：让停顿说话</a>：看“对白剪辑的四拍 结构图：看各步之间的顺序与判断点 信息：这一句给了什么 反应：听的人怎么变 呼吸：停顿放在哪 重叠：谁抢谁的话”，再回本页核“混音不是把声音调大”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

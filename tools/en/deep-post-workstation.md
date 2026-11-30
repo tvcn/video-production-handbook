@@ -40,6 +40,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/deep-post-workstation.svg" width="1280" height="720" alt="Decision map for Post workstation: NLE, proxies, nodes: conditions, three gates, same-condition comparison and acceptance.">
   <figcaption>Read from Choosing an NLE: Start With the Project on the left: set the input with One minute is cut in three apps from the same footage, act with Proxies, collaboration, subtitles, and export are compared, and accept with The choice follows the project's weakest need, not popularity. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="location-scout-core">
+  <img src="/images/diagrams/en/location-scout.svg" width="1280" height="720" alt="Comparison diagram of Post workstation: NLE, proxies, nodes and Location scouting: turn six conditions into evidence.">
+  <figcaption>Compare <a href="https://tools.tvcn.org/en/article/location-scout/">Location scouting: turn six conditions into evidence</a>: check whether Scouting verifies permission, then verify A workstation is not a spec sheet here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

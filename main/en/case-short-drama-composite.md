@@ -38,6 +38,11 @@ known_failures: "Platform controls change and horizontal cropping loses people; 
   <img src="/images/diagrams/en/case-short-drama-composite.svg" width="1280" height="720" alt="Goal in three seconds, cost in thirty: One visible action must prove the conflict before vertical framing and continuity are shot; Deliver only after hook, safe frame and continuity pass; repair the broken gate.">
   <figcaption>First prove the three-second goal and thirty-second cost with one visible action, then check the vertical safe frame and cross-episode state. Whichever of hook, frame or state breaks is the layer to repair. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="case-sports-composite-core">
+  <img src="/images/diagrams/en/case-sports-composite.svg" width="1280" height="720" alt="Comparison diagram of Short drama case: three days, one hook, one cost and Sports case: unrepeatable moments, telephoto and safety.">
+  <figcaption>Compare <a href="https://tvcn.org/en/article/case-sports-composite/">Sports case: unrepeatable moments, telephoto and safety</a>: check whether Start, ridge and turn each carry a job, then verify Turn twelve vertical episodes into an eight-step chain of rehear here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Task and deliverables

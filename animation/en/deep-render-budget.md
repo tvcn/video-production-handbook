@@ -40,6 +40,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/deep-render-budget.svg" width="1280" height="720" alt="Decision map for Render budget: count before you render: conditions, three gates, same-condition comparison and acceptance.">
   <figcaption>Read from Render: Samples and Noise on the left: set the input with A 50 percent low-sample pass shows whether noise comes from light or material, act with Light and material samples were adjusted separately, and accept with Final noise is traced to a specific source, not brute-forced. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-motion-graphics-core">
+  <img src="/images/diagrams/en/deep-motion-graphics.svg" width="1280" height="720" alt="Comparison diagram of Render budget: count before you render and Motion Graphics Systems: From One Line to a Grammar.">
+  <figcaption>Compare <a href="https://animation.tvcn.org/en/article/deep-motion-graphics/">Motion Graphics Systems: From One Line to a Grammar</a>: check whether Four layers of motion grammar Structure diagram: follow the orde, then verify Render time is not a final-stage surprise here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

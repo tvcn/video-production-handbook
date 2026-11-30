@@ -40,6 +40,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/deep-scene-engine.svg" width="1280" height="720" alt="场景发动机：欲望、障碍、转折 决策图：从条件经三道门槛到同条件对照与验收。">
   <figcaption>从左侧「场景序列：三场戏推一个变化」向右看：先用「三场各有一个变化，能用“从什么变成什么”说清」定输入，再用「每场结尾都改变了下一场的条件」做动作，最后用「删掉任意一场，段落会断，而不是只少一点热闹」验收；任一门槛不成立就回到对应单页。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-silent-scene-core">
+  <img src="/images/diagrams/zh/deep-silent-scene.svg" width="1280" height="720" alt="场景发动机：欲望、障碍、转折与无对白场景：不靠台词讲完一段的对照示意图。">
+  <figcaption>对照<a href="https://story.tvcn.org/article/deep-silent-scene/">无对白场景：不靠台词讲完一段</a>：看“无对白的四件事 结构图：看各步之间的顺序与判断点 欲望：他要一个具体结果 动作：他为此做一件事 障碍：有人或环境挡住 代价：他失”，再回本页核“场景不是信息交换，而是一个人想要东西、被挡住、被迫改变”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

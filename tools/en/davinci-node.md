@@ -38,6 +38,11 @@ source_kind: experience
   <img src="/images/diagrams/en/davinci-node.svg" alt="Structure diagram for DaVinci Nodes: Nodes Are Not Filters.">
   <figcaption>Watch "Build five nodes: exposure, white balance, contrast, look," and "Toggle each node and watch the change."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-lighting-safety-core">
+  <img src="/images/diagrams/en/deep-lighting-safety.svg" width="1280" height="720" alt="Comparison diagram of DaVinci Nodes: Nodes Are Not Filters and Lighting Safety: Power, Heat, Falls, Load.">
+  <figcaption>Compare <a href="https://tools.tvcn.org/en/article/deep-lighting-safety/">Lighting Safety: Power, Heat, Falls, Load</a>: check whether Four lighting safety calculations Structure diagram: follow the , then verify Nodes are not filter stacks here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
 

@@ -15,7 +15,7 @@ canonical_path: /article/anticipation/
 status: published
 diagram: /images/diagrams/zh/anticipation.svg
 diagram_alt: 预备动作：让观众先知道的结构示意图。
-diagram_caption: 看“动作前加 4 到 6 帧反向预备”和“身体先往后 5 厘米，再往前”两处，判断前景、中景、背景的速度差能不能在一次移动里看出来。
+diagram_caption: 看“动作前加 4 到 6 帧反向预备”和“身体先往后 5 厘米，再往前”两处，核对本页“预备动作让观众提前知道要发生什么”是否在同一次回放里成立；只说有变化不算通过。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -35,7 +35,7 @@ sources:
 <h2>图解</h2>
 <figure data-media-id="anticipation-core">
   <img src="/images/diagrams/zh/anticipation.svg" alt="预备动作：让观众先知道的结构示意图。">
-  <figcaption>看“动作前加 4 到 6 帧反向预备”和“身体先往后 5 厘米，再往前”两处，判断前景、中景、背景的速度差能不能在一次移动里看出来。</figcaption>
+  <figcaption>看“动作前加 4 到 6 帧反向预备”和“身体先往后 5 厘米，再往前”两处，核对本页“预备动作让观众提前知道要发生什么”是否在同一次回放里成立；只说有变化不算通过。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

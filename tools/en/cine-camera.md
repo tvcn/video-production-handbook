@@ -36,6 +36,11 @@ source_kind: experience
   <img src="/images/diagrams/en/cine-camera.svg" alt="Structure diagram for Cine Camera: Sensor, Mount, Codec.">
   <figcaption>Watch "record five minutes of 4K 60p on your own lens and card" and "feel the mount heat, then check rolling shutter and shadow noise"; judge whether this camera can carry your project.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="camera-choice-core">
+  <img src="/images/diagrams/en/camera-choice.svg" width="1280" height="720" alt="Comparison diagram of Cine Camera: Sensor, Mount, Codec and How to Choose a Camera: Constraints Before Brands.">
+  <figcaption>Compare <a href="https://tools.tvcn.org/en/article/camera-choice/">How to Choose a Camera: Constraints Before Brands</a>: check whether Delivery, duration, mobility, lenses, power, media and budget ar, then verify Cine cameras are sensor, mount, and codec first here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
 

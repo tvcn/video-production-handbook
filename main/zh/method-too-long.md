@@ -35,6 +35,11 @@ source_kind: experience
   <img src="/images/diagrams/zh/method-too-long.svg" alt="片子太长的结构示意图。">
   <figcaption>看“给每一场标“提供了什么新信息”，没有就删”和“合并功能相同的角色和场景”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="method-one-location-core">
+  <img src="/images/diagrams/zh/method-one-location.svg" width="1280" height="720" alt="片子太长与只有一个房间的对照示意图。">
+  <figcaption>对照<a href="https://tvcn.org/article/method-one-location/">只有一个房间</a>：看“先改变人物、物件、声音和镜头可观察状态，再考虑新增场景 每阶段至少改变一个可观察状态”，再回本页核“片子太长先找重复：同一个信息出现两次，就删掉较弱的那次”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

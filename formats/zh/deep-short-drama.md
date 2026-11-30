@@ -41,6 +41,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/deep-short-drama.svg" width="1280" height="720" alt="短剧：模板、拆解、剧本 决策图：从条件经三道门槛到同条件对照与验收。">
   <figcaption>从左侧「短剧模板：30 秒一个钩子」向右看：先用「0–5、5–35、35–60 三段各有一次新信息或新阻碍」定输入，再用「信息差在前五秒建立，观众知道谁不知道什么」做动作，最后用「结尾留的问题能在前一分钟找到依据」验收；任一门槛不成立就回到对应单页。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="vertical-drama-core">
+  <img src="/images/diagrams/zh/vertical-drama.svg" width="1280" height="720" alt="短剧：模板、拆解、剧本与竖屏短剧：把30秒双人戏做成一次关系翻转的对照示意图。">
+  <figcaption>对照<a href="https://formats.tvcn.org/article/vertical-drama/">竖屏短剧：把30秒双人戏做成一次关系翻转</a>：看“左侧竖屏把人脸放在上三分之一、手和道具放在下三分之一，并标出平台控件遮挡区”，再回本页核“短剧不是把长片剪短”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

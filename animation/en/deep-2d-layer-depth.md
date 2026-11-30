@@ -41,6 +41,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/deep-2d-layer-depth.svg" width="1280" height="720" alt="Decision map for 2D layer depth: from layers to final: conditions, three gates, same-condition comparison and acceptance.">
   <figcaption>Read from 2D Camera: Pan and Multiplane on the left: set the input with Far, mid, and near layers move at different speeds near 1:2:4, act with The character layer is separate and does not slide with the background, and accept with One pan shows near-fast, far-slow parallax. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="2d-animation-core">
+  <img src="/images/diagrams/en/2d-animation.svg" width="1280" height="720" alt="Comparison diagram of 2D layer depth: from layers to final and 2D Animation: Keyframes, Breakdowns, Loops.">
+  <figcaption>Compare <a href="https://animation.tvcn.org/en/article/2d-animation/">2D Animation: Keyframes, Breakdowns, Loops</a>: check whether Five key poses state the beginning, then verify 2D space is not drawn here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

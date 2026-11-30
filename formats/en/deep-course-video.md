@@ -39,6 +39,11 @@ sources:
   <img src="/images/diagrams/en/deep-course-video.svg" alt="Check whether goal, demonstration, practice and check all appear. A course that only talks lets the learner remember, not do.">
   <figcaption>Check whether goal, demonstration, practice and check all appear. A course that only talks lets the learner remember, not do.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="vertical-drama-core">
+  <img src="/images/diagrams/en/vertical-drama.svg" width="1280" height="720" alt="Comparison diagram of Course Video: Make Them Learn, Not Just Finish and Vertical Drama: Turn a 30-Second Two-Person Scene into One Relationship Turn.">
+  <figcaption>Compare <a href="https://formats.tvcn.org/en/article/vertical-drama/">Vertical Drama: Turn a 30-Second Two-Person Scene into One Relationship Turn</a>: check whether The vertical frame at left places the face in the upper third an, then verify A course video is not a spoken textbook here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

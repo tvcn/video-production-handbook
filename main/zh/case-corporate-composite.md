@@ -34,6 +34,11 @@ source_kind: experience
   <img src="/images/diagrams/zh/case-corporate-composite.svg" width="1280" height="720" alt="匿名复合案例主线图：同一个订单标识依次经过研发打样、工厂生产、质量检验和售后交付，每个部门连接一个可观察动作与一项证据；下方决策门决定按订单串联或返回补拍。">
   <figcaption>沿着订单标识从左向右看，判断四个部门是否在证明同一件事，而不是轮流介绍自己；再看下方决策门，交接物、动作或证据对不上时返回补拍，不靠旁白掩盖。图中为 TVCN 原创结构示意，不是客户现场。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="method-shoot-alone-core">
+  <img src="/images/diagrams/zh/method-shoot-alone.svg" width="1280" height="720" alt="企业案例：工厂与三个部门与一个人怎么拍的对照示意图。">
+  <figcaption>对照<a href="https://tvcn.org/article/method-shoot-alone/">一个人怎么拍</a>：看“左侧俯视机位图显示相机、监视器和独立录音设备保持固定，人物沿三个地面标记完成一个连续动作”，再回本页核“匿名复合复盘：把一个可核验的产品或订单作为主线”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 <p class="media-disclosure" data-case-media-note="1">案例说明：本页是匿名复合复盘，不对应单一客户、工厂或真实交付；没有现场照片。原页中的具体金额、停线时长、客户修改次数和成片效果不构成可核验事实，本文不再沿用。</p>

@@ -39,6 +39,11 @@ sources:
   <img src="/images/diagrams/zh/deep-interview-light.svg" alt="看“方向、比例、补光、背景”四步；如果脸和背景一样亮、眼神没有光点，人物就会被压成一张证件照。">
   <figcaption>看“方向、比例、补光、背景”四步；如果脸和背景一样亮、眼神没有光点，人物就会被压成一张证件照。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="exposure-core">
+  <img src="/images/diagrams/zh/exposure.svg" width="1280" height="720" alt="访谈布光：窗光、单灯与混合光与曝光三角：先把高光保住的对照示意图。">
+  <figcaption>对照<a href="https://shoot.tvcn.org/article/exposure/">曝光三角：先把高光保住</a>：看“五步曝光流程：锁定帧率与快门，测主体高光和暗部，按景深选光圈，用 ND 或补光控制反差，最后设置 ISO 并回放”，再回本页核“访谈布光不是把脸打亮，是让人敢说、让剪辑有反应”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

@@ -40,6 +40,11 @@ sources:
   <img src="/images/diagrams/zh/nd-filter.svg" alt="ND 滤镜：白天大光圈怎么拍的结构示意图。">
   <figcaption>看“正午、f/2.8、ISO 100，先用 6 档 ND”和“如如果快门仍高于 1/50，再加 3 档，直到回到目标快门”两处，判断高光、肤色和声音有没有被同时保住。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="exposure-core">
+  <img src="/images/diagrams/zh/exposure.svg" width="1280" height="720" alt="ND 滤镜：白天大光圈怎么拍与曝光三角：先把高光保住的对照示意图。">
+  <figcaption>对照<a href="https://shoot.tvcn.org/article/exposure/">曝光三角：先把高光保住</a>：看“五步曝光流程：锁定帧率与快门，测主体高光和暗部，按景深选光圈，用 ND 或补光控制反差，最后设置 ISO 并回放”，再回本页核“ND 滤镜不是压暗画面，是让白天也能开大光圈、保住景深”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

@@ -40,6 +40,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/deep-documentary.svg" width="1280" height="720" alt="纪录片：模板、拆解、伦理 决策图：从条件经三道门槛到同条件对照与验收。">
   <figcaption>从左侧「纪录模板：一个人、一件事、一个变化」向右看：先用「片中有一个人和一件正在做的事」定输入，再用「采访没有出现在最前面，先看到动作」做动作，最后用「有一个能看见的变化，不只是人物自己说。”」验收；任一门槛不成立就回到对应单页。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-course-video-core">
+  <img src="/images/diagrams/zh/deep-course-video.svg" width="1280" height="720" alt="纪录片：模板、拆解、伦理与课程视频：让观众学会，而不是看完的对照示意图。">
+  <figcaption>对照<a href="https://formats.tvcn.org/article/deep-course-video/">课程视频：让观众学会，而不是看完</a>：看“课程片的四步 结构图：看各步之间的顺序与判断点 目标：学员能做一个动作 示范：先做对”，再回本页核“纪录片不是把真实拍下来”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

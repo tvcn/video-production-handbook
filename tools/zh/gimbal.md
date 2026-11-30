@@ -35,6 +35,11 @@ source_kind: experience
   <img src="/images/diagrams/zh/gimbal.svg" alt="稳定器：平衡与步伐的结构示意图。">
   <figcaption>看“先调平三轴，开机看电机是否静音”和“走 10 米直线”两处，判断这个参数能不能对应到一个具体的拍摄问题。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-camera-maintenance-core">
+  <img src="/images/diagrams/zh/deep-camera-maintenance.svg" width="1280" height="720" alt="稳定器：平衡与步伐与器材维护：开机前、收工后与存放的对照示意图。">
+  <figcaption>对照<a href="https://tools.tvcn.org/article/deep-camera-maintenance/">器材维护：开机前、收工后与存放</a>：看“维护的三个时间点 结构图：看各步之间的顺序与判断点 开机前：卡口、传感器、电池 收工后：清洁、散热、归档 存放：防潮、半电、记录”，再回本页核“稳定器先调平再开机”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
 

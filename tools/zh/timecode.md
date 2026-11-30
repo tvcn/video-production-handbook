@@ -35,6 +35,11 @@ source_kind: experience
   <img src="/images/diagrams/zh/timecode.svg" alt="时间码：多机同步的结构示意图。">
   <figcaption>看“让录音机和摄影机对同一个时间码”和“拍 10 秒测试”两处，判断这个参数能不能对应到一个具体的拍摄问题。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-camera-maintenance-core">
+  <img src="/images/diagrams/zh/deep-camera-maintenance.svg" width="1280" height="720" alt="时间码：多机同步与器材维护：开机前、收工后与存放的对照示意图。">
+  <figcaption>对照<a href="https://tools.tvcn.org/article/deep-camera-maintenance/">器材维护：开机前、收工后与存放</a>：看“维护的三个时间点 结构图：看各步之间的顺序与判断点 开机前：卡口、传感器、电池 收工后：清洁、散热、归档 存放：防潮、半电、记录”，再回本页核“时间码让多机位和录音机在后期的第一分钟就对上”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
 

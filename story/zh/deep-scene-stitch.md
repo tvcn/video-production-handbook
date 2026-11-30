@@ -40,6 +40,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/deep-scene-stitch.svg" width="1280" height="720" alt="场景缝合：转场、插入、看板 决策图：从条件经三道门槛到同条件对照与验收。">
   <figcaption>从左侧「场与场之间：用动作接，不用字幕」向右看：先用「相邻两场至少有一个共同动作、物件或声音」定输入，再用「时间跳跃不靠字幕卡也能看懂」做动作，最后用「把字幕卡拿掉，观众仍能说出过了多久或到了哪里」验收；任一门槛不成立就回到对应单页。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-silent-scene-core">
+  <img src="/images/diagrams/zh/deep-silent-scene.svg" width="1280" height="720" alt="场景缝合：转场、插入、看板与无对白场景：不靠台词讲完一段的对照示意图。">
+  <figcaption>对照<a href="https://story.tvcn.org/article/deep-silent-scene/">无对白场景：不靠台词讲完一段</a>：看“无对白的四件事 结构图：看各步之间的顺序与判断点 欲望：他要一个具体结果 动作：他为此做一件事 障碍：有人或环境挡住 代价：他失”，再回本页核“场景之间不是靠转场特效接上，而是靠一个未完成的动作和下一场的第一个信息”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

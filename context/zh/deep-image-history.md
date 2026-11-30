@@ -42,6 +42,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/deep-image-history.svg" width="1280" height="720" alt="影像史：1839、1895、摄影史 决策图：从条件经三道门槛到同条件对照与验收。">
   <figcaption>从左侧「1839」向右看：先用「把 1839 的条件写成一行，能复述给下一个人」定输入，再用「只改一个变量，另一页的结果还能复现」做动作，最后用「失败现象能被记录成“条件—动作—结果”，不是一句感觉」验收；任一门槛不成立就回到对应单页。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="1895-core">
+  <img src="/images/diagrams/zh/1895.svg" width="1280" height="720" alt="影像史：1839、1895、摄影史与1895：把电影史变成可执行的制作检查的对照示意图。">
+  <figcaption>对照<a href="https://context.tvcn.org/article/1895/">1895：把电影史变成可执行的制作检查</a>：看“上方时间线从1895年前的影像实验经过1895年12月28日公开售票放映，走到之后的发行网络和今天的个人屏幕”，再回本页核“影像史不是年份表；1839、1895 和摄影史放在一起，才看得出“记录”如何变成“叙事””；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

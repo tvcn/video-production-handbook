@@ -15,7 +15,7 @@ canonical_path: /article/armature/
 status: published
 diagram: /images/diagrams/zh/armature.svg
 diagram_alt: 人偶骨架：能站住才能演的结构示意图。
-diagram_caption: 看“先让人偶站 10 秒不晃”和“再走 3 步不塌”两处，判断前景、中景、背景的速度差能不能在一次移动里看出来。
+diagram_caption: 看“先让人偶站 10 秒不晃”和“再走 3 步不塌”两处，核对本页“定格人偶先能站住、能走、能重复，再谈表演”是否在同一次回放里成立；只说有变化不算通过。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -36,7 +36,7 @@ sources:
 <h2>图解</h2>
 <figure data-media-id="armature-core">
   <img src="/images/diagrams/zh/armature.svg" alt="人偶骨架：能站住才能演的结构示意图。">
-  <figcaption>看“先让人偶站 10 秒不晃”和“再走 3 步不塌”两处，判断前景、中景、背景的速度差能不能在一次移动里看出来。</figcaption>
+  <figcaption>看“先让人偶站 10 秒不晃”和“再走 3 步不塌”两处，核对本页“定格人偶先能站住、能走、能重复，再谈表演”是否在同一次回放里成立；只说有变化不算通过。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

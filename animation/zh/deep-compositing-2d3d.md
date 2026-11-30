@@ -41,6 +41,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/deep-compositing-2d3d.svg" width="1280" height="720" alt="2D/3D 合成：深度、边缘与运动 决策图：从条件经三道门槛到同条件对照与验收。">
   <figcaption>从左侧「二维合成：背景、前景、光」向右看：先用「背景、角色、前景、光效四层分开，文件结构清楚」定输入，再用「影子在独立层，没有画死在角色身上」做动作，最后用「改角色动作时只动角色层，背景和光效不用重画」验收；任一门槛不成立就回到对应单页。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-motion-graphics-core">
+  <img src="/images/diagrams/zh/deep-motion-graphics.svg" width="1280" height="720" alt="2D/3D 合成：深度、边缘与运动与动效系统：从一条线到一套语法的对照示意图。">
+  <figcaption>对照<a href="https://animation.tvcn.org/article/deep-motion-graphics/">动效系统：从一条线到一套语法</a>：看“动效语法的四层 结构图：看各步之间的顺序与判断点 层级：谁先出现 路径：从哪到哪 时间：多久、何时停 停顿：让观众读完”，再回本页核“合成不是把两层叠在一起，而是让深度、边缘和运动方向同时说同一种空间”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

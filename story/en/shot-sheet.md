@@ -41,6 +41,11 @@ sources:
   <img src="/images/diagrams/en/shot-sheet.svg" alt="Structure diagram for Shot Sheet: Number, Framing, Action, Duration.">
   <figcaption>Watch "Fill shots 1, 3, and 5 first, each" and "Cut or split any shot over eight seconds"; judge whether the want can be said with one visible action.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="storyboard-core">
+  <img src="/images/diagrams/en/storyboard.svg" width="1280" height="720" alt="Comparison diagram of Shot Sheet: Number, Framing, Action, Duration and The Shot Sheet: Turn One Line into Eight Shootable Shots.">
+  <figcaption>Compare <a href="https://story.tvcn.org/en/article/storyboard/">The Shot Sheet: Turn One Line into Eight Shootable Shots</a>: check whether One sentence becomes eight panels for space, then verify Four columns are enough: number, framing, action, duration here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

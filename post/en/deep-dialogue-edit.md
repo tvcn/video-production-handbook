@@ -39,6 +39,11 @@ sources:
   <img src="/images/diagrams/en/deep-dialogue-edit.svg" alt="Check information, reaction, breath and overlap. If every line is cut clean, the characters sound like they are reading, not talking.">
   <figcaption>Check information, reaction, breath and overlap. If every line is cut clean, the characters sound like they are reading, not talking.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="edit-pacing-core">
+  <img src="/images/diagrams/en/edit-pacing.svg" width="1280" height="720" alt="Comparison diagram of Dialogue Editing: Let the Pause Speak and Pacing Is Not Speed; It Is When They Want the Next Line.">
+  <figcaption>Compare <a href="https://post.tvcn.org/en/article/edit-pacing/">Pacing Is Not Speed; It Is When They Want the Next Line</a>: check whether Label every shot as question, answer and new question, then verify Dialogue editing is not smoothing audio here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

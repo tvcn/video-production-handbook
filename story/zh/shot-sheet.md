@@ -39,6 +39,11 @@ sources:
   <img src="/images/diagrams/zh/shot-sheet.svg" alt="镜头表：镜号、景别、动作、时长的结构示意图。">
   <figcaption>看“先填第 1、3、5 镜，每镜写一个动词和一个秒数”和“某镜超过 8 秒或没有动作，就删掉或拆成两镜”两处，判断人物想要的東西能不能用一个动作说出来。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="storyboard-core">
+  <img src="/images/diagrams/zh/storyboard.svg" width="1280" height="720" alt="镜头表：镜号、景别、动作、时长与分镜表：把一句话拆成 8 个能拍的镜头的对照示意图。">
+  <figcaption>对照<a href="https://story.tvcn.org/article/storyboard/">分镜表：把一句话拆成 8 个能拍的镜头</a>：看“一句话故事展开为八格：空间、目标、阻碍、反应、行动、代价、余波和收束”，再回本页核“镜头表四列就够：镜号、景别、动作、时长”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

@@ -15,7 +15,7 @@ canonical_path: /article/animatic-pipeline/
 status: published
 diagram: /images/diagrams/zh/animatic-pipeline.svg
 diagram_alt: Animatic：配音、定时、改镜头的结构示意图。
-diagram_caption: 看“先录配音，按真实语速定时”和“每镜写秒数，总时长控制在目标 110%”两处，判断前景、中景、背景的速度差能不能在一次移动里看出来。
+diagram_caption: 看“先录配音，按真实语速定时”和“每镜写秒数，总时长控制在目标 110%”两处，核对本页“Animatic 先放配音、定每条时长、再改分镜”是否在同一次回放里成立；只说有变化不算通过。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -38,7 +38,12 @@ sources:
 <h2>图解</h2>
 <figure data-media-id="animatic-pipeline-core">
   <img src="/images/diagrams/zh/animatic-pipeline.svg" alt="Animatic：配音、定时、改镜头的结构示意图。">
-  <figcaption>看“先录配音，按真实语速定时”和“每镜写秒数，总时长控制在目标 110%”两处，判断前景、中景、背景的速度差能不能在一次移动里看出来。</figcaption>
+  <figcaption>看“先录配音，按真实语速定时”和“每镜写秒数，总时长控制在目标 110%”两处，核对本页“Animatic 先放配音、定每条时长、再改分镜”是否在同一次回放里成立；只说有变化不算通过。</figcaption>
+</figure>
+
+<figure class="article-diagram" data-media-id="method-ai-uncanny-core">
+  <img src="/images/diagrams/zh/method-ai-uncanny.svg" width="1280" height="720" alt="Animatic：配音、定时、改镜头与AI 不自然感诊断的对照示意图。">
+  <figcaption>对照<a href="https://tvcn.org/article/method-ai-uncanny/">AI 不自然感诊断</a>：看“脸、手、动作、声音、节奏分别定位，再选择重生成、修补或改镜头 没有时间和现象记录，就无法判断该重生成、修补还是改镜头”，再回本页核“Animatic 先放配音、定每条时长、再改分镜”；两处对不上就回到原始记录。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

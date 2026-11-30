@@ -41,6 +41,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/deep-food-tabletop.svg" width="1280" height="720" alt="美食桌面：模板、结构、拆解 决策图：从条件经三道门槛到同条件对照与验收。">
   <figcaption>从左侧「美食桌面模板：一张表拍完」向右看：先用「一张表拍完 的条件写成一行，能复述给下一个人」定输入，再用「只改一个变量，另一页的结果还能复现」做动作，最后用「失败现象能被记录成“条件—动作—结果”，不是一句感觉」验收；任一门槛不成立就回到对应单页。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-real-estate-video-core">
+  <img src="/images/diagrams/zh/deep-real-estate-video.svg" width="1280" height="720" alt="美食桌面：模板、结构、拆解与房产空间：把户型拍成动线的对照示意图。">
+  <figcaption>对照<a href="https://formats.tvcn.org/article/deep-real-estate-video/">房产空间：把户型拍成动线</a>：看“房产动线的四段 结构图：看各步之间的顺序与判断点 入口：第一眼看见什么 动线：人怎么走 功能：每个空间做什么 决定：看完想不想住”，再回本页核“美食片不是食物特写合集”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

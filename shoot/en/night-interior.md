@@ -41,6 +41,11 @@ sources:
   <img src="/images/diagrams/en/night-interior.svg" alt="Structure diagram for Night Interior: One Practical Can Carry a Room.">
   <figcaption>Watch "Let a practical lamp or wall sconce motivate" and "Add a small light at 45 degrees to"; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-low-light-core">
+  <img src="/images/diagrams/en/deep-low-light.svg" width="1280" height="720" alt="Comparison diagram of Night Interior: One Practical Can Carry a Room and Low-Light Shooting: Noise, Shutter, Practicals.">
+  <figcaption>Compare <a href="https://shoot.tvcn.org/en/article/deep-low-light/">Low-Light Shooting: Noise, Shutter, Practicals</a>: check whether Four steps in low light Structure diagram: follow the order and , then verify Find a practical light the room can believe here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

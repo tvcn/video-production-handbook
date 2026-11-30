@@ -42,6 +42,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/deep-image-history.svg" width="1280" height="720" alt="Decision map for Image history: 1839, 1895, photography: conditions, three gates, same-condition comparison and acceptance.">
   <figcaption>Read from 1839 on the left: set the input with The condition from 1839 fits on one line and can be repeated by someone else, act with Only one variable changes and the other page's result still reproduces, and accept with A failure is recorded as condition, action and result, not a feeling. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="1895-core">
+  <img src="/images/diagrams/en/1895.svg" width="1280" height="720" alt="Comparison diagram of Image history: 1839, 1895, photography and 1895: Turn Film History into a Production Check.">
+  <figcaption>Compare <a href="https://context.tvcn.org/en/article/1895/">1895: Turn Film History into a Production Check</a>: check whether The upper timeline moves from pre-1895 moving-image experiments , then verify Image history is not a year list here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

@@ -42,6 +42,11 @@ sources:
   <img src="/images/diagrams/en/music-editing.svg" alt="Structure diagram for Music Editing: Let the Music Follow the Action.">
   <figcaption>Watch "Mark action points: door opens, turn, sit down." and "Bring music in at the first point, change"; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="cutting-points-core">
+  <img src="/images/diagrams/en/cutting-points.svg" width="1280" height="720" alt="Comparison diagram of Music Editing: Let the Music Follow the Action and Cut Points: Hand Off Information, Action, Eye Line and Sound.">
+  <figcaption>Compare <a href="https://post.tvcn.org/en/article/cutting-points/">Cut Points: Hand Off Information, Action, Eye Line and Sound</a>: check whether Four checks cover information, action, eye line and sound, then verify Music does not run wall to wall here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

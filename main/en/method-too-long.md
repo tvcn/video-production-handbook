@@ -37,6 +37,11 @@ source_kind: experience
   <img src="/images/diagrams/en/method-too-long.svg" alt="Structure diagram for The Film Is Too Long.">
   <figcaption>Watch "Label what new information each scene provides; cut" and "Merge characters and locations that do the same"; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="method-one-location-core">
+  <img src="/images/diagrams/en/method-one-location.svg" width="1280" height="720" alt="Comparison diagram of The Film Is Too Long and You Only Have One Room.">
+  <figcaption>Compare <a href="https://tvcn.org/en/article/method-one-location/">You Only Have One Room</a>: check whether Change people, then verify Find repetition: if one idea appears twice here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

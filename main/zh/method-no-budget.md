@@ -39,6 +39,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/method-no-budget.svg" alt="预算为零的结构示意图。">
   <figcaption>看“把剧本的场景数压到一到两个，人物压到一到两个”和“用自然光、现有房间、手机或借来的机器拍完”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-budget-control-core">
+  <img src="/images/diagrams/zh/deep-budget-control.svg" width="1280" height="720" alt="预算为零与预算控制：报价、预留与超支的对照示意图。">
+  <figcaption>对照<a href="https://tvcn.org/article/deep-budget-control/">预算控制：报价、预留与超支</a>：看“预算控制的三道闸 结构图：看各步之间的顺序与判断点 报价：把变量写成单价 预留：先留 15% 再排期 回款：按里程碑收款”，再回本页核“零预算先砍场面，不砍结构”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

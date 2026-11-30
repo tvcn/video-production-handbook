@@ -39,6 +39,11 @@ sources:
   <img src="/images/diagrams/zh/deep-remote-review.svg" alt="看“版本、标注、汇总、回批”四段是否闭合；任何一段靠语音补，远程审片就会变成无限返工。">
   <figcaption>看“版本、标注、汇总、回批”四段是否闭合；任何一段靠语音补，远程审片就会变成无限返工。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="edit-pacing-core">
+  <img src="/images/diagrams/zh/edit-pacing.svg" width="1280" height="720" alt="远程审片：版本、标注与回批与节奏不是快，是观众什么时候想听下一句的对照示意图。">
+  <figcaption>对照<a href="https://post.tvcn.org/article/edit-pacing/">节奏不是快，是观众什么时候想听下一句</a>：看“每镜按问题、回答和新问题标注”，再回本页核“远程审片不是发一个链接，是让版本、时间码、标注和回批都能被追踪”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

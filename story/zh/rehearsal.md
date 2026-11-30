@@ -39,6 +39,11 @@ sources:
   <img src="/images/diagrams/zh/rehearsal.svg" alt="排练：先走位，再给台词的结构示意图。">
   <figcaption>看“前 20 分钟只走位，用胶带标门口、椅子和摄影机”和“演员不带台词走三遍，只走动作和停顿”两处，判断人物想要的東西能不能用一个动作说出来。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-performance-direction-core">
+  <img src="/images/diagrams/zh/deep-performance-direction.svg" width="1280" height="720" alt="排练：先走位，再给台词与表演指导：排练、给笔记、尺度的对照示意图。">
+  <figcaption>对照<a href="https://story.tvcn.org/article/deep-performance-direction/">表演指导：排练、给笔记、尺度</a>：看“四步流程：先写目标与阻碍，再无声走位，然后每次只给一条可执行笔记，最后在同机位、同灯光和同道具状态下回放，决定保留或撤销”，再回本页核“排练先走位，台词可以拿在手上”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

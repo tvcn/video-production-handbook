@@ -39,6 +39,11 @@ sources:
   <img src="/images/diagrams/zh/midpoint-turn.svg" alt="中点转向：换方法，不换目标的结构示意图。">
   <figcaption>看“写一张 A4：左栏旧办法，右栏新办法，目标那一行不变”和“两栏各写三个具体动作，能在画面上看出区别”两处，判断人物想要的東西能不能用一个动作说出来。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="three-act-core">
+  <img src="/images/diagrams/zh/three-act.svg" width="1280" height="720" alt="中点转向：换方法，不换目标与三幕片的骨架：把人物往墙上逼的对照示意图。">
+  <figcaption>对照<a href="https://story.tvcn.org/article/three-act/">三幕片的骨架：把人物往墙上逼</a>：看“第一幕建立目标与触发，第二幕加压、尝试、失败并改变方法，第三幕用既有选择兑现后果”，再回本页核“中点不是反转剧情，而是人物换一种办法去要同一个东西”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

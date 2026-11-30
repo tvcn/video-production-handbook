@@ -37,6 +37,11 @@ source_kind: experience
   <img src="/images/diagrams/en/gimbal.svg" alt="Structure diagram for Gimbal: Balance Before Power.">
   <figcaption>Watch "Balance all three axes and listen for motor" and "Walk a ten-meter straight line."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-camera-maintenance-core">
+  <img src="/images/diagrams/en/deep-camera-maintenance.svg" width="1280" height="720" alt="Comparison diagram of Gimbal: Balance Before Power and Gear Maintenance: Before Call, After Wrap, In Storage.">
+  <figcaption>Compare <a href="https://tools.tvcn.org/en/article/deep-camera-maintenance/">Gear Maintenance: Before Call, After Wrap, In Storage</a>: check whether Three maintenance moments Structure diagram: follow the order an, then verify Balance the gimbal before powering up here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
 

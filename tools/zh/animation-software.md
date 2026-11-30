@@ -35,6 +35,11 @@ source_kind: experience
   <img src="/images/diagrams/zh/animation-software.svg" alt="动画软件：2D、3D、定格的结构示意图。">
   <figcaption>看“用同一段 5 秒动作，在 2D、3D、定格各做一版”和“看哪条流程最快出可看结果”两处，判断这个参数能不能对应到一个具体的拍摄问题。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="3d-pipeline-core">
+  <img src="/images/diagrams/zh/3d-pipeline.svg" width="1280" height="720" alt="动画软件：2D、3D、定格与3D 动画管线：从 blockout 到渲染的对照示意图。">
+  <figcaption>对照<a href="https://animation.tvcn.org/article/3d-pipeline/">3D 动画管线：从 blockout 到渲染</a>：看“镜头依次通过 blockout、layout、资产与绑定、animation、灯光与渲染五道门”，再回本页核“动画软件按工序选：2D 看绘图和合成，3D 看绑定和渲染，定格看拍摄控制”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
 

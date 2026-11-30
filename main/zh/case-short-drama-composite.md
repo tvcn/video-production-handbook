@@ -38,6 +38,11 @@ known_failures: "平台控件会变化，横屏素材裁切会损失人物；戏
   <img src="/images/diagrams/zh/case-short-drama-composite.svg" width="1280" height="720" alt="三秒目标，三十秒代价：用同一可见动作证明冲突，再按竖屏安全区和跨集状态拍摄；钩子、安全框和状态三层都通过才交付；哪层断裂就补哪层。">
   <figcaption>先用同一个可见动作确认三秒目标和三十秒代价，再检查竖屏安全框与跨集状态；钩子、安全框、状态哪层断裂就补哪层。图中为 TVCN 原创教学示意，不是实拍或产品实测。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="case-sports-composite-core">
+  <img src="/images/diagrams/zh/case-sports-composite.svg" width="1280" height="720" alt="短剧案例：三天的钩子与代价与运动案例：不可重拍时刻、长焦与安全边界的对照示意图。">
+  <figcaption>对照<a href="https://tvcn.org/article/case-sports-composite/">运动案例：不可重拍时刻、长焦与安全边界</a>：看“起点、山脊和转弯分别承担叙事，长焦只负责可识别细节 素材必须能回到点位、时间、姓名与权利记录”，再回本页核“用竖屏安全框、单一戏点、连续性照片和低成本替代，把 12 集短剧拆成可排练、可补拍、可验收的八步链”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 任务与交付

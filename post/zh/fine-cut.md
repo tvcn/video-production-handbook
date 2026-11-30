@@ -40,6 +40,11 @@ sources:
   <img src="/images/diagrams/zh/fine-cut.svg" alt="细剪：把粗剪的毛边修掉的结构示意图。">
   <figcaption>看“每场找三个毛边：切点早半帧、呼吸重叠、空镜多一秒”和“只修这三类，不加新镜头”两处，判断剪掉一个镜头后，节奏是更快还是更乱。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-dialogue-edit-core">
+  <img src="/images/diagrams/zh/deep-dialogue-edit.svg" width="1280" height="720" alt="细剪：把粗剪的毛边修掉与对白剪辑：让停顿说话的对照示意图。">
+  <figcaption>对照<a href="https://post.tvcn.org/article/deep-dialogue-edit/">对白剪辑：让停顿说话</a>：看“对白剪辑的四拍 结构图：看各步之间的顺序与判断点 信息：这一句给了什么 反应：听的人怎么变 呼吸：停顿放在哪 重叠：谁抢谁的话”，再回本页核“细剪不是加特效，是把每个切换、每句呼吸、每个多余半秒修顺”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

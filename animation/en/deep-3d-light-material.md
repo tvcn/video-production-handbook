@@ -40,6 +40,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/deep-3d-light-material.svg" width="1280" height="720" alt="Decision map for 3D light and material: one variable at a time: conditions, three gates, same-condition comparison and acceptance.">
   <figcaption>Read from 3D Lighting: Three Points and HDRI on the left: set the input with With HDRI off, the key already defines form, act with Fill and rim do their jobs without flattening the key, and accept with HDRI stays at 20 to 30 percent and does not take over. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="3d-pipeline-core">
+  <img src="/images/diagrams/en/3d-pipeline.svg" width="1280" height="720" alt="Comparison diagram of 3D light and material: one variable at a time and The 3D Pipeline: Blockout to Render.">
+  <figcaption>Compare <a href="https://animation.tvcn.org/en/article/3d-pipeline/">The 3D Pipeline: Blockout to Render</a>: check whether A shot passes blockout, then verify Light and material disguise each other here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

@@ -43,6 +43,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/primary-correction.svg" alt="一级校正：曝光与白平衡的结构示意图。">
   <figcaption>看“先拍灰卡或色卡，黑位压到 0 到 5，白位不超过 100”和“同场镜头逐条对齐曝光和白平衡，再看肤色线”两处，判断剪掉一个镜头后，节奏是更快还是更乱。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="color-core">
+  <img src="/images/diagrams/zh/color.svg" width="1280" height="720" alt="一级校正：曝光与白平衡与调色：先统一，再风格的对照示意图。">
+  <figcaption>对照<a href="https://post.tvcn.org/article/color/">调色：先统一，再风格</a>：看“先确认输入、工作、显示和交付空间，再用灰卡区域区分偏色和亮度”，再回本页核“一级校正先解决曝光和白平衡，别用风格掩盖技术问题”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

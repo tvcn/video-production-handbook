@@ -35,6 +35,11 @@ source_kind: experience
   <img src="/images/diagrams/zh/field-monitor.svg" alt="监视器：亮度、波形、LUT的结构示意图。">
   <figcaption>看“户外调到 800 nits 能不能看清”和“灰卡波形与肤色是否一致”两处，判断这块屏幕能不能用来做曝光决定。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="buy-monitor-hdr-core">
+  <img src="/images/diagrams/zh/buy-monitor-hdr.svg" width="1280" height="720" alt="监视器：亮度、波形、LUT与购买 HDR 监视器：把五种用途分开验收的对照示意图。">
+  <figcaption>对照<a href="https://tools.tvcn.org/article/buy-monitor-hdr/">购买 HDR 监视器：把五种用途分开验收</a>：看“峰值亮度高不能代替用途、信号、元数据、校准和预算 五门任一缺失，只记录缺口与复测时间，不按单一大数字下单”，再回本页核“现场监视器先看亮度、波形和 LUT”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
 

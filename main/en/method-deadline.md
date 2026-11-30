@@ -42,6 +42,11 @@ sources:
   <img src="/images/diagrams/en/method-deadline.svg" alt="Structure diagram for There Is No Time.">
   <figcaption>Watch "Split the shot list into must-have and nice-to-have;" and "Merge locations and camera setups to cut moves."; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="method-one-location-core">
+  <img src="/images/diagrams/en/method-one-location.svg" width="1280" height="720" alt="Comparison diagram of There Is No Time and You Only Have One Room.">
+  <figcaption>Compare <a href="https://tvcn.org/en/article/method-one-location/">You Only Have One Room</a>: check whether Change people, then verify Cut shots and locations, not sound or backup here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

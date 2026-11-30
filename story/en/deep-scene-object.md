@@ -39,6 +39,11 @@ sources:
   <img src="/images/diagrams/en/deep-scene-object.svg" alt="Check whether the prop is actively used, whether it changes and whether it remains at the end. Only a used prop carries story; a decorative one does not.">
   <figcaption>Check whether the prop is actively used, whether it changes and whether it remains at the end. Only a used prop carries story; a decorative one does not.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="character-arc-core">
+  <img src="/images/diagrams/en/character-arc.svg" width="1280" height="720" alt="Comparison diagram of Object Storytelling: Let a Prop Carry the Line and Character Arc: Not Better, Different Choices.">
+  <figcaption>Compare <a href="https://story.tvcn.org/en/article/character-arc/">Character Arc: Not Better, Different Choices</a>: check whether Under the same pressure to open on time, then verify A prop is not background here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

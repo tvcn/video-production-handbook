@@ -40,6 +40,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/deep-structure-turn.svg" width="1280" height="720" alt="结构转折：中点、结尾、格式 决策图：从条件经三道门槛到同条件对照与验收。">
   <figcaption>从左侧「中点转向：换方法，不换目标」向右看：先用「中点前后目标那一行完全一样，没有偷偷换目标」定输入，再用「左右两栏各有三个可拍动作，方法差异看得见」做动作，最后用「观众不看台词也能说出他换了什么办法」验收；任一门槛不成立就回到对应单页。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="conflict-core">
+  <img src="/images/diagrams/zh/conflict.svg" width="1280" height="720" alt="结构转折：中点、结尾、格式与冲突：两个人都得有道理的对照示意图。">
+  <figcaption>对照<a href="https://story.tvcn.org/article/conflict/">冲突：两个人都得有道理</a>：看“双方目标被同一阻力挡住，选项逐轮减少，后果升级，最后由选择兑现代价”，再回本页核“结构不是三幕模板，而是中点把方向翻一次、结尾把选择付一次代价”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

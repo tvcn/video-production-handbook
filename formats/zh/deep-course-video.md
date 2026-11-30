@@ -39,6 +39,11 @@ sources:
   <img src="/images/diagrams/zh/deep-course-video.svg" alt="看“目标、示范、练习、验收”四步是否都在片子里；只讲不练的课程，学员只能记住，不能学会。">
   <figcaption>看“目标、示范、练习、验收”四步是否都在片子里；只讲不练的课程，学员只能记住，不能学会。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="vertical-drama-core">
+  <img src="/images/diagrams/zh/vertical-drama.svg" width="1280" height="720" alt="课程视频：让观众学会，而不是看完与竖屏短剧：把30秒双人戏做成一次关系翻转的对照示意图。">
+  <figcaption>对照<a href="https://formats.tvcn.org/article/vertical-drama/">竖屏短剧：把30秒双人戏做成一次关系翻转</a>：看“左侧竖屏把人脸放在上三分之一、手和道具放在下三分之一，并标出平台控件遮挡区”，再回本页核“课程片不是把知识念完，是设计一次能力变化”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

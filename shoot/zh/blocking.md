@@ -41,6 +41,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/blocking.svg" alt="走位：让人用身体说话的结构示意图。">
   <figcaption>看“在地上标出门、椅子和摄影机的准确位置”和“让演员从门走到椅子，在镜头前停两秒，不拿台词”两处，判断高光、肤色和声音有没有被同时保住。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-interview-light-core">
+  <img src="/images/diagrams/zh/deep-interview-light.svg" width="1280" height="720" alt="走位：让人用身体说话与访谈布光：窗光、单灯与混合光的对照示意图。">
+  <figcaption>对照<a href="https://shoot.tvcn.org/article/deep-interview-light/">访谈布光：窗光、单灯与混合光</a>：看“访谈布光的四步 结构图：看各步之间的顺序与判断点 方向：先让窗/主灯有角度 比例：脸与背景差 2 档 补光：只补暗部”，再回本页核“走位不是把演员摆好看，而是让身体在空间里做出关系：谁靠近、谁退、谁挡住谁”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

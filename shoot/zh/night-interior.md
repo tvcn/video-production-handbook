@@ -39,6 +39,11 @@ sources:
   <img src="/images/diagrams/zh/night-interior.svg" alt="夜景内景：一盏 practical 怎么撑的结构示意图。">
   <figcaption>看“让画面里的一盏实际灯或壁灯当动机光，真的亮着”和“人脸 45 度补一盏小灯，只给眼神光和鼻侧形状”两处，判断高光、肤色和声音有没有被同时保住。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-low-light-core">
+  <img src="/images/diagrams/zh/deep-low-light.svg" width="1280" height="720" alt="夜景内景：一盏 practical 怎么撑与低照度拍摄：噪点、快门与实用光的对照示意图。">
+  <figcaption>对照<a href="https://shoot.tvcn.org/article/deep-low-light/">低照度拍摄：噪点、快门与实用光</a>：看“低照度的四步 结构图：看各步之间的顺序与判断点 基准：先保高光 实用光：让画面里的灯工作 补光：只补脸/动作 测试：拍 10 秒”，再回本页核“夜景内景先找画面里能信的实用光，再用一盏小灯补人脸，别把整间房打平”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

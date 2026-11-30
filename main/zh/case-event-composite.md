@@ -38,6 +38,11 @@ known_failures: "议程变更、场地视线、灯光色温、无线环境和存
   <img src="/images/diagrams/zh/case-event-composite.svg" width="1280" height="720" alt="四环节议程与三机位分工图：A 机全程全景，B 机跟主宾，C 机拍反应；双录音与双副本在收工前验收。">
   <figcaption>先看上方四个时段，再看 A/B/C 三条职责；据此为不可重复环节保留连续全景，并先完成双录音和双副本。图中为 TVCN 原创教学示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="case-music-performance-composite-core">
+  <img src="/images/diagrams/zh/case-music-performance-composite.svg" width="1280" height="720" alt="活动案例：一晚四个环节与音乐表演案例：先过授权门，再同步声音与画面的对照示意图。">
+  <figcaption>对照<a href="https://tvcn.org/article/case-music-performance-composite/">音乐表演案例：先过授权门，再同步声音与画面</a>：看“歌曲、录音和场地允许后，三机位与独立声音共用同一播放时基 先确认公开播放，再拍”，再回本页核“把四环节晚宴拆成议程、机位、声音与备份决策链：三机位连续覆盖 100 分钟，交付 1 条 180 秒回顾和 4 条环节片”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 任务与交付

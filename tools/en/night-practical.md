@@ -41,6 +41,11 @@ sources:
   <img src="/images/diagrams/en/night-practical.svg" alt="Structure diagram for Night Practical: Balance the Lamp.">
   <figcaption>Watch "Keep the practical in frame at 30 percent" and "Fill the face from the side with a"; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-low-light-core">
+  <img src="/images/diagrams/en/deep-low-light.svg" width="1280" height="720" alt="Comparison diagram of Night Practical: Balance the Lamp and Low-Light Shooting: Noise, Shutter, Practicals.">
+  <figcaption>Compare <a href="https://shoot.tvcn.org/en/article/deep-low-light/">Low-Light Shooting: Noise, Shutter, Practicals</a>: check whether Four steps in low light Structure diagram: follow the order and , then verify Make the lamp in frame believable, then add a small face light here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

@@ -15,7 +15,7 @@ canonical_path: /article/materials/
 status: published
 diagram: /images/diagrams/zh/materials.svg
 diagram_alt: 材质：粗糙度与高光的结构示意图。
-diagram_caption: 看“同一盏灯下试三块球：粗糙度从 0.2 到 0”和“看高光大小和边缘软硬”两处，判断前景、中景、背景的速度差能不能在一次移动里看出来。
+diagram_caption: 看“同一盏灯下试三块球：粗糙度从 0.2 到 0”和“看高光大小和边缘软硬”两处，核对本页“材质先调粗糙度和高光，再贴纹理”是否在同一次回放里成立；只说有变化不算通过。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -35,7 +35,7 @@ sources:
 <h2>图解</h2>
 <figure data-media-id="materials-core">
   <img src="/images/diagrams/zh/materials.svg" alt="材质：粗糙度与高光的结构示意图。">
-  <figcaption>看“同一盏灯下试三块球：粗糙度从 0.2 到 0”和“看高光大小和边缘软硬”两处，判断前景、中景、背景的速度差能不能在一次移动里看出来。</figcaption>
+  <figcaption>看“同一盏灯下试三块球：粗糙度从 0.2 到 0”和“看高光大小和边缘软硬”两处，核对本页“材质先调粗糙度和高光，再贴纹理”是否在同一次回放里成立；只说有变化不算通过。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

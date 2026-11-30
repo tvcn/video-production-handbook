@@ -33,6 +33,11 @@ source_kind: experience
   <img src="/images/diagrams/zh/case-music-video.svg" width="1280" height="720" alt="MV 案例：三个母题撑一首歌 决策图：任务、失败与验收">
   <figcaption>从左侧任务向右看：先写约束，再记录失败，最后用可观察判据验收；本页是匿名复合教学复盘，不是客户案例。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="case-food-composite-core">
+  <img src="/images/diagrams/zh/case-food-composite.svg" width="1280" height="720" alt="MV 案例：三个母题撑一首歌与美食案例：色彩、时效与三十秒的对照示意图。">
+  <figcaption>对照<a href="https://tvcn.org/article/case-food-composite/">美食案例：色彩、时效与三十秒</a>：看“窗侧逆光加白卡处理深色酱料，四十五度机位将动作放在左侧三分之一”，再回本页核“一支 3 分半 MV，5 人、1 天、1 个仓库”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

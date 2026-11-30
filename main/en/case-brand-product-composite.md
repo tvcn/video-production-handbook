@@ -35,6 +35,11 @@ source_kind: experience
   <img src="/images/diagrams/en/case-brand-product-composite.svg" width="1280" height="720" alt="A product claim passes an evidence gate: 92°C needs measurement or rewriting; six shots then form a 30-second proof chain before a delivery gate.">
   <figcaption>Read the evidence gate on the left: a timer proves waiting time, not 92°C. Then follow the six shot questions and use the gate on the right to choose delivery, a pickup or a copy rewrite. Original TVCN explanatory diagram, not a location photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="first-film-core">
+  <img src="/images/diagrams/en/first-film.svg" width="1280" height="720" alt="Comparison diagram of Product case: one claim, six shots and Your First Film in 7 Days.">
+  <figcaption>Compare <a href="https://tvcn.org/en/article/first-film/">Your First Film in 7 Days</a>: check whether Seven days move through idea lock, then verify Turn one product claim into six filmable questions and a 30-seco here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

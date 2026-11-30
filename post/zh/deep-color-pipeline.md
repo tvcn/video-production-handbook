@@ -41,6 +41,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/deep-color-pipeline.svg" width="1280" height="720" alt="色彩管线：管理、一级、LUT 决策图：从条件经三道门槛到同条件对照与验收。">
   <figcaption>从左侧「色彩管理：把 LUT 放在正确的位置」向右看：先用「同场镜头的黑位和白位对齐，切点不跳」定输入，再用「肤色线落在同一区域，没有一条偏绿一条偏红」做动作，最后用「关掉风格 LUT 后，画面技术仍然成立」验收；任一门槛不成立就回到对应单页。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-dialogue-edit-core">
+  <img src="/images/diagrams/zh/deep-dialogue-edit.svg" width="1280" height="720" alt="色彩管线：管理、一级、LUT与对白剪辑：让停顿说话的对照示意图。">
+  <figcaption>对照<a href="https://post.tvcn.org/article/deep-dialogue-edit/">对白剪辑：让停顿说话</a>：看“对白剪辑的四拍 结构图：看各步之间的顺序与判断点 信息：这一句给了什么 反应：听的人怎么变 呼吸：停顿放在哪 重叠：谁抢谁的话”，再回本页核“色彩不是套 LUT”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

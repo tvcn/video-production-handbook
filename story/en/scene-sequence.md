@@ -39,6 +39,11 @@ sources:
   <img src="/images/diagrams/en/scene-sequence.svg" alt="Structure diagram for A Sequence: Three Scenes, One Change.">
   <figcaption>Watch "Scene one states the goal so the audience" and "Scene two blocks it and makes conditions worse."; judge whether the want can be said with one visible action.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-silent-scene-core">
+  <img src="/images/diagrams/en/deep-silent-scene.svg" width="1280" height="720" alt="Comparison diagram of A Sequence: Three Scenes, One Change and The Silent Scene: Tell It Without Dialogue.">
+  <figcaption>Compare <a href="https://story.tvcn.org/en/article/deep-silent-scene/">The Silent Scene: Tell It Without Dialogue</a>: check whether Four things in a silent scene Structure diagram: follow the orde, then verify One scene delivers one change here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

@@ -41,6 +41,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/deep-first-film.svg" width="1280" height="720" alt="Decision map for First film: first film, first idea, career: conditions, three gates, same-condition comparison and acceptance.">
   <figcaption>Read from first-film on the left: set the input with One sentence names who wants what and what blocks them, act with The three test shots cut together without voice-over, and accept with Unshootable settings are gone; what remains fits one location. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="method-first-client-core">
+  <img src="/images/diagrams/en/method-first-client.svg" width="1280" height="720" alt="Comparison diagram of First film: first film, first idea, career and How to Get the First Client.">
+  <figcaption>Compare <a href="https://tvcn.org/en/article/method-first-client/">How to Get the First Client</a>: check whether Move on only when the current gate has inspectable evidence Evid, then verify A first film is not proof that you can shoot here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

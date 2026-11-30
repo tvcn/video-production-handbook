@@ -40,6 +40,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/deep-coverage-board.svg" width="1280" height="720" alt="覆盖与分镜：从 Shot Sheet 到 Animatic 决策图：从条件经三道门槛到同条件对照与验收。">
   <figcaption>从左侧「镜头表：镜号、景别、动作、时长」向右看：先用「每镜都有镜号、景别、动作和秒数，四列不缺」定输入，再用「没有超过 8 秒还没有动作的镜头」做动作，最后用「第三个人按表能复述先拍什么、后拍什么」验收；任一门槛不成立就回到对应单页。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="conflict-core">
+  <img src="/images/diagrams/zh/conflict.svg" width="1280" height="720" alt="覆盖与分镜：从 Shot Sheet 到 Animatic与冲突：两个人都得有道理的对照示意图。">
+  <figcaption>对照<a href="https://story.tvcn.org/article/conflict/">冲突：两个人都得有道理</a>：看“双方目标被同一阻力挡住，选项逐轮减少，后果升级，最后由选择兑现代价”，再回本页核“分镜不是画得漂亮，而是 shot sheet、coverage 和 animatic 能在剪辑台上兑现”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

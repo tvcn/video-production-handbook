@@ -41,6 +41,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/deep-multicam.svg" width="1280" height="720" alt="多机位：同步、覆盖、走位 决策图：从条件经三道门槛到同条件对照与验收。">
   <figcaption>从左侧「多机位同步：时间码与机位图」向右看：先用「机位图能看出 A、B、C 各自拍什么，没有两台重复」定输入，再用「三路素材在时间线上逐帧对齐，没有偏移」做动作，最后用「剪辑时每个机位都能提供不同信息，切起来有理由」验收；任一门槛不成立就回到对应单页。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="lens-distance-core">
+  <img src="/images/diagrams/zh/lens-distance.svg" width="1280" height="720" alt="多机位：同步、覆盖、走位与焦距：先决定观众站多远的对照示意图。">
+  <figcaption>对照<a href="https://shoot.tvcn.org/article/lens-distance/">焦距：先决定观众站多远</a>：看“左侧为全画幅 50mm、机位 3 米的较远观看位置，右侧为 30mm、机位 1.8 米的近观看位置”，再回本页核“多机位不是多开几台机器”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

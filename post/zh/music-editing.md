@@ -39,6 +39,11 @@ sources:
   <img src="/images/diagrams/zh/music-editing.svg" alt="配乐剪辑：让音乐跟着动作的结构示意图。">
   <figcaption>看“先标动作点：开门、转身、落座”和“音乐在第一个动作点进，第二个点变，第三个点出”两处，判断剪掉一个镜头后，节奏是更快还是更乱。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="cutting-points-core">
+  <img src="/images/diagrams/zh/cutting-points.svg" width="1280" height="720" alt="配乐剪辑：让音乐跟着动作与剪辑点：信息、动作、视线与声音的交接的对照示意图。">
+  <figcaption>对照<a href="https://post.tvcn.org/article/cutting-points/">剪辑点：信息、动作、视线与声音的交接</a>：看“四个判断区域依次为信息、动作、视线和声音”，再回本页核“配乐不是从头铺到尾，它要在动作转折处进入、退出、留白”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

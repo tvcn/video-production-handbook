@@ -35,6 +35,11 @@ source_kind: experience
   <img src="/images/diagrams/en/case-corporate-composite.svg" width="1280" height="720" alt="Anonymous composite case map: one order identifier passes through R&D sampling, factory production, quality inspection and after-sales delivery, with one observable action and one piece of evidence at each stage; a decision gate returns the production for missing coverage.">
   <figcaption>Follow the order identifier from left to right and ask whether all four departments prove the same thing instead of introducing themselves. At the lower gate, mismatched handoffs, actions or evidence require new coverage rather than a voice-over patch. Original TVCN explanatory diagram, not a client location.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="method-shoot-alone-core">
+  <img src="/images/diagrams/en/method-shoot-alone.svg" width="1280" height="720" alt="Comparison diagram of Corporate case: a factory and three departments and You Are Shooting Alone.">
+  <figcaption>Compare <a href="https://tvcn.org/en/article/method-shoot-alone/">You Are Shooting Alone</a>: check whether In the plan view, then verify Anonymous composite review: connect R&D here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 <p class="media-disclosure" data-case-media-note="1">Case note: this is an anonymous composite review, not one client, factory or delivered film. There are no location photographs. The specific budget, line-stoppage duration, revision count and outcome stated on the former page were not verifiable and are not retained here.</p>

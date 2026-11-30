@@ -15,7 +15,7 @@ canonical_path: /article/rigging/
 status: published
 diagram: /images/diagrams/zh/rigging.svg
 diagram_alt: 绑定：让关节能转的结构示意图。
-diagram_caption: 看“先先转肩、肘、膝三个关节，各拍 10 帧”和“如果网格塌陷，先调权重，不要加更多骨骼”两处，判断前景、中景、背景的速度差能不能在一次移动里看出来。
+diagram_caption: 看“先先转肩、肘、膝三个关节，各拍 10 帧”和“如果网格塌陷，先调权重，不要加更多骨骼”两处，核对本页“绑定先让关节转得对，再让皮肤变形好看”是否在同一次回放里成立；只说有变化不算通过。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -39,7 +39,7 @@ source_kind: sourced
 <h2>图解</h2>
 <figure data-media-id="rigging-core">
   <img src="/images/diagrams/zh/rigging.svg" alt="绑定：让关节能转的结构示意图。">
-  <figcaption>看“先先转肩、肘、膝三个关节，各拍 10 帧”和“如果网格塌陷，先调权重，不要加更多骨骼”两处，判断前景、中景、背景的速度差能不能在一次移动里看出来。</figcaption>
+  <figcaption>看“先先转肩、肘、膝三个关节，各拍 10 帧”和“如果网格塌陷，先调权重，不要加更多骨骼”两处，核对本页“绑定先让关节转得对，再让皮肤变形好看”是否在同一次回放里成立；只说有变化不算通过。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

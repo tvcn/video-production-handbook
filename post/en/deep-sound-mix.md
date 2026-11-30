@@ -40,6 +40,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/deep-sound-mix.svg" width="1280" height="720" alt="Decision map for Sound mix: dialogue, loudness, foley: conditions, three gates, same-condition comparison and acceptance.">
   <figcaption>Read from Sound Post: The Order from Dialogue to Final Mix on the left: set the input with Dialogue is clear without captions, act with Ambience is continuous across every cut, and accept with Effects match screen direction. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-dialogue-edit-core">
+  <img src="/images/diagrams/en/deep-dialogue-edit.svg" width="1280" height="720" alt="Comparison diagram of Sound mix: dialogue, loudness, foley and Dialogue Editing: Let the Pause Speak.">
+  <figcaption>Compare <a href="https://post.tvcn.org/en/article/deep-dialogue-edit/">Dialogue Editing: Let the Pause Speak</a>: check whether Four beats of dialogue editing Structure diagram: follow the ord, then verify Mixing is not making it louder here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

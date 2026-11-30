@@ -38,6 +38,11 @@ known_failures: "箱子质量并不直接等于主观重量感；路径、用力
   <img src="/images/diagrams/zh/case-experimental.svg" width="1280" height="720" alt="单变量实验图：A/B/C 三次重复保持机位、路径与 6 秒目标，只把箱子从 2 千克改为 4 千克和 6 千克；D 条人物出画，失败素材另记。">
   <figcaption>先对照 A/B/C 的固定项与唯一变量，再看 D 的打破规则；据此停掉不能比较的条次，把技术失败与可用偏差分开记录。图中为 TVCN 原创教学示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-budget-control-core">
+  <img src="/images/diagrams/zh/deep-budget-control.svg" width="1280" height="720" alt="实验影像案例：一条规则，三次重复与预算控制：报价、预留与超支的对照示意图。">
+  <figcaption>对照<a href="https://tvcn.org/article/deep-budget-control/">预算控制：报价、预留与超支</a>：看“预算控制的三道闸 结构图：看各步之间的顺序与判断点 报价：把变量写成单价 预留：先留 15% 再排期 回款：按里程碑收款”，再回本页核“用 240 秒实验片演示单变量控制：固定机位与路径，只改变箱子质量”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 任务与交付

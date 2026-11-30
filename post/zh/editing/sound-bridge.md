@@ -42,6 +42,11 @@ verified: 2026-11-28
   <img src="/images/diagrams/zh/sound-bridge.svg" width="1280" height="720" alt="声音桥接时间线：J-cut 在画面切换前放入下一场声音，L-cut 在画面切换后保留上一场声音，两者都要避免对白重叠并保持画面独立成立。">
   <figcaption>先看画面切点与音频起止是否错开，再判断桥的是地点、情绪还是信息；对白不能无意相撞，静音版也必须成立。图中为 TVCN 原创时间线示意，不是实际软件界面。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="transitions-core">
+  <img src="/images/diagrams/zh/transitions.svg" width="1280" height="720" alt="声音先走：J-cut 与 L-cut与转场：不是遮住时间，是交代时间的对照示意图。">
+  <figcaption>对照<a href="https://post.tvcn.org/article/transitions/">转场：不是遮住时间，是交代时间</a>：看“先问硬切能否交代时间、地点和人物”，再回本页核“先让画面硬切成立，再只在不顺的一处让下一场声音提前或上一场声音延后”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 任务与结论

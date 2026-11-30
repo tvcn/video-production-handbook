@@ -40,6 +40,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/deep-ai-toolchain.svg" width="1280" height="720" alt="AI 工具链：生成、配音、渲染 决策图：从条件经三道门槛到同条件对照与验收。">
   <figcaption>从左侧「AI 视频工具：先看可控性」向右看：先用「同一条提示下角色在三个镜头里保持一致」定输入，再用「镜头运动和时长能被具体参数控制」做动作，最后用「失败案例有保存，知道边界在哪里」验收；任一门槛不成立就回到对应单页。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="publish-checklist-core">
+  <img src="/images/diagrams/zh/publish-checklist.svg" width="1280" height="720" alt="AI 工具链：生成、配音、渲染与发布前 12 项检查：别在最后一小时翻车的对照示意图。">
+  <figcaption>对照<a href="https://tools.tvcn.org/article/publish-checklist/">发布前 12 项检查：别在最后一小时翻车</a>：看“授权、技术、发布三组各四项检查汇入放行门。任一阻断项未关闭就暂停”，再回本页核“AI 工具不是一键出片”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

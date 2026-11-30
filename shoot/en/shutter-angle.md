@@ -41,6 +41,11 @@ sources:
   <img src="/images/diagrams/en/shutter-angle.svg" alt="Structure diagram for Shutter Angle: The Amount of Blur.">
   <figcaption>Watch "At 25p, use 180 degrees, which is 1/50." and "Use 90 degrees for crisper action or 360"; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="exposure-core">
+  <img src="/images/diagrams/en/exposure.svg" width="1280" height="720" alt="Comparison diagram of Shutter Angle: The Amount of Blur and The Exposure Triangle: Protect the Highlights First.">
+  <figcaption>Compare <a href="https://shoot.tvcn.org/en/article/exposure/">The Exposure Triangle: Protect the Highlights First</a>: check whether Five steps: lock frame rate and shutter, then verify Shutter angle controls motion blur here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

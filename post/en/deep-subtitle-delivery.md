@@ -41,6 +41,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/deep-subtitle-delivery.svg" width="1280" height="720" alt="Flowchart showing separate SDH, multilingual subtitle and audio description branches from locked picture to regional player acceptance.">
   <figcaption>Choose the format and safe area for the release region and player first, then decide which tracks ship separately; the three branches must not become one tiny bilingual cue. Original TVCN process diagram, not a platform interface or location photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="cutting-points-core">
+  <img src="/images/diagrams/en/cutting-points.svg" width="1280" height="720" alt="Comparison diagram of Subtitle delivery: SDH, multilingual, audio description and Cut Points: Hand Off Information, Action, Eye Line and Sound.">
+  <figcaption>Compare <a href="https://post.tvcn.org/en/article/cutting-points/">Cut Points: Hand Off Information, Action, Eye Line and Sound</a>: check whether Four checks cover information, action, eye line and sound, then verify Turn locked picture here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 <h2>Task and answer</h2>

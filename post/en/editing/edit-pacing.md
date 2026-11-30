@@ -44,6 +44,11 @@ verified: 2026-11-28
   <img src="/images/diagrams/en/edit-pacing.svg" width="1280" height="720" alt="Pacing decision diagram: map questions, answers and new questions, remove repetition, cut on action, then hold purposeful reactions and compare identical sound versions.">
   <figcaption>Ask what each shot raises and answers before deciding to cut, hold or remove it; follow short-shot clusters with a reaction and keep sound identical in A/B versions. Original TVCN decision diagram, not an actual editing interface.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-dialogue-edit-core">
+  <img src="/images/diagrams/en/deep-dialogue-edit.svg" width="1280" height="720" alt="Comparison diagram of Pacing Is Not Speed; It Is When They Want the Next Line and Dialogue Editing: Let the Pause Speak.">
+  <figcaption>Compare <a href="https://post.tvcn.org/en/article/deep-dialogue-edit/">Dialogue Editing: Let the Pause Speak</a>: check whether Four beats of dialogue editing Structure diagram: follow the ord, then verify Map each shot to a question here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Task and answer

@@ -40,6 +40,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/deep-ai-regulation.svg" width="1280" height="720" alt="AI 合规：标识、深伪、数据 决策图：从条件经三道门槛到同条件对照与验收。">
   <figcaption>从左侧「AI 内容标识：显式、隐式与平台责任」向右看：先用「显式标识用户可见/可听」定输入，再用「隐式标识与元数据保留」做动作，最后用「编辑未删除/篡改标识」验收；任一门槛不成立就回到对应单页。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="ai-label-law-core">
+  <img src="/images/diagrams/zh/ai-label-law.svg" width="1280" height="720" alt="AI 合规：标识、深伪、数据与AI 内容标识：技术标识、平台披露与地区法律的对照示意图。">
+  <figcaption>对照<a href="https://context.tvcn.org/article/ai-label-law/">AI 内容标识：技术标识、平台披露与地区法律</a>：看“技术标识、用户可见标识和平台披露分别核对，然后按中国大陆、欧盟或其他地区选择适用法律与平台规则”，再回本页核“AI 合规不是加一行免责声明”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

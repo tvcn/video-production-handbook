@@ -41,6 +41,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/deep-master-delivery.svg" width="1280" height="720" alt="母版交付：Master、QC、平台 决策图：从条件经三道门槛到同条件对照与验收。">
   <figcaption>从左侧「母版：交付前定一个唯一版本」向右看：先用「母版是最高质量格式，文件名明确写 master」定输入，再用「所有平台版都能追溯到同一个母版，没有反向覆盖」做动作，最后用「母版在干净机器上能打开、播放和回套项目」验收；任一门槛不成立就回到对应单页。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-delivery-risk-core">
+  <img src="/images/diagrams/zh/deep-delivery-risk.svg" width="1280" height="720" alt="母版交付：Master、QC、平台与交付风险：从母版到客户回执的对照示意图。">
+  <figcaption>对照<a href="https://tvcn.org/article/deep-delivery-risk/">交付风险：从母版到客户回执</a>：看“交付链的四段 结构图：看各步之间的顺序与判断点 母版：唯一、锁死 规格：平台与客户各一版 派生：文件名带版本 回执：谁确认、确认”，再回本页核“交付不是导出一个文件”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

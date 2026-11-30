@@ -39,6 +39,11 @@ sources:
   <img src="/images/diagrams/en/deep-low-light.svg" alt="Check baseline, practicals, fill and test. A night scene carried by ISO alone turns blacks into mush and leaves the subject without direction.">
   <figcaption>Check baseline, practicals, fill and test. A night scene carried by ISO alone turns blacks into mush and leaves the subject without direction.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="lens-distance-core">
+  <img src="/images/diagrams/en/lens-distance.svg" width="1280" height="720" alt="Comparison diagram of Low-Light Shooting: Noise, Shutter, Practicals and Focal Length: Decide How Close the Audience Stands.">
+  <figcaption>Compare <a href="https://shoot.tvcn.org/en/article/lens-distance/">Focal Length: Decide How Close the Audience Stands</a>: check whether The left setup uses a full-frame 50mm lens at 3 metres, then verify Low light is not about raising ISO here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

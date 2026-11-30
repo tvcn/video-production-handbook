@@ -41,6 +41,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/deep-edit-rhythm.svg" width="1280" height="720" alt="Decision map for Edit rhythm: fine cut, parallel, music: conditions, three gates, same-condition comparison and acceptance.">
   <figcaption>Read from Fine Cut: Remove the Rough Edges on the left: set the input with Each scene loses at least three specific burrs and cuts no longer bite, act with Breaths and pauses connect without a line being cut in half, and accept with The stranger checks the phone less, or you can name why the drag remains. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="edit-pacing-core">
+  <img src="/images/diagrams/en/edit-pacing.svg" width="1280" height="720" alt="Comparison diagram of Edit rhythm: fine cut, parallel, music and Pacing Is Not Speed; It Is When They Want the Next Line.">
+  <figcaption>Compare <a href="https://post.tvcn.org/en/article/edit-pacing/">Pacing Is Not Speed; It Is When They Want the Next Line</a>: check whether Label every shot as question, answer and new question, then verify Rhythm is not fast cutting here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

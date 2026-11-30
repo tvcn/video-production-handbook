@@ -41,6 +41,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/deep-master-delivery.svg" width="1280" height="720" alt="Decision map for Master delivery: master, QC, platform: conditions, three gates, same-condition comparison and acceptance.">
   <figcaption>Read from Mastering: One File to Rule the Delivery on the left: set the input with The master is the highest-quality format and its filename says master, act with Every platform version traces back to the same master with no backward overwrite, and accept with The master opens, plays, and relinks on a clean machine. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-delivery-risk-core">
+  <img src="/images/diagrams/en/deep-delivery-risk.svg" width="1280" height="720" alt="Comparison diagram of Master delivery: master, QC, platform and Delivery Risk: From Master to Client Sign-Off.">
+  <figcaption>Compare <a href="https://tvcn.org/en/article/deep-delivery-risk/">Delivery Risk: From Master to Client Sign-Off</a>: check whether Four links in the delivery chain Structure diagram: follow the o, then verify Delivery is not one export here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

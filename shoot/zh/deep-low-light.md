@@ -39,6 +39,11 @@ sources:
   <img src="/images/diagrams/zh/deep-low-light.svg" alt="看“基准、实用光、补光、测试”四步；只靠 ISO 的夜景，黑位会糊成一片，人物也没有方向。">
   <figcaption>看“基准、实用光、补光、测试”四步；只靠 ISO 的夜景，黑位会糊成一片，人物也没有方向。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="lens-distance-core">
+  <img src="/images/diagrams/zh/lens-distance.svg" width="1280" height="720" alt="低照度拍摄：噪点、快门与实用光与焦距：先决定观众站多远的对照示意图。">
+  <figcaption>对照<a href="https://shoot.tvcn.org/article/lens-distance/">焦距：先决定观众站多远</a>：看“左侧为全画幅 50mm、机位 3 米的较远观看位置，右侧为 30mm、机位 1.8 米的近观看位置”，再回本页核“夜景不是把 ISO 拉高，而是先决定哪些黑可以接受，再用实用光和快门换回细节”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

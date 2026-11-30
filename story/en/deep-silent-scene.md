@@ -39,6 +39,11 @@ sources:
   <img src="/images/diagrams/en/deep-silent-scene.svg" alt="Look for want, action, obstacle and cost in the image. A scene carried by expressions and voice-over is not a silent scene.">
   <figcaption>Look for want, action, obstacle and cost in the image. A scene carried by expressions and voice-over is not a silent scene.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="dialogue-core">
+  <img src="/images/diagrams/en/dialogue.svg" width="1280" height="720" alt="Comparison diagram of The Silent Scene: Tell It Without Dialogue and Dialogue: Let Them Fight with Words, Not Explain.">
+  <figcaption>Compare <a href="https://story.tvcn.org/en/article/dialogue/">Dialogue: Let Them Fight with Words, Not Explain</a>: check whether Opposing wants sit on the left, then verify Removing lines is not a silent scene here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

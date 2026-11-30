@@ -42,6 +42,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/method-no-budget.svg" alt="Structure diagram for Your Budget Is Zero.">
   <figcaption>Watch "Reduce the script to one or two locations" and "Use available light, existing rooms, a phone, or"; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-budget-control-core">
+  <img src="/images/diagrams/en/deep-budget-control.svg" width="1280" height="720" alt="Comparison diagram of Your Budget Is Zero and Budget Control: Quote, Reserve, Overrun.">
+  <figcaption>Compare <a href="https://tvcn.org/en/article/deep-budget-control/">Budget Control: Quote, Reserve, Overrun</a>: check whether Three gates of budget control Structure diagram: follow the orde, then verify Cut scale, not structure here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

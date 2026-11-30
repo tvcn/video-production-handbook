@@ -39,6 +39,11 @@ sources:
   <img src="/images/diagrams/zh/theme-through-action.svg" alt="主题：让人物做出来，不让他说出来的结构示意图。">
   <figcaption>看“先写一句你不打算让角色说出的主题”和“设计一个选择：他为了 A 放弃 B”两处，判断人物想要的東西能不能用一个动作说出来。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="character-arc-core">
+  <img src="/images/diagrams/zh/character-arc.svg" width="1280" height="720" alt="主题：让人物做出来，不让他说出来与人物弧光：不是变好，是选择变了的对照示意图。">
+  <figcaption>对照<a href="https://story.tvcn.org/article/character-arc/">人物弧光：不是变好，是选择变了</a>：看“同一开店压力下，人物先隐藏故障，再求助但隐瞒原因而失败，最后公开故障并共同修复”，再回本页核“主题不要让人物讲出来，让他在压力下做一个能暴露价值观的选择”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

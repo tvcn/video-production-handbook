@@ -40,6 +40,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/deep-scene-stitch.svg" width="1280" height="720" alt="Decision map for Scene stitch: transition, insert, board: conditions, three gates, same-condition comparison and acceptance.">
   <figcaption>Read from Scene Transitions: Carry an Action Across the Cut on the left: set the input with Adjacent scenes share at least one action, object, or sound, act with The time jump reads without a title card, and accept with Remove the card and the audience can still say how much time passed or where they are. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-silent-scene-core">
+  <img src="/images/diagrams/en/deep-silent-scene.svg" width="1280" height="720" alt="Comparison diagram of Scene stitch: transition, insert, board and The Silent Scene: Tell It Without Dialogue.">
+  <figcaption>Compare <a href="https://story.tvcn.org/en/article/deep-silent-scene/">The Silent Scene: Tell It Without Dialogue</a>: check whether Four things in a silent scene Structure diagram: follow the orde, then verify Scenes connect through an unfinished action and the next scene's here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

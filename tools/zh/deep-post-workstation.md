@@ -40,6 +40,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/deep-post-workstation.svg" width="1280" height="720" alt="后期工作站：NLE、代理、节点 决策图：从条件经三道门槛到同条件对照与验收。">
   <figcaption>从左侧「剪辑软件怎么选：项目先定」向右看：先用「同一段素材在三个软件里各剪了 1 分钟」定输入，再用「代理、协作、字幕、导出四项有对比记录」做动作，最后用「选择理由来自项目最缺的一项，不是软件热度」验收；任一门槛不成立就回到对应单页。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="location-scout-core">
+  <img src="/images/diagrams/zh/location-scout.svg" width="1280" height="720" alt="后期工作站：NLE、代理、节点与勘景：把六项开工条件变成证据的对照示意图。">
+  <figcaption>对照<a href="https://tools.tvcn.org/article/location-scout/">勘景：把六项开工条件变成证据</a>：看“勘景从许可和人员路线开始，检查电力、噪声、净空、视线、天气与替代场地，最终由负责人依据放行条件决定是否使用”，再回本页核“工作站不是配置单，而是 NLE、代理、缓存和节点在同一个项目里不打架”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

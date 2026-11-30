@@ -39,6 +39,11 @@ sources:
   <img src="/images/diagrams/en/deep-remote-review.svg" alt="Check whether version, note, consolidation and turnaround close the loop. If any link depends on voice messages, remote review becomes endless rework.">
   <figcaption>Check whether version, note, consolidation and turnaround close the loop. If any link depends on voice messages, remote review becomes endless rework.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="edit-pacing-core">
+  <img src="/images/diagrams/en/edit-pacing.svg" width="1280" height="720" alt="Comparison diagram of Remote Review: Versions, Notes, Turnaround and Pacing Is Not Speed; It Is When They Want the Next Line.">
+  <figcaption>Compare <a href="https://post.tvcn.org/en/article/edit-pacing/">Pacing Is Not Speed; It Is When They Want the Next Line</a>: check whether Label every shot as question, answer and new question, then verify Remote review is not sending a link here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

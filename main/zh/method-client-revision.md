@@ -40,6 +40,11 @@ sources:
   <img src="/images/diagrams/zh/method-client-revision.svg" alt="客户反复改的结构示意图。">
   <figcaption>看“在 brief 里写一句“这条片要让谁做什么”和“把修改分轮，每轮只收一类意见；超出合同轮次另报价”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-delivery-risk-core">
+  <img src="/images/diagrams/zh/deep-delivery-risk.svg" width="1280" height="720" alt="客户反复改与交付风险：从母版到客户回执的对照示意图。">
+  <figcaption>对照<a href="https://tvcn.org/article/deep-delivery-risk/">交付风险：从母版到客户回执</a>：看“交付链的四段 结构图：看各步之间的顺序与判断点 母版：唯一、锁死 规格：平台与客户各一版 派生：文件名带版本 回执：谁确认、确认”，再回本页核“客户反复改，先把“目标”写成一句话，再让每次修改对着这句话验收”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

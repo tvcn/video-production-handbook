@@ -41,6 +41,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/deep-client-career.svg" width="1280" height="720" alt="客户与职业：Career、First Client、Quote 决策图：从条件经三道门槛到同条件对照与验收。">
   <figcaption>从左侧「职业与接单」向右看：先用「客户画像具体到行业、预算带、交付频率」定输入，再用「作品集 30 秒能看懂你会做什么」做动作，最后用「showreel 只放你负责的镜头，角色不夸大」验收；任一门槛不成立就回到对应单页。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="method-first-client-core">
+  <img src="/images/diagrams/zh/method-first-client.svg" width="1280" height="720" alt="客户与职业：Career、First Client、Quote与第一个客户怎么接的对照示意图。">
+  <figcaption>对照<a href="https://tvcn.org/article/method-first-client/">第一个客户怎么接</a>：看“每道门都需要可检查证据，才进入下一道 需求、范围、付款、制作和验收依次留痕”，再回本页核“接客户不是报价越低越容易”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

@@ -35,6 +35,11 @@ source_kind: experience
   <img src="/images/diagrams/zh/cfexpress.svg" width="1280" height="700" alt="CFexpress 卡：速度与发热 工作图：结论、步骤与验收">
   <figcaption>从结论向右看：先确认条件，再按步骤复现，最后用验收清单判断能否使用。图中为 TVCN 原创教学示意，不是实测数据或厂商宣称。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="camera-choice-core">
+  <img src="/images/diagrams/zh/camera-choice.svg" width="1280" height="720" alt="CFexpress 卡：速度与发热与相机怎么选：先看约束，不看品牌的对照示意图。">
+  <figcaption>对照<a href="https://tools.tvcn.org/article/camera-choice/">相机怎么选：先看约束，不看品牌</a>：看“交付、时长、机动性、镜头、供电存储和预算六项约束先被确认，再依次通过交付、拍摄日和系统成本三道门槛，最后才比较候选机”，再回本页核“CFexpress 卡先看持续写入和发热，不看峰值”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
 

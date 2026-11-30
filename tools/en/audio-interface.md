@@ -39,6 +39,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/audio-interface.svg" alt="Structure diagram for Audio Interface: Inputs and Gain.">
   <figcaption>Watch "Connect a dynamic mic and set gain to" and "Record thirty seconds of silence and listen to"; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="scope-monitor-core">
+  <img src="/images/diagrams/en/scope-monitor.svg" width="1280" height="720" alt="Comparison diagram of Audio Interface: Inputs and Gain and Scope Monitor: Exposure and Color Together.">
+  <figcaption>Compare <a href="https://tools.tvcn.org/en/article/scope-monitor/">Scope Monitor: Exposure and Color Together</a>: check whether A waveform shows a clipped highlight and a vectorscope shows a c, then verify Check inputs, gain range, and noise floor here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
 

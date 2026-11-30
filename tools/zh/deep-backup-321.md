@@ -41,6 +41,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/deep-backup-321.svg" width="1280" height="720" alt="3-2-1 备份：从卡到异地 决策图：从条件经三道门槛到同条件对照与验收。">
   <figcaption>从左侧「3-2-1 备份：当天做完」向右看：先用「当天完成三份拷贝，文件数一致」定输入，再用「使用两种介质，其中一份在异地或云端」做动作，最后用「卡格式化发生在三份确认之后」验收；任一门槛不成立就回到对应单页。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="storage-core">
+  <img src="/images/diagrams/zh/storage.svg" width="1280" height="720" alt="3-2-1 备份：从卡到异地与素材管理：当天备份，命名可查的对照示意图。">
+  <figcaption>对照<a href="https://tools.tvcn.org/article/storage/">素材管理：当天备份，命名可查</a>：看“素材卡复制到工作盘、离线盘和异地副本，三份都经过校验与恢复测试后才允许格式化素材卡”，再回本页核“备份不是复制一份；三份、两种介质、一份异地，才算把素材从现场带回来”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

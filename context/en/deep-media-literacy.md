@@ -41,6 +41,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/deep-media-literacy.svg" width="1280" height="720" alt="Decision map for Media literacy: literacy, sources, algorithms: conditions, three gates, same-condition comparison and acceptance.">
   <figcaption>Read from media-literacy on the left: set the input with The earliest account, original file, and timestamp are saved, act with Reverse image or keyframe search found a second independent source, and accept with At least three of four match: time, place, weather, signage. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="media-literacy-core">
+  <img src="/images/diagrams/en/media-literacy.svg" width="1280" height="720" alt="Comparison diagram of Media literacy: literacy, sources, algorithms and Media Literacy: Five Questions for Any Video.">
+  <figcaption>Compare <a href="https://context.tvcn.org/en/article/media-literacy/">Media Literacy: Five Questions for Any Video</a>: check whether After saving a video, then verify Media literacy is not do not trust the internet here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

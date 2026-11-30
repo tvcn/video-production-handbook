@@ -46,6 +46,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/animation-principles.svg" alt="Structure diagram for The Twelve Principles: Use One at a Time.">
   <figcaption>Watch "Choose one action: a character reaches for a" and "Use only anticipation and ease in/out: five frames"; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-animation-acting-core">
+  <img src="/images/diagrams/en/deep-animation-acting.svg" width="1280" height="720" alt="Comparison diagram of The Twelve Principles: Use One at a Time and Animation Acting: Give the Character an Intention.">
+  <figcaption>Compare <a href="https://animation.tvcn.org/en/article/deep-animation-acting/">Animation Acting: Give the Character an Intention</a>: check whether Four beats of animation acting Structure diagram: follow the ord, then verify The twelve principles are not filters here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

@@ -15,7 +15,7 @@ canonical_path: /article/weight/
 status: published
 diagram: /images/diagrams/zh/weight.svg
 diagram_alt: 重量：落地的加速度的结构示意图。
-diagram_caption: 看“落地前 2 帧加速”和“接触后 2 帧停住，再 3 帧回弹”两处，判断前景、中景、背景的速度差能不能在一次移动里看出来。
+diagram_caption: 看“落地前 2 帧加速”和“接触后 2 帧停住，再 3 帧回弹”两处，核对本页“重量不在姿势，在落地那几帧的加减速”是否在同一次回放里成立；只说有变化不算通过。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -36,7 +36,12 @@ source_kind: sourced
 <h2>图解</h2>
 <figure data-media-id="weight-core">
   <img src="/images/diagrams/zh/weight.svg" alt="重量：落地的加速度的结构示意图。">
-  <figcaption>看“落地前 2 帧加速”和“接触后 2 帧停住，再 3 帧回弹”两处，判断前景、中景、背景的速度差能不能在一次移动里看出来。</figcaption>
+  <figcaption>看“落地前 2 帧加速”和“接触后 2 帧停住，再 3 帧回弹”两处，核对本页“重量不在姿势，在落地那几帧的加减速”是否在同一次回放里成立；只说有变化不算通过。</figcaption>
+</figure>
+
+<figure class="article-diagram" data-media-id="animation-timing-core">
+  <img src="/images/diagrams/zh/animation-timing.svg" width="1280" height="720" alt="重量：落地的加速度与动画的时间感：两张原画之间，决定重量的对照示意图。">
+  <figcaption>对照<a href="https://animation.tvcn.org/article/animation-timing/">动画的时间感：两张原画之间，决定重量</a>：看“两条时间轨使用相同的总距离和采样帧”，再回本页核“重量不在姿势，在落地那几帧的加减速”；两处对不上就回到原始记录。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

@@ -15,7 +15,7 @@ canonical_path: /article/modeling/
 status: published
 diagram: /images/diagrams/zh/modeling.svg
 diagram_alt: 建模：面数与轮廓的结构示意图。
-diagram_caption: 看“先看剪影：把模型全黑渲染”和“轮廓能认出角色再细分”两处，判断前景、中景、背景的速度差能不能在一次移动里看出来。
+diagram_caption: 看“先看剪影：把模型全黑渲染”和“轮廓能认出角色再细分”两处，核对本页“建模先看轮廓，再看面数”是否在同一次回放里成立；只说有变化不算通过。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -35,7 +35,7 @@ sources:
 <h2>图解</h2>
 <figure data-media-id="modeling-core">
   <img src="/images/diagrams/zh/modeling.svg" alt="建模：面数与轮廓的结构示意图。">
-  <figcaption>看“先看剪影：把模型全黑渲染”和“轮廓能认出角色再细分”两处，判断前景、中景、背景的速度差能不能在一次移动里看出来。</figcaption>
+  <figcaption>看“先看剪影：把模型全黑渲染”和“轮廓能认出角色再细分”两处，核对本页“建模先看轮廓，再看面数”是否在同一次回放里成立；只说有变化不算通过。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

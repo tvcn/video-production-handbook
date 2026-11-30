@@ -39,6 +39,11 @@ sources:
   <img src="/images/diagrams/zh/deep-scene-object.svg" alt="看道具是否被主动使用、是否发生变化、结尾是否还在；只有被使用的道具才承担叙事，摆着的不算。">
   <figcaption>看道具是否被主动使用、是否发生变化、结尾是否还在；只有被使用的道具才承担叙事，摆着的不算。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="character-arc-core">
+  <img src="/images/diagrams/zh/character-arc.svg" width="1280" height="720" alt="物件叙事：让道具替一句台词与人物弧光：不是变好，是选择变了的对照示意图。">
+  <figcaption>对照<a href="https://story.tvcn.org/article/character-arc/">人物弧光：不是变好，是选择变了</a>：看“同一开店压力下，人物先隐藏故障，再求助但隐瞒原因而失败，最后公开故障并共同修复”，再回本页核“道具不是背景；当人物主动使用它、它发生变化、最后留在画面里，它就能替一句解释台词”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

@@ -37,6 +37,11 @@ source_kind: experience
   <img src="/images/diagrams/en/lto-archive.svg" alt="Structure diagram for LTO Archive: Cold, Cheap, Slow.">
   <figcaption>Watch "Time a 1 TB restore from LTO to" and "If it exceeds the project cycle, it cannot"; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="storage-core">
+  <img src="/images/diagrams/en/storage.svg" width="1280" height="720" alt="Comparison diagram of LTO Archive: Cold, Cheap, Slow and Media Management: Back Up Today, Name for Finding.">
+  <figcaption>Compare <a href="https://tools.tvcn.org/en/article/storage/">Media Management: Back Up Today, Name for Finding</a>: check whether A card is copied to a work drive, then verify LTO is for cold archive, not same-day editing here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
 

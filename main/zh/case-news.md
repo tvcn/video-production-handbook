@@ -33,6 +33,11 @@ source_kind: experience
   <img src="/images/diagrams/zh/case-news.svg" alt="新闻现场案例：先核实，再开机的结构示意图。">
   <figcaption>看“片型：90 秒新闻短片”和“团队：2 人（记者 + 摄影）”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="method-ai-rights-core">
+  <img src="/images/diagrams/zh/method-ai-rights.svg" width="1280" height="720" alt="新闻现场案例：先核实，再开机与AI 素材与商用权利核对的对照示意图。">
+  <figcaption>对照<a href="https://tvcn.org/article/method-ai-rights/">AI 素材与商用权利核对</a>：看“本页是流程核对，不提供法律意见 任一关口缺证据就暂停交付，让权利方重新确认，不以猜测代替”，再回本页核“一条 90 秒新闻短片，在 6 小时窗口里核对信源、拍证据、标资料画面，最后把未知留在片子里”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

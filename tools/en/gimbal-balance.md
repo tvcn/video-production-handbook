@@ -43,6 +43,11 @@ sources:
   <img src="/images/diagrams/en/gimbal-balance.svg" alt="Structure diagram for Gimbal Balance: Five Minutes Before Power.">
   <figcaption>Watch "Lock pan and adjust tilt." and "Lock tilt and adjust roll."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-camera-maintenance-core">
+  <img src="/images/diagrams/en/deep-camera-maintenance.svg" width="1280" height="720" alt="Comparison diagram of Gimbal Balance: Five Minutes Before Power and Gear Maintenance: Before Call, After Wrap, In Storage.">
+  <figcaption>Compare <a href="https://tools.tvcn.org/en/article/deep-camera-maintenance/">Gear Maintenance: Before Call, After Wrap, In Storage</a>: check whether Three maintenance moments Structure diagram: follow the order an, then verify Balance each axis with the others locked here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

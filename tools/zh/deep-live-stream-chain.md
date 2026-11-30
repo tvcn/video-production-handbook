@@ -40,6 +40,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/deep-live-stream-chain.svg" width="1280" height="720" alt="直播链：无线、监看、时码 决策图：从条件经三道门槛到同条件对照与验收。">
   <figcaption>从左侧「无线图传：延迟与干扰」向右看：先用「走遍拍摄点，延迟和断点有记录」定输入，再用「导演监看和跟焦监看是两路独立信号」做动作，最后用「断点位置有应对，比如加天线或换频段」验收；任一门槛不成立就回到对应单页。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-lighting-safety-core">
+  <img src="/images/diagrams/zh/deep-lighting-safety.svg" width="1280" height="720" alt="直播链：无线、监看、时码与灯光安全：电、热、坠与承重的对照示意图。">
+  <figcaption>对照<a href="https://tools.tvcn.org/article/deep-lighting-safety/">灯光安全：电、热、坠与承重</a>：看“灯光安全四算 结构图：看各步之间的顺序与判断点 电：总功率与分路 热：灯罩/线缆温度 坠：灯架配重与沙袋 承重：横臂/挂点/人”，再回本页核“直播不是把相机接上电脑”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

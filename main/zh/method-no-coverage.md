@@ -36,6 +36,11 @@ source_kind: experience
   <img src="/images/diagrams/zh/method-no-coverage.svg" alt="镜头不够剪的结构示意图。">
   <figcaption>看“每个动作至少拍全景、中景、特写各一条”和“加插入镜头：手、脚、道具、门缝”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="case-brand-product-composite-core">
+  <img src="/images/diagrams/zh/case-brand-product-composite.svg" width="1280" height="720" alt="镜头不够剪与产品案例：一句卖点与六个镜头的对照示意图。">
+  <figcaption>对照<a href="https://tvcn.org/article/case-brand-product-composite/">产品案例：一句卖点与六个镜头</a>：看“左侧把92摄氏度声明送入证据门，计时器只能证明90秒，没有温度记录就改写为热咖啡”，再回本页核“镜头不够剪，是因为每个镜头只拍了一种景别”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

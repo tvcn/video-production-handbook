@@ -42,6 +42,11 @@ sources:
   <img src="/images/diagrams/en/rehearsal.svg" alt="Structure diagram for Rehearsal: Block First, Lines Later.">
   <figcaption>Watch "Spend the first twenty minutes on blocking only," and "Walk the actor through three times without lines,"; judge whether the want can be said with one visible action.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-performance-direction-core">
+  <img src="/images/diagrams/en/deep-performance-direction.svg" width="1280" height="720" alt="Comparison diagram of Rehearsal: Block First, Lines Later and Performance direction: rehearsal, notes, scale.">
+  <figcaption>Compare <a href="https://story.tvcn.org/en/article/deep-performance-direction/">Performance direction: rehearsal, notes, scale</a>: check whether Four steps: write the objective and obstacle, then verify Block first, scripts in hand here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

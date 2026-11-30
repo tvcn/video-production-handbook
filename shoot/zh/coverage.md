@@ -42,6 +42,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/coverage.svg" alt="覆盖：别只拍一个角度的结构示意图。">
   <figcaption>看“先拍一条能看懂全场的全景，至少两条”和“再补中景、近景和手部插入，每个景别至少两条”两处，判断高光、肤色和声音有没有被同时保住。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="axis-line-core">
+  <img src="/images/diagrams/zh/axis-line.svg" width="1280" height="720" alt="覆盖：别只拍一个角度与轴线记录表：先锁左右，再决定跨轴的对照示意图。">
+  <figcaption>对照<a href="https://shoot.tvcn.org/article/axis-line/">轴线记录表：先锁左右，再决定跨轴</a>：看“顶视图显示甲乙连线和同侧主机位、反打，另一侧机位用虚线表示”，再回本页核“覆盖不是多拍几条，而是给剪辑留下能救场的不同信息：全景、近景、插入、反打”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

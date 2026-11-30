@@ -40,6 +40,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/deep-blockout-to-animatic.svg" width="1280" height="720" alt="Decision map for From blockout to animatic: a reviewable animation chain: conditions, three gates, same-condition comparison and acceptance.">
   <figcaption>Read from Blockout: Proportions and Camera First on the left: set the input with The box figure reads head, chest, and pelvis proportions, act with Camera and ten-second duration are locked with screenshots and settings, and accept with The final shot matches the blockout camera without a composition change. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-animation-acting-core">
+  <img src="/images/diagrams/en/deep-animation-acting.svg" width="1280" height="720" alt="Comparison diagram of From blockout to animatic: a reviewable animation chain and Animation Acting: Give the Character an Intention.">
+  <figcaption>Compare <a href="https://animation.tvcn.org/en/article/deep-animation-acting/">Animation Acting: Give the Character an Intention</a>: check whether Four beats of animation acting Structure diagram: follow the ord, then verify Space and duration first, performance second here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

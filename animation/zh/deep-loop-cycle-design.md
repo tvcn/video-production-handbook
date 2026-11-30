@@ -41,6 +41,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/deep-loop-cycle-design.svg" width="1280" height="720" alt="循环动作：走、跑、呼吸的一次设计 决策图：从条件经三道门槛到同条件对照与验收。">
   <figcaption>从左侧「循环动作：首尾怎么接」向右看：先用「首帧和尾帧是同一姿势，位置和形状一致」定输入，再用「中间 8 到 12 帧，节奏均匀」做动作，最后用「循环播放十圈，接缝处没有跳一下或黏一下」验收；任一门槛不成立就回到对应单页。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="animation-walk-core">
+  <img src="/images/diagrams/zh/animation-walk.svg" width="1280" height="720" alt="循环动作：走、跑、呼吸的一次设计与走路循环：脚落地那一下的对照示意图。">
+  <figcaption>对照<a href="https://animation.tvcn.org/article/animation-walk/">走路循环：脚落地那一下</a>：看“接触、下沉、经过、上升四组姿势构成半步，左右重复。支撑脚着地后保持世界坐标，重心下降再上升”，再回本页核“循环不是把首尾接上，而是让重心、接触和节奏在同一拍里闭合”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

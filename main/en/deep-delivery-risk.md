@@ -39,6 +39,11 @@ sources:
   <img src="/images/diagrams/en/deep-delivery-risk.svg" alt="Check whether master, specs, derivatives and receipt are separate. If any link depends on chat history, delivery is not complete.">
   <figcaption>Check whether master, specs, derivatives and receipt are separate. If any link depends on chat history, delivery is not complete.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="path-post-core">
+  <img src="/images/diagrams/en/path-post.svg" width="1280" height="720" alt="Comparison diagram of Delivery Risk: From Master to Client Sign-Off and Edit, Grade & Sound.">
+  <figcaption>Compare <a href="https://tvcn.org/en/article/path-post/">Edit, Grade & Sound</a>: check whether Ingest, assembly, rough cut, sound, grade, QC and delivery advan, then verify Delivery is not pressing export here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

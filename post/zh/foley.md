@@ -39,6 +39,11 @@ sources:
   <img src="/images/diagrams/zh/foley.svg" alt="Foley：脚步、衣服、门把手的结构示意图。">
   <figcaption>看“拍完先录脚步、衣服摩擦、门把手三样”和“静音对画面，确认每一下都落在动作上”两处，判断剪掉一个镜头后，节奏是更快还是更乱。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="edit-pacing-core">
+  <img src="/images/diagrams/zh/edit-pacing.svg" width="1280" height="720" alt="Foley：脚步、衣服、门把手与节奏不是快，是观众什么时候想听下一句的对照示意图。">
+  <figcaption>对照<a href="https://post.tvcn.org/article/edit-pacing/">节奏不是快，是观众什么时候想听下一句</a>：看“每镜按问题、回答和新问题标注”，再回本页核“Foley 不是配背景音，它把画面里的动作重新做成声音：脚步、衣服、门把手”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

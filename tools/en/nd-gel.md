@@ -36,6 +36,11 @@ source_kind: experience
   <img src="/images/diagrams/en/nd-gel.svg" alt="Structure diagram for Lighting Gel: CTO, CTB, ND.">
   <figcaption>Watch "CTO on the window, CTB on the lamp, shoot and read colour" and "whether ND leaves colour temperature unchanged"; judge whether this gel should go on.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="buy-monitor-hdr-core">
+  <img src="/images/diagrams/en/buy-monitor-hdr.svg" width="1280" height="720" alt="Comparison diagram of Lighting Gel: CTO, CTB, ND and Buying an HDR Monitor: Verify Five Separate Jobs.">
+  <figcaption>Compare <a href="https://tools.tvcn.org/en/article/buy-monitor-hdr/">Buying an HDR Monitor: Verify Five Separate Jobs</a>: check whether Peak brightness cannot replace purpose, then verify Know CTO, CTB, and ND: warm, cool, and dim here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
 

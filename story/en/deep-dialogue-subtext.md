@@ -40,6 +40,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/deep-dialogue-subtext.svg" width="1280" height="720" alt="Decision map for Dialogue subtext: one person can play: conditions, three gates, same-condition comparison and acceptance.">
   <figcaption>Read from Subtext: The Thing Under the Line on the left: set the input with Every key line has a contradicting or offsetting action, act with The actor plays the hand and body, not the hidden line aloud, and accept with The audience can name what is said and what is actually wanted. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-silent-scene-core">
+  <img src="/images/diagrams/en/deep-silent-scene.svg" width="1280" height="720" alt="Comparison diagram of Dialogue subtext: one person can play and The Silent Scene: Tell It Without Dialogue.">
+  <figcaption>Compare <a href="https://story.tvcn.org/en/article/deep-silent-scene/">The Silent Scene: Tell It Without Dialogue</a>: check whether Four things in a silent scene Structure diagram: follow the orde, then verify Good dialogue does not say the inner truth here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

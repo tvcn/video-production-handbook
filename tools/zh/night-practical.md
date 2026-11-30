@@ -39,6 +39,11 @@ sources:
   <img src="/images/diagrams/zh/night-practical.svg" alt="夜景实用光：曝光平衡的结构示意图。">
   <figcaption>看“让 practical 留在画面里，亮度 30%”和“小灯从侧面补脸”两处，判断这个参数能不能对应到一个具体的拍摄问题。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-low-light-core">
+  <img src="/images/diagrams/zh/deep-low-light.svg" width="1280" height="720" alt="夜景实用光：曝光平衡与低照度拍摄：噪点、快门与实用光的对照示意图。">
+  <figcaption>对照<a href="https://shoot.tvcn.org/article/deep-low-light/">低照度拍摄：噪点、快门与实用光</a>：看“低照度的四步 结构图：看各步之间的顺序与判断点 基准：先保高光 实用光：让画面里的灯工作 补光：只补脸/动作 测试：拍 10 秒”，再回本页核“夜景实用光先让画面里的灯成立，再用小灯补人脸”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

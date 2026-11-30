@@ -39,6 +39,11 @@ sources:
   <img src="/images/diagrams/zh/deep-dialogue-edit.svg" alt="看“信息、反应、呼吸、重叠”四拍；如果每句都切得干干净净，人物就像在念稿，不像在说话。">
   <figcaption>看“信息、反应、呼吸、重叠”四拍；如果每句都切得干干净净，人物就像在念稿，不像在说话。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="edit-pacing-core">
+  <img src="/images/diagrams/zh/edit-pacing.svg" width="1280" height="720" alt="对白剪辑：让停顿说话与节奏不是快，是观众什么时候想听下一句的对照示意图。">
+  <figcaption>对照<a href="https://post.tvcn.org/article/edit-pacing/">节奏不是快，是观众什么时候想听下一句</a>：看“每镜按问题、回答和新问题标注”，再回本页核“对白剪辑不是把声音接顺，是选择观众什么时候听到反应、什么时候听见沉默”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

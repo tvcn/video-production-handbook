@@ -38,6 +38,11 @@ known_failures: "赛事时刻不能重演，天气、观众和选手状态也不
   <img src="/images/diagrams/zh/case-sports-composite.svg" width="1280" height="720" alt="不可重拍，先固定点位：起点、山脊和转弯分别承担叙事，长焦只负责可识别细节；素材必须能回到点位、时间、姓名与权利记录；安全线触发就先撤。">
   <figcaption>沿起点、山脊、转弯三个固定点位看叙事分工，长焦只补可识别细节；素材对不上点位、时间、姓名或权利记录，或触发安全线，先撤再改。图中为 TVCN 原创教学示意，不是实拍或产品实测。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="case-short-drama-composite-core">
+  <img src="/images/diagrams/zh/case-short-drama-composite.svg" width="1280" height="720" alt="运动案例：不可重拍时刻、长焦与安全边界与短剧案例：三天的钩子与代价的对照示意图。">
+  <figcaption>对照<a href="https://tvcn.org/article/case-short-drama-composite/">短剧案例：三天的钩子与代价</a>：看“用同一可见动作证明冲突，再按竖屏安全区和跨集状态拍摄 钩子、安全框和状态三层都通过才交付”，再回本页核“用固定点位、长焦、天气停拍线、独立音频和姓名核对，把不可重复运动时刻变成可追溯、可降级、可验收的八步链”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 任务与交付

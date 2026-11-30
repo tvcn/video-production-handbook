@@ -36,6 +36,11 @@ source_kind: experience
   <img src="/images/diagrams/en/field-recorder.svg" alt="Structure diagram for Field Recorder: 32-Bit Is Not Magic.">
   <figcaption>Watch "deliberately clip once and see if it recovers" and "test wind to confirm it cannot"; find the real boundary of float recording.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="audio-position-core">
+  <img src="/images/diagrams/en/audio-position.svg" width="1280" height="720" alt="Comparison diagram of Field Recorder: 32-Bit Is Not Magic and Audio Basics: Mic Position Beats Price.">
+  <figcaption>Compare <a href="https://tools.tvcn.org/en/article/audio-position/">Audio Basics: Mic Position Beats Price</a>: check whether The left side compares lavalier, then verify 32-bit float can rescue clipping, not dialogue eaten by wind here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
 

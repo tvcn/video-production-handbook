@@ -39,6 +39,11 @@ sources:
   <img src="/images/diagrams/en/deep-archive-ethics.svg" alt="Check original, restoration, alteration and credit. Showing only the restored image lets the audience mistake an edit for history.">
   <figcaption>Check original, restoration, alteration and credit. Showing only the restored image lets the audience mistake an edit for history.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="source-check-core">
+  <img src="/images/diagrams/en/source-check.svg" width="1280" height="720" alt="Comparison diagram of Archive Ethics: Restoration, Alteration, Credit and Source Check: Who Posted It First?.">
+  <figcaption>Compare <a href="https://context.tvcn.org/en/article/source-check/">Source Check: Who Posted It First?</a>: check whether The flow saves material, then verify Archives are not neutral material here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

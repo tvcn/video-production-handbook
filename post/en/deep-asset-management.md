@@ -41,6 +41,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/deep-asset-management.svg" width="1280" height="720" alt="Decision map for Asset management: structure, proxies, versions: conditions, three gates, same-condition comparison and acceptance.">
   <figcaption>Read from Project Structure: Folders Beat Software on the left: set the input with The four root folders exist and media, project, exports, and docs each live in place, act with Filenames carry date, scene, and camera and sort cleanly, and accept with On another machine or app, the path still leads to the original media. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-remote-review-core">
+  <img src="/images/diagrams/en/deep-remote-review.svg" width="1280" height="720" alt="Comparison diagram of Asset management: structure, proxies, versions and Remote Review: Versions, Notes, Turnaround.">
+  <figcaption>Compare <a href="https://post.tvcn.org/en/article/deep-remote-review/">Remote Review: Versions, Notes, Turnaround</a>: check whether Four links in remote review Structure diagram: follow the order , then verify Post speed is not software here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

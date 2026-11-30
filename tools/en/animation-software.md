@@ -38,6 +38,11 @@ source_kind: experience
   <img src="/images/diagrams/en/animation-software.svg" alt="Structure diagram for Animation Software: 2D, 3D, Stop Motion.">
   <figcaption>Watch "Take the same five-second action and test it" and "See which pipeline reaches a watchable result fastest."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="3d-pipeline-core">
+  <img src="/images/diagrams/en/3d-pipeline.svg" width="1280" height="720" alt="Comparison diagram of Animation Software: 2D, 3D, Stop Motion and The 3D Pipeline: Blockout to Render.">
+  <figcaption>Compare <a href="https://animation.tvcn.org/en/article/3d-pipeline/">The 3D Pipeline: Blockout to Render</a>: check whether A shot passes blockout, then verify Choose by pipeline: 2D for drawing and comp here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
 

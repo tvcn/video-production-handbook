@@ -41,6 +41,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/weight.svg" alt="Structure diagram for Weight: The Acceleration on Landing.">
   <figcaption>Watch "Accelerate for two frames before contact." and "Hold two frames after contact, then rebound for"; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="animation-timing-core">
+  <img src="/images/diagrams/en/animation-timing.svg" width="1280" height="720" alt="Comparison diagram of Weight: The Acceleration on Landing and Timing in Animation: The Weight Lives Between Two Keys.">
+  <figcaption>Compare <a href="https://animation.tvcn.org/en/article/animation-timing/">Timing in Animation: The Weight Lives Between Two Keys</a>: check whether Two timing tracks share the same distance and sampled frames, then verify Weight is not a pose here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

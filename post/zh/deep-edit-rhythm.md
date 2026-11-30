@@ -41,6 +41,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/deep-edit-rhythm.svg" width="1280" height="720" alt="剪辑节奏：精剪、并行、音乐 决策图：从条件经三道门槛到同条件对照与验收。">
   <figcaption>从左侧「细剪：把粗剪的毛边修掉」向右看：先用「每场至少修掉三个具体毛边，切点不再“咬”一下」定输入，再用「呼吸和停顿接得上，没有一句被切半截」做动作，最后用「陌生人看片时看手机的位置减少，或能说出为什么还在拖」验收；任一门槛不成立就回到对应单页。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="edit-pacing-core">
+  <img src="/images/diagrams/zh/edit-pacing.svg" width="1280" height="720" alt="剪辑节奏：精剪、并行、音乐与节奏不是快，是观众什么时候想听下一句的对照示意图。">
+  <figcaption>对照<a href="https://post.tvcn.org/article/edit-pacing/">节奏不是快，是观众什么时候想听下一句</a>：看“每镜按问题、回答和新问题标注”，再回本页核“节奏不是切得快，而是精剪、并行场景和音乐在同一拍上推进”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

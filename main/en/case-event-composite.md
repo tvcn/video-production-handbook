@@ -38,6 +38,11 @@ known_failures: "Agenda changes, sightlines, lighting colour, wireless condition
   <img src="/images/diagrams/en/case-event-composite.svg" width="1280" height="720" alt="Four-segment agenda and camera-role diagram: camera A holds the wide shot, B follows principals, C records reactions; dual recording and two copies pass before wrap.">
   <figcaption>Read the four time blocks first, then the A/B/C roles; preserve an uninterrupted wide shot for unrepeatable segments and verify dual recording and two copies before wrap. Original TVCN teaching diagram, not a location photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="case-music-performance-composite-core">
+  <img src="/images/diagrams/en/case-music-performance-composite.svg" width="1280" height="720" alt="Comparison diagram of Event case: four segments in one night and Music performance case: clear rights, sync picture and sound.">
+  <figcaption>Compare <a href="https://tvcn.org/en/article/case-music-performance-composite/">Music performance case: clear rights, sync picture and sound</a>: check whether Song, recording and venue permissions must precede three-camera , then verify Turn a four-segment dinner into an agenda here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Task and deliverables

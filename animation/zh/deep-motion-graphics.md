@@ -39,6 +39,11 @@ sources:
   <img src="/images/diagrams/zh/deep-motion-graphics.svg" alt="看“层级、路径、时间、停顿”四层；如果所有元素同时动、同时停，观众只会记住热闹，不会记住信息。">
   <figcaption>看“层级、路径、时间、停顿”四层；如果所有元素同时动、同时停，观众只会记住热闹，不会记住信息。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="animation-timing-core">
+  <img src="/images/diagrams/zh/animation-timing.svg" width="1280" height="720" alt="动效系统：从一条线到一套语法与动画的时间感：两张原画之间，决定重量的对照示意图。">
+  <figcaption>对照<a href="https://animation.tvcn.org/article/animation-timing/">动画的时间感：两张原画之间，决定重量</a>：看“两条时间轨使用相同的总距离和采样帧”，再回本页核“动效不是让每条线都动，而是建立层级、路径、时间和停顿的一套语法”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

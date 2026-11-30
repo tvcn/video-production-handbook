@@ -35,6 +35,11 @@ source_kind: experience
   <img src="/images/diagrams/zh/nas.svg" alt="NAS：团队共享的结构示意图。">
   <figcaption>看“两人同写同一文件是否冲突”和“拔掉电源还有没有离线副本”两处，判断这台 NAS 能不能承担团队共享。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="storage-core">
+  <img src="/images/diagrams/zh/storage.svg" width="1280" height="720" alt="NAS：团队共享与素材管理：当天备份，命名可查的对照示意图。">
+  <figcaption>对照<a href="https://tools.tvcn.org/article/storage/">素材管理：当天备份，命名可查</a>：看“素材卡复制到工作盘、离线盘和异地副本，三份都经过校验与恢复测试后才允许格式化素材卡”，再回本页核“NAS 让全组共享素材，但必须先定命名、权限和回收站规则”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
 

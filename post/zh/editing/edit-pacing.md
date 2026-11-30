@@ -43,6 +43,11 @@ verified: 2026-11-28
   <img src="/images/diagrams/zh/edit-pacing.svg" width="1280" height="720" alt="节奏决策图：先标出问题、回答与新问题，再删除重复镜头、把切点放在动作上，并用有目的的长反应和同声音版本对比验收。">
   <figcaption>先看每镜提出和回答什么问题，再决定删、切、留；短镜头集中后要用反应镜头呼吸，A/B 两版保持声音一致。图中为 TVCN 原创决策示意，不是实际剪辑界面。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-dialogue-edit-core">
+  <img src="/images/diagrams/zh/deep-dialogue-edit.svg" width="1280" height="720" alt="节奏不是快，是观众什么时候想听下一句与对白剪辑：让停顿说话的对照示意图。">
+  <figcaption>对照<a href="https://post.tvcn.org/article/deep-dialogue-edit/">对白剪辑：让停顿说话</a>：看“对白剪辑的四拍 结构图：看各步之间的顺序与判断点 信息：这一句给了什么 反应：听的人怎么变 呼吸：停顿放在哪 重叠：谁抢谁的话”，再回本页核“用问题、回答和新问题标注每镜，再删重复、切动作、留反应”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 任务与结论

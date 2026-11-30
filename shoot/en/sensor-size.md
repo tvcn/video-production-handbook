@@ -43,6 +43,11 @@ sources:
   <img src="/images/diagrams/en/sensor-size.svg" alt="Structure diagram for Sensor Size: What the Frame Really Changes.">
   <figcaption>Watch "Mount the same lens on M4/3, S35, and" and "Compare background compression, depth of field, and shadow"; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="lens-distance-core">
+  <img src="/images/diagrams/en/lens-distance.svg" width="1280" height="720" alt="Comparison diagram of Sensor Size: What the Frame Really Changes and Focal Length: Decide How Close the Audience Stands.">
+  <figcaption>Compare <a href="https://shoot.tvcn.org/en/article/lens-distance/">Focal Length: Decide How Close the Audience Stands</a>: check whether The left setup uses a full-frame 50mm lens at 3 metres, then verify Sensor size changes angle here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

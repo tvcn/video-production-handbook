@@ -39,6 +39,11 @@ sources:
   <img src="/images/diagrams/zh/deep-animation-acting.svg" alt="看“意图、预备、动作、反应”四拍；如果角色只是从 A 点移动到 B 点，没有想要的东西，动作再顺也是机械。">
   <figcaption>看“意图、预备、动作、反应”四拍；如果角色只是从 A 点移动到 B 点，没有想要的东西，动作再顺也是机械。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="2d-animation-core">
+  <img src="/images/diagrams/zh/2d-animation.svg" width="1280" height="720" alt="动画表演：给角色一个意图与2D 动画：关键帧、Breakdown、循环的对照示意图。">
+  <figcaption>对照<a href="https://animation.tvcn.org/article/2d-animation/">2D 动画：关键帧、Breakdown、循环</a>：看“五个关键姿势先说明起点、预备、接触、跟随和结束”，再回本页核“角色能动不等于在表演”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

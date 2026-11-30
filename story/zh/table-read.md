@@ -39,6 +39,11 @@ sources:
   <img src="/images/diagrams/zh/table-read.svg" alt="读稿会：只记三个问题的结构示意图。">
   <figcaption>看“发三色便签：蓝=听不懂、红=不想看、黄=人物不像”和“每幕只讨论最多三张，不逐句改”两处，判断人物想要的東西能不能用一个动作说出来。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="dialogue-core">
+  <img src="/images/diagrams/zh/dialogue.svg" width="1280" height="720" alt="读稿会：只记三个问题与对白：让人物用嘴争，不用嘴解释的对照示意图。">
+  <figcaption>对照<a href="https://story.tvcn.org/article/dialogue/">对白：让人物用嘴争，不用嘴解释</a>：看“左列是双方相反欲望，中间让台词谈报告、门和雨等第三件事，右列记录听者反应、转折和代价”，再回本页核“读稿会只记三类问题：听不懂、不想看、人物不像”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

@@ -41,6 +41,11 @@ sources:
   <img src="/images/diagrams/en/want-stakes.svg" alt="Structure diagram for Want and Stakes: What Does Losing Cost?.">
   <figcaption>Watch "Write the specific thing they want in this" and "Write the specific cost of losing it: no"; judge whether the want can be said with one visible action.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="dialogue-core">
+  <img src="/images/diagrams/en/dialogue.svg" width="1280" height="720" alt="Comparison diagram of Want and Stakes: What Does Losing Cost? and Dialogue: Let Them Fight with Words, Not Explain.">
+  <figcaption>Compare <a href="https://story.tvcn.org/en/article/dialogue/">Dialogue: Let Them Fight with Words, Not Explain</a>: check whether Opposing wants sit on the left, then verify What a character wants matters less than what losing it costs here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

@@ -15,7 +15,7 @@ canonical_path: /article/animation-principles/
 status: published
 diagram: /images/diagrams/zh/animation-principles.svg
 diagram_alt: 十二原则：别一次全用的结构示意图。
-diagram_caption: 看“选一个动作：角色伸手拿杯”和“只用预备和缓入缓出，画 5 帧预备、3 帧动作、4 帧缓冲”两处，判断前景、中景、背景的速度差能不能在一次移动里看出来。
+diagram_caption: 看“选一个动作：角色伸手拿杯”和“只用预备和缓入缓出，画 5 帧预备、3 帧动作、4 帧缓冲”两处，核对本页“十二原则不是十二个滤镜”是否在同一次回放里成立；只说有变化不算通过。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -39,7 +39,12 @@ source_kind: sourced
 <h2>图解</h2>
 <figure data-media-id="animation-principles-core">
   <img src="/images/diagrams/zh/animation-principles.svg" alt="十二原则：别一次全用的结构示意图。">
-  <figcaption>看“选一个动作：角色伸手拿杯”和“只用预备和缓入缓出，画 5 帧预备、3 帧动作、4 帧缓冲”两处，判断前景、中景、背景的速度差能不能在一次移动里看出来。</figcaption>
+  <figcaption>看“选一个动作：角色伸手拿杯”和“只用预备和缓入缓出，画 5 帧预备、3 帧动作、4 帧缓冲”两处，核对本页“十二原则不是十二个滤镜”是否在同一次回放里成立；只说有变化不算通过。</figcaption>
+</figure>
+
+<figure class="article-diagram" data-media-id="deep-animation-acting-core">
+  <img src="/images/diagrams/zh/deep-animation-acting.svg" width="1280" height="720" alt="十二原则：别一次全用与动画表演：给角色一个意图的对照示意图。">
+  <figcaption>对照<a href="https://animation.tvcn.org/article/deep-animation-acting/">动画表演：给角色一个意图</a>：看“动画表演的四拍 结构图：看各步之间的顺序与判断点 意图：它想得到什么 预备：身体先往反方向 动作：做一件事 反应：结果改变它”，再回本页核“十二原则不是十二个滤镜”；两处对不上就回到原始记录。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

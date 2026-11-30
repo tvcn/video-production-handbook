@@ -41,6 +41,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/deep-camera-move.svg" width="1280" height="720" alt="运镜：手持、稳定器、覆盖 决策图：从条件经三道门槛到同条件对照与验收。">
   <figcaption>从左侧「手持：让呼吸进画面」向右看：先用「24mm 和 50mm 各拍 10 秒三步；回放时地平线漂移不超过画面高度 2%」定输入，再用「人物头部保持在画面上三分之一附近，上下漂移不超过 2% 画幅高」做动作，最后用「呼吸节奏 3–4 秒一次，没有无理由的急停或突然加速」验收；任一门槛不成立就回到对应单页。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-low-light-core">
+  <img src="/images/diagrams/zh/deep-low-light.svg" width="1280" height="720" alt="运镜：手持、稳定器、覆盖与低照度拍摄：噪点、快门与实用光的对照示意图。">
+  <figcaption>对照<a href="https://shoot.tvcn.org/article/deep-low-light/">低照度拍摄：噪点、快门与实用光</a>：看“低照度的四步 结构图：看各步之间的顺序与判断点 基准：先保高光 实用光：让画面里的灯工作 补光：只补脸/动作 测试：拍 10 秒”，再回本页核“运镜不是让画面动起来，而是让运动服务走位、覆盖和剪辑点”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

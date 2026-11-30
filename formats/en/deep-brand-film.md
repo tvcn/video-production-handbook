@@ -40,6 +40,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/deep-brand-film.svg" width="1280" height="720" alt="Decision map for Brand film: template, breakdown, corporate structure: conditions, three gates, same-condition comparison and acceptance.">
   <figcaption>Read from Brand Film Template: Stance, Evidence, Landing on the left: set the input with The claim can be opposed and a counterexample exists, act with Evidence is specific to one person and one action, and accept with The ending lands on an action, not a slogan. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="brand-film-core">
+  <img src="/images/diagrams/en/brand-film.svg" width="1280" height="720" alt="Comparison diagram of Brand film: template, breakdown, corporate structure and Brand Film: Make Them Believe One Sentence.">
+  <figcaption>Compare <a href="https://formats.tvcn.org/en/article/brand-film/">Brand Film: Make Them Believe One Sentence</a>: check whether Five stages move from an arguable stance to genuine human action, then verify A brand film is not a company profile here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

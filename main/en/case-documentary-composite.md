@@ -38,6 +38,11 @@ known_failures: "Consent can be withdrawn or unclear; masking and blurring do no
   <img src="/images/diagrams/en/case-documentary-composite.svg" width="1280" height="720" alt="Ask what to film, then what may be shown: Anonymised composite review: questions, consent, privacy and rights govern the edit; Every accepted clip traces to a question, consent record, privacy check and rights list.">
   <figcaption>Follow the question chain to see which clips qualify, then check consent, privacy and rights records one by one. A missing gate sends you back to the record; editing technique cannot replace it. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="case-interview-composite-core">
+  <img src="/images/diagrams/en/case-interview-composite.svg" width="1280" height="720" alt="Comparison diagram of Documentary case: ninety minutes that cannot be repeated and Interview case: question chain, privacy and two cameras.">
+  <figcaption>Compare <a href="https://tvcn.org/en/article/case-interview-composite/">Interview case: question chain, privacy and two cameras</a>: check whether Seven question blocks total forty-five minutes, then verify An anonymised composite teaching review of question chains here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Task and answer

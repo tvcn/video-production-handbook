@@ -41,6 +41,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/deep-client-career.svg" width="1280" height="720" alt="Decision map for Client career: career, first client, quote: conditions, three gates, same-condition comparison and acceptance.">
   <figcaption>Read from Career & Clients on the left: set the input with The client profile names industry, budget range, and cadence, act with The portfolio reads in thirty seconds, and accept with The showreel uses only your shots and does not inflate roles. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="method-first-client-core">
+  <img src="/images/diagrams/en/method-first-client.svg" width="1280" height="720" alt="Comparison diagram of Client career: career, first client, quote and How to Get the First Client.">
+  <figcaption>Compare <a href="https://tvcn.org/en/article/method-first-client/">How to Get the First Client</a>: check whether Move on only when the current gate has inspectable evidence Evid, then verify A client is not won by the lowest quote here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

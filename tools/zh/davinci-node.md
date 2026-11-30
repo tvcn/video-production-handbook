@@ -35,6 +35,11 @@ source_kind: experience
   <img src="/images/diagrams/zh/davinci-node.svg" alt="达芬奇节点：节点不是滤镜的结构示意图。">
   <figcaption>看“建 5 个节点：曝光、白平衡、对比、风格、输出”和“每个节点关掉看变化”两处，判断这个参数能不能对应到一个具体的拍摄问题。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-lighting-safety-core">
+  <img src="/images/diagrams/zh/deep-lighting-safety.svg" width="1280" height="720" alt="达芬奇节点：节点不是滤镜与灯光安全：电、热、坠与承重的对照示意图。">
+  <figcaption>对照<a href="https://tools.tvcn.org/article/deep-lighting-safety/">灯光安全：电、热、坠与承重</a>：看“灯光安全四算 结构图：看各步之间的顺序与判断点 电：总功率与分路 热：灯罩/线缆温度 坠：灯架配重与沙袋 承重：横臂/挂点/人”，再回本页核“节点不是滤镜叠叠乐”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
 

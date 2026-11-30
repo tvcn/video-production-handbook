@@ -42,6 +42,11 @@ sources:
   <img src="/images/diagrams/en/method-client-revision.svg" alt="Structure diagram for The Client Keeps Revising.">
   <figcaption>Watch "Put one line in the brief: "this film" and "Collect notes in rounds, one category per round;"; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-delivery-risk-core">
+  <img src="/images/diagrams/en/deep-delivery-risk.svg" width="1280" height="720" alt="Comparison diagram of The Client Keeps Revising and Delivery Risk: From Master to Client Sign-Off.">
+  <figcaption>Compare <a href="https://tvcn.org/en/article/deep-delivery-risk/">Delivery Risk: From Master to Client Sign-Off</a>: check whether Four links in the delivery chain Structure diagram: follow the o, then verify Write the objective in one sentence and test every revision agai here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

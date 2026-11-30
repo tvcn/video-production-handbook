@@ -45,6 +45,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/set-safety.svg" alt="Structure diagram for Set Safety: Cables, Heights, Roads.">
   <figcaption>Watch "Tape cables flat across walkways and sandbag every" and "Put a person on high stands and wear"; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="camera-move-core">
+  <img src="/images/diagrams/en/camera-move.svg" width="1280" height="720" alt="Comparison diagram of Set Safety: Cables, Heights, Roads and Camera Movement: Ask Why Before How.">
+  <figcaption>Compare <a href="https://shoot.tvcn.org/en/article/camera-move/">Camera Movement: Ask Why Before How</a>: check whether Follow, reveal and pressure appear on the left with their separa, then verify Cables, heights, traffic: check those three before anything else here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

@@ -34,6 +34,11 @@ source_kind: experience
   <img src="/images/diagrams/zh/case-brand-product-composite.svg" width="1280" height="720" alt="产品卖点先经过证据门：92℃需要测量或改写；通过后用六个镜头组成30秒证明链，再按验收门决定交付或补拍。">
   <figcaption>看左侧证据门：计时器只能证明等待时间，不能证明92℃；再看中间六镜头如何分别回答一个问题，最后据右侧验收门决定交付、补拍或改写文案。图中为 TVCN 原创结构示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="first-film-core">
+  <img src="/images/diagrams/zh/first-film.svg" width="1280" height="720" alt="产品案例：一句卖点与六个镜头与7 天第一条片的对照示意图。">
+  <figcaption>对照<a href="https://tvcn.org/article/first-film/">7 天第一条片</a>：看“七天依次完成锁题、八格分镜、试录、难镜拍摄、补齐备份、粗剪和交付。下方三道门分别检查前置产出、八格完整和最终播放”，再回本页核“把一句产品卖点拆成六个可拍问题，用 30 秒任务链完成证据分级、分镜、预演、拍摄与验收，并附双语记录模板”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

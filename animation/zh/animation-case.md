@@ -15,7 +15,7 @@ canonical_path: /article/animation-case/
 status: published
 diagram: /images/diagrams/zh/animation-case.svg
 diagram_alt: 短片复盘：从分镜到成片的结构示意图。
-diagram_caption: 看“逐段对照：分镜 3 格、animatic 时长、layout 机位、动画关键帧、灯光、合成”和“每段记一个改动和一处返工”两处，判断前景、中景、背景的速度差能不能在一次移动里看出来。
+diagram_caption: 看“逐段对照：分镜 3 格、animatic 时长、layout 机位、动画关键帧、灯光、合成”和“每段记一个改动和一处返工”两处，核对本页“动画案例复盘按“分镜—animatic—layout—动画—灯光—合成”逐段对照，不只夸成片”是否在同一次回放里成立；只说有变化不算通过。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -36,7 +36,7 @@ sources:
 <h2>图解</h2>
 <figure data-media-id="animation-case-core">
   <img src="/images/diagrams/zh/animation-case.svg" alt="短片复盘：从分镜到成片的结构示意图。">
-  <figcaption>看“逐段对照：分镜 3 格、animatic 时长、layout 机位、动画关键帧、灯光、合成”和“每段记一个改动和一处返工”两处，判断前景、中景、背景的速度差能不能在一次移动里看出来。</figcaption>
+  <figcaption>看“逐段对照：分镜 3 格、animatic 时长、layout 机位、动画关键帧、灯光、合成”和“每段记一个改动和一处返工”两处，核对本页“动画案例复盘按“分镜—animatic—layout—动画—灯光—合成”逐段对照，不只夸成片”是否在同一次回放里成立；只说有变化不算通过。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

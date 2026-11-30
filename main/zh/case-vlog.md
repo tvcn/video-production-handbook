@@ -33,6 +33,11 @@ source_kind: experience
   <img src="/images/diagrams/zh/case-vlog.svg" width="1280" height="720" alt="旅拍 Vlog 案例：只拍一个发现 决策图：任务、失败与验收">
   <figcaption>从左侧任务向右看：先写约束，再记录失败，最后用可观察判据验收；本页是匿名复合教学复盘，不是客户案例。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="case-vertical-series-composite-core">
+  <img src="/images/diagrams/zh/case-vertical-series-composite.svg" width="1280" height="720" alt="旅拍 Vlog 案例：只拍一个发现与竖屏系列案例：同一场景拍十二集的对照示意图。">
+  <figcaption>对照<a href="https://tvcn.org/article/case-vertical-series-composite/">竖屏系列案例：同一场景拍十二集</a>：看“单集在一个可见动作后改变控制关系，四天按视觉阶段批拍 每集都有开场和结尾控制差”，再回本页核“一条 90 秒旅拍，一个人、两天、一个小镇、一场雨”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

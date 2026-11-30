@@ -38,6 +38,11 @@ known_failures: "同意范围、第三方隐私、撤回请求和发布平台规
   <img src="/images/diagrams/zh/case-interview-composite.svg" width="1280" height="720" alt="访谈决策图：七段问题链从当前工作到复盘，中段设隐私与事实门；A 机中景、B 机特写持续记录，授权先于剪辑。">
   <figcaption>先看问题链中间的隐私门，再看双机与声音备份；据此在开录前确认使用范围，在粗剪后只处理事实和隐私修改。图中为 TVCN 原创教学示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="case-documentary-composite-core">
+  <img src="/images/diagrams/zh/case-documentary-composite.svg" width="1280" height="720" alt="访谈案例：问题链、隐私与双机与纪录案例：不可重来的九十分钟的对照示意图。">
+  <figcaption>对照<a href="https://tvcn.org/article/case-documentary-composite/">纪录案例：不可重来的九十分钟</a>：看“匿名复合教学复盘：问题链、同意、隐私与授权决定成片 每个入选片段都能回到问题链、同意记录、隐私检查与权利清单”，再回本页核“把 45 分钟访谈拆成七段问题链：先确认剪辑授权，双机不中断记录，再按隐私门与问题证据剪成 8 分钟”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 任务与交付

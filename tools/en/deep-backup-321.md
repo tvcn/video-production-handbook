@@ -41,6 +41,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/deep-backup-321.svg" width="1280" height="720" alt="Decision map for 3-2-1 backup: from card to off-site: conditions, three gates, same-condition comparison and acceptance.">
   <figcaption>Read from 3-2-1 Backup: Finish It Today on the left: set the input with Three copies complete the same day with matching file counts, act with Two media types are used, one offsite or cloud, and accept with The card is formatted only after all three are confirmed. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="storage-core">
+  <img src="/images/diagrams/en/storage.svg" width="1280" height="720" alt="Comparison diagram of 3-2-1 backup: from card to off-site and Media Management: Back Up Today, Name for Finding.">
+  <figcaption>Compare <a href="https://tools.tvcn.org/en/article/storage/">Media Management: Back Up Today, Name for Finding</a>: check whether A card is copied to a work drive, then verify Backup is not one copy here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

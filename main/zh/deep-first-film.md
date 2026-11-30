@@ -41,6 +41,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/deep-first-film.svg" width="1280" height="720" alt="第一部片：First Film、First Idea、Career 决策图：从条件经三道门槛到同条件对照与验收。">
   <figcaption>从左侧「first-film」向右看：先用「能用一句话说出谁想要什么、被什么挡住」定输入，再用「三个测试镜头能按顺序连起来，不需要旁白解释」做动作，最后用「删掉了拍不出来的设定，剩下的能在一个地点完成」验收；任一门槛不成立就回到对应单页。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="method-first-client-core">
+  <img src="/images/diagrams/zh/method-first-client.svg" width="1280" height="720" alt="第一部片：First Film、First Idea、Career与第一个客户怎么接的对照示意图。">
+  <figcaption>对照<a href="https://tvcn.org/article/method-first-client/">第一个客户怎么接</a>：看“每道门都需要可检查证据，才进入下一道 需求、范围、付款、制作和验收依次留痕”，再回本页核“第一部片不是证明你会拍，而是用一个能完成的项目换到下一次机会”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

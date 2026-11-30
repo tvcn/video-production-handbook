@@ -47,6 +47,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/coverage.svg" alt="Structure diagram for Coverage: Do Not Shoot One Angle.">
   <figcaption>Watch "Shoot a wide that explains the whole scene," and "Add medium, close-up, and hand inserts, at least"; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="axis-line-core">
+  <img src="/images/diagrams/en/axis-line.svg" width="1280" height="720" alt="Comparison diagram of Coverage: Do Not Shoot One Angle and The Axis Record: Lock Left and Right Before Crossing.">
+  <figcaption>Compare <a href="https://shoot.tvcn.org/en/article/axis-line/">The Axis Record: Lock Left and Right Before Crossing</a>: check whether A top view shows A and B, then verify Coverage is not more takes here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

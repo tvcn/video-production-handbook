@@ -35,6 +35,11 @@ source_kind: experience
   <img src="/images/diagrams/zh/cine-camera.svg" alt="电影机：传感器、卡口、录制的结构示意图。">
   <figcaption>看“用自己的镜头和卡录 5 分钟 4K 60p”和“摸卡口温度、回放看果冻与暗部噪点”两处，判断这台机器能不能扛住你的项目。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="camera-choice-core">
+  <img src="/images/diagrams/zh/camera-choice.svg" width="1280" height="720" alt="电影机：传感器、卡口、录制与相机怎么选：先看约束，不看品牌的对照示意图。">
+  <figcaption>对照<a href="https://tools.tvcn.org/article/camera-choice/">相机怎么选：先看约束，不看品牌</a>：看“交付、时长、机动性、镜头、供电存储和预算六项约束先被确认，再依次通过交付、拍摄日和系统成本三道门槛，最后才比较候选机”，再回本页核“电影机先看传感器、卡口和录制格式”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
 

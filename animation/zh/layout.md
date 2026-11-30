@@ -15,7 +15,7 @@ canonical_path: /article/layout/
 status: published
 diagram: /images/diagrams/zh/layout.svg
 diagram_alt: Layout：镜头与资产交接的结构示意图。
-diagram_caption: 看“交付前锁三样：机位、角色比例、资产版本三项都锁死并有版本号”和“在文件头写版本号”两处，判断前景、中景、背景的速度差能不能在一次移动里看出来。
+diagram_caption: 看“交付前锁三样：机位、角色比例、资产版本三项都锁死并有版本号”和“在文件头写版本号”两处，核对本页“Layout 把机位、比例、资产版本锁死，再交给动画”是否在同一次回放里成立；只说有变化不算通过。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -35,7 +35,7 @@ sources:
 <h2>图解</h2>
 <figure data-media-id="layout-core">
   <img src="/images/diagrams/zh/layout.svg" alt="Layout：镜头与资产交接的结构示意图。">
-  <figcaption>看“交付前锁三样：机位、角色比例、资产版本三项都锁死并有版本号”和“在文件头写版本号”两处，判断前景、中景、背景的速度差能不能在一次移动里看出来。</figcaption>
+  <figcaption>看“交付前锁三样：机位、角色比例、资产版本三项都锁死并有版本号”和“在文件头写版本号”两处，核对本页“Layout 把机位、比例、资产版本锁死，再交给动画”是否在同一次回放里成立；只说有变化不算通过。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

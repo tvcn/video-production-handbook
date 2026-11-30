@@ -41,6 +41,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/deep-asset-management.svg" width="1280" height="720" alt="资产管理：结构、代理、版本 决策图：从条件经三道门槛到同条件对照与验收。">
   <figcaption>从左侧「项目结构：文件夹比软件重要」向右看：先用「四个根文件夹存在，媒体、项目、导出、文档各归其位」定输入，再用「文件名包含日期、场次和机位，能直接排序」做动作，最后用「换一台机器或换软件后，仍能按路径找到原始素材」验收；任一门槛不成立就回到对应单页。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-remote-review-core">
+  <img src="/images/diagrams/zh/deep-remote-review.svg" width="1280" height="720" alt="资产管理：结构、代理、版本与远程审片：版本、标注与回批的对照示意图。">
+  <figcaption>对照<a href="https://post.tvcn.org/article/deep-remote-review/">远程审片：版本、标注与回批</a>：看“远程审片的四段 结构图：看各步之间的顺序与判断点 版本：一条可播放的链接 标注：时间码 + 哪一版 汇总：一个人做决定 回批：改”，再回本页核“后期效率不是软件快，而是项目结构、代理和版本让每个人都知道最新文件在哪”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

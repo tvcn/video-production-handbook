@@ -40,6 +40,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/deep-dialogue-subtext.svg" width="1280" height="720" alt="对白潜台词：一个人也能演 决策图：从条件经三道门槛到同条件对照与验收。">
   <figcaption>从左侧「潜台词：台词下面那件事」向右看：先用「画面里有一个走不开的听众，反应可见」定输入，再用「人物说话时在做一件打断自己的事」做动作，最后用「删掉听众后独白明显变弱，说明关系真的在起作用」验收；任一门槛不成立就回到对应单页。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-silent-scene-core">
+  <img src="/images/diagrams/zh/deep-silent-scene.svg" width="1280" height="720" alt="对白潜台词：一个人也能演与无对白场景：不靠台词讲完一段的对照示意图。">
+  <figcaption>对照<a href="https://story.tvcn.org/article/deep-silent-scene/">无对白场景：不靠台词讲完一段</a>：看“无对白的四件事 结构图：看各步之间的顺序与判断点 欲望：他要一个具体结果 动作：他为此做一件事 障碍：有人或环境挡住 代价：他失”，再回本页核“好对白不是把心里话说出来，而是让角色说一件事、做另一件事”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

@@ -35,6 +35,11 @@ source_kind: experience
   <img src="/images/diagrams/zh/field-recorder.svg" alt="录音机：32-bit 浮点的结构示意图。">
   <figcaption>看“故意削波一次看能否救回”和“再试风噪确认救不回”两处，判断浮点录音的边界在哪。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="audio-position-core">
+  <img src="/images/diagrams/zh/audio-position.svg" width="1280" height="720" alt="录音机：32-bit 浮点与录音入门：话筒位置比设备贵更重要的对照示意图。">
+  <figcaption>对照<a href="https://tools.tvcn.org/article/audio-position/">录音入门：话筒位置比设备贵更重要</a>：看“左侧比较领夹、枪麦和机顶麦与嘴部的距离及用途，右侧依次展示动作测试、房间声和第二套录音”，再回本页核“32-bit 浮点录音能救回削波，但救不回被风吞掉的对白”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
 

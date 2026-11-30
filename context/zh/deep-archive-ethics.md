@@ -39,6 +39,11 @@ sources:
   <img src="/images/diagrams/zh/deep-archive-ethics.svg" alt="看“原件、修复、删改、署名”四本账是否都在；只给修复后的画面，观众会把编辑当成历史。">
   <figcaption>看“原件、修复、删改、署名”四本账是否都在；只给修复后的画面，观众会把编辑当成历史。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="source-check-core">
+  <img src="/images/diagrams/zh/source-check.svg" width="1280" height="720" alt="档案伦理：修复、删改与署名与来源核查：这条视频最初是谁发的的对照示意图。">
+  <figcaption>对照<a href="https://context.tvcn.org/article/source-check/">来源核查：这条视频最初是谁发的</a>：看“流程从保存素材、拆出待核说法，经过溯源链和独立佐证，到达采用决定。反向搜索失败时转入关键词、关键帧、账号历史和机构档案”，再回本页核“档案不是中性素材；修复、删改和署名都在改写历史，必须留下原件、范围和授权记录”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

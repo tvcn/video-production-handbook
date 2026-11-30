@@ -37,6 +37,11 @@ source_kind: experience
   <img src="/images/diagrams/en/timecode.svg" alt="Structure diagram for Timecode: Sync Without Guessing.">
   <figcaption>Watch "Jam the recorder and camera to the same" and "Shoot a ten-second test."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-camera-maintenance-core">
+  <img src="/images/diagrams/en/deep-camera-maintenance.svg" width="1280" height="720" alt="Comparison diagram of Timecode: Sync Without Guessing and Gear Maintenance: Before Call, After Wrap, In Storage.">
+  <figcaption>Compare <a href="https://tools.tvcn.org/en/article/deep-camera-maintenance/">Gear Maintenance: Before Call, After Wrap, In Storage</a>: check whether Three maintenance moments Structure diagram: follow the order an, then verify Timecode syncs cameras and recorders in the first minute of post here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
 

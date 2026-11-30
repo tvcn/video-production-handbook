@@ -40,6 +40,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/deep-3d-light-material.svg" width="1280" height="720" alt="3D 灯光与材质：一次只改一个变量 决策图：从条件经三道门槛到同条件对照与验收。">
   <figcaption>从左侧「三维灯光：三点与 HDRI」向右看：先用「关 HDRI 时，主光已经能把形体打出来」定输入，再用「补光和轮廓光各司其职，没有把主光打平」做动作，最后用「HDRI 只占 20% 到 30%，没有抢走主光」验收；任一门槛不成立就回到对应单页。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="3d-pipeline-core">
+  <img src="/images/diagrams/zh/3d-pipeline.svg" width="1280" height="720" alt="3D 灯光与材质：一次只改一个变量与3D 动画管线：从 blockout 到渲染的对照示意图。">
+  <figcaption>对照<a href="https://animation.tvcn.org/article/3d-pipeline/">3D 动画管线：从 blockout 到渲染</a>：看“镜头依次通过 blockout、layout、资产与绑定、animation、灯光与渲染五道门”，再回本页核“灯光和材质互相伪装”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

@@ -40,6 +40,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/deep-structure-turn.svg" width="1280" height="720" alt="Decision map for Structure turn: midpoint, ending, format: conditions, three gates, same-condition comparison and acceptance.">
   <figcaption>Read from Midpoint Turn: Change the Method, Not the Goal on the left: set the input with The goal line is identical before and after midpoint; it is not swapped, act with Each column has three filmable actions and the methods look different, and accept with Without dialogue, the audience can name what method changed. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="conflict-core">
+  <img src="/images/diagrams/en/conflict.svg" width="1280" height="720" alt="Comparison diagram of Structure turn: midpoint, ending, format and Conflict: Both Sides Need a Point.">
+  <figcaption>Compare <a href="https://story.tvcn.org/en/article/conflict/">Conflict: Both Sides Need a Point</a>: check whether Opposing goals share an obstacle, then verify Structure is not a three-act template here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

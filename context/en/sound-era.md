@@ -43,6 +43,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/sound-era.svg" alt="Structure diagram for Sound Era: The Voice Arrived.">
   <figcaption>Watch "Watch The Jazz Singer and count minutes of" and "Count how many title cards remain."; judge what old problem it replaced and what new limit it added.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="1895-core">
+  <img src="/images/diagrams/en/1895.svg" width="1280" height="720" alt="Comparison diagram of Sound Era: The Voice Arrived and 1895: Turn Film History into a Production Check.">
+  <figcaption>Compare <a href="https://context.tvcn.org/en/article/1895/">1895: Turn Film History into a Production Check</a>: check whether The upper timeline moves from pre-1895 moving-image experiments , then verify Sound turned cinema from watching action to hearing people here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

@@ -41,6 +41,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/deep-food-tabletop.svg" width="1280" height="720" alt="Decision map for Food tabletop: template, structure, breakdown: conditions, three gates, same-condition comparison and acceptance.">
   <figcaption>Read from Food & Table Template: One Sheet to Shoot on the left: set the input with The condition from Food & Table Template: One Sheet to Shoot fits on one line and can be repeated by someone else, run one minimal action with Only one variable changes and the other page, act with Only one variable changes and the other page's result still reproduces, and accept with A failure is recorded as condition, action and result, not a feeling. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-real-estate-video-core">
+  <img src="/images/diagrams/en/deep-real-estate-video.svg" width="1280" height="720" alt="Comparison diagram of Food tabletop: template, structure, breakdown and Real Estate Video: Turn a Floor Plan into a Route.">
+  <figcaption>Compare <a href="https://formats.tvcn.org/en/article/deep-real-estate-video/">Real Estate Video: Turn a Floor Plan into a Route</a>: check whether Four segments of a property route Structure diagram: follow the , then verify Food film is not a reel of close-ups here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

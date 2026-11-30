@@ -41,6 +41,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/deep-log-exposure.svg" width="1280" height="720" alt="Log 与曝光：波形、假色、ND 决策图：从条件经三道门槛到同条件对照与验收。">
   <figcaption>从左侧「Log 素材：拍的时候想后期」向右看：先用「人脸略高于中灰，暗部没有死黑，高光没有贴顶」定输入，再用「每个场景都拍了色卡，后期能按同一 Transform 还原」做动作，最后用「回放时能说出这张 Log 素材的曝光意图，而不是“先拍了再说”」验收；任一门槛不成立就回到对应单页。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="exposure-core">
+  <img src="/images/diagrams/zh/exposure.svg" width="1280" height="720" alt="Log 与曝光：波形、假色、ND与曝光三角：先把高光保住的对照示意图。">
+  <figcaption>对照<a href="https://shoot.tvcn.org/article/exposure/">曝光三角：先把高光保住</a>：看“五步曝光流程：锁定帧率与快门，测主体高光和暗部，按景深选光圈，用 ND 或补光控制反差，最后设置 ISO 并回放”，再回本页核“Log 不是万能；曝光、ND 和假色要一起定，否则后期只剩一张灰片”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

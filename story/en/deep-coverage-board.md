@@ -40,6 +40,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/deep-coverage-board.svg" width="1280" height="720" alt="Decision map for Coverage board: shot sheet to animatic: conditions, three gates, same-condition comparison and acceptance.">
   <figcaption>Read from Shot Sheet: Number, Framing, Action, Duration on the left: set the input with Every shot has number, size, action, and seconds; no column is missing, act with No shot runs over eight seconds without an action, and accept with A third person can repeat the shooting order from the sheet. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="conflict-core">
+  <img src="/images/diagrams/en/conflict.svg" width="1280" height="720" alt="Comparison diagram of Coverage board: shot sheet to animatic and Conflict: Both Sides Need a Point.">
+  <figcaption>Compare <a href="https://story.tvcn.org/en/article/conflict/">Conflict: Both Sides Need a Point</a>: check whether Opposing goals share an obstacle, then verify A board is not a pretty drawing here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

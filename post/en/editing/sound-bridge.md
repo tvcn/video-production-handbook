@@ -43,6 +43,11 @@ verified: 2026-11-28
   <img src="/images/diagrams/en/sound-bridge.svg" width="1280" height="720" alt="Sound-bridge timeline: a J-cut brings next-scene sound before the picture cut, an L-cut keeps previous-scene sound after it, and both avoid accidental dialogue overlap while picture stands alone.">
   <figcaption>Inspect how picture cuts relate to audio starts and ends, then decide whether the bridge carries place, emotion or information; dialogue must not collide accidentally and the muted picture must work. Original TVCN timeline diagram, not an actual software interface.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="transitions-core">
+  <img src="/images/diagrams/en/transitions.svg" width="1280" height="720" alt="Comparison diagram of Let Sound Cross the Cut: J-cuts and L-cuts and Transitions: Mark Time, Do Not Hide It.">
+  <figcaption>Compare <a href="https://post.tvcn.org/en/article/transitions/">Transitions: Mark Time, Do Not Hide It</a>: check whether Ask whether the hard cut explains time, then verify Make the hard picture cut work first here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Task and answer

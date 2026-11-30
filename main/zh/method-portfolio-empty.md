@@ -40,6 +40,11 @@ sources:
   <img src="/images/diagrams/zh/method-portfolio-empty.svg" alt="没有作品集的结构示意图。">
   <figcaption>看“每条只展示一个能力：人物采访、产品质感或叙事转折”和“用同一套参数拍，保证质量稳定”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="path-history-core">
+  <img src="/images/diagrams/zh/path-history.svg" width="1280" height="720" alt="没有作品集与影像史的对照示意图。">
+  <figcaption>对照<a href="https://tvcn.org/article/path-history/">影像史</a>：看“四步依次选择作品、观察细节、比较旧办法新能力新限制、迁移到今天。下方用同步声音和数字剪辑两行示范”，再回本页核“没有作品集，先做三条 30 秒的“能力片”：会拍人、会拍物、会讲一件事”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

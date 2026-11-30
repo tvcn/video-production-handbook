@@ -40,6 +40,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/deep-music-video.svg" width="1280" height="720" alt="Decision map for Music video: template, structure, breakdown: conditions, three gates, same-condition comparison and acceptance.">
   <figcaption>Read from Music Video Template: Verse, Chorus, Memory on the left: set the input with The verse establishes where the person is, act with The chorus hook appears at least twice and is memorable, and accept with The bridge changes space or relationship, not just volume. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-course-video-core">
+  <img src="/images/diagrams/en/deep-course-video.svg" width="1280" height="720" alt="Comparison diagram of Music video: template, structure, breakdown and Course Video: Make Them Learn, Not Just Finish.">
+  <figcaption>Compare <a href="https://formats.tvcn.org/en/article/deep-course-video/">Course Video: Make Them Learn, Not Just Finish</a>: check whether Four steps in a course video Structure diagram: follow the order, then verify A music video is not images over a song here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

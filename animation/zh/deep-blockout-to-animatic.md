@@ -40,6 +40,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/deep-blockout-to-animatic.svg" width="1280" height="720" alt="从 Blockout 到 Animatic：一条可审的动画链 决策图：从条件经三道门槛到同条件对照与验收。">
   <figcaption>从左侧「Blockout：先定比例和机位」向右看：先用「盒子人能看出头、胸、骨盆三块比例」定输入，再用「机位和 10 秒时长已经锁死，有截图和参数」做动作，最后用「最终镜头与 blockout 机位一致，没有中途换构图」验收；任一门槛不成立就回到对应单页。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-animation-acting-core">
+  <img src="/images/diagrams/zh/deep-animation-acting.svg" width="1280" height="720" alt="从 Blockout 到 Animatic：一条可审的动画链与动画表演：给角色一个意图的对照示意图。">
+  <figcaption>对照<a href="https://animation.tvcn.org/article/deep-animation-acting/">动画表演：给角色一个意图</a>：看“动画表演的四拍 结构图：看各步之间的顺序与判断点 意图：它想得到什么 预备：身体先往反方向 动作：做一件事 反应：结果改变它”，再回本页核“先看空间和时长，再看表演”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

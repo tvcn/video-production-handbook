@@ -35,6 +35,11 @@ source_kind: experience
   <img src="/images/diagrams/zh/lto-archive.svg" alt="LTO 归档：长期冷备的结构示意图。">
   <figcaption>看“先算恢复：从从 LTO 拷 1 TB 到磁盘要多久——超过项目周期就不能当工作盘”和“如果超过项目周期，别用它做工作盘”两处，判断这个参数能不能对应到一个具体的拍摄问题。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="storage-core">
+  <img src="/images/diagrams/zh/storage.svg" width="1280" height="720" alt="LTO 归档：长期冷备与素材管理：当天备份，命名可查的对照示意图。">
+  <figcaption>对照<a href="https://tools.tvcn.org/article/storage/">素材管理：当天备份，命名可查</a>：看“素材卡复制到工作盘、离线盘和异地副本，三份都经过校验与恢复测试后才允许格式化素材卡”，再回本页核“LTO 适合长期冷备，不适合当天剪辑”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
 

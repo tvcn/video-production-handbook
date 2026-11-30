@@ -37,6 +37,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/audio-interface.svg" alt="音频接口：输入与增益的结构示意图。">
   <figcaption>看“接一支动圈麦，增益开到 70%”和“录 30 秒静音，听底噪”两处，判断这个参数能不能对应到一个具体的拍摄问题。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="scope-monitor-core">
+  <img src="/images/diagrams/zh/scope-monitor.svg" width="1280" height="720" alt="音频接口：输入与增益与示波器监视：曝光与色彩的对照示意图。">
+  <figcaption>对照<a href="https://tools.tvcn.org/article/scope-monitor/">示波器监视：曝光与色彩</a>：看“左侧波形示波器显示高光平顶，右侧矢量示波器显示颜色偏移”，再回本页核“音频接口先看输入数量、增益范围和底噪”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
 

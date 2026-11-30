@@ -36,6 +36,11 @@ source_kind: experience
   <img src="/images/diagrams/en/cfexpress.svg" width="1280" height="700" alt="Work map for CFexpress: Speed and Heat: answer, steps and acceptance.">
   <figcaption>Read from the answer: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not a lab test or vendor claim.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="camera-choice-core">
+  <img src="/images/diagrams/en/camera-choice.svg" width="1280" height="720" alt="Comparison diagram of CFexpress: Speed and Heat and How to Choose a Camera: Constraints Before Brands.">
+  <figcaption>Compare <a href="https://tools.tvcn.org/en/article/camera-choice/">How to Choose a Camera: Constraints Before Brands</a>: check whether Delivery, duration, mobility, lenses, power, media and budget ar, then verify Check sustained write and heat, not peak speed here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
 

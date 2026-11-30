@@ -38,6 +38,11 @@ known_failures: "食材出水、灯光色温、显示器色彩和麦克风摆位
   <img src="/images/diagrams/zh/case-food-composite.svg" width="1280" height="720" alt="美食制作决策图：侧逆光与白卡控制深色酱料，45 度机位把动作放在左三分之一；倒入、搅拌、装盘共 30 秒，声音单独录制并双副本备份。">
   <figcaption>先看左侧光位与右侧构图，再看下方三动作时间条；据此先测光备食材、每批限时使用，并让近麦先收到动作声。图中为 TVCN 原创教学示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="method-shoot-alone-core">
+  <img src="/images/diagrams/zh/method-shoot-alone.svg" width="1280" height="720" alt="美食案例：色彩、时效与三十秒与一个人怎么拍的对照示意图。">
+  <figcaption>对照<a href="https://tvcn.org/article/method-shoot-alone/">一个人怎么拍</a>：看“左侧俯视机位图显示相机、监视器和独立录音设备保持固定，人物沿三个地面标记完成一个连续动作”，再回本页核“用 30 秒美食片练习色彩参考、三批食材时效、45 度构图和双麦克风收音”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 任务与交付

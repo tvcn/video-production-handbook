@@ -38,6 +38,11 @@ source_kind: experience
   <img src="/images/diagrams/en/nle-compare.svg" alt="Structure diagram for Choosing an NLE: Start With the Project.">
   <figcaption>Watch "Cut one minute of the same footage in" and "Compare proxies, collaboration, subtitles, and export."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="camera-choice-core">
+  <img src="/images/diagrams/en/camera-choice.svg" width="1280" height="720" alt="Comparison diagram of Choosing an NLE: Start With the Project and How to Choose a Camera: Constraints Before Brands.">
+  <figcaption>Compare <a href="https://tools.tvcn.org/en/article/camera-choice/">How to Choose a Camera: Constraints Before Brands</a>: check whether Delivery, duration, mobility, lenses, power, media and budget ar, then verify Choose an NLE by project needs: collaboration here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
 

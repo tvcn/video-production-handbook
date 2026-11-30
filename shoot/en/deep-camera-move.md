@@ -41,6 +41,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/deep-camera-move.svg" width="1280" height="720" alt="Decision map for Camera move: handheld, stabiliser, coverage: conditions, three gates, same-condition comparison and acceptance.">
   <figcaption>Read from Handheld: Let Breathing Into the Frame on the left: set the input with Three steps in ten seconds stays even with no sudden vertical jump, act with The breath comes from the body, not from arm shaking, and accept with The horizon and the actor's head do not drift continuously. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-low-light-core">
+  <img src="/images/diagrams/en/deep-low-light.svg" width="1280" height="720" alt="Comparison diagram of Camera move: handheld, stabiliser, coverage and Low-Light Shooting: Noise, Shutter, Practicals.">
+  <figcaption>Compare <a href="https://shoot.tvcn.org/en/article/deep-low-light/">Low-Light Shooting: Noise, Shutter, Practicals</a>: check whether Four steps in low light Structure diagram: follow the order and , then verify Camera movement is not motion for its own sake here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

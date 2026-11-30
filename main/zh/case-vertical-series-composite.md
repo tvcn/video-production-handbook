@@ -38,6 +38,11 @@ known_failures: "单集时长、人物状态和跨集道具容易各自正确而
   <img src="/images/diagrams/zh/case-vertical-series-composite.svg" width="1280" height="720" alt="十二集，先改关系再批拍：单集在一个可见动作后改变控制关系，四天按视觉阶段批拍；每集都有开场和结尾控制差；摘要只能删冗余，不能剪出未发生的变化。">
   <figcaption>先看单集那个可见动作是否改变了控制关系，再看四天批拍的阶段划分与每集开场/结尾控制差；摘要只能删冗余，不能剪出未发生的变化。图中为 TVCN 原创教学示意，不是实拍或产品实测。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="case-short-drama-composite-core">
+  <img src="/images/diagrams/zh/case-short-drama-composite.svg" width="1280" height="720" alt="竖屏系列案例：同一场景拍十二集与短剧案例：三天的钩子与代价的对照示意图。">
+  <figcaption>对照<a href="https://tvcn.org/article/case-short-drama-composite/">短剧案例：三天的钩子与代价</a>：看“用同一可见动作证明冲突，再按竖屏安全区和跨集状态拍摄 钩子、安全框和状态三层都通过才交付”，再回本页核“用单集结构、角色状态、四天拍摄批次和双平台版本，把一个房间的 12 集系列变成可追踪、可补拍、可验收的制作链”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 任务与交付

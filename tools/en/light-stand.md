@@ -36,6 +36,11 @@ source_kind: experience
   <img src="/images/diagrams/en/light-stand.svg" alt="Structure diagram for Light Stand: Sandbag Everything.">
   <figcaption>Watch "hang two sandbags before raising the light" and "push gently at full height and it springs back"; judge whether this stand can go on set safely.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-lighting-safety-core">
+  <img src="/images/diagrams/en/deep-lighting-safety.svg" width="1280" height="720" alt="Comparison diagram of Light Stand: Sandbag Everything and Lighting Safety: Power, Heat, Falls, Load.">
+  <figcaption>Compare <a href="https://tools.tvcn.org/en/article/deep-lighting-safety/">Lighting Safety: Power, Heat, Falls, Load</a>: check whether Four lighting safety calculations Structure diagram: follow the , then verify Sandbag the stand before raising the light here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
 

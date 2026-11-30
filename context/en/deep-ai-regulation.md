@@ -40,6 +40,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/deep-ai-regulation.svg" width="1280" height="720" alt="Decision map for AI compliance: labelling, deepfakes, data: conditions, three gates, same-condition comparison and acceptance.">
   <figcaption>Read from AI Content Labels: Explicit, Implicit, and Platform Duties on the left: set the input with Explicit label is visible/audible, act with Implicit label and metadata are retained, and accept with Editing did not remove/tamper labels. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="ai-label-law-core">
+  <img src="/images/diagrams/en/ai-label-law.svg" width="1280" height="720" alt="Comparison diagram of AI compliance: labelling, deepfakes, data and AI Content Labels: Technical Marks, Platform Disclosure and Regional Law.">
+  <figcaption>Compare <a href="https://context.tvcn.org/en/article/ai-label-law/">AI Content Labels: Technical Marks, Platform Disclosure and Regional Law</a>: check whether Check technical marks, then verify AI compliance is not one disclaimer here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

@@ -38,6 +38,11 @@ known_failures: "Box mass does not directly equal perceived weight; path, effort
   <img src="/images/diagrams/en/case-experimental.svg" width="1280" height="720" alt="Single-variable experiment diagram: repetitions A/B/C keep the camera, path and six-second target, changing only box mass from 2 kg to 4 kg and 6 kg; take D breaks the rule and failed material is logged separately.">
   <figcaption>Compare the fixed items and single variable in A/B/C first, then read D's rule break; stop incomparable takes and separate technical failures from usable deviations. Original TVCN teaching diagram, not a location photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-budget-control-core">
+  <img src="/images/diagrams/en/deep-budget-control.svg" width="1280" height="720" alt="Comparison diagram of Experimental Case: One Rule, Three Repetitions and Budget Control: Quote, Reserve, Overrun.">
+  <figcaption>Compare <a href="https://tvcn.org/en/article/deep-budget-control/">Budget Control: Quote, Reserve, Overrun</a>: check whether Three gates of budget control Structure diagram: follow the orde, then verify Use a 240-second experimental film to demonstrate single-variabl here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Task and deliverables

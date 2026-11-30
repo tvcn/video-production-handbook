@@ -42,6 +42,11 @@ verified: 2026-11-28
   <img src="/images/diagrams/zh/brand-film.svg" width="1280" height="720" alt="品牌片证据链：主张经过可拍性、人物动作、阻力与代价、产品证据、结果核验和权利检查，最后落到一个动作；任何一环缺失就退回重写或补证。">
   <figcaption>看顶部从主张到证据的五个环节，再看底部三个退出条件；主张不能变成动作、结果没有来源或权利不清时，不加口号掩盖，而是回到对应环节。图中为 TVCN 原创流程示意，不是客户成片或实际工厂记录。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="product-ad-core">
+  <img src="/images/diagrams/zh/product-ad.svg" width="1280" height="720" alt="品牌片：先让人相信一句话与产品广告：把15秒做成问题、证据和一个动作的对照示意图。">
+  <figcaption>对照<a href="https://formats.tvcn.org/article/product-ad/">产品广告：把15秒做成问题、证据和一个动作</a>：看“上方15秒时间线分为3秒问题、7秒演示、3秒结果和2秒行动”，再回本页核“把品牌主张写成可被反对的一句话，再用人物动作、可见结果和权利清楚的证据链证明”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 <h2>任务与结论</h2>

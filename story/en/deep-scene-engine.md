@@ -40,6 +40,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/deep-scene-engine.svg" width="1280" height="720" alt="Decision map for Scene engine: want, obstacle, turn: conditions, three gates, same-condition comparison and acceptance.">
   <figcaption>Read from A Sequence: Three Scenes, One Change on the left: set the input with Each of the three scenes has one change stated as "from what to what.", act with Every scene ending changes the conditions of the next, and accept with Remove any scene and the sequence breaks, not just loses color. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-silent-scene-core">
+  <img src="/images/diagrams/en/deep-silent-scene.svg" width="1280" height="720" alt="Comparison diagram of Scene engine: want, obstacle, turn and The Silent Scene: Tell It Without Dialogue.">
+  <figcaption>Compare <a href="https://story.tvcn.org/en/article/deep-silent-scene/">The Silent Scene: Tell It Without Dialogue</a>: check whether Four things in a silent scene Structure diagram: follow the orde, then verify A scene is not information exchange here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

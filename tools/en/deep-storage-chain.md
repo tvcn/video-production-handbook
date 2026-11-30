@@ -41,6 +41,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/deep-storage-chain.svg" width="1280" height="720" alt="Decision map for Storage chain: card, SSD, NAS and LTO: conditions, three gates, same-condition comparison and acceptance.">
   <figcaption>Read from storage on the left: set the input with RAID 0 holds working media only and originals are backed up elsewhere, act with A RAID 1 or NAS backup job runs, and accept with A full-drive test logs the write-speed drop. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="storage-core">
+  <img src="/images/diagrams/en/storage.svg" width="1280" height="720" alt="Comparison diagram of Storage chain: card, SSD, NAS and LTO and Media Management: Back Up Today, Name for Finding.">
+  <figcaption>Compare <a href="https://tools.tvcn.org/en/article/storage/">Media Management: Back Up Today, Name for Finding</a>: check whether A card is copied to a work drive, then verify Storage is not one drive here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

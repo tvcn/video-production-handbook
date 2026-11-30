@@ -35,6 +35,11 @@ source_kind: experience
   <img src="/images/diagrams/zh/nle-compare.svg" alt="剪辑软件怎么选：项目先定的结构示意图。">
   <figcaption>看“同一段素材在三个软件里各剪一分钟”和“比较代理、协作、字幕和导出”两处，判断参数差异能不能对应到一个具体的剪辑问题。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="camera-choice-core">
+  <img src="/images/diagrams/zh/camera-choice.svg" width="1280" height="720" alt="剪辑软件怎么选：项目先定与相机怎么选：先看约束，不看品牌的对照示意图。">
+  <figcaption>对照<a href="https://tools.tvcn.org/article/camera-choice/">相机怎么选：先看约束，不看品牌</a>：看“交付、时长、机动性、镜头、供电存储和预算六项约束先被确认，再依次通过交付、拍摄日和系统成本三道门槛，最后才比较候选机”，再回本页核“剪辑软件按项目选：团队协作、代理、调色、字幕、交付，各有所长”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
 

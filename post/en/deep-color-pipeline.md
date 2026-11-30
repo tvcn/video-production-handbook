@@ -41,6 +41,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/deep-color-pipeline.svg" width="1280" height="720" alt="Decision map for Colour pipeline: management, primary, LUT: conditions, three gates, same-condition comparison and acceptance.">
   <figcaption>Read from Color Management: Put the LUT in the Right Place on the left: set the input with Every source has a named input transform, act with Working, display, and delivery spaces are written separately, and accept with One creative LUT sits on the correct node. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-dialogue-edit-core">
+  <img src="/images/diagrams/en/deep-dialogue-edit.svg" width="1280" height="720" alt="Comparison diagram of Colour pipeline: management, primary, LUT and Dialogue Editing: Let the Pause Speak.">
+  <figcaption>Compare <a href="https://post.tvcn.org/en/article/deep-dialogue-edit/">Dialogue Editing: Let the Pause Speak</a>: check whether Four beats of dialogue editing Structure diagram: follow the ord, then verify Colour is not a LUT here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

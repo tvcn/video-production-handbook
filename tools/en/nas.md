@@ -36,6 +36,11 @@ source_kind: experience
   <img src="/images/diagrams/en/nas.svg" alt="Structure diagram for NAS: Shared Storage, Shared Rules.">
   <figcaption>Watch "whether two writers to one file conflict" and "whether an offline copy opens with the NAS unplugged"; judge whether this NAS can carry team sharing.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="storage-core">
+  <img src="/images/diagrams/en/storage.svg" width="1280" height="720" alt="Comparison diagram of NAS: Shared Storage, Shared Rules and Media Management: Back Up Today, Name for Finding.">
+  <figcaption>Compare <a href="https://tools.tvcn.org/en/article/storage/">Media Management: Back Up Today, Name for Finding</a>: check whether A card is copied to a work drive, then verify NAS shares media here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
 

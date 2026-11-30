@@ -42,6 +42,11 @@ sources:
   <img src="/images/diagrams/en/method-portfolio-empty.svg" alt="Structure diagram for You Have No Portfolio.">
   <figcaption>Watch "Each film proves one skill: portrait interview, product" and "Shoot with the same settings to show consistent"; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="path-history-core">
+  <img src="/images/diagrams/en/path-history.svg" width="1280" height="720" alt="Comparison diagram of You Have No Portfolio and Image History.">
+  <figcaption>Compare <a href="https://tvcn.org/en/article/path-history/">Image History</a>: check whether Four steps select works, then verify Make three 30-second proof films: a person, an object, a story here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

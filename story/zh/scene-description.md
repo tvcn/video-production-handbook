@@ -39,6 +39,11 @@ sources:
   <img src="/images/diagrams/zh/scene-description.svg" alt="场景描述：只写镜头拍得到的的结构示意图。">
   <figcaption>看“把一页场景改成只写可见可听：谁坐在哪、手里拿什么、窗外什么声”和“删掉“他很焦虑”，换成一个动作：抖腿、反复看门”两处，判断人物想要的東西能不能用一个动作说出来。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="storyboard-core">
+  <img src="/images/diagrams/zh/storyboard.svg" width="1280" height="720" alt="场景描述：只写镜头拍得到的与分镜表：把一句话拆成 8 个能拍的镜头的对照示意图。">
+  <figcaption>对照<a href="https://story.tvcn.org/article/storyboard/">分镜表：把一句话拆成 8 个能拍的镜头</a>：看“一句话故事展开为八格：空间、目标、阻碍、反应、行动、代价、余波和收束”，再回本页核“场景描述只写镜头拍得到的东西：光、动作、物件、声音”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

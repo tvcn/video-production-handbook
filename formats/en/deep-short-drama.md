@@ -41,6 +41,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/deep-short-drama.svg" width="1280" height="720" alt="Decision map for Short drama: template, breakdown, script: conditions, three gates, same-condition comparison and acceptance.">
   <figcaption>Read from Short Drama Template: A Hook Every Thirty Seconds on the left: set the input with 0–5, 5–35, and 35–60 each add new information or an obstacle, act with The information gap is set in the first five seconds, and accept with The final question is grounded in the previous minute. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="vertical-drama-core">
+  <img src="/images/diagrams/en/vertical-drama.svg" width="1280" height="720" alt="Comparison diagram of Short drama: template, breakdown, script and Vertical Drama: Turn a 30-Second Two-Person Scene into One Relationship Turn.">
+  <figcaption>Compare <a href="https://formats.tvcn.org/en/article/vertical-drama/">Vertical Drama: Turn a 30-Second Two-Person Scene into One Relationship Turn</a>: check whether The vertical frame at left places the face in the upper third an, then verify Short drama is not a shortened feature here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

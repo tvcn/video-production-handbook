@@ -40,6 +40,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/deep-documentary.svg" width="1280" height="720" alt="Decision map for Documentary: template, breakdown, ethics: conditions, three gates, same-condition comparison and acceptance.">
   <figcaption>Read from Documentary Template: One Person, One Thing, One Change on the left: set the input with The film has one person and one task in progress, act with Interview does not open the piece; action comes first, and accept with A visible change occurs, not only the subject saying so. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-course-video-core">
+  <img src="/images/diagrams/en/deep-course-video.svg" width="1280" height="720" alt="Comparison diagram of Documentary: template, breakdown, ethics and Course Video: Make Them Learn, Not Just Finish.">
+  <figcaption>Compare <a href="https://formats.tvcn.org/en/article/deep-course-video/">Course Video: Make Them Learn, Not Just Finish</a>: check whether Four steps in a course video Structure diagram: follow the order, then verify Documentary is not capturing reality here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

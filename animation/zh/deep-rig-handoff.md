@@ -40,6 +40,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/deep-rig-handoff.svg" width="1280" height="720" alt="绑定交接：把“能拉”做成“能交” 决策图：从条件经三道门槛到同条件对照与验收。">
   <figcaption>从左侧「绑定：让关节能转」向右看：先用「肩、肘、膝三个关节都能转到极限，网格没有塌陷」定输入，再用「塌陷处先调权重，不是靠加骨骼盖住」做动作，最后用「十帧旋转回放，皮肤没有突然的撕裂或夹面」验收；任一门槛不成立就回到对应单页。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-animation-qc-core">
+  <img src="/images/diagrams/zh/deep-animation-qc.svg" width="1280" height="720" alt="绑定交接：把“能拉”做成“能交”与动画 QC：从镜头到资产的对照示意图。">
+  <figcaption>对照<a href="https://animation.tvcn.org/article/deep-animation-qc/">动画 QC：从镜头到资产</a>：看“先锁定版本、帧规格、色彩和依赖，再依次检查资产与绑定、镜头与运动、渲染与合成，最后写交付记录”，再回本页核“绑定交付不是骨骼能动能拉，而是极限姿势、命名和权重都能被下一位接住”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

@@ -38,6 +38,11 @@ known_failures: "Consent scope, third-party privacy, withdrawal requests and pla
   <img src="/images/diagrams/en/case-interview-composite.svg" width="1280" height="720" alt="Interview decision diagram: seven question blocks run from current work to reflection with a privacy and fact gate; camera A holds a medium shot, B a closer view, and permission precedes editing.">
   <figcaption>Read the privacy gate in the question chain first, then the two-camera and backup-sound lanes; confirm usage before rolling and limit rough-cut notes to facts and privacy after it. Original TVCN teaching diagram, not a location photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="case-documentary-composite-core">
+  <img src="/images/diagrams/en/case-documentary-composite.svg" width="1280" height="720" alt="Comparison diagram of Interview case: question chain, privacy and two cameras and Documentary case: ninety minutes that cannot be repeated.">
+  <figcaption>Compare <a href="https://tvcn.org/en/article/case-documentary-composite/">Documentary case: ninety minutes that cannot be repeated</a>: check whether Anonymised composite review: questions, then verify Break a 45-minute interview into seven question blocks: confirm  here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Task and deliverables

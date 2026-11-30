@@ -40,6 +40,11 @@ sources:
   <img src="/images/diagrams/zh/waveform.svg" alt="波形图：看曝光，不靠感觉的结构示意图。">
   <figcaption>看“先把人脸放进 55 到 65 IRE 的区间”和“再把天空或窗户压到 95 IRE 以下，保住细节”两处，判断高光、肤色和声音有没有被同时保住。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="exposure-core">
+  <img src="/images/diagrams/zh/exposure.svg" width="1280" height="720" alt="波形图：看曝光，不靠感觉与曝光三角：先把高光保住的对照示意图。">
+  <figcaption>对照<a href="https://shoot.tvcn.org/article/exposure/">曝光三角：先把高光保住</a>：看“五步曝光流程：锁定帧率与快门，测主体高光和暗部，按景深选光圈，用 ND 或补光控制反差，最后设置 ISO 并回放”，再回本页核“波形图看亮度分布，不看画面好不好看”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

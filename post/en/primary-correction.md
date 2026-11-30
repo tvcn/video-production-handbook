@@ -47,6 +47,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/primary-correction.svg" alt="Structure diagram for Primary Correction: Exposure and White Balance.">
   <figcaption>Watch "Shoot a gray or color chart; set black" and "Match every shot in the scene for exposure"; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="color-core">
+  <img src="/images/diagrams/en/color.svg" width="1280" height="720" alt="Comparison diagram of Primary Correction: Exposure and White Balance and Color: Match First, Style Second.">
+  <figcaption>Compare <a href="https://post.tvcn.org/en/article/color/">Color: Match First, Style Second</a>: check whether Confirm input, then verify Primary correction fixes exposure and white balance first here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

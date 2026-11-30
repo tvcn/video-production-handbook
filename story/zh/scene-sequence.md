@@ -39,6 +39,11 @@ sources:
   <img src="/images/diagrams/zh/scene-sequence.svg" alt="场景序列：三场戏推一个变化的结构示意图。">
   <figcaption>看“第一场提出目标，让观众知道人物要什么”和“第二场让目标受阻，条件变坏”两处，判断人物想要的東西能不能用一个动作说出来。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-silent-scene-core">
+  <img src="/images/diagrams/zh/deep-silent-scene.svg" width="1280" height="720" alt="场景序列：三场戏推一个变化与无对白场景：不靠台词讲完一段的对照示意图。">
+  <figcaption>对照<a href="https://story.tvcn.org/article/deep-silent-scene/">无对白场景：不靠台词讲完一段</a>：看“无对白的四件事 结构图：看各步之间的顺序与判断点 欲望：他要一个具体结果 动作：他为此做一件事 障碍：有人或环境挡住 代价：他失”，再回本页核“一场戏只完成一个变化，三场戏连起来才推得动一个段落”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

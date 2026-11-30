@@ -36,6 +36,11 @@ source_kind: experience
   <img src="/images/diagrams/en/field-monitor.svg" alt="Structure diagram for Field Monitor: Brightness, Scopes, LUT.">
   <figcaption>Watch "whether 800 nits outdoors is readable" and "whether the grey card waveform matches skin"; judge whether this screen can be trusted for exposure decisions.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="buy-monitor-hdr-core">
+  <img src="/images/diagrams/en/buy-monitor-hdr.svg" width="1280" height="720" alt="Comparison diagram of Field Monitor: Brightness, Scopes, LUT and Buying an HDR Monitor: Verify Five Separate Jobs.">
+  <figcaption>Compare <a href="https://tools.tvcn.org/en/article/buy-monitor-hdr/">Buying an HDR Monitor: Verify Five Separate Jobs</a>: check whether Peak brightness cannot replace purpose, then verify A field monitor needs brightness, scopes, and LUT support here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
 

@@ -43,6 +43,11 @@ sources:
   <img src="/images/diagrams/en/animatic-pipeline.svg" alt="Structure diagram for Animatic Pipeline: Voice, Timing, Board.">
   <figcaption>Watch "Record voice and time it at real speaking" and "Write seconds per shot and keep total within"; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="method-ai-uncanny-core">
+  <img src="/images/diagrams/en/method-ai-uncanny.svg" width="1280" height="720" alt="Comparison diagram of Animatic Pipeline: Voice, Timing, Board and Diagnosing Unnatural AI Shots.">
+  <figcaption>Compare <a href="https://tvcn.org/en/article/method-ai-uncanny/">Diagnosing Unnatural AI Shots</a>: check whether Localise face, then verify Lay temp voice, set duration, then revise the board here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

@@ -37,6 +37,11 @@ source_kind: experience
   <img src="/images/diagrams/en/led-panel.svg" alt="Structure diagram for LED Panel: CRI and Brightness.">
   <figcaption>Watch "Set the light to 5600K at 100 percent" and "Check whether the hand turns green."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="camera-choice-core">
+  <img src="/images/diagrams/en/camera-choice.svg" width="1280" height="720" alt="Comparison diagram of LED Panel: CRI and Brightness and How to Choose a Camera: Constraints Before Brands.">
+  <figcaption>Compare <a href="https://tools.tvcn.org/en/article/camera-choice/">How to Choose a Camera: Constraints Before Brands</a>: check whether Delivery, duration, mobility, lenses, power, media and budget ar, then verify Check CRI and real output, not wattage on the box here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
 

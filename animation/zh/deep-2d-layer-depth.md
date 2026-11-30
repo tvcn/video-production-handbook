@@ -41,6 +41,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/deep-2d-layer-depth.svg" width="1280" height="720" alt="二维分层景深：从分层到成片 决策图：从条件经三道门槛到同条件对照与验收。">
   <figcaption>从左侧「二维运镜：pan 与 multiplane」向右看：先用「远、中、近三层速度不同，比例接近 1:2:4」定输入，再用「人物层和背景层分开，没有跟着背景一起滑」做动作，最后用「pan 一遍能看出前景快、远景慢的空间感」验收；任一门槛不成立就回到对应单页。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="2d-animation-core">
+  <img src="/images/diagrams/zh/2d-animation.svg" width="1280" height="720" alt="二维分层景深：从分层到成片与2D 动画：关键帧、Breakdown、循环的对照示意图。">
+  <figcaption>对照<a href="https://animation.tvcn.org/article/2d-animation/">2D 动画：关键帧、Breakdown、循环</a>：看“五个关键姿势先说明起点、预备、接触、跟随和结束”，再回本页核“二维的空间不是画出来的，是分层、速度差和遮挡一起算出来的”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

@@ -42,6 +42,11 @@ sources:
   <img src="/images/diagrams/en/scene-description.svg" alt="Structure diagram for Scene Description: Only What the Camera Can See.">
   <figcaption>Watch "Rewrite one page to visible and audible facts:" and "Delete "he is anxious" and replace it with"; judge whether the want can be said with one visible action.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="storyboard-core">
+  <img src="/images/diagrams/en/storyboard.svg" width="1280" height="720" alt="Comparison diagram of Scene Description: Only What the Camera Can See and The Shot Sheet: Turn One Line into Eight Shootable Shots.">
+  <figcaption>Compare <a href="https://story.tvcn.org/en/article/storyboard/">The Shot Sheet: Turn One Line into Eight Shootable Shots</a>: check whether One sentence becomes eight panels for space, then verify Describe only what the camera can see: light here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

@@ -40,6 +40,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/deep-live-stream-chain.svg" width="1280" height="720" alt="Decision map for Live chain: wireless, monitoring, timecode: conditions, three gates, same-condition comparison and acceptance.">
   <figcaption>Read from Wireless Video: Latency and Interference on the left: set the input with Latency and dropouts are logged across the set, act with Director and focus monitoring use two separate links, and accept with Dropout spots have a response, such as antennas or channel change. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-lighting-safety-core">
+  <img src="/images/diagrams/en/deep-lighting-safety.svg" width="1280" height="720" alt="Comparison diagram of Live chain: wireless, monitoring, timecode and Lighting Safety: Power, Heat, Falls, Load.">
+  <figcaption>Compare <a href="https://tools.tvcn.org/en/article/deep-lighting-safety/">Lighting Safety: Power, Heat, Falls, Load</a>: check whether Four lighting safety calculations Structure diagram: follow the , then verify Live is not camera-to-laptop here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

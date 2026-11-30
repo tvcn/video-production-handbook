@@ -45,6 +45,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/blocking.svg" alt="Structure diagram for Blocking: Let the Body Tell the Story.">
   <figcaption>Watch "Tape the door, chair, and camera positions on" and "Walk the actor from the door to the"; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-interview-light-core">
+  <img src="/images/diagrams/en/deep-interview-light.svg" width="1280" height="720" alt="Comparison diagram of Blocking: Let the Body Tell the Story and Interview Lighting: Window, Single Lamp, Mixed Light.">
+  <figcaption>Compare <a href="https://shoot.tvcn.org/en/article/deep-interview-light/">Interview Lighting: Window, Single Lamp, Mixed Light</a>: check whether Four steps for interview lighting Structure diagram: follow the , then verify Blocking is not pretty placement here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

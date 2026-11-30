@@ -41,6 +41,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/deep-media-literacy.svg" width="1280" height="720" alt="媒介素养：素养、来源、算法 决策图：从条件经三道门槛到同条件对照与验收。">
   <figcaption>从左侧「media-literacy」向右看：先用「最早账号、原始文件和时间戳保存了」定输入，再用「反向图搜或关键帧搜索找到第二个独立来源」做动作，最后用「时间、地点、天气、招牌至少三项一致」验收；任一门槛不成立就回到对应单页。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="media-literacy-core">
+  <img src="/images/diagrams/zh/media-literacy.svg" width="1280" height="720" alt="媒介素养：素养、来源、算法与媒介素养：一条视频的五个问题的对照示意图。">
+  <figcaption>对照<a href="https://context.tvcn.org/article/media-literacy/">媒介素养：一条视频的五个问题</a>：看“保存视频后分别检查来源、证据、情绪框架和转发链，最后决定采用、限定、披露或暂停”，再回本页核“媒介素养不是“别信网上的””；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

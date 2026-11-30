@@ -40,6 +40,11 @@ sources:
   <img src="/images/diagrams/en/fine-cut.svg" alt="Structure diagram for Fine Cut: Remove the Rough Edges.">
   <figcaption>Watch "Find three burrs per scene: a cut half" and "Fix only those three categories without adding shots."; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-dialogue-edit-core">
+  <img src="/images/diagrams/en/deep-dialogue-edit.svg" width="1280" height="720" alt="Comparison diagram of Fine Cut: Remove the Rough Edges and Dialogue Editing: Let the Pause Speak.">
+  <figcaption>Compare <a href="https://post.tvcn.org/en/article/deep-dialogue-edit/">Dialogue Editing: Let the Pause Speak</a>: check whether Four beats of dialogue editing Structure diagram: follow the ord, then verify Fine cutting is not adding effects here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

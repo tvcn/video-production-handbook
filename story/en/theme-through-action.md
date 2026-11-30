@@ -42,6 +42,11 @@ sources:
   <img src="/images/diagrams/en/theme-through-action.svg" alt="Structure diagram for Theme Through Action, Not Speeches.">
   <figcaption>Watch "Write one theme sentence the character will never" and "Design a choice: they give up B for"; judge whether the want can be said with one visible action.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="character-arc-core">
+  <img src="/images/diagrams/en/character-arc.svg" width="1280" height="720" alt="Comparison diagram of Theme Through Action, Not Speeches and Character Arc: Not Better, Different Choices.">
+  <figcaption>Compare <a href="https://story.tvcn.org/en/article/character-arc/">Character Arc: Not Better, Different Choices</a>: check whether Under the same pressure to open on time, then verify Do not let a character speak the theme here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

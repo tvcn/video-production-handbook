@@ -41,6 +41,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/deep-copyright-chain.svg" width="1280" height="720" alt="Decision map for Copyright chain: copyright, contract, music: conditions, three gates, same-condition comparison and acceptance.">
   <figcaption>Read from copyright on the left: set the input with Deliverables have count, duration, ratio, language, act with Revision rounds and overage rate are written, and accept with Acceptance standard and one approver. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="copyright-core">
+  <img src="/images/diagrams/en/copyright.svg" width="1280" height="720" alt="Comparison diagram of Copyright chain: copyright, contract, music and Rights Check: Put Territory, Dates and Evidence into the Release Decision.">
+  <figcaption>Compare <a href="https://context.tvcn.org/en/article/copyright/">Rights Check: Put Territory, Dates and Evidence into the Release Decision</a>: check whether The top fixes territory, check date and intended use, then verify Copyright is not a line saying cleared here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

@@ -38,6 +38,11 @@ known_failures: "客户口头需求可能不断变化；不同地区对合同、
   <img src="/images/diagrams/zh/method-first-client.svg" width="1280" height="720" alt="五道门把一个想法做成项目：每道门都需要可检查证据，才进入下一道；需求、范围、付款、制作和验收依次留痕；停止条件触发就暂停。">
   <figcaption>需求、范围、付款、制作、验收五道门逐道看证据；停止条件触发时先暂停，不要用下一道门掩盖上一道门的缺口。图中为 TVCN 原创教学示意，不是实拍或产品实测。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="method-ai-rights-core">
+  <img src="/images/diagrams/zh/method-ai-rights.svg" width="1280" height="720" alt="第一个客户怎么接与AI 素材与商用权利核对的对照示意图。">
+  <figcaption>对照<a href="https://tvcn.org/article/method-ai-rights/">AI 素材与商用权利核对</a>：看“本页是流程核对，不提供法律意见 任一关口缺证据就暂停交付，让权利方重新确认，不以猜测代替”，再回本页核“把第一个客户项目缩小到一个场景、一个交付物和两轮修改”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 任务与结论

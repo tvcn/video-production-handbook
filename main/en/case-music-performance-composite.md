@@ -38,6 +38,11 @@ known_failures: "Composition, recording, playback, synchronisation and venue per
   <img src="/images/diagrams/en/case-music-performance-composite.svg" width="1280" height="720" alt="Clear rights, then lock one timebase: Song, recording and venue permissions must precede three-camera coverage and independent audio; If a right or timebase gap remains, pause or pick it up before the edit.">
   <figcaption>Clear the song, recording and venue rights first, then check that three cameras and independent audio share one playback timebase. Any rights or timebase gap stops the shoot for a pickup. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="method-shoot-alone-core">
+  <img src="/images/diagrams/en/method-shoot-alone.svg" width="1280" height="720" alt="Comparison diagram of Music performance case: clear rights, sync picture and sound and You Are Shooting Alone.">
+  <figcaption>Compare <a href="https://tvcn.org/en/article/method-shoot-alone/">You Are Shooting Alone</a>: check whether In the plan view, then verify Turn music rights here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Task and deliverables

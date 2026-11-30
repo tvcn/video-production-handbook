@@ -34,6 +34,11 @@ source_kind: experience
   <img src="/images/diagrams/en/case-music-video.svg" width="1280" height="720" alt="Decision map for Music Video Case: Three Motifs Hold the Song: task, failure and acceptance.">
   <figcaption>Read from the task on the left: write constraints, record failures, then accept with observable criteria. This is an anonymized composite teaching review, not a client case.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="case-food-composite-core">
+  <img src="/images/diagrams/en/case-food-composite.svg" width="1280" height="720" alt="Comparison diagram of Music Video Case: Three Motifs Hold the Song and Food case: colour, freshness and thirty seconds.">
+  <figcaption>Compare <a href="https://tvcn.org/en/article/case-food-composite/">Food case: colour, freshness and thirty seconds</a>: check whether Window side-backlight and a white card control dark sauce, then verify A three-and-a-half-minute music video with five people here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

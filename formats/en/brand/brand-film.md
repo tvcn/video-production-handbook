@@ -43,6 +43,11 @@ verified: 2026-11-28
   <img src="/images/diagrams/en/brand-film.svg" width="1280" height="720" alt="Brand-film evidence chain from stance through filmability, human action, resistance and cost, product evidence, result verification and rights review, ending on action; a missing link returns to rewriting or evidence.">
   <figcaption>Follow the five links from stance to evidence, then inspect the three exit conditions; when a stance cannot become action, a result has no source or rights are unclear, return to that link instead of covering the gap with slogans. Original TVCN process diagram, not a client film or factory record.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="product-ad-core">
+  <img src="/images/diagrams/en/product-ad.svg" width="1280" height="720" alt="Comparison diagram of Brand Film: Make Them Believe One Sentence and Product Ad: Build 15 Seconds from Problem, Proof and One Action.">
+  <figcaption>Compare <a href="https://formats.tvcn.org/en/article/product-ad/">Product Ad: Build 15 Seconds from Problem, Proof and One Action</a>: check whether The upper timeline allocates 3 seconds to problem, then verify Turn a brand stance into an arguable sentence here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 <h2>Task and answer</h2>

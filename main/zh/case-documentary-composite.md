@@ -38,6 +38,11 @@ known_failures: "同意可能被撤回或范围不清；遮挡和模糊不能消
   <img src="/images/diagrams/zh/case-documentary-composite.svg" width="1280" height="720" alt="先问拍什么，再问能拍什么：匿名复合教学复盘：问题链、同意、隐私与授权决定成片；每个入选片段都能回到问题链、同意记录、隐私检查与权利清单。">
   <figcaption>先看问题链决定哪些片段入选，再逐条核对同意、隐私与授权记录；任一门缺失就回到对应记录，不要用剪辑技巧替它过关。图中为 TVCN 原创教学示意，不是实拍或产品实测。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="case-interview-composite-core">
+  <img src="/images/diagrams/zh/case-interview-composite.svg" width="1280" height="720" alt="纪录案例：不可重来的九十分钟与访谈案例：问题链、隐私与双机的对照示意图。">
+  <figcaption>对照<a href="https://tvcn.org/article/case-interview-composite/">访谈案例：问题链、隐私与双机</a>：看“七段问题共四十五分钟，从当前工作到收尾”，再回本页核“匿名复合教学复盘：把问题链、同意、隐私、不可重复事件、声音和剪辑授权转成开拍门”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 任务与结论

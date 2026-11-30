@@ -38,6 +38,11 @@ known_failures: 'Episode runtime, character state and cross-episode props can ea
   <img src="/images/diagrams/en/case-vertical-series-composite.svg" width="1280" height="720" alt="Twelve episodes: change the relationship first: Each episode must alter control through a visible action before batches and versions are planned; Keep proof and handoff in every master; summaries remove redundancy, not invent change.">
   <figcaption>Check whether one visible action changes the control relationship in each episode, then read the four-day batching and the opening/ending control gap. A recap may remove redundancy but cannot cut a change that never happened. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="case-short-drama-composite-core">
+  <img src="/images/diagrams/en/case-short-drama-composite.svg" width="1280" height="720" alt="Comparison diagram of Vertical series case: twelve episodes in one room and Short drama case: three days, one hook, one cost.">
+  <figcaption>Compare <a href="https://tvcn.org/en/article/case-short-drama-composite/">Short drama case: three days, one hook, one cost</a>: check whether One visible action must prove the conflict before vertical frami, then verify A single-room twelve-episode vertical series here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Task and deliverable

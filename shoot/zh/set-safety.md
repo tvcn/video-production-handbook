@@ -41,6 +41,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/set-safety.svg" alt="现场安全：电线、高处、道路的结构示意图。">
   <figcaption>看“把过道电缆用胶带压平，每个灯架压上沙袋”和“高处的灯架安排人扶，靠道路时全员穿反光背心”两处，判断高光、肤色和声音有没有被同时保住。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="camera-move-core">
+  <img src="/images/diagrams/zh/camera-move.svg" width="1280" height="720" alt="现场安全：电线、高处、道路与运镜：先问为什么动，再问怎么动的对照示意图。">
+  <figcaption>对照<a href="https://shoot.tvcn.org/article/camera-move/">运镜：先问为什么动，再问怎么动</a>：看“左侧列出跟随、揭示和压迫三种运动及各自作用，右侧时间轴把启动、移动和停止分开”，再回本页核“现场安全先看三样：电线会不会绊人、高处有没有固定、道路有没有车”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

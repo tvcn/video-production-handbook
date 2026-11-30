@@ -40,6 +40,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/deep-brand-film.svg" width="1280" height="720" alt="品牌片：模板、拆解、企业结构 决策图：从条件经三道门槛到同条件对照与验收。">
   <figcaption>从左侧「品牌片模板：主张、证据、落点」向右看：先用「立场能被反对，能举出一个反例」定输入，再用「证据具体到一个人和一个动作」做动作，最后用「结尾落在一个动作，没有用口号收尾」验收；任一门槛不成立就回到对应单页。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="brand-film-core">
+  <img src="/images/diagrams/zh/brand-film.svg" width="1280" height="720" alt="品牌片：模板、拆解、企业结构与品牌片：先让人相信一句话的对照示意图。">
+  <figcaption>对照<a href="https://formats.tvcn.org/article/brand-film/">品牌片：先让人相信一句话</a>：看“顶部五个环节为可反驳的主张、真实人物动作、阻力与代价、产品作为工具、可核验结果，最后落到继续工作的动作”，再回本页核“品牌片不是企业简介”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

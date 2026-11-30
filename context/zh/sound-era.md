@@ -40,6 +40,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/sound-era.svg" alt="有声片：观众第一次听见对白的结构示意图。">
   <figcaption>看“看《爵士歌手》，数同步对白和歌曲有几分钟”和“数字幕卡还剩多少”两处，判断它替代了什么旧办法，又新增了什么限制。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="1895-core">
+  <img src="/images/diagrams/zh/1895.svg" width="1280" height="720" alt="有声片：观众第一次听见对白与1895：把电影史变成可执行的制作检查的对照示意图。">
+  <figcaption>对照<a href="https://context.tvcn.org/article/1895/">1895：把电影史变成可执行的制作检查</a>：看“上方时间线从1895年前的影像实验经过1895年12月28日公开售票放映，走到之后的发行网络和今天的个人屏幕”，再回本页核“有声片让电影从“看动作”变成“听人说话”，也逼着摄影棚改变拍法”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

@@ -40,6 +40,11 @@ sources:
   <img src="/images/diagrams/zh/shutter-angle.svg" alt="快门角度：运动模糊的结构示意图。">
   <figcaption>看“25p 下用 180 度，也就是 1/50 快门”和“要更利落的动作可用 90 度，要更多拖影可用 360 度”两处，判断高光、肤色和声音有没有被同时保住。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="exposure-core">
+  <img src="/images/diagrams/zh/exposure.svg" width="1280" height="720" alt="快门角度：运动模糊与曝光三角：先把高光保住的对照示意图。">
+  <figcaption>对照<a href="https://shoot.tvcn.org/article/exposure/">曝光三角：先把高光保住</a>：看“五步曝光流程：锁定帧率与快门，测主体高光和暗部，按景深选光圈，用 ND 或补光控制反差，最后设置 ISO 并回放”，再回本页核“快门角度控制运动模糊”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

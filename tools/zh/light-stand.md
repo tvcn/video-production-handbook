@@ -35,6 +35,11 @@ source_kind: experience
   <img src="/images/diagrams/zh/light-stand.svg" alt="灯架与沙袋：安全第一的结构示意图。">
   <figcaption>看“先挂两个沙袋再升灯”和“升到最高轻推能回弹”两处，判断这根灯架能不能安全上场。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-lighting-safety-core">
+  <img src="/images/diagrams/zh/deep-lighting-safety.svg" width="1280" height="720" alt="灯架与沙袋：安全第一与灯光安全：电、热、坠与承重的对照示意图。">
+  <figcaption>对照<a href="https://tools.tvcn.org/article/deep-lighting-safety/">灯光安全：电、热、坠与承重</a>：看“灯光安全四算 结构图：看各步之间的顺序与判断点 电：总功率与分路 热：灯罩/线缆温度 坠：灯架配重与沙袋 承重：横臂/挂点/人”，再回本页核“灯架先放沙袋，再升灯”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
 

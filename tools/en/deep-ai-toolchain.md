@@ -40,6 +40,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/deep-ai-toolchain.svg" width="1280" height="720" alt="Decision map for AI toolchain: generation, voice, render: conditions, three gates, same-condition comparison and acceptance.">
   <figcaption>Read from AI Video Tool: Controllability First on the left: set the input with The same prompt keeps the character consistent across three shots, act with Camera motion and duration respond to specific controls, and accept with Failure cases are saved and the boundary is known. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="publish-checklist-core">
+  <img src="/images/diagrams/en/publish-checklist.svg" width="1280" height="720" alt="Comparison diagram of AI toolchain: generation, voice, render and Twelve Checks Before Publishing: Do Not Lose the Last Hour.">
+  <figcaption>Compare <a href="https://tools.tvcn.org/en/article/publish-checklist/">Twelve Checks Before Publishing: Do Not Lose the Last Hour</a>: check whether Four rights, then verify AI tools are not one-click films here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

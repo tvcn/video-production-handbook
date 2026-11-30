@@ -15,7 +15,7 @@ canonical_path: /article/mg-infographic/
 status: published
 diagram: /images/diagrams/zh/mg-infographic.svg
 diagram_alt: 信息动画：一条线只讲一件事的结构示意图。
-diagram_caption: 看“一条线只承载一个变量”和“先把线画成静态，再让它随数据长出来”两处，判断前景、中景、背景的速度差能不能在一次移动里看出来。
+diagram_caption: 看“一条线只承载一个变量”和“先把线画成静态，再让它随数据长出来”两处，核对本页“信息动画一条线只讲一件事”是否在同一次回放里成立；只说有变化不算通过。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -35,7 +35,7 @@ sources:
 <h2>图解</h2>
 <figure data-media-id="mg-infographic-core">
   <img src="/images/diagrams/zh/mg-infographic.svg" alt="信息动画：一条线只讲一件事的结构示意图。">
-  <figcaption>看“一条线只承载一个变量”和“先把线画成静态，再让它随数据长出来”两处，判断前景、中景、背景的速度差能不能在一次移动里看出来。</figcaption>
+  <figcaption>看“一条线只承载一个变量”和“先把线画成静态，再让它随数据长出来”两处，核对本页“信息动画一条线只讲一件事”是否在同一次回放里成立；只说有变化不算通过。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

@@ -40,6 +40,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/deep-hard-light.svg" width="1280" height="720" alt="现场硬光：硬、混、实用 决策图：从条件经三道门槛到同条件对照与验收。">
   <figcaption>从左侧「硬光：影子也是构图」向右看：先用「影子落在背景或墙面上，成为构图的一部分」定输入，再用「眼睛和嘴没有被影子切断，五官仍读得清」做动作，最后用「调整只动了灯或演员十厘米，不是换柔光箱把硬光毁掉」验收；任一门槛不成立就回到对应单页。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-low-light-core">
+  <img src="/images/diagrams/zh/deep-low-light.svg" width="1280" height="720" alt="现场硬光：硬、混、实用与低照度拍摄：噪点、快门与实用光的对照示意图。">
+  <figcaption>对照<a href="https://shoot.tvcn.org/article/deep-low-light/">低照度拍摄：噪点、快门与实用光</a>：看“低照度的四步 结构图：看各步之间的顺序与判断点 基准：先保高光 实用光：让画面里的灯工作 补光：只补脸/动作 测试：拍 10 秒”，再回本页核“硬光不是缺点；问题是硬光、实用光和色温三种来源有没有被安排在同一张脸上”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

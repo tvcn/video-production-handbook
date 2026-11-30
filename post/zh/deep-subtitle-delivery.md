@@ -40,6 +40,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/deep-subtitle-delivery.svg" width="1280" height="720" alt="锁定母版后，SDH、多语言字幕与音频描述分轨制作，再按目标地区和播放器验收的流程图。">
   <figcaption>先按发布地区和目标播放器确定格式与安全区，再决定哪些轨分开交付；图中三条支路不能合并成一张双语小字字幕。图中为 TVCN 原创流程示意，不是平台界面或实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="cutting-points-core">
+  <img src="/images/diagrams/zh/cutting-points.svg" width="1280" height="720" alt="字幕交付：SDH、多语、音频描述与剪辑点：信息、动作、视线与声音的交接的对照示意图。">
+  <figcaption>对照<a href="https://post.tvcn.org/article/cutting-points/">剪辑点：信息、动作、视线与声音的交接</a>：看“四个判断区域依次为信息、动作、视线和声音”，再回本页核“把锁定画面、对白、重要声音和画面信息分成可验收的交付物”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 <h2>任务与结论</h2>

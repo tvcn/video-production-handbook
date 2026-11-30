@@ -35,6 +35,11 @@ source_kind: experience
   <img src="/images/diagrams/zh/led-panel.svg" alt="LED 面板灯：显色与亮度的结构示意图。">
   <figcaption>看“灯调到 5600K、100% 拍白纸和手背”和“看手背是否发绿”两处，判断这盏灯能不能当主光。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="camera-choice-core">
+  <img src="/images/diagrams/zh/camera-choice.svg" width="1280" height="720" alt="LED 面板灯：显色与亮度与相机怎么选：先看约束，不看品牌的对照示意图。">
+  <figcaption>对照<a href="https://tools.tvcn.org/article/camera-choice/">相机怎么选：先看约束，不看品牌</a>：看“交付、时长、机动性、镜头、供电存储和预算六项约束先被确认，再依次通过交付、拍摄日和系统成本三道门槛，最后才比较候选机”，再回本页核“LED 面板灯先看显色指数和实际亮度，不看包装上的瓦数”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
 

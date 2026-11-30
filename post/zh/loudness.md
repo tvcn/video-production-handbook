@@ -42,6 +42,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/loudness.svg" alt="响度：平台目标与真峰值的结构示意图。">
   <figcaption>看“先混到平台目标，常用 -14 LUFS、真峰值 -1 dB”和“真峰值压到 -1 dB，再留 0.5 到 1 dB 余量”两处，判断剪掉一个镜头后，节奏是更快还是更乱。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="sound-post-core">
+  <img src="/images/diagrams/zh/sound-post.svg" width="1280" height="720" alt="响度：平台目标与真峰值与声音后期：终混、母版与接收链路测量的对照示意图。">
+  <figcaption>对照<a href="https://post.tvcn.org/article/sound-post/">声音后期：终混、母版与接收链路测量</a>：看“上方是锁定预混、核对路由声道、制作母版和测量”，再回本页核“响度按平台目标交付，真峰值留余量”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

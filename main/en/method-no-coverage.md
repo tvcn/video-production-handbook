@@ -38,6 +38,11 @@ source_kind: experience
   <img src="/images/diagrams/en/method-no-coverage.svg" alt="Structure diagram for You Have No Coverage.">
   <figcaption>Watch "For each action, shoot at least a wide," and "Add inserts: hands, feet, props, the gap in"; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="case-brand-product-composite-core">
+  <img src="/images/diagrams/en/case-brand-product-composite.svg" width="1280" height="720" alt="Comparison diagram of You Have No Coverage and Product case: one claim, six shots.">
+  <figcaption>Compare <a href="https://tvcn.org/en/article/case-brand-product-composite/">Product case: one claim, six shots</a>: check whether The original 92 degree claim enters an evidence gate, then verify Coverage fails when every shot is one size here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

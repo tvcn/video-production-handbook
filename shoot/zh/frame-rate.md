@@ -40,6 +40,11 @@ sources:
   <img src="/images/diagrams/zh/frame-rate.svg" alt="帧率：动作与慢动作的结构示意图。">
   <figcaption>看“25p 项目就用 25p 拍，时间线和素材保持一致”和“要做两倍慢动作，用 50p、1/100 快门拍，回放检查有没有频闪”两处，判断高光、肤色和声音有没有被同时保住。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="composition-core">
+  <img src="/images/diagrams/zh/composition.svg" width="1280" height="720" alt="帧率：动作与慢动作与构图：先让观众知道看哪里的对照示意图。">
+  <figcaption>对照<a href="https://shoot.tvcn.org/article/composition/">构图：先让观众知道看哪里</a>：看“左侧十六比九画框中，人物位于左侧并向右看，箭头穿过留白区”，再回本页核“帧率决定动作的时间感”；两处对不上就回到原始记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

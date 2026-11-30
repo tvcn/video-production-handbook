@@ -43,6 +43,11 @@ sources:
   <img src="/images/diagrams/en/frame-rate.svg" alt="Structure diagram for Frame Rate: Motion and Slow Motion.">
   <figcaption>Watch "Shoot 25p for a 25p project; keep footage" and "For two-times slow motion, shoot 50p at 1/100"; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="composition-core">
+  <img src="/images/diagrams/en/composition.svg" width="1280" height="720" alt="Comparison diagram of Frame Rate: Motion and Slow Motion and Composition: Tell the Eye Where to Look.">
+  <figcaption>Compare <a href="https://shoot.tvcn.org/en/article/composition/">Composition: Tell the Eye Where to Look</a>: check whether In the sixteen-by-nine frame on the left, then verify Frame rate sets how motion feels here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

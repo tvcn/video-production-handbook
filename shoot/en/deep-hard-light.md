@@ -40,6 +40,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/deep-hard-light.svg" width="1280" height="720" alt="Decision map for Hard light on location: hard, mixed, practical: conditions, three gates, same-condition comparison and acceptance.">
   <figcaption>Read from Hard Light: The Shadow Is the Shape on the left: set the input with The shadow falls on the background or wall and becomes part of the composition, act with Eyes and mouth are not cut by shadow and features remain readable, and accept with The fix moved the lamp or actor ten centimeters instead of swapping in a softbox. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-low-light-core">
+  <img src="/images/diagrams/en/deep-low-light.svg" width="1280" height="720" alt="Comparison diagram of Hard light on location: hard, mixed, practical and Low-Light Shooting: Noise, Shutter, Practicals.">
+  <figcaption>Compare <a href="https://shoot.tvcn.org/en/article/deep-low-light/">Low-Light Shooting: Noise, Shutter, Practicals</a>: check whether Four steps in low light Structure diagram: follow the order and , then verify Hard light is not a defect here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

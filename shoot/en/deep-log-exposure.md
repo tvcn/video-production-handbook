@@ -41,6 +41,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/deep-log-exposure.svg" width="1280" height="720" alt="Decision map for Log and exposure: waveform, false colour, ND: conditions, three gates, same-condition comparison and acceptance.">
   <figcaption>Read from Log Footage: Shoot for the Grade on the left: set the input with Skin sits slightly above middle gray, shadows are not crushed, and highlights are unclipped, act with A color chart was shot for every setup and post can apply one transform, and accept with You can state the exposure intent of the Log take instead of "we'll fix it later.". Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="exposure-core">
+  <img src="/images/diagrams/en/exposure.svg" width="1280" height="720" alt="Comparison diagram of Log and exposure: waveform, false colour, ND and The Exposure Triangle: Protect the Highlights First.">
+  <figcaption>Compare <a href="https://shoot.tvcn.org/en/article/exposure/">The Exposure Triangle: Protect the Highlights First</a>: check whether Five steps: lock frame rate and shutter, then verify Log is not magic here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

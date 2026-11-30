@@ -15,7 +15,7 @@ canonical_path: /article/2d-compositing/
 status: published
 diagram: /images/diagrams/zh/2d-compositing.svg
 diagram_alt: 二维合成：背景、前景、光的结构示意图。
-diagram_caption: 看“背景、角色、前景、光效分四层”和“每层单独调色，别把影子画在角色层”两处，判断前景、中景、背景的速度差能不能在一次移动里看出来。
+diagram_caption: 看“背景、角色、前景、光效分四层”和“每层单独调色，别把影子画在角色层”两处，核对本页“二维合成把背景、人物、光效分层”是否在同一次回放里成立；只说有变化不算通过。
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -36,7 +36,7 @@ sources:
 <h2>图解</h2>
 <figure data-media-id="2d-compositing-core">
   <img src="/images/diagrams/zh/2d-compositing.svg" alt="二维合成：背景、前景、光的结构示意图。">
-  <figcaption>看“背景、角色、前景、光效分四层”和“每层单独调色，别把影子画在角色层”两处，判断前景、中景、背景的速度差能不能在一次移动里看出来。</figcaption>
+  <figcaption>看“背景、角色、前景、光效分四层”和“每层单独调色，别把影子画在角色层”两处，核对本页“二维合成把背景、人物、光效分层”是否在同一次回放里成立；只说有变化不算通过。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

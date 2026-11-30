@@ -46,6 +46,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/loudness.svg" alt="Structure diagram for Loudness: Platform Target and True Peak.">
   <figcaption>Watch "Mix to the platform target, commonly -14 LUFS." and "Set true peak at -1 dB and leave"; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="sound-post-core">
+  <img src="/images/diagrams/en/sound-post.svg" width="1280" height="720" alt="Comparison diagram of Loudness: Platform Target and True Peak and Sound Post: Final Mix, Masters and the Receiving Chain.">
+  <figcaption>Compare <a href="https://post.tvcn.org/en/article/sound-post/">Sound Post: Final Mix, Masters and the Receiving Chain</a>: check whether The upper flow locks the premix, then verify Deliver to the platform's loudness target and leave true-peak he here; if the two do not match, return to the source record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
