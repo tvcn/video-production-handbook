@@ -76,13 +76,17 @@ Conclusion:Find repetition: if one idea appears twice, cut the weaker instance.
 
 ## Worked example
 
-Conditions: Find repetition: if one idea appears twice
+Conditions: TVCN-authored walkthrough, not a client case or measurement. 1 test screening, 1 new-information line per scene, 2 groups of duplicate characters and scenes merged, 2 extra seconds per shot, and 30 seconds cut from the first distraction point.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Story: the goal arrives late or there are too many subplots. Remove a subplot before speeding anything up | Every scene is labeled with its new information; scenes without any are cut |
-| 2 | Edit: every shot holds two seconds too long, or transitions repeat. Trim six frames from both ends of each shot and watch again | Characters and locations that do the same job are merged. |
-| 3 | Structure: the same information appears twice. Merge the scenes and keep the more specific one | Thirty more seconds came out after the test-screening attention dip. |
+| 1 | Tag each scene with the 1 new piece of information it gives; delete scenes with none | Each scene has 1 line of new information and 0 survive on "atmosphere" |
+| 2 | Merge characters and scenes with the same function, 1 group each | 1 character group and 1 scene group drop out and motivation still reads |
+| 3 | Find the 2 extra seconds on each shot and cut that 1 segment first | Shots return to 1 necessary length and 0 idle 2-second tails remain |
+| 4 | Hold 1 test screening and log where viewers lose attention | 1 screening yields distraction points at specific seconds |
+| 5 | Cut 30 seconds from the distraction point and screen 1 more time | Motivation still connects after 30 seconds are cut and 0 goals break |
+
+Failure contrast: If step 1 deletes the 1 scene carrying motivation, the character's goal breaks. That is structure, not length: add 1 action or 1 line, then retag each scene with 1 new piece of information.
 
 ## Decision table
 

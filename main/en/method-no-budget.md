@@ -93,13 +93,17 @@ Conclusion:Cut scale, not structure; a simple film you can finish beats a better
 
 ## Worked example
 
-Conditions: Cut scale
+Conditions: TVCN-authored walkthrough, not a client case or measurement. A 0-yuan budget, 3 boundaries (no rented gear, no paid actors, no location shoot), a script cut to 1–2 scenes and 1–2 people, 1 key prop, and 1 spend on sound plus 1 meal.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | A commercial brand that says "show us the result, then we'll talk money." That is a spec pitch, not a collaboration | Locations and characters are reduced to one or two. |
-| 2 | A project that asks you to front location, gear or talent costs. Zero budget is not zero cost | The film is finished with available light, existing rooms, a phone, or borrowed gear) does not change, do not add gear or budget |
-| 3 | Client owns all rights and asks for unlimited revisions. With no budget, lock scope even harder | Sound is clean, the crew ate, and the film can be delivered |
+| 1 | Write 3 boundaries: no rented gear, no paid actors, no location shoot — or keep only 1 | All 3 boundaries are posted on site and 0 are broken on the spur of the moment |
+| 2 | Cut the script to 1–2 scenes and 1–2 people, keeping 1 key prop | Scenes and people each stay at 2 or fewer and 1 prop carries the film |
+| 3 | Shoot 1 complete film in natural light, an existing room, a phone or a borrowed camera | The whole film is shot under 1 light condition with 0 gear rental |
+| 4 | Spend the saved money on 1 sound pass and 1 meal | Sound is clear, 1 meal happens and the film is deliverable |
+| 5 | Close with a 1-page process record: timeline, risk sheet and final cut | All 3 showcase items exist and 0 projects stop half-shot |
+
+Failure contrast: If step 2 keeps 3 scenes and 4 people, 1 shoot day cannot finish. Cut back to 1–2 scenes and 1–2 people, keep 1 key prop and walk the process once more.
 
 ## Decision table
 

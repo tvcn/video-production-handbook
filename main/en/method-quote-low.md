@@ -93,13 +93,17 @@ Conclusion:Price days, gear, post, and revisions; low quotes repel good clients.
 
 ## Worked example
 
-Conditions: Price days
+Conditions: TVCN-authored walkthrough, not a client case or measurement. 1 sixty-second film, 3 quote tiers (basic/standard/rush), a break-even line from days × day rate plus 4 costs, a 10–20 percent risk margin, and written revision rounds and overtime fees.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | 50% after script or storyboard approval, before the shoot. No money, no camera | Break-even is calculated: days times day rate plus gear, location, post, and tax |
-| 2 | 30% after rough-cut approval, 20% before final delivery. Final files leave only after the watermarked cut is approved | Ten to twenty percent risk is added, with revision rounds and overtime stated) does not change, do not add gear or budget |
-| 3 | Client-caused delays bill as extra shoot days; weather and force majeure are separate, not hidden inside "revisions." | Three tiers let the client choose scope; the rate is not cut |
+| 1 | Compute break-even: days × day rate, plus equipment, venue, post and tax — 4 items | 1 formula and 1 result exist with 0 omitted items |
+| 2 | Add 10–20 percent risk on top and write revision rounds and overtime fees | The margin sits between 10 and 20 percent with 1 line for rounds and 1 for overtime |
+| 3 | Give 1 three-tier quote — basic, standard, rush — each with inclusions and exclusions | 3 tiers let the client choose scope and 0 deals are won by cutting unit price |
+| 4 | State in each tier who carries 3 risks: changes, delays and rights | Each of 3 risks sits with 1 party and 0 are left open |
+| 5 | For 1 quote below break-even, write 1 reason to decline and 1 alternative tier | 0 low-price jobs are taken blindly and 1 alternative is offered |
+
+Failure contrast: If step 2 omits post and tax from the 4 costs, break-even drops and the job loses money as it runs. Return to step 1, restore all 4 costs, recompute break-even, then add the 10–20 percent margin and 3 tiers.
 
 ## Decision table
 

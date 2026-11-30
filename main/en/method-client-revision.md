@@ -95,13 +95,17 @@ Conclusion:Write the objective in one sentence and test every revision against i
 
 ## Worked example
 
-Conditions: Write the objective in one sentence and test every revision against it
+Conditions: TVCN-authored walkthrough, not a client case or measurement. 1 goal sentence, a 3-round revision cap, 1 category of notes per round, 1 out-of-scope change quote, and a contract naming 3 things (what changes, how many rounds, when it is done).
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | "By the way" requests: an extra product close-up, an English version, a BTS cut | The brief contains one line: "makes whom do what," confirmed by both sides |
-| 2 | The decision-maker changes: the original contact no longer approves; a new leader restarts notes | Notes arrive in rounds, one category per round. |
-| 3 | Deliverables multiply: one film becomes three ratios, two languages and a social cut | Extra rounds are quoted; revisions are not unlimited. |
+| 1 | Write 1 sentence in the brief: who should do what, confirmed by both sides | The brief holds 1 confirmed goal and 0 vague "feels wrong" notes |
+| 2 | Split revisions into 3 rounds, 1 category of notes per round | 3 rounds take 1 category each across script, rough cut and final cut |
+| 3 | After each round check the 1 goal sentence and note clearer or vaguer | 3 rounds each have 1 comparison and 0 taste-only verdicts |
+| 4 | Put every request beyond 3 rounds into 1 change quote with scope and fee | Each new request has 1 quote and 0 rounds of unlimited free edits |
+| 5 | In final cut change only 3 types — typos, levels, end credits — and get 1 written sign-off on the watermarked version | 3 change types are confirmed one by one and 0 structural edits enter final cut |
+
+Failure contrast: If step 2 puts pacing and structure in the same 1 round, round 3 keeps overturning rounds 1 and 2. Split the 3 rounds into 3 note categories, take 1 per round and rerun the comparison.
 
 ## Decision table
 

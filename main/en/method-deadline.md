@@ -95,13 +95,17 @@ Conclusion:Cut shots and locations, not sound or backup; post can be lean, media
 
 ## Worked example
 
-Conditions: Cut shots and locations
+Conditions: TVCN-authored walkthrough, not a client case or measurement. 3 time points (client review, platform go-live, latest delivery), 5 backward-scheduled nodes with minimum buffers (2 days before go-live, 1 day before final sign-off, and so on), a 2-column shot list, and 3 fixed time blocks that are never compressed.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Shoot buffer: weather, location, late talent, two hours | The shot list is split into must-have and nice-to-have; must-have is shot first |
-| 2 | Post buffer: software crash, media re-transcode, one day | Locations and setups are merged and moves reduced. |
-| 3 | Client buffer: approval delay, one day | Time for backup, meals, and wrap is protected. |
+| 1 | Ask for 3 dates: client review, platform go-live and latest delivery | 3 dates each have 1 value and 0 "next week" placeholders |
+| 2 | Schedule 5 nodes backward from the latest delivery with 2-day and 1-day minimum buffers | 5 nodes each have 1 date and 1 buffer and 0 nodes collapse to 0 days |
+| 3 | Split the shot list into 2 columns, must-have and nice-to-have; shoot the must column first | The must column is shot first and the nice column takes 0 shoot days |
+| 4 | Merge scenes and camera positions to cut the transition count by half | 1 scene group and 1 camera group merge, transitions drop and the story still reads |
+| 5 | Reserve 3 fixed blocks for backup, meals and wrap, excluded from compression | All 3 blocks survive and 0 are eaten by the schedule |
+
+Failure contrast: If step 4 buys 1 day by cutting backup and meals, footage loses 1 backup copy and editing runs on bad media. Return to step 3, cut only nice-to-have shots, restore the 3 fixed blocks and reschedule 5 nodes.
 
 ## Decision table
 

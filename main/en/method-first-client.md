@@ -75,19 +75,18 @@ This sequence turns "let's start" into "let's align first." Revisions are scope 
 
 ## Worked example
 
-All conditions are teaching assumptions: a café needs one 45-second product short, one scene, one on-screen person, one shoot day, seven calendar days and a ¥6,000 quote with two revision rounds. Cast, venue, travel and extra shoot days are excluded.
+Conditions: all teaching assumptions, not a client case or measurement. 1 café needs a 45-second product short, 1 scene, 1 on-screen person, 1 shoot day, 7 calendar days to delivery and a ¥6,000 quote with 2 revision rounds; cast, venue, travel and extra shoot days are excluded.
 
 | Step | Calculation or action | Result |
 |---|---|---|
-| 1 | Scope states 45 seconds, 16:9, 1080p, Chinese captions, one scene and two rounds | Client confirms; vertical recuts and extra voice-over are excluded |
-| 2 | Contract points check signing party, delivery date, approver, channels and asset permissions | Record complete; both parties confirm the actual terms under applicable rules |
-| 3 | Payment: ¥6,000 × 50% | ¥3,000 deposit; shooting starts only when agreed conditions are met |
-| 4 | Rough-cut feedback: one owner submits merged notes within two business days | Round one has 12 notes: nine in scope, three become a change quote |
-| 5 | Round two checks round-one fixes and remaining scope items | New creative directions are quoted separately, not silently added |
-| 6 | Balance: ¥6,000 − ¥3,000 | ¥3,000, paid before high-quality delivery as agreed |
-| 7 | Costs: shoot 1,800, equipment 600, post 2,200, travel 400, reserve 1,000 | ¥6,000 total; arithmetic demonstration only, not profit or a market quote |
+| 1 | Scope states 45 seconds, 16:9, 1080p, Chinese captions, 1 scene and 2 rounds | Client confirms and 0 vertical recuts or extra voice-overs slip in |
+| 2 | Contract checks 5 points: signer, delivery date, approver, channels and asset permissions | All 5 are recorded and terms are confirmed by both parties under applicable rules |
+| 3 | Deposit: ¥6,000 × 50 percent | ¥3,000; shooting starts only after the agreed conditions are met |
+| 4 | Rough-cut feedback: 1 owner submits merged notes within 2 business days | Round 1 has 12 notes: 9 in scope and 3 moved to a change quote |
+| 5 | Round 2 checks only the 9 round-one fixes and remaining scope items | 0 new creative directions are silently added; they are quoted separately |
+| 6 | Balance ¥6,000 − ¥3,000; costs split into 5 items: 1,800 + 600 + 2,200 + 400 + 1,000 | Balance ¥3,000 and total ¥6,000 — arithmetic only, not a market quote |
 
-The final delivery is a 45-second landscape short, 1080p master, review file, caption file and cover image. A vertical version becomes a new scope, fee and date rather than part of round two. If nobody can confirm scope or signing authority, stop taking the job.
+Failure contrast: If step 4 folds the 3 out-of-scope notes into round 2 for free, round 2 grows from 9 notes to 12 and hours have no boundary. Return to step 4, move the 3 notes into 1 change quote and limit round 2 to the 9 in-scope fixes.
 
 ## Decision table
 

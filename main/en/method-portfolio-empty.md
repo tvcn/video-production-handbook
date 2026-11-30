@@ -93,14 +93,17 @@ Conclusion:Make three 30-second proof films: a person, an object, a story.
 
 ## Worked example
 
-Conditions: Make three 30-second proof films: a person
+Conditions: TVCN-authored walkthrough, not a client case or measurement. 3 thirty-second capability films (people, products and 1 clear story), 1 shared parameter set, and 1 teardown page per film with 4 items (goal, method, result, failure point).
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Problem: who hit what specific problem, in one sentence | Three thirty-second proof films: a person, an object, and a story |
-| 2 | Constraint: budget, time, location, crew; at least two | They share one setting so quality is consistent. |
-| 3 | Action: the trade-off you made, not "I shot it." | Each has a one-page breakdown: goal, method, result, failure. |
-| 4 | Result: a verifiable change, or an honest "not launched / not tested." | Three thirty-second proof films: a person, an object, and a story |
+| 1 | Define 3 thirty-second films: 1 interview, 1 product texture, 1 narrative turn | 3 films each show 1 capability and cover people, objects and story |
+| 2 | Shoot all 3 with the same parameter set for stable quality | 3 films share 1 parameter set and 0 rely on luck |
+| 3 | Attach 1 teardown page per film with 4 items: goal, method, result, failure point | 3 pages each hold 4 items and 0 pages show only a title |
+| 4 | Write 3 lines per film: problem, action, result | 3 films each have 3 lines and a client can name the problem solved |
+| 5 | Ask 1 stranger to watch 3 films and name the capability each proves | 1 viewer names all 3 correctly and 0 need verbal explanation |
+
+Failure contrast: If step 2 uses a different parameter set for each film, quality swings. Standardise on 1 set, reshoot 1 of the 3 as a sample, then complete 3 teardown pages.
 
 ## Decision table
 

@@ -72,13 +72,17 @@ The master is not unique: the project still holds `final_v4` and `final_v4_reall
 
 ## Worked example
 
-Conditions: Delivery is not pressing export.
+Conditions: TVCN-authored walkthrough, not a client case or measurement. 1 unique master (tag plus date, resolution, colour space and loudness), a 3-row spec sheet (platform/client/internal), 3 derived versions, and 1 delivery manifest with a version number.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | The master is not unique: the project still holds `final_v4` and `final_v4_really`; nobody knows which is the delivery source | There is one master tag; every other file traces back to it |
-| 2 | Specs live only in chat: resolution, bitrate, safe area and loudness have no sheet, so a platform rejection turns into guesswork | The spec sheet covers every delivery target and matches the actual files |
-| 3 | The receipt has no scope: the client says "received/OK" without saying whether they approved picture, dimensions, subtitles or music | The client receipt names each approved item, not just "received". |
+| 1 | Tag the 1 QC-approved version with date, resolution, colour space, loudness and filename | Only 1 master tag remains on the timeline and 0 stray `final_v4` files |
+| 2 | Write a 3-row spec sheet, 1 row each for platform, client and internal, with 7 parameters | 3 rows are complete and 4 items (resolution, bitrate, safe area, loudness) leave the chat log |
+| 3 | Derive 3 versions from the master, each tagged with version, language, platform and date | All 3 derived files trace back to the same 1 master tag |
+| 4 | Attach 1 manifest: files, specs, checksums, viewing links and expiry, with its own version | The client checks 3 derived files against 1 manifest with 0 verbal notes |
+| 5 | Collect 1 scoped receipt confirming 3 items: version count, platform count and expiry | The receipt names 3 versions and 3 platforms and 0 bare "received/OK" replies |
+
+Failure contrast: If step 3 exports 3 versions from the old `final_v4` project, they trace to the master in 0 places. Return to step 1, keep 1 master, derive 3 files again and rebuild 1 manifest.
 
 ## Decision table
 
