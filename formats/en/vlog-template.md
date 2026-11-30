@@ -78,6 +78,8 @@ Conditions: change.
 | 2 | Unexpected: what might happen today? Write two options; do not force them | The middle includes an unplanned person or event. |
 | 3 | Change: what will the person do differently at the end? | The ending shows a visible small change without voiceover finishing it |
 
+Recompute: a vlog in 60 seconds runs 3 sections (depart, encounter, change), gives the reason to go in the first 10 seconds, keeps 1 unplanned event in the middle, and lands 1 visible small change in the last 10 seconds.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

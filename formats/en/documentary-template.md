@@ -78,6 +78,8 @@ Conditions: One person
 | 2 | One change: what looks different on camera? Not "he grew." | Interview does not open the piece; action comes first. |
 | 3 | What not to shoot: list three things that would turn it into an ad | A visible change occurs, not only the subject saying so. |
 
+Recompute: in 60 seconds of documentary, film 1 person doing 1 real task, keep the interview out of the first 10 seconds, and set the structure only after 1 visible change occurs in 1 scene.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

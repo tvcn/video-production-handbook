@@ -80,6 +80,8 @@ Conditions: Verse
 | 2 | Space: where do verse and chorus live, and why change? | The chorus hook appears at least twice and is memorable. |
 | 3 | Turn: what relationship changes in the bridge, beyond volume? | The bridge changes space or relationship, not just volume. |
 
+Recompute: cut a 90-second music video into 3 blocks of 30, 25 and 35 seconds to the song, establish the motif in the first 30 seconds, give each block 1 visual change, and explain nothing in the last 45 seconds.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

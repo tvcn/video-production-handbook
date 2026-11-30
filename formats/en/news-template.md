@@ -79,6 +79,8 @@ Conditions: Scene
 | 2 | Who confirmed: name, document and date; write "unverified" if missing | Context keeps only what directly explains the current event. |
 | 3 | Next step: what can the viewer do, or what must they wait for? | The ending gives a concrete next step or names the uncertainty |
 
+Recompute: split 60 seconds of news into 3 parts (scene, background, impact), each answering 1 question, keep only directly relevant background, and close with 1 actionable step or a stated uncertainty.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

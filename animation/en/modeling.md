@@ -90,6 +90,8 @@ Conditions: Read the silhouette before polygon count.
 | 3 | Hide UV seams in less visible places; unify texel density with a checker; name multiple UV sets | Close shots carry more polygons than wide shots by plan. |
 | 4 | Bevel late, but before baking. Bevel after baking and the normals no longer match | The black silhouette identifies the character without color or texture. |
 
+Recompute: build 3 primary forms at 24 fps, rotate 1 full turn to check the silhouette, fix proportion before subdivision, and lock the shape within 10 minutes before materials.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

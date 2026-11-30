@@ -89,6 +89,8 @@ Conditions: Set puppet scale first
 | 3 | Lock exposure and white balance in the capture software; disable camera automation | The puppet reads correctly beside door and table without hiding it |
 | 4 | Back up after every shot. One lost frame means reshooting the whole section | Puppet height and set size have a conversion record. |
 
+Recompute: measure the puppet height into 1 file, derive set size from perspective, and align every prop to 1 line from camera to background so the puppet reads correctly at the door and table with 0 camera tricks.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

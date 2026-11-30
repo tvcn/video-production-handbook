@@ -76,6 +76,8 @@ Conditions: One line carries one claim.
 | 2 | Draw the line static first, then grow it with data | The line grows with the number instead of finishing before data |
 | 3 | Do not add labels and icons at the same time; let the line speak | Muted playback lets you repeat what each line says. |
 
+Recompute: at 24 fps make a still version readable, then add 5 seconds of entrance moving only position and opacity; after 1 muted review the 3 information beats are clear without colour carrying the text.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

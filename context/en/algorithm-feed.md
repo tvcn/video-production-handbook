@@ -88,6 +88,8 @@ Conditions: Feeds amplify what holds attention;
 | 2 | Mark repeated accounts, viewpoints, and emotions, then compare | [ ] Repeated accounts, viewpoints, and emotions are marked |
 | 3 | Search the opposite view and clear interest tags; watch how recommendations change | [ ] The opposite view was searched, tags cleared, and feed changes observed |
 
+Recompute: scroll 2 accounts for 10 minutes each on one topic, log the first 20 posts into 1 file and mark repeats, then search for 1 opposing view and clear 1 interest tag to compare the recommendations over the next 10 minutes.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

@@ -88,6 +88,8 @@ Conditions: Separate background
 | 3 | Match color on neutral gray first, then skin. Eyes alone drift on a colored background | Changing an action moves only the character layer; background and light stay |
 | 4 | Put the light pass on top but mask it behind foreground objects; otherwise light goes through walls | Background, character, foreground, and light are separate layers with clear structure |
 
+Recompute: split background, character, foreground and light into 4 layers with 1 grade each; move only 1 layer when the acting changes, with 0 repaints of background and light, matching position before light.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

@@ -89,6 +89,8 @@ Conditions: Roughness and specular decide plastic
 | 3 | Start normal strength at 0.3 and add gradually; maxed-out normals darken edges | Texture is added after material approval and does not hide highlight issues |
 | 4 | Judge materials under final lighting, not default HDRI. Change the light and the material reads differently | Three spheres show clearly different highlight sizes under one light. |
 
+Recompute: test 3 spheres under 1 lamp with roughness from 0.2 to 0.8; state the highlight difference between the 0.2 and 0.8 balls before applying 1 texture.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
