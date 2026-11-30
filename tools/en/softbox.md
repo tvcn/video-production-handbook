@@ -72,17 +72,18 @@ Two steps, in order: change distance first, then area. Do not change both at onc
 
 ## Worked example
 
-Conditions: a TVCN-authored composite drill, not a client case or lab measurement; one COB lamp and an interchangeable softbox, shot indoors with power and camera position held fixed.
+Conditions: a TVCN-authored composite drill, not a client case or lab test. 1 COB lamp and 1 interchangeable softbox with power and camera fixed; shoot the same box at 1.5 metres and 0.8 metres, then return to 1.5 metres with a larger box for 1 more frame.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Box at 1.5 meters, one frame | Shadow edge is relatively hard; eye light is small |
-| 2 | Same box moved to 0.8 meters, camera and power unchanged | Shadow edge softens and the eye light grows visibly |
-| 3 | Back to 1.5 meters, swap in a larger box, shoot again | Softer edge reappears from area alone |
-| 4 | Hold a hand near the small box edge | With high output in a small box, heat builds and calls for a bigger box or less power |
-| 5 | Measure the largest box the room can hold | Record size and distance as the usable boundary of this setup |
+| 1 | Box at 1.5 metres with fixed power, shoot 1 frame | 1 baseline sample with a harder shadow edge and small eye light |
+| 2 | Same box at 0.8 metres, camera and power unchanged, shoot 1 frame | 2 frames compare; the nearer one has a softer edge and larger eye light |
+| 3 | Back to 1.5 metres with a larger box, shoot 1 frame | Softening returns from area alone and compares with frame 1 |
+| 4 | Hold a hand near the small box edge for 2 seconds | 1 hot spot with high output in a small box, calling for a bigger box or less power |
+| 5 | Measure the largest box the room can hold and log 1 line | 1 boundary record of size and distance |
 
-Final decision: without trapped heat and within the space available, use the smallest box that distance can compensate for. Step up in size only when more softness is needed and the room can take it.
+Failure contrast: if a more expensive lamp still leaves a hard shadow in step 2, softness comes from area and distance, not power. Move the box to 0.8 metres or use a larger one; do not keep spending on wattage.
+Final decision: without trapped heat and within the room, use the smallest box distance can compensate for; step up in size only when more softness is needed and space allows.
 
 ## Decision table
 

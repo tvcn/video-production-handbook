@@ -66,17 +66,18 @@ Three steps, in order. Keep a record; if a step fails, stop there.
 
 ## Worked example
 
-Conditions: a TVCN-authored composite drill, not a client case or lab measurement; one wireless kit plus a wired monitor as a control, at an indoor position with Wi-Fi and a crowd.
+Conditions: a TVCN-authored composite drill, not a client case or lab measurement. 1 wireless kit plus 1 wired monitor as a control at an indoor spot with Wi-Fi and a crowd; film monitor and stopwatch together for 1 latency reading, then walk all positions and mark 2 dropouts.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Film monitor and stopwatch together on a phone | A concrete end-to-end latency number, not a "low latency" label |
-| 2 | Walk receiver through all positions and corners | Stutter spots marked on the floor plan |
-| 3 | Separate director and focus links | Two independent feeds; losing one does not stop the other |
-| 4 | Add antennas and change channel at dropouts, walk again | Original dropouts gone or reduced, with before/after evidence |
-| 5 | Add a wired monitor for the critical segment | If wireless drops, the director still has picture |
+| 1 | Film monitor and stopwatch together on a phone for 1 reading | 1 concrete end-to-end latency figure verified in 2 checks, not a "low latency" label |
+| 2 | Walk the receiver through 3 positions and corners | 2 stutter spots are marked on the floor plan |
+| 3 | Give the director and focus puller 1 independent feed each | 2 feeds do not depend on each other; losing 1 leaves the other |
+| 4 | Add antennas and change channel at 2 dropouts, then walk again | Original dropouts are gone or reduced, with 2 passes to compare |
+| 5 | Add 1 wired monitor for the critical segment | If wireless drops, the director still has picture from the wired feed |
 
-Final decision: put wireless into service only if latency and dropouts are acceptable and critical segments have a wired fallback; otherwise return to wired or local recording.
+Failure contrast: if dropouts remain after step 4, on-site Wi-Fi and the crowd are occupying the band. Change to a clear channel or a directional antenna and walk again in 1 pass; an empty-room test cannot stand in for this.
+Final decision: latency within tolerance, 2 dropouts cleared and 1 wired fallback; all 3 must hold or return to wired or local recording.
 
 ## Decision table
 

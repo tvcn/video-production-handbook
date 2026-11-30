@@ -64,16 +64,18 @@ Conclusion: video assist exists so the director does not wait. There is one hone
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a lab test; one camera, one monitor and one backup drive, run through a single playback request.
+Conditions: a TVCN composite exercise, not a client case or a lab test. 1 camera, 1 monitor and 1 backup drive; the director names 1 scene and take at random and retrieval must land within 30 seconds, with 3 takes sampled for marks and 1 verification run on the backup.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Measure camera-to-monitor delay | The delay is recorded and the director accepts or rejects it |
-| 2 | Mark good/bad, scene and take for every take | Three random takes carry complete, readable marks |
-| 3 | Back up and verify between takes | The drive has a verification record, not just files |
-| 4 | Director names a scene and take; time the retrieval | The take plays within thirty seconds |
+| 1 | Measure camera-to-monitor delay once | 1 delay figure is logged and the director accepts or rejects it |
+| 2 | Mark good/bad, scene and take for every take | 3 random takes carry complete, readable marks |
+| 3 | Back up between takes and run 1 verification | The drive has 1 verification record, not just files |
+| 4 | Director names 1 scene and take; time the retrieval | The take plays within 30 seconds |
+| 5 | Leave 1 take unmarked and repeat the request | The unmarked take cannot be found, giving 2 versions against step 4 |
 
-Final decision: the chain is usable only when retrieval passes, marks are searchable and backups are verified. If one fails, stop at that item and fix it; do not wave it through because "the gear is professional".
+Failure contrast: if step 5 cannot find the take with 1 missing mark, the marks are not fine enough. Fill in good/bad, scene and take on the spot and retry; do not make the whole crew flip through cards.
+Final decision: retrieval within 30 seconds, 3 searchable marks and 1 passing verification; all 3 must hold or stop at the failing item, regardless of how professional the gear is.
 
 ## Decision table
 

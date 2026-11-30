@@ -66,16 +66,18 @@ Mount once, test once, three steps:
 
 ## Worked example
 
-Conditions: a TVCN composite drill, not a client case or lab test; one full-rig weigh and push test.
+Conditions: a TVCN composite drill, not a client case or lab test. Mount body, lens, monitor and batteries for 1 weigh-in with 30 percent headroom; lock the head at working height and push 3 times, then take 1 two-second exposure at the longest focal length.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Mount body, lens, monitor and batteries and weigh them | Full rig weight is compared with the rating, with 30% headroom |
-| 2 | Lock the head at working height and push three times | Legs do not slip and the head springs back rather than continuing to fall |
-| 3 | Take a 2-second exposure at the longest focal length | Playback is sharp, or the vibration source is identified |
-| 4 | Compare maximum and working height | Shake is more visible at full height; height is not the buying reason |
+| 1 | Weigh the full rig once against the rating | 3 accessories included and 30 percent headroom remains |
+| 2 | Lock the head at working height and push 3 times | 0 leg slips in 3 pushes and the head springs back |
+| 3 | Take 1 two-second exposure at the longest focal length | 0 softness in playback, or 1 vibration source is identified |
+| 4 | Push once at full height and once at working height | 2 pushes compare and full height shakes more |
+| 5 | Loosen the head by 1 notch and push once as a failure check | The head fails to spring back in 1 check, giving 2 versions against step 2 |
 
-Final decision: a tripod with enough headroom that springs back is usable; a soft long exposure means change the tripod or use a cable release before blaming the lens.
+Failure contrast: if loosening the head by 1 notch makes it keep falling in step 5, the lock is worn or the legs are not level. Check the latch and level the legs, or replace the tripod; do not hide it with a longer exposure.
+Final decision: 30 percent headroom, spring-back in 3 pushes and a sharp 2-second exposure; all 3 must pass or change the tripod or use a cable release before blaming the lens.
 
 ## Decision table
 

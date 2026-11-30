@@ -67,17 +67,18 @@ Three steps built around drift — do not judge by the single jam at startup.
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a lab test; three jam-sync-capable cameras and one recorder, shot indoors over a full day.
+Conditions: a TVCN composite exercise, not a client case or a lab test. 3 jam-sync cameras and 1 recorder indoors for 1 day; jam once at start, re-check after 30 minutes, compare head and tail codes at wrap, then sample 1 action for frame offset.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Choose a master and jam the others before the shoot | All four devices show the same timecode; jam time logged |
-| 2 | Film a clap with timecode on each camera | Every camera's footage starts with a visible/audible alignment point |
-| 3 | Re-check after 30 minutes | Early drift recorded and judged for mid-shoot re-jam |
-| 4 | Compare head and tail timecode before wrap | Head-to-tail difference logged; whether drift exceeds one frame is clear |
-| 5 | Pick a random action across all cameras on one timeline | Frame offset ≤1 frame, otherwise align by clap |
+| 1 | Choose 1 master and jam the other 3 cameras before the shoot | 4 devices show the same timecode with 1 logged jam time |
+| 2 | Film 1 clap with timecode on each camera | 4 clips each start with 1 visible and audible alignment point |
+| 3 | Re-check once after 30 minutes | 1 early-drift figure is logged and judged for a mid-shoot re-jam |
+| 4 | Compare head and tail timecode before wrap | 1 head-to-tail number shows whether drift exceeds 1 frame |
+| 5 | Sample 1 action across 4 cameras on one timeline | Frame offset stays within 1 frame, otherwise align by clap |
 
-Final decision: sync by timecode when all cameras are within one frame; beyond that, align by clap and record which camera drifted and when.
+Failure contrast: if step 5 shows more than 1 frame of offset, the single start jam drifted after battery swaps or sleep. Align by clap and record which camera drifted and when; do not force the timecode.
+Final decision: sync by timecode when 4 cameras stay within 1 frame; beyond that align by clap and log the drifting camera and time.
 
 ## Decision table
 

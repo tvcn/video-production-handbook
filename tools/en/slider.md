@@ -64,16 +64,18 @@ Conclusion: ease in, move evenly, ease out — the hardest part, the start and s
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a lab test; one rail, a cup of water and one interior dialogue playback.
+Conditions: a TVCN composite exercise, not a client case or a lab test. 1 rail, 1 cup of water and 1 interior dialogue playback; choose the rail by the heaviest rig, ease in, travel and ease out in 1 pass each, then dry-run once with headphones for wheel noise.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Confirm the move distance and choose a rail by the heaviest rig | The rail covers the distance and is levelled |
-| 2 | Cup test: ease in, travel evenly, ease out | No spill and no visible shake at the ends |
-| 3 | Dry run and playback for wheel noise | You can tell whether wheel noise reaches dialogue |
-| 4 | Lay a towel or switch to silent wheels and re-record | With noise, a before/after exists and dialogue is no longer covered |
+| 1 | Measure the move distance, choose 1 rail by the heaviest rig and level it | The rail covers the distance and the 1 used section is level |
+| 2 | Put the cup on the slider and ease in, travel and ease out in 1 pass each | 0 spills and 0 visible shake across 3 phases |
+| 3 | Dry-run once with headphones and play back for wheel noise | 1 record states whether wheel noise reaches dialogue |
+| 4 | Lay a towel or change to silent wheels and re-record once | 2 takes compare and dialogue has 0 wheel-noise masking |
+| 5 | Push hard with the wrist once as a failure check | Water spills and the frame shakes, giving 2 versions against step 2 |
 
-Final decision: use the slider only if the start/stop is steady and the sound is clean. Otherwise fix the pushing technique or the noise first; do not expect post to rescue a shaky move.
+Failure contrast: if step 5 spills water and shakes the frame, acceleration was too steep with the wrist. Use the whole arm at even speed with a slow start and stop and redo the cup test in 1 pass; post stabilisation will not rescue it.
+Final decision: 0 spills across 3 phases and 0 wheel noise in dialogue; both must pass or fix the pushing technique and the noise first.
 
 ## Decision table
 

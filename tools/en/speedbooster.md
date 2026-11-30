@@ -68,17 +68,18 @@ One same-position comparison, measuring gain and cost separately.
 
 ## Worked example
 
-Conditions: a TVCN-authored composite drill, not a client case or lab measurement; one full-frame prime, one smaller-sensor body, shot from the same position with and without the adapter.
+Conditions: a TVCN-authored composite drill, not a client case or lab measurement. 1 full-frame prime and 1 smaller-sensor body, shot from the same position with and without the booster, with camera settings unchanged.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Without the booster, fixed position | Baseline framing and exposure |
-| 2 | With the booster, position and settings unchanged | Framing widens and exposure rises |
-| 3 | Compare the two exposures on a histogram | Gain is close to one stop and measurable, not a feeling |
-| 4 | Zoom into corners for sharpness and vignetting | Corner softening or vignetting can be pointed out |
-| 5 | If soft, stop down and reshoot | A before/after at the stopped-down aperture to decide which to use |
+| 1 | Without the booster, fixed position, shoot 1 frame | 1 baseline frame of framing and exposure |
+| 2 | With the booster, same position and settings, shoot 1 frame | 2 frames compare; framing widens and exposure rises |
+| 3 | Compare 2 exposures on a histogram | Gain is close to 1 stop and measurable, not a feeling |
+| 4 | Zoom into 4 corners for sharpness and vignetting | 1 corner with softening or vignetting can be pointed out |
+| 5 | If edges are soft, stop down 1 stop and shoot 1 more frame | 2 frames before and after the stop-down decide which to use |
 
-Final decision: if edges and vignetting are acceptable and focus compatibility works, use the booster for angle and light; if the edge cost is too high, stop down or drop the adapter for a native lens.
+Failure contrast: if the histogram barely moves in step 3 but the take is called one stop faster, exposure was judged by eye. Return to the histogram and measure the real gain; do not write "looks brighter" into acceptance.
+Final decision: use the booster for angle and light when 4 corners and focus compatibility hold; if the edge cost is too high, stop down 1 stop or fit a native lens.
 
 ## Decision table
 
