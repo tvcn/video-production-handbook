@@ -53,8 +53,8 @@ Conclusion: set the input with With HDRI off, the key already defines form, run 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Input for 3D Lighting: Three Points and HDRI | Single page, material list and on-site record | Do not start with HDRI; environment light hides the form. |
-| Intermediate result of Materials: Roughness and Specular | Single page, sample or project file | Do not hide material with texture; wrong roughness looks like pap… |
-| Hand-off gate of Render: Samples and Noise | Single page and a third review | Do not brute-force noise with total samples; without the source, … |
+| Intermediate result of Materials: Roughness and Specular | Single page, sample or project file | Do not hide material with texture; wrong roughness looks like paper even with fine detail. |
+| Hand-off gate of Render: Samples and Noise | Single page and a third review | Do not brute-force noise with total samples; without the source, render time is spent in the wrong place. |
 | Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
 | Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
 
@@ -88,19 +88,19 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not start with HDRI; environment light hides the form. | Rewrite row one of the condition sheet as a tickable version of With HDRI off, the key already defines form | Return to the single page 3D Lighting: Three Points and HDRI | A third person can restate the input |
-| Do not hide material with texture; wrong roughness looks like pap… | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
-| Do not brute-force noise with total samples; without the source, … | Rewrite HDRI stays at 20 to 30 percent and does not take over as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
-| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+| HDRI hides the terminator created by the key light | Turn HDRI off and render a sphere test with the key alone | Bring HDRI back at 20 percent and compare | With HDRI off the terminator stays clear; adding HDRI does not move its direction |
+| Roughness is shown only by swapping textures, and all three spheres have the same highlight | Keep textures fixed and render 0.2 and 0.8 side by side | Remove textures first and judge the bare material balls | The highlight sizes under one light can be named on the spot |
+| Total samples are raised to crush noise and render time doubles | Run a 50 percent sample pass and inspect light samples and material samples separately | Change only material samples and hold light samples still | The low-sample pass shows whether noise comes from the light or the material, not an even grain |
+| A colleague renders the same file with a different sense of form | Write key intensity, HDRI share and roughness values into the hand-off sheet | Ask them to render one HDRI-off sphere first | They reproduce the key direction without guessing whether HDRI is on |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not start with HDRI; environment light hides the form. | Input conditions were never written in a checkable form | Rewrite row one with With HDRI off, the key already defines form |
-| Do not hide material with texture; wrong roughness looks like pap… | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
-| Do not brute-force noise with total samples; without the source, … | The acceptance line states a conclusion, not an observable signal | Rewrite HDRI stays at 20 to 30 percent and does not take over as a concrete action or state |
-| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+| Form and mood collapse into one ambient layer | HDRI was set before the key and the key has no job shaping form | Turn HDRI off, rebuild the key, then hold HDRI at 20–30 percent |
+| Finer textures look more like paper and the material never changes | Texture was used instead of a roughness judgement | Remove texture, compare 0.2 and 0.8 highlights, then put texture back |
+| Total samples double but noise stays in the shadows | Light samples and material samples were never separated | Adjust the matching sampler and check again on a 50 percent pass |
+| The key direction changes after another artist renders the file | The hand-off recorded only the final image, not HDRI share or light values | Add intensity, share and roughness values, then re-render the sphere test |
 
 ## Acceptance checklist
 

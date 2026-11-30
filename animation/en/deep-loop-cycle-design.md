@@ -53,9 +53,9 @@ Conclusion: set the input with First and last frames are the same pose in positi
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Input for Loop Cycle: Match the First and Last Frame | Single page, material list and on-site record | Do not leave a one-frame mismatch at the seam; repetition makes t… |
-| Intermediate result of Run Cycle: Feet and Center of Gravity | Single page, sample or project file | Do not fix arms first; sliding feet make even smooth arms look fl… |
-| Hand-off gate of The Twelve Principles: Use One at a Time | Single page and a third review | Do not apply all twelve principles at once; the action becomes a … |
+| Input for Loop Cycle: Match the First and Last Frame | Single page, material list and on-site record | Do not leave a one-frame mismatch at the seam; repetition makes the hitch grow. |
+| Intermediate result of Run Cycle: Feet and Center of Gravity | Single page, sample or project file | Do not fix arms first; sliding feet make even smooth arms look floating. |
+| Hand-off gate of The Twelve Principles: Use One at a Time | Single page and a third review | Do not apply all twelve principles at once; the action becomes a twitch. |
 | Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
 | Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
 
@@ -89,19 +89,19 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not leave a one-frame mismatch at the seam; repetition makes t… | Rewrite row one of the condition sheet as a tickable version of First and last frames are the same pose in position and shape | Return to the single page Loop Cycle: Match the First and Last Frame | A third person can restate the input |
-| Do not fix arms first; sliding feet make even smooth arms look fl… | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
-| Do not apply all twelve principles at once; the action becomes a … | Rewrite Ten loops play with no hitch or stick at the seam as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
-| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+| Each loop hitches at the seam although the first and last frames look similar | Overlay first and last frames and change only until the outlines coincide | Loop a single crossing frame first, then add the middle frames | Ten loops play without an extra frame or a pause at the seam |
+| Feet slide on the ground and smooth arms still read as floating | Lock the contact foot frames before adjusting the centre of gravity | Play the feet silhouette alone, without the upper body | The support foot keeps the same coordinates while the centre rises and falls with each step |
+| All twelve principles were applied in one pass and the motion looks twitchy | Add one principle per pass, then remove it after ten loops to compare | Keep squash and stretch only; leave the rest for the next pass | The effect of the added principle can be named in concrete terms |
+| A colleague's ten loops keep a different rhythm | Deliver first/last frame stills, the middle frame count and contact-frame sheet | Ask them to build the single-frame crossing first | Their rebuilt loop has no hitch when played from the frame sheet |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not leave a one-frame mismatch at the seam; repetition makes t… | Input conditions were never written in a checkable form | Rewrite row one with First and last frames are the same pose in position and shape |
-| Do not fix arms first; sliding feet make even smooth arms look fl… | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
-| Do not apply all twelve principles at once; the action becomes a … | The acceptance line states a conclusion, not an observable signal | Rewrite Ten loops play with no hitch or stick at the seam as a concrete action or state |
-| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+| The loop hitches once per cycle | First and last frames are not the same pose, off by one frame | Redraw both ends and align them by overlay |
+| Feet slide and smooth arms still read as floating | The contact foot was never locked and the centre moved first | Fix the contact frames before adjusting the centre |
+| The action looks twitchy | Several principles were applied in the same pass | Add one principle at a time and compare playbacks |
+| A colleague's ten loops keep a different rhythm | The record kept only the final loop, not frame counts or contact frames | Add first/last stills, frame count and contact-frame sheet |
 
 ## Acceptance checklist
 

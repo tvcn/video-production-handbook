@@ -52,8 +52,8 @@ Conclusion: set the input with Shoulder, elbow, and knee reach their limits with
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Input for Rigging: Make the Joints Turn | Single page, material list and on-site record | Do not add bones to fix collapse; wrong weights get messier with … |
-| Intermediate result of Armature: It Must Stand Before It Acts | Single page, sample or project file | Do not let the armature stay soft; it collapses within ten frames… |
+| Input for Rigging: Make the Joints Turn | Single page, material list and on-site record | Do not add bones to fix collapse; wrong weights get messier with every extra bone. |
+| Intermediate result of Armature: It Must Stand Before It Acts | Single page, sample or project file | Do not let the armature stay soft; it collapses within ten frames. |
 | Hand-off gate of Asset Handoff: Names, Versions, Cache | Single page and a third review | Do not leave assets on a personal desktop; the next person cannot repeat the result |
 | Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
 | Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
@@ -88,19 +88,19 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not add bones to fix collapse; wrong weights get messier with … | Rewrite row one of the condition sheet as a tickable version of Shoulder, elbow, and knee reach their limits without mesh collapse | Return to the single page Rigging: Make the Joints Turn | A third person can restate the input |
-| Do not let the armature stay soft; it collapses within ten frames… | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
-| Do not leave assets on a personal desktop; the next person cannot repeat the result | Rewrite Ten-frame rotation playback shows no tearing or pinching as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
-| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+| The mesh collapses at a joint limit and the first instinct is to add bones | Fix the weights at the collapse point and keep the original bone count | Return to the previous weight version and change one joint | Shoulder, elbow and knee reach their limits without a broken outline |
+| The armature is soft and the pose sags within ten frames | Lock a static stand pose before adding performance | Play ten frames of standing only | Standing height holds and the armature does not bend in those ten frames |
+| Skin tears or pinches during a ten-frame rotation | Find the first frame and joint where pinching appears, then change only that weight | Step frame by frame to locate the seam | Rotation playback keeps a continuous skin edge with no sudden fold |
+| A colleague opens the file with a different weight version | Deliver the armature still, weight version and ten-frame test together | Ask them to fetch the file by version number | They open the same version and reproduce the ten-frame playback |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not add bones to fix collapse; wrong weights get messier with … | Input conditions were never written in a checkable form | Rewrite row one with Shoulder, elbow, and knee reach their limits without mesh collapse |
-| Do not let the armature stay soft; it collapses within ten frames… | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
-| Do not leave assets on a personal desktop; the next person cannot repeat the result | The acceptance line states a conclusion, not an observable signal | Rewrite Ten-frame rotation playback shows no tearing or pinching as a concrete action or state |
-| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+| More bones do not fix the collapse | Bones were added in place of a weight check | Return to the original bone count and fix the collapse weight |
+| The pose sags within ten frames | The armature was not locked before performance | Lock the static armature, then run a ten-frame standing test |
+| Skin tears during rotation | Pinching at one joint was never checked on its own | Find the first pinched joint and change only that weight |
+| A colleague has a different weight version | The hand-off kept the final render but no version or armature still | Add the version, armature still and ten-frame test |
 
 ## Acceptance checklist
 

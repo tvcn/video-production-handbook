@@ -52,9 +52,9 @@ Conclusion: set the input with The box figure reads head, chest, and pelvis prop
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Input for Blockout: Proportions and Camera First | Single page, material list and on-site record | Do not animate performance before the camera is locked; it will b… |
-| Intermediate result of Animatic Pipeline: Voice, Timing, Board | Single page, sample or project file | Do not draw everything before voice; a pace change re-times every… |
-| Hand-off gate of Modeling: Silhouette Before Polygons | Single page and a third review | Do not fix a silhouette with subdivision; more polygons will not … |
+| Input for Blockout: Proportions and Camera First | Single page, material list and on-site record | Do not animate performance before the camera is locked; it will be reworked. |
+| Intermediate result of Animatic Pipeline: Voice, Timing, Board | Single page, sample or project file | Do not draw everything before voice; a pace change re-times every shot. |
+| Hand-off gate of Modeling: Silhouette Before Polygons | Single page and a third review | Do not fix a silhouette with subdivision; more polygons will not fix it. |
 | Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
 | Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
 
@@ -88,19 +88,19 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not animate performance before the camera is locked; it will b… | Rewrite row one of the condition sheet as a tickable version of The box figure reads head, chest, and pelvis proportions | Return to the single page Blockout: Proportions and Camera First | A third person can restate the input |
-| Do not draw everything before voice; a pace change re-times every… | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
-| Do not fix a silhouette with subdivision; more polygons will not … | Rewrite The final shot matches the blockout camera without a composition change as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
-| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+| The box figure does not read as head, chest and pelvis | Set person and door height with boxes first, then mark the three masses | Judge the silhouette alone with no detail | A reviewer can name the three masses without notes, and door height agrees with the figure |
+| Performance is finished before the camera and ten-second duration are locked | Put the camera still, focal length and duration on the first animatic frame | Return to the blockout camera and change timing only | Frame checks show the first-frame values match the still and the duration has not drifted |
+| Every shot is drawn before voice, so a pace change re-times them all | Record voice first, then block shots in ten-second windows | Block once with a scratch track and replace it later | A pace change affects only its own shot instead of the whole reel |
+| Subdivision keeps rising while the silhouette is still wrong | Stay on the low-poly version and fix the outline first | Overlay a black silhouette on the blockout shape | Subdivision starts only after the silhouette edges match and no longer changes the shape |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not animate performance before the camera is locked; it will b… | Input conditions were never written in a checkable form | Rewrite row one with The box figure reads head, chest, and pelvis proportions |
-| Do not draw everything before voice; a pace change re-times every… | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
-| Do not fix a silhouette with subdivision; more polygons will not … | The acceptance line states a conclusion, not an observable signal | Rewrite The final shot matches the blockout camera without a composition change as a concrete action or state |
-| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+| The camera changes after animation and every shot must be reworked | Blockout never treated the camera as a deliverable | Lock the camera still and duration before restoring performance |
+| A voice pace change knocks every shot marker out of place | Pictures were fixed before sound | Set the voice, then re-block shots in ten-second windows |
+| More polygons still do not make the character look right | Subdivision was used in place of a silhouette check | Return to low polygons, fix the outline, then subdivide after an overlay match |
+| A colleague cannot reproduce the animatic timing | The record kept the final cut but not the shot durations or camera still | Add the duration sheet and camera still, then rebuild from the sheet |
 
 ## Acceptance checklist
 

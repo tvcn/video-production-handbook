@@ -52,8 +52,8 @@ Conclusion: set the input with A 50 percent low-sample pass shows whether noise 
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Input for Render: Samples and Noise | Single page, material list and on-site record | Do not brute-force noise with total samples; without the source, … |
-| Intermediate result of Cloud Render: Cost and Transfer | Single page, sample or project file | Do not look at price per frame alone; uploading 10 GB can take lo… |
+| Input for Render: Samples and Noise | Single page, material list and on-site record | Do not brute-force noise with total samples; without the source, render time is spent in the wrong place. |
+| Intermediate result of Cloud Render: Cost and Transfer | Single page, sample or project file | Do not look at price per frame alone; uploading 10 GB can take longer than the render. |
 | Hand-off gate of Asset Handoff: Names, Versions, Cache | Single page and a third review | Do not leave assets on a personal desktop; the next person cannot repeat the result |
 | Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
 | Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
@@ -88,19 +88,19 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not brute-force noise with total samples; without the source, … | Rewrite row one of the condition sheet as a tickable version of A 50 percent low-sample pass shows whether noise comes from light or material | Return to the single page Render: Samples and Noise | A third person can restate the input |
-| Do not look at price per frame alone; uploading 10 GB can take lo… | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
-| Do not leave assets on a personal desktop; the next person cannot repeat the result | Rewrite Final noise is traced to a specific source, not brute-forced as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
-| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+| Total samples doubled and noise is still there | Render a 50 percent pass and locate noise in light and material separately | Adjust material samples only as a control | The low-sample pass names the source before more budget is spent |
+| Cloud price per frame is lower but the delivery is later | Add the time to upload 10 GB and queue waiting to the quote | Run the same project locally as a control | Upload, queue and render together still beat the local run |
+| Assets sit on a personal desktop and a colleague cannot find the cache | Move scene, textures and cache to a shared path with a version note | Give only the path and naming rule, then ask them to fetch it | They open the same version from the path without asking for filenames |
+| A colleague renders the same file with a different noise pattern | Attach light and material sample values and the asset version to the hand-off | Ask them to render one 50 percent pass first | The low-sample result points to the same source as the hand-off image |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not brute-force noise with total samples; without the source, … | Input conditions were never written in a checkable form | Rewrite row one with A 50 percent low-sample pass shows whether noise comes from light or material |
-| Do not look at price per frame alone; uploading 10 GB can take lo… | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
-| Do not leave assets on a personal desktop; the next person cannot repeat the result | The acceptance line states a conclusion, not an observable signal | Rewrite Final noise is traced to a specific source, not brute-forced as a concrete action or state |
-| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+| Total samples double but noise stays in the shadows | Budget went to total samples before the source was located | Use a 50 percent pass to separate light from material and adjust only that sampler |
+| The cloud quote is cheaper but delivery is later | Upload and queue time were left out | Record the 10 GB upload and waiting time, then recount all three costs |
+| A colleague cannot find the cache | Assets were left on a personal desktop | Move them to a shared path and write the naming and version |
+| The same file renders with different noise | Sample values and asset version never entered the hand-off | Add both and re-render the low-sample pass |
 
 ## Acceptance checklist
 

@@ -53,9 +53,9 @@ Conclusion: set the input with Background, character, foreground, and light are 
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Input for 2D Compositing: Separate Background, Character, Light | Single page, material list and on-site record | Do not draw everything on one layer; one change forces a full red… |
-| Intermediate result of Render: Samples and Noise | Single page, sample or project file | Do not brute-force noise with total samples; without the source, … |
-| Hand-off gate of Motion Graphics Transition: Shape to Shape | Single page and a third review | Do not use white flashes and pushes as universal transitions; if … |
+| Input for 2D Compositing: Separate Background, Character, Light | Single page, material list and on-site record | Do not draw everything on one layer; one change forces a full repaint. |
+| Intermediate result of Render: Samples and Noise | Single page, sample or project file | Do not brute-force noise with total samples; without the source, render time is spent in the wrong place. |
+| Hand-off gate of Motion Graphics Transition: Shape to Shape | Single page and a third review | Do not use white flashes and pushes as universal transitions; if the shapes do not meet, the cut breaks. |
 | Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
 | Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
 
@@ -89,19 +89,19 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not draw everything on one layer; one change forces a full red… | Rewrite row one of the condition sheet as a tickable version of Background, character, foreground, and light are separate layers with clear structure | Return to the single page 2D Compositing: Separate Background, Character, Light | A third person can restate the input |
-| Do not brute-force noise with total samples; without the source, … | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
-| Do not use white flashes and pushes as universal transitions; if … | Rewrite Changing an action moves only the character layer; background and light stay as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
-| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+| Background, character, foreground and light are painted on one layer | Split them into four layers and check the file structure | Hide only the light layer and check the character still reads | Hiding any layer names what is missing; the whole frame does not vanish |
+| Shadows are baked into the character and a new pose leaves a mark | Put the shadow on its own layer and drive it from the character | Move the character layer alone and watch the shadow | No shadow remains at the old position after the move |
+| Noise is crushed with total samples and the source is still unknown | Make a 50 percent sample pass and inspect light and material separately | Adjust material samples once as a control | The low-sample pass shows whether noise sits on the light or the material |
+| A white flash hides two shapes that do not meet | Pick one alignable shape from each side of the cut | Return to a hard cut and check the boundaries | With the flash removed, each edge can still be matched to its partner |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not draw everything on one layer; one change forces a full red… | Input conditions were never written in a checkable form | Rewrite row one with Background, character, foreground, and light are separate layers with clear structure |
-| Do not brute-force noise with total samples; without the source, … | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
-| Do not use white flashes and pushes as universal transitions; if … | The acceptance line states a conclusion, not an observable signal | Rewrite Changing an action moves only the character layer; background and light stay as a concrete action or state |
-| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+| One pose change forces repainting of the background and light | Layers are merged and light and shadow have no separate layer | Split light and shadow, then redo the pose |
+| A shadow stays behind when the character moves | Shadow was baked into the character layer | Move the shadow to its own layer and retest the offset |
+| Total samples double but noise stays in the shadows | Light samples and material samples were never separated | Use a 50 percent pass to locate the source and adjust only that sampler |
+| Removing the flash reveals two shapes that do not meet | The transition relied on the flash to hide a broken edge | Pick a matching pair of edges and rebuild the transition, then check again |
 
 ## Acceptance checklist
 

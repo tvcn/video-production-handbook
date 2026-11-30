@@ -53,9 +53,9 @@ Conclusion: set the input with Far, mid, and near layers move at different speed
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Input for 2D Camera: Pan and Multiplane | Single page, material list and on-site record | Do not pan the whole image at one speed; equal layers flatten the… |
-| Intermediate result of 2D Compositing: Separate Background, Character, Light | Single page, sample or project file | Do not draw everything on one layer; one change forces a full red… |
-| Hand-off gate of Layout: Camera and Asset Handoff | Single page and a third review | Do not leave the camera live in layout; changing it after animati… |
+| Input for 2D Camera: Pan and Multiplane | Single page, material list and on-site record | Do not pan the whole image at one speed; equal layers flatten the space. |
+| Intermediate result of 2D Compositing: Separate Background, Character, Light | Single page, sample or project file | Do not draw everything on one layer; one change forces a full repaint. |
+| Hand-off gate of Layout: Camera and Asset Handoff | Single page and a third review | Do not leave the camera live in layout; changing it after animation means rework. |
 | Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
 | Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
 
@@ -89,19 +89,19 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not pan the whole image at one speed; equal layers flatten the… | Rewrite row one of the condition sheet as a tickable version of Far, mid, and near layers move at different speeds near 1:2:4 | Return to the single page 2D Camera: Pan and Multiplane | A third person can restate the input |
-| Do not draw everything on one layer; one change forces a full red… | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
-| Do not leave the camera live in layout; changing it after animati… | Rewrite One pan shows near-fast, far-slow parallax as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
-| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+| The whole image pans as one piece, with no offset between near and far edges | Give far, mid and near layers separate offsets, starting near 1:2:4 | Hide the mid layer and pan with only near and far | When the near layer crosses one character width, the far layer has moved under half that distance |
+| One character change forces repainting the background and light | Split character, background, foreground and light; put the shadow on its own layer | Pan for ten seconds with the character layer alone | Hiding the character still leaves a complete background; moving the character changes no background pixels |
+| The layout camera is still marked adjustable and the composition changes mid-animation | Record the camera still and pan range in the hand-off sheet before animating | Return to the locked blockout camera and change only the layers | Camera parameters in the animation file match the hand-off still |
+| The next artist needs a verbal walkthrough to know which layer moves first | Attach layer names, offset values and a failed-version screenshot to the record | Ask them to rebuild the layer order from filenames alone | They can name the first and last moving layer without explanation |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not pan the whole image at one speed; equal layers flatten the… | Input conditions were never written in a checkable form | Rewrite row one with Far, mid, and near layers move at different speeds near 1:2:4 |
-| Do not draw everything on one layer; one change forces a full red… | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
-| Do not leave the camera live in layout; changing it after animati… | The acceptance line states a conclusion, not an observable signal | Rewrite One pan shows near-fast, far-slow parallax as a concrete action or state |
-| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+| The frame reads as a flat translation rather than a space | All three layers share one offset, so the foreground never leads the background | Reset offsets near 1:2:4 and pan again |
+| One pose change leaves repainted marks behind | Shadows or light were baked into the character layer | Separate shadow and light, then check that moving the character leaves background pixels unchanged |
+| The camera changes halfway through and the sequence must be re-timed | The hand-off had no locked camera still or pan range | Write the camera values back into layout before continuing |
+| The rebuilt layer order does not match the original | The record kept the final look but not layer names or offset values | Add the layer list and a failed-version screenshot, then rebuild from files |
 
 ## Acceptance checklist
 
