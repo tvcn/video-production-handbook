@@ -44,9 +44,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: in one working session, join Render: Samples and Noise, Cloud Render: Cost and Transfer and Asset Handoff: Names, Versions, Cache into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
+Task: connect noise location, cloud cost and asset hand-off in one session, and deliver a sheet with a 50% low-sample verdict, a 10 GB upload measurement and a 100-frame cost comparison.
 
-Conclusion: set the input with A 50 percent low-sample pass shows whether noise comes from light or material, run one minimal action with Light and material samples were adjusted separately, and judge hand-off with Final noise is traced to a specific source, not brute-forced. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+Conclusion: use a 50% low-sample image to name light or material as the noise source; measure upload of 10 GB and queue time; add upload, queue and render before comparing with local. Put assets on a shared path with 1 version number so the next person fetches the same set.
 
 ## Conditions
 
@@ -62,27 +62,27 @@ This page is for creators who know the three single pages and need to join them 
 
 ## How to do it
 
-1. Write material, environment and acceptance in three rows; copy A 50 percent low-sample pass shows whether noise comes from light or material into the first row.
-2. Run only Render: Samples and Noise for 20 minutes. Do not add the method from Cloud Render: Cost and Transfer.
-3. Attach Cloud Render: Cost and Transfer: treat Light and material samples were adjusted separately as a mid-point gate and stop there if it fails.
-4. Use Asset Handoff: Names, Versions, Cache as a control and judge the visible change with Final noise is traced to a specific source, not brute-forced.
-5. Change one variable per round; archive the failed and successful versions together.
-6. Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.
-
-This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.
+1. Render 1 image at 50% sampling and inspect noise from light and material separately.
+2. Adjust material sampling once with light sampling fixed, then compare 2 images.
+3. Upload 10 GB and record 1 measured figure each for transfer and queue wait.
+4. Run 100 frames locally and in the cloud, once each, and add upload, queue and render time.
+5. Move project, textures and cache to a shared path with 1 version number.
+6. Attach sampling values and the asset version; ask for 1 re-render at 50% sampling.
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.
+Conditions: TVCN-written drill, not a client case or a field test. Sampling is fixed at 50%, the upload sample at 10 GB, the cost comparison at 100 frames, and assets carry 1 shared version number.
 
-| Step | Operation | Result and check |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Write the condition sheet with A 50 percent low-sample pass shows whether noise comes from light or material and lock material and equipment | Three rows complete; another person can restate the input |
-| 2 | Make version A using only Render: Samples and Noise | Continue only when A 50 percent low-sample pass shows whether noise comes from light or material holds |
-| 3 | Make version B by adding Cloud Render: Cost and Transfer and checking Light and material samples were adjusted separately | The two versions differ in one variable |
-| 4 | Review with Asset Handoff: Names, Versions, Cache against Final noise is traced to a specific source, not brute-forced | Keep the change if a difference is observable; otherwise revert |
+| 1 | Render 1 image at 50% sampling; inspect light and material separately | Noise is named as 1 source, so the budget has a target |
+| 2 | Adjust material sampling once; light sampling stays fixed; compare 2 images | Change is attributed to material; total samples do not double |
+| 3 | Upload 10 GB; record 1 measured value for transfer and 1 for queue | 2 figures are measured, not guessed |
+| 4 | Run 100 frames once local and once in the cloud; add 3 time costs | Cloud total is shorter, or is marked not worth it with numbers |
+| 5 | Project, textures and cache move to a shared path with 1 version | The next person opens the same version with 0 filename questions |
+| 6 | Attach sampling values and asset version; ask for 1 render at 50% | The low-sample result points to the same 1 source |
 
-Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.
+Failure contrast: if the cloud frame price looks cheaper but 100 frames plus 10 GB upload and queue costs 10 minutes more than local in step 4, return to the 3-cost rule and rewrite the verdict from measured numbers. Do not leave cache on a personal desktop: when the next person cannot open the same version, the sampling comparison cannot be reproduced either.
 
 ## Decision table
 
@@ -104,20 +104,16 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 ## Acceptance checklist
 
-- [ ] A 50 percent low-sample pass shows whether noise comes from light or material
-- [ ] Light and material samples were adjusted separately
-- [ ] Final noise is traced to a specific source, not brute-forced
-- [ ] A 10 GB upload is timed
-- [ ] Local and cloud costs are compared over 100 frames
-- [ ] Upload time is compared with render time and a conclusion is stated
-- [ ] All three gates (A 50 percent low-sample pass shows whether noise comes from light or material; Light and material samples were adjusted separately; Final noise is traced to a specific source, not brute-forced) were checked and ticked in the record.
-- [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
+- [ ] 1 image at 50% sampling names light or material as the noise source
+- [ ] Material sampling is adjusted once and total samples do not double
+- [ ] 10 GB transfer and queue wait each have 1 measured time
+- [ ] 100 frames run once locally and once in the cloud; 3 time costs are added
+- [ ] Project, textures and cache sit on a shared path with 1 version number
+- [ ] A 50% re-render points to the same source; failures are archived with reasons.
 
 ## Reusable output
 
-<a href="../../../assets/templates/deep-render-budget-record.en.md" download>Download the Render budget: count before you render record template (Markdown)</a>
-
-The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.
+<a href="../../assets/templates/deep-render-budget-record.en.md" download>Download the render budget record template (Markdown)</a> Page-specific fields: noise source on 1 image at 50% sampling, 1 material-sampling change, measured 10 GB transfer and queue time, 2 versions of 100 frames, 3-cost total, and 1 shared asset version. Record only measured facts, not "cheaper" without numbers.
 
 ## Boundaries
 

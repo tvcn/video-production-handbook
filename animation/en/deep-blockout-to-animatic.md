@@ -44,9 +44,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: in one working session, join Blockout: Proportions and Camera First, Animatic Pipeline: Voice, Timing, Board and Modeling: Silhouette Before Polygons into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
+Task: connect box proportions, animatic timing and model silhouette in one session, and deliver a sheet with a camera screenshot and a shot-duration table.
 
-Conclusion: set the input with The box figure reads head, chest, and pelvis proportions, run one minimal action with Camera and ten-second duration are locked with screenshots and settings, and judge hand-off with The final shot matches the blockout camera without a composition change. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+Conclusion: the box figure must show head, chest and pelvis as 3 readable blocks; camera screenshot, focal length and a 10-second duration go into the animatic first frame; record dialogue before laying out shots and subdivide only after the low-poly silhouette matches. Any mismatch sends the work back to that stage.
 
 ## Conditions
 
@@ -62,27 +62,26 @@ This page is for creators who know the three single pages and need to join them 
 
 ## How to do it
 
-1. Write material, environment and acceptance in three rows; copy The box figure reads head, chest, and pelvis proportions into the first row.
-2. Run only Blockout: Proportions and Camera First for 20 minutes. Do not add the method from Animatic Pipeline: Voice, Timing, Board.
-3. Attach Animatic Pipeline: Voice, Timing, Board: treat Camera and ten-second duration are locked with screenshots and settings as a mid-point gate and stop there if it fails.
-4. Use Modeling: Silhouette Before Polygons as a control and judge the visible change with The final shot matches the blockout camera without a composition change.
-5. Change one variable per round; archive the failed and successful versions together.
-6. Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.
-
-This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.
+1. Use boxes to set figure and door height, mark head, chest and pelvis as 3 blocks and ask someone to name them.
+2. Put the camera screenshot, focal length and 10-second duration into the animatic first frame and check frame by frame.
+3. Record dialogue first, then lay out 2 shots in a 10-second window; a tempo change touches only the matching shot.
+4. Turn the character into a black silhouette, overlay the blockout and change 1 outline point at low polygon count.
+5. Subdivide only after 2 silhouette edges match, and compare 2 silhouettes before and after subdivision.
+6. Attach the duration table and camera screenshot; ask the next person to rebuild once from the table.
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.
+Conditions: TVCN-written drill, not a client case or a field test. The box figure has 3 blocks, the animatic first frame locks 10 seconds, and 2 silhouette overlays compare low-poly against blockout.
 
-| Step | Operation | Result and check |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Write the condition sheet with The box figure reads head, chest, and pelvis proportions and lock material and equipment | Three rows complete; another person can restate the input |
-| 2 | Make version A using only Blockout: Proportions and Camera First | Continue only when The box figure reads head, chest, and pelvis proportions holds |
-| 3 | Make version B by adding Animatic Pipeline: Voice, Timing, Board and checking Camera and ten-second duration are locked with screenshots and settings | The two versions differ in one variable |
-| 4 | Review with Modeling: Silhouette Before Polygons against The final shot matches the blockout camera without a composition change | Keep the change if a difference is observable; otherwise revert |
+| 1 | Boxes set figure and door height; mark 3 blocks and ask for naming | 3 blocks named without notes; door and figure proportions agree |
+| 2 | Camera screenshot, focal length and 10 seconds enter the animatic first frame | 0 differences between frame values and screenshot; duration does not drift |
+| 3 | Record dialogue, then lay out 2 shots in a 10-second window | 1 tempo change affects only its own shot; the other shot stays put |
+| 4 | Silhouette overlaps blockout; change 1 outline point at low polygon count | 2 silhouette edges match; subdivision does not change the shape |
+| 5 | Attach duration table and camera screenshot; ask for 1 rebuild | Final camera matches blockout; timing matches the original in 1 pass |
 
-Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.
+Failure contrast: if the first frame differs from the screenshot in 1 item at step 2, return to the fixed blockout camera and change only timing, not framing. Drawing all shots before dialogue means 1 tempo change forces a relayout of the whole 10-second window.
 
 ## Decision table
 
@@ -104,20 +103,16 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 ## Acceptance checklist
 
-- [ ] The box figure reads head, chest, and pelvis proportions
-- [ ] Camera and ten-second duration are locked with screenshots and settings
-- [ ] The final shot matches the blockout camera without a composition change
-- [ ] Boxes set person and door height
-- [ ] Distance relationship first
-- [ ] Composition at real focal length
-- [ ] All three gates (The box figure reads head, chest, and pelvis proportions; Camera and ten-second duration are locked with screenshots and settings; The final shot matches the blockout camera without a composition change) were checked and ticked in the record.
-- [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
+- [ ] 3 box blocks are named and door height matches figure proportion
+- [ ] Camera screenshot, focal length and 10 seconds are in the first frame with 0 differences
+- [ ] Dialogue comes first; 2 shots fit a 10-second window and 1 tempo change stays local
+- [ ] 2 silhouette edges match before subdivision
+- [ ] Duration table and camera screenshot let the next person rebuild once with matching timing
+- [ ] Final camera matches blockout; failed versions are archived with reasons.
 
 ## Reusable output
 
-<a href="../../../assets/templates/deep-blockout-to-animatic-record.en.md" download>Download the From blockout to animatic: a reviewable animation chain record template (Markdown)</a>
-
-The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.
+<a href="../../assets/templates/deep-blockout-to-animatic-record.en.md" download>Download the blockout-to-animatic record template (Markdown)</a> Page-specific fields: 3 box blocks, camera screenshot and focal length, a 10-second first frame, 2 shots laid out after dialogue, a 2-edge silhouette match, and a shot-duration table. Record only observable facts, not "close enough".
 
 ## Boundaries
 

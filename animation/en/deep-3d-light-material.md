@@ -44,9 +44,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: in one working session, join 3D Lighting: Three Points and HDRI, Materials: Roughness and Specular and Render: Samples and Noise into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
+Task: connect three-point lighting, material and render sampling in one session, and deliver a sheet with light intensity, HDRI share and roughness values.
 
-Conclusion: set the input with With HDRI off, the key already defines form, run one minimal action with Fill and rim do their jobs without flattening the key, and judge hand-off with HDRI stays at 20 to 30 percent and does not take over. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+Conclusion: turn HDRI off so the key light alone shapes the form; compare roughness 0.2 and 0.8 on 2 spheres; keep HDRI at 20% to 30% and locate noise on a 50% low-sample image. If a step shows no difference, stop and fix that step.
 
 ## Conditions
 
@@ -62,27 +62,27 @@ This page is for creators who know the three single pages and need to join them 
 
 ## How to do it
 
-1. Write material, environment and acceptance in three rows; copy With HDRI off, the key already defines form into the first row.
-2. Run only 3D Lighting: Three Points and HDRI for 20 minutes. Do not add the method from Materials: Roughness and Specular.
-3. Attach Materials: Roughness and Specular: treat Fill and rim do their jobs without flattening the key as a mid-point gate and stop there if it fails.
-4. Use Render: Samples and Noise as a control and judge the visible change with HDRI stays at 20 to 30 percent and does not take over.
-5. Change one variable per round; archive the failed and successful versions together.
-6. Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.
-
-This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.
+1. Turn HDRI off, render 1 sphere with the key light only and record 1 terminator edge.
+2. Render HDRI at 20% and 30%, one image each, and check that key direction and edge position stay the same.
+3. Under the same light, render 2 spheres at roughness 0.2 and 0.8 and describe the highlight-size difference.
+4. Delete the texture and judge the bare material first, then put 1 texture back.
+5. Render 1 image at 50% sampling, look at light and material samples separately and adjust each once.
+6. Put intensity, HDRI share and roughness in the hand-off sheet; ask for 1 test-sphere re-render.
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.
+Conditions: TVCN-written drill, not a client case or a field test. HDRI uses 20% and 30% settings, roughness uses 0.2 and 0.8 on 2 spheres, and the low-sample image is fixed at 50%.
 
-| Step | Operation | Result and check |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Write the condition sheet with With HDRI off, the key already defines form and lock material and equipment | Three rows complete; another person can restate the input |
-| 2 | Make version A using only 3D Lighting: Three Points and HDRI | Continue only when With HDRI off, the key already defines form holds |
-| 3 | Make version B by adding Materials: Roughness and Specular and checking Fill and rim do their jobs without flattening the key | The two versions differ in one variable |
-| 4 | Review with Render: Samples and Noise against HDRI stays at 20 to 30 percent and does not take over | Keep the change if a difference is observable; otherwise revert |
+| 1 | Turn HDRI off; render 1 sphere with key light only | Form reads; 1 terminator edge has a clear direction and position |
+| 2 | Render HDRI at 20% and 30%, 1 image each | Key direction stays the same in 2 images; the edge stays on the same side |
+| 3 | Render 2 spheres at roughness 0.2 and 0.8 under 1 light | Highlight-size difference is spoken aloud, not just a colour swap |
+| 4 | Confirm highlights with texture off, then restore 1 texture | Highlight difference remains; the texture does not hide the material |
+| 5 | Render 1 image at 50% sampling; adjust light and material samples once each | Noise is traced to 1 source; total samples do not double |
+| 6 | Log intensity, share and roughness; ask for 1 sphere re-render | The next person reproduces key direction in 1 attempt without guessing HDRI state |
 
-Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.
+Failure contrast: if the terminator disappears at 30% HDRI in step 2, return to the key-light-first check and drop the share back to 20% for 1 more render. Do not replace the test sphere with 1 finished frame full of ambient light; then the key direction cannot be located at re-render.
 
 ## Decision table
 
@@ -104,20 +104,16 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 ## Acceptance checklist
 
-- [ ] With HDRI off, the key already defines form
-- [ ] Fill and rim do their jobs without flattening the key
-- [ ] HDRI stays at 20 to 30 percent and does not take over
-- [ ] Three spheres show clearly different highlight sizes under one light
-- [ ] The difference between 0.2 and 0.8 roughness is nameable, not just color
-- [ ] Texture is added after material approval and does not hide highlight issues
-- [ ] All three gates (With HDRI off, the key already defines form; Fill and rim do their jobs without flattening the key; HDRI stays at 20 to 30 percent and does not take over) were checked and ticked in the record.
-- [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
+- [ ] With HDRI off, 1 terminator edge is clear and the key light shapes the form
+- [ ] 2 HDRI images at 20% and 30% keep the same key direction
+- [ ] 2 spheres at roughness 0.2 and 0.8 show a describable highlight difference
+- [ ] Texture is removed for the material check and then 1 texture is restored
+- [ ] 1 image at 50% sampling locates noise; light and material samples are adjusted once each
+- [ ] Intensity, share and roughness are logged; the next person re-renders 1 sphere; failures are archived with reasons.
 
 ## Reusable output
 
-<a href="../../../assets/templates/deep-3d-light-material-record.en.md" download>Download the 3D light and material: one variable at a time record template (Markdown)</a>
-
-The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.
+<a href="../../assets/templates/deep-3d-light-material-record.en.md" download>Download the lighting and material record template (Markdown)</a> Page-specific fields: 1 sphere with HDRI off, 2 images at 20% and 30%, 2 spheres at roughness 0.2 and 0.8, 50% low-sample noise location, 1 adjustment each to light and material samples, and logged intensity/share values. Record only observable facts, not "looks like paper".
 
 ## Boundaries
 

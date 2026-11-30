@@ -45,9 +45,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: in one working session, join 2D Camera: Pan and Multiplane, 2D Compositing: Separate Background, Character, Light and Layout: Camera and Asset Handoff into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
+Task: connect layering, pan and layout hand-off in one working session, and deliver a sheet with layer names, offset values and a camera screenshot.
 
-Conclusion: set the input with Far, mid, and near layers move at different speeds near 1:2:4, run one minimal action with The character layer is separate and does not slide with the background, and judge hand-off with One pan shows near-fast, far-slow parallax. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+Conclusion: set far, mid and near offsets to 1:2:4; keep background, character, foreground and light in 4 separate layers with the shadow on its own layer; write the camera screenshot and pan range into the hand-off sheet before animation starts. If one item fails, repair that layer instead of calling the whole shot "deep".
 
 ## Conditions
 
@@ -63,27 +63,26 @@ This page is for creators who know the three single pages and need to join them 
 
 ## How to do it
 
-1. Write material, environment and acceptance in three rows; copy Far, mid, and near layers move at different speeds near 1:2:4 into the first row.
-2. Run only 2D Camera: Pan and Multiplane for 20 minutes. Do not add the method from 2D Compositing: Separate Background, Character, Light.
-3. Attach 2D Compositing: Separate Background, Character, Light: treat The character layer is separate and does not slide with the background as a mid-point gate and stop there if it fails.
-4. Use Layout: Camera and Asset Handoff as a control and judge the visible change with One pan shows near-fast, far-slow parallax.
-5. Change one variable per round; archive the failed and successful versions together.
-6. Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.
-
-This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.
+1. Write material, setting and acceptance in 3 rows, with the 1:2:4 offset ratio in row 1.
+2. Set separate offsets for the 3 layers, run a 10-second pan and measure foreground and far travel in the same frame.
+3. Split into 4 layers and hide the character layer once to see whether the background stays complete.
+4. Move the shadow to its own layer, shift the character by 1 body width and check the old position.
+5. Lock the camera screenshot and pan range, and enter both in the layout sheet.
+6. Ask the next person to rebuild 10 minutes from the sheet; completion means they copy the layer names and offset values without asking.
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.
+Conditions: TVCN-written drill, not a client case or a field test. The 3 layers use 1:2:4 offsets, the pan runs 10 seconds, and the sheet keeps 1 failed-version screenshot and 2 camera comparisons.
 
-| Step | Operation | Result and check |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Write the condition sheet with Far, mid, and near layers move at different speeds near 1:2:4 and lock material and equipment | Three rows complete; another person can restate the input |
-| 2 | Make version A using only 2D Camera: Pan and Multiplane | Continue only when Far, mid, and near layers move at different speeds near 1:2:4 holds |
-| 3 | Make version B by adding 2D Compositing: Separate Background, Character, Light and checking The character layer is separate and does not slide with the background | The two versions differ in one variable |
-| 4 | Review with Layout: Camera and Asset Handoff against One pan shows near-fast, far-slow parallax | Keep the change if a difference is observable; otherwise revert |
+| 1 | Set far, mid and near offsets to 1:2:4; run a 10-second pan | 3 speeds differ; foreground travel is 4 times the far layer |
+| 2 | Capture 1 frame when foreground passes 1 body width; measure far travel | Far travel is under 1/2 of foreground; 3 speed curves do not overlap |
+| 3 | Split into 4 layers and hide the character layer once | Background stays complete; background pixels do not slide with the character |
+| 4 | Put the shadow on its own layer; shift the character 1 body width over 2 frames | 0 residual shadows at the old position; 0 repaints on the light layer |
+| 5 | Lock the camera sheet and pan range; ask a rebuild of 10 minutes | Camera values match 2 screenshots; 3 offset values and layer names can be copied |
 
-Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.
+Failure contrast: if all 3 layers share 1 offset in step 2 and the edges move together, return to 1:2:4 and pan again. Moving the whole image as 1 piece gives a 10-second clip that looks like a pasted picture, and nobody can say which layer moves first at hand-off.
 
 ## Decision table
 
@@ -105,20 +104,16 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 ## Acceptance checklist
 
-- [ ] Far, mid, and near layers move at different speeds near 1:2:4
-- [ ] The character layer is separate and does not slide with the background
-- [ ] One pan shows near-fast, far-slow parallax
-- [ ] Background, character, foreground, and light are separate layers with clear structure
-- [ ] Shadows live on their own layer, not baked into the character
-- [ ] Changing an action moves only the character layer; background and light stay
-- [ ] All three gates (Far, mid, and near layers move at different speeds near 1:2:4; The character layer is separate and does not slide with the background; One pan shows near-fast, far-slow parallax) were checked and ticked in the record.
-- [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
+- [ ] Far, mid and near layers use 1:2:4 offsets
+- [ ] In 1 frame where foreground passes 1 body width, far travel is under half
+- [ ] 4 layers are separate; hiding any 1 layer names what is missing
+- [ ] Shadow sits on its own layer; shifting the character 1 body width leaves 0 residual shadows
+- [ ] Camera screenshot and pan range are in the hand-off sheet and match project values
+- [ ] A rebuild of 10 minutes succeeds and 3 offset values are copied; the failed version is archived with its reason.
 
 ## Reusable output
 
-<a href="../../../assets/templates/deep-2d-layer-depth-record.en.md" download>Download the 2D layer depth: from layers to final record template (Markdown)</a>
-
-The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.
+<a href="../../assets/templates/deep-2d-layer-depth-record.en.md" download>Download the layer-depth record template (Markdown)</a> Page-specific fields: 3 layer offsets and the 1:2:4 ratio, far travel in 1 frame where foreground passes 1 body width, a 4-layer checklist with hiding test, the separate shadow layer, and the camera screenshot plus pan range. Record only observable facts, not "natural" or "wrong".
 
 ## Boundaries
 

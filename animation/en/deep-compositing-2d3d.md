@@ -45,9 +45,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: in one working session, join 2D Compositing: Separate Background, Character, Light, Render: Samples and Noise and Motion Graphics Transition: Shape to Shape into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
+Task: connect layered compositing, noise location and shape transitions in one session, and deliver a sheet with a 4-layer list, a sampling verdict and transition edges.
 
-Conclusion: set the input with Background, character, foreground, and light are separate layers with clear structure, run one minimal action with Shadows live on their own layer, not baked into the character, and judge hand-off with Changing an action moves only the character layer; background and light stay. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+Conclusion: keep background, character, foreground and light in 4 layers; put the shadow on its own layer so 1 character move needs no repaint; locate noise on a 50% low-sample image; after removing the white flash, the 2 sides of a transition must still align. Every claim must point to a file or a frame.
 
 ## Conditions
 
@@ -63,27 +63,27 @@ This page is for creators who know the three single pages and need to join them 
 
 ## How to do it
 
-1. Write material, environment and acceptance in three rows; copy Background, character, foreground, and light are separate layers with clear structure into the first row.
-2. Run only 2D Compositing: Separate Background, Character, Light for 20 minutes. Do not add the method from Render: Samples and Noise.
-3. Attach Render: Samples and Noise: treat Shadows live on their own layer, not baked into the character as a mid-point gate and stop there if it fails.
-4. Use Motion Graphics Transition: Shape to Shape as a control and judge the visible change with Changing an action moves only the character layer; background and light stay.
-5. Change one variable per round; archive the failed and successful versions together.
-6. Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.
-
-This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.
+1. Split into 4 layers and hide each once, naming what disappears.
+2. Put the shadow on its own layer, shift the character 1 body width over 2 frames and inspect the old position.
+3. Render 1 image at 50% sampling and look at light and material noise separately.
+4. Adjust material sampling once while total samples stay fixed, then compare 2 images.
+5. Pick 1 alignable shape on each side of the cut, remove the white flash and check 1 edge.
+6. Attach layer names, sampling values and 1 failed-version screenshot; ask for a rebuild from files.
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.
+Conditions: TVCN-written drill, not a client case or a field test. Each of 4 layers is hidden once, sampling is fixed at 50%, and 1 transition edge is checked without the white flash.
 
-| Step | Operation | Result and check |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Write the condition sheet with Background, character, foreground, and light are separate layers with clear structure and lock material and equipment | Three rows complete; another person can restate the input |
-| 2 | Make version A using only 2D Compositing: Separate Background, Character, Light | Continue only when Background, character, foreground, and light are separate layers with clear structure holds |
-| 3 | Make version B by adding Render: Samples and Noise and checking Shadows live on their own layer, not baked into the character | The two versions differ in one variable |
-| 4 | Review with Motion Graphics Transition: Shape to Shape against Changing an action moves only the character layer; background and light stay | Keep the change if a difference is observable; otherwise revert |
+| 1 | Split into 4 layers and hide each once | All 4 names spoken; no full image disappears |
+| 2 | Shadow on its own layer; shift the character 1 body width over 2 frames | 0 shadows remain at the old position; 0 repaints on the light layer |
+| 3 | Render 1 image at 50% sampling; inspect light and material separately | Noise is traced to 1 source, not an even field of grain |
+| 4 | Adjust material sampling once; total samples stay fixed; compare 2 images | Noise change is attributed to material, not a doubled sample count |
+| 5 | Pick 1 shape on each side; remove white flash; inspect 1 edge | Each edge can be named; the transition does not rely on a flash |
+| 6 | Attach layer names, sampling values and 1 failed version; ask for a rebuild | The next person names the first and last moving layers without notes |
 
-Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.
+Failure contrast: if only 3 layers remain at step 2 because the shadow is baked into the character, the old position keeps a residual shadow; split the shadow and re-run the 1-body-width shift. Do not hide a broken shape match with a white flash: if 1 edge does not align once the flash is gone, the transition is unfinished.
 
 ## Decision table
 
@@ -105,20 +105,16 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 ## Acceptance checklist
 
-- [ ] Background, character, foreground, and light are separate layers with clear structure
-- [ ] Shadows live on their own layer, not baked into the character
-- [ ] Changing an action moves only the character layer; background and light stay
-- [ ] A 50 percent low-sample pass shows whether noise comes from light or material
-- [ ] Light and material samples were adjusted separately
-- [ ] Final noise is traced to a specific source, not brute-forced
-- [ ] All three gates (Background, character, foreground, and light are separate layers with clear structure; Shadows live on their own layer, not baked into the character; Changing an action moves only the character layer; background and light stay) were checked and ticked in the record.
-- [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
+- [ ] 4 layers are separate; hiding any 1 layer names what is missing
+- [ ] Shadow is its own layer; a 1-body-width shift leaves 0 residual shadows
+- [ ] 1 image at 50% sampling traces noise to 1 source
+- [ ] Material sampling is adjusted once at fixed total samples and 2 images differ as expected
+- [ ] With white flash removed, 1 transition edge still aligns
+- [ ] Layer names, sampling values and failed version are archived; the next person rebuilds from files.
 
 ## Reusable output
 
-<a href="../../../assets/templates/deep-compositing-2d3d-record.en.md" download>Download the 2D/3D compositing: depth, edge and motion record template (Markdown)</a>
-
-The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.
+<a href="../../assets/templates/deep-compositing-2d3d-record.en.md" download>Download the 2D/3D compositing record template (Markdown)</a> Page-specific fields: 4-layer list with hiding test, separate shadow and 1-body-width shift, 50% low-sample noise source, 1 material-sampling adjustment, 1 aligned transition edge, and the failed-version screenshot. Record only observable facts, not "natural" or "wrong".
 
 ## Boundaries
 
