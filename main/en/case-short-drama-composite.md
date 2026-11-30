@@ -150,7 +150,7 @@ Download and duplicate the [vertical short-drama beat, continuity and low-cost s
 - Vertical safe areas change with platform version, account, device and interface. The publishing account's current preview decides.
 - Final acceptance uses actual films, continuity records, sound playback and a target phone. This page has no real client data, client quotations or effectiveness statistics.
 
-> Intent split: this page owns the vertical capture, continuity, low-cost substitutes and delivery details of “Short drama case: three days, one hook, one cost.” Start with <a href="https://formats.tvcn.org/article/vertical-drama/">Vertical Drama: Turn a 30-Second Two-Person Scene into One Relationship Turn</a> for the cluster-level want, blocker and information-gap judgement, then return here. This page does not repeat the 30-second information-gap theory; it focuses on batching and repairing twelve episodes.
+> Intent split: this page owns the vertical capture, continuity, low-cost substitutes and delivery details of "Short drama case: three days, one hook, one cost." Start with <a href="https://formats.tvcn.org/article/vertical-drama/">Vertical Drama: Turn a 30-Second Two-Person Scene into One Relationship Turn</a> for the cluster-level want, blocker and information-gap judgement, then return here. This page does not repeat the 30-second information-gap theory; it focuses on batching and repairing twelve episodes.
 
 <!-- INTENT_SCOPE -->
 

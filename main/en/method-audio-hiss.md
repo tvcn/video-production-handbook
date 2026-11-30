@@ -15,8 +15,8 @@ canonical_path: /en/article/method-audio-hiss/
 status: published
 diagram: /images/diagrams/en/method-audio-hiss.svg
 diagram_alt: Structure diagram for The Audio Has Hiss.
-diagram_caption: Watch “Turn off AC, fridge, and lights; record thirty” and “Change
-  outlets and cables; put gain on the”; judge whether the symptom can be restated
+diagram_caption: Watch "Turn off AC, fridge, and lights; record thirty" and "Change
+  outlets and cables; put gain on the"; judge whether the symptom can be restated
   as one observable sentence.
 difficulty: beginner
 stage: field-note
@@ -34,18 +34,18 @@ source_kind: experience
 <h2>Diagram</h2>
 <figure data-media-id="method-audio-hiss-core">
   <img src="/images/diagrams/en/method-audio-hiss.svg" alt="Structure diagram for The Audio Has Hiss.">
-  <figcaption>Watch “Turn off AC, fridge, and lights; record thirty” and “Change outlets and cables; put gain on the”; judge whether the symptom can be restated as one observable sentence.</figcaption>
+  <figcaption>Watch "Turn off AC, fridge, and lights; record thirty" and "Change outlets and cables; put gain on the"; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:For “The Audio Has Hiss”, check three directions first.
+Task:For "The Audio Has Hiss", check three directions first.
 
 Conclusion:Check room, air conditioning, cables, and gain; replace the mic last.
 
 <p><strong>Three causes</strong></p>
-<p>For “The Audio Has Hiss”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Cause</th><th>Signal on set</th><th>Five-minute test</th></tr></thead><tbody><tr><td>Gain structure</td><td>The mic gain is high and the noise floor rises with it</td><td>Lower gain until peaks sit near -12dBFS and listen again</td></tr><tr><td>Room reflections</td><td>A persistent hum or ring stays when the mic moves</td><td>Record 30 seconds of room tone and move the mic</td></tr><tr><td>Cable or input</td><td>Noise changes with a cable swap; a loose connector clicks</td><td>Swap cable, input and battery one at a time</td></tr></tbody></table></div>
+<p>For "The Audio Has Hiss", check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Cause</th><th>Signal on set</th><th>Five-minute test</th></tr></thead><tbody><tr><td>Gain structure</td><td>The mic gain is high and the noise floor rises with it</td><td>Lower gain until peaks sit near -12dBFS and listen again</td></tr><tr><td>Room reflections</td><td>A persistent hum or ring stays when the mic moves</td><td>Record 30 seconds of room tone and move the mic</td></tr><tr><td>Cable or input</td><td>Noise changes with a cable swap; a loose connector clicks</td><td>Swap cable, input and battery one at a time</td></tr></tbody></table></div>
 
 <p><strong>On-set diagnosis</strong></p>
 <ol><li>Record 30 seconds of a quiet room with no speech and listen to the noise alone.</li><li>Solo the dialogue track and classify the noise: hiss, low hum, or intermittent clicks.</li><li>Swap cable, input and power one by one to see which stage carries the noise.</li></ol>
@@ -54,10 +54,10 @@ Conclusion:Check room, air conditioning, cables, and gain; replace the mic last.
 <p>Noise floor is not solved by one denoise preset. Move the mic closer, stage the gain in two steps, and remove constant room sources.</p><ol><li>Keep the mic 15–20 cm from the mouth; tape the lav inside the collar away from fabric rub.</li><li>Stage gain: recorder input to about -18dBFS, then trim; keep dialogue peaks near -12dBFS.</li><li>Turn off air conditioning, fridges and projector fans; if you cannot, record room tone for matching.</li><li>Route cables away from power adapters; keep wireless receiver and transmitter in line of sight.</li><li>In post, denoise only until the processing is inaudible; do not chase absolute silence.</li></ol>
 
 <p><strong>Boundary</strong></p>
-<p>This page only covers “The Audio Has Hiss”; it does not replace You Crossed the Axis, The Budget Is Over, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
+<p>This page only covers "The Audio Has Hiss"; it does not replace You Crossed the Axis, The Budget Is Over, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
 
 <p><strong>Alternative</strong></p>
-<p>If “Turn off AC, fridge, and lights; record thirty seconds of silence and listen for the source” is not the main problem, start with “Change outlets and cables; put gain on the recorder, not the microphone”; only upgrade after both hold.</p>
+<p>If "Turn off AC, fridge, and lights; record thirty seconds of silence and listen for the source" is not the main problem, start with "Change outlets and cables; put gain on the recorder, not the microphone"; only upgrade after both hold.</p>
 
 <p><strong>60-second test</strong></p>
 <p>Run one 60-second test against check 1: Thirty seconds of silence was recorded with AC, fridge, and lights off. If check 2 (Outlets and cables were changed and gain sits on the recorder) does not change, do not add gear or budget.</p>
@@ -66,7 +66,7 @@ Conclusion:Check room, air conditioning, cables, and gain; replace the mic last.
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Turn off the air conditioning, change cables, and lower gain to -12 dB | This page only covers “The Audio Has Hiss”; it does not replace You Crossed the Axis, The Budget Is Over, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
+| Core use | Summary and field note: Turn off the air conditioning, change cables, and lower gain to -12 dB | This page only covers "The Audio Has Hiss"; it does not replace You Crossed the Axis, The Budget Is Over, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
 | Field conditions | Field practice: Turn off AC, fridge, and lights | Do not buy a new mic first; the noise may be the room |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
@@ -78,21 +78,21 @@ Conclusion:Check room, air conditioning, cables, and gain; replace the mic last.
 
 ## Worked example
 
-Reproduce once with this page's object: Turn off AC, fridge, and lights; record thirty seconds of silence and listen for the source” is not the main problem, start with “Change outlets and cables
+Reproduce once with this page's object: Turn off AC, fridge, and lights; record thirty seconds of silence and listen for the source" is not the main problem, start with "Change outlets and cables
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “The Audio Has Hiss”; it does not replace You Crossed the Axis, The Budget Is Over, 16mm: Cinema Left the Theater | Turn off AC, fridge, and lights; record thirty seconds of silence and listen for the source” is not the main problem, start with “Change outlets and cables | Change outlets and cables; put gain on the recorder, not the microphone” | Thirty seconds of silence was recorded with AC, fridge, and lights off |
-| Do not buy a new mic first; the noise may be the room | Move the subject closer to the mic and record room tone for a post bed | With “The Audio Has Hiss”, these three moves make it worse | Outlets and cables were changed and gain sits on the recorder) does not change, do not add gear or budget |
-| Check room | For “The Audio Has Hiss”, check three directions first. | With “The Audio Has Hiss”, these three moves make it worse | The subject is close to the mic, dialogue is clear, and room tone exists |
+| This page only covers "The Audio Has Hiss"; it does not replace You Crossed the Axis, The Budget Is Over, 16mm: Cinema Left the Theater | Turn off AC, fridge, and lights; record thirty seconds of silence and listen for the source" is not the main problem, start with "Change outlets and cables | Change outlets and cables; put gain on the recorder, not the microphone" | Thirty seconds of silence was recorded with AC, fridge, and lights off |
+| Do not buy a new mic first; the noise may be the room | Move the subject closer to the mic and record room tone for a post bed | With "The Audio Has Hiss", these three moves make it worse | Outlets and cables were changed and gain sits on the recorder) does not change, do not add gear or budget |
+| Check room | For "The Audio Has Hiss", check three directions first. | With "The Audio Has Hiss", these three moves make it worse | The subject is close to the mic, dialogue is clear, and room tone exists |
 
 ## Failure and fix
 
 <p>Do not buy a new mic first; the noise may be the room.</p>
 
-<p>With “The Audio Has Hiss”, these three moves make it worse. Pick one replacement action and do not change three variables at once.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Failure</th><th>Why it gets worse</th><th>Replace with</th></tr></thead><tbody><tr><td>Maximum denoise</td><td>Dialogue becomes hollow; consonants and tails disappear</td><td>Limit reduction to 6–10dB and keep room tone</td></tr><tr><td>Auto gain</td><td>Noise breathes between lines and jumps in the edit</td><td>Set manual gain and lock it before rolling</td></tr><tr><td>Swap only the mic</td><td>The noise is in the room or cable, so the new mic changes nothing</td><td>Check room, cable and input in order</td></tr></tbody></table></div>
+<p>With "The Audio Has Hiss", these three moves make it worse. Pick one replacement action and do not change three variables at once.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Failure</th><th>Why it gets worse</th><th>Replace with</th></tr></thead><tbody><tr><td>Maximum denoise</td><td>Dialogue becomes hollow; consonants and tails disappear</td><td>Limit reduction to 6–10dB and keep room tone</td></tr><tr><td>Auto gain</td><td>Noise breathes between lines and jumps in the edit</td><td>Set manual gain and lock it before rolling</td></tr><tr><td>Swap only the mic</td><td>The noise is in the room or cable, so the new mic changes nothing</td><td>Check room, cable and input in order</td></tr></tbody></table></div>
 
 ## Reusable output
 
@@ -102,13 +102,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Check
 
-<p>Acceptance is not “it feels better”; all four must be identifiable, playable and logged.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Log</th></tr></thead><tbody><tr><td>Room tone</td><td>30 seconds loops without sudden HVAC events</td><td>Keep the original file</td></tr><tr><td>Dialogue peaks</td><td>Normal speech peaks around -12dBFS, no clipping</td><td>Recorder meter</td></tr><tr><td>Noise floor</td><td>Quiet gaps stay steady, not pumping between lines</td><td>Solo dialogue</td></tr><tr><td>Intelligibility</td><td>Every word is clear without guessing from subtitles</td><td>One headphone pass</td></tr></tbody></table></div>
+<p>Acceptance is not "it feels better"; all four must be identifiable, playable and logged.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Log</th></tr></thead><tbody><tr><td>Room tone</td><td>30 seconds loops without sudden HVAC events</td><td>Keep the original file</td></tr><tr><td>Dialogue peaks</td><td>Normal speech peaks around -12dBFS, no clipping</td><td>Recorder meter</td></tr><tr><td>Noise floor</td><td>Quiet gaps stay steady, not pumping between lines</td><td>Solo dialogue</td></tr><tr><td>Intelligibility</td><td>Every word is clear without guessing from subtitles</td><td>One headphone pass</td></tr></tbody></table></div>
 
 <ul><li>Thirty seconds of silence was recorded with AC, fridge, and lights off.</li><li>Outlets and cables were changed and gain sits on the recorder.</li><li>The subject is close to the mic, dialogue is clear, and room tone exists.</li></ul>
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 7 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for “The Audio Has Hiss”, not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+Experience note:This page draws on 7 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "The Audio Has Hiss", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
 <!-- SOURCES_END -->
 

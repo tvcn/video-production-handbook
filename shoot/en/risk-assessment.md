@@ -16,8 +16,8 @@ canonical_path: /en/article/risk-assessment/
 status: published
 diagram: /images/diagrams/en/risk-assessment.svg
 diagram_alt: 'Structure diagram for Risk Assessment: Fill One Page Before You Roll.'
-diagram_caption: 'Watch “Fill four boxes: who can be hurt, what” and “Read it aloud
-  before rolling and assign an”; judge whether highlights, skin and sound survive
+diagram_caption: 'Watch "Fill four boxes: who can be hurt, what" and "Read it aloud
+  before rolling and assign an"; judge whether highlights, skin and sound survive
   together.'
 difficulty: beginner
 stage: field-note
@@ -38,7 +38,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="risk-assessment-core">
   <img src="/images/diagrams/en/risk-assessment.svg" alt="Structure diagram for Risk Assessment: Fill One Page Before You Roll.">
-  <figcaption>Watch “Fill four boxes: who can be hurt, what” and “Read it aloud before rolling and assign an”; judge whether highlights, skin and sound survive together.</figcaption>
+  <figcaption>Watch "Fill four boxes: who can be hurt, what" and "Read it aloud before rolling and assign an"; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -73,7 +73,7 @@ Conditions: One page before rolling: who can get hurt
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Fill four boxes: who can be hurt, what can fall, who owns the risk, and the nearest hospital | All four boxes contain specifics, not “be careful.” |
+| 1 | Fill four boxes: who can be hurt, what can fall, who owns the risk, and the nearest hospital | All four boxes contain specifics, not "be careful." |
 | 2 | Read it aloud before rolling and assign an owner to each risk | Every risk has a named owner and crew can state their own item |
 | 3 | Update it when the set changes and confirm at wrap that nothing was missed | The sheet was updated after set changes and checked again at wrap |
 
@@ -81,15 +81,15 @@ Conditions: One page before rolling: who can get hurt
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| A risk sheet is not insurance. | Fill four boxes: who can be hurt, what can fall, who owns the risk, and the nearest hospital | Read it aloud before rolling and assign an owner to each risk | All four boxes contain specifics, not “be careful.” |
-| Do not fill the form and lock it in a drawer | Update it when the set changes and confirm at wrap that nothing was missed | Check 1 is only staged (“All four boxes contain specifics, not “be careful | Every risk has a named owner and crew can state their own item |
+| A risk sheet is not insurance. | Fill four boxes: who can be hurt, what can fall, who owns the risk, and the nearest hospital | Read it aloud before rolling and assign an owner to each risk | All four boxes contain specifics, not "be careful." |
+| Do not fill the form and lock it in a drawer | Update it when the set changes and confirm at wrap that nothing was missed | Check 1 is only staged ("All four boxes contain specifics, not "be careful | Every risk has a named owner and crew can state their own item |
 | One page before rolling: who can get hurt | Put the latest decision moment on the call sheet: if it is not solved by then, switch to Plan B without an on-set debate | Do not fill the form and lock it in a drawer | The sheet was updated after set changes and checked again at wrap |
 
 ## Failure and fix
 
 <p>Do not fill the form and lock it in a drawer; if nobody heard it, it was not done.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“All four boxes contain specifics, not “be careful”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Every risk has a named owner and crew can state their own item”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not fill the form and lock it in a drawer; if nobody heard it, it was not done.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("All four boxes contain specifics, not "be careful"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Every risk has a named owner and crew can state their own item"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not fill the form and lock it in a drawer; if nobody heard it, it was not done.</li></ul>
 
 ## Reusable output
 
@@ -99,18 +99,18 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Check
 
-<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> All four boxes contain specifics, not “be careful.”</li><li><strong>2.</strong> Every risk has a named owner and crew can state their own item.</li><li><strong>3.</strong> The sheet was updated after set changes and checked again at wrap.</li></ul>
+<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> All four boxes contain specifics, not "be careful."</li><li><strong>2.</strong> Every risk has a named owner and crew can state their own item.</li><li><strong>3.</strong> The sheet was updated after set changes and checked again at wrap.</li></ul>
 
-<ul><li>All four boxes contain specifics, not “be careful.”</li><li>Every risk has a named owner and crew can state their own item.</li><li>The sheet was updated after set changes and checked again at wrap.</li></ul>
+<ul><li>All four boxes contain specifics, not "be careful."</li><li>Every risk has a named owner and crew can state their own item.</li><li>The sheet was updated after set changes and checked again at wrap.</li></ul>
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only “Fill four boxes: who can be hurt, what”. Compare highlights, skin and background; keep the one that is editable.</p>
+<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only "Fill four boxes: who can be hurt, what". Compare highlights, skin and background; keep the one that is editable.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S18] [CMSI: Dangerous Documentaries](https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Name the item that would stop the shoot” section against documentary risk and ethics handbook, not legal advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S36] [NRTA: Official Site](https://www.nrta.gov.cn/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against NRTA official site, not permit agency service; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S18] [CMSI: Dangerous Documentaries](https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Name the item that would stop the shoot" section against documentary risk and ethics handbook, not legal advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S36] [NRTA: Official Site](https://www.nrta.gov.cn/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against NRTA official site, not permit agency service; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

@@ -16,8 +16,8 @@ canonical_path: /en/article/multicam-sync/
 status: published
 diagram: /images/diagrams/en/multicam-sync.svg
 diagram_alt: 'Structure diagram for Multicam Sync: Timecode and a Camera Map.'
-diagram_caption: Watch “Draw a top-down map and label what size” and “Sync by timecode
-  or clap and confirm all”; judge whether highlights, skin and sound survive together.
+diagram_caption: Watch "Draw a top-down map and label what size" and "Sync by timecode
+  or clap and confirm all"; judge whether highlights, skin and sound survive together.
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -38,7 +38,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="multicam-sync-core">
   <img src="/images/diagrams/en/multicam-sync.svg" alt="Structure diagram for Multicam Sync: Timecode and a Camera Map.">
-  <figcaption>Watch “Draw a top-down map and label what size” and “Sync by timecode or clap and confirm all”; judge whether highlights, skin and sound survive together.</figcaption>
+  <figcaption>Watch "Draw a top-down map and label what size" and "Sync by timecode or clap and confirm all"; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -82,14 +82,14 @@ Conditions: Draw the camera map
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Sync is not one-time. | Draw a top-down map and label what size A, B, and C shoot | Sync by timecode or clap and confirm all three angles align | The map shows what A, B, and C each cover with no duplicate size |
-| Do not put two cameras on the same size; multicam is not duplicate cam | Check that each camera contributes different information, not the same size | Check 1 is only staged (“The map shows what A, B, and C each cover with no duplicate size | All three angles align frame-accurately on the timeline. |
+| Do not put two cameras on the same size; multicam is not duplicate cam | Check that each camera contributes different information, not the same size | Check 1 is only staged ("The map shows what A, B, and C each cover with no duplicate size | All three angles align frame-accurately on the timeline. |
 | Draw the camera map | Match frame rate, shutter, white balance and audio sample rate. Color can be matched later | Do not put two cameras on the same size; multicam is not duplicate cam | Each angle offers different information, so cuts have a reason. |
 
 ## Failure and fix
 
 <p>Do not put two cameras on the same size; multicam is not duplicate cam.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The map shows what A, B, and C each cover with no duplicate size”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“All three angles align frame-accurately on the timeline”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not put two cameras on the same size; multicam is not duplicate cam.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The map shows what A, B, and C each cover with no duplicate size"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("All three angles align frame-accurately on the timeline"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not put two cameras on the same size; multicam is not duplicate cam.</li></ul>
 
 ## Reusable output
 
@@ -105,13 +105,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only “Draw a top-down map and label what size”. Compare highlights, skin and background; keep the one that is editable.</p>
+<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only "Draw a top-down map and label what size". Compare highlights, skin and background; keep the one that is editable.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S67] [IETF: RFC 8216 (HLS)](https://datatracker.ietf.org/doc/html/rfc8216) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Unify the time base before multicam” section against HLS protocol spec, not live-operations advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S28] [Netflix: Partner Help](https://partnerhelp.netflixstudios.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against Netflix delivery help, not general platform rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S67] [IETF: RFC 8216 (HLS)](https://datatracker.ietf.org/doc/html/rfc8216) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Unify the time base before multicam" section against HLS protocol spec, not live-operations advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S28] [Netflix: Partner Help](https://partnerhelp.netflixstudios.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Netflix delivery help, not general platform rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

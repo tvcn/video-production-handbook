@@ -16,8 +16,8 @@ canonical_path: /en/article/rent-lighting/
 status: published
 diagram: /images/diagrams/en/rent-lighting.svg
 diagram_alt: 'Structure diagram for Renting Lighting: List and Damage.'
-diagram_caption: Watch “List lights, softboxes, stands, sandbags, cables, and gels.”
-  and “Power up each unit and test color temperature”; judge whether the spec maps
+diagram_caption: Watch "List lights, softboxes, stands, sandbags, cables, and gels."
+  and "Power up each unit and test color temperature"; judge whether the spec maps
   to one concrete shooting problem.
 difficulty: beginner
 stage: field-note
@@ -33,12 +33,12 @@ sources:
 - S23
 - S32
 ---
-<p>Draw the positions: key, fill, rim, background. For each, decide size, color temperature and diffusion. Rent by position, not “more is better.”</p>
+<p>Draw the positions: key, fill, rim, background. For each, decide size, color temperature and diffusion. Rent by position, not "more is better."</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="rent-lighting-core">
   <img src="/images/diagrams/en/rent-lighting.svg" alt="Structure diagram for Renting Lighting: List and Damage.">
-  <figcaption>Watch “List lights, softboxes, stands, sandbags, cables, and gels.” and “Power up each unit and test color temperature”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+  <figcaption>Watch "List lights, softboxes, stands, sandbags, cables, and gels." and "Power up each unit and test color temperature"; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -82,14 +82,14 @@ Conditions: and photograph the gear;
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | More lamps is not better light. | List lights, softboxes, stands, sandbags, cables, and gels. | Power up each unit and test color temperature and output. | The list covers lights, softboxes, stands, sandbags, cables, and gels. |
-| Do not count heads only; one missing softbox or mount stops the shoot | Video the condition and accessories; compare before returning. | Check 1 is only staged (“The list covers lights, softboxes, stands, sandbags, cables, and gels | Every unit was powered up and tested for color temperature and output |
+| Do not count heads only; one missing softbox or mount stops the shoot | Video the condition and accessories; compare before returning. | Check 1 is only staged ("The list covers lights, softboxes, stands, sandbags, cables, and gels | Every unit was powered up and tested for color temperature and output |
 | and photograph the gear; | Test each lamp at pickup for color, output, flicker and accessories | Do not count heads only; one missing softbox or mount stops the shoot | Condition and accessories are videoed and checked before return. |
 
 ## Failure and fix
 
 <p>Do not count heads only; one missing softbox or mount stops the shoot.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The list covers lights, softboxes, stands, sandbags, cables, and gels”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Every unit was powered up and tested for color temperature and output”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not count heads only; one missing softbox or mount stops the shoot.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The list covers lights, softboxes, stands, sandbags, cables, and gels"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Every unit was powered up and tested for color temperature and output"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not count heads only; one missing softbox or mount stops the shoot.</li></ul>
 
 ## Reusable output
 
@@ -105,12 +105,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “List lights, softboxes, stands, sandbags, cables, and gels.”. Record two numbers: what you need and what the gear actually gives.</p>
+<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "List lights, softboxes, stands, sandbags, cables, and gels.". Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Rent by lighting roles, not lamp count” section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Rent by lighting roles, not lamp count" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

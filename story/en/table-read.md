@@ -16,8 +16,8 @@ canonical_path: /en/article/table-read/
 status: published
 diagram: /images/diagrams/en/table-read.svg
 diagram_alt: 'Structure diagram for Table Read: Listen for Three Problems Only.'
-diagram_caption: 'Watch “Use three sticky notes: blue for confusing, red” and “Discuss
-  at most three notes per act; do”; judge whether the want can be said with one visible
+diagram_caption: 'Watch "Use three sticky notes: blue for confusing, red" and "Discuss
+  at most three notes per act; do"; judge whether the want can be said with one visible
   action.'
 difficulty: beginner
 stage: field-note
@@ -35,12 +35,12 @@ sources:
 - S42
 - S42
 ---
-<p>Bring two people who do not know the story, read it start to finish without interruption. Log three columns: unclear, boring, unbelievable. Do not log “add a shot here”; that is the next pass.</p>
+<p>Bring two people who do not know the story, read it start to finish without interruption. Log three columns: unclear, boring, unbelievable. Do not log "add a shot here"; that is the next pass.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="table-read-core">
   <img src="/images/diagrams/en/table-read.svg" alt="Structure diagram for Table Read: Listen for Three Problems Only.">
-  <figcaption>Watch “Use three sticky notes: blue for confusing, red” and “Discuss at most three notes per act; do”; judge whether the want can be said with one visible action.</figcaption>
+  <figcaption>Watch "Use three sticky notes: blue for confusing, red" and "Discuss at most three notes per act; do"; judge whether the want can be said with one visible action.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -84,14 +84,14 @@ Conditions: A table read tracks three problems only: unclear
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | A table read is not a performance review. | Use three sticky notes: blue for confusing, red for boring, yellow for out of character | Discuss at most three notes per act; do not rewrite line by line | Three problem types are separated by color and not mixed in discussion |
-| Do not turn the read into a line-by-line rewrite; ten pages changed overnight collapse the next day | After the read, fix only the repeat note and log the rest for the next round | Check 1 is only staged (“Three problem types are separated by color and not mixed in discussion | No act discusses more than three notes and no line-by-line rewrite happens |
+| Do not turn the read into a line-by-line rewrite; ten pages changed overnight collapse the next day | After the read, fix only the repeat note and log the rest for the next round | Check 1 is only staged ("Three problem types are separated by color and not mixed in discussion | No act discusses more than three notes and no line-by-line rewrite happens |
 | A table read tracks three problems only: unclear | After the read ask what they think the character wants, then which line felt most false | Do not turn the read into a line-by-line rewrite; ten pages changed overnight collapse the next day | Only one repeated problem is changed after the read; the rest are logged |
 
 ## Failure and fix
 
 <p>Do not turn the read into a line-by-line rewrite; ten pages changed overnight collapse the next day.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Three problem types are separated by color and not mixed in discussion”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“No act discusses more than three notes and no line-by-line rewrite happens”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not turn the read into a line-by-line rewrite; ten pages changed overnight collapse the next day.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Three problem types are separated by color and not mixed in discussion"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("No act discusses more than three notes and no line-by-line rewrite happens"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not turn the read into a line-by-line rewrite; ten pages changed overnight collapse the next day.</li></ul>
 
 ## Reusable output
 
@@ -107,7 +107,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Write one 30-second scene with only “Use three sticky notes: blue for confusing, red” and “Discuss at most three notes per act; do”. Cut every explanation and ask one person to retell what the character wants.</p>
+<p><strong>10-minute exercise:</strong> Write one 30-second scene with only "Use three sticky notes: blue for confusing, red" and "Discuss at most three notes per act; do". Cut every explanation and ask one person to retell what the character wants.</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive
@@ -125,7 +125,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “A table read logs three kinds of problem” section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A table read logs three kinds of problem" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

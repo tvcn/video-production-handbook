@@ -54,7 +54,7 @@ Conclusion:Platforms are not neutral containers. From channels to feeds, the ent
 <ul><li><strong>Where the entry is:</strong> does the viewer open a channel, search a title or get pushed by a feed? The entry decides the opening.</li><li><strong>What sets duration:</strong> a schedule gives a fixed slot, a site gives a progress bar, a feed gives the cost of swiping away.</li><li><strong>Person or problem in the first three seconds:</strong> a feed with no person leaves the viewer unsure who they are watching.</li><li><strong>Whether the ending loops:</strong> a feed replays and the ending meets the opening; a channel does not.</li></ul>
 
 <p><strong>What to do</strong></p>
-<ol><li>List the platform stages: channel, site, feed, and write one sentence for how the viewer finds the film in each.</li><li>Compare openings for the same subject: channel can be slow, site needs information, feed needs a person or conflict; do not use one opening everywhere.</li><li>Mark grammar changes: shot length, subtitle position, vertical safe area, sound-first or picture-first.</li><li>Treat platform rules as conditions, not aesthetics: “first three seconds” does not mean “explode in three seconds”.</li><li>Make two endings: a channel ending that closes, a feed ending with a loopable action or question.</li></ol>
+<ol><li>List the platform stages: channel, site, feed, and write one sentence for how the viewer finds the film in each.</li><li>Compare openings for the same subject: channel can be slow, site needs information, feed needs a person or conflict; do not use one opening everywhere.</li><li>Mark grammar changes: shot length, subtitle position, vertical safe area, sound-first or picture-first.</li><li>Treat platform rules as conditions, not aesthetics: "first three seconds" does not mean "explode in three seconds".</li><li>Make two endings: a channel ending that closes, a feed ending with a loopable action or question.</li></ol>
 
 ## Conditions
 
@@ -118,6 +118,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## Further reading
 
-- [S10] [Film history and moving-image research: Film history and moving-image research](https://www.bfi.org.uk/) — accessed 2026-11-26. Used to check the terms, method or rule in the “What to look for” section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
-- [S14] [YouTube Community Guidelines: YouTube Community Guidelines](https://support.google.com/youtube/answer/2801973) — accessed 2026-11-26. Used to check the terms, method or rule in the “Limits” section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
+- [S10] [Film history and moving-image research: Film history and moving-image research](https://www.bfi.org.uk/) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
+- [S14] [YouTube Community Guidelines: YouTube Community Guidelines](https://support.google.com/youtube/answer/2801973) — accessed 2026-11-26. Used to check the terms, method or rule in the "Limits" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
 <!-- SOURCES_END -->

@@ -48,7 +48,7 @@ Task:A thirty-second data explainer needs three numbers: 40% growth, 18% lower c
 Conclusion:Motion graphics is not making every line move. It is a grammar of hierarchy, path, timing and pause, where one line carries one idea.
 
 <p><strong>On location</strong></p>
-<p>A thirty-second data explainer needs three numbers: 40% growth, 18% lower cost and a two-minute dwell time. The designer gives all three bounce, rotation and particles; the client calls it “techy”. In a rough screening with five people, three remember only 40%, and nobody remembers the other two numbers.</p>
+<p>A thirty-second data explainer needs three numbers: 40% growth, 18% lower cost and a two-minute dwell time. The designer gives all three bounce, rotation and particles; the client calls it "techy". In a rough screening with five people, three remember only 40%, and nobody remembers the other two numbers.</p>
 
 <p><strong>What to look for</strong></p>
 <ul><li><strong>One line, one idea:</strong> the main motion has one direction; a second motion of equal strength splits attention.</li><li><strong>Consistent direction:</strong> everything moves left-to-right or bottom-to-top; opposite directions read as conflict.</li><li><strong>Enough pause:</strong> after a number lands, hold at least half a second; without a pause, the audience cannot finish reading.</li><li><strong>One easing family:</strong> the same easing set across the film; a different curve on every line makes the frame feel scattered.</li></ul>
@@ -118,6 +118,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## Further reading
 
-- [S59] [Adobe: After Effects User Guide](https://helpx.adobe.com/after-effects/user-guide.html) — accessed 2026-11-26. Used to check the terms, method or rule in the “What to look for” section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
-- [S62] [Blender Foundation: Blender Manual](https://docs.blender.org/manual/en/latest/) — accessed 2026-11-26. Used to check the terms, method or rule in the “Limits” section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
+- [S59] [Adobe: After Effects User Guide](https://helpx.adobe.com/after-effects/user-guide.html) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
+- [S62] [Blender Foundation: Blender Manual](https://docs.blender.org/manual/en/latest/) — accessed 2026-11-26. Used to check the terms, method or rule in the "Limits" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
 <!-- SOURCES_END -->

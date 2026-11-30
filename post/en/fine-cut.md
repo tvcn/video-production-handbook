@@ -15,7 +15,7 @@ canonical_path: /en/article/fine-cut/
 status: published
 diagram: /images/diagrams/en/fine-cut.svg
 diagram_alt: 'Structure diagram for Fine Cut: Remove the Rough Edges.'
-diagram_caption: 'Watch “Find three burrs per scene: a cut half” and “Fix only those three categories without adding shots.”; judge whether removing one shot makes the scene faster rather than muddier.'
+diagram_caption: 'Watch "Find three burrs per scene: a cut half" and "Fix only those three categories without adding shots."; judge whether removing one shot makes the scene faster rather than muddier.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -38,7 +38,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="fine-cut-core">
   <img src="/images/diagrams/en/fine-cut.svg" alt="Structure diagram for Fine Cut: Remove the Rough Edges.">
-  <figcaption>Watch “Find three burrs per scene: a cut half” and “Fix only those three categories without adding shots.”; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
+  <figcaption>Watch "Find three burrs per scene: a cut half" and "Fix only those three categories without adding shots."; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -82,14 +82,14 @@ Conditions: Fine cutting is not adding effects;
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Shorter is not automatically better. | Find three burrs per scene: a cut half a frame early, overlapping breath, an empty shot one second long | Fix only those three categories without adding shots. | Each scene loses at least three specific burrs and cuts no longer bite |
-| Do not hide structure problems with fancy transitions; a wipe cannot save a drag | Show a stranger and note when they check their phone; fix that second. | Check 1 is only staged (“Each scene loses at least three specific burrs and cuts no longer bite | Breaths and pauses connect without a line being cut in half |
+| Do not hide structure problems with fancy transitions; a wipe cannot save a drag | Show a stranger and note when they check their phone; fix that second. | Check 1 is only staged ("Each scene loses at least three specific burrs and cuts no longer bite | Breaths and pauses connect without a line being cut in half |
 | Fine cutting is not adding effects; | After every cut ask what the audience knows less. | Do not hide structure problems with fancy transitions; a wipe cannot save a drag | The stranger checks the phone less, or you can name why the drag remains |
 
 ## Failure and fix
 
 <p>Do not hide structure problems with fancy transitions; a wipe cannot save a drag.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Each scene loses at least three specific burrs and cuts no longer bite”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Breaths and pauses connect without a line being cut in half”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not hide structure problems with fancy transitions; a wipe cannot save a drag.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Each scene loses at least three specific burrs and cuts no longer bite"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Breaths and pauses connect without a line being cut in half"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not hide structure problems with fancy transitions; a wipe cannot save a drag.</li></ul>
 
 ## Reusable output
 
@@ -105,11 +105,11 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only “Find three burrs per scene: a cut half”. Note one timecode and one difference before keeping it.</p>
+<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "Find three burrs per scene: a cut half". Note one timecode and one difference before keeping it.</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive
-<p><strong>About 5 minutes.</strong> The rough cut answers “is it clear?” The fine cut answers “does it flow, does it sting, and is anything extra?”</p>
+<p><strong>About 5 minutes.</strong> The rough cut answers "is it clear?" The fine cut answers "does it flow, does it sting, and is anything extra?"</p>
 ### Fix four kinds of cut first
 <p>Cut on action halfway through a reach; cut on eyeline between looker and looked-at; cut on sound by letting a line tail cover the picture change; cut on shape by aligning a door, table edge, or shoulder across frames.</p><p>These are not tricks; they keep the audience from noticing the cut. If a join still fights you after three passes, the problem is usually missing coverage, not the edit.</p>
 ### Cut three things
@@ -125,8 +125,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S34] [Adobe: Premiere Pro Guide](https://helpx.adobe.com/premiere-pro/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Fine cut trims edges, not structure” section against official Premiere Pro guide, not a verdict on workflow quality; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S60] [Apple: Final Cut Pro Guide](https://support.apple.com/guide/final-cut-pro/welcome/mac) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against official Final Cut Pro guide, not a verdict on workflow quality; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S30] [DaVinci Resolve: Official Documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against official Resolve product/documentation entry, not a third-party tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S34] [Adobe: Premiere Pro Guide](https://helpx.adobe.com/premiere-pro/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Fine cut trims edges, not structure" section against official Premiere Pro guide, not a verdict on workflow quality; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S60] [Apple: Final Cut Pro Guide](https://support.apple.com/guide/final-cut-pro/welcome/mac) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against official Final Cut Pro guide, not a verdict on workflow quality; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S30] [DaVinci Resolve: Official Documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against official Resolve product/documentation entry, not a third-party tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

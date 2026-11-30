@@ -32,7 +32,7 @@ sources:
 - S22
 source_kind: sourced
 ---
-<p>Copyright is not a line saying cleared; copyright, contract and music licence must match use, term and territory. This page joins copyright, Contract Scope: Price the “One More Revision” Before It Happens and Music Licensing: Sync, Performance, and Platform Libraries into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
+<p>Copyright is not a line saying cleared; copyright, contract and music licence must match use, term and territory. This page joins copyright, Contract Scope: Price the "One More Revision" Before It Happens and Music Licensing: Sync, Performance, and Platform Libraries into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -45,7 +45,7 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: in one working session, join copyright, Contract Scope: Price the “One More Revision” Before It Happens and Music Licensing: Sync, Performance, and Platform Libraries into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
+Task: in one working session, join copyright, Contract Scope: Price the "One More Revision" Before It Happens and Music Licensing: Sync, Performance, and Platform Libraries into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
 
 Conclusion: set the input with Deliverables have count, duration, ratio, language, run one minimal action with Revision rounds and overage rate are written, and judge hand-off with Acceptance standard and one approver. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
 
@@ -54,7 +54,7 @@ Conclusion: set the input with Deliverables have count, duration, ratio, languag
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Input for copyright | Single page, material list and on-site record | Only the result is kept, not the condition |
-| Intermediate result of Contract Scope: Price the “One More Revision” Before It Happens | Single page, sample or project file | Copyright is not a line saying cleared; copyright, contract and music licence must match use, term and territory. |
+| Intermediate result of Contract Scope: Price the "One More Revision" Before It Happens | Single page, sample or project file | Copyright is not a line saying cleared; copyright, contract and music licence must match use, term and territory. |
 | Hand-off gate of Music Licensing: Sync, Performance, and Platform Libraries | Single page and a third review | Copyright is not a line saying cleared; copyright, contract and music licence must match use, term and territory. |
 | Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
 | Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
@@ -64,8 +64,8 @@ This page is for creators who know the three single pages and need to join them 
 ## How to do it
 
 1. Write material, environment and acceptance in three rows; copy Deliverables have count, duration, ratio, language into the first row.
-2. Run only copyright for 20 minutes. Do not add the method from Contract Scope: Price the “One More Revision” Before It Happens.
-3. Attach Contract Scope: Price the “One More Revision” Before It Happens: treat Revision rounds and overage rate are written as a mid-point gate and stop there if it fails.
+2. Run only copyright for 20 minutes. Do not add the method from Contract Scope: Price the "One More Revision" Before It Happens.
+3. Attach Contract Scope: Price the "One More Revision" Before It Happens: treat Revision rounds and overage rate are written as a mid-point gate and stop there if it fails.
 4. Use Music Licensing: Sync, Performance, and Platform Libraries as a control and judge the visible change with Acceptance standard and one approver.
 5. Change one variable per round; archive the failed and successful versions together.
 6. Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.
@@ -80,7 +80,7 @@ Conditions: a TVCN composite exercise, not a client case or a measurement. One 2
 |---|---|---|
 | 1 | Write the condition sheet with Deliverables have count, duration, ratio, language and lock material and equipment | Three rows complete; another person can restate the input |
 | 2 | Make version A using only copyright | Continue only when Deliverables have count, duration, ratio, language holds |
-| 3 | Make version B by adding Contract Scope: Price the “One More Revision” Before It Happens and checking Revision rounds and overage rate are written | The two versions differ in one variable |
+| 3 | Make version B by adding Contract Scope: Price the "One More Revision" Before It Happens and checking Revision rounds and overage rate are written | The two versions differ in one variable |
 | 4 | Review with Music Licensing: Sync, Performance, and Platform Libraries against Acceptance standard and one approver | Keep the change if a difference is observable; otherwise revert |
 
 Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.
@@ -129,7 +129,7 @@ The template contains a condition sheet, an A/B variable log, three gate checks,
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S02] [WIPO: Copyright FAQ](https://www.wipo.int/en/web/copyright/faq-copyright) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Problem” section against WIPO copyright FAQ, not Chinese statute; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S03] [NPC: Personal Information Protection Law](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Judgement” section against China's Personal Information Protection Law, not content copyright; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Method” section against China's Civil Code, not industry custom; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S02] [WIPO: Copyright FAQ](https://www.wipo.int/en/web/copyright/faq-copyright) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against WIPO copyright FAQ, not Chinese statute; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S03] [NPC: Personal Information Protection Law](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Judgement" section against China's Personal Information Protection Law, not content copyright; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Method" section against China's Civil Code, not industry custom; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->

@@ -16,8 +16,8 @@ canonical_path: /en/article/overheat-fix/
 status: published
 diagram: /images/diagrams/en/overheat-fix.svg
 diagram_alt: 'Structure diagram for Overheating Fix: Cool, Segment, Lower Bitrate.'
-diagram_caption: Watch “Lower resolution or bitrate and turn off in-body” and “Open
-  the battery door or add a heat”; judge whether the spec maps to one concrete shooting
+diagram_caption: Watch "Lower resolution or bitrate and turn off in-body" and "Open
+  the battery door or add a heat"; judge whether the spec maps to one concrete shooting
   problem.
 difficulty: beginner
 stage: field-note
@@ -39,7 +39,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="overheat-fix-core">
   <img src="/images/diagrams/en/overheat-fix.svg" alt="Structure diagram for Overheating Fix: Cool, Segment, Lower Bitrate.">
-  <figcaption>Watch “Lower resolution or bitrate and turn off in-body” and “Open the battery door or add a heat”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+  <figcaption>Watch "Lower resolution or bitrate and turn off in-body" and "Open the battery door or add a heat"; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -56,11 +56,11 @@ Conclusion:Cool it, shoot in segments, lower bitrate; do not put a wet towel on 
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Lower the bitrate, turn off stabilization, open the battery door, and shoot in shorter takes | Overheating is not “broken.” It appears with heat, direct sun and high bitrate together; change conditions before blaming the body |
+| Core use | Summary and field note: Lower the bitrate, turn off stabilization, open the battery door, and shoot in shorter takes | Overheating is not "broken." It appears with heat, direct sun and high bitrate together; change conditions before blaming the body |
 | Field conditions | Field practice: Lower resolution or bitrate and turn off in-body stabilization and long monitoring | Do not use a wet towel or ice pack directly; condensation shorts the camera |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
-<p>Overheating is not “broken.” It appears with heat, direct sun and high bitrate together; change conditions before blaming the body.</p>
+<p>Overheating is not "broken." It appears with heat, direct sun and high bitrate together; change conditions before blaming the body.</p>
 
 ## Do this
 
@@ -82,15 +82,15 @@ Conditions: Cool it
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Overheating is not “broken.” It appears with heat, direct sun and high bitrate together | Lower resolution or bitrate and turn off in-body stabilization and long monitoring | Open the battery door or add a heat sink; keep the body out of direct sun | Resolution or bitrate is lower and stabilization and long monitoring are off |
-| Do not use a wet towel or ice pack directly; condensation shorts the camera. | Stop for five minutes every twenty and shoot in shorter blocks | Check 1 is only staged (“Resolution or bitrate is lower and stabilization and long monitoring are off | The battery door or heat sink is handled and the body is out of direct sun |
+| Overheating is not "broken." It appears with heat, direct sun and high bitrate together | Lower resolution or bitrate and turn off in-body stabilization and long monitoring | Open the battery door or add a heat sink; keep the body out of direct sun | Resolution or bitrate is lower and stabilization and long monitoring are off |
+| Do not use a wet towel or ice pack directly; condensation shorts the camera. | Stop for five minutes every twenty and shoot in shorter blocks | Check 1 is only staged ("Resolution or bitrate is lower and stabilization and long monitoring are off | The battery door or heat sink is handled and the body is out of direct sun |
 | Cool it | Do not blow a fan directly at the sensor; it adds vibration and dust | Do not use a wet towel or ice pack directly; condensation shorts the camera. | The camera stops five minutes every twenty and shoots in blocks |
 
 ## Failure and fix
 
 <p>Do not use a wet towel or ice pack directly; condensation shorts the camera.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Resolution or bitrate is lower and stabilization and long monitoring are off”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The battery door or heat sink is handled and the body is out of direct sun”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use a wet towel or ice pack directly; condensation shorts the camera.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Resolution or bitrate is lower and stabilization and long monitoring are off"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The battery door or heat sink is handled and the body is out of direct sun"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use a wet towel or ice pack directly; condensation shorts the camera.</li></ul>
 
 ## Reusable output
 
@@ -106,13 +106,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “Lower resolution or bitrate and turn off in-body”. Record two numbers: what you need and what the gear actually gives.</p>
+<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Lower resolution or bitrate and turn off in-body". Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S58] [Blackmagic: Pocket Cinema Camera 6K Specs](https://www.blackmagicdesign.com/products/blackmagicpocketcinemacamera/techspecs) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Drop specs before the camera dies” section against Pocket Cinema Camera 6K specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S57] [Blackmagic: URSA Mini Pro 12K Specs](https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against URSA Mini Pro 12K specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S58] [Blackmagic: Pocket Cinema Camera 6K Specs](https://www.blackmagicdesign.com/products/blackmagicpocketcinemacamera/techspecs) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Drop specs before the camera dies" section against Pocket Cinema Camera 6K specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S57] [Blackmagic: URSA Mini Pro 12K Specs](https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against URSA Mini Pro 12K specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

@@ -36,7 +36,7 @@ verified: 2026-11-28
 
 <figure class="article-diagram" data-media-id="shot-size-core">
   <img src="/images/diagrams/en/shot-size.svg" width="1280" height="720" alt="Shot-size decision diagram: five crops serve one subject-information task, while subject occupancy, screen size and viewing distance test readability">
-  <figcaption>Look at the five crops on the left: each names the information the audience needs, with the wide retaining door and road and the close-up retaining only the eyes. Use occupancy and viewing conditions on the right to move, change frame or reduce information, then verify at target screen size; do not rely on the label “close-up.” Original TVCN teaching diagram, not a location photograph.</figcaption>
+  <figcaption>Look at the five crops on the left: each names the information the audience needs, with the wide retaining door and road and the close-up retaining only the eyes. Use occupancy and viewing conditions on the right to move, change frame or reduce information, then verify at target screen size; do not rely on the label "close-up." Original TVCN teaching diagram, not a location photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -54,7 +54,7 @@ Run a crop test from one composition: check subject-height occupancy, whether ha
 
 | Input or condition | Where to confirm it | Common mistake or limit |
 |---|---|---|
-| The cut has one observable information task | Storyboard, line, action note | It says only “close-up” |
+| The cut has one observable information task | Storyboard, line, action note | It says only "close-up" |
 | Posture and action range are rehearsed | Blocking, action marks | A standing frame is used for sitting or turning |
 | Recording frame, crop and delivery ratio are known | Camera settings, delivery spec | Monitor crop replaces recording frame |
 | Key action boundaries are marked | Rehearsal, composition guides | Hands leave frame only during the take |
@@ -67,10 +67,10 @@ Use it for drama, interviews, product demonstrations and any shot that controls 
 
 ## How to do it
 
-1. Write one information sentence, such as “show the door's position and the key in his right hand at the same time.” Remove unnecessary second and third goals.
+1. Write one information sentence, such as "show the door's position and the key in his right hand at the same time." Remove unnecessary second and third goals.
 2. List boundaries that must remain complete: head, eyeline, hand, prop contact or feet. Then list what may be cropped. Let those boundaries determine size, not a label.
 3. Lock posture, camera position, focal length, recording frame and exposure, then capture a baseline with the full action. Do not begin pressed close to the person.
-4. Enable composition guides and recording-crop preview. Measure the approximate share of frame height occupied by the person and log crop edges such as “below knee,” “waist down” or “shoulder line,” not “roughly medium.”
+4. Enable composition guides and recording-crop preview. Measure the approximate share of frame height occupied by the person and log crop edges such as "below knee," "waist down" or "shoulder line," not "roughly medium."
 5. Test action extremes: reach, stand, turn and prop movement. If necessary action leaves frame, widen the shot or alter the action rather than discovering it during production.
 6. Overlay subtitles, platform UI and vertical recrop previews. Check whether face, hands and key props are blocked. Passing horizontal review does not prove derivative frames pass.
 7. Review the baseline at target screen size and distance. Compare readability of face and hands. If unclear, reduce simultaneous information or enlarge the key area instead of pushing in blindly.
@@ -78,7 +78,7 @@ Use it for drama, interviews, product demonstrations and any shot that controls 
 
 ### Occupancy Supports Reproduction; Names Support Conversation
 
-Subject-height occupancy is a logging tool, not a universal aesthetic rule. Body type, posture, perspective and frame alter the percentage; the same percentage can serve different information. Describe “occupancy + crop edge + information task,” then use wide, medium or close for quick discussion.
+Subject-height occupancy is a logging tool, not a universal aesthetic rule. Body type, posture, perspective and frame alter the percentage; the same percentage can serve different information. Describe "occupancy + crop edge + information task," then use wide, medium or close for quick discussion.
 
 ### Viewing Distance Changes Effective Information
 
@@ -99,7 +99,7 @@ Conditions: this is a teaching setup, not an equipment measurement. The person i
 | 7 | Play the full action on the 6-inch phone at 40 cm | Action reads; eyes are not the primary information |
 | 8 | Play after the preceding wide to confirm door position and action | Keep the looser version and log portrait crop |
 
-Choose the looser waist-up composition, not the largest close-up. At about 55% frame height it preserves door and right hand; if portrait delivery is unnecessary, reassess the tighter version. Only when the task changes to “read the eyes” should a close-up lead, with door and hand removed as simultaneous goals.
+Choose the looser waist-up composition, not the largest close-up. At about 55% frame height it preserves door and right hand; if portrait delivery is unnecessary, reassess the tighter version. Only when the task changes to "read the eyes" should a close-up lead, with door and hand removed as simultaneous goals.
 
 ## Decision table
 

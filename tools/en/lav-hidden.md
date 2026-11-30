@@ -16,8 +16,8 @@ canonical_path: /en/article/lav-hidden/
 status: published
 diagram: /images/diagrams/en/lav-hidden.svg
 diagram_alt: 'Structure diagram for Lav Hiding: Collar, Hair, Tape.'
-diagram_caption: Watch “Try the collar, then the hair.” and “Use medical tape for
-  shock isolation.”; judge whether the spec maps to one concrete shooting problem.
+diagram_caption: Watch "Try the collar, then the hair." and "Use medical tape for
+  shock isolation."; judge whether the spec maps to one concrete shooting problem.
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -37,7 +37,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="lav-hidden-core">
   <img src="/images/diagrams/en/lav-hidden.svg" alt="Structure diagram for Lav Hiding: Collar, Hair, Tape.">
-  <figcaption>Watch “Try the collar, then the hair.” and “Use medical tape for shock isolation.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+  <figcaption>Watch "Try the collar, then the hair." and "Use medical tape for shock isolation."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -86,14 +86,14 @@ Conditions: Try collar
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Invisible is not audible. | Try the collar, then the hair. | Use medical tape for shock isolation. | The lav tries collar then hair with positions logged. |
-| Do not stuff the lav into a collar and stop; fabric rustle covers dialogue. | Do not use ordinary tape; it tears clothing and leaves residue | Check 1 is only staged (“The lav tries collar then hair with positions logged | Medical tape secures it, not ordinary tape. |
+| Do not stuff the lav into a collar and stop; fabric rustle covers dialogue. | Do not use ordinary tape; it tears clothing and leaves residue | Check 1 is only staged ("The lav tries collar then hair with positions logged | Medical tape secures it, not ordinary tape. |
 | Try collar | Record the actor turning, raising an arm and sitting; play back for rustle | Do not stuff the lav into a collar and stop; fabric rustle covers dialogue. | After wardrobe changes the lav is re-hidden and rustle-tested. |
 
 ## Failure and fix
 
 <p>Do not stuff the lav into a collar and stop; fabric rustle covers dialogue.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The lav tries collar then hair with positions logged”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Medical tape secures it, not ordinary tape”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not stuff the lav into a collar and stop; fabric rustle covers dialogue.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The lav tries collar then hair with positions logged"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Medical tape secures it, not ordinary tape"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not stuff the lav into a collar and stop; fabric rustle covers dialogue.</li></ul>
 
 ## Reusable output
 
@@ -109,12 +109,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “Try the collar, then the hair.”. Record two numbers: what you need and what the gear actually gives.</p>
+<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Try the collar, then the hair.". Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Hide a lav: 15–20cm below the mouth, protect against cloth first” section against BS.1770 loudness measurement, not microphone buying advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Hide the lav without rubbing” section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Hide a lav: 15–20cm below the mouth, protect against cloth first" section against BS.1770 loudness measurement, not microphone buying advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Hide the lav without rubbing" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

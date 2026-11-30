@@ -16,8 +16,8 @@ canonical_path: /en/article/waveform/
 status: published
 diagram: /images/diagrams/en/waveform.svg
 diagram_alt: 'Structure diagram for Waveform: Exposure You Can Measure.'
-diagram_caption: Watch “Place the face between 55 and 65 IRE.” and “Bring the sky
-  or window below 95 IRE”; judge whether highlights, skin and sound survive together.
+diagram_caption: Watch "Place the face between 55 and 65 IRE." and "Bring the sky
+  or window below 95 IRE"; judge whether highlights, skin and sound survive together.
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -40,7 +40,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="waveform-core">
   <img src="/images/diagrams/en/waveform.svg" alt="Structure diagram for Waveform: Exposure You Can Measure.">
-  <figcaption>Watch “Place the face between 55 and 65 IRE.” and “Bring the sky or window below 95 IRE”; judge whether highlights, skin and sound survive together.</figcaption>
+  <figcaption>Watch "Place the face between 55 and 65 IRE." and "Bring the sky or window below 95 IRE"; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -57,11 +57,11 @@ Conclusion:The waveform measures brightness, not beauty. Protect highlights firs
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Put the face at 55 to 65 IRE and keep the sky under 95 | The waveform is not a judge of composition or performance. Backlit silhouettes, night scenes and stylized low contrast can look “wrong” on the scope and still work. Play it back |
+| Core use | Summary and field note: Put the face at 55 to 65 IRE and keep the sky under 95 | The waveform is not a judge of composition or performance. Backlit silhouettes, night scenes and stylized low contrast can look "wrong" on the scope and still work. Play it back |
 | Field conditions | Field practice: Place the face between 55 and 65 IRE | Do not let the waveform clip and plan to recover it later; clipped highlights are gone |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
-<p>The waveform is not a judge of composition or performance. Backlit silhouettes, night scenes and stylized low contrast can look “wrong” on the scope and still work. Play it back.</p>
+<p>The waveform is not a judge of composition or performance. Backlit silhouettes, night scenes and stylized low contrast can look "wrong" on the scope and still work. Play it back.</p>
 
 ## Do this
 
@@ -83,15 +83,15 @@ Conditions: The waveform measures brightness
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| The waveform is not a judge of composition or performance. Backlit silhouettes, night scenes and stylized low contrast can look “wrong” on the scope and still work | Place the face between 55 and 65 IRE. | Bring the sky or window below 95 IRE so detail survives | Skin sits between 55 and 65 IRE with no flat white patch |
-| Do not let the waveform clip and plan to recover it later | If the trace still clips, cut a stop of light or add ND | Check 1 is only staged (“Skin sits between 55 and 65 IRE with no flat white patch | Sky or window still holds detail and the trace does not sit on the ceiling |
+| The waveform is not a judge of composition or performance. Backlit silhouettes, night scenes and stylized low contrast can look "wrong" on the scope and still work | Place the face between 55 and 65 IRE. | Bring the sky or window below 95 IRE so detail survives | Skin sits between 55 and 65 IRE with no flat white patch |
+| Do not let the waveform clip and plan to recover it later | If the trace still clips, cut a stop of light or add ND | Check 1 is only staged ("Skin sits between 55 and 65 IRE with no flat white patch | Sky or window still holds detail and the trace does not sit on the ceiling |
 | The waveform measures brightness | Use waveform with zebras and vectorscope: waveform for luma, vector for color, zebra for a specific highlight range | Do not let the waveform clip and plan to recover it later | When exposure clips, light or ND changes first; ISO is not pushed to compensate |
 
 ## Failure and fix
 
 <p>Do not let the waveform clip and plan to recover it later; clipped highlights are gone.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Skin sits between 55 and 65 IRE with no flat white patch”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Sky or window still holds detail and the trace does not sit on the ceiling”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not let the waveform clip and plan to recover it later; clipped highlights are gone.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Skin sits between 55 and 65 IRE with no flat white patch"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Sky or window still holds detail and the trace does not sit on the ceiling"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not let the waveform clip and plan to recover it later; clipped highlights are gone.</li></ul>
 
 ## Reusable output
 
@@ -107,11 +107,11 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only “Place the face between 55 and 65 IRE.”. Compare highlights, skin and background; keep the one that is editable.</p>
+<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only "Place the face between 55 and 65 IRE.". Compare highlights, skin and background; keep the one that is editable.</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive
-<p><strong>About 5 minutes.</strong> A waveform is not decoration. It turns “looks about right” into whether highlights clip and where skin sits.</p>
+<p><strong>About 5 minutes.</strong> A waveform is not decoration. It turns "looks about right" into whether highlights clip and where skin sits.</p>
 ### Brighter is not better
 <p>When the waveform touches 100, the white is gone; post cannot bring it back. Log footage sits lower by design, so do not push it as if it were Rec.709. Check clipping first, skin placement second, overall brightness last.</p><p>Exposure must match within a scene. Recheck the waveform after every setup and lens change; background brightness may shift, the face should not.</p>
 ### When you have no waveform
@@ -127,8 +127,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Read the distribution, not one peak” section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Read the distribution, not one peak" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

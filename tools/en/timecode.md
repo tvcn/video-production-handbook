@@ -16,8 +16,8 @@ canonical_path: /en/article/timecode/
 status: published
 diagram: /images/diagrams/en/timecode.svg
 diagram_alt: 'Structure diagram for Timecode: Sync Without Guessing.'
-diagram_caption: Watch “Jam the recorder and camera to the same” and “Shoot a ten-second
-  test.”; judge whether the spec maps to one concrete shooting problem.
+diagram_caption: Watch "Jam the recorder and camera to the same" and "Shoot a ten-second
+  test."; judge whether the spec maps to one concrete shooting problem.
 difficulty: beginner
 stage: deep-guide
 depth: deep
@@ -30,12 +30,12 @@ review_due: '2027-05-29'
 related: [tools.proposal.treatment, tools.capability.tripod, shoot.camera.composition]
 source_kind: experience
 ---
-<p>For one camera, short clips or easy manual alignment in post, timecode is unnecessary. More devices make the sync chain more fragile. This page treats jamming and drift control as two separate jobs: jamming before the first take is only the starting point; what decides whether post syncs in one pass is how much the clocks drift after a full day. Treating timecode as “set once and forget” is exactly how multicamera sync fails.</p>
+<p>For one camera, short clips or easy manual alignment in post, timecode is unnecessary. More devices make the sync chain more fragile. This page treats jamming and drift control as two separate jobs: jamming before the first take is only the starting point; what decides whether post syncs in one pass is how much the clocks drift after a full day. Treating timecode as "set once and forget" is exactly how multicamera sync fails.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="timecode-core">
   <img src="/images/diagrams/en/timecode.svg" alt="Structure diagram for Timecode: Sync Without Guessing.">
-  <figcaption>Watch “Jam the recorder and camera to the same” and “Shoot a ten-second test.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+  <figcaption>Watch "Jam the recorder and camera to the same" and "Shoot a ten-second test."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
@@ -44,7 +44,7 @@ source_kind: experience
 
 Task: with one jam before the shoot, one mid-shoot re-check, and one comparison at wrap, measure how much this multicamera rig drifts over a day, then decide whether post can sync straight on timecode.
 
-Conclusion: timecode is not “set once.” Jam before the first take, film a clap on every camera as backup, and compare head and tail timecode before wrap; battery changes and sleep can drift. Put all cameras on one timeline, pick a random action, and a frame offset of one frame or less is the pass mark; beyond that, align by clap, not by forcing timecode.
+Conclusion: timecode is not "set once." Jam before the first take, film a clap on every camera as backup, and compare head and tail timecode before wrap; battery changes and sleep can drift. Put all cameras on one timeline, pick a random action, and a frame offset of one frame or less is the pass mark; beyond that, align by clap, not by forcing timecode.
 
 ## Conditions
 
@@ -97,7 +97,7 @@ Final decision: sync by timecode when all cameras are within one frame; beyond t
 | Timecode is present but post still hunts for alignment points | No clap was filmed, so there is no backup when timecode fails | Add a timecoded clap at the head of every camera's footage |
 | The multicamera rig slowed the startup | An unnecessary sync chain was set up for one or two short clips | No timecode for single-camera shorts; handclap sync is enough |
 
-## Why timecode is not “set once and forget”
+## Why timecode is not "set once and forget"
 
 A jam aligns several devices' clocks at one instant; after that, each camera's crystal drifts on its own, and battery changes, sleep and long recordings accumulate error. So the real acceptance point is not at startup but at wrap: how far apart are the head and tail codes, and did any camera exceed one frame? Jamming once verifies only the starting point, not the whole day. The clap is the backup because once a camera drifts too far, timecode is unreliable — the visible handclap is what still gets sync back.
 
@@ -129,5 +129,5 @@ The template carries a condition sheet, logs for jam/re-check/wrap comparison, f
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed multicamera rigs and recording lengths once indoors and once outdoors; it covers the selection and use limits of “Timecode: Sync Without Guessing”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Durations and frame offsets in the text are judgement examples, not measurements.
+Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed multicamera rigs and recording lengths once indoors and once outdoors; it covers the selection and use limits of "Timecode: Sync Without Guessing", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Durations and frame offsets in the text are judgement examples, not measurements.
 <!-- SOURCES_END -->

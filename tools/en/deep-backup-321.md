@@ -99,7 +99,7 @@ Failure contrast: if the cloud copy is one file short of N at step 3, return to 
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| The card was lost and not one of the three copies existed | The backup was pushed to “tomorrow” instead of done the same day | Make all three copies before wrap and format the card only after confirming them |
+| The card was lost and not one of the three copies existed | The backup was pushed to "tomorrow" instead of done the same day | Make all three copies before wrap and format the card only after confirming them |
 | Two people's edits overwrote each other and the version was lost | Everyone had read-write and permissions were not assigned by role | Remove unnecessary write access and leave one person maintaining the master |
 | You tried to pull media from LTO and cannot edit for half a day | A cold-storage medium was treated as an online editing disk | Keep today's media on NAS/SSD; use LTO only for long-term archive |
 | The next person cannot find a backup from the record | Locations, media and logs were not kept | Archive the failed record and add a log of all three locations so they can check independently |
@@ -128,7 +128,7 @@ Failure contrast: if the cloud copy is one file short of N at step 3, return to 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S70] [FFmpeg: Documentation](https://ffmpeg.org/documentation.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Problem” section against FFmpeg codec/muxing documentation, not a delivery spec; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Judgement” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S57] [Blackmagic: URSA Mini Pro 12K Specs](https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Method” section against URSA Mini Pro 12K specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S70] [FFmpeg: Documentation](https://ffmpeg.org/documentation.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against FFmpeg codec/muxing documentation, not a delivery spec; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Judgement" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S57] [Blackmagic: URSA Mini Pro 12K Specs](https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Method" section against URSA Mini Pro 12K specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->

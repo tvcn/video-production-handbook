@@ -102,7 +102,7 @@ source_kind: sourced
 <h2 id="field-record">Field record</h2>
 <p>Use one sheet per session. Timecode returns the editor to the material; the original question prevents an edit from changing the meaning. Pickups, staged action and AI imagery must not be logged as simultaneous location footage.</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th>Timecode / take</th><th>Original question</th><th>Action or detail</th><th>Pause and context</th><th>Sound</th><th>Consent scope</th><th>Pickup / to do</th></tr></thead><tbody>
-<tr><td>Example: A01 T02 / 00:12:08</td><td>Start with the most recent shipping mistake. Who did you call first?</td><td>Picks up the dispatch note</td><td>Says “I did not call the manager”, pauses 4 seconds, then continues</td><td>Clear speech; drawer noise below</td><td>Publishable; client name must be hidden</td><td>Pick up dispatch-note close-up</td></tr>
+<tr><td>Example: A01 T02 / 00:12:08</td><td>Start with the most recent shipping mistake. Who did you call first?</td><td>Picks up the dispatch note</td><td>Says "I did not call the manager", pauses 4 seconds, then continues</td><td>Clear speech; drawer noise below</td><td>Publishable; client name must be hidden</td><td>Pick up dispatch-note close-up</td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
@@ -114,11 +114,11 @@ source_kind: sourced
 <p>Conditions: a five-minute portrait interview, one founder, one afternoon and two cameras; office daylight plus one fill light; the composite example's ¥3,000–8,000 budget band. The goal is one memorable decision, not a company history.</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th>Step</th><th>Field action</th><th>Observable result</th></tr></thead><tbody>
 <tr><td>1. Find the vague answer</td><td>The first 20 minutes ask for a company introduction; the answers return to promotional language</td><td>No specific time, action or cost appears; stop adding background questions</td></tr>
-<tr><td>2. Rewrite the question</td><td>Ask “What was the last decision you got wrong?” then “What did you do first?”</td><td>The answer names people, a time and a loss instead of adjectives</td></tr>
+<tr><td>2. Rewrite the question</td><td>Ask "What was the last decision you got wrong?" then "What did you do first?"</td><td>The answer names people, a time and a loss instead of adjectives</td></tr>
 <tr><td>3. Assign the cameras</td><td>A holds a medium shot while B covers hands, desk and dispatch note</td><td>Speech and action can be related; B does not chase facial reactions</td></tr>
 <tr><td>4. Log the pause</td><td>Do not cut away during a pause; keep about four seconds and note it in the take log</td><td>The editor can locate which sentence owns the pause instead of pasting it arbitrarily</td></tr>
 <tr><td>5. Move the background</td><td>Put company facts in end cards; keep one decision and its cost in the interview</td><td>The structure becomes focused; unpublished information is removed within the consent scope</td></tr>
-<tr><td>6. Accept</td><td>Ask someone outside the shoot to repeat the person, place, action and turning point</td><td>A concrete scene passes; “they worked hard” means another follow-up is needed</td></tr>
+<tr><td>6. Accept</td><td>Ask someone outside the shoot to repeat the person, place, action and turning point</td><td>A concrete scene passes; "they worked hard" means another follow-up is needed</td></tr>
 </tbody></table></div>
 <p>The trade-off: drop the full founder-story-plus-milestones arc and build around one failure. Music appears only in the first five seconds; the rest relies on voice. If the decision cannot be published, use another approved experience. If camera B fails, state that the film uses one camera plus pickups rather than fabricating simultaneous coverage.</p>
 
@@ -140,7 +140,7 @@ source_kind: sourced
 <tr><td>Two-camera material cannot be matched</td><td>There was no sync mark, or an unnoticed interruption affected B</td><td>Sync before rolling and review during the shoot; use only matchable angles and log gaps for a follow-up</td></tr>
 <tr><td>A single-camera pickup appears simultaneous</td><td>The field log did not separate location coverage from pickups</td><td>Restructure as an action demo, reaction or caption; do not manufacture simultaneity</td></tr>
 <tr><td>Heavy noise reduction makes the voice muffled</td><td>Location noise was too high or the microphone was poorly placed</td><td>Rerecord key lines elsewhere before departure; if impossible, shorten noisy sections and state the limitation</td></tr>
-<tr><td>The guest keeps saying “fine” or “about the same”</td><td>The question is too broad, or the guest does not know what evidence is needed</td><td>Offer one time and object and ask for the first step; change to an agreed topic if detail still fails</td></tr>
+<tr><td>The guest keeps saying "fine" or "about the same"</td><td>The question is too broad, or the guest does not know what evidence is needed</td><td>Offer one time and object and ask for the first step; change to an agreed topic if detail still fails</td></tr>
 <tr><td>The picture looks real but its source is unclear</td><td>AI imagery, screenshots or staged action were mixed into location material</td><td>Remove the false-location passage; label any retained material as illustration, screenshot or staged action and clear its use</td></tr>
 </tbody></table></div>
 

@@ -16,8 +16,8 @@ canonical_path: /en/article/method-crew-conflict/
 status: published
 diagram: /images/diagrams/en/method-crew-conflict.svg
 diagram_alt: Structure diagram for The Crew Is Fighting.
-diagram_caption: 'Watch “Have each side write one line: what I” and “Turn it into
-  tasks and order: who goes”; judge whether the symptom can be restated as one observable
+diagram_caption: 'Watch "Have each side write one line: what I" and "Turn it into
+  tasks and order: who goes"; judge whether the symptom can be restated as one observable
   sentence.'
 difficulty: beginner
 stage: field-note
@@ -34,7 +34,7 @@ source_kind: experience
 <h2>Diagram</h2>
 <figure data-media-id="method-crew-conflict-core">
   <img src="/images/diagrams/en/method-crew-conflict.svg" alt="Structure diagram for The Crew Is Fighting.">
-  <figcaption>Watch “Have each side write one line: what I” and “Turn it into tasks and order: who goes”; judge whether the symptom can be restated as one observable sentence.</figcaption>
+  <figcaption>Watch "Have each side write one line: what I" and "Turn it into tasks and order: who goes"; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -51,7 +51,7 @@ Conclusion:Stop for ten minutes and write who is waiting on whom; do not assign 
 <p>Before rolling, each lead states the most important shot, the most likely failure and who they need. Record actions only, not judgments. In a conflict, repeat the other person's request first, then offer one executable option.</p>
 
 <p><strong>Do not</strong></p>
-<p>Do not call someone out in a group chat, do not pressure with “everyone does it,” and do not continue while a hazard is unresolved. On-set shouting is not a creative style; it is a management failure.</p>
+<p>Do not call someone out in a group chat, do not pressure with "everyone does it," and do not continue while a hazard is unresolved. On-set shouting is not a creative style; it is a management failure.</p>
 
 <p><strong>On-set conflict starts with unclear decision rights</strong></p>
 <p>Most set conflicts are not temperament. They are unclear authority: the director wants a shot, the client wants the product, the DP wants light, the producer wants time, and all four are deciding. A one-page decision chain before the shoot beats mediation after.</p>
@@ -66,30 +66,30 @@ Conclusion:Stop for ten minutes and write who is waiting on whom; do not assign 
 <ol><li>One question goes to one decision-maker. Two approvers means no decision.</li><li>A new client idea goes on a change sheet, not into the shot, unless it is safety or legal.</li><li>When director and DP disagree, shoot both, play back, then decide. Do not argue theory on set.</li></ol>
 <h3>Escalating a conflict</h3>
 <p>Stop for five minutes and write three lines: what happened, what it affects, who decides. Do not blame a person in front of the crew. If client and director are stuck, the producer ranks options by time, budget and safety, then lets the client choose; do not choose for them.</p>
-<p>Ten minutes after wrap, review: which decision was overturned, why, and which rule it becomes. “Poor communication” is not a lesson; “product close-ups are the client's call; the director does not change them on set” is.</p>
+<p>Ten minutes after wrap, review: which decision was overturned, why, and which rule it becomes. "Poor communication" is not a lesson; "product close-ups are the client's call; the director does not change them on set" is.</p>
 
 <p><strong>Boundary</strong></p>
-<p>This page only covers “The Crew Is Fighting”; it does not replace The Shadows Are Dirty, There Is No Time, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
+<p>This page only covers "The Crew Is Fighting"; it does not replace The Shadows Are Dirty, There Is No Time, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
 
 <p><strong>Alternative</strong></p>
-<p>If “Each side wrote “what I am waiting for, where I am stuck.”” is not the main problem, start with “The problem became tasks and an order”; only upgrade after both hold.</p>
+<p>If "Each side wrote "what I am waiting for, where I am stuck."" is not the main problem, start with "The problem became tasks and an order"; only upgrade after both hold.</p>
 
 <p><strong>60-second test</strong></p>
-<p>Run one 60-second test against check 1: Each side wrote “what I am waiting for, where I am stuck.”. If check 2 (The problem became tasks and an order) does not change, do not add gear or budget.</p>
+<p>Run one 60-second test against check 1: Each side wrote "what I am waiting for, where I am stuck.". If check 2 (The problem became tasks and an order) does not change, do not add gear or budget.</p>
 
 ## Conditions
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Stop for ten minutes and write who is waiting on whom | This page only covers “The Crew Is Fighting”; it does not replace The Shadows Are Dirty, There Is No Time, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
-| Field conditions | Field practice: Unclear ownership: two people direct the camera | Do not smooth it over with “we all want the film to be good”; unresolved waiting starts the fight again |
+| Core use | Summary and field note: Stop for ten minutes and write who is waiting on whom | This page only covers "The Crew Is Fighting"; it does not replace The Shadows Are Dirty, There Is No Time, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
+| Field conditions | Field practice: Unclear ownership: two people direct the camera | Do not smooth it over with "we all want the film to be good"; unresolved waiting starts the fight again |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
 
 <p>Stop for ten minutes and write who is waiting on whom. Do not assign blame in front of the crew.</p>
 
-<p>On-set conflict: stop for ten minutes and write the problem as “who is waiting for whom.” Do not judge right and wrong in front of the crew.</p><ol><li>Have each side write one line: what I am waiting for, where I am stuck.</li><li>Turn it into tasks and order: who goes first, who follows, by what time.</li><li>Name one decision maker; everyone else executes. Review after wrap, not in the moment.</li></ol>
+<p>On-set conflict: stop for ten minutes and write the problem as "who is waiting for whom." Do not judge right and wrong in front of the crew.</p><ol><li>Have each side write one line: what I am waiting for, where I am stuck.</li><li>Turn it into tasks and order: who goes first, who follows, by what time.</li><li>Name one decision maker; everyone else executes. Review after wrap, not in the moment.</li></ol>
 
 ## Worked example
 
@@ -97,7 +97,7 @@ Conditions: Stop for ten minutes and write who is waiting on whom
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Unclear ownership: two people direct the camera. Write final authority for each department into the call sheet; keep one decision-maker on set | Each side wrote “what I am waiting for, where I am stuck |
+| 1 | Unclear ownership: two people direct the camera. Write final authority for each department into the call sheet; keep one decision-maker on set | Each side wrote "what I am waiting for, where I am stuck |
 | 2 | Schedule pressure: falling behind turns into blame. Cut shots or change the plan; do not fix a schedule with overtime and temper | The problem became tasks and an order. |
 | 3 | Safety: someone sees a hazard but stays quiet. Safety veto outranks director and producer; anyone can call stop | One decision maker is named and the review happens after wrap |
 
@@ -105,18 +105,18 @@ Conditions: Stop for ten minutes and write who is waiting on whom
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Director and cinematographer talk past each other and the crew waits for a decision until dark | Have each side write one line: what I am waiting for, where I am stuck | Turn it into tasks and order: who goes first, who follows, by what time | Each side wrote “what I am waiting for, where I am stuck |
-| Do not smooth it over with “we all want the film to be good” | Name one decision maker; everyone else executes. | Do not smooth it over with “we all want the film to be good” | The problem became tasks and an order. |
-| Stop for ten minutes and write who is waiting on whom | Before rolling, each lead states the most important shot, the most likely failure and who they need | Do not smooth it over with “we all want the film to be good” | One decision maker is named and the review happens after wrap |
+| Director and cinematographer talk past each other and the crew waits for a decision until dark | Have each side write one line: what I am waiting for, where I am stuck | Turn it into tasks and order: who goes first, who follows, by what time | Each side wrote "what I am waiting for, where I am stuck |
+| Do not smooth it over with "we all want the film to be good" | Name one decision maker; everyone else executes. | Do not smooth it over with "we all want the film to be good" | The problem became tasks and an order. |
+| Stop for ten minutes and write who is waiting on whom | Before rolling, each lead states the most important shot, the most likely failure and who they need | Do not smooth it over with "we all want the film to be good" | One decision maker is named and the review happens after wrap |
 
 ## Failure and fix
 
-<p>Do not smooth it over with “we all want the film to be good”; unresolved waiting starts the fight again.</p>
+<p>Do not smooth it over with "we all want the film to be good"; unresolved waiting starts the fight again.</p>
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not smooth it over with “we all want the film to be good”; unresolved waiting starts the fight again | Both sides argued feelings without writing who they wait for and where they are stuck | Have each write "what I am waiting for, where I am stuck" and turn it into tasks and order |
-| This page only covers “The Crew Is Fighting”; it does not replace The Shadows Are Dirty, There Is No Time, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here | "We all want a good film" was used to smooth it over with no decision maker | Name one decision maker; when views clash, shoot both and decide on playback |
+| Do not smooth it over with "we all want the film to be good"; unresolved waiting starts the fight again | Both sides argued feelings without writing who they wait for and where they are stuck | Have each write "what I am waiting for, where I am stuck" and turn it into tasks and order |
+| This page only covers "The Crew Is Fighting"; it does not replace The Shadows Are Dirty, There Is No Time, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here | "We all want a good film" was used to smooth it over with no decision maker | Name one decision maker; when views clash, shoot both and decide on playback |
 | Arguing who is right instead of writing who waits on whom | Saying "communication broke down" without naming the undecided call | List the day's decisions with one name each and review after wrap |
 
 ## Reusable output
@@ -127,11 +127,11 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Check
 
-<ul><li>Each side wrote “what I am waiting for, where I am stuck.”</li><li>The problem became tasks and an order.</li><li>One decision maker is named and the review happens after wrap.</li></ul>
+<ul><li>Each side wrote "what I am waiting for, where I am stuck."</li><li>The problem became tasks and an order.</li><li>One decision maker is named and the review happens after wrap.</li></ul>
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 6 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for “The Crew Is Fighting”, not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+Experience note:This page draws on 6 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "The Crew Is Fighting", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
 <!-- SOURCES_END -->
 

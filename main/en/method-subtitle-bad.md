@@ -80,8 +80,8 @@ Teaching conditions: a 25 fps sequence starts at 01:00:00:00. Speech begins at 0
 | 1 | 12:00 − 11:20 at 25 frames/s | Five frames, or 0.2 seconds |
 | 2 | Compare opening, middle and ending sync points | All three are five frames early |
 | 3 | Move all revised captions five frames later | Start becomes 01:00:12:00 |
-| 4 | Break “We checked 3 devices on November 28, 2026” | Numbers stay with units and context |
-| 5 | Automatic text turns “Lin Yao” into “Lin Yaw” | Script confirms “Lin Yao” |
+| 4 | Break "We checked 3 devices on November 28, 2026" | Numbers stay with units and context |
+| 5 | Automatic text turns "Lin Yao" into "Lin Yaw" | Script confirms "Lin Yao" |
 | 6 | Target preview shows captions covering a hand | Move captions above the action |
 | 7 | Disable old track and import revision | One effective subtitle layer |
 | 8 | Review actual export in the target player | No drift or double captions |

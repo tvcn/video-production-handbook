@@ -173,11 +173,11 @@ The template includes evidence fields for all 12 items, blockers, fixes and rete
 <!-- SOURCES_START -->
 ## Sources and further reading
 
-- [S02] [WIPO: Copyright FAQ](https://www.wipo.int/en/web/copyright/faq-copyright) — Source-registry access date 2026-11-26. Used to check the background on copyright protection and rights scope in “Check rights first”; specific permission still depends on the contract and applicable law.
+- [S02] [WIPO: Copyright FAQ](https://www.wipo.int/en/web/copyright/faq-copyright) — Source-registry access date 2026-11-26. Used to check the background on copyright protection and rights scope in "Check rights first"; specific permission still depends on the contract and applicable law.
 - [S22] [National People's Congress: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Source-registry access date 2026-11-26. Used to check the legal background on portrait rights, privacy, contracts and location rights; it is not project-specific legal advice.
 - [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Source-registry access date 2026-11-26. Used to check the platform-rules entry point for copyright, misleading content and disclosure; current terms still need review before release.
 - [S15] [TikTok: Community Guidelines](https://www.tiktok.com/community-guidelines/en/) — Source-registry access date 2026-11-26. Supports the warning that generated-content and commercial-disclosure requirements differ by platform; one platform's rules are not universal.
-- [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Source-registry access date 2026-11-27. Used to check loudness and true-peak measurement terminology in “Then check the file”; the client or platform must supply the target value.
+- [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Source-registry access date 2026-11-27. Used to check loudness and true-peak measurement terminology in "Then check the file"; the client or platform must supply the target value.
 - [S29] [YouTube: Upload Encoding Recommendations](https://support.google.com/youtube/answer/1722171) — Source-registry access date 2026-11-26. Used to check picture, frame-rate, bitrate and audio-codec items; it is not a universal specification for every platform.
 - [S28] [Netflix: Partner Help](https://partnerhelp.netflixstudios.com/) — Source-registry access date 2026-11-26. Supports the instruction to verify QC and delivery requirements for the actual destination; Netflix specifications do not directly apply to ordinary online releases.
 <!-- SOURCES_END -->

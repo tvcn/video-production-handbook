@@ -54,7 +54,7 @@ Conclusion:Ask three things: does he know the consequence, can he withdraw, and 
 Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
 
 <p><strong>Ask whether they can carry being seen</strong></p>
-<p>Judge “good for the audience” separately from “safe for the subject.” When they conflict, protect the person first.</p>
+<p>Judge "good for the audience" separately from "safe for the subject." When they conflict, protect the person first.</p>
 
 <p><strong>Use it today</strong></p>
 <p>Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit it inherited.</li><li>Find one condition it no longer needs and say why.</li><li>Write one thing it still cannot do today.</li></ul>
@@ -67,7 +67,7 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Old problem and current use | Use it today: Find one contemporary work and mark one old limit it inherited | Real does not mean pushing the lens into a face. You can refuse to shoot, stop, or delete footage. Documentary power is not bought with harm |
-| Field conditions | Ask three things: do they know the consequences, can they withdraw, and could the film hurt them? If unclear, do not shoot | Do not treat “he agreed” as ethical clearance; he may not know who sees it after release |
+| Field conditions | Ask three things: do they know the consequences, can they withdraw, and could the film hurt them? If unclear, do not shoot | Do not treat "he agreed" as ethical clearance; he may not know who sees it after release |
 | Source boundary | Source block and original links | A secondary account is a lead, not evidence |
 
 <p>Real does not mean pushing the lens into a face. You can refuse to shoot, stop, or delete footage. Documentary power is not bought with harm.</p>
@@ -93,12 +93,12 @@ Conditions: Ask three things: does he know the consequence
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Real does not mean pushing the lens into a face. You can refuse to shoot, stop, or delete footage | Explain in plain language who will see the film after release | State in writing that they can withdraw at any time. | [ ] Release scope and consequences are explained in plain language |
-| Do not treat “he agreed” as ethical clearance; he may not know who sees it after release | Predict possible harm after release; if unclear, do not shoot. | Do not treat “he agreed” as ethical clearance; he may not know who sees it after release | [ ] Withdrawal is written and available at any time |
-| Ask three things: does he know the consequence | Explain in their words, put withdrawal in writing, then name one harm | Do not treat “he agreed” as ethical clearance; he may not know who sees it after release | [ ] At least one potential harm and response are written |
+| Do not treat "he agreed" as ethical clearance; he may not know who sees it after release | Predict possible harm after release; if unclear, do not shoot. | Do not treat "he agreed" as ethical clearance; he may not know who sees it after release | [ ] Withdrawal is written and available at any time |
+| Ask three things: does he know the consequence | Explain in their words, put withdrawal in writing, then name one harm | Do not treat "he agreed" as ethical clearance; he may not know who sees it after release | [ ] At least one potential harm and response are written |
 
 ## Failure and fix
 
-<p>Do not treat “he agreed” as ethical clearance; he may not know who sees it after release.</p>
+<p>Do not treat "he agreed" as ethical clearance; he may not know who sees it after release.</p>
 
 | Symptom | Real cause | Fix |
 |---|---|---|
@@ -124,7 +124,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S18] [CMSI: Dangerous Documentaries](https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Ask whether they can carry being seen” section against documentary risk and ethics handbook, not legal advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S18] [CMSI: Dangerous Documentaries](https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Ask whether they can carry being seen" section against documentary risk and ethics handbook, not legal advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

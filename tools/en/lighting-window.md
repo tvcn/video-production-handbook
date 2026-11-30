@@ -16,8 +16,8 @@ canonical_path: /en/article/lighting-window/
 status: published
 diagram: /images/diagrams/en/lighting-window.svg
 diagram_alt: 'Structure diagram for Window Light Fill: Reflector Placement.'
-diagram_caption: Watch “Place the reflector on the shadow side, one” and “Angle it
-  at 45 degrees.”; judge whether the spec maps to one concrete shooting problem.
+diagram_caption: Watch "Place the reflector on the shadow side, one" and "Angle it
+  at 45 degrees."; judge whether the spec maps to one concrete shooting problem.
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -33,7 +33,7 @@ source_kind: experience
 <h2>Diagram</h2>
 <figure data-media-id="lighting-window-core">
   <img src="/images/diagrams/en/lighting-window.svg" alt="Structure diagram for Window Light Fill: Reflector Placement.">
-  <figcaption>Watch “Place the reflector on the shadow side, one” and “Angle it at 45 degrees.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+  <figcaption>Watch "Place the reflector on the shadow side, one" and "Angle it at 45 degrees."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -82,14 +82,14 @@ Conditions: Place the reflector on the shadow side
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Window light is beautiful and unstable. | Place the reflector on the shadow side, one meter from the face | Angle it at 45 degrees. | The reflector sits on the shadow side, one meter away at about 45 degrees |
-| Do not put the reflector by the window; it brightens the bright side and leaves shadows black | Check that shadows lift without blowing out. | Check 1 is only staged (“The reflector sits on the shadow side, one meter away at about 45 degrees | Shadows lift without highlight clipping. |
+| Do not put the reflector by the window; it brightens the bright side and leaves shadows black | Check that shadows lift without blowing out. | Check 1 is only staged ("The reflector sits on the shadow side, one meter away at about 45 degrees | Shadows lift without highlight clipping. |
 | Place the reflector on the shadow side | The closer the subject, the higher the contrast; to soften, move them back or add diffusion | Do not put the reflector by the window; it brightens the bright side and leaves shadows black | Before-and-after shows more shadow detail. |
 
 ## Failure and fix
 
 <p>Do not put the reflector by the window; it brightens the bright side and leaves shadows black.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The reflector sits on the shadow side, one meter away at about 45 degrees”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Shadows lift without highlight clipping”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not put the reflector by the window; it brightens the bright side and leaves shadows black.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The reflector sits on the shadow side, one meter away at about 45 degrees"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Shadows lift without highlight clipping"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not put the reflector by the window; it brightens the bright side and leaves shadows black.</li></ul>
 
 ## Reusable output
 
@@ -104,19 +104,19 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>The reflector sits on the shadow side, one meter away at about 45 degrees.</li><li>Shadows lift without highlight clipping.</li><li>Before-and-after shows more shadow detail.</li></ul>
 
 
-> Intent split: this page covers the practical details of “Window Light Fill: Reflector Placement”; start with <a href="https://tools.tvcn.org/article/buy-light-kit/">Buying a Light Kit: Soft Before Bright</a> for the cluster-level judgement, then return here.
+> Intent split: this page covers the practical details of "Window Light Fill: Reflector Placement"; start with <a href="https://tools.tvcn.org/article/buy-light-kit/">Buying a Light Kit: Soft Before Bright</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “Place the reflector on the shadow side, one”. Record two numbers: what you need and what the gear actually gives.</p>
+<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Place the reflector on the shadow side, one". Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 3 production reviews under the listed software/camera versions and delivery platform; it covers the operating order for “Window Light Fill: Reflector Placement”, not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.
+Experience note:This page draws on 3 production reviews under the listed software/camera versions and delivery platform; it covers the operating order for "Window Light Fill: Reflector Placement", not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.
 <!-- SOURCES_END -->
 

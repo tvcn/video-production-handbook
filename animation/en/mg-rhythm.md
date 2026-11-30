@@ -16,8 +16,8 @@ canonical_path: /en/article/mg-rhythm/
 status: published
 diagram: /images/diagrams/en/mg-rhythm.svg
 diagram_alt: 'Structure diagram for Motion Rhythm: Music Beats and Frames.'
-diagram_caption: Watch “Put the music waveform on the timeline and” and “Place one
-  keyframe on each accent.”; judge whether the speed split between foreground, midground
+diagram_caption: Watch "Put the music waveform on the timeline and" and "Place one
+  keyframe on each accent."; judge whether the speed split between foreground, midground
   and background reads in one move.
 difficulty: beginner
 stage: field-note
@@ -38,7 +38,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="mg-rhythm-core">
   <img src="/images/diagrams/en/mg-rhythm.svg" alt="Structure diagram for Motion Rhythm: Music Beats and Frames.">
-  <figcaption>Watch “Put the music waveform on the timeline and” and “Place one keyframe on each accent.”; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
+  <figcaption>Watch "Put the music waveform on the timeline and" and "Place one keyframe on each accent."; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -52,7 +52,7 @@ Conclusion:Land music hits on frames before easing. Miss the hit and smoothness 
 <p>Test at two, four and six seconds; if everything enters on one beat, it looks like an explosion.</p>
 
 <p><strong>Motion rhythm: map the music, then choose what moves</strong></p>
-<p>MG is not “every beat moves.” Split the track into 4–8 bars, mark accents and pauses, then choose one element. If everything moves, nothing reads.</p>
+<p>MG is not "every beat moves." Split the track into 4–8 bars, mark accents and pauses, then choose one element. If everything moves, nothing reads.</p>
 <ol><li>One subject on the accent; weak beats use position or opacity, not scale.</li><li>Leave 4–6 frames of stillness after each move. More than two seconds of constant motion tires the eye.</li><li>Match transitions by shape or position, not a plugin. The plugin steals the message.</li></ol>
 <p>Acceptance: watch with sound off; the rhythm should still read. Turn sound on; motion should not fight the lyrics. Both must pass.</p>
 
@@ -87,14 +87,14 @@ Conditions: Land music hits on frames before easing.
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Faster is not better. | Put the music waveform on the timeline and mark eight downbeats | Place one keyframe on each accent. | Eight accents are marked on the timeline with matching keyframes. |
-| Do not animate first and add music later; misaligned hits make even smooth easing messy | Then adjust easing; do not animate first and hunt for music later | Check 1 is only staged (“Eight accents are marked on the timeline with matching keyframes | Animation changes land on the accents instead of music chasing picture |
+| Do not animate first and add music later; misaligned hits make even smooth easing messy | Then adjust easing; do not animate first and hunt for music later | Check 1 is only staged ("Eight accents are marked on the timeline with matching keyframes | Animation changes land on the accents instead of music chasing picture |
 | Land music hits on frames before easing. | Test at two, four and six seconds; if everything enters on one beat, it looks like an explosion | Do not animate first and add music later; misaligned hits make even smooth easing messy | Muted playback still holds rhythm without relying on music. |
 
 ## Failure and fix
 
 <p>Do not animate first and add music later; misaligned hits make even smooth easing messy.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Eight accents are marked on the timeline with matching keyframes”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Animation changes land on the accents instead of music chasing picture”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not animate first and add music later; misaligned hits make even smooth easing messy.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Eight accents are marked on the timeline with matching keyframes"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Animation changes land on the accents instead of music chasing picture"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not animate first and add music later; misaligned hits make even smooth easing messy.</li></ul>
 
 ## Reusable output
 
@@ -110,12 +110,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “Place one keyframe on each accent.”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
+<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only "Place one keyframe on each accent.", and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Rhythm comes from grouping, not constant motion” section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Rhythm comes from grouping, not constant motion" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

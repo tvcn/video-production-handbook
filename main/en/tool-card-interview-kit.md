@@ -113,12 +113,12 @@ The template has a three-tier condition sheet, an A/B variable log, item-by-item
 
 ## Boundaries
 
-- This page only covers “Interview Two-Camera Kit”; it does not replace One-Light Kit, Live Streaming Kit, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.
+- This page only covers "Interview Two-Camera Kit"; it does not replace One-Light Kit, Live Streaming Kit, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.
 - This is a TVCN composite exercise with no named client, measurement sample or success rate. Every result is a judgement criterion, not measured data.
 - Equipment versions, platform rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 5 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for “Interview Two-Camera Kit”, not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+Experience note:This page draws on 5 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "Interview Two-Camera Kit", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
 <!-- SOURCES_END -->

@@ -16,8 +16,8 @@ canonical_path: /en/article/hdr/
 status: published
 diagram: /images/diagrams/en/hdr.svg
 diagram_alt: 'Structure diagram for HDR: You Need HDR on Set and in.'
-diagram_caption: Watch “Confirm the monitor supports HDR and the footage” and “Make
-  a separate pass for HDR10 or HLG”; judge whether removing one shot makes the scene
+diagram_caption: Watch "Confirm the monitor supports HDR and the footage" and "Make
+  a separate pass for HDR10 or HLG"; judge whether removing one shot makes the scene
   faster rather than muddier.
 difficulty: beginner
 stage: field-note
@@ -39,7 +39,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="hdr-core">
   <img src="/images/diagrams/en/hdr.svg" alt="Structure diagram for HDR: You Need HDR on Set and in.">
-  <figcaption>Watch “Confirm the monitor supports HDR and the footage” and “Make a separate pass for HDR10 or HLG”; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
+  <figcaption>Watch "Confirm the monitor supports HDR and the footage" and "Make a separate pass for HDR10 or HLG"; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -54,7 +54,7 @@ Conclusion:HDR is not a brighter SDR; capture, monitoring, and delivery must all
 
 <p><strong>HDR needs a monitor before it needs a delivery spec</strong></p>
 <p>Grading HDR without an HDR monitor is grading blind. Confirm the chain: camera log → HDR monitor → PQ/HLG delivery. If any link is SDR, you are guessing.</p>
-<ol><li>Set monitor luminance to the delivery standard, not the TV's “vivid” mode; keep room light low.</li><li>Grade highlights in PQ first, then make the SDR trim. Do not reverse-engineer HDR from SDR.</li><li>Watch the SDR version on a normal TV before delivery; highlights should not glare and shadows should not crush.</li></ol>
+<ol><li>Set monitor luminance to the delivery standard, not the TV's "vivid" mode; keep room light low.</li><li>Grade highlights in PQ first, then make the SDR trim. Do not reverse-engineer HDR from SDR.</li><li>Watch the SDR version on a normal TV before delivery; highlights should not glare and shadows should not crush.</li></ol>
 <p>Acceptance: both HDR and SDR versions, skin consistent and highlights detailed. If only one works, the conversion is not reversible.</p>
 
 ## Conditions
@@ -62,7 +62,7 @@ Conclusion:HDR is not a brighter SDR; capture, monitoring, and delivery must all
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Core use | Summary and field note: Confirm the monitor supports HDR and the footage is 10-bit Log | HDR is not a look filter. Without an HDR display and correct metadata, the audience may see worse than SDR. Confirm the delivery chain before shooting |
-| Field conditions | Field practice: Set monitor luminance to the delivery standard, not the TV's “vivid” mode | Do not call a lifted SDR image HDR; the highlights are fake and shadows carry no information |
+| Field conditions | Field practice: Set monitor luminance to the delivery standard, not the TV's "vivid" mode | Do not call a lifted SDR image HDR; the highlights are fake and shadows carry no information |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>HDR is not a look filter. Without an HDR display and correct metadata, the audience may see worse than SDR. Confirm the delivery chain before shooting.</p>
@@ -79,7 +79,7 @@ Conditions: HDR is not a brighter SDR;
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Set monitor luminance to the delivery standard, not the TV's “vivid” mode; keep room light low | Footage is 10-bit Log and the monitoring chain truly supports HDR |
+| 1 | Set monitor luminance to the delivery standard, not the TV's "vivid" mode; keep room light low | Footage is 10-bit Log and the monitoring chain truly supports HDR |
 | 2 | Grade highlights in PQ first, then make the SDR trim. Do not reverse-engineer HDR from SDR | The HDR pass is separate, not an SDR lift. |
 | 3 | Watch the SDR version on a normal TV before delivery; highlights should not glare and shadows should not crush | Watch both HDR and SDR versions; each holds its own highlights and shadows |
 
@@ -88,14 +88,14 @@ Conditions: HDR is not a brighter SDR;
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | HDR is not a look filter. | Confirm the monitor supports HDR and the footage is 10-bit Log | Make a separate pass for HDR10 or HLG delivery. | Footage is 10-bit Log and the monitoring chain truly supports HDR |
-| Do not call a lifted SDR image HDR; the highlights are fake and shadows carry no information | Do not lift an SDR version; preserve HDR highlights and shadows | Check 1 is only staged (“Footage is 10-bit Log and the monitoring chain truly supports HDR | The HDR pass is separate, not an SDR lift. |
+| Do not call a lifted SDR image HDR; the highlights are fake and shadows carry no information | Do not lift an SDR version; preserve HDR highlights and shadows | Check 1 is only staged ("Footage is 10-bit Log and the monitoring chain truly supports HDR | The HDR pass is separate, not an SDR lift. |
 | HDR is not a brighter SDR; | Check on the target display before delivery: an HDR master can look gray on a normal screen | Do not call a lifted SDR image HDR; the highlights are fake and shadows carry no information | Watch both HDR and SDR versions; each holds its own highlights and shadows |
 
 ## Failure and fix
 
 <p>Do not call a lifted SDR image HDR; the highlights are fake and shadows carry no information.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Footage is 10-bit Log and the monitoring chain truly supports HDR”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The HDR pass is separate, not an SDR lift”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not call a lifted SDR image HDR; the highlights are fake and shadows carry no information.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Footage is 10-bit Log and the monitoring chain truly supports HDR"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The HDR pass is separate, not an SDR lift"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not call a lifted SDR image HDR; the highlights are fake and shadows carry no information.</li></ul>
 
 ## Reusable output
 
@@ -111,13 +111,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only “Confirm the monitor supports HDR and the footage”. Note one timecode and one difference before keeping it.</p>
+<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "Confirm the monitor supports HDR and the footage". Note one timecode and one difference before keeping it.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S24] [ACESCentral: ACES](https://acescentral.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “HDR protects highlights before brightness” section against ACES color specification, not a grading tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S25] [ITU-R BT.709](https://www.itu.int/rec/R-REC-BT.709/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “HDR needs a monitor before it needs a delivery spec” section against BT.709 HD television parameters, not on-set exposure advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S30] [DaVinci Resolve: Official Documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against official Resolve product/documentation entry, not a third-party tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S24] [ACESCentral: ACES](https://acescentral.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "HDR protects highlights before brightness" section against ACES color specification, not a grading tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S25] [ITU-R BT.709](https://www.itu.int/rec/R-REC-BT.709/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "HDR needs a monitor before it needs a delivery spec" section against BT.709 HD television parameters, not on-set exposure advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S30] [DaVinci Resolve: Official Documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against official Resolve product/documentation entry, not a third-party tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

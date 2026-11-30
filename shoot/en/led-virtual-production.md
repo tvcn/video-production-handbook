@@ -69,13 +69,13 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 <p>Wall color temperature, brightness, and spectrum all hit the actor. Set the wall to the same white as practical light before styling the background. A blue wall makes a blue face; a bright wall becomes the key light. Meter the face, not just the monitor.</p><p>Lock the color pipeline before rolling: camera Log or RAW, engine output, wall calibration LUT, post ACES/Rec.709. Each stage needs a transform; do not put one LUT on everything. Shoot a grey card and a skin reference so post shares an anchor.</p>
 
 <p><strong>Boundary</strong></p>
-<p>This page only covers “LED Virtual Production: Wall, Tracking, Sync, and Color”; it does not replace LED Volume: Track First, Light Second, Focal Length: Decide How Close the Audience Stands, Color: Match First, Style Second. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
+<p>This page only covers "LED Virtual Production: Wall, Tracking, Sync, and Color"; it does not replace LED Volume: Track First, Light Second, Focal Length: Decide How Close the Audience Stands, Color: Match First, Style Second. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
 
 ## Conditions
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Confirm gear, scene and accepta… | This page only covers “LED Virtual Production: Wall, Tracking, Sync, and Color”; it does not replace LED Volume: Track First, Light Second, Focal Length: Decide How Close the Audience Stands, Color: Match First, Style Second. When the problem belongs to one of those pages, use that page instead of adding more parameters here. |
+| Core use | Summary and field note: Confirm gear, scene and accepta… | This page only covers "LED Virtual Production: Wall, Tracking, Sync, and Color"; it does not replace LED Volume: Track First, Light Second, Focal Length: Decide How Close the Audience Stands, Color: Match First, Style Second. When the problem belongs to one of those pages, use that page instead of adding more parameters here. |
 | Field conditions | Field practice: The background the actor must see is worth a wall | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
@@ -113,7 +113,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Color: the wall is a light, not a monitor” section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “First decision: wall or green screen” section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Color: the wall is a light, not a monitor" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "First decision: wall or green screen" section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

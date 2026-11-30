@@ -49,7 +49,7 @@ source_kind: sourced
 
 ## Task and answer
 
-The task is not to stamp a whole video “true” or “false.” It is to establish how far each specific claim can be proved. Save traceable material, then assess **provenance, evidence, emotional framing and the repost chain** separately. Use a claim when evidence is sufficient; otherwise narrow it, disclose the gap or pause sharing. An original file proves the file and its path, not the event described by its captions. Ten accounts copying one report still form one evidence chain.
+The task is not to stamp a whole video "true" or "false." It is to establish how far each specific claim can be proved. Save traceable material, then assess **provenance, evidence, emotional framing and the repost chain** separately. Use a claim when evidence is sufficient; otherwise narrow it, disclose the gap or pause sharing. An original file proves the file and its path, not the event described by its captions. Ten accounts copying one report still form one evidence chain.
 
 ## When to use it
 
@@ -60,28 +60,28 @@ The task is not to stamp a whole video “true” or “false.” It is to estab
 | Publication time and time zone | Visible page time, metadata, platform explanation | Treating repost time as recording time |
 | Account identity and interests | Account history, reciprocal institutional link, public funding information | Relying on a badge, avatar or follower count |
 | Independent corroboration | First-hand records, archives and field material acquired through different routes | Counting accounts that cite the same report as independent |
-| Visual and audio clues | Signs, buildings, weather, original sound, captions and music cues | Concluding from a similar street or “it sounds like” |
+| Visual and audio clues | Signs, buildings, weather, original sound, captions and music cues | Concluding from a similar street or "it sounds like" |
 | Repost chain and earliest visible version | Saved repost pages, account IDs, times and quotation links | Using reach as a substitute for evidential strength |
 | Use risk and privacy | Visible personal data, publication purpose, editorial standard | Exposing sensitive identities during verification |
 
-Use it for news, documentary, teaching, archives and everyday sharing. First distinguish “what a source says” from “what the evidence proves.” Crime allegations, medical claims, safety risks and legal disputes need a higher threshold and editorial or professional review.
+Use it for news, documentary, teaching, archives and everyday sharing. First distinguish "what a source says" from "what the evidence proves." Crime allegations, medical claims, safety risks and legal disputes need a higher threshold and editorial or professional review.
 
 ## How to do it
 
-1. **Freeze the proposition:** write the key assertion with a person, place, time and action. Turn “this is frightening” into a checkable factual sentence.
+1. **Freeze the proposition:** write the key assertion with a person, place, time and action. Turn "this is frightening" into a checkable factual sentence.
 2. **Save the discovery context:** record the full link, title, account name and ID, visible publication time, time zone and discovery time. Keep the original file and context screenshots.
 3. **Separate three times:** page publication, upload and the event time claimed by the image. Mark mismatches as conflicts before interpreting the event.
 4. **Trace provenance:** inspect earlier account posts, repost notes, watermarks, crops and resolution. Reverse-search caption-free frames, signs and exact phrases; save the search path.
 5. **Test evidence independence:** for each source, record how it was acquired, what it proves and what it cannot prove. Merge accounts that cite the same upstream material.
 6. **Map emotional framing:** timestamp music entrances, pauses, close-ups, emphatic captions and cuts. Explain how they invite fear, anger or sympathy without treating the feeling as fact.
-7. **Check the repost chain:** work backward from the current version to the earliest visible one, comparing duration, captions, crop and title. If no first post is found, record “unconfirmed”; a failed search does not prove nonexistence.
+7. **Check the repost chain:** work backward from the current version to the earliest visible one, comparing duration, captions, crop and title. If no first post is found, record "unconfirmed"; a failed search does not prove nonexistence.
 8. **Grade and review:** rate provenance, event, image and context separately as confirmed, partly confirmed, unconfirmed or refuted. Write the use/disclosure wording and obtain a second review.
 
 This order prevents reach from masquerading as evidence and emotion from deciding for the evidence. It ends with a repeatable, limited conclusion.
 
 ## Worked example
 
-This is a fictional TVCN teaching case, not a real person, institution or event. Conditions: a 42-second vertical video claims “severe flooding on Qinghe Road on 20 November 2026.” Tense music enters at 00:09 and the title says “the whole city is submerged.” Twelve reposts are visible and the earliest page is deleted.
+This is a fictional TVCN teaching case, not a real person, institution or event. Conditions: a 42-second vertical video claims "severe flooding on Qinghe Road on 20 November 2026." Tense music enters at 00:09 and the title says "the whole city is submerged." Twelve reposts are visible and the earliest page is deleted.
 
 | Step | Check or action | Result |
 |---|---|---|
@@ -89,10 +89,10 @@ This is a fictional TVCN teaching case, not a real person, institution or event.
 | 2 | Split the claim | Place, date, severity and affected area become four assertions |
 | 3 | Reverse-search caption-free frames and partial road signs | Only repost sites found; no first post or original file |
 | 4 | Check institutional archives and independent field records | A roadwork notice concerns another street; no matching time-and-place record |
-| 5 | Map emotional framing | Music at 00:09, a close-up at 00:17 and “whole city” at 00:33 amplify threat |
+| 5 | Map emotional framing | Music at 00:09, a close-up at 00:17 and "whole city" at 00:33 amplify threat |
 | 6 | Decide on use | Pause factual sharing; describe only a widely reposted video whose provenance, place and time are unconfirmed |
 
-Decision: do not adopt “the whole city is submerged.” In a program about spread, the clip may be used with an advance disclosure: “The original uploader, location and recording date are unconfirmed; repost counts do not prove the event.” A later first-hand record must still be checked item by item before restoring the title.
+Decision: do not adopt "the whole city is submerged." In a program about spread, the clip may be used with an advance disclosure: "The original uploader, location and recording date are unconfirmed; repost counts do not prove the event." A later first-hand record must still be checked item by item before restoring the title.
 
 ## Decision table
 
@@ -103,7 +103,7 @@ Decision: do not adopt “the whole city is submerged.” In a program about spr
 | First post missing but landmark visible | Narrow the place with the landmark | Keep the claim unconfirmed | Compare official address and historical images |
 | Music or captions amplify emotion | Rewatch muted and caption-free | Log the framing | Compare descriptions with and without sound |
 | Key dates conflict | Pause factual use | Discuss the conflict itself | Save both dates and their sources side by side |
-| Repost chain contains only copies | Say “a repost was found” | Disclose no common first post found | Record quotation and crop relationships page by page |
+| Repost chain contains only copies | Say "a repost was found" | Disclose no common first post found | Record quotation and crop relationships page by page |
 | Allegation concerns crime or personal harm | Obtain editorial review | Raise the evidence threshold | Second reviewer signs the evidence list |
 
 ## Failures and fixes
@@ -116,7 +116,7 @@ Decision: do not adopt “the whole city is submerged.” In a program about spr
 | It still feels true when muted | Captions and cuts also frame the event | Remove captions and music; rewatch by cut point |
 | Reverse search returns nothing | Query is broad or image heavily cropped | Try partial place names, signs, different frames and account history |
 | A published piece lacks context | Permitted statement was not written first | Add source limits, a correction record and disclosure location |
-| Notes say only “circulating online” | Acquisition route and gap were not recorded | Enter link, time, supported fact and unsupported extension |
+| Notes say only "circulating online" | Acquisition route and gap were not recorded | Enter link, time, supported fact and unsupported extension |
 
 ## Acceptance checklist
 
@@ -143,7 +143,7 @@ Download and duplicate the [media-literacy check record](../../../assets/templat
 <!-- SOURCES_START -->
 ## Sources and further reading
 
-- [S01] [UNESCO: Media and Information Literacy](https://www.unesco.org/mil4teachers/en/module1) — Accessed 2026-11-28. Used to check the literacy framework in “When to use it” and “How to do it” that separates sources, information and critical questions. It does not verify any video, account or event here and does not prescribe this fixed eight-step workflow.
+- [S01] [UNESCO: Media and Information Literacy](https://www.unesco.org/mil4teachers/en/module1) — Accessed 2026-11-28. Used to check the literacy framework in "When to use it" and "How to do it" that separates sources, information and critical questions. It does not verify any video, account or event here and does not prescribe this fixed eight-step workflow.
 - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — A 2026-11-28 retrieval attempt failed; the 2026-11-26 registry entry is retained and no same-day review is claimed. Used to check the emphasis on accuracy, context and editorial review in steps 6–8. It does not supply the emotional-timestamp method here or replace any platform's community rules.
 - [S17] [Reuters: Trust Principles](https://reutersagency.com/about/our-trust-principles/) — Accessed 2026-11-28. Used to check the independence, accuracy and freedom-from-bias principles behind the decision table and checklist. It cannot authenticate a source or guarantee complete facts after this process.
 <!-- SOURCES_END -->

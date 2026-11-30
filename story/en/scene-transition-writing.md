@@ -17,8 +17,8 @@ status: published
 diagram: /images/diagrams/en/scene-transition-writing.svg
 diagram_alt: 'Structure diagram for Scene Transitions: Carry an Action Across the
   Cut.'
-diagram_caption: 'Watch “Find a shared action: door closes in one” and “Or a shared
-  object: cup picked up, then”; judge whether the want can be said with one visible
+diagram_caption: 'Watch "Find a shared action: door closes in one" and "Or a shared
+  object: cup picked up, then"; judge whether the want can be said with one visible
   action.'
 difficulty: beginner
 stage: field-note
@@ -34,12 +34,12 @@ sources:
 - S42
 - S42
 ---
-<p>A scene change is not “then he went to the office.” Write what the last action left behind: he slams the door and it is still ringing; she sets down a cup and someone else holds it. Consequence connects the spaces.</p>
+<p>A scene change is not "then he went to the office." Write what the last action left behind: he slams the door and it is still ringing; she sets down a cup and someone else holds it. Consequence connects the spaces.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="scene-transition-writing-core">
   <img src="/images/diagrams/en/scene-transition-writing.svg" alt="Structure diagram for Scene Transitions: Carry an Action Across the Cut.">
-  <figcaption>Watch “Find a shared action: door closes in one” and “Or a shared object: cup picked up, then”; judge whether the want can be said with one visible action.</figcaption>
+  <figcaption>Watch "Find a shared action: door closes in one" and "Or a shared object: cup picked up, then"; judge whether the want can be said with one visible action.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -49,24 +49,24 @@ Task:End each scene on an unfinished action and catch it at the next opening
 
 Conclusion:Carry an action, a sound, or an object across the cut instead of using a title card to explain time.
 
-<p><strong>Write the consequence of an action, not “then”</strong></p>
+<p><strong>Write the consequence of an action, not "then"</strong></p>
 <p>End each scene on an unfinished action and catch it at the next opening; the audience fills in time.</p>
 
 ## Conditions
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Find a shared action between scenes: close a door, then open one | A transition is not a title card. “Three days later” is weaker than stubble, light or wardrobe; titles are the last resort |
+| Core use | Summary and field note: Find a shared action between scenes: close a door, then open one | A transition is not a title card. "Three days later" is weaker than stubble, light or wardrobe; titles are the last resort |
 | Field conditions | Field practice: Find a shared action: door closes in one scene, opens in the next | Do not use a title card for time; if an action can bridge it, do not write it |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
-<p>A transition is not a title card. “Three days later” is weaker than stubble, light or wardrobe; titles are the last resort.</p>
+<p>A transition is not a title card. "Three days later" is weaker than stubble, light or wardrobe; titles are the last resort.</p>
 
 ## Do this
 
 <p>Find a shared action between scenes: close a door, then open one; pick up a cup, then put it down. Let action carry the time jump.</p>
 
-<p>Connect scenes with action, sound, or an object, not a title card saying “three days later.”</p><ol><li>Find a shared action: door closes in one scene, opens in the next.</li><li>Or a shared object: cup picked up, then set down.</li><li>Use sound arriving early or late to bridge the spaces without a card.</li></ol>
+<p>Connect scenes with action, sound, or an object, not a title card saying "three days later."</p><ol><li>Find a shared action: door closes in one scene, opens in the next.</li><li>Or a shared object: cup picked up, then set down.</li><li>Use sound arriving early or late to bridge the spaces without a card.</li></ol>
 
 ## Worked example
 
@@ -83,14 +83,14 @@ Conditions: Carry an action
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | A transition is not a title card. | Find a shared action: door closes in one scene, opens in the next | Or a shared object: cup picked up, then set down. | Adjacent scenes share at least one action, object, or sound. |
-| Do not use a title card for time; if an action can bridge it, do not write it | Use sound arriving early or late to bridge the spaces without a card | Check 1 is only staged (“Adjacent scenes share at least one action, object, or sound | The time jump reads without a title card. |
+| Do not use a title card for time; if an action can bridge it, do not write it | Use sound arriving early or late to bridge the spaces without a card | Check 1 is only staged ("Adjacent scenes share at least one action, object, or sound | The time jump reads without a title card. |
 | Carry an action | End each scene on an unfinished action and catch it at the next opening | Do not use a title card for time; if an action can bridge it, do not write it | Remove the card and the audience can still say how much time passed or where they are |
 
 ## Failure and fix
 
 <p>Do not use a title card for time; if an action can bridge it, do not write it.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Adjacent scenes share at least one action, object, or sound”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The time jump reads without a title card”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use a title card for time; if an action can bridge it, do not write it.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Adjacent scenes share at least one action, object, or sound"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The time jump reads without a title card"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use a title card for time; if an action can bridge it, do not write it.</li></ul>
 
 ## Reusable output
 
@@ -106,12 +106,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Write one 30-second scene with only “Find a shared action: door closes in one” and “Or a shared object: cup picked up, then”. Cut every explanation and ask one person to retell what the character wants.</p>
+<p><strong>10-minute exercise:</strong> Write one 30-second scene with only "Find a shared action: door closes in one" and "Or a shared object: cup picked up, then". Cut every explanation and ask one person to retell what the character wants.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Write the consequence of an action, not “then”” section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Write the consequence of an action, not "then"" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

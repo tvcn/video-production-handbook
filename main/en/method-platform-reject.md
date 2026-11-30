@@ -61,10 +61,10 @@ Use it when a specific notice exists before or after publication. Account suspen
 ## How to do it
 
 1. **Build an evidence pack.** Save the full notice and screenshots; record notice time, account, region, content ID, rejected version, file properties and submission time.
-2. **Extract each sentence.** Create one record per reason; write “not stated” for missing causes rather than inventing certainty.
+2. **Extract each sentence.** Create one record per reason; write "not stated" for missing causes rather than inventing certainty.
 3. **Check technical delivery first.** Test full decoding, ratio, duration, bitrate, audio tracks and dimensions against the current publishing page.
 4. **Audit rights materials.** List music, fonts, images, templates, people and locations with scope, validity, territory and commercial use.
-5. **Compare community rules.** Save the applicable term title, version or access date; locate the issue by timecode, caption or sound instead of writing only “sensitive”.
+5. **Compare community rules.** Save the applicable term title, version or access date; locate the issue by timecode, caption or sound instead of writing only "sensitive".
 6. **Review the content.** Watch full context and distinguish factual statements, staged action and advertising claims; remove unsupported absolutes.
 7. **Choose the smallest correction.** Re-export technical failures, supply missing rights evidence and revise specific content passages. Log corrections and appeals separately.
 8. **Submit and retain the result.** Assign a new version, include a change note and evidence index, save submission time and the new notice; record unknown outcomes as pending.
@@ -73,7 +73,7 @@ Saving first prevents evidence loss. Separate categories prevent a re-export bei
 
 ## Worked example
 
-Teaching conditions: a 60-second product film is rejected with: “File cannot play; music licence needs verification; frame at 18 seconds may violate rules; some efficacy claims lack support.” The platform and outcome are fictional.
+Teaching conditions: a 60-second product film is rejected with: "File cannot play; music licence needs verification; frame at 18 seconds may violate rules; some efficacy claims lack support." The platform and outcome are fictional.
 
 | Step | Calculation or action | Result |
 |---|---|---|
@@ -82,11 +82,11 @@ Teaching conditions: a 60-second product film is rejected with: “File cannot p
 | 3 | Inspection finds an audio codec the current uploader does not accept | Technical issue points to the audio track |
 | 4 | Music licence covers personal non-commercial use only | Copyright issue lacks commercial rights |
 | 5 | Frame at 18 seconds is staged but remains a stated risk | Community-rule issue retains appeal context |
-| 6 | “100% effective” has no test report | Content issue removes the absolute promise |
+| 6 | "100% effective" has no test report | Content issue removes the absolute promise |
 | 7 | Export accepted audio, replace music, explain context and revise wording | V2 and change log |
 | 8 | Save V2 submission receipt | Pending review, not assumed approval |
 
-If the notice only says “violates rules”, do not decide that music or imagery caused it; ask whether the official appeal channel can provide more detail.
+If the notice only says "violates rules", do not decide that music or imagery caused it; ask whether the official appeal channel can provide more detail.
 
 ## Decision table
 
@@ -107,7 +107,7 @@ If the notice only says “violates rules”, do not decide that music or imager
 | Re-export is rejected again | The issue is rights or content | Return to all four categories |
 | A licence still raises questions | User, territory, term or purpose does not match | Explain scope against the licence |
 | A fix creates another issue | Several variables changed together | Keep a log and split versions |
-| Appeal says only “I think this is compliant” | No term, timecode or evidence is attached | Add original notice, location and proof |
+| Appeal says only "I think this is compliant" | No term, timecode or evidence is attached | Add original notice, location and proof |
 | Repeated uploads change nothing | The same version is resubmitted | Stop repeating and appeal officially |
 
 ## Acceptance checklist

@@ -48,7 +48,7 @@ A cut works first because the incoming shot tells the viewer something the outgo
 | Input or condition | Where to confirm it | Common mistake or limit |
 |---|---|---|
 | Reference picture plays continuously | Sequence version, duration and cut list | Comparing two still frames without their context |
-| Incoming shot has a clear information job | One sentence: “The viewer now knows…” | Changing shots only because they look nicer |
+| Incoming shot has a clear information job | One sentence: "The viewer now knows…" | Changing shots only because they look nicer |
 | Action has readable direction and speed | Play the full move; mark acceleration, pause and contact | Cutting every move at its midpoint |
 | Gaze target and reaction are readable | Eyes, head direction and reverse-shot composition | Treating screen left/right as the only spatial evidence |
 | Continuous sound is available | Source handles, shared room tone and bridge range | Trimming a word ending or breath to fit the sound |
@@ -76,14 +76,14 @@ Conditions: fictional sequence, 12 seconds, 24 fps non-drop, starting at 00:00:0
 
 | Step | Calculation or action | Result |
 |---|---|---|
-| 1 | 12 seconds × 24 fps = 288 frames; list three candidates: A notices the door, B crosses it, B speaks | New information arrives as “someone comes,” “enters the space,” then “intention” |
+| 1 | 12 seconds × 24 fps = 288 frames; list three candidates: A notices the door, B crosses it, B speaks | New information arrives as "someone comes," "enters the space," then "intention" |
 | 2 | Original cut is frame 168: 168 ÷ 24 = 7.00 seconds; the discovery has not arrived | Do not keep it merely because the action is near its midpoint |
 | 3 | Information candidate is frame 156: 156 ÷ 24 = 6.50 seconds; A's eyes have just started turning | Reveals awareness without giving away B's full reaction |
 | 4 | Compare action candidates at frames 156, 162 and 168; at 162 B has crossed without repeating a step | Frame 162 becomes the action candidate; check speed through the seam |
 | 5 | Confirm gaze target, entry direction and character positions together, not screen direction alone | Eye line supports the information handoff with no spatial contradiction |
-| 6 | Bring B's “It's me” in 8 frames early: 8 ÷ 24 ≈ 0.33 seconds; retain the natural inhale | J-cut candidate preserves the whole line without a music cover |
+| 6 | Bring B's "It's me" in 8 frames early: 8 ÷ 24 ≈ 0.33 seconds; retain the natural inhale | J-cut candidate preserves the whole line without a music cover |
 | 7 | Play frames 138–186: 48 frames = 2.00 seconds; compare muted and audio-only versions | Choose awareness first, then the complete line, with no repeated action |
-| 8 | Record picture cut at 156, sound in at 148 and the reason; return to baseline and replay | Create a reviewable cut card rather than “it feels smooth” |
+| 8 | Record picture cut at 156, sound in at 148 and the reason; return to baseline and replay | Create a reviewable cut card rather than "it feels smooth" |
 
 The final choice cuts picture at frame 156 and starts sound at frame 148: it establishes that someone has arrived before action and eye line complete the handoff. If the early line reveals the key result, remove the J-cut. If the threshold action cannot continue, hold A's reaction and find another usable shot of B.
 
@@ -131,13 +131,13 @@ Download the cut-point decision record. Copy one row per seam to capture the inf
 > Intent split: this page handles how an individual cut hands off information, action, eye line and sound. Start with <a href="https://post.tvcn.org/en/article/fine-cut/">Fine Cut: Remove the Rough Edges</a> for the cluster-level judgement, then return here for the specific seam.
 
 <!-- INTENT_SCOPE -->
-<section><h2>Intent boundary</h2><p>This page only covers “Cut Points: Hand Off Information, Action, Eye Line and Sound.” Overall structure and fine-cut pace belong to fine-cut; sound layering and sound-bridge production belong to sound and sound-bridge.</p></section>
+<section><h2>Intent boundary</h2><p>This page only covers "Cut Points: Hand Off Information, Action, Eye Line and Sound." Overall structure and fine-cut pace belong to fine-cut; sound layering and sound-bridge production belong to sound and sound-bridge.</p></section>
 
 ## Limits
 
 - This page covers shot-to-shot handoffs and cut selection, not rough-cut structure, performance selection, action coverage or mixing.
 - The 12 seconds, 24 fps, 8-frame bridge and two-second playback windows are teaching assumptions, not universal standards for delivery pace or platform.
-- “Mid-action is safer” and “reverse screen direction” are candidate tests only; abandon them when information or spatial continuity suffers.
+- "Mid-action is safer" and "reverse screen direction" are candidate tests only; abandon them when information or spatial continuity suffers.
 - The example is a fictional timeline calculation with no audience, device or software testing; accept against the reference picture, sound and target delivery version.
 
 <!-- SOURCES_START -->

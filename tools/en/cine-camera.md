@@ -16,7 +16,7 @@ canonical_path: /en/article/cine-camera/
 status: published
 diagram: /images/diagrams/en/cine-camera.svg
 diagram_alt: 'Structure diagram for Cine Camera: Sensor, Mount, Codec.'
-diagram_caption: 'Watch “record five minutes of 4K 60p on your own lens and card” and “feel the mount heat, then check rolling shutter and shadow noise”; judge whether this camera can carry your project.'
+diagram_caption: 'Watch "record five minutes of 4K 60p on your own lens and card" and "feel the mount heat, then check rolling shutter and shadow noise"; judge whether this camera can carry your project.'
 difficulty: beginner
 stage: deep-guide
 depth: deep
@@ -29,12 +29,12 @@ review_due: '2027-05-29'
 related: [tools.capability.cloud-render, tools.capability.cob-light, shoot.camera.composition]
 source_kind: experience
 ---
-<p>With a limited budget, a crew under three, or the need for one light camera, a cinema camera is not required; a mirrorless with external recording may fit better. Do not substitute camera class for story. This page splits “can this camera do the job” into three repeatable self-tests instead of a spec-sheet contest.</p>
+<p>With a limited budget, a crew under three, or the need for one light camera, a cinema camera is not required; a mirrorless with external recording may fit better. Do not substitute camera class for story. This page splits "can this camera do the job" into three repeatable self-tests instead of a spec-sheet contest.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="cine-camera-core">
   <img src="/images/diagrams/en/cine-camera.svg" alt="Structure diagram for Cine Camera: Sensor, Mount, Codec.">
-  <figcaption>Watch “record five minutes of 4K 60p on your own lens and card” and “feel the mount heat, then check rolling shutter and shadow noise”; judge whether this camera can carry your project.</figcaption>
+  <figcaption>Watch "record five minutes of 4K 60p on your own lens and card" and "feel the mount heat, then check rolling shutter and shadow noise"; judge whether this camera can carry your project.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
@@ -43,7 +43,7 @@ source_kind: experience
 
 Task: record five minutes without stopping on your own lens and card, feel the mount once, then play back for rolling shutter and shadow noise. Only discuss rental price after all three pass.
 
-Conclusion: a cinema camera is about sensor format, mount ecosystem and recording format first — the badge and body do not decide whether it shoots your project. The order is “prove it records continuously, does not overheat into an unusable mount, and gives usable footage — then ask whether it is a cinema camera.” Fail any one item and stop there; do not cover it with “higher class” or a demo reel.
+Conclusion: a cinema camera is about sensor format, mount ecosystem and recording format first — the badge and body do not decide whether it shoots your project. The order is "prove it records continuously, does not overheat into an unusable mount, and gives usable footage — then ask whether it is a cinema camera." Fail any one item and stop there; do not cover it with "higher class" or a demo reel.
 
 ## Conditions
 
@@ -51,7 +51,7 @@ Conclusion: a cinema camera is about sensor format, mount ecosystem and recordin
 |---|---|---|
 | Your own lens, card and recording format | The PL/EF lenses you own or can rent, a card you can buy, target 4K 60p | A showroom demo reel and vendor specs cannot prove continuous recording or overheating |
 | Mount temperature and lens-change feel | Feel the mount after five minutes versus at power-on | A cold two-minute test proves nothing; too hot to change a lens is a real on-set fault |
-| Tolerance for rolling shutter and shadow noise | A fast pan across straight lines, and shadows lifted in playback | “It looks cinematic” is not a test of your own footage |
+| Tolerance for rolling shutter and shadow noise | A fast pan across straight lines, and shadows lifted in playback | "It looks cinematic" is not a test of your own footage |
 | Source boundary | Experience note at the end | No pricing, mount/firmware compatibility or unit-level QC here |
 
 ## Do this
@@ -92,7 +92,7 @@ Final decision: pass all three and the camera enters the rental shortlist; an ov
 | Recording stops halfway although the spec sheet supports the format | The card's sustained write cannot keep up; peak speed is not sustainable speed | Use a card with a sufficient sustained write rate and re-record five minutes |
 | Fine when cold, drops frames once hot | Cooling cannot sustain continuous recording; a short trial never exposed it | Re-test at the project's real take length and log the mount temperature |
 | The demo reel looks great but your own shadows are noisy | Reels are graded and cherry-picked; they say nothing about your exposure and format | Lift your own shadows two stops and judge whether the noise is usable |
-| You rented a cinema camera but spend the shoot moving a rig and waiting on power | The need for one light camera was buried under “professional class” | Use a mirrorless with external recording for this shoot and count mobility as a cost |
+| You rented a cinema camera but spend the shoot moving a rig and waiting on power | The need for one light camera was buried under "professional class" | Use a mirrorless with external recording for this shoot and count mobility as a cost |
 
 ## Why test continuous recording before talking about the sensor
 
@@ -123,12 +123,12 @@ The template has a condition sheet, a log for the three tests, failure attributi
 - Continuous recording, mount heat, rolling shutter and shadow noise are four independent judgements; each has its own test here and one conclusion is not transferred to another.
 - Gear, format and crew habits shift the thresholds; acceptance is always on the target project's playback and delivery standard.
 
-> Intent split: this page covers the practical details of “Cine Camera: Sensor, Mount, Codec”; start with <a href="https://tools.tvcn.org/article/buy-camera-budget/">Buying a Camera: Budget Before Body</a> for the cluster-level judgement, then return here.
+> Intent split: this page covers the practical details of "Cine Camera: Sensor, Mount, Codec"; start with <a href="https://tools.tvcn.org/article/buy-camera-budget/">Buying a Camera: Budget Before Body</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note: this page draws on anonymous composite gear trials and on-set playbacks under the listed lens, card and one continuous 4K 60p recording; it covers the selection and use limits of “Cine Camera: Sensor, Mount, Codec”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Durations and formats are example criteria, not measurements.
+Experience note: this page draws on anonymous composite gear trials and on-set playbacks under the listed lens, card and one continuous 4K 60p recording; it covers the selection and use limits of "Cine Camera: Sensor, Mount, Codec", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Durations and formats are example criteria, not measurements.
 <!-- SOURCES_END -->

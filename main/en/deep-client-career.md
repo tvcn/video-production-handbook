@@ -53,8 +53,8 @@ Conclusion: set the input with The client profile names industry, budget range, 
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Input for Career & Clients | Single page, material list and on-site record | Do not mass-message “I make videos”; a specific plan beats a self… |
-| Intermediate result of How to Get the First Client | Single page, sample or project file | Do not say “let me win it first”; the low price becomes the new s… |
+| Input for Career & Clients | Single page, material list and on-site record | Do not mass-message "I make videos"; a specific plan beats a self… |
+| Intermediate result of How to Get the First Client | Single page, sample or project file | Do not say "let me win it first"; the low price becomes the new s… |
 | Hand-off gate of Your Quote Is Too Low | Single page and a third review | Only the result is kept, not the condition |
 | Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
 | Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
@@ -89,16 +89,16 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| A mass message says “I make videos” and the client cannot name one problem you solved | Write industry, budget band and posting cadence as three tickable boxes in the client profile | Go back to Career & Clients and rewrite only the first input line | At the third review each profile box carries a date |
+| A mass message says "I make videos" and the client cannot name one problem you solved | Write industry, budget band and posting cadence as three tickable boxes in the client profile | Go back to Career & Clients and rewrite only the first input line | At the third review each profile box carries a date |
 | The first quote sits at cost and the client treats that price as the standard | Split the quote into four parts and write the revision count as a number | Run a 30-second portfolio test before discussing a package price | Every quote part and the revision number can be pointed to in the contract |
 | The showreel includes team shots and nobody can say which part you owned | Keep only shots you filmed and graded, and label the role on each one | Record one 30-second version from a closer observation point | Pick any clip and name the shooter and the colourist |
-| The client rejects the cut as “off” and the contract names no single approver | Write six clauses and one approver into the contract with dated payment milestones | Use script, reference film, shot list and sample cut as staged approval items | All six clauses are present and each revision maps to a clause number |
+| The client rejects the cut as "off" and the contract names no single approver | Write six clauses and one approver into the contract with dated payment milestones | Use script, reference film, shot list and sample cut as staged approval items | All six clauses are present and each revision maps to a clause number |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| A mass message brings only price enquiries | The profile says “brands” or “all companies”, with no industry or budget band | List three name sets by industry, budget band and cadence before sending a plan |
+| A mass message brings only price enquiries | The profile says "brands" or "all companies", with no industry or budget band | List three name sets by industry, budget band and cadence before sending a plan |
 | The next order is priced at the first discount | The quote was never split and revisions were never counted | Put four quote parts and a numeric revision count in the contract; re-quote out-of-scope work |
 | The hand-off credits team shots as your work | Roles were not labelled along the showreel | Keep only your own filmed and graded shots and state the role on each |
 | The third review still cannot explain what failed | Fallback and candidate were mixed and no variable was logged | Store both versions separately and record the single changed variable |
@@ -129,7 +129,7 @@ The template contains a condition sheet, an A/B variable log, three gate checks,
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S19] [Generative Adversarial Nets (2014)](https://arxiv.org/abs/1406.2661) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Problem” section against the original GAN paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S20] [Denoising Diffusion Probabilistic Models (2020)](https://arxiv.org/abs/2006.11239) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Judgement” section against the original DDPM paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S04] [CAC: Interim Measures for Generative AI Services](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Failure table” section against China's generative-AI service rules, not technical implementation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S19] [Generative Adversarial Nets (2014)](https://arxiv.org/abs/1406.2661) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against the original GAN paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S20] [Denoising Diffusion Probabilistic Models (2020)](https://arxiv.org/abs/2006.11239) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Judgement" section against the original DDPM paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S04] [CAC: Interim Measures for Generative AI Services](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Failure table" section against China's generative-AI service rules, not technical implementation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->

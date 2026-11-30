@@ -16,8 +16,8 @@ canonical_path: /en/article/wireless-lav/
 status: published
 diagram: /images/diagrams/en/wireless-lav.svg
 diagram_alt: 'Structure diagram for Wireless Lav: Hide It, Back It Up.'
-diagram_caption: Watch “Hide the capsule ten centimeters below the collar” and “Put
-  the transmitter at the lower back and”; judge whether highlights, skin and sound
+diagram_caption: Watch "Hide the capsule ten centimeters below the collar" and "Put
+  the transmitter at the lower back and"; judge whether highlights, skin and sound
   survive together.
 difficulty: beginner
 stage: field-note
@@ -40,7 +40,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="wireless-lav-core">
   <img src="/images/diagrams/en/wireless-lav.svg" alt="Structure diagram for Wireless Lav: Hide It, Back It Up.">
-  <figcaption>Watch “Hide the capsule ten centimeters below the collar” and “Put the transmitter at the lower back and”; judge whether highlights, skin and sound survive together.</figcaption>
+  <figcaption>Watch "Hide the capsule ten centimeters below the collar" and "Put the transmitter at the lower back and"; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -84,14 +84,14 @@ Conditions: Hide the lav
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Wireless is not cable-free. | Hide the capsule ten centimeters below the collar and secure it with medical tape | Put the transmitter at the lower back and record a backup track | The thirty-second test has no cloth rub, AC hum, or plosive |
-| Do not drop the transmitter in a pocket or record one track | Listen for thirty seconds before rolling and check rub, AC, and plosives | Check 1 is only staged (“The thirty-second test has no cloth rub, AC hum, or plosive | The transmitter is not in a pocket, the cable has slack, and the mic does not swing when the actor walks |
+| Do not drop the transmitter in a pocket or record one track | Listen for thirty seconds before rolling and check rub, AC, and plosives | Check 1 is only staged ("The thirty-second test has no cloth rub, AC hum, or plosive | The transmitter is not in a pocket, the cable has slack, and the mic does not swing when the actor walks |
 | Hide the lav | Walk the actor through the whole space and listen for dropouts, static and cloth noise | Do not drop the transmitter in a pocket or record one track | The backup track recorded alongside the main and can be switched in playback |
 
 ## Failure and fix
 
 <p>Do not drop the transmitter in a pocket or record one track; rub and loss have no second chance.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The thirty-second test has no cloth rub, AC hum, or plosive”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The transmitter is not in a pocket, the cable has slack, and the mic does not swing when the actor walks”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not drop the transmitter in a pocket or record one track; rub and loss have no second chance.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The thirty-second test has no cloth rub, AC hum, or plosive"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The transmitter is not in a pocket, the cable has slack, and the mic does not swing when the actor walks"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not drop the transmitter in a pocket or record one track; rub and loss have no second chance.</li></ul>
 
 ## Reusable output
 
@@ -107,7 +107,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only “Hide the capsule ten centimeters below the collar”. Compare highlights, skin and background; keep the one that is editable.</p>
+<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only "Hide the capsule ten centimeters below the collar". Compare highlights, skin and background; keep the one that is editable.</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive
@@ -127,7 +127,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Scan frequencies before discussing range” section against BS.1770 loudness measurement, not microphone buying advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Scan frequencies before discussing range" section against BS.1770 loudness measurement, not microphone buying advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

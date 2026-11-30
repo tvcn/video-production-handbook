@@ -60,7 +60,7 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 <p>The first number is not the total; it is the line that stops the shoot if exceeded. Cast dates, location permits, gear rental, and key crew time can each stop production. Write those four as hard limits before allocating anything else.</p><p>Contingency is not what is left over; it is 10–15% held before the shoot. A budget without contingency pushes risk onto the shoot day.</p>
 
 <p><strong>Five blocks: every block needs a cap</strong></p>
-<p>People, gear, location, post, and contingency each get a cap and a cut order. When a client cuts budget, do not subtract from the total; name the block, the days, or the versions removed. A quote that cannot show the cut returns as overtime and rework.</p><p>Gear is rental price, not purchase; location is per day with transport and restoration; post is per version without unlimited revisions. “Excludes” matters more than “includes.”</p>
+<p>People, gear, location, post, and contingency each get a cap and a cut order. When a client cuts budget, do not subtract from the total; name the block, the days, or the versions removed. A quote that cannot show the cut returns as overtime and rework.</p><p>Gear is rental price, not purchase; location is per day with transport and restoration; post is per version without unlimited revisions. "Excludes" matters more than "includes."</p>
 
 <p><strong>Quote: revisions, rights, and rush are separate lines</strong></p>
 <p>Four quote blocks: production, post, rights/materials, and rush/overtime. Revisions are numeric: two rough-cut rounds, one fine-cut, one caption pass; extra rounds are priced per day or version. Music, fonts, and footage are separate from production.</p><p>Confirm payment milestones before quoting: deposit, shoot, first cut, delivery. A quote without milestones is a document that can be delayed forever.</p>
@@ -86,12 +86,12 @@ Reproduce once with this page's object: Four stop-shoot lines are written
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | The client wants to cut the budget | Name which block, how many days and how many versions are removed | Subtract a percentage from the total | Each of the five blocks has a cap and cut order tied to a deliverable |
-| The quote lists only “post editing” with no revision count | Specify two rough-cut rounds, one fine-cut, one caption pass; extra rounds priced per version | Agree verbally to “revise until satisfied” | The contract states revision rounds as numbers with overage pricing |
+| The quote lists only "post editing" with no revision count | Specify two rough-cut rounds, one fine-cut, one caption pass; extra rounds priced per version | Agree verbally to "revise until satisfied" | The contract states revision rounds as numbers with overage pricing |
 | One item breaking would stop the shoot | Write cast dates, location permits, gear rental and key crew time as hard limits | Fix the total first, then squeeze line items | All four stop-shoot lines have caps; contingency of 10–15% is listed separately |
 
 ## Failure and fix
 
-<p>A product film quoted three cuts, but the contract said only “post editing” with no revision count. The client changed seven versions, each adding a scene. The studio avoided charging and traded two weeks of free re-cuts for a verbal “we'll call you again.”</p><p>The fix is not an argument; it is version and revision terms in the next quote. Log every revision with date, content, and duration; stop beyond the contracted rounds and confirm a new quote before continuing.</p>
+<p>A product film quoted three cuts, but the contract said only "post editing" with no revision count. The client changed seven versions, each adding a scene. The studio avoided charging and traded two weeks of free re-cuts for a verbal "we'll call you again."</p><p>The fix is not an argument; it is version and revision terms in the next quote. Log every revision with date, content, and duration; stop beyond the contracted rounds and confirm a new quote before continuing.</p>
 
 ## Check
 
@@ -108,7 +108,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Find the stop-shoot line before the total” section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Five blocks: every block needs a cap” section against China's Civil Code, not industry custom; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Find the stop-shoot line before the total" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Five blocks: every block needs a cap" section against China's Civil Code, not industry custom; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

@@ -16,8 +16,8 @@ canonical_path: /en/article/performance-scale/
 status: published
 diagram: /images/diagrams/en/performance-scale.svg
 diagram_alt: 'Structure diagram for Performance Scale: Closer Camera, Smaller Action.'
-diagram_caption: Watch “Rehearse the wide with larger actions so spatial” and “Before
-  the close-up, ask the actor to halve”; judge whether the want can be said with one
+diagram_caption: Watch "Rehearse the wide with larger actions so spatial" and "Before
+  the close-up, ask the actor to halve"; judge whether the want can be said with one
   visible action.
 difficulty: beginner
 stage: field-note
@@ -38,7 +38,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="performance-scale-core">
   <img src="/images/diagrams/en/performance-scale.svg" alt="Structure diagram for Performance Scale: Closer Camera, Smaller Action.">
-  <figcaption>Watch “Rehearse the wide with larger actions so spatial” and “Before the close-up, ask the actor to halve”; judge whether the want can be said with one visible action.</figcaption>
+  <figcaption>Watch "Rehearse the wide with larger actions so spatial" and "Before the close-up, ask the actor to halve"; judge whether the want can be said with one visible action.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -55,11 +55,11 @@ Conclusion:The closer the camera, the smaller the action; a gesture that works w
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Rehearse the wide with large gestures, then halve them for the close-up | “Cinematic” does not mean permanently restrained. What should be big must read in a wide; what should be small must not mug in a close |
+| Core use | Summary and field note: Rehearse the wide with large gestures, then halve them for the close-up | "Cinematic" does not mean permanently restrained. What should be big must read in a wide; what should be small must not mug in a close |
 | Field conditions | Field practice: Rehearse the wide with large gestures, then halve them for the close-up | Do not use one performance scale for every size; the close-up magnifies acting |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
-<p>“Cinematic” does not mean permanently restrained. What should be big must read in a wide; what should be small must not mug in a close.</p>
+<p>"Cinematic" does not mean permanently restrained. What should be big must read in a wide; what should be small must not mug in a close.</p>
 
 ## Do this
 
@@ -81,15 +81,15 @@ Conditions: The closer the camera
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| “Cinematic” does not mean permanently restrained. | Rehearse the wide with larger actions so spatial relationships read. | Before the close-up, ask the actor to halve the action. | Wide and close actions differ visibly, with the close halved. |
-| Do not use one performance scale for every size; the close-up magnifies acting | Shoot a hand close-up first and confirm it does not look performed | Check 1 is only staged (“Wide and close actions differ visibly, with the close halved | The hand close-up looks natural in joints and pressure. |
+| "Cinematic" does not mean permanently restrained. | Rehearse the wide with larger actions so spatial relationships read. | Before the close-up, ask the actor to halve the action. | Wide and close actions differ visibly, with the close halved. |
+| Do not use one performance scale for every size; the close-up magnifies acting | Shoot a hand close-up first and confirm it does not look performed | Check 1 is only staged ("Wide and close actions differ visibly, with the close halved | The hand close-up looks natural in joints and pressure. |
 | The closer the camera | When a scene has both, let the actor play two scales | Do not use one performance scale for every size; the close-up magnifies acting | Put the close action back into the wide and it feels too small, proving the scale |
 
 ## Failure and fix
 
 <p>Do not use one performance scale for every size; the close-up magnifies acting.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Wide and close actions differ visibly, with the close halved”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The hand close-up looks natural in joints and pressure”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use one performance scale for every size; the close-up magnifies acting.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Wide and close actions differ visibly, with the close halved"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The hand close-up looks natural in joints and pressure"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use one performance scale for every size; the close-up magnifies acting.</li></ul>
 
 ## Reusable output
 
@@ -105,12 +105,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Write one 30-second scene with only “Rehearse the wide with larger actions so spatial” and “Before the close-up, ask the actor to halve”. Cut every explanation and ask one person to retell what the character wants.</p>
+<p><strong>10-minute exercise:</strong> Write one 30-second scene with only "Rehearse the wide with larger actions so spatial" and "Before the close-up, ask the actor to halve". Cut every explanation and ask one person to retell what the character wants.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Framing sets the size of performance” section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Framing sets the size of performance" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

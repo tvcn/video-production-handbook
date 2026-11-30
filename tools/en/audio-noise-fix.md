@@ -16,8 +16,8 @@ canonical_path: /en/article/audio-noise-fix/
 status: published
 diagram: /images/diagrams/en/audio-noise-fix.svg
 diagram_alt: 'Structure diagram for Audio Noise Fix: Start With the Room.'
-diagram_caption: Watch “Turn off AC, fridge, and lights; record thirty” and “Change
-  outlets and cables, and put gain on”; judge whether the spec maps to one concrete
+diagram_caption: Watch "Turn off AC, fridge, and lights; record thirty" and "Change
+  outlets and cables, and put gain on"; judge whether the spec maps to one concrete
   shooting problem.
 difficulty: beginner
 stage: field-note
@@ -34,7 +34,7 @@ source_kind: experience
 <h2>Diagram</h2>
 <figure data-media-id="audio-noise-fix-core">
   <img src="/images/diagrams/en/audio-noise-fix.svg" alt="Structure diagram for Audio Noise Fix: Start With the Room.">
-  <figcaption>Watch “Turn off AC, fridge, and lights; record thirty” and “Change outlets and cables, and put gain on”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+  <figcaption>Watch "Turn off AC, fridge, and lights; record thirty" and "Change outlets and cables, and put gain on"; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -78,14 +78,14 @@ Conditions: Start with the room: air conditioning
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Denoise cannot rescue unintelligible dialogue. | Turn off AC, fridge, and lights; record thirty seconds of silence | Change outlets and cables, and put gain on the recorder. | Thirty seconds of silence was recorded with AC, fridge, and lights off |
-| Do not buy a new mic first; the noise may be power or the room | Move the subject closer and record room tone for a bed | Check 1 is only staged (“Thirty seconds of silence was recorded with AC, fridge, and lights off | Outlets and cables were changed and gain sits on the recorder |
+| Do not buy a new mic first; the noise may be power or the room | Move the subject closer and record room tone for a bed | Check 1 is only staged ("Thirty seconds of silence was recorded with AC, fridge, and lights off | Outlets and cables were changed and gain sits on the recorder |
 | Start with the room: air conditioning | Keep an untouched track; after processing, listen for muffled or metallic dialogue | Do not buy a new mic first; the noise may be power or the room | The subject is close to the mic and room tone exists |
 
 ## Failure and fix
 
 <p>Do not buy a new mic first; the noise may be power or the room.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Thirty seconds of silence was recorded with AC, fridge, and lights off”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Outlets and cables were changed and gain sits on the recorder”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not buy a new mic first; the noise may be power or the room.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Thirty seconds of silence was recorded with AC, fridge, and lights off"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Outlets and cables were changed and gain sits on the recorder"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not buy a new mic first; the noise may be power or the room.</li></ul>
 
 ## Reusable output
 
@@ -100,19 +100,19 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Thirty seconds of silence was recorded with AC, fridge, and lights off.</li><li>Outlets and cables were changed and gain sits on the recorder.</li><li>The subject is close to the mic and room tone exists.</li></ul>
 
 
-> Intent split: this page covers the practical details of “Audio Noise Fix: Start With the Room”; start with <a href="https://post.tvcn.org/article/loudness/">Loudness: Platform Target and True Peak</a> for the cluster-level judgement, then return here.
+> Intent split: this page covers the practical details of "Audio Noise Fix: Start With the Room"; start with <a href="https://post.tvcn.org/article/loudness/">Loudness: Platform Target and True Peak</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “Turn off AC, fridge, and lights; record thirty”. Record two numbers: what you need and what the gear actually gives.</p>
+<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Turn off AC, fridge, and lights; record thirty". Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 6 production reviews under the listed software/camera versions and delivery platform; it covers the operating order for “Audio Noise Fix: Start With the Room”, not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.
+Experience note:This page draws on 6 production reviews under the listed software/camera versions and delivery platform; it covers the operating order for "Audio Noise Fix: Start With the Room", not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.
 <!-- SOURCES_END -->
 

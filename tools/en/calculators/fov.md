@@ -43,7 +43,7 @@ related: [tools.capability.gimbal, tools.tutorial.gimbal-balance, shoot.camera.c
 
 A 35mm lens on a full-frame camera gives a horizontal field of view of about 54.4°. At a camera distance of 3m, it covers about 3.09m horizontally. To fit a 6m-wide doorway, the camera needs to be at least about 5.83m away. A 24mm lens covers about 4.50m at 3m, which is wider but still short of 6m.
 
-This is not a rule of thumb about whether 35mm is “wide enough.” It is a checkable chain: **sensor width and focal length set the angle; angle and camera distance set the coverage width.**
+This is not a rule of thumb about whether 35mm is "wide enough." It is a checkable chain: **sensor width and focal length set the angle; angle and camera distance set the coverage width.**
 
 <!-- CALCULATOR -->
 
@@ -52,7 +52,7 @@ This is not a rule of thumb about whether 35mm is “wide enough.” It is a che
 | Input | Where to find it | Common mistake |
 |---|---|---|
 | Sensor width | Camera specification; check crop or teleconverter mode | Treating APS-C as a 36mm full-frame sensor |
-| Actual focal length | Lens marking or EXIF; read the current zoom value | Substituting “equivalent focal length” for the real focal length |
+| Actual focal length | Lens marking or EXIF; read the current zoom value | Substituting "equivalent focal length" for the real focal length |
 | Target width | Measure the full horizontal span that must remain visible | Measuring only the subject and missing hands, props or safety margin |
 | Camera distance | Measure from the focal plane to the target plane | Measuring tripod-to-wall instead of camera-to-subject or doorway |
 
@@ -129,7 +129,7 @@ On an APS-C camera with a 23.5mm sensor width, the same 35mm lens gives about 37
 |---|---|---|
 | The calculation says it cannot fit, but the photographed frame does | Sensor width was still entered as full frame despite active crop | Check recording or teleconverter mode and recalculate with the real width |
 | The doorway fits but the person is tiny | Only environmental width was optimised, not subject scale | Split an environment wide from a person medium; keep the narrative priority |
-| The same lens seems to “zoom” after a body change | Sensor width changed the angle; the lens did not physically zoom | Recalculate with the actual frame and compare from the same position |
+| The same lens seems to "zoom" after a body change | Sensor width changed the angle; the lens did not physically zoom | Recalculate with the actual frame and compare from the same position |
 | Coverage is narrower during close focus | Focus breathing or internal crop | Focus at the real working distance and adjust from the photographed result |
 | The formula is right but stabilisation crops an edge | Electronic or optical stabilisation reduces the usable frame | Activate the actual delivery mode and reserve 5%–10% coverage margin |
 

@@ -16,8 +16,8 @@ canonical_path: /en/article/animatic-pipeline/
 status: published
 diagram: /images/diagrams/en/animatic-pipeline.svg
 diagram_alt: 'Structure diagram for Animatic Pipeline: Voice, Timing, Board.'
-diagram_caption: Watch “Record voice and time it at real speaking” and “Write seconds
-  per shot and keep total within”; judge whether the speed split between foreground,
+diagram_caption: Watch "Record voice and time it at real speaking" and "Write seconds
+  per shot and keep total within"; judge whether the speed split between foreground,
   midground and background reads in one move.
 difficulty: beginner
 stage: field-note
@@ -41,7 +41,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="animatic-pipeline-core">
   <img src="/images/diagrams/en/animatic-pipeline.svg" alt="Structure diagram for Animatic Pipeline: Voice, Timing, Board.">
-  <figcaption>Watch “Record voice and time it at real speaking” and “Write seconds per shot and keep total within”; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
+  <figcaption>Watch "Record voice and time it at real speaking" and "Write seconds per shot and keep total within"; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -56,7 +56,7 @@ Conclusion:Lay temp voice, set duration, then revise the board. Without sound, t
 
 <p><strong>Lock three things in the animatic before animation</strong></p>
 <p>The animatic is not for beauty; it locks duration, voice and shot order. If those are not locked, animation will be revised forever.</p>
-<ol><li>Voice: record a scratch track at real speaking pace, not read-aloud rhythm. Line length sets shot length.</li><li>Timing: lay out at 24fps or the project rate, with in/out points per shot. “About three seconds” is not a timing.</li><li>Music: temp only, with marked pauses. Temp music cannot be delivered.</li></ol>
+<ol><li>Voice: record a scratch track at real speaking pace, not read-aloud rhythm. Line length sets shot length.</li><li>Timing: lay out at 24fps or the project rate, with in/out points per shot. "About three seconds" is not a timing.</li><li>Music: temp only, with marked pauses. Temp music cannot be delivered.</li></ol>
 <p>Acceptance: show the animatic to someone outside the edit and ask where they want to fast-forward. Cut those places before layout.</p>
 
 ## Conditions
@@ -82,7 +82,7 @@ Conditions: Lay temp voice
 | Step | Operation | Observable result |
 |---|---|---|
 | 1 | Voice: record a scratch track at real speaking pace, not read-aloud rhythm. Line length sets shot length | Voice is recorded at real speed and every shot duration comes from it |
-| 2 | Timing: lay out at 24fps or the project rate, with in/out points per shot. “About three seconds” is not a timing | Total stays within 110 percent of target and timing is locked first |
+| 2 | Timing: lay out at 24fps or the project rate, with in/out points per shot. "About three seconds" is not a timing | Total stays within 110 percent of target and timing is locked first |
 | 3 | Music: temp only, with marked pauses. Temp music cannot be delivered | Eyes closed, audio tells the story; muted, the picture does. |
 
 ## Decision table
@@ -90,14 +90,14 @@ Conditions: Lay temp voice
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | An animatic is not a beauty preview. | Record voice and time it at real speaking speed. | Write seconds per shot and keep total within 110 percent of target | Voice is recorded at real speed and every shot duration comes from it |
-| Do not draw everything before voice; a pace change re-times every shot | Draw after timing is locked. | Check 1 is only staged (“Voice is recorded at real speed and every shot duration comes from it | Total stays within 110 percent of target and timing is locked first |
+| Do not draw everything before voice; a pace change re-times every shot | Draw after timing is locked. | Check 1 is only staged ("Voice is recorded at real speed and every shot duration comes from it | Total stays within 110 percent of target and timing is locked first |
 | Lay temp voice | Treat the animatic as a version allowed to fail. | Do not draw everything before voice; a pace change re-times every shot | Eyes closed, audio tells the story; muted, the picture does. |
 
 ## Failure and fix
 
 <p>Do not draw everything before voice; a pace change re-times every shot.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Voice is recorded at real speed and every shot duration comes from it”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Total stays within 110 percent of target and timing is locked first”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not draw everything before voice; a pace change re-times every shot.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Voice is recorded at real speed and every shot duration comes from it"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Total stays within 110 percent of target and timing is locked first"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not draw everything before voice; a pace change re-times every shot.</li></ul>
 
 ## Reusable output
 
@@ -113,7 +113,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “Write seconds per shot and keep total within”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
+<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only "Write seconds per shot and keep total within", and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive
@@ -127,7 +127,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ### Five-minute drill: thirty-second animatic
 <p>Make a thirty-second animatic with six boards, phone-recorded dialogue, and two sound effects. Mark seconds per board; total must not exceed thirty.</p><p>Watch muted, then listen with eyes closed. Fix whichever version fails; do not add narration to explain.</p>
 ### When the animatic is ready for animation
-<p>Understandable muted, understandable eyes closed, total length on budget, every second brings new information, scratch music marks the rhythm. All five pass before layout and animation.</p><p>If one second needs narration to explain, cut or redraw it; do not carry it into animation. The animatic's job is to keep “I do not understand” in the cheapest stage.</p>
+<p>Understandable muted, understandable eyes closed, total length on budget, every second brings new information, scratch music marks the rhythm. All five pass before layout and animation.</p><p>If one second needs narration to explain, cut or redraw it; do not carry it into animation. The animatic's job is to keep "I do not understand" in the cheapest stage.</p>
 ### Watch the total length again
 <p>Play the whole animatic three times. Whatever you want to fast-forward on the third pass is what must be cut. The audience will not forgive drag because you watched it longer. Cut time before discussing style.</p>
 ### Ten animatic checks
@@ -137,8 +137,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Timing before detail” section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S63] [Toon Boom: Documentation](https://docs.toonboom.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Lock three things in the animatic before animation” section against Toon Boom documentation, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Timing before detail" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S63] [Toon Boom: Documentation](https://docs.toonboom.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Lock three things in the animatic before animation" section against Toon Boom documentation, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

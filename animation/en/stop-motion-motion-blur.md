@@ -16,8 +16,8 @@ canonical_path: /en/article/stop-motion-motion-blur/
 status: published
 diagram: /images/diagrams/en/stop-motion-motion-blur.svg
 diagram_alt: 'Structure diagram for Stop-Motion Motion Blur: Shoot It Twice.'
-diagram_caption: Watch “Shoot each pose twice.” and “Move the moving part two to three
-  millimeters”; judge whether the speed split between foreground, midground and background
+diagram_caption: Watch "Shoot each pose twice." and "Move the moving part two to three
+  millimeters"; judge whether the speed split between foreground, midground and background
   reads in one move.
 difficulty: beginner
 stage: field-note
@@ -39,7 +39,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="stop-motion-motion-blur-core">
   <img src="/images/diagrams/en/stop-motion-motion-blur.svg" alt="Structure diagram for Stop-Motion Motion Blur: Shoot It Twice.">
-  <figcaption>Watch “Shoot each pose twice.” and “Move the moving part two to three millimeters”; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
+  <figcaption>Watch "Shoot each pose twice." and "Move the moving part two to three millimeters"; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -83,14 +83,14 @@ Conditions: Stop-motion blur comes from double exposure or post compositing
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Not every stop-motion shot needs blur. | Shoot each pose twice. | Move the moving part two to three millimeters on the second pass | Each pose has two exposures and the second moves two to three millimeters |
-| Do not lower the frame rate for blur; that creates stutter, not motion blur | Blend the two frames in post for directional blur. | Check 1 is only staged (“Each pose has two exposures and the second moves two to three millimeters | The blended blur has direction matching the motion. |
+| Do not lower the frame rate for blur; that creates stutter, not motion blur | Blend the two frames in post for directional blur. | Check 1 is only staged ("Each pose has two exposures and the second moves two to three millimeters | The blended blur has direction matching the motion. |
 | Stop-motion blur comes from double exposure or post compositing | Post blur follows motion direction and length; a uniform blur over everything looks like fog | Do not lower the frame rate for blur; that creates stutter, not motion blur | No fake blur comes from a lower frame rate. |
 
 ## Failure and fix
 
 <p>Do not lower the frame rate for blur; that creates stutter, not motion blur.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Each pose has two exposures and the second moves two to three millimeters”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The blended blur has direction matching the motion”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not lower the frame rate for blur; that creates stutter, not motion blur.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Each pose has two exposures and the second moves two to three millimeters"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The blended blur has direction matching the motion"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not lower the frame rate for blur; that creates stutter, not motion blur.</li></ul>
 
 ## Reusable output
 
@@ -106,13 +106,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “Move the moving part two to three millimeters”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
+<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only "Move the moving part two to three millimeters", and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S50] [Kodak: Motion Picture](https://www.kodak.com/en/motion/home) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Stop-motion blur is decided per frame” section against Kodak film and motion-picture material, not digital settings; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S12] [Britannica: Animation](https://www.britannica.com/art/animation) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against Britannica animation history, not software documentation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S50] [Kodak: Motion Picture](https://www.kodak.com/en/motion/home) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Stop-motion blur is decided per frame" section against Kodak film and motion-picture material, not digital settings; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S12] [Britannica: Animation](https://www.britannica.com/art/animation) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against Britannica animation history, not software documentation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

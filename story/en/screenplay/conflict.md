@@ -48,19 +48,19 @@ Conflict is not two people speaking unhappily. It is two valid goals pushed by o
 
 | Input or condition | Where to confirm it | Common mistake or limit |
 |---|---|---|
-| Both people have executable goals | Action sentence: who needs what result | Only “she is angry” or “he is upset” |
+| Both people have executable goals | Action sentence: who needs what result | Only "she is angry" or "he is upset" |
 | One obstacle affects both | Shared resource, rule, deadline or third-party decision | Two unrelated complaints alternated |
 | Both reasons hold inside the story | Prior action, public promise or real constraint | One person is made stupid or purely evil |
 | At least two options exist at the start | List delay, negotiation, deception or exit | Only fight or flight exists from page one |
 | Every turn creates a consequence | Time, money, relationship, information or control changes | The same line is repeated at higher volume |
-| Cost can be shown on screen | Signing, handover, leaving or losing access | Only “I know I was wrong” |
+| Cost can be shown on screen | Signing, handover, leaving or losing access | Only "I know I was wrong" |
 | Scene serves one central decision | Scene-purpose sentence and entry/exit states | Subplots, arrivals or memories pad the argument |
 
 Use this for scene breakdowns, dialogue revisions and pre-rehearsal diagnosis. Subtext, blocking and coverage belong to their own pages; conflict design cannot replace those layers.
 
 ## How to do it
 
-1. Write one goal sentence per person. Use “name + concrete result + reason”; reject unfilmable labels such as “prove herself” or “restore dignity.”
+1. Write one goal sentence per person. Use "name + concrete result + reason"; reject unfilmable labels such as "prove herself" or "restore dignity."
 2. Define the shared obstacle. State who controls the resource, when the rule takes effect and why the third party cannot satisfy both; it must change both actions.
 3. List opening options. Write at least three genuinely available routes and the existing barrier to each; do not close them later just to force escalation.
 4. Assign costs. State what winning, losing and compromise each cost; the loss must matter to the person and affect later action.
@@ -84,7 +84,7 @@ Conditions: from the original fictional short *Empty Table*: Lin He, her brother
 | 5 | Turn two: he offers to continue later, but she finds the ledger has been pledged | New information damages trust and removes compromise |
 | 6 | Turn three: landlord knocks; Lin He puts the key on the ledger and pushes both toward the door | The choice is irreversible: shop duties return and debt is shared |
 
-The ending is not “the sister wins.” She stops unlimited liability and accepts the shame of exposing the family accounts; he keeps their father's shop but must face the debt that night. If the landlord postpones until tomorrow, turn three collapses. If Lin He secretly takes all the cash, her motive changes to seizure and the first two turns need rewriting.
+The ending is not "the sister wins." She stops unlimited liability and accepts the shame of exposing the family accounts; he keeps their father's shop but must face the debt that night. If the landlord postpones until tomorrow, turn three collapses. If Lin He secretly takes all the cash, her motive changes to seizure and the first two turns need rewriting.
 
 ## Decision table
 

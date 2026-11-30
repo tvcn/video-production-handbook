@@ -15,8 +15,8 @@ canonical_path: /en/article/set-mediabay/
 status: published
 diagram: /images/diagrams/en/set-mediabay.svg
 diagram_alt: 'Structure diagram for Media Bay: Offload and Name on Set.'
-diagram_caption: Watch “Set a table with card reader, SSD, laptop,” and “Verify checksum
-  after copying.”; judge whether the spec maps to one concrete shooting problem.
+diagram_caption: Watch "Set a table with card reader, SSD, laptop," and "Verify checksum
+  after copying."; judge whether the spec maps to one concrete shooting problem.
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -31,12 +31,12 @@ sources:
 - S35
 - S35
 ---
-<p>Offloading is not dragging a folder. Use a checksum tool to compare source card and destination, and write a manifest. Keep three copies: camera, set drive, offline drive. “Copy completed” without a checksum is not a backup.</p>
+<p>Offloading is not dragging a folder. Use a checksum tool to compare source card and destination, and write a manifest. Keep three copies: camera, set drive, offline drive. "Copy completed" without a checksum is not a backup.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="set-mediabay-core">
   <img src="/images/diagrams/en/set-mediabay.svg" alt="Structure diagram for Media Bay: Offload and Name on Set.">
-  <figcaption>Watch “Set a table with card reader, SSD, laptop,” and “Verify checksum after copying.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+  <figcaption>Watch "Set a table with card reader, SSD, laptop," and "Verify checksum after copying."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -77,14 +77,14 @@ Conditions: Offload
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | The media station is not an edit bay. | Set a table with card reader, SSD, laptop, and labels. | Verify checksum after copying. | An on-set table has reader, SSD, laptop, and labels. |
-| Do not take cards back to the studio to sort; unnamed on-set media doubles post time. | Name by scene and shot. | Check 1 is only staged (“An on-set table has reader, SSD, laptop, and labels | Every card copy gets a checksum verification. |
+| Do not take cards back to the studio to sort; unnamed on-set media doubles post time. | Name by scene and shot. | Check 1 is only staged ("An on-set table has reader, SSD, laptop, and labels | Every card copy gets a checksum verification. |
 | Offload | The media station is not an edit bay. | Do not take cards back to the studio to sort; unnamed on-set media doubles post time. | Media is named by scene and shot and needs no later sorting |
 
 ## Failure and fix
 
 <p>Do not take cards back to the studio to sort; unnamed on-set media doubles post time.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“An on-set table has reader, SSD, laptop, and labels”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Every card copy gets a checksum verification”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not take cards back to the studio to sort; unnamed on-set media doubles post time.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("An on-set table has reader, SSD, laptop, and labels"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Every card copy gets a checksum verification"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not take cards back to the studio to sort; unnamed on-set media doubles post time.</li></ul>
 
 ## Reusable output
 
@@ -102,12 +102,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “Set a table with card reader, SSD, laptop,”. Record two numbers: what you need and what the gear actually gives.</p>
+<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Set a table with card reader, SSD, laptop,". Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S57] [Blackmagic: URSA Mini Pro 12K Specs](https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Checksum first, then three copies” section against URSA Mini Pro 12K specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S35] [Avid: Resource Center](https://www.avid.com/resource-center) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against Avid resource center, not an independent review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S57] [Blackmagic: URSA Mini Pro 12K Specs](https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Checksum first, then three copies" section against URSA Mini Pro 12K specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S35] [Avid: Resource Center](https://www.avid.com/resource-center) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Avid resource center, not an independent review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

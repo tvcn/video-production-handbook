@@ -27,7 +27,7 @@ review_due: '2027-05-29'
 related: [main.tool.tool-card-audio-kit, main.tool.tool-card-basic-kit, context.history.16mm]
 source_kind: experience
 ---
-<p>An AI workflow is not “one prompt and a finished film.” Lock the script, character bible, shot list, rights scope and delivery specs before deciding which shots to generate.</p>
+<p>An AI workflow is not "one prompt and a finished film." Lock the script, character bible, shot list, rights scope and delivery specs before deciding which shots to generate.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure class="article-diagram" data-media-id="tool-card-ai-kit-core">
@@ -118,6 +118,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 3 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for “AI Workflow Kit”, not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+Experience note:This page draws on 3 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "AI Workflow Kit", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
 <!-- SOURCES_END -->
 

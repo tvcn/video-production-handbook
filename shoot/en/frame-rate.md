@@ -16,8 +16,8 @@ canonical_path: /en/article/frame-rate/
 status: published
 diagram: /images/diagrams/en/frame-rate.svg
 diagram_alt: 'Structure diagram for Frame Rate: Motion and Slow Motion.'
-diagram_caption: Watch “Shoot 25p for a 25p project; keep footage” and “For two-times
-  slow motion, shoot 50p at 1/100”; judge whether highlights, skin and sound survive
+diagram_caption: Watch "Shoot 25p for a 25p project; keep footage" and "For two-times
+  slow motion, shoot 50p at 1/100"; judge whether highlights, skin and sound survive
   together.
 difficulty: beginner
 stage: field-note
@@ -41,7 +41,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="frame-rate-core">
   <img src="/images/diagrams/en/frame-rate.svg" alt="Structure diagram for Frame Rate: Motion and Slow Motion.">
-  <figcaption>Watch “Shoot 25p for a 25p project; keep footage” and “For two-times slow motion, shoot 50p at 1/100”; judge whether highlights, skin and sound survive together.</figcaption>
+  <figcaption>Watch "Shoot 25p for a 25p project; keep footage" and "For two-times slow motion, shoot 50p at 1/100"; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -68,7 +68,7 @@ Conclusion:Frame rate sets how motion feels; high speed does not slow time, it l
 
 <p>Shoot 25p for a 25p project. For a two-times slow motion, shoot 50p at 1/100 shutter and play back to check for flicker.</p>
 
-<p>Frame rate decides how action feels in time. High-speed is not “slow”; it lets the audience see one instant. Decide the timeline and slow-motion factor before rolling.</p><ol><li>Shoot 25p for a 25p project; keep footage and timeline matched.</li><li>For two-times slow motion, shoot 50p at 1/100 shutter.</li><li>Review for flicker and decide which second the slow-motion beat belongs to.</li></ol>
+<p>Frame rate decides how action feels in time. High-speed is not "slow"; it lets the audience see one instant. Decide the timeline and slow-motion factor before rolling.</p><ol><li>Shoot 25p for a 25p project; keep footage and timeline matched.</li><li>For two-times slow motion, shoot 50p at 1/100 shutter.</li><li>Review for flicker and decide which second the slow-motion beat belongs to.</li></ol>
 
 ## Worked example
 
@@ -85,14 +85,14 @@ Conditions: Frame rate sets how motion feels;
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | High frame rate is not more cinematic. | Shoot 25p for a 25p project; keep footage and timeline matched | For two-times slow motion, shoot 50p at 1/100 shutter. | Timeline and footage frame rates match; 50p is not dropped onto a 25p timeline as normal speed |
-| Do not treat high-speed as a post slap-on; decide at the shoot, because stretching later stutters | Review for flicker and decide which second the slow-motion beat belongs to | Check 1 is only staged (“Timeline and footage frame rates match | The slow-motion shot uses 50p at 1/100 and shows no flicker |
+| Do not treat high-speed as a post slap-on; decide at the shoot, because stretching later stutters | Review for flicker and decide which second the slow-motion beat belongs to | Check 1 is only staged ("Timeline and footage frame rates match | The slow-motion shot uses 50p at 1/100 and shows no flicker |
 | Frame rate sets how motion feels; | Choose capture rate by the slowdown: 2x needs 48/50/60; 4x needs 96/100/120 | Do not treat high-speed as a post slap-on; decide at the shoot, because stretching later stutters | Slow motion is used only where the instant matters, not as decoration |
 
 ## Failure and fix
 
 <p>Do not treat high-speed as a post slap-on; decide at the shoot, because stretching later stutters.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Timeline and footage frame rates match; 50p is not dropped onto a 25p timeline as normal speed”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The slow-motion shot uses 50p at 1/100 and shows no flicker”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not treat high-speed as a post slap-on; decide at the shoot, because stretching later stutters.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Timeline and footage frame rates match; 50p is not dropped onto a 25p timeline as normal speed"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The slow-motion shot uses 50p at 1/100 and shows no flicker"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not treat high-speed as a post slap-on; decide at the shoot, because stretching later stutters.</li></ul>
 
 ## Reusable output
 
@@ -108,7 +108,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only “Shoot 25p for a 25p project; keep footage”. Compare highlights, skin and background; keep the one that is editable.</p>
+<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only "Shoot 25p for a 25p project; keep footage". Compare highlights, skin and background; keep the one that is editable.</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive
@@ -132,8 +132,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Set the project rate before slow motion” section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Set the project rate before slow motion" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

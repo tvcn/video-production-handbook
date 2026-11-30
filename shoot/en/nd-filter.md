@@ -16,8 +16,8 @@ canonical_path: /en/article/nd-filter/
 status: published
 diagram: /images/diagrams/en/nd-filter.svg
 diagram_alt: 'Structure diagram for ND Filter: Wide Open in Daylight.'
-diagram_caption: Watch “At noon, f/2.8, ISO 100, start with a” and “If shutter is
-  still above 1/50, add 3”; judge whether highlights, skin and sound survive together.
+diagram_caption: Watch "At noon, f/2.8, ISO 100, start with a" and "If shutter is
+  still above 1/50, add 3"; judge whether highlights, skin and sound survive together.
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -35,12 +35,12 @@ sources:
 - S53
 
 ---
-<p>ND restores a cinematic shutter without overexposure. Calculate the gap from target aperture, 1/50 shutter and current ISO, then choose the filter; do not guess by “it looks dark.”</p>
+<p>ND restores a cinematic shutter without overexposure. Calculate the gap from target aperture, 1/50 shutter and current ISO, then choose the filter; do not guess by "it looks dark."</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="nd-filter-core">
   <img src="/images/diagrams/en/nd-filter.svg" alt="Structure diagram for ND Filter: Wide Open in Daylight.">
-  <figcaption>Watch “At noon, f/2.8, ISO 100, start with a” and “If shutter is still above 1/50, add 3”; judge whether highlights, skin and sound survive together.</figcaption>
+  <figcaption>Watch "At noon, f/2.8, ISO 100, start with a" and "If shutter is still above 1/50, add 3"; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -81,14 +81,14 @@ Conditions: An ND filter does not darken a picture;
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | ND is not a substitute for stopping down. | At noon, f/2.8, ISO 100, start with a 6-stop ND. | If shutter is still above 1/50, add 3 stops until it returns to target | At wide aperture in daylight, shutter stays near 1/50 and depth of field is not sacrificed |
-| Do not add ND and leave aperture or shutter uncorrected; do not crank a variable ND to its darkest setting. | With a variable ND, start at the lightest setting and increase gradually to avoid cross patterns | Check 1 is only staged (“At wide aperture in daylight, shutter stays near 1/50 and depth of field is not sacrificed | The variable ND shows no cross pattern or color shift. |
+| Do not add ND and leave aperture or shutter uncorrected; do not crank a variable ND to its darkest setting. | With a variable ND, start at the lightest setting and increase gradually to avoid cross patterns | Check 1 is only staged ("At wide aperture in daylight, shutter stays near 1/50 and depth of field is not sacrificed | The variable ND shows no cross pattern or color shift. |
 | An ND filter does not darken a picture; | ND is not a substitute for stopping down. | Do not add ND and leave aperture or shutter uncorrected; do not crank a variable ND to its darkest setting. | Highlights are protected without underexposing the whole frame. |
 
 ## Failure and fix
 
 <p>Do not add ND and leave aperture or shutter uncorrected; do not crank a variable ND to its darkest setting.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“At wide aperture in daylight, shutter stays near 1/50 and depth of field is not sacrificed”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The variable ND shows no cross pattern or color shift”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not add ND and leave aperture or shutter uncorrected; do not crank a variable ND to its darkest setting.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("At wide aperture in daylight, shutter stays near 1/50 and depth of field is not sacrificed"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The variable ND shows no cross pattern or color shift"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not add ND and leave aperture or shutter uncorrected; do not crank a variable ND to its darkest setting.</li></ul>
 
 ## Reusable output
 
@@ -106,7 +106,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only “At noon, f/2.8, ISO 100, start with a”. Compare highlights, skin and background; keep the one that is editable.</p>
+<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only "At noon, f/2.8, ISO 100, start with a". Compare highlights, skin and background; keep the one that is editable.</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive
@@ -130,8 +130,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Calculate ND stops, then check IR” section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Calculate ND stops, then check IR" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

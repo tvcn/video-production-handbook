@@ -16,8 +16,8 @@ canonical_path: /en/article/treatment/
 status: published
 diagram: /images/diagrams/en/treatment.svg
 diagram_alt: 'Structure diagram for Treatment: Make the Film Visible on Paper.'
-diagram_caption: 'Watch “Use twelve pages: one sentence, three reference frames,”
-  and “One idea per page.”; judge whether the spec maps to one concrete shooting problem.'
+diagram_caption: 'Watch "Use twelve pages: one sentence, three reference frames,"
+  and "One idea per page."; judge whether the spec maps to one concrete shooting problem.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -37,7 +37,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="treatment-core">
   <img src="/images/diagrams/en/treatment.svg" alt="Structure diagram for Treatment: Make the Film Visible on Paper.">
-  <figcaption>Watch “Use twelve pages: one sentence, three reference frames,” and “One idea per page.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+  <figcaption>Watch "Use twelve pages: one sentence, three reference frames," and "One idea per page."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -54,11 +54,11 @@ Conclusion:A treatment does not decorate a script; it lets the client see the fi
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Use twelve pages: one sentence, three reference frames, the shooting plan, and delivery limits | A treatment is not literature. More adjectives leave the client less certain of what you will shoot; replace “warm” and “premium” with visible places and actions |
-| Field conditions | Field practice: Use twelve pages: one sentence, three reference frames, the shooting plan, and delivery limits | Do not use “premium, cinematic” as the plan; the client cannot see those words |
+| Core use | Summary and field note: Use twelve pages: one sentence, three reference frames, the shooting plan, and delivery limits | A treatment is not literature. More adjectives leave the client less certain of what you will shoot; replace "warm" and "premium" with visible places and actions |
+| Field conditions | Field practice: Use twelve pages: one sentence, three reference frames, the shooting plan, and delivery limits | Do not use "premium, cinematic" as the plan; the client cannot see those words |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
-<p>A treatment is not literature. More adjectives leave the client less certain of what you will shoot; replace “warm” and “premium” with visible places and actions.</p>
+<p>A treatment is not literature. More adjectives leave the client less certain of what you will shoot; replace "warm" and "premium" with visible places and actions.</p>
 
 ## Do this
 
@@ -81,14 +81,14 @@ Conditions: A treatment does not decorate a script;
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | A treatment is not literature. | Use twelve pages: one sentence, three reference frames, shooting plan, delivery boundary | One idea per page. | Each of twelve pages carries one topic without text piles. |
-| Do not use “premium, cinematic” as the plan; the client cannot see those words | By the last page the client can say what the film looks like, what is delivered, and what is excluded | Check 1 is only staged (“Each of twelve pages carries one topic without text piles | Three reference frames show look and tone. |
-| A treatment does not decorate a script; | One page: who the audience follows, what blocks them, and what change is visible at the end | Do not use “premium, cinematic” as the plan; the client cannot see those words | The client can repeat deliverables, dates, price, and exclusions. |
+| Do not use "premium, cinematic" as the plan; the client cannot see those words | By the last page the client can say what the film looks like, what is delivered, and what is excluded | Check 1 is only staged ("Each of twelve pages carries one topic without text piles | Three reference frames show look and tone. |
+| A treatment does not decorate a script; | One page: who the audience follows, what blocks them, and what change is visible at the end | Do not use "premium, cinematic" as the plan; the client cannot see those words | The client can repeat deliverables, dates, price, and exclusions. |
 
 ## Failure and fix
 
-<p>Do not use “premium, cinematic” as the plan; the client cannot see those words.</p>
+<p>Do not use "premium, cinematic" as the plan; the client cannot see those words.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Each of twelve pages carries one topic without text piles”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Three reference frames show look and tone”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use “premium, cinematic” as the plan; the client cannot see those words.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Each of twelve pages carries one topic without text piles"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Three reference frames show look and tone"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use "premium, cinematic" as the plan; the client cannot see those words.</li></ul>
 
 ## Reusable output
 
@@ -104,12 +104,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “Use twelve pages: one sentence, three reference frames,”. Record two numbers: what you need and what the gear actually gives.</p>
+<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Use twelve pages: one sentence, three reference frames,". Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “A one-page treatment answers three questions” section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against China's Civil Code, not industry custom; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A one-page treatment answers three questions" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against China's Civil Code, not industry custom; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

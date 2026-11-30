@@ -85,7 +85,7 @@ Final decision: keep the fallback that passes all tiers. Replace it only when th
 |---|---|---|---|
 | Captions were delivered but contrast and flashing fail in the player | Tick all five Minimum items and measure text contrast with a tool | Return to the basic sheet and repair captions and contrast first | No blank boxes in the five-item sheet; flash check has a saved capture |
 | Auto-captions went out uncorrected and key sounds have no text | Use a corrected caption file that names speakers and key sounds | Compare a 30-second clip against a manual transcript | A sampled clip names the speaker and describes the sound |
-| The delivery record says “checked” with no failed item | Log failed items for captions, contrast, description and loudness in Working tier | Retest the failed item on a second device | Each failed item carries a time and a device name |
+| The delivery record says "checked" with no failed item | Log failed items for captions, contrast, description and loudness in Working tier | Retest the failed item on a second device | Each failed item carries a time and a device name |
 | Two people tick the same sheet differently | Record the test file, device model and platform version with the sheet | Cross-check the same material once more | Both tick sheets agree item by item, with notes on differences |
 
 ## Failure and fix
@@ -113,7 +113,7 @@ The template has a three-tier condition sheet, an A/B variable log, item-by-item
 
 ## Boundaries
 
-- This page only covers “Accessibility Check Kit”; it does not replace AI Workflow Kit, Audio Starter Kit, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.
+- This page only covers "Accessibility Check Kit"; it does not replace AI Workflow Kit, Audio Starter Kit, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.
 - This is a TVCN composite exercise with no named client, measurement sample or success rate. Every result is a judgement criterion, not measured data.
 - Equipment versions, platform rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
 
@@ -122,5 +122,5 @@ The template has a three-tier condition sheet, an A/B variable log, item-by-item
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 7 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for “Accessibility Check Kit”, not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+Experience note:This page draws on 7 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "Accessibility Check Kit", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
 <!-- SOURCES_END -->

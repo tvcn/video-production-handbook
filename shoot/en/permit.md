@@ -16,8 +16,8 @@ canonical_path: /en/article/permit/
 status: published
 diagram: /images/diagrams/en/permit.svg
 diagram_alt: 'Structure diagram for Permits: Parks, Transit, Shops.'
-diagram_caption: 'Watch “Ask: can we set a light, can we” and “Put the answers and
-  permit contact in the”; judge whether highlights, skin and sound survive together.'
+diagram_caption: 'Watch "Ask: can we set a light, can we" and "Put the answers and
+  permit contact in the"; judge whether highlights, skin and sound survive together.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -37,7 +37,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="permit-core">
   <img src="/images/diagrams/en/permit.svg" alt="Structure diagram for Permits: Parks, Transit, Shops.">
-  <figcaption>Watch “Ask: can we set a light, can we” and “Put the answers and permit contact in the”; judge whether highlights, skin and sound survive together.</figcaption>
+  <figcaption>Watch "Ask: can we set a light, can we" and "Put the answers and permit contact in the"; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -55,7 +55,7 @@ Conclusion:A permit is not paper; it decides whether you can stand a light, bloc
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Core use | Summary and field note: Ask three questions: can you rig lights, can you block the sidewalk, can you show the storefront | A small crew is not a waiver. Fewer people and a small camera may lower the approval level, but do not remove it; enforcement varies by city |
-| Field conditions | Field practice: Ask: can we set a light, can we block the pavement, can we show the storefront | Do not treat “we'll shoot quickly and leave” as permission; security can stop both the camera and the footage |
+| Field conditions | Field practice: Ask: can we set a light, can we block the pavement, can we show the storefront | Do not treat "we'll shoot quickly and leave" as permission; security can stop both the camera and the footage |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>A small crew is not a waiver. Fewer people and a small camera may lower the approval level, but do not remove it; enforcement varies by city.</p>
@@ -81,14 +81,14 @@ Conditions: A permit is not paper;
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | A small crew is not a waiver. | Ask: can we set a light, can we block the pavement, can we show the storefront | Put the answers and permit contact in the call sheet and mark restricted areas | Lighting, pavement, and storefront questions all have clear answers. |
-| Do not treat “we'll shoot quickly and leave” as permission; security can stop both the camera and the footage. | If one answer is unclear, change the shot or the plan | Check 1 is only staged (“Lighting, pavement, and storefront questions all have clear answers | The call sheet lists the permit contact, valid hours, and restricted areas |
-| A permit is not paper; | Put permit number, contact, valid window and restrictions on the call sheet so everyone knows what not to touch | Do not treat “we&#x27;ll shoot quickly and leave” as permission; security can stop both the camera and the footage. | If one item was denied, the shot or plan changed instead of being forced on location |
+| Do not treat "we'll shoot quickly and leave" as permission; security can stop both the camera and the footage. | If one answer is unclear, change the shot or the plan | Check 1 is only staged ("Lighting, pavement, and storefront questions all have clear answers | The call sheet lists the permit contact, valid hours, and restricted areas |
+| A permit is not paper; | Put permit number, contact, valid window and restrictions on the call sheet so everyone knows what not to touch | Do not treat "we&#x27;ll shoot quickly and leave" as permission; security can stop both the camera and the footage. | If one item was denied, the shot or plan changed instead of being forced on location |
 
 ## Failure and fix
 
-<p>Do not treat “we'll shoot quickly and leave” as permission; security can stop both the camera and the footage.</p>
+<p>Do not treat "we'll shoot quickly and leave" as permission; security can stop both the camera and the footage.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Lighting, pavement, and storefront questions all have clear answers”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The call sheet lists the permit contact, valid hours, and restricted areas”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not treat “we&#x27;ll shoot quickly and leave” as permission; security can stop both the camera and the footage.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Lighting, pavement, and storefront questions all have clear answers"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The call sheet lists the permit contact, valid hours, and restricted areas"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not treat "we&#x27;ll shoot quickly and leave" as permission; security can stop both the camera and the footage.</li></ul>
 
 ## Reusable output
 
@@ -104,12 +104,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only “Ask: can we set a light, can we”. Compare highlights, skin and background; keep the one that is editable.</p>
+<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only "Ask: can we set a light, can we". Compare highlights, skin and background; keep the one that is editable.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S18] [CMSI: Dangerous Documentaries](https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Ask whose ground, road and air first” section against documentary risk and ethics handbook, not legal advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S36] [NRTA: Official Site](https://www.nrta.gov.cn/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against NRTA official site, not permit agency service; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S18] [CMSI: Dangerous Documentaries](https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Ask whose ground, road and air first" section against documentary risk and ethics handbook, not legal advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S36] [NRTA: Official Site](https://www.nrta.gov.cn/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against NRTA official site, not permit agency service; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

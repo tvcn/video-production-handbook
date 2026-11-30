@@ -16,7 +16,7 @@ canonical_path: /en/article/light-stand/
 status: published
 diagram: /images/diagrams/en/light-stand.svg
 diagram_alt: 'Structure diagram for Light Stand: Sandbag Everything.'
-diagram_caption: 'Watch “hang two sandbags before raising the light” and “push gently at full height and it springs back”; judge whether this stand can go on set safely.'
+diagram_caption: 'Watch "hang two sandbags before raising the light" and "push gently at full height and it springs back"; judge whether this stand can go on set safely.'
 difficulty: beginner
 stage: deep-guide
 depth: deep
@@ -29,12 +29,12 @@ review_due: '2027-05-29'
 related: [tools.tutorial.lighting-one-light, tools.tutorial.lighting-window, shoot.camera.composition]
 source_kind: experience
 ---
-<p>For a large softbox or height above a person's head, a small stand tips; use a heavy stand or truss. Do not use a backpack as a sandbag. This page turns “is the stand stable” into two repeatable actions: weight it first, then verify with a push.</p>
+<p>For a large softbox or height above a person's head, a small stand tips; use a heavy stand or truss. Do not use a backpack as a sandbag. This page turns "is the stand stable" into two repeatable actions: weight it first, then verify with a push.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="light-stand-core">
   <img src="/images/diagrams/en/light-stand.svg" alt="Structure diagram for Light Stand: Sandbag Everything.">
-  <figcaption>Watch “hang two sandbags before raising the light” and “push gently at full height and it springs back”; judge whether this stand can go on set safely.</figcaption>
+  <figcaption>Watch "hang two sandbags before raising the light" and "push gently at full height and it springs back"; judge whether this stand can go on set safely.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
@@ -97,7 +97,7 @@ Final decision: power on stands that spring back; lower and re-weight any that k
 
 ## Why sandbags belong at the base tripod
 
-A falling stand is a safety and equipment problem, not a question of brightness. What decides whether it falls is the center of gravity relative to the support base: the higher it rises and the farther the boom extends, the further out that center moves. Bags at the base pull the center back inside the support; bags at the boom end push it further out and make a tip more likely. So “two sandbags hung” is not enough — where they hang and how much they weigh matter too. The gentle push is the final check: it turns a calculation into an observable fact anyone can do on set.
+A falling stand is a safety and equipment problem, not a question of brightness. What decides whether it falls is the center of gravity relative to the support base: the higher it rises and the farther the boom extends, the further out that center moves. Bags at the base pull the center back inside the support; bags at the boom end push it further out and make a tip more likely. So "two sandbags hung" is not enough — where they hang and how much they weigh matter too. The gentle push is the final check: it turns a calculation into an observable fact anyone can do on set.
 
 ## When not to use a small stand
 
@@ -124,12 +124,12 @@ The template has a condition sheet, a weighting and push-test log, failure attri
 - Weighting, levelling and cable management are three independent judgements; each has its own check here and one conclusion is not transferred to another.
 - Venue, wind and rigging shift the thresholds; the on-set safety judgment is final, and the gentle push is a mandatory check.
 
-> Intent split: this page covers the practical details of “Light Stand: Sandbag Everything”; start with <a href="https://tools.tvcn.org/article/buy-light-kit/">Buying a Light Kit: Soft Before Bright</a> for the cluster-level judgement, then return here.
+> Intent split: this page covers the practical details of "Light Stand: Sandbag Everything"; start with <a href="https://tools.tvcn.org/article/buy-light-kit/">Buying a Light Kit: Soft Before Bright</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note: this page draws on anonymous composite gear trials and on-set playbacks under the listed stand, lamp and sandbag configuration once each; it covers the selection and use limits of “Light Stand: Sandbag Everything”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Bag count and the twice-weight figure are example criteria, not measurements or load certification.
+Experience note: this page draws on anonymous composite gear trials and on-set playbacks under the listed stand, lamp and sandbag configuration once each; it covers the selection and use limits of "Light Stand: Sandbag Everything", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Bag count and the twice-weight figure are example criteria, not measurements or load certification.
 <!-- SOURCES_END -->

@@ -53,7 +53,7 @@ verified: 2026-11-22
 
 | Input or condition | Where to confirm it | Common mistake or limit |
 |---|---|---|
-| One-sentence story | Script, outline, director's statement | Only “lonely” or “premium,” with no character action or result |
+| One-sentence story | Script, outline, director's statement | Only "lonely" or "premium," with no character action or result |
 | Location and relationships | Script, scout, actor blocking | Consecutive close-ups without telling the audience where anyone is |
 | Target duration | Edit requirement, platform delivery specification | Ten seconds per panel with no total-time control |
 | Camera and lighting conditions | Camera plan, lens list, lighting plan | A move crosses a light position or requires light that is unavailable |
@@ -66,8 +66,8 @@ This page suits pre-shoot planning for short films, animation boards and crew co
 
 1. Write the scene in one sentence: who wants what, what blocks them and what changes. Every verb is a candidate shot; do not begin with attractive mood drawings.
 2. Split the sentence into information order: space, goal, obstacle, reaction, action, cost, aftermath and close. The order is not mandatory for every story, but every position must state its new information.
-3. Write “who plus where plus what” in each panel. Give a shot one main action. If two key actions must happen together, split the coverage or define camera B; do not ask the edit to guess.
-4. Fill five core fields: shot number, framing, image, action and duration. Write movement with a start, end and stop, such as “push from hand to face and stop at the shoulder,” not “push slowly.”
+3. Write "who plus where plus what" in each panel. Give a shot one main action. If two key actions must happen together, split the coverage or define camera B; do not ask the edit to guess.
+4. Fill five core fields: shot number, framing, image, action and duration. Write movement with a start, end and stop, such as "push from hand to face and stop at the shoulder," not "push slowly."
 5. Add sound, sync and prop state for key actions, such as a key meeting a lock, a switch clicking or footsteps changing direction. Put these in notes instead of crowding the image description.
 6. Make a coverage decision: essential, safety or optional. Protect space, key action and reaction first. When weather, time or budget fails, cut decoration before causality.
 7. Check axis, eyeline, movement direction, prop continuity and character position. A simple top-down route is enough; it need not be an architectural drawing.
@@ -78,7 +78,7 @@ This order decides when the audience receives information before how to photogra
 
 ### Write action, not adjectives
 
-“She is sad” cannot be photographed. Use “she puts the key back in the envelope and keeps her finger on the flap” so performer and camera share an object.
+"She is sad" cannot be photographed. Use "she puts the key back in the envelope and keeps her finger on the flap" so performer and camera share an object.
 
 ### The order of eight shots
 
@@ -138,10 +138,10 @@ Final decision: use the eight-shot sheet with a designed duration of 38 seconds.
 
 | Symptom | Actual cause | Fix |
 |---|---|---|
-| All eight panels are attractive empty shots | Mood replaced action and no character goal was written | Add “who does what” to each panel and remove repeated empty coverage |
+| All eight panels are attractive empty shots | Mood replaced action and no character goal was written | Add "who does what" to each panel and remove repeated empty coverage |
 | Each panel contains opening a door, sitting and speaking | One shot carries several main actions | Split by action or state that only one action will be taken |
 | Many close-ups leave the audience lost | Spatial establishment and movement direction are missing | Add a wide and mark the door, table and character route in a top view |
-| Camera keeps asking how to shoot it | Movement uses adjectives without a start or stop | Write “hand to face, stop at shoulder,” with a duration |
+| Camera keeps asking how to shoot it | Movement uses adjectives without a start or stop | Write "hand to face, stop at shoulder," with a duration |
 | Performer action and sound do not match | Sync points and key effects were not noted | Walk the action once before shooting and log eyeline, hand position and sound order |
 | Every prop moves between takes | No initial prop state or continuity photographs were kept | Photograph the envelope, key and door before each shot |
 | The total exceeds the target | Each panel was estimated at its longest possible version | Merge repeated information, shorten holds and add every duration again |
@@ -151,7 +151,7 @@ Final decision: use the eight-shot sheet with a designed duration of 38 seconds.
 
 - [ ] The one-sentence story contains character, goal, obstacle and result.
 - [ ] Eight shot numbers are consecutive and each panel has one main action.
-- [ ] Every panel can be stated as “who plus where plus what.”
+- [ ] Every panel can be stated as "who plus where plus what."
 - [ ] Framing, image, action and duration are not mixed in one field.
 - [ ] Movement has a start, end, stop and estimated duration.
 - [ ] At least two shots establish space, two carry reaction and one is a close-up.
@@ -185,7 +185,7 @@ Six panels can demonstrate a shorter, simpler sequence, but they do not change t
 
 ### Boundary
 
-“Drawable” does not mean “shootable.” Any shot requiring movement, waiting, coordination or prop changes must be walked with the actual people and equipment on location.
+"Drawable" does not mean "shootable." Any shot requiring movement, waiting, coordination or prop changes must be walked with the actual people and equipment on location.
 
 <!-- SOURCES_START -->
 ## Sources / Experience note

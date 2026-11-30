@@ -120,5 +120,5 @@ The template has a three-tier condition sheet, an A/B variable log, item-by-item
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 3 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for “Backup Three-Piece Kit”, not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+Experience note:This page draws on 3 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "Backup Three-Piece Kit", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
 <!-- SOURCES_END -->

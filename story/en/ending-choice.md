@@ -16,8 +16,8 @@ canonical_path: /en/article/ending-choice/
 status: published
 diagram: /images/diagrams/en/ending-choice.svg
 diagram_alt: 'Structure diagram for Ending: Stop After the Choice.'
-diagram_caption: Watch “Make the last shot an action after the” and “Do not add voice-over
-  explaining why.”; judge whether the want can be said with one visible action.
+diagram_caption: Watch "Make the last shot an action after the" and "Do not add voice-over
+  explaining why."; judge whether the want can be said with one visible action.
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -39,7 +39,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="ending-choice-core">
   <img src="/images/diagrams/en/ending-choice.svg" alt="Structure diagram for Ending: Stop After the Choice.">
-  <figcaption>Watch “Make the last shot an action after the” and “Do not add voice-over explaining why.”; judge whether the want can be said with one visible action.</figcaption>
+  <figcaption>Watch "Make the last shot an action after the" and "Do not add voice-over explaining why."; judge whether the want can be said with one visible action.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -83,14 +83,14 @@ Conditions: End after the choice.
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | An open ending is not a missing ending. | Make the last shot an action after the choice: keys down, door closed, walking away | Do not add voice-over explaining why. | The final shot is an action after the choice with no explanatory voice-over |
-| Do not explain the ending; too much explanation kills the aftertaste | Cut two endings, one stopping on the action and one with ten extra seconds, and compare | Check 1 is only staged (“The final shot is an action after the choice with no explanatory voice-over | The audience can name what was chosen and what was given up |
+| Do not explain the ending; too much explanation kills the aftertaste | Cut two endings, one stopping on the action and one with ten extra seconds, and compare | Check 1 is only staged ("The final shot is an action after the choice with no explanatory voice-over | The audience can name what was chosen and what was given up |
 | End after the choice. | In the last fifteen seconds, keep one action and one reaction shot | Do not explain the ending; too much explanation kills the aftertaste | The ten-second explanation version is weaker and the final cut stops on action |
 
 ## Failure and fix
 
 <p>Do not explain the ending; too much explanation kills the aftertaste.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The final shot is an action after the choice with no explanatory voice-over”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The audience can name what was chosen and what was given up”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not explain the ending; too much explanation kills the aftertaste.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The final shot is an action after the choice with no explanatory voice-over"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The audience can name what was chosen and what was given up"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not explain the ending; too much explanation kills the aftertaste.</li></ul>
 
 ## Reusable output
 
@@ -106,13 +106,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Write one 30-second scene with only “Make the last shot an action after the” and “Do not add voice-over explaining why.”. Cut every explanation and ask one person to retell what the character wants.</p>
+<p><strong>10-minute exercise:</strong> Write one 30-second scene with only "Make the last shot an action after the" and "Do not add voice-over explaining why.". Cut every explanation and ask one person to retell what the character wants.</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 5 minutes.</strong> An ending does not finish the plot. It shows the cost of the choice the character has just made.</p>
 ### Stop after the choice
-<p>Do not stop at “he decides to go.” Stop at the first reaction after he goes; a choice needs weight.</p><p>The audience should know what he chose, what it cost, and what comes next. When those three are answered, you can cut to black.</p><p>If the last shot is only a back walking away, the audience remembers the posture, not the price.</p>
+<p>Do not stop at "he decides to go." Stop at the first reaction after he goes; a choice needs weight.</p><p>The audience should know what he chose, what it cost, and what comes next. When those three are answered, you can cut to black.</p><p>If the last shot is only a back walking away, the audience remembers the posture, not the price.</p>
 ### Closed and open endings
 <p>A closed ending answers the main question; an open ending leaves a new one. Both must make the cost visible; neither should be mystery for its own sake.</p><p>Open does not mean no answer. It means the answer is inside an action the audience can assemble after leaving.</p><p>Closed does not mean explaining everything. Too much explanation leaves the audience nothing to do.</p>
 ### The last shot
@@ -126,14 +126,14 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- DEEP_DIVE_END -->
 
 
-> Intent split: this page covers the practical details of “Ending: Stop After the Choice”; start with <a href="https://story.tvcn.org/article/midpoint-turn/">Midpoint Turn: Change the Method, Not the Goal</a> for the cluster-level judgement, then return here.
+> Intent split: this page covers the practical details of "Ending: Stop After the Choice"; start with <a href="https://story.tvcn.org/article/midpoint-turn/">Midpoint Turn: Change the Method, Not the Goal</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Stop after the choice” section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Stop after the choice" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

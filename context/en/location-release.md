@@ -65,11 +65,11 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Old problem and current use | Use it today: Find one contemporary work and mark one old limit it inherited | Verbal yes is not a permit. Landlord, property manager, shop owner and neighbors may hold different rights; “I know the owner” does not cover everyone |
-| Field conditions | Write time, area, disruption, damage liability, and film usage rights. Add a contact | Do not write only “permission to shoot”; without time, area, and damage terms, the set argues. Regional note for US / UK / EU readers This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Film-history examples are kept in their original market context; distribution and rights clearance still follow your local law |
+| Old problem and current use | Use it today: Find one contemporary work and mark one old limit it inherited | Verbal yes is not a permit. Landlord, property manager, shop owner and neighbors may hold different rights; "I know the owner" does not cover everyone |
+| Field conditions | Write time, area, disruption, damage liability, and film usage rights. Add a contact | Do not write only "permission to shoot"; without time, area, and damage terms, the set argues. Regional note for US / UK / EU readers This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Film-history examples are kept in their original market context; distribution and rights clearance still follow your local law |
 | Source boundary | Source block and original links | A secondary account is a lead, not evidence |
 
-<p>Verbal yes is not a permit. Landlord, property manager, shop owner and neighbors may hold different rights; “I know the owner” does not cover everyone.</p>
+<p>Verbal yes is not a permit. Landlord, property manager, shop owner and neighbors may hold different rights; "I know the owner" does not cover everyone.</p>
 
 ## Do this
 
@@ -92,12 +92,12 @@ Conditions: A location release states hours
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Verbal yes is not a permit. | State dates, hours, and exact areas. | State allowed disruption, such as how many passages may be closed | [ ] The release states dates, hours, and exact areas |
-| Do not write only “permission to shoot”; without time, area, and damage terms, the set argues | State damage liability, footage use, and an on-site contact. | Do not write only “permission to shoot”; without time, area, and damage terms, the set argues | [ ] Disruption has numbers, such as passages closed |
+| Do not write only "permission to shoot"; without time, area, and damage terms, the set argues | State damage liability, footage use, and an on-site contact. | Do not write only "permission to shoot"; without time, area, and damage terms, the set argues | [ ] Disruption has numbers, such as passages closed |
 | A location release states hours | State date, time and area, quantify disruption, then complete liability and contact | This English page keeps mainland-China examples where they are part of the method | [ ] Damage liability, footage use, and an on-site contact are present |
 
 ## Failure and fix
 
-<p>Do not write only “permission to shoot”; without time, area, and damage terms, the set argues.</p><aside class="regional-note"><p><strong>Regional note for US / UK / EU readers</strong></p><p>This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Film-history examples are kept in their original market context; distribution and rights clearance still follow your local law.</p></aside>
+<p>Do not write only "permission to shoot"; without time, area, and damage terms, the set argues.</p><aside class="regional-note"><p><strong>Regional note for US / UK / EU readers</strong></p><p>This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Film-history examples are kept in their original market context; distribution and rights clearance still follow your local law.</p></aside>
 
 | Symptom | Real cause | Fix |
 |---|---|---|
@@ -123,8 +123,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S02] [WIPO: Copyright FAQ](https://www.wipo.int/en/web/copyright/faq-copyright) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “A location release names what, how long and who enters” section against WIPO copyright FAQ, not Chinese statute; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S03] [NPC: Personal Information Protection Law](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against China's Personal Information Protection Law, not content copyright; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against China's Civil Code, not industry custom; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S02] [WIPO: Copyright FAQ](https://www.wipo.int/en/web/copyright/faq-copyright) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A location release names what, how long and who enters" section against WIPO copyright FAQ, not Chinese statute; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S03] [NPC: Personal Information Protection Law](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against China's Personal Information Protection Law, not content copyright; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against China's Civil Code, not industry custom; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

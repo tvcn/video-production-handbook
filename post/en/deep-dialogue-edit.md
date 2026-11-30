@@ -32,7 +32,7 @@ sources:
 - S35
 - S34
 ---
-<p>The easiest way to cut dialogue is to remove every breath and make the lines bounce like a ping-pong ball. It sounds “smooth”, but there is no reaction and no time for thought. The audience hears a relay race of lines, not a conversation.</p>
+<p>The easiest way to cut dialogue is to remove every breath and make the lines bounce like a ping-pong ball. It sounds "smooth", but there is no reaction and no time for thought. The audience hears a relay race of lines, not a conversation.</p>
 <!-- DIAGRAM_START -->
 <h2 id="diagram">Diagram</h2>
 <figure class="diagram" data-media-id="deep-dialogue-edit-core">
@@ -43,12 +43,12 @@ sources:
 
 ## Start with the answer
 
-Task:A kitchen argument, two angles, one overlap: the wife says “you never listen” while the husband says “I did”
+Task:A kitchen argument, two angles, one overlap: the wife says "you never listen" while the husband says "I did"
 
 Conclusion:Dialogue editing is not smoothing audio. It is choosing when the audience hears a reaction and when it hears silence.
 
 <p><strong>On location</strong></p>
-<p>A kitchen argument, two angles, one overlap: the wife says “you never listen” while the husband says “I did”. The rough cut cleans both lines, so the audience hears the wife finish, then the husband start. The argument becomes two people taking turns. The director says it is not real but does not know the cut caused it.</p>
+<p>A kitchen argument, two angles, one overlap: the wife says "you never listen" while the husband says "I did". The rough cut cleans both lines, so the audience hears the wife finish, then the husband start. The argument becomes two people taking turns. The director says it is not real but does not know the cut caused it.</p>
 
 <p><strong>What to look for</strong></p>
 <ul><li><strong>Does the pause carry information:</strong> after the pause, the listener changes; a pause with no change is only empty time.</li><li><strong>Enough reaction shots:</strong> the speaker can be off-screen, but the listener must be on; the audience needs to see where the line lands.</li><li><strong>Breath removed:</strong> every line butts against the next and the characters have no lungs; one breath gives the audience time to judge.</li><li><strong>Overlap flattened:</strong> real arguments interrupt; turning everything into turns lowers the conflict.</li></ul>
@@ -87,7 +87,7 @@ Conditions: Dialogue editing is not smoothing audio.
 |---|---|---|---|
 | This suits performed dialogue with exchanges. | Does the pause carry information: after the pause, the listener changes | Enough reaction shots: the speaker can be off-screen, but the listener must be on | At least one overlap remains, and the audience can hear who interrupts whom |
 | This suits performed dialogue with exchanges. | Breath removed: every line butts against the next and the characters have no lungs | Every line cut clean: the scene sounds like a news read | Each exchange has a reaction shot, not only the speaker. |
-| Dialogue editing is not smoothing audio. | A kitchen argument, two angles, one overlap: the wife says “you never listen” while the husband says “I did” | All breath removed: the characters sound like machines and the audience holds its breath too | The pause changes the character, not just the timing. |
+| Dialogue editing is not smoothing audio. | A kitchen argument, two angles, one overlap: the wife says "you never listen" while the husband says "I did" | All breath removed: the characters sound like machines and the audience holds its breath too | The pause changes the character, not just the timing. |
 
 ## Failure and fix
 
@@ -111,13 +111,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ### Condition B: intimate or quiet dialogue
 <p>The core of intimate dialogue is listening. The speaker can turn away or leave frame; the camera stays on the listener's face. The audience needs to see what the line did to the other person. Pauses can be long, but they need micro-actions: fingers, a swallow, a shift of the eyes. A long pause with no micro-action becomes awkward.</p><p>Do not use music to carry quiet dialogue; use room tone: a fridge, a distant car, rain. Room tone gives silence space; music turns silence into score. Dialogue can sit lower, but not so low that the audience reaches for the volume. Intimacy is not inaudibility.</p>
 ### Counterexample: the pause becomes awkward
-<p>A break-up scene holds four seconds after “this is where we end”. The director wants weight; the audience sees two people standing still and starts noticing the clock in the background. The pause has duration but no information.</p><p>The fix is not to cut it to one second. Give the pause an action: one person pushes the keys to the middle of the table, the other does not take them. The action uses two seconds, and the remaining two have weight. A pause is not an empty shot; it is a character doing something they cannot say.</p>
+<p>A break-up scene holds four seconds after "this is where we end". The director wants weight; the audience sees two people standing still and starts noticing the clock in the background. The pause has duration but no information.</p><p>The fix is not to cut it to one second. Give the pause an action: one person pushes the keys to the middle of the table, the other does not take them. The action uses two seconds, and the remaining two have weight. A pause is not an empty shot; it is a character doing something they cannot say.</p>
 ### Reusable model
 <p><strong>Information → reaction → breath → overlap.</strong> First make sure each line gives new information, then that the listener reacts, then decide where breath sits, and only then allow interruption. The order cannot reverse: designing overlap first hides information; adding music first hides reaction.</p><p>After the rough cut, watch with sound off: if the faces alone tell who has the upper hand, the cut works. If you need the lines to know, go back and shoot or find reactions.</p>
 <!-- DEEP_DIVE_END -->
 <!-- SOURCES_START -->
 ## Further reading
 
-- [S35] [Avid Resource Center: Avid Resource Center](https://www.avid.com/resource-center) — accessed 2026-11-26. Used to check the terms, method or rule in the “What to look for” section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
-- [S34] [Adobe Premiere Pro Guide: Adobe Premiere Pro Guide](https://helpx.adobe.com/premiere-pro/user-guide.html) — accessed 2026-11-26. Used to check the terms, method or rule in the “Limits” section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
+- [S35] [Avid Resource Center: Avid Resource Center](https://www.avid.com/resource-center) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
+- [S34] [Adobe Premiere Pro Guide: Adobe Premiere Pro Guide](https://helpx.adobe.com/premiere-pro/user-guide.html) — accessed 2026-11-26. Used to check the terms, method or rule in the "Limits" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
 <!-- SOURCES_END -->

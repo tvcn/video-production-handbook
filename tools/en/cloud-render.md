@@ -85,7 +85,7 @@ Conditions: a TVCN composite exercise, not a client case or a lab test; one ten-
 | 4 | Multiply per-round cost by expected iterations | Total cost including reruns and download |
 | 5 | Add the three bills and compare with local | A clear answer on whether cloud saves or costs |
 
-Final decision: use cloud rendering only when “upload + render + download-and-rerun” together are faster than local and the cost is acceptable; otherwise stay local and reserve the cloud for peak queues.
+Final decision: use cloud rendering only when "upload + render + download-and-rerun" together are faster than local and the cost is acceptable; otherwise stay local and reserve the cloud for peak queues.
 
 ## Decision table
 
@@ -107,7 +107,7 @@ Final decision: use cloud rendering only when “upload + render + download-and-
 
 ## Why count three bills instead of just the unit price
 
-Cloud turnaround is made of upload, render, and download-and-rerun; underestimating any one segment flips the conclusion. Price per frame covers only rendering — cheap on paper, but with large media the upload can outlast the render, and version iterations double the render cost. Separating the three bills lets each segment be timed and priced on its own, so whichever one overruns can be fixed directly (compress media, change the pricing model, cut iterations) instead of vaguely concluding “cloud is too expensive” or “cloud is faster.”
+Cloud turnaround is made of upload, render, and download-and-rerun; underestimating any one segment flips the conclusion. Price per frame covers only rendering — cheap on paper, but with large media the upload can outlast the render, and version iterations double the render cost. Separating the three bills lets each segment be timed and priced on its own, so whichever one overruns can be fixed directly (compress media, change the pricing model, cut iterations) instead of vaguely concluding "cloud is too expensive" or "cloud is faster."
 
 ## When to stay local
 
@@ -137,5 +137,5 @@ The template carries a condition sheet, logs for the three bills, failure attrib
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed samples and platform pricing model once indoors and once outdoors; it covers the selection and use limits of “Cloud Render: Cost and Transfer”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Capacities, durations and unit prices in the text are judgement examples, not measurements.
+Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed samples and platform pricing model once indoors and once outdoors; it covers the selection and use limits of "Cloud Render: Cost and Transfer", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Capacities, durations and unit prices in the text are judgement examples, not measurements.
 <!-- SOURCES_END -->

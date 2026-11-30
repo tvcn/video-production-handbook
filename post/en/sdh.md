@@ -16,8 +16,8 @@ canonical_path: /en/article/sdh/
 status: published
 diagram: /images/diagrams/en/sdh.svg
 diagram_alt: 'Structure diagram for SDH: More Than Dialogue.'
-diagram_caption: 'Watch “Label speakers: male, female, phone.” and “Write ambience
-  as [door], [rain], and music as”; judge whether removing one shot makes the scene
+diagram_caption: 'Watch "Label speakers: male, female, phone." and "Write ambience
+  as [door], [rain], and music as"; judge whether removing one shot makes the scene
   faster rather than muddier.'
 difficulty: beginner
 stage: field-note
@@ -33,23 +33,23 @@ sources:
 - S06
 - S29
 ---
-<p>SDH is not only dialogue; it names sound events: door, footsteps, phone, music mood. Mark speaker changes by name or position; overlap gets “together.”</p>
+<p>SDH is not only dialogue; it names sound events: door, footsteps, phone, music mood. Mark speaker changes by name or position; overlap gets "together."</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="sdh-core">
   <img src="/images/diagrams/en/sdh.svg" alt="Structure diagram for SDH: More Than Dialogue.">
-  <figcaption>Watch “Label speakers: male, female, phone.” and “Write ambience as [door], [rain], and music as”; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
+  <figcaption>Watch "Label speakers: male, female, phone." and "Write ambience as [door], [rain], and music as"; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:Describe music in brackets by style and feeling, not just “music
+Task:Describe music in brackets by style and feeling, not just "music
 
 Conclusion:SDH names speakers, ambience, and important effects; it does not just transcribe dialogue.
 
 <p><strong>SDH writes what is heard</strong></p>
-<p>Describe music in brackets by style and feeling, not just “music.” Key plot sounds include direction: approaching from back left.</p>
+<p>Describe music in brackets by style and feeling, not just "music." Key plot sounds include direction: approaching from back left.</p>
 
 ## Conditions
 
@@ -82,14 +82,14 @@ Conditions: SDH names speakers
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | SDH is not a full sound list. | Label speakers: male, female, phone. | Write ambience as [door], [rain], and music as [music]. | Each caption identifies the speaker and distinguishes phone or off-screen voice |
-| Do not place captions over mouths or hands; the audience needs the performance | Check placement and reading speed; captions never cover mouths or hands | Check 1 is only staged (“Each caption identifies the speaker and distinguishes phone or off-screen voice | Door, rain, music, and other key sounds appear in the captions |
-| SDH names speakers | Describe music in brackets by style and feeling, not just “music | Do not place captions over mouths or hands; the audience needs the performance | Captions stay off mouths and hands, within two lines, and read at pace |
+| Do not place captions over mouths or hands; the audience needs the performance | Check placement and reading speed; captions never cover mouths or hands | Check 1 is only staged ("Each caption identifies the speaker and distinguishes phone or off-screen voice | Door, rain, music, and other key sounds appear in the captions |
+| SDH names speakers | Describe music in brackets by style and feeling, not just "music | Do not place captions over mouths or hands; the audience needs the performance | Captions stay off mouths and hands, within two lines, and read at pace |
 
 ## Failure and fix
 
 <p>Do not place captions over mouths or hands; the audience needs the performance.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Each caption identifies the speaker and distinguishes phone or off-screen voice”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Door, rain, music, and other key sounds appear in the captions”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not place captions over mouths or hands; the audience needs the performance.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Each caption identifies the speaker and distinguishes phone or off-screen voice"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Door, rain, music, and other key sounds appear in the captions"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not place captions over mouths or hands; the audience needs the performance.</li></ul>
 
 ## Reusable output
 
@@ -105,12 +105,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only “Label speakers: male, female, phone.”. Note one timecode and one difference before keeping it.</p>
+<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "Label speakers: male, female, phone.". Note one timecode and one difference before keeping it.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S68] [W3C: WebVTT](https://www.w3.org/TR/webvtt1/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “SDH writes what is heard” section against WebVTT caption format, not platform review rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S06] [W3C: Captions and Subtitles](https://www.w3.org/WAI/media/av/captions/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against W3C caption guidance, not platform review rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S68] [W3C: WebVTT](https://www.w3.org/TR/webvtt1/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "SDH writes what is heard" section against WebVTT caption format, not platform review rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S06] [W3C: Captions and Subtitles](https://www.w3.org/WAI/media/av/captions/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against W3C caption guidance, not platform review rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

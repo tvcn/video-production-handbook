@@ -16,8 +16,8 @@ canonical_path: /en/article/method-story-slow/
 status: published
 diagram: /images/diagrams/en/method-story-slow.svg
 diagram_alt: Structure diagram for The Opening Is Too Slow.
-diagram_caption: Watch “Find the first shot where the character must” and “Split the
-  backstory into two or three beats”; judge whether the symptom can be restated as
+diagram_caption: Watch "Find the first shot where the character must" and "Split the
+  backstory into two or three beats"; judge whether the symptom can be restated as
   one observable sentence.
 difficulty: beginner
 stage: field-note
@@ -34,7 +34,7 @@ source_kind: experience
 <h2>Diagram</h2>
 <figure data-media-id="method-story-slow-core">
   <img src="/images/diagrams/en/method-story-slow.svg" alt="Structure diagram for The Opening Is Too Slow.">
-  <figcaption>Watch “Find the first shot where the character must” and “Split the backstory into two or three beats”; judge whether the symptom can be restated as one observable sentence.</figcaption>
+  <figcaption>Watch "Find the first shot where the character must" and "Split the backstory into two or three beats"; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -51,10 +51,10 @@ Conclusion:Cut the first thirty seconds and start where someone is already actin
 <p>If the character is not established, speeding up only makes it less clear. Add an action or one informative line before discussing pace.</p>
 
 <p><strong>Boundary</strong></p>
-<p>This page only covers “The Opening Is Too Slow”; it does not replace The Subtitles Are Hard to Read, The Thumbnail Gets No Clicks, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
+<p>This page only covers "The Opening Is Too Slow"; it does not replace The Subtitles Are Hard to Read, The Thumbnail Gets No Clicks, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
 
 <p><strong>Alternative</strong></p>
-<p>If “The film starts where the character is already doing something” is not the main problem, start with “The first thirty seconds hold one question and one action”; only upgrade after both hold.</p>
+<p>If "The film starts where the character is already doing something" is not the main problem, start with "The first thirty seconds hold one question and one action"; only upgrade after both hold.</p>
 
 <p><strong>60-second test</strong></p>
 <p>Run one 60-second test against check 1: The film starts where the character is already doing something. If check 2 (The first thirty seconds hold one question and one action) does not change, do not add gear or budget.</p>
@@ -63,7 +63,7 @@ Conclusion:Cut the first thirty seconds and start where someone is already actin
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Cut the first thirty seconds and start where the character is already doing something | This page only covers “The Opening Is Too Slow”; it does not replace The Subtitles Are Hard to Read, The Thumbnail Gets No Clicks, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
+| Core use | Summary and field note: Cut the first thirty seconds and start where the character is already doing something | This page only covers "The Opening Is Too Slow"; it does not replace The Subtitles Are Hard to Read, The Thumbnail Gets No Clicks, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
 | Field conditions | Field practice: Only atmosphere: the opening is a wide shot, titles and music, and nobody wants anything yet | Do not narrate the backstory in voice-over or titles; the audience came to watch action |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
@@ -98,7 +98,7 @@ Conditions: Cut the first thirty seconds and start where someone is already acti
 | Symptom | Real cause | Fix |
 |---|---|---|
 | Do not narrate the backstory in voice-over or titles; the audience came to watch action | Voice-over or titles narrated the backstory; viewers came to see things happen | Start where the character is already doing something; one question and one action in thirty seconds |
-| This page only covers “The Opening Is Too Slow”; it does not replace The Subtitles Are Hard to Read, The Thumbnail Gets No Clicks, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here | "Slow" was treated as an editing-speed problem | Find the first shot where the character must act and open there |
+| This page only covers "The Opening Is Too Slow"; it does not replace The Subtitles Are Hard to Read, The Thumbnail Gets No Clicks, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here | "Slow" was treated as an editing-speed problem | Find the first shot where the character must act and open there |
 | Narrating all the backstory in voice-over and titles while viewers came to see action | Saying "pacing is slow" without marking which seconds hold backstory | Split backstory into two or three beats hidden in later actions |
 
 ## Reusable output
@@ -114,6 +114,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 3 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for “The Opening Is Too Slow”, not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+Experience note:This page draws on 3 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "The Opening Is Too Slow", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
 <!-- SOURCES_END -->
 

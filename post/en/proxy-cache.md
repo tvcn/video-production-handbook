@@ -15,8 +15,8 @@ canonical_path: /en/article/proxy-cache/
 status: published
 diagram: /images/diagrams/en/proxy-cache.svg
 diagram_alt: 'Structure diagram for Proxy and Cache: Do Not Fill the Drive.'
-diagram_caption: Watch “Put proxies and cache on a second SSD.” and “Keep twenty percent
-  free on the system drive”; judge whether removing one shot makes the scene faster
+diagram_caption: Watch "Put proxies and cache on a second SSD." and "Keep twenty percent
+  free on the system drive"; judge whether removing one shot makes the scene faster
   rather than muddier.
 difficulty: beginner
 stage: field-note
@@ -38,7 +38,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="proxy-cache-core">
   <img src="/images/diagrams/en/proxy-cache.svg" alt="Structure diagram for Proxy and Cache: Do Not Fill the Drive.">
-  <figcaption>Watch “Put proxies and cache on a second SSD.” and “Keep twenty percent free on the system drive”; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
+  <figcaption>Watch "Put proxies and cache on a second SSD." and "Keep twenty percent free on the system drive"; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -55,11 +55,11 @@ Conclusion:Keep proxies and cache on a separate drive; a full edit drive drops f
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Put proxies and cache on a second SSD and keep 20 percent free on the system drive | Do not let a cleaner app delete “media cache” in one click. It may sweep proxies and originals. Confirm the path before deleting |
+| Core use | Summary and field note: Put proxies and cache on a second SSD and keep 20 percent free on the system drive | Do not let a cleaner app delete "media cache" in one click. It may sweep proxies and originals. Confirm the path before deleting |
 | Field conditions | Field practice: Put proxies and cache on a second SSD and keep 20 percent free on the system drive | Do not delete originals for space; cache can be rebuilt, media cannot |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
-<p>Do not let a cleaner app delete “media cache” in one click. It may sweep proxies and originals. Confirm the path before deleting.</p>
+<p>Do not let a cleaner app delete "media cache" in one click. It may sweep proxies and originals. Confirm the path before deleting.</p>
 
 ## Do this
 
@@ -81,15 +81,15 @@ Conditions: Keep proxies and cache on a separate drive;
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not let a cleaner app delete “media cache” in one click | Put proxies and cache on a second SSD. | Keep twenty percent free on the system drive and never let the edit drive go red | Proxies and cache sit on the second drive and the edit drive still has free space |
-| Do not delete originals for space; cache can be rebuilt, media cannot | When space runs out, clear cache first; never delete originals. | Check 1 is only staged (“Proxies and cache sit on the second drive and the edit drive still has free space | The system drive keeps at least twenty percent free with no red warning |
+| Do not let a cleaner app delete "media cache" in one click | Put proxies and cache on a second SSD. | Keep twenty percent free on the system drive and never let the edit drive go red | Proxies and cache sit on the second drive and the edit drive still has free space |
+| Do not delete originals for space; cache can be rebuilt, media cannot | When space runs out, clear cache first; never delete originals. | Check 1 is only staged ("Proxies and cache sit on the second drive and the edit drive still has free space | The system drive keeps at least twenty percent free with no red warning |
 | Keep proxies and cache on a separate drive; | Put proxies in a Proxy folder and cache in the software's cache directory | Do not delete originals for space; cache can be rebuilt, media cannot | After clearing cache, the project rebuilds and every original remains. |
 
 ## Failure and fix
 
 <p>Do not delete originals for space; cache can be rebuilt, media cannot.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Proxies and cache sit on the second drive and the edit drive still has free space”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The system drive keeps at least twenty percent free with no red warning”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not delete originals for space; cache can be rebuilt, media cannot.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Proxies and cache sit on the second drive and the edit drive still has free space"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The system drive keeps at least twenty percent free with no red warning"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not delete originals for space; cache can be rebuilt, media cannot.</li></ul>
 
 ## Reusable output
 
@@ -105,13 +105,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only “Put proxies and cache on a second SSD.”. Note one timecode and one difference before keeping it.</p>
+<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "Put proxies and cache on a second SSD.". Note one timecode and one difference before keeping it.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S70] [FFmpeg: Documentation](https://ffmpeg.org/documentation.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Proxies and cache are different things” section against FFmpeg codec/muxing documentation, not a delivery spec; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S35] [Avid: Resource Center](https://www.avid.com/resource-center) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against Avid resource center, not an independent review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S70] [FFmpeg: Documentation](https://ffmpeg.org/documentation.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Proxies and cache are different things" section against FFmpeg codec/muxing documentation, not a delivery spec; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S35] [Avid: Resource Center](https://www.avid.com/resource-center) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Avid resource center, not an independent review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

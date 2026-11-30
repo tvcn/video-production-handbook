@@ -16,7 +16,7 @@ canonical_path: /en/article/field-recorder/
 status: published
 diagram: /images/diagrams/en/field-recorder.svg
 diagram_alt: 'Structure diagram for Field Recorder: 32-Bit Is Not Magic.'
-diagram_caption: 'Watch “deliberately clip once and see if it recovers” and “test wind to confirm it cannot”; find the real boundary of float recording.'
+diagram_caption: 'Watch "deliberately clip once and see if it recovers" and "test wind to confirm it cannot"; find the real boundary of float recording.'
 difficulty: beginner
 stage: deep-guide
 depth: deep
@@ -34,7 +34,7 @@ source_kind: experience
 <h2>Diagram</h2>
 <figure data-media-id="field-recorder-core">
   <img src="/images/diagrams/en/field-recorder.svg" alt="Structure diagram for Field Recorder: 32-Bit Is Not Magic.">
-  <figcaption>Watch “deliberately clip once and see if it recovers” and “test wind to confirm it cannot”; find the real boundary of float recording.</figcaption>
+  <figcaption>Watch "deliberately clip once and see if it recovers" and "test wind to confirm it cannot"; find the real boundary of float recording.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
@@ -122,12 +122,12 @@ The template has a condition sheet, clipping and wind test log, failure attribut
 - Clipping, wind, noise floor and sync are four independent judgements; each has its own test here and the float conclusion is not transferred to acoustic problems.
 - Environment and preamps shift the thresholds; acceptance is always on the target project's playback and delivery standard.
 
-> Intent split: this page covers the practical details of “Field Recorder: 32-Bit Is Not Magic”; start with <a href="https://tools.tvcn.org/article/lav-hidden/">Lav Hiding: Collar, Hair, Tape</a> for the cluster-level judgement, then return here.
+> Intent split: this page covers the practical details of "Field Recorder: 32-Bit Is Not Magic"; start with <a href="https://tools.tvcn.org/article/lav-hidden/">Lav Hiding: Collar, Hair, Tape</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note: this page draws on anonymous composite gear trials and on-set playbacks under the listed mic and recorder, with quiet, clipped and wind takes once each; it covers the selection and use limits of “Field Recorder: 32-Bit Is Not Magic”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The −12 dB and 0 dBFS figures are example criteria, not measurements.
+Experience note: this page draws on anonymous composite gear trials and on-set playbacks under the listed mic and recorder, with quiet, clipped and wind takes once each; it covers the selection and use limits of "Field Recorder: 32-Bit Is Not Magic", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The −12 dB and 0 dBFS figures are example criteria, not measurements.
 <!-- SOURCES_END -->

@@ -16,8 +16,8 @@ canonical_path: /en/article/method-budget-overrun/
 status: published
 diagram: /images/diagrams/en/method-budget-overrun.svg
 diagram_alt: Structure diagram for The Budget Is Over.
-diagram_caption: Watch “List spending as incurred and pending; cut pending” and “Compare
-  with the original budget and name the”; judge whether the symptom can be restated
+diagram_caption: Watch "List spending as incurred and pending; cut pending" and "Compare
+  with the original budget and name the"; judge whether the symptom can be restated
   as one observable sentence.
 difficulty: beginner
 stage: field-note
@@ -29,12 +29,12 @@ review_due: '2027-05-29'
 related: [main.method.method-client-revision, main.method.method-color-cast, context.history.16mm]
 source_kind: experience
 ---
-<p>Split the budget into prep, shoot, post and contingency. Keep at least 10% buffer in each. List actual and forecast overruns in two columns, then work only the top three forecast items. Do not hide the gap with “we&#x27;ll figure it out.”</p>
+<p>Split the budget into prep, shoot, post and contingency. Keep at least 10% buffer in each. List actual and forecast overruns in two columns, then work only the top three forecast items. Do not hide the gap with "we&#x27;ll figure it out."</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="method-budget-overrun-core">
   <img src="/images/diagrams/en/method-budget-overrun.svg" alt="Structure diagram for The Budget Is Over.">
-  <figcaption>Watch “List spending as incurred and pending; cut pending” and “Compare with the original budget and name the”; judge whether the symptom can be restated as one observable sentence.</figcaption>
+  <figcaption>Watch "List spending as incurred and pending; cut pending" and "Compare with the original budget and name the"; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -45,10 +45,10 @@ Task:Split the budget into prep, shoot, post and contingency.
 Conclusion:Stop nonessential gear first; overruns usually come from scope, not unit price.
 
 <p><strong>Find which bucket is over</strong></p>
-<ul><li><strong>Prep:</strong> gear, location or crew days grew. Cut scope, never insurance or safety.</li><li><strong>Shoot:</strong> losing one shot a day for three days sinks post. Re-rank the remaining shots by “can we deliver without it?”</li><li><strong>Post:</strong> unlimited revisions or more footage than budgeted. Put revision rounds in the contract and price them.</li></ul>
+<ul><li><strong>Prep:</strong> gear, location or crew days grew. Cut scope, never insurance or safety.</li><li><strong>Shoot:</strong> losing one shot a day for three days sinks post. Re-rank the remaining shots by "can we deliver without it?"</li><li><strong>Post:</strong> unlimited revisions or more footage than budgeted. Put revision rounds in the contract and price them.</li></ul>
 
 <p><strong>A ten-minute table</strong></p>
-<p>Split the budget into prep, shoot, post and contingency. Keep at least 10% buffer in each. List actual and forecast overruns in two columns, then work only the top three forecast items. Do not hide the gap with “we'll figure it out.”</p>
+<p>Split the budget into prep, shoot, post and contingency. Keep at least 10% buffer in each. List actual and forecast overruns in two columns, then work only the top three forecast items. Do not hide the gap with "we'll figure it out."</p>
 
 <p><strong>When to stop</strong></p>
 <p>When an overrun threatens safety, insurance or delivery quality, stop and renegotiate scope. That is more professional than pushing to a film nobody can use. A client can accept one missing shot; not an unusable master.</p>
@@ -63,14 +63,14 @@ Conclusion:Stop nonessential gear first; overruns usually come from scope, not u
 <h3>Contingency is not profit</h3>
 <p>Keep 10–15% contingency on total cost, on its own line, outside margin. It has three uses: pickups, delays and gear replacement. Record every spend. If unused, do not distribute it early as a bonus; the next overrun will have no buffer.</p>
 <h3>The order of response after an overrun</h3>
-<ol><li>Stop new purchases and confirm what is already owed.</li><li>Classify change-sheet items as client-caused, self-caused or force majeure.</li><li>Client-caused gets a change order; self-caused comes from contingency; force majeure follows the contract.</li><li>Do not hide it as “the next job will make it up.” The next job has its own costs.</li></ol>
-<p>Run a 30-minute close-out: which line exceeded 10%, why, and which sheet it enters next time. “Control the budget” is not an action; write the specific move.</p>
+<ol><li>Stop new purchases and confirm what is already owed.</li><li>Classify change-sheet items as client-caused, self-caused or force majeure.</li><li>Client-caused gets a change order; self-caused comes from contingency; force majeure follows the contract.</li><li>Do not hide it as "the next job will make it up." The next job has its own costs.</li></ol>
+<p>Run a 30-minute close-out: which line exceeded 10%, why, and which sheet it enters next time. "Control the budget" is not an action; write the specific move.</p>
 
 <p><strong>Boundary</strong></p>
-<p>This page only covers “The Budget Is Over”; it does not replace The Client Keeps Revising, The Color Is Off, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
+<p>This page only covers "The Budget Is Over"; it does not replace The Client Keeps Revising, The Color Is Off, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
 
 <p><strong>Alternative</strong></p>
-<p>If “List spending as incurred and pending; cut pending nonessentials first” is not the main problem, start with “Compare with the original budget and name the scope change: extra locations, days, revision rounds”; only upgrade after both hold.</p>
+<p>If "List spending as incurred and pending; cut pending nonessentials first" is not the main problem, start with "Compare with the original budget and name the scope change: extra locations, days, revision rounds"; only upgrade after both hold.</p>
 
 <p><strong>60-second test</strong></p>
 <p>Run one 60-second test against check 1: Spending is split into incurred and pending; pending nonessentials are cut. If check 2 (The scope change is named: locations, days, or revision rounds) does not change, do not add gear or budget.</p>
@@ -79,7 +79,7 @@ Conclusion:Stop nonessential gear first; overruns usually come from scope, not u
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Stop nonessential gear and change scope | This page only covers “The Budget Is Over”; it does not replace The Client Keeps Revising, The Color Is Off, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
+| Core use | Summary and field note: Stop nonessential gear and change scope | This page only covers "The Budget Is Over"; it does not replace The Client Keeps Revising, The Color Is Off, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
 | Field conditions | Field practice: Prep: gear, location or crew days grew | Do not fill the hole with a lower price; the next job gets harder |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
@@ -96,14 +96,14 @@ Conditions: Stop nonessential gear first;
 | Step | Operation | Observable result |
 |---|---|---|
 | 1 | Prep: gear, location or crew days grew. Cut scope, never insurance or safety | Spending is split into incurred and pending; pending nonessentials are cut |
-| 2 | Shoot: losing one shot a day for three days sinks post. Re-rank the remaining shots by “can we deliver without it?” | The scope change is named: locations, days, or revision rounds. |
+| 2 | Shoot: losing one shot a day for three days sinks post. Re-rank the remaining shots by "can we deliver without it?" | The scope change is named: locations, days, or revision rounds. |
 | 3 | Post: unlimited revisions or more footage than budgeted. Put revision rounds in the contract and price them | The addition is quoted to the client, not absorbed. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| The client added two scenes but the price did not move; overrun starts with gear and days | List spending as incurred and pending; cut pending nonessentials first. | Compare with the original budget and name the scope change: extra locations, days, revision rounds” | Spending is split into incurred and pending; pending nonessentials are cut |
+| The client added two scenes but the price did not move; overrun starts with gear and days | List spending as incurred and pending; cut pending nonessentials first. | Compare with the original budget and name the scope change: extra locations, days, revision rounds" | Spending is split into incurred and pending; pending nonessentials are cut |
 | Do not fill the hole with a lower price; the next job gets harder | Quote the addition to the client; do not absorb it silently | Do not fill the hole with a lower price; the next job gets harder | The scope change is named: locations, days, or revision rounds. |
 | Stop nonessential gear first; | Split the budget into prep, shoot, post and contingency. | Do not fill the hole with a lower price; the next job gets harder | The addition is quoted to the client, not absorbed. |
 
@@ -114,7 +114,7 @@ Conditions: Stop nonessential gear first;
 | Symptom | Real cause | Fix |
 |---|---|---|
 | Do not fill the hole with a lower price; the next job gets harder | Only the total was read; incurred and pending costs were not separated | List incurred and pending costs and cut pending nonessentials first |
-| This page only covers “The Budget Is Over”; it does not replace The Client Keeps Revising, The Color Is Off, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here | A low price was used to fill the hole and the addition was absorbed | Quote the addition to the client and write it into the contract; stop nonessential gear if safety or delivery is at risk |
+| This page only covers "The Budget Is Over"; it does not replace The Client Keeps Revising, The Color Is Off, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here | A low price was used to fill the hole and the addition was absorbed | Quote the addition to the client and write it into the contract; stop nonessential gear if safety or delivery is at risk |
 | Staring at the total price, cutting all the way into insurance and safety | Saying "over budget" without naming locations, days, or revision rounds | Locate the overrun in prep/shoot/post and list one observable cut for each |
 
 ## Reusable output
@@ -130,6 +130,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 3 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for “The Budget Is Over”, not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+Experience note:This page draws on 3 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "The Budget Is Over", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
 <!-- SOURCES_END -->
 

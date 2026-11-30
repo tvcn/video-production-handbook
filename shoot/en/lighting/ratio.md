@@ -42,15 +42,15 @@ verified: 2026-11-28
 
 ## Start with the answer
 
-First write a testable purpose, such as “the key-side and shadow-side cheeks differ by a factor of two in reflected luminance, and the eye whites do not clip.” Without that sentence, adjusting lights only chases a momentary look.
+First write a testable purpose, such as "the key-side and shadow-side cheeks differ by a factor of two in reflected luminance, and the eye whites do not clip." Without that sentence, adjusting lights only chases a momentary look.
 
-Follow this order: lock position and exposure → name the measurement type → measure key and fill separately at the same point → calculate the linear ratio and stop difference → change one variable → review in the delivery frame. A 2:1 key-to-fill ratio is a useful starting point, but window light, backlight, wardrobe and background alter the result. A ratio is not a button for “gentle” or “suspenseful.”
+Follow this order: lock position and exposure → name the measurement type → measure key and fill separately at the same point → calculate the linear ratio and stop difference → change one variable → review in the delivery frame. A 2:1 key-to-fill ratio is a useful starting point, but window light, backlight, wardrobe and background alter the result. A ratio is not a button for "gentle" or "suspenseful."
 
 ## When to use it
 
 | Input or condition | Where to confirm it | Common mistake or limit |
 |---|---|---|
-| The shot has a defined information task | Script, storyboard, direction | Only “premium” or “cinematic” is written |
+| The shot has a defined information task | Script, storyboard, direction | Only "premium" or "cinematic" is written |
 | Subject and camera positions are locked | Floor marks, test take | The subject moves during metering |
 | Incident or reflected measurement is named | Meter mode and displayed unit | Lux and cd/m² are divided directly |
 | Key and fill can be switched independently | Fixture controls, flags | Both remain on during separate readings |
@@ -74,7 +74,7 @@ Use it for contrast control in portraits, interviews and two-person dialogue. Me
 
 ### Why Incident and Reflected Light Cannot Be Mixed
 
-Incident illuminance describes light arriving at the point. Reflected luminance describes light returned by a surface and also depends on skin tone, makeup, angle and texture. White card and dark fabric will not return the same luminance under one lamp. Every record needs units, point, direction and switching state; otherwise “key 500, fill 250” is ambiguous.
+Incident illuminance describes light arriving at the point. Reflected luminance describes light returned by a surface and also depends on skin tone, makeup, angle and texture. White card and dark fabric will not return the same luminance under one lamp. Every record needs units, point, direction and switching state; otherwise "key 500, fill 250" is ambiguous.
 
 ### Protect Information Before Contrast
 

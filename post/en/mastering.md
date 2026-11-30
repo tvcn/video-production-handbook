@@ -16,8 +16,8 @@ canonical_path: /en/article/mastering/
 status: published
 diagram: /images/diagrams/en/mastering.svg
 diagram_alt: 'Structure diagram for Mastering: One File to Rule the Delivery.'
-diagram_caption: Watch “Make the master in the highest-quality ProRes or” and “Derive
-  platform, vertical, and subtitle versions from it;”; judge whether removing one
+diagram_caption: Watch "Make the master in the highest-quality ProRes or" and "Derive
+  platform, vertical, and subtitle versions from it;"; judge whether removing one
   shot makes the scene faster rather than muddier.
 difficulty: beginner
 stage: field-note
@@ -39,7 +39,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="mastering-core">
   <img src="/images/diagrams/en/mastering.svg" alt="Structure diagram for Mastering: One File to Rule the Delivery.">
-  <figcaption>Watch “Make the master in the highest-quality ProRes or” and “Derive platform, vertical, and subtitle versions from it;”; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
+  <figcaption>Watch "Make the master in the highest-quality ProRes or" and "Derive platform, vertical, and subtitle versions from it;"; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -56,11 +56,11 @@ Conclusion:The master is the single trusted source; platform, vertical, and subt
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Make the master in high-quality ProRes or DNxHR and name it master | A master is not “the biggest file.” Bitrate beyond platform and display needs only costs storage; the goal is no visible compression, not the largest number |
-| Field conditions | Field practice: Make the master in the highest-quality ProRes or DNxHR and name it master | Do not use “latest” as the filename; delivery must be traceable |
+| Core use | Summary and field note: Make the master in high-quality ProRes or DNxHR and name it master | A master is not "the biggest file." Bitrate beyond platform and display needs only costs storage; the goal is no visible compression, not the largest number |
+| Field conditions | Field practice: Make the master in the highest-quality ProRes or DNxHR and name it master | Do not use "latest" as the filename; delivery must be traceable |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
-<p>A master is not “the biggest file.” Bitrate beyond platform and display needs only costs storage; the goal is no visible compression, not the largest number.</p>
+<p>A master is not "the biggest file." Bitrate beyond platform and display needs only costs storage; the goal is no visible compression, not the largest number.</p>
 
 ## Do this
 
@@ -82,15 +82,15 @@ Conditions: The master is the single trusted source;
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| A master is not “the biggest file.” Bitrate beyond platform and display needs only costs storage | Make the master in the highest-quality ProRes or DNxHR and name it master | Derive platform, vertical, and subtitle versions from it; never edit backward | The master is the highest-quality format and its filename says master |
-| Do not use “latest” as the filename; delivery must be traceable | Confirm the master opens, plays, and relinks before delivery. | Check 1 is only staged (“The master is the highest-quality format and its filename says master | Every platform version traces back to the same master with no backward overwrite |
-| The master is the single trusted source; | Name it with date, version and project; keep two copies, one offline | Do not use “latest” as the filename; delivery must be traceable | The master opens, plays, and relinks on a clean machine. |
+| A master is not "the biggest file." Bitrate beyond platform and display needs only costs storage | Make the master in the highest-quality ProRes or DNxHR and name it master | Derive platform, vertical, and subtitle versions from it; never edit backward | The master is the highest-quality format and its filename says master |
+| Do not use "latest" as the filename; delivery must be traceable | Confirm the master opens, plays, and relinks before delivery. | Check 1 is only staged ("The master is the highest-quality format and its filename says master | Every platform version traces back to the same master with no backward overwrite |
+| The master is the single trusted source; | Name it with date, version and project; keep two copies, one offline | Do not use "latest" as the filename; delivery must be traceable | The master opens, plays, and relinks on a clean machine. |
 
 ## Failure and fix
 
-<p>Do not use “latest” as the filename; delivery must be traceable.</p>
+<p>Do not use "latest" as the filename; delivery must be traceable.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The master is the highest-quality format and its filename says master”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Every platform version traces back to the same master with no backward overwrite”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use “latest” as the filename; delivery must be traceable.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The master is the highest-quality format and its filename says master"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Every platform version traces back to the same master with no backward overwrite"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use "latest" as the filename; delivery must be traceable.</li></ul>
 
 ## Reusable output
 
@@ -106,13 +106,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only “Make the master in the highest-quality ProRes or”. Note one timecode and one difference before keeping it.</p>
+<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "Make the master in the highest-quality ProRes or". Note one timecode and one difference before keeping it.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S28] [Netflix: Partner Help](https://partnerhelp.netflixstudios.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Master once; platform cuts derive from it” section against Netflix delivery help, not general platform rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S13] [DCI: Digital Cinema System Specification](https://www.dcimovies.com/dci-specification/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against DCI digital-cinema specification, not streaming upload rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S28] [Netflix: Partner Help](https://partnerhelp.netflixstudios.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Master once; platform cuts derive from it" section against Netflix delivery help, not general platform rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S13] [DCI: Digital Cinema System Specification](https://www.dcimovies.com/dci-specification/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against DCI digital-cinema specification, not streaming upload rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

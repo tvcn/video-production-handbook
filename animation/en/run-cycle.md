@@ -16,8 +16,8 @@ canonical_path: /en/article/run-cycle/
 status: published
 diagram: /images/diagrams/en/run-cycle.svg
 diagram_alt: 'Structure diagram for Run Cycle: Feet and Center of Gravity.'
-diagram_caption: 'Watch “Draw four key poses: contact, down, passing, airborne.” and
-  “Roll the foot from heel to toe.”; judge whether the speed split between foreground,
+diagram_caption: 'Watch "Draw four key poses: contact, down, passing, airborne." and
+  "Roll the foot from heel to toe."; judge whether the speed split between foreground,
   midground and background reads in one move.'
 difficulty: beginner
 stage: field-note
@@ -39,7 +39,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="run-cycle-core">
   <img src="/images/diagrams/en/run-cycle.svg" alt="Structure diagram for Run Cycle: Feet and Center of Gravity.">
-  <figcaption>Watch “Draw four key poses: contact, down, passing, airborne.” and “Roll the foot from heel to toe.”; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
+  <figcaption>Watch "Draw four key poses: contact, down, passing, airborne." and "Roll the foot from heel to toe."; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -83,14 +83,14 @@ Conditions: Set the center of gravity and footfall order before arms;
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Running is not fast walking. | Draw four key poses: contact, down, passing, airborne. | Roll the foot from heel to toe. | All four key poses read: contact, down, passing, airborne. |
-| Do not fix arms first; sliding feet make even smooth arms look floaty | Keep vertical travel within one head height, then fix arms. | Check 1 is only staged (“All four key poses read: contact, down, passing, airborne | The planted foot rolls heel to toe instead of sliding flat |
+| Do not fix arms first; sliding feet make even smooth arms look floaty | Keep vertical travel within one head height, then fix arms. | Check 1 is only staged ("All four key poses read: contact, down, passing, airborne | The planted foot rolls heel to toe instead of sliding flat |
 | Set the center of gravity and footfall order before arms; | Check in side view: head bounce, hip sway, arms opposing legs | Do not fix arms first; sliding feet make even smooth arms look floaty | Vertical travel stays within one head and the loop does not float |
 
 ## Failure and fix
 
 <p>Do not fix arms first; sliding feet make even smooth arms look floaty.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“All four key poses read: contact, down, passing, airborne”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The planted foot rolls heel to toe instead of sliding flat”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not fix arms first; sliding feet make even smooth arms look floaty.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("All four key poses read: contact, down, passing, airborne"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The planted foot rolls heel to toe instead of sliding flat"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not fix arms first; sliding feet make even smooth arms look floaty.</li></ul>
 
 ## Reusable output
 
@@ -106,13 +106,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “Roll the foot from heel to toe.”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
+<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only "Roll the foot from heel to toe.", and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S63] [Toon Boom: Documentation](https://docs.toonboom.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Run cycles start at the contact frame” section against Toon Boom documentation, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S63] [Toon Boom: Documentation](https://docs.toonboom.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Run cycles start at the contact frame" section against Toon Boom documentation, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

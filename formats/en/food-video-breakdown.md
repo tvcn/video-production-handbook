@@ -62,7 +62,7 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 <p>Composite sample: one bowl of beef noodles in a small shop. Not one real project; shop, people, and price are composite.</p><p>The point is not to memorize shots but to see what makes each beat work. For a client film, replace every number, brand, and person with your own footage and evidence.</p>
 
 <p><strong>Beat by beat: five columns</strong></p>
-<p>Read time, then beat, then whether picture and sound serve the same job. If one column disagrees, the beat becomes “pretty but useless.”</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Time</th><th>Beat</th><th>Picture</th><th>Sound</th><th>Job</th></tr></thead><tbody><tr><td>00:00–00:08</td><td>Ingredient</td><td>Beef texture/noodle close-up</td><td>Knife/water</td><td>Texture first</td></tr><tr><td>00:08–00:20</td><td>Hands</td><td>Salt/noodles into pot</td><td>Hand sounds</td><td>Let hands work</td></tr><tr><td>00:20–00:35</td><td>Heat</td><td>Steam/oil at pan edge</td><td>Boil</td><td>Make heat visible</td></tr><tr><td>00:35–00:50</td><td>Change</td><td>Same angle raw/cooked</td><td>Sound softens</td><td>One change only</td></tr><tr><td>00:50–01:05</td><td>Bite</td><td>Noodles/soup/face</td><td>Chewing</td><td>No exaggeration</td></tr><tr><td>01:05–01:15</td><td>Aftertaste</td><td>Empty bowl/hand down</td><td>Ambience</td><td>No “delicious”</td></tr></tbody></table></div>
+<p>Read time, then beat, then whether picture and sound serve the same job. If one column disagrees, the beat becomes "pretty but useless."</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Time</th><th>Beat</th><th>Picture</th><th>Sound</th><th>Job</th></tr></thead><tbody><tr><td>00:00–00:08</td><td>Ingredient</td><td>Beef texture/noodle close-up</td><td>Knife/water</td><td>Texture first</td></tr><tr><td>00:08–00:20</td><td>Hands</td><td>Salt/noodles into pot</td><td>Hand sounds</td><td>Let hands work</td></tr><tr><td>00:20–00:35</td><td>Heat</td><td>Steam/oil at pan edge</td><td>Boil</td><td>Make heat visible</td></tr><tr><td>00:35–00:50</td><td>Change</td><td>Same angle raw/cooked</td><td>Sound softens</td><td>One change only</td></tr><tr><td>00:50–01:05</td><td>Bite</td><td>Noodles/soup/face</td><td>Chewing</td><td>No exaggeration</td></tr><tr><td>01:05–01:15</td><td>Aftertaste</td><td>Empty bowl/hand down</td><td>Ambience</td><td>No "delicious"</td></tr></tbody></table></div>
 
 <p><strong>Picture and sound: what to copy, what not</strong></p>
 <p><strong>Copy</strong>: before/after of one action, hand close-ups, ambience cuts, locked-off repetition. <strong>Do not copy</strong>: slow motion for emotion, music covering location sound, illustrative numbers as results. Borrow shots, not evidence.</p>
@@ -71,13 +71,13 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 <p>1. Shoot the same action twice—failure and success—and cut them together; the viewer compares. 2. Every 15 seconds, give a hand/object close-up to ground abstract information. 3. Do not summarize at the end; leave an action or a question as a door to the next piece.</p>
 
 <p><strong>Boundary</strong></p>
-<p>This page only covers “Food & Table Breakdown: Six Beats in Practice”; it does not replace Food & Table Structure: Six Beats, Food & Table Template: One Sheet to Shoot, Adjusting Actors: Give Verbs, Not Adjectives. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
+<p>This page only covers "Food & Table Breakdown: Six Beats in Practice"; it does not replace Food & Table Structure: Six Beats, Food & Table Template: One Sheet to Shoot, Adjusting Actors: Give Verbs, Not Adjectives. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
 
 ## Conditions
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Confirm gear, scene and acceptance column | This page only covers “Food & Table Breakdown: Six Beats in Practice”; it does not replace Food & Table Structure: Six Beats, Food & Table Template: One Sheet to Shoot, Adjusting Actors: Give Verbs, Not Adjectives. When the problem belongs to one of those pages, use that page instead of adding more parameters here. |
+| Core use | Summary and field note: Confirm gear, scene and acceptance column | This page only covers "Food & Table Breakdown: Six Beats in Practice"; it does not replace Food & Table Structure: Six Beats, Food & Table Template: One Sheet to Shoot, Adjusting Actors: Give Verbs, Not Adjectives. When the problem belongs to one of those pages, use that page instead of adding more parameters here. |
 | Field conditions | Field practice: Labeled composite, not a real client | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
@@ -106,7 +106,7 @@ Conditions: composite sample of a beef noodle bowl from a small noodle shop; pre
 
 ## Failure and fix
 
-This page only covers “Food & Table Breakdown: Six Beats in Practice”
+This page only covers "Food & Table Breakdown: Six Beats in Practice"
 
 ## Check
 
@@ -124,7 +124,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ## Deep dive
 <p><strong>About 7 minutes.</strong> This section does not repeat the method above. It adds three things: two conditions, a counterexample and a reusable model, so you can decide when to change the method.</p>
 ### Condition A: recipe or tutorial
-<p>The first job of a recipe film is reproducibility. Every key step needs an observable signal: how hot the oil, what the dough looks like, how reduced the sauce. Do not say “some” or “about”; if the viewer cannot repeat it, the film is unfinished.</p><p>Tutorials need an error demo: heat too high, dough too wet, salt too early. One error shot is more useful than three success shots because the viewer will make the same mistake. Be specific; “watch the heat” is empty.</p>
+<p>The first job of a recipe film is reproducibility. Every key step needs an observable signal: how hot the oil, what the dough looks like, how reduced the sauce. Do not say "some" or "about"; if the viewer cannot repeat it, the film is unfinished.</p><p>Tutorials need an error demo: heat too high, dough too wet, salt too early. One error shot is more useful than three success shots because the viewer will make the same mistake. Be specific; "watch the heat" is empty.</p>
 ### Condition B: mood or brand
 <p>A mood food film does not sell steps; it sells the feeling of wanting to eat. Appetite signals come in order: sound (fry, chop, pour), steam, fat, the first bite. Do not open with a wide of the finished dish; let the audience hear first, see second, want third.</p><p>Mood work also needs a person: a chopstick, a hand, someone waiting. Without a person, food is a specimen; with one, the food has a fate of being eaten.</p>
 ### Counterexample: lots of steam, no bite
@@ -136,7 +136,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Sample note: not a real client” section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Beat by beat: five columns” section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Sample note: not a real client" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Beat by beat: five columns" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

@@ -15,8 +15,8 @@ canonical_path: /en/article/method-portfolio-empty/
 status: published
 diagram: /images/diagrams/en/method-portfolio-empty.svg
 diagram_alt: Structure diagram for You Have No Portfolio.
-diagram_caption: 'Watch “Each film proves one skill: portrait interview, product”
-  and “Shoot with the same settings to show consistent”; judge whether the symptom
+diagram_caption: 'Watch "Each film proves one skill: portrait interview, product"
+  and "Shoot with the same settings to show consistent"; judge whether the symptom
   can be restated as one observable sentence.'
 difficulty: beginner
 stage: field-note
@@ -40,7 +40,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="method-portfolio-empty-core">
   <img src="/images/diagrams/en/method-portfolio-empty.svg" alt="Structure diagram for You Have No Portfolio.">
-  <figcaption>Watch “Each film proves one skill: portrait interview, product” and “Shoot with the same settings to show consistent”; judge whether the symptom can be restated as one observable sentence.</figcaption>
+  <figcaption>Watch "Each film proves one skill: portrait interview, product" and "Shoot with the same settings to show consistent"; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -61,26 +61,26 @@ Conclusion:Make three 30-second proof films: a person, an object, a story.
 <tr><td>Process record</td><td>Reliability, communication, delivery</td><td>One-page timeline + risk sheet + finished film</td></tr>
 </tbody></table></div>
 <h3>Four blocks per project</h3>
-<ol><li>Problem: who hit what specific problem, in one sentence.</li><li>Constraint: budget, time, location, crew; at least two.</li><li>Action: the trade-off you made, not “I shot it.”</li><li>Result: a verifiable change, or an honest “not launched / not tested.”</li></ol>
+<ol><li>Problem: who hit what specific problem, in one sentence.</li><li>Constraint: budget, time, location, crew; at least two.</li><li>Action: the trade-off you made, not "I shot it."</li><li>Result: a verifiable change, or an honest "not launched / not tested."</li></ol>
 <h3>What not to include</h3>
-<ul><li>Client films without permission, clear faces of passersby, uncleared music.</li><li>A duty list that says “shot and edited” with no judgment.</li><li>Team work presented as solo; naming your role is more credible, not less.</li></ul>
+<ul><li>Client films without permission, clear faces of passersby, uncleared music.</li><li>A duty list that says "shot and edited" with no judgment.</li><li>Team work presented as solo; naming your role is more credible, not less.</li></ul>
 <p>Put three strongest projects on the first page, not twenty. Give each a reason to watch: a 30-second cut, a technical breakdown or a one-page review. Label self-initiated work as self-initiated; never imply a commercial commission.</p>
 
 <p><strong>Alternative</strong></p>
-<p>If “Each film proves one skill: portrait interview, product texture, or narrative turn” is not the main problem, start with “Shoot with the same settings to show consistent quality”; only upgrade after both hold.</p>
+<p>If "Each film proves one skill: portrait interview, product texture, or narrative turn" is not the main problem, start with "Shoot with the same settings to show consistent quality"; only upgrade after both hold.</p>
 
 <p><strong>60-second test</strong></p>
 <p>Run one 60-second test against check 1: Three thirty-second proof films: a person, an object, and a story. If check 2 (They share one setting so quality is consistent) does not change, do not add gear or budget.</p>
 
 <p><strong>When not to use</strong></p>
-<p>This page only covers “You Have No Portfolio”; it does not replace Your Quote Is Too Low, A Scene Has No Change, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
+<p>This page only covers "You Have No Portfolio"; it does not replace Your Quote Is Too Low, A Scene Has No Change, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
 
 ## Conditions
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Core use | Summary and field note: Make three thirty-second films: people, objects, and one story | Do not label exercises as commercial cases. Invented clients, fake data or claiming others' shots invalidates the whole portfolio once noticed |
-| Field conditions | Field practice: Problem: who hit what specific problem, in one sentence | Do not use a travel montage as a portfolio; the client cannot see what you can do. Boundary This page only covers “You Have No Portfolio”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first |
+| Field conditions | Field practice: Problem: who hit what specific problem, in one sentence | Do not use a travel montage as a portfolio; the client cannot see what you can do. Boundary This page only covers "You Have No Portfolio"; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Do not label exercises as commercial cases. Invented clients, fake data or claiming others' shots invalidates the whole portfolio once noticed.</p>
@@ -99,24 +99,24 @@ Conditions: Make three 30-second proof films: a person
 |---|---|---|
 | 1 | Problem: who hit what specific problem, in one sentence | Three thirty-second proof films: a person, an object, and a story |
 | 2 | Constraint: budget, time, location, crew; at least two | They share one setting so quality is consistent. |
-| 3 | Action: the trade-off you made, not “I shot it.” | Each has a one-page breakdown: goal, method, result, failure. |
-| 4 | Result: a verifiable change, or an honest “not launched / not tested.” | Three thirty-second proof films: a person, an object, and a story |
+| 3 | Action: the trade-off you made, not "I shot it." | Each has a one-page breakdown: goal, method, result, failure. |
+| 4 | Result: a verifiable change, or an honest "not launched / not tested." | Three thirty-second proof films: a person, an object, and a story |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not label exercises as commercial cases. | Each film proves one skill: portrait interview, product texture, or narrative turn” is not the main problem, start with “Shoot with the same settings to show consistent quality” | Shoot with the same settings to show consistent quality. | Three thirty-second proof films: a person, an object, and a story |
+| Do not label exercises as commercial cases. | Each film proves one skill: portrait interview, product texture, or narrative turn" is not the main problem, start with "Shoot with the same settings to show consistent quality" | Shoot with the same settings to show consistent quality. | Three thirty-second proof films: a person, an object, and a story |
 | Do not use a travel montage as a portfolio; the client cannot see what you can do | Add one page per film: goal, method, result, failure. | Do not use a travel montage as a portfolio; the client cannot see what you can do | They share one setting so quality is consistent. |
-| Make three 30-second proof films: a person | A portfolio is not a pile of films; it is three lines: problem, action, result | This page only covers “You Have No Portfolio”; it does not replace Your Quote Is Too Low, A Scene Has No Change, 16mm: Cinema Left the Theater | Each has a one-page breakdown: goal, method, result, failure. |
+| Make three 30-second proof films: a person | A portfolio is not a pile of films; it is three lines: problem, action, result | This page only covers "You Have No Portfolio"; it does not replace Your Quote Is Too Low, A Scene Has No Change, 16mm: Cinema Left the Theater | Each has a one-page breakdown: goal, method, result, failure. |
 
 ## Failure and fix
 
-<p>Do not use a travel montage as a portfolio; the client cannot see what you can do.</p><p><strong>Boundary</strong></p><p>This page only covers “You Have No Portfolio”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first.</p>
+<p>Do not use a travel montage as a portfolio; the client cannot see what you can do.</p><p><strong>Boundary</strong></p><p>This page only covers "You Have No Portfolio"; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first.</p>
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not use a travel montage as a portfolio; the client cannot see what you can do. Boundary This page only covers “You Have No Portfolio”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first | Exercises and other people's shots were labelled as commercial cases | Show only shots you own and let each film prove one skill |
+| Do not use a travel montage as a portfolio; the client cannot see what you can do. Boundary This page only covers "You Have No Portfolio"; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first | Exercises and other people's shots were labelled as commercial cases | Show only shots you own and let each film prove one skill |
 | Do not label exercises as commercial cases. Invented clients, fake data or claiming others' shots invalidates the whole portfolio once noticed | The portfolio was treated as a pile of films | Make three thirty-second proof films: a person, an object, a story |
 | Passing a travel montage or exercises off as commercial work | Saying "few films" with no goal, method, result and failure written | Attach a one-page breakdown to each; shoot all on one setting for consistent quality |
 
@@ -134,13 +134,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ## Deep dive
 <p><strong>About 7 minutes.</strong> An empty portfolio is not a lack of clients. It is a lack of three complete cases that prove you can deliver.</p>
 ### Make three complete films
-<p>Do not make a one-minute reel. Make three complete films, sixty to ninety seconds each, each proving one ability: people, product, space. A reel proves you can cut; a complete film proves you can deliver.</p><p>Point all three at one niche, not weddings today and AI tomorrow. Clients do not remember “does everything”; they remember “call him for this kind of film.”</p>
+<p>Do not make a one-minute reel. Make three complete films, sixty to ninety seconds each, each proving one ability: people, product, space. A reel proves you can cut; a complete film proves you can deliver.</p><p>Point all three at one niche, not weddings today and AI tomorrow. Clients do not remember "does everything"; they remember "call him for this kind of film."</p>
 ### One page per case
-<p>One page, five things: brief, constraint, key decision, result, one mistake. Do not write “the client was happy”; write what you changed and why.</p><p>Include two comparison images: before and after, or option A and B. When the client can see your judgment, they trust you to judge their project.</p>
+<p>One page, five things: brief, constraint, key decision, result, one mistake. Do not write "the client was happy"; write what you changed and why.</p><p>Include two comparison images: before and after, or option A and B. When the client can see your judgment, they trust you to judge their project.</p>
 ### Publish and reuse
-<p>Turn each case into three formats: a landscape site version, a vertical social version, and a one-page proposal PDF. Title it with the result, not “Project X.” Use one readable image on the cover.</p><p>After every new project, replace the weakest piece; do not keep adding forever. A portfolio is not a warehouse; it is how you want to be remembered.</p>
+<p>Turn each case into three formats: a landscape site version, a vertical social version, and a one-page proposal PDF. Title it with the result, not "Project X." Use one readable image on the cover.</p><p>After every new project, replace the weakest piece; do not keep adding forever. A portfolio is not a warehouse; it is how you want to be remembered.</p>
 ### Five-minute drill: three-film list
-<p>Write three films you can shoot starting tomorrow: one person, one product, one space. For each, write one line: “after watching, you will believe I can do what.” If you cannot afford it, make the phone version; do not wait for gear.</p><p>Until the three exist, do not take a job that needs a fourth ability. A portfolio is not waited for; it is shot.</p>
+<p>Write three films you can shoot starting tomorrow: one person, one product, one space. For each, write one line: "after watching, you will believe I can do what." If you cannot afford it, make the phone version; do not wait for gear.</p><p>Until the three exist, do not take a job that needs a fourth ability. A portfolio is not waited for; it is shot.</p>
 ### When the portfolio exists
 <p>The portfolio exists when three films play end to end, each has a one-page case, the site opens, and the PDF sends. Footage and drafts do not count.</p><p>One more test: after three films, a stranger can say what you are good at and why they would call you. If not, the three still point in different directions. Keep cutting, not adding.</p>
 ### Ten portfolio checks
@@ -150,8 +150,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S19] [Generative Adversarial Nets (2014)](https://arxiv.org/abs/1406.2661) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “With no portfolio, make three small signed deliverables” section against the original GAN paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S20] [Denoising Diffusion Probabilistic Models (2020)](https://arxiv.org/abs/2006.11239) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against the original DDPM paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S04] [CAC: Interim Measures for Generative AI Services](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Three failures” section against China's generative-AI service rules, not technical implementation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S19] [Generative Adversarial Nets (2014)](https://arxiv.org/abs/1406.2661) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "With no portfolio, make three small signed deliverables" section against the original GAN paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S20] [Denoising Diffusion Probabilistic Models (2020)](https://arxiv.org/abs/2006.11239) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against the original DDPM paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S04] [CAC: Interim Measures for Generative AI Services](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Three failures" section against China's generative-AI service rules, not technical implementation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

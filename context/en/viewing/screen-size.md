@@ -57,7 +57,7 @@ The task is to frame one scene for different screens. **Measure diagonal, resolu
 | Pixel width and height | Actual delivery file or display mode | Substituting camera recording resolution for platform display |
 | Aspect ratio | File properties and player preview | Assuming every phone is 9:16 |
 | Viewing distance D | Eyes to screen plane, measured on location | Treating arm length or seat number as fixed |
-| Subject frame fraction f | Subject height divided by frame height on one reference image | Estimating only as “close” |
+| Subject frame fraction f | Subject height divided by frame height on one reference image | Estimating only as "close" |
 | UI overlay size | Preview from target app, model and system version | Reusing another player's safe area |
 | Acceptance environment | Target device, orientation, ambient light, audio and captions | Reviewing only in a desktop full-screen player |
 | Picture-quality assessment | Resolution, bitrate, codec, luminance, color, HDR and viewing conditions | Using inches or PPI as a quality score |
@@ -79,15 +79,15 @@ The model assumes a flat screen, a centered normal viewpoint and a subject near 
 ## How to do it
 
 1. **Lock the delivery version:** record filename, pixel dimensions, aspect ratio, frame rate and actual publication size. Do not replace platform output with the camera's maximum setting.
-2. **Measure the target display:** record diagonal, active width/height and viewing distance. Treat a nominal “55-inch” value as a specification check, not an on-site measurement.
+2. **Measure the target display:** record diagonal, active width/height and viewing distance. Treat a nominal "55-inch" value as a specification check, not an on-site measurement.
 3. **Calculate PPI and physical size:** confirm units and record results. Put PPI in the pixel-density field, never in a picture-quality score.
 4. **Mark subject fraction:** measure face, hand or key-object height as f on one reference frame. Measure captions and badges separately.
-5. **Calculate reference angle:** substitute Hs and D for each target. Compare “looks equally large” only when the angles match.
+5. **Calculate reference angle:** substitute Hs and D for each target. Compare "looks equally large" only when the angles match.
 6. **Check UI occlusion:** measure top, bottom, left and right overlays in the target app's preview, recalculate visible area and test whether the subject enters the caption zone.
 7. **Choose reshoot, re-edit or crop:** retain framing when angles are close; adjust the reference box or shot size when they differ; redesign the layout when UI hides key content instead of scaling the whole frame.
 8. **Verify on device:** play at target distance, brightness and orientation; record smallest readable text, subject completeness and crop result, then obtain a second review.
 
-Geometry comes before taste; otherwise “bigger is clearer” and “phones need close-ups” become unsupported rules.
+Geometry comes before taste; otherwise "bigger is clearer" and "phones need close-ups" become unsupported rules.
 
 ## Worked example
 

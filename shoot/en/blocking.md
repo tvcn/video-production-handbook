@@ -16,8 +16,8 @@ canonical_path: /en/article/blocking/
 status: published
 diagram: /images/diagrams/en/blocking.svg
 diagram_alt: 'Structure diagram for Blocking: Let the Body Tell the Story.'
-diagram_caption: Watch “Tape the door, chair, and camera positions on” and “Walk the
-  actor from the door to the”; judge whether highlights, skin and sound survive together.
+diagram_caption: Watch "Tape the door, chair, and camera positions on" and "Walk the
+  actor from the door to the"; judge whether highlights, skin and sound survive together.
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -43,7 +43,7 @@ source_kind: sourced
 <h2>Diagram</h2>
 <figure data-media-id="blocking-core">
   <img src="/images/diagrams/en/blocking.svg" alt="Structure diagram for Blocking: Let the Body Tell the Story.">
-  <figcaption>Watch “Tape the door, chair, and camera positions on” and “Walk the actor from the door to the”; judge whether highlights, skin and sound survive together.</figcaption>
+  <figcaption>Watch "Tape the door, chair, and camera positions on" and "Walk the actor from the door to the"; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -87,14 +87,14 @@ Conditions: Windows 11 workstation; Sony FX3 / Canon R5 public menus and samples
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Do not pose people into a poster. | Tape the door, chair, and camera positions on the floor. | Walk the actor from the door to the chair, stopping two seconds in frame, without lines | In the wide, you can see who approaches, who retreats, and who blocks whom without dialogue |
-| Do not pose people like a poster; a false body makes a false relationship | Shoot a wide first and review who blocks whom and whether the distance reads | Check 1 is only staged (“In the wide, you can see who approaches, who retreats, and who blocks whom without dialogue | The actor takes an action path, not a pose; start, turn, and end are visible in frame |
+| Do not pose people like a poster; a false body makes a false relationship | Shoot a wide first and review who blocks whom and whether the distance reads | Check 1 is only staged ("In the wide, you can see who approaches, who retreats, and who blocks whom without dialogue | The actor takes an action path, not a pose; start, turn, and end are visible in frame |
 | Blocking is not pretty placement; | Shoot a wide and play it back: if the bodies alone tell you who holds power, the blocking works | Do not pose people like a poster; a false body makes a false relationship | A blocking diagram or phone video lets another person walk the same path |
 
 ## Failure and fix
 
 <p>Do not pose people like a poster; a false body makes a false relationship.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“In the wide, you can see who approaches, who retreats, and who blocks whom without dialogue”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The actor takes an action path, not a pose; start, turn, and end are visible in frame”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not pose people like a poster; a false body makes a false relationship.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("In the wide, you can see who approaches, who retreats, and who blocks whom without dialogue"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The actor takes an action path, not a pose; start, turn, and end are visible in frame"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not pose people like a poster; a false body makes a false relationship.</li></ul>
 
 ## Reusable output
 
@@ -110,7 +110,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only “Tape the door, chair, and camera positions on”. Compare highlights, skin and background; keep the one that is editable.</p>
+<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only "Tape the door, chair, and camera positions on". Compare highlights, skin and background; keep the one that is editable.</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive
@@ -118,7 +118,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ### Block first, place the camera second
 <p>Walk the actors through the space without lines, only action. Tape the turn, the stop, the prop touch.</p><p>Find the camera from the blocking; do not lay track first and squeeze the actors into it. Track serves blocking that already works, it does not force performance.</p>
 ### Distance is relationship
-<p>Stand two people close and the audience feels intimacy or pressure; put a table between them and the relationship cools. Height speaks too: a low camera gives power, a high camera diminishes.</p><p>A doorframe, table edge, or corridor as foreground creates space better than a filter. Foreground is not decoration; it says “we are watching from outside.”</p>
+<p>Stand two people close and the audience feels intimacy or pressure; put a table between them and the relationship cools. Height speaks too: a low camera gives power, a high camera diminishes.</p><p>A doorframe, table edge, or corridor as foreground creates space better than a filter. Foreground is not decoration; it says "we are watching from outside."</p>
 ### Change blocking and camera together
 <p>If blocking hides a face, change the lens or move the camera; do not ask the actor to twist. An uncomfortable body makes false dialogue.</p><p>Shoot a wide during rehearsal, play it back to see who is blocked and who leaves frame, then set the final camera. The wide is not for the film; it is a blocking check.</p>
 ### Draw a blocking diagram
@@ -134,7 +134,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Make the relationship spatial” section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Make the relationship spatial" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

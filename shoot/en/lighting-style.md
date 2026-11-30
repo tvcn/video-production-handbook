@@ -16,8 +16,8 @@ canonical_path: /en/article/lighting-style/
 status: published
 diagram: /images/diagrams/en/lighting-style.svg
 diagram_alt: 'Structure diagram for Lighting Style: Soft, Hard, Natural.'
-diagram_caption: 'Watch “Choose one reference: soft source, hard source, or” and “Shoot
-  three intensities from that direction and compare”; judge whether highlights, skin
+diagram_caption: 'Watch "Choose one reference: soft source, hard source, or" and "Shoot
+  three intensities from that direction and compare"; judge whether highlights, skin
   and sound survive together.'
 difficulty: beginner
 stage: field-note
@@ -44,7 +44,7 @@ source_kind: sourced
 <h2>Diagram</h2>
 <figure data-media-id="lighting-style-core">
   <img src="/images/diagrams/en/lighting-style.svg" alt="Structure diagram for Lighting Style: Soft, Hard, Natural.">
-  <figcaption>Watch “Choose one reference: soft source, hard source, or” and “Shoot three intensities from that direction and compare”; judge whether highlights, skin and sound survive together.</figcaption>
+  <figcaption>Watch "Choose one reference: soft source, hard source, or" and "Shoot three intensities from that direction and compare"; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -88,14 +88,14 @@ Conditions: Windows 11 workstation; Sony FX3 / Canon R5 public menus and samples
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Style is not a new look every scene. | Choose one reference: soft source, hard source, or window light, and use one direction only | Shoot three intensities from that direction and compare facial structure. | All three stills share one key direction; three styles are not mixed on one face |
-| Do not open three lamps at once; without direction, three lamps only make it brighter | Pick the take with the clearest structure, then decide whether the shadow needs fill | Check 1 is only staged (“All three stills share one key direction | You can name the intensity with the clearest facial structure and say why |
+| Do not open three lamps at once; without direction, three lamps only make it brighter | Pick the take with the clearest structure, then decide whether the shadow needs fill | Check 1 is only staged ("All three stills share one key direction | You can name the intensity with the clearest facial structure and say why |
 | Pick one direction first: soft | Read references for direction, shadow hardness and face brightness, not only tone | Do not open three lamps at once; without direction, three lamps only make it brighter | Shadows keep detail without being flattened by fill. |
 
 ## Failure and fix
 
 <p>Do not open three lamps at once; without direction, three lamps only make it brighter.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“All three stills share one key direction; three styles are not mixed on one face”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“You can name the intensity with the clearest facial structure and say why”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not open three lamps at once; without direction, three lamps only make it brighter.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("All three stills share one key direction; three styles are not mixed on one face"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("You can name the intensity with the clearest facial structure and say why"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not open three lamps at once; without direction, three lamps only make it brighter.</li></ul>
 
 ## Reusable output
 
@@ -111,7 +111,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only “Choose one reference: soft source, hard source, or”. Compare highlights, skin and background; keep the one that is editable.</p>
+<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only "Choose one reference: soft source, hard source, or". Compare highlights, skin and background; keep the one that is editable.</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive
@@ -123,7 +123,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ### Find the direction in natural light
 <p>A north window, an overcast sky, and a white wall are free soft sources. At noon, move the face into shade or use diffusion. In a mixed-light room, turn off unneeded lamps before adding anything.</p><p>Natural light changes; shoot a frame at the start and another ten minutes later. Do not let a scene begin overcast and end in sun.</p>
 ### Three layers for one face
-<p>The key sets the shadow direction, the bounce decides how dark the shadow side goes, and the background light decides where the person stands. All three can be measured; do not rely on “it feels right.”</p><p>Turn off every light and keep only the key. If the face reads, add the bounce. If the background is too bright, flag it or kill the background lamp. Play back after each layer.</p><p>Softbox and window light can mix if their color temperature is close; a big mismatch cannot be fixed later. If three layers still fail, move the source before buying another lamp.</p>
+<p>The key sets the shadow direction, the bounce decides how dark the shadow side goes, and the background light decides where the person stands. All three can be measured; do not rely on "it feels right."</p><p>Turn off every light and keep only the key. If the face reads, add the bounce. If the background is too bright, flag it or kill the background lamp. Play back after each layer.</p><p>Softbox and window light can mix if their color temperature is close; a big mismatch cannot be fixed later. If three layers still fail, move the source before buying another lamp.</p>
 ### Five-minute drill: one face, two sources
 <p>Take one desk lamp and a sheet of white paper, stand 1.5 meters away: light the face directly, then through the paper, and compare the shadow edge. Move the lamp forty-five degrees to the side and watch where the nose shadow lands.</p><p>Do not add a second lamp yet. Learn one direction first; if the direction is wrong, a second lamp only hides the problem.</p>
 ### Ten checks before lighting
@@ -133,7 +133,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Style starts with ratio, then color” section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Style starts with ratio, then color" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

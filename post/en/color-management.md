@@ -58,16 +58,16 @@ Conclusion:Color management is not applying a cinematic LUT. It answers what the
 Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
 
 <p><strong>Separate the four spaces</strong></p>
-<p>A film has at least four spaces: capture (S-Log3, LogC, RAW), working (ACES or DaVinci Wide Gamut), display (Rec.709, P3, HDR PQ), and delivery (platform Rec.709, HLG, PQ). Mix them and the LUT becomes a guess.</p><p>Match each source to the correct input transform: camera, gamut, gamma, matrix. If it is missing, shoot a grey card or color chart and build it manually; do not use a “close enough” LUT.</p>
+<p>A film has at least four spaces: capture (S-Log3, LogC, RAW), working (ACES or DaVinci Wide Gamut), display (Rec.709, P3, HDR PQ), and delivery (platform Rec.709, HLG, PQ). Mix them and the LUT becomes a guess.</p><p>Match each source to the correct input transform: camera, gamut, gamma, matrix. If it is missing, shoot a grey card or color chart and build it manually; do not use a "close enough" LUT.</p>
 
 <p><strong>Where the LUT goes: three nodes, no stacking</strong></p>
 <p>The input transform creates the working space; the creative LUT sits inside it; the display transform sits before the monitor; the delivery transform sits before output. A common error is putting a Rec.709 look LUT on Log footage, then another display LUT, crushing highlights twice.</p><p>Each LUT answers one question: transform, look, or calibration. If it cannot answer, do not stack it. Name nodes input/look/display/delivery so the next artist can read the tree.</p>
 
 <p><strong>Monitor and calibration: trust the screen before the eye</strong></p>
-<p>Calibrate the monitor before grading: white point, gamma, gamut, luminance. Without calibration, every decision is true on this screen and false elsewhere. Check black, white, and skin with a grey ramp and color chart.</p><p>Do not judge on an office monitor; its contrast and gamut flatten shadows. Client review must use the same display transform, or “the client sees it differently” is usually a different screen, not a bad grade.</p>
+<p>Calibrate the monitor before grading: white point, gamma, gamut, luminance. Without calibration, every decision is true on this screen and false elsewhere. Check black, white, and skin with a grey ramp and color chart.</p><p>Do not judge on an office monitor; its contrast and gamut flatten shadows. Client review must use the same display transform, or "the client sees it differently" is usually a different screen, not a bad grade.</p>
 
 <p><strong>Handoff: deliver LUT, node tree, and references together</strong></p>
-<p>The handoff includes project file, LUTs, input-transform notes, display-transform notes, reference frames, and a limit list. Sending one LUT without its position is sending nothing.</p><p>Mark each reference “light” or “color”: light means direction, softness, ratio; color means white point, skin, saturation. Mixed references make the colorist guess.</p>
+<p>The handoff includes project file, LUTs, input-transform notes, display-transform notes, reference frames, and a limit list. Sending one LUT without its position is sending nothing.</p><p>Mark each reference "light" or "color": light means direction, softness, ratio; color means white point, skin, saturation. Mixed references make the colorist guess.</p>
 
 ## Conditions
 
@@ -95,7 +95,7 @@ Reproduce once with this page's object: Every source has a named input transform
 
 ## Failure and fix
 
-<p>A three-camera interview used three camera models and one “film LUT” on all sources. A went green in skin, B went grey in highlights, C went red in shadows. The colorist blamed the lighting until realizing the input transforms were never separated.</p><p>The fix is per-camera input transforms into one working space, then one creative LUT. Multicam starts with correct transforms, not “looks the same.”</p>
+<p>A three-camera interview used three camera models and one "film LUT" on all sources. A went green in skin, B went grey in highlights, C went red in shadows. The colorist blamed the lighting until realizing the input transforms were never separated.</p><p>The fix is per-camera input transforms into one working space, then one creative LUT. Multicam starts with correct transforms, not "looks the same."</p>
 
 ## Reusable output
 
@@ -112,8 +112,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S24] [ACESCentral: ACES](https://acescentral.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Separate the four spaces” section against ACES color specification, not a grading tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S25] [ITU-R BT.709](https://www.itu.int/rec/R-REC-BT.709/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Where the LUT goes: three nodes, no stacking” section against BT.709 HD television parameters, not on-set exposure advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S30] [DaVinci Resolve: Official Documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Handoff: deliver LUT, node tree, and references together” section against official Resolve product/documentation entry, not a third-party tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S24] [ACESCentral: ACES](https://acescentral.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Separate the four spaces" section against ACES color specification, not a grading tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S25] [ITU-R BT.709](https://www.itu.int/rec/R-REC-BT.709/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Where the LUT goes: three nodes, no stacking" section against BT.709 HD television parameters, not on-set exposure advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S30] [DaVinci Resolve: Official Documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Handoff: deliver LUT, node tree, and references together" section against official Resolve product/documentation entry, not a third-party tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

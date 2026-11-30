@@ -49,9 +49,9 @@ The task is not to recommend a universal policy. It is to answer four questions 
 | Input or condition | Where to confirm it | Common mistake or limit |
 |---|---|---|
 | Applicant and insured | Policy schedule, proposal and contract entities | Confusing owner, producer and user |
-| Equipment inventory | Model, serial, photographs, invoices and rental contract | Writing only “camera kit” |
+| Equipment inventory | Model, serial, photographs, invoices and rental contract | Writing only "camera kit" |
 | Insured amount and value basis | Policy detail, replacement/agreed-value definition and valuation evidence | Treating purchase price as current payout |
-| Covered risks and territory | Main wording, endorsements and special conditions | Reading “all-risks” as every loss |
+| Covered risks and territory | Main wording, endorsements and special conditions | Reading "all-risks" as every loss |
 | Exclusions and conditions | Exclusions page, declared use and endorsements | Reading only sales material or oral notes |
 | Deductible and calculation | Policy fields and per-event/per-item definitions | Applying another policy's formula |
 | Loss and notice requirements | Policy notification clause and insurer instructions | Repairing before reporting |
@@ -61,7 +61,7 @@ Use it for pre-placement review, rental clearance, incident-file assembly and pr
 
 ## Policy fields come before policy names
 
-Names such as “property all-risks,” “machinery breakdown,” “public liability” and “transit” are search leads, not a definition of your cover. Check at least:
+Names such as "property all-risks," "machinery breakdown," "public liability" and "transit" are search leads, not a definition of your cover. Check at least:
 
 | Field group | Wording to transcribe | Why it needs separate review |
 |---|---|---|
@@ -71,7 +71,7 @@ Names such as “property all-risks,” “machinery breakdown,” “public lia
 | Cover and exclusions | Main cover, exclusions, special conditions and endorsements | Marketing names do not replace operative text |
 | Claim conditions | Notice period, inspection, repair authorization and evidence list | Self-repair may destroy evidence or breach a condition |
 
-For phrases such as “fully covered,” “any accident” or “the platform already insured it,” ask for the policy page and exact wording. Without a written basis, keep the item pending.
+For phrases such as "fully covered," "any accident" or "the platform already insured it," ask for the policy page and exact wording. Without a written basis, keep the item pending.
 
 ## How to do it
 
@@ -88,25 +88,25 @@ This order first establishes whether the claimed protection exists, then records
 
 ## Worked example
 
-This is fictional teaching material, not current insurance wording or a real case. Conditions: a camera and lens are rented for a shoot with a declared inventory value of CNY 80,000. A teaching policy field states “per-event absolute deductible CNY 2,000 or 10% of loss, whichever is higher,” and refers to a separate exclusions page. The body suffers water ingress; the repair quote is CNY 30,000.
+This is fictional teaching material, not current insurance wording or a real case. Conditions: a camera and lens are rented for a shoot with a declared inventory value of CNY 80,000. A teaching policy field states "per-event absolute deductible CNY 2,000 or 10% of loss, whichever is higher," and refers to a separate exclusions page. The body suffers water ingress; the repair quote is CNY 30,000.
 
 | Step | Check or action | Result |
 |---|---|---|
 | 1 | Match body and lens serials, photographs, invoices and rental contract | The camera body is absent from the schedule; lens accessories remain pending |
 | 2 | Record insured amount and value basis | Declared value CNY 80,000; adequacy and agreed-value treatment remain unconfirmed |
-| 3 | Read exclusions on water, custody, vehicle storage and use | Questions about custody location and declared use must be answered; “all-risks” cannot skip them |
+| 3 | Read exclusions on water, custody, vehicle storage and use | Questions about custody location and declared use must be answered; "all-risks" cannot skip them |
 | 4 | Compare the teaching deductible | `max(2,000, 30,000×10%) = 3,000`; comparison base only |
 | 5 | Build the incident record | Retain discovery time, scene photos, renter notice, report number and quote; no self-repair |
 | 6 | Send written questions to broker/insurer | Ask about accessory cover, exclusion triggers, inspection and repair authorization |
 
-Decision: the file can support a formal report, but must not say “CNY 27,000 should be paid.” The CNY 80,000 declared value, CNY 30,000 quote and CNY 3,000 deductible comparison base are different concepts. Cover, value basis, other deductions and written determination remain open. If the lens is not scheduled, check the renter's separate protection rather than assuming it follows the body.
+Decision: the file can support a formal report, but must not say "CNY 27,000 should be paid." The CNY 80,000 declared value, CNY 30,000 quote and CNY 3,000 deductible comparison base are different concepts. Cover, value basis, other deductions and written determination remain open. If the lens is not scheduled, check the renter's separate protection rather than assuming it follows the body.
 
 ## Decision table
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
 | Serial exists but item is absent from schedule | Obtain written broker/insurer confirmation | Delay clearance or declare separately | Match schedule, endorsement and written reply |
-| Policy says “all-risks” | Read exclusions and conditions | Ask broker to explain each clause | Compare clause page with project use |
+| Policy says "all-risks" | Read exclusions and conditions | Ask broker to explain each clause | Compare clause page with project use |
 | Rental owner says it is insured | Obtain relevant policy pages and claim contact | Assign notice and cooperation duties in contract | Align rental contract and insured entity |
 | Quote exceeds current equipment value | Record quote and value basis separately | Request parts/labour breakdown | Reconcile invoice, valuation and quote |
 | Team wants to repair immediately | Report first and ask inspection requirements | Take only necessary steps to prevent further loss | Retain notice timeline and authorization |
@@ -119,7 +119,7 @@ Decision: the file can support a formal report, but must not say “CNY 27,000 s
 |---|---|---|
 | Team assumes breakage means payment | Policy name was treated as cover | Locate main cover, exclusions and special conditions |
 | Equipment values do not match | Invoice, declared, replacement and quote values were mixed | Keep four amounts and their evidence in one table |
-| Rental owner says “already insured” | Insured entity and scheduled item were not checked | Obtain relevant policy pages, item list and written confirmation |
+| Rental owner says "already insured" | Insured entity and scheduled item were not checked | Obtain relevant policy pages, item list and written confirmation |
 | Exclusion appears only after the loss | Sales material was read instead of policy wording | Review project-relevant exclusions and retain a question list |
 | Claim file lacks a timeline | Only the final repair invoice was kept | Add discovery, notice, inspection, authorization and communication records |
 | Oral assurance conflicts with wording | Responsibility was not documented | Stop relying on the call; request written clarification |
@@ -143,7 +143,7 @@ Download and duplicate the [equipment insurance and claim record](../../../asset
 ## Limits
 
 - The example is a China mainland form-review scenario checked on 2026-11-28; no current insurer product wording was verified and the teaching deductible formula is not universal.
-- This page verifies no current platform insurance or group-purchase rule. A platform showing “insured” does not replace the policy, endorsements and written responsibility confirmation.
+- This page verifies no current platform insurance or group-purchase rule. A platform showing "insured" does not replace the policy, endorsements and written responsibility confirmation.
 - Policy fit, contract disputes, denial reasons, cross-border arrangements and special production risks require review by the broker, insurer and appropriately qualified insurance or legal professionals in the applicable region.
 - The issued policy version, incident evidence and insurer's written determination govern; this page guarantees no amount, timing or outcome.
 

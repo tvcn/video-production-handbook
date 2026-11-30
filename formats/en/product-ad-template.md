@@ -16,8 +16,8 @@ status: published
 diagram: /images/diagrams/en/product-ad-template.svg
 diagram_alt: 'Structure diagram for Product Ad Template: Three Seconds of Problem,
   Ten.'
-diagram_caption: 'Watch “0–3 seconds: the problem appears.” and “3–13 seconds: three
-  pieces of evidence, each visible.”; judge whether the reason given in the first
+diagram_caption: 'Watch "0–3 seconds: the problem appears." and "3–13 seconds: three
+  pieces of evidence, each visible."; judge whether the reason given in the first
   three seconds still holds at the end.'
 difficulty: beginner
 stage: field-note
@@ -34,13 +34,13 @@ source_kind: experience
 <h2>Diagram</h2>
 <figure data-media-id="product-ad-template-core">
   <img src="/images/diagrams/en/product-ad-template.svg" alt="Structure diagram for Product Ad Template: Three Seconds of Problem, Ten.">
-  <figcaption>Watch “0–3 seconds: the problem appears.” and “3–13 seconds: three pieces of evidence, each visible.”; judge whether the reason given in the first three seconds still holds at the end.</figcaption>
+  <figcaption>Watch "0–3 seconds: the problem appears." and "3–13 seconds: three pieces of evidence, each visible."; judge whether the reason given in the first three seconds still holds at the end.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:This page only covers “Product Ad Template: Three Seconds of Problem, Ten of Proof”
+Task:This page only covers "Product Ad Template: Three Seconds of Problem, Ten of Proof"
 
 Conclusion:Three seconds of problem, ten of proof, five of action.
 
@@ -51,13 +51,13 @@ Conclusion:Three seconds of problem, ten of proof, five of action.
 <ul><li><strong>Problem:</strong> who loses what, where? It must be visible.</li><li><strong>Three proofs:</strong> change one condition each; three identical proofs are one proof.</li><li><strong>Action:</strong> what should the viewer do? One thing only.</li></ul>
 
 <p><strong>Boundary</strong></p>
-<p>This page only covers “Product Ad Template: Three Seconds of Problem, Ten of Proof”; it does not replace Real Estate & Space Breakdown: Six Beats in Practice, Real Estate & Space Structure: Six Beats, The One-Line Story: Who Wants What, and What Stands in the Way. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
+<p>This page only covers "Product Ad Template: Three Seconds of Problem, Ten of Proof"; it does not replace Real Estate & Space Breakdown: Six Beats in Practice, Real Estate & Space Structure: Six Beats, The One-Line Story: Who Wants What, and What Stands in the Way. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
 
 ## Conditions
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Problem at 0 to 3, three proofs at 3 to 13, one action at 13 to 18 | This page only covers “Product Ad Template: Three Seconds of Problem, Ten of Proof”; it does not replace Real Estate & Space Breakdown: Six Beats in Practice, Real Estate & Space Structure: Six Beats, The One-Line Story: Who Wants What, and What Stands in the Way. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## Experience note Experience note:This page draws on 6 format breakdowns of finished films, 30 seconds to five minutes, delivered to one platform; it covers the structure and decision order of “Product Ad Template: Three Seconds of Problem, Ten of Proof”, not an external laboratory test, multi-camera live, cinema delivery or a long-form custom narrative |
+| Core use | Summary and field note: Problem at 0 to 3, three proofs at 3 to 13, one action at 13 to 18 | This page only covers "Product Ad Template: Three Seconds of Problem, Ten of Proof"; it does not replace Real Estate & Space Breakdown: Six Beats in Practice, Real Estate & Space Structure: Six Beats, The One-Line Story: Who Wants What, and What Stands in the Way. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## Experience note Experience note:This page draws on 6 format breakdowns of finished films, 30 seconds to five minutes, delivered to one platform; it covers the structure and decision order of "Product Ad Template: Three Seconds of Problem, Ten of Proof", not an external laboratory test, multi-camera live, cinema delivery or a long-form custom narrative |
 | Field conditions | Field practice: Problem: who loses what, where | Do not cram five selling points into thirteen seconds; viewers remember none |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
@@ -81,15 +81,15 @@ Conditions: Three seconds of problem
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Product Ad Template: Three Seconds of Problem, Ten of Proof” | 0–3 seconds: the problem appears. | 3–13 seconds: three pieces of evidence, each visible. | The cut follows 0–3, 3–13, 13–18 timing. |
-| Do not cram five selling points into thirteen seconds; viewers remember none | 13–18 seconds: one action only. | Check 1 is only staged (“The cut follows 0–3, 3–13, 13–18 timing”) | All three evidence beats are visible without voiceover filling gaps. |
-| Three seconds of problem | This page only covers “Product Ad Template: Three Seconds of Problem, Ten of Proof” | Do not cram five selling points into thirteen seconds; viewers remember none | The last five seconds carry one action and no second slogan |
+| This page only covers "Product Ad Template: Three Seconds of Problem, Ten of Proof" | 0–3 seconds: the problem appears. | 3–13 seconds: three pieces of evidence, each visible. | The cut follows 0–3, 3–13, 13–18 timing. |
+| Do not cram five selling points into thirteen seconds; viewers remember none | 13–18 seconds: one action only. | Check 1 is only staged ("The cut follows 0–3, 3–13, 13–18 timing") | All three evidence beats are visible without voiceover filling gaps. |
+| Three seconds of problem | This page only covers "Product Ad Template: Three Seconds of Problem, Ten of Proof" | Do not cram five selling points into thirteen seconds; viewers remember none | The last five seconds carry one action and no second slogan |
 
 ## Failure and fix
 
 <p>Do not cram five selling points into thirteen seconds; viewers remember none.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The cut follows 0–3, 3–13, 13–18 timing”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“All three evidence beats are visible without voiceover filling gaps”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not cram five selling points into thirteen seconds; viewers remember none.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The cut follows 0–3, 3–13, 13–18 timing"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("All three evidence beats are visible without voiceover filling gaps"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not cram five selling points into thirteen seconds; viewers remember none.</li></ul>
 
 ## Check
 
@@ -98,13 +98,13 @@ Conditions: Three seconds of problem
 <ul><li>The cut follows 0–3, 3–13, 13–18 timing.</li><li>All three evidence beats are visible without voiceover filling gaps.</li><li>The last five seconds carry one action and no second slogan.</li></ul>
 
 
-> Intent split: this page covers the practical details of “Product Ad Template: Three Seconds of Problem, Ten of Proof”; start with <a href="https://formats.tvcn.org/article/music-video-template/">Music Video Template: Verse, Chorus, Memory</a> for the cluster-level judgement, then return here.
+> Intent split: this page covers the practical details of "Product Ad Template: Three Seconds of Problem, Ten of Proof"; start with <a href="https://formats.tvcn.org/article/music-video-template/">Music Video Template: Verse, Chorus, Memory</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Break down one 30-second reference, mark the timecodes for “0–3 seconds: the problem appears.” and “3–13 seconds: three pieces of evidence, each visible.”, then answer: if one disappeared, would the film still hold?</p>
+<p><strong>10-minute exercise:</strong> Break down one 30-second reference, mark the timecodes for "0–3 seconds: the problem appears." and "3–13 seconds: three pieces of evidence, each visible.", then answer: if one disappeared, would the film still hold?</p>
 
 <!-- INTENT_SCOPE -->
 
@@ -117,6 +117,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 6 format breakdowns of finished films, 30 seconds to five minutes, delivered to one platform; it covers the structure and decision order of “Product Ad Template: Three Seconds of Problem, Ten of Proof”, not an external laboratory test, multi-camera live, cinema delivery or a long-form custom narrative.
+Experience note:This page draws on 6 format breakdowns of finished films, 30 seconds to five minutes, delivered to one platform; it covers the structure and decision order of "Product Ad Template: Three Seconds of Problem, Ten of Proof", not an external laboratory test, multi-camera live, cinema delivery or a long-form custom narrative.
 <!-- SOURCES_END -->
 

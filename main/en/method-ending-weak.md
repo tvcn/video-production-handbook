@@ -15,8 +15,8 @@ canonical_path: /en/article/method-ending-weak/
 status: published
 diagram: /images/diagrams/en/method-ending-weak.svg
 diagram_alt: Structure diagram for The Ending Has No Force.
-diagram_caption: Watch “Turn the ending into a choice where both” and “Let them make
-  the choice; do not let”; judge whether the symptom can be restated as one observable
+diagram_caption: Watch "Turn the ending into a choice where both" and "Let them make
+  the choice; do not let"; judge whether the symptom can be restated as one observable
   sentence.
 difficulty: beginner
 stage: field-note
@@ -34,18 +34,18 @@ source_kind: experience
 <h2>Diagram</h2>
 <figure data-media-id="method-ending-weak-core">
   <img src="/images/diagrams/en/method-ending-weak.svg" alt="Structure diagram for The Ending Has No Force.">
-  <figcaption>Watch “Turn the ending into a choice where both” and “Let them make the choice; do not let”; judge whether the symptom can be restated as one observable sentence.</figcaption>
+  <figcaption>Watch "Turn the ending into a choice where both" and "Let them make the choice; do not let"; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:For “The Ending Has No Force”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows
+Task:For "The Ending Has No Force", check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows
 
 Conclusion:Weak endings usually mean no cost; make the character choose, then stop.
 
 <p><strong>Three causes</strong></p>
-<p>For “The Ending Has No Force”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Cause</th><th>Signal on set</th><th>Five-minute test</th></tr></thead><tbody><tr><td>Too much explanation</td><td>Voice-over summarises the theme and leaves nothing for the audience</td><td>Remove the summary and end on action</td></tr><tr><td>Ending on the answer</td><td>The character already has the result and the film explains it</td><td>End at the moment of choice</td></tr><tr><td>No cost</td><td>Nothing is lost, so the emotion has nowhere to land</td><td>Make the choice carry a visible cost</td></tr></tbody></table></div>
+<p>For "The Ending Has No Force", check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Cause</th><th>Signal on set</th><th>Five-minute test</th></tr></thead><tbody><tr><td>Too much explanation</td><td>Voice-over summarises the theme and leaves nothing for the audience</td><td>Remove the summary and end on action</td></tr><tr><td>Ending on the answer</td><td>The character already has the result and the film explains it</td><td>End at the moment of choice</td></tr><tr><td>No cost</td><td>Nothing is lost, so the emotion has nowhere to land</td><td>Make the choice carry a visible cost</td></tr></tbody></table></div>
 
 <p><strong>On-set diagnosis</strong></p>
 <ol><li>Find the last choice in the film: what the character decides to do or not do.</li><li>See whether the last shot sits before, during or after the choice; if it sits too long after, shorten it.</li><li>Watch the last ten seconds with sound off; does the picture still work?</li></ol>
@@ -54,10 +54,10 @@ Conclusion:Weak endings usually mean no cost; make the character choose, then st
 <p>An ending does not exhaust the story; it leaves the character inside a choice. The audience should leave with a question, not a summary.</p><ol><li>Hold one or two seconds after the choice; do not add an explanation shot.</li><li>Put the theme in an action: close a door, set down keys, turn away.</li><li>Remove voice-over summaries and title cards; put any necessary note outside the film.</li><li>Leave the last shot unfinished: a hand in mid-air, a door not fully closed.</li></ol>
 
 <p><strong>Boundary</strong></p>
-<p>This page only covers “The Ending Has No Force”; it does not replace How to Get the First Client, You Only Have a Vague Idea, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
+<p>This page only covers "The Ending Has No Force"; it does not replace How to Get the First Client, You Only Have a Vague Idea, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
 
 <p><strong>Alternative</strong></p>
-<p>If “Turn the ending into a choice where both options cost something” is not the main problem, start with “Let them make the choice; do not let someone else solve it”; only upgrade after both hold.</p>
+<p>If "Turn the ending into a choice where both options cost something" is not the main problem, start with "Let them make the choice; do not let someone else solve it"; only upgrade after both hold.</p>
 
 <p><strong>60-second test</strong></p>
 <p>Run one 60-second test against check 1: The ending is a choice where both options cost something. If check 2 (The character makes the choice; nobody solves it for them) does not change, do not add gear or budget.</p>
@@ -66,8 +66,8 @@ Conclusion:Weak endings usually mean no cost; make the character choose, then st
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Make the character pay a price, choose, and stop on the action after the choice | This page only covers “The Ending Has No Force”; it does not replace How to Get the First Client, You Only Have a Vague Idea, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
-| Field conditions | Field practice: Turn the ending into a choice where both options cost something” is not the main problem, start with “Let them make the choice | Do not push emotion with crying or music; the cost must be visible |
+| Core use | Summary and field note: Make the character pay a price, choose, and stop on the action after the choice | This page only covers "The Ending Has No Force"; it does not replace How to Get the First Client, You Only Have a Vague Idea, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
+| Field conditions | Field practice: Turn the ending into a choice where both options cost something" is not the main problem, start with "Let them make the choice | Do not push emotion with crying or music; the cost must be visible |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -78,21 +78,21 @@ Conclusion:Weak endings usually mean no cost; make the character choose, then st
 
 ## Worked example
 
-Reproduce once with this page's object: Turn the ending into a choice where both options cost something” is not the main problem, start with “Let them make the choice
+Reproduce once with this page's object: Turn the ending into a choice where both options cost something" is not the main problem, start with "Let them make the choice
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “The Ending Has No Force”; it does not replace How to Get the First Client, You Only Have a Vague Idea, 16mm: Cinema Left the Theater | Turn the ending into a choice where both options cost something” is not the main problem, start with “Let them make the choice | Let them make the choice; do not let someone else solve it” | The ending is a choice where both options cost something. |
-| Do not push emotion with crying or music; the cost must be visible | End on a concrete action: close the door, put down the key, walk away | With “The Ending Has No Force”, these three moves make it worse | The character makes the choice; nobody solves it for them. |
-| Weak endings usually mean no cost; | For “The Ending Has No Force”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows | With “The Ending Has No Force”, these three moves make it worse | It ends on a concrete action, with no explanatory voice-over. |
+| This page only covers "The Ending Has No Force"; it does not replace How to Get the First Client, You Only Have a Vague Idea, 16mm: Cinema Left the Theater | Turn the ending into a choice where both options cost something" is not the main problem, start with "Let them make the choice | Let them make the choice; do not let someone else solve it" | The ending is a choice where both options cost something. |
+| Do not push emotion with crying or music; the cost must be visible | End on a concrete action: close the door, put down the key, walk away | With "The Ending Has No Force", these three moves make it worse | The character makes the choice; nobody solves it for them. |
+| Weak endings usually mean no cost; | For "The Ending Has No Force", check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows | With "The Ending Has No Force", these three moves make it worse | It ends on a concrete action, with no explanatory voice-over. |
 
 ## Failure and fix
 
 <p>Do not push emotion with crying or music; the cost must be visible.</p>
 
-<p>With “The Ending Has No Force”, these three moves make it worse. Pick one replacement action and do not change three variables at once.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Failure</th><th>Why it gets worse</th><th>Replace with</th></tr></thead><tbody><tr><td>Add a montage summary</td><td>The emotion repeats and the audience waits for credits</td><td>Keep one action</td></tr><tr><td>Add voice-over</td><td>The theme is stated and the image loses weight</td><td>Let the image end itself</td></tr><tr><td>End on the answer</td><td>Once the character has the result, the scene is over</td><td>End on the choice, not the result</td></tr></tbody></table></div>
+<p>With "The Ending Has No Force", these three moves make it worse. Pick one replacement action and do not change three variables at once.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Failure</th><th>Why it gets worse</th><th>Replace with</th></tr></thead><tbody><tr><td>Add a montage summary</td><td>The emotion repeats and the audience waits for credits</td><td>Keep one action</td></tr><tr><td>Add voice-over</td><td>The theme is stated and the image loses weight</td><td>Let the image end itself</td></tr><tr><td>End on the answer</td><td>Once the character has the result, the scene is over</td><td>End on the choice, not the result</td></tr></tbody></table></div>
 
 ## Reusable output
 
@@ -102,13 +102,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Check
 
-<p>Acceptance is not “it feels better”; all four must be identifiable, playable and logged.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Log</th></tr></thead><tbody><tr><td>Last choice</td><td>The ending contains an identifiable choice</td><td>Mark the timecode</td></tr><tr><td>Duration</td><td>No more than two seconds after the choice</td><td>Watch the last ten seconds</td></tr><tr><td>Explanation</td><td>No voice-over or card summarises the theme</td><td>Inspect the tail</td></tr><tr><td>Aftertaste</td><td>The last shot holds an unfinished action</td><td>Play it back</td></tr></tbody></table></div>
+<p>Acceptance is not "it feels better"; all four must be identifiable, playable and logged.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Log</th></tr></thead><tbody><tr><td>Last choice</td><td>The ending contains an identifiable choice</td><td>Mark the timecode</td></tr><tr><td>Duration</td><td>No more than two seconds after the choice</td><td>Watch the last ten seconds</td></tr><tr><td>Explanation</td><td>No voice-over or card summarises the theme</td><td>Inspect the tail</td></tr><tr><td>Aftertaste</td><td>The last shot holds an unfinished action</td><td>Play it back</td></tr></tbody></table></div>
 
 <ul><li>The ending is a choice where both options cost something.</li><li>The character makes the choice; nobody solves it for them.</li><li>It ends on a concrete action, with no explanatory voice-over.</li></ul>
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 6 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for “The Ending Has No Force”, not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+Experience note:This page draws on 6 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "The Ending Has No Force", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
 <!-- SOURCES_END -->
 

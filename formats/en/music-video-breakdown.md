@@ -60,7 +60,7 @@ Conclusion:A nine-beat breakdown of a three-and-a-half-minute music video: intro
 <p>Steal structure, not images. These three still work when you change the subject.</p><ol><li>Mark chorus and turn before writing images.</li><li>Keep three motifs; change one variable per section.</li><li>Escalate the chorus through action, not strobe.</li></ol>
 
 <p><strong>Three Reasons Not to Copy</strong></p>
-<p>Not “bad,” but built on different conditions; copying exposes your budget, platform, and audience.</p><ol><li>Do not copy one location per lyric: the song does not have that many places, and viewers cannot remember them.</li><li>Do not copy a strobe-only chorus: without action escalation, it empties out.</li><li>Do not copy a plot that overwhelms the song: viewers came for the music.</li></ol>
+<p>Not "bad," but built on different conditions; copying exposes your budget, platform, and audience.</p><ol><li>Do not copy one location per lyric: the song does not have that many places, and viewers cannot remember them.</li><li>Do not copy a strobe-only chorus: without action escalation, it empties out.</li><li>Do not copy a plot that overwhelms the song: viewers came for the music.</li></ol>
 
 <p><strong>Breakdown Exercises</strong></p>
 <p>Do them before shooting; do not just read. Do the three in order, and the third must become a fifteen-second file.</p><ol><li>Watch muted; mark where motifs repeat.</li><li>Mark chorus/bridge against the song; does the image escalate with it?</li><li>Compress to sixty seconds: motif, first chorus, max escalation, return.</li></ol>
@@ -113,7 +113,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Fix Three Variables First” section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Timecode Breakdown: 9 Beats” section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Fix Three Variables First" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Timecode Breakdown: 9 Beats" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

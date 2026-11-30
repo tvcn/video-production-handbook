@@ -67,7 +67,7 @@ Use this after picture is cut coherently, especially in dialogue, spatial transi
 ## How to do it
 
 1. Make a hard-cut version and watch it muted. Mark the exact timecode where viewers lose place, emotion or information. If nothing is lost, keep the hard cut.
-2. Assign one task to the problem point. Write only one statement, such as “establish the kitchen early”, “keep the previous line over the listener” or “hear the caller before the cut”.
+2. Assign one task to the problem point. Write only one statement, such as "establish the kitchen early", "keep the previous line over the listener" or "hear the caller before the cut".
 3. Choose the bridge direction. Use a J-cut when next-scene sound must be heard first; use an L-cut when the previous tail needs to remain visible or be processed. When picture truncates speech, consider a split edit before forcing a longer bridge.
 4. Find complete syllables and natural pauses in source audio. Place a J-cut from the actual start of the next sound; preserve the complete previous tail for an L-cut. Do not duplicate or stretch words.
 5. Start small. Try twelve to twenty-four frames for dialogue and twelve to thirty-six for ambience; judge stolen focus, complete consonants and spatial clarity rather than applying one duration to every transition.
@@ -155,7 +155,7 @@ In dialogue, a J-cut can let a listener's reaction be heard first, while an L-cu
 
 ### Counterexample and repair model
 
-If every transition leads by one second, viewers soon expect “hear first, see second” and the bridge becomes a template. Reuse this model: hard cut → locate the lost point → name one task → add one sound → verify with sound, muted and audio-only. If the task cannot be named, remove the bridge.
+If every transition leads by one second, viewers soon expect "hear first, see second" and the bridge becomes a template. Reuse this model: hard cut → locate the lost point → name one task → add one sound → verify with sound, muted and audio-only. If the task cannot be named, remove the bridge.
 
 <!-- SOURCES_START -->
 ## Sources and further reading

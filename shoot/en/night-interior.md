@@ -16,8 +16,8 @@ canonical_path: /en/article/night-interior/
 status: published
 diagram: /images/diagrams/en/night-interior.svg
 diagram_alt: 'Structure diagram for Night Interior: One Practical Can Carry a Room.'
-diagram_caption: Watch “Let a practical lamp or wall sconce motivate” and “Add a small
-  light at 45 degrees to”; judge whether highlights, skin and sound survive together.
+diagram_caption: Watch "Let a practical lamp or wall sconce motivate" and "Add a small
+  light at 45 degrees to"; judge whether highlights, skin and sound survive together.
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -39,7 +39,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="night-interior-core">
   <img src="/images/diagrams/en/night-interior.svg" alt="Structure diagram for Night Interior: One Practical Can Carry a Room.">
-  <figcaption>Watch “Let a practical lamp or wall sconce motivate” and “Add a small light at 45 degrees to”; judge whether highlights, skin and sound survive together.</figcaption>
+  <figcaption>Watch "Let a practical lamp or wall sconce motivate" and "Add a small light at 45 degrees to"; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -83,14 +83,14 @@ Conditions: Find a practical light the room can believe
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Night is not blue moonlight. | Let a practical lamp or wall sconce motivate the scene and actually stay on | Add a small light at 45 degrees to the face for an eye light and nose shape | The practical is visibly on and motivates why the face is lit |
-| Do not turn on the ceiling light and flatten the room | Keep the background dark and leave the ceiling light off so bright and dark zones separate | Check 1 is only staged (“The practical is visibly on and motivates why the face is lit | The face has a nose shadow and an eye light, not a flat frontal wash |
+| Do not turn on the ceiling light and flatten the room | Keep the background dark and leave the ceiling light off so bright and dark zones separate | Check 1 is only staged ("The practical is visibly on and motivates why the face is lit | The face has a nose shadow and an eye light, not a flat frontal wash |
 | Find a practical light the room can believe | Turn off all off-screen sources to avoid mixed color and flicker | Do not turn on the ceiling light and flatten the room | The background sits at least a stop darker than the face and keeps shadow detail |
 
 ## Failure and fix
 
 <p>Do not turn on the ceiling light and flatten the room; night is not daylight dimmed down.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The practical is visibly on and motivates why the face is lit”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The face has a nose shadow and an eye light, not a flat frontal wash”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not turn on the ceiling light and flatten the room; night is not daylight dimmed down.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The practical is visibly on and motivates why the face is lit"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The face has a nose shadow and an eye light, not a flat frontal wash"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not turn on the ceiling light and flatten the room; night is not daylight dimmed down.</li></ul>
 
 ## Reusable output
 
@@ -106,7 +106,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only “Let a practical lamp or wall sconce motivate”. Compare highlights, skin and background; keep the one that is editable.</p>
+<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only "Let a practical lamp or wall sconce motivate". Compare highlights, skin and background; keep the one that is editable.</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive
@@ -130,7 +130,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Interior night needs one believable source” section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Interior night needs one believable source" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

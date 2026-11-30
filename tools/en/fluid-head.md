@@ -15,8 +15,8 @@ canonical_path: /en/article/fluid-head/
 status: published
 diagram: /images/diagrams/en/fluid-head.svg
 diagram_alt: 'Structure diagram for Fluid Head: Pan and Tilt Need Drag.'
-diagram_caption: Watch “Mount the full rig and set damping.” and “Do a three-second
-  start, five-second pan, three-second stop.”; judge whether the spec maps to one
+diagram_caption: Watch "Mount the full rig and set damping." and "Do a three-second
+  start, five-second pan, three-second stop."; judge whether the spec maps to one
   concrete shooting problem.
 difficulty: beginner
 stage: deep-guide
@@ -30,11 +30,11 @@ review_due: '2027-05-29'
 related: [tools.capability.follow-focus, tools.tutorial.follow-focus-practice, shoot.camera.composition]
 source_kind: experience
 ---
-<p>A fluid head is about drag: starts and stops must be smooth, not snappy. It solves “pan smoothly from a tripod,” not “be more stable” as a universal answer. This page uses a three-second start, five-second pan and three-second stop with the full rig mounted to set drag and counterbalance to a reproducible position.</p>
+<p>A fluid head is about drag: starts and stops must be smooth, not snappy. It solves "pan smoothly from a tripod," not "be more stable" as a universal answer. This page uses a three-second start, five-second pan and three-second stop with the full rig mounted to set drag and counterbalance to a reproducible position.</p>
 <!-- DIAGRAM_START -->
 <figure data-media-id="fluid-head-core">
   <img src="/images/diagrams/en/fluid-head.svg" alt="Structure diagram for Fluid Head: Pan and Tilt Need Drag.">
-  <figcaption>Watch “Mount the full rig and set damping.” and “Do a three-second start, five-second pan, three-second stop.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+  <figcaption>Watch "Mount the full rig and set damping." and "Do a three-second start, five-second pan, three-second stop."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
@@ -49,7 +49,7 @@ Conclusion: a fluid head lives or dies by its drag — starts and stops must be 
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| A smooth pan from a locked-off position | Whether the scene is a fixed camera with a pan | For fast following, tight spaces or long handheld work, use a gimbal or body support; a fluid head is not a universal “more stable” answer |
+| A smooth pan from a locked-off position | Whether the scene is a fixed camera with a pan | For fast following, tight spaces or long handheld work, use a gimbal or body support; a fluid head is not a universal "more stable" answer |
 | Payload and centre of gravity | Choose by the full rig's weight; a long lens moves the centre forward | Sizing by the bare body makes the head slam down once a lens is mounted |
 | Counterbalance | Let go at your working tilt angle; the head holds or returns slowly | Letting go and having it slam means balance is off and drag is doing all the work |
 | Source boundary | Experience note at the foot of the page | This page does not cover a specific model's price, firmware compatibility or unit-level QC |
@@ -94,7 +94,7 @@ Final decision: set only when the ends are smooth, letting go does not slam, and
 
 ## When not to use a fluid head
 
-A fluid head is good at smooth pans from a locked-off position; it is poor at fast following and moving shots. For a subject walking quickly, following into tight spaces or long handheld moves, a gimbal or body support is better — a fluid head needs a tripod set up, levelled and balanced before it can shoot, a cost that does not suit chasing a subject. Ask whether the camera stays put: a fixed position with a pan suits a fluid head; a camera that must follow a person does not. It is not a universal “more stable” answer, just the smoothest tool for a specific job.
+A fluid head is good at smooth pans from a locked-off position; it is poor at fast following and moving shots. For a subject walking quickly, following into tight spaces or long handheld moves, a gimbal or body support is better — a fluid head needs a tripod set up, levelled and balanced before it can shoot, a cost that does not suit chasing a subject. Ask whether the camera stays put: a fixed position with a pan suits a fluid head; a camera that must follow a person does not. It is not a universal "more stable" answer, just the smoothest tool for a specific job.
 
 ## Check
 
@@ -108,7 +108,7 @@ A fluid head is good at smooth pans from a locked-off position; it is poor at fa
 
 <a href="../../assets/templates/fluid-head-record.en.md" download>Download the Fluid Head: Pan and Tilt Need Drag work record (Markdown)</a>
 
-The template carries payload and centre-of-gravity notes, a counterbalance check, the 3-5-3 playback and drag settings. Record only observable facts; do not use verdicts like “smooth” or “professional” that no one can check.
+The template carries payload and centre-of-gravity notes, a counterbalance check, the 3-5-3 playback and drag settings. Record only observable facts; do not use verdicts like "smooth" or "professional" that no one can check.
 
 ## Limits
 
@@ -117,7 +117,7 @@ The template carries payload and centre-of-gravity notes, a counterbalance check
 - The 3-5-3 seconds and drag settings are judgement examples, not universal standards; use the target position and lens weight.
 - Payload, lens and ground change the balancing technique; accept against playback and delivery standards on set.
 
-> Intent split: this page covers the practical details of “Fluid Head: Pan and Tilt Need Drag”; start with <a href="https://tools.tvcn.org/article/gimbal-balance/">Gimbal Balance: Five Minutes Before Power</a> for the cluster-level judgement, then return here.
+> Intent split: this page covers the practical details of "Fluid Head: Pan and Tilt Need Drag"; start with <a href="https://tools.tvcn.org/article/gimbal-balance/">Gimbal Balance: Five Minutes Before Power</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
 
@@ -126,5 +126,5 @@ The template carries payload and centre-of-gravity notes, a counterbalance check
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed head and full rig once indoors and once outdoors; it covers the selection and use limits of “Fluid Head: Pan and Tilt Need Drag”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The 3-5-3 seconds and drag settings in the text are judgement examples, not measurements.
+Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed head and full rig once indoors and once outdoors; it covers the selection and use limits of "Fluid Head: Pan and Tilt Need Drag", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The 3-5-3 seconds and drag settings in the text are judgement examples, not measurements.
 <!-- SOURCES_END -->

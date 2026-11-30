@@ -55,7 +55,7 @@ Conclusion: set the input with The four root folders exist and media, project, e
 |---|---|---|
 | Input for Project Structure: Folders Beat Software | Single page, material list and on-site record | Do not leave media on the desktop; a system reinstall erases it. |
 | Intermediate result of Proxy and Cache: Do Not Fill the Drive First | Single page, sample or project file | Do not delete originals for space; cache can be rebuilt, media cannot. |
-| Hand-off gate of Versioning: Never Name It Final | Single page and a third review | Do not use “latest” as a filename; in three months nobody knows which one is current. |
+| Hand-off gate of Versioning: Never Name It Final | Single page and a third review | Do not use "latest" as a filename; in three months nobody knows which one is current. |
 | Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
 | Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
 
@@ -91,7 +91,7 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 |---|---|---|---|
 | Media is scattered on the desktop and a reinstall would erase it | Create four root folders and move media into the media folder | Start with only media and project folders for one day | Four roots exist and filenames sort by date, scene and camera |
 | Originals were deleted for space and only cache remains | Delete rebuildable proxies and cache first; keep original media | Rebuild a cache from a short sample to check | Original media sits at the same path and the cache can be regenerated |
-| A file is named “latest” and nobody knows which version that is | Name files with date plus version number and archive older ones | Keep two versions side by side for one pass | Sorting filenames reveals the order |
+| A file is named "latest" and nobody knows which version that is | Name files with date plus version number and archive older ones | Keep two versions side by side for one pass | Sorting filenames reveals the order |
 | Another machine cannot resolve the media path | Write relative paths and a media manifest into the hand-off | Ask a colleague to locate one shot from the manifest | Their project opens without an offline-media warning |
 
 ## Failure and fix
@@ -100,7 +100,7 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 |---|---|---|
 | A reinstall erased the media | Media was left on the desktop or system drive | Move it into the project media root |
 | Cache was deleted and the originals were gone too | Rebuildable cache was mistaken for the only copy | Restore originals from backup and regenerate cache |
-| Nobody knows which version is newest | “Latest” was used as a filename | Switch to date plus version number |
+| Nobody knows which version is newest | "Latest" was used as a filename | Switch to date plus version number |
 | Another machine goes offline | Paths and manifest were never handed off | Add the media manifest and relative paths |
 
 ## Acceptance checklist
@@ -129,7 +129,7 @@ The template contains a condition sheet, an A/B variable log, three gate checks,
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S70] [FFmpeg: Documentation](https://ffmpeg.org/documentation.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Problem” section against FFmpeg codec/muxing documentation, not a delivery spec; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S35] [Avid: Resource Center](https://www.avid.com/resource-center) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Judgement” section against Avid resource center, not an independent review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Method” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S70] [FFmpeg: Documentation](https://ffmpeg.org/documentation.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against FFmpeg codec/muxing documentation, not a delivery spec; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S35] [Avid: Resource Center](https://www.avid.com/resource-center) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Judgement" section against Avid resource center, not an independent review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Method" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->

@@ -54,9 +54,9 @@ This page suits an independent filmmaker taking a first commercial short. It is 
 |---|---|---|
 | Audience, viewing context and desired action | Client interview and written brief | Asking only what style they want |
 | One scene, one on-screen person and runtime | Scope page and shot list | Selling a year of content or unlimited footage |
-| Delivery specifications, language and captions | Receiver's written requirements and target-device test | Treating “HD” as a complete specification |
-| Usage scope, term, channels and asset rights | Contract attachment and rights list | Writing only “client owns copyright” |
-| Price, taxes, milestones and invoice details | Quote and both parties' finance confirmation | Saying only “something up front” |
+| Delivery specifications, language and captions | Receiver's written requirements and target-device test | Treating "HD" as a complete specification |
+| Usage scope, term, channels and asset rights | Contract attachment and rights list | Writing only "client owns copyright" |
+| Price, taxes, milestones and invoice details | Quote and both parties' finance confirmation | Saying only "something up front" |
 | Revision rounds, feedback owner and deadline | Contract or agreed work order | Several people giving unlimited feedback |
 | Stop conditions and change fees | Contract, scope page and risk list | Accepting added demands at the original price and date |
 
@@ -71,7 +71,7 @@ This page suits an independent filmmaker taking a first commercial short. It is 
 7. **Accept and deliver**: check runtime, picture, sound, captions, rights list and playability. Follow the agreed balance-to-file handoff sequence.
 8. **Close or stop**: for missing authority, safety risk, payment breach, irreconcilable scope or serious feedback delay, issue a written pause notice with completed work and restart conditions; do not keep funding production.
 
-This sequence turns “let's start” into “let's align first.” Revisions are scope control, not an attitude contest. Trust comes from predictable delivery, not unlimited promises.
+This sequence turns "let's start" into "let's align first." Revisions are scope control, not an attitude contest. Trust comes from predictable delivery, not unlimited promises.
 
 ## Worked example
 
@@ -110,7 +110,7 @@ The final delivery is a 45-second landscape short, 1080p master, review file, ca
 | The finished film cannot be published | Cast, music, location or other rights were not cleared | Stop publication and complete the rights list before delivery |
 | The client never approves | Approver, deadline and default action were unclear | Name one approver, set a deadline and agree late-action terms |
 | The balance turns into a long-term project | Payment and file handoff had no milestones | Remind under the contract, pause unauthorised delivery and keep records |
-| A compliant-looking film is rejected on format | “HD” omitted codec, aspect, frame rate and captions | Check the receiver's specification table before delivery |
+| A compliant-looking film is rejected on format | "HD" omitted codec, aspect, frame rate and captions | Check the receiver's specification table before delivery |
 | The first job loses money | Quote omitted shooting, revisions, communication and backup | Calculate cost and time before the next fixed or scope-based price |
 
 ## Acceptance checklist

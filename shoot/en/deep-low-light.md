@@ -48,7 +48,7 @@ Task:Ten at night, two people talk on a street corner. The only sources are a so
 Conclusion:Low light is not about raising ISO. Decide which blacks can stay black, then use practicals and shutter to buy back detail.
 
 <p><strong>On location</strong></p>
-<p>Ten at night, two people talk on a street corner. The only sources are a sodium lamp and a closed shop's light box. The director does not want a big lamp and asks for “real”. The camera is at ISO 3200, shutter 1/50; highlights hold, but faces are noisy and the shop sign clips.</p>
+<p>Ten at night, two people talk on a street corner. The only sources are a sodium lamp and a closed shop's light box. The director does not want a big lamp and asks for "real". The camera is at ISO 3200, shutter 1/50; highlights hold, but faces are noisy and the shop sign clips.</p>
 
 <p><strong>What to look for</strong></p>
 <ul><li><strong>Highlights:</strong> signs, car windows and street lamps should not clip; once they do, post cannot bring them back.</li><li><strong>Where noise sits:</strong> noise in the deep shadows is tolerable; noise on faces and clothing makes people look dirty.</li><li><strong>Shutter smear:</strong> hands and feet blur when people walk, which means the shutter is too slow, not the ISO too high.</li><li><strong>Colour temperature:</strong> sodium orange, light-box green and phone blue split the face into three colours.</li></ul>
@@ -60,11 +60,11 @@ Conclusion:Low light is not about raising ISO. Decide which blacks can stay blac
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Confirm gear, scene and accepta… | This works for documentary, street and night dialogue. It is not for commercials that need clean commercial images, and it does not replace lighting. Low light is not “the darker the better”: if the audience cannot see what the character is doing, dark is a failure. Safety counts too: check the route, power and exit before a night shoot |
+| Core use | Summary and field note: Confirm gear, scene and accepta… | This works for documentary, street and night dialogue. It is not for commercials that need clean commercial images, and it does not replace lighting. Low light is not "the darker the better": if the audience cannot see what the character is doing, dark is a failure. Safety counts too: check the route, power and exit before a night shoot |
 | Field conditions | Field practice: Highlights: signs, car windows and street lamps should not clip | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
-<p>This works for documentary, street and night dialogue. It is not for commercials that need clean commercial images, and it does not replace lighting. Low light is not “the darker the better”: if the audience cannot see what the character is doing, dark is a failure. Safety counts too: check the route, power and exit before a night shoot.</p>
+<p>This works for documentary, street and night dialogue. It is not for commercials that need clean commercial images, and it does not replace lighting. Low light is not "the darker the better": if the audience cannot see what the character is doing, dark is a failure. Safety counts too: check the route, power and exit before a night shoot.</p>
 
 ## Do this
 
@@ -107,7 +107,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ## Deep dive
 <p><strong>About 8 minutes.</strong> This section places the same judgement in two different conditions, then gives a counterexample and a reusable model. It does not repeat the page; it decides when to change the method.</p>
 ### Condition A: documentary night
-<p>The first rule of documentary night is “get it, then get it good”. Put the camera at the lowest ISO that holds highlights and let shadows fall. Do not light the whole street for cleanliness; the audience will know you are shooting. The face only needs half a stop over the background for the viewer to follow; practicals and sound carry the rest.</p><p>Documentary can accept noise, but it cannot accept unreadable action. If the character opens a door, pays or checks a phone in the dark, give that action a local source: a door gap, a register, a phone screen. The light does not need to be big, only enough to read the action. Review action before image quality.</p>
+<p>The first rule of documentary night is "get it, then get it good". Put the camera at the lowest ISO that holds highlights and let shadows fall. Do not light the whole street for cleanliness; the audience will know you are shooting. The face only needs half a stop over the background for the viewer to follow; practicals and sound carry the rest.</p><p>Documentary can accept noise, but it cannot accept unreadable action. If the character opens a door, pays or checks a phone in the dark, give that action a local source: a door gap, a register, a phone screen. The light does not need to be big, only enough to read the action. Review action before image quality.</p>
 ### Condition B: commercial or narrative night
 <p>Commercial and narrative night can be designed, but not faked. Set the black level first: the background must be dark enough to separate the subject, but not a single black mass; use a background practical or backlight to draw the outline. Then set the face level: bright enough to see skin, not so bright that night disappears. Calculate the two separately; do not solve both with one big lamp.</p><p>These scenes need cleaner shadows, so light is worth more than ISO. Instead of pushing to 6400, add a 60W lamp just off-frame and give the face a direction. Fewer lamps make a truer night; more lamps make a studio.</p>
 ### Counterexample: denoising removes the detail
@@ -118,6 +118,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## Further reading
 
-- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — accessed 2026-11-26. Used to check the terms, method or rule in the “What to look for” section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
-- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — accessed 2026-11-26. Used to check the terms, method or rule in the “Limits” section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
+- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
+- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — accessed 2026-11-26. Used to check the terms, method or rule in the "Limits" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
 <!-- SOURCES_END -->

@@ -67,13 +67,13 @@ verified: 2026-11-28
 <li>Build an evidence matrix. List stance, action, resistance, cost, product role, visible result and source. A blank row is a missing proof, not an invitation to fill it with subtitles.</li>
 <li>Confirm people and rights. Record role, location, product identifiers, confidential material, channels and term. Obtain the corresponding approval for client or inspection claims.</li>
 <li>Cover the process. Capture the action's beginning, blockage, choice, product use and result separately; retain wide, hand-detail, reaction and location sound for each key scene.</li>
-<li>Assemble a subtitle-free sample. Ask someone unfamiliar with the brand what the person believes. If the answer is only “nice photography,” return to action and cost.</li>
+<li>Assemble a subtitle-free sample. Ask someone unfamiliar with the brand what the person believes. If the answer is only "nice photography," return to action and cost.</li>
 <li>Lock the ending and review. Return to the opening action or continued work after the choice; review brand marks, product claims, music, fonts and data before export.</li>
 </ol>
 <p>Evidence must precede spectacle because scale cannot prove values. Testing without subtitles before adding brand information shows whether the action communicates the stance itself.</p>
 
 <h3>Write one stance first</h3>
-<p>Turn “we value quality” into “repair what can be repaired, and explain what cannot,” then check whether real actions support it. A useful stance is not louder but more specific and verifiable.</p>
+<p>Turn "we value quality" into "repair what can be repaired, and explain what cannot," then check whether real actions support it. A useful stance is not louder but more specific and verifiable.</p>
 
 <h3>Prove it with one person</h3>
 <p>The person must act within genuine constraints. Choose an action inside their role, not a recitation of company values, and do not place the product at the center of every shot.</p>
@@ -82,7 +82,7 @@ verified: 2026-11-28
 <p>The ending can show continued repair, handover, a closed door or departure. Viewers should see the consequence of a choice, not a subtitle saying who the brand is.</p>
 
 <h2>Worked example: a 90-second repair-brand film</h2>
-<p>Conditions: a fictional brand, Renew Wood, with the stance “repair what can be repaired; be clear when it cannot.” A repairer works at one bench for two shoot days. The target is 90 seconds with no narration. A wooden chair is the object; results show restored structure and continued use, not longer lifespan, environmental benefit or customer satisfaction.</p>
+<p>Conditions: a fictional brand, Renew Wood, with the stance "repair what can be repaired; be clear when it cannot." A repairer works at one bench for two shoot days. The target is 90 seconds with no narration. A wooden chair is the object; results show restored structure and continued use, not longer lifespan, environmental benefit or customer satisfaction.</p>
 <div class="table-scroll"><table class="data-table"><caption>Beat-by-beat evidence and timecodes</caption><thead><tr><th>Beat</th><th>Final-cut timecode</th><th>Action and evidence</th><th>Stance supported</th></tr></thead><tbody>
 <tr><td>Establish action</td><td>00:00–00:12</td><td>The repairer lifts the loose back, inspects it and chooses an approach</td><td>Check repairability first</td></tr>
 <tr><td>Show resistance</td><td>00:12–00:28</td><td>Old adhesive blocks disassembly; retain the pause and tool choice</td><td>Repair is not easy or instant</td></tr>

@@ -16,8 +16,8 @@ canonical_path: /en/article/davinci-node/
 status: published
 diagram: /images/diagrams/en/davinci-node.svg
 diagram_alt: 'Structure diagram for DaVinci Nodes: Nodes Are Not Filters.'
-diagram_caption: 'Watch “Build five nodes: exposure, white balance, contrast, look,”
-  and “Toggle each node and watch the change.”; judge whether the spec maps to one
+diagram_caption: 'Watch "Build five nodes: exposure, white balance, contrast, look,"
+  and "Toggle each node and watch the change."; judge whether the spec maps to one
   concrete shooting problem.'
 difficulty: beginner
 stage: deep-guide
@@ -36,7 +36,7 @@ source_kind: experience
 <h2>Diagram</h2>
 <figure data-media-id="davinci-node-core">
   <img src="/images/diagrams/en/davinci-node.svg" alt="Structure diagram for DaVinci Nodes: Nodes Are Not Filters.">
-  <figcaption>Watch “Build five nodes: exposure, white balance, contrast, look,” and “Toggle each node and watch the change.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+  <figcaption>Watch "Build five nodes: exposure, white balance, contrast, look," and "Toggle each node and watch the change."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
@@ -45,7 +45,7 @@ source_kind: experience
 
 Task: build a reviewable grade with five nodes (exposure, white balance, contrast, look, output), toggle each to verify its role, then decide whether the problem is in the nodes or in the footage.
 
-Conclusion: the point of nodes is “one job each, independently verifiable.” Balance first, style later; local adjustments come after global. Put LUTs and looks last — applying a LUT before fixing the balance locks the cast in. When something breaks, toggle nodes to locate it rather than stacking more. If the source white balance, exposure or lighting is broken, go back to the footage or redo the primary; do not rescue it with nodes.
+Conclusion: the point of nodes is "one job each, independently verifiable." Balance first, style later; local adjustments come after global. Put LUTs and looks last — applying a LUT before fixing the balance locks the cast in. When something breaks, toggle nodes to locate it rather than stacking more. If the source white balance, exposure or lighting is broken, go back to the footage or redo the primary; do not rescue it with nodes.
 
 ## Conditions
 
@@ -106,7 +106,7 @@ Nodes are not a filter stack — the more you stack, the harder the image is to 
 
 ## Why order matters: balance, then style, local last
 
-Node order decides what later steps are built on. Primary correction (exposure, white balance, contrast) comes first, to bring the footage to a neutral baseline; LUTs and looks go after, so an uncorrected cast is not locked into the style. Local windows, tracking and masks go after global, so they act on an already balanced image — do local first and later global changes break the local relationships. Remember that order and most “it got worse the more I adjusted” cases disappear. In essence, each step must stand on a previously verified one.
+Node order decides what later steps are built on. Primary correction (exposure, white balance, contrast) comes first, to bring the footage to a neutral baseline; LUTs and looks go after, so an uncorrected cast is not locked into the style. Local windows, tracking and masks go after global, so they act on an already balanced image — do local first and later global changes break the local relationships. Remember that order and most "it got worse the more I adjusted" cases disappear. In essence, each step must stand on a previously verified one.
 
 ## Check
 
@@ -129,7 +129,7 @@ The template has a condition sheet, a node-order and toggle-verification log, fa
 - It excludes software-version feature differences, plugin compatibility and machine performance ceilings.
 - Verify against playback and the delivery standard on the target project.
 
-> Intent split: this page covers the practical details of “DaVinci Nodes: Nodes Are Not Filters”; start with <a href="https://post.tvcn.org/article/lut/">LUT: A Starting Point, Not a Finish</a> for the cluster-level judgement, then return here.
+> Intent split: this page covers the practical details of "DaVinci Nodes: Nodes Are Not Filters"; start with <a href="https://post.tvcn.org/article/lut/">LUT: A Starting Point, Not a Finish</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
 
@@ -138,5 +138,5 @@ The template has a condition sheet, a node-order and toggle-verification log, fa
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note: this page draws on anonymously composited gear trials and on-set playbacks under the listed node workflows and footage types, once indoors and once outdoors; it covers the selection and use limits of “DaVinci Nodes: Nodes Are Not Filters”, not an external laboratory test, and does not apply to specific software-version differences, plugin compatibility or machine performance ceilings. Node counts and order are judgement examples, not hard rules.
+Experience note: this page draws on anonymously composited gear trials and on-set playbacks under the listed node workflows and footage types, once indoors and once outdoors; it covers the selection and use limits of "DaVinci Nodes: Nodes Are Not Filters", not an external laboratory test, and does not apply to specific software-version differences, plugin compatibility or machine performance ceilings. Node counts and order are judgement examples, not hard rules.
 <!-- SOURCES_END -->

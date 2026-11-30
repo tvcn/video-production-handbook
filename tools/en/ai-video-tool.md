@@ -29,7 +29,7 @@ review_due: '2027-05-29'
 related: [tools.capability.anamorphic, tools.capability.animation-software, shoot.camera.composition]
 source_kind: experience
 ---
-<p>For real people, news scenes, precise dialogue or accountable footage, generation cannot replace live action. Shots without a rights chain do not enter delivery. This page treats “can it make a nice frame” and “can it reliably produce what I ask” as two separate jobs: a demo reel proves only the former; paid work needs the latter. Locking character, camera and duration — reproducing all three — is what earns a place in the workflow.</p>
+<p>For real people, news scenes, precise dialogue or accountable footage, generation cannot replace live action. Shots without a rights chain do not enter delivery. This page treats "can it make a nice frame" and "can it reliably produce what I ask" as two separate jobs: a demo reel proves only the former; paid work needs the latter. Locking character, camera and duration — reproducing all three — is what earns a place in the workflow.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure class="article-diagram" data-media-id="ai-video-tool-core">
@@ -60,7 +60,7 @@ Test three things with one prompt, each with its own verdict. Do not be carried 
 
 1. Write one prompt covering character, scene, light and camera requirements; fix parameters and generate three consecutive shots.
 2. Character: do face, wardrobe and light hold across the three shots? If they drift, lock the character before batching.
-3. Camera: can you specify size, angle, lens and motion? A tool that only offers “generate again” is not for paid work.
+3. Camera: can you specify size, angle, lens and motion? A tool that only offers "generate again" is not for paid work.
 4. Duration: is the generated clip long enough, and can it be extended or continued as needed?
 5. Pay only when all three pass; save the failure cases (drift, uncontrollable camera, short duration) as the tool's boundary record.
 6. Check the commercial licence, output resolution, watermark and metadata, and confirm the rights chain before delivery.
@@ -84,7 +84,7 @@ Final decision: bring the tool into delivery only when all three (character, cam
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Character face or wardrobe drifts across three shots | Lock the character (fixed reference/seed/parameters) and regenerate | Reduce cross-shot character exposure; use different people | Three shots from one prompt keep the character consistent |
-| Only “generate again” is offered; no camera control | Switch to a more controllable tool, or break the shot into controllable short segments | Use it only for atmosphere shots | Specified parameters produce matching camera changes |
+| Only "generate again" is offered; no camera control | Switch to a more controllable tool, or break the shot into controllable short segments | Use it only for atmosphere shots | Specified parameters produce matching camera changes |
 | Generated clips are too short for the cut | Choose a tool supporting extension/continuation | Break long shots into several short segments | Length can be extended and joins are usable |
 | Real people, news scenes or precise dialogue needed | Do not generate; shoot live action | Generation only as concept/atmosphere reference | Footage is accountable, dialogue precise, rights chain complete |
 
@@ -99,11 +99,11 @@ Final decision: bring the tool into delivery only when all three (character, cam
 
 ## Why a demo reel is not an acceptance test
 
-A demo reel is the tool vendor's best selected successes; it proves “this tool can make a nice frame,” not “you can reliably make the frame you want.” Paid work needs the latter: the same character across three shots without drift, the camera actually following your size/angle instructions, and a usable duration you can extend. Those only surface by generating three shots from one prompt. Reading only the demo treats the vendor's cherry-picking as your acceptance. Saving the failure cases makes the boundary visible — knowing where it fails tells you when to go back to live action.
+A demo reel is the tool vendor's best selected successes; it proves "this tool can make a nice frame," not "you can reliably make the frame you want." Paid work needs the latter: the same character across three shots without drift, the camera actually following your size/angle instructions, and a usable duration you can extend. Those only surface by generating three shots from one prompt. Reading only the demo treats the vendor's cherry-picking as your acceptance. Saving the failure cases makes the boundary visible — knowing where it fails tells you when to go back to live action.
 
 ## When generation cannot replace live action
 
-When real people, news scenes, precise dialogue or accountable footage are involved, generation cannot replace live action — shots without a rights chain do not enter delivery. In these cases generation is at most a concept or atmosphere reference; the actual footage must be shot. The only test that matters is this: if asked “who is in this frame, is it real, is the dialogue accurate,” can you answer? If not, shoot it.
+When real people, news scenes, precise dialogue or accountable footage are involved, generation cannot replace live action — shots without a rights chain do not enter delivery. In these cases generation is at most a concept or atmosphere reference; the actual footage must be shot. The only test that matters is this: if asked "who is in this frame, is it real, is the dialogue accurate," can you answer? If not, shoot it.
 
 ## Check
 
@@ -126,7 +126,7 @@ The template carries a condition sheet, logs for the three-shot test, failure at
 - Controllability (character/camera/duration) and rights are two independent judgments; this page checks them separately and does not treat a good demo as deliverable.
 - Model versions and prompting methods shift the behaviour; accept against three-shot reproduction and rights verification on the target project.
 
-> Intent split: this page covers the practical details of “AI Video Tool: Controllability First”; start with <a href="https://tools.tvcn.org/article/deep-ai-toolchain/">AI toolchain: generation, voice, render</a> for the cluster-level judgement, then return here.
+> Intent split: this page covers the practical details of "AI Video Tool: Controllability First"; start with <a href="https://tools.tvcn.org/article/deep-ai-toolchain/">AI toolchain: generation, voice, render</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
 
@@ -135,5 +135,5 @@ The template carries a condition sheet, logs for the three-shot test, failure at
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed tool types and prompting methods once indoors and once outdoors; it covers the selection and use limits of “AI Video Tool: Controllability First”, not an external laboratory test, unlisted tools, unit-level QC, warranty/rental contracts or safety certification. Shot counts and durations in the text are judgement examples, not measurements.
+Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed tool types and prompting methods once indoors and once outdoors; it covers the selection and use limits of "AI Video Tool: Controllability First", not an external laboratory test, unlisted tools, unit-level QC, warranty/rental contracts or safety certification. Shot counts and durations in the text are judgement examples, not measurements.
 <!-- SOURCES_END -->

@@ -29,7 +29,7 @@ review_due: '2027-05-29'
 related: [tools.capability.zoom-lens, tools.capability.ai-audio-tool, shoot.sound.wireless-lav]
 source_kind: experience
 ---
-<p>Test latency and interference before sending to director or focus puller; a dropped signal stops the set. Wireless video sells convenience, not reliability — it will not suit follow focus just because the box says “low latency,” and working in an empty room today says nothing about tomorrow's Wi-Fi and crowds. This page breaks “can I use it” into three measurable things: end-to-end latency, where the dropouts fall across the set, and what happens when signal is lost. Measure before you decide who gets the feed, instead of putting the whole crew on one link that stops everyone at once.</p>
+<p>Test latency and interference before sending to director or focus puller; a dropped signal stops the set. Wireless video sells convenience, not reliability — it will not suit follow focus just because the box says "low latency," and working in an empty room today says nothing about tomorrow's Wi-Fi and crowds. This page breaks "can I use it" into three measurable things: end-to-end latency, where the dropouts fall across the set, and what happens when signal is lost. Measure before you decide who gets the feed, instead of putting the whole crew on one link that stops everyone at once.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure class="article-diagram" data-media-id="wireless-video-core">
@@ -49,7 +49,7 @@ Conclusion: who gets the wireless feed depends on measured latency and dropouts,
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| End-to-end latency is acceptable | Time a phone filming both the monitor and a stopwatch | “Low latency” is marketing; focus and live have very different limits |
+| End-to-end latency is acceptable | Time a phone filming both the monitor and a stopwatch | "Low latency" is marketing; focus and live have very different limits |
 | No serious blockage or contention on set | Walk all camera positions, corridors and crowded areas | Working in an empty room is not the set; Wi-Fi and crowds compete for bands |
 | TX and RX can hot-swap batteries | Confirm on set that batteries can be changed without a reboot, and keep a wired link ready | Without a wired backup, do not use it for a critical live show |
 | Source boundary | Experience note at the end | This page does not cover model pricing, band regulations or unit-level QC |
@@ -58,7 +58,7 @@ Conclusion: who gets the wireless feed depends on measured latency and dropouts,
 
 Three steps, in order. Keep a record; if a step fails, stop there.
 
-1. Measure latency: film the monitor and a live stopwatch together on a phone, and derive the real end-to-end delay. Do not read “low latency” off the spec sheet.
+1. Measure latency: film the monitor and a live stopwatch together on a phone, and derive the real end-to-end delay. Do not read "low latency" off the spec sheet.
 2. Walk for dropouts: carry the receiver through every camera position, corner and crowded area, and mark on a floor plan where the picture stutters or drops frames.
 3. Separate the feeds: director monitoring and focus monitoring each get their own independent link; do not share one transmitter.
 4. Treat dropouts: at the marked spots add antennas, raise the receiver, or switch to a free channel, then walk again to confirm they cleared.
@@ -70,7 +70,7 @@ Conditions: a TVCN-authored composite drill, not a client case or lab measuremen
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Film monitor and stopwatch together on a phone | A concrete end-to-end latency number, not a “low latency” label |
+| 1 | Film monitor and stopwatch together on a phone | A concrete end-to-end latency number, not a "low latency" label |
 | 2 | Walk receiver through all positions and corners | Stutter spots marked on the floor plan |
 | 3 | Separate director and focus links | Two independent feeds; losing one does not stop the other |
 | 4 | Add antennas and change channel at dropouts, walk again | Original dropouts gone or reduced, with before/after evidence |
@@ -92,7 +92,7 @@ Final decision: put wireless into service only if latency and dropouts are accep
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Focus says the picture lags “half a beat” | End-to-end latency exceeds what focus tolerates, misled by “low latency” marketing | Measure it; if too high, switch focus monitoring to wired |
+| Focus says the picture lags "half a beat" | End-to-end latency exceeds what focus tolerates, misled by "low latency" marketing | Measure it; if too high, switch focus monitoring to wired |
 | Picture stutters at one spot | Blockage or band contention at that position | Add an antenna, raise the receiver or change channel, then walk again |
 | One dropout stops both director and focus | Both feeds share one transmitter | Split into two links; give the critical user wired first |
 | Signal drops mid-live, batteries cannot be swapped | No wired backup and no hot-swap power | Add a wired fallback and a hot-swappable power setup |
@@ -109,7 +109,7 @@ Wireless video is convenience, not a reliability guarantee. For critical live sh
 ## Check
 
 - [ ] Latency and dropouts measured and logged across the whole set
-- [ ] Latency written as a number, not a “low latency” label
+- [ ] Latency written as a number, not a "low latency" label
 - [ ] Director and focus monitoring are two independent feeds
 - [ ] Dropout spots have a response (antenna or channel change), with before/after evidence
 - [ ] Critical segments have a wired backup and batteries can be hot-swapped
@@ -130,5 +130,5 @@ The template has a condition sheet, a walk-test log for the three measurements, 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note: this page draws on anonymously composited gear trials and on-set playbacks under the listed walk-test environments and equipment combinations, once indoors and once outdoors; it covers the selection and use limits of “Wireless Video: Latency and Interference”, not an external laboratory test, and does not apply to unlisted models, unit-level QC, warranty/rental contracts or safety certification. Latency and dropouts are judgement examples, not measured results.
+Experience note: this page draws on anonymously composited gear trials and on-set playbacks under the listed walk-test environments and equipment combinations, once indoors and once outdoors; it covers the selection and use limits of "Wireless Video: Latency and Interference", not an external laboratory test, and does not apply to unlisted models, unit-level QC, warranty/rental contracts or safety certification. Latency and dropouts are judgement examples, not measured results.
 <!-- SOURCES_END -->

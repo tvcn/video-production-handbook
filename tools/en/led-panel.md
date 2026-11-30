@@ -16,8 +16,8 @@ canonical_path: /en/article/led-panel/
 status: published
 diagram: /images/diagrams/en/led-panel.svg
 diagram_alt: 'Structure diagram for LED Panel: CRI and Brightness.'
-diagram_caption: Watch “Set the light to 5600K at 100 percent” and “Check whether
-  the hand turns green.”; judge whether the spec maps to one concrete shooting problem.
+diagram_caption: Watch "Set the light to 5600K at 100 percent" and "Check whether
+  the hand turns green."; judge whether the spec maps to one concrete shooting problem.
 difficulty: beginner
 stage: deep-guide
 depth: deep
@@ -35,7 +35,7 @@ source_kind: experience
 <h2>Diagram</h2>
 <figure data-media-id="led-panel-core">
   <img src="/images/diagrams/en/led-panel.svg" alt="Structure diagram for LED Panel: CRI and Brightness.">
-  <figcaption>Watch “Set the light to 5600K at 100 percent” and “Check whether the hand turns green.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+  <figcaption>Watch "Set the light to 5600K at 100 percent" and "Check whether the hand turns green."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
@@ -105,7 +105,7 @@ Final decision: use it as a key only if colour passes and one-metre illuminance 
 
 ## Why colour and brightness are tested separately
 
-Colour decides whether hues are right; brightness decides whether there is enough light. They are independent physical properties, yet the wattage on the box implies they are one thing. Green skin is a colour fault — more wattage only amplifies the green. Insufficient one-metre illuminance is a brightness fault — a higher-CRI light will not add the missing photons. Separating the tests makes every fix traceable: wrong colour means change the light, low output means change the brightness, instead of lumping both into a vague “this light is no good.”
+Colour decides whether hues are right; brightness decides whether there is enough light. They are independent physical properties, yet the wattage on the box implies they are one thing. Green skin is a colour fault — more wattage only amplifies the green. Insufficient one-metre illuminance is a brightness fault — a higher-CRI light will not add the missing photons. Separating the tests makes every fix traceable: wrong colour means change the light, low output means change the brightness, instead of lumping both into a vague "this light is no good."
 
 ## When a panel is not the first choice
 
@@ -132,7 +132,7 @@ The template carries a condition sheet, logs for the colour and brightness tests
 - Colour rendering and brightness are two independent issues; this page tests them separately and does not carry a conclusion from one over to another.
 - Subjects, distance and dimming habits shift the thresholds; accept against playback and delivery standards on the target project.
 
-> Intent split: this page covers the practical details of “LED Panel: CRI and Brightness”; start with <a href="https://tools.tvcn.org/article/buy-light-kit/">Buying a Light Kit: Soft Before Bright</a> for the cluster-level judgement, then return here.
+> Intent split: this page covers the practical details of "LED Panel: CRI and Brightness"; start with <a href="https://tools.tvcn.org/article/buy-light-kit/">Buying a Light Kit: Soft Before Bright</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
 
@@ -141,5 +141,5 @@ The template carries a condition sheet, logs for the colour and brightness tests
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed light types and colour temperature once indoors and once outdoors; it covers the selection and use limits of “LED Panel: CRI and Brightness”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Illuminance, distances and colour temperatures in the text are judgement examples, not measurements.
+Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed light types and colour temperature once indoors and once outdoors; it covers the selection and use limits of "LED Panel: CRI and Brightness", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Illuminance, distances and colour temperatures in the text are judgement examples, not measurements.
 <!-- SOURCES_END -->

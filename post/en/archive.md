@@ -16,8 +16,8 @@ canonical_path: /en/article/archive/
 status: published
 diagram: /images/diagrams/en/archive.svg
 diagram_alt: 'Structure diagram for Archive: Open It in Three Years.'
-diagram_caption: 'Watch “Archive three things: media, project files, and documentation.”
-  and “Document software versions, plugins, LUTs, and recovery steps.”; judge whether
+diagram_caption: 'Watch "Archive three things: media, project files, and documentation."
+  and "Document software versions, plugins, LUTs, and recovery steps."; judge whether
   removing one shot makes the scene faster rather than muddier.'
 difficulty: beginner
 stage: field-note
@@ -39,7 +39,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="archive-core">
   <img src="/images/diagrams/en/archive.svg" alt="Structure diagram for Archive: Open It in Three Years.">
-  <figcaption>Watch “Archive three things: media, project files, and documentation.” and “Document software versions, plugins, LUTs, and recovery steps.”; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
+  <figcaption>Watch "Archive three things: media, project files, and documentation." and "Document software versions, plugins, LUTs, and recovery steps."; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -83,14 +83,14 @@ Conditions: Archiving is not dragging files to a drive;
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Archiving is not every version. | Archive three things: media, project files, and documentation. | Document software versions, plugins, LUTs, and recovery steps. | Media, project files, and documentation are all present with matching paths |
-| Do not archive media without the project; in three years you have a pile of unopenable cards | Restore one random file to another machine and open it. | Check 1 is only staged (“Media, project files, and documentation are all present with matching paths | The notes list software, plugins, LUTs, and recovery steps. |
+| Do not archive media without the project; in three years you have a pile of unopenable cards | Restore one random file to another machine and open it. | Check 1 is only staged ("Media, project files, and documentation are all present with matching paths | The notes list software, plugins, LUTs, and recovery steps. |
 | Archiving is not dragging files to a drive; | Generate a checksum manifest, keep two copies, one offline; restore-test one package a year | Do not archive media without the project; in three years you have a pile of unopenable cards | A random file restores on another machine and opens successfully. |
 
 ## Failure and fix
 
 <p>Do not archive media without the project; in three years you have a pile of unopenable cards.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Media, project files, and documentation are all present with matching paths”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The notes list software, plugins, LUTs, and recovery steps”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not archive media without the project; in three years you have a pile of unopenable cards.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Media, project files, and documentation are all present with matching paths"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The notes list software, plugins, LUTs, and recovery steps"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not archive media without the project; in three years you have a pile of unopenable cards.</li></ul>
 
 ## Reusable output
 
@@ -106,13 +106,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only “Archive three things: media, project files, and documentation.”. Note one timecode and one difference before keeping it.</p>
+<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "Archive three things: media, project files, and documentation.". Note one timecode and one difference before keeping it.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S28] [Netflix: Partner Help](https://partnerhelp.netflixstudios.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Archiving is not zipping; it is opening next time” section against Netflix delivery help, not general platform rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S13] [DCI: Digital Cinema System Specification](https://www.dcimovies.com/dci-specification/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against DCI digital-cinema specification, not streaming upload rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S28] [Netflix: Partner Help](https://partnerhelp.netflixstudios.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Archiving is not zipping; it is opening next time" section against Netflix delivery help, not general platform rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S13] [DCI: Digital Cinema System Specification](https://www.dcimovies.com/dci-specification/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against DCI digital-cinema specification, not streaming upload rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

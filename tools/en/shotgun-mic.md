@@ -16,8 +16,8 @@ canonical_path: /en/article/shotgun-mic/
 status: published
 diagram: /images/diagrams/en/shotgun-mic.svg
 diagram_alt: 'Structure diagram for Shotgun Mic: Point It, Get Close.'
-diagram_caption: Watch “Record one line at one, two, and three” and “Play back for
-  directionality and ambience ratio.”; judge whether the spec maps to one concrete
+diagram_caption: Watch "Record one line at one, two, and three" and "Play back for
+  directionality and ambience ratio."; judge whether the spec maps to one concrete
   shooting problem.
 difficulty: beginner
 stage: deep-guide
@@ -31,12 +31,12 @@ review_due: '2027-05-29'
 related: [tools.capability.slider, tools.tutorial.slider-shot, shoot.camera.composition]
 source_kind: experience
 ---
-<p>A shotgun is a directional tool; distance gives you room, not dialogue. Get close before denoising. Directionality only makes the sound in front relatively louder — it cannot pull distant dialogue out of the ambience. The farther away the speaker, the more dialogue and room tone fade together; noise reduction can lower the noise floor but cannot rebuild words already buried. This page turns “how close is close enough” into something you can hear, using the same line recorded at three distances, instead of the fantasy of one all-purpose shotgun.</p>
+<p>A shotgun is a directional tool; distance gives you room, not dialogue. Get close before denoising. Directionality only makes the sound in front relatively louder — it cannot pull distant dialogue out of the ambience. The farther away the speaker, the more dialogue and room tone fade together; noise reduction can lower the noise floor but cannot rebuild words already buried. This page turns "how close is close enough" into something you can hear, using the same line recorded at three distances, instead of the fantasy of one all-purpose shotgun.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="shotgun-mic-core">
   <img src="/images/diagrams/en/shotgun-mic.svg" alt="Structure diagram for Shotgun Mic: Point It, Get Close.">
-  <figcaption>Watch “Record one line at one, two, and three” and “Play back for directionality and ambience ratio.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+  <figcaption>Watch "Record one line at one, two, and three" and "Play back for directionality and ambience ratio."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
@@ -124,10 +124,10 @@ The template has a condition sheet, a distance-series recording log, failure att
 
 - This page draws on anonymously composited gear trials and on-set playbacks, not lab tests, and does not map to a single model.
 - It excludes model pricing, phantom-power specs, warranty and unit-level QC; check official specs, rental tests and return terms.
-- “Two meters” is a judgement example from the drill; the real ceiling varies with room reflections, voice level and the mic's pickup angle.
+- "Two meters" is a judgement example from the drill; the real ceiling varies with room reflections, voice level and the mic's pickup angle.
 - Verify against playback and the delivery standard on the target project.
 
-> Intent split: this page covers the practical details of “Shotgun Mic: Point It, Get Close”; start with <a href="https://tools.tvcn.org/article/lav-hidden/">Lav Hiding: Collar, Hair, Tape</a> for the cluster-level judgement, then return here.
+> Intent split: this page covers the practical details of "Shotgun Mic: Point It, Get Close"; start with <a href="https://tools.tvcn.org/article/lav-hidden/">Lav Hiding: Collar, Hair, Tape</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
 
@@ -136,5 +136,5 @@ The template has a condition sheet, a distance-series recording log, failure att
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note: this page draws on anonymously composited gear trials and on-set playbacks under the listed distances and room types, once indoors and once outdoors; it covers the selection and use limits of “Shotgun Mic: Point It, Get Close”, not an external laboratory test, and does not apply to unlisted models, unit-level QC, warranty/rental contracts or safety certification. Distances are judgement examples, not measured results.
+Experience note: this page draws on anonymously composited gear trials and on-set playbacks under the listed distances and room types, once indoors and once outdoors; it covers the selection and use limits of "Shotgun Mic: Point It, Get Close", not an external laboratory test, and does not apply to unlisted models, unit-level QC, warranty/rental contracts or safety certification. Distances are judgement examples, not measured results.
 <!-- SOURCES_END -->

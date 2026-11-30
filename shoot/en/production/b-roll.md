@@ -58,7 +58,7 @@ The job of B-roll is not to collect beautiful shots; it is to give facts in the 
 
 | Input or condition | Where to confirm it | Common mistake or limit |
 |---|---|---|
-| Main line or narration passage | Interview transcript, edit log | Searching only for a “feeling” |
+| Main line or narration passage | Interview transcript, edit log | Searching only for a "feeling" |
 | Concrete time, place, action and object | Marked transcript, location scout | Replacing facts with vague atmosphere |
 | Person and location permission | Releases, permission scope | Assuming permission to shoot includes permission to publish |
 | Whether an action can repeat | Blocking, on-set judgement | Shooting faces before unrepeatable hands |
@@ -70,7 +70,7 @@ Use it for documentary interviews, character shorts and narratives requiring pro
 
 ## How to do it
 
-1. Copy the line and circle time, place, person, action and object. Turn “life is hard” into a filmable action such as flattening coins or pushing a cart over a threshold.
+1. Copy the line and circle time, place, person, action and object. Turn "life is hard" into a filmable action such as flattening coins or pushing a cart over a threshold.
 2. Give every information unit one question: does it answer environment, action, time or relationship? If none, demote it to atmosphere or remove it.
 3. Prepare three frames for every concrete noun: the whole shows where, the detail shows how and the action shows what happens. They may use different shot scales, but none replaces the others.
 4. Shoot unrepeatable hand contact, feet, thresholds, switches and object interaction before faces. Capture a complete and a detail take of each important action, with at least ten seconds on both sides.
@@ -91,7 +91,7 @@ Hands touching objects, feet crossing thresholds and backs pausing or leaving es
 
 ### Every b-roll shot answers something
 
-An establishing shot answers where, a hand detail answers how, a clock or sky answers when, and distance between people answers relationship. One shot may answer several questions, but “nice atmosphere” is not a verifiable answer.
+An establishing shot answers where, a hand detail answers how, a clock or sky answers when, and distance between people answers relationship. One shot may answer several questions, but "nice atmosphere" is not a verifiable answer.
 
 ### Do not let b-roll steal the scene
 
@@ -120,7 +120,7 @@ The photograph shows a working scene, not a B-roll acceptance sample. Do not des
 
 ## Worked example
 
-Conditions: this is a process calculation example, not a client project, testimony or field test. Assume a line: “I set up at five, steam the first batch, then weigh with the old scale.” One accessible stall has a cart, alarm clock, steamer and old scale, and person and location permissions are in place. Main footage is 16:9 at 25fps; B-roll uses the same specification. Available time is 35 minutes.
+Conditions: this is a process calculation example, not a client project, testimony or field test. Assume a line: "I set up at five, steam the first batch, then weigh with the old scale." One accessible stall has a cart, alarm clock, steamer and old scale, and person and location permissions are in place. Main footage is 16:9 at 25fps; B-roll uses the same specification. Available time is 35 minutes.
 
 | Step | Calculation or action | Result |
 |---|---|---|
@@ -135,7 +135,7 @@ For the alarm unit, capture the clock in the stall as the whole, the 05:00 displ
 
 ### Counterexample: a pretty outtake
 
-A steam shot looks beautiful but reveals no relationship between person and steamer and cannot establish the order in “steam the first batch.” It may work as brief atmosphere, not process evidence. Add a complete action in which the person lifts the lid, steam appears and the hand leaves, with handles on both sides.
+A steam shot looks beautiful but reveals no relationship between person and steamer and cannot establish the order in "steam the first batch." It may work as brief atmosphere, not process evidence. Add a complete action in which the person lifts the lid, steam appears and the hand leaves, with handles on both sides.
 
 ## Decision table
 

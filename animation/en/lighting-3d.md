@@ -16,7 +16,7 @@ canonical_path: /en/article/lighting-3d/
 status: published
 diagram: /images/diagrams/en/lighting-3d.svg
 diagram_alt: 'Structure diagram for 3D Lighting: Three Points and HDRI.'
-diagram_caption: Watch “Turn off HDRI and shape with the key” and “Add fill and rim.”;
+diagram_caption: Watch "Turn off HDRI and shape with the key" and "Add fill and rim.";
   judge whether the speed split between foreground, midground and background reads
   in one move.
 difficulty: beginner
@@ -38,7 +38,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="lighting-3d-core">
   <img src="/images/diagrams/en/lighting-3d.svg" alt="Structure diagram for 3D Lighting: Three Points and HDRI.">
-  <figcaption>Watch “Turn off HDRI and shape with the key” and “Add fill and rim.”; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
+  <figcaption>Watch "Turn off HDRI and shape with the key" and "Add fill and rim."; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -60,7 +60,7 @@ Conclusion:Use key, fill, and rim to build structure, then HDRI for environment.
 <tr><td>Environment</td><td>Reflection and sky</td><td>HDRI matches the set</td></tr>
 </tbody></table></div>
 <h3>Project-level checks</h3>
-<ol><li>Turn off all atmosphere and judge the silhouette on key light alone. If the silhouette fails, atmosphere cannot save it.</li><li>Use one lighting rig across shots; record why a shot needs a special light.</li><li>Render reflection and refraction as a separate pass so post can adjust. Baking them into beauty locks them.</li><li>Check 10% gray and skin, not “brightness”; expose for the midtones.</li></ol>
+<ol><li>Turn off all atmosphere and judge the silhouette on key light alone. If the silhouette fails, atmosphere cannot save it.</li><li>Use one lighting rig across shots; record why a shot needs a special light.</li><li>Render reflection and refraction as a separate pass so post can adjust. Baking them into beauty locks them.</li><li>Check 10% gray and skin, not "brightness"; expose for the midtones.</li></ol>
 <p>If render time runs short, cut atmosphere passes before key-light samples. Key noise ruins the whole shot.</p>
 
 ## Conditions
@@ -88,21 +88,21 @@ Conditions: Use key
 | 1 | Turn off all atmosphere and judge the silhouette on key light alone. If the silhouette fails, atmosphere cannot save it | With HDRI off, the key already defines form. |
 | 2 | Use one lighting rig across shots; record why a shot needs a special light | Fill and rim do their jobs without flattening the key. |
 | 3 | Render reflection and refraction as a separate pass so post can adjust. Baking them into beauty locks them | HDRI stays at 20 to 30 percent and does not take over |
-| 4 | Check 10% gray and skin, not “brightness”; expose for the midtones | With HDRI off, the key already defines form. |
+| 4 | Check 10% gray and skin, not "brightness"; expose for the midtones | With HDRI off, the key already defines form. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | HDRI is not universal. | Turn off HDRI and shape with the key only. | Add fill and rim. | With HDRI off, the key already defines form. |
-| Do not start with HDRI; environment light hides the form. | Bring HDRI in at 20 to 30 percent to fill the environment | Check 1 is only staged (“With HDRI off, the key already defines form”) | Fill and rim do their jobs without flattening the key. |
+| Do not start with HDRI; environment light hides the form. | Bring HDRI in at 20 to 30 percent to fill the environment | Check 1 is only staged ("With HDRI off, the key already defines form") | Fill and rim do their jobs without flattening the key. |
 | Use key | For every added light, name the real source it replaces; if none, delete it. | Do not start with HDRI; environment light hides the form. | HDRI stays at 20 to 30 percent and does not take over |
 
 ## Failure and fix
 
 <p>Do not start with HDRI; environment light hides the form.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“With HDRI off, the key already defines form”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Fill and rim do their jobs without flattening the key”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not start with HDRI; environment light hides the form.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("With HDRI off, the key already defines form"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Fill and rim do their jobs without flattening the key"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not start with HDRI; environment light hides the form.</li></ul>
 
 ## Reusable output
 
@@ -118,12 +118,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “Add fill and rim.”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
+<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only "Add fill and rim.", and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “3D lighting starts with key direction, then materials” section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "3D lighting starts with key direction, then materials" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

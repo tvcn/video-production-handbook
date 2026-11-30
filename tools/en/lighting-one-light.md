@@ -15,8 +15,8 @@ canonical_path: /en/article/lighting-one-light/
 status: published
 diagram: /images/diagrams/en/lighting-one-light.svg
 diagram_alt: 'Structure diagram for One-Light Portrait: Direction First.'
-diagram_caption: Watch “Place the light at 45 degrees, one meter” and “Shoot one frame
-  and watch the nose shadow.”; judge whether the spec maps to one concrete shooting
+diagram_caption: Watch "Place the light at 45 degrees, one meter" and "Shoot one frame
+  and watch the nose shadow."; judge whether the spec maps to one concrete shooting
   problem.
 difficulty: beginner
 stage: field-note
@@ -33,7 +33,7 @@ source_kind: experience
 <h2>Diagram</h2>
 <figure data-media-id="lighting-one-light-core">
   <img src="/images/diagrams/en/lighting-one-light.svg" alt="Structure diagram for One-Light Portrait: Direction First.">
-  <figcaption>Watch “Place the light at 45 degrees, one meter” and “Shoot one frame and watch the nose shadow.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+  <figcaption>Watch "Place the light at 45 degrees, one meter" and "Shoot one frame and watch the nose shadow."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -82,14 +82,14 @@ Conditions: Set direction first: 45 degrees
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | One light is not flat. | Place the light at 45 degrees, one meter from the face | Shoot one frame and watch the nose shadow. | The light sits at 45 degrees, one meter away, with position logged |
-| Do not change softboxes first; without direction, every size is a different wrong | Then decide the softbox size. | Check 1 is only staged (“The light sits at 45 degrees, one meter away, with position logged | The nose shadow clearly shows light direction. |
+| Do not change softboxes first; without direction, every size is a different wrong | Then decide the softbox size. | Check 1 is only staged ("The light sits at 45 degrees, one meter away, with position logged | The nose shadow clearly shows light direction. |
 | Set direction first: 45 degrees | Shoot a test and read the nose and jaw shadow; the shape tells the audience the mood. | Do not change softboxes first; without direction, every size is a different wrong | Softbox size is chosen after direction is confirmed. |
 
 ## Failure and fix
 
 <p>Do not change softboxes first; without direction, every size is a different wrong.</p><figure class="article-audio"><audio controls preload="none" src="../../../assets/audio/en/tool-lighting-one-light.en.mp3"></audio><figcaption>20-second audio demo: one check point and the most common failure. Transcript and steps are in the article.</figcaption></figure>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The light sits at 45 degrees, one meter away, with position logged”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The nose shadow clearly shows light direction”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not change softboxes first; without direction, every size is a different wrong.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The light sits at 45 degrees, one meter away, with position logged"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The nose shadow clearly shows light direction"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not change softboxes first; without direction, every size is a different wrong.</li></ul>
 
 ## Reusable output
 
@@ -104,19 +104,19 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>The light sits at 45 degrees, one meter away, with position logged.</li><li>The nose shadow clearly shows light direction.</li><li>Softbox size is chosen after direction is confirmed.</li></ul>
 
 
-> Intent split: this page covers the practical details of “One-Light Portrait: Direction First”; start with <a href="https://tools.tvcn.org/article/buy-light-kit/">Buying a Light Kit: Soft Before Bright</a> for the cluster-level judgement, then return here.
+> Intent split: this page covers the practical details of "One-Light Portrait: Direction First"; start with <a href="https://tools.tvcn.org/article/buy-light-kit/">Buying a Light Kit: Soft Before Bright</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “Place the light at 45 degrees, one meter”. Record two numbers: what you need and what the gear actually gives.</p>
+<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Place the light at 45 degrees, one meter". Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 7 production reviews under the listed software/camera versions and delivery platform; it covers the operating order for “One-Light Portrait: Direction First”, not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.
+Experience note:This page draws on 7 production reviews under the listed software/camera versions and delivery platform; it covers the operating order for "One-Light Portrait: Direction First", not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.
 <!-- SOURCES_END -->
 

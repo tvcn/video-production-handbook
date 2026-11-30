@@ -16,8 +16,8 @@ canonical_path: /en/article/zoom-lens/
 status: published
 diagram: /images/diagrams/en/zoom-lens.svg
 diagram_alt: 'Structure diagram for Zoom Lens: Convenience Has a Cost.'
-diagram_caption: Watch “Take the camera to a shop and shoot” and “Check edges, distortion,
-  and breathing.”; judge whether the spec maps to one concrete shooting problem.
+diagram_caption: Watch "Take the camera to a shop and shoot" and "Check edges, distortion,
+  and breathing."; judge whether the spec maps to one concrete shooting problem.
 difficulty: beginner
 stage: deep-guide
 depth: deep
@@ -30,12 +30,12 @@ review_due: '2027-05-29'
 related: [tools.capability.ai-audio-tool, tools.capability.ai-video-tool, shoot.camera.composition]
 source_kind: experience
 ---
-<p>A zoom saves time but charges you in weight, aperture and image quality; ask which one you can least afford to lose today. The value of a zoom is fewer lens changes and fewer missed angles. Its cost is spread across three places: constant fast apertures are heavier, edges and backlight fail sooner than the center, and the image breathes while focusing. This page does not declare a winner. It gives a set of on-set checks — turn “convenience” into the specific step it saves, measure each cost, and then decide whether the trade is worth it.</p>
+<p>A zoom saves time but charges you in weight, aperture and image quality; ask which one you can least afford to lose today. The value of a zoom is fewer lens changes and fewer missed angles. Its cost is spread across three places: constant fast apertures are heavier, edges and backlight fail sooner than the center, and the image breathes while focusing. This page does not declare a winner. It gives a set of on-set checks — turn "convenience" into the specific step it saves, measure each cost, and then decide whether the trade is worth it.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="zoom-lens-core">
   <img src="/images/diagrams/en/zoom-lens.svg" alt="Structure diagram for Zoom Lens: Convenience Has a Cost.">
-  <figcaption>Watch “Take the camera to a shop and shoot” and “Check edges, distortion, and breathing.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+  <figcaption>Watch "Take the camera to a shop and shoot" and "Check edges, distortion, and breathing."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
@@ -72,10 +72,10 @@ Conditions: a TVCN-authored composite drill, not a client case or lab measuremen
 | Step | Operation | Observable result |
 |---|---|---|
 | 1 | Backlit window wide open, frame at the edge | Purple fringing, softness or falloff at the edge, or none |
-| 2 | Shoot railing straight lines, look at edges | Whether lines bow at the edge; distortion is named, not just “good quality” |
+| 2 | Shoot railing straight lines, look at edges | Whether lines bow at the edge; distortion is named, not just "good quality" |
 | 3 | Shoot focus from near to far, play back | Playback shows whether the image breathes while focusing |
 | 4 | Weigh lens plus body plus gimbal | Total weight within the balance margin, or clearly over |
-| 5 | Record the step saved, specifically | “Two fewer primes, three fewer lens changes” rather than a vague claim |
+| 5 | Record the step saved, specifically | "Two fewer primes, three fewer lens changes" rather than a vague claim |
 
 Final decision: if edges, distortion, breathing and total weight are acceptable, and the zoom saves a concrete step, take the zoom. If any item is unacceptable and today's job needs no frequent reframing, take a prime.
 
@@ -95,8 +95,8 @@ Final decision: if edges, distortion, breathing and total weight are acceptable,
 | Edges are soft and purple-fringed wide open | Zoom edges are weakest wide open; center sharpness hid it | Stop down a stop or two, or avoid edge composition; do not judge by center alone |
 | Image edges stretch and shrink while focusing | The lens breathes, more visible in video than stills | Use a low-breathing lens, or lock focus and pull with a follow focus |
 | The gimbal will not balance | A constant fast-aperture zoom is too heavy for the margin | Use a lighter lens or reconfigure without counterweights; calculate total weight first |
-| Straight lines bow at the wide end | Barrel distortion, mistaken for a “bad lens” | Correct in post or avoid the wide end's edges; change lens if needed |
-| Bought a zoom to “cover everything” but it is always too heavy | Convenience was treated as free; weight and image were never priced in | Rechoose by the one thing you lack today; do not pay weight for unused focal lengths |
+| Straight lines bow at the wide end | Barrel distortion, mistaken for a "bad lens" | Correct in post or avoid the wide end's edges; change lens if needed |
+| Bought a zoom to "cover everything" but it is always too heavy | Convenience was treated as free; weight and image were never priced in | Rechoose by the one thing you lack today; do not pay weight for unused focal lengths |
 
 ## Why center sharpness is not the test
 
@@ -104,15 +104,15 @@ Center sharpness is the easiest thing to make look good, and the most misleading
 
 ## When a prime is the better tool
 
-Zoom convenience is not free: weight, maximum aperture and edge quality are all paid for. When today's job is extreme shallow depth, usable low-light quality, or a long walk with the lightest possible kit, a prime usually wins those dimensions at the same price — larger aperture, firmer edges, smaller body. Put “what do I lack most today” on the table: lack of framing speed means zoom, lack of image, aperture or lightness means prime. Do not let a “one lens does it all” slogan decide for your actual needs.
+Zoom convenience is not free: weight, maximum aperture and edge quality are all paid for. When today's job is extreme shallow depth, usable low-light quality, or a long walk with the lightest possible kit, a prime usually wins those dimensions at the same price — larger aperture, firmer edges, smaller body. Put "what do I lack most today" on the table: lack of framing speed means zoom, lack of image, aperture or lightness means prime. Do not let a "one lens does it all" slogan decide for your actual needs.
 
 ## Check
 
 - [ ] Backlit window and railing shot wide open, with edge performance recorded
-- [ ] Distortion and breathing named specifically, not just “good quality”
+- [ ] Distortion and breathing named specifically, not just "good quality"
 - [ ] Lens plus body plus gimbal weighed and confirmed balanceable
 - [ ] The specific step saved by this zoom written down
-- [ ] A zoom-or-prime decision made against “what I lack most today”
+- [ ] A zoom-or-prime decision made against "what I lack most today"
 
 ## Reusable output
 
@@ -127,7 +127,7 @@ The template has a condition sheet, test-shoot logs, failure attribution and a c
 - Thresholds for edges, distortion and breathing change with the body, focal length and delivery standard; this page offers a method.
 - Verify against playback and the delivery standard on the target project.
 
-> Intent split: this page covers the practical details of “Zoom Lens: Convenience Has a Cost”; start with <a href="https://tools.tvcn.org/article/buy-lens-first/">Buy the Lens First: Focal Length, Aperture, Breathing</a> for the cluster-level judgement, then return here.
+> Intent split: this page covers the practical details of "Zoom Lens: Convenience Has a Cost"; start with <a href="https://tools.tvcn.org/article/buy-lens-first/">Buy the Lens First: Focal Length, Aperture, Breathing</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
 
@@ -136,5 +136,5 @@ The template has a condition sheet, test-shoot logs, failure attribution and a c
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note: this page draws on anonymously composited gear trials and on-set playbacks under the listed focal lengths and camera positions, once indoors and once outdoors; it covers the selection and use limits of “Zoom Lens: Convenience Has a Cost”, not an external laboratory test, and does not apply to unlisted models, unit-level QC, warranty/rental contracts or safety certification. Focal lengths and weights are judgement examples, not measured results.
+Experience note: this page draws on anonymously composited gear trials and on-set playbacks under the listed focal lengths and camera positions, once indoors and once outdoors; it covers the selection and use limits of "Zoom Lens: Convenience Has a Cost", not an external laboratory test, and does not apply to unlisted models, unit-level QC, warranty/rental contracts or safety certification. Focal lengths and weights are judgement examples, not measured results.
 <!-- SOURCES_END -->

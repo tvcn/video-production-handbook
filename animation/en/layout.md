@@ -16,8 +16,8 @@ canonical_path: /en/article/layout/
 status: published
 diagram: /images/diagrams/en/layout.svg
 diagram_alt: 'Structure diagram for Layout: Camera and Asset Handoff.'
-diagram_caption: 'Watch “Lock three things: camera, character scale, asset version.”
-  and “Write the version number in the file header.”; judge whether the speed split
+diagram_caption: 'Watch "Lock three things: camera, character scale, asset version."
+  and "Write the version number in the file header."; judge whether the speed split
   between foreground, midground and background reads in one move.'
 difficulty: beginner
 stage: field-note
@@ -38,7 +38,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="layout-core">
   <img src="/images/diagrams/en/layout.svg" alt="Structure diagram for Layout: Camera and Asset Handoff.">
-  <figcaption>Watch “Lock three things: camera, character scale, asset version.” and “Write the version number in the file header.”; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
+  <figcaption>Watch "Lock three things: camera, character scale, asset version." and "Write the version number in the file header."; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -60,7 +60,7 @@ Conclusion:Layout locks camera, scale, and asset versions before animation. A va
 <tr><td>Time</td><td>Shot length, key action beats</td><td>Animator invents the rhythm</td></tr>
 </tbody></table></div>
 <h3>Project-level checks</h3>
-<ol><li>Start with a grayscale blockout. Confirm silhouette and space before detail.</li><li>Mark camera move with three keys: start, middle, end. “Push in” is not a path.</li><li>Mark foot contact with the ground; floating feet are the most common layout failure.</li><li>Give animation, lighting and comp a shot-to-asset map so same-name assets do not overwrite each other.</li></ol>
+<ol><li>Start with a grayscale blockout. Confirm silhouette and space before detail.</li><li>Mark camera move with three keys: start, middle, end. "Push in" is not a path.</li><li>Mark foot contact with the ground; floating feet are the most common layout failure.</li><li>Give animation, lighting and comp a shot-to-asset map so same-name assets do not overwrite each other.</li></ol>
 <p>Review at final frame rate, not on stills. A beautiful still with bad motion means the layout path is wrong.</p>
 
 ## Conditions
@@ -86,7 +86,7 @@ Conditions: Layout locks camera
 | Step | Operation | Observable result |
 |---|---|---|
 | 1 | Start with a grayscale blockout. Confirm silhouette and space before detail | Camera, character scale, and asset version are locked and versioned. |
-| 2 | Mark camera move with three keys: start, middle, end. “Push in” is not a path | The file header shows version and dependencies so animators do not guess |
+| 2 | Mark camera move with three keys: start, middle, end. "Push in" is not a path | The file header shows version and dependencies so animators do not guess |
 | 3 | Mark foot contact with the ground; floating feet are the most common layout failure | Animation does not change the camera and the final shot matches layout |
 | 4 | Give animation, lighting and comp a shot-to-asset map so same-name assets do not overwrite each other | Camera, character scale, and asset version are locked and versioned. |
 
@@ -95,14 +95,14 @@ Conditions: Layout locks camera
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Layout is not the final shot. | Lock three things: camera, character scale, asset version. | Write the version number in the file header. | Camera, character scale, and asset version are locked and versioned. |
-| Do not leave the camera live in layout; changing it after animation starts is rework | Animate to the layout without changing the camera. | Check 1 is only staged (“Camera, character scale, and asset version are locked and versioned | The file header shows version and dependencies so animators do not guess |
+| Do not leave the camera live in layout; changing it after animation starts is rework | Animate to the layout without changing the camera. | Check 1 is only staged ("Camera, character scale, and asset version are locked and versioned | The file header shows version and dependencies so animators do not guess |
 | Layout locks camera | Block a playblast with simple boxes, check occlusion and silhouette; do not add detail. | Do not leave the camera live in layout; changing it after animation starts is rework | Animation does not change the camera and the final shot matches layout |
 
 ## Failure and fix
 
 <p>Do not leave the camera live in layout; changing it after animation starts is rework.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Camera, character scale, and asset version are locked and versioned”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The file header shows version and dependencies so animators do not guess”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not leave the camera live in layout; changing it after animation starts is rework.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Camera, character scale, and asset version are locked and versioned"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The file header shows version and dependencies so animators do not guess"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not leave the camera live in layout; changing it after animation starts is rework.</li></ul>
 
 ## Reusable output
 
@@ -118,12 +118,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “Write the version number in the file header.”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
+<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only "Write the version number in the file header.", and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Layout starts with camera and ground” section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Layout starts with camera and ground" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

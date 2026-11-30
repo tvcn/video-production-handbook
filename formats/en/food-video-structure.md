@@ -50,7 +50,7 @@ Conclusion:Food video is not a rotating platter. Shoot change: raw to cooked, co
 <p>Food video is not a rotating platter. Shoot change: raw to cooked, cold to hot, whole to cut. Sound is the second dish; hands persuade more than words.</p><p>Use it when there is one clear subject, one action, and a visible change in the final film. Do not use it when there is only a slogan, no person, and no process to shoot; go back to the brief before rolling.</p>
 
 <p><strong>Six beats: one job per beat</strong></p>
-<p>Write the six beats as six sentences, each answering “what does the viewer know now.” Shoot in order, but cut out of order; do not add empty shots to fill the structure.</p><ol><li>Ingredient close-up</li><li>Hands enter</li><li>Heat/time</li><li>First change</li><li>First bite</li><li>Aftertaste</li></ol>
+<p>Write the six beats as six sentences, each answering "what does the viewer know now." Shoot in order, but cut out of order; do not add empty shots to fill the structure.</p><ol><li>Ingredient close-up</li><li>Hands enter</li><li>Heat/time</li><li>First change</li><li>First bite</li><li>Aftertaste</li></ol>
 
 <p><strong>How to shoot it: six tasks</strong></p>
 <p>At least one primary shot per beat; do not shoot everything in one framing and rely on jump cuts. Shoot irreplaceable action first—hands, face, machine—then pickups.</p><ul><li>Ingredient: macro, texture first</li><li>Hands: enter, wash/cut/sprinkle</li><li>Heat: pan edge/steam/oil sound</li><li>Change: same angle before/after</li><li>Bite: face reaction, not exaggeration</li><li>Aftertaste: empty plate/hand stops/ambience</li></ul>
@@ -94,14 +94,14 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Check
 
-<p>Plan one shoot day plus two to three post days: capture heat/time and the first change first, because steam and the broken surface cannot be recreated; cut the six beats before mixing. Check three things: the change is visible in frame, a hand really intervenes, and the slurp or sizzle survives separately from music. Do not accept “it looks delicious.”</p>
+<p>Plan one shoot day plus two to three post days: capture heat/time and the first change first, because steam and the broken surface cannot be recreated; cut the six beats before mixing. Check three things: the change is visible in frame, a hand really intervenes, and the slurp or sizzle survives separately from music. Do not accept "it looks delicious."</p>
 
 <ul><li>Each of six beats is one clear sentence.</li><li>Beat one is a problem/action, not a logo.</li><li>At least one primary shot per beat.</li><li>Result has before/after or third party.</li><li>At least one irreplaceable action captured.</li><li>Six beats survive the rough cut.</li></ul>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “First decision: when to use it” section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Six beats: one job per beat” section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "First decision: when to use it" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Six beats: one job per beat" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

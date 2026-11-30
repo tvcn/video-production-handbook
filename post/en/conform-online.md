@@ -15,7 +15,7 @@ canonical_path: /en/article/conform-online/
 status: published
 diagram: /images/diagrams/en/conform-online.svg
 diagram_alt: Conform and online round-trip diagram
-diagram_caption: 'Diagram: a round-trip is not “it opened.” Every cut returns to source with handles.'
+diagram_caption: 'Diagram: a round-trip is not "it opened." Every cut returns to source with handles.'
 difficulty: intermediate
 stage: handbook
 format: workflow
@@ -37,7 +37,7 @@ source_kind: sourced
 <h2>Diagram</h2>
 <figure data-media-id="conform-online-core">
   <img src="/images/diagrams/en/conform-online.svg" alt="Conform and online round-trip diagram">
-  <figcaption>Diagram: a round-trip is not “it opened.” Every cut returns to source with handles.</figcaption>
+  <figcaption>Diagram: a round-trip is not "it opened." Every cut returns to source with handles.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -70,13 +70,13 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 <p>Keep one master: highest quality, no captions, no titles, no platform compression. Platform versions derive from it and never modify it. Filenames carry project, date, version, status; no final/final2.</p><p>Watch the master end to end before delivery: no black frames, offline media, wrong captions, or drift. Archive LUTs, fonts, music licenses, and output presets with the project.</p>
 
 <p><strong>Boundary</strong></p>
-<p>This page only covers “Conform and Online: Relink, Round-Trip, and Master”; it does not replace Cut Points: Action, Eye Line, Sound, Asset management: structure, proxies, versions, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
+<p>This page only covers "Conform and Online: Relink, Round-Trip, and Master"; it does not replace Cut Points: Action, Eye Line, Sound, Asset management: structure, proxies, versions, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
 
 ## Conditions
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Confirm gear, scene and accepta… | This page only covers “Conform and Online: Relink, Round-Trip, and Master”; it does not replace Cut Points: Action, Eye Line, Sound, Asset management: structure, proxies, versions, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here. |
+| Core use | Summary and field note: Confirm gear, scene and accepta… | This page only covers "Conform and Online: Relink, Round-Trip, and Master"; it does not replace Cut Points: Action, Eye Line, Sound, Asset management: structure, proxies, versions, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here. |
 | Field conditions | Field practice: EDL/XML timecode, frame rate, and reel match | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
@@ -115,8 +115,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S28] [Netflix: Partner Help](https://partnerhelp.netflixstudios.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Master and versions: naming beats software” section against Netflix delivery help, not general platform rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “First decision: when Online is needed” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S13] [DCI: Digital Cinema System Specification](https://www.dcimovies.com/dci-specification/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Round-trip: EDL/XML is an address, not media” section against DCI digital-cinema specification, not streaming upload rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S28] [Netflix: Partner Help](https://partnerhelp.netflixstudios.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Master and versions: naming beats software" section against Netflix delivery help, not general platform rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "First decision: when Online is needed" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S13] [DCI: Digital Cinema System Specification](https://www.dcimovies.com/dci-specification/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Round-trip: EDL/XML is an address, not media" section against DCI digital-cinema specification, not streaming upload rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

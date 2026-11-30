@@ -57,7 +57,7 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 <p><strong>A call sheet that fits on one page</strong></p>
 A call sheet is not paperwork for the crew. It forces you to name what you are unsure about: call time, address, contact, lunch, parking, and the latest wrap time. Six lines will do. If you cannot write a street number, you have not scouted the location.
 
-Photograph it, send it to the group, and ask everyone to reply “in.” Anyone who does not reply is assumed absent. Calling them on the day is usually too late.
+Photograph it, send it to the group, and ask everyone to reply "in." Anyone who does not reply is assumed absent. Calling them on the day is usually too late.
 
 <p><strong>Shoot the light before the scene</strong></p>
 Natural light will not wait. Shoot the window side, the backlight, and the dusk first; the sun moves every day. Dialogue you can pick up later goes in the afternoon. The sky you cannot recreate goes in the morning.
@@ -65,18 +65,18 @@ Natural light will not wait. Shoot the window side, the backlight, and the dusk 
 Order shots by light and by the actor’s condition, not by script page. New directors often shoot scene one through the end in order, then discover the best dusk light has ten minutes left.
 
 <p><strong>Give each department one concrete question</strong></p>
-Camera: does this shot move? Sound: did we get room tone? Producer: when is lunch, and where do cars park? The director answers “what,” not every “how.”
+Camera: does this shot move? Sound: did we get room tone? Producer: when is lunch, and where do cars park? The director answers "what," not every "how."
 
 Keep ten minutes before wrap: play back the last take, make one backup, confirm tomorrow’s call time. Skip those ten minutes and you will likely reshoot the next day.
 
 <p><strong>Boundary</strong></p>
-<p>This page only covers “Six Things to Write Down Before Your First Shoot Day”; it does not replace Fluid Head: Pan and Tilt Need Drag, Follow Focus: One Hand Can Follow, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
+<p>This page only covers "Six Things to Write Down Before Your First Shoot Day"; it does not replace Fluid Head: Pan and Tilt Need Drag, Follow Focus: One Hand Can Follow, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
 
 ## Conditions
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Confirm gear, scene and acceptance first | This page only covers “Six Things to Write Down Before Your First Shoot Day”; it does not replace Fluid Head: Pan and Tilt Need Drag, Follow Focus: One Hand Can Follow, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
+| Core use | Summary and field note: Confirm gear, scene and acceptance first | This page only covers "Six Things to Write Down Before Your First Shoot Day"; it does not replace Fluid Head: Pan and Tilt Need Drag, Follow Focus: One Hand Can Follow, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
 | Field conditions | Field practice: 1. Batteries and cards are not labelled. You discover both batteries are flat and the card still holds last week's footage; label one battery and one card per body | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The experience note covers listed conditions only, not a lab test |
 
@@ -135,7 +135,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “A call sheet that fits on one page” section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Shoot the light before the scene” section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A call sheet that fits on one page" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Shoot the light before the scene" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

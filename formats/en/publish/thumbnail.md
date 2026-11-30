@@ -82,7 +82,7 @@ verified: 2026-11-28
 <p>Word count is a starting point, not a universal rule. First ask whether the words add information absent from the film. Rewrite long or multi-line copy for the small proof and accept type size, weight and background contrast together.</p>
 
 <h2>Worked example: a 1280×720 master becomes a 200-pixel proof</h2>
-<p>Conditions: a fictional chair-restoration short showing hands repairing a chair. The master is 1280×720. The subject bounds are x=470–810 and y=140–580, or 340×440 pixels. The words “A Chair Reborn” use a 64-pixel type size below the subject without covering the hands. All coordinates are teaching settings.</p>
+<p>Conditions: a fictional chair-restoration short showing hands repairing a chair. The master is 1280×720. The subject bounds are x=470–810 and y=140–580, or 340×440 pixels. The words "A Chair Reborn" use a 64-pixel type size below the subject without covering the hands. All coordinates are teaching settings.</p>
 <div class="table-scroll"><table class="data-table"><caption>Dimension and crop calculations</caption><thead><tr><th>Step</th><th>Calculation or action</th><th>Result</th></tr></thead><tbody>
 <tr><td>Scale the master</td><td>Scale＝200÷1280＝0.15625</td><td>The proof is 200×112.5 pixels; record how the tool rounds export dimensions</td></tr>
 <tr><td>Scale the subject</td><td>340×0.15625＝53.125; 440×0.15625＝68.75</td><td>Approximately 53×69 pixels; confirm the silhouette in the actual list</td></tr>

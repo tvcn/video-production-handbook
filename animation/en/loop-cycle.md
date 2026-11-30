@@ -15,8 +15,8 @@ canonical_path: /en/article/loop-cycle/
 status: published
 diagram: /images/diagrams/en/loop-cycle.svg
 diagram_alt: 'Structure diagram for Loop Cycle: Match the First and Last Frame.'
-diagram_caption: Watch “Draw the same pose at the head and” and “Fill eight to twelve
-  frames between them.”; judge whether the speed split between foreground, midground
+diagram_caption: Watch "Draw the same pose at the head and" and "Fill eight to twelve
+  frames between them."; judge whether the speed split between foreground, midground
   and background reads in one move.
 difficulty: beginner
 stage: field-note
@@ -37,7 +37,7 @@ source_kind: sourced
 <h2>Diagram</h2>
 <figure data-media-id="loop-cycle-core">
   <img src="/images/diagrams/en/loop-cycle.svg" alt="Structure diagram for Loop Cycle: Match the First and Last Frame.">
-  <figcaption>Watch “Draw the same pose at the head and” and “Fill eight to twelve frames between them.”; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
+  <figcaption>Watch "Draw the same pose at the head and" and "Fill eight to twelve frames between them."; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -81,14 +81,14 @@ Conditions: The first and last frames must match
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Loop length comes from the action, not the music. | Draw the same pose at the head and tail. | Fill eight to twelve frames between them. | First and last frames are the same pose in position and shape |
-| Do not leave a one-frame mismatch at the seam; repetition makes the hitch obvious | Play on loop and check the last-to-first transition for a jump | Check 1 is only staged (“First and last frames are the same pose in position and shape | Eight to twelve frames fill the middle at an even rhythm |
+| Do not leave a one-frame mismatch at the seam; repetition makes the hitch obvious | Play on loop and check the last-to-first transition for a jump | Check 1 is only staged ("First and last frames are the same pose in position and shape | Eight to twelve frames fill the middle at an even rhythm |
 | The first and last frames must match | A loop is not identical repetition. | Do not leave a one-frame mismatch at the seam; repetition makes the hitch obvious | Ten loops play with no hitch or stick at the seam |
 
 ## Failure and fix
 
 <p>Do not leave a one-frame mismatch at the seam; repetition makes the hitch obvious.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“First and last frames are the same pose in position and shape”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Eight to twelve frames fill the middle at an even rhythm”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not leave a one-frame mismatch at the seam; repetition makes the hitch obvious.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("First and last frames are the same pose in position and shape"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Eight to twelve frames fill the middle at an even rhythm"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not leave a one-frame mismatch at the seam; repetition makes the hitch obvious.</li></ul>
 
 ## Reusable output
 
@@ -104,13 +104,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “Fill eight to twelve frames between them.”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
+<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only "Fill eight to twelve frames between them.", and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S63] [Toon Boom: Documentation](https://docs.toonboom.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Loops live or die at the seam” section against Toon Boom documentation, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S63] [Toon Boom: Documentation](https://docs.toonboom.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Loops live or die at the seam" section against Toon Boom documentation, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

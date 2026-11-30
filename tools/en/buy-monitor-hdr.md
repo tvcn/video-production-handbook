@@ -43,7 +43,7 @@ known_failures: "Known failures: visual samples reveal functional problems but c
 
 ## Start with the answer
 
-First decide which result you need: on-set exposure and composition, an HDR master, delivery QC, or all three. **Monitoring** answers “can I judge this on set,” **delivery** answers “does the file meet the recipient's requirements,” **metadata** answers “are signal identity and tags correct,” **calibration** answers “is the current display state documented,” and **budget** answers “can we sustain the whole workflow.” One “1000nit” claim proves none of the others.
+First decide which result you need: on-set exposure and composition, an HDR master, delivery QC, or all three. **Monitoring** answers "can I judge this on set," **delivery** answers "does the file meet the recipient's requirements," **metadata** answers "are signal identity and tags correct," **calibration** answers "is the current display state documented," and **budget** answers "can we sustain the whole workflow." One "1000nit" claim proves none of the others.
 
 The teaching case uses PQ, D65 and a 1000nit target peak for an HDR master. Every value is an assumption, not a universal platform requirement. If you only need ordinary monitoring, rent or use a calibrated reference display first. Signing a master or delivery requires target-mode calibration, instrument evidence, metadata QC and a controlled environment. This article recommends no specific product.
 
@@ -87,7 +87,7 @@ Conditions: all values are teaching assumptions. The project will finish and sig
 | 2 | Record teaching target: PQ, D65, Rec.2020, 1000nit | Test card created; a real project must replace this with recipient specs |
 | 3 | Connect source→playback/grading output→monitor; lock range and transform | Input identified correctly; transformed Log source enters PQ monitoring |
 | 4 | Warm target mode for 30 minutes; inspect shadow/midtone/highlight bands | Near-black separates, skin remains continuous and highlights do not cut to white; functional observation only |
-| 5 | Check mapping and sustained display with 100, 400 and 1000nit patterns | Record actual instrument values; never mark “pass” by eye alone |
+| 5 | Check mapping and sustained display with 100, 400 and 1000nit patterns | Record actual instrument values; never mark "pass" by eye alone |
 | 6 | Teaching limits: |Δx| and |Δy|≤0.005; EOTF and gamut use report limits | Report must give measured values, limits, instrument and date or it fails |
 | 7 | Separately check PQ, source gamut, white point and target-peak metadata in the file and with a controlled signal | Tags, transport recognition and actual display transform agree |
 | 8 | Budget: panel 18000＋calibration 2500＋shading 2000＋mount/cables 1500＋two later calibrations 3600＋teaching reserve 1500 | Total 29100; 900 unallocated; not a market quote |
@@ -120,7 +120,7 @@ Final decision: the teaching case reaches purchase approval only when all five p
 
 ### Avoid
 
-Do not replace project footage with showroom demos; do not treat “HDR support” as target-mode calibration; do not treat correct file metadata as correct display; do not judge ΔE, gamut coverage or sustained luminance by eye; do not rank products by peak.
+Do not replace project footage with showroom demos; do not treat "HDR support" as target-mode calibration; do not treat correct file metadata as correct display; do not judge ΔE, gamut coverage or sustained luminance by eye; do not rank products by peak.
 
 ## Acceptance checklist
 

@@ -16,8 +16,8 @@ canonical_path: /en/article/video-assist/
 status: published
 diagram: /images/diagrams/en/video-assist.svg
 diagram_alt: 'Structure diagram for Video Assist: Playback on Set.'
-diagram_caption: Watch “Mark good, bad, scene, and shot for every” and “Back up the
-  card.”; judge whether the spec maps to one concrete shooting problem.
+diagram_caption: Watch "Mark good, bad, scene, and shot for every" and "Back up the
+  card."; judge whether the spec maps to one concrete shooting problem.
 difficulty: beginner
 stage: deep-guide
 depth: deep
@@ -30,19 +30,19 @@ review_due: '2027-05-29'
 related: [tools.tutorial.white-balance-gray, tools.capability.wireless-video, shoot.camera.composition]
 source_kind: experience
 ---
-<p>Video assist handles playback, marks, and backup; when the director can see the last take immediately, the set moves faster. But the role is not worth measured by “one more person” — it is worth its keep when the director says “play that take” and it appears within seconds. This page splits playback, marking and backup into three verifiable jobs: latency lives in the monitoring chain, marking in retrieval granularity, backup in a verification record.</p>
+<p>Video assist handles playback, marks, and backup; when the director can see the last take immediately, the set moves faster. But the role is not worth measured by "one more person" — it is worth its keep when the director says "play that take" and it appears within seconds. This page splits playback, marking and backup into three verifiable jobs: latency lives in the monitoring chain, marking in retrieval granularity, backup in a verification record.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="video-assist-core">
   <img src="/images/diagrams/en/video-assist.svg" alt="Structure diagram for Video Assist: Playback on Set.">
-  <figcaption>Watch “Mark good, bad, scene, and shot for every” and “Back up the card.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+  <figcaption>Watch "Mark good, bad, scene, and shot for every" and "Back up the card."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
 
 ## Start with the answer
 
-Task: use one “play it back” request to judge whether the chain can pull the right take within seconds, and whether marks and backups leave a checkable record.
+Task: use one "play it back" request to judge whether the chain can pull the right take within seconds, and whether marks and backups leave a checkable record.
 
 Conclusion: video assist exists so the director does not wait. There is one honest acceptance test — the director names a random scene and take, and the set pulls it within thirty seconds. If that fails, fix latency and mark granularity before adding equipment. Backup must carry a verification record; copying alone is not a backup. Marks must be fine enough to retrieve; storing a card alone is not marking.
 
@@ -73,7 +73,7 @@ Conditions: a TVCN composite exercise, not a client case or a lab test; one came
 | 3 | Back up and verify between takes | The drive has a verification record, not just files |
 | 4 | Director names a scene and take; time the retrieval | The take plays within thirty seconds |
 
-Final decision: the chain is usable only when retrieval passes, marks are searchable and backups are verified. If one fails, stop at that item and fix it; do not wave it through because “the gear is professional”.
+Final decision: the chain is usable only when retrieval passes, marks are searchable and backups are verified. If one fails, stop at that item and fix it; do not wave it through because "the gear is professional".
 
 ## Decision table
 
@@ -109,7 +109,7 @@ A bigger role is not automatically better. On a small crew, a single camera, or 
 
 <a href="../../assets/templates/video-assist-record.en.md" download>Download the Video Assist: Playback on Set work record (Markdown)</a>
 
-The template carries a monitoring-delay log, mark sheet, backup verification column and retrieval timer. Record only observable facts; do not use verdicts like “smooth” or “professional” that no one can check.
+The template carries a monitoring-delay log, mark sheet, backup verification column and retrieval timer. Record only observable facts; do not use verdicts like "smooth" or "professional" that no one can check.
 
 ## Limits
 
@@ -121,5 +121,5 @@ The template carries a monitoring-delay log, mark sheet, backup verification col
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed monitoring chain and backup flow once indoors and once outdoors; it covers the selection and use limits of “Video Assist: Playback on Set”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Latency figures and retrieval times in the text are judgement examples, not measurements.
+Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed monitoring chain and backup flow once indoors and once outdoors; it covers the selection and use limits of "Video Assist: Playback on Set", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Latency figures and retrieval times in the text are judgement examples, not measurements.
 <!-- SOURCES_END -->

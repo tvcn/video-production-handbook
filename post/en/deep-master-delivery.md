@@ -53,7 +53,7 @@ Conclusion: set the input with The master is the highest-quality format and its 
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Input for Mastering: One File to Rule the Delivery | Single page, material list and on-site record | Do not use “latest” as the filename; delivery must be traceable. |
+| Input for Mastering: One File to Rule the Delivery | Single page, material list and on-site record | Do not use "latest" as the filename; delivery must be traceable. |
 | Intermediate result of QC: Black Frames, Frozen Frames, Dead Audio | Single page, sample or project file | Do not judge sound on laptop speakers; you will miss low end and dead audio. |
 | Hand-off gate of Platform Deliverables: One Master, Many Safe Areas | Single page and a third review | Only the result is kept, not the condition |
 | Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
@@ -89,7 +89,7 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| A file is named “latest” and the delivery cannot be traced | Name it master plus date and version; keep only one in the root | Move older versions into an archive folder | The filename identifies one master |
+| A file is named "latest" and the delivery cannot be traced | Name it master plus date and version; keep only one in the root | Move older versions into an archive folder | The filename identifies one master |
 | A centre crop from 16:9 to 9:16 cuts the product and covers it with captions | Re-frame from the master instead of cropping the centre | Re-cut from a vertical medium shot | The product stays in the safe area and captions do not cover it |
 | A platform version overwrites the master | Export every platform version from the master and log it | Only edit copies | Each platform version points back to one master |
 | The master will not open on a clean machine | Open, play and relink it on a clean machine | Check one platform version as a control | No offline media, black frames, freezes or dead audio |
@@ -98,7 +98,7 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Nobody knows which file is the delivery master | “Latest” was used as a name | Rename with master plus date and version |
+| Nobody knows which file is the delivery master | "Latest" was used as a name | Rename with master plus date and version |
 | Only half the product survives the vertical crop | Centre crop replaced re-framing | Re-frame from the master inside the safe area |
 | The master was overwritten | Edits were made to the master itself | Export platform versions from copies |
 | The master fails on another machine | No clean-machine check was done | Re-run open, play and relink |
@@ -129,7 +129,7 @@ The template contains a condition sheet, an A/B variable log, three gate checks,
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S28] [Netflix: Partner Help](https://partnerhelp.netflixstudios.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Problem” section against Netflix delivery help, not general platform rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Judgement” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S13] [DCI: Digital Cinema System Specification](https://www.dcimovies.com/dci-specification/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Method” section against DCI digital-cinema specification, not streaming upload rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S28] [Netflix: Partner Help](https://partnerhelp.netflixstudios.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against Netflix delivery help, not general platform rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Judgement" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S13] [DCI: Digital Cinema System Specification](https://www.dcimovies.com/dci-specification/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Method" section against DCI digital-cinema specification, not streaming upload rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->

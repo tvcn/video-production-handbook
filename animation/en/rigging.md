@@ -16,8 +16,8 @@ canonical_path: /en/article/rigging/
 status: published
 diagram: /images/diagrams/en/rigging.svg
 diagram_alt: 'Structure diagram for Rigging: Make the Joints Turn.'
-diagram_caption: Watch “Rotate shoulder, elbow, and knee, ten frames each.” and “If
-  the mesh collapses, fix weights before adding”; judge whether the speed split between
+diagram_caption: Watch "Rotate shoulder, elbow, and knee, ten frames each." and "If
+  the mesh collapses, fix weights before adding"; judge whether the speed split between
   foreground, midground and background reads in one move.
 difficulty: beginner
 stage: field-note
@@ -44,7 +44,7 @@ source_kind: sourced
 <h2>Diagram</h2>
 <figure data-media-id="rigging-core">
   <img src="/images/diagrams/en/rigging.svg" alt="Structure diagram for Rigging: Make the Joints Turn.">
-  <figcaption>Watch “Rotate shoulder, elbow, and knee, ten frames each.” and “If the mesh collapses, fix weights before adding”; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
+  <figcaption>Watch "Rotate shoulder, elbow, and knee, ten frames each." and "If the mesh collapses, fix weights before adding"; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -88,14 +88,14 @@ Conditions: Windows 11; public Blender 4.x / After Effects 2025 workflows; not e
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Complexity is not professionalism. | Rotate shoulder, elbow, and knee, ten frames each. | If the mesh collapses, fix weights before adding bones. | Shoulder, elbow, and knee reach their limits without mesh collapse. |
-| Do not add bones to fix collapse; wrong weights get messier with more bones | Only animate after all three joints reach their limits. | Check 1 is only staged (“Shoulder, elbow, and knee reach their limits without mesh collapse | Collapse was fixed with weights, not covered by extra bones. |
+| Do not add bones to fix collapse; wrong weights get messier with more bones | Only animate after all three joints reach their limits. | Check 1 is only staged ("Shoulder, elbow, and knee reach their limits without mesh collapse | Collapse was fixed with weights, not covered by extra bones. |
 | Rigging makes joints turn correctly before skin looks good; | Test extreme poses: arms overhead, deep squat, turn. | Do not add bones to fix collapse; wrong weights get messier with more bones | Ten-frame rotation playback shows no tearing or pinching. |
 
 ## Failure and fix
 
 <p>Do not add bones to fix collapse; wrong weights get messier with more bones.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Shoulder, elbow, and knee reach their limits without mesh collapse”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Collapse was fixed with weights, not covered by extra bones”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not add bones to fix collapse; wrong weights get messier with more bones.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Shoulder, elbow, and knee reach their limits without mesh collapse"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Collapse was fixed with weights, not covered by extra bones"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not add bones to fix collapse; wrong weights get messier with more bones.</li></ul>
 
 ## Reusable output
 
@@ -111,7 +111,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “If the mesh collapses, fix weights before adding”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
+<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only "If the mesh collapses, fix weights before adding", and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive
@@ -129,7 +129,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “The joint turns, the weights do not tear” section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "The joint turns, the weights do not tear" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

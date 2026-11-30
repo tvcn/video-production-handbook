@@ -53,7 +53,7 @@ verified: 2026-11-28
 <div class="table-scroll"><table class="data-table"><caption>Conditions to confirm before rolling</caption><thead><tr><th>Input or condition</th><th>Where to confirm it</th><th>Common mistake or limit</th></tr></thead><tbody>
 <tr><td>The person faces an observable decision now</td><td>Location conversation, schedule, real deadline or task</td><td>Choosing a person with memories but no ongoing action</td></tr>
 <tr><td>The change hypothesis can be disproved</td><td>One sentence in the shooting log</td><td>Assuming change first, then selecting only supportive footage</td></tr>
-<tr><td>Informed consent covers use, scope and identifiable details</td><td>Consent record, publication list, local law and platform rules</td><td>Treating “you may film” as permanent cross-platform permission</td></tr>
+<tr><td>Informed consent covers use, scope and identifiable details</td><td>Consent record, publication list, local law and platform rules</td><td>Treating "you may film" as permanent cross-platform permission</td></tr>
 <tr><td>A safe position does not disrupt the event</td><td>Location scout, safety review, subject and venue confirmation</td><td>Asking for dangerous repeats or directing the real decision</td></tr>
 <tr><td>Sound can support the key choice</td><td>Headphone monitoring, recording levels and noise check</td><td>Recording interviews only and replacing missing location sound with music</td></tr>
 <tr><td>The schedule allows waiting or stopping</td><td>Shooting plan, budget, crew rotation and stop criteria</td><td>Turning a production deadline into pressure for personal change</td></tr>
@@ -62,7 +62,7 @@ verified: 2026-11-28
 
 <h2>How to do it</h2>
 <ol>
-<li>Write the change hypothesis. Use person, task, deadline, obstacle and observable choice, then state evidence that would disprove it. “Becomes stronger” or “heals” is not a photographable result.</li>
+<li>Write the change hypothesis. Use person, task, deadline, obstacle and observable choice, then state evidence that would disprove it. "Becomes stronger" or "heals" is not a photographable result.</li>
 <li>Confirm consent and boundaries. Explain purpose, channels, identifiable details, storage and withdrawal; if consent changes, stop the affected filming and record it instead of arguing on location.</li>
 <li>Record environment and process first. Capture how the person starts, what blocks them and how they react. Consider action, reaction, place and sound without asking for a performed change.</li>
 <li>Log every day. After wrap, record clip IDs, key timecodes, facts that support or disprove the hypothesis and the next verifiable question. Write no change when none occurs.</li>
@@ -88,7 +88,7 @@ verified: 2026-11-28
 <tr><td>Obstacle arrives</td><td>00:35–01:20</td><td>Use rain and the threatened boxes without explanatory titles</td><td>External conditions alter the plan</td></tr>
 <tr><td>First choice</td><td>01:20–02:10</td><td>Keep the neighbour's offer and the vendor's refusal in full</td><td>Help is declined at this moment, not by editorial invention</td></tr>
 <tr><td>Action is blocked</td><td>02:10–03:00</td><td>Show the failed lift and pause as a continuous action</td><td>The cost of refusing becomes visible</td></tr>
-<tr><td>Second choice</td><td>03:00–04:20</td><td>Keep synchronous sound: “Hold this side for me.”</td><td>The person changes action; sound and image corroborate it</td></tr>
+<tr><td>Second choice</td><td>03:00–04:20</td><td>Keep synchronous sound: "Hold this side for me."</td><td>The person changes action; sound and image corroborate it</td></tr>
 <tr><td>Shared completion</td><td>04:20–05:40</td><td>Retain the handover, coordination and box movement</td><td>Cooperation is demonstrated, not merely asserted</td></tr>
 <tr><td>Interview check</td><td>05:40–07:20</td><td>Use only details about specific actions, with no advance result</td><td>Context is added without replacing location evidence</td></tr>
 <tr><td>Aftermath</td><td>07:20–08:00</td><td>Return to the protected boxes and continued packing</td><td>Life continues without a slogan summary</td></tr>

@@ -16,8 +16,8 @@ canonical_path: /en/article/wedding-structure/
 status: published
 diagram: /images/diagrams/en/wedding-structure.svg
 diagram_alt: 'Structure diagram for Wedding Film Structure: Ceremony Before Style.'
-diagram_caption: 'Watch “Use two cameras: a wide master for the” and “Keep vows complete
-  without slow motion.”; judge whether the reason given in the first three seconds
+diagram_caption: 'Watch "Use two cameras: a wide master for the" and "Keep vows complete
+  without slow motion."; judge whether the reason given in the first three seconds
   still holds at the end.'
 difficulty: beginner
 stage: field-note
@@ -44,7 +44,7 @@ source_kind: sourced
 <h2>Diagram</h2>
 <figure data-media-id="wedding-structure-core">
   <img src="/images/diagrams/en/wedding-structure.svg" alt="Structure diagram for Wedding Film Structure: Ceremony Before Style.">
-  <figcaption>Watch “Use two cameras: a wide master for the” and “Keep vows complete without slow motion.”; judge whether the reason given in the first three seconds still holds at the end.</figcaption>
+  <figcaption>Watch "Use two cameras: a wide master for the" and "Keep vows complete without slow motion."; judge whether the reason given in the first three seconds still holds at the end.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -61,11 +61,11 @@ Conclusion:Protect ceremony and vows before slow motion and grading; style canno
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Cover the ceremony with two cameras: a wide for the flow, a close for hands and rings | Do not write “happy forever” for them. A wedding film can be warm, but narration should not summarize their lives; leave one true line of their own |
+| Core use | Summary and field note: Cover the ceremony with two cameras: a wide for the flow, a close for hands and rings | Do not write "happy forever" for them. A wedding film can be warm, but narration should not summarize their lives; leave one true line of their own |
 | Field conditions | Field practice: Use two cameras: a wide master for the flow, a close-up for hands and rings | Do not use slow motion instead of emotion; slow is not deep. 20-second audio demo: one check point and the most common failure. Transcript and steps are in the article |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
-<p>Do not write “happy forever” for them. A wedding film can be warm, but narration should not summarize their lives; leave one true line of their own.</p>
+<p>Do not write "happy forever" for them. A wedding film can be warm, but narration should not summarize their lives; leave one true line of their own.</p>
 
 ## Do this
 
@@ -87,15 +87,15 @@ Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iP
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not write “happy forever” for them. | Use two cameras: a wide master for the flow, a close-up for hands and rings | Keep vows complete without slow motion. | A wide master covers the ceremony without gaps. |
-| Do not use slow motion instead of emotion; slow is not deep | Then add one quiet reaction shot. | Check 1 is only staged (“A wide master covers the ceremony without gaps”) | Vows run complete without slow motion or music cuts. |
+| Do not write "happy forever" for them. | Use two cameras: a wide master for the flow, a close-up for hands and rings | Keep vows complete without slow motion. | A wide master covers the ceremony without gaps. |
+| Do not use slow motion instead of emotion; slow is not deep | Then add one quiet reaction shot. | Check 1 is only staged ("A wide master covers the ceremony without gaps") | Vows run complete without slow motion or music cuts. |
 | Protect ceremony and vows before slow motion and grading; | Keep vows sync and pull the music back. | Do not use slow motion instead of emotion; slow is not deep | At least one quiet reaction shot exists, not a posed smile |
 
 ## Failure and fix
 
 <p>Do not use slow motion instead of emotion; slow is not deep.</p><figure class="article-audio"><audio controls preload="none" src="../../../assets/audio/en/fmt-wedding.en.mp3"></audio><figcaption>20-second audio demo: one check point and the most common failure. Transcript and steps are in the article.</figcaption></figure>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“A wide master covers the ceremony without gaps”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Vows run complete without slow motion or music cuts”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use slow motion instead of emotion; slow is not deep.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("A wide master covers the ceremony without gaps"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Vows run complete without slow motion or music cuts"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use slow motion instead of emotion; slow is not deep.</li></ul>
 
 ## Reusable output
 
@@ -111,7 +111,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Break down one 30-second reference, mark the timecodes for “Use two cameras: a wide master for the” and “Keep vows complete without slow motion.”, then answer: if one disappeared, would the film still hold?</p>
+<p><strong>10-minute exercise:</strong> Break down one 30-second reference, mark the timecodes for "Use two cameras: a wide master for the" and "Keep vows complete without slow motion.", then answer: if one disappeared, would the film still hold?</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive
@@ -133,7 +133,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Use the actions of the day, not dress still lifes” section against BFI archive material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Use the actions of the day, not dress still lifes" section against BFI archive material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

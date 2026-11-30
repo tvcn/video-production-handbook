@@ -52,7 +52,7 @@ The task is to turn card capacity, bitrate and reserve into an executable record
 | Input or condition | Where to confirm it | Common mistake or limit |
 |---|---|---|
 | Nominal capacity of 128GB | Card label, packaging or manufacturer specification | Entering an operating-system GiB value as decimal GB |
-| Recording bitrate of 200Mbps | Current camera mode and a project test file | Replacing bitrate with the “4K” resolution label |
+| Recording bitrate of 200Mbps | Current camera mode and a project test file | Replacing bitrate with the "4K" resolution label |
 | Reserve of 10% | Project storage plan; a teaching assumption here | Assuming it already covers every formatting and file overhead |
 | Target continuous record time | Shot list, rehearsal and longest planned take | Dividing a whole day by card count without changeover and backup |
 | Card type and sustained write ability | Camera compatibility list, manufacturer data and a long-record test | Looking only at capacity or peak speed |
@@ -63,7 +63,7 @@ Use it for constant or nearly constant average-bitrate recording estimates and f
 
 ## How to do it
 
-1. Record bitrate from the current camera mode rather than guessing from “4K”; enter 200Mbps for the teaching example.
+1. Record bitrate from the current camera mode rather than guessing from "4K"; enter 200Mbps for the teaching example.
 2. Record nominal capacity from the card label and confirm decimal GB; enter 128 rather than a GiB display value.
 3. Record formatted available bytes and file system separately for field checks; do not put them into the decimal-capacity field.
 4. Write the 10% reserve as a project assumption and list which changeover, file-tail, audio or container costs it is meant to cover.
@@ -112,7 +112,7 @@ Final decision: provisionally schedule 70 minutes of continuous recording with a
 | A 128GB card calculates to about 64 minutes | Capacity was first converted to about 119GiB and then treated as decimal GB | Restore 128 in the calculator and record GiB/free space separately |
 | Entering 10 produces about 76.8 minutes | 10 means 10%, not 10 minutes or 0.1% | Confirm units and recalculate 1 − 10/100 = 0.9 |
 | Theoretical 85 minutes cannot be recorded | Formatting, extra tracks, segmentation or sustained-write limits | Correct the plan with actual files and a target-card long-record test |
-| Three “backups” occupy one drive | Multiple folders were mistaken for independent copies | Distribute across independent media and verify each copy |
+| Three "backups" occupy one drive | Multiple folders were mistaken for independent copies | Distribute across independent media and verify each copy |
 | Remaining time changes after a new shot | Variable bitrate follows scene complexity | Update average bitrate from the new shot's actual usage |
 | Copy finishes but files will not open | Interrupted copy, missing verification or damaged source | Stop formatting the original, recopy and verify integrity |
 | Total capacity is enough but the shoot still stops | No changeover, copy or battery windows were scheduled | Add card-change and backup blocks to the shot schedule |
@@ -124,7 +124,7 @@ Do not treat nominal capacity as formatted free space. Do not convert units twic
 ## Acceptance checklist
 
 - [ ] Capacity is explicitly decimal GB; 128 was not converted to about 119GiB and then entered again.
-- [ ] 200Mbps comes from the current mode or actual files, not a “4K” label.
+- [ ] 200Mbps comes from the current mode or actual files, not a "4K" label.
 - [ ] The 10% reserve is a stated planning assumption; formatting and extra overhead have separate checks.
 - [ ] 128×8000÷200÷60×0.9 recalculates to 76.8 minutes with consistent rounding.
 - [ ] The 70-minute plan uses about 105GB and leaves about 6.8 minutes of model margin.
@@ -145,7 +145,7 @@ The template covers unit basis, formatted free space, bitrate source, reserve as
 - 128GB, 200Mbps, 70 minutes and three copies are demonstrations. This page contains no real device-write test, market data or platform rules.
 - Final acceptance uses a long recording with the target camera, card and format, plus temperature notes, actual files and backup verification.
 
-> Intent split: this page covers units, substitution and field verification for “Storage Calculator: Separate GB Before Scheduling Cards”; the owner is `tools.guide.buy-storage`. Read <a href="https://tools.tvcn.org/en/article/buy-storage/">Buying Project Storage: Speed, Capacity, and Backup</a> for the cluster-level storage decision, then return here for a single-card window. This page does not replace storage purchasing.
+> Intent split: this page covers units, substitution and field verification for "Storage Calculator: Separate GB Before Scheduling Cards"; the owner is `tools.guide.buy-storage`. Read <a href="https://tools.tvcn.org/en/article/buy-storage/">Buying Project Storage: Speed, Capacity, and Backup</a> for the cluster-level storage decision, then return here for a single-card window. This page does not replace storage purchasing.
 
 <!-- INTENT_SCOPE -->
 

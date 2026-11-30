@@ -42,7 +42,7 @@ known_failures: "Verbal permission may lack authority; nominal circuit capacity 
 
 ## Task and answer
 
-The task is to turn “this location looks shootable” into “six conditions have evidence and failures have actions.” The answer: permission, power, noise, access, weather and fallback each need a confirmation source, test, owner and completion signal. If a critical item lacks evidence, fix it or move before rolling; do not leave the decision to the shoot day.
+The task is to turn "this location looks shootable" into "six conditions have evidence and failures have actions." The answer: permission, power, noise, access, weather and fallback each need a confirmation source, test, owner and completion signal. If a critical item lacks evidence, fix it or move before rolling; do not leave the decision to the shoot day.
 
 This page suits producers, directors, camera, sound and location leads. It assumes a basic shot list and crew size. It does not replace local permitting, electrical, safety or legal advice.
 
@@ -56,7 +56,7 @@ This page suits producers, directors, camera, sound and location leads. It assum
 | Outlets, circuits, cable routes and simultaneous load | Venue electrical records, qualified electrician and site test | Inferring total power from the number of sockets |
 | Noise floor and intermittent noise at shooting time | 30-second or longer recording, monitoring and operating hours | Testing only at dawn and assuming all-day silence |
 | Doors, lifts, stairs, loading and fire routes | Measurements, walk-through and venue rules | Looking at photographs without simulating the carry |
-| Weather stop triggers and fallback location | Venue emergency rules, equipment instructions and forecast | Writing only “move if it rains,” with no decision owner |
+| Weather stop triggers and fallback location | Venue emergency rules, equipment instructions and forecast | Writing only "move if it rains," with no decision owner |
 
 ## How to do it
 
@@ -107,7 +107,7 @@ The final choice is an interior shop position, with outdoor-table shots limited 
 | Two lights trip a circuit | Equipment shared unknown circuits and nominal capacity replaced testing | Stop using the faulty circuit, call an electrician and redistribute equipment |
 | Fridge starts sit in dialogue | Only average noise was tested, not the cycle | Log the cycle; with permission, switch off or relocate, then re-record |
 | A case jams in the lift entrance | The scout ignored case size and turning space | Measure, split packaging if safe and walk the whole route again |
-| Shooting continues after rain | The trigger said only “watch the weather,” without an action | Name the stop area, decision owner, indoor position and notification path |
+| Shooting continues after rain | The trigger said only "watch the weather," without an action | Name the stop area, decision owner, indoor position and notification path |
 | The backup room is louder | It was not checked to the same standard | Retest and replace or reschedule if it fails |
 | A cable-tape mark causes a damage claim | Restoration standards and evidence were not agreed in advance | Restore to the agreed condition, photograph it and obtain venue acceptance |
 
@@ -124,7 +124,7 @@ The final choice is an interior shop position, with outdoor-table shots limited 
 
 ## Reusable output
 
-Download and duplicate the [location conditions and roll-gate record](../../assets/templates/location-scout-record.zh.md). Use one per location. Complete the permission chain and six conditions first, then log tests, fixes and retests; “visited” does not mean “passed.”
+Download and duplicate the [location conditions and roll-gate record](../../assets/templates/location-scout-record.zh.md). Use one per location. Complete the permission chain and six conditions first, then log tests, fixes and retests; "visited" does not mean "passed."
 
 | Condition | Evidence or test | Status | Owner | Retest time |
 |---|---|---|---|---|

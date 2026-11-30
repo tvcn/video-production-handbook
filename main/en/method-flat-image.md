@@ -42,7 +42,7 @@ known_failures: "Perspective, light and layers can affect perceived depth togeth
 
 A flat image is not one fault. Missing wall perspective, frontal light, absent overlap between planes, a subject close to the wall, a wide camera position or a weak display can all look similar. Save a baseline, then change perspective, lighting, layering, camera distance and post separately. Match the composition each time and alter only one category.
 
-In this example, moving from front to side-front makes wall lines converge and the tabletop readable. Moving only the key light then creates nose and cup shadows. The selected setup keeps a 50 mm lens, camera 3.2 metres away and subject 1.5 metres off the wall. The conclusion is not “wide is flat and telephoto is deep”; it is that comparisons reveal which change actually adds spatial information.
+In this example, moving from front to side-front makes wall lines converge and the tabletop readable. Moving only the key light then creates nose and cup shadows. The selected setup keeps a 50 mm lens, camera 3.2 metres away and subject 1.5 metres off the wall. The conclusion is not "wide is flat and telephoto is deep"; it is that comparisons reveal which change actually adds spatial information.
 
 ## When to use it
 
@@ -60,7 +60,7 @@ Use this for static compositions, interviews, products and small actions by a so
 
 ## How to do it
 
-1. **Record the baseline and symptom.** Lock the subject, framing, focal length, exposure and white balance, then record five static seconds. Write “all table edges are horizontal and there is no shadow between person and wall,” not “not cinematic.”
+1. **Record the baseline and symptom.** Lock the subject, framing, focal length, exposure and white balance, then record five static seconds. Write "all table edges are horizontal and there is no shadow between person and wall," not "not cinematic."
 2. **Test perspective.** Find two real parallel lines. Keep lens and distance, then move the camera from front to about 30° side-front. Look for convergence and for the table changing from an edge into a readable plane.
 3. **Test light direction.** Restore the camera, keep the person and exposure fixed, then move the key from front to about 45° side-front. Check for consistent shadows at the nose, neck and cup. Fix clipping or blocked shadows before adding more angle.
 4. **Test layering.** Add a low-overlap object between lens and subject, or move the subject away from the wall. Look for foreground occlusion, a middle-ground subject and a background contour rather than three equally bright bands.

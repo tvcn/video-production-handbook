@@ -28,7 +28,7 @@ source_kind: experience
 test_context: "This page teaches a phone workflow. The worked example uses 4K, 25 fps, 100 megabits per second, 45 minutes, temperature prompts and file sizes as teaching assumptions, not a device test, platform specification or measured result."
 known_failures: "Storage speed, thermal control, wireless interference, clothing rub, autofocus and playback compression change outcomes. Specifications and a passing exercise do not guarantee picture quality; interrupted heat-limited recordings and missing dialogue require pickups."
 ---
-<p>A phone can support a deliverable short film, but “it records” must become seven controls: <strong>storage, heat, power, focus, stabilization, sound and delivery</strong>. Test the real target format first, then secure the phone, lock focus and monitor audio. Every number here is for teaching, not a universal phone or platform standard.</p>
+<p>A phone can support a deliverable short film, but "it records" must become seven controls: <strong>storage, heat, power, focus, stabilization, sound and delivery</strong>. Test the real target format first, then secure the phone, lock focus and monitor audio. Every number here is for teaching, not a universal phone or platform standard.</p>
 <!-- DIAGRAM_START -->
 ## Diagram
 
@@ -59,7 +59,7 @@ Use it for interviews, demonstrations, talking heads and locked-off pickups. For
 
 ## How to do it
 
-1. **Write the delivery target.** Record aspect ratio, duration, player and audio requirements; confirm unknowns with the project lead instead of writing only “HD”.
+1. **Write the delivery target.** Record aspect ratio, duration, player and audio requirements; confirm unknowns with the project lead instead of writing only "HD".
 2. **Record the actual format.** Capture 60 seconds in the final location with speech, hand movement and a stable frame; note bitrate, file size, temperature and battery use.
 3. **Calculate headroom.** For the teaching estimate, divide bitrate by 8 and multiply by seconds; add allowance for file-system overhead, thermal slowdown and pickups.
 4. **Order the shots.** Capture irrepeatable and resource-heavy material first; place charging, cooling and backup in natural breaks rather than after shutdown.

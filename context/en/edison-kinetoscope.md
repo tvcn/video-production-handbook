@@ -31,7 +31,7 @@ review_due: '2027-05-29'
 related: [context.literacy.edit-manipulation, context.law.insurance-equipment, formats.documentary.documentary-template]
 source_kind: sourced
 ---
-<p>The Kinetoscope made cinema a coin-operated machine for one viewer, not a crowd in a theater. It established a private “lens-box-audience” relationship and exposed early cinema&#x27;s reliance on repeated action and short duration.</p>
+<p>The Kinetoscope made cinema a coin-operated machine for one viewer, not a crowd in a theater. It established a private "lens-box-audience" relationship and exposed early cinema&#x27;s reliance on repeated action and short duration.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure class="article-diagram" data-media-id="edison-kinetoscope-core">
@@ -54,13 +54,13 @@ Conclusion:The Kinetoscope put moving images in a box for one viewer; cinema had
 Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
 
 <p><strong>What changed</strong></p>
-<p>The Kinetoscope made cinema a coin-operated machine for one viewer, not a crowd in a theater. It established a private “lens-box-audience” relationship and exposed early cinema's reliance on repeated action and short duration.</p>
+<p>The Kinetoscope made cinema a coin-operated machine for one viewer, not a crowd in a theater. It established a private "lens-box-audience" relationship and exposed early cinema's reliance on repeated action and short duration.</p>
 
 <p><strong>How to use it now</strong></p>
-<ul><li>For vertical or solo-viewing work, study how it delivers one complete action in seconds instead of a slow build.</li><li>For installation or exhibition video, design viewing distance, cabinet height and ambient light together.</li><li>When studying early cinema, look at how coin operation, duration and looped projection shaped narrative, not only “the first film.”</li></ul>
+<ul><li>For vertical or solo-viewing work, study how it delivers one complete action in seconds instead of a slow build.</li><li>For installation or exhibition video, design viewing distance, cabinet height and ambient light together.</li><li>When studying early cinema, look at how coin operation, duration and looped projection shaped narrative, not only "the first film."</li></ul>
 
 <p><strong>Do not misread</strong></p>
-<p>Do not force a modern short into a loop cabinet for “retro” effect; ask whether the viewing situation actually needs it.</p>
+<p>Do not force a modern short into a loop cabinet for "retro" effect; ask whether the viewing situation actually needs it.</p>
 
 <p><strong>Source boundary</strong></p>
 <p>This is interpretation, not a primary archive. Check years, people and statutes against the original links in <a href="../../about/">SOURCES.md</a>. A secondhand summary is a lead, not evidence.</p>
@@ -69,7 +69,7 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Old problem and current use | Use it today: For vertical or solo-viewing work, study how it delivers one complete action in seconds instead of a slow build | Do not force a modern short into a loop cabinet for “retro” effect; ask whether the viewing situation actually needs it |
+| Old problem and current use | Use it today: For vertical or solo-viewing work, study how it delivers one complete action in seconds instead of a slow build | Do not force a modern short into a loop cabinet for "retro" effect; ask whether the viewing situation actually needs it |
 | Field conditions | A Kinetoscope served one viewer at a time, ran about twenty seconds, and looped. Look through the peephole, not at a projection | Do not describe it as projection; the Kinetoscope is a single-viewer peep box. Use it today Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do. Find one contemporary work and mark one old limit it inherited. Find one condition it no longer needs and say why. Write one thing it still cannot do today |
 | Source boundary | Source block and original links | A secondary account is a lead, not evidence |
 
@@ -93,7 +93,7 @@ Conditions: The Kinetoscope put moving images in a box for one viewer
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not force a modern short into a loop cabinet for “retro” effect | Build a box model with a peephole. | Keep the film around twenty seconds and loop it. | [ ] The model has a peephole and admits one viewer at a time |
+| Do not force a modern short into a loop cabinet for "retro" effect | Build a box model with a peephole. | Keep the film around twenty seconds and loop it. | [ ] The model has a peephole and admits one viewer at a time |
 | Do not describe it as projection; the Kinetoscope is a single-viewer peep box | Admit one viewer at a time and record the reaction. | Do not describe it as projection; the Kinetoscope is a single-viewer peep box | [ ] The film runs about twenty seconds and loops |
 | The Kinetoscope put moving images in a box for one viewer | Build a peephole for one viewer, loop about twenty seconds, then state the difference | Check against the three variables, not other projection | [ ] It differs from projection: no screen and no collective audience |
 
@@ -125,8 +125,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S10] [BFI: Film History and Moving Image Research](https://www.bfi.org.uk/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “What changed” section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S11] [Britannica: Photography](https://www.britannica.com/technology/photography) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “How to use it now” section against Britannica photography entry, not a how-to manual; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S50] [Kodak: Motion Picture](https://www.kodak.com/en/motion/home) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Do not misread” section against Kodak film and motion-picture material, not digital settings; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S10] [BFI: Film History and Moving Image Research](https://www.bfi.org.uk/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "What changed" section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S11] [Britannica: Photography](https://www.britannica.com/technology/photography) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "How to use it now" section against Britannica photography entry, not a how-to manual; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S50] [Kodak: Motion Picture](https://www.kodak.com/en/motion/home) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do not misread" section against Kodak film and motion-picture material, not digital settings; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

@@ -15,8 +15,8 @@ canonical_path: /en/article/mg-infographic/
 status: published
 diagram: /images/diagrams/en/mg-infographic.svg
 diagram_alt: 'Structure diagram for Infographic Animation: One Line, One Claim.'
-diagram_caption: Watch “Each line carries one variable only.” and “Draw the line static
-  first, then grow it”; judge whether the speed split between foreground, midground
+diagram_caption: Watch "Each line carries one variable only." and "Draw the line static
+  first, then grow it"; judge whether the speed split between foreground, midground
   and background reads in one move.
 difficulty: beginner
 stage: field-note
@@ -37,7 +37,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="mg-infographic-core">
   <img src="/images/diagrams/en/mg-infographic.svg" alt="Structure diagram for Infographic Animation: One Line, One Claim.">
-  <figcaption>Watch “Each line carries one variable only.” and “Draw the line static first, then grow it”; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
+  <figcaption>Watch "Each line carries one variable only." and "Draw the line static first, then grow it"; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -81,14 +81,14 @@ Conditions: One line carries one claim.
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Decoration cannot replace data. | Each line carries one variable only. | Draw the line static first, then grow it with data. | Each line maps to one variable and its title names it |
-| Do not make one line tell three things; the audience remembers none | Do not add labels and icons at the same time; let the line speak. | Check 1 is only staged (“Each line maps to one variable and its title names it | The line grows with the number instead of finishing before data |
+| Do not make one line tell three things; the audience remembers none | Do not add labels and icons at the same time; let the line speak. | Check 1 is only staged ("Each line maps to one variable and its title names it | The line grows with the number instead of finishing before data |
 | One line carries one claim. | Make a static version and ask a colleague to state the conclusion in five seconds | Do not make one line tell three things; the audience remembers none | Muted playback lets you repeat what each line says. |
 
 ## Failure and fix
 
 <p>Do not make one line tell three things; the audience remembers none.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Each line maps to one variable and its title names it”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The line grows with the number instead of finishing before data”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not make one line tell three things; the audience remembers none.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Each line maps to one variable and its title names it"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The line grows with the number instead of finishing before data"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not make one line tell three things; the audience remembers none.</li></ul>
 
 ## Reusable output
 
@@ -104,12 +104,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “Draw the line static first, then grow it”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
+<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only "Draw the line static first, then grow it", and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Draw the relationship before decoration” section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Draw the relationship before decoration" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

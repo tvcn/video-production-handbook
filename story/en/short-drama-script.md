@@ -16,8 +16,8 @@ canonical_path: /en/article/short-drama-script/
 status: published
 diagram: /images/diagrams/en/short-drama-script.svg
 diagram_alt: 'Structure diagram for Short Drama: A Hook Every Thirty Seconds.'
-diagram_caption: 'Watch “List one situation change every thirty seconds: identity”
-  and “Write the change as an image, not a”; judge whether the want can be said with
+diagram_caption: 'Watch "List one situation change every thirty seconds: identity"
+  and "Write the change as an image, not a"; judge whether the want can be said with
   one visible action.'
 difficulty: beginner
 stage: field-note
@@ -35,18 +35,18 @@ source_kind: experience
 <h2>Diagram</h2>
 <figure data-media-id="short-drama-script-core">
   <img src="/images/diagrams/en/short-drama-script.svg" alt="Structure diagram for Short Drama: A Hook Every Thirty Seconds.">
-  <figcaption>Watch “List one situation change every thirty seconds: identity” and “Write the change as an image, not a”; judge whether the want can be said with one visible action.</figcaption>
+  <figcaption>Watch "List one situation change every thirty seconds: identity" and "Write the change as an image, not a"; judge whether the want can be said with one visible action.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:For “Short Drama: A Hook Every Thirty Seconds”, check three directions first
+Task:For "Short Drama: A Hook Every Thirty Seconds", check three directions first
 
 Conclusion:Short drama runs on hook, turn, cliff: every thirty seconds something must change the board.
 
 <p><strong>Three causes</strong></p>
-<p>For “Short Drama: A Hook Every Thirty Seconds”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Cause</th><th>Signal on set</th><th>Five-minute test</th></tr></thead><tbody><tr><td>No conflict in the first three seconds</td><td>The opening is scenery or narration and the viewer swipes away</td><td>Put goal and obstacle in the first line</td></tr><tr><td>Hook arrives late</td><td>The first turn lands after forty seconds; the first thirty have no change</td><td>Move the turn inside ten seconds</td></tr><tr><td>No question at the end</td><td>Each episode ends on an answer, so there is no reason to open the next</td><td>End on an unresolved problem</td></tr></tbody></table></div>
+<p>For "Short Drama: A Hook Every Thirty Seconds", check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Cause</th><th>Signal on set</th><th>Five-minute test</th></tr></thead><tbody><tr><td>No conflict in the first three seconds</td><td>The opening is scenery or narration and the viewer swipes away</td><td>Put goal and obstacle in the first line</td></tr><tr><td>Hook arrives late</td><td>The first turn lands after forty seconds; the first thirty have no change</td><td>Move the turn inside ten seconds</td></tr><tr><td>No question at the end</td><td>Each episode ends on an answer, so there is no reason to open the next</td><td>End on an unresolved problem</td></tr></tbody></table></div>
 
 <p><strong>On-set diagnosis</strong></p>
 <ol><li>Write what happens in 0–3, 3–10 and 10–30 seconds.</li><li>Count information changes in thirty seconds; fewer than two means rewrite.</li><li>Look at the last frame: does the viewer know what will happen next?</li></ol>
@@ -55,13 +55,13 @@ Conclusion:Short drama runs on hook, turn, cliff: every thirty seconds something
 <p>Short drama is not a long drama shortened; it delivers one promise and one new question every thirty seconds. Conflict first, turn second, hook last.</p><ol><li>Put person, goal and obstacle in the first line; do not open on scenery.</li><li>Deliver the first turn within ten seconds and a second small change within thirty.</li><li>End each episode on a choice that creates a new problem.</li><li>Remove explanation; push with action and props.</li></ol>
 
 <p><strong>Boundary</strong></p>
-<p>This page only covers “Short Drama: A Hook Every Thirty Seconds”; it does not replace Short-Film Economy: Cut What You Cannot Shoot, Shot Sheet: Number, Framing, Action, Duration, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
+<p>This page only covers "Short Drama: A Hook Every Thirty Seconds"; it does not replace Short-Film Economy: Cut What You Cannot Shoot, Shot Sheet: Number, Framing, Action, Duration, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
 
 ## Conditions
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: List a turn every 30 seconds: an identity exposed, money taken, a door locked | This page only covers “Short Drama: A Hook Every Thirty Seconds”; it does not replace Short-Film Economy: Cut What You Cannot Shoot, Shot Sheet: Number, Framing, Action, Duration, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## Experience note Experience note:This page draws on 3 table reads, rehearsals or on-set reviews with one lead and a two-to-three-person crew; it covers the decisions and actions for “Short Drama: A Hook Every Thirty Seconds”, not an external laboratory test, multi-camera, union crews, stunts or high-risk sets |
+| Core use | Summary and field note: List a turn every 30 seconds: an identity exposed, money taken, a door locked | This page only covers "Short Drama: A Hook Every Thirty Seconds"; it does not replace Short-Film Economy: Cut What You Cannot Shoot, Shot Sheet: Number, Framing, Action, Duration, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## Experience note Experience note:This page draws on 3 table reads, rehearsals or on-set reviews with one lead and a two-to-three-person crew; it covers the decisions and actions for "Short Drama: A Hook Every Thirty Seconds", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets |
 | Field conditions | Field practice: List one situation change every thirty seconds: identity exposed, money taken, door locked | Do not let a character explain the reversal; it must happen on screen |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
@@ -79,17 +79,17 @@ Reproduce once with this page's object: List one situation change every thirty s
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Short Drama: A Hook Every Thirty Seconds” | List one situation change every thirty seconds: identity exposed, money taken, door locked | Write the change as an image, not a character explaining it | Every thirty seconds has a situation change that can be played as an image |
-| Do not let a character explain the reversal; it must happen on screen | End on an unanswered question, not a summary, so the next episode can connect | Check 1 is only staged (“Every thirty seconds has a situation change that can be played as an image | The reversal is visible without a character explaining it. |
-| Short drama runs on hook | For “Short Drama: A Hook Every Thirty Seconds”, check three directions first | With “Short Drama: A Hook Every Thirty Seconds”, these three moves make it worse | The ending stops on an unanswered question with no summary. |
+| This page only covers "Short Drama: A Hook Every Thirty Seconds" | List one situation change every thirty seconds: identity exposed, money taken, door locked | Write the change as an image, not a character explaining it | Every thirty seconds has a situation change that can be played as an image |
+| Do not let a character explain the reversal; it must happen on screen | End on an unanswered question, not a summary, so the next episode can connect | Check 1 is only staged ("Every thirty seconds has a situation change that can be played as an image | The reversal is visible without a character explaining it. |
+| Short drama runs on hook | For "Short Drama: A Hook Every Thirty Seconds", check three directions first | With "Short Drama: A Hook Every Thirty Seconds", these three moves make it worse | The ending stops on an unanswered question with no summary. |
 
 ## Failure and fix
 
 <p>Do not let a character explain the reversal; it must happen on screen.</p>
 
-<p>With “Short Drama: A Hook Every Thirty Seconds”, these three moves make it worse. Pick one replacement action and do not change three variables at once.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Failure</th><th>Why it gets worse</th><th>Replace with</th></tr></thead><tbody><tr><td>Hook with music</td><td>The music is loud but nothing happens</td><td>Write the event first</td></tr><tr><td>Turn every episode</td><td>The audience tires and turns lose weight</td><td>Alternate small changes and big turns</td></tr><tr><td>Summarise at the end</td><td>Narration explains the next episode</td><td>Stop on the question</td></tr></tbody></table></div>
+<p>With "Short Drama: A Hook Every Thirty Seconds", these three moves make it worse. Pick one replacement action and do not change three variables at once.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Failure</th><th>Why it gets worse</th><th>Replace with</th></tr></thead><tbody><tr><td>Hook with music</td><td>The music is loud but nothing happens</td><td>Write the event first</td></tr><tr><td>Turn every episode</td><td>The audience tires and turns lose weight</td><td>Alternate small changes and big turns</td></tr><tr><td>Summarise at the end</td><td>Narration explains the next episode</td><td>Stop on the question</td></tr></tbody></table></div>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Every thirty seconds has a situation change that can be played as an image”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The reversal is visible without a character explaining it”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not let a character explain the reversal; it must happen on screen.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Every thirty seconds has a situation change that can be played as an image"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The reversal is visible without a character explaining it"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not let a character explain the reversal; it must happen on screen.</li></ul>
 
 ## Reusable output
 
@@ -99,26 +99,26 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Check
 
-<p>Acceptance is not “it feels better”; all four must be identifiable, playable and logged.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Log</th></tr></thead><tbody><tr><td>First 3 seconds</td><td>A goal, obstacle or anomaly</td><td>Second-by-second marks</td></tr><tr><td>10 seconds</td><td>The first turn has happened</td><td>Time it</td></tr><tr><td>30 seconds</td><td>At least two information changes</td><td>Count them</td></tr><tr><td>Ending</td><td>One unresolved problem remains</td><td>Inspect the last frame</td></tr></tbody></table></div>
+<p>Acceptance is not "it feels better"; all four must be identifiable, playable and logged.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Log</th></tr></thead><tbody><tr><td>First 3 seconds</td><td>A goal, obstacle or anomaly</td><td>Second-by-second marks</td></tr><tr><td>10 seconds</td><td>The first turn has happened</td><td>Time it</td></tr><tr><td>30 seconds</td><td>At least two information changes</td><td>Count them</td></tr><tr><td>Ending</td><td>One unresolved problem remains</td><td>Inspect the last frame</td></tr></tbody></table></div>
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Every thirty seconds has a situation change that can be played as an image.</li><li><strong>2.</strong> The reversal is visible without a character explaining it.</li><li><strong>3.</strong> The ending stops on an unanswered question with no summary.</li></ul>
 
 <ul><li>Every thirty seconds has a situation change that can be played as an image.</li><li>The reversal is visible without a character explaining it.</li><li>The ending stops on an unanswered question with no summary.</li></ul>
 
 
-> Intent split: this page covers the practical details of “Short Drama: A Hook Every Thirty Seconds”; start with <a href="https://formats.tvcn.org/article/vertical-drama/">Vertical Drama: A Want in the First Three Seconds</a> for the cluster-level judgement, then return here.
+> Intent split: this page covers the practical details of "Short Drama: A Hook Every Thirty Seconds"; start with <a href="https://formats.tvcn.org/article/vertical-drama/">Vertical Drama: A Want in the First Three Seconds</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Write one 30-second scene with only “List one situation change every thirty seconds: identity” and “Write the change as an image, not a”. Cut every explanation and ask one person to retell what the character wants.</p>
+<p><strong>10-minute exercise:</strong> Write one 30-second scene with only "List one situation change every thirty seconds: identity" and "Write the change as an image, not a". Cut every explanation and ask one person to retell what the character wants.</p>
 
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 3 table reads, rehearsals or on-set reviews with one lead and a two-to-three-person crew; it covers the decisions and actions for “Short Drama: A Hook Every Thirty Seconds”, not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+Experience note:This page draws on 3 table reads, rehearsals or on-set reviews with one lead and a two-to-three-person crew; it covers the decisions and actions for "Short Drama: A Hook Every Thirty Seconds", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
 <!-- SOURCES_END -->
 

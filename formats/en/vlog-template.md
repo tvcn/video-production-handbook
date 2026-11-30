@@ -15,8 +15,8 @@ canonical_path: /en/article/vlog-template/
 status: published
 diagram: /images/diagrams/en/vlog-template.svg
 diagram_alt: 'Structure diagram for Vlog Template: Go, Meet, Change.'
-diagram_caption: Watch “Open with the reason for departure.” and “Capture the person
-  or event encountered, letting surprise”; judge whether the reason given in the first
+diagram_caption: Watch "Open with the reason for departure." and "Capture the person
+  or event encountered, letting surprise"; judge whether the reason given in the first
   three seconds still holds at the end.
 difficulty: beginner
 stage: field-note
@@ -38,7 +38,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="vlog-template-core">
   <img src="/images/diagrams/en/vlog-template.svg" alt="Structure diagram for Vlog Template: Go, Meet, Change.">
-  <figcaption>Watch “Open with the reason for departure.” and “Capture the person or event encountered, letting surprise”; judge whether the reason given in the first three seconds still holds at the end.</figcaption>
+  <figcaption>Watch "Open with the reason for departure." and "Capture the person or event encountered, letting surprise"; judge whether the reason given in the first three seconds still holds at the end.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -49,7 +49,7 @@ Task:Reason: why this place, this time? One line.
 Conclusion:Go, meet, change. The change can be small, but it must happen.
 
 <p><strong>A usable 60-second segment table</strong></p>
-<div class="table-wrap"><table class="template-table"><thead><tr><th>Segment</th><th>Time</th><th>Picture</th><th>Sound / pass line</th></tr></thead><tbody><tr><td>Reason</td><td>0–5s</td><td>The person is already moving, not an aerial landscape</td><td>One “why I came” line; no epic music</td></tr><tr><td>Departure</td><td>5–20s</td><td>First action: buy a ticket, board, open a door</td><td>Ambience; establish the space</td></tr><tr><td>Encounter</td><td>20–40s</td><td>An unplanned person or event enters</td><td>Keep the unexpected sync sound; no all-narration</td></tr><tr><td>Change</td><td>40–55s</td><td>A small decision produces a visible action</td><td>The change happens on screen, not in explanation</td></tr><tr><td>Look back</td><td>55–60s</td><td>The person pauses and looks at the space left behind</td><td>One true line; no life summary</td></tr></tbody></table></div>
+<div class="table-wrap"><table class="template-table"><thead><tr><th>Segment</th><th>Time</th><th>Picture</th><th>Sound / pass line</th></tr></thead><tbody><tr><td>Reason</td><td>0–5s</td><td>The person is already moving, not an aerial landscape</td><td>One "why I came" line; no epic music</td></tr><tr><td>Departure</td><td>5–20s</td><td>First action: buy a ticket, board, open a door</td><td>Ambience; establish the space</td></tr><tr><td>Encounter</td><td>20–40s</td><td>An unplanned person or event enters</td><td>Keep the unexpected sync sound; no all-narration</td></tr><tr><td>Change</td><td>40–55s</td><td>A small decision produces a visible action</td><td>The change happens on screen, not in explanation</td></tr><tr><td>Look back</td><td>55–60s</td><td>The person pauses and looks at the space left behind</td><td>One true line; no life summary</td></tr></tbody></table></div>
 
 <p><strong>Fill three lines before rolling</strong></p>
 <ul><li><strong>Reason:</strong> why this place, this time? One line.</li><li><strong>Unexpected:</strong> what might happen today? Write two options; do not force them.</li><li><strong>Change:</strong> what will the person do differently at the end?</li></ul>
@@ -90,7 +90,7 @@ Conditions: change.
 
 <p>Do not put the change only in voiceover; if the picture does not change, viewers do not believe it.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The opening states why the trip happens before scenery”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The middle includes an unplanned person or event enters”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not put the change only in voiceover; if the picture does not change, viewers do not believe it.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The opening states why the trip happens before scenery"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The middle includes an unplanned person or event enters"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not put the change only in voiceover; if the picture does not change, viewers do not believe it.</li></ul>
 
 ## Check
 
@@ -100,7 +100,7 @@ Conditions: change.
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Break down one 30-second reference, mark the timecodes for “Open with the reason for departure.” and “Capture the person or event encountered, letting surprise”, then answer: if one disappeared, would the film still hold?</p>
+<p><strong>10-minute exercise:</strong> Break down one 30-second reference, mark the timecodes for "Open with the reason for departure." and "Capture the person or event encountered, letting surprise", then answer: if one disappeared, would the film still hold?</p>
 
 ## Reusable output
 
@@ -111,8 +111,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “A usable 60-second segment table” section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S15] [TikTok: Community Guidelines](https://www.tiktok.com/community-guidelines/en/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Fill three lines before rolling” section against TikTok community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A usable 60-second segment table" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S15] [TikTok: Community Guidelines](https://www.tiktok.com/community-guidelines/en/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Fill three lines before rolling" section against TikTok community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

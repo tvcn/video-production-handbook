@@ -50,7 +50,7 @@ Conclusion:A sports film is not a slow-motion highlight. Set one physical goal�
 <p>A sports film is not a slow-motion highlight. Set one physical goal—win, return, or accept failure—and let the body carry the story.</p><p>Use it when there is one clear subject, one action, and a visible change in the final film. Do not use it when there is only a slogan, no person, and no process to shoot; go back to the brief before rolling.</p>
 
 <p><strong>Six beats: one job per beat</strong></p>
-<p>Write the six beats as six sentences, each answering “what does the viewer know now.” Shoot in order, but cut out of order; do not add empty shots to fill the structure.</p><ol><li>Before the start</li><li>First failure</li><li>Repeat training</li><li>Breaking point</li><li>Result</li><li>Aftermath</li></ol>
+<p>Write the six beats as six sentences, each answering "what does the viewer know now." Shoot in order, but cut out of order; do not add empty shots to fill the structure.</p><ol><li>Before the start</li><li>First failure</li><li>Repeat training</li><li>Breaking point</li><li>Result</li><li>Aftermath</li></ol>
 
 <p><strong>How to shoot it: six tasks</strong></p>
 <p>At least one primary shot per beat; do not shoot everything in one framing and rely on jump cuts. Shoot irreplaceable action first—hands, face, machine—then pickups.</p><ul><li>Before: hands/shoes/breath close-up</li><li>Failure: same action, louder sound</li><li>Training: locked-off repetition</li><li>Breaking point: close-up + slower, no slow-mo abuse</li><li>Result: finish/scoreboard/body reaction</li><li>Aftermath: sit down/leave the track</li></ul>
@@ -94,14 +94,14 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Check
 
-<p>Plan one to two shoot days plus two to three post days: capture the first failure and the tipping point first, because a missed training cycle cannot be rebuilt; cut the six physical nodes before music. Check three things: the goal exists in the action, failure and tipping point were really shot, and breathing and footfall survive. Do not accept “it feels epic.”</p>
+<p>Plan one to two shoot days plus two to three post days: capture the first failure and the tipping point first, because a missed training cycle cannot be rebuilt; cut the six physical nodes before music. Check three things: the goal exists in the action, failure and tipping point were really shot, and breathing and footfall survive. Do not accept "it feels epic."</p>
 
 <ul><li>Each of six beats is one clear sentence.</li><li>Beat one is a problem/action, not a logo.</li><li>At least one primary shot per beat.</li><li>Result has before/after or third party.</li><li>At least one irreplaceable action captured.</li><li>Six beats survive the rough cut.</li></ul>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “First decision: when to use it” section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Six beats: one job per beat” section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "First decision: when to use it" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Six beats: one job per beat" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

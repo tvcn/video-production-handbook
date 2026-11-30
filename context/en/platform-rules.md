@@ -59,7 +59,7 @@ Conclusion:Platform limits are not magic: reposts, exaggerated promises, engagem
 Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
 
 <p><strong>Read the community rules before the algorithm</strong></p>
-<p>Make a pre-publish sheet: title promise, cover image, music source, likeness release, sensitive terms, commercial disclosure. If any line says “probably fine,” the check is not finished.</p>
+<p>Make a pre-publish sheet: title promise, cover image, music source, likeness release, sensitive terms, commercial disclosure. If any line says "probably fine," the check is not finished.</p>
 
 <p><strong>Use it today</strong></p>
 <p>Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit it inherited.</li><li>Find one condition it no longer needs and say why.</li><li>Write one thing it still cannot do today.</li></ul>
@@ -71,11 +71,11 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Old problem and current use | Use it today: Find one contemporary work and mark one old limit it inherited | Rules change and enforcement varies. “Someone else posted it” is not permission. Test on your own account with a small post and keep the appeal record |
+| Old problem and current use | Use it today: Find one contemporary work and mark one old limit it inherited | Rules change and enforcement varies. "Someone else posted it" is not permission. Test on your own account with a small post and keep the appeal record |
 | Field conditions | Check four things before posting: reused content, exaggerated promises, engagement bait, and sensitive images. Fix each item, not just the title | Do not change only the title; images and claims trigger limits too |
 | Source boundary | Source block and original links | A secondary account is a lead, not evidence |
 
-<p>Rules change and enforcement varies. “Someone else posted it” is not permission. Test on your own account with a small post and keep the appeal record.</p>
+<p>Rules change and enforcement varies. "Someone else posted it" is not permission. Test on your own account with a small post and keep the appeal record.</p>
 
 ## Do this
 
@@ -129,8 +129,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S01] [UNESCO: Media and Information Literacy](https://www.unesco.org/mil4teachers/en/module1) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Read the community rules before the algorithm” section against media and information literacy framework, not platform-specific rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S17] [Reuters: Trust Principles](https://reutersagency.com/about/our-trust-principles/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Source boundary” section against Reuters trust principles, not general creative advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S01] [UNESCO: Media and Information Literacy](https://www.unesco.org/mil4teachers/en/module1) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Read the community rules before the algorithm" section against media and information literacy framework, not platform-specific rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S17] [Reuters: Trust Principles](https://reutersagency.com/about/our-trust-principles/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Source boundary" section against Reuters trust principles, not general creative advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

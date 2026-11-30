@@ -47,7 +47,7 @@ related: [shoot.lighting.lighting-style, shoot.live.live-encoding, post.color.co
 
 | Input or condition | Where to confirm it | Common mistake or limit |
 |---|---|---|
-| Target shot size and subject scale | Shot list, blocking sketch, monitor guides | Saying only “go wide” or “go long” without a frame goal |
+| Target shot size and subject scale | Shot list, blocking sketch, monitor guides | Saying only "go wide" or "go long" without a frame goal |
 | Camera-to-subject distance | Tape measure, rangefinder, floor marks | Confusing focal length with lens-to-subject distance |
 | Sensor size and crop | Body specification, recording mode, lens setting | Comparing equivalent focal lengths without crop |
 | Subject and background depth | Site measurement, blocking, prop placement | Attributing every background-size change to focal length |
@@ -74,7 +74,7 @@ With the camera fixed, a shorter focal length includes more environment and a lo
 
 ### Backgrounds are not automatically compressed
 
-A long lens can make a distant background appear larger and closer to the subject, but the result also depends on subject-background distance, camera position and aperture. A far background and one close behind the performer will not behave identically. Compare complete frames instead of memorizing “telephoto compresses space.”
+A long lens can make a distant background appear larger and closer to the subject, but the result also depends on subject-background distance, camera position and aperture. A far background and one close behind the performer will not behave identically. Compare complete frames instead of memorizing "telephoto compresses space."
 
 ## Worked example
 

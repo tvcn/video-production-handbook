@@ -16,8 +16,8 @@ canonical_path: /en/article/board-review/
 status: published
 diagram: /images/diagrams/en/board-review.svg
 diagram_alt: 'Structure diagram for Board Review: Let Camera and Edit Find the.'
-diagram_caption: Watch “Give the DP a setup question list and” and “Change only three
-  panels in the meeting; log”; judge whether the want can be said with one visible
+diagram_caption: Watch "Give the DP a setup question list and" and "Change only three
+  panels in the meeting; log"; judge whether the want can be said with one visible
   action.
 difficulty: beginner
 stage: field-note
@@ -38,28 +38,28 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="board-review-core">
   <img src="/images/diagrams/en/board-review.svg" alt="Structure diagram for Board Review: Let Camera and Edit Find the.">
-  <figcaption>Watch “Give the DP a setup question list and” and “Change only three panels in the meeting; log”; judge whether the want can be said with one visible action.</figcaption>
+  <figcaption>Watch "Give the DP a setup question list and" and "Change only three panels in the meeting; log"; judge whether the want can be said with one visible action.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:Ask camera and edit each for one “how I would shoot/cut this” question
+Task:Ask camera and edit each for one "how I would shoot/cut this" question
 
 Conclusion:In a board review, camera finds positions, edit finds gaps, and the director chooses three panels to fix.
 
 <p><strong>Review the board for shootability, not drawing quality</strong></p>
-<p>Ask camera and edit each for one “how I would shoot/cut this” question. Specific questions expose gaps early.</p>
+<p>Ask camera and edit each for one "how I would shoot/cut this" question. Specific questions expose gaps early.</p>
 
 ## Conditions
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Before the review, give the DP a camera-question list and the editor a gap list | A review is not a vote. Do not reject a panel with “it feels wrong”; name whether action, space or time is unclear |
+| Core use | Summary and field note: Before the review, give the DP a camera-question list and the editor a gap list | A review is not a vote. Do not reject a panel with "it feels wrong"; name whether action, space or time is unclear |
 | Field conditions | Field practice: Give the DP a setup question list and the editor a gap list | Do not redraw the whole board in review; three panels per round is what ships |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
-<p>A review is not a vote. Do not reject a panel with “it feels wrong”; name whether action, space or time is unclear.</p>
+<p>A review is not a vote. Do not reject a panel with "it feels wrong"; name whether action, space or time is unclear.</p>
 
 ## Do this
 
@@ -82,14 +82,14 @@ Conditions: In a board review
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | A review is not a vote. | Give the DP a setup question list and the editor a gap list | Change only three panels in the meeting; log the rest for the next pass | Camera and edit each arrive with a question list. |
-| Do not redraw the whole board in review; three panels per round is what ships | The director decides last; nobody redraws the whole board at once | Check 1 is only staged (“Camera and edit each arrive with a question list | Only three panels change in the meeting and the rest are logged |
-| In a board review | Ask camera and edit each for one “how I would shoot/cut this” question | Do not redraw the whole board in review; three panels per round is what ships | After the three changes, setups and edit gaps improve concretely. |
+| Do not redraw the whole board in review; three panels per round is what ships | The director decides last; nobody redraws the whole board at once | Check 1 is only staged ("Camera and edit each arrive with a question list | Only three panels change in the meeting and the rest are logged |
+| In a board review | Ask camera and edit each for one "how I would shoot/cut this" question | Do not redraw the whole board in review; three panels per round is what ships | After the three changes, setups and edit gaps improve concretely. |
 
 ## Failure and fix
 
 <p>Do not redraw the whole board in review; three panels per round is what ships.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Camera and edit each arrive with a question list”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Only three panels change in the meeting and the rest are logged”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not redraw the whole board in review; three panels per round is what ships.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Camera and edit each arrive with a question list"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Only three panels change in the meeting and the rest are logged"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not redraw the whole board in review; three panels per round is what ships.</li></ul>
 
 ## Reusable output
 
@@ -105,12 +105,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Write one 30-second scene with only “Give the DP a setup question list and” and “Change only three panels in the meeting; log”. Cut every explanation and ask one person to retell what the character wants.</p>
+<p><strong>10-minute exercise:</strong> Write one 30-second scene with only "Give the DP a setup question list and" and "Change only three panels in the meeting; log". Cut every explanation and ask one person to retell what the character wants.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Review the board for shootability, not drawing quality” section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against BFI archive material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Review the board for shootability, not drawing quality" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BFI archive material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

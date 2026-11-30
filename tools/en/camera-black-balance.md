@@ -16,8 +16,8 @@ canonical_path: /en/article/camera-black-balance/
 status: published
 diagram: /images/diagrams/en/camera-black-balance.svg
 diagram_alt: 'Structure diagram for Camera Black Balance: Do Not Bake Noise.'
-diagram_caption: Watch “Cap the lens and run black balance from” and “Shoot a dark
-  area afterward.”; judge whether the spec maps to one concrete shooting problem.
+diagram_caption: Watch "Cap the lens and run black balance from" and "Shoot a dark
+  area afterward."; judge whether the spec maps to one concrete shooting problem.
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -33,7 +33,7 @@ source_kind: experience
 <h2>Diagram</h2>
 <figure data-media-id="camera-black-balance-core">
   <img src="/images/diagrams/en/camera-black-balance.svg" alt="Structure diagram for Camera Black Balance: Do Not Bake Noise.">
-  <figcaption>Watch “Cap the lens and run black balance from” and “Shoot a dark area afterward.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+  <figcaption>Watch "Cap the lens and run black balance from" and "Shoot a dark area afterward."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -77,14 +77,14 @@ Conditions: Black balance as the camera requires;
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Black balance cannot fix dead pixels. | Cap the lens and run black balance from the menu. | Shoot a dark area afterward. | Black balance completes per the menu with the lens capped. |
-| Do not skip black balance after conditions change; shadow noise drifts with temperature | Compare noise before and after to confirm cleanup. | Check 1 is only staged (“Black balance completes per the menu with the lens capped | Dark-area footage exists before and after for comparison. |
+| Do not skip black balance after conditions change; shadow noise drifts with temperature | Compare noise before and after to confirm cleanup. | Check 1 is only staged ("Black balance completes per the menu with the lens capped | Dark-area footage exists before and after for comparison. |
 | Black balance as the camera requires; | Redo after sensor temperature changes; on long shoots, warm up ten minutes first | Do not skip black balance after conditions change; shadow noise drifts with temperature | Shadow noise drops visibly instead of being kept as style. |
 
 ## Failure and fix
 
 <p>Do not skip black balance after conditions change; shadow noise drifts with temperature.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Black balance completes per the menu with the lens capped”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Dark-area footage exists before and after for comparison”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not skip black balance after conditions change; shadow noise drifts with temperature.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Black balance completes per the menu with the lens capped"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Dark-area footage exists before and after for comparison"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not skip black balance after conditions change; shadow noise drifts with temperature.</li></ul>
 
 ## Reusable output
 
@@ -99,19 +99,19 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Black balance completes per the menu with the lens capped.</li><li>Dark-area footage exists before and after for comparison.</li><li>Shadow noise drops visibly instead of being kept as style.</li></ul>
 
 
-> Intent split: this page covers the practical details of “Camera Black Balance: Do Not Bake Noise”; start with <a href="https://post.tvcn.org/article/lut/">LUT: A Starting Point, Not a Finish</a> for the cluster-level judgement, then return here.
+> Intent split: this page covers the practical details of "Camera Black Balance: Do Not Bake Noise"; start with <a href="https://post.tvcn.org/article/lut/">LUT: A Starting Point, Not a Finish</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “Cap the lens and run black balance from”. Record two numbers: what you need and what the gear actually gives.</p>
+<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Cap the lens and run black balance from". Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 6 production reviews under the listed software/camera versions and delivery platform; it covers the operating order for “Camera Black Balance: Do Not Bake Noise”, not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.
+Experience note:This page draws on 6 production reviews under the listed software/camera versions and delivery platform; it covers the operating order for "Camera Black Balance: Do Not Bake Noise", not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.
 <!-- SOURCES_END -->
 

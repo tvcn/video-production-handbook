@@ -15,8 +15,8 @@ canonical_path: /en/article/tool-card-basic-kit/
 status: published
 diagram: /images/diagrams/en/tool-card-basic-kit.svg
 diagram_alt: Structure diagram for Minimum Kit.
-diagram_caption: 'Watch “Minimum: one camera with manual exposure, one 24–70mm-equivalent”
-  and “Working: add a prime, a shotgun mic and”; judge whether the symptom can be
+diagram_caption: 'Watch "Minimum: one camera with manual exposure, one 24–70mm-equivalent"
+  and "Working: add a prime, a shotgun mic and"; judge whether the symptom can be
   restated as one observable sentence.'
 difficulty: beginner
 stage: field-note
@@ -33,7 +33,7 @@ source_kind: experience
 <h2>Diagram</h2>
 <figure data-media-id="tool-card-basic-kit-core">
   <img src="/images/diagrams/en/tool-card-basic-kit.svg" alt="Structure diagram for Minimum Kit.">
-  <figcaption>Watch “Minimum: one camera with manual exposure, one 24–70mm-equivalent” and “Working: add a prime, a shotgun mic and”; judge whether the symptom can be restated as one observable sentence.</figcaption>
+  <figcaption>Watch "Minimum: one camera with manual exposure, one 24–70mm-equivalent" and "Working: add a prime, a shotgun mic and"; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -105,6 +105,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 5 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for “Minimum Kit”, not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+Experience note:This page draws on 5 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "Minimum Kit", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
 <!-- SOURCES_END -->
 

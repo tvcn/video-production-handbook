@@ -52,15 +52,15 @@ Conclusion:Digital cinema removed film from projection; theaters began running f
 Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
 
 <p><strong>How to use it now</strong></p>
-<ul><li>Before delivery, confirm the cinema or platform's color space, luminance, audio channels and packaging. Do not ship a master that merely “looks right.”</li><li>Check DCP and streaming versions separately for black level, highlight, skin and subtitles; they are not the same deliverable.</li><li>When studying the film transition, look at exhibition standards and distribution cost, not a simple “digital is better” story.</li></ul>
+<ul><li>Before delivery, confirm the cinema or platform's color space, luminance, audio channels and packaging. Do not ship a master that merely "looks right."</li><li>Check DCP and streaming versions separately for black level, highlight, skin and subtitles; they are not the same deliverable.</li><li>When studying the film transition, look at exhibition standards and distribution cost, not a simple "digital is better" story.</li></ul>
 
 <p><strong>Do not misread</strong></p>
 <p>Do not hide a digital master's color-management error under a film-grain preset. Pass the standard chain first, then discuss style.</p>
 
-<p><strong>Digital cinema is not “film replaced by a sensor”; delivery standards changed</strong></p>
-<p>DCI packaged resolution, color, sound and encryption into an interoperable cinema delivery. It moved cinema from “each theater adjusts” to “one version worldwide.”</p>
+<p><strong>Digital cinema is not "film replaced by a sensor"; delivery standards changed</strong></p>
+<p>DCI packaged resolution, color, sound and encryption into an interoperable cinema delivery. It moved cinema from "each theater adjusts" to "one version worldwide."</p>
 <h3>Common misreading</h3>
-<p>“Digital cinema means 4K” is inaccurate. 2K and 4K are both DCI; color space, luminance, frame rate and package format matter. Another misreading says digital has no cost; masters, encryption, keys and server maintenance all cost.</p>
+<p>"Digital cinema means 4K" is inaccurate. 2K and 4K are both DCI; color space, luminance, frame rate and package format matter. Another misreading says digital has no cost; masters, encryption, keys and server maintenance all cost.</p>
 <h3>One use today</h3>
 <p>For a screening, ask for the delivery standard, not only resolution. Mismatched brightness, color and sound make 4K look bad.</p>
 
@@ -71,7 +71,7 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Old problem and current use | Use it today: Before delivery, confirm the cinema or platform's color space, luminance, audio channels and packaging. Do not ship a master that merely “looks right.” | Do not hide a digital master's color-management error under a film-grain preset. Pass the standard chain first, then discuss style |
+| Old problem and current use | Use it today: Before delivery, confirm the cinema or platform's color space, luminance, audio channels and packaging. Do not ship a master that merely "looks right." | Do not hide a digital master's color-management error under a film-grain preset. Pass the standard chain first, then discuss style |
 | Field conditions | DCI 2K or 4K in P3. Digital projection removes film weave but adds compression and server keys | Do not assume digital projection has no limits; an expired key cancels the show. Use it today Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do. Find one contemporary work and mark one old limit it inherited. Find one condition it no longer needs and say why. Write one thing it still cannot do today |
 | Source boundary | Source block and original links | A secondary account is a lead, not evidence |
 
@@ -127,6 +127,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S13] [DCI: Digital Cinema System Specification](https://www.dcimovies.com/dci-specification/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Digital cinema is not “film replaced by a sensor”; delivery standards changed” section against DCI digital-cinema specification, not streaming upload rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S13] [DCI: Digital Cinema System Specification](https://www.dcimovies.com/dci-specification/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Digital cinema is not "film replaced by a sensor"; delivery standards changed" section against DCI digital-cinema specification, not streaming upload rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

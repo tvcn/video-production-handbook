@@ -16,8 +16,8 @@ canonical_path: /en/article/coverage/
 status: published
 diagram: /images/diagrams/en/coverage.svg
 diagram_alt: 'Structure diagram for Coverage: Do Not Shoot One Angle.'
-diagram_caption: Watch “Shoot a wide that explains the whole scene,” and “Add medium,
-  close-up, and hand inserts, at least”; judge whether highlights, skin and sound
+diagram_caption: Watch "Shoot a wide that explains the whole scene," and "Add medium,
+  close-up, and hand inserts, at least"; judge whether highlights, skin and sound
   survive together.
 difficulty: beginner
 stage: field-note
@@ -45,7 +45,7 @@ source_kind: sourced
 <h2>Diagram</h2>
 <figure data-media-id="coverage-core">
   <img src="/images/diagrams/en/coverage.svg" alt="Structure diagram for Coverage: Do Not Shoot One Angle.">
-  <figcaption>Watch “Shoot a wide that explains the whole scene,” and “Add medium, close-up, and hand inserts, at least”; judge whether highlights, skin and sound survive together.</figcaption>
+  <figcaption>Watch "Shoot a wide that explains the whole scene," and "Add medium, close-up, and hand inserts, at least"; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -89,14 +89,14 @@ Conditions: Windows 11 workstation; Sony FX3 / Canon R5 public menus and samples
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | More angles do not equal an editable scene. | Shoot a wide that explains the whole scene, at least two takes | Add medium, close-up, and hand inserts, at least two takes per size | Wide, medium, close-up, and insert all have at least one usable take |
-| Do not shoot the whole scene in one size; that is repetition, not coverage | Shoot reverse angles and transitions, then review in order to confirm every beat has an alternative | Check 1 is only staged (“Wide, medium, close-up, and insert all have at least one usable take | The hand or prop insert carries a story beat without voice-over |
+| Do not shoot the whole scene in one size; that is repetition, not coverage | Shoot reverse angles and transitions, then review in order to confirm every beat has an alternative | Check 1 is only staged ("Wide, medium, close-up, and insert all have at least one usable take | The hand or prop insert carries a story beat without voice-over |
 | Coverage is not more takes; | Before the shoot, list coverage as master–reverse–insert, and write what must be captured to pass | Do not shoot the whole scene in one size; that is repetition, not coverage | Every information beat has two usable sizes on the timeline; a missing one triggers a pickup. |
 
 ## Failure and fix
 
 <p>Do not shoot the whole scene in one size; that is repetition, not coverage.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Wide, medium, close-up, and insert all have at least one usable take”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The hand or prop insert carries a story beat without voice-over”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not shoot the whole scene in one size; that is repetition, not coverage.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Wide, medium, close-up, and insert all have at least one usable take"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The hand or prop insert carries a story beat without voice-over"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not shoot the whole scene in one size; that is repetition, not coverage.</li></ul>
 
 ## Reusable output
 
@@ -112,7 +112,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only “Shoot a wide that explains the whole scene,”. Compare highlights, skin and background; keep the one that is editable.</p>
+<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only "Shoot a wide that explains the whole scene,". Compare highlights, skin and background; keep the one that is editable.</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive
@@ -126,7 +126,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ### Coverage has a priority order
 <p>With limited time and money, the order is full master, reverse, key insert, atmosphere. The first three protect the story; the last protects texture.</p><p>Do not shoot beauty plates first. A beautiful plate that cannot cut into dialogue is wasted; a missing master leaves the scene broken.</p>
 ### The cost of one missing angle
-<p>On set you think “we will pick it up later,” but later the wardrobe changed, the light moved, the set is gone. A pickup costs three times a set shot.</p><p>Go through the sheet before wrap and get the missing reverse and insert now. Half an hour late is better than a reshoot three months later.</p>
+<p>On set you think "we will pick it up later," but later the wardrobe changed, the light moved, the set is gone. A pickup costs three times a set shot.</p><p>Go through the sheet before wrap and get the missing reverse and insert now. Half an hour late is better than a reshoot three months later.</p>
 ### Ten checks after coverage
 <ul><li>Master covers the whole action</li><li>Every group has wide, medium, close, insert</li><li>At least two takes per angle</li><li>Reverse and reaction shots listed separately</li><li>Movement did not replace coverage</li><li>Check whether actors are blocked by foreground</li><li>Log actual takes per shot</li><li>Pick up missing inserts before wrap</li><li>Photograph the sheet and send it to edit</li><li>Confirm backup before formatting cards</li></ul><p>Coverage is not shooting more; it is shooting complete. The take the edit needs is often one angle you skipped.</p>
 <!-- DEEP_DIVE_END -->
@@ -134,8 +134,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Coverage gives the edit choices” section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Coverage gives the edit choices" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

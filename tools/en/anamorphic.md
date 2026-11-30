@@ -16,8 +16,8 @@ canonical_path: /en/article/anamorphic/
 status: published
 diagram: /images/diagrams/en/anamorphic.svg
 diagram_alt: 'Structure diagram for Anamorphic: Wide Screen, Not a Crop.'
-diagram_caption: Watch “Shoot neon at night and look for oval” and “Shoot a face and
-  check whether horizontal stretch”; judge whether the spec maps to one concrete shooting
+diagram_caption: Watch "Shoot neon at night and look for oval" and "Shoot a face and
+  check whether horizontal stretch"; judge whether the spec maps to one concrete shooting
   problem.
 difficulty: beginner
 stage: deep-guide
@@ -36,7 +36,7 @@ source_kind: experience
 <h2>Diagram</h2>
 <figure data-media-id="anamorphic-core">
   <img src="/images/diagrams/en/anamorphic.svg" alt="Structure diagram for Anamorphic: Wide Screen, Not a Crop.">
-  <figcaption>Watch “Shoot neon at night and look for oval” and “Shoot a face and check whether horizontal stretch”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+  <figcaption>Watch "Shoot neon at night and look for oval" and "Shoot a face and check whether horizontal stretch"; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
@@ -127,7 +127,7 @@ The template carries a condition sheet, logs for the three confirmations, failur
 - Style (flare) and delivery (distortion, focus, balance) are two independent judgments; this page accepts them separately and does not carry the flare result over to image quality.
 - Sensors, ratios and team habits shift the thresholds; accept against playback and delivery standards on the target project.
 
-> Intent split: this page covers the practical details of “Anamorphic: Wide Screen, Not a Crop”; start with <a href="https://tools.tvcn.org/article/buy-lens-first/">Buy the Lens First: Focal Length, Aperture, Breathing</a> for the cluster-level judgement, then return here.
+> Intent split: this page covers the practical details of "Anamorphic: Wide Screen, Not a Crop"; start with <a href="https://tools.tvcn.org/article/buy-lens-first/">Buy the Lens First: Focal Length, Aperture, Breathing</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
 
@@ -136,5 +136,5 @@ The template carries a condition sheet, logs for the three confirmations, failur
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed lenses and ratios once indoors and once outdoors; it covers the selection and use limits of “Anamorphic: Wide Screen, Not a Crop”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Ratios, focal lengths and distortion descriptions in the text are judgement examples, not measurements.
+Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed lenses and ratios once indoors and once outdoors; it covers the selection and use limits of "Anamorphic: Wide Screen, Not a Crop", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Ratios, focal lengths and distortion descriptions in the text are judgement examples, not measurements.
 <!-- SOURCES_END -->

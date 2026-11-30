@@ -16,8 +16,8 @@ canonical_path: /en/article/animation-software/
 status: published
 diagram: /images/diagrams/en/animation-software.svg
 diagram_alt: 'Structure diagram for Animation Software: 2D, 3D, Stop Motion.'
-diagram_caption: Watch “Take the same five-second action and test it” and “See which
-  pipeline reaches a watchable result fastest.”; judge whether the spec maps to one
+diagram_caption: Watch "Take the same five-second action and test it" and "See which
+  pipeline reaches a watchable result fastest."; judge whether the spec maps to one
   concrete shooting problem.
 difficulty: beginner
 stage: deep-guide
@@ -36,7 +36,7 @@ source_kind: experience
 <h2>Diagram</h2>
 <figure data-media-id="animation-software-core">
   <img src="/images/diagrams/en/animation-software.svg" alt="Structure diagram for Animation Software: 2D, 3D, Stop Motion.">
-  <figcaption>Watch “Take the same five-second action and test it” and “See which pipeline reaches a watchable result fastest.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+  <figcaption>Watch "Take the same five-second action and test it" and "See which pipeline reaches a watchable result fastest."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
@@ -52,7 +52,7 @@ Conclusion: choose by pipeline, not feature list. The core of 2D is layers, came
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | This job's pipeline is 2D, 3D or stop motion | Whether the animation is drawn, modeled/rendered or captured frame by frame | Comparing feature lists ignores that the three pipelines differ fundamentally |
-| The same five-second action is available to test | A simple action reproducible in all three pipelines | Without one sample you cannot compare “fastest to watchable” |
+| The same five-second action is available to test | A simple action reproducible in all three pipelines | Without one sample you cannot compare "fastest to watchable" |
 | Naming, versions and handoff in the current pipeline are sound | Whether the team's current flow already works | Switching before the basics work just moves the mess to a new tool |
 | Source boundary | Experience note at the end | This page does not cover software pricing, version differences or plugin compatibility |
 
@@ -76,7 +76,7 @@ Conditions: a TVCN-authored composite drill, not a client case or lab measuremen
 | 2 | 2D version, checking layers and compositing | Time and sticking points of the 2D version are named |
 | 3 | 3D version, checking rigging and render handoff | Whether the 3D version stalls at asset handoff is named |
 | 4 | Stop-motion version, checking onion skin and alignment | Whether capture control is smooth is named |
-| 5 | Record which reached a watchable result fastest | A concrete comparison, not “they all seem fine” |
+| 5 | Record which reached a watchable result fastest | A concrete comparison, not "they all seem fine" |
 
 Final decision: choose by pipeline bottleneck; if the team is fluent and the project small, stay in the current pipeline and patch the shortfall instead of migrating tools wholesale.
 
@@ -102,11 +102,11 @@ Final decision: choose by pipeline bottleneck; if the team is fluent and the pro
 
 ## Why choose by pipeline, not feature list
 
-A feature list slices software into checkable boxes, so the app with the most boxes looks best; but real animation work is divided by pipeline: 2D lives in layers, camera and compositing, 3D in rigging, rendering and asset handoff, stop motion in frame-by-frame capture. A core capability in one pipeline can be irrelevant in another — more brushes cannot replace compositing, and great modeling does not ensure assets reach the renderer. So selection should ask “where is this job stuck,” not “which has more features.” Taking the same five-second action through all three pipelines turns an abstract feature list into comparable pipeline speed and gives the decision a basis.
+A feature list slices software into checkable boxes, so the app with the most boxes looks best; but real animation work is divided by pipeline: 2D lives in layers, camera and compositing, 3D in rigging, rendering and asset handoff, stop motion in frame-by-frame capture. A core capability in one pipeline can be irrelevant in another — more brushes cannot replace compositing, and great modeling does not ensure assets reach the renderer. So selection should ask "where is this job stuck," not "which has more features." Taking the same five-second action through all three pipelines turns an abstract feature list into comparable pipeline speed and gives the decision a basis.
 
 ## When not to switch software
 
-Switching is not free: the team relearns, naming/versions/handoff are rebuilt, and assets from old projects may not port. On a small project with a fluent team, those costs often exceed the new tool's gain. The test is — where is the current pipeline genuinely stuck? If naming, versions or handoff simply are not working, straighten those basics first; the bottleneck often disappears. Only switch or add a tool when a stage truly cannot be done (a 2D tool without compositing, a 3D tool that cannot hand off to the renderer). Do not migrate wholesale for “more features” — that trades familiar costs for unfamiliar ones.
+Switching is not free: the team relearns, naming/versions/handoff are rebuilt, and assets from old projects may not port. On a small project with a fluent team, those costs often exceed the new tool's gain. The test is — where is the current pipeline genuinely stuck? If naming, versions or handoff simply are not working, straighten those basics first; the bottleneck often disappears. Only switch or add a tool when a stage truly cannot be done (a 2D tool without compositing, a 3D tool that cannot hand off to the renderer). Do not migrate wholesale for "more features" — that trades familiar costs for unfamiliar ones.
 
 ## Check
 
@@ -126,11 +126,11 @@ The template has a condition sheet, a same-sample three-pipeline test log, failu
 
 - This page draws on anonymously composited gear trials and on-set playbacks, not lab tests, and does not map to a single app.
 - It excludes software pricing, version differences, plugin compatibility and machine performance ceilings; check official specs and tests.
-- The five-second sample and “fastest to watchable” vary with project type and team fluency; this page offers a comparison method.
+- The five-second sample and "fastest to watchable" vary with project type and team fluency; this page offers a comparison method.
 - Verify against playback and the delivery standard on the target project.
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note: this page draws on anonymously composited gear trials and on-set playbacks under the listed three pipelines and five-second sample, once indoors and once outdoors; it covers the selection and use limits of “Animation Software: 2D, 3D, Stop Motion”, not an external laboratory test, and does not apply to unlisted apps, version differences, plugin compatibility or machine performance ceilings. Figures such as five seconds are judgement examples, not measurement requirements.
+Experience note: this page draws on anonymously composited gear trials and on-set playbacks under the listed three pipelines and five-second sample, once indoors and once outdoors; it covers the selection and use limits of "Animation Software: 2D, 3D, Stop Motion", not an external laboratory test, and does not apply to unlisted apps, version differences, plugin compatibility or machine performance ceilings. Figures such as five seconds are judgement examples, not measurement requirements.
 <!-- SOURCES_END -->

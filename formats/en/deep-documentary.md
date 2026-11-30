@@ -53,7 +53,7 @@ Conclusion: set the input with The film has one person and one task in progress,
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Input for Documentary Template: One Person, One Thing, One Change | Single page, material list and on-site record | Do not start with historical background; that is usually a thesis… |
-| Intermediate result of Documentary Breakdown: One Person, One Event, One Change | Single page, sample or project file | Do not treat “he agreed” as ethical clearance; he may not know wh… |
+| Intermediate result of Documentary Breakdown: One Person, One Event, One Change | Single page, sample or project file | Do not treat "he agreed" as ethical clearance; he may not know wh… |
 | Hand-off gate of Documentary Ethics: Filming Vulnerable People | Single page and a third review | Only the result is kept, not the condition |
 | Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
 | Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
@@ -128,6 +128,6 @@ The template contains a condition sheet, an A/B variable log, three gate checks,
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Problem” section against BFI archive material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Judgement” section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against BFI archive material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Judgement" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->

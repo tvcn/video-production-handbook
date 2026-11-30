@@ -16,8 +16,8 @@ canonical_path: /en/article/proxy-workflow/
 status: published
 diagram: /images/diagrams/en/proxy-workflow.svg
 diagram_alt: 'Structure diagram for Proxy Workflow: Cut First, Quality Later.'
-diagram_caption: Watch “Generate ProRes Proxy or quarter-resolution files on a” and
-  “Set the originals to read-only and edit only”; judge whether removing one shot
+diagram_caption: Watch "Generate ProRes Proxy or quarter-resolution files on a" and
+  "Set the originals to read-only and edit only"; judge whether removing one shot
   makes the scene faster rather than muddier.
 difficulty: beginner
 stage: field-note
@@ -40,12 +40,12 @@ known_failures: 'Known failures: older-version timelines break; camera Logs need
 verified: 2026-11-22
 source_kind: sourced
 ---
-<p>Proxies solve “the machine cannot cut the originals,” not “quality can drop.” Keep the original filename, timecode and reel name, finish the cut, relink to the originals, then export the master.</p>
+<p>Proxies solve "the machine cannot cut the originals," not "quality can drop." Keep the original filename, timecode and reel name, finish the cut, relink to the originals, then export the master.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="proxy-workflow-core">
   <img src="/images/diagrams/en/proxy-workflow.svg" alt="Structure diagram for Proxy Workflow: Cut First, Quality Later.">
-  <figcaption>Watch “Generate ProRes Proxy or quarter-resolution files on a” and “Set the originals to read-only and edit only”; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
+  <figcaption>Watch "Generate ProRes Proxy or quarter-resolution files on a" and "Set the originals to read-only and edit only"; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -89,14 +89,14 @@ Conditions: Windows 11 (RTX 3060) + macOS 14 (M1); re-run in DaVinci Resolve 20 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Every proxy must map to one original. | Generate ProRes Proxy or quarter-resolution files on a separate SSD. | Set the originals to read-only and edit only against proxies. | Proxies and originals live on separate drives and the originals are read-only |
-| Do not treat proxies as masters; deliver before relinking and the quality shows | Relink to originals before delivery and confirm no proxy slipped into the master | Check 1 is only staged (“Proxies and originals live on separate drives and the originals are read-only | The timeline references proxies only, with one-to-one names and paths. |
+| Do not treat proxies as masters; deliver before relinking and the quality shows | Relink to originals before delivery and confirm no proxy slipped into the master | Check 1 is only staged ("Proxies and originals live on separate drives and the originals are read-only | The timeline references proxies only, with one-to-one names and paths. |
 | Proxies do not lower the final quality; | Choose proxy resolution from timeline needs, not always the smallest. On multicam, test how many streams one machine can play before choosing a bitrate | Do not treat proxies as masters; deliver before relinking and the quality shows | After relinking, three random shots return to original resolution and detail |
 
 ## Failure and fix
 
 <p>Do not treat proxies as masters; deliver before relinking and the quality shows.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Proxies and originals live on separate drives and the originals are read-only”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The timeline references proxies only, with one-to-one names and paths”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not treat proxies as masters; deliver before relinking and the quality shows.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Proxies and originals live on separate drives and the originals are read-only"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The timeline references proxies only, with one-to-one names and paths"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not treat proxies as masters; deliver before relinking and the quality shows.</li></ul>
 
 ## Reusable output
 
@@ -112,7 +112,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only “Generate ProRes Proxy or quarter-resolution files on a”. Note one timecode and one difference before keeping it.</p>
+<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "Generate ProRes Proxy or quarter-resolution files on a". Note one timecode and one difference before keeping it.</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive
@@ -136,8 +136,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S70] [FFmpeg: Documentation](https://ffmpeg.org/documentation.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “A proxy is an editing copy, not a delivery file” section against FFmpeg codec/muxing documentation, not a delivery spec; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S35] [Avid: Resource Center](https://www.avid.com/resource-center) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against Avid resource center, not an independent review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S70] [FFmpeg: Documentation](https://ffmpeg.org/documentation.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A proxy is an editing copy, not a delivery file" section against FFmpeg codec/muxing documentation, not a delivery spec; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S35] [Avid: Resource Center](https://www.avid.com/resource-center) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Avid resource center, not an independent review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

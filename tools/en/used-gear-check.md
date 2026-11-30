@@ -15,8 +15,8 @@ canonical_path: /en/article/used-gear-check/
 status: published
 diagram: /images/diagrams/en/used-gear-check.svg
 diagram_alt: 'Structure diagram for Used Gear Check: Shutter, Mount, Sensor.'
-diagram_caption: Watch “Check shutter count or hours and ask for” and “Mount a lens
-  and wiggle the mount; check”; judge whether the spec maps to one concrete shooting
+diagram_caption: Watch "Check shutter count or hours and ask for" and "Mount a lens
+  and wiggle the mount; check"; judge whether the spec maps to one concrete shooting
   problem.
 difficulty: beginner
 stage: field-note
@@ -33,7 +33,7 @@ source_kind: experience
 <h2>Diagram</h2>
 <figure data-media-id="used-gear-check-core">
   <img src="/images/diagrams/en/used-gear-check.svg" alt="Structure diagram for Used Gear Check: Shutter, Mount, Sensor.">
-  <figcaption>Watch “Check shutter count or hours and ask for” and “Mount a lens and wiggle the mount; check”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+  <figcaption>Watch "Check shutter count or hours and ask for" and "Mount a lens and wiggle the mount; check"; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -74,14 +74,14 @@ Conditions: Check shutter count
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Too far below market usually has a reason. | Check shutter count or hours and ask for repair history. | Mount a lens and wiggle the mount; check play and contacts | Shutter count, hours, and repair history are known. |
-| Do not judge by cosmetics; shutter and sensor are the real cost | Shoot a white wall and the sky, then review for dead pixels and vignetting | Check 1 is only staged (“Shutter count, hours, and repair history are known | Mount play and contacts are checked. |
+| Do not judge by cosmetics; shutter and sensor are the real cost | Shoot a white wall and the sky, then review for dead pixels and vignetting | Check 1 is only staged ("Shutter count, hours, and repair history are known | Mount play and contacts are checked. |
 | Check shutter count | Too far below market usually has a reason. | Do not judge by cosmetics; shutter and sensor are the real cost | White-wall and sky frames show no dead pixels or vignetting. |
 
 ## Failure and fix
 
 <p>Do not judge by cosmetics; shutter and sensor are the real cost.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Shutter count, hours, and repair history are known”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Mount play and contacts are checked”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not judge by cosmetics; shutter and sensor are the real cost.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Shutter count, hours, and repair history are known"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Mount play and contacts are checked"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not judge by cosmetics; shutter and sensor are the real cost.</li></ul>
 
 ## Reusable output
 
@@ -98,19 +98,19 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Shutter count, hours, and repair history are known.</li><li>Mount play and contacts are checked.</li><li>White-wall and sky frames show no dead pixels or vignetting.</li></ul>
 
 
-> Intent split: this page covers the practical details of “Used Gear Check: Shutter, Mount, Sensor”; start with <a href="https://tools.tvcn.org/article/buy-camera-budget/">Buying a Camera: Budget Before Body</a> for the cluster-level judgement, then return here.
+> Intent split: this page covers the practical details of "Used Gear Check: Shutter, Mount, Sensor"; start with <a href="https://tools.tvcn.org/article/buy-camera-budget/">Buying a Camera: Budget Before Body</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “Check shutter count or hours and ask for”. Record two numbers: what you need and what the gear actually gives.</p>
+<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Check shutter count or hours and ask for". Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 5 production reviews under the listed software/camera versions and delivery platform; it covers the operating order for “Used Gear Check: Shutter, Mount, Sensor”, not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.
+Experience note:This page draws on 5 production reviews under the listed software/camera versions and delivery platform; it covers the operating order for "Used Gear Check: Shutter, Mount, Sensor", not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.
 <!-- SOURCES_END -->
 

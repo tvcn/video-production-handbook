@@ -32,7 +32,7 @@ sources:
 - S42
 - S16
 ---
-<p>Course video easily mistakes “covered” for “learned”: the teacher talks for twelve minutes, the picture is clear, the subtitles are accurate, and the learner nods. The next day they shoot a frame and still cannot do it. The problem is not the amount of information; the course never designed what the learner does.</p>
+<p>Course video easily mistakes "covered" for "learned": the teacher talks for twelve minutes, the picture is clear, the subtitles are accurate, and the learner nods. The next day they shoot a frame and still cannot do it. The problem is not the amount of information; the course never designed what the learner does.</p>
 <!-- DIAGRAM_START -->
 <h2 id="diagram">Diagram</h2>
 <figure class="diagram" data-media-id="deep-course-video-core">
@@ -48,27 +48,27 @@ Task:A five-lesson photography course, twelve minutes each, covers exposure tria
 Conclusion:A course video is not a spoken textbook. It designs a change in ability: a doable goal, a doable exercise and a doable check.
 
 <p><strong>On location</strong></p>
-<p>A five-lesson photography course, twelve minutes each, covers exposure triangle, white balance, composition, sound and editing. The teacher is thorough and the slides are handsome. Learners finish and submit overexposed frames. Follow-up finds they know “protect the highlights” but do not know which button on their camera shows the waveform.</p>
+<p>A five-lesson photography course, twelve minutes each, covers exposure triangle, white balance, composition, sound and editing. The teacher is thorough and the slides are handsome. Learners finish and submit overexposed frames. Follow-up finds they know "protect the highlights" but do not know which button on their camera shows the waveform.</p>
 
 <p><strong>What to look for</strong></p>
-<ul><li><strong>Doable goal:</strong> “understand exposure” cannot be checked; “open the waveform on your camera and adjust one stop” can.</li><li><strong>Practice inside the video:</strong> does the video ask the learner to pause and do it once? Without practice, information only passes through the eyes.</li><li><strong>Specific error demo:</strong> not “do not overexpose” but “when the highlight hits the top, which part of the waveform turns red”.</li><li><strong>Checkable result:</strong> the learner can say pass or fail without waiting for the teacher.</li></ul>
+<ul><li><strong>Doable goal:</strong> "understand exposure" cannot be checked; "open the waveform on your camera and adjust one stop" can.</li><li><strong>Practice inside the video:</strong> does the video ask the learner to pause and do it once? Without practice, information only passes through the eyes.</li><li><strong>Specific error demo:</strong> not "do not overexpose" but "when the highlight hits the top, which part of the waveform turns red".</li><li><strong>Checkable result:</strong> the learner can say pass or fail without waiting for the teacher.</li></ul>
 
 <p><strong>What to do</strong></p>
-<ol><li>Write one doable goal: after this lesson the learner can perform one action on their own device within ten minutes.</li><li>Demonstrate first: the first thirty seconds show the result done right; then explain why.</li><li>One action per lesson: exposure, sound and composition stay separate; do not pack three new concepts into one lesson.</li><li>Put practice inside: at the key moment, a caption says “pause and do it once”, with three checkpoints.</li><li>Give a check: a three-line table where the learner marks done, not done or stuck; the next lesson starts from stuck.</li></ol>
+<ol><li>Write one doable goal: after this lesson the learner can perform one action on their own device within ten minutes.</li><li>Demonstrate first: the first thirty seconds show the result done right; then explain why.</li><li>One action per lesson: exposure, sound and composition stay separate; do not pack three new concepts into one lesson.</li><li>Put practice inside: at the key moment, a caption says "pause and do it once", with three checkpoints.</li><li>Give a check: a three-line table where the learner marks done, not done or stuck; the next lesson starts from stuck.</li></ol>
 
 ## Conditions
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Core use | Summary and field note: Confirm gear, scene and accepta… | This structure suits skill courses: camera, editing, sound, software. It is not for pure theory, history or conceptual courses, which need argument and reading. A course video also cannot replace a full curriculum: it owns one action, not a semester of ability. Complex skills split into lessons, one action each |
-| Field conditions | Field practice: Doable goal: “understand exposure” cannot be checked | Conclusions may fail when conditions change |
+| Field conditions | Field practice: Doable goal: "understand exposure" cannot be checked | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>This structure suits skill courses: camera, editing, sound, software. It is not for pure theory, history or conceptual courses, which need argument and reading. A course video also cannot replace a full curriculum: it owns one action, not a semester of ability. Complex skills split into lessons, one action each.</p>
 
 ## Do this
 
-Doable goal: “understand exposure” cannot be checked; “open the waveform on your camera and adjust one stop” can
+Doable goal: "understand exposure" cannot be checked; "open the waveform on your camera and adjust one stop" can
 
 ## Worked example
 
@@ -76,17 +76,17 @@ Conditions: A course video is not a spoken textbook.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Doable goal: “understand exposure” cannot be checked; “open the waveform on your camera and adjust one stop” can | Every learner can state the doable goal of the lesson. |
+| 1 | Doable goal: "understand exposure" cannot be checked; "open the waveform on your camera and adjust one stop" can | Every learner can state the doable goal of the lesson. |
 | 2 | Practice inside the video: does the video ask the learner to pause and do it once? Without practice, information only passes through the eyes | The video contains at least one pause-and-practice moment, and the learner actually does it |
-| 3 | Specific error demo: not “do not overexpose” but “when the highlight hits the top, which part of the waveform turns red” | The learner can judge pass or fail without asking the teacher |
+| 3 | Specific error demo: not "do not overexpose" but "when the highlight hits the top, which part of the waveform turns red" | The learner can judge pass or fail without asking the teacher |
 | 4 | Checkable result: the learner can say pass or fail without waiting for the teacher | The next lesson starts from where they got stuck, not from page one |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This structure suits skill courses: camera, editing, sound, software. | Doable goal: “understand exposure” cannot be checked; “open the waveform on your camera and adjust one stop” can | Practice inside the video: does the video ask the learner to pause and do it once | Every learner can state the doable goal of the lesson. |
-| This structure suits skill courses: camera, editing, sound, software. | Specific error demo: not “do not overexpose” but “when the highlight hits the top, which part of the waveform turns red” | Reading slides: the teacher finishes the deck, the learner copies the concepts, nobody does anything once | The video contains at least one pause-and-practice moment, and the learner actually does it |
+| This structure suits skill courses: camera, editing, sound, software. | Doable goal: "understand exposure" cannot be checked; "open the waveform on your camera and adjust one stop" can | Practice inside the video: does the video ask the learner to pause and do it once | Every learner can state the doable goal of the lesson. |
+| This structure suits skill courses: camera, editing, sound, software. | Specific error demo: not "do not overexpose" but "when the highlight hits the top, which part of the waveform turns red" | Reading slides: the teacher finishes the deck, the learner copies the concepts, nobody does anything once | The video contains at least one pause-and-practice moment, and the learner actually does it |
 | A course video is not a spoken textbook. | A five-lesson photography course, twelve minutes each, covers exposure triangle, white balance, composition, sound and editing | No error demo: only the right answer is shown, so the learner cannot locate a fault on their own device | The learner can judge pass or fail without asking the teacher |
 
 ## Failure and fix
@@ -107,17 +107,17 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ## Deep dive
 <p><strong>About 8 minutes.</strong> This section places the same judgement in two different conditions, then gives a counterexample and a reusable model. It does not repeat the page; it decides when to change the method.</p>
 ### Condition A: self-paced online
-<p>Self-paced online has no teacher nearby, so the course must design the environment too. Assume the most common camera, software and version; give both menu path and shortcut for every operation to survive version differences. The exercise must fit in ten minutes and cannot require a set, an actor or a location.</p><p>Online courses overestimate hand skill: the teacher thinks “open the waveform” is obvious; the learner cannot find it. Keep the finger or cursor on the button for two seconds and put the button name in the subtitle; do not sweep through menus.</p>
+<p>Self-paced online has no teacher nearby, so the course must design the environment too. Assume the most common camera, software and version; give both menu path and shortcut for every operation to survive version differences. The exercise must fit in ten minutes and cannot require a set, an actor or a location.</p><p>Online courses overestimate hand skill: the teacher thinks "open the waveform" is obvious; the learner cannot find it. Keep the finger or cursor on the button for two seconds and put the button name in the subtitle; do not sweep through menus.</p>
 ### Condition B: in-person workshop
 <p>An in-person workshop has a teacher present, so the video should not carry the lecture; it carries demonstration and replay. Open with a two-minute demo of one action, then learners do it while the teacher circulates. When someone is stuck, return to the matching timecode instead of repeating the lecture.</p><p>Workshop assessment is public: each learner performs the action within three minutes while others watch. Public performance exposes the illusion of knowing; the teacher logs where people stick and fills that minute next round, not the whole lesson.</p>
 ### Counterexample: the learner nods but cannot do it
-<p>A fifteen-minute editing lesson covers tracks, bins, in and out points and ripple delete. The learner says “got it”. The assignment is a thirty-second cut; every submission has no J-cut and all in points sit mid-line. The learner did not fail to listen; they never did it once inside the lesson.</p><p>The fix is not another explanation. Stop at the J-cut, have the learner use the same footage: sound enters twelve frames early, picture follows. Then continue. The lesson grows three minutes and the work doubles in quality.</p>
+<p>A fifteen-minute editing lesson covers tracks, bins, in and out points and ripple delete. The learner says "got it". The assignment is a thirty-second cut; every submission has no J-cut and all in points sit mid-line. The learner did not fail to listen; they never did it once inside the lesson.</p><p>The fix is not another explanation. Stop at the J-cut, have the learner use the same footage: sound enters twelve frames early, picture follows. Then continue. The lesson grows three minutes and the work doubles in quality.</p>
 ### Reusable model
-<p><strong>Goal → demonstrate → practice → check.</strong> The goal is one action; the demo shows the result first; practice does it now; the check lets the learner judge. When all four are in the video, it is a course, not a lecture.</p><p>Keep one action per lesson; move everything else to “next lesson” or an appendix. What you cut is not wasted; it lets the learner actually learn this one. Confidence from one action brings them back for the second.</p>
+<p><strong>Goal → demonstrate → practice → check.</strong> The goal is one action; the demo shows the result first; practice does it now; the check lets the learner judge. When all four are in the video, it is a course, not a lecture.</p><p>Keep one action per lesson; move everything else to "next lesson" or an appendix. What you cut is not wasted; it lets the learner actually learn this one. Confidence from one action brings them back for the second.</p>
 <!-- DEEP_DIVE_END -->
 <!-- SOURCES_START -->
 ## Further reading
 
-- [S42] [Pixar: Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — accessed 2026-11-26. Used to check the terms, method or rule in the “What to look for” section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
-- [S16] [BBC Editorial Guidelines: BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — accessed 2026-11-26. Used to check the terms, method or rule in the “Limits” section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
+- [S42] [Pixar: Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
+- [S16] [BBC Editorial Guidelines: BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — accessed 2026-11-26. Used to check the terms, method or rule in the "Limits" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
 <!-- SOURCES_END -->

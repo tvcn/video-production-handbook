@@ -16,7 +16,7 @@ canonical_path: /en/article/export-prores/
 status: published
 diagram: /images/diagrams/en/export-prores.svg
 diagram_alt: 'Structure diagram for ProRes Export: Archive and Delivery.'
-diagram_caption: Watch “Archive in ProRes 422 HQ.” and “Deliver in 422.”; judge whether
+diagram_caption: Watch "Archive in ProRes 422 HQ." and "Deliver in 422."; judge whether
   the spec maps to one concrete shooting problem.
 difficulty: beginner
 stage: field-note
@@ -38,18 +38,18 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="export-prores-core">
   <img src="/images/diagrams/en/export-prores.svg" alt="Structure diagram for ProRes Export: Archive and Delivery.">
-  <figcaption>Watch “Archive in ProRes 422 HQ.” and “Deliver in 422.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+  <figcaption>Watch "Archive in ProRes 422 HQ." and "Deliver in 422."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:For “ProRes Export: Archive and Delivery”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows
+Task:For "ProRes Export: Archive and Delivery", check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows
 
 Conclusion:ProRes is for archive and regrading, not direct upload everywhere; big files, but editable.
 
 <p><strong>Three causes</strong></p>
-<p>For “ProRes Export: Archive and Delivery”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Cause</th><th>Signal on set</th><th>Five-minute test</th></tr></thead><tbody><tr><td>Wrong profile</td><td>Using ProRes 422 LT as a master leaves no room for grading</td><td>Archive with 422 HQ or 4444</td></tr><tr><td>Wrong colour space</td><td>Mislabeled Log/Rec.709 shifts colour downstream</td><td>Follow the project colour pipeline</td></tr><tr><td>Not enough storage</td><td>ProRes files are large and the write fails halfway</td><td>Reserve twice the space and verify</td></tr></tbody></table></div>
+<p>For "ProRes Export: Archive and Delivery", check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Cause</th><th>Signal on set</th><th>Five-minute test</th></tr></thead><tbody><tr><td>Wrong profile</td><td>Using ProRes 422 LT as a master leaves no room for grading</td><td>Archive with 422 HQ or 4444</td></tr><tr><td>Wrong colour space</td><td>Mislabeled Log/Rec.709 shifts colour downstream</td><td>Follow the project colour pipeline</td></tr><tr><td>Not enough storage</td><td>ProRes files are large and the write fails halfway</td><td>Reserve twice the space and verify</td></tr></tbody></table></div>
 
 <p><strong>On-set diagnosis</strong></p>
 <ol><li>Decide whether the file is an archive, a grading intermediate or a web deliverable.</li><li>Use MediaInfo to check profile, colour tags and audio channels.</li><li>Import into the target NLE and confirm no transcode and no colour shift.</li></ol>
@@ -58,13 +58,13 @@ Conclusion:ProRes is for archive and regrading, not direct upload everywhere; bi
 <p>ProRes is an intermediate/archive format, not a web delivery format. Decide its place in the pipeline before choosing a profile.</p><ol><li>Archive/grading: ProRes 422 HQ; alpha or maximum: 4444.</li><li>Proxy/offline: ProRes Proxy or 422 LT; never use them as the final master.</li><li>Keep source frame rate, colour space and audio channels; do not change them here.</li><li>Checksum the export to confirm the file is complete.</li></ol>
 
 <p><strong>Boundary</strong></p>
-<p>This page only covers “ProRes Export: Archive and Delivery”; it does not replace Exposure Check: Waveform, Zebra, False Color, Field Monitor: Brightness, Scopes, LUT, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
+<p>This page only covers "ProRes Export: Archive and Delivery"; it does not replace Exposure Check: Waveform, Zebra, False Color, Field Monitor: Brightness, Scopes, LUT, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
 
 ## Conditions
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Archive in ProRes 422 HQ and deliver 422 | This page only covers “ProRes Export: Archive and Delivery”; it does not replace Exposure Check: Waveform, Zebra, False Color, Field Monitor: Brightness, Scopes, LUT, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here. |
+| Core use | Summary and field note: Archive in ProRes 422 HQ and deliver 422 | This page only covers "ProRes Export: Archive and Delivery"; it does not replace Exposure Check: Waveform, Zebra, False Color, Field Monitor: Brightness, Scopes, LUT, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here. |
 | Field conditions | Field practice: Archive in ProRes 422 HQ | Do not treat ProRes as a platform delivery format; it gets compressed back to H.264 anyway |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
@@ -82,17 +82,17 @@ Reproduce once with this page's object: Archive in ProRes 422 HQ.
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “ProRes Export: Archive and Delivery”; it does not replace Exposure Check: Waveform, Zebra, False Color, Field Monitor: Brightness, Scopes, LUT, Composition: Tell the Eye Where to Look | Archive in ProRes 422 HQ. | Deliver in 422. | Archive is ProRes 422 HQ and regradable. |
-| Do not treat ProRes as a platform delivery format; it gets compressed back to H | Do not upload ProRes to platforms; the file is too large | Check 1 is only staged (“Archive is ProRes 422 HQ and regradable”) | Client delivery is 422 within the contracted size. |
-| ProRes is for archive and regrading | For “ProRes Export: Archive and Delivery”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows | With “ProRes Export: Archive and Delivery”, these three moves make it worse | A separate H.264 upload exists; ProRes is not uploaded. |
+| This page only covers "ProRes Export: Archive and Delivery"; it does not replace Exposure Check: Waveform, Zebra, False Color, Field Monitor: Brightness, Scopes, LUT, Composition: Tell the Eye Where to Look | Archive in ProRes 422 HQ. | Deliver in 422. | Archive is ProRes 422 HQ and regradable. |
+| Do not treat ProRes as a platform delivery format; it gets compressed back to H | Do not upload ProRes to platforms; the file is too large | Check 1 is only staged ("Archive is ProRes 422 HQ and regradable") | Client delivery is 422 within the contracted size. |
+| ProRes is for archive and regrading | For "ProRes Export: Archive and Delivery", check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows | With "ProRes Export: Archive and Delivery", these three moves make it worse | A separate H.264 upload exists; ProRes is not uploaded. |
 
 ## Failure and fix
 
 <p>Do not treat ProRes as a platform delivery format; it gets compressed back to H.264 anyway.</p>
 
-<p>With “ProRes Export: Archive and Delivery”, these three moves make it worse. Pick one replacement action and do not change three variables at once.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Failure</th><th>Why it gets worse</th><th>Replace with</th></tr></thead><tbody><tr><td>Upload ProRes to a platform</td><td>The file is huge and gets rejected or transcoded</td><td>Make a separate H.264 deliverable</td></tr><tr><td>Use LT as master</td><td>There is too little room for grading and shadows break</td><td>Use HQ for the master</td></tr><tr><td>Ignore audio</td><td>Wrong audio channels are discovered in post</td><td>Check before export</td></tr></tbody></table></div>
+<p>With "ProRes Export: Archive and Delivery", these three moves make it worse. Pick one replacement action and do not change three variables at once.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Failure</th><th>Why it gets worse</th><th>Replace with</th></tr></thead><tbody><tr><td>Upload ProRes to a platform</td><td>The file is huge and gets rejected or transcoded</td><td>Make a separate H.264 deliverable</td></tr><tr><td>Use LT as master</td><td>There is too little room for grading and shadows break</td><td>Use HQ for the master</td></tr><tr><td>Ignore audio</td><td>Wrong audio channels are discovered in post</td><td>Check before export</td></tr></tbody></table></div>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Archive is ProRes 422 HQ and regradable”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Client delivery is 422 within the contracted size”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not treat ProRes as a platform delivery format; it gets compressed back to H.264 anyway.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Archive is ProRes 422 HQ and regradable"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Client delivery is 422 within the contracted size"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not treat ProRes as a platform delivery format; it gets compressed back to H.264 anyway.</li></ul>
 
 ## Reusable output
 
@@ -102,7 +102,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Check
 
-<p>Acceptance is not “it feels better”; all four must be identifiable, playable and logged.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Log</th></tr></thead><tbody><tr><td>Profile</td><td>Matches the pipeline position</td><td>MediaInfo</td></tr><tr><td>Colour</td><td>Tags match the project</td><td>Import into NLE</td></tr><tr><td>Integrity</td><td>Checksum matches and the last frame decodes</td><td>Verify</td></tr><tr><td>Audio</td><td>Channels and sample rate are correct</td><td>Listen separately</td></tr></tbody></table></div>
+<p>Acceptance is not "it feels better"; all four must be identifiable, playable and logged.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Log</th></tr></thead><tbody><tr><td>Profile</td><td>Matches the pipeline position</td><td>MediaInfo</td></tr><tr><td>Colour</td><td>Tags match the project</td><td>Import into NLE</td></tr><tr><td>Integrity</td><td>Checksum matches and the last frame decodes</td><td>Verify</td></tr><tr><td>Audio</td><td>Channels and sample rate are correct</td><td>Listen separately</td></tr></tbody></table></div>
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Archive is ProRes 422 HQ and regradable.</li><li><strong>2.</strong> Client delivery is 422 within the contracted size.</li><li><strong>3.</strong> A separate H.264 upload exists; ProRes is not uploaded.</li></ul>
 
@@ -110,12 +110,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “Archive in ProRes 422 HQ.”. Record two numbers: what you need and what the gear actually gives.</p>
+<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Archive in ProRes 422 HQ.". Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S65] [ITU-T H.264](https://www.itu.int/rec/T-REC-H.264/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against H.264 codec standard, not platform upload rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Do this” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S65] [ITU-T H.264](https://www.itu.int/rec/T-REC-H.264/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against H.264 codec standard, not platform upload rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do this" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

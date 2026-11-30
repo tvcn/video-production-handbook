@@ -40,12 +40,12 @@ sources:
 
 ## Start with the answer
 
-Task:Fix three variables: four minutes, festival/art platform, and the goal is “the viewer can name the rule and the break
+Task:Fix three variables: four minutes, festival/art platform, and the goal is "the viewer can name the rule and the break
 
 Conclusion:An eight-beat breakdown of a four-minute experimental film: pre-rule, rule, three repetitions, break, consequence, stop.
 
 <p><strong>Fix Three Variables First</strong></p>
-<p>Fix three variables: four minutes, festival/art platform, and the goal is “the viewer can name the rule and the break.” Experimental is not random; it needs a rule more than narrative. Find the rule, then the variable in repetition.</p><blockquote><p><strong>Sample note:</strong> the timecodes below are a teaching sample for this format's usual length. They do not correspond to one specific film and are not frame-accurate analysis. Use the same positions on your own film; do not treat these beats as the only answer.</p></blockquote>
+<p>Fix three variables: four minutes, festival/art platform, and the goal is "the viewer can name the rule and the break." Experimental is not random; it needs a rule more than narrative. Find the rule, then the variable in repetition.</p><blockquote><p><strong>Sample note:</strong> the timecodes below are a teaching sample for this format's usual length. They do not correspond to one specific film and are not frame-accurate analysis. Use the same positions on your own film; do not treat these beats as the only answer.</p></blockquote>
 
 <p><strong>Timecode Breakdown: 8 Beats</strong></p>
 <p>Watch in order; do not read commentary first. For each beat record four things: picture, sound, job, and steal or do-not-copy.</p><ol class="timecode-list"><li><strong>0:00–0:10</strong> | Picture: before the rule: an empty space, object, or preparation. Sound: ambience, no music. Job: quiet the viewer. Steal: open on a still frame. Do not copy: fast montage.</li><li><strong>0:10–0:20</strong> | Picture: rule established: locked frame, left to right, one action. Sound: the action sound complete for the first time. Job: signal repetition. Steal: first pass complete. Do not copy: fragment the first pass.</li><li><strong>0:20–0:60</strong> | Picture: repetition one: change one variable (light/slow/bright). Sound: same action sound. Job: build expectation. Steal: make the variable visible. Do not copy: change three variables.</li><li><strong>1:00–1:40</strong> | Picture: repetition two: the variable intensifies (heavy/fast/dark). Sound: action grows. Job: give repetition direction. Steal: use weight/speed. Do not copy: narrate it.</li><li><strong>1:40–2:20</strong> | Picture: repetition three: variable at limit; the person begins not to finish. Sound: breath close. Job: make expectation about to fail. Steal: almost complete the action. Do not copy: break immediately.</li><li><strong>2:20–3:00</strong> | Picture: break: camera still locked, action/person exits. Sound: remaining sound in the empty space. Job: make the rule fail. Steal: break once. Do not copy: break three times.</li><li><strong>3:00–3:40</strong> | Picture: consequence: empty space/object/trace remains. Sound: ambience. Job: the break costs something. Steal: stay on the consequence. Do not copy: cut to black.</li><li><strong>3:40–4:00</strong> | Picture: stop: no return to normal, no explanation. Sound: silence. Job: let viewers carry it out. Steal: stop unfinished. Do not copy: add a summary title.</li></ol>
@@ -60,7 +60,7 @@ Conclusion:An eight-beat breakdown of a four-minute experimental film: pre-rule,
 <p>Steal structure, not images. These three still work when you change the subject.</p><ol><li>Make the first pass complete so the rule is clear.</li><li>Change one variable per repetition.</li><li>Stay on the consequence after the break; do not cut to black.</li></ol>
 
 <p><strong>Three Reasons Not to Copy</strong></p>
-<p>Not “bad,” but built on different conditions; copying exposes your budget, platform, and audience.</p><ol><li>Do not copy “long take equals experimental”: without a rule, long is just slow.</li><li>Do not copy “no narrative equals high art”: without expectation, a break is an accident.</li><li>Do not copy narration: explanation kills the viewer's own discovery.</li></ol>
+<p>Not "bad," but built on different conditions; copying exposes your budget, platform, and audience.</p><ol><li>Do not copy "long take equals experimental": without a rule, long is just slow.</li><li>Do not copy "no narrative equals high art": without expectation, a break is an accident.</li><li>Do not copy narration: explanation kills the viewer's own discovery.</li></ol>
 
 <p><strong>Breakdown Exercises</strong></p>
 <p>Do them before shooting; do not just read. Do the three in order, and the third must become a fifteen-second file.</p><ol><li>Write the film's rule in one sentence.</li><li>Count repetitions and variables; more than one variable per pass means recut.</li><li>Watch muted; can the picture build expectation?</li></ol>
@@ -94,7 +94,7 @@ Conditions: An eight-beat breakdown of a four-minute experimental film: pre-rule
 |---|---|---|---|
 | The opening piles on shots with no repeatable rule | 0:00–0:10 | 0:10–0:20 | The rule is established in the first twenty seconds. |
 | Every beat looks different with no complete first repetition | 0:20–0:60 | Every beat looks different with no complete first repetition | The first repetition is complete, not fragmented. |
-| An eight-beat breakdown of a four-minute experimental film: pre-rule | Fix three variables: four minutes, festival/art platform, and the goal is “the viewer can name the rule and the break | Checked against the three variables of a four-minute experimental film, not other runtimes | One variable changes per repetition. |
+| An eight-beat breakdown of a four-minute experimental film: pre-rule | Fix three variables: four minutes, festival/art platform, and the goal is "the viewer can name the rule and the break | Checked against the three variables of a four-minute experimental film, not other runtimes | One variable changes per repetition. |
 
 ## Failure and fix
 
@@ -113,7 +113,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S49] [MoMA: Film Collection](https://www.moma.org/visit/film) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Fix Three Variables First” section against MoMA film collection, not a filmmaking tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S44] [Academy Film Archive](https://www.oscars.org/film-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Timecode Breakdown: 8 Beats” section against Academy archive and restoration material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S49] [MoMA: Film Collection](https://www.moma.org/visit/film) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Fix Three Variables First" section against MoMA film collection, not a filmmaking tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S44] [Academy Film Archive](https://www.oscars.org/film-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Timecode Breakdown: 8 Beats" section against Academy archive and restoration material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

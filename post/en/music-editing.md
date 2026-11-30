@@ -16,8 +16,8 @@ canonical_path: /en/article/music-editing/
 status: published
 diagram: /images/diagrams/en/music-editing.svg
 diagram_alt: 'Structure diagram for Music Editing: Let the Music Follow the Action.'
-diagram_caption: 'Watch “Mark action points: door opens, turn, sit down.” and “Bring
-  music in at the first point, change”; judge whether removing one shot makes the
+diagram_caption: 'Watch "Mark action points: door opens, turn, sit down." and "Bring
+  music in at the first point, change"; judge whether removing one shot makes the
   scene faster rather than muddier.'
 difficulty: beginner
 stage: field-note
@@ -40,7 +40,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="music-editing-core">
   <img src="/images/diagrams/en/music-editing.svg" alt="Structure diagram for Music Editing: Let the Music Follow the Action.">
-  <figcaption>Watch “Mark action points: door opens, turn, sit down.” and “Bring music in at the first point, change”; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
+  <figcaption>Watch "Mark action points: door opens, turn, sit down." and "Bring music in at the first point, change"; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -84,14 +84,14 @@ Conditions: Music does not run wall to wall;
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Music is not emotional glue. | Mark action points: door opens, turn, sit down. | Bring music in at the first point, change at the second, and exit at the third | Music has at least one clear entrance, change, and exit. |
-| Do not fill every gap with music; without an exit, the entrance has no power | Leave one breath without music and let ambience take over. | Check 1 is only staged (“Music has at least one clear entrance, change, and exit | The three action points line up with musical changes instead of arbitrary beats |
+| Do not fill every gap with music; without an exit, the entrance has no power | Leave one breath without music and let ambience take over. | Check 1 is only staged ("Music has at least one clear entrance, change, and exit | The three action points line up with musical changes instead of arbitrary beats |
 | Music does not run wall to wall; | Do not cut picture to the beat from the start. Make the story work, then lay the music | Do not fill every gap with music; without an exit, the entrance has no power | The silent passage works on ambience alone and does not feel like a dropout |
 
 ## Failure and fix
 
 <p>Do not fill every gap with music; without an exit, the entrance has no power.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Music has at least one clear entrance, change, and exit”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The three action points line up with musical changes instead of arbitrary beats”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not fill every gap with music; without an exit, the entrance has no power.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Music has at least one clear entrance, change, and exit"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The three action points line up with musical changes instead of arbitrary beats"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not fill every gap with music; without an exit, the entrance has no power.</li></ul>
 
 ## Reusable output
 
@@ -107,7 +107,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only “Mark action points: door opens, turn, sit down.”. Note one timecode and one difference before keeping it.</p>
+<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "Mark action points: door opens, turn, sit down.". Note one timecode and one difference before keeping it.</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive
@@ -121,7 +121,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ### Temp track versus final score
 <p>Use a temp track to find rhythm in the rough cut, then replace it after lock. Never deliver the temp.</p><p>Keep the accent positions when swapping cues, or the whole section needs re-cutting.</p>
 ### Licensing and replacement
-<p>Confirm the license scope before release: platform, territory, term. A “in-video use” license may not cover advertising.</p><p>Export a music-free version before replacing the cue; do not layer the new track over the old.</p>
+<p>Confirm the license scope before release: platform, territory, term. A "in-video use" license may not cover advertising.</p><p>Export a music-free version before replacing the cue; do not layer the new track over the old.</p>
 ### Ten music-edit checks
 <ul><li>Mark the musical accents first</li><li>Land major actions on accents</li><li>Drop music when dialogue enters</li><li>Do not fill the whole film with music</li><li>Leave a breath at transitions</li><li>Hold two seconds at the end</li><li>Be silent when silence is right</li><li>Check that bass does not mask dialogue</li><li>Listen on a phone speaker</li><li>Solo dialogue before delivery</li></ul><p>Music is not there to make the film look expensive; it is there to let the audience breathe when they should.</p>
 ### When you have five minutes
@@ -131,7 +131,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Cut the story first, then the music” section against BS.1770 loudness measurement, not microphone buying advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S35] [Avid: Resource Center](https://www.avid.com/resource-center) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against Avid resource center, not an independent review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Cut the story first, then the music" section against BS.1770 loudness measurement, not microphone buying advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S35] [Avid: Resource Center](https://www.avid.com/resource-center) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Avid resource center, not an independent review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

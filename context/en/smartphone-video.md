@@ -56,12 +56,12 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 <ul><li>For vertical, compose around the subject's height; do not crop a horizontal frame into vertical.</li><li>For phone interviews, solve sound and exposure lock first; the image gap is usually smaller than the audio gap.</li><li>For social versions, design the first frame, captions and safe area separately; do not export the master as-is.</li></ul>
 
 <p><strong>Do not misread</strong></p>
-<p>Do not use “shot on phone” as an excuse for low cost. It still needs light, sound and blocking; only the device is smaller.</p>
+<p>Do not use "shot on phone" as an excuse for low cost. It still needs light, sound and blocking; only the device is smaller.</p>
 
 <p><strong>Smartphone video is not a small camera; it is a production system wired to platforms and viewers</strong></p>
 <p>The advantage is not only weight. You can shoot, edit, publish and get feedback in one loop. That forces aspect ratio, subtitles and safe area into the shoot from the start.</p>
 <h3>Common misreading</h3>
-<p>“Phone image quality is worse, so it does not matter” ignores viewing context. Most viewers are on phones and read subtitles before sound; composition and audio decide completion more than resolution. Another misreading says phones need no stabilization; light cameras shake more.</p>
+<p>"Phone image quality is worse, so it does not matter" ignores viewing context. Most viewers are on phones and read subtitles before sound; composition and audio decide completion more than resolution. Another misreading says phones need no stabilization; light cameras shake more.</p>
 <h3>One use today</h3>
 <p>Shoot a 30-second test on the phone at final platform ratio and subtitle position. Only move to a larger camera after it passes. Do not replace an audience test with camera specs.</p>
 
@@ -72,7 +72,7 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Old problem and current use | Use it today: For vertical, compose around the subject's height; do not crop a horizontal frame into vertical | Do not use “shot on phone” as an excuse for low cost. It still needs light, sound and blocking; only the device is smaller |
+| Old problem and current use | Use it today: For vertical, compose around the subject's height; do not crop a horizontal frame into vertical | Do not use "shot on phone" as an excuse for low cost. It still needs light, sound and blocking; only the device is smaller |
 | Field conditions | Phone sensors rely on multi-frame processing. Watch HDR, stabilization, and low light; do not copy large-format lighting | Do not light a phone like a cinema camera; high contrast makes the algorithm smear. Use it today Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do. Find one contemporary work and mark one old limit it inherited. Find one condition it no longer needs and say why. Write one thing it still cannot do today |
 | Source boundary | Source block and original links | A secondary account is a lead, not evidence |
 
@@ -96,7 +96,7 @@ Conditions: Smartphone video made the camera wearable;
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not use “shot on phone” as an excuse for low cost | Shoot the same scene on a phone and a large-format camera | Watch HDR, stabilization, and night-mode algorithm traces. | [ ] Phone and large-format footage cover the same scene |
+| Do not use "shot on phone" as an excuse for low cost | Shoot the same scene on a phone and a large-format camera | Watch HDR, stabilization, and night-mode algorithm traces. | [ ] Phone and large-format footage cover the same scene |
 | Do not light a phone like a cinema camera; high contrast makes the algorithm smear | Do not copy large-format lighting; phones cannot hold that contrast. | Do not light a phone like a cinema camera; high contrast makes the algorithm smear | [ ] Specific HDR, stabilization, or night-mode artifacts are named |
 | Smartphone video made the camera wearable; | Shoot two comparable clips, point to algorithm traces, then light within its range | Check against the three variables, not other bodies | [ ] Phone lighting stays within its contrast range instead of copying cinema |
 
@@ -128,8 +128,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S10] [BFI: Film History and Moving Image Research](https://www.bfi.org.uk/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “How to use it now” section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S11] [Britannica: Photography](https://www.britannica.com/technology/photography) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Do not misread” section against Britannica photography entry, not a how-to manual; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S50] [Kodak: Motion Picture](https://www.kodak.com/en/motion/home) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Smartphone video is not a small camera; it is a production system wired to platforms and viewers” section against Kodak film and motion-picture material, not digital settings; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S10] [BFI: Film History and Moving Image Research](https://www.bfi.org.uk/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "How to use it now" section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S11] [Britannica: Photography](https://www.britannica.com/technology/photography) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do not misread" section against Britannica photography entry, not a how-to manual; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S50] [Kodak: Motion Picture](https://www.kodak.com/en/motion/home) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Smartphone video is not a small camera; it is a production system wired to platforms and viewers" section against Kodak film and motion-picture material, not digital settings; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

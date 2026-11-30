@@ -16,8 +16,8 @@ canonical_path: /en/article/jelly-fix/
 status: published
 diagram: /images/diagrams/en/jelly-fix.svg
 diagram_alt: 'Structure diagram for Jelly Effect Fix: Read Speed and Shutter.'
-diagram_caption: Watch “Pan across a railing or window and review” and “Use a faster-readout
-  camera or a global shutter.”; judge whether the spec maps to one concrete shooting
+diagram_caption: Watch "Pan across a railing or window and review" and "Use a faster-readout
+  camera or a global shutter."; judge whether the spec maps to one concrete shooting
   problem.
 difficulty: beginner
 stage: field-note
@@ -38,7 +38,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="jelly-fix-core">
   <img src="/images/diagrams/en/jelly-fix.svg" alt="Structure diagram for Jelly Effect Fix: Read Speed and Shutter.">
-  <figcaption>Watch “Pan across a railing or window and review” and “Use a faster-readout camera or a global shutter.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+  <figcaption>Watch "Pan across a railing or window and review" and "Use a faster-readout camera or a global shutter."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -49,7 +49,7 @@ Task:For fast action, use a global-shutter camera or slow the action
 Conclusion:Rolling shutter comes from slow readout and fast motion; change body or shutter before blaming the lens.
 
 <p><strong>Read the direction of motion for rolling shutter</strong></p>
-<p>For fast action, use a global-shutter camera or slow the action; do not “fix” heavy skew in post.</p>
+<p>For fast action, use a global-shutter camera or slow the action; do not "fix" heavy skew in post.</p>
 
 ## Conditions
 
@@ -82,14 +82,14 @@ Conditions: Rolling shutter comes from slow readout and fast motion;
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Mild skew is acceptable. | Pan across a railing or window and review whether straight lines bend | Use a faster-readout camera or a global shutter. | A pan across a railing or window was shot and straight lines reviewed |
-| Do not blame the lens; CMOS readout speed is the cause | Reduce fast whips; use locked-off shots and slow pans. | Check 1 is only staged (“A pan across a railing or window was shot and straight lines reviewed | A faster-readout camera or global shutter is used. |
+| Do not blame the lens; CMOS readout speed is the cause | Reduce fast whips; use locked-off shots and slow pans. | Check 1 is only staged ("A pan across a railing or window was shot and straight lines reviewed | A faster-readout camera or global shutter is used. |
 | Rolling shutter comes from slow readout and fast motion; | For fast action, use a global-shutter camera or slow the action | Do not blame the lens; CMOS readout speed is the cause | Fast whips are reduced; locked-off shots and slow pans replace them |
 
 ## Failure and fix
 
 <p>Do not blame the lens; CMOS readout speed is the cause.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“A pan across a railing or window was shot and straight lines reviewed”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“A faster-readout camera or global shutter is used”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not blame the lens; CMOS readout speed is the cause.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("A pan across a railing or window was shot and straight lines reviewed"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("A faster-readout camera or global shutter is used"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not blame the lens; CMOS readout speed is the cause.</li></ul>
 
 ## Reusable output
 
@@ -105,12 +105,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “Pan across a railing or window and review”. Record two numbers: what you need and what the gear actually gives.</p>
+<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Pan across a railing or window and review". Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Read the direction of motion for rolling shutter” section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S58] [Blackmagic: Pocket Cinema Camera 6K Specs](https://www.blackmagicdesign.com/products/blackmagicpocketcinemacamera/techspecs) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against Pocket Cinema Camera 6K specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Read the direction of motion for rolling shutter" section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S58] [Blackmagic: Pocket Cinema Camera 6K Specs](https://www.blackmagicdesign.com/products/blackmagicpocketcinemacamera/techspecs) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Pocket Cinema Camera 6K specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

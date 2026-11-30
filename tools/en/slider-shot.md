@@ -16,8 +16,8 @@ canonical_path: /en/article/slider-shot/
 status: published
 diagram: /images/diagrams/en/slider-shot.svg
 diagram_alt: 'Structure diagram for Slider Shot: Head, Body, Tail.'
-diagram_caption: Watch “Hold one second at the start.” and “Travel evenly for three
-  seconds.”; judge whether the spec maps to one concrete shooting problem.
+diagram_caption: Watch "Hold one second at the start." and "Travel evenly for three
+  seconds."; judge whether the spec maps to one concrete shooting problem.
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -33,7 +33,7 @@ source_kind: experience
 <h2>Diagram</h2>
 <figure data-media-id="slider-shot-core">
   <img src="/images/diagrams/en/slider-shot.svg" alt="Structure diagram for Slider Shot: Head, Body, Tail.">
-  <figcaption>Watch “Hold one second at the start.” and “Travel evenly for three seconds.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+  <figcaption>Watch "Hold one second at the start." and "Travel evenly for three seconds."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -49,7 +49,7 @@ Conclusion:A slider shot needs a head, body, and tail: hold the start, move even
 <p><strong>Slider start and stop: three frames of ease at each end</strong></p>
 <p>A slider looks fake when it starts and stops abruptly. For a manual move, ease in and out over three frames; for a motor, set start/stop to 10–20% of travel.</p>
 <ol><li>Rehearse once and mark start and end. Do not look for the position after rolling.</li><li>Match speed to shot length: one meter in three seconds is about 0.33m/s. Faster blurs, slower drags.</li><li>Level the track with two boards on uneven ground; a tilted track tilts the frame.</li></ol>
-<p>Acceptance: playback for a “clunk” at the ends. If it knocks, add ease; do not fix it with warp stabilization.</p>
+<p>Acceptance: playback for a "clunk" at the ends. If it knocks, add ease; do not fix it with warp stabilization.</p>
 
 ## Conditions
 
@@ -82,14 +82,14 @@ Conditions: A slider shot needs a head
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | A slider is wrong for fast action and tight spaces. Uneven floors and cables cause shake | Hold one second at the start. | Travel evenly for three seconds. | Start hold, three-second travel, and end hold are timecoded. |
-| Do not push the moment you roll; without a start hold, the editor cannot find an in-point | Hold one second at the end and watch the monitor, not your wrist | Check 1 is only staged (“Start hold, three-second travel, and end hold are timecoded | The monitor shows no sudden acceleration or stop. |
+| Do not push the moment you roll; without a start hold, the editor cannot find an in-point | Hold one second at the end and watch the monitor, not your wrist | Check 1 is only staged ("Start hold, three-second travel, and end hold are timecoded | The monitor shows no sudden acceleration or stop. |
 | A slider shot needs a head | Ask what relationship the move reveals: foreground blocking giving way to a face, one person's back to another's face, an empty chair to a doorway | Do not push the moment you roll; without a start hold, the editor cannot find an in-point | Movement comes from the slider, not a forced wrist. |
 
 ## Failure and fix
 
 <p>Do not push the moment you roll; without a start hold, the editor cannot find an in-point.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Start hold, three-second travel, and end hold are timecoded”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The monitor shows no sudden acceleration or stop”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not push the moment you roll; without a start hold, the editor cannot find an in-point.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Start hold, three-second travel, and end hold are timecoded"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The monitor shows no sudden acceleration or stop"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not push the moment you roll; without a start hold, the editor cannot find an in-point.</li></ul>
 
 ## Reusable output
 
@@ -104,19 +104,19 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Start hold, three-second travel, and end hold are timecoded.</li><li>The monitor shows no sudden acceleration or stop.</li><li>Movement comes from the slider, not a forced wrist.</li></ul>
 
 
-> Intent split: this page covers the practical details of “Slider Shot: Head, Body, Tail”; start with <a href="https://shoot.tvcn.org/article/stabilizer/">Stabilizer: Walk Like You Mean It</a> for the cluster-level judgement, then return here.
+> Intent split: this page covers the practical details of "Slider Shot: Head, Body, Tail"; start with <a href="https://shoot.tvcn.org/article/stabilizer/">Stabilizer: Walk Like You Mean It</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “Hold one second at the start.”. Record two numbers: what you need and what the gear actually gives.</p>
+<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Hold one second at the start.". Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 4 production reviews under the listed software/camera versions and delivery platform; it covers the operating order for “Slider Shot: Head, Body, Tail”, not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.
+Experience note:This page draws on 4 production reviews under the listed software/camera versions and delivery platform; it covers the operating order for "Slider Shot: Head, Body, Tail", not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.
 <!-- SOURCES_END -->
 

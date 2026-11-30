@@ -62,7 +62,7 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 <p><strong>Technicolor is not a filter; it is three-strip separation</strong></p>
 <p>Three-strip Technicolor recorded red, green and blue on separate black-and-white negatives, then dyed and printed them together. Its saturation is not a post look; it is process plus lighting.</p>
 <h3>Common misreading</h3>
-<p>“Technicolor means high saturation” is inaccurate. Early two-color leaned red-green; three-color was fuller. Processing and prints of different eras changed the look. Another misreading assumes every classic color film was Technicolor; MGM and others used other processes.</p>
+<p>"Technicolor means high saturation" is inaccurate. Early two-color leaned red-green; three-color was fuller. Processing and prints of different eras changed the look. Another misreading assumes every classic color film was Technicolor; MGM and others used other processes.</p>
 <h3>One use today</h3>
 <p>To evoke Technicolor, do not just raise saturation. Control costume and art-department hues first, use hard light for contrast, and keep the grade to a small curve.</p>
 
@@ -81,7 +81,7 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 
 <p>Early Technicolor split light into three colors at once. Watch red clothing and skin; color was sold as spectacle.</p>
 
-<p>Technicolor was not natural color; it made color a spectacle and sold tickets on “redder red.”</p><ol><li>See how a beam splitter records three colors at once.</li><li>Compare a red garment with skin tone.</li><li>Decide whether color serves spectacle or realism.</li></ol>
+<p>Technicolor was not natural color; it made color a spectacle and sold tickets on "redder red."</p><ol><li>See how a beam splitter records three colors at once.</li><li>Compare a red garment with skin tone.</li><li>Decide whether color serves spectacle or realism.</li></ol>
 
 ## Worked example
 
@@ -129,8 +129,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S10] [BFI: Film History and Moving Image Research](https://www.bfi.org.uk/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “How to use it now” section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S11] [Britannica: Photography](https://www.britannica.com/technology/photography) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Do not misread” section against Britannica photography entry, not a how-to manual; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S50] [Kodak: Motion Picture](https://www.kodak.com/en/motion/home) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Technicolor is not a filter; it is three-strip separation” section against Kodak film and motion-picture material, not digital settings; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S10] [BFI: Film History and Moving Image Research](https://www.bfi.org.uk/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "How to use it now" section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S11] [Britannica: Photography](https://www.britannica.com/technology/photography) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do not misread" section against Britannica photography entry, not a how-to manual; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S50] [Kodak: Motion Picture](https://www.kodak.com/en/motion/home) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Technicolor is not a filter; it is three-strip separation" section against Kodak film and motion-picture material, not digital settings; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

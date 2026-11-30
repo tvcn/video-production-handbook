@@ -15,8 +15,8 @@ canonical_path: /en/article/short-film-economy/
 status: published
 diagram: /images/diagrams/en/short-film-economy.svg
 diagram_alt: 'Structure diagram for Short-Film Economy: Cut What You Cannot Shoot.'
-diagram_caption: 'Watch “Strike the three most expensive scenes: crowd, night” and
-  “Rewrite with one room, two people, one prop.”; judge whether the want can be said
+diagram_caption: 'Watch "Strike the three most expensive scenes: crowd, night" and
+  "Rewrite with one room, two people, one prop."; judge whether the want can be said
   with one visible action.'
 difficulty: beginner
 stage: field-note
@@ -37,7 +37,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="short-film-economy-core">
   <img src="/images/diagrams/en/short-film-economy.svg" alt="Structure diagram for Short-Film Economy: Cut What You Cannot Shoot.">
-  <figcaption>Watch “Strike the three most expensive scenes: crowd, night” and “Rewrite with one room, two people, one prop.”; judge whether the want can be said with one visible action.</figcaption>
+  <figcaption>Watch "Strike the three most expensive scenes: crowd, night" and "Rewrite with one room, two people, one prop."; judge whether the want can be said with one visible action.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -81,14 +81,14 @@ Conditions: Cut what you cannot shoot
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Savings are not a shorter film. | Strike the three most expensive scenes: crowd, night exterior, vehicles. | Rewrite with one room, two people, one prop. | The three costliest scenes are gone and the script stands without them |
-| Do not hide an empty script behind scale; an unaffordable scene also hides the character | Confirm the conflict still holds, then add detail instead of scale | Check 1 is only staged (“The three costliest scenes are gone and the script stands without them | The rewrite uses one room, two people, and one prop. |
+| Do not hide an empty script behind scale; an unaffordable scene also hides the character | Confirm the conflict still holds, then add detail instead of scale | Check 1 is only staged ("The three costliest scenes are gone and the script stands without them | The rewrite uses one room, two people, and one prop. |
 | Cut what you cannot shoot | Use staging instead of coverage: play a scene in one space with blocking and framing changes | Do not hide an empty script behind scale; an unaffordable scene also hides the character | The conflict stays clear and the character becomes more specific, not smaller |
 
 ## Failure and fix
 
 <p>Do not hide an empty script behind scale; an unaffordable scene also hides the character.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The three costliest scenes are gone and the script stands without them”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The rewrite uses one room, two people, and one prop”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not hide an empty script behind scale; an unaffordable scene also hides the character.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The three costliest scenes are gone and the script stands without them"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The rewrite uses one room, two people, and one prop"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not hide an empty script behind scale; an unaffordable scene also hides the character.</li></ul>
 
 ## Reusable output
 
@@ -104,12 +104,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Write one 30-second scene with only “Strike the three most expensive scenes: crowd, night” and “Rewrite with one room, two people, one prop.”. Cut every explanation and ask one person to retell what the character wants.</p>
+<p><strong>10-minute exercise:</strong> Write one 30-second scene with only "Strike the three most expensive scenes: crowd, night" and "Rewrite with one room, two people, one prop.". Cut every explanation and ask one person to retell what the character wants.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Short-film savings come from fewer variables” section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Short-film savings come from fewer variables" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

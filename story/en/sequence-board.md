@@ -16,8 +16,8 @@ canonical_path: /en/article/sequence-board/
 status: published
 diagram: /images/diagrams/en/sequence-board.svg
 diagram_alt: 'Structure diagram for Sequence Board: Shoot the Scene, Not the Script.'
-diagram_caption: 'Watch “Draw three panels: what to show first, what” and “Fill the
-  middle shots so information releases in”; judge whether the want can be said with
+diagram_caption: 'Watch "Draw three panels: what to show first, what" and "Fill the
+  middle shots so information releases in"; judge whether the want can be said with
   one visible action.'
 difficulty: beginner
 stage: field-note
@@ -38,7 +38,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="sequence-board-core">
   <img src="/images/diagrams/en/sequence-board.svg" alt="Structure diagram for Sequence Board: Shoot the Scene, Not the Script.">
-  <figcaption>Watch “Draw three panels: what to show first, what” and “Fill the middle shots so information releases in”; judge whether the want can be said with one visible action.</figcaption>
+  <figcaption>Watch "Draw three panels: what to show first, what" and "Fill the middle shots so information releases in"; judge whether the want can be said with one visible action.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -82,14 +82,14 @@ Conditions: A sequence board does not illustrate every line;
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Panels do not need finish, but each must answer why it sits here rather than before or after | Draw three panels: what to show first, what to hide, what to reveal last | Fill the middle shots so information releases in order. | The first three panels show what is shown, hidden, and revealed last |
-| Do not draw one panel per line; a board is information order, not illustration | Board information, not one panel per line. | Check 1 is only staged (“The first three panels show what is shown, hidden, and revealed last | Middle shots fill by information order, not line count. |
+| Do not draw one panel per line; a board is information order, not illustration | Board information, not one panel per line. | Check 1 is only staged ("The first three panels show what is shown, hidden, and revealed last | Middle shots fill by information order, not line count. |
 | A sequence board does not illustrate every line; | Use a landscape sheet: shot number on the left, cut logic on the right | Do not draw one panel per line; a board is information order, not illustration | A third person can repeat the release order from the board |
 
 ## Failure and fix
 
 <p>Do not draw one panel per line; a board is information order, not illustration.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The first three panels show what is shown, hidden, and revealed last”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Middle shots fill by information order, not line count”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not draw one panel per line; a board is information order, not illustration.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The first three panels show what is shown, hidden, and revealed last"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Middle shots fill by information order, not line count"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not draw one panel per line; a board is information order, not illustration.</li></ul>
 
 ## Reusable output
 
@@ -105,12 +105,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Write one 30-second scene with only “Draw three panels: what to show first, what” and “Fill the middle shots so information releases in”. Cut every explanation and ask one person to retell what the character wants.</p>
+<p><strong>10-minute exercise:</strong> Write one 30-second scene with only "Draw three panels: what to show first, what" and "Fill the middle shots so information releases in". Cut every explanation and ask one person to retell what the character wants.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Lay out the cuts before drawing panels” section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against BFI archive material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Lay out the cuts before drawing panels" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BFI archive material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

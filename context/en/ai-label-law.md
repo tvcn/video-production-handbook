@@ -58,7 +58,7 @@ The task is to determine which label evidence an AI-generated or synthetic item 
 | Technical mark | Original export, generation log and metadata inspection | Checking only the visible corner badge |
 | Audience-visible label | Frame-by-frame review and audio audition | Checking only an internal project note |
 | Platform disclosure | Current regional publishing page, help center and submission capture | Inferring requirements from another platform |
-| Exception or transition | Statutory text, official guidance and counsel's project opinion | Assuming “human-edited” means exempt |
+| Exception or transition | Statutory text, official guidance and counsel's project opinion | Assuming "human-edited" means exempt |
 
 Use this for pre-publication review of film, advertising, news, teaching and brand content. Prerequisites: inspect file properties, preserve platform screenshots and distinguish production, the audience-facing deliverable and platform records. This page does not replace counsel, a compliance owner or platform review.
 
@@ -74,9 +74,9 @@ Use this for pre-publication review of film, advertising, news, teaching and bra
 
 ### Record region and date
 
-- **China mainland:** the Measures for Labeling AI-Generated and Synthetic Content took effect on **2025-09-01**. Article 3 distinguishes explicit and implicit labels; Articles 4–5 cover providers' explicit and implicit labelling; Articles 6–7 cover dissemination-service providers and app-distribution platforms; Article 10 requires active user declarations and prohibits malicious deletion, alteration, forgery or concealment. Applicability still depends on Article 2 and related upstream rules, not merely on “using AI.”
+- **China mainland:** the Measures for Labeling AI-Generated and Synthetic Content took effect on **2025-09-01**. Article 3 distinguishes explicit and implicit labels; Articles 4–5 cover providers' explicit and implicit labelling; Articles 6–7 cover dissemination-service providers and app-distribution platforms; Article 10 requires active user declarations and prohibits malicious deletion, alteration, forgery or concealment. Applicability still depends on Article 2 and related upstream rules, not merely on "using AI."
 - **European Union:** the European Commission's official page states that AI Act Article 50 transparency obligations apply from **2026-08-02**. They concern technical marking by generative-AI providers and visible disclosure by deployers for deep fakes and certain public-interest text. Roles, exceptions and transition arrangements require review against current law and guidance.
-- **Other regions:** this page verifies no universal rule. Check official texts and target-platform rules region by region; record version, region, effective date and access date. Mark unchecked items “unconfirmed” rather than copying either path above.
+- **Other regions:** this page verifies no universal rule. Check official texts and target-platform rules region by region; record version, region, effective date and access date. Mark unchecked items "unconfirmed" rather than copying either path above.
 
 ## How to do it
 
@@ -84,12 +84,12 @@ Use this for pre-publication review of film, advertising, news, teaching and bra
 2. **Lock the legal version:** retain official full text, publication date, effective date, access date and article numbers. Separate paraphrase from source text and obtain professional review of legal conclusions.
 3. **Confirm role and exceptions:** identify who provides the generation service, deploys, edits and publishes. Find textual support for claims such as standard editing, public interest or artistic exception; never grant an experience-based exemption.
 4. **Collect generation evidence:** save tool and version, model identifier, date, prompts, inputs, raw outputs and generation logs. Record any real person's likeness or voice.
-5. **Inspect technical marks:** read metadata, label fields or technical measures in both the original and final transcoded files. Compare before and after export; a tool screen saying “watermarked” is not enough.
+5. **Inspect technical marks:** read metadata, label fields or technical measures in both the original and final transcoded files. Compare before and after export; a tool screen saying "watermarked" is not enough.
 6. **Inspect visible labels:** check the opening frame, player surroundings, end card, prominent image position and audio notice. Confirm readability and audibility at target resolution and that cropping has not removed them.
 7. **Complete platform disclosure:** open the target platform's regional publishing page and help center and record the rule access date. Declare according to the current process and retain before/after captures. A platform notice is not legal endorsement.
 8. **Archive and review:** package the region matrix, technical check, final-frame captures, platform records, permissions and counsel/compliance opinion. Recheck affected items when rules or deliverables change.
 
-This order avoids using the wrong jurisdiction and avoids mistaking an “AI” caption for complete compliance.
+This order avoids using the wrong jurisdiction and avoids mistaking an "AI" caption for complete compliance.
 
 ## Worked example
 
@@ -111,7 +111,7 @@ Decision: repair the metadata gap through the transcode, or use a delivery route
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
 | Technical mark exists but no audience notice | Add visible disclosure if applicable | Pause and review | Inspect final frames and audition audio |
-| “AI-generated” caption exists but metadata is missing | Re-deliver from the original | Record the gap for counsel | Compare metadata before/after transcode |
+| "AI-generated" caption exists but metadata is missing | Re-deliver from the original | Record the gap for counsel | Compare metadata before/after transcode |
 | Platform adds its own label | Still check publisher duties | Retain platform notice evidence | Publishing-page and help-center captures |
 | One asset targets two regions | Build separate legal matrices | Meet the stricter requirement without merging statutes | Two regional rows with effective dates |
 | Generated content was human-edited | Assess continued synthetic status and exceptions | Preserve complete edit record for review | Compare definitions, guidance and edit extent |
@@ -122,7 +122,7 @@ Decision: repair the metadata gap through the transcode, or use a delivery route
 
 | Symptom | Actual cause | Fix |
 |---|---|---|
-| Only an end-card line says “AI” | Visible labels were treated as all three layers | Check technical marks, visible placement and platform declaration separately |
+| Only an end-card line says "AI" | Visible labels were treated as all three layers | Check technical marks, visible placement and platform declaration separately |
 | Upload crops away the badge | Target aspect ratio was not previewed | Re-layout at the opening and player surroundings |
 | Watermark disappears after transcode | Delivery chain removed the technical mark | Re-export from the original and compare both files |
 | Platform approval is called global compliance | One platform or jurisdiction was generalized | Rebuild legal and platform matrices by region |
@@ -155,7 +155,7 @@ Download and duplicate the [AI label and regional review record](../../../assets
 <!-- SOURCES_START -->
 ## Sources and further reading
 
-- [S04] [CAC: Interim Measures for Generative AI Services](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — Accessed 2026-11-28. Used to check the China mainland provider and content-responsibility background in “When to use it” and steps 2–3. It does not supply all explicit/implicit label detail here, does not apply to the EU and does not determine whether this project requires filing.
-- [S05] [European Commission: AI Act](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai) — Accessed 2026-11-28. Used to check the EU branch in “Record region and date”: the official entry for Article 50 transparency, identifiability of synthetic content and visible disclosure, including the page's stated 2026-08-02 application date. It does not replace statutory text or role/exception analysis and does not establish duties in China or elsewhere.
-- [S85] [CAC and partner authorities: Measures for Labeling AI-Generated and Synthetic Content](https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm) — Accessed 2026-11-28. Used to check China mainland explicit/implicit terminology in “Three label layers,” the 2025-09-01 effective date and the provider, user-declaration, dissemination-platform and malicious-removal provisions behind steps 5–8. It does not decide project applicability, provide platform-interface instructions or constitute legal advice.
+- [S04] [CAC: Interim Measures for Generative AI Services](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — Accessed 2026-11-28. Used to check the China mainland provider and content-responsibility background in "When to use it" and steps 2–3. It does not supply all explicit/implicit label detail here, does not apply to the EU and does not determine whether this project requires filing.
+- [S05] [European Commission: AI Act](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai) — Accessed 2026-11-28. Used to check the EU branch in "Record region and date": the official entry for Article 50 transparency, identifiability of synthetic content and visible disclosure, including the page's stated 2026-08-02 application date. It does not replace statutory text or role/exception analysis and does not establish duties in China or elsewhere.
+- [S85] [CAC and partner authorities: Measures for Labeling AI-Generated and Synthetic Content](https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm) — Accessed 2026-11-28. Used to check China mainland explicit/implicit terminology in "Three label layers," the 2025-09-01 effective date and the provider, user-declaration, dissemination-platform and malicious-removal provisions behind steps 5–8. It does not decide project applicability, provide platform-interface instructions or constitute legal advice.
 <!-- SOURCES_END -->

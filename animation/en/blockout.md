@@ -16,8 +16,8 @@ canonical_path: /en/article/blockout/
 status: published
 diagram: /images/diagrams/en/blockout.svg
 diagram_alt: 'Structure diagram for Blockout: Proportions and Camera First.'
-diagram_caption: Watch “Use box figures to set head, chest, and” and “Lock the camera
-  and a ten-second duration.”; judge whether the speed split between foreground, midground
+diagram_caption: Watch "Use box figures to set head, chest, and" and "Lock the camera
+  and a ten-second duration."; judge whether the speed split between foreground, midground
   and background reads in one move.
 difficulty: beginner
 stage: field-note
@@ -40,7 +40,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="blockout-core">
   <img src="/images/diagrams/en/blockout.svg" alt="Structure diagram for Blockout: Proportions and Camera First.">
-  <figcaption>Watch “Use box figures to set head, chest, and” and “Lock the camera and a ten-second duration.”; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
+  <figcaption>Watch "Use box figures to set head, chest, and" and "Lock the camera and a ten-second duration."; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -89,14 +89,14 @@ Conditions: Blockout sets scale
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Blockout is not a low-poly final. | Use box figures to set head, chest, and pelvis proportions. | Lock the camera and a ten-second duration. | The box figure reads head, chest, and pelvis proportions. |
-| Do not animate performance before the camera is locked; it will be reworked | Only model after proportion and camera are approved. | Check 1 is only staged (“The box figure reads head, chest, and pelvis proportions | Camera and ten-second duration are locked with screenshots and settings. |
+| Do not animate performance before the camera is locked; it will be reworked | Only model after proportion and camera are approved. | Check 1 is only staged ("The box figure reads head, chest, and pelvis proportions | Camera and ten-second duration are locked with screenshots and settings. |
 | Blockout sets scale | Make a playblast with no materials or lights and check silhouette and composition | Do not animate performance before the camera is locked; it will be reworked | The final shot matches the blockout camera without a composition change |
 
 ## Failure and fix
 
 <p>Do not animate performance before the camera is locked; it will be reworked.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The box figure reads head, chest, and pelvis proportions”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Camera and ten-second duration are locked with screenshots and settings”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not animate performance before the camera is locked; it will be reworked.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The box figure reads head, chest, and pelvis proportions"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Camera and ten-second duration are locked with screenshots and settings"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not animate performance before the camera is locked; it will be reworked.</li></ul>
 
 ## Reusable output
 
@@ -112,7 +112,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “Lock the camera and a ten-second duration.”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
+<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only "Lock the camera and a ten-second duration.", and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive
@@ -120,7 +120,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ### Proportion and camera first
 <p>Use boxes for person, door, table; set height and distance first. If the person-to-door relationship is wrong, accurate modeling will not save it. Check at the real focal length; do not hide the problem with a wide lens.</p><p>Set three cameras: main, reverse, one detail. When all three explain the space, continue.</p>
 ### Blocking in time
-<p>Do not pose one frame. Walk a simple proxy through the shot and mark start, turn, end. Give each beat one action, not “walks over.”</p><p>Shoot a live-action version on the phone and compare it with the blockout. If a person cannot do it, animation will look fake too.</p>
+<p>Do not pose one frame. Walk a simple proxy through the shot and mark start, turn, end. Give each beat one action, not "walks over."</p><p>Shoot a live-action version on the phone and compare it with the blockout. If a person cannot do it, animation will look fake too.</p>
 ### Gray box solves three things
 <p>Space, proportion, motion. Material, light, and detail do not belong in blockout. Adding materials early makes you unwilling to change structure.</p><p>Blockout passes when, muted, someone can say who is where, what they want, and what blocks them.</p>
 ### Five-minute drill: one room, three cameras
@@ -134,7 +134,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Lock scale, camera and timing first” section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Lock scale, camera and timing first" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

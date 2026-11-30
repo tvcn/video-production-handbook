@@ -16,8 +16,8 @@ canonical_path: /en/article/rehearsal/
 status: published
 diagram: /images/diagrams/en/rehearsal.svg
 diagram_alt: 'Structure diagram for Rehearsal: Block First, Lines Later.'
-diagram_caption: Watch “Spend the first twenty minutes on blocking only,” and “Walk
-  the actor through three times without lines,”; judge whether the want can be said
+diagram_caption: Watch "Spend the first twenty minutes on blocking only," and "Walk
+  the actor through three times without lines,"; judge whether the want can be said
   with one visible action.
 difficulty: beginner
 stage: field-note
@@ -40,7 +40,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="rehearsal-core">
   <img src="/images/diagrams/en/rehearsal.svg" alt="Structure diagram for Rehearsal: Block First, Lines Later.">
-  <figcaption>Watch “Spend the first twenty minutes on blocking only,” and “Walk the actor through three times without lines,”; judge whether the want can be said with one visible action.</figcaption>
+  <figcaption>Watch "Spend the first twenty minutes on blocking only," and "Walk the actor through three times without lines,"; judge whether the want can be said with one visible action.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -58,7 +58,7 @@ Conclusion:Block first, scripts in hand. Once the body is in the right place, th
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Core use | Summary and field note: Spend the first 20 minutes on blocking only: tape the door, the chair, and the camera | Rehearsal is not a take. Do not use it as footage; the actor knows it is a rehearsal, and attention changes |
-| Field conditions | Field practice: Spend the first twenty minutes on blocking only, taping door, chair, and camera | Do not shout “be natural” from behind the monitor; the actor cannot execute that |
+| Field conditions | Field practice: Spend the first twenty minutes on blocking only, taping door, chair, and camera | Do not shout "be natural" from behind the monitor; the actor cannot execute that |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Rehearsal is not a take. Do not use it as footage; the actor knows it is a rehearsal, and attention changes.</p>
@@ -84,14 +84,14 @@ Conditions: Block first
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Rehearsal is not a take. | Spend the first twenty minutes on blocking only, taping door, chair, and camera | Walk the actor through three times without lines, only action and pauses | The first two passes have no lines, only positions and actions |
-| Do not shout “be natural” from behind the monitor; the actor cannot execute that | Add lines on the third pass and confirm they land on established positions | Check 1 is only staged (“The first two passes have no lines, only positions and actions | On the third pass, pauses still land on actions. |
-| Block first | Walk camera and sound through too, checking positions, mic and light | Do not shout “be natural” from behind the monitor; the actor cannot execute that | The actor can state what they want throughout the scene. |
+| Do not shout "be natural" from behind the monitor; the actor cannot execute that | Add lines on the third pass and confirm they land on established positions | Check 1 is only staged ("The first two passes have no lines, only positions and actions | On the third pass, pauses still land on actions. |
+| Block first | Walk camera and sound through too, checking positions, mic and light | Do not shout "be natural" from behind the monitor; the actor cannot execute that | The actor can state what they want throughout the scene. |
 
 ## Failure and fix
 
-<p>Do not shout “be natural” from behind the monitor; the actor cannot execute that.</p>
+<p>Do not shout "be natural" from behind the monitor; the actor cannot execute that.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The first two passes have no lines, only positions and actions”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“On the third pass, pauses still land on actions”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not shout “be natural” from behind the monitor; the actor cannot execute that.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The first two passes have no lines, only positions and actions"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("On the third pass, pauses still land on actions"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not shout "be natural" from behind the monitor; the actor cannot execute that.</li></ul>
 
 ## Reusable output
 
@@ -107,7 +107,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Write one 30-second scene with only “Spend the first twenty minutes on blocking only,” and “Walk the actor through three times without lines,”. Cut every explanation and ask one person to retell what the character wants.</p>
+<p><strong>10-minute exercise:</strong> Write one 30-second scene with only "Spend the first twenty minutes on blocking only," and "Walk the actor through three times without lines,". Cut every explanation and ask one person to retell what the character wants.</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive
@@ -115,7 +115,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ### Block first, lines later
 <p>Walk the scene without lines and mark the start, turn, sit, and prop touch. When the body knows where it goes, the line has somewhere to land.</p><p>Do not film the first pass. Let the actor find the rhythm; a recording is reference, not performance.</p>
 ### Give verbs only
-<p>Do not say “be sadder.” Say “put the cup down and leave your hand on the table for two seconds.” An executable action gives the performance a base.</p><p>Change one action at a time. Change three and the actor will not know which one is right.</p>
+<p>Do not say "be sadder." Say "put the cup down and leave your hand on the table for two seconds." An executable action gives the performance a base.</p><p>Change one action at a time. Change three and the actor will not know which one is right.</p>
 ### Shoot a rehearsal wide
 <p>Shoot one wide and play it back to check blocking, exits, and repeated paths. The wide is not for the film; it is a checking tool.</p><p>Run the last pass from the final camera position without rolling. Let the actor see where the camera is, instead of discovering it on set.</p>
 ### Rehearsal is not a performance for the director
@@ -129,7 +129,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Rehearse blocking, not the whole performance” section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Rehearse blocking, not the whole performance" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

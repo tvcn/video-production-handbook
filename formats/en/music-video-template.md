@@ -15,8 +15,8 @@ canonical_path: /en/article/music-video-template/
 status: published
 diagram: /images/diagrams/en/music-video-template.svg
 diagram_alt: 'Structure diagram for Music Video Template: Verse, Chorus, Memory.'
-diagram_caption: Watch “Let the verse establish space and location.” and “Give the
-  chorus one repeatable memory action.”; judge whether the reason given in the first
+diagram_caption: Watch "Let the verse establish space and location." and "Give the
+  chorus one repeatable memory action."; judge whether the reason given in the first
   three seconds still holds at the end.
 difficulty: beginner
 stage: field-note
@@ -37,13 +37,13 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="music-video-template-core">
   <img src="/images/diagrams/en/music-video-template.svg" alt="Structure diagram for Music Video Template: Verse, Chorus, Memory.">
-  <figcaption>Watch “Let the verse establish space and location.” and “Give the chorus one repeatable memory action.”; judge whether the reason given in the first three seconds still holds at the end.</figcaption>
+  <figcaption>Watch "Let the verse establish space and location." and "Give the chorus one repeatable memory action."; judge whether the reason given in the first three seconds still holds at the end.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:This page only covers “Music Video Template: Verse, Chorus, Memory”; use the matching page when the problem belongs elsewhere
+Task:This page only covers "Music Video Template: Verse, Chorus, Memory"; use the matching page when the problem belongs elsewhere
 
 Conclusion:Verse, chorus, memory. The memory can be one action or one image.
 
@@ -54,13 +54,13 @@ Conclusion:Verse, chorus, memory. The memory can be one action or one image.
 <ul><li><strong>Motif:</strong> one action the audience can copy, appearing at least twice.</li><li><strong>Space:</strong> where do verse and chorus live, and why change?</li><li><strong>Turn:</strong> what relationship changes in the bridge, beyond volume?</li></ul>
 
 <p><strong>Boundary</strong></p>
-<p>This page only covers “Music Video Template: Verse, Chorus, Memory”; it does not replace News Breakdown: Keep the Unknown in Ninety Seconds, News Structure: Scene First, Verification Second, The One-Line Story: Who Wants What, and What Stands in the Way. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
+<p>This page only covers "Music Video Template: Verse, Chorus, Memory"; it does not replace News Breakdown: Keep the Unknown in Ninety Seconds, News Structure: Scene First, Verification Second, The One-Line Story: Who Wants What, and What Stands in the Way. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
 
 ## Conditions
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Verse gives space, chorus gives a remembered action, bridge gives a turn | This page only covers “Music Video Template: Verse, Chorus, Memory”; it does not replace News Breakdown: Keep the Unknown in Ninety Seconds, News Structure: Scene First, Verification Second, The One-Line Story: Who Wants What, and What Stands in the Way. When the problem belongs to one of those pages, use that page instead of adding more parameters here. |
+| Core use | Summary and field note: Verse gives space, chorus gives a remembered action, bridge gives a turn | This page only covers "Music Video Template: Verse, Chorus, Memory"; it does not replace News Breakdown: Keep the Unknown in Ninety Seconds, News Structure: Scene First, Verification Second, The One-Line Story: Who Wants What, and What Stands in the Way. When the problem belongs to one of those pages, use that page instead of adding more parameters here. |
 | Field conditions | Field practice: Motif: one action the audience can copy, appearing at least twice | Do not make the bridge just a volume drop; without a visual turn, it is forgotten |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
@@ -84,15 +84,15 @@ Conditions: Verse
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Music Video Template: Verse, Chorus, Memory”; use the matching page when the problem belongs elsewhere. | Let the verse establish space and location. | Give the chorus one repeatable memory action. | The verse establishes where the person is. |
-| Do not make the bridge just a volume drop; without a visual turn, it is forgotten | Let the bridge turn by changing space or relationship. | Check 1 is only staged (“The verse establishes where the person is”) | The chorus hook appears at least twice and is memorable. |
-| Verse | This page only covers “Music Video Template: Verse, Chorus, Memory”; use the matching page when the problem belongs elsewhere. | Do not make the bridge just a volume drop; without a visual turn, it is forgotten | The bridge changes space or relationship, not just volume. |
+| This page only covers "Music Video Template: Verse, Chorus, Memory"; use the matching page when the problem belongs elsewhere. | Let the verse establish space and location. | Give the chorus one repeatable memory action. | The verse establishes where the person is. |
+| Do not make the bridge just a volume drop; without a visual turn, it is forgotten | Let the bridge turn by changing space or relationship. | Check 1 is only staged ("The verse establishes where the person is") | The chorus hook appears at least twice and is memorable. |
+| Verse | This page only covers "Music Video Template: Verse, Chorus, Memory"; use the matching page when the problem belongs elsewhere. | Do not make the bridge just a volume drop; without a visual turn, it is forgotten | The bridge changes space or relationship, not just volume. |
 
 ## Failure and fix
 
 <p>Do not make the bridge just a volume drop; without a visual turn, it is forgotten.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The verse establishes where the person is”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The chorus hook appears at least twice and is memorable”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not make the bridge just a volume drop; without a visual turn, it is forgotten.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The verse establishes where the person is"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The chorus hook appears at least twice and is memorable"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not make the bridge just a volume drop; without a visual turn, it is forgotten.</li></ul>
 
 ## Check
 
@@ -102,7 +102,7 @@ Conditions: Verse
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Break down one 30-second reference, mark the timecodes for “Let the verse establish space and location.” and “Give the chorus one repeatable memory action.”, then answer: if one disappeared, would the film still hold?</p>
+<p><strong>10-minute exercise:</strong> Break down one 30-second reference, mark the timecodes for "Let the verse establish space and location." and "Give the chorus one repeatable memory action.", then answer: if one disappeared, would the film still hold?</p>
 
 ## Reusable output
 
@@ -113,7 +113,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “A usable 60-second segment table” section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Fill three lines before rolling” section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A usable 60-second segment table" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Fill three lines before rolling" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

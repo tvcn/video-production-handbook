@@ -51,7 +51,7 @@ Conclusion:A budget is not one total. Separate the quote, the reserve and the ch
 <p>A small team takes a three-minute brand film: four delivery versions, two shoot days, one actor and one location. The producer quotes a flat 80,000 and writes zero reserve. On day three the client adds a night scene; 12,000 comes out of post. The film ships, one grade is skipped, and everyone still says they did not lose money.</p>
 
 <p><strong>What to look for</strong></p>
-<ul><li><strong>Variables have no unit price:</strong> actor reschedule, extra location and extra versions have no number, so they become “we will figure it out later”.</li><li><strong>Reserve below 10%:</strong> the problem is not thin margin; there is no slot for change, so the first change eats post.</li><li><strong>Payment and delivery milestones do not match:</strong> if 70% is collected only after delivery, the team has no leverage by the third revision.</li></ul>
+<ul><li><strong>Variables have no unit price:</strong> actor reschedule, extra location and extra versions have no number, so they become "we will figure it out later".</li><li><strong>Reserve below 10%:</strong> the problem is not thin margin; there is no slot for change, so the first change eats post.</li><li><strong>Payment and delivery milestones do not match:</strong> if 70% is collected only after delivery, the team has no leverage by the third revision.</li></ul>
 
 <p><strong>What to do</strong></p>
 <ol><li>Split the budget into four blocks: controlled cost, variable unit prices, risk reserve and management fee. Keep them separate; do not merge them into one total.</li><li>Price every variable: extra location 8,000, extra version 2,000, actor reschedule 3,000. State what is included and excluded.</li><li>Set the reserve at 15% first, then work backwards to shoot days. The reserve is not profit; do not touch it before wrap.</li><li>Bill by milestone: 30% on signing, 30% on first call, 25% on rough cut, 15% on delivery. Tie each milestone to an inspectable deliverable.</li><li>Put every addition on a change order: what changes, what it costs, how many days it adds, who approves. Verbal approval does not count.</li></ol>
@@ -61,14 +61,14 @@ Conclusion:A budget is not one total. Separate the quote, the reserve and the ch
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Core use | Summary and field note: Confirm gear, scene and acceptance column | This works for custom projects with changes and multiple deliverables. It is not for fixed-price catalogue work, and it does not replace a contract, tax advice or insurance. If the client budget is fixed, cut scope before cutting the reserve; if scope cannot be cut, state in writing that changes are billed separately |
-| Field conditions | Field practice: Variables have no unit price: actor reschedule, extra location and extra versions have no number, so they become “we will figure it out later” | Conclusions may fail when conditions change |
+| Field conditions | Field practice: Variables have no unit price: actor reschedule, extra location and extra versions have no number, so they become "we will figure it out later" | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>This works for custom projects with changes and multiple deliverables. It is not for fixed-price catalogue work, and it does not replace a contract, tax advice or insurance. If the client budget is fixed, cut scope before cutting the reserve; if scope cannot be cut, state in writing that changes are billed separately.</p>
 
 ## Do this
 
-Variables have no unit price: actor reschedule, extra location and extra versions have no number, so they become “we will figure it out later”
+Variables have no unit price: actor reschedule, extra location and extra versions have no number, so they become "we will figure it out later"
 
 ## Worked example
 
@@ -76,7 +76,7 @@ Conditions: A budget is not one total.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Variables have no unit price: actor reschedule, extra location and extra versions have no number, so they become “we will figure it out later” | Every variable on the quote has a unit price and a clear included/excluded note |
+| 1 | Variables have no unit price: actor reschedule, extra location and extra versions have no number, so they become "we will figure it out later" | Every variable on the quote has a unit price and a clear included/excluded note |
 | 2 | Reserve below 10%: the problem is not thin margin; there is no slot for change, so the first change eats post | The risk reserve is at least 15% and has not been scheduled away |
 | 3 | Payment and delivery milestones do not match: if 70% is collected only after delivery, the team has no leverage by the third revision | There are at least three payment milestones, each tied to an inspectable deliverable |
 
@@ -84,7 +84,7 @@ Conditions: A budget is not one total.
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This works for custom projects with changes and multiple deliverables. It is not for fixed-price catalogue work, and it does not replace a contract, tax advice or insurance | Variables have no unit price: actor reschedule, extra location and extra versions have no number, so they become “we will figure it out later” | Reserve below 10%: the problem is not thin margin; there is no slot for change, so the first change eats post | Every variable on the quote has a unit price and a clear included/excluded note |
+| This works for custom projects with changes and multiple deliverables. It is not for fixed-price catalogue work, and it does not replace a contract, tax advice or insurance | Variables have no unit price: actor reschedule, extra location and extra versions have no number, so they become "we will figure it out later" | Reserve below 10%: the problem is not thin margin; there is no slot for change, so the first change eats post | Every variable on the quote has a unit price and a clear included/excluded note |
 | This works for custom projects with changes and multiple deliverables. It is not for fixed-price catalogue work, and it does not replace a contract, tax advice or insurance | Payment and delivery milestones do not match: if 70% is collected only after delivery, the team has no leverage by the third revision | Sealing everything into one total: it feels simple to the client and professional to the team | The risk reserve is at least 15% and has not been scheduled away |
 | A budget is not one total. | A small team takes a three-minute brand film: four delivery versions, two shoot days, one actor and one location | Shooting before the paper exists: once the scene is shot and the client says it was not included, the team has no evidence and concedes | There are at least three payment milestones, each tied to an inspectable deliverable |
 
@@ -108,7 +108,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ### Condition A: fixed client budget
 <p>When the budget is fixed, do not squeeze the reserve out of the same quote. Split scope into three layers: must shoot, can cut, can add. Lock cost on the must-shoot layer, write the cut layer as options, and price the add layer separately. Then a negotiation cuts options, not the reserve.</p><p>Schedule the same way: the must-shoot layer owns the core days, and options sit in a floating half-day. The floating half-day is not empty; it absorbs change. If no change arrives, shoot B-roll, but do not pre-fill it.</p>
 ### Condition B: open budget
-<p>When the budget is open, the risk is not lack of money but unlimited scope. Put a scope ceiling on the quote: number of scenes, versions and shoot days. Crossing the ceiling triggers a change order instead of another “make it better” pass. List the management fee separately so the client sees coordination as a cost.</p><p>Open budgets usually overrun in post because every department wants one more improvement. The producer needs a stop point: on rough-cut day, comments are limited to three kinds, missing information, structural error and technical fault. Taste notes go into the next budget.</p>
+<p>When the budget is open, the risk is not lack of money but unlimited scope. Put a scope ceiling on the quote: number of scenes, versions and shoot days. Crossing the ceiling triggers a change order instead of another "make it better" pass. List the management fee separately so the client sees coordination as a cost.</p><p>Open budgets usually overrun in post because every department wants one more improvement. The producer needs a stop point: on rough-cut day, comments are limited to three kinds, missing information, structural error and technical fault. Taste notes go into the next budget.</p>
 ### Counterexample: 15% reserve still overruns
 <p>One project held 15% and still overran by 20,000. The reserve was not too small; it was treated as spendable budget. The director added a shot for 8,000, the client added a version for 7,000, both came out of the reserve, and neither was logged. By the third change the reserve was empty.</p><p>The fix is not 25%. Put a gate on the reserve: every change paid from it must name the risk it was originally held for. If nobody can name it, the change is not approved. A reserve is insurance, not a pool; insurance does not pay out on request.</p>
 ### Reusable model
@@ -117,6 +117,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## Further reading
 
-- [S38] [State Taxation Administration: Official site](https://www.chinatax.gov.cn/) — accessed 2026-11-26. Used to check the terms, method or rule in the “What to look for” section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
-- [S41] [Writers Guild of America: WGA contract and credit resources](https://www.wga.org/) — accessed 2026-11-26. Used to check the terms, method or rule in the “Limits” section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
+- [S38] [State Taxation Administration: Official site](https://www.chinatax.gov.cn/) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
+- [S41] [Writers Guild of America: WGA contract and credit resources](https://www.wga.org/) — accessed 2026-11-26. Used to check the terms, method or rule in the "Limits" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
 <!-- SOURCES_END -->

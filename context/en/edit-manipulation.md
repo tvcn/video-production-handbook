@@ -67,7 +67,7 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Old problem and current use | Use it today: Find one contemporary work and mark one old limit it inherited | A cut is not automatically deception. Normal editing removes time; the test is whether the removal changes meaning, not whether it was cut |
-| Field conditions | Find the missing premise: watch ten seconds before and after the same interview and ask which cut changes the conclusion | Do not just say “it was edited”; name what was removed and how the meaning changed |
+| Field conditions | Find the missing premise: watch ten seconds before and after the same interview and ask which cut changes the conclusion | Do not just say "it was edited"; name what was removed and how the meaning changed |
 | Source boundary | Source block and original links | A secondary account is a lead, not evidence |
 
 <p>A cut is not automatically deception. Normal editing removes time; the test is whether the removal changes meaning, not whether it was cut.</p>
@@ -93,12 +93,12 @@ Conditions: Editing manipulation often removes one sentence;
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | A cut is not automatically deception. | Find the unedited footage or full interview and watch ten seconds on each side | Mark the removed premise, the opposing view, and the time gap | [ ] The unedited footage or full interview was found and ten seconds on each side watched |
-| Do not just say “it was edited”; name what was removed and how the meaning changed | Ask whether the conclusion changes without that line; if it does, it is manipulation | Do not just say “it was edited”; name what was removed and how the meaning changed | [ ] The removed premise, opposing view, and time gap are marked |
-| Editing manipulation often removes one sentence; | Find the raw cut, tag dropped premises and objections, then say if the conclusion changed | Do not just say “it was edited”; name what was removed and how the meaning changed | [ ] You can say whether the conclusion changes without that line |
+| Do not just say "it was edited"; name what was removed and how the meaning changed | Ask whether the conclusion changes without that line; if it does, it is manipulation | Do not just say "it was edited"; name what was removed and how the meaning changed | [ ] The removed premise, opposing view, and time gap are marked |
+| Editing manipulation often removes one sentence; | Find the raw cut, tag dropped premises and objections, then say if the conclusion changed | Do not just say "it was edited"; name what was removed and how the meaning changed | [ ] You can say whether the conclusion changes without that line |
 
 ## Failure and fix
 
-<p>Do not just say “it was edited”; name what was removed and how the meaning changed.</p>
+<p>Do not just say "it was edited"; name what was removed and how the meaning changed.</p>
 
 | Symptom | Real cause | Fix |
 |---|---|---|
@@ -124,8 +124,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S01] [UNESCO: Media and Information Literacy](https://www.unesco.org/mil4teachers/en/module1) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Find the cuts, then ask what was removed” section against media and information literacy framework, not platform-specific rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S17] [Reuters: Trust Principles](https://reutersagency.com/about/our-trust-principles/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Source boundary” section against Reuters trust principles, not general creative advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S01] [UNESCO: Media and Information Literacy](https://www.unesco.org/mil4teachers/en/module1) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Find the cuts, then ask what was removed" section against media and information literacy framework, not platform-specific rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S17] [Reuters: Trust Principles](https://reutersagency.com/about/our-trust-principles/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Source boundary" section against Reuters trust principles, not general creative advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

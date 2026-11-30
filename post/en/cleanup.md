@@ -15,8 +15,8 @@ canonical_path: /en/article/cleanup/
 status: published
 diagram: /images/diagrams/en/cleanup.svg
 diagram_alt: 'Structure diagram for Cleanup: Remove the Mistake, Keep the Information.'
-diagram_caption: 'Watch “List what must stay: faces, text, action.” and “Erase only
-  the error object, not the background”; judge whether removing one shot makes the
+diagram_caption: 'Watch "List what must stay: faces, text, action." and "Erase only
+  the error object, not the background"; judge whether removing one shot makes the
   scene faster rather than muddier.'
 difficulty: beginner
 stage: field-note
@@ -37,7 +37,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="cleanup-core">
   <img src="/images/diagrams/en/cleanup.svg" alt="Structure diagram for Cleanup: Remove the Mistake, Keep the Information.">
-  <figcaption>Watch “List what must stay: faces, text, action.” and “Erase only the error object, not the background”; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
+  <figcaption>Watch "List what must stay: faces, text, action." and "Erase only the error object, not the background"; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -81,14 +81,14 @@ Conditions: Cleanup removes the mistake
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Do not erase story information. | List what must stay: faces, text, action. | Erase only the error object, not the background texture. | Faces, text, and action remain; only the error object is gone |
-| Do not erase information for cleanliness; lose a face or text and the shot is useless | Review at 100 and 50 percent to confirm the patch disappears | Check 1 is only staged (“Faces, text, and action remain; only the error object is gone”); another camera position or location exposes it. | The patch disappears at 100 and 50 percent and texture connects |
+| Do not erase information for cleanliness; lose a face or text and the shot is useless | Review at 100 and 50 percent to confirm the patch disappears | Check 1 is only staged ("Faces, text, and action remain; only the error object is gone"); another camera position or location exposes it. | The patch disappears at 100 and 50 percent and texture connects |
 | Cleanup removes the mistake | Match grain, noise and motion blur. | Do not erase information for cleanliness; lose a face or text and the shot is useless | A before-and-after shows what was removed rather than a full repaint |
 
 ## Failure and fix
 
 <p>Do not erase information for cleanliness; lose a face or text and the shot is useless.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Faces, text, and action remain; only the error object is gone”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The patch disappears at 100 and 50 percent and texture connects”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not erase information for cleanliness; lose a face or text and the shot is useless.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Faces, text, and action remain; only the error object is gone"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The patch disappears at 100 and 50 percent and texture connects"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not erase information for cleanliness; lose a face or text and the shot is useless.</li></ul>
 
 ## Reusable output
 
@@ -104,12 +104,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only “List what must stay: faces, text, action.”. Note one timecode and one difference before keeping it.</p>
+<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "List what must stay: faces, text, action.". Note one timecode and one difference before keeping it.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S30] [DaVinci Resolve: Official Documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Ask what the background contains before erasing” section against official Resolve product/documentation entry, not a third-party tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S30] [DaVinci Resolve: Official Documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Ask what the background contains before erasing" section against official Resolve product/documentation entry, not a third-party tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

@@ -16,8 +16,8 @@ canonical_path: /en/article/2d-camera/
 status: published
 diagram: /images/diagrams/en/2d-camera.svg
 diagram_alt: 'Structure diagram for 2D Camera: Pan and Multiplane.'
-diagram_caption: Watch “Split the background into far mountain, midground, near” and
-  “Pan at speeds of 1:2:4.”; judge whether the speed split between foreground, midground
+diagram_caption: Watch "Split the background into far mountain, midground, near" and
+  "Pan at speeds of 1:2:4."; judge whether the speed split between foreground, midground
   and background reads in one move.
 difficulty: beginner
 stage: field-note
@@ -38,7 +38,7 @@ source_kind: sourced
 <h2>Diagram</h2>
 <figure data-media-id="2d-camera-core">
   <img src="/images/diagrams/en/2d-camera.svg" alt="Structure diagram for 2D Camera: Pan and Multiplane.">
-  <figcaption>Watch “Split the background into far mountain, midground, near” and “Pan at speeds of 1:2:4.”; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
+  <figcaption>Watch "Split the background into far mountain, midground, near" and "Pan at speeds of 1:2:4."; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -60,7 +60,7 @@ Conclusion:A 2D camera is not one big pan; multiple layers at different speeds c
 </tbody></table></div>
 <h3>Project-level checks</h3>
 <ol><li>Build the background at twice final size to give the camera room. Do not push a final-size plate.</li><li>Use two or three camera keyframes with ease in/out. Linear keys feel like a conveyor belt.</li><li>Tune motion blur per layer and speed; foreground and background should not share one setting.</li><li>Toggle each layer before output; check blank edges, seams and repeated texture.</li></ol>
-<p>For acceptance, watch the film at 50%. If space remains, the layers work. If it only “gets bigger,” return to layer speed.</p>
+<p>For acceptance, watch the film at 50%. If space remains, the layers work. If it only "gets bigger," return to layer speed.</p>
 
 ## Conditions
 
@@ -94,14 +94,14 @@ Conditions: A 2D camera is not one big pan;
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | A 2D camera cannot replace perspective. | Split the background into far mountain, midground, near trees. | Pan at speeds of 1:2:4. | Far, mid, and near layers move at different speeds near 1:2:4 |
-| Do not pan the whole image at one speed; equal layers flatten the space | Keep the character on a separate layer, still or with a small follow | Check 1 is only staged (“Far, mid, and near layers move at different speeds near 1:2:4 | The character layer is separate and does not slide with the background |
+| Do not pan the whole image at one speed; equal layers flatten the space | Keep the character on a separate layer, still or with a small follow | Check 1 is only staged ("Far, mid, and near layers move at different speeds near 1:2:4 | The character layer is separate and does not slide with the background |
 | A 2D camera is not one big pan; | For a push-in, decide whether to move the camera or scale the layer | Do not pan the whole image at one speed; equal layers flatten the space | One pan shows near-fast, far-slow parallax. |
 
 ## Failure and fix
 
 <p>Do not pan the whole image at one speed; equal layers flatten the space.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Far, mid, and near layers move at different speeds near 1:2:4”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The character layer is separate and does not slide with the background”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not pan the whole image at one speed; equal layers flatten the space.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Far, mid, and near layers move at different speeds near 1:2:4"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The character layer is separate and does not slide with the background"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not pan the whole image at one speed; equal layers flatten the space.</li></ul>
 
 ## Reusable output
 
@@ -117,13 +117,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “Pan at speeds of 1:2:4.”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
+<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only "Pan at speeds of 1:2:4.", and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S63] [Toon Boom: Documentation](https://docs.toonboom.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “A 2D camera is a stage, not a 3D scene” section against Toon Boom documentation, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “A 2D camera is not a zoom; it is layered parallax” section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S63] [Toon Boom: Documentation](https://docs.toonboom.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A 2D camera is a stage, not a 3D scene" section against Toon Boom documentation, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A 2D camera is not a zoom; it is layered parallax" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

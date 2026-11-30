@@ -43,7 +43,7 @@ source_kind: experience
 
 Task: with one maximum-bitrate recording and one sustained-write copy to an SSD, check separately whether the card drops mid-take and whether the camera can use its speed, then decide if a faster spec is worth paying for.
 
-Conclusion: match the camera's write ceiling first, then test sustained write and heat, then size for dual-card backup. The advertised peak holds for seconds; a long take runs on sustained write. When the card is faster than the camera's write ceiling, the extra money does not become image quality. If any of the three fails, change the card or lower the bitrate — do not let “the box says it records for hours” override the test.
+Conclusion: match the camera's write ceiling first, then test sustained write and heat, then size for dual-card backup. The advertised peak holds for seconds; a long take runs on sustained write. When the card is faster than the camera's write ceiling, the extra money does not become image quality. If any of the three fails, change the card or lower the bitrate — do not let "the box says it records for hours" override the test.
 
 ## Conditions
 
@@ -71,7 +71,7 @@ Three separate tests, each with a record. Do not change the card and the bitrate
 
 **Step three: size for dual-card backup**
 
-6. Size the card count from a real day's footage plus dual-card backup, not the advertised “record time.”
+6. Size the card count from a real day's footage plus dual-card backup, not the advertised "record time."
 7. Record this card's usable boundary on this camera (highest bitrate × take length that holds) as the basis for the next shoot.
 
 ## Worked example
@@ -86,7 +86,7 @@ Conditions: a TVCN composite exercise, not a client case or a lab test; one CFex
 | 4 | Repeat at the same bitrate with the other card | Whether the stop/drop follows the card or the camera |
 | 5 | Size cards from a day's footage plus dual backup | The number of cards needed, not the advertised record time |
 
-Final decision: keep the cheapest card that “records ten minutes without stopping + copies without dropping + covers dual backup.” Pay for a higher spec only if it actually records longer or copies faster.
+Final decision: keep the cheapest card that "records ten minutes without stopping + copies without dropping + covers dual backup." Pay for a higher spec only if it actually records longer or copies faster.
 
 ## Decision table
 
@@ -138,5 +138,5 @@ The template carries a condition sheet, logs for the three tests, failure attrib
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed camera/bitrate once indoors and once outdoors; it covers the selection and use limits of “CFexpress: Speed and Heat”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Bitrates, durations and card temperatures in the text are judgement examples, not measurements.
+Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed camera/bitrate once indoors and once outdoors; it covers the selection and use limits of "CFexpress: Speed and Heat", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Bitrates, durations and card temperatures in the text are judgement examples, not measurements.
 <!-- SOURCES_END -->

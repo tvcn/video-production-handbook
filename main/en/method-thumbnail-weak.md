@@ -59,10 +59,10 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 <p>A thumbnail can be specific, but must not promise what the video lacks. One bait click buys long-term distrust, and platforms punish it through retention and negative feedback.</p>
 
 <p><strong>Boundary</strong></p>
-<p>This page only covers “The Thumbnail Gets No Clicks”; it does not replace The Title Says Nothing, The Film Is Too Long, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
+<p>This page only covers "The Thumbnail Gets No Clicks"; it does not replace The Title Says Nothing, The Film Is Too Long, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
 
 <p><strong>Alternative</strong></p>
-<p>If “Choose a frame with a person, an action, and contrast; no empty scenery” is not the main problem, start with “Scale the subject to at least a third of the frame and darken the background”; only upgrade after both hold.</p>
+<p>If "Choose a frame with a person, an action, and contrast; no empty scenery" is not the main problem, start with "Scale the subject to at least a third of the frame and darken the background"; only upgrade after both hold.</p>
 
 <p><strong>60-second test</strong></p>
 <p>Run one 60-second test against check 1: The thumbnail has a person, an action, and contrast; it is not empty scenery. If check 2 (The subject fills at least a third and the background is darker) does not change, do not add gear or budget.</p>
@@ -71,7 +71,7 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Show a face in action: who is doing what, with what result. It must read at 200 pixels | This page only covers “The Thumbnail Gets No Clicks”; it does not replace The Title Says Nothing, The Film Is Too Long, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
+| Core use | Summary and field note: Show a face in action: who is doing what, with what result. It must read at 200 pixels | This page only covers "The Thumbnail Gets No Clicks"; it does not replace The Title Says Nothing, The Film Is Too Long, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
 | Field conditions | Field practice: Distribution: the platform did not show it to the right audience. Check publish time, title terms and first frame before redesigning the image | Do not pile on giant text and arrows; the thumbnail tells a story before it shows style |
 | Source boundary | Source block and original links | The experience note covers listed conditions only, not a lab test |
 
@@ -96,7 +96,7 @@ Conditions: Weak thumbnails usually lack an action;
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| The thumbnail is empty scenery plus big text and yields nothing at phone size | Choose a frame with a person, an action, and contrast; scale the subject to at least a third of the frame and darken the background. | Scale the subject to at least a third of the frame and darken the background” | [ ] The thumbnail has a person, an action, and contrast |
+| The thumbnail is empty scenery plus big text and yields nothing at phone size | Choose a frame with a person, an action, and contrast; scale the subject to at least a third of the frame and darken the background. | Scale the subject to at least a third of the frame and darken the background" | [ ] The thumbnail has a person, an action, and contrast |
 | Do not pile on giant text and arrows; the thumbnail tells a story before it shows style | Shrink it to phone size and check in three seconds: can you say who is doing what | Do not pile on giant text and arrows; the thumbnail tells a story before it shows style | [ ] The subject fills at least a third and the background is darker |
 | Weak thumbnails usually lack an action; | Shrink to phone size for three seconds and check who is doing what | Do not pile on giant text and arrows; the thumbnail tells a story before it shows style | [ ] At phone size, three seconds is enough to say who is doing what |
 
@@ -107,7 +107,7 @@ Conditions: Weak thumbnails usually lack an action;
 | Symptom | Real cause | Fix |
 |---|---|---|
 | Do not pile on giant text and arrows; the thumbnail tells a story before it shows style | Big text and arrows were piled on; the frame sells style before story | Pick a frame with a person, an action and contrast, subject over a third of frame |
-| This page only covers “The Thumbnail Gets No Clicks”; it does not replace The Title Says Nothing, The Film Is Too Long, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here | No clicks were blamed on the platform | Check post time, title keywords and first frame before changing only the image |
+| This page only covers "The Thumbnail Gets No Clicks"; it does not replace The Title Says Nothing, The Film Is Too Long, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here | No clicks were blamed on the platform | Check post time, title keywords and first frame before changing only the image |
 | Piling big text and arrows on a frame that shows nothing at phone size | Saying "the thumbnail looks bad" with no three-second test | Shrink to phone size for three seconds; it must say who is doing what |
 
 ## Reusable output
@@ -128,6 +128,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 6 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for “The Thumbnail Gets No Clicks”, not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+Experience note:This page draws on 6 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "The Thumbnail Gets No Clicks", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
 <!-- SOURCES_END -->
 

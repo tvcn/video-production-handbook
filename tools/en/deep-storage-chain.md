@@ -92,7 +92,7 @@ Failure contrast: if the working array copy is short of N at step 2, return to 3
 |---|---|---|---|
 | RAID 0 is the only storage and one drive failure takes everything | Use RAID as a working disk and keep separate independent backups | Return to the storage page | Three copies complete the same day with matching file counts |
 | You plan to back up tomorrow but the card could be lost first | Make three copies before wrap and format the card only after confirming | Isolate backup alone in a 10-minute test | Three copies have matching counts and the card is not formatted first |
-| Only “storage is enough” is recorded, not capacity and media | Log capacity, media, speed and location | Check one actual file as a closer observation point | The next person can find and read the media from the record |
+| Only "storage is enough" is recorded, not capacity and media | Log capacity, media, speed and location | Check one actual file as a closer observation point | The next person can find and read the media from the record |
 | The next person cannot find the media | Complete the three locations, media and log | Agree a same-condition check and walk through it | They independently find all three copies from the record |
 
 ## Failure and fix
@@ -100,8 +100,8 @@ Failure contrast: if the working array copy is short of N at step 2, return to 3
 | Symptom | Real cause | Fix |
 |---|---|---|
 | One drive failed and all media on RAID 0 was lost | Redundancy-free RAID 0 was treated as the only storage | Use RAID as a working disk and keep three independent backups |
-| The card was lost and not one of the three copies existed | Backup was pushed to “tomorrow” instead of done the same day | Make three copies before wrap and format the card only after confirming |
-| Only “enough” was recorded and the next person cannot find the media | Capacity, media and location were not logged | Add a capacity/media/location log and verify by reading one actual file |
+| The card was lost and not one of the three copies existed | Backup was pushed to "tomorrow" instead of done the same day | Make three copies before wrap and format the card only after confirming |
+| Only "enough" was recorded and the next person cannot find the media | Capacity, media and location were not logged | Add a capacity/media/location log and verify by reading one actual file |
 | The next person cannot find the media from the record | Failed versions and location logs were not kept | Archive the failed record and add a location log so they can check independently |
 
 ## Acceptance checklist
@@ -128,7 +128,7 @@ Failure contrast: if the working array copy is short of N at step 2, return to 3
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S70] [FFmpeg: Documentation](https://ffmpeg.org/documentation.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Problem” section against FFmpeg codec/muxing documentation, not a delivery spec; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Judgement” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S57] [Blackmagic: URSA Mini Pro 12K Specs](https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Method” section against URSA Mini Pro 12K specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S70] [FFmpeg: Documentation](https://ffmpeg.org/documentation.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against FFmpeg codec/muxing documentation, not a delivery spec; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Judgement" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S57] [Blackmagic: URSA Mini Pro 12K Specs](https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Method" section against URSA Mini Pro 12K specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->

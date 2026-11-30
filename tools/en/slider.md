@@ -16,8 +16,8 @@ canonical_path: /en/article/slider/
 status: published
 diagram: /images/diagrams/en/slider.svg
 diagram_alt: 'Structure diagram for Slider: Start and Stop Quietly.'
-diagram_caption: Watch “Put a cup of water on the slider” and “Play back for wheel
-  noise.”; judge whether the spec maps to one concrete shooting problem.
+diagram_caption: Watch "Put a cup of water on the slider" and "Play back for wheel
+  noise."; judge whether the spec maps to one concrete shooting problem.
 difficulty: beginner
 stage: deep-guide
 depth: deep
@@ -30,12 +30,12 @@ review_due: '2027-05-29'
 related: [tools.tutorial.slider-shot, tools.capability.softbox, shoot.camera.composition]
 source_kind: experience
 ---
-<p>A slider exposes its start and stop; ease in, move evenly, ease out, and keep wheel noise off dialogue. Whether a move looks good comes down to its two ends — anyone can push the middle at a steady speed, but a sharp start tips both the frame and the cup. This page uses one cup of water and one playback to check “steady image” and “clean sound” separately.</p>
+<p>A slider exposes its start and stop; ease in, move evenly, ease out, and keep wheel noise off dialogue. Whether a move looks good comes down to its two ends — anyone can push the middle at a steady speed, but a sharp start tips both the frame and the cup. This page uses one cup of water and one playback to check "steady image" and "clean sound" separately.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="slider-core">
   <img src="/images/diagrams/en/slider.svg" alt="Structure diagram for Slider: Start and Stop Quietly.">
-  <figcaption>Watch “Put a cup of water on the slider” and “Play back for wheel noise.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+  <figcaption>Watch "Put a cup of water on the slider" and "Play back for wheel noise."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
@@ -44,7 +44,7 @@ source_kind: experience
 
 Task: use a cup of water to test the start and stop, and one playback to test the sound, then judge whether this slider works for the scene you are about to shoot.
 
-Conclusion: ease in, move evenly, ease out — the hardest part, the start and stop, is checked with a cup of water: no spill, no shake, then it passes. Sound is a separate matter: if wheel noise gets into dialogue, a steady image does not make the take usable. Judge the two on their own; do not let “the image looks fine” cover “there is noise in the sound”.
+Conclusion: ease in, move evenly, ease out — the hardest part, the start and stop, is checked with a cup of water: no spill, no shake, then it passes. Sound is a separate matter: if wheel noise gets into dialogue, a steady image does not make the take usable. Judge the two on their own; do not let "the image looks fine" cover "there is noise in the sound".
 
 ## Conditions
 
@@ -109,7 +109,7 @@ A slider is good at controlled, short, steady lateral moves; it is poor at long 
 
 <a href="../../assets/templates/slider-record.en.md" download>Download the Slider: Start and Stop Quietly work record (Markdown)</a>
 
-The template carries distance and payload notes, a cup test, a headphone-listening column and pushing-technique notes. Record only observable facts; do not use verdicts like “smooth” or “steady” that no one can check.
+The template carries distance and payload notes, a cup test, a headphone-listening column and pushing-technique notes. Record only observable facts; do not use verdicts like "smooth" or "steady" that no one can check.
 
 ## Limits
 
@@ -118,7 +118,7 @@ The template carries distance and payload notes, a cup test, a headphone-listeni
 - The cup test and headphone playback are judgement examples, not universal standards; use the target scene's ground and sound environment.
 - Rail length, ground and shot duration change the choice; accept against playback and delivery standards on set.
 
-> Intent split: this page covers the practical details of “Slider: Start and Stop Quietly”; start with <a href="https://tools.tvcn.org/article/gimbal-balance/">Gimbal Balance: Five Minutes Before Power</a> for the cluster-level judgement, then return here.
+> Intent split: this page covers the practical details of "Slider: Start and Stop Quietly"; start with <a href="https://tools.tvcn.org/article/gimbal-balance/">Gimbal Balance: Five Minutes Before Power</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
 
@@ -127,5 +127,5 @@ The template carries distance and payload notes, a cup test, a headphone-listeni
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed rail and carriage once indoors and once outdoors; it covers the selection and use limits of “Slider: Start and Stop Quietly”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The cup test and headphone playback in the text are judgement examples, not measurements.
+Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed rail and carriage once indoors and once outdoors; it covers the selection and use limits of "Slider: Start and Stop Quietly", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The cup test and headphone playback in the text are judgement examples, not measurements.
 <!-- SOURCES_END -->

@@ -16,8 +16,8 @@ canonical_path: /en/article/render/
 status: published
 diagram: /images/diagrams/en/render.svg
 diagram_alt: 'Structure diagram for Render: Samples and Noise.'
-diagram_caption: Watch “Render at 50 percent resolution and low samples” and “Adjust
-  light samples and material samples separately.”; judge whether the speed split between
+diagram_caption: Watch "Render at 50 percent resolution and low samples" and "Adjust
+  light samples and material samples separately."; judge whether the speed split between
   foreground, midground and background reads in one move.
 difficulty: beginner
 stage: field-note
@@ -38,7 +38,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="render-core">
   <img src="/images/diagrams/en/render.svg" alt="Structure diagram for Render: Samples and Noise.">
-  <figcaption>Watch “Render at 50 percent resolution and low samples” and “Adjust light samples and material samples separately.”; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
+  <figcaption>Watch "Render at 50 percent resolution and low samples" and "Adjust light samples and material samples separately."; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -52,7 +52,7 @@ Conclusion:Samples and noise come before resolution; unresolved noise at 4K is j
 <p>Play three points after render: opening, mid action, end credits. Check black frames, freezes, audio dropouts and caption overflow. Verify size and duration.</p>
 
 <p><strong>Rendering: lock samples before denoising</strong></p>
-<p>Render noise is not something denoise “wipes away.” With too few samples, denoise flattens detail. With enough samples, denoise is the last 10%. Stabilize samples and light bounces first, then denoise.</p>
+<p>Render noise is not something denoise "wipes away." With too few samples, denoise flattens detail. With enough samples, denoise is the last 10%. Stabilize samples and light bounces first, then denoise.</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th>Setting</th><th>Tune first</th><th>Symptom</th></tr></thead><tbody>
 <tr><td>Samples</td><td>Start at 64, double up</td><td>Shadow noise, edge flicker</td></tr>
 <tr><td>Bounces</td><td>3–4, by scene complexity</td><td>Crushed or washed shadows</td></tr>
@@ -95,14 +95,14 @@ Conditions: Samples and noise come before resolution;
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Rendering is not delivery. | Render at 50 percent resolution and low samples to see noise distribution | Adjust light samples and material samples separately. | A 50 percent low-sample pass shows whether noise comes from light or material |
-| Do not brute-force noise with total samples; without the source, render time burns | Do not only raise total samples; find which source causes the noise | Check 1 is only staged (“A 50 percent low-sample pass shows whether noise comes from light or material | Light and material samples were adjusted separately. |
+| Do not brute-force noise with total samples; without the source, render time burns | Do not only raise total samples; find which source causes the noise | Check 1 is only staged ("A 50 percent low-sample pass shows whether noise comes from light or material | Light and material samples were adjusted separately. |
 | Samples and noise come before resolution; | Play three points after render: opening, mid action, end credits. Check black frames, freezes, audio dropouts and caption overflow | Do not brute-force noise with total samples; without the source, render time burns | Final noise is traced to a specific source, not brute-forced. |
 
 ## Failure and fix
 
 <p>Do not brute-force noise with total samples; without the source, render time burns.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“A 50 percent low-sample pass shows whether noise comes from light or material”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Light and material samples were adjusted separately”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not brute-force noise with total samples; without the source, render time burns.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("A 50 percent low-sample pass shows whether noise comes from light or material"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Light and material samples were adjusted separately"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not brute-force noise with total samples; without the source, render time burns.</li></ul>
 
 ## Reusable output
 
@@ -118,12 +118,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “Adjust light samples and material samples separately.”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
+<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only "Adjust light samples and material samples separately.", and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Rendering: lock samples before denoising” section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Lock the timeline, then the settings” section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Rendering: lock samples before denoising" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Lock the timeline, then the settings" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

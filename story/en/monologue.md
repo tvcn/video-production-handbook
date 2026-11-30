@@ -16,8 +16,8 @@ canonical_path: /en/article/monologue/
 status: published
 diagram: /images/diagrams/en/monologue.svg
 diagram_alt: 'Structure diagram for Monologue: Give It a Listener and a Block.'
-diagram_caption: 'Watch “Place a listener: someone packing, a child with” and “Give
-  the speaker an action that interrupts the”; judge whether the want can be said with
+diagram_caption: 'Watch "Place a listener: someone packing, a child with" and "Give
+  the speaker an action that interrupts the"; judge whether the want can be said with
   one visible action.'
 difficulty: beginner
 stage: field-note
@@ -34,7 +34,7 @@ source_kind: experience
 <h2>Diagram</h2>
 <figure data-media-id="monologue-core">
   <img src="/images/diagrams/en/monologue.svg" alt="Structure diagram for Monologue: Give It a Listener and a Block.">
-  <figcaption>Watch “Place a listener: someone packing, a child with” and “Give the speaker an action that interrupts the”; judge whether the want can be said with one visible action.</figcaption>
+  <figcaption>Watch "Place a listener: someone packing, a child with" and "Give the speaker an action that interrupts the"; judge whether the want can be said with one visible action.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -51,11 +51,11 @@ Conclusion:A monologue needs a listener who cannot easily leave and does not qui
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Before the monologue, place a listener: someone packing, a child facing away | A monologue is not a plot explanation. Cut every “because” and “so”; let pauses and actions carry cause |
+| Core use | Summary and field note: Before the monologue, place a listener: someone packing, a child facing away | A monologue is not a plot explanation. Cut every "because" and "so"; let pauses and actions carry cause |
 | Field conditions | Field practice: Place a listener: someone packing, a child with their back turned | Do not play the monologue to a mirror or empty air; without a listener it feels false |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
-<p>A monologue is not a plot explanation. Cut every “because” and “so”; let pauses and actions carry cause.</p>
+<p>A monologue is not a plot explanation. Cut every "because" and "so"; let pauses and actions carry cause.</p>
 
 ## Do this
 
@@ -78,14 +78,14 @@ Conditions: A monologue needs a listener who cannot easily leave and does not qu
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | A monologue is not a plot explanation. | Place a listener: someone packing, a child with their back turned | Give the speaker an action that interrupts the speech. | A listener is trapped in frame and their reaction is visible |
-| Do not play the monologue to a mirror or empty air | Keep the listener's reaction in frame; they are not background. | Check 1 is only staged (“A listener is trapped in frame and their reaction is visible | The speaker does an action that interrupts the speech. |
+| Do not play the monologue to a mirror or empty air | Keep the listener's reaction in frame; they are not background. | Check 1 is only staged ("A listener is trapped in frame and their reaction is visible | The speaker does an action that interrupts the speech. |
 | A monologue needs a listener who cannot easily leave and does not quite want to hear it | Save the most important line for after an action. | Do not play the monologue to a mirror or empty air | Remove the listener and the monologue weakens, proving the relationship matters |
 
 ## Failure and fix
 
 <p>Do not play the monologue to a mirror or empty air; without a listener it feels false.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“A listener is trapped in frame and their reaction is visible”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The speaker does an action that interrupts the speech”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not play the monologue to a mirror or empty air; without a listener it feels false.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("A listener is trapped in frame and their reaction is visible"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The speaker does an action that interrupts the speech"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not play the monologue to a mirror or empty air; without a listener it feels false.</li></ul>
 
 ## Reusable output
 
@@ -100,19 +100,19 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>A listener is trapped in frame and their reaction is visible.</li><li>The speaker does an action that interrupts the speech.</li><li>Remove the listener and the monologue weakens, proving the relationship matters.</li></ul>
 
 
-> Intent split: this page covers the practical details of “Monologue: Give It a Listener and a Block”; start with <a href="https://story.tvcn.org/article/want-stakes/">Want and Stakes: What Does Losing Cost?</a> for the cluster-level judgement, then return here.
+> Intent split: this page covers the practical details of "Monologue: Give It a Listener and a Block"; start with <a href="https://story.tvcn.org/article/want-stakes/">Want and Stakes: What Does Losing Cost?</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Write one 30-second scene with only “Place a listener: someone packing, a child with” and “Give the speaker an action that interrupts the”. Cut every explanation and ask one person to retell what the character wants.</p>
+<p><strong>10-minute exercise:</strong> Write one 30-second scene with only "Place a listener: someone packing, a child with" and "Give the speaker an action that interrupts the". Cut every explanation and ask one person to retell what the character wants.</p>
 
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 6 table reads, rehearsals or on-set reviews with one lead and a two-to-three-person crew; it covers the decisions and actions for “Monologue: Give It a Listener and a Block”, not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+Experience note:This page draws on 6 table reads, rehearsals or on-set reviews with one lead and a two-to-three-person crew; it covers the decisions and actions for "Monologue: Give It a Listener and a Block", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
 <!-- SOURCES_END -->
 

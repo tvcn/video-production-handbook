@@ -15,8 +15,8 @@ canonical_path: /en/article/scopes/
 status: published
 diagram: /images/diagrams/en/scopes.svg
 diagram_alt: 'Structure diagram for Scopes: Black, White, Skin.'
-diagram_caption: Watch “Keep black at or above 0 and white” and “Put the skin line
-  inside the vector scope's”; judge whether removing one shot makes the scene faster
+diagram_caption: Watch "Keep black at or above 0 and white" and "Put the skin line
+  inside the vector scope's"; judge whether removing one shot makes the scene faster
   rather than muddier.
 difficulty: beginner
 stage: field-note
@@ -33,12 +33,12 @@ sources:
 - S30
 - S24
 ---
-<p>Waveform shows overall brightness and clipped highlights; vector shows saturation and hue; RGB parade shows channel alignment. Use all three to separate “bright” from “cast.”</p>
+<p>Waveform shows overall brightness and clipped highlights; vector shows saturation and hue; RGB parade shows channel alignment. Use all three to separate "bright" from "cast."</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="scopes-core">
   <img src="/images/diagrams/en/scopes.svg" alt="Structure diagram for Scopes: Black, White, Skin.">
-  <figcaption>Watch “Keep black at or above 0 and white” and “Put the skin line inside the vector scope&#x27;s”; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
+  <figcaption>Watch "Keep black at or above 0 and white" and "Put the skin line inside the vector scope&#x27;s"; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -55,11 +55,11 @@ Conclusion:Scopes answer three things: dead blacks, clipped whites, and skin lin
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Keep black above 0 and white below 100 | Scopes are not creative judges. Stylized low contrast, night and backlight can look “wrong”; set intention before reading them |
+| Core use | Summary and field note: Keep black above 0 and white below 100 | Scopes are not creative judges. Stylized low contrast, night and backlight can look "wrong"; set intention before reading them |
 | Field conditions | Field practice: Keep black at or above 0 and white at or below 100 | Do not replace scopes with your eyes; an uncalibrated monitor lies too |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
-<p>Scopes are not creative judges. Stylized low contrast, night and backlight can look “wrong”; set intention before reading them.</p>
+<p>Scopes are not creative judges. Stylized low contrast, night and backlight can look "wrong"; set intention before reading them.</p>
 
 ## Do this
 
@@ -82,14 +82,14 @@ Conditions: Scopes answer three things: dead blacks
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Scopes are not creative judges. | Keep black at or above 0 and white at or below 100 | Put the skin line inside the vector scope's skin zone. | Black does not go below 0 and white does not exceed 100 |
-| Do not replace scopes with your eyes; an uncalibrated monitor lies too | If it skews red, lower saturation or adjust white balance, then vector skin line, then waveform highlights | Check 1 is only staged (“Black does not go below 0 and white does not exceed 100 | The skin line sits in the skin zone without a red or green shift |
+| Do not replace scopes with your eyes; an uncalibrated monitor lies too | If it skews red, lower saturation or adjust white balance, then vector skin line, then waveform highlights | Check 1 is only staged ("Black does not go below 0 and white does not exceed 100 | The skin line sits in the skin zone without a red or green shift |
 | Scopes answer three things: dead blacks | Check parade black and white balance, then vector skin line, then waveform highlights | Do not replace scopes with your eyes; an uncalibrated monitor lies too | Before-and-after scope grabs show a change that maps to a specific parameter |
 
 ## Failure and fix
 
 <p>Do not replace scopes with your eyes; an uncalibrated monitor lies too.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Black does not go below 0 and white does not exceed 100”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The skin line sits in the skin zone without a red or green shift”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not replace scopes with your eyes; an uncalibrated monitor lies too.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Black does not go below 0 and white does not exceed 100"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The skin line sits in the skin zone without a red or green shift"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not replace scopes with your eyes; an uncalibrated monitor lies too.</li></ul>
 
 ## Reusable output
 
@@ -105,13 +105,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only “Keep black at or above 0 and white”. Note one timecode and one difference before keeping it.</p>
+<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "Keep black at or above 0 and white". Note one timecode and one difference before keeping it.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S24] [ACESCentral: ACES](https://acescentral.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Waveform for luma, vector for color, parade for separation” section against ACES color specification, not a grading tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S25] [ITU-R BT.709](https://www.itu.int/rec/R-REC-BT.709/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against BT.709 HD television parameters, not on-set exposure advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S30] [DaVinci Resolve: Official Documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against official Resolve product/documentation entry, not a third-party tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S24] [ACESCentral: ACES](https://acescentral.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Waveform for luma, vector for color, parade for separation" section against ACES color specification, not a grading tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S25] [ITU-R BT.709](https://www.itu.int/rec/R-REC-BT.709/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BT.709 HD television parameters, not on-set exposure advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S30] [DaVinci Resolve: Official Documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against official Resolve product/documentation entry, not a third-party tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

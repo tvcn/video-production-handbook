@@ -16,7 +16,7 @@ canonical_path: /en/article/practical-bulb/
 status: published
 diagram: /images/diagrams/en/practical-bulb.svg
 diagram_alt: 'Structure diagram for Practical Bulb: Color Temperature and Dimming.'
-diagram_caption: 'Watch “whether low dimming flickers or shifts colour” and “whether colour matches the key within half a stop”; judge whether the lamp in frame can be a motivated source.'
+diagram_caption: 'Watch "whether low dimming flickers or shifts colour" and "whether colour matches the key within half a stop"; judge whether the lamp in frame can be a motivated source.'
 difficulty: beginner
 stage: deep-guide
 depth: deep
@@ -29,12 +29,12 @@ review_due: '2027-05-29'
 related: [tools.capability.prime-lens, tools.tutorial.proxy-create, shoot.lighting.practical-light]
 source_kind: experience
 ---
-<p>For repeatable output, long shoots or mixing with film lights, do not use an uncontrolled household bulb. It works as an in-frame practical, not as a key light. This page turns “can I use this bulb” into three observable checks: dimming, colour temperature and rendering.</p>
+<p>For repeatable output, long shoots or mixing with film lights, do not use an uncontrolled household bulb. It works as an in-frame practical, not as a key light. This page turns "can I use this bulb" into three observable checks: dimming, colour temperature and rendering.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="practical-bulb-core">
   <img src="/images/diagrams/en/practical-bulb.svg" alt="Structure diagram for Practical Bulb: Color Temperature and Dimming.">
-  <figcaption>Watch “whether low dimming flickers or shifts colour” and “whether colour matches the key within half a stop”; judge whether the lamp in frame can be a motivated source.</figcaption>
+  <figcaption>Watch "whether low dimming flickers or shifts colour" and "whether colour matches the key within half a stop"; judge whether the lamp in frame can be a motivated source.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
@@ -95,7 +95,7 @@ Final decision: a bulb that stays steady at low output, matches the key and rend
 | Colour changed at low dimming | A cheap LED failed at low output | Avoid low steps and use a stable dimmable LED |
 | The table lamp looks green and unlike the key | Colour was not matched and rendering is poor | Set within half a stop of the key and check skin and red cloth |
 
-## Why a motivated source is more than “is it on”
+## Why a motivated source is more than "is it on"
 
 The lamp in frame is not simply switched on — it has to explain where the key light comes from, so it must look like the same family: within half a stop of the key, clean rendering, no flicker or shift when dimmed. A non-dimmable household bulb clips to a white blob and nobody believes it is a source; a cheap LED that shifts at low output gives itself away the moment the camera moves. Treat it as a light to be tested, not set dressing, and the frame holds together. The tests are simple: a grey card, skin and red cloth, and a ten-second playback anyone can do on set.
 
@@ -127,5 +127,5 @@ The template has a dimming and colour log, flicker and rendering tests, failure 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note: this page draws on anonymous composite gear trials and on-set playbacks under the listed bulb, dimmer and one indoor table-lamp scene; it covers the selection and use limits of “Practical Bulb: Color Temperature and Dimming”, not an external laboratory test, unlisted brands, unit-level QC, warranty/rental contracts or safety certification. The 3200K, 30% and half-stop figures are example criteria, not measurements.
+Experience note: this page draws on anonymous composite gear trials and on-set playbacks under the listed bulb, dimmer and one indoor table-lamp scene; it covers the selection and use limits of "Practical Bulb: Color Temperature and Dimming", not an external laboratory test, unlisted brands, unit-level QC, warranty/rental contracts or safety certification. The 3200K, 30% and half-stop figures are example criteria, not measurements.
 <!-- SOURCES_END -->

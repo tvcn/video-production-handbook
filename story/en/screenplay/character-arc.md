@@ -22,7 +22,7 @@ reviewers: [technical-reviewer]
 cover: /images/story/character-arc.webp
 diagram: /images/diagrams/en/character-arc.svg
 diagram_alt: "Three-choice character arc: under the same pressure, the character hides a fault to save face, asks for help but conceals the cause and fails, then reveals the fault and repairs it together, moving from closed to open."
-diagram_caption: "Check whether the top band keeps the same kind of pressure across all three boxes, then inspect what the character does and loses in each. Use that comparison to replace labels such as “becomes braver” with observable choices and verify changed states through opening and closing actions. Original TVCN explanatory diagram, not a location photograph."
+diagram_caption: "Check whether the top band keeps the same kind of pressure across all three boxes, then inspect what the character does and loses in each. Use that comparison to replace labels such as \"becomes braver\" with observable choices and verify changed states through opening and closing actions. Original TVCN explanatory diagram, not a location photograph."
 last_verified: '2026-11-28'
 review_due: '2027-05-28'
 source_kind: sourced
@@ -36,19 +36,19 @@ known_failures: "Known limits: no audience-comprehension data; not every charact
 
 <figure class="article-diagram" data-media-id="character-arc-core">
   <img src="/images/diagrams/en/character-arc.svg" width="1280" height="720" alt="Three-choice character arc: under the same pressure, the character hides a fault to save face, asks for help but conceals the cause and fails, then reveals the fault and repairs it together, moving from closed to open.">
-  <figcaption>Check whether the top band keeps the same kind of pressure across all three boxes, then inspect what the character does and loses in each. Use that comparison to replace labels such as “becomes braver” with observable choices and verify changed states through opening and closing actions. Original TVCN explanatory diagram, not a location photograph.</figcaption>
+  <figcaption>Check whether the top band keeps the same kind of pressure across all three boxes, then inspect what the character does and loses in each. Use that comparison to replace labels such as "becomes braver" with observable choices and verify changed states through opening and closing actions. Original TVCN explanatory diagram, not a location photograph.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-A character arc is not “turning good” or swapping a personality label. It is the same pressure returning, a different observable choice being made, and the new cost being accepted. Use three scenes of the same type to establish a start, a failure and an end: let the old habit lead first, let the new choice fail because some of that habit remains, then let the character surrender an old benefit and accept a loss. Only when opening and closing actions, relationship positions and actual states all change is the arc visible.
+A character arc is not "turning good" or swapping a personality label. It is the same pressure returning, a different observable choice being made, and the new cost being accepted. Use three scenes of the same type to establish a start, a failure and an end: let the old habit lead first, let the new choice fail because some of that habit remains, then let the character surrender an old benefit and accept a loss. Only when opening and closing actions, relationship positions and actual states all change is the arc visible.
 
 ## When to use it
 
 | Input or condition | Where to confirm it | Common mistake or limit |
 |---|---|---|
-| Character has a stable default reaction | First pressured action, wording and position | “Selfish, weak or kind” replaces behavior |
+| Character has a stable default reaction | First pressured action, wording and position | "Selfish, weak or kind" replaces behavior |
 | Pressure can repeat | Same duty, relationship or resource limit | Fear of money becomes fear of monsters |
 | Character has something to lose | Safety, relationship, face, control or income | New choice costs nothing, like a prize |
 | New choice has a learning cost | Skill, information, trust or cooperation | Sudden insight produces perfect execution |
@@ -65,7 +65,7 @@ Use this after a first character pass, during table-read diagnosis and when cali
 3. Repeat the pressure type. Keep the duty, relationship or resource similar in scenes two and three; change difficulty, not the test.
 4. Design the first choice. Let the habit lead and produce a consequence; establish the starting point before offering a correct action.
 5. Design a midpoint attempt. Use an imperfect new action while retaining the habit, such as asking for help but hiding a key fact.
-6. Make the attempt fail and retreat. Failure must connect to the old habit; make the retreat more visible than before, not merely “sad again.”
+6. Make the attempt fail and retreat. Failure must connect to the old habit; make the retreat more visible than before, not merely "sad again."
 7. Make the final choice costly. Remove an old benefit and create a filmable loss, such as public disclosure, surrendered control or lower income.
 8. Compare opening and closing states. Place both choices side by side and check action, relationship position and cost; if only attitude changes, rewrite the action.
 
@@ -77,20 +77,20 @@ Conditions: from the original fictional short *Twelve Minutes Past Midnight*: wa
 
 | Step | Observable choice | Cost and changed state |
 |---|---|---|
-| 1 | Xiaoman reports a gear noise; Zhou closes the parts box and repairs alone | Protects “master” face; closed bench, no explanation |
+| 1 | Xiaoman reports a gear noise; Zhou closes the parts box and repairs alone | Protects "master" face; closed bench, no explanation |
 | 2 | He skips calibration to save time; the movement stops again | Loses client trust and an early chance to expose the fault |
 | 3 | He asks Xiaoman for help but claims he only needs better light | New choice appears, but concealment prevents diagnosis |
 | 4 | Xiaoman follows the wrong sequence; the gear slips and opening is delayed | Zhou retreats to sole control, strengthening the old habit |
-| 5 | He opens the box, draws the crack and asks Xiaoman to hold the lamp | Disclosure replaces hiding; “never wrong” face is surrendered |
+| 5 | He opens the box, draws the crack and asks Xiaoman to hold the lamp | Disclosure replaces hiding; "never wrong" face is surrendered |
 | 6 | He shares the commission and records the crack and calibration on the repair slip | Income and public record become the cost; both now work side by side |
 
-The state change is not “confidence becomes bravery.” His hands move from covering the part to showing the crack; the bench moves from sole use to shared use; the record moves from blank to public explanation. If the final scene only has him say “I trust you,” neither action nor cost changes. If the failed attempt comes entirely from a power cut, the old habit did not shape growth.
+The state change is not "confidence becomes bravery." His hands move from covering the part to showing the crack; the bench moves from sole use to shared use; the record moves from blank to public explanation. If the final scene only has him say "I trust you," neither action nor cost changes. If the failed attempt comes entirely from a power cut, the old habit did not shape growth.
 
 ## Decision table
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
-| Only labels such as “he gets stronger” | Find one different opening/closing action | Use object position or relationship distance | Can a camera photograph the change |
+| Only labels such as "he gets stronger" | Find one different opening/closing action | Use object position or relationship distance | Can a camera photograph the change |
 | Every pressure is different | Keep duty or relationship type, change difficulty | Repeat one meaningful object | Audience recognizes the same test |
 | New choice has no cost | Remove the old benefit or add public loss | Surrender control instead | What is given up at the end |
 | Midpoint failure is pure accident | Let the old habit affect help or execution | Shorten outside force | Would it still fail without that force |
@@ -106,7 +106,7 @@ The state change is not “confidence becomes bravery.” His hands move from co
 | New choice is too easy | Old benefit was never touched | Give the final choice a concrete loss |
 | Retreat after failure is vague | Only emotion is written | Add covering, leaving or seizing control |
 | Every pressure needs a new setup | Test type is inconsistent | Keep the same duty or relationship; raise consequences |
-| Audience never sees “before” | Default reaction was not dramatized | Move the first choice earlier and make the habit useful |
+| Audience never sees "before" | Default reaction was not dramatized | Move the first choice earlier and make the habit useful |
 | Growth does not affect plot | Arc is separate from the decisive action | Let the habit obstruct and the new choice solve |
 | Ending changes attitude only | States cannot be filmed | Compare action, object position, distance and records |
 
@@ -140,5 +140,5 @@ Download the three-choice arc record. Fill the default reaction and old benefit 
 ## Sources and method note
 
 - [S42] [Khan Academy / Pixar: Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — Used to check story-teaching material related to character and choice. Limit: it does not prove a three-choice model, fixed growth curve or the effectiveness of this example, and it provides no audience test or client validation. Registry access date: 2026-11-26.
-Method note: “default reaction—old benefit—failed retreat—final cost” is an original teaching check, not an external research conclusion. No project count or audience data is claimed; the example demonstrates observable causality only.
+Method note: "default reaction—old benefit—failed retreat—final cost" is an original teaching check, not an external research conclusion. No project count or audience data is claimed; the example demonstrates observable causality only.
 <!-- SOURCES_END -->

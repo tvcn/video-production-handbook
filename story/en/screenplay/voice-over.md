@@ -64,7 +64,7 @@ Use this for early revision and recording preparation in short films, commercial
 2. Label each line as visible repetition, necessary fact, character judgment or emotion summary. Put visible repetition and vague emotion summary into the deletion pool.
 3. Assign each retained line to an omniscient author, a character in the story or that character's inner voice. State when it is spoken and what the speaker can know then.
 4. Test whether picture can reliably establish the fact. When time, motive or context remains unclear, add one concrete fact; do not disguise judgment as objective information.
-5. Rewrite for the ear: one point per sentence, concrete nouns instead of abstract adjectives, and no “we can see” or “what happens next.” Read aloud and mark tangled phrasing, missing breaths and unclear references.
+5. Rewrite for the ear: one point per sentence, concrete nouns instead of abstract adjectives, and no "we can see" or "what happens next." Read aloud and mark tangled phrasing, missing breaths and unclear references.
 6. Time each line against the target shot. Leave room for entrance, exit and key action. If it runs long, remove repetition rather than forcing a faster read.
 7. Record a normal reference, a version closer to the character's position and a tighter version with matched microphone, distance and room. Save each take separately.
 8. Put the audio against the complete picture. Review silently, listen without picture and play normally. Record the selected take, timecode, deletion reason and revision for each line.
@@ -87,7 +87,7 @@ Conditions: a 45-second workflow calculation written by TVCN, not a client proje
 |---|---|---|
 | 1 | Watch silently and list visible information: rain, key, pause, no entry | Do not narrate these actions |
 | 2 | Classify six draft lines: two repeat action, one names a vague emotion, two give facts and one gives judgment | Three enter the deletion pool; three remain candidates |
-| 3 | Make the speaker a remembered character perspective and limit knowledge to “I think” | The brother's motive is not stated as fact |
+| 3 | Make the speaker a remembered character perspective and limit knowledge to "I think" | The brother's motive is not stated as fact |
 | 4 | Merge the three retained lines into two, approximately 6 s and 7 s | Planned voice-over is about 13 s, leaving room for action |
 | 5 | Split 45 s into 5 s opening, 25 s action and reaction, 13 s voice-over and 2 s opening/closing pause | Total is 45 s; voice-over does not cover key action |
 | 6 | Record normal, restrained and tight versions under matched conditions, mark selected lines and timecodes, then review with picture | Select clarity without covering the pause; claim no measured result |
@@ -99,7 +99,7 @@ Sample voice-over:
 | 1 | I had seen this key in my missing brother's pocket. | Necessary fact | After the hand picks it up | Picture cannot establish provenance |
 | 2 | He did not say he was waiting for me. Neither was I. | Character judgment | Before the hand touches the handle | Expresses self-protection without asserting motive |
 
-Final decision: keep two lines and remove an emotion summary such as “he stood at the door regretting it.” If silent picture already makes the choice not to enter clear, shorten line two further. If picture and props cannot establish the key's origin, line one is necessary. Thirteen seconds is a demonstration budget; recalculate for the actor's actual pace, shot length and subtitle version.
+Final decision: keep two lines and remove an emotion summary such as "he stood at the door regretting it." If silent picture already makes the choice not to enter clear, shorten line two further. If picture and props cannot establish the key's origin, line one is necessary. Thirteen seconds is a demonstration budget; recalculate for the actor's actual pace, shot length and subtitle version.
 
 ## Decision table
 

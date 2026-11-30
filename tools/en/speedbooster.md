@@ -16,8 +16,8 @@ canonical_path: /en/article/speedbooster/
 status: published
 diagram: /images/diagrams/en/speedbooster.svg
 diagram_alt: 'Structure diagram for Speed Booster: Wider Angle, Faster Aperture.'
-diagram_caption: Watch “Same position and lens, shoot with and without” and “Compare
-  angle, exposure, and corner sharpness.”; judge whether the spec maps to one concrete
+diagram_caption: Watch "Same position and lens, shoot with and without" and "Compare
+  angle, exposure, and corner sharpness."; judge whether the spec maps to one concrete
   shooting problem.
 difficulty: beginner
 stage: deep-guide
@@ -36,7 +36,7 @@ source_kind: experience
 <h2>Diagram</h2>
 <figure data-media-id="speedbooster-core">
   <img src="/images/diagrams/en/speedbooster.svg" alt="Structure diagram for Speed Booster: Wider Angle, Faster Aperture.">
-  <figcaption>Watch “Same position and lens, shoot with and without” and “Compare angle, exposure, and corner sharpness.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+  <figcaption>Watch "Same position and lens, shoot with and without" and "Compare angle, exposure, and corner sharpness."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
@@ -63,7 +63,7 @@ One same-position comparison, measuring gain and cost separately.
 1. Fix camera position, focal length and in-camera settings; shoot without the booster.
 2. Mount the booster without moving position or settings; shoot again.
 3. Compare angle: how much wider is the framing?
-4. Compare light: use a histogram or waveform to confirm the gain is close to one stop, not “it looks brighter.”
+4. Compare light: use a histogram or waveform to confirm the gain is close to one stop, not "it looks brighter."
 5. Compare corner sharpness: zoom in on the corners for softening or vignetting; if soft, stop down one stop and shoot a comparison.
 
 ## Worked example
@@ -102,11 +102,11 @@ Final decision: if edges and vignetting are acceptable and focus compatibility w
 
 ## Why gains and costs must be measured apart
 
-A booster changes three things at once: angle, light and edge quality. Seen together, it is easy to remember only “brighter and wider.” Angle and light can be quantified with a same-position comparison and a histogram; edge softening and vignetting vary with lens, aperture and image-circle coverage, with no universal number. Measuring them apart gives the decision a basis: if the edge cost is invisible at your delivery standard, the extra stop is worth it; if the corners are clearly soft, stop down or change lens — rather than declaring broadly that “boosters ruin quality” or “have no effect.”
+A booster changes three things at once: angle, light and edge quality. Seen together, it is easy to remember only "brighter and wider." Angle and light can be quantified with a same-position comparison and a histogram; edge softening and vignetting vary with lens, aperture and image-circle coverage, with no universal number. Measuring them apart gives the decision a basis: if the edge cost is invisible at your delivery standard, the extra stop is worth it; if the corners are clearly soft, stop down or change lens — rather than declaring broadly that "boosters ruin quality" or "have no effect."
 
 ## When a native lens is more reliable
 
-A booster's value is reusing full-frame lenses on a smaller body, saving the cost of new glass. But if the problems a booster cannot solve — native autofocus speed, IBIS integration, low weight — are exactly your core needs, then adapting saves money here and pays it elsewhere. The test: does this shoot depend most on “cheaply reusing my lenses,” or on “fast focus, working stabilization, light kit”? For the latter, buy a native lens for the mount. A booster is a tool for a specific need, not magic that makes old lenses better.
+A booster's value is reusing full-frame lenses on a smaller body, saving the cost of new glass. But if the problems a booster cannot solve — native autofocus speed, IBIS integration, low weight — are exactly your core needs, then adapting saves money here and pays it elsewhere. The test: does this shoot depend most on "cheaply reusing my lenses," or on "fast focus, working stabilization, light kit"? For the latter, buy a native lens for the mount. A booster is a tool for a specific need, not magic that makes old lenses better.
 
 ## Check
 
@@ -129,7 +129,7 @@ The template has a condition sheet, a with/without comparison log, failure attri
 - Ratio, stop gain and edge behavior change with body, lens and aperture; this page offers a measurement method.
 - Verify against playback and the delivery standard on the target project.
 
-> Intent split: this page covers the practical details of “Speed Booster: Wider Angle, Faster Aperture”; start with <a href="https://tools.tvcn.org/article/buy-lens-first/">Buy the Lens First: Focal Length, Aperture, Breathing</a> for the cluster-level judgement, then return here.
+> Intent split: this page covers the practical details of "Speed Booster: Wider Angle, Faster Aperture"; start with <a href="https://tools.tvcn.org/article/buy-lens-first/">Buy the Lens First: Focal Length, Aperture, Breathing</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
 
@@ -138,5 +138,5 @@ The template has a condition sheet, a with/without comparison log, failure attri
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note: this page draws on anonymously composited gear trials and on-set playbacks under the listed lens and body combinations, once indoors and once outdoors; it covers the selection and use limits of “Speed Booster: Wider Angle, Faster Aperture”, not an external laboratory test, and does not apply to unlisted models, unit-level QC, warranty/rental contracts or safety certification. Ratios and stop counts are judgement examples, not measured results.
+Experience note: this page draws on anonymously composited gear trials and on-set playbacks under the listed lens and body combinations, once indoors and once outdoors; it covers the selection and use limits of "Speed Booster: Wider Angle, Faster Aperture", not an external laboratory test, and does not apply to unlisted models, unit-level QC, warranty/rental contracts or safety certification. Ratios and stop counts are judgement examples, not measured results.
 <!-- SOURCES_END -->

@@ -7,7 +7,7 @@ translation_key: story.directing.directing-nonactors
 translation_status: reviewed
 translation_reviewed: 2026-11-28
 title: "Directing Non-Actors: Give Them a Task, Not a Performance"
-summary: "Confirm informed consent, use limits and a stop method, then rehearse, film and edit around one safe action task. Replace “be natural” with an executable action; never trade safety for realism."
+summary: "Confirm informed consent, use limits and a stop method, then rehearse, film and edit around one safe action task. Replace \"be natural\" with an executable action; never trade safety for realism."
 slug: directing-nonactors
 aliases: [directing-nonactors]
 canonical_site: story
@@ -47,7 +47,7 @@ Directing a non-actor is not training them to act. It is giving them one concret
 
 | Input or condition | Where to confirm it | Common mistake or limit |
 |---|---|---|
-| Participant understands purpose and distribution | Consent discussion, platform and final-use plan | Only “we are filming,” with no public-use detail |
+| Participant understands purpose and distribution | Consent discussion, platform and final-use plan | Only "we are filming," with no public-use detail |
 | Participant can refuse or pause | Stop word, gesture and withdrawal window | Silence, compliance or a gift counts as consent |
 | Location and task pass a risk check | Walk-through, secured objects, routes and power | Risky action or exhausting repetition for realism |
 | Task uses low-risk everyday action | Action list, prop weight and movement range | Stunts, breakdowns or intimate contact requested |
@@ -63,9 +63,9 @@ Use this for interviews, observational shorts, teaching demonstrations and low-r
 2. Record verifiable consent. Note the consent version, date, scope and withdrawal window; minors or participants needing support require the relevant guardian and communication process, not just a signature.
 3. Agree on stopping. Choose one word and gesture, and state that anyone can pause; stop recording for discomfort, confusion, an uninvited third party or a crossed boundary.
 4. Check safety and privacy. Walk the route, secure cables, remove sharp or hot objects and mark no-film areas; let the participant confirm any object they must move is manageable.
-5. Give one action task. Replace “act natural” with “put three cups on the tray, then tell me which one leaks”; keep one main action at a time.
+5. Give one action task. Replace "act natural" with "put three cups on the tray, then tell me which one leaks"; keep one main action at a time.
 6. Block, then rehearse. Walk it without recording to confirm eyeline, distance, sound and the closing action; rehearse once so the participant knows start and finish.
-7. Film with low pressure and listen. Start with a more distant medium or wide shot and confirm sound first; repeat the task when stuck, rather than demanding “more real.”
+7. Film with low pressure and listen. Start with a more distant medium or wide shot and confirm sound first; repeat the task when stuck, rather than demanding "more real."
 8. Edit for consent and meaning. Mark usable, withdrawn and context-sensitive clips; cut action and answers for original meaning, then check whether music, captions or order create a misleading claim.
 
 The order matters: without consent and safety, an action task is pressure; without blocking and rehearsal, the camera forces improvisational risk; without context, editing can turn real material into a fictional position.
@@ -76,14 +76,14 @@ Conditions: original fictional teaching scene *Three Cups*: shop owner Alan and 
 
 | Step | Rehearsal or filming action | Result |
 |---|---|---|
-| 1 | Explain platform, visible area, stop word “stop” and withdrawal window; both repeat them back | Scope is checkable, not assumed from “okay” |
+| 1 | Explain platform, visible area, stop word "stop" and withdrawal window; both repeat them back | Scope is checkable, not assumed from "okay" |
 | 2 | Clear the counter, leaving three light cups and a tray; check dry floor and route | No heat, blades or heavy lifting enters the task |
-| 3 | Task: “Place the tray in front of you, then put the cups on it one at a time” | Action replaces a request to perform enthusiasm |
+| 3 | Task: "Place the tray in front of you, then put the cups on it one at a time" | Action replaces a request to perform enthusiasm |
 | 4 | Block without recording: side-front medium shot; sound operator checks hand noises | Start, movement range and ending position are clear |
-| 5 | Rehearse once, film two takes; when stuck, repeat only “next cup” | No emotional direction or exhausting repetition |
+| 5 | Rehearse once, film two takes; when stuck, repeat only "next cup" | No emotional direction or exhausting repetition |
 | 6 | Edit in action order, keeping complete words and removing pauses without reversing meaning | Picture and sync sound describe the same task |
 
-Keep the complete action “place cups—notice water on one base—wipe it dry”; do not add narration that she “feels unhappy.” If the participant withdraws a take, it cannot be used even if the picture is strong. If the third cup requires stretching onto tiptoe, lower it rather than asking for a risky reach.
+Keep the complete action "place cups—notice water on one base—wipe it dry"; do not add narration that she "feels unhappy." If the participant withdraws a take, it cannot be used even if the picture is strong. If the third cup requires stretching onto tiptoe, lower it rather than asking for a risky reach.
 
 ## Decision table
 
@@ -101,7 +101,7 @@ Keep the complete action “place cups—notice water on one base—wipe it dry�
 
 | Symptom | Actual cause | Fix |
 |---|---|---|
-| “Be natural” makes them stiffer | Abstract direction invites self-monitoring | Give one concrete action at a time |
+| "Be natural" makes them stiffer | Abstract direction invites self-monitoring | Give one concrete action at a time |
 | Many takes still feel performed | Repetition exhausts the person instead of clarifying task | Return to blocking and reduce continuous retakes |
 | They smile at the lens | They do not know the end or where to look | Give an action end, eyeline and clear finish signal |
 | Someone unexpected enters frame | Privacy and consent boundaries were not checked | Stop and recheck area and third-party permission |
@@ -131,7 +131,7 @@ Download the non-actor consent, rehearsal and edit-check record. It places conse
 - This article covers low-risk everyday action and informed-consent process only; it gives no legal advice or instruction for fighting, chasing, driving, heights, flame, intimacy or trauma reenactment.
 - Releases, withdrawal, minors and guardianship vary by region, platform and participant; consult qualified local professionals for the project.
 - No audience test, client validation or location rerun was performed; an action task may reduce performance pressure but cannot guarantee calm.
-- Final acceptance requires voluntary participation, a safe task, permitted use and an edit that preserves meaning; a “natural” image cannot override these conditions.
+- Final acceptance requires voluntary participation, a safe task, permitted use and an edit that preserves meaning; a "natural" image cannot override these conditions.
 
 <!-- INTENT_SCOPE -->
 <section><h2>Scope</h2><p>This page handles consent, safety boundaries, action tasks, rehearsal and edit checks for non-actors. Start with <a href="https://story.tvcn.org/article/rehearsal/">Rehearsal: Block First, Lines Later</a> for the overall rehearsal process, then return here for non-actor boundaries. Endings, ensemble blocking and composition belong to their own pages; high-risk action is outside scope.</p></section>

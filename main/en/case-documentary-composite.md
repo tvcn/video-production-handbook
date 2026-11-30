@@ -60,7 +60,7 @@ This cross-project teaching setup is not a record of any real watch repairer or 
 
 ## How to do it
 
-1. **Write the question chain**: split “closing—craft—farewell” into four observable questions, each with an action or sound. Voice-over connects recorded facts rather than replacing evidence.
+1. **Write the question chain**: split "closing—craft—farewell" into four observable questions, each with an action or sound. Voice-over connects recorded facts rather than replacing evidence.
 2. **Observe before placing cameras**: use the previous day for routes, tool positions and contrast only, without requesting performance. Tape camera boundaries, the clear route and objects that must not move.
 3. **Explain and confirm consent**: describe what will be filmed, how it may be edited, where it may appear, what can be withdrawn and the contact window. Record questions and limits; do not force a signature during an emotional moment.
 4. **Run a privacy pre-review**: list faces, names, addresses, receipts, plates and background conversation. Decide to close, mask, avoid or exclude. Apply the same review to private information in sound.

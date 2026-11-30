@@ -16,8 +16,8 @@ canonical_path: /en/article/false-color/
 status: published
 diagram: /images/diagrams/en/false-color.svg
 diagram_alt: 'Structure diagram for False Color: Find the Clip at a Glance.'
-diagram_caption: Watch “Put the face in the skin-tone zone with” and “Keep the sky
-  out of red so highlight”; judge whether highlights, skin and sound survive together.
+diagram_caption: Watch "Put the face in the skin-tone zone with" and "Keep the sky
+  out of red so highlight"; judge whether highlights, skin and sound survive together.
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -38,7 +38,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="false-color-core">
   <img src="/images/diagrams/en/false-color.svg" alt="Structure diagram for False Color: Find the Clip at a Glance.">
-  <figcaption>Watch “Put the face in the skin-tone zone with” and “Keep the sky out of red so highlight”; judge whether highlights, skin and sound survive together.</figcaption>
+  <figcaption>Watch "Put the face in the skin-tone zone with" and "Keep the sky out of red so highlight"; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -95,7 +95,7 @@ Conditions: False color turns brightness into bands
 
 <p>Do not treat false color as a look; red is a warning, not a style.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The face sits in the skin zone with no red patch”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Sky and windows are not red and highlights retain gradation”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not treat false color as a look; red is a warning, not a style.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The face sits in the skin zone with no red patch"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Sky and windows are not red and highlights retain gradation"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not treat false color as a look; red is a warning, not a style.</li></ul>
 
 ## Reusable output
 
@@ -113,13 +113,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only “Put the face in the skin-tone zone with”. Compare highlights, skin and background; keep the one that is editable.</p>
+<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only "Put the face in the skin-tone zone with". Compare highlights, skin and background; keep the one that is editable.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Lighting order” section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Do this” section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Lighting order" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do this" section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

@@ -16,7 +16,7 @@ canonical_path: /en/article/nd-calculator/
 status: published
 diagram: /images/diagrams/en/nd-calculator.svg
 diagram_alt: 'Structure diagram for ND Calculator: Change Filters Without Guessing.'
-diagram_caption: Watch “Enter 1/50, f/2.8, ISO 100.” and “Meter ambient EV.”; judge
+diagram_caption: Watch "Enter 1/50, f/2.8, ISO 100." and "Meter ambient EV."; judge
   whether the spec maps to one concrete shooting problem.
 difficulty: beginner
 stage: field-note
@@ -33,7 +33,7 @@ source_kind: experience
 <h2>Diagram</h2>
 <figure data-media-id="nd-calculator-core">
   <img src="/images/diagrams/en/nd-calculator.svg" alt="Structure diagram for ND Calculator: Change Filters Without Guessing.">
-  <figcaption>Watch “Enter 1/50, f/2.8, ISO 100.” and “Meter ambient EV.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+  <figcaption>Watch "Enter 1/50, f/2.8, ISO 100." and "Meter ambient EV."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -56,10 +56,10 @@ Conclusion:The ND calculator puts shutter, aperture, ISO, and target exposure in
 <script src="/assets/calculators.js" defer></script><p><strong>Boundary</strong></p><p>It does not replace an on-set reading. The number is a starting point; the monitor, scope or actual recording decides.</p>
 
 <p><strong>Alternative</strong></p>
-<p>If “Enter 1/50, f/2.8, ISO 100.” is not the main problem, start with the basic move behind “Meter ambient EV.”. Upgrade only after both hold.</p>
+<p>If "Enter 1/50, f/2.8, ISO 100." is not the main problem, start with the basic move behind "Meter ambient EV.". Upgrade only after both hold.</p>
 
 <p><strong>60-second test</strong></p>
-<p>Run a 60-second test with the gear you own, focused on “Enter 1/50, f/2.8, ISO 100.”, and record one number. If the number does not change, do not add budget.</p>
+<p>Run a 60-second test with the gear you own, focused on "Enter 1/50, f/2.8, ISO 100.", and record one number. If the number does not change, do not add budget.</p>
 
 ## Conditions
 
@@ -112,7 +112,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Shutter, aperture, and ISO match the on-set settings.</li><li>Ambient EV is measured, not guessed.</li><li>Calculated ND stops match the filter and exposure lands on target.</li></ul>
 
 
-> Intent split: this page covers the practical details of “ND Calculator: Change Filters Without Guessing”; start with <a href="https://tools.tvcn.org/article/nd-calculate/">ND Calculation: Wide Open in Daylight</a> for the cluster-level judgement, then return here.
+> Intent split: this page covers the practical details of "ND Calculator: Change Filters Without Guessing"; start with <a href="https://tools.tvcn.org/article/nd-calculate/">ND Calculation: Wide Open in Daylight</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
 
@@ -121,6 +121,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page documents the parameter limits of “ND Calculator: Change Filters Without Guessing”, drawing on 3 production calculations and on-set playbacks under the listed camera/firmware and distances; it is for estimates only, not unlisted gear, extreme temperatures, legal/platform compliance or cinema masters.
+Experience note:This page documents the parameter limits of "ND Calculator: Change Filters Without Guessing", drawing on 3 production calculations and on-set playbacks under the listed camera/firmware and distances; it is for estimates only, not unlisted gear, extreme temperatures, legal/platform compliance or cinema masters.
 <!-- SOURCES_END -->
 

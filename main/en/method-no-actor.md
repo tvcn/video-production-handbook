@@ -16,8 +16,8 @@ canonical_path: /en/article/method-no-actor/
 status: published
 diagram: /images/diagrams/en/method-no-actor.svg
 diagram_alt: Structure diagram for You Cannot Find Actors.
-diagram_caption: 'Watch “Break the character into four shootable parts: hands,” and
-  “Find someone willing to do a real task:”; judge whether the symptom can be restated
+diagram_caption: 'Watch "Break the character into four shootable parts: hands," and
+  "Find someone willing to do a real task:"; judge whether the symptom can be restated
   as one observable sentence.'
 difficulty: beginner
 stage: field-note
@@ -34,7 +34,7 @@ source_kind: experience
 <h2>Diagram</h2>
 <figure data-media-id="method-no-actor-core">
   <img src="/images/diagrams/en/method-no-actor.svg" alt="Structure diagram for You Cannot Find Actors.">
-  <figcaption>Watch “Break the character into four shootable parts: hands,” and “Find someone willing to do a real task:”; judge whether the symptom can be restated as one observable sentence.</figcaption>
+  <figcaption>Watch "Break the character into four shootable parts: hands," and "Find someone willing to do a real task:"; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -44,17 +44,17 @@ Task:Complex crying, long speeches, precise blocking or intimacy carry high risk
 
 Conclusion:No actors? Shoot hands, backs, objects, and sound; a person can be complete without a face.
 
-<p><strong>Do you need “real” or “trained”?</strong></p>
+<p><strong>Do you need "real" or "trained"?</strong></p>
 <ul><li><strong>Real:</strong> job, age, physicality. Casting an actual worker often reads truer than casting an actor.</li><li><strong>Trained:</strong> sustained emotion and dialogue. Untrained performers do better with actions and short lines; do not hand them a long monologue.</li><li><strong>Controllable:</strong> time, consent, availability. A friend is easier to talk to, but familiarity does not replace a release form.</li></ul>
 
 <p><strong>When not to cast a non-actor</strong></p>
 <p>Complex crying, long speeches, precise blocking or intimacy carry high risk with an untrained performer. Rewrite the scene or cast someone trained; do not force it on set.</p>
 
 <p><strong>Boundary</strong></p>
-<p>This page only covers “You Cannot Find Actors”; it does not replace Your Budget Is Zero, You Have No Coverage, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
+<p>This page only covers "You Cannot Find Actors"; it does not replace Your Budget Is Zero, You Have No Coverage, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
 
 <p><strong>Alternative</strong></p>
-<p>If “You have hands, back, profile, and shadow shots” is not the main problem, start with “The non-actor performs a real task, not an emotion at the lens”; only upgrade after both hold.</p>
+<p>If "You have hands, back, profile, and shadow shots" is not the main problem, start with "The non-actor performs a real task, not an emotion at the lens"; only upgrade after both hold.</p>
 
 <p><strong>60-second test</strong></p>
 <p>Run one 60-second test against check 1: You have hands, back, profile, and shadow shots. If check 2 (The non-actor performs a real task, not an emotion at the lens) does not change, do not add gear or budget.</p>
@@ -63,8 +63,8 @@ Conclusion:No actors? Shoot hands, backs, objects, and sound; a person can be co
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Shoot hands, backs, objects, and sound | This page only covers “You Cannot Find Actors”; it does not replace Your Budget Is Zero, You Have No Coverage, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
-| Field conditions | Field practice: Real: job, age, physicality… | Do not ask a non-actor to “play sad.” Ask them to find keys or wait for water to boil; emotion arrives on its own |
+| Core use | Summary and field note: Shoot hands, backs, objects, and sound | This page only covers "You Cannot Find Actors"; it does not replace Your Budget Is Zero, You Have No Coverage, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
+| Field conditions | Field practice: Real: job, age, physicality… | Do not ask a non-actor to "play sad." Ask them to find keys or wait for water to boil; emotion arrives on its own |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -88,17 +88,17 @@ Conditions: No actors?
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Three auditions all felt "unnatural" — the role needed carrying things, not lines | Break the character into four shootable parts: hands, back, profile, shadow | Find someone willing to do a real task: cook, repair, walk | You have hands, back, profile, and shadow shots. |
-| Do not ask a non-actor to “play sad.” Ask them to find keys or wait for water to boil | Record breath, footsteps, and room tone while they work; let sound fill in the person | Do not ask a non-actor to “play sad.” Ask them to find keys or wait for water to boil | The non-actor performs a real task, not an emotion at the lens) does not change, do not add gear or budget |
-| No actors? | Complex crying, long speeches, precise blocking or intimacy carry high risk with an untrained performer | Do not ask a non-actor to “play sad.” Ask them to find keys or wait for water to boil | Breath, footsteps, and room tone carry the character. |
+| Do not ask a non-actor to "play sad." Ask them to find keys or wait for water to boil | Record breath, footsteps, and room tone while they work; let sound fill in the person | Do not ask a non-actor to "play sad." Ask them to find keys or wait for water to boil | The non-actor performs a real task, not an emotion at the lens) does not change, do not add gear or budget |
+| No actors? | Complex crying, long speeches, precise blocking or intimacy carry high risk with an untrained performer | Do not ask a non-actor to "play sad." Ask them to find keys or wait for water to boil | Breath, footsteps, and room tone carry the character. |
 
 ## Failure and fix
 
-<p>Do not ask a non-actor to “play sad.” Ask them to find keys or wait for water to boil; emotion arrives on its own.</p>
+<p>Do not ask a non-actor to "play sad." Ask them to find keys or wait for water to boil; emotion arrives on its own.</p>
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not ask a non-actor to “play sad.” Ask them to find keys or wait for water to boil; emotion arrives on its own | A non-actor was asked to "play sad" and given emotion instead of action | Have them find keys or wait for the kettle — a concrete task replaces emotion |
-| This page only covers “You Cannot Find Actors”; it does not replace Your Budget Is Zero, You Have No Coverage, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here | "We cannot find actors" was treated as a reason to stop | Break the role into four shootable parts: hands, back, profile, shadow |
+| Do not ask a non-actor to "play sad." Ask them to find keys or wait for water to boil; emotion arrives on its own | A non-actor was asked to "play sad" and given emotion instead of action | Have them find keys or wait for the kettle — a concrete task replaces emotion |
+| This page only covers "You Cannot Find Actors"; it does not replace Your Budget Is Zero, You Have No Coverage, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here | "We cannot find actors" was treated as a reason to stop | Break the role into four shootable parts: hands, back, profile, shadow |
 | Asking an untrained person to play complex emotion, or stopping because no actor showed up | Saying "he cannot act" without recording how he sounds while working | Record breath, footsteps and room tone; cast a real actor for complex crying or long speeches |
 
 ## Reusable output
@@ -114,6 +114,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 6 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for “You Cannot Find Actors”, not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+Experience note:This page draws on 6 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "You Cannot Find Actors", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
 <!-- SOURCES_END -->
 

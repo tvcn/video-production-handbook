@@ -51,7 +51,7 @@ This page suits writers, producers, directors and camera/lighting leads. It assu
 | Input or condition | Where to confirm it | Common mistake or limit |
 |---|---|---|
 | Location, day/night and pages for every scene | Locked script and scene breakdown | Filling the calendar in narrative order |
-| Cast dates and working limits | Cast, agent or project-contract confirmation | Recording “available” without usable hours |
+| Cast dates and working limits | Cast, agent or project-contract confirmation | Recording "available" without usable hours |
 | Window light, business hours and venue closure | Scout record and venue confirmation | Treating light as identical all day |
 | Lighting, set changes, carries and company moves | Timed tests or comparable project records | Calling a company move ten minutes |
 | Why a scene must share a date | Continuity, props, permission or unrepeatable action | Marking every scene urgent |
@@ -69,7 +69,7 @@ This page suits writers, producers, directors and camera/lighting leads. It assu
 7. **Define daily completion**: open with a self-contained establishing shot, schedule heavy performance or equipment mid-day and end with a must-get action. Also list optional shots to drop first.
 8. **Publish and log actuals**: convert the board to a call sheet and obtain key-role confirmation. Record actual durations and unfinished strips for the next version instead of changing the plan in chat.
 
-Move immutable boundaries first, then optimise the pictures. This makes cuts deliberate and prevents transitions, breaks and backup from disappearing into “shooting time.”
+Move immutable boundaries first, then optimise the pictures. This makes cuts deliberate and prevents transitions, breaks and backup from disappearing into "shooting time."
 
 ## Worked example
 

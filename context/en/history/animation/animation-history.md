@@ -51,7 +51,7 @@ source_kind: sourced
 
 Animation history is not a single replacement sequence from paper to cels to 3D. Optical toys, drawn frames, transparent-sheet layers, synchronized sound, computer graphics and real-time rendering competed, coexisted and hybridised. The control tools changed; control over time, spatial relations and readable action did not.
 
-Ask what a source can prove before using a historical claim. A film copy can reveal format and visible craft, credits can indicate process, and a catalogue can establish collection context. None alone proves period sound, every viewer's response or a technology's first appearance. Without a specific supporting item, replace “first,” “invented” or “everyone” with a checkable qualification.
+Ask what a source can prove before using a historical claim. A film copy can reveal format and visible craft, credits can indicate process, and a catalogue can establish collection context. None alone proves period sound, every viewer's response or a technology's first appearance. Without a specific supporting item, replace "first," "invented" or "everyone" with a checkable qualification.
 
 ## When to use it
 
@@ -68,7 +68,7 @@ The page suits short-film makers, animation students, teachers and moving-image 
 
 ## How to do it
 
-1. **Write one proposition to check.** For example: “Cel layers let characters and backgrounds be reused separately.” Do not begin with “cels invented animation.” A specific proposition is easier to support.
+1. **Write one proposition to check.** For example: "Cel layers let characters and backgrounds be reused separately." Do not begin with "cels invented animation." A specific proposition is easier to support.
 2. **Classify sources.** Separate contemporary material, institutional archives, later research and technical objects. Record author, title, date, item or page, what the source proves and what it cannot prove.
 3. **Build three timelines.** One follows technology, one production and industry, one viewing and distribution. An event may appear on several lines, but adjacency does not establish cause.
 4. **Retain a counterexample at each node.** Look for contemporary 2D, 3D, hybrid work or alternative distribution, so a mainstream feature does not become the universal direction of animation.
@@ -76,7 +76,7 @@ The page suits short-film makers, animation students, teachers and moving-image 
 6. **Migrate it into a minimal exercise.** Block out one simple action and record frame rate, key poses, spacing and contact. Do not use materials or particle counts to conceal an action problem.
 7. **Play back and state the limits.** Watch at normal speed on the target device. Record the confusing frame, the under-supported historical sentence and the next evidence or revision needed.
 
-Evidence comes before explanation because a short history entry can compress a complex process into one “first.” A readable blockout comes before surface detail because a tool name does not prove that an action works.
+Evidence comes before explanation because a short history entry can compress a complex process into one "first." A readable blockout comes before surface detail because a tool name does not prove that an action works.
 
 ## Timeline: craft accumulated rather than replaced
 
@@ -90,11 +90,11 @@ Evidence comes before explanation because a short history entry can compress a c
 | 1995 | Toy Story became a landmark of the first fully computer-animated feature | Credits, production files, institutions and later research | 3D existed before 1995; a feature milestone is not the technology's origin |
 | Today | Real-time rendering, 2D/3D hybrids, procedural methods and hand-set keys coexist | Software documentation, project files, credits and delivery records | Do not present 2D and 3D as mutually replacing eras |
 
-This timeline supports phase-level judgments, not a complete regional history. Exact dates, titles and “first” claims require the relevant film, patent or catalogue item. Distinguish release, craft adoption, technical experiment and public adoption.
+This timeline supports phase-level judgments, not a complete regional history. Exact dates, titles and "first" claims require the relevant film, patent or catalogue item. Distinguish release, craft adoption, technical experiment and public adoption.
 
 ## Frame by frame
 
-Frame-by-frame control divides continuous action into nameable time units. Frame rate sets the sampling positions per second; key poses organise them; spacing shapes the speed the viewer reads between them. Drawing count, capture rate and projection speed may differ across crafts, so one “images per second” figure cannot summarise the whole history.
+Frame-by-frame control divides continuous action into nameable time units. Frame rate sets the sampling positions per second; key poses organise them; spacing shapes the speed the viewer reads between them. Drawing count, capture rate and projection speed may differ across crafts, so one "images per second" figure cannot summarise the whole history.
 
 Using 3D does not mean drawing every frame by hand. Keys, curves, simulation, interpolation and real-time rendering can generate intermediate results, but the maker still decides which moments matter, where action accelerates and where contact and stopping occur.
 
@@ -102,11 +102,11 @@ Using 3D does not mean drawing every frame by hand. Keys, curves, simulation, in
 
 A cel is a transparent sheet material. Character line and colour, foreground, background and lettering could be separated, stacked and photographed in order. Backgrounds could be reused while characters moved independently within the same space. This is production layering, not the use of ordinary camera film as an animation sheet.
 
-“Cel” is not a synonym for old film. Physical condition, photographic alignment, camera and stock, later duplication and digital restoration can all affect the image seen today. Jitter may arise from production or restoration, and scratches from preservation or copying. Without technical examination of a specific copy, appearance alone cannot establish the cause.
+"Cel" is not a synonym for old film. Physical condition, photographic alignment, camera and stock, later duplication and digital restoration can all affect the image seen today. Jitter may arise from production or restoration, and scratches from preservation or copying. Without technical examination of a specific copy, appearance alone cannot establish the cause.
 
 ## 3D
 
-3D expands the question from “which lines belong in this frame” to “what is in the scene, how does it move, where is the camera and where is the light?” Control moves from lines to space, time and parameters, while timing and performance still determine whether the action reads.
+3D expands the question from "which lines belong in this frame" to "what is in the scene, how does it move, where is the camera and where is the light?" Control moves from lines to space, time and parameters, while timing and performance still determine whether the action reads.
 
 The 1995 feature milestone shows computer animation carrying a large production, not hand animation losing its value. A current project may combine a 3D camera, 2D backgrounds, drawn characters, rendering back into 2D or a real-time preview. Describe the actual pipeline before applying a 2D or 3D label.
 
@@ -159,14 +159,14 @@ The first decision is to retain contact and the held ending before refining pre-
 | Equally spaced inbetweens make the action float | Adjust key-pose spacing for acceleration and deceleration | Revise curves and keep the original for comparison | Local velocity changes match the intention |
 | Cel layer relations are unclear | Draw character, foreground, background and camera as four layers | Make an equivalent exercise with current layers | Occlusion and reuse can be explained layer by layer |
 | 3D materials are finished but action fails | Reduce material detail and return to blockout | Rebuild key poses with simple proxies | Normal-speed playback reads weight and direction first |
-| Evidence supports only “supposedly” | Mark the claim for checking and seek a specific item | Remove the absolute assertion | Every factual sentence has locatable support |
+| Evidence supports only "supposedly" | Mark the claim for checking and seek a specific item | Remove the absolute assertion | Every factual sentence has locatable support |
 | Preview and final render have different pacing | Align frame rate, time range and playback method | Document review and final versions separately | Duration and contact time match across versions |
 
 ## Failures and fixes
 
 | Symptom | Actual cause | Fix |
 |---|---|---|
-| The timeline says “3D began in 1995” | The first fully CG feature was mistaken for the technology's origin | Add earlier experiments, advertising, titles and games with separate sources |
+| The timeline says "3D began in 1995" | The first fully CG feature was mistaken for the technology's origin | Add earlier experiments, advertising, titles and games with separate sources |
 | Cels are explained as a kind of old film | Transparent sheets, camera film and digital repair were conflated | Describe material, layering and camera workflow with object or archive evidence |
 | Equal spacing makes the ball float | Distance was filled without designing velocity | Adjust key-pose spacing so launch, acceleration and stop read |
 | Materials increase while action stays unclear | Surface detail replaced timing and performance control | Return to a simple blockout and change only poses or curves |
@@ -177,7 +177,7 @@ The first decision is to retain contact and the held ending before refining pre-
 ## Acceptance checklist
 
 - [ ] The timeline distinguishes experiment, patent, release, adoption and popularisation without turning adjacency into cause.
-- [ ] Every milestone names a source type and evidence gap; absolute “first” claims have specific support.
+- [ ] Every milestone names a source type and evidence gap; absolute "first" claims have specific support.
 - [ ] Cels are explained as transparent sheets and production layers, not camera film.
 - [ ] 1995 is a fully CG feature milestone, not the origin of 3D or the end of 2D.
 - [ ] The exercise calculates total frames, intervals and key poses at the delivery rate.
@@ -191,7 +191,7 @@ Download the [animation timeline and source-limits record (Markdown)](../../../a
 
 ## Boundary
 
-- Historical organisation is current to 28 November 2026, but not every entry was directly accessed that day; source limits are listed below. Exact “first,” programme, patent-number and screening claims require original material.
+- Historical organisation is current to 28 November 2026, but not every entry was directly accessed that day; source limits are listed below. Exact "first," programme, patent-number and screening claims require original material.
 - The 1830s, 1908, 1910s, 1928, 1930s and 1995 are phase nodes, not a globally uniform sequence of replacement.
 - The 24fps, on-twos, two-second, 48-frame and pixel values are hypothetical exercises, not measurements of a historical work, software or device.
 - Historical interpretation grants no right to use films, music, likenesses, patent text or archive assets. Follow source terms and applicable project rules.
@@ -200,7 +200,7 @@ Download the [animation timeline and source-limits record (Markdown)](../../../a
 <!-- SOURCES_START -->
 ## Sources / Experience note
 
-- [S12] [Britannica: Animation](https://www.britannica.com/art/animation) — Registered as a source entry on 2026-11-26; direct access returned HTTP 403 on 2026-11-28, so no same-day item-by-item review is claimed. Used as an entry point for principles, techniques and industry history, not as sole proof of a particular “first.”
+- [S12] [Britannica: Animation](https://www.britannica.com/art/animation) — Registered as a source entry on 2026-11-26; direct access returned HTTP 403 on 2026-11-28, so no same-day item-by-item review is claimed. Used as an entry point for principles, techniques and industry history, not as sole proof of a particular "first."
 - [S43] [BFI National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-28. Used to explain how collection, preservation, restoration, search and licensing records can support version and craft judgments. The institutional homepage does not prove a film's period sound or audience response.
 - [S62] [Blender Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-28. Used for current software entry points on animation, keys, timelines and playback. A software manual is not historical-date evidence.
 - [S63] [Toon Boom Documentation](https://docs.toonboom.com/) — Retains the 2026-11-26 source registration as a 2D animation and production-pipeline documentation entry. No complete same-day documentation review is claimed.

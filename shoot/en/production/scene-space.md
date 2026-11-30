@@ -28,7 +28,7 @@ review_due: '2027-05-28'
 source_kind: experience
 related: [shoot.safety.risk-assessment, shoot.art.set-dressing, post.color.color]
 test_context: "Layout method reviewed on 2026-11-28 using a five-by-four-metre teaching room to check coordinates, clear paths, person occlusion, eyeline endpoints and camera access. All dimensions are teaching assumptions; no real room, furniture, lens or camera was measured and no on-screen scale is promised."
-known_failures: "Known failures: props are logged without positions; old camera positions survive furniture moves; doorway width is mistaken for a clear path; standing replaces seated occlusion; camera or fixtures block traffic; eyelines say only “toward the door” without start and endpoint; a plan replaces review in the delivery frame."
+known_failures: "Known failures: props are logged without positions; old camera positions survive furniture moves; doorway width is mistaken for a clear path; standing replaces seated occlusion; camera or fixtures block traffic; eyelines say only \"toward the door\" without start and endpoint; a plan replaces review in the delivery frame."
 verified: 2026-11-28
 ---
 <!-- DIAGRAM_START -->
@@ -44,7 +44,7 @@ verified: 2026-11-28
 
 Use coordinates before decoration: where the person stands, what area furniture occupies, where the entrance is, who looks at whom and where the camera sits. Props explain a person; positional relationships make the action readable. Neither replaces the other.
 
-Apply “three messages, five coordinates, two paths”: give each shot at most three priority messages; locate the person, key furniture, entrance, eyeline endpoint and camera; preserve separate performer and equipment routes. After layout, walk from the entrance and from the actual camera, then verify in the delivery frame. A floor plan alone cannot declare the space finished.
+Apply "three messages, five coordinates, two paths": give each shot at most three priority messages; locate the person, key furniture, entrance, eyeline endpoint and camera; preserve separate performer and equipment routes. After layout, walk from the entrance and from the actual camera, then verify in the delivery frame. A floor plan alone cannot declare the space finished.
 
 ## When to use it
 
@@ -54,7 +54,7 @@ Apply “three messages, five coordinates, two paths”: give each shot at most 
 | Entrance and door swing are identified | On-site check, door arc | Only the opening is measured, not leaf and handle |
 | Posture, height and action range are known | Rehearsal, costume check | A standing point replaces sitting or reaching |
 | Key furniture dimensions are measured | Actual furniture | Catalogue dimensions are used without checking |
-| Each eyeline has a start, endpoint and possible blocker | Rehearsal, eye-height marks | “Looks toward the window” is the whole note |
+| Each eyeline has a start, endpoint and possible blocker | Rehearsal, eye-height marks | "Looks toward the window" is the whole note |
 | Camera, lens and frame are chosen | Camera plan, test | The room is filled before a position is found |
 | Performer and equipment paths are separate | Safe blocking, location plan | Door opening width becomes clear path width |
 | Key props have states and handling actions | Script, continuity log | Decoration accumulates without use |
@@ -63,7 +63,7 @@ Use it for interior drama, interviews, product demonstrations and shots that est
 
 ## How to do it
 
-1. Write three audience messages in priority order, such as “he just came home,” “two cups remain on the table” and “he avoids the bedroom door.” Each must be visible through a position, prop or occlusion relationship.
+1. Write three audience messages in priority order, such as "he just came home," "two cups remain on the table" and "he avoids the bedroom door." Each must be visible through a position, prop or occlusion relationship.
 2. Set an origin at the room's lower-left corner. Draw dimensions, opening, door swing, windows, columns and fixed furniture in metres; do not mix paces with measurements.
 3. Mark person coordinates (x, y) and eye height, then add sitting, standing, reaching and walking ranges. Include costume volume in the boundary.
 4. Place key furniture one item at a time and log footprint and height. Tables, chair backs and tall cabinets change occlusion; measure clear paths before deciding what stays.
@@ -74,7 +74,7 @@ Use it for interior drama, interviews, product demonstrations and shots that est
 
 ### Give Information an Endpoint, Not Just a Look
 
-“Two pairs of shoes” become information only when they sit near the entrance, relate clearly and remain outside the door swing. Place key props where a person can handle them, an eyeline can pass and a camera can read them. Give each a state and a user.
+"Two pairs of shoes" become information only when they sit near the entrance, relate clearly and remain outside the door swing. Place key props where a person can handle them, an eyeline can pass and a camera can read them. Give each a state and a user.
 
 ### Block the Action Before Filling the Room
 

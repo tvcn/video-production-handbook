@@ -15,8 +15,8 @@ canonical_path: /en/article/export-fail-fix/
 status: published
 diagram: /images/diagrams/en/export-fail-fix.svg
 diagram_alt: 'Structure diagram for Export Failure Fix: Codec, Disk, Permission.'
-diagram_caption: Watch “Read the exact error and note the time” and “Failure at the
-  start points to codec, path,”; judge whether the spec maps to one concrete shooting
+diagram_caption: Watch "Read the exact error and note the time" and "Failure at the
+  start points to codec, path,"; judge whether the spec maps to one concrete shooting
   problem.
 difficulty: beginner
 stage: field-note
@@ -39,7 +39,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="export-fail-fix-core">
   <img src="/images/diagrams/en/export-fail-fix.svg" alt="Structure diagram for Export Failure Fix: Codec, Disk, Permission.">
-  <figcaption>Watch “Read the exact error and note the time” and “Failure at the start points to codec, path,”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+  <figcaption>Watch "Read the exact error and note the time" and "Failure at the start points to codec, path,"; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -83,14 +83,14 @@ Conditions: Check codec
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | A successful export is not a correct file. | Read the exact error and note the time and percentage where it fails | Failure at the start points to codec, path, or permissions: do not write to the system root or a company share without write access | The exact error and failure point are recorded. |
-| Do not reinstall the software on the first failure; locate the variable first | Use a short English path, keep twice the space, and export in sections | Check 1 is only staged (“The exact error and failure point are recorded”) | Codec, path, permissions, media, and fonts were checked as categories. |
+| Do not reinstall the software on the first failure; locate the variable first | Use a short English path, keep twice the space, and export in sections | Check 1 is only staged ("The exact error and failure point are recorded") | Codec, path, permissions, media, and fonts were checked as categories. |
 | Check codec | Copy the project, export to a local disk with a short filename | Do not reinstall the software on the first failure; locate the variable first | A short English path, twice the space, and sectioned export were tested |
 
 ## Failure and fix
 
 <p>Do not reinstall the software on the first failure; locate the variable first.</p><aside class="regional-note"><p><strong>Regional note for US / UK / EU readers</strong></p><p>This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Voltage, plug, warranty, import duty and radio certification differ by market; check the local spec sheet before ordering gear or batteries.</p></aside>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The exact error and failure point are recorded”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Codec, path, permissions, media, and fonts were checked as categories”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not reinstall the software on the first failure; locate the variable first.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The exact error and failure point are recorded"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Codec, path, permissions, media, and fonts were checked as categories"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not reinstall the software on the first failure; locate the variable first.</li></ul>
 
 ## Reusable output
 
@@ -106,13 +106,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “Read the exact error and note the time”. Record two numbers: what you need and what the gear actually gives.</p>
+<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Read the exact error and note the time". Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 7 minutes.</strong> A failed export is not broken software. One variable does not match. Classify first, eliminate one by one; reinstalling is always the last step.</p>
 ### Classify: codec, disk, permission, media, resources
-<p>Read the error, not just “export failed.” Unsupported codec, no disk space, no write permission, corrupted media, exhausted memory or GPU: five categories, five fixes. First decide whether it fails at the start or at a specific point.</p><p>Failure at the start usually means codec settings, output path, or permission. Failure at a fixed time usually means one frame of media, a transition, or a font. Failure at 99% usually means disk space, a file-size limit, or container issue. Note the failure time; it is more useful than pressing retry.</p>
+<p>Read the error, not just "export failed." Unsupported codec, no disk space, no write permission, corrupted media, exhausted memory or GPU: five categories, five fixes. First decide whether it fails at the start or at a specific point.</p><p>Failure at the start usually means codec settings, output path, or permission. Failure at a fixed time usually means one frame of media, a transition, or a font. Failure at 99% usually means disk space, a file-size limit, or container issue. Note the failure time; it is more useful than pressing retry.</p>
 ### Codec and media: transcode to something editable
 <p>Variable-frame-rate phone footage, screen recordings, alpha animation, and HDR clips can crash an export at one frame. Transcode to constant-frame-rate ProRes or DNxHR intermediates and replace the clips on the timeline; do not keep changing settings on the original.</p><p>If only one clip is bad, export or preview it alone. Once confirmed, transcode it, relink it, or use a nearby alternate. Do not rerun a twenty-minute film for one three-second clip.</p>
 ### Disk, path, filename
@@ -124,13 +124,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ### Log and prevent: make the next export pass
 <p>Log four lines per failure: exact error, failure time, what changed, result. Next time, read the log before experimenting from zero. Save the settings that finally worked as a preset and put them in the project README; reuse them on another machine.</p><p>Prevention is cheaper than repair: export a ten-second test at the start to confirm codec, path, fonts, and audio; split long films; leave half a day for export before delivery. The expensive part is not rerunning; it is discovering the failure two hours before deadline.</p>
 ### Ten export-failure checks
-<ul><li>Read the full error text</li><li>Record the failure time</li><li>Start failure: check codec and path</li><li>Fixed-time failure: check media and fonts</li><li>99% failure: check disk and file limit</li><li>Transcode variable frame rate to constant</li><li>Leave twice the estimated space</li><li>Short English path, pause cloud sync</li><li>Change one setting at a time</li><li>Split export to locate the bad section</li></ul><p>Export troubleshooting does not end at “it passed this time.” It ends at “I know why it will pass next time.”</p>
+<ul><li>Read the full error text</li><li>Record the failure time</li><li>Start failure: check codec and path</li><li>Fixed-time failure: check media and fonts</li><li>99% failure: check disk and file limit</li><li>Transcode variable frame rate to constant</li><li>Leave twice the estimated space</li><li>Short English path, pause cloud sync</li><li>Change one setting at a time</li><li>Split export to locate the bad section</li></ul><p>Export troubleshooting does not end at "it passed this time." It ends at "I know why it will pass next time."</p>
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S65] [ITU-T H.264](https://www.itu.int/rec/T-REC-H.264/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Find the failing step before reinstalling” section against H.264 codec standard, not platform upload rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S65] [ITU-T H.264](https://www.itu.int/rec/T-REC-H.264/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Find the failing step before reinstalling" section against H.264 codec standard, not platform upload rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

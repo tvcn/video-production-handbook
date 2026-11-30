@@ -28,7 +28,7 @@ review_due: '2027-05-28'
 source_kind: experience
 related: [shoot.production.shot-list, shoot.art.prop-continuity, post.editing.fine-cut]
 test_context: "Record-flow review on 2026-11-28: a teaching record with one scene across two shoot days, two setups and three takes was used to check numbering, action boundaries, preferred ranges and write-back. Scene, dates, files and states are fictional teaching assumptions; no camera, editing software or live set was tested."
-known_failures: "Known failures: duplicate take numbers; “same as before” survives a new shoot day; files are not logged; references have no version; changes do not reach camera, wardrobe, props and editorial; preferred entries lack action ranges; records are reconstructed from memory; mirroring, frame or timecode bases differ."
+known_failures: "Known failures: duplicate take numbers; \"same as before\" survives a new shoot day; files are not logged; references have no version; changes do not reach camera, wardrobe, props and editorial; preferred entries lack action ranges; records are reconstructed from memory; mirroring, frame or timecode bases differ."
 verified: 2026-11-28
 ---
 <!-- DIAGRAM_START -->
@@ -42,9 +42,9 @@ verified: 2026-11-28
 
 ## Start with the answer
 
-The slate gives a clip a unique name; continuity gives that name a verifiable state. The minimum chain is “scene → shoot day → shot → setup → take → file/card → match status → preferred action range → change destination.”
+The slate gives a clip a unique name; continuity gives that name a verifiable state. The minimum chain is "scene → shoot day → shot → setup → take → file/card → match status → preferred action range → change destination."
 
-After every take, do more than write “OK”: compare action before and after the cut, wardrobe and props, name what it can match, identify the best passage and state what changed. Write changes back to camera, art, wardrobe, makeup and editorial. A correct slate tomorrow cannot recover yesterday's unrecorded cup or cuff.
+After every take, do more than write "OK": compare action before and after the cut, wardrobe and props, name what it can match, identify the best passage and state what changed. Write changes back to camera, art, wardrobe, makeup and editorial. A correct slate tomorrow cannot recover yesterday's unrecorded cup or cuff.
 
 ## When to use it
 
@@ -53,9 +53,9 @@ After every take, do more than write “OK”: compare action before and after t
 | Scene, shot and setup have unique IDs | Storyboard, schedule, supervisor log | One shot ID repeats across days without a date |
 | Camera filenames and card IDs are readable | Camera media info, card label | Take is logged without file or card |
 | Action has defined pre-entry and post-exit states | Rehearsal, script, adjacent shots | Only the middle action is captured |
-| Wardrobe, props and makeup have references | Continuity stills, state notes | “Same as before” is the only note |
+| Wardrobe, props and makeup have references | Continuity stills, state notes | "Same as before" is the only note |
 | Lighting, camera position and frame are logged | Lighting plot, camera report | Lens or frame changes without a setup revision |
-| The supervisor can review and mark ranges | Monitor, clip timecode | “Best take” is written from memory |
+| The supervisor can review and mark ranges | Monitor, clip timecode | "Best take" is written from memory |
 | Changes reach all affected departments | Handoff channel, call-sheet update | A prop change reaches camera only |
 | Media reconciliation happens before wrap | DIT/camera and editorial handoff | Files and versions are guessed the next day |
 
@@ -66,15 +66,15 @@ Use it for drama, interviews, commercials and multi-camera continuity. Numbering
 1. Agree numbering before the first take: script scene IDs, storyboard shot IDs, setup increments for camera or lighting versions, and takes starting at 1. Put the rule on the day's log cover.
 2. Capture references at every setup: full figure, key prop, wardrobe detail, background placement and light direction. Name files with scene, shoot day, shot and setup.
 3. Write the match boundary: where the person was, where their hands were, what they said and the prop state at the previous cut; then define this take's first action. Rehearse unclear boundaries before rolling.
-4. Slate and call the required information. Confirm slate, log and camera display agree. Identify multi-camera units as A/B/C, not “the main one.”
+4. Slate and call the required information. Confirm slate, log and camera display agree. Identify multi-camera units as A/B/C, not "the main one."
 5. Hold before and after the action. Do not begin the moment the camera rolls; keep the final state until continuity confirms. Handles give editorial options but cannot repair a mismatch.
-6. During playback, compare pre-entry, action and post-exit. Log the preferred action range, matching candidate, problem and pickup need; “felt good” is not an observation.
+6. During playback, compare pre-entry, action and post-exit. Log the preferred action range, matching candidate, problem and pickup need; "felt good" is not an observation.
 7. When wardrobe, props, makeup, lighting, camera position or frame changes, pause, confirm the new version and update references before the next take. Send the change to affected departments.
 8. Before wrap, reconcile the log against media: shot/setup/take, card, filename, preferred range, match status and changes. Hand it to camera/DIT and editorial with unresolved items intact.
 
 ### Scene, Shoot Day and Take Are Three Identity Layers
 
-One scene may return on another day under different weather, wardrobe or light. Shoot day must appear in reference, file and handoff indexes so “scene 2, shot 3” cannot collide across folders. Takes increment within a setup; resets and card changes receive explicit notes.
+One scene may return on another day under different weather, wardrobe or light. Shoot day must appear in reference, file and handoff indexes so "scene 2, shot 3" cannot collide across folders. Takes increment within a setup; resets and card changes receive explicit notes.
 
 ### Boundaries Decide Whether It Cuts
 
@@ -88,10 +88,10 @@ Conditions: this is a teaching setup, not a live-set measurement. Fictional scen
 |---|---|---|
 | 1 | S2 / D1 / M3 / A / T01, file C003_1128_001 | A unique index is created; card is logged separately |
 | 2 | Before entry: Lin holds cup in right hand and Chen watches door; after exit: she puts cup down and he turns | Pre- and post-action states are checkable |
-| 3 | T01 preferred range: “turn after watching door until before cup touches table”; cuff looks wetter than reference | Candidate is usable but the change needs write-back |
+| 3 | T01 preferred range: "turn after watching door until before cup touches table"; cuff looks wetter than reference | Candidate is usable but the change needs write-back |
 | 4 | Keep wet cuff, update reference REF_S2_D1_M3_A_v02 and notify wardrobe, makeup, camera and editorial | Change enters the same version chain |
 | 5 | S2 / D1 / M3 / A / T02, file C003_1128_002; same boundaries and cup height | Marked as a match candidate with T01 |
-| 6 | S2 / D1 / M3 / B / T01, file C003_1128_003; right hand is hidden by table | Mark “hand unseen; cup continuity cannot be proved by this take alone” |
+| 6 | S2 / D1 / M3 / B / T01, file C003_1128_003; right hand is hidden by table | Mark "hand unseen; cup continuity cannot be proved by this take alone" |
 | 7 | D2 pickup S2 / M3 / B / T02, file C004_1129_001; coat button is fastened | State conflict: restore second button open before continuing |
 | 8 | After correction, D2 / B / T03, reference v03, boundary check and playback with D1 / B / T01 | Mark matchable; handoff names cross-day and card links |
 
@@ -113,9 +113,9 @@ Handoff keeps D1/A/T02 as the primary candidate and D2/B/T03 as the reverse cand
 
 | Symptom | Actual cause | Fix |
 |---|---|---|
-| Editorial cannot find the “best take” | Only take number was logged, without preferred range | Review, add start/end points and update the handoff index |
+| Editorial cannot find the "best take" | Only take number was logged, without preferred range | Review, add start/end points and update the handoff index |
 | The cup changes from full to half | Fill state had no cross-take measure or mark | Capture a level reference and check it every take |
-| Coat buttons differ across days | “Same as before” did not name a day-specific version | Log date, reference file and button state |
+| Coat buttons differ across days | "Same as before" did not name a day-specific version | Log date, reference file and button state |
 | Two camera files share a name | Only filename was used, without camera and card | Build a scene/setup/take/camera/file mapping |
 | Light direction will not match | Lamp changes were not treated as a setup version | Recapture references, update plot and write back |
 | Middle action matches but boundaries jump | Only the performance middle was checked | Capture a complete take with both boundaries |
@@ -127,7 +127,7 @@ Handoff keeps D1/A/T02 as the primary candidate and D2/B/T03 as the reverse cand
 - [ ] Card IDs and filenames correspond to the log without collisions or gaps.
 - [ ] Every setup has versioned person, prop, wardrobe, background and light references.
 - [ ] Priority clips are checked before entry, during action and after exit.
-- [ ] Preferred entries name concrete action ranges, not just “best” or “OK.”
+- [ ] Preferred entries name concrete action ranges, not just "best" or "OK."
 - [ ] Every take identifies match candidates, limits, pickup needs or alternate-only use.
 - [ ] Every change is written back to camera, art, wardrobe, makeup and editorial recipients.
 - [ ] Media reconciliation and unresolved-item handoff are complete before wrap.

@@ -16,8 +16,8 @@ canonical_path: /en/article/path-story/
 status: published
 diagram: /images/diagrams/en/path-story.svg
 diagram_alt: Structure diagram for Story, Script & Storyboard.
-diagram_caption: 'Watch “One line: who wants what : Each line” and “Want and stakes:
-  what losing costs : The”; judge whether the symptom can be restated as one observable
+diagram_caption: 'Watch "One line: who wants what : Each line" and "Want and stakes:
+  what losing costs : The"; judge whether the symptom can be restated as one observable
   sentence.'
 difficulty: beginner
 stage: field-note
@@ -34,7 +34,7 @@ source_kind: experience
 <h2>Diagram</h2>
 <figure data-media-id="path-story-core">
   <img src="/images/diagrams/en/path-story.svg" alt="Structure diagram for Story, Script &amp; Storyboard.">
-  <figcaption>Watch “One line: who wants what : Each line” and “Want and stakes: what losing costs : The”; judge whether the symptom can be restated as one observable sentence.</figcaption>
+  <figcaption>Watch "One line: who wants what : Each line" and "Want and stakes: what losing costs : The"; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -45,7 +45,7 @@ Task:Six steps only: one line, want and stakes, three scenes, eight to twelve sh
 Conclusion:Turn an idea into a repeatable line, three scenes that change, eight to twelve executable shots, and one table read that removes explanation.
 
 <p><strong>How the path runs</strong></p>
-<p>Six steps only: one line, want and stakes, three scenes, eight to twelve shots, table read, rewrite. Every step lands on paper.</p><ol><li><strong>One line: who wants what</strong>: Each line under forty Chinese characters with one concrete action and one obstacle. Not “a man is lonely,” but “a night guard wants to be seen, but the camera only catches him dozing.” Circle the one that gives you three shots immediately. <em>Output: One logline and three shootable images.</em></li><li><strong>Want and stakes: what losing costs</strong>: The want must be concrete: a job, a room, a person turning around. The loss must be visible: money, housing, a relationship, dignity. The price must be an action: lie, borrow, quit, walk ten kilometers. The columns cannot substitute for each other. <em>Output: A three-column character sheet.</em></li><li><strong>Three scenes: one change each</strong>: Scene one sets the want, scene two raises the same obstacle, scene three changes the approach. Each scene must end different from it began: relationship, information, or decision. Cut scenes that only explain backstory. <em>Output: Three scenes, one page each maximum.</em></li><li><strong>Eight to twelve shots: break the scene</strong>: Write what the audience must see, then choose framing. One main action per shot; every scene needs a wide, a close, and an insert. The sheet lists shot number, framing, action, line, and duration. <em>Output: An eight-to-twelve-shot sheet and one camera plan per scene.</em></li><li><strong>Table read: only three questions</strong>: Do not explain or defend during the read. Ask readers to mark three places: unclear, boring, unbelievable. After the read, ask only those three questions, never “is it good?” <em>Output: Three marks and a one-page rewrite list.</em></li><li><strong>Rewrite: cut explanation, add action</strong>: Delete “because… therefore…” sentences and replace them with what someone does. Replace “he is angry” with “he puts the cup back; the base clicks.” Read again and confirm every scene still changes. <em>Output: A rewrite with three cuts marked.</em></li></ol>
+<p>Six steps only: one line, want and stakes, three scenes, eight to twelve shots, table read, rewrite. Every step lands on paper.</p><ol><li><strong>One line: who wants what</strong>: Each line under forty Chinese characters with one concrete action and one obstacle. Not "a man is lonely," but "a night guard wants to be seen, but the camera only catches him dozing." Circle the one that gives you three shots immediately. <em>Output: One logline and three shootable images.</em></li><li><strong>Want and stakes: what losing costs</strong>: The want must be concrete: a job, a room, a person turning around. The loss must be visible: money, housing, a relationship, dignity. The price must be an action: lie, borrow, quit, walk ten kilometers. The columns cannot substitute for each other. <em>Output: A three-column character sheet.</em></li><li><strong>Three scenes: one change each</strong>: Scene one sets the want, scene two raises the same obstacle, scene three changes the approach. Each scene must end different from it began: relationship, information, or decision. Cut scenes that only explain backstory. <em>Output: Three scenes, one page each maximum.</em></li><li><strong>Eight to twelve shots: break the scene</strong>: Write what the audience must see, then choose framing. One main action per shot; every scene needs a wide, a close, and an insert. The sheet lists shot number, framing, action, line, and duration. <em>Output: An eight-to-twelve-shot sheet and one camera plan per scene.</em></li><li><strong>Table read: only three questions</strong>: Do not explain or defend during the read. Ask readers to mark three places: unclear, boring, unbelievable. After the read, ask only those three questions, never "is it good?" <em>Output: Three marks and a one-page rewrite list.</em></li><li><strong>Rewrite: cut explanation, add action</strong>: Delete "because… therefore…" sentences and replace them with what someone does. Replace "he is angry" with "he puts the cup back; the base clicks." Read again and confirm every scene still changes. <em>Output: A rewrite with three cuts marked.</em></li></ol>
 
 <p><strong>Three exercises</strong></p>
 <ol><li><strong>Exercise 1: Ten openings</strong>: Write ten first lines for the same story; every one is an action already happening. <em>Output: Choose one opening.</em></li><li><strong>Exercise 2: Three scenes on one page</strong>: One line each for want, obstacle, turn, and end state. <em>Output: A shootable three-scene sheet.</em></li><li><strong>Exercise 3: Rewrite three places</strong>: Have two people read and change only their first three marks. <em>Output: A v2 draft.</em></li></ol>
@@ -54,7 +54,7 @@ Conclusion:Turn an idea into a repeatable line, three scenes that change, eight 
 <ul><li>One logline</li><li>A want/loss/price sheet</li><li>Three scenes, one page each</li><li>An eight-to-twelve-shot sheet</li><li>One table-read record</li><li>One rewrite</li></ul>
 
 <p><strong>Where it goes wrong</strong></p>
-<ul><li>Starting from a theme: “I want to say loneliness” produces explanation; “what does he want” produces action.</li><li>Two changes in one scene: the audience cannot absorb them and the edit cannot connect them.</li><li>Boarding as art: the shot sheet is an execution file; framing, action, and duration matter more than drawing.</li></ul>
+<ul><li>Starting from a theme: "I want to say loneliness" produces explanation; "what does he want" produces action.</li><li>Two changes in one scene: the audience cannot absorb them and the edit cannot connect them.</li><li>Boarding as art: the shot sheet is an execution file; framing, action, and duration matter more than drawing.</li></ul>
 
 <p><strong>Next step</strong></p>
 <p>Next, take path-live-film to turn the script into a fourteen-day shoot, or path-post to make the three scenes work in the edit.</p><aside class="regional-note"><p><strong>Regional note for US / UK / EU readers</strong></p><p>This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Contracts, tax, insurance and consent rules differ by market; use the local currency and local counsel before signing or invoicing.</p></aside>
@@ -77,7 +77,7 @@ Conditions: Turn an idea into a repeatable line
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | One line: who wants what : Each line under forty Chinese characters with one concrete action and one obstacle. Not “a man is lonely,” but “a night guard wants to be seen, but the camera only catches him dozing.” Circle the one that gives you three shots immediately. Output: One logline and three shootable images | The line is repeatable and ends on an action. |
+| 1 | One line: who wants what : Each line under forty Chinese characters with one concrete action and one obstacle. Not "a man is lonely," but "a night guard wants to be seen, but the camera only catches him dozing." Circle the one that gives you three shots immediately. Output: One logline and three shootable images | The line is repeatable and ends on an action. |
 | 2 | Want and stakes: what losing costs : The want must be concrete: a job, a room, a person turning around. The loss must be visible: money, housing, a relationship, dignity. The price must be an action: lie, borrow, quit, walk ten kilometers. The columns cannot substitute for each other. Output: A three-column character sheet | Every scene changes; removing one breaks the story. |
 | 3 | Three scenes: one change each : Scene one sets the want, scene two raises the same obstacle, scene three changes the approach. Each scene must end different from it began: relationship, information, or decision. Cut scenes that only explain backstory. Output: Three scenes, one page each maximum | One main action per shot. |
 | 4 | Eight to twelve shots: break the scene : Write what the audience must see, then choose framing. One main action per shot; every scene needs a wide, a close, and an insert. The sheet lists shot number, framing, action, line, and duration. Output: An eight-to-twelve-shot sheet and one camera plan per scene | The table read found at least three places needing explanation. |
@@ -86,7 +86,7 @@ Conditions: Turn an idea into a repeatable line
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| “A story about loneliness” produced explanation instead of one action | Write one line under forty characters with an action and an obstacle | Pick a concrete want such as a job, a room or a person turning around | The line ends on an action a camera can show |
+| "A story about loneliness" produced explanation instead of one action | Write one line under forty characters with an action and an obstacle | Pick a concrete want such as a job, a room or a person turning around | The line ends on an action a camera can show |
 | A scene can be removed and the story still makes sense | Give each of the three scenes one change: set the want, raise the obstacle, change the approach | Merge two scenes and rewrite the surviving one | Removing any scene breaks the chain |
 | A shot description needs a paragraph of explanation | Limit the eight to twelve shots to one main action each | Read the shot list aloud before the table read | One main action per shot is visible without narration |
 
@@ -111,6 +111,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This is an editorial path for “Story, Script & Storyboard”, drawing on 6 comparable projects and teaching cases; it gives order, outputs and checks, not a certification, job guarantee, quote or platform approval.
+Experience note:This is an editorial path for "Story, Script & Storyboard", drawing on 6 comparable projects and teaching cases; it gives order, outputs and checks, not a certification, job guarantee, quote or platform approval.
 <!-- SOURCES_END -->
 

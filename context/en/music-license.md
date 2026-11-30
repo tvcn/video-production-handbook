@@ -6,7 +6,7 @@ lang: en
 translation_key: context.law.music-license
 translation_status: reviewed
 title: 'Music Licensing: Sync, Performance, and Platform Libraries'
-summary: “I bought the song” does not mean “I can use it commercially.” Film projects must separate sync (recording into the film), performance (public playback), mechanical (copying audio), and master rights.
+summary: '"I bought the song" does not mean "I can use it commercially." Film projects must separate sync (recording into the film), performance (public playback), mechanical (copying audio), and master rights.'
 slug: music-license
 aliases:
 - music-license
@@ -45,7 +45,7 @@ source_kind: sourced
 
 Task:Follow the order and keep a checkable record at each step
 
-Conclusion:“I bought the song” does not mean “I can use it commercially.” Film projects must separate sync (recording into the film), performance (public playback), mechanical (copying audio), and master rights.
+Conclusion:"I bought the song" does not mean "I can use it commercially." Film projects must separate sync (recording into the film), performance (public playback), mechanical (copying audio), and master rights.
 
 <p><strong>Steps to run</strong></p>
 1. Use, media, territory, term are written
@@ -67,7 +67,7 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 <p>Confirm use (film/ad/paid/overseas), then choose. Prefer platform libraries or paid libraries; save license ID, invoice, and scope screenshot. For a popular original, allow 4–8 weeks and contact composition and master holders separately; do not just contact the artist/manager. Credit as contracted and archive the license with the delivery package.</p>
 
 <p><strong>Common disputes: three risks</strong></p>
-<p><strong>“CC0/free commercial”</strong>: many sites claim free use but the uploader lacks rights; check provenance and license text. <strong>“Platform library”</strong>: usually covers use inside that platform; ads/offline may exceed it. <strong>“Change a few notes”</strong>: substantial similarity can still infringe; adaptation needs clearance. AI music also needs training-source and platform terms; do not assume no risk.</p>
+<p><strong>"CC0/free commercial"</strong>: many sites claim free use but the uploader lacks rights; check provenance and license text. <strong>"Platform library"</strong>: usually covers use inside that platform; ads/offline may exceed it. <strong>"Change a few notes"</strong>: substantial similarity can still infringe; adaptation needs clearance. AI music also needs training-source and platform terms; do not assume no risk.</p>
 
 ## Conditions
 
@@ -98,7 +98,7 @@ Conditions: current China mainland statutes, platform rules and public cases; no
 |---|---|---|---|
 | This page covers music clearance for commercial video in China mainland | Use, media, territory, term are written | Composition and master cleared separately | [ ] Music Licensing: Sync, Performance, and Platform Libraries |
 | This page covers music clearance for commercial video in China mainland | Platform library scope is confirmed | This page covers music clearance for commercial video in China mainland | [ ] Source boundary and conditions are written down |
-| “I bought the song” does not mean “I can use it commercially | State use, media, region and term, license writing and recording, then check library | The experience note covers listed conditions only, not a lab test | Use, media, territory, term are written. |
+| "I bought the song" does not mean "I can use it commercially | State use, media, region and term, license writing and recording, then check library | The experience note covers listed conditions only, not a lab test | Use, media, territory, term are written. |
 
 ## Failure and fix
 
@@ -126,8 +126,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S02] [WIPO: Copyright FAQ](https://www.wipo.int/en/web/copyright/faq-copyright) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Scope” section against WIPO copyright FAQ, not Chinese statute; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S03] [NPC: Personal Information Protection Law](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Key terms: four rights” section against China's Personal Information Protection Law, not content copyright; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Process: from track selection to archive” section against China's Civil Code, not industry custom; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S02] [WIPO: Copyright FAQ](https://www.wipo.int/en/web/copyright/faq-copyright) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Scope" section against WIPO copyright FAQ, not Chinese statute; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S03] [NPC: Personal Information Protection Law](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Key terms: four rights" section against China's Personal Information Protection Law, not content copyright; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Process: from track selection to archive" section against China's Civil Code, not industry custom; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

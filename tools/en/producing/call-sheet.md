@@ -58,7 +58,7 @@ A useful call sheet is not the longest one. It lets a first-timer arrive without
 | Shoot date and work scope | Confirmed schedule, script and shot list | Treating a wish list as a locked plan |
 | Call, roll, moves and wrap | Production meeting, transport and venue hours | Writing call and roll as the same time |
 | Address, entrance, parking and loading | Location scout, owner or venue manager | Giving only a business name or district |
-| People, department heads and contacts | Project directory, representation or production | Writing only “ask in the group” |
+| People, department heads and contacts | Project directory, representation or production | Writing only "ask in the group" |
 | Weather, daylight and backup plan | Local forecast, on-site daylight survey | Filling the exterior day without an indoor fallback |
 | Permits, insurance, safety and medical resources | Project files, venue and local authority | Treating the sheet as a permit or safety plan |
 | Live version and distribution list | Version log, distribution list and receipts | Circulating V1, V2 and handwritten changes together |
@@ -69,7 +69,7 @@ Use it for producing, directing, camera, sound, art, locations and anyone coordi
 
 The arrival block answers when, where, which entrance, where to park and whom to contact. The time-block section answers who does what, when and what they depend on. The control section answers which version is live, what changed and who must know. Put all three in fixed positions so people can find critical information before the detail.
 
-Do not schedule department blocks such as “camera in the morning, sound in the afternoon.” They lack a shared time anchor. Time blocks align every department around the same event.
+Do not schedule department blocks such as "camera in the morning, sound in the afternoon." They lack a shared time anchor. Time blocks align every department around the same event.
 
 ## How to do it
 
@@ -77,7 +77,7 @@ Do not schedule department blocks such as “camera in the morning, sound in the
 2. Set hard times first: call, venue access, roll, moves, lunch, venue close and estimated wrap. Work backward from usable exterior light and weather, leaving time to pack equipment.
 3. Write time blocks: one event per row, with time, scene or task, people and departments, owner, requirements and notes. Do not combine unrelated actions in one row.
 4. Write arrival information: include street number and entrance, floor, freight lift, parking, loading and meeting point. Give the on-site contact's name, role and reachable phone number.
-5. Add safety and fallback information: state weather triggers, alternate location, assembly point, nearest medical resource and venue restrictions. Verify these on site; “be careful” is not enough.
+5. Add safety and fallback information: state weather triggers, alternate location, assembly point, nearest medical resource and venue restrictions. Verify these on site; "be careful" is not enough.
 6. Add version control: put project, date, version, release time and superseded version in the filename and header. Have the designated owner approve the complete fields before release.
 7. Distribute and collect receipts: publish the current version at a fixed link or attachment and log recipients and acknowledgements. Call or message unconfirmed critical roles; sent does not mean read.
 8. Control changes: record what changed, why, who is affected and when it takes effect. Update the current version and notify again. Before wrap, record actual times for the next schedule.

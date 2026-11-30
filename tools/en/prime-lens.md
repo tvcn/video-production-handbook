@@ -16,7 +16,7 @@ canonical_path: /en/article/prime-lens/
 status: published
 diagram: /images/diagrams/en/prime-lens.svg
 diagram_alt: 'Structure diagram for Prime Lens: Move Your Feet.'
-diagram_caption: 'Watch “walk two meters to find the frame” and “the 24-vs-50 decision comes from walking”; judge whether this prime belongs in your bag.'
+diagram_caption: 'Watch "walk two meters to find the frame" and "the 24-vs-50 decision comes from walking"; judge whether this prime belongs in your bag.'
 difficulty: beginner
 stage: deep-guide
 depth: deep
@@ -29,12 +29,12 @@ review_due: '2027-05-29'
 related: [tools.tutorial.proxy-create, tools.delivery.publish-checklist, shoot.camera.composition]
 source_kind: experience
 ---
-<p>For fast coverage of many shot sizes or tight spaces, a zoom is more practical; a prime is not “more professional,” only more constrained. This page puts the prime's value on one verifiable thing: it makes you change position, which usually beats turning a zoom ring.</p>
+<p>For fast coverage of many shot sizes or tight spaces, a zoom is more practical; a prime is not "more professional," only more constrained. This page puts the prime's value on one verifiable thing: it makes you change position, which usually beats turning a zoom ring.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="prime-lens-core">
   <img src="/images/diagrams/en/prime-lens.svg" alt="Structure diagram for Prime Lens: Move Your Feet.">
-  <figcaption>Watch “walk two meters to find the frame” and “the 24-vs-50 decision comes from walking”; judge whether this prime belongs in your bag.</figcaption>
+  <figcaption>Watch "walk two meters to find the frame" and "the 24-vs-50 decision comes from walking"; judge whether this prime belongs in your bag.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
@@ -43,13 +43,13 @@ source_kind: experience
 
 Task: shoot the same half-body portrait with one prime, walk two meters for three framings, then decide between 24 and 50.
 
-Conclusion: a prime does not forbid zooming; it forces you to step in, back and change position — usually more useful than turning a zoom ring. Choose focal length from camera-to-subject distance, not “most popular”; a 50mm can be too tight indoors. Get used to moving before arguing about which prime is better.
+Conclusion: a prime does not forbid zooming; it forces you to step in, back and change position — usually more useful than turning a zoom ring. Choose focal length from camera-to-subject distance, not "most popular"; a 50mm can be too tight indoors. Get used to moving before arguing about which prime is better.
 
 ## Conditions
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Camera-to-subject distance | Measure the positions you can actually stand in and choose from that | Buying “the most popular” focal length; a 50mm may be too tight indoors |
+| Camera-to-subject distance | Measure the positions you can actually stand in and choose from that | Buying "the most popular" focal length; a 50mm may be too tight indoors |
 | Aperture and focus | Fast glass gives shallow depth but harder focus and visible breathing | Judging only center sharpness; focus breathing shows up while pulling focus |
 | Mount, weight and stability | Mount, flange distance, filter thread; a heavy prime needs gimbal rebalance | Changing lenses without rebalancing makes the gimbal motors hum |
 | Source boundary | Experience note at the end | No pricing, firmware compatibility or unit-level QC here |
@@ -88,12 +88,12 @@ Final decision: choose focal length from the walking experience; if the space ca
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| A 50mm still cannot fit the shot even at the wall | Focal length was chosen by “most popular”, not real distance | Switch wider and reselect from the positions you can stand in |
+| A 50mm still cannot fit the shot even at the wall | Focal length was chosen by "most popular", not real distance | Switch wider and reselect from the positions you can stand in |
 | A prime on a tripod produced no framing change | The tripod replaced walking and defeated the prime's value | Leave the tripod and re-shoot from a walked-to position |
 | The frame suddenly grows and shrinks while focusing wide open | The lens has focus breathing, amplified by the focus pull | Stop down a stop or use a lower-breathing lens |
 | The gimbal hums after fitting a heavy prime | It was not rebalanced after the lens change | Rebalance all three axes and confirm it holds before powering on |
 
-## Why the prime's value is “forcing you to walk”
+## Why the prime's value is "forcing you to walk"
 
 A prime cannot zoom, so framing only comes from moving your body. That looks like a limitation but is the point: step closer and the background compresses, the subject grows, the viewer moves in; step back and the environment enters and relationships clarify. None of that comes from a zoom ring — zoom changes image size, not your spatial relationship to the subject. Locking the camera on a tripod locks away the prime's only advantage. So get used to moving first, then argue about which prime to buy; the answer to 24 versus 50 should come from positions you actually walked.
 
@@ -122,12 +122,12 @@ The template has a walking log, framing comparisons, failure attribution and an 
 - Walking, aperture and stability are three independent judgements; each has its own test here and one conclusion is not transferred to another.
 - Space and subject shift the focal-length choice; acceptance is always on the target location's playback.
 
-> Intent split: this page covers the practical details of “Prime Lens: Move Your Feet”; start with <a href="https://tools.tvcn.org/article/buy-lens-first/">Buy the Lens First: Focal Length, Aperture, Breathing</a> for the cluster-level judgement, then return here.
+> Intent split: this page covers the practical details of "Prime Lens: Move Your Feet"; start with <a href="https://tools.tvcn.org/article/buy-lens-first/">Buy the Lens First: Focal Length, Aperture, Breathing</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note: this page draws on anonymous composite gear trials and on-set playbacks under the listed prime, one indoor walking exercise and three positions; it covers the selection and use limits of “Prime Lens: Move Your Feet”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The two meters and 35mm figures are example criteria, not measurements.
+Experience note: this page draws on anonymous composite gear trials and on-set playbacks under the listed prime, one indoor walking exercise and three positions; it covers the selection and use limits of "Prime Lens: Move Your Feet", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The two meters and 35mm figures are example criteria, not measurements.
 <!-- SOURCES_END -->

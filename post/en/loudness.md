@@ -16,8 +16,8 @@ canonical_path: /en/article/loudness/
 status: published
 diagram: /images/diagrams/en/loudness.svg
 diagram_alt: 'Structure diagram for Loudness: Platform Target and True Peak.'
-diagram_caption: Watch “Mix to the platform target, commonly -14 LUFS.” and “Set true
-  peak at -1 dB and leave”; judge whether removing one shot makes the scene faster
+diagram_caption: Watch "Mix to the platform target, commonly -14 LUFS." and "Set true
+  peak at -1 dB and leave"; judge whether removing one shot makes the scene faster
   rather than muddier.
 difficulty: beginner
 stage: field-note
@@ -44,7 +44,7 @@ source_kind: sourced
 <h2>Diagram</h2>
 <figure data-media-id="loudness-core">
   <img src="/images/diagrams/en/loudness.svg" alt="Structure diagram for Loudness: Platform Target and True Peak.">
-  <figcaption>Watch “Mix to the platform target, commonly -14 LUFS.” and “Set true peak at -1 dB and leave”; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
+  <figcaption>Watch "Mix to the platform target, commonly -14 LUFS." and "Set true peak at -1 dB and leave"; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -88,14 +88,14 @@ Conditions: Windows 11 (RTX 3060) + macOS 14 (M1); re-run in DaVinci Resolve 20 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Louder is not better. | Mix to the platform target, commonly -14 LUFS. | Set true peak at -1 dB and leave another 0.5 to 1 dB of margin | Integrated loudness sits near the platform target, not guessed by ear |
-| Do not treat loudness as competition; a flattened limiter makes dialogue tiring | Do not slam the limiter; go back to dialogue and dynamics | Check 1 is only staged (“Integrated loudness sits near the platform target, not guessed by ear | True peak stays at or below -1 dB with no continuous red |
+| Do not treat loudness as competition; a flattened limiter makes dialogue tiring | Do not slam the limiter; go back to dialogue and dynamics | Check 1 is only staged ("Integrated loudness sits near the platform target, not guessed by ear | True peak stays at or below -1 dB with no continuous red |
 | Deliver to the platform's loudness target and leave true-peak headroom. | Targets differ by platform; check the current spec before delivery. If one master goes to several platforms, export separate versions rather than one universal file | Do not treat loudness as competition; a flattened limiter makes dialogue tiring | Dialogue stays clear and music or ambience does not flatten the dynamics |
 
 ## Failure and fix
 
 <p>Do not treat loudness as competition; a flattened limiter makes dialogue tiring.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Integrated loudness sits near the platform target, not guessed by ear”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“True peak stays at or below -1 dB with no continuous red”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not treat loudness as competition; a flattened limiter makes dialogue tiring.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Integrated loudness sits near the platform target, not guessed by ear"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("True peak stays at or below -1 dB with no continuous red"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not treat loudness as competition; a flattened limiter makes dialogue tiring.</li></ul>
 
 ## Reusable output
 
@@ -111,7 +111,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only “Mix to the platform target, commonly -14 LUFS.”. Note one timecode and one difference before keeping it.</p>
+<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "Mix to the platform target, commonly -14 LUFS.". Note one timecode and one difference before keeping it.</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive
@@ -131,7 +131,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Dialogue first, platform target, true-peak headroom” section against BS.1770 loudness measurement, not microphone buying advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S35] [Avid: Resource Center](https://www.avid.com/resource-center) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against Avid resource center, not an independent review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Dialogue first, platform target, true-peak headroom" section against BS.1770 loudness measurement, not microphone buying advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S35] [Avid: Resource Center](https://www.avid.com/resource-center) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Avid resource center, not an independent review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

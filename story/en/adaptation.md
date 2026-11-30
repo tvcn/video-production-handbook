@@ -16,8 +16,8 @@ canonical_path: /en/article/adaptation/
 status: published
 diagram: /images/diagrams/en/adaptation.svg
 diagram_alt: 'Structure diagram for Adaptation: From Real Event to Shootable Scene.'
-diagram_caption: Watch “Take one filmable core from the real event:” and “Compress
-  time to twenty-four hours and cut years”; judge whether the want can be said with
+diagram_caption: Watch "Take one filmable core from the real event:" and "Compress
+  time to twenty-four hours and cut years"; judge whether the want can be said with
   one visible action.
 difficulty: beginner
 stage: field-note
@@ -33,12 +33,12 @@ sources:
 - S42
 - S41
 ---
-<p>Prose enters the mind through narration; film can only show action and sound. First translate “what he thinks” into “what he does,” then decide which line to cut.</p>
+<p>Prose enters the mind through narration; film can only show action and sound. First translate "what he thinks" into "what he does," then decide which line to cut.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="adaptation-core">
   <img src="/images/diagrams/en/adaptation.svg" alt="Structure diagram for Adaptation: From Real Event to Shootable Scene.">
-  <figcaption>Watch “Take one filmable core from the real event:” and “Compress time to twenty-four hours and cut years”; judge whether the want can be said with one visible action.</figcaption>
+  <figcaption>Watch "Take one filmable core from the real event:" and "Compress time to twenty-four hours and cut years"; judge whether the want can be said with one visible action.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -82,14 +82,14 @@ Conditions: Adaptation is not retelling an event;
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Faithful does not mean line-by-line. | Take one filmable core from the real event: one person, one room, one decision | Compress time to twenty-four hours and cut years of unfilmable backstory | The adaptation keeps one core event and one character&#x27;s decision. |
-| Do not retell the event as a timeline; the audience needs a conflict, not an archive | Build the film on one character, one space, one choice. | Check 1 is only staged (“The adaptation keeps one core event and one character's decision | Time is compressed to twenty-four hours and years of backstory are gone |
+| Do not retell the event as a timeline; the audience needs a conflict, not an archive | Build the film on one character, one space, one choice. | Check 1 is only staged ("The adaptation keeps one core event and one character's decision | Time is compressed to twenty-four hours and years of backstory are gone |
 | Adaptation is not retelling an event; | Choose one action that carries the theme and rebuild events around it | Do not retell the event as a timeline; the audience needs a conflict, not an archive | The film can be described with one person, one space, and one choice |
 
 ## Failure and fix
 
 <p>Do not retell the event as a timeline; the audience needs a conflict, not an archive.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The adaptation keeps one core event and one character's decision”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Time is compressed to twenty-four hours and years of backstory are gone”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not retell the event as a timeline; the audience needs a conflict, not an archive.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The adaptation keeps one core event and one character's decision"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Time is compressed to twenty-four hours and years of backstory are gone"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not retell the event as a timeline; the audience needs a conflict, not an archive.</li></ul>
 
 ## Reusable output
 
@@ -105,12 +105,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Write one 30-second scene with only “Take one filmable core from the real event:” and “Compress time to twenty-four hours and cut years”. Cut every explanation and ask one person to retell what the character wants.</p>
+<p><strong>10-minute exercise:</strong> Write one 30-second scene with only "Take one filmable core from the real event:" and "Compress time to twenty-four hours and cut years". Cut every explanation and ask one person to retell what the character wants.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Adaptation changes the medium, not reads the novel aloud” section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Adaptation changes the medium, not reads the novel aloud" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

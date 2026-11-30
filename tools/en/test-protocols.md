@@ -6,7 +6,7 @@ lang: en
 translation_key: tools.test.test-protocols
 translation_status: reviewed
 title: 'Test Protocol Library: Ten Reproducible On-Set Tests'
-summary: Reproducible steps, raw-data fields and pass lines for ten tests. Without gear, write “not measured”; do not invent numbers.
+summary: Reproducible steps, raw-data fields and pass lines for ten tests. Without gear, write "not measured"; do not invent numbers.
 slug: test-protocols
 aliases:
 - test-protocols
@@ -32,7 +32,7 @@ verified: 2026-11-23
 related: [tools.capability.timecode, tools.proposal.treatment, shoot.camera.composition]
 source_kind: sourced
 ---
-<p>Reproducible steps, raw-data fields and pass lines for ten tests. Without gear, write “not measured”; do not invent numbers.</p>
+<p>Reproducible steps, raw-data fields and pass lines for ten tests. Without gear, write "not measured"; do not invent numbers.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="test-protocols-core">
@@ -45,13 +45,13 @@ source_kind: sourced
 
 Task:These ten protocols are for people with gear, not a lab score sheet
 
-Conclusion:Reproducible steps, raw-data fields and pass lines for ten tests. Without gear, write “not measured”; do not invent numbers.
+Conclusion:Reproducible steps, raw-data fields and pass lines for ten tests. Without gear, write "not measured"; do not invent numbers.
 
-<p><strong>How to use: say “not measured” when it is not measured</strong></p>
-<p>These ten protocols are for people with gear, not a lab score sheet. Each record includes machine, firmware, lens, software version, environment, method, raw data, failure condition and cost. Without gear, write public specs and steps, not numbers. “Not measured” is a boundary, not a flaw.</p><ol><li>Change one variable at a time; lock everything else.</li><li>Shoot a baseline first, then the variable; at least two takes per condition.</li><li>Record failures, not only successes.</li><li>Never overwrite originals; name by date and condition.</li></ol>
+<p><strong>How to use: say "not measured" when it is not measured</strong></p>
+<p>These ten protocols are for people with gear, not a lab score sheet. Each record includes machine, firmware, lens, software version, environment, method, raw data, failure condition and cost. Without gear, write public specs and steps, not numbers. "Not measured" is a boundary, not a flaw.</p><ol><li>Change one variable at a time; lock everything else.</li><li>Shoot a baseline first, then the variable; at least two takes per condition.</li><li>Record failures, not only successes.</li><li>Never overwrite originals; name by date and condition.</li></ol>
 
 <p><strong>Raw data sheet: one row per test</strong></p>
-<p>Download the CSV template and log row by row. Fields: date, test ID, machine/firmware, lens, software, room temperature, method, variable, raw reading, pass/fail, failure condition, file path. Leave a reading blank rather than writing “normal”.</p><p><a href="../../assets/test-protocol-template.csv">Download the test log template (CSV)</a></p>
+<p>Download the CSV template and log row by row. Fields: date, test ID, machine/firmware, lens, software, room temperature, method, variable, raw reading, pass/fail, failure condition, file path. Leave a reading blank rather than writing "normal".</p><p><a href="../../assets/test-protocol-template.csv">Download the test log template (CSV)</a></p>
 
 <p><strong>01 Rolling shutter / jelly</strong></p>
 <p><strong>Purpose:</strong> Whether straight lines skew during a fast pan, and how read speed relates to shutter.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Method</th><th>Raw log</th><th>Pass line</th></tr></thead><tbody><tr><td>Tripod, 24mm wide, pan left and right for two seconds; repeat at 1/50, 1/100 and 1/200 on the same vertical line.</td><td>Machine, firmware, lens, software, room temperature; record the failure condition.</td><td>At 1/50, lines remain acceptable and do not turn into a leaning tower.</td></tr></tbody></table></div><p class="muted">Known failure: Reading the spec sheet only, with no pan. This page records the method; it does not print unmeasured data.</p>
@@ -85,11 +85,11 @@ Conclusion:Reproducible steps, raw-data fields and pass lines for ten tests. Wit
 <!-- P5_EXTRA_START -->
 
 <p><strong>Add: how to write one row</strong></p>
-<p>Example: 2026-11-23; test RS-01; body A7S3 / firmware 2.0; lens 24mm; software NLE 1.0; room 22°C; method “2-second pan, 1/50”; variable “shutter 1/100”; raw reading “line bends 18px”; result “fail”; failure condition “fast pan”; path “/tests/RS-01.mp4”. Leave a cell blank rather than writing “normal”.</p>
+<p>Example: 2026-11-23; test RS-01; body A7S3 / firmware 2.0; lens 24mm; software NLE 1.0; room 22°C; method "2-second pan, 1/50"; variable "shutter 1/100"; raw reading "line bends 18px"; result "fail"; failure condition "fast pan"; path "/tests/RS-01.mp4". Leave a cell blank rather than writing "normal".</p>
 
 ## Conditions
 
-<p>Failure is not “it looked bad”; it is a reproducible condition: which body, firmware, lens, temperature, card and setting. If the failure condition is vague, the test cannot be reproduced or used for a buying decision.</p><ol><li>Write the pass line first, then the failure point.</li><li>Someone else must be able to reproduce it with the same steps.</li><li>Keep failure files separately; never overwrite.</li></ol>
+<p>Failure is not "it looked bad"; it is a reproducible condition: which body, firmware, lens, temperature, card and setting. If the failure condition is vague, the test cannot be reproduced or used for a buying decision.</p><ol><li>Write the pass line first, then the failure point.</li><li>Someone else must be able to reproduce it with the same steps.</li><li>Keep failure files separately; never overwrite.</li></ol>
 
 ## Do this
 
@@ -134,7 +134,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “How to use: say “not measured” when it is not measured” section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “02 Low-light noise and dual native ISO” section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "How to use: say "not measured" when it is not measured" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "02 Low-light noise and dual native ISO" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

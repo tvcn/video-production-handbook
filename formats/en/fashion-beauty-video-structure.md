@@ -50,7 +50,7 @@ Conclusion:Fashion and beauty is not a runway clip. Define texture first—fabri
 <p>Fashion and beauty is not a runway clip. Define texture first—fabric, skin, light—and prove it with close-ups and action, not a beauty filter.</p><p>Use it when there is one clear subject, one action, and a visible change in the final film. Do not use it when there is only a slogan, no person, and no process to shoot; go back to the brief before rolling.</p>
 
 <p><strong>Six beats: one job per beat</strong></p>
-<p>Write the six beats as six sentences, each answering “what does the viewer know now.” Shoot in order, but cut out of order; do not add empty shots to fill the structure.</p><ol><li>Material close-up</li><li>Body movement</li><li>Product enters</li><li>Light shift</li><li>Detail proof</li><li>Attitude ending</li></ol>
+<p>Write the six beats as six sentences, each answering "what does the viewer know now." Shoot in order, but cut out of order; do not add empty shots to fill the structure.</p><ol><li>Material close-up</li><li>Body movement</li><li>Product enters</li><li>Light shift</li><li>Detail proof</li><li>Attitude ending</li></ol>
 
 <p><strong>How to shoot it: six tasks</strong></p>
 <p>At least one primary shot per beat; do not shoot everything in one framing and rely on jump cuts. Shoot irreplaceable action first—hands, face, machine—then pickups.</p><ul><li>Material: fabric/skin macro, keep texture</li><li>Movement: turn/raise hand/look back</li><li>Product: hand use, no pack rotation</li><li>Light: same shot soft to hard</li><li>Proof: apply/blend/edge</li><li>End: look/leave, no slogan</li></ul>
@@ -94,14 +94,14 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Check
 
-<p>Plan one shoot day plus two to three post days: capture the material close-up and the light change first, because neither can be rebuilt later; cut the six beats before grading. Check three things: the close-up really shows skin or fabric texture, the light change was shot on set, and the product enters through action rather than a filter. Do not accept “it feels premium.”</p>
+<p>Plan one shoot day plus two to three post days: capture the material close-up and the light change first, because neither can be rebuilt later; cut the six beats before grading. Check three things: the close-up really shows skin or fabric texture, the light change was shot on set, and the product enters through action rather than a filter. Do not accept "it feels premium."</p>
 
 <ul><li>Each of six beats is one clear sentence.</li><li>Beat one is a problem/action, not a logo.</li><li>At least one primary shot per beat.</li><li>Result has before/after or third party.</li><li>At least one irreplaceable action captured.</li><li>Six beats survive the rough cut.</li></ul>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “First decision: when to use it” section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Six beats: one job per beat” section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "First decision: when to use it" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Six beats: one job per beat" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

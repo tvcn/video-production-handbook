@@ -19,7 +19,7 @@ canonical_path: /en/article/gimbal-balance/
 status: published
 diagram: /images/diagrams/en/gimbal-balance.svg
 diagram_alt: 'Structure diagram for Gimbal Balance: Five Minutes Before Power.'
-diagram_caption: Watch “Lock pan and adjust tilt.” and “Lock tilt and adjust roll.”;
+diagram_caption: Watch "Lock pan and adjust tilt." and "Lock tilt and adjust roll.";
   judge whether the spec maps to one concrete shooting problem.
 difficulty: beginner
 stage: field-note
@@ -41,7 +41,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="gimbal-balance-core">
   <img src="/images/diagrams/en/gimbal-balance.svg" alt="Structure diagram for Gimbal Balance: Five Minutes Before Power.">
-  <figcaption>Watch “Lock pan and adjust tilt.” and “Lock tilt and adjust roll.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+  <figcaption>Watch "Lock pan and adjust tilt." and "Lock tilt and adjust roll."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -55,7 +55,7 @@ Conclusion:Balance each axis with the others locked; five minutes before power s
 <p>Walk a slow circle and listen for motor noise before fast follow.</p>
 
 <p><strong>Balance order: lock axes, then power on</strong></p>
-<p>Gimbal balance is not “turn it on and auto-calibrate.” Balance mechanically first, then power. Wrong order makes the motors fight and the image shake.</p>
+<p>Gimbal balance is not "turn it on and auto-calibrate." Balance mechanically first, then power. Wrong order makes the motors fight and the image shake.</p>
 <ol><li>Lock tilt, roll and pan. Adjust tilt front/back first, then roll left/right, then pan.</li><li>Tilt each axis 45° by hand; the camera should stay. If it falls, move the center of gravity.</li><li>Power on and auto-calibrate. Rebalance after a lens or battery change.</li></ol>
 <p>Acceptance: powered off, the camera should hold at any angle you release it. If it falls one way, do not let the motors hold it.</p>
 
@@ -84,14 +84,14 @@ Conditions: Balance each axis with the others locked;
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Balance is not a substitute for walking. | Lock pan and adjust tilt. | Lock tilt and adjust roll. | Axes are locked and adjusted in pan, tilt, roll order. |
-| Do not loosen all three axes at once; everything moves and never balances | Finally adjust pan, nudging after each to check centering. | Check 1 is only staged (“Axes are locked and adjusted in pan, tilt, roll order | Each axis returns to center after a nudge without drifting. |
+| Do not loosen all three axes at once; everything moves and never balances | Finally adjust pan, nudging after each to check centering. | Check 1 is only staged ("Axes are locked and adjusted in pan, tilt, roll order | Each axis returns to center after a nudge without drifting. |
 | Balance each axis with the others locked; | Walk a slow circle and listen for motor noise before fast follow | Do not loosen all three axes at once; everything moves and never balances | Balance completes before power-on and motors do not constantly correct. |
 
 ## Failure and fix
 
 <p>Do not loosen all three axes at once; everything moves and never balances.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Axes are locked and adjusted in pan, tilt, roll order”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Each axis returns to center after a nudge without drifting”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not loosen all three axes at once; everything moves and never balances.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Axes are locked and adjusted in pan, tilt, roll order"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Each axis returns to center after a nudge without drifting"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not loosen all three axes at once; everything moves and never balances.</li></ul>
 
 ## Reusable output
 
@@ -107,11 +107,11 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “Lock pan and adjust tilt.”. Record two numbers: what you need and what the gear actually gives.</p>
+<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Lock pan and adjust tilt.". Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- DEEP_DIVE_START -->
 <section class="editorial-depth">
-<h2>Deep dive: balancing is about centre of gravity, not “level”</h2>
+<h2>Deep dive: balancing is about centre of gravity, not "level"</h2>
 <p><strong>About 5 minutes.</strong> The three motors cancel shake; they do not hold the camera up. The goal of balancing is that the camera does not fall in any direction when the power is off and your hand is away. If the centre is off, the motors fight gravity, the image shakes, the head heats and the battery drains.</p>
 <h2>Three axes, three centres</h2>
 <p><strong>Pitch:</strong> front-to-back. A heavier or further-forward lens makes the camera nod; move the plate until it stays put when you let go.</p>
@@ -131,8 +131,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Power off, balance, then mount the lens” section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Balance order: lock axes, then power on” section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Power off, balance, then mount the lens" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Balance order: lock axes, then power on" section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

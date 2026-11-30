@@ -16,8 +16,8 @@ canonical_path: /en/article/backup-3-2-1/
 status: published
 diagram: /images/diagrams/en/backup-3-2-1.svg
 diagram_alt: 'Structure diagram for 3-2-1 Backup: Finish It Today.'
-diagram_caption: Watch “Copy the card to SSD the same day.” and “Copy to a second
-  drive.”; judge whether the spec maps to one concrete shooting problem.
+diagram_caption: Watch "Copy the card to SSD the same day." and "Copy to a second
+  drive."; judge whether the spec maps to one concrete shooting problem.
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -34,12 +34,12 @@ sources:
 - S57
 source_kind: sourced
 ---
-<p>3-2-1 is not “upload to cloud and done.” On a shoot day make at least three copies: card/camera, on-set drive, and another offline drive or cloud. One copy sits in a different building.</p>
+<p>3-2-1 is not "upload to cloud and done." On a shoot day make at least three copies: card/camera, on-set drive, and another offline drive or cloud. One copy sits in a different building.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="backup-3-2-1-core">
   <img src="/images/diagrams/en/backup-3-2-1.svg" alt="Structure diagram for 3-2-1 Backup: Finish It Today.">
-  <figcaption>Watch “Copy the card to SSD the same day.” and “Copy to a second drive.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+  <figcaption>Watch "Copy the card to SSD the same day." and "Copy to a second drive."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -50,7 +50,7 @@ Task:Every copy must read: randomly play one file and check name and duration
 Conclusion:Do 3-2-1 today: three copies, two media, one offsite; tomorrow the card may be gone.
 
 <p><strong>Three copies, two media, one off-site, same day</strong></p>
-<p>Every copy must read: randomly play one file and check name and duration. “Copy completed” is not a backup.</p>
+<p>Every copy must read: randomly play one file and check name and duration. "Copy completed" is not a backup.</p>
 
 ## Conditions
 
@@ -83,14 +83,14 @@ Conditions: Do 3-2-1 today: three copies
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | RAID is not backup, and a sync folder is not backup | Copy the card to SSD the same day. | Copy to a second drive. | Three copies complete the same day with matching file counts. |
-| Do not plan to back up tomorrow; if the card is lost, three copies never happen | Upload to NAS or cloud, and format the card only after three copies | Check 1 is only staged (“Three copies complete the same day with matching file counts | Two media types are used, one offsite or cloud. |
+| Do not plan to back up tomorrow; if the card is lost, three copies never happen | Upload to NAS or cloud, and format the card only after three copies | Check 1 is only staged ("Three copies complete the same day with matching file counts | Two media types are used, one offsite or cloud. |
 | Do 3-2-1 today: three copies | Every copy must read: randomly play one file and check name and duration | Do not plan to back up tomorrow; if the card is lost, three copies never happen | The card is formatted only after all three are confirmed. |
 
 ## Failure and fix
 
 <p>Do not plan to back up tomorrow; if the card is lost, three copies never happen.</p><figure class="article-audio"><audio controls preload="none" src="../../../assets/audio/en/tool-backup-3-2-1.en.mp3"></audio><figcaption>20-second audio demo: one check point and the most common failure. Transcript and steps are in the article.</figcaption></figure>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Three copies complete the same day with matching file counts”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Two media types are used, one offsite or cloud”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not plan to back up tomorrow; if the card is lost, three copies never happen.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Three copies complete the same day with matching file counts"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Two media types are used, one offsite or cloud"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not plan to back up tomorrow; if the card is lost, three copies never happen.</li></ul>
 
 ## Reusable output
 
@@ -106,33 +106,33 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “Copy the card to SSD the same day.”. Record two numbers: what you need and what the gear actually gives.</p>
+<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Copy the card to SSD the same day.". Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 5 minutes.</strong> Backup is not dragging files to another drive. It is making sure tomorrow can still open and export them.</p>
 ### The same-day backup routine
-<p>Offload, verify, rename, make two media copies, and keep one away from the machine. Name files date_project_camera_card; never “final.” Open three random files after the copy instead of trusting the progress bar.</p><p>Skip it today and tomorrow starts from zero. Confirm both copies before formatting the card.</p>
+<p>Offload, verify, rename, make two media copies, and keep one away from the machine. Name files date_project_camera_card; never "final." Open three random files after the copy instead of trusting the progress bar.</p><p>Skip it today and tomorrow starts from zero. Confirm both copies before formatting the card.</p>
 ### Run a restore drill
 <p>Once a month, pick a random project and open it from backup: find the original media and export one minute. Record how long it took and what was missing. An untested backup is only reassurance.</p><p>Put the restore steps on one page at the root of the project drive. In six months you will forget the password, the software version, and where the adapter went.</p>
 ### Cards, drives, and the cloud
 <p>A card is transport, not storage; the working drive is the copy being edited; backup drives and an offsite copy are insurance. Each has a job and none replaces another.</p><p>Cloud is for small files and final delivery, not hundreds of gigabytes of raw footage a day. Upload time is also a cost.</p>
 ### Naming and folders
-<p>A project root holds four things: media, projects, exports, documents. Media by date_camera, projects by version, exports by platform. Do not leave everything on the desktop.</p><p>Ban “final,” “final2,” and “really final.” Use date and version so three months later you still know what shipped.</p>
+<p>A project root holds four things: media, projects, exports, documents. Media by date_camera, projects by version, exports by platform. Do not leave everything on the desktop.</p><p>Ban "final," "final2," and "really final." Use date and version so three months later you still know what shipped.</p>
 ### Ten steps for every offload
 <ul><li>Confirm the card plays back before copying</li><li>Copy to the first working drive</li><li>Verify file count and decode with a checksum tool</li><li>Rename date_project_camera_card</li><li>Copy to a second backup drive</li><li>Move one copy off this machine</li><li>Open three random files and play them</li><li>Confirm both copies before formatting the card</li><li>Put restore steps at the project root</li><li>Run one restore drill per month</li></ul><p>Backup is not dragging files across; it is making sure tomorrow can still open, export, and deliver. Before formatting the card, open both copies once; open, play, and export is what makes a backup real.</p>
 <!-- DEEP_DIVE_END -->
 
 
-> Intent split: this page covers the practical details of “3-2-1 Backup: Finish It Today”; start with <a href="https://tools.tvcn.org/article/buy-storage/">Buying Project Storage: Speed, Capacity, and Backup</a> for the cluster-level judgement, then return here.
+> Intent split: this page covers the practical details of "3-2-1 Backup: Finish It Today"; start with <a href="https://tools.tvcn.org/article/buy-storage/">Buying Project Storage: Speed, Capacity, and Backup</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S70] [FFmpeg: Documentation](https://ffmpeg.org/documentation.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Three copies, two media, one off-site, same day” section against FFmpeg codec/muxing documentation, not a delivery spec; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S57] [Blackmagic: URSA Mini Pro 12K Specs](https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against URSA Mini Pro 12K specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S70] [FFmpeg: Documentation](https://ffmpeg.org/documentation.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Three copies, two media, one off-site, same day" section against FFmpeg codec/muxing documentation, not a delivery spec; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S57] [Blackmagic: URSA Mini Pro 12K Specs](https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against URSA Mini Pro 12K specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

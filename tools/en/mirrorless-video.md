@@ -16,7 +16,7 @@ canonical_path: /en/article/mirrorless-video/
 status: published
 diagram: /images/diagrams/en/mirrorless-video.svg
 diagram_alt: 'Structure diagram for Mirrorless for Video: Heat, Rolling Shutter, Crop.'
-diagram_caption: 'Watch “whether 30 minutes of continuous recording overheats” and “pan a railing for rolling shutter, switch to 60p for crop”; judge whether this body can shoot your video.'
+diagram_caption: 'Watch "whether 30 minutes of continuous recording overheats" and "pan a railing for rolling shutter, switch to 60p for crop"; judge whether this body can shoot your video.'
 difficulty: beginner
 stage: deep-guide
 depth: deep
@@ -29,12 +29,12 @@ review_due: '2027-05-29'
 related: [tools.capability.nas, tools.tutorial.nd-calculate, shoot.camera.composition]
 source_kind: experience
 ---
-<p>For long interviews, extreme low light or professional audio, a mirrorless body is a compromise; use an actively cooled camera or camcorder. Do not hide overheating behind “cinematic.” This page splits mirrorless video into three independent self-tests, each with its own verdict.</p>
+<p>For long interviews, extreme low light or professional audio, a mirrorless body is a compromise; use an actively cooled camera or camcorder. Do not hide overheating behind "cinematic." This page splits mirrorless video into three independent self-tests, each with its own verdict.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="mirrorless-video-core">
   <img src="/images/diagrams/en/mirrorless-video.svg" alt="Structure diagram for Mirrorless for Video: Heat, Rolling Shutter, Crop.">
-  <figcaption>Watch “whether 30 minutes of continuous recording overheats” and “pan a railing for rolling shutter, switch to 60p for crop”; judge whether this body can shoot your video.</figcaption>
+  <figcaption>Watch "whether 30 minutes of continuous recording overheats" and "pan a railing for rolling shutter, switch to 60p for crop"; judge whether this body can shoot your video.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
@@ -43,7 +43,7 @@ source_kind: experience
 
 Task: record 30 minutes of 4K 25p for overheating, pan a railing for rolling shutter, switch to 4K 60p for crop — judge each separately.
 
-Conclusion: check overheating, rolling shutter and crop first — the name and “cinematic look” do not decide whether it can shoot your project. A three-minute test cannot reveal overheating; it often appears around minute twenty. Rolling shutter and crop are each their own gate; fail any one and stop there, do not cover it with post or talk.
+Conclusion: check overheating, rolling shutter and crop first — the name and "cinematic look" do not decide whether it can shoot your project. A three-minute test cannot reveal overheating; it often appears around minute twenty. Rolling shutter and crop are each their own gate; fail any one and stop there, do not cover it with post or talk.
 
 ## Conditions
 
@@ -92,7 +92,7 @@ Final decision: a body that passes all three enters the shooting shortlist; an o
 | Fine for three minutes, stops at twenty in a real shoot | The test was too short to reproduce overheating | Record 30 minutes at the project's real duration and log temperature |
 | The demo reel is steady but your pan is all rolling shutter | The reel avoided fast pans and hid a slow readout | Pan a railing and play back to judge whether it is acceptable |
 | You composed for 25p and the subject leaves frame at 60p | The high-frame-rate crop was ignored | Recompose at 60p and log the crop factor |
-| “Cinematic” is used to excuse a stop or quality loss | Style talk is covering an observable failure | Return to the three tests — heat, rolling shutter, crop — and judge each |
+| "Cinematic" is used to excuse a stop or quality loss | Style talk is covering an observable failure | Return to the three tests — heat, rolling shutter, crop — and judge each |
 
 ## Why the three tests need separate verdicts
 
@@ -100,7 +100,7 @@ Overheating, rolling shutter and crop have three different causes: cooling canno
 
 ## When a mirrorless is a compromise
 
-For long interviews, extreme low light or professional audio, a mirrorless body's cooling, readout and audio ports can all become weak points; an actively cooled camera or camcorder fits better. One test: is the cost of re-shooting because the mirrorless stopped, showed rolling shutter or cropped worth more than a more capable body? If so, stop pushing the “cinematic look” and use equipment that can do the job.
+For long interviews, extreme low light or professional audio, a mirrorless body's cooling, readout and audio ports can all become weak points; an actively cooled camera or camcorder fits better. One test: is the cost of re-shooting because the mirrorless stopped, showed rolling shutter or cropped worth more than a more capable body? If so, stop pushing the "cinematic look" and use equipment that can do the job.
 
 ## Check
 
@@ -123,12 +123,12 @@ The template has a condition sheet, a log for the three tests, failure attributi
 - Overheating, rolling shutter and crop are three independent judgements; each has its own test here and one conclusion is not transferred to another.
 - Room temperature, format and body shift the thresholds; acceptance is always on the target project's playback and delivery standard.
 
-> Intent split: this page covers the practical details of “Mirrorless for Video: Heat, Rolling Shutter, Crop”; start with <a href="https://tools.tvcn.org/article/buy-camera-budget/">Buying a Camera: Budget Before Body</a> for the cluster-level judgement, then return here.
+> Intent split: this page covers the practical details of "Mirrorless for Video: Heat, Rolling Shutter, Crop"; start with <a href="https://tools.tvcn.org/article/buy-camera-budget/">Buying a Camera: Budget Before Body</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note: this page draws on anonymous composite gear trials and on-set playbacks under the listed mirrorless body, 4K 25p/60p and one indoor and one outdoor session; it covers the selection and use limits of “Mirrorless for Video: Heat, Rolling Shutter, Crop”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The thirty minutes and minute twenty figures are example criteria, not measurements.
+Experience note: this page draws on anonymous composite gear trials and on-set playbacks under the listed mirrorless body, 4K 25p/60p and one indoor and one outdoor session; it covers the selection and use limits of "Mirrorless for Video: Heat, Rolling Shutter, Crop", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The thirty minutes and minute twenty figures are example criteria, not measurements.
 <!-- SOURCES_END -->

@@ -31,7 +31,7 @@ review_due: '2027-05-29'
 related: [context.law.contract-scope, context.rights.copyright, formats.documentary.documentary-template]
 source_kind: sourced
 ---
-<p>A usable hook is not “you will never guess,” but “at 0:37 he turns the camera around.” It promises a moment that exists so the viewer can find it.</p>
+<p>A usable hook is not "you will never guess," but "at 0:37 he turns the camera around." It promises a moment that exists so the viewer can find it.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure class="article-diagram" data-media-id="clickbait-core">
@@ -66,11 +66,11 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Old problem and current use | Use it today: Find one contemporary work and mark one old limit it inherited | A hook may create suspense, not false facts. If the title says “failed” and the film succeeds, that is not suspense; it is deception |
+| Old problem and current use | Use it today: Find one contemporary work and mark one old limit it inherited | A hook may create suspense, not false facts. If the title says "failed" and the film succeeds, that is not suspense; it is deception |
 | Field conditions | Write one sentence for the headline and one for the body. If the headline promises A and the body gives B, it is clickbait | Do not just call the title exaggerated; name the evidence the body is missing |
 | Source boundary | Source block and original links | A secondary account is a lead, not evidence |
 
-<p>A hook may create suspense, not false facts. If the title says “failed” and the film succeeds, that is not suspense; it is deception.</p>
+<p>A hook may create suspense, not false facts. If the title says "failed" and the film succeeds, that is not suspense; it is deception.</p>
 
 ## Do this
 
@@ -124,8 +124,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S01] [UNESCO: Media and Information Literacy](https://www.unesco.org/mil4teachers/en/module1) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “A hook points to a real moment in the film” section against media and information literacy framework, not platform-specific rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S17] [Reuters: Trust Principles](https://reutersagency.com/about/our-trust-principles/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Source boundary” section against Reuters trust principles, not general creative advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S01] [UNESCO: Media and Information Literacy](https://www.unesco.org/mil4teachers/en/module1) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A hook points to a real moment in the film" section against media and information literacy framework, not platform-specific rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S17] [Reuters: Trust Principles](https://reutersagency.com/about/our-trust-principles/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Source boundary" section against Reuters trust principles, not general creative advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

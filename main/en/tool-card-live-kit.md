@@ -59,13 +59,13 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 <p>Use Ethernet whenever possible; wireless is backup only. Do not discover insufficient upload at showtime, and do not put backup recording on the same machine without independent power.</p>
 
 <p><strong>Boundary</strong></p>
-<p>This page only covers “Live Streaming Kit”; it does not replace Backup Three-Piece Kit, Travel Kit, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
+<p>This page only covers "Live Streaming Kit"; it does not replace Backup Three-Piece Kit, Travel Kit, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
 
 ## Conditions
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Camera, capture card, wired network, hotspot backup, and local recording. Rehearse one network drop | This page only covers “Live Streaming Kit”; it does not replace Backup Three-Piece Kit, Travel Kit, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## Experience note Experience note:This page draws on 3 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for “Live Streaming Kit”, not an external laboratory test, multi-camera, union crews, stunts or high-risk sets |
+| Core use | Summary and field note: Camera, capture card, wired network, hotspot backup, and local recording. Rehearse one network drop | This page only covers "Live Streaming Kit"; it does not replace Backup Three-Piece Kit, Travel Kit, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## Experience note Experience note:This page draws on 3 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "Live Streaming Kit", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets |
 | Field conditions | Field practice: Minimum: one camera, one capture card, one laptop, wired network, one lav or console feed; run a 15-minute private test first | Do not rely on venue Wi-Fi alone; one drop erases the stream |
 | Source boundary | Source block and original links | The experience note covers listed conditions only, not a lab test |
 
@@ -98,7 +98,7 @@ Conditions: Live kit: camera
 | Symptom | Real cause | Fix |
 |---|---|---|
 | Relying on venue Wi-Fi alone, or treating a live stream as a backup | Venue Wi-Fi treated as the sole network with no drop plan | Camera, capture card, wired network, hotspot backup, local recording — speed-test before going live |
-| This page only covers “Live Streaming Kit”; it does not replace Backup Three-Piece Kit, Travel Kit, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## Experience note Experience note:This page draws on 3 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for “Live Streaming Kit”, not an external laboratory test, multi-camera, union crews, stunts or high-risk sets | A working stream was mistaken for a backup | Record a full local file alongside the stream and rehearse one network drop |
+| This page only covers "Live Streaming Kit"; it does not replace Backup Three-Piece Kit, Travel Kit, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## Experience note Experience note:This page draws on 3 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "Live Streaming Kit", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets | A working stream was mistaken for a backup | Record a full local file alongside the stream and rehearse one network drop |
 | Saying "the network is shaky" with no switchover seconds or recovery record | Saying "the network is shaky" with no switchover seconds or recovery record | Log the disconnect drill; switching and recovery within ten seconds is the pass mark |
 
 ## Reusable output
@@ -119,6 +119,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 3 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for “Live Streaming Kit”, not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+Experience note:This page draws on 3 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "Live Streaming Kit", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
 <!-- SOURCES_END -->
 

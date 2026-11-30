@@ -16,8 +16,8 @@ canonical_path: /en/article/method-dark-footage/
 status: published
 diagram: /images/diagrams/en/method-dark-footage.svg
 diagram_alt: Structure diagram for The Shadows Are Dirty.
-diagram_caption: Watch “Set ISO to its native base; accept a” and “Add a quarter stop
-  to the shadow with”; judge whether the symptom can be restated as one observable
+diagram_caption: Watch "Set ISO to its native base; accept a" and "Add a quarter stop
+  to the shadow with"; judge whether the symptom can be restated as one observable
   sentence.
 difficulty: beginner
 stage: field-note
@@ -35,18 +35,18 @@ source_kind: experience
 <h2>Diagram</h2>
 <figure data-media-id="method-dark-footage-core">
   <img src="/images/diagrams/en/method-dark-footage.svg" alt="Structure diagram for The Shadows Are Dirty.">
-  <figcaption>Watch “Set ISO to its native base; accept a” and “Add a quarter stop to the shadow with”; judge whether the symptom can be restated as one observable sentence.</figcaption>
+  <figcaption>Watch "Set ISO to its native base; accept a" and "Add a quarter stop to the shadow with"; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:For “The Shadows Are Dirty”, check three directions first.
+Task:For "The Shadows Are Dirty", check three directions first.
 
 Conclusion:Lower ISO, add ambient light, and do not lift shadows hard; lifted black is noise.
 
 <p><strong>Three causes</strong></p>
-<p>For “The Shadows Are Dirty”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Cause</th><th>Signal on set</th><th>Five-minute test</th></tr></thead><tbody><tr><td>Underexposure + high ISO</td><td>Lifting shadows reveals noise and grey colour</td><td>Drop ISO one stop and add face light</td></tr><tr><td>Log not transformed</td><td>The image is flat and black is not black</td><td>Apply the correct colour transform first</td></tr><tr><td>Heavy compression</td><td>Shadow blocking and smearing appear</td><td>Use a higher bitrate or a ProRes intermediate</td></tr></tbody></table></div>
+<p>For "The Shadows Are Dirty", check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Cause</th><th>Signal on set</th><th>Five-minute test</th></tr></thead><tbody><tr><td>Underexposure + high ISO</td><td>Lifting shadows reveals noise and grey colour</td><td>Drop ISO one stop and add face light</td></tr><tr><td>Log not transformed</td><td>The image is flat and black is not black</td><td>Apply the correct colour transform first</td></tr><tr><td>Heavy compression</td><td>Shadow blocking and smearing appear</td><td>Use a higher bitrate or a ProRes intermediate</td></tr></tbody></table></div>
 
 <p><strong>On-set diagnosis</strong></p>
 <ol><li>Open the waveform: check black level and whether shadows hold more than 5% detail.</li><li>Judge after transforming Log, not on the flat image.</li><li>Compare high and low bitrate versions to see whether blocking is compression or noise.</li></ol>
@@ -55,10 +55,10 @@ Conclusion:Lower ISO, add ambient light, and do not lift shadows hard; lifted bl
 <p>Dirty shadows usually mean too little light on set and too much lifting in post. Expose skin first, then decide how black the shadows should be.</p><ol><li>Add soft light to the face; let the background go dark before underexposing skin.</li><li>Drop to native ISO and use ND to control highlights.</li><li>Apply the correct LUT/transform before judging black level.</li><li>Denoise shadows only until blocking disappears; keep some grain.</li></ol>
 
 <p><strong>Boundary</strong></p>
-<p>This page only covers “The Shadows Are Dirty”; it does not replace There Is No Time, The Ending Has No Force, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
+<p>This page only covers "The Shadows Are Dirty"; it does not replace There Is No Time, The Ending Has No Force, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
 
 <p><strong>Alternative</strong></p>
-<p>If “Set ISO to its native base; accept a slightly darker image” is not the main problem, start with “Add a quarter stop to the shadow with a small lamp or reflector; do not light the face straight on”; only upgrade after both hold.</p>
+<p>If "Set ISO to its native base; accept a slightly darker image" is not the main problem, start with "Add a quarter stop to the shadow with a small lamp or reflector; do not light the face straight on"; only upgrade after both hold.</p>
 
 <p><strong>60-second test</strong></p>
 <p>Run one 60-second test against check 1: ISO is at its native base and shadows show no chroma noise. If check 2 (The shadow got a little fill but blacks remain black) does not change, do not add gear or budget.</p>
@@ -67,8 +67,8 @@ Conclusion:Lower ISO, add ambient light, and do not lift shadows hard; lifted bl
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Drop to native ISO, add a small ambient light, and do not lift the shadows hard | This page only covers “The Shadows Are Dirty”; it does not replace There Is No Time, The Ending Has No Force, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
-| Field conditions | Field practice: Set ISO to its native base; accept a slightly darker image” is not the main problem, start with “Add a quarter stop to the shadow with a small lamp or reflector | Do not use “cinematic” as an excuse for underexposure; crushed shadows do not come back |
+| Core use | Summary and field note: Drop to native ISO, add a small ambient light, and do not lift the shadows hard | This page only covers "The Shadows Are Dirty"; it does not replace There Is No Time, The Ending Has No Force, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
+| Field conditions | Field practice: Set ISO to its native base; accept a slightly darker image" is not the main problem, start with "Add a quarter stop to the shadow with a small lamp or reflector | Do not use "cinematic" as an excuse for underexposure; crushed shadows do not come back |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 ## Do this
@@ -79,21 +79,21 @@ Conclusion:Lower ISO, add ambient light, and do not lift shadows hard; lifted bl
 
 ## Worked example
 
-Reproduce once with this page's object: Set ISO to its native base; accept a slightly darker image” is not the main problem, start with “Add a quarter stop to the shadow with a small lamp or reflector
+Reproduce once with this page's object: Set ISO to its native base; accept a slightly darker image" is not the main problem, start with "Add a quarter stop to the shadow with a small lamp or reflector
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “The Shadows Are Dirty”; it does not replace There Is No Time, The Ending Has No Force, 16mm: Cinema Left the Theater | Set ISO to its native base; accept a slightly darker image” is not the main problem, start with “Add a quarter stop to the shadow with a small lamp or reflector | Add a quarter stop to the shadow with a small lamp or reflector | ISO is at its native base and shadows show no chroma noise |
-| Do not use “cinematic” as an excuse for underexposure; crushed shadows do not come back | Lift shadows only slightly in post and keep blacks black; do not excavate the noise. | With “The Shadows Are Dirty”, these three moves make it worse | The shadow got a little fill but blacks remain black. |
-| Lower ISO | For “The Shadows Are Dirty”, check three directions first. | With “The Shadows Are Dirty”, these three moves make it worse | Post lifts shadows only slightly and does not excavate noise. |
+| This page only covers "The Shadows Are Dirty"; it does not replace There Is No Time, The Ending Has No Force, 16mm: Cinema Left the Theater | Set ISO to its native base; accept a slightly darker image" is not the main problem, start with "Add a quarter stop to the shadow with a small lamp or reflector | Add a quarter stop to the shadow with a small lamp or reflector | ISO is at its native base and shadows show no chroma noise |
+| Do not use "cinematic" as an excuse for underexposure; crushed shadows do not come back | Lift shadows only slightly in post and keep blacks black; do not excavate the noise. | With "The Shadows Are Dirty", these three moves make it worse | The shadow got a little fill but blacks remain black. |
+| Lower ISO | For "The Shadows Are Dirty", check three directions first. | With "The Shadows Are Dirty", these three moves make it worse | Post lifts shadows only slightly and does not excavate noise. |
 
 ## Failure and fix
 
-<p>Do not use “cinematic” as an excuse for underexposure; crushed shadows do not come back.</p>
+<p>Do not use "cinematic" as an excuse for underexposure; crushed shadows do not come back.</p>
 
-<p>With “The Shadows Are Dirty”, these three moves make it worse. Pick one replacement action and do not change three variables at once.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Failure</th><th>Why it gets worse</th><th>Replace with</th></tr></thead><tbody><tr><td>Lift the whole image</td><td>Noise and blocking grow together</td><td>Raise midtones and hold black</td></tr><tr><td>Maximum denoise</td><td>Skin turns plastic and hair smears</td><td>Local denoise; keep texture</td></tr><tr><td>Use high ISO</td><td>Shadows get dirtier and highlights clip sooner</td><td>Add light instead of gain</td></tr></tbody></table></div>
+<p>With "The Shadows Are Dirty", these three moves make it worse. Pick one replacement action and do not change three variables at once.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Failure</th><th>Why it gets worse</th><th>Replace with</th></tr></thead><tbody><tr><td>Lift the whole image</td><td>Noise and blocking grow together</td><td>Raise midtones and hold black</td></tr><tr><td>Maximum denoise</td><td>Skin turns plastic and hair smears</td><td>Local denoise; keep texture</td></tr><tr><td>Use high ISO</td><td>Shadows get dirtier and highlights clip sooner</td><td>Add light instead of gain</td></tr></tbody></table></div>
 
 ## Reusable output
 
@@ -103,13 +103,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Check
 
-<p>Acceptance is not “it feels better”; all four must be identifiable, playable and logged.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Log</th></tr></thead><tbody><tr><td>Skin exposure</td><td>The face is readable, not underexposed</td><td>Waveform 60–70%</td></tr><tr><td>Black level</td><td>Black sits at 0–5%, not grey</td><td>Waveform/scope</td></tr><tr><td>Noise</td><td>No obvious blocking in shadows</td><td>100% playback</td></tr><tr><td>Colour</td><td>Skin is not green or magenta after transform</td><td>Colour chart or skin reference</td></tr></tbody></table></div>
+<p>Acceptance is not "it feels better"; all four must be identifiable, playable and logged.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Log</th></tr></thead><tbody><tr><td>Skin exposure</td><td>The face is readable, not underexposed</td><td>Waveform 60–70%</td></tr><tr><td>Black level</td><td>Black sits at 0–5%, not grey</td><td>Waveform/scope</td></tr><tr><td>Noise</td><td>No obvious blocking in shadows</td><td>100% playback</td></tr><tr><td>Colour</td><td>Skin is not green or magenta after transform</td><td>Colour chart or skin reference</td></tr></tbody></table></div>
 
 <ul><li>ISO is at its native base and shadows show no chroma noise.</li><li>The shadow got a little fill but blacks remain black.</li><li>Post lifts shadows only slightly and does not excavate noise.</li></ul>
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 7 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for “The Shadows Are Dirty”, not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+Experience note:This page draws on 7 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "The Shadows Are Dirty", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
 <!-- SOURCES_END -->
 

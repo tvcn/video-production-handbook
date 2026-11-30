@@ -31,7 +31,7 @@ sources:
 - S84
 source_kind: sourced
 ---
-<p>The task in performance direction is not to shout “one more” louder. It is to make the next take visibly different. This page connects rehearsal, notes and shot scale in one replayable chain: establish what each character wants, express it through behavior, then use a matched comparison to keep or reject the change.</p>
+<p>The task in performance direction is not to shout "one more" louder. It is to make the next take visibly different. This page connects rehearsal, notes and shot scale in one replayable chain: establish what each character wants, express it through behavior, then use a matched comparison to keep or reject the change.</p>
 <!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
 ## Diagram
@@ -52,7 +52,7 @@ Answer: block once without lines, then give one note at a time in the form objec
 
 | Input or condition | Where to confirm it | Common mistake or limit |
 |---|---|---|
-| Scene objective and turn | Script, scene breakdown, director's statement | Writing only “sad” or “dominant” without an outcome |
+| Scene objective and turn | Script, scene breakdown, director's statement | Writing only "sad" or "dominant" without an outcome |
 | Actor condition and consent | Actor conversation, rehearsal agreement, safety survey | Forcing emotion through recall, surprise or unsafe action |
 | Space and props | Floor marks, prop list, door and chair positions | An actor does not know whether the door opens or the chair is stable |
 | Shot scale and axis | Shot list, camera plan, blocking | Using one performance scale for every shot size |
@@ -63,10 +63,10 @@ This page is for directors and actors with basic blocking skills who need repeat
 
 ## How to do it
 
-1. Write one sentence for each character's objective, the obstacle and the turn. For example: “Zhou wants Lin to stay, Lin wants to complete her resignation, and the turn comes when her hand touches the door handle but she stops.” Ask both actors to repeat their objectives before blocking.
+1. Write one sentence for each character's objective, the obstacle and the turn. For example: "Zhou wants Lin to stay, Lin wants to complete her resignation, and the turn comes when her hand touches the door handle but she stops." Ask both actors to repeat their objectives before blocking.
 2. Follow <strong>rehearsal: block first, lines later</strong> for two silent passes. In the first, mark only start, end, eyelines and props. In the second, walk the main actions. After each pass, ask the actor where the decision changed; if there is no answer, the action is not yet carrying the story.
-3. Follow <strong>notes to actors: one executable sentence</strong> when adding lines back. Use this structure: what you want from the other person plus what you do plus who you do it to plus where you stop. Give one note, have the actor repeat it, then play it. Do not combine “sadder, more natural and faster.”
-4. Follow <strong>performance scale: closer camera, smaller action</strong> to design two scales. Shoot a safe two-shot first, then one variant that changes only the hand action or eyeline duration. Do not treat “halve it in close-up” as a fixed ratio; judge whether the signal reads on the monitor.
+3. Follow <strong>notes to actors: one executable sentence</strong> when adding lines back. Use this structure: what you want from the other person plus what you do plus who you do it to plus where you stop. Give one note, have the actor repeat it, then play it. Do not combine "sadder, more natural and faster."
+4. Follow <strong>performance scale: closer camera, smaller action</strong> to design two scales. Shoot a safe two-shot first, then one variant that changes only the hand action or eyeline duration. Do not treat "halve it in close-up" as a fixed ratio; judge whether the signal reads on the monitor.
 5. Compare in matched playback. Keep camera position, focal length, lighting, costume, initial prop state and line pace unchanged. Check at least three things: whether the action lands on the beat, whether the partner reacts, and whether the change reads without the line.
 6. Ask the actor which objective the action serves. If the actor can only repeat the note, return to the objective. If the objective is clear but the action fails, change the verb instead of adding an emotion adjective.
 7. Finish with one safe take and one candidate. Record the single variable, the observed signal and the keep or reject decision. Keep the failed take in the record so the next person does not repeat it from memory.
@@ -91,8 +91,8 @@ Actions and expected results:
 |---|---|---|
 | 1 | Block twice without lines: bag, standing, door handle, stop | The decision point is identifiable; if the actor crosses the door without a pause, change the route before giving a note |
 | 2 | Add lines and keep the existing action | Record the baseline: pace, prop state, eyeline and pause, without rating it good or bad |
-| 3 | Give Zhou one note: “You want her to take the letter, so put it in her open folder and let go as soon as your hand touches the bag” | Expect paper entering the folder, release and Lin stopping; if none occurs, check whether the folder is open |
-| 4 | Change only one thing for Lin: “You do not want to hear his explanation, hold the handle for two more beats, then turn back” | Expect a longer pause and a turn toward him; if both pause and turn change, attribution is lost |
+| 3 | Give Zhou one note: "You want her to take the letter, so put it in her open folder and let go as soon as your hand touches the bag" | Expect paper entering the folder, release and Lin stopping; if none occurs, check whether the folder is open |
+| 4 | Change only one thing for Lin: "You do not want to hear his explanation, hold the handle for two more beats, then turn back" | Expect a longer pause and a turn toward him; if both pause and turn change, attribution is lost |
 | 5 | Shoot the two-shot and close-up under matched conditions | The wide reads distance and turn; the close reads hands and eyes; if the hand is too small, change its path rather than enlarge the expression |
 | 6 | Replay and ask each actor what they wanted | Keep the take if the objective is clear and the signal is visible; rewrite the action if the actor only recites the note |
 
@@ -102,7 +102,7 @@ Final decision: keep a wide safety take and a close-up candidate that changes on
 
 | Situation | First action | Alternative | How to verify |
 |---|---|---|---|
-| The actor asks “How should I play it?” | Replace the emotion word with a playable verb | Walk the action once without lines | The actor can perform it immediately without asking for a demonstration |
+| The actor asks "How should I play it?" | Replace the emotion word with a playable verb | Walk the action once without lines | The actor can perform it immediately without asking for a demonstration |
 | The lines are correct but the scene is flat | Check whether the objectives conflict or miss each other | Add a prop action that must be completed | The partner changes posture, eyeline or line in response |
 | Every movement changes after the note | Keep only one note | Return to the safety take and change the verb | The two takes differ by one variable only |
 | The pause disappears in the wide shot | Increase travel or lengthen the action path | Cut closer or add a prop action | The turn is identifiable with the dialogue muted |
@@ -113,12 +113,12 @@ Final decision: keep a wide safety take and a close-up candidate that changes on
 
 | Symptom | Actual cause | Fix |
 |---|---|---|
-| The actor works harder but the relationship does not change | The note names intensity, not an action on the other person | Use “push the letter to his hand and stop only when he takes it” |
+| The actor works harder but the relationship does not change | The note names intensity, not an action on the other person | Use "push the letter to his hand and stop only when he takes it" |
 | One note changes blocking, tone and face | Too many variables moved at once | Keep one action and return everything else to the safety take |
 | The actor does it but the camera cannot read it | The action is cropped or outside focus | Reframe, refocus or use a larger action path |
 | The close-up shows wide eyes, a fixed smile and repeated swallowing | The actor is performing an emotion rather than responding | Give a specific listening target and completable task; shorten the shoot if needed |
 | The same performance tightens and loosens | Start point, line pace and prop state are not fixed | Reset before the take and record a spoken pace reference |
-| The set stops after “a little more” | The direction lacks a playable verb and stop point | Ask what the actor understood, then reduce the note to one sentence |
+| The set stops after "a little more" | The direction lacks a playable verb and stop point | Ask what the actor understood, then reduce the note to one sentence |
 
 ## Acceptance checklist
 
@@ -135,7 +135,7 @@ Final decision: keep a wide safety take and a close-up candidate that changes on
 
 <a href="../../../assets/templates/deep-performance-direction-record.en.md" download>Download the performance direction record template (Markdown)</a>
 
-The template contains an objective table, silent blocking marks, a one-note log, a shot-scale table and acceptance fields. Copy it for each scene and record observable facts rather than judgments such as “unnatural” or “wrong.”
+The template contains an objective table, silent blocking marks, a one-note log, a shot-scale table and acceptance fields. Copy it for each scene and record observable facts rather than judgments such as "unnatural" or "wrong."
 
 ## Limits
 
@@ -143,7 +143,7 @@ The template contains an objective table, silent blocking marks, a one-note log,
 - MTC's public material supports moving from motivation and objective into visible behavior and states that rehearsal procedures are not unique. It does not validate this page's note formula, shot scale or acceptance thresholds.
 - Actor condition, cultural background, genre and directorial method change the action choice. Children, intimacy, dangerous action and trauma-related material need additional specialist support.
 - A 180-degree shutter, smaller close-up action and a two-beat pause are starting points under the stated conditions, not universal laws.
-- Final acceptance uses playback on the target device and full-scene continuity, not “it felt right” at the monitor.
+- Final acceptance uses playback on the target device and full-scene continuity, not "it felt right" at the monitor.
 
 <!-- SOURCES_START -->
 ## Sources / Experience note

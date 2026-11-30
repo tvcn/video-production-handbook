@@ -16,8 +16,8 @@ canonical_path: /en/article/cob-light/
 status: published
 diagram: /images/diagrams/en/cob-light.svg
 diagram_alt: 'Structure diagram for COB Light: One Source, One Soft Box.'
-diagram_caption: Watch “Fit a 90 cm softbox, place one meter” and “Watch the shadow
-  edge.”; judge whether the spec maps to one concrete shooting problem.
+diagram_caption: Watch "Fit a 90 cm softbox, place one meter" and "Watch the shadow
+  edge."; judge whether the spec maps to one concrete shooting problem.
 difficulty: beginner
 stage: deep-guide
 depth: deep
@@ -30,12 +30,12 @@ review_due: '2027-05-29'
 related: [tools.tutorial.color-checker, tools.guide.crew-management, shoot.camera.composition]
 source_kind: experience
 ---
-<p>A COB is a bare source; pair it with a softbox or lantern or the face gets hard shadows. The value of a COB lies in output and a controllable mount system, but the bare fixture is just a point source — to make it flatter a face, softbox, distance and power must be tuned together. This page starts from “90 cm softbox, one meter from the face, 50% power” and judges softness by the shadow edge: if it is still hard, add diffusion or move closer, do not add power. And remember: wattage is not brightness, and on a quiet interview the fan becomes a sound problem.</p>
+<p>A COB is a bare source; pair it with a softbox or lantern or the face gets hard shadows. The value of a COB lies in output and a controllable mount system, but the bare fixture is just a point source — to make it flatter a face, softbox, distance and power must be tuned together. This page starts from "90 cm softbox, one meter from the face, 50% power" and judges softness by the shadow edge: if it is still hard, add diffusion or move closer, do not add power. And remember: wattage is not brightness, and on a quiet interview the fan becomes a sound problem.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="cob-light-core">
   <img src="/images/diagrams/en/cob-light.svg" alt="Structure diagram for COB Light: One Source, One Soft Box.">
-  <figcaption>Watch “Fit a 90 cm softbox, place one meter” and “Watch the shadow edge.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+  <figcaption>Watch "Fit a 90 cm softbox, place one meter" and "Watch the shadow edge."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
@@ -101,7 +101,7 @@ Final decision: adopt the setup whose shadow edge meets delivery, whose fan is a
 
 ## Why the shadow edge follows area and distance, not wattage
 
-A COB's stated wattage describes power draw and rough output; it does not set shadow softness. Softness comes from the angle the emitting surface subtends at the subject: a larger softbox or one closer to the subject subtends a bigger angle, widens the penumbra and softens the shadow. So two 300-watt lamps — one with a 90 cm box at one meter, the other with a 40 cm box at two meters — produce completely different shadows. Understanding this stops you from using “more power” to solve “hard shadow”: power only makes the shadow brighter and more obvious, never softer. For softness, work on area and distance.
+A COB's stated wattage describes power draw and rough output; it does not set shadow softness. Softness comes from the angle the emitting surface subtends at the subject: a larger softbox or one closer to the subject subtends a bigger angle, widens the penumbra and softens the shadow. So two 300-watt lamps — one with a 90 cm box at one meter, the other with a 40 cm box at two meters — produce completely different shadows. Understanding this stops you from using "more power" to solve "hard shadow": power only makes the shadow brighter and more obvious, never softer. For softness, work on area and distance.
 
 ## When to switch fixtures
 
@@ -128,7 +128,7 @@ The template has a condition sheet, a light-test log, failure attribution and a 
 - Box size, distance and power thresholds change with the scene and delivery standard; this page offers a method.
 - Verify against playback and the delivery standard on the target project.
 
-> Intent split: this page covers the practical details of “COB Light: One Source, One Soft Box”; start with <a href="https://tools.tvcn.org/article/buy-light-kit/">Buying a Light Kit: Soft Before Bright</a> for the cluster-level judgement, then return here.
+> Intent split: this page covers the practical details of "COB Light: One Source, One Soft Box"; start with <a href="https://tools.tvcn.org/article/buy-light-kit/">Buying a Light Kit: Soft Before Bright</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
 
@@ -137,5 +137,5 @@ The template has a condition sheet, a light-test log, failure attribution and a 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note: this page draws on anonymously composited gear trials and on-set playbacks under the listed box, distance and power combinations, once indoors and once outdoors; it covers the selection and use limits of “COB Light: One Source, One Soft Box”, not an external laboratory test, and does not apply to unlisted models, unit-level QC, warranty/rental contracts or safety certification. Box sizes, distances and power levels are judgement examples, not measured results.
+Experience note: this page draws on anonymously composited gear trials and on-set playbacks under the listed box, distance and power combinations, once indoors and once outdoors; it covers the selection and use limits of "COB Light: One Source, One Soft Box", not an external laboratory test, and does not apply to unlisted models, unit-level QC, warranty/rental contracts or safety certification. Box sizes, distances and power levels are judgement examples, not measured results.
 <!-- SOURCES_END -->

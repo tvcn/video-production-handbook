@@ -73,14 +73,14 @@ Rules before rewriting prevent repeated disputes over counting. Meaning before l
 
 ## Worked example: turning one fast line into two cues
 
-Conditions: fictional 24 fps non-drop-frame master, 16:9 picture and a phone preview. The English project temporarily uses no more than 42 visible letters and digits per line, two lines per cue and a 17-character-per-second ceiling. These are project working lines, not platform standards. The draft is “The delivery date is not confirmed; we need to confirm responsibility before signing.” It contains 71 letters and digits when spaces and punctuation are excluded.
+Conditions: fictional 24 fps non-drop-frame master, 16:9 picture and a phone preview. The English project temporarily uses no more than 42 visible letters and digits per line, two lines per cue and a 17-character-per-second ceiling. These are project working lines, not platform standards. The draft is "The delivery date is not confirmed; we need to confirm responsibility before signing." It contains 71 letters and digits when spaces and punctuation are excluded.
 
 | Step | Calculation or action | Result |
 |---|---|---|
 | 1 | Show all 71 counted characters for 4.0 seconds | 71 ÷ 4.0 = 17.75 characters per second, above the project line |
-| 2 | Compress to “Delivery date unconfirmed.” and “Confirm responsibility before signing.” | The cues contain 23 and 34 counted characters; the date, responsibility and signing condition survive |
+| 2 | Compress to "Delivery date unconfirmed." and "Confirm responsibility before signing." | The cues contain 23 and 34 counted characters; the date, responsibility and signing condition survive |
 | 3 | Hold the first cue for 2.4 seconds and the second for 2.4 seconds; the second uses a 0.8-second post-line pause | 23 ÷ 2.4 ≈ 9.6; 34 ÷ 2.4 ≈ 14.2 characters per second |
-| 4 | Display each cue on one line and keep “not” attached to its meaning | Both lines stay below 42 counted characters; stance precedes condition |
+| 4 | Display each cue on one line and keep "not" attached to its meaning | Both lines stay below 42 counted characters; stance precedes condition |
 | 5 | Re-import the export and inspect the phone preview and bottom controls | Log sync, language label, breaks and obstruction; return only to the step that failed |
 
 The decision is to keep the two compressed cues without shrinking type or deleting the condition. If the source has no 0.8-second pause, the second cue cannot run into the next line; resegment, remove more filler or create picture space. If the destination publishes different counting or speed rules, replace the project working lines with that region's current official specification.

@@ -48,10 +48,10 @@ In the example, Roy must hide broken headphones before his mother returns. The d
 
 | Input or condition | Where to confirm it | Common mistake or limit |
 |---|---|---|
-| The room has nameable areas | Floor sketch and location photos | Calling the room “large” without relationships |
+| The room has nameable areas | Floor sketch and location photos | Calling the room "large" without relationships |
 | The character has stage goals | Action breakdown and blocking sheet | Random walking that merely looks busy |
 | At least one prop can change state | Prop list and first/last frames | Changing cameras but not table objects |
-| Time can be heard or seen | Clock, daylight, footsteps or off-screen sound | Writing “ten minutes later” without a cue |
+| Time can be heard or seen | Clock, daylight, footsteps or off-screen sound | Writing "ten minutes later" without a cue |
 | Positions can be repeated | Floor marks and rehearsal | Changing the placement intuitively each take |
 | Off-screen events have a spatial source | Sound direction and doorway position | Speaking screen-right while everyone looks left |
 | A shot strip can test pace and information | Shot list, timeline and target playback | Replacing structural revision with a new location |
@@ -61,7 +61,7 @@ Use this for teaching shorts and low-budget interiors with two or three people, 
 ## How to do it
 
 1. **Draw coordinates.** Put the origin at the door’s lower-left corner and mark table, window, drawer and main path. Describe people and props by coordinates or fixed landmarks; centimetre precision is unnecessary.
-2. **Write three stage tasks.** Ask only “what does the person want now, what blocks it, and what changes if it works?” The example stages are repair, hide and hand over, not enter, sit and leave.
+2. **Write three stage tasks.** Ask only "what does the person want now, what blocks it, and what changes if it works?" The example stages are repair, hide and hand over, not enter, sit and leave.
 3. **Arrange state changes.** Each stage changes something verifiable: drawer open, headphone wire disconnected and reconnected, or person moving from table to door. Write first and last frames before the action between them.
 4. **Block the person.** Mark entry, pause, turn, obstruction and retreat. Every move needs a reason. Rehearse between A table, B window and C door, recording walking seconds.
 5. **Design time cues.** Use one clock, darkening window or three approaching footsteps. Keep other cues consistent so light and sound do not imply contradictory times.
@@ -81,7 +81,7 @@ This is a **fictional worked example, not a real location record**. Original cha
 | 2. Establish stage one | At A, Roy opens the headphone case and finds the right channel dead; goal is repair | Prop damaged; person at A |
 | 3. Change stage one | It remains silent at B; corridor footsteps approach and he pulls the cable back | Spatial move signals failed attempt and rising pressure |
 | 4. Establish stage two | Back at A, he puts headphones in the drawer; the handle turns and he stops | Prop hidden; action interrupted off-screen |
-| 5. Change stage two | Mother asks off-screen, “Is it fixed?”; Roy moves from A toward C, then turns | Operator becomes the person being questioned |
+| 5. Change stage two | Mother asks off-screen, "Is it fixed?"; Roy moves from A toward C, then turns | Operator becomes the person being questioned |
 | 6. Complete stage three | Roy places headphones on the table and plays a right-channel test tone; mother does not enter | Prop handed over; power relation changes |
 | 7. Join picture and sound | Wide establishes; hand and handle details show obstruction; matched medium shows handover; footsteps approach | Goal, obstruction and result appear in one room |
 | 8. Verify | Compare coordinates, clock, prop first/last frames and sound direction across stages | A 30-second sequence works without a new location |
@@ -97,7 +97,7 @@ Progression comes from repair, hide and hand over, not six angles. If mother mus
 | Time passes but the room does not | Change one clock, light or footstep cue | Show prop state in a repeated composition | First and last frames share a time signal |
 | Blocking changes every take | Mark A/B/C and rehearse | Reduce to seated or hand action | Start, path and end can be repeated |
 | Off-screen sound triggers the wrong reaction | Put tape at the source and redirect the response | Move sound direction or use a clear knock | Gaze, turn and source agree |
-| Many shots create no progression | Delete shots with no new information and return to task changes | Repeat a key composition to show a difference | Each shot answers “what information changed?” |
+| Many shots create no progression | Delete shots with no new information and return to task changes | Repeat a key composition to show a difference | Each shot answers "what information changed?" |
 | You keep wanting a corridor or kitchen | Reorder tasks within the existing room | Add only off-screen sound that affects the goal | The no-new-location version still completes the cause |
 
 ## Failures and fixes

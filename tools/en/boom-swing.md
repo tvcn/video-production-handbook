@@ -15,8 +15,8 @@ canonical_path: /en/article/boom-swing/
 status: published
 diagram: /images/diagrams/en/boom-swing.svg
 diagram_alt: 'Structure diagram for Boom Swing: Follow the Chest.'
-diagram_caption: Watch “Track the boom head to the chest.” and “Keep forty to sixty
-  centimeters away.”; judge whether the spec maps to one concrete shooting problem.
+diagram_caption: Watch "Track the boom head to the chest." and "Keep forty to sixty
+  centimeters away."; judge whether the spec maps to one concrete shooting problem.
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -36,7 +36,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="boom-swing-core">
   <img src="/images/diagrams/en/boom-swing.svg" alt="Structure diagram for Boom Swing: Follow the Chest.">
-  <figcaption>Watch “Track the boom head to the chest.” and “Keep forty to sixty centimeters away.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+  <figcaption>Watch "Track the boom head to the chest." and "Keep forty to sixty centimeters away."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -85,14 +85,14 @@ Conditions: Follow the chest
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Closer is not better. | Track the boom head to the chest. | Keep forty to sixty centimeters away. | The boom follows the chest, not the mouth. |
-| Do not chase the mouth with the boom; one head turn brings it into frame | When the actor turns, keep the head above frame. | Check 1 is only staged (“The boom follows the chest, not the mouth”) | Distance stays between forty and sixty centimeters. |
+| Do not chase the mouth with the boom; one head turn brings it into frame | When the actor turns, keep the head above frame. | Check 1 is only staged ("The boom follows the chest, not the mouth") | Distance stays between forty and sixty centimeters. |
 | Follow the chest | Record a boom test before each setup to confirm it clears lamps and bounce boards | Do not chase the mouth with the boom; one head turn brings it into frame | On a turn, the boom head stays out of frame. |
 
 ## Failure and fix
 
 <p>Do not chase the mouth with the boom; one head turn brings it into frame.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The boom follows the chest, not the mouth”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Distance stays between forty and sixty centimeters”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not chase the mouth with the boom; one head turn brings it into frame.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The boom follows the chest, not the mouth"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Distance stays between forty and sixty centimeters"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not chase the mouth with the boom; one head turn brings it into frame.</li></ul>
 
 ## Reusable output
 
@@ -108,12 +108,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “Track the boom head to the chest.”. Record two numbers: what you need and what the gear actually gives.</p>
+<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Track the boom head to the chest.". Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “The boom follows action without crossing frame” section against BS.1770 loudness measurement, not microphone buying advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "The boom follows action without crossing frame" section against BS.1770 loudness measurement, not microphone buying advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

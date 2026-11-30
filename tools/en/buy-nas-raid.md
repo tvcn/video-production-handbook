@@ -6,7 +6,7 @@ lang: en
 translation_key: tools.guide.buy-nas-raid
 translation_status: reviewed
 title: 'Buying NAS/RAID: Throughput, Rebuild, and Noise'
-summary: NAS is not “plug in and safe.” RAID is not backup; rebuilds slow everything, and drive noise/power affect a studio. Calculate throughput and rebuild time first.
+summary: NAS is not "plug in and safe." RAID is not backup; rebuilds slow everything, and drive noise/power affect a studio. Calculate throughput and rebuild time first.
 slug: buy-nas-raid
 aliases:
 - buy-nas-raid
@@ -45,7 +45,7 @@ source_kind: sourced
 
 Task: use one reproducible check to turn Buying NAS/RAID: Throughput, Rebuild, and Noise from a spec sheet into a purchase decision you can put in a project file.
 
-Conclusion: NAS is not “plug in and safe.” RAID is not backup; rebuilds slow everything, and drive noise/power affect a studio. Calculate throughput and rebuild time first. Confirm the real rig and conditions first, then tick every item in the check table. Do not buy on price or a single spec when any item fails.
+Conclusion: NAS is not "plug in and safe." RAID is not backup; rebuilds slow everything, and drive noise/power affect a studio. Calculate throughput and rebuild time first. Confirm the real rig and conditions first, then tick every item in the check table. Do not buy on price or a single spec when any item fails.
 
 ## Conditions
 
@@ -88,15 +88,15 @@ The template has a condition sheet, item-by-item checks, a failure record and an
 <h2>First decision: which link is missing</h2><p>Calculate concurrency: how many editors on 4K? 10GbE is the floor; 1GbE is archive-only. RAID 5 suits four+ drives but rebuilds slowly; RAID 6 is safer. RAID is not backup; keep an offsite/offline copy. Size noise and cooling for the studio.</p><p><strong>Fits:</strong></p><ul><li>Multicam/multi-editor</li><li>Long-term archive</li><li>Centralized backup</li></ul><p><strong>Does not fit:</strong></p><ul><li>Single-camera lightweight</li><li>RAID as the only copy</li><li>No UPS/ops</li></ul><h2>Test protocol: reproducible, no invented scores</h2><p>Copy 100GB over 10GbE and log sustained speed. Pull a drive and measure rebuild time and performance drop. Listen at 1m in the studio. Cut power once and check UPS hold.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Reference/log</th></tr></thead><tbody><tr><td>Throughput</td><td>10GbE Sustained 500MB/s+</td><td>100GB Copy</td></tr><tr><td>Rebuild</td><td>Rebuild time acceptable and work continues during it</td><td>Drive removal test</td></tr><tr><td>RAID</td><td>RAID5/6 + Hot spare</td><td>Configuration check</td></tr><tr><td>Noise</td><td>1 Distance does not affect recording or work</td><td>Measured</td></tr><tr><td>Power</td><td>UPS Survives a brief power cut</td><td>Power-cut test</td></tr></tbody></table></div><h2>Price bands: total cost of ownership first</h2><p>Look beyond the sticker: cards, batteries, adapters, gimbal, stands, software subscriptions, and repair. Bands describe the minimum kit for a real project type, not toy pricing.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Tier</th><th>Reference</th><th>Includes</th><th>Watch</th></tr></thead><tbody><tr><td>Entry</td><td>¥3,000–8,000</td><td>2-bay NAS + 2×8TB</td><td>Limited throughput/redundancy</td></tr><tr><td>Main</td><td>¥8,000–20,000</td><td>4–6 bay + 10GbE + RAID5</td><td>Drives extra</td></tr><tr><td>Advanced</td><td>¥20,000–60,000</td><td>8+ bay, RAID6, UPS, offsite</td><td>Ops/power</td></tr></tbody></table></div><p>Prices are China mainland channel references as of November 2026; tax and quotes vary. Not buying advice.</p><h2>Alternatives and upgrades: do not add money on the wrong axis</h2><ul><li>DAS + two backups</li><li>Cloud + local drives</li><li>Rent post storage</li></ul><h2>Buying steps: bring footage, not spec sheets</h2><p>Run these in order before paying. If one fails, do not tell yourself post will fix it.</p><ol><li>Count concurrent editors</li><li>10GbE 100GB copy</li><li>Pull drive for rebuild</li><li>Listen at 1m</li><li>Cut power for UPS</li></ol><h2>Check</h2><ul><li>500MB/s+ on 10GbE.</li><li>Workable during rebuild.</li><li>RAID5/6 + hot spare.</li><li>Noise at 1m is acceptable.</li><li>UPS holds through a short cut.</li><li>Separate offsite/offline backup.</li></ul>
 
 
-> Intent split: this page covers the practical details of “Buying NAS/RAID: Throughput, Rebuild, and Noise”; start with <a href="https://tools.tvcn.org/article/buy-storage/">Buying Project Storage: Speed, Capacity, and Backup</a> for the cluster-level judgement, then return here.
+> Intent split: this page covers the practical details of "Buying NAS/RAID: Throughput, Rebuild, and Noise"; start with <a href="https://tools.tvcn.org/article/buy-storage/">Buying Project Storage: Speed, Capacity, and Backup</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S70] [FFmpeg: Documentation](https://ffmpeg.org/documentation.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “First decision: which link is missing” section against FFmpeg codec/muxing documentation, not a delivery spec; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Test protocol: reproducible, no invented scores” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S57] [Blackmagic: URSA Mini Pro 12K Specs](https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Buying steps: bring footage, not spec sheets” section against URSA Mini Pro 12K specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S70] [FFmpeg: Documentation](https://ffmpeg.org/documentation.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "First decision: which link is missing" section against FFmpeg codec/muxing documentation, not a delivery spec; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Test protocol: reproducible, no invented scores" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S57] [Blackmagic: URSA Mini Pro 12K Specs](https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Buying steps: bring footage, not spec sheets" section against URSA Mini Pro 12K specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

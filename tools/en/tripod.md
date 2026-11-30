@@ -16,7 +16,7 @@ canonical_path: /en/article/tripod/
 status: published
 diagram: /images/diagrams/en/tripod.svg
 diagram_alt: 'Structure diagram for Tripod: Load and Head.'
-diagram_caption: 'Watch “weigh the full rig” and “lock the head and push three times for spring”; judge whether this tripod can carry your configuration.'
+diagram_caption: 'Watch "weigh the full rig" and "lock the head and push three times for spring"; judge whether this tripod can carry your configuration.'
 difficulty: beginner
 stage: deep-guide
 depth: deep
@@ -29,12 +29,12 @@ review_due: '2027-05-29'
 related: [tools.guide.used-gear-check, tools.capability.video-assist, shoot.camera.composition]
 source_kind: experience
 ---
-<p>For fast movement, tight spaces or low angles, a monopod, tabletop rig or gimbal beats a tripod. Do not trade “can shoot it” for “steady.” This page turns “is the tripod steady enough” into two checkable things: weigh it and push it.</p>
+<p>For fast movement, tight spaces or low angles, a monopod, tabletop rig or gimbal beats a tripod. Do not trade "can shoot it" for "steady." This page turns "is the tripod steady enough" into two checkable things: weigh it and push it.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="tripod-core">
   <img src="/images/diagrams/en/tripod.svg" alt="Structure diagram for Tripod: Load and Head.">
-  <figcaption>Watch “weigh the full rig” and “lock the head and push three times for spring”; judge whether this tripod can carry your configuration.</figcaption>
+  <figcaption>Watch "weigh the full rig" and "lock the head and push three times for spring"; judge whether this tripod can carry your configuration.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
@@ -97,7 +97,7 @@ Final decision: a tripod with enough headroom that springs back is usable; a sof
 
 ## Why payload must be calculated for the whole rig
 
-The rating on a tripod says how much it can hold, but what actually presses on it on set is the whole rig: body, lens, monitor, batteries and head. A bare body looks light; fully kitted it often approaches or exceeds the rating. The result of insufficient payload is not a broken tripod but shake — soft long exposures and drifting framing that you blame on the lens or your hands. Keeping 30% headroom stops that problem before the shoot. Combined with the three-push spring test, it turns “is the spec enough” into an observable fact about on-set stability.
+The rating on a tripod says how much it can hold, but what actually presses on it on set is the whole rig: body, lens, monitor, batteries and head. A bare body looks light; fully kitted it often approaches or exceeds the rating. The result of insufficient payload is not a broken tripod but shake — soft long exposures and drifting framing that you blame on the lens or your hands. Keeping 30% headroom stops that problem before the shoot. Combined with the three-push spring test, it turns "is the spec enough" into an observable fact about on-set stability.
 
 ## When not to use a tripod
 
@@ -124,12 +124,12 @@ The template has a weighing record, push and long-exposure tests, failure attrib
 - Payload, height and head are three independent judgements; each has its own test here and one conclusion is not transferred to another.
 - Subject and ground conditions shift the thresholds; acceptance is always on the target location's playback.
 
-> Intent split: this page covers the practical details of “Tripod: Load and Head”; start with <a href="https://tools.tvcn.org/article/gimbal-balance/">Gimbal Balance: Five Minutes Before Power</a> for the cluster-level judgement, then return here.
+> Intent split: this page covers the practical details of "Tripod: Load and Head"; start with <a href="https://tools.tvcn.org/article/gimbal-balance/">Gimbal Balance: Five Minutes Before Power</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note: this page draws on anonymous composite gear trials and on-set playbacks under the listed tripod, full-rig configuration and one long-exposure test; it covers the selection and use limits of “Tripod: Load and Head”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The 30% headroom and 2-second figures are example criteria, not measurements.
+Experience note: this page draws on anonymous composite gear trials and on-set playbacks under the listed tripod, full-rig configuration and one long-exposure test; it covers the selection and use limits of "Tripod: Load and Head", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The 30% headroom and 2-second figures are example criteria, not measurements.
 <!-- SOURCES_END -->

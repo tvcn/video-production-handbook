@@ -15,7 +15,7 @@ canonical_path: /en/article/scene-sequence/
 status: published
 diagram: /images/diagrams/en/scene-sequence.svg
 diagram_alt: 'Structure diagram for A Sequence: Three Scenes, One Change.'
-diagram_caption: Watch “Scene one states the goal so the audience” and “Scene two blocks it and makes conditions worse.”; judge whether the want can be said with one visible action.
+diagram_caption: Watch "Scene one states the goal so the audience" and "Scene two blocks it and makes conditions worse."; judge whether the want can be said with one visible action.
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -37,7 +37,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="scene-sequence-core">
   <img src="/images/diagrams/en/scene-sequence.svg" alt="Structure diagram for A Sequence: Three Scenes, One Change.">
-  <figcaption>Watch “Scene one states the goal so the audience” and “Scene two blocks it and makes conditions worse.”; judge whether the want can be said with one visible action.</figcaption>
+  <figcaption>Watch "Scene one states the goal so the audience" and "Scene two blocks it and makes conditions worse."; judge whether the want can be said with one visible action.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -72,7 +72,7 @@ Conditions: One scene delivers one change;
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Scene one states the goal so the audience knows what is wanted | Each of the three scenes has one change stated as “from what to what |
+| 1 | Scene one states the goal so the audience knows what is wanted | Each of the three scenes has one change stated as "from what to what |
 | 2 | Scene two blocks it and makes conditions worse | Every scene ending changes the conditions of the next. |
 | 3 | Scene three forces a choice and changes what the next scene can be | Remove any scene and the sequence breaks, not just loses color |
 
@@ -80,15 +80,15 @@ Conditions: One scene delivers one change;
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| If the story still works with a scene removed, that scene is atmosphere, not sequence | Scene one states the goal so the audience knows what is wanted | Scene two blocks it and makes conditions worse. | Each of the three scenes has one change stated as “from what to what |
-| Do not let three scenes repeat one piece of information; without changing conditions, the sequence stalls. | Scene three forces a choice and changes what the next scene can be | Check 1 is only staged (“Each of the three scenes has one change stated as “from what to what | Every scene ending changes the conditions of the next. |
+| If the story still works with a scene removed, that scene is atmosphere, not sequence | Scene one states the goal so the audience knows what is wanted | Scene two blocks it and makes conditions worse. | Each of the three scenes has one change stated as "from what to what |
+| Do not let three scenes repeat one piece of information; without changing conditions, the sequence stalls. | Scene three forces a choice and changes what the next scene can be | Check 1 is only staged ("Each of the three scenes has one change stated as "from what to what | Every scene ending changes the conditions of the next. |
 | One scene delivers one change; | Connect scenes with action, not captions: he closes a door and the next scene starts outside it | Do not let three scenes repeat one piece of information; without changing conditions, the sequence stalls. | Remove any scene and the sequence breaks, not just loses color |
 
 ## Failure and fix
 
 <p>Do not let three scenes repeat one piece of information; without changing conditions, the sequence stalls.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Each of the three scenes has one change stated as “from what to what”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Every scene ending changes the conditions of the next”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not let three scenes repeat one piece of information; without changing conditions, the sequence stalls.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Each of the three scenes has one change stated as "from what to what"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Every scene ending changes the conditions of the next"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not let three scenes repeat one piece of information; without changing conditions, the sequence stalls.</li></ul>
 
 ## Reusable output
 
@@ -98,13 +98,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Check
 
-<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Each of the three scenes has one change stated as “from what to what.”</li><li><strong>2.</strong> Every scene ending changes the conditions of the next.</li><li><strong>3.</strong> Remove any scene and the sequence breaks, not just loses color.</li></ul>
+<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Each of the three scenes has one change stated as "from what to what."</li><li><strong>2.</strong> Every scene ending changes the conditions of the next.</li><li><strong>3.</strong> Remove any scene and the sequence breaks, not just loses color.</li></ul>
 
-<ul><li>Each of the three scenes has one change stated as “from what to what.”</li><li>Every scene ending changes the conditions of the next.</li><li>Remove any scene and the sequence breaks, not just loses color.</li></ul>
+<ul><li>Each of the three scenes has one change stated as "from what to what."</li><li>Every scene ending changes the conditions of the next.</li><li>Remove any scene and the sequence breaks, not just loses color.</li></ul>
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Write one 30-second scene with only “Scene one states the goal so the audience” and “Scene two blocks it and makes conditions worse.”. Cut every explanation and ask one person to retell what the character wants.</p>
+<p><strong>10-minute exercise:</strong> Write one 30-second scene with only "Scene one states the goal so the audience" and "Scene two blocks it and makes conditions worse.". Cut every explanation and ask one person to retell what the character wants.</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive
@@ -124,7 +124,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “One change per scene” section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "One change per scene" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

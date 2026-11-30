@@ -40,17 +40,17 @@ known_failures: "A goal sentence and three-shot test establish that a basic caus
 
 ## Start with the answer
 
-A vague notion does not need to become an outline first. Write one sentence answering “who must make which visible change to what object, by when?” Then add one obstacle that actually stops that outcome and the character’s first action around it. All three parts must survive a filming test. Words such as growth, warmth, connection or fate need to become events a camera can see or a microphone can hear.
+A vague notion does not need to become an outline first. Write one sentence answering "who must make which visible change to what object, by when?" Then add one obstacle that actually stops that outcome and the character’s first action around it. All three parts must survive a filming test. Words such as growth, warmth, connection or fate need to become events a camera can see or a microphone can hear.
 
-The example turns “she wants to hold on to summer” into “Before the rains, Xu Tang must dry Grandmother’s blue cloth; low rain clouds block the drying, so she moves the cloth table to the window.” Goal, obstacle and action fit one location. Do not list twenty ideas to find the answer; reduce this one until three shots can explain it.
+The example turns "she wants to hold on to summer" into "Before the rains, Xu Tang must dry Grandmother’s blue cloth; low rain clouds block the drying, so she moves the cloth table to the window." Goal, obstacle and action fit one location. Do not list twenty ideas to find the answer; reduce this one until three shots can explain it.
 
 ## When to use it
 
 | Input or condition | Where to confirm it | Common mistake or limit |
 |---|---|---|
 | You have a mood or image but no event | Spoken retelling and raw keywords | Counting keywords as ideas |
-| You can name one person and situation | Identity, place and time in the raw sentence | Leaving “we” or “people” unspecified |
-| The goal is a visible object or state change | Prop, body position, environment or sound | Writing only “grow” or “feel healed” |
+| You can name one person and situation | Identity, place and time in the raw sentence | Leaving "we" or "people" unspecified |
+| The goal is a visible object or state change | Prop, body position, environment or sound | Writing only "grow" or "feel healed" |
 | The obstacle really blocks the goal | Action chain and available location | Giving the obstacle only a line of narration |
 | The first action can be tested immediately | Two-minute test list | Building backstory and a world first |
 | A few shots can show start and result | Three-shot sketch and target-device playback | Using three shots as three attractive angles |
@@ -61,11 +61,11 @@ Use this when turning a written notion into images for the first time, with one 
 ## How to do it
 
 1. **Write the notion unchanged.** Give yourself two minutes and do not polish it. Circle abstractions such as feeling, atmosphere or relationship; they are replacement targets, not requests for more lore.
-2. **Name the person and moment.** Replace “she” with a name or clear identity and “later” with today, before sunset or before the next bell. Pressure helps, but a countdown is not mandatory.
+2. **Name the person and moment.** Replace "she" with a name or clear identity and "later" with today, before sunset or before the next bell. Pressure helps, but a countdown is not mandatory.
 3. **Choose one object.** Pick the most visible thing: a chair, cup, door or sound. Ideally the same prop can appear in all three shots.
-4. **Write the visible goal.** Use “who must make what change to which object by when?” Another person should be able to repeat it without your extra explanation.
-5. **Add one hard obstacle.** It must really prevent the outcome on location: a taped door, wind taking the paper or someone withholding a key. Do not write “fate blocks them”; state what happens.
-6. **Write the first bypass action.** Follow the verb with an object and path, such as “push the table to the window,” not “strive.” It should start within seconds and leave a result.
+4. **Write the visible goal.** Use "who must make what change to which object by when?" Another person should be able to repeat it without your extra explanation.
+5. **Add one hard obstacle.** It must really prevent the outcome on location: a taped door, wind taking the paper or someone withholding a key. Do not write "fate blocks them"; state what happens.
+6. **Write the first bypass action.** Follow the verb with an object and path, such as "push the table to the window," not "strive." It should start within seconds and leave a result.
 7. **Shoot three shots.** Establish the person, object and distance to the goal; show the obstacle or first failure; show the new state after the action. Add no fourth concept.
 8. **Revise and verify.** Watch muted to test visual causality, then listen without picture to identify the key event. Delete or turn any unclear explanation into an action, then update the goal sentence.
 
@@ -77,15 +77,15 @@ This is a **fictional worked example, not a completed real short**. Xu Tang is a
 
 | Step | Calculation or action | Result |
 |---|---|---|
-| 1. Keep the raw notion | “She wants to hold on to summer.” | A person is implied, but “feeling” is not filmable |
+| 1. Keep the raw notion | "She wants to hold on to summer." | A person is implied, but "feeling" is not filmable |
 | 2. Replace the object | Substitute Grandmother’s blue cloth and name the person Xu Tang | The cloth becomes the shared object |
-| 3. Add goal and moment | “Xu Tang must dry the blue cloth before the rains.” | Goal: wet to dry; deadline: before rain |
+| 3. Add goal and moment | "Xu Tang must dry the blue cloth before the rains." | Goal: wet to dry; deadline: before rain |
 | 4. Add a real obstacle | Rain clouds lower outside; with no indoor airflow, cloth dripped on a chair | The obstacle prevents drying rather than decorating the mood |
 | 5. Add the bypass action | She wipes the sill, pushes the cloth table to the window and opens a narrow gap | Action changes airflow and drying position |
 | 6. Shoot three shots | Establish wet cloth and Xu Tang; show chair dripping and nearby rain; show cloth by the window no longer dripping | Three comparable states of one object |
-| 7. Reduce to one sentence | “Before the rains, Xu Tang must dry Grandmother’s blue cloth; low clouds block the drying, so she pushes the table to the window.” | One goal, one obstacle and one action are filmable |
+| 7. Reduce to one sentence | "Before the rains, Xu Tang must dry Grandmother’s blue cloth; low clouds block the drying, so she pushes the table to the window." | One goal, one obstacle and one action are filmable |
 
-“No longer dripping” proves a state change, not dryness, and it does not prove the audience will be moved. If the window cannot open safely, change the obstacle to still indoor air and the action to fanning the cloth away from the chair. If the shots need explanation, keep deleting words instead of adding voice-over.
+"No longer dripping" proves a state change, not dryness, and it does not prove the audience will be moved. If the window cannot open safely, change the obstacle to still indoor air and the action to fanning the cloth away from the chair. If the shots need explanation, keep deleting words instead of adding voice-over.
 
 ## Decision table
 

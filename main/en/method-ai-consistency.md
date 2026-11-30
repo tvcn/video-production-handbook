@@ -43,7 +43,7 @@ known_failures: "Tools differ in support for image, character and video referenc
 
 ## Start with the answer
 
-AI consistency is not “describe the person at greater length”. Build one reusable baseline and compare every new shot with it. Lock at least character, scene, prop, lighting and camera references; keep a generation record for each shot and change one variable at a time. Check identity and wardrobe close up, space and props wide, and path and speed in moving shots. When a layer fails, return to that layer rather than hiding drift with a promise to match it in post.
+AI consistency is not "describe the person at greater length". Build one reusable baseline and compare every new shot with it. Lock at least character, scene, prop, lighting and camera references; keep a generation record for each shot and change one variable at a time. Check identity and wardrobe close up, space and props wide, and path and speed in moving shots. When a layer fails, return to that layer rather than hiding drift with a promise to match it in post.
 
 ## When to use it
 
@@ -53,9 +53,9 @@ AI consistency is not “describe the person at greater length”. Build one reu
 | The tool accepts image, character or video references | Current documentation and a small test | Treating reference support as exact copying |
 | Inputs have permission for the intended use | Releases and asset log | Using an unclear real-person photo or client asset |
 | An identity baseline has been chosen | Front, profile and three-quarter references | Rewriting facial traits per shot without a master |
-| Scene and props can be numbered | Scene map, prop list and photographs | Writing “red cup” without its chip or position |
+| Scene and props can be numbered | Scene map, prop list and photographs | Writing "red cup" without its chip or position |
 | Lighting has a stated direction | Lighting sketch and reference frame | Changing key direction and temperature together |
-| Camera settings can be recorded | Camera settings, storyboard and generation log | Writing only “close-up”, omitting lens, height and move |
+| Camera settings can be recorded | Camera settings, storyboard and generation log | Writing only "close-up", omitting lens, height and move |
 
 Use it for short films, ads, storyboard previews and small shot sequences. Prerequisites are exportable references, saved generation settings and shot-by-shot playback. Prefer a live-action baseline when continuous realistic performance is required.
 
@@ -74,7 +74,7 @@ Freeze the constants before testing action and camera movement. Reversing the or
 
 ## Worked example: six-shot comparison record
 
-Conditions: original fictional character “Alan” wears a dark blue coat, has a small mole on the right cheek and holds a red enamel cup with a chip facing right. There is one indoor scene, a front-left key light and a 50mm equivalent reference lens. Six shots total 24 seconds. Every value is a teaching setting.
+Conditions: original fictional character "Alan" wears a dark blue coat, has a small mole on the right cheek and holds a red enamel cup with a chip facing right. There is one indoor scene, a front-left key light and a 50mm equivalent reference lens. Six shots total 24 seconds. Every value is a teaching setting.
 
 | Shot | Locked reference | Only change | Comparison | Result and decision |
 |---|---|---|---|---|
@@ -108,7 +108,7 @@ Use S01, S02, S04 and S06; shorten S03 and the path in S05. If the lens must cha
 | Colour is close but fabric differs | Only colour was recorded, not material or reflectance | Add a fabric close-up and fix the lighting |
 | Doors and windows move | Framing changes were treated as scene changes | Fix the scene image and camera path |
 | The cup chip disappears | The prop is too small or weakly referenced | Add a separate prop image or change the shot |
-| Shadows switch sides | Lighting wording is vague and camera moves too | Write “front-left key”; fix camera before action |
+| Shadows switch sides | Lighting wording is vague and camera moves too | Write "front-left key"; fix camera before action |
 | One fix changes the whole batch | A bad reference or model version was inherited | Return to the previous baseline and rerun failed shots only |
 | The face deforms during movement | Static reference locks cannot cover continuous deformation | Split the move, reduce occlusion or use live action |
 

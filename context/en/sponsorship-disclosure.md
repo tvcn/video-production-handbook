@@ -31,7 +31,7 @@ review_due: '2027-05-29'
 related: [context.literacy.statistics-video, context.history.streaming, formats.documentary.documentary-template]
 source_kind: sourced
 ---
-<p>Disclose a commercial relationship before the viewer forms a purchase judgment, not in small print at the end. Say at the top “this film is supported by X,” or keep an “ad” label on screen so they can keep watching with that knowledge.</p>
+<p>Disclose a commercial relationship before the viewer forms a purchase judgment, not in small print at the end. Say at the top "this film is supported by X," or keep an "ad" label on screen so they can keep watching with that knowledge.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure class="article-diagram" data-media-id="sponsorship-disclosure-core">
@@ -47,14 +47,14 @@ Task:Follow the order and keep a checkable record at each step
 Conclusion:Disclose sponsorship before the recommendation, not in the last line of the description.
 
 <p><strong>Steps to run</strong></p>
-1. Say “this video is sponsored by X” in the first three seconds or the first line of voice-over
+1. Say "this video is sponsored by X" in the first three seconds or the first line of voice-over
 2. Add an on-screen label and repeat it in the first line of the description
 3. State whether the sponsor reviewed or changed the content; do not hide the interest
 
 Follow the order and keep a checkable record at each step. Stop at a failed step instead of covering it with a later explanation.
 
 <p><strong>The audience must know who paid</strong></p>
-<p>Be specific: who paid, what they paid, and whether they have final approval. “Partnership” is not disclosure.</p>
+<p>Be specific: who paid, what they paid, and whether they have final approval. "Partnership" is not disclosure.</p>
 
 <p><strong>Use it today</strong></p>
 <p>Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit it inherited.</li><li>Find one condition it no longer needs and say why.</li><li>Write one thing it still cannot do today.</li></ul>
@@ -67,7 +67,7 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Old problem and current use | Use it today: Find one contemporary work and mark one old limit it inherited | Disclosure does not automatically destroy trust; hiding the relationship and being caught does. Do not stage an ad as an independent review; that is the fastest way to lose the audience |
-| Field conditions | Put the ad label in the first three seconds or the title, not the last line of the description | Do not use “thanks for the support” instead of “sponsored”; the audience needs to know who paid |
+| Field conditions | Put the ad label in the first three seconds or the title, not the last line of the description | Do not use "thanks for the support" instead of "sponsored"; the audience needs to know who paid |
 | Source boundary | Source block and original links | A secondary account is a lead, not evidence |
 
 <p>Disclosure does not automatically destroy trust; hiding the relationship and being caught does. Do not stage an ad as an independent review; that is the fastest way to lose the audience.</p>
@@ -76,7 +76,7 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 
 <p>Put the ad label in the first three seconds or the title, not the last line of the description.</p>
 
-<ol><li>Say “this video is sponsored by X” in the first three seconds or the first line of voice-over.</li><li>Add an on-screen label and repeat it in the first line of the description.</li><li>State whether the sponsor reviewed or changed the content; do not hide the interest.</li></ol>
+<ol><li>Say "this video is sponsored by X" in the first three seconds or the first line of voice-over.</li><li>Add an on-screen label and repeat it in the first line of the description.</li><li>State whether the sponsor reviewed or changed the content; do not hide the interest.</li></ol>
 
 ## Worked example
 
@@ -84,7 +84,7 @@ Conditions: Disclose sponsorship before the recommendation
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Say “this video is sponsored by X” in the first three seconds or the first line of voice-over | [ ] The first three seconds or first voice-over line discloses the sponsor |
+| 1 | Say "this video is sponsored by X" in the first three seconds or the first line of voice-over | [ ] The first three seconds or first voice-over line discloses the sponsor |
 | 2 | Add an on-screen label and repeat it in the first line of the description | [ ] An on-screen label and the first description line repeat it |
 | 3 | State whether the sponsor reviewed or changed the content; do not hide the interest | [ ] It states whether the sponsor reviewed or changed the content |
 
@@ -92,13 +92,13 @@ Conditions: Disclose sponsorship before the recommendation
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Disclosure does not automatically destroy trust; hiding the relationship and being caught does | Say “this video is sponsored by X” in the first three seconds or the first line of voice-over | Add an on-screen label and repeat it in the first line of the description | [ ] The first three seconds or first voice-over line discloses the sponsor |
-| Do not use “thanks for the support” instead of “sponsored”; the audience needs to know who paid. | State whether the sponsor reviewed or changed the content; do not hide the interest | Do not use “thanks for the support” instead of “sponsored”; the audience needs to know who paid. | [ ] An on-screen label and the first description line repeat it |
-| Disclose sponsorship before the recommendation | Say sponsor in first three seconds, repeat in corner and bio, then state review | Do not use “thanks for the support” instead of “sponsored”; the audience needs to know who paid. | [ ] It states whether the sponsor reviewed or changed the content |
+| Disclosure does not automatically destroy trust; hiding the relationship and being caught does | Say "this video is sponsored by X" in the first three seconds or the first line of voice-over | Add an on-screen label and repeat it in the first line of the description | [ ] The first three seconds or first voice-over line discloses the sponsor |
+| Do not use "thanks for the support" instead of "sponsored"; the audience needs to know who paid. | State whether the sponsor reviewed or changed the content; do not hide the interest | Do not use "thanks for the support" instead of "sponsored"; the audience needs to know who paid. | [ ] An on-screen label and the first description line repeat it |
+| Disclose sponsorship before the recommendation | Say sponsor in first three seconds, repeat in corner and bio, then state review | Do not use "thanks for the support" instead of "sponsored"; the audience needs to know who paid. | [ ] It states whether the sponsor reviewed or changed the content |
 
 ## Failure and fix
 
-<p>Do not use “thanks for the support” instead of “sponsored”; the audience needs to know who paid.</p>
+<p>Do not use "thanks for the support" instead of "sponsored"; the audience needs to know who paid.</p>
 
 | Symptom | Real cause | Fix |
 |---|---|---|
@@ -124,8 +124,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S01] [UNESCO: Media and Information Literacy](https://www.unesco.org/mil4teachers/en/module1) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “The audience must know who paid” section against media and information literacy framework, not platform-specific rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S17] [Reuters: Trust Principles](https://reutersagency.com/about/our-trust-principles/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Source boundary” section against Reuters trust principles, not general creative advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S01] [UNESCO: Media and Information Literacy](https://www.unesco.org/mil4teachers/en/module1) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "The audience must know who paid" section against media and information literacy framework, not platform-specific rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S17] [Reuters: Trust Principles](https://reutersagency.com/about/our-trust-principles/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Source boundary" section against Reuters trust principles, not general creative advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

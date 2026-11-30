@@ -54,7 +54,7 @@ The task is to draw a checkable prehistory of AI video and use it to choose a me
 | A shot or concept does not yet exist | Creative brief, cleared references, platform rules | Treating generated material as sourceless |
 | A person, news event or testimony requires factual support | Editorial policy, consent, original material | Replacing verifiable action with generation |
 | Comparing models or versions | Same input, comparable settings, retained outputs | Comparing promotional reels without controlled conditions |
-| Delivering AI-involved content | Local law, platform policy and contract | Using “AI-assisted” as a blanket disclosure |
+| Delivering AI-involved content | Local law, platform policy and contract | Using "AI-assisted" as a blanket disclosure |
 
 The page suits development and post teams working on shorts, advertising, animation and documentary. Prerequisites are basic distinctions among original, generated and composited material; model mathematics is not required.
 
@@ -67,7 +67,7 @@ The page suits development and post teams working on shorts, advertising, animat
 5. Put copyright, likeness, privacy and platform disclosure in the same shot row as the model version. Pause public delivery while the rights chain remains open.
 6. Review physical continuity, factual consistency and viewing intention separately. A failure returns to its branch; it is not solved by rewriting only the prompt.
 
-Classification prevents both “all post is AI” and “generated material needs no evidence.”
+Classification prevents both "all post is AI" and "generated material needs no evidence."
 
 ## Timeline: one lineage, several branches
 
@@ -105,7 +105,7 @@ Early automatic tools delegated repetitive treatment to rules and parameters whi
 
 ## Do not misread
 
-Do not treat generated material as sourceless or “AI-assisted” as a universal disclaimer. Generation may involve training and output rights, reference clearance, likeness, platform disclosure and client contracts; obligations differ by region. A prompt is not a director: it proposes candidates but does not alone guarantee blocking, cross-shot consistency or facts.
+Do not treat generated material as sourceless or "AI-assisted" as a universal disclaimer. Generation may involve training and output rights, reference clearance, likeness, platform disclosure and client contracts; obligations differ by region. A prompt is not a director: it proposes candidates but does not alone guarantee blocking, cross-shot consistency or facts.
 
 ## Worked example
 
@@ -116,7 +116,7 @@ Conditions: this is a hypothetical 24-second, 1920×1080, 24fps concept plan, no
 | 1 | 8 + 8 + 8 = 24 seconds; enter all three shots and their asset identities in the shot list | Duration closes and each source remains traceable |
 | 2 | Test denoising on shot 1, build a reference board using owned elements for shot 2, and plan keying and compositing for shot 3 | Processing, generation and compositing stay distinct |
 | 3 | Hold the reference board fixed for shot 2 and change only the composition description once | Comparable generation records exist; without a usable candidate, shoot or remove the shot |
-| 4 | After compositing the product into shot 2, check light direction, sharpness, motion direction and contact shadow | Composite relations can be inspected rather than accepted because they “look close” |
+| 4 | After compositing the product into shot 2, check light direction, sharpness, motion direction and contact shadow | Composite relations can be inspected rather than accepted because they "look close" |
 | 5 | Watermark the sample and restrict circulation because region and commercial scope are unconfirmed | Publication is blocked instead of recording unknown rights as cleared |
 
 Final decision: use a hybrid process and discuss publication only after rights and disclosure checks. If the generated building cannot retain a stable structure across candidates, replace it with a photographed establishing shot. If generation is not narratively necessary, remove it. More candidates do not hide a problem. These are planned outcomes, not measured quality, speed or cost.

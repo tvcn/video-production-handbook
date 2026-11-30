@@ -55,7 +55,7 @@ Give each line a playable verb: force, beg, dodge, persuade, refuse, admit, dela
 
 | Input or condition | Where to confirm it | Common mistake or limit |
 |---|---|---|
-| Scene outcome and turn | Script, scene breakdown, director's one-sentence story | Writing only “they argue” without saying who changes |
+| Scene outcome and turn | Script, scene breakdown, director's one-sentence story | Writing only "they argue" without saying who changes |
 | What each person wants | Character history, scene objective, relationship | Letting both people only exchange information |
 | Whether the character would say it now | Character voice, scene pressure, shared history | Giving a character an author-written history lecture |
 | Props and physical action | Prop list, rehearsal, camera sketch | Mentioning a cup, door or letter that is absent on set |
@@ -67,7 +67,7 @@ This page is for writers, directors and actors revising short scenes. It does no
 ## How to do it
 
 1. Write the outcome in one sentence: who wants the other person to do what, who refuses, and who pays. If the outcome is missing, return to the scene instead of polishing lines.
-2. Give A and B one objective and one obstacle each. Use a completable verb, such as “make Lin finish the letter,” rather than “feel anxious.”
+2. Give A and B one objective and one obstacle each. Use a completable verb, such as "make Lin finish the letter," rather than "feel anxious."
 3. Put every line in a three-column pass: surface subject, what the speaker wants the other person to do, and how the listener might change. Rewrite lines with a blank third column.
 4. Find explanatory lines and turn their backstory into visible action or prop state. Necessary information should leak during the contest and cost the speaker a relationship, time or safety.
 5. Read only the lines, without stage directions. At each pause, note what the listener does next. If the next line is unrelated, check for a missing response or turn.
@@ -79,7 +79,7 @@ This order solves why the line must be spoken before how it is spoken and finall
 
 ### Cut the manual
 
-If “You know, since I was a child…” only briefs the audience, replace it with something the character can use now: an old photograph, a blocked doorway, an object pushed back. Let action force the memory out; do not make the character stop and teach.
+If "You know, since I was a child…" only briefs the audience, replace it with something the character can use now: an old photograph, a blocked doorway, an object pushed back. Let action force the memory out; do not make the character stop and teach.
 
 ### The listener carries the scene
 
@@ -87,7 +87,7 @@ A line's value often sits in what the listener does not say. Record eyeline, han
 
 ### There is a layer under the line
 
-They discuss keys but fight over who may enter. “Did you eat?” can mean “Why did you leave first?” Write the wants, then choose a third subject so the audience can read the mismatch.
+They discuss keys but fight over who may enter. "Did you eat?" can mean "Why did you leave first?" Write the wants, then choose a third subject so the audience can read the mismatch.
 
 ## Worked example
 
@@ -98,11 +98,11 @@ One-sentence outcome: Zhou wants Lin to finish the report before leaving; Lin wa
 | Step | Calculation or action | Result |
 |---|---|---|
 | 1 | Split 45 seconds into 18 seconds of dialogue, 12 seconds of action, 9 seconds of pauses and reactions, and 6 seconds of opening and closing transitions | 45 seconds total, with a separate reaction budget |
-| 2 | Zhou wants “make her finish”; the obstacle is “she is already leaving.” Lin wants “end the talk”; the obstacle is “she has not taken the report.” | They fight over permission to leave, not report formatting |
+| 2 | Zhou wants "make her finish"; the obstacle is "she is already leaving." Lin wants "end the talk"; the obstacle is "she has not taken the report." | They fight over permission to leave, not report formatting |
 | 3 | Six lines discuss only the report, the door and rain; childhood, trust and betrayal are not explained directly | Backstory stays in the folder's old marks and the hand on the handle |
 | 4 | Hold two seconds after line four while Lin's hand stops on the handle; hold three seconds after line six while Zhou releases it | One pause carries the obstacle and the other carries the concession |
-| 5 | A uses “You have to take responsibility” at line four; B uses “Which page are you leaving me?” | B turns an accusation into a specific choice the actor can play |
-| 6 | Read both versions under matched conditions and record whether Lin touches the report, turns, and how long each version runs | Choose from observable response, not “it felt stronger” |
+| 5 | A uses "You have to take responsibility" at line four; B uses "Which page are you leaving me?" | B turns an accusation into a specific choice the actor can play |
+| 6 | Read both versions under matched conditions and record whether Lin touches the report, turns, and how long each version runs | Choose from observable response, not "it felt stronger" |
 
 Sample lines:
 
@@ -136,7 +136,7 @@ Final decision: use B's fourth line because it gives Lin a concrete choice inste
 | A character suddenly recalls childhood | The writer mistook backstory for conflict | Trigger memory with an object, mark or familiar action and keep one revealing line |
 | Every line is witty but nothing turns | The dialogue performs cleverness instead of changing the relationship | Make one clever line cause a departure, refusal or closed door |
 | The actor sounds memorized | Sentences are long and lack an opponent task | Keep one request per line and add one playable action |
-| “More natural” makes the performance worse | The note names an emotion but no executable direction | Use “look at the report, not at him; pull your hand back when he pushes it” |
+| "More natural" makes the performance worse | The note names an emotion but no executable direction | Use "look at the report, not at him; pull your hand back when he pushes it" |
 | A long silence does nothing | The pause is disconnected from the next move | Specify who moves first, where they look and what happens next |
 | The rewrite exceeds its timing | New explanation was added without removing old information | Cut repetition, move backstory into action and time the scene again |
 
@@ -186,7 +186,7 @@ If every clever line can be deleted without damage, it displays the writer rathe
 ## Limits
 
 - The scene, people, lines, durations and responses are written examples with no named client, project count, audience test or success rate. Every result is an expected observation criterion.
-- “Every line fights” suits conflict scenes; it is not the only standard for information, ritual, play or intimacy.
+- "Every line fights" suits conflict scenes; it is not the only standard for information, ritual, play or intimacy.
 - The 45-second structure is a demonstration budget, not an industry rule. Recalculate it for actor pace, subtitles, target duration and delivery version.
 - Culture, language rhythm, performer ability and genre change the choice. Children, intimacy, dangerous action and trauma-related material need additional specialist support.
 - Final acceptance uses the complete read, rehearsal and target-device playback, not the elegance of one sentence.

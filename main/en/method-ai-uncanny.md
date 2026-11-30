@@ -43,7 +43,7 @@ known_failures: "Naturalness depends on shot context, playback size and viewer; 
 
 ## Start with the answer
 
-Do not give an AI image an “uncanny-valley score”. Write a timecode plus a visible or audible symptom: the face changes, a finger count changes, a foot slides, a word ending is cut, or a pause misses the action. Check face, hands, movement, voice and rhythm separately, then distinguish a local defect, a continuous-motion problem and a sound-edit problem before choosing regeneration, manual repair or a different shot.
+Do not give an AI image an "uncanny-valley score". Write a timecode plus a visible or audible symptom: the face changes, a finger count changes, a foot slides, a word ending is cut, or a pause misses the action. Check face, hands, movement, voice and rhythm separately, then distinguish a local defect, a continuous-motion problem and a sound-edit problem before choosing regeneration, manual repair or a different shot.
 
 ## When to use it
 
@@ -61,7 +61,7 @@ Use it for short films, ads, storyboard previews and mixed live-action/generated
 
 ## How to do it: eight observable steps
 
-1. **Watch at normal speed.** Log the first timecode where something feels wrong and describe only the phenomenon, not “very fake” or “creepy”.
+1. **Watch at normal speed.** Log the first timecode where something feels wrong and describe only the phenomenon, not "very fake" or "creepy".
 2. **Classify the face.** Inspect catchlights, left-right symmetry, nostrils, teeth, ears, hairline and skin edges during turns. Separate flicker, drift and fixed deviations.
 3. **Classify the hands.** Inspect knuckles, fingertip counts, grip, palm direction and prop contact. Check whether a hand changes shape during interaction.
 4. **Classify movement.** Inspect weight, foot contact, clothing inertia, occlusion and direction. Log sliding, reverse bending or sudden changes with timecodes.
@@ -74,14 +74,14 @@ Locate before treating. Otherwise skin smoothing, filters and music changes happ
 
 ## Worked example: a 20-second doorway clip
 
-Conditions: original fictional character “Xiaoman” says “I'm home” at a doorway and then picks up keys. The clip is 20 seconds with generated pictures and post-produced sound. All timecodes and symptoms are teaching settings.
+Conditions: original fictional character "Xiaoman" says "I'm home" at a doorway and then picks up keys. The clip is 20 seconds with generated pictures and post-produced sound. All timecodes and symptoms are teaching settings.
 
 | Timecode | Observation | Observable symptom | Judgement and action | Retest result |
 |---|---|---|---|---|
 | 00:02.1 | Normal speed | Right and left eye catchlights disagree | Fixed face deviation; try a local patch | Clean edge; keep |
 | 00:05.8 | Frame by frame | Door handle passes through fingers | Incorrect hand-prop contact | Shorten key action |
 | 00:08.0 | Muted slow playback | Right toes turn inward | Abnormal movement direction | Change to a stationary turn |
-| 00:11.4 | Audio only | End of “home” is cut | Sound-edit problem | Replace with complete phrase |
+| 00:11.4 | Audio only | End of "home" is cut | Sound-edit problem | Replace with complete phrase |
 | 00:13.2 | Sound-picture comparison | Pause starts before key action | Rhythm mismatch | Move the cut; keep picture |
 | 00:16.5 | Normal speed | Right doorframe edge subtly warps | Background deformation | Crop away the right frame |
 | 00:18.0–20.0 | Full playback | No new flicker at the patch | Combined retest | Keep as a candidate |

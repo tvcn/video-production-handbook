@@ -16,8 +16,8 @@ canonical_path: /en/article/subplot/
 status: published
 diagram: /images/diagrams/en/subplot.svg
 diagram_alt: 'Structure diagram for Subplot: Only the One That Presses the Main.'
-diagram_caption: Watch “On first appearance, state what it owes the” and “Every appearance
-  adds pressure the main line cannot”; judge whether the want can be said with one
+diagram_caption: Watch "On first appearance, state what it owes the" and "Every appearance
+  adds pressure the main line cannot"; judge whether the want can be said with one
   visible action.
 difficulty: beginner
 stage: field-note
@@ -38,7 +38,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="subplot-core">
   <img src="/images/diagrams/en/subplot.svg" alt="Structure diagram for Subplot: Only the One That Presses the Main.">
-  <figcaption>Watch “On first appearance, state what it owes the” and “Every appearance adds pressure the main line cannot”; judge whether the want can be said with one visible action.</figcaption>
+  <figcaption>Watch "On first appearance, state what it owes the" and "Every appearance adds pressure the main line cannot"; judge whether the want can be said with one visible action.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -82,14 +82,14 @@ Conditions: A subplot is not extra noise;
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | A short film has no time for two independent stories. A subplot is pressure on the main line, not a second center | On first appearance, state what it owes the main line: a favor, a message, leverage | Every appearance adds pressure the main line cannot ignore. | The subplot states its debt to the main line on first appearance |
-| Do not add a subplot for busyness; if it does not press the main line, it is delay | If removing it leaves the main line unchanged, cut it. | Check 1 is only staged (“The subplot states its debt to the main line on first appearance | Each subplot appearance makes the main choice harder. |
+| Do not add a subplot for busyness; if it does not press the main line, it is delay | If removing it leaves the main line unchanged, cut it. | Check 1 is only staged ("The subplot states its debt to the main line on first appearance | Each subplot appearance makes the main choice harder. |
 | A subplot is not extra noise; | Write two lines: what extra loss it creates, and whether it makes the ending harder or easier | Do not add a subplot for busyness; if it does not press the main line, it is delay | Remove it and the main line loses pressure; it does not stay unchanged |
 
 ## Failure and fix
 
 <p>Do not add a subplot for busyness; if it does not press the main line, it is delay.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The subplot states its debt to the main line on first appearance”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Each subplot appearance makes the main choice harder”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not add a subplot for busyness; if it does not press the main line, it is delay.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The subplot states its debt to the main line on first appearance"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Each subplot appearance makes the main choice harder"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not add a subplot for busyness; if it does not press the main line, it is delay.</li></ul>
 
 ## Reusable output
 
@@ -105,12 +105,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Write one 30-second scene with only “On first appearance, state what it owes the” and “Every appearance adds pressure the main line cannot”. Cut every explanation and ask one person to retell what the character wants.</p>
+<p><strong>10-minute exercise:</strong> Write one 30-second scene with only "On first appearance, state what it owes the" and "Every appearance adds pressure the main line cannot". Cut every explanation and ask one person to retell what the character wants.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “A subplot must change one choice in the main line” section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A subplot must change one choice in the main line" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

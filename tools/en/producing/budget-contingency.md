@@ -43,7 +43,7 @@ related: [tools.producing.budget-map, tools.producing.budget-quote, tools.produc
 
 ## Start with the answer
 
-Contingency is not “another 10% on the total”; it is **authorized capacity outside the approved baseline for identified uncertain risks**. Ask whether weather, location, people or equipment already have a dedicated line. Use that line first and evaluate contingency only for the uncovered portion. No trigger, evidence or approver means no draw.
+Contingency is not "another 10% on the total"; it is **authorized capacity outside the approved baseline for identified uncertain risks**. Ask whether weather, location, people or equipment already have a dedicated line. Use that line first and evaluate contingency only for the uncovered portion. No trigger, evidence or approver means no draw.
 
 At daily wrap, update actual cost, committed amounts due, remaining-work estimate ETC and forecast contingency draw R, then calculate **EAC=actual＋ETC＋R**. In the teaching case, total authorization is 99000 and EAC is 88500, leaving 10500 total headroom; unspent contingency cannot be consumed early. Trigger, approval, balance and forecast-to-finish form the loop that determines whether to add budget, change scope or reduce risk.
 
@@ -54,7 +54,7 @@ At daily wrap, update actual cost, committed amounts due, remaining-work estimat
 | Approved production baseline B0 | Versioned budget, work breakdown and sign-off | Treating an unapproved wish list as baseline |
 | Contingency base and rate | Project risk policy and authorization boundary | Applying 10% again to a total already containing tax, deposits or reserve |
 | Risk register and existing allowances | Risk log, location terms, insurance and staffing budget | Charging one rain risk to an allowance and contingency |
-| Observable trigger and proof | Weather record, location confirmation, fault report or quote | Writing “use if needed” without an objective event |
+| Observable trigger and proof | Weather record, location confirmation, fault report or quote | Writing "use if needed" without an objective event |
 | Approval authority and deadlines | Authorization matrix on budget page one | Spend first, approve later, or unlimited single-person approval |
 | Cost, commitment and refundable deposit | Contract, purchase order, invoice and payment record | Counting deposits, commitments and invoices twice |
 | Forecast-to-finish basis | Daily cost sheet, remaining tasks and approved changes | Reporting spent money without forecasting remaining work |
@@ -73,7 +73,7 @@ For productions with named approvers, versioned budgets and daily cost records. 
 7. Daily, update actual A, ETC and forecast contingency draw R; EAC=A＋ETC＋R. Do not duplicate a risk inside ETC or add the whole uncommitted balance to EAC.
 8. If EAC exceeds T, balance is insufficient or a trigger exceeds authority, submit a change: reduce risk, cut scope, defer work or raise authorization. Settle actuals and release unused funds at completion with the approval trail intact.
 
-De-duplicate before authorization because “existing allowance＋contingency” easily charges the same risk twice. Forecast to finish before reading the balance because money on paper does not prove remaining work is affordable.
+De-duplicate before authorization because "existing allowance＋contingency" easily charges the same risk twice. Forecast to finish before reading the balance because money on paper does not prove remaining work is affordable.
 
 ## Worked example
 
@@ -92,7 +92,7 @@ Conditions: all values are teaching assumptions. Production baseline B0 is 90000
 | 7 | EAC=60000＋28000＋500 | 88500; total headroom=99000−88500=10500 |
 | 8 | Completion check: actual contingency draw 1850, unused 7150 | If other baseline lines hold, release unused 7150; reconcile deposit refund separately |
 
-Final decision: the rain event does not duplicate the 3000 allowance, and the equipment deposit does not inflate cost. EAC 88500 is below authorization 99000, but the 500 is forecast and cannot be spent early. If R rises to 2500, EAC becomes 90500, still below authorization. If a separate 10000 approved-work omission is found in ETC, EAC becomes 98500 and total headroom is only 500; check the omission and risk overlap before seeking more authorization instead of claiming “another 10% remains.”
+Final decision: the rain event does not duplicate the 3000 allowance, and the equipment deposit does not inflate cost. EAC 88500 is below authorization 99000, but the 500 is forecast and cannot be spent early. If R rises to 2500, EAC becomes 90500, still below authorization. If a separate 10000 approved-work omission is found in ETC, EAC becomes 98500 and total headroom is only 500; check the omission and risk overlap before seeking more authorization instead of claiming "another 10% remains."
 
 ## Decision table
 
@@ -120,7 +120,7 @@ Final decision: the rain event does not duplicate the 3000 allowance, and the eq
 
 ### Avoid
 
-Do not treat 10% as an industry rule; do not replace probability and triggers with “almost certain”; do not add approvals, commitments, invoices and payments together; do not duplicate one risk; do not release the whole balance before completion.
+Do not treat 10% as an industry rule; do not replace probability and triggers with "almost certain"; do not add approvals, commitments, invoices and payments together; do not duplicate one risk; do not release the whole balance before completion.
 
 ## Acceptance checklist
 

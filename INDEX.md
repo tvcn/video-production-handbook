@@ -853,7 +853,7 @@
 | [Notes to Actors: One Executable Sentence](story/en/notes-to-actor.md) | 文章 / Article | /en/article/notes-to-actor/ | [notes-to-actor.md](story/en/notes-to-actor.md) |
 | [Performance Scale: Closer Camera, Smaller Action](story/en/performance-scale.md) | 文章 / Article | /en/article/performance-scale/ | [performance-scale.md](story/en/performance-scale.md) |
 | [Rehearsal: Block First, Lines Later](story/en/rehearsal.md) | 文章 / Article | /en/article/rehearsal/ | [rehearsal.md](story/en/rehearsal.md) |
-| [Stop Asking “How Did You Feel”: Ask for an Action](story/en/interview/interview-questions.md) | 文章 / Article | /en/article/interview-questions/ | [interview-questions.md](story/en/interview/interview-questions.md) |
+| [Stop Asking \\"How Did You Feel\\": Ask for an Action](story/en/interview/interview-questions.md) | 文章 / Article | /en/article/interview-questions/ | [interview-questions.md](story/en/interview/interview-questions.md) |
 | [Adaptation: From Real Event to Shootable Scene](story/en/adaptation.md) | 文章 / Article | /en/article/adaptation/ | [adaptation.md](story/en/adaptation.md) |
 | [Character Arc: Not Better, Different Choices](story/en/screenplay/character-arc.md) | 文章 / Article | /en/article/character-arc/ | [character-arc.md](story/en/screenplay/character-arc.md) |
 | [Comedy: Build the Expectation, Then Break It](story/en/comedy-writing.md) | 文章 / Article | /en/article/comedy-writing/ | [comedy-writing.md](story/en/comedy-writing.md) |
@@ -1137,7 +1137,7 @@
 | [Buy Audio First: Mic, Noise Floor, and Gain](tools/en/buy-audio-first.md) | 文章 / Article | /en/article/buy-audio-first/ | [buy-audio-first.md](tools/en/buy-audio-first.md) |
 | [Buying Batteries: Capacity, Communication, and Safety](tools/en/buy-batteries.md) | 文章 / Article | /en/article/buy-batteries/ | [buy-batteries.md](tools/en/buy-batteries.md) |
 | [Buying a Camera: Budget Before Body](tools/en/buy-camera-budget.md) | 文章 / Article | /en/article/buy-camera-budget/ | [buy-camera-budget.md](tools/en/buy-camera-budget.md) |
-| [Buying a Cinema Camera: “Can Shoot” Is Not “Can Deliver”](tools/en/buy-camera-cine.md) | 文章 / Article | /en/article/buy-camera-cine/ | [buy-camera-cine.md](tools/en/buy-camera-cine.md) |
+| [Buying a Cinema Camera: "Can Shoot" Is Not "Can Deliver"](tools/en/buy-camera-cine.md) | 文章 / Article | /en/article/buy-camera-cine/ | [buy-camera-cine.md](tools/en/buy-camera-cine.md) |
 | [Your First Gimbal: Payload, Balance, and Follow](tools/en/buy-gimbal-first.md) | 文章 / Article | /en/article/buy-gimbal-first/ | [buy-gimbal-first.md](tools/en/buy-gimbal-first.md) |
 | [Buy the Lens First: Focal Length, Aperture, Breathing](tools/en/buy-lens-first.md) | 文章 / Article | /en/article/buy-lens-first/ | [buy-lens-first.md](tools/en/buy-lens-first.md) |
 | [Buying a Zoom: Parfocal, Breathing, and Servo](tools/en/buy-lens-zoom.md) | 文章 / Article | /en/article/buy-lens-zoom/ | [buy-lens-zoom.md](tools/en/buy-lens-zoom.md) |
@@ -1257,7 +1257,7 @@
 | [1895: Turn Film History into a Production Check](context/en/history/film/1895.md) | 文章 / Article | /en/article/1895/ | [1895.md](context/en/history/film/1895.md) |
 | [From Daguerreotype to Phone: Five Turns in Photography](context/en/history/photography/photo-history.md) | 文章 / Article | /en/article/photo-history/ | [photo-history.md](context/en/history/photography/photo-history.md) |
 | [AI Content Labels: Technical Marks, Platform Disclosure and Regional Law](context/en/ai-label-law.md) | 文章 / Article | /en/article/ai-label-law/ | [ai-label-law.md](context/en/ai-label-law.md) |
-| [Contract Scope: Price the “One More Revision” Before It Happens](context/en/contract-scope.md) | 文章 / Article | /en/article/contract-scope/ | [contract-scope.md](context/en/contract-scope.md) |
+| [Contract Scope: Price the "One More Revision" Before It Happens](context/en/contract-scope.md) | 文章 / Article | /en/article/contract-scope/ | [contract-scope.md](context/en/contract-scope.md) |
 | [Equipment and Production Insurance: Check the Policy, Do Not Guess Payout](context/en/insurance-equipment.md) | 文章 / Article | /en/article/insurance-equipment/ | [insurance-equipment.md](context/en/insurance-equipment.md) |
 | [Cross-border Production Invoices and Tax: Contract, Invoice, Withholding](context/en/invoice-tax-cross-border.md) | 文章 / Article | /en/article/invoice-tax-cross-border/ | [invoice-tax-cross-border.md](context/en/invoice-tax-cross-border.md) |
 | [Music Licensing: Sync, Performance, and Platform Libraries](context/en/music-license.md) | 文章 / Article | /en/article/music-license/ | [music-license.md](context/en/music-license.md) |

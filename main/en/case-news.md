@@ -16,8 +16,8 @@ canonical_path: /en/article/case-news/
 status: published
 diagram: /images/diagrams/en/case-news.svg
 diagram_alt: 'Structure diagram for News Case: Verify Before You Roll.'
-diagram_caption: 'Watch “Format: ninety-second news feature” and “Crew: two (reporter
-  + camera)”; judge whether the symptom can be restated as one observable sentence.'
+diagram_caption: 'Watch "Format: ninety-second news feature" and "Crew: two (reporter
+  + camera)"; judge whether the symptom can be restated as one observable sentence.'
 difficulty: intermediate
 stage: field-note
 format: case-study
@@ -33,7 +33,7 @@ source_kind: experience
 <h2>Diagram</h2>
 <figure data-media-id="case-news-core">
   <img src="/images/diagrams/en/case-news.svg" alt="Structure diagram for News Case: Verify Before You Roll.">
-  <figcaption>Watch “Format: ninety-second news feature” and “Crew: two (reporter + camera)”; judge whether the symptom can be restated as one observable sentence.</figcaption>
+  <figcaption>Watch "Format: ninety-second news feature" and "Crew: two (reporter + camera)"; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -50,22 +50,22 @@ Conclusion:A ninety-second news feature made in a six-hour window: verify source
 <ul><li>Format: ninety-second news feature</li><li>Crew: two (reporter + camera)</li><li>Schedule: one shoot day plus one post day</li><li>Budget range: RMB 3,000–8,000</li><li>Platform: institutional / news</li><li>Limits: six-hour window, one official source, one witness</li></ul>
 
 <p><strong>Timeline</strong></p>
-<ol><li><strong>08:00</strong>: The official statement lands; the reporter checks first-post time by phone while the camera shoots signs and the street.</li><li><strong>09:30</strong>: Arrive; record thirty seconds of ambience before waiting.</li><li><strong>10:00</strong>: Twelve-minute witness interview; ask what was seen, not how it felt.</li><li><strong>10:40</strong>: The witness leaves; shoot the empty chair, wind in the doorway, notice board.</li><li><strong>12:00</strong>: Clear archive rights; the unlicensed clip becomes a three-second blurred background.</li><li><strong>15:00</strong>: Rough cut; cut “may be linked,” replace with “still unclear.”</li><li><strong>16:00</strong>: Legal and editor review; deliver.</li></ol>
+<ol><li><strong>08:00</strong>: The official statement lands; the reporter checks first-post time by phone while the camera shoots signs and the street.</li><li><strong>09:30</strong>: Arrive; record thirty seconds of ambience before waiting.</li><li><strong>10:00</strong>: Twelve-minute witness interview; ask what was seen, not how it felt.</li><li><strong>10:40</strong>: The witness leaves; shoot the empty chair, wind in the doorway, notice board.</li><li><strong>12:00</strong>: Clear archive rights; the unlicensed clip becomes a three-second blurred background.</li><li><strong>15:00</strong>: Rough cut; cut "may be linked," replace with "still unclear."</li><li><strong>16:00</strong>: Legal and editor review; deliver.</li></ol>
 
 <p><strong>Constraints</strong></p>
 <p>Before the shoot only three facts were fixed: time, place, and one official statement. The witness gave twenty minutes, archive came from two sources, and one was not licensed for commercial use. The film was due at 4 p.m. with no reshoot.</p>
 
 <p><strong>Pre-production decisions</strong></p>
-<ol><li>Verify before shooting: the reporter spent ninety minutes checking the official statement, first-post time, and address; the camera shot signs, the street, and the notice board, not emotional empty frames.</li><li>Two columns, known and unknown: every known fact carried a source, every unknown was marked “to verify”; the film ended on one unknown instead of speculation.</li><li>Label every archive shot: the unlicensed clip became a three-second blurred background, never the main image; each carried “archive / date / source.”</li></ol>
+<ol><li>Verify before shooting: the reporter spent ninety minutes checking the official statement, first-post time, and address; the camera shot signs, the street, and the notice board, not emotional empty frames.</li><li>Two columns, known and unknown: every known fact carried a source, every unknown was marked "to verify"; the film ended on one unknown instead of speculation.</li><li>Label every archive shot: the unlicensed clip became a three-second blurred background, never the main image; each carried "archive / date / source."</li></ol>
 
 <p><strong>Post choices</strong></p>
-<ol><li>No music: sync sound, footsteps, wind, and paper on the notice board carried the feeling; music would tell viewers what to conclude.</li><li>Cut one speculation: the rough cut said “this may be linked to…”; after legal and editor review it became “it is still unclear.”</li><li>Make the unknown a graphic: a two-column known/unknown card ran from 1:10 to 1:22 instead of repeating it in narration.</li></ol>
+<ol><li>No music: sync sound, footsteps, wind, and paper on the notice board carried the feeling; music would tell viewers what to conclude.</li><li>Cut one speculation: the rough cut said "this may be linked to…"; after legal and editor review it became "it is still unclear."</li><li>Make the unknown a graphic: a two-column known/unknown card ran from 1:10 to 1:22 instead of repeating it in narration.</li></ol>
 
 <p><strong>Result</strong></p>
 <p>The piece passed internal review with no correction. It did not get the most dramatic shot, but every key fact had a source on screen; the empty chair after the witness left became the only emotional image, not a substitute for evidence.</p>
 
 <p><strong>Three reusable lessons</strong></p>
-<ol><li>Verification is production: the ninety minutes on the phone decided what the ninety seconds could say.</li><li>Put “we do not know” on screen: viewers accept an unknown, not a fake certainty.</li><li>Archive is not free footage: source, date, and rights; if one is missing, keep it out of the main image.</li></ol>
+<ol><li>Verification is production: the ninety minutes on the phone decided what the ninety seconds could say.</li><li>Put "we do not know" on screen: viewers accept an unknown, not a fake certainty.</li><li>Archive is not free footage: source, date, and rights; if one is missing, keep it out of the main image.</li></ol>
 
 ## Conditions
 
@@ -73,7 +73,7 @@ Conditions: This is an anonymized composite review.
 
 ## Do this
 
-<p>Forty minutes in, the witness took a call and had to leave. The plan was three lines pointing at the spot; instead we got a twelve-minute interview and one shot of his back. We did not ask him to reenact. We shot the empty chair, the wind in the doorway, and the notice board, leaving “the person left, the event remains” in frame.</p>
+<p>Forty minutes in, the witness took a call and had to leave. The plan was three lines pointing at the spot; instead we got a twelve-minute interview and one shot of his back. We did not ask him to reenact. We shot the empty chair, the wind in the doorway, and the notice board, leaving "the person left, the event remains" in frame.</p>
 
 ## Worked example
 
@@ -111,6 +111,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note: this page draws on 5 client brief and project review reviews under a one- or two-to-three-person team with a fixed budget and schedule; it discusses “News Case: Verify Before You Roll”; no external laboratory test was run, and the conclusion may not transfer when conditions change.
+Experience note: this page draws on 5 client brief and project review reviews under a one- or two-to-three-person team with a fixed budget and schedule; it discusses "News Case: Verify Before You Roll"; no external laboratory test was run, and the conclusion may not transfer when conditions change.
 <!-- SOURCES_END -->
 

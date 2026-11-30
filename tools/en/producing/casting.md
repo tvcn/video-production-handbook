@@ -43,7 +43,7 @@ related: [story.directing.rehearsal, story.directing.directing-nonactors, tools.
 
 ## Start with the answer
 
-Write the role's actions, voice requirements and working conditions before recruiting; do not replace observable standards with “has a past” or “is magnetic.” **Consent precedes audition and recording, privacy precedes data collection, minors require guardian and local-rule checks, and written confirmation precedes joining the production.** Auditions compare role tasks, not unrelated private information, and never require dangerous actions.
+Write the role's actions, voice requirements and working conditions before recruiting; do not replace observable standards with "has a past" or "is magnetic." **Consent precedes audition and recording, privacy precedes data collection, minors require guardian and local-rule checks, and written confirmation precedes joining the production.** Auditions compare role tasks, not unrelated private information, and never require dangerous actions.
 
 Proceed through solo task→paired relationship→alternatives→availability and written confirmation. In the teaching case, four adults enter solo auditions, two pairings enter callback, and a 16-year-old completes record checks without being treated as automatically cleared to work. Unresolved consent, privacy, safety or required permits mean pause or rewrite. This is a production method, **not legal advice**.
 
@@ -54,10 +54,10 @@ Proceed through solo task→paired relationship→alternatives→availability an
 | Role actions and essential abilities | Script scenes, director goals and role breakdown | Replacing tasks with appearance adjectives or stereotypes |
 | Recruitment scope and contact channel | Production plan, public notice and authorized channels | Sending private files through uncontrolled group chats |
 | Informed consent and withdrawal | Project notice, recording permission and contact log | Treating application as permanent consent or barring withdrawal |
-| Minor guardian and local requirements | Guardian confirmation and qualified local review | Scheduling work on verbal “parent said yes” alone |
+| Minor guardian and local requirements | Guardian confirmation and qualified local review | Scheduling work on verbal "parent said yes" alone |
 | Data minimization and retention | Privacy notice, access list and deletion plan | Collecting IDs, addresses or health details for first screening |
 | Consistent audition material and safety | Audition card, scene note and safety plan | Adding dangerous action, improvised intimacy or humiliation |
-| Scoring anchors and multiple reviewers | 1–5 behavior rubric and reviewer record | Scoring by “vibe” or comparing unrelated body traits |
+| Scoring anchors and multiple reviewers | 1–5 behavior rubric and reviewer record | Scoring by "vibe" or comparing unrelated body traits |
 | Availability, fees, uses and backups | Written confirmation, approved budget and backup matrix | Verbal casting before terms or no replacement option |
 
 For shorts, ads and small productions with a defined role, recruitment lead and data manager. Before work begins, qualified professionals still need to check applicable local minor, labor, performer-rights, image and privacy requirements. This page does not determine whether a contract or permit is valid.
@@ -68,7 +68,7 @@ For shorts, ads and small productions with a defined role, recruitment lead and 
 2. Publish a scoped recruitment notice stating uses, recording, data purpose, retention, contact and withdrawal. Application is not consent; obtain recorded informed consent again before audition.
 3. Set a data gate: keep only name or ID, contact, role-relevant experience and necessary age information; restrict access, store sensitive files separately and log deletion. Route minor records to the designated reviewer for guardian and local-process checks.
 4. Offer accessible audition modes such as in-person, video or a staff reader. Use the same scene, preparation time and substitute actions; do not change the task because equipment or expression differs.
-5. Give only role actions and neutral direction, such as “hide the keys and wait to be asked.” Confirm recording separately; provide a stop word, support person and breaks without demanding real danger, intimacy or painful disclosure.
+5. Give only role actions and neutral direction, such as "hide the keys and wait to be asked." Confirm recording separately; provide a stop word, support person and breaks without demanding real danger, intimacy or painful disclosure.
 6. Score independently on 1–5 anchors: task completion, intelligible voice, respect for safety boundaries, relational response and role fit. Keep individual evidence before discussion so the first reviewer does not bias the group.
 7. For shortlisted participants, run mutually agreed paired reads using ordinary scenes to observe listening, tempo and response. Use a reader, screen pairing or smaller role where needed.
 8. Decide with a seven-part matrix: role, consent, privacy, safety, required permits, availability and budget. Confirm dates, fees, uses, contacts and withdrawal in writing, keep a backup for each key role, then notify and archive consistently.
@@ -83,7 +83,7 @@ Conditions: all values are teaching assumptions. A short needs four shoot days. 
 
 | Step | Calculation or action | Result |
 |---|---|---|
-| 1 | Role A standard: waiting 3, hiding keys 4, stopping departure 4 | Observable actions; no “naturally repressed” label |
+| 1 | Role A standard: waiting 3, hiding keys 4, stopping departure 4 | Observable actions; no "naturally repressed" label |
 | 2 | Four adults and one minor give stage-specific consent | Record covers solo audition; paired recording gets separate confirmation |
 | 3 | Privacy table: adult contacts and clips retained; minor sensitive records access-restricted | 30-day deletion plan, access list and withdrawal contact written |
 | 4 | Four adults perform the same key scene; average three criteria | A 4.0, B 3.5, C 3.0, D 2.5; teaching scores only |
@@ -112,8 +112,8 @@ Final decision: A and B are provisional choices because they completed the speci
 |---|---|---|
 | Full audition clips circulate after application | Consent scope and data access were not separated | Stop circulation, confirm authorization, restrict access and give notice |
 | Minor has only verbal parent approval | Guardian consent confused with full work process | Hold casting; check guardian, permit, hours and safeguards |
-| Audition demands real sadness or danger | Privacy and bodily boundaries traded for “realism” | Stop, use neutral action and provide stop word and support |
-| Reviewers say “magnetic” but cannot compare | No behavior anchors or independent scoring | Return to role actions and rescore on the same 1–5 rubric |
+| Audition demands real sadness or danger | Privacy and bodily boundaries traded for "realism" | Stop, use neutral action and provide stop word and support |
+| Reviewers say "magnetic" but cannot compare | No behavior anchors or independent scoring | Return to role actions and rescore on the same 1–5 rubric |
 | Poor equipment lowers a score | Medium quality confused with acting ability | Offer reader, re-record or equal in-person preparation |
 | Failed pairing blamed on solo ability | Solo and relationship tasks not separated | Change partner or scene structure before judging |
 | Dates and fees drift after verbal casting | No seven-part matrix or written confirmation | Freeze decision; complete uses, dates, fees and withdrawal terms |
@@ -124,7 +124,7 @@ Do not merge consent, guardianship, permits and contracts into one word; do not 
 
 ## Acceptance checklist
 
-- [ ] Role standards contain 3–5 actions and working conditions, not unreviewable labels such as “magnetic.”
+- [ ] Role standards contain 3–5 actions and working conditions, not unreviewable labels such as "magnetic."
 - [ ] Recruitment, solo audition, recording, paired read and later use each have a consent scope and withdrawal method.
 - [ ] A designated reviewer checks minors' guardian and local requirements; unresolved cases are not scheduled.
 - [ ] The data list is minimal, with recorded access, retention, deletion and any lawful retention basis.

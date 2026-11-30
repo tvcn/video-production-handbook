@@ -74,7 +74,7 @@ Make capture and monitoring speak the same colour language before comparing pict
 
 ## Worked example: two adjacent indoor shots
 
-Conditions: an original fictional interview with “Mr Zhou” in a gray sweater. A soft key comes from the left, a practical lamp is warm on the right and window light is cool. Shot A turns the lamp off; shot B keeps it on. Camera and Log stay the same, with the gray card at face height. All settings are teaching values.
+Conditions: an original fictional interview with "Mr Zhou" in a gray sweater. A soft key comes from the left, a practical lamp is warm on the right and window light is cool. Shot A turns the lamp off; shot B keeps it on. Camera and Log stay the same, with the gray card at face height. All settings are teaching values.
 
 | Step | Action and comparison | Result | Decision |
 |---|---|---|---|

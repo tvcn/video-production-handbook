@@ -55,7 +55,7 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 <p><strong>Four buckets: must-pay, on-screen, swappable, buffer</strong></p>
 Must-pay: people, location, insurance, meals, transport. If this stops, the shoot stops. On-screen: art, wardrobe, gear, props. What the audience actually sees. Swappable: what can be borrowed, rented, simplified, or cut. Buffer: 10–15%, and do not touch it.
 
-Set the proportions before you fill in the details. Do not start with “what I want to buy.” Start with “which bucket cannot stop.”
+Set the proportions before you fill in the details. Do not start with "what I want to buy." Start with "which bucket cannot stop."
 
 <p><strong>Spend inside the frame and inside the ear</strong></p>
 The audience will not notice the extra assistant. They will notice the lead's coat and hear the dialogue. Protect what is on screen and what is in the ear. A great location beats expensive gear; a good microphone in a quiet room beats a fancy one in a bad room.
@@ -63,7 +63,7 @@ The audience will not notice the extra assistant. They will notice the lead's co
 If it can be borrowed, write borrowed. If it can be rented, write rented. If it is yours, write yours. A zero still needs a reason, or it becomes a new cost on set.
 
 <p><strong>Every line gets a fallback</strong></p>
-Add a “cheaper option” column to every expense: borrow, rent, reduce, replace, cut. Update the sheet as reality changes, one change at a time, and leave the buffer alone. Reconcile at wrap each day, not after the money is gone.
+Add a "cheaper option" column to every expense: borrow, rent, reduce, replace, cut. Update the sheet as reality changes, one change at a time, and leave the buffer alone. Reconcile at wrap each day, not after the money is gone.
 
 A budget is not for the accountant. It is for the decisions on set. Write down which line can be cut on the day and which line stops the shoot if cut.
 
@@ -129,7 +129,7 @@ A budget is not a column of numbers. It is four buckets. Keep the film shootable
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Four buckets: must-pay, on-screen, swappable, buffer” section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Spend inside the frame and inside the ear” section against China's Civil Code, not industry custom; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Four buckets: must-pay, on-screen, swappable, buffer" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Spend inside the frame and inside the ear" section against China's Civil Code, not industry custom; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

@@ -59,10 +59,10 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 <p><strong>Do not misread</strong></p>
 <p>Do not cut every film into the same opening for recommendations. The entry must be clear; not every film needs a three-second twist.</p>
 
-<p><strong>Streaming is not “upload the film”; it redistributes bitrate, caching and rights</strong></p>
+<p><strong>Streaming is not "upload the film"; it redistributes bitrate, caching and rights</strong></p>
 <p>Streaming turns delivery from one master into multiple bitrates, devices and regions. Viewers see adaptive bitrate, not your master; network, device and rights decide the final image.</p>
 <h3>Common misreading</h3>
-<p>“Upload 4K and viewers see 4K” is inaccurate. Platforms transcode by bandwidth and device; many viewers see 1080p or less. Another misreading says streaming has no schedule; review, subtitles and regional rights all affect launch.</p>
+<p>"Upload 4K and viewers see 4K" is inaccurate. Platforms transcode by bandwidth and device; many viewers see 1080p or less. Another misreading says streaming has no schedule; review, subtitles and regional rights all affect launch.</p>
 <h3>One use today</h3>
 <p>Before delivery, watch on the platform's actual player, not only a local monitor. Check shadows, subtitles and the first five seconds; transcode breaks those first.</p>
 
@@ -129,8 +129,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S10] [BFI: Film History and Moving Image Research](https://www.bfi.org.uk/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Streaming is not “upload the film”; it redistributes bitrate, caching and rights” section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S11] [Britannica: Photography](https://www.britannica.com/technology/photography) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “How to use it now” section against Britannica photography entry, not a how-to manual; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S50] [Kodak: Motion Picture](https://www.kodak.com/en/motion/home) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Do not misread” section against Kodak film and motion-picture material, not digital settings; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S10] [BFI: Film History and Moving Image Research](https://www.bfi.org.uk/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Streaming is not "upload the film"; it redistributes bitrate, caching and rights" section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S11] [Britannica: Photography](https://www.britannica.com/technology/photography) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "How to use it now" section against Britannica photography entry, not a how-to manual; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S50] [Kodak: Motion Picture](https://www.kodak.com/en/motion/home) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do not misread" section against Kodak film and motion-picture material, not digital settings; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

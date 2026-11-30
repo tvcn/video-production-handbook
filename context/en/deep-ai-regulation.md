@@ -52,7 +52,7 @@ Conclusion: set the input with Explicit label is visible/audible, run one minima
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Input for AI Content Labels: Explicit, Implicit, and Platform Duties | Single page, material list and on-site record | Do not conclude “it looks fake”; name the specific mismatches. |
+| Input for AI Content Labels: Explicit, Implicit, and Platform Duties | Single page, material list and on-site record | Do not conclude "it looks fake"; name the specific mismatches. |
 | Intermediate result of Deepfake Detection: Look Beyond the Face | Single page, sample or project file | Do not treat rushes as disposable; they contain client privacy to… |
 | Hand-off gate of Data Security: Client Privacy and Leaks | Single page and a third review | Only the result is kept, not the condition |
 | Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
@@ -128,6 +128,6 @@ The template contains a condition sheet, an A/B variable log, three gate checks,
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S04] [CAC: Interim Measures for Generative AI Services](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Failure table” section against China's generative-AI service rules, not technical implementation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S05] [European Commission: AI Act](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Problem” section against EU AI Act policy page, not Chinese law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S04] [CAC: Interim Measures for Generative AI Services](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Failure table" section against China's generative-AI service rules, not technical implementation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S05] [European Commission: AI Act](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against EU AI Act policy page, not Chinese law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->

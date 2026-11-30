@@ -16,8 +16,8 @@ canonical_path: /en/article/cg-integration/
 status: published
 diagram: /images/diagrams/en/cg-integration.svg
 diagram_alt: 'Structure diagram for CG Integration: Match Light, Shadow, Atmosphere.'
-diagram_caption: Watch “Match the key direction so CG and live” and “Match shadow
-  softness and atmospheric haze to set”; judge whether removing one shot makes the
+diagram_caption: Watch "Match the key direction so CG and live" and "Match shadow
+  softness and atmospheric haze to set"; judge whether removing one shot makes the
   scene faster rather than muddier.
 difficulty: beginner
 stage: field-note
@@ -34,7 +34,7 @@ source_kind: experience
 <h2>Diagram</h2>
 <figure data-media-id="cg-integration-core">
   <img src="/images/diagrams/en/cg-integration.svg" alt="Structure diagram for CG Integration: Match Light, Shadow, Atmosphere.">
-  <figcaption>Watch “Match the key direction so CG and live” and “Match shadow softness and atmospheric haze to set”; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
+  <figcaption>Watch "Match the key direction so CG and live" and "Match shadow softness and atmospheric haze to set"; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -78,14 +78,14 @@ Conditions: CG integration matches light direction
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | CG cannot save a bad plate. | Match the key direction so CG and live plate receive the same light | Match shadow softness and atmospheric haze to set depth. | CG and plate share the key direction and shadows fall on the same side |
-| Do not start with detail; if light and shadow are wrong, more detail looks faker | Match grain and lens distortion last, then add detail. | Check 1 is only staged (“CG and plate share the key direction and shadows fall on the same side | Shadow softness and haze match so the layers do not look pasted |
+| Do not start with detail; if light and shadow are wrong, more detail looks faker | Match grain and lens distortion last, then add detail. | Check 1 is only staged ("CG and plate share the key direction and shadows fall on the same side | Shadow softness and haze match so the layers do not look pasted |
 | CG integration matches light direction | Compare a gray ball and chart before comp; match CG reflection, shadow and grain to the plate | Do not start with detail; if light and shadow are wrong, more detail looks faker | Grain and distortion align and the CG boundary disappears at delivery size |
 
 ## Failure and fix
 
 <p>Do not start with detail; if light and shadow are wrong, more detail looks faker.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“CG and plate share the key direction and shadows fall on the same side”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Shadow softness and haze match so the layers do not look pasted”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not start with detail; if light and shadow are wrong, more detail looks faker.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("CG and plate share the key direction and shadows fall on the same side"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Shadow softness and haze match so the layers do not look pasted"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not start with detail; if light and shadow are wrong, more detail looks faker.</li></ul>
 
 ## Reusable output
 
@@ -100,19 +100,19 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>CG and plate share the key direction and shadows fall on the same side.</li><li>Shadow softness and haze match so the layers do not look pasted.</li><li>Grain and distortion align and the CG boundary disappears at delivery size.</li></ul>
 
 
-> Intent split: this page covers the practical details of “CG Integration: Match Light, Shadow, Atmosphere”; start with <a href="https://post.tvcn.org/article/tracking/">Tracking: Put the Point on Something Real</a> for the cluster-level judgement, then return here.
+> Intent split: this page covers the practical details of "CG Integration: Match Light, Shadow, Atmosphere"; start with <a href="https://post.tvcn.org/article/tracking/">Tracking: Put the Point on Something Real</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only “Match the key direction so CG and live”. Note one timecode and one difference before keeping it.</p>
+<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "Match the key direction so CG and live". Note one timecode and one difference before keeping it.</p>
 
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 4 post-production reviews under the listed software versions, source formats and delivery platform; it covers the operating order for “CG Integration: Match Light, Shadow, Atmosphere”, not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.
+Experience note:This page draws on 4 post-production reviews under the listed software versions, source formats and delivery platform; it covers the operating order for "CG Integration: Match Light, Shadow, Atmosphere", not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.
 <!-- SOURCES_END -->
 

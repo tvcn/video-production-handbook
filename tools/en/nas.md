@@ -16,7 +16,7 @@ canonical_path: /en/article/nas/
 status: published
 diagram: /images/diagrams/en/nas.svg
 diagram_alt: 'Structure diagram for NAS: Shared Storage, Shared Rules.'
-diagram_caption: 'Watch “whether two writers to one file conflict” and “whether an offline copy opens with the NAS unplugged”; judge whether this NAS can carry team sharing.'
+diagram_caption: 'Watch "whether two writers to one file conflict" and "whether an offline copy opens with the NAS unplugged"; judge whether this NAS can carry team sharing.'
 difficulty: beginner
 stage: deep-guide
 depth: deep
@@ -29,12 +29,12 @@ review_due: '2027-05-29'
 related: [tools.tutorial.nd-calculate, tools.calculator.nd-calculator, shoot.camera.composition]
 source_kind: experience
 ---
-<p>For one person and one project, power and management cost exceed a direct SSD. Do not buy complex storage early for a “team” feeling. This page splits “is sharing safe” into three checkable things: permissions, conflicts and backup.</p>
+<p>For one person and one project, power and management cost exceed a direct SSD. Do not buy complex storage early for a "team" feeling. This page splits "is sharing safe" into three checkable things: permissions, conflicts and backup.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="nas-core">
   <img src="/images/diagrams/en/nas.svg" alt="Structure diagram for NAS: Shared Storage, Shared Rules.">
-  <figcaption>Watch “whether two writers to one file conflict” and “whether an offline copy opens with the NAS unplugged”; judge whether this NAS can carry team sharing.</figcaption>
+  <figcaption>Watch "whether two writers to one file conflict" and "whether an offline copy opens with the NAS unplugged"; judge whether this NAS can carry team sharing.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
@@ -124,12 +124,12 @@ The template has a permission sheet, conflict and restore logs, failure attribut
 - Permissions, recovery and backup are three independent judgements; each has its own test here and one conclusion is not transferred to another.
 - Team size and network conditions shift the thresholds; acceptance is always on the target project's real collaboration and restore drill.
 
-> Intent split: this page covers the practical details of “NAS: Shared Storage, Shared Rules”; start with <a href="https://tools.tvcn.org/article/buy-storage/">Buying Project Storage: Speed, Capacity, and Backup</a> for the cluster-level judgement, then return here.
+> Intent split: this page covers the practical details of "NAS: Shared Storage, Shared Rules"; start with <a href="https://tools.tvcn.org/article/buy-storage/">Buying Project Storage: Speed, Capacity, and Backup</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note: this page draws on anonymous composite gear trials and on-set playbacks under the listed NAS configuration, user groups and one restore drill; it covers the selection and use limits of “NAS: Shared Storage, Shared Rules”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The 7–30 days and 2.5GbE figures are example criteria, not measurements.
+Experience note: this page draws on anonymous composite gear trials and on-set playbacks under the listed NAS configuration, user groups and one restore drill; it covers the selection and use limits of "NAS: Shared Storage, Shared Rules", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The 7–30 days and 2.5GbE figures are example criteria, not measurements.
 <!-- SOURCES_END -->

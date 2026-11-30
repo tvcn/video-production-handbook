@@ -15,8 +15,8 @@ canonical_path: /en/article/live-encoding/
 status: published
 diagram: /images/diagrams/en/live-encoding.svg
 diagram_alt: 'Structure diagram for Live Encoding: Bitrate, Uplink, Backup.'
-diagram_caption: Watch “Measure upload speed; 1.5 times the target bitrate” and “Set
-  a primary stream, a hotspot backup, and”; judge whether highlights, skin and sound
+diagram_caption: Watch "Measure upload speed; 1.5 times the target bitrate" and "Set
+  a primary stream, a hotspot backup, and"; judge whether highlights, skin and sound
   survive together.
 difficulty: beginner
 stage: field-note
@@ -38,7 +38,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="live-encoding-core">
   <img src="/images/diagrams/en/live-encoding.svg" alt="Structure diagram for Live Encoding: Bitrate, Uplink, Backup.">
-  <figcaption>Watch “Measure upload speed; 1.5 times the target bitrate” and “Set a primary stream, a hotspot backup, and”; judge whether highlights, skin and sound survive together.</figcaption>
+  <figcaption>Watch "Measure upload speed; 1.5 times the target bitrate" and "Set a primary stream, a hotspot backup, and"; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -82,14 +82,14 @@ Conditions: Calculate uplink before bitrate
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Live is not recorded. | Measure upload speed; 1.5 times the target bitrate is the safe margin | Set a primary stream, a hotspot backup, and a high-bitrate local recording | Uplink is at least 1.5 times the target bitrate and the margin is recorded |
-| Do not run one path or treat the stream as one-shot | Rehearse a disconnection and record the dropout time and recovery steps | Check 1 is only staged (“Uplink is at least 1.5 times the target bitrate and the margin is recorded | When the primary drops, the hotspot backup and local recording still run |
+| Do not run one path or treat the stream as one-shot | Rehearse a disconnection and record the dropout time and recovery steps | Check 1 is only staged ("Uplink is at least 1.5 times the target bitrate and the margin is recorded | When the primary drops, the hotspot backup and local recording still run |
 | Calculate uplink before bitrate | Test ten minutes before: dropped frames, latency, audio sync, backup network | Do not run one path or treat the stream as one-shot | The rehearsal log shows the dropout time, cause, and recovery duration |
 
 ## Failure and fix
 
 <p>Do not run one path or treat the stream as one-shot; a dropout kills more than soft image quality.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Uplink is at least 1.5 times the target bitrate and the margin is recorded”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“When the primary drops, the hotspot backup and local recording still run”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not run one path or treat the stream as one-shot; a dropout kills more than soft image quality.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Uplink is at least 1.5 times the target bitrate and the margin is recorded"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("When the primary drops, the hotspot backup and local recording still run"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not run one path or treat the stream as one-shot; a dropout kills more than soft image quality.</li></ul>
 
 ## Reusable output
 
@@ -105,13 +105,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only “Measure upload speed; 1.5 times the target bitrate”. Compare highlights, skin and background; keep the one that is editable.</p>
+<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only "Measure upload speed; 1.5 times the target bitrate". Compare highlights, skin and background; keep the one that is editable.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S67] [IETF: RFC 8216 (HLS)](https://datatracker.ietf.org/doc/html/rfc8216) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Live starts with staying up, then looking good” section against HLS protocol spec, not live-operations advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S28] [Netflix: Partner Help](https://partnerhelp.netflixstudios.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against Netflix delivery help, not general platform rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S67] [IETF: RFC 8216 (HLS)](https://datatracker.ietf.org/doc/html/rfc8216) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Live starts with staying up, then looking good" section against HLS protocol spec, not live-operations advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S28] [Netflix: Partner Help](https://partnerhelp.netflixstudios.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Netflix delivery help, not general platform rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

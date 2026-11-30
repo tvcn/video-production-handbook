@@ -52,7 +52,7 @@ If a state can be recovered on set, recover it before reaching for an insert, a 
 | The outgoing shot has a readable final state | Playback of its last frame and recorded timecode | Remembering only the opening state |
 | The prop has no justified reason to move | Action breakdown and prop log | Erasing a deliberate reach for the cup |
 | Performer and costume can be restored | Available performer, costume bag and state photos | Substituting a similar-looking garment |
-| The eyeline target can be identified | Floor plan, eye target and playback | Writing “look left” without naming a target |
+| The eyeline target can be identified | Floor plan, eye target and playback | Writing "look left" without naming a target |
 | Sync sound or a comparable audio track exists | Headphone monitoring, clip audio and sound log | Ignoring audio because the picture matches |
 | Pickup limits are known | Shot list, performer availability and location deadline | Delaying indefinitely for an edge detail |
 
@@ -60,10 +60,10 @@ Use this for sequential dialogue and simple action by a one-person or two-to-thr
 
 ## How to do it
 
-1. **Define shared time.** State the story interval between the outgoing and incoming shots, such as “0.5 seconds; the character does not stand.” If the interval is unclear, ask the director before comparing photographs.
+1. **Define shared time.** State the story interval between the outgoing and incoming shots, such as "0.5 seconds; the character does not stand." If the interval is unclear, ask the director before comparing photographs.
 2. **Choose an end-frame reference.** Play the outgoing shot, freeze its final frame and record shot number, timecode, prop hand, costume and eyeline target. Photograph the restored state from a comparable angle.
 3. **Split the check into five columns.** Record limb start and end under action; position, orientation and remaining amount under props; collar, cuffs and buttons under wardrobe; gaze direction and target under eyeline; off-screen events and room tone under sound. Each cell needs an observable fact.
-4. **Mark the first divergence.** Start at the incoming shot’s first frame and mark each cell “same,” “changed” or “not visible.” Not visible is not the same as correct; use “unknown” when there is no evidence.
+4. **Mark the first divergence.** Start at the incoming shot’s first frame and mark each cell "same," "changed" or "not visible." Not visible is not the same as correct; use "unknown" when there is no evidence.
 5. **Test whether the change has a reason.** A hand movement completed inside the cut, a deliberate new target or an off-screen event may justify a change. Write the reason before deciding whether to undo it.
 6. **Reshoot the smallest unit.** Restore a shot or action fragment rather than the whole scene. Place the performer from the reference photo and monitor the sound carried over from the previous shot.
 7. **Handle what cannot be restored.** Cover the conflict with a matching hand insert, prop detail or reaction shot. If off-screen sound breaks, check the cut point first; do not hide the problem by adding music.
@@ -103,7 +103,7 @@ This example does not freeze the performer in place. It requires a reason for ev
 |---|---|---|
 | Every shot looks fine alone but props change in sequence | Only the opening state was recorded, not the outgoing end frame | Rebuild the end-frame reference and find the first divergence |
 | The sleeve breaks again after the cup is fixed | Several states were restored without individual checks | Restore one category, photograph it and tick it off |
-| The performer cannot remember hand position | The instruction was “same as before,” with no spatial anchors | Use concrete cues such as handle right and 8 cm from the edge |
+| The performer cannot remember hand position | The instruction was "same as before," with no spatial anchors | Use concrete cues such as handle right and 8 cm from the edge |
 | The reverse-angle eyeline drifts | There is no real target, only a verbal direction | Place tape or an object at the target and remove it after the take |
 | A new cut point creates another movement jump | One still was repaired without testing the actual in and out points | Verify against the final timeline, shot by shot |
 | Many inserts make the rhythm stranger | Inserts do not carry action or sound | Keep only inserts that explain a change and connect the audio |

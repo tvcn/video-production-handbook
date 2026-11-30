@@ -45,7 +45,7 @@ The output is four explainable comparisons, not a timeline. Each must answer whi
 | Input or condition | Where to confirm it | Common mistake or limit |
 |---|---|---|
 | Four viewable works or excerpts | Museum, archive, course material or lawful platform; record the version | Relying only on someone else's summary |
-| At least one observable detail per work | Framing, action, dialogue, rhythm or viewing setting | Replacing a detail with “advanced” |
+| At least one observable detail per work | Framing, action, dialogue, rhythm or viewing setting | Replacing a detail with "advanced" |
 | A roughly 30-minute time box | Five minutes viewing per work plus ten minutes writing | Trying to learn all world history at once |
 | A documented old method | Tool, industry or production history | Treating a later technique as the only earlier option |
 | Permission to leave a conclusion open | Record supporting and limiting evidence together | Assuming every new technology replaces the old one |
@@ -55,7 +55,7 @@ This is for readers new to image works who need history to inform present judgem
 ## How the path runs
 
 1. **Select four works, not four date labels.** Choose an early photograph, a sound-film excerpt, a television segment and a contemporary generated video. Record version, duration and source; note gaps when the original is unavailable.
-2. **Watch each for five minutes without notes.** Identify the strongest visual or aural response, then translate it into an observable phrase such as “the performer cannot leave a fixed area,” not “stunning.”
+2. **Watch each for five minutes without notes.** Identify the strongest visual or aural response, then translate it into an observable phrase such as "the performer cannot leave a fixed area," not "stunning."
 3. **Fill old method, new capability and new limit.** Support capability with a detail from the work and name at least one cost, equipment, viewing or evidence limit. Use pending for an unconfirmed old method.
 4. **Run a reverse check.** Ask whether people could still reach the same goal without the technology. Record the alternative path so history does not become a single inevitable progression.
 5. **Carry one limit into today.** Choose a moving-image work in progress, state which convenience it inherits and what extra check it needs. Write one observable action and one acceptance signal.
@@ -69,7 +69,7 @@ Conditions: assume a comparison between a late-1920s synchronized-dialogue excer
 
 | Step | Action | Result |
 |---|---|---|
-| 1 | Note whether the camera moves during speech and whether sound continues | Record “visible sound-continuity constraint,” not a guessed equipment model |
+| 1 | Note whether the camera moves during speech and whether sound continues | Record "visible sound-continuity constraint," not a guessed equipment model |
 | 2 | Consult production material to distinguish location recording from post-dubbing | Mark recording method pending if evidence is insufficient |
 | 3 | Compare the phone interview: portable and repeatable, yet still exposed to room noise | Two capabilities and two limits |
 | 4 | Convert the limit into an action: record 20 seconds of room tone before the interview | A noise reference for editing |
@@ -96,7 +96,7 @@ The conclusion is that synchronized sound changed how performance and editing we
 | Premiere date is used as shooting date | Production, release and event times were merged | Record each date separately with its source |
 | A generation artifact is treated as event evidence | Visual judgement exceeded source checking | Change the fact field to pending and seek independent sources |
 | Different works produce identical conclusions | A generic progress narrative was applied | Find one contradiction or case where the claim does not apply |
-| The present-day column says only “be more careful” | No observable action was chosen | Specify recording room tone, checking a date or saving a source capture |
+| The present-day column says only "be more careful" | No observable action was chosen | Specify recording room tone, checking a date or saving a source capture |
 
 ## Check
 

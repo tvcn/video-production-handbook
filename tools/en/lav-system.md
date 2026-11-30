@@ -16,7 +16,7 @@ canonical_path: /en/article/lav-system/
 status: published
 diagram: /images/diagrams/en/lav-system.svg
 diagram_alt: 'Structure diagram for Wireless Lav: Frequency and Backup.'
-diagram_caption: 'Watch “scan for two minutes and pick a clean band” and “record a 32-bit backup beside the main track”; judge whether this wireless kit can go on set.'
+diagram_caption: 'Watch "scan for two minutes and pick a clean band" and "record a 32-bit backup beside the main track"; judge whether this wireless kit can go on set.'
 difficulty: beginner
 stage: deep-guide
 depth: deep
@@ -29,12 +29,12 @@ review_due: '2027-05-29'
 related: [tools.capability.led-panel, tools.capability.light-stand, shoot.camera.composition]
 source_kind: experience
 ---
-<p>In heavy RF, long range or many simultaneous speakers, wireless lav is not the only answer. Add a shotgun, recorder or wired backup; one wireless link is not insurance. This page splits “is the wireless reliable” into three checkable things: scan, hide and back up.</p>
+<p>In heavy RF, long range or many simultaneous speakers, wireless lav is not the only answer. Add a shotgun, recorder or wired backup; one wireless link is not insurance. This page splits "is the wireless reliable" into three checkable things: scan, hide and back up.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="lav-system-core">
   <img src="/images/diagrams/en/lav-system.svg" alt="Structure diagram for Wireless Lav: Frequency and Backup.">
-  <figcaption>Watch “scan for two minutes and pick a clean band” and “record a 32-bit backup beside the main track”; judge whether this wireless kit can go on set.</figcaption>
+  <figcaption>Watch "scan for two minutes and pick a clean band" and "record a 32-bit backup beside the main track"; judge whether this wireless kit can go on set.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
@@ -97,7 +97,7 @@ Final decision: take this kit onto the set on the logged clean band with a backu
 
 ## Why a backup is not just buying a second kit
 
-Wireless fails suddenly — one interference hit, a dead battery or a loose connector can erase an entire line, and on set there is often no second take. A backup matters not because it sounds better but because an independent track exists when the main one dies: onboard transmitter recording, a 32-bit track or a shotgun all count. Keep this separate from “more power, more bands”: those only lower the chance of a drop, while a backup is what you still have after one. The test for whether a wireless kit can go on set is simply whether that independent track is there.
+Wireless fails suddenly — one interference hit, a dead battery or a loose connector can erase an entire line, and on set there is often no second take. A backup matters not because it sounds better but because an independent track exists when the main one dies: onboard transmitter recording, a 32-bit track or a shotgun all count. Keep this separate from "more power, more bands": those only lower the chance of a drop, while a backup is what you still have after one. The test for whether a wireless kit can go on set is simply whether that independent track is there.
 
 ## When not to use a wireless lav
 
@@ -124,12 +124,12 @@ The template has a condition sheet, a scan and placement log, failure attributio
 - Scanning, placement and backup are three independent judgements; each has its own test here and one conclusion is not transferred to another.
 - Local interference and regulations shift usable bands; acceptance is always on the target location's playback and delivery standard.
 
-> Intent split: this page covers the practical details of “Wireless Lav: Frequency and Backup”; start with <a href="https://tools.tvcn.org/article/lav-hidden/">Lav Hiding: Collar, Hair, Tape</a> for the cluster-level judgement, then return here.
+> Intent split: this page covers the practical details of "Wireless Lav: Frequency and Backup"; start with <a href="https://tools.tvcn.org/article/lav-hidden/">Lav Hiding: Collar, Hair, Tape</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note: this page draws on anonymous composite gear trials and on-set playbacks under the listed wireless system, with one indoor scan and walkthrough; it covers the selection and use limits of “Wireless Lav: Frequency and Backup”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The two-minute scan and 32-bit backup are example criteria, not measurements.
+Experience note: this page draws on anonymous composite gear trials and on-set playbacks under the listed wireless system, with one indoor scan and walkthrough; it covers the selection and use limits of "Wireless Lav: Frequency and Backup", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The two-minute scan and 32-bit backup are example criteria, not measurements.
 <!-- SOURCES_END -->

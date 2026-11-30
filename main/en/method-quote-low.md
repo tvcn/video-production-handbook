@@ -15,8 +15,8 @@ canonical_path: /en/article/method-quote-low/
 status: published
 diagram: /images/diagrams/en/method-quote-low.svg
 diagram_alt: Structure diagram for Your Quote Is Too Low.
-diagram_caption: 'Watch “Calculate break-even: days times day rate plus gear,” and
-  “Add ten to twenty percent risk, and state”; judge whether the symptom can be restated
+diagram_caption: 'Watch "Calculate break-even: days times day rate plus gear," and
+  "Add ten to twenty percent risk, and state"; judge whether the symptom can be restated
   as one observable sentence.'
 difficulty: beginner
 stage: field-note
@@ -40,7 +40,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="method-quote-low-core">
   <img src="/images/diagrams/en/method-quote-low.svg" alt="Structure diagram for Your Quote Is Too Low.">
-  <figcaption>Watch “Calculate break-even: days times day rate plus gear,” and “Add ten to twenty percent risk, and state”; judge whether the symptom can be restated as one observable sentence.</figcaption>
+  <figcaption>Watch "Calculate break-even: days times day rate plus gear," and "Add ten to twenty percent risk, and state"; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -54,7 +54,7 @@ Conclusion:Price days, gear, post, and revisions; low quotes repel good clients.
 <p>Calculate the break-even line before profit. A job below break-even costs more to take than refuse.</p>
 
 <p><strong>A quote is not a number; it is three levels of risk</strong></p>
-<p>The difference between ¥3,000 and ¥30,000 for the same 60-second film is not “expensive or cheap.” It is who absorbs changes, delays and rights. Split the quote into three tiers so the client knows what the money buys.</p>
+<p>The difference between ¥3,000 and ¥30,000 for the same 60-second film is not "expensive or cheap." It is who absorbs changes, delays and rights. Split the quote into three tiers so the client knows what the money buys.</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th>Tier</th><th>Fits</th><th>Includes</th><th>Excludes</th></tr></thead><tbody>
 <tr><td>Execution</td><td>Locked script, one location, one shoot</td><td>One shoot day, one edit, basic subtitles</td><td>Script changes, pickups, voice-over, music rights</td></tr>
 <tr><td>Standard</td><td>Needs a proposal, two locations, two revisions</td><td>Treatment, storyboard, two shoot days, two revisions</td><td>Talent, location fees, specialty gear</td></tr>
@@ -63,27 +63,27 @@ Conclusion:Price days, gear, post, and revisions; low quotes repel good clients.
 <h3>Find the break-even line before any discount</h3>
 <p>Add shoot days, post days, gear rental, travel, tax and a 10% contingency, then divide by deliverable days. That is the minimum you must recover per day. Below it, a discount is not generosity; it is borrowing from a future job. A discount can come out of profit, never out of cost.</p>
 <h3>Put payment milestones in the quote</h3>
-<ol><li>50% after script or storyboard approval, before the shoot. No money, no camera.</li><li>30% after rough-cut approval, 20% before final delivery. Final files leave only after the watermarked cut is approved.</li><li>Client-caused delays bill as extra shoot days; weather and force majeure are separate, not hidden inside “revisions.”</li></ol>
-<p>End the quote with one line: <strong>“Based on one script, two locations and two revisions; additional work is quoted separately.”</strong> That sentence does more than any verbal promise.</p>
+<ol><li>50% after script or storyboard approval, before the shoot. No money, no camera.</li><li>30% after rough-cut approval, 20% before final delivery. Final files leave only after the watermarked cut is approved.</li><li>Client-caused delays bill as extra shoot days; weather and force majeure are separate, not hidden inside "revisions."</li></ol>
+<p>End the quote with one line: <strong>"Based on one script, two locations and two revisions; additional work is quoted separately."</strong> That sentence does more than any verbal promise.</p>
 
 <p><strong>Alternative</strong></p>
-<p>If “Calculate break-even: days times day rate plus gear, location, post, and tax” is not the main problem, start with “Add ten to twenty percent risk, and state revision rounds and overtime”; only upgrade after both hold.</p>
+<p>If "Calculate break-even: days times day rate plus gear, location, post, and tax" is not the main problem, start with "Add ten to twenty percent risk, and state revision rounds and overtime"; only upgrade after both hold.</p>
 
 <p><strong>60-second test</strong></p>
 <p>Run one 60-second test against check 1: Break-even is calculated: days times day rate plus gear, location, post, and tax. If check 2 (Ten to twenty percent risk is added, with revision rounds and overtime stated) does not change, do not add gear or budget.</p>
 
 <p><strong>When not to use</strong></p>
-<p>This page only covers “Your Quote Is Too Low”; it does not replace A Scene Has No Change, You Are Shooting Alone, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
+<p>This page only covers "Your Quote Is Too Low"; it does not replace A Scene Has No Change, You Are Shooting Alone, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
 
 ## Conditions
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Price days, gear, post, and revisions | Do not comfort yourself with “I will raise prices later.” The first client locks expectations at the low price; raising it later requires explaining value again, not sending a message |
-| Field conditions | Field practice: 50% after script or storyboard approval, before the shoot | Do not say “let me win it first”; the low price becomes the new standard. Regional note for US / UK / EU readers This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Contracts, tax, insurance and consent rules differ by market; use the local currency and local counsel before signing or invoicing. Boundary This page only covers “Your Quote Is Too Low”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first |
+| Core use | Summary and field note: Price days, gear, post, and revisions | Do not comfort yourself with "I will raise prices later." The first client locks expectations at the low price; raising it later requires explaining value again, not sending a message |
+| Field conditions | Field practice: 50% after script or storyboard approval, before the shoot | Do not say "let me win it first"; the low price becomes the new standard. Regional note for US / UK / EU readers This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Contracts, tax, insurance and consent rules differ by market; use the local currency and local counsel before signing or invoicing. Boundary This page only covers "Your Quote Is Too Low"; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
-<p>Do not comfort yourself with “I will raise prices later.” The first client locks expectations at the low price; raising it later requires explaining value again, not sending a message.</p>
+<p>Do not comfort yourself with "I will raise prices later." The first client locks expectations at the low price; raising it later requires explaining value again, not sending a message.</p>
 
 ## Do this
 
@@ -99,24 +99,24 @@ Conditions: Price days
 |---|---|---|
 | 1 | 50% after script or storyboard approval, before the shoot. No money, no camera | Break-even is calculated: days times day rate plus gear, location, post, and tax |
 | 2 | 30% after rough-cut approval, 20% before final delivery. Final files leave only after the watermarked cut is approved | Ten to twenty percent risk is added, with revision rounds and overtime stated) does not change, do not add gear or budget |
-| 3 | Client-caused delays bill as extra shoot days; weather and force majeure are separate, not hidden inside “revisions.” | Three tiers let the client choose scope; the rate is not cut |
+| 3 | Client-caused delays bill as extra shoot days; weather and force majeure are separate, not hidden inside "revisions." | Three tiers let the client choose scope; the rate is not cut |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not comfort yourself with “I will raise prices later.” The first client locks expectations at the low price | Calculate break-even: days times day rate plus gear, location, post, and tax” is not the main problem, start with “Add ten to twenty percent risk, and state revision rounds and overtime” | Add ten to twenty percent risk, and state revision rounds and overtime” | Break-even is calculated: days times day rate plus gear, location, post, and tax |
-| Do not say “let me win it first”; the low price becomes the new standard | Offer three tiers: basic, standard, rush. | Do not say “let me win it first”; the low price becomes the new standard | Ten to twenty percent risk is added, with revision rounds and overtime stated) does not change, do not add gear or budget |
-| Price days | Calculate the break-even line before profit. | This page only covers “Your Quote Is Too Low”; it does not replace A Scene Has No Change, You Are Shooting Alone, 16mm: Cinema Left the Theater | Three tiers let the client choose scope; the rate is not cut |
+| Do not comfort yourself with "I will raise prices later." The first client locks expectations at the low price | Calculate break-even: days times day rate plus gear, location, post, and tax" is not the main problem, start with "Add ten to twenty percent risk, and state revision rounds and overtime" | Add ten to twenty percent risk, and state revision rounds and overtime" | Break-even is calculated: days times day rate plus gear, location, post, and tax |
+| Do not say "let me win it first"; the low price becomes the new standard | Offer three tiers: basic, standard, rush. | Do not say "let me win it first"; the low price becomes the new standard | Ten to twenty percent risk is added, with revision rounds and overtime stated) does not change, do not add gear or budget |
+| Price days | Calculate the break-even line before profit. | This page only covers "Your Quote Is Too Low"; it does not replace A Scene Has No Change, You Are Shooting Alone, 16mm: Cinema Left the Theater | Three tiers let the client choose scope; the rate is not cut |
 
 ## Failure and fix
 
-<p>Do not say “let me win it first”; the low price becomes the new standard.</p><aside class="regional-note"><p><strong>Regional note for US / UK / EU readers</strong></p><p>This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Contracts, tax, insurance and consent rules differ by market; use the local currency and local counsel before signing or invoicing.</p></aside><p><strong>Boundary</strong></p><p>This page only covers “Your Quote Is Too Low”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first.</p>
+<p>Do not say "let me win it first"; the low price becomes the new standard.</p><aside class="regional-note"><p><strong>Regional note for US / UK / EU readers</strong></p><p>This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Contracts, tax, insurance and consent rules differ by market; use the local currency and local counsel before signing or invoicing.</p></aside><p><strong>Boundary</strong></p><p>This page only covers "Your Quote Is Too Low"; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first.</p>
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not say “let me win it first”; the low price becomes the new standard. Regional note for US / UK / EU readers This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Contracts, tax, insurance and consent rules differ by market; use the local currency and local counsel before signing or invoicing. Boundary This page only covers “Your Quote Is Too Low”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first | "Prices will go up later" was used with no break-even calculated | Calculate break-even: days times day rate plus gear, location, post and tax |
-| Do not comfort yourself with “I will raise prices later.” The first client locks expectations at the low price; raising it later requires explaining value again, not sending a message | "Win it first" became the strategy and the low price became the standard | Offer three tiers so the client chooses scope; add risk and revision rounds |
+| Do not say "let me win it first"; the low price becomes the new standard. Regional note for US / UK / EU readers This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Contracts, tax, insurance and consent rules differ by market; use the local currency and local counsel before signing or invoicing. Boundary This page only covers "Your Quote Is Too Low"; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first | "Prices will go up later" was used with no break-even calculated | Calculate break-even: days times day rate plus gear, location, post and tax |
+| Do not comfort yourself with "I will raise prices later." The first client locks expectations at the low price; raising it later requires explaining value again, not sending a message | "Win it first" became the strategy and the low price became the standard | Offer three tiers so the client chooses scope; add risk and revision rounds |
 | Winning the first job at a low price and anchoring the rate there | Saying "too expensive to win" with no cost lines to check | List the cost lines; a job below break-even is cheaper not to take |
 
 ## Reusable output
@@ -133,9 +133,9 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ## Deep dive
 <p><strong>About 7 minutes.</strong> A low quote is not competitiveness. It is giving away your future revisions, gear, and hours for free.</p>
 ### Find the cost floor
-<p>Write the real cost of one day: shoot days, gear depreciation or rental, software, insurance, transport, tax, contingency. Add profit after that. A quote without profit is not cheap; it is borrowing money to do the job.</p><p>Do not use “what others charge” as the only reference; their crew, gear, and scope differ. First count how many days your scope actually takes.</p>
+<p>Write the real cost of one day: shoot days, gear depreciation or rental, software, insurance, transport, tax, contingency. Add profit after that. A quote without profit is not cheap; it is borrowing money to do the job.</p><p>Do not use "what others charge" as the only reference; their crew, gear, and scope differ. First count how many days your scope actually takes.</p>
 ### Price the usage
-<p>Organic, paid media, territory, term, exclusivity: five separate lines. The client buys usage, not just shoot days. One year of media and one month are not the same price.</p><p>Revision rounds, rush, extra aspect ratios, and source files each get a line. Do not hide them inside “included,” or every add-on eats your margin.</p>
+<p>Organic, paid media, territory, term, exclusivity: five separate lines. The client buys usage, not just shoot days. One year of media and one month are not the same price.</p><p>Revision rounds, rush, extra aspect ratios, and source files each get a line. Do not hide them inside "included," or every add-on eats your margin.</p>
 ### Negotiate scope, not rate
 <p>If the budget is low, remove locations, cameras, versions, shoot days. Do not halve the day rate. Cutting the rate teaches every future client that this is your price.</p><p>Put deposit, balance, and cancellation in the contract; cancellation pays for time already spent. A low quote collected late is worse than a fair quote collected on time.</p>
 ### Five-minute drill: one cost sheet
@@ -147,8 +147,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S19] [Generative Adversarial Nets (2014)](https://arxiv.org/abs/1406.2661) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Low quotes usually miss three costs” section against the original GAN paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S20] [Denoising Diffusion Probabilistic Models (2020)](https://arxiv.org/abs/2006.11239) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against the original DDPM paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S04] [CAC: Interim Measures for Generative AI Services](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Three failures” section against China's generative-AI service rules, not technical implementation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S19] [Generative Adversarial Nets (2014)](https://arxiv.org/abs/1406.2661) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Low quotes usually miss three costs" section against the original GAN paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S20] [Denoising Diffusion Probabilistic Models (2020)](https://arxiv.org/abs/2006.11239) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against the original DDPM paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S04] [CAC: Interim Measures for Generative AI Services](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Three failures" section against China's generative-AI service rules, not technical implementation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

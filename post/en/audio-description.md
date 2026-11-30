@@ -16,8 +16,8 @@ canonical_path: /en/article/audio-description/
 status: published
 diagram: /images/diagrams/en/audio-description.svg
 diagram_alt: 'Structure diagram for Audio Description: Say What Matters.'
-diagram_caption: Watch “Leave a gap every 20 to 30 seconds” and “Say who moves, where
-  they go, and what”; judge whether removing one shot makes the scene faster rather
+diagram_caption: Watch "Leave a gap every 20 to 30 seconds" and "Say who moves, where
+  they go, and what"; judge whether removing one shot makes the scene faster rather
   than muddier.
 difficulty: beginner
 stage: field-note
@@ -38,7 +38,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="audio-description-core">
   <img src="/images/diagrams/en/audio-description.svg" alt="Structure diagram for Audio Description: Say What Matters.">
-  <figcaption>Watch “Leave a gap every 20 to 30 seconds” and “Say who moves, where they go, and what”; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
+  <figcaption>Watch "Leave a gap every 20 to 30 seconds" and "Say who moves, where they go, and what"; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -53,18 +53,18 @@ Conclusion:Audio description says what is invisible but necessary: who moves, wh
 
 <p><strong>Audio description: who and where first, then what happens</strong></p>
 <p>Audio description is not shot-by-shot narration. It fills the gaps between dialogue with what cannot be seen. Order: who, where, doing what. Do not describe camera movement first.</p>
-<ol><li>One information point per gap; prioritize relationships, spatial position and key action.</li><li>Avoid dialogue and important sound. Speak 10% slower and leave a one-second margin.</li><li>Do not judge or spoil. Not “he looks sad”; write “he lowers his head, hand stops on the door handle.”</li></ol>
+<ol><li>One information point per gap; prioritize relationships, spatial position and key action.</li><li>Avoid dialogue and important sound. Speak 10% slower and leave a one-second margin.</li><li>Do not judge or spoil. Not "he looks sad"; write "he lowers his head, hand stops on the door handle."</li></ol>
 <p>Acceptance: with the picture off, the story is still followable; with it on, the description does not fight the dialogue. Both must pass.</p>
 
 ## Conditions
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Leave a gap every 20 to 30 seconds and say who moves, where they go, and what is in hand | Description is not commentary. Do not write “she is sad”; write “she looks down and turns the photo over.” Let the listener judge |
-| Field conditions | Field practice: One information point per gap | Do not say “he is sad”; let action and sound say it |
+| Core use | Summary and field note: Leave a gap every 20 to 30 seconds and say who moves, where they go, and what is in hand | Description is not commentary. Do not write "she is sad"; write "she looks down and turns the photo over." Let the listener judge |
+| Field conditions | Field practice: One information point per gap | Do not say "he is sad"; let action and sound say it |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
-<p>Description is not commentary. Do not write “she is sad”; write “she looks down and turns the photo over.” Let the listener judge.</p>
+<p>Description is not commentary. Do not write "she is sad"; write "she looks down and turns the photo over." Let the listener judge.</p>
 
 ## Do this
 
@@ -80,21 +80,21 @@ Conditions: Audio description says what is invisible but necessary: who moves
 |---|---|---|
 | 1 | One information point per gap; prioritize relationships, spatial position and key action | Description lands in dialogue gaps and never covers a key line |
 | 2 | Avoid dialogue and important sound. Speak 10% slower and leave a one-second margin | Each passage names who moves, where, and what is held. |
-| 3 | Do not judge or spoil. Not “he looks sad”; write “he lowers his head, hand stops on the door handle.” | No emotion is interpreted; the listener can judge from action and sound |
+| 3 | Do not judge or spoil. Not "he looks sad"; write "he lowers his head, hand stops on the door handle." | No emotion is interpreted; the listener can judge from action and sound |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Description is not commentary. | Leave a gap every 20 to 30 seconds and never cover dialogue | Say who moves, where they go, and what they hold. | Description lands in dialogue gaps and never covers a key line |
-| Do not say “he is sad”; let action and sound say it | Do not describe emotions; let performance and sound carry them. | Check 1 is only staged (“Description lands in dialogue gaps and never covers a key line | Each passage names who moves, where, and what is held. |
-| Audio description says what is invisible but necessary: who moves | Fit description into dialogue gaps and never cover a line. Time it first | Do not say “he is sad”; let action and sound say it | No emotion is interpreted; the listener can judge from action and sound |
+| Do not say "he is sad"; let action and sound say it | Do not describe emotions; let performance and sound carry them. | Check 1 is only staged ("Description lands in dialogue gaps and never covers a key line | Each passage names who moves, where, and what is held. |
+| Audio description says what is invisible but necessary: who moves | Fit description into dialogue gaps and never cover a line. Time it first | Do not say "he is sad"; let action and sound say it | No emotion is interpreted; the listener can judge from action and sound |
 
 ## Failure and fix
 
-<p>Do not say “he is sad”; let action and sound say it.</p>
+<p>Do not say "he is sad"; let action and sound say it.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Description lands in dialogue gaps and never covers a key line”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Each passage names who moves, where, and what is held”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not say “he is sad”; let action and sound say it.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Description lands in dialogue gaps and never covers a key line"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Each passage names who moves, where, and what is held"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not say "he is sad"; let action and sound say it.</li></ul>
 
 ## Reusable output
 
@@ -110,12 +110,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only “Leave a gap every 20 to 30 seconds”. Note one timecode and one difference before keeping it.</p>
+<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "Leave a gap every 20 to 30 seconds". Note one timecode and one difference before keeping it.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S68] [W3C: WebVTT](https://www.w3.org/TR/webvtt1/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Describe what is unseen but necessary” section against WebVTT caption format, not platform review rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S06] [W3C: Captions and Subtitles](https://www.w3.org/WAI/media/av/captions/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against W3C caption guidance, not platform review rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S68] [W3C: WebVTT](https://www.w3.org/TR/webvtt1/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Describe what is unseen but necessary" section against WebVTT caption format, not platform review rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S06] [W3C: Captions and Subtitles](https://www.w3.org/WAI/media/av/captions/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against W3C caption guidance, not platform review rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

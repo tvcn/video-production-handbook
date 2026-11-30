@@ -16,8 +16,8 @@ canonical_path: /en/article/color-checker/
 status: published
 diagram: /images/diagrams/en/color-checker.svg
 diagram_alt: 'Structure diagram for Color Checker: Shoot It Before the Scene.'
-diagram_caption: Watch “Shoot the chart at the start.” and “Fill about one third of
-  the frame.”; judge whether the spec maps to one concrete shooting problem.
+diagram_caption: Watch "Shoot the chart at the start." and "Fill about one third of
+  the frame."; judge whether the spec maps to one concrete shooting problem.
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -33,7 +33,7 @@ source_kind: experience
 <h2>Diagram</h2>
 <figure data-media-id="color-checker-core">
   <img src="/images/diagrams/en/color-checker.svg" alt="Structure diagram for Color Checker: Shoot It Before the Scene.">
-  <figcaption>Watch “Shoot the chart at the start.” and “Fill about one third of the frame.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+  <figcaption>Watch "Shoot the chart at the start." and "Fill about one third of the frame."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -82,14 +82,14 @@ Conditions: Shoot the chart under scene light before the take;
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | A chart cannot fix mixed light. | Shoot the chart at the start. | Fill about one third of the frame. | The chart is shot at the start under scene light. |
-| Do not shoot the chart at wrap; the light no longer matches the first take | Match in post from the chart, not memory. | Check 1 is only staged (“The chart is shot at the start under scene light | It fills about a third of frame with no glare on patches |
+| Do not shoot the chart at wrap; the light no longer matches the first take | Match in post from the chart, not memory. | Check 1 is only staged ("The chart is shot at the start under scene light | It fills about a third of frame with no glare on patches |
 | Shoot the chart under scene light before the take; | Use it to calibrate white balance and skin, then use scopes to match shots | Do not shoot the chart at wrap; the light no longer matches the first take | Post matching uses the chart, not memory. |
 
 ## Failure and fix
 
 <p>Do not shoot the chart at wrap; the light no longer matches the first take.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The chart is shot at the start under scene light”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“It fills about a third of frame with no glare on patches”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not shoot the chart at wrap; the light no longer matches the first take.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The chart is shot at the start under scene light"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("It fills about a third of frame with no glare on patches"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not shoot the chart at wrap; the light no longer matches the first take.</li></ul>
 
 ## Reusable output
 
@@ -104,19 +104,19 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>The chart is shot at the start under scene light.</li><li>It fills about a third of frame with no glare on patches.</li><li>Post matching uses the chart, not memory.</li></ul>
 
 
-> Intent split: this page covers the practical details of “Color Checker: Shoot It Before the Scene”; start with <a href="https://post.tvcn.org/article/lut/">LUT: A Starting Point, Not a Finish</a> for the cluster-level judgement, then return here.
+> Intent split: this page covers the practical details of "Color Checker: Shoot It Before the Scene"; start with <a href="https://post.tvcn.org/article/lut/">LUT: A Starting Point, Not a Finish</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “Shoot the chart at the start.”. Record two numbers: what you need and what the gear actually gives.</p>
+<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Shoot the chart at the start.". Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 3 production reviews under the listed software/camera versions and delivery platform; it covers the operating order for “Color Checker: Shoot It Before the Scene”, not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.
+Experience note:This page draws on 3 production reviews under the listed software/camera versions and delivery platform; it covers the operating order for "Color Checker: Shoot It Before the Scene", not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.
 <!-- SOURCES_END -->
 

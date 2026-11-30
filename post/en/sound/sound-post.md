@@ -50,7 +50,7 @@ Sound post begins with a locked premix; it does not reopen the dialogue/ambience
 |---|---|---|
 | Premix and reference picture are locked | Premix filename, version, checksum or controlled path | Final mixing while edit and layers still change |
 | Recipient has a written audio brief | Delivery specification, contract attachment or owner confirmation | Treating common internet targets as this project's standard |
-| Sample rate, bit depth and container are explicit | Master and distribution-file specification fields | Writing only “WAV” or “high quality” |
+| Sample rate, bit depth and container are explicit | Master and distribution-file specification fields | Writing only "WAV" or "high quality" |
 | Channel layout is explicit | 2.0/5.1 layout, order and labels in the brief | Counting channels without checking mapping and phase |
 | Routing can be traced | Tracks, buses, master output and export channel map | Duplicated bus gain or a silently omitted layer |
 | Measurement scope and method are known | Specified whole program, loudness type, true peak and tolerance | Measuring only the loudest seconds or sample peaks |
@@ -78,7 +78,7 @@ Conditions: fictional 90-second film at 24 fps and 48 kHz. The recipient's teach
 
 | Step | Calculation or action | Result |
 |---|---|---|
-| 1 | 90 seconds × 24 fps = 2160 frames; copy master, distribution, loudness, peak and channel fields into the delivery card | Creates checkable targets instead of “common values” |
+| 1 | 90 seconds × 24 fps = 2160 frames; copy master, distribution, loudness, peak and channel fields into the delivery card | Creates checkable targets instead of "common values" |
 | 2 | Fictional premix master reads −20.2 LUFS integrated and −4.0 dBTP maximum; log file and measurement scope | Demonstrates arithmetic only, not a software measurement |
 | 3 | Static gain: −18 − (−20.2) = +2.2 dB; predicted true peak: −4.0 + 2.2 = −1.8 dBTP | Loudness can reach target, but predicted peak exceeds the ceiling by 0.2 dB |
 | 4 | Reject the over-limit result: inspect local peaks and bus processing; reduce the local peak without damage, then remeasure | Do not turn a 0.2 dB peak problem into whole-program hard limiting |
@@ -133,7 +133,7 @@ Download the final-mix master and receiving-chain record. It keeps the written b
 > Intent split: starting from a locked premix, this page handles final mixing, channels, masters and receiving-chain measurement. Start with <a href="https://post.tvcn.org/en/article/loudness/">Loudness: Platform Target and True Peak</a> for the cluster judgement, then return here. Edit-to-premix dialogue/ambience/music layering belongs to sound and is not repeated.
 
 <!-- INTENT_SCOPE -->
-<section><h2>Intent boundary</h2><p>This page only covers “Sound Post: Final Mix, Masters and the Receiving Chain.” It does not redesign dialogue/ambience/music layers or replace sound capture, creative sound design or dialogue premixing.</p></section>
+<section><h2>Intent boundary</h2><p>This page only covers "Sound Post: Final Mix, Masters and the Receiving Chain." It does not redesign dialogue/ambience/music layers or replace sound capture, creative sound design or dialogue premixing.</p></section>
 
 ## Limits
 

@@ -16,7 +16,7 @@ canonical_path: /en/article/nd-gel/
 status: published
 diagram: /images/diagrams/en/nd-gel.svg
 diagram_alt: 'Structure diagram for Lighting Gel: CTO, CTB, ND.'
-diagram_caption: 'Watch “CTO on the window, CTB on the lamp, shoot and read colour” and “whether ND leaves colour temperature unchanged”; judge whether this gel should go on.'
+diagram_caption: 'Watch "CTO on the window, CTB on the lamp, shoot and read colour" and "whether ND leaves colour temperature unchanged"; judge whether this gel should go on.'
 difficulty: beginner
 stage: deep-guide
 depth: deep
@@ -29,12 +29,12 @@ review_due: '2027-05-29'
 related: [tools.tutorial.night-practical, tools.capability.nle-compare, shoot.camera.nd-filter]
 source_kind: experience
 ---
-<p>For precise, repeatable light reduction, use lens ND or electronic ND, not a guess with a gel. Gels are for colour and atmosphere, not measurement. This page turns “which gel, where” into three observable checks.</p>
+<p>For precise, repeatable light reduction, use lens ND or electronic ND, not a guess with a gel. Gels are for colour and atmosphere, not measurement. This page turns "which gel, where" into three observable checks.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="nd-gel-core">
   <img src="/images/diagrams/en/nd-gel.svg" alt="Structure diagram for Lighting Gel: CTO, CTB, ND.">
-  <figcaption>Watch “CTO on the window, CTB on the lamp, shoot and read colour” and “whether ND leaves colour temperature unchanged”; judge whether this gel should go on.</figcaption>
+  <figcaption>Watch "CTO on the window, CTB on the lamp, shoot and read colour" and "whether ND leaves colour temperature unchanged"; judge whether this gel should go on.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
@@ -96,7 +96,7 @@ Final decision: keep the smallest combination that reaches the target colour wit
 
 ## Why a gel is not a measuring tool
 
-CTO/CTB correct colour temperature and ND lowers brightness — different dimensions. A gel's stated strength is nominal; the real result also depends on the lamp's spectrum, distance and angle. Using a lamp gel for “precise dimming” means using a ruler that drifts with conditions. Precise, repeatable dimming belongs to lens ND or electronic ND. Gels belong where their imprecision becomes style: colour temperature and atmosphere. Separate the two jobs and you will never ask a gel to solve an exposure problem it cannot.
+CTO/CTB correct colour temperature and ND lowers brightness — different dimensions. A gel's stated strength is nominal; the real result also depends on the lamp's spectrum, distance and angle. Using a lamp gel for "precise dimming" means using a ruler that drifts with conditions. Precise, repeatable dimming belongs to lens ND or electronic ND. Gels belong where their imprecision becomes style: colour temperature and atmosphere. Separate the two jobs and you will never ask a gel to solve an exposure problem it cannot.
 
 ## When not to use gels
 
@@ -126,5 +126,5 @@ The template has a gel inventory, colour and brightness samples, failure attribu
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note: this page draws on anonymous composite gear trials and on-set playbacks under the listed gels, lamps and one mixed window-and-lamp scene; it covers the selection and use limits of “Lighting Gel: CTO, CTB, ND”, not an external laboratory test, unlisted brands, unit-level QC, warranty/rental contracts or safety certification. The quarter steps and two-layer figures are example criteria, not measurements.
+Experience note: this page draws on anonymous composite gear trials and on-set playbacks under the listed gels, lamps and one mixed window-and-lamp scene; it covers the selection and use limits of "Lighting Gel: CTO, CTB, ND", not an external laboratory test, unlisted brands, unit-level QC, warranty/rental contracts or safety certification. The quarter steps and two-layer figures are example criteria, not measurements.
 <!-- SOURCES_END -->

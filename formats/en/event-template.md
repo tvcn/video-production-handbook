@@ -15,8 +15,8 @@ canonical_path: /en/article/event-template/
 status: published
 diagram: /images/diagrams/en/event-template.svg
 diagram_alt: 'Structure diagram for Event Template: Open, Live, Close.'
-diagram_caption: Watch “Open with the result.” and “Give three highlights with ambient
-  sound.”; judge whether the reason given in the first three seconds still holds at
+diagram_caption: Watch "Open with the result." and "Give three highlights with ambient
+  sound."; judge whether the reason given in the first three seconds still holds at
   the end.
 difficulty: beginner
 stage: field-note
@@ -33,30 +33,30 @@ source_kind: experience
 <h2>Diagram</h2>
 <figure data-media-id="event-template-core">
   <img src="/images/diagrams/en/event-template.svg" alt="Structure diagram for Event Template: Open, Live, Close.">
-  <figcaption>Watch “Open with the result.” and “Give three highlights with ambient sound.”; judge whether the reason given in the first three seconds still holds at the end.</figcaption>
+  <figcaption>Watch "Open with the result." and "Give three highlights with ambient sound."; judge whether the reason given in the first three seconds still holds at the end.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:This page only covers “Event Template: Open, Live, Close”; it does not replace Experimental Breakdown: Rule, Repetition, Break, Experimental Structure: Rules Before Effects, The One-Line Story: Who Wants What, and What Stands in the Way
+Task:This page only covers "Event Template: Open, Live, Close"; it does not replace Experimental Breakdown: Rule, Repetition, Break, Experimental Structure: Rules Before Effects, The One-Line Story: Who Wants What, and What Stands in the Way
 
 Conclusion:Open, live, close. The live section needs ambience, not wall-to-wall music.
 
 <p><strong>A usable 60-second segment table</strong></p>
-<div class="table-wrap"><table class="template-table"><thead><tr><th>Segment</th><th>Time</th><th>Picture</th><th>Sound / pass line</th></tr></thead><tbody><tr><td>Result</td><td>0–10s</td><td>The hottest second of the event, or the finished room</td><td>One “what happened” line; not the host opening</td></tr><tr><td>Opening</td><td>10–20s</td><td>People enter, sign in, space established</td><td>Ambience; time and place clear</td></tr><tr><td>Three highlights</td><td>20–40s</td><td>Three different highlights, one shot each</td><td>Keep event sound; no wall-to-wall music</td></tr><tr><td>Close</td><td>40–50s</td><td>The crowd leaves or one final action</td><td>One result line; no VIP list</td></tr><tr><td>Action</td><td>50–60s</td><td>Time, place or registration entry</td><td>One next step only</td></tr></tbody></table></div>
+<div class="table-wrap"><table class="template-table"><thead><tr><th>Segment</th><th>Time</th><th>Picture</th><th>Sound / pass line</th></tr></thead><tbody><tr><td>Result</td><td>0–10s</td><td>The hottest second of the event, or the finished room</td><td>One "what happened" line; not the host opening</td></tr><tr><td>Opening</td><td>10–20s</td><td>People enter, sign in, space established</td><td>Ambience; time and place clear</td></tr><tr><td>Three highlights</td><td>20–40s</td><td>Three different highlights, one shot each</td><td>Keep event sound; no wall-to-wall music</td></tr><tr><td>Close</td><td>40–50s</td><td>The crowd leaves or one final action</td><td>One result line; no VIP list</td></tr><tr><td>Action</td><td>50–60s</td><td>Time, place or registration entry</td><td>One next step only</td></tr></tbody></table></div>
 
 <p><strong>Fill three lines before rolling</strong></p>
-<ul><li><strong>Result:</strong> what happened by the end? One sentence.</li><li><strong>Three highlights:</strong> write what the camera sees, not “good atmosphere.”</li><li><strong>Action:</strong> how does the viewer join next time? Time, place, entry.</li></ul>
+<ul><li><strong>Result:</strong> what happened by the end? One sentence.</li><li><strong>Three highlights:</strong> write what the camera sees, not "good atmosphere."</li><li><strong>Action:</strong> how does the viewer join next time? Time, place, entry.</li></ul>
 
 <p><strong>Boundary</strong></p>
-<p>This page only covers “Event Template: Open, Live, Close”; it does not replace Experimental Breakdown: Rule, Repetition, Break, Experimental Structure: Rules Before Effects, The One-Line Story: Who Wants What, and What Stands in the Way. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
+<p>This page only covers "Event Template: Open, Live, Close"; it does not replace Experimental Breakdown: Rule, Repetition, Break, Experimental Structure: Rules Before Effects, The One-Line Story: Who Wants What, and What Stands in the Way. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
 
 ## Conditions
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Result, three live highlights, and a close with time, place, and action | This page only covers “Event Template: Open, Live, Close”; it does not replace Experimental Breakdown: Rule, Repetition, Break, Experimental Structure: Rules Before Effects, The One-Line Story: Who Wants What, and What Stands in the Way. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## Experience note Experience note:This page draws on 6 format breakdowns of finished films, 30 seconds to five minutes, delivered to one platform; it covers the structure and decision order of “Event Template: Open, Live, Close”, not an external laboratory test, multi-camera live, cinema delivery or a long-form custom narrative |
+| Core use | Summary and field note: Result, three live highlights, and a close with time, place, and action | This page only covers "Event Template: Open, Live, Close"; it does not replace Experimental Breakdown: Rule, Repetition, Break, Experimental Structure: Rules Before Effects, The One-Line Story: Who Wants What, and What Stands in the Way. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## Experience note Experience note:This page draws on 6 format breakdowns of finished films, 30 seconds to five minutes, delivered to one platform; it covers the structure and decision order of "Event Template: Open, Live, Close", not an external laboratory test, multi-camera live, cinema delivery or a long-form custom narrative |
 | Field conditions | Field practice: Result: what happened by the end | Do not score everything; without site sound, it feels like a promo |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
@@ -73,22 +73,22 @@ Conditions: close.
 | Step | Operation | Observable result |
 |---|---|---|
 | 1 | Result: what happened by the end? One sentence | The opening gives the result, not an emcee walking on. |
-| 2 | Three highlights: write what the camera sees, not “good atmosphere.” | The site section has three highlights and audible ambience. |
+| 2 | Three highlights: write what the camera sees, not "good atmosphere." | The site section has three highlights and audible ambience. |
 | 3 | Action: how does the viewer join next time? Time, place, entry | The close states time, place, and how to join. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Event Template: Open, Live, Close”; it does not replace Experimental Breakdown: Rule, Repetition, Break, Experimental Structure: Rules Before Effects, The One-Line Story: Who Wants What, and What Stands in the Way | Open with the result. | Give three highlights with ambient sound. | The opening gives the result, not an emcee walking on. |
-| Do not score everything; without site sound, it feels like a promo | Close with time, place, and action, not an officials list. | Check 1 is only staged (“The opening gives the result, not an emcee walking on | The site section has three highlights and audible ambience. |
-| close. | This page only covers “Event Template: Open, Live, Close”; it does not replace Experimental Breakdown: Rule, Repetition, Break, Experimental Structure: Rules Before Effects, The One-Line Story: Who Wants What, and What Stands in the Way | Do not score everything; without site sound, it feels like a promo | The close states time, place, and how to join. |
+| This page only covers "Event Template: Open, Live, Close"; it does not replace Experimental Breakdown: Rule, Repetition, Break, Experimental Structure: Rules Before Effects, The One-Line Story: Who Wants What, and What Stands in the Way | Open with the result. | Give three highlights with ambient sound. | The opening gives the result, not an emcee walking on. |
+| Do not score everything; without site sound, it feels like a promo | Close with time, place, and action, not an officials list. | Check 1 is only staged ("The opening gives the result, not an emcee walking on | The site section has three highlights and audible ambience. |
+| close. | This page only covers "Event Template: Open, Live, Close"; it does not replace Experimental Breakdown: Rule, Repetition, Break, Experimental Structure: Rules Before Effects, The One-Line Story: Who Wants What, and What Stands in the Way | Do not score everything; without site sound, it feels like a promo | The close states time, place, and how to join. |
 
 ## Failure and fix
 
 <p>Do not score everything; without site sound, it feels like a promo.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The opening gives the result, not an emcee walking on”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The site section has three highlights and audible ambience”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not score everything; without site sound, it feels like a promo.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The opening gives the result, not an emcee walking on"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The site section has three highlights and audible ambience"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not score everything; without site sound, it feels like a promo.</li></ul>
 
 ## Check
 
@@ -97,13 +97,13 @@ Conditions: close.
 <ul><li>The opening gives the result, not an emcee walking on.</li><li>The site section has three highlights and audible ambience.</li><li>The close states time, place, and how to join.</li></ul>
 
 
-> Intent split: this page covers the practical details of “Event Template: Open, Live, Close”; start with <a href="https://formats.tvcn.org/article/music-video-template/">Music Video Template: Verse, Chorus, Memory</a> for the cluster-level judgement, then return here.
+> Intent split: this page covers the practical details of "Event Template: Open, Live, Close"; start with <a href="https://formats.tvcn.org/article/music-video-template/">Music Video Template: Verse, Chorus, Memory</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Break down one 30-second reference, mark the timecodes for “Open with the result.” and “Give three highlights with ambient sound.”, then answer: if one disappeared, would the film still hold?</p>
+<p><strong>10-minute exercise:</strong> Break down one 30-second reference, mark the timecodes for "Open with the result." and "Give three highlights with ambient sound.", then answer: if one disappeared, would the film still hold?</p>
 
 <!-- INTENT_SCOPE -->
 
@@ -116,6 +116,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 6 format breakdowns of finished films, 30 seconds to five minutes, delivered to one platform; it covers the structure and decision order of “Event Template: Open, Live, Close”, not an external laboratory test, multi-camera live, cinema delivery or a long-form custom narrative.
+Experience note:This page draws on 6 format breakdowns of finished films, 30 seconds to five minutes, delivered to one platform; it covers the structure and decision order of "Event Template: Open, Live, Close", not an external laboratory test, multi-camera live, cinema delivery or a long-form custom narrative.
 <!-- SOURCES_END -->
 

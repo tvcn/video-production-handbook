@@ -29,7 +29,7 @@ review_due: '2027-05-29'
 related: [tools.guide.jelly-fix, tools.tutorial.lav-hidden, shoot.camera.composition]
 source_kind: experience
 ---
-<p>Monitoring headphones must be closed, sealed and honest; consumer cans are color grading with eyes shut. On-set monitoring is there to let you hear the real noise floor, sibilance and level — not to make things sound pleasant. Bluetooth noise cancellation and consumer bass boost hide exactly that information. This page uses a 30-second room-tone self-check: listen on closed headphones, and if you hear your own breathing, the cups leak or the mic is too close and the “clean” you hear is false. Headphones also cannot replace a meter and a room test; they are one link in the judgement chain.</p>
+<p>Monitoring headphones must be closed, sealed and honest; consumer cans are color grading with eyes shut. On-set monitoring is there to let you hear the real noise floor, sibilance and level — not to make things sound pleasant. Bluetooth noise cancellation and consumer bass boost hide exactly that information. This page uses a 30-second room-tone self-check: listen on closed headphones, and if you hear your own breathing, the cups leak or the mic is too close and the "clean" you hear is false. Headphones also cannot replace a meter and a room test; they are one link in the judgement chain.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure class="article-diagram" data-media-id="headphone-monitor-core">
@@ -43,7 +43,7 @@ source_kind: experience
 
 Task: use a 30-second room-tone self-check to verify the headphones across three criteria — closed, sealed and unflattering — in order, and note that they cannot replace a meter.
 
-Conclusion: use closed, well-sealed, unflattering headphones on set. Closed-back keeps headphone sound out of the mic; a good seal keeps the noise-floor judgement stable when you move; unflattering response lets you hear the true noise and sibilance. Consumer noise-canceling Bluetooth headphones “improve away” the noise and sibilance; judging dialogue through them is grading with your eyes shut.
+Conclusion: use closed, well-sealed, unflattering headphones on set. Closed-back keeps headphone sound out of the mic; a good seal keeps the noise-floor judgement stable when you move; unflattering response lets you hear the true noise and sibilance. Consumer noise-canceling Bluetooth headphones "improve away" the noise and sibilance; judging dialogue through them is grading with your eyes shut.
 
 ## Conditions
 
@@ -62,7 +62,7 @@ One room-tone sample, three passes, in order.
 2. Listen to it on closed monitoring headphones, watching for your own breathing or room sound leaking through the cups.
 3. If you hear breathing or leakage, refit the pads and listen again; if it persists, use better-sealing pads or headphones.
 4. Shift your posture and turn your head slightly, and listen again — an unstable noise judgement means the seal is not holding.
-5. Cross-check the real level against a meter; do not judge “loud enough” by ear alone; do not use noise-canceling Bluetooth headphones at any point.
+5. Cross-check the real level against a meter; do not judge "loud enough" by ear alone; do not use noise-canceling Bluetooth headphones at any point.
 
 ## Worked example
 
@@ -71,7 +71,7 @@ Conditions: a TVCN-authored composite drill, not a client case or lab measuremen
 | Step | Operation | Observable result |
 |---|---|---|
 | 1 | Record 30 seconds of room tone as reference | A repeatable sample of on-set noise floor |
-| 2 | Listen on consumer noise-canceling Bluetooth cans | Noise is suppressed, sibilance softened, “sounds clean” but distorted |
+| 2 | Listen on consumer noise-canceling Bluetooth cans | Noise is suppressed, sibilance softened, "sounds clean" but distorted |
 | 3 | Listen on closed monitoring headphones | True noise and sibilance are exposed, audibly different |
 | 4 | Hear your breathing, refit, listen again | Breathing disappears, proving the leak was the pads |
 | 5 | Change posture, listen, cross-check the meter | Noise judgement is stable and level matches the meter |
@@ -93,14 +93,14 @@ Final decision: monitor on closed, sealed, direct-drive-matched, unflattering he
 | Symptom | Real cause | Fix |
 |---|---|---|
 | Headphone sound is recorded into the take | Open-back cans or level too high, leaking into the mic | Switch to closed-back, lower the level, verify on playback |
-| It “sounds clean” but playback is full of noise | Cancellation or consumer tuning flattered the noise floor | Listen on honest monitors and cross-check with a meter |
+| It "sounds clean" but playback is full of noise | Cancellation or consumer tuning flattered the noise floor | Listen on honest monitors and cross-check with a meter |
 | You hear your own breathing immediately | Pads are not sealed, or the mic is too close | Refit and move the mic, then listen again to confirm |
 | The noise judgement changes when you move | The seal leaks intermittently | Use better-sealing pads; recheck after changing posture |
 | Direct drive never gets loud enough | High-impedance headphones need an amp | Use low-impedance, high-sensitivity cans or add an amp |
 
 ## Why monitors must be unflattering
 
-Monitoring is not about making things sound good; it is about hearing accurately. Consumer headphones often boost bass, soften sibilance and use cancellation to flatten the noise floor — delightful for music, fatal for dialogue judgement. A take that “sounds clean” comes back with noise and sibilance intact. On-set monitoring should be honest: it presents problems as they are, so you catch noise, bleed or bad levels while you can still fix them, rather than discovering in post that the footage is ruined. This is also why headphones cannot replace a meter and a room test: ears misjudge loudness, meters do not. One more objective tool means one fewer “I thought it was fine.”
+Monitoring is not about making things sound good; it is about hearing accurately. Consumer headphones often boost bass, soften sibilance and use cancellation to flatten the noise floor — delightful for music, fatal for dialogue judgement. A take that "sounds clean" comes back with noise and sibilance intact. On-set monitoring should be honest: it presents problems as they are, so you catch noise, bleed or bad levels while you can still fix them, rather than discovering in post that the footage is ruined. This is also why headphones cannot replace a meter and a room test: ears misjudge loudness, meters do not. One more objective tool means one fewer "I thought it was fine."
 
 ## Why closed-back is mandatory on set
 
@@ -112,7 +112,7 @@ On-set monitoring and post mixing want opposite things. In a quiet room, post us
 - [ ] The 30-second room tone contains no own breathing or cup leak
 - [ ] The noise judgement stays stable when posture changes
 - [ ] The source can drive them directly, or an amp is used
-- [ ] Ear judgement agrees with the meter, not “it sounds loud enough”
+- [ ] Ear judgement agrees with the meter, not "it sounds loud enough"
 
 ## Reusable output
 
@@ -130,5 +130,5 @@ The template has a condition sheet, a 30-second room-tone self-check log, failur
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note: this page draws on anonymously composited gear trials and on-set playbacks under the listed room-tone samples and wearing conditions, once indoors and once outdoors; it covers the selection and use limits of “Monitoring Headphones: Closed, Sealed, Honest”, not an external laboratory test, and does not apply to unlisted models, unit-level QC, warranty/rental contracts or safety certification. Figures such as 30 seconds are judgement examples, not measurement requirements.
+Experience note: this page draws on anonymously composited gear trials and on-set playbacks under the listed room-tone samples and wearing conditions, once indoors and once outdoors; it covers the selection and use limits of "Monitoring Headphones: Closed, Sealed, Honest", not an external laboratory test, and does not apply to unlisted models, unit-level QC, warranty/rental contracts or safety certification. Figures such as 30 seconds are judgement examples, not measurement requirements.
 <!-- SOURCES_END -->

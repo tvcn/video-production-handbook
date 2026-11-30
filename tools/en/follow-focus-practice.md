@@ -15,8 +15,8 @@ canonical_path: /en/article/follow-focus-practice/
 status: published
 diagram: /images/diagrams/en/follow-focus-practice.svg
 diagram_alt: 'Structure diagram for Follow Focus Practice: Mark, Watch, Breathe.'
-diagram_caption: Watch “Mark one, two, and three meters.” and “Have the assistant
-  walk 1-2-3-2-1.”; judge whether the spec maps to one concrete shooting problem.
+diagram_caption: Watch "Mark one, two, and three meters." and "Have the assistant
+  walk 1-2-3-2-1."; judge whether the spec maps to one concrete shooting problem.
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -36,7 +36,7 @@ source_kind: sourced
 <h2>Diagram</h2>
 <figure data-media-id="follow-focus-practice-core">
   <img src="/images/diagrams/en/follow-focus-practice.svg" alt="Structure diagram for Follow Focus Practice: Mark, Watch, Breathe.">
-  <figcaption>Watch “Mark one, two, and three meters.” and “Have the assistant walk 1-2-3-2-1.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+  <figcaption>Watch "Mark one, two, and three meters." and "Have the assistant walk 1-2-3-2-1."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -50,7 +50,7 @@ Conclusion:Three steps: mark the barrel, watch the chest, and keep breathing ste
 <p>Then add curves and occlusion, changing one variable at a time. Three consecutive passes on the eye means the position is cleared.</p>
 
 <p><strong>Follow focus in three steps: marks, rehearsal, edges</strong></p>
-<p>Follow focus is not “turn by feel.” Mark A/B focus positions on the floor, rehearse the walk, then judge the edge of the monitor, not the center.</p>
+<p>Follow focus is not "turn by feel." Mark A/B focus positions on the floor, rehearse the walk, then judge the edge of the monitor, not the center.</p>
 <ol><li>Mark start, middle and end with chalk or tape; each point maps to a lens mark.</li><li>Rehearse by hand, watching the image, not the scale. On the take, trim by the marks.</li><li>Watch edges: eyes and hairline tell the truth. The center can look sharp while the edge is soft.</li></ol>
 <p>Acceptance: shoot three takes and inspect a frame at 100%. Two of three should have sharp eyes; if not, stop down a stop or shorten the walk.</p>
 
@@ -85,14 +85,14 @@ Conditions: Three steps: mark the barrel
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | One autofocus hit is not mastery. | Mark one, two, and three meters. | Have the assistant walk 1-2-3-2-1. | One, two, and three meters are marked and walked 1-2-3-2-1. |
-| Do not chase the mouth; it turns, while the chest does not disappear | Do ten reps with focus error under five centimeters. | Check 1 is only staged (“One, two, and three meters are marked and walked 1-2-3-2-1 | At least eight of ten reps stay within five centimeters. |
+| Do not chase the mouth; it turns, while the chest does not disappear | Do ten reps with focus error under five centimeters. | Check 1 is only staged ("One, two, and three meters are marked and walked 1-2-3-2-1 | At least eight of ten reps stay within five centimeters. |
 | Three steps: mark the barrel | Then add curves and occlusion, changing one variable at a time | Do not chase the mouth; it turns, while the chest does not disappear | Focus follows the chest, not the mouth. |
 
 ## Failure and fix
 
 <p>Do not chase the mouth; it turns, while the chest does not disappear.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“One, two, and three meters are marked and walked 1-2-3-2-1”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“At least eight of ten reps stay within five centimeters”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not chase the mouth; it turns, while the chest does not disappear.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("One, two, and three meters are marked and walked 1-2-3-2-1"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("At least eight of ten reps stay within five centimeters"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not chase the mouth; it turns, while the chest does not disappear.</li></ul>
 
 ## Reusable output
 
@@ -108,13 +108,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “Mark one, two, and three meters.”. Record two numbers: what you need and what the gear actually gives.</p>
+<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Mark one, two, and three meters.". Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Practice not losing focus before making it pretty” section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Follow focus in three steps: marks, rehearsal, edges” section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Practice not losing focus before making it pretty" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Follow focus in three steps: marks, rehearsal, edges" section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

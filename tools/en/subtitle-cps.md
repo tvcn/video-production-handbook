@@ -41,7 +41,7 @@ known_failures: "Known limits: CPS is an average and does not capture visual loa
 
 ## Start with the answer
 
-The task is to calculate density, then pass two separate checks: project readability and delivery compliance. The default teaching subtitle has 24 counted characters including punctuation over 2 seconds, so **CPS = 24 ÷ 2 = 12**. If the project workline is assumed to be 12 CPS, this cue sits exactly on the line. The calculator places it in its generic 9–15 “appropriate” band, which does not prove acceptance by any platform.
+The task is to calculate density, then pass two separate checks: project readability and delivery compliance. The default teaching subtitle has 24 counted characters including punctuation over 2 seconds, so **CPS = 24 ÷ 2 = 12**. If the project workline is assumed to be 12 CPS, this cue sits exactly on the line. The calculator places it in its generic 9–15 "appropriate" band, which does not prove acceptance by any platform.
 
 Check regional or platform specifications from the recipient's current written requirements, including region, language, counting method, time base and version. A project workline may be stricter than a specification but cannot replace it; staying below a stated maximum also does not guarantee that viewers can read the cue.
 
@@ -64,7 +64,7 @@ Use it for early density checks in explainers, interviews, commercials and drama
 ## How to do it
 
 1. Write the project workline and its source first. This teaching example assumes 12 CPS and labels it as an internal target, not a platform rule.
-2. Record delivery region, platform, language and specification version separately. If no written requirement is available, mark compliance as “pending.”
+2. Record delivery region, platform, language and specification version separately. If no written requirement is available, mark compliance as "pending."
 3. Fix the character-counting rule. Use 24 including punctuation to reproduce this page; confirm spaces, punctuation and line breaks before changing language or platform.
 4. Calculate display seconds from cue in and out points. Use 2.0 seconds here and document the time base and rounding method.
 5. Enter 24 and 2 in the calculator, record 12 CPS and compare it with the project workline without confusing that result with the calculator hint.
@@ -72,7 +72,7 @@ Use it for early density checks in explainers, interviews, commercials and drama
 7. Recount characters and recalculate CPS after every revision; check the regional/platform method separately and add a record whenever its basis changes.
 8. Play at final speed on the target device, inspect names, numbers, visual conflict and sync, then sign off readability and delivery status separately.
 
-The two checks remain separate because “readable” and “deliverable” are different questions. Splitting a two-second cue into two one-second cues leaves CPS at 12; it does not automatically slow reading.
+The two checks remain separate because "readable" and "deliverable" are different questions. Splitting a two-second cue into two one-second cues leaves CPS at 12; it does not automatically slow reading.
 
 ## Worked example
 
@@ -86,12 +86,12 @@ Conditions: all values are teaching assumptions. A subtitle contains 24 counted 
 | 2 | Display duration = out point − in point | 2.0 seconds |
 | 3 | CPS = characters ÷ display seconds = 24 ÷ 2 | 12 CPS |
 | 4 | Compare with the 12 CPS project workline | 12 ≤ 12, exactly on the internal line |
-| 5 | Read the calculator's generic hint | 9 < 12 ≤ 15, “appropriate”; not platform certification |
+| 5 | Read the calculator's generic hint | 9 < 12 ≤ 15, &quot;appropriate&quot;; not platform certification |
 | 6 | Option A: remove 4 characters and keep 2.0 seconds | 20 ÷ 2 = 10 CPS |
 | 7 | Option B: keep 24 characters and extend to 3.0 seconds | 24 ÷ 3 = 8 CPS |
 | 8 | Option C: split into two 12-character cues, each shown for 2.0 seconds | 6 CPS per cue; 4.0 seconds of total display time required |
 
-Final decision: try Option A or B while preserving meaning and sync. If splitting is necessary, use Option C only after confirming four seconds of timeline space. Regional/platform delivery remains “pending”; passing the project workline must not be relabelled as compliance.
+Final decision: try Option A or B while preserving meaning and sync. If splitting is necessary, use Option C only after confirming four seconds of timeline space. Regional/platform delivery remains &quot;pending&quot;; passing the project workline must not be relabelled as compliance.
 
 ## Decision table
 
@@ -110,7 +110,7 @@ Final decision: try Option A or B while preserving meaning and sync. If splittin
 | Symptom | Actual cause | Fix |
 |---|---|---|
 | Two split cues are still unreadable | Each cue lasts only 1 second, so total display time did not increase | Give each cue independent duration and recalculate CPS |
-| Calculator says “appropriate” but the platform rejects it | A generic hint was mistaken for a delivery specification | Check current written requirements and recount by platform method |
+| Calculator says &quot;appropriate&quot; but the platform rejects it | A generic hint was mistaken for a delivery specification | Check current written requirements and recount by platform method |
 | Different software gives different results | Spaces, punctuation, line breaks or time bases are counted differently | Fix the counting rule and retain original timecodes |
 | Low CPS still makes viewers pause | Names, unfamiliar words, visual load or font size create cognitive load | Test individually and extend critical cues |
 | Type keeps shrinking to force CPS down | Visual reduction replaces timing and text design | Restore readable type, cut words or extend duration |

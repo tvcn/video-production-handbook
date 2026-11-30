@@ -93,7 +93,7 @@ This is a **substitution calculation, not a measured sample**. Assume one side w
 | 4. Control the background | Assume the background still competes, so block the bright region with black card | Attention returns to the subject; remove the card if it blocks the window light |
 | 5. Verify a 30-second clip | Check speech, highlights, skin, background and phone light for stability | Keep the setup if it passes; otherwise return to one-variable tests |
 
-The decision here is “side window light with a small amount of bounce,” not that 45°, one metre or one stop fits every room. If B cannot be colour-corrected, or dark detail can only be bought by clipping the bright side, change the shot. If a lit face is mandatory and cannot be produced safely, stop and change location or add compliant lighting equipment.
+The decision here is "side window light with a small amount of bounce," not that 45°, one metre or one stop fits every room. If B cannot be colour-corrected, or dark detail can only be bought by clipping the bright side, change the shot. If a lit face is mandatory and cannot be produced safely, stop and change location or add compliant lighting equipment.
 
 ## Decision table
 

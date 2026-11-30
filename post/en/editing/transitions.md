@@ -46,7 +46,7 @@ A transition explains a change in time, place or character relationship; it is n
 | Input or condition | Where to confirm it | Common mistake or limit |
 |---|---|---|
 | Shot content and order are locked | Reference sequence, shot list and picture version | Using a transition to hide an undecided scene order |
-| The change can be written in one sentence | How long, where, who remains or what state changes | Saying only “make it more elegant” without a verifiable task |
+| The change can be written in one sentence | How long, where, who remains or what state changes | Saying only "make it more elegant" without a verifiable task |
 | A hard-cut baseline has been watched | Normal, muted and audio-only notes | Assuming every edit point needs an effect |
 | Source handles are sufficient | Frames available before and after each clip | Black frames, freezes or duplicated action when an effect extends |
 | Frame rate and timebase are clear | Sequence settings and delivery specification | Dragging by seconds without checking actual frames |
@@ -57,7 +57,7 @@ Use this for structural decisions before picture lock, dialogue-space changes, t
 ## How to do it
 
 1. Build the hard-cut version. Replace every candidate effect with a cut and record the adjacent shots, cut timecode and source handles. Do not stack a new effect on an old one.
-2. Write the change. Use a sentence such as “six hours later,” “from corridor to room,” “he stays put but she has decided to leave,” or “this section ends.” If no specific change can be named, keep the hard cut.
+2. Write the change. Use a sentence such as "six hours later," "from corridor to room," "he stays put but she has decided to leave," or "this section ends." If no specific change can be named, keep the hard cut.
 3. Diagnose in three passes. Watch normally for misunderstanding, muted for independent picture geography, and audio-only for early revelation or a broken sound space. Locate the fault in picture, sound or time.
 4. Choose the smallest tool. Hard cut for continuity; test a dissolve for elapsed time when shots share composition, action or color; use a sound bridge when a place must be anticipated; reserve fades for section boundaries.
 5. Start short. Test dissolves at 8–16 frames, sound bridges at 6–18 frames and section fades at 12–24 frames. These are starting points for a test, not fixed standards; speech, action and narrative set the length.
@@ -74,11 +74,11 @@ Conditions: fictional 24 fps non-drop-frame sequence starting at 00:00:00:00. Sh
 | Step | Calculation or action | Result |
 |---|---|---|
 | 1 | Hard-cut version: A ends at 12:00 and B starts at 12:00 | The place reads, but the viewer cannot tell whether light changed or hours passed |
-| 2 | Write the change: “Six hours later, he is still waiting for news” | The task includes elapsed time and waiting, not merely a softer effect |
+| 2 | Write the change: "Six hours later, he is still waiting for news" | The task includes elapsed time and waiting, not merely a softer effect |
 | 3 | Test a 24-frame dissolve from 11:12 to 12:12 | 12:00 is the midpoint; 24 frames ÷ 24 fps = 1 second, with 12 frames on each side |
 | 4 | Check handles: 12 frames before the cut and 12 after | Each side needs 12 extra frames; shorten or return to a hard cut if either side lacks them |
 | 5 | Test a sound-bridge alternative: night ambience enters 8 frames early at 11:16 | 8 frames ÷ 24 fps ≈ 0.33 seconds; no revealing dialogue enters early |
-| 6 | A/B changes only the 24-frame dissolve; music and ambience versions stay identical | Keep it if “six hours later” becomes clearer; otherwise test 16 frames or a hard cut with a time cue |
+| 6 | A/B changes only the 24-frame dissolve; music and ambience versions stay identical | Keep it if "six hours later" becomes clearer; otherwise test 16 frames or a hard cut with a time cue |
 
 The decision is to keep the 24-frame dissolve provisionally because the shared doorframe makes the overlap read as one place and the time task is explicit. If shot B has a completely different composition, the dissolve becomes a double image; use a hard cut with a time cue instead. If the incoming sound carries the answer, withdraw the 8-frame bridge. These frame counts explain this timeline only; they do not prove a universal duration.
 

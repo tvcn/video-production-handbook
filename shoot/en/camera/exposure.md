@@ -167,7 +167,7 @@ The template includes the viewing chain, three metering points, scene settings, 
 
 - Final acceptance uses the project-specified target device, viewing environment, master curve and delivery specification, not the brightness of an uncalibrated monitor.
 
-> Intent split: this page covers the on-set exposure details of “The Exposure Triangle: Protect the Highlights First.” Read [ND Calculator: Change Filters Without Guessing](https://tools.tvcn.org/en/article/nd-calculate/) first for the cluster-level judgement, then return here.
+> Intent split: this page covers the on-set exposure details of "The Exposure Triangle: Protect the Highlights First." Read [ND Calculator: Change Filters Without Guessing](https://tools.tvcn.org/en/article/nd-calculate/) first for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
 

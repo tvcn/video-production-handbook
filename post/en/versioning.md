@@ -16,8 +16,8 @@ canonical_path: /en/article/versioning/
 status: published
 diagram: /images/diagrams/en/versioning.svg
 diagram_alt: 'Structure diagram for Versioning: Never Name It Final.'
-diagram_caption: Watch “Name files date_platform_duration_v3, e.g. 20261122_web_60s_v3.”
-  and “Log what changed, why, and who approved it.”; judge whether removing one shot
+diagram_caption: Watch "Name files date_platform_duration_v3, e.g. 20261122_web_60s_v3."
+  and "Log what changed, why, and who approved it."; judge whether removing one shot
   makes the scene faster rather than muddier.
 difficulty: beginner
 stage: field-note
@@ -36,12 +36,12 @@ sources:
 - S30
 
 ---
-<p>Use v001, v002, never “final” or “final2.” Every export gets one line: which scene, which shot, why. Without a note, a version number is just a number.</p>
+<p>Use v001, v002, never "final" or "final2." Every export gets one line: which scene, which shot, why. Without a note, a version number is just a number.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="versioning-core">
   <img src="/images/diagrams/en/versioning.svg" alt="Structure diagram for Versioning: Never Name It Final.">
-  <figcaption>Watch “Name files date_platform_duration_v3, e.g. 20261122_web_60s_v3.” and “Log what changed, why, and who approved it.”; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
+  <figcaption>Watch "Name files date_platform_duration_v3, e.g. 20261122_web_60s_v3." and "Log what changed, why, and who approved it."; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -59,7 +59,7 @@ Conclusion:Name versions by date, platform, duration, and change reason. Never '
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Core use | Summary and field note: Name files date_platform_duration_v3 and log every change: what changed, why, and who approved it | More versions is not better. One purpose per pass, name it immediately; ten versions a day means no version control |
-| Field conditions | Field practice: Name files date_platform_duration_v3 and log every change: what changed, why, and who approved it | Do not use “latest” as a filename; in three months nobody knows what it is latest over |
+| Field conditions | Field practice: Name files date_platform_duration_v3 and log every change: what changed, why, and who approved it | Do not use "latest" as a filename; in three months nobody knows what it is latest over |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>More versions is not better. One purpose per pass, name it immediately; ten versions a day means no version control.</p>
@@ -68,7 +68,7 @@ Conclusion:Name versions by date, platform, duration, and change reason. Never '
 
 <p>Name files date_platform_duration_v3 and log every change: what changed, why, and who approved it.</p>
 
-<p>Version names carry date, platform, duration, and reason, never “final really final.”</p><ol><li>Name files date_platform_duration_v3, e.g. 20261122_web_60s_v3.</li><li>Log what changed, why, and who approved it.</li><li>Keep one current delivery and archive the rest; do not rely on memory.</li></ol>
+<p>Version names carry date, platform, duration, and reason, never "final really final."</p><ol><li>Name files date_platform_duration_v3, e.g. 20261122_web_60s_v3.</li><li>Log what changed, why, and who approved it.</li><li>Keep one current delivery and archive the rest; do not rely on memory.</li></ol>
 
 ## Worked example
 
@@ -85,14 +85,14 @@ Conditions: Name versions by date
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | More versions is not better. | Name files date_platform_duration_v3, e.g. 20261122_web_60s_v3. | Log what changed, why, and who approved it. | The filename contains date, platform, duration, and version and sorts cleanly |
-| Do not use “latest” as a filename; in three months nobody knows what it is latest over | Keep one current delivery and archive the rest; do not rely on memory | Check 1 is only staged (“The filename contains date, platform, duration, and version and sorts cleanly | The log shows why each change happened and who approved it |
-| Name versions by date | Keep current and previous in the working folder, archive older ones | Do not use “latest” as a filename; in three months nobody knows what it is latest over | Pick an old version and you can state how it differs from the current one |
+| Do not use "latest" as a filename; in three months nobody knows what it is latest over | Keep one current delivery and archive the rest; do not rely on memory | Check 1 is only staged ("The filename contains date, platform, duration, and version and sorts cleanly | The log shows why each change happened and who approved it |
+| Name versions by date | Keep current and previous in the working folder, archive older ones | Do not use "latest" as a filename; in three months nobody knows what it is latest over | Pick an old version and you can state how it differs from the current one |
 
 ## Failure and fix
 
-<p>Do not use “latest” as a filename; in three months nobody knows what it is latest over.</p>
+<p>Do not use "latest" as a filename; in three months nobody knows what it is latest over.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The filename contains date, platform, duration, and version and sorts cleanly”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The log shows why each change happened and who approved it”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use “latest” as a filename; in three months nobody knows what it is latest over.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The filename contains date, platform, duration, and version and sorts cleanly"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The log shows why each change happened and who approved it"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use "latest" as a filename; in three months nobody knows what it is latest over.</li></ul>
 
 ## Check
 
@@ -102,7 +102,7 @@ Conditions: Name versions by date
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only “Name files date_platform_duration_v3, e.g. 20261122_web_60s_v3.”. Note one timecode and one difference before keeping it.</p>
+<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "Name files date_platform_duration_v3, e.g. 20261122_web_60s_v3.". Note one timecode and one difference before keeping it.</p>
 
 ## Reusable output
 
@@ -114,13 +114,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ## Deep dive
 <p><strong>About 5 minutes.</strong> Version control is not saving more files; it is knowing three months later which one can ship and which was a draft.</p>
 ### Set the naming rule first
-<p>Project_date_version_status: tvcn_20261121_v03_review. Never use final, final2, or really-final; those words lie eventually.</p><p>Multiple versions in one day get letters, v03a and v03b, and never overwrite. Overwrite once and the client’s “previous version” is gone forever.</p>
+<p>Project_date_version_status: tvcn_20261121_v03_review. Never use final, final2, or really-final; those words lie eventually.</p><p>Multiple versions in one day get letters, v03a and v03b, and never overwrite. Overwrite once and the client’s "previous version" is gone forever.</p>
 ### Lock and change
 <p>After picture lock, every change goes into a change log: who asked, what changes, which shots are affected. A verbal change becomes triple work in post.</p><p>Put client approval in email or a document, not just a call. A record is not distrust; it makes everyone responsible to the same version.</p>
 ### The delivery package
 <p>The package includes master, textless, captions, cover, and project archive. Miss one and you rebuild next time; rebuilding always costs more than archiving.</p><p>Open the project once before archiving and confirm no media is offline. The file exists but the link is broken, which means nothing was saved.</p>
 ### Writing the change sheet
-<p>Five columns: date, requester, change, affected shots, status. One row per change, no prose.</p><p>Keep the sheet at the project root so everyone reads the same one. A “change this” in chat is not a record.</p>
+<p>Five columns: date, requester, change, affected shots, status. One row per change, no prose.</p><p>Keep the sheet at the project root so everyone reads the same one. A "change this" in chat is not a record.</p>
 ### The archive structure
 <p>Archive by media, projects, exports, documents. One folder per type, no more than three levels deep.</p><p>Put a README at the root with software versions, plug-ins, and restore steps. Three months later you will need it.</p>
 ### Ten version checks before delivery
@@ -132,8 +132,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S34] [Adobe: Premiere Pro Guide](https://helpx.adobe.com/premiere-pro/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Version numbers only go up, with a change note” section against official Premiere Pro guide, not a verdict on workflow quality; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S60] [Apple: Final Cut Pro Guide](https://support.apple.com/guide/final-cut-pro/welcome/mac) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against official Final Cut Pro guide, not a verdict on workflow quality; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S30] [DaVinci Resolve: Official Documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against official Resolve product/documentation entry, not a third-party tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S34] [Adobe: Premiere Pro Guide](https://helpx.adobe.com/premiere-pro/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Version numbers only go up, with a change note" section against official Premiere Pro guide, not a verdict on workflow quality; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S60] [Apple: Final Cut Pro Guide](https://support.apple.com/guide/final-cut-pro/welcome/mac) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against official Final Cut Pro guide, not a verdict on workflow quality; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S30] [DaVinci Resolve: Official Documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against official Resolve product/documentation entry, not a third-party tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

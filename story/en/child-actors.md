@@ -16,8 +16,8 @@ canonical_path: /en/article/child-actors/
 status: published
 diagram: /images/diagrams/en/child-actors.svg
 diagram_alt: 'Structure diagram for Directing Children: Give a Task, Not a Line.'
-diagram_caption: Watch “Give a concrete task and a time limit:” and “Do not say “act
-  natural”; state the task”; judge whether the want can be said with one visible action.
+diagram_caption: Watch "Give a concrete task and a time limit:" and "Do not say "act
+  natural"; state the task"; judge whether the want can be said with one visible action.
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -37,18 +37,18 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="child-actors-core">
   <img src="/images/diagrams/en/child-actors.svg" alt="Structure diagram for Directing Children: Give a Task, Not a Line.">
-  <figcaption>Watch “Give a concrete task and a time limit:” and “Do not say “act natural”; state the task”; judge whether the want can be said with one visible action.</figcaption>
+  <figcaption>Watch "Give a concrete task and a time limit:" and "Do not say "act natural"; state the task"; judge whether the want can be said with one visible action.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:Explain any content the child should not see in advance. Direct through games and concrete actions, not emotional manipulation like “imagine your mother died
+Task:Explain any content the child should not see in advance. Direct through games and concrete actions, not emotional manipulation like "imagine your mother died
 
 Conclusion:With children, give a task, not an instruction: hand me the cup beats 'look sad.'
 
 <p><strong>Protect rest and guardianship before performance</strong></p>
-<p>Explain any content the child should not see in advance. Direct through games and concrete actions, not emotional manipulation like “imagine your mother died.”</p>
+<p>Explain any content the child should not see in advance. Direct through games and concrete actions, not emotional manipulation like "imagine your mother died."</p>
 
 ## Conditions
 
@@ -64,7 +64,7 @@ Conclusion:With children, give a task, not an instruction: hand me the cup beats
 
 <p>Give the child a concrete task and a time limit: put three things from the table into a bag in 30 seconds. Never say act natural.</p>
 
-<p>Direct children with tasks, not instructions: hand me the cup works better than “look sad.”</p><ol><li>Give a concrete task and a time limit: put three things in a bag in thirty seconds.</li><li>Do not say “act natural”; state the task and the boundary.</li><li>Give feedback right after the take and do not leave the child waiting.</li></ol>
+<p>Direct children with tasks, not instructions: hand me the cup works better than "look sad."</p><ol><li>Give a concrete task and a time limit: put three things in a bag in thirty seconds.</li><li>Do not say "act natural"; state the task and the boundary.</li><li>Give feedback right after the take and do not leave the child waiting.</li></ol>
 
 ## Worked example
 
@@ -73,22 +73,22 @@ Conditions: With children
 | Step | Operation | Observable result |
 |---|---|---|
 | 1 | Give a concrete task and a time limit: put three things in a bag in thirty seconds | The child receives a concrete task and time limit, not an emotion direction |
-| 2 | Do not say “act natural”; state the task and the boundary | Nobody says “be natural” or “look sad” during the take. |
+| 2 | Do not say "act natural"; state the task and the boundary | Nobody says "be natural" or "look sad" during the take. |
 | 3 | Give feedback right after the take and do not leave the child waiting | Feedback arrives right after the task and the child is not left waiting |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| A child's nod is not consent. | Give a concrete task and a time limit: put three things in a bag in thirty seconds | Do not say “act natural”; state the task and the boundary | The child receives a concrete task and time limit, not an emotion direction |
-| Do not ask a child to perform an emotion; a clear task produces the reaction | Give feedback right after the take and do not leave the child waiting | Check 1 is only staged (“The child receives a concrete task and time limit, not an emotion direction | Nobody says “be natural” or “look sad” during the take. |
-| With children | Explain any content the child should not see in advance. Direct through games and concrete actions, not emotional manipulation like “imagine your mother died | Do not ask a child to perform an emotion; a clear task produces the reaction | Feedback arrives right after the task and the child is not left waiting |
+| A child's nod is not consent. | Give a concrete task and a time limit: put three things in a bag in thirty seconds | Do not say "act natural"; state the task and the boundary | The child receives a concrete task and time limit, not an emotion direction |
+| Do not ask a child to perform an emotion; a clear task produces the reaction | Give feedback right after the take and do not leave the child waiting | Check 1 is only staged ("The child receives a concrete task and time limit, not an emotion direction | Nobody says "be natural" or "look sad" during the take. |
+| With children | Explain any content the child should not see in advance. Direct through games and concrete actions, not emotional manipulation like "imagine your mother died | Do not ask a child to perform an emotion; a clear task produces the reaction | Feedback arrives right after the task and the child is not left waiting |
 
 ## Failure and fix
 
 <p>Do not ask a child to perform an emotion; a clear task produces the reaction.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The child receives a concrete task and time limit, not an emotion direction”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Nobody says “be natural” or “look sad” during the take”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not ask a child to perform an emotion; a clear task produces the reaction.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The child receives a concrete task and time limit, not an emotion direction"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Nobody says "be natural" or "look sad" during the take"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not ask a child to perform an emotion; a clear task produces the reaction.</li></ul>
 
 ## Reusable output
 
@@ -98,18 +98,18 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Check
 
-<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The child receives a concrete task and time limit, not an emotion direction.</li><li><strong>2.</strong> Nobody says “be natural” or “look sad” during the take.</li><li><strong>3.</strong> Feedback arrives right after the task and the child is not left waiting.</li></ul>
+<p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The child receives a concrete task and time limit, not an emotion direction.</li><li><strong>2.</strong> Nobody says "be natural" or "look sad" during the take.</li><li><strong>3.</strong> Feedback arrives right after the task and the child is not left waiting.</li></ul>
 
-<ul><li>The child receives a concrete task and time limit, not an emotion direction.</li><li>Nobody says “be natural” or “look sad” during the take.</li><li>Feedback arrives right after the task and the child is not left waiting.</li></ul>
+<ul><li>The child receives a concrete task and time limit, not an emotion direction.</li><li>Nobody says "be natural" or "look sad" during the take.</li><li>Feedback arrives right after the task and the child is not left waiting.</li></ul>
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Write one 30-second scene with only “Give a concrete task and a time limit:” and “Do not say “act natural”; state the task”. Cut every explanation and ask one person to retell what the character wants.</p>
+<p><strong>10-minute exercise:</strong> Write one 30-second scene with only "Give a concrete task and a time limit:" and "Do not say "act natural"; state the task". Cut every explanation and ask one person to retell what the character wants.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Protect rest and guardianship before performance” section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Protect rest and guardianship before performance" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

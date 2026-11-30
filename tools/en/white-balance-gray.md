@@ -16,8 +16,8 @@ canonical_path: /en/article/white-balance-gray/
 status: published
 diagram: /images/diagrams/en/white-balance-gray.svg
 diagram_alt: 'Structure diagram for Gray Card White Balance: Mixed Light.'
-diagram_caption: Watch “Place the gray card at the subject position” and “Set manual
-  white balance and shoot.”; judge whether the spec maps to one concrete shooting
+diagram_caption: Watch "Place the gray card at the subject position" and "Set manual
+  white balance and shoot."; judge whether the spec maps to one concrete shooting
   problem.
 difficulty: beginner
 stage: field-note
@@ -34,7 +34,7 @@ source_kind: experience
 <h2>Diagram</h2>
 <figure data-media-id="white-balance-gray-core">
   <img src="/images/diagrams/en/white-balance-gray.svg" alt="Structure diagram for Gray Card White Balance: Mixed Light.">
-  <figcaption>Watch “Place the gray card at the subject position” and “Set manual white balance and shoot.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+  <figcaption>Watch "Place the gray card at the subject position" and "Set manual white balance and shoot."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -78,14 +78,14 @@ Conditions: A gray card neutralizes mixed light;
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | A gray card cannot turn two temperatures into one. | Place the gray card at the subject position with light falling on it | Set manual white balance and shoot. | The gray card sits at the subject position, not under the lamp |
-| Do not balance under a lamp and then shoot by the window | Check skin for any cast. | Check 1 is only staged (“The gray card sits at the subject position, not under the lamp | A manual white-balance sample shows judgeable skin. |
+| Do not balance under a lamp and then shoot by the window | Check skin for any cast. | Check 1 is only staged ("The gray card sits at the subject position, not under the lamp | A manual white-balance sample shows judgeable skin. |
 | A gray card neutralizes mixed light; | Shoot one per light position or color temperature; calibrate in post, then fine-tune skin | Do not balance under a lamp and then shoot by the window | Mixed-light cast is removed or explicitly logged. |
 
 ## Failure and fix
 
 <p>Do not balance under a lamp and then shoot by the window; position changes the mix.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The gray card sits at the subject position, not under the lamp”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“A manual white-balance sample shows judgeable skin”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not balance under a lamp and then shoot by the window; position changes the mix.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The gray card sits at the subject position, not under the lamp"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("A manual white-balance sample shows judgeable skin"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not balance under a lamp and then shoot by the window; position changes the mix.</li></ul>
 
 ## Reusable output
 
@@ -100,19 +100,19 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>The gray card sits at the subject position, not under the lamp.</li><li>A manual white-balance sample shows judgeable skin.</li><li>Mixed-light cast is removed or explicitly logged.</li></ul>
 
 
-> Intent split: this page covers the practical details of “Gray Card White Balance: Mixed Light”; start with <a href="https://post.tvcn.org/article/lut/">LUT: A Starting Point, Not a Finish</a> for the cluster-level judgement, then return here.
+> Intent split: this page covers the practical details of "Gray Card White Balance: Mixed Light"; start with <a href="https://post.tvcn.org/article/lut/">LUT: A Starting Point, Not a Finish</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “Place the gray card at the subject position”. Record two numbers: what you need and what the gear actually gives.</p>
+<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Place the gray card at the subject position". Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 5 production reviews under the listed software/camera versions and delivery platform; it covers the operating order for “Gray Card White Balance: Mixed Light”, not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.
+Experience note:This page draws on 5 production reviews under the listed software/camera versions and delivery platform; it covers the operating order for "Gray Card White Balance: Mixed Light", not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.
 <!-- SOURCES_END -->
 

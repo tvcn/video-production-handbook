@@ -6,7 +6,7 @@ lang: en
 translation_key: tools.guide.buy-tripod-fluid
 translation_status: reviewed
 title: 'Buying a Fluid Head: Drag, Counterbalance, and Return'
-summary: A fluid head is not “it pans.” The difference is continuous tilt drag, enough counterbalance, and a smooth return when released; these decide whether your pan/tilt is usable.
+summary: A fluid head is not "it pans." The difference is continuous tilt drag, enough counterbalance, and a smooth return when released; these decide whether your pan/tilt is usable.
 slug: buy-tripod-fluid
 aliases:
 - buy-tripod-fluid
@@ -45,7 +45,7 @@ source_kind: sourced
 
 Task: use one reproducible check to turn Buying a Fluid Head: Drag, Counterbalance, and Return from a spec sheet into a purchase decision you can put in a project file.
 
-Conclusion: A fluid head is not “it pans.” The difference is continuous tilt drag, enough counterbalance, and a smooth return when released; these decide whether your pan/tilt is usable. Confirm the real rig and conditions first, then tick every item in the check table. Do not buy on price or a single spec when any item fails.
+Conclusion: A fluid head is not "it pans." The difference is continuous tilt drag, enough counterbalance, and a smooth return when released; these decide whether your pan/tilt is usable. Confirm the real rig and conditions first, then tick every item in the check table. Do not buy on price or a single spec when any item fails.
 
 ## Conditions
 
@@ -88,15 +88,15 @@ The template has a condition sheet, item-by-item checks, a failure record and an
 <h2>First decision: which link is missing</h2><p>Choose by rig weight: under 3kg, 75mm is enough; over 5kg, look at 100mm. Dynamic counterbalance matters more than payload. Low angles, top-down, and long lenses need different balance settings.</p><p><strong>Fits:</strong></p><ul><li>Video pan/tilt</li><li>Long lens/sports/stage</li><li>Low-angle/top-down</li></ul><p><strong>Does not fit:</strong></p><ul><li>Stills only, ball head is enough</li><li>Ultralight travel kit</li><li>Electronic remote control</li></ul><h2>Test protocol: reproducible, no invented scores</h2><p>Mount the rig, balance it, and release to check for a nod. Pan from slowest to fastest and feel whether drag is continuous. Tilt to the lowest and highest and check limits.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Reference/log</th></tr></thead><tbody><tr><td>Damping</td><td>Continuous throughout, no sudden looseness or tightness</td><td>Slow pan</td></tr><tr><td>Balance</td><td>No nodding within three seconds of release</td><td>Balance the centre of gravity</td></tr><tr><td>Tilt</td><td>-70°~+90° Usable</td><td>Low/high camera position</td></tr><tr><td>Interface</td><td>75/100mm Matches the tripod</td><td>Installation</td></tr><tr><td>Weight</td><td>Whole kit can be carried by one person</td><td>Weighing</td></tr></tbody></table></div><h2>Price bands: total cost of ownership first</h2><p>Look beyond the sticker: cards, batteries, adapters, gimbal, stands, software subscriptions, and repair. Bands describe the minimum kit for a real project type, not toy pricing.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Tier</th><th>Reference</th><th>Includes</th><th>Watch</th></tr></thead><tbody><tr><td>Entry</td><td>¥500–1,500</td><td>75mm fluid head</td><td>Limited balance steps</td></tr><tr><td>Main</td><td>¥1,500–4,000</td><td>75/100mm, continuous drag</td><td>Tripod extra</td></tr><tr><td>Advanced</td><td>¥4,000–12,000</td><td>100mm pro fluid, long-lens balance</td><td>Weight/transport</td></tr></tbody></table></div><p>Prices are China mainland channel references as of November 2026; tax and quotes vary. Not buying advice.</p><h2>Alternatives and upgrades: do not add money on the wrong axis</h2><ul><li>Ball head + small fluid head</li><li>Rent a 100mm head</li><li>Used Manfrotto 504/502</li></ul><h2>Buying steps: bring footage, not spec sheets</h2><p>Run these in order before paying. If one fails, do not tell yourself post will fix it.</p><ol><li>Mount rig and balance</li><li>Release and check nod</li><li>Slow/fast pan drag</li><li>Tilt to limits</li><li>Confirm tripod interface</li></ol><h2>Check</h2><ul><li>No nod within 3 seconds.</li><li>Drag is continuous.</li><li>Tilt covers low/high shots.</li><li>Interface matches tripod.</li><li>One-person transportable.</li><li>Long-lens pan is stable.</li></ul>
 
 
-> Intent split: this page covers the practical details of “Buying a Fluid Head: Drag, Counterbalance, and Return”; start with <a href="https://tools.tvcn.org/article/gimbal-balance/">Gimbal Balance: Five Minutes Before Power</a> for the cluster-level judgement, then return here.
+> Intent split: this page covers the practical details of "Buying a Fluid Head: Drag, Counterbalance, and Return"; start with <a href="https://tools.tvcn.org/article/gimbal-balance/">Gimbal Balance: Five Minutes Before Power</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “First decision: which link is missing” section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Buying steps: bring footage, not spec sheets” section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Test protocol: reproducible, no invented scores” section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "First decision: which link is missing" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Buying steps: bring footage, not spec sheets" section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Test protocol: reproducible, no invented scores" section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

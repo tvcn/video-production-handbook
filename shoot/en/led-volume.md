@@ -16,8 +16,8 @@ canonical_path: /en/article/led-volume/
 status: published
 diagram: /images/diagrams/en/led-volume.svg
 diagram_alt: 'Structure diagram for LED Volume: Track First, Light Second.'
-diagram_caption: Watch “Shoot a pan and a push-in to check” and “Match the on-set
-  light direction to the background”; judge whether highlights, skin and sound survive
+diagram_caption: Watch "Shoot a pan and a push-in to check" and "Match the on-set
+  light direction to the background"; judge whether highlights, skin and sound survive
   together.
 difficulty: beginner
 stage: field-note
@@ -38,7 +38,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="led-volume-core">
   <img src="/images/diagrams/en/led-volume.svg" alt="Structure diagram for LED Volume: Track First, Light Second.">
-  <figcaption>Watch “Shoot a pan and a push-in to check” and “Match the on-set light direction to the background”; judge whether highlights, skin and sound survive together.</figcaption>
+  <figcaption>Watch "Shoot a pan and a push-in to check" and "Match the on-set light direction to the background"; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -58,13 +58,13 @@ Conclusion:In LED volume work, lock tracking before lighting. If tracking drifts
 <p>Log wall refresh, shutter, genlock state, tracking software version, lens-distortion calibration date and actor distance. If any one changes, retest tracking and colour; do not reuse the previous setup.</p>
 
 <p><strong>Boundary</strong></p>
-<p>This page only covers “LED Volume: Track First, Light Second”; it does not replace Focal Length: Decide How Close the Audience Stands, Lighting Style: Soft, Hard, Natural, Color: Match First, Style Second. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
+<p>This page only covers "LED Volume: Track First, Light Second"; it does not replace Focal Length: Decide How Close the Audience Stands, Lighting Style: Soft, Hard, Natural, Color: Match First, Style Second. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
 
 ## Conditions
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Shoot a pan and a push-in first and check background tracking | This page only covers “LED Volume: Track First, Light Second”; it does not replace Focal Length: Decide How Close the Audience Stands, Lighting Style: Soft, Hard, Natural, Color: Match First, Style Second. When the problem belongs to one of those pages, use that page instead of adding more parameters here. |
+| Core use | Summary and field note: Shoot a pan and a push-in first and check background tracking | This page only covers "LED Volume: Track First, Light Second"; it does not replace Focal Length: Decide How Close the Audience Stands, Lighting Style: Soft, Hard, Natural, Color: Match First, Style Second. When the problem belongs to one of those pages, use that page instead of adding more parameters here. |
 | Field conditions | Field practice: Shoot a pan and a push-in to check background tracking and latency | Do not build the pretty background first; if tracking drifts, all of it is wasted |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
@@ -88,7 +88,7 @@ Conditions: In LED volume work
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “LED Volume: Track First, Light Second”; use the matching page when the problem belongs elsewhere. | Shoot a pan and a push-in to check background tracking and latency | Match the on-set light direction to the background source before brightness | Ten-second pan and push-in: no lag, drift or frame jump at the background edge |
+| This page only covers "LED Volume: Track First, Light Second"; use the matching page when the problem belongs elsewhere. | Shoot a pan and a push-in to check background tracking and latency | Match the on-set light direction to the background source before brightness | Ten-second pan and push-in: no lag, drift or frame jump at the background edge |
 | Do not build the pretty background first; if tracking drifts, all of it is wasted | Grade last and confirm no scan lines, drift, or color shift in the background | Tracking drift: the background looks like a sticker and slips when the actor moves | Actor at 1.5m from the wall: no visible green/blue spill on the face |
 | In LED volume work | Match the LED wall refresh to the camera shutter before judging the image | Do not build the pretty background first; if tracking drifts, all of it is wasted | No scan lines or moiré at delivery size; artefacts visible only at 100% are not a failure |
 
@@ -98,7 +98,7 @@ Conditions: In LED volume work
 
 <ol><li>Tracking drift: the background looks like a sticker and slips when the actor moves. Recalibrate; do not fix it with post tracking.</li><li>Scan lines or moiré: shutter and refresh disagree. Change shutter or shooting distance.</li><li>Wall bounce: the face turns green. Lower wall brightness; add negative fill or a black flag.</li><li>Wrong perspective: horizon and floor do not meet. Adjust camera height and lens; do not stretch the background.</li></ol>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The background does not lag or drift during the pan and push-in”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Light direction on the subject matches the source inside the background”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not build the pretty background first; if tracking drifts, all of it is wasted.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The background does not lag or drift during the pan and push-in"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Light direction on the subject matches the source inside the background"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not build the pretty background first; if tracking drifts, all of it is wasted.</li></ul>
 
 ## Check
 
@@ -110,7 +110,7 @@ Conditions: In LED volume work
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only “Shoot a pan and a push-in to check”. Compare highlights, skin and background; keep the one that is editable.</p>
+<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only "Shoot a pan and a push-in to check". Compare highlights, skin and background; keep the one that is editable.</p>
 
 ## Reusable output
 
@@ -121,7 +121,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Wall light and colour temperature” section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Wall light and colour temperature" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

@@ -6,7 +6,7 @@ lang: en
 translation_key: context.law.portrait-rights
 translation_status: reviewed
 title: 'Likeness, Location, and Minors: What a Release Must Say'
-summary: Consent to be filmed is not consent to be used commercially. Likeness, property, guardian consent for minors, and AI face/voice synthesis are four different clearances; a “consent to shoot” note will not save a paid ad.
+summary: Consent to be filmed is not consent to be used commercially. Likeness, property, guardian consent for minors, and AI face/voice synthesis are four different clearances; a "consent to shoot" note will not save a paid ad.
 slug: portrait-rights
 aliases:
 - portrait-rights
@@ -45,7 +45,7 @@ source_kind: sourced
 
 Task:Follow the order and keep a checkable record at each step
 
-Conclusion:Consent to be filmed is not consent to be used commercially. Likeness, property, guardian consent for minors, and AI face/voice synthesis are four different clearances; a “consent to shoot” note will not save a paid ad.
+Conclusion:Consent to be filmed is not consent to be used commercially. Likeness, property, guardian consent for minors, and AI face/voice synthesis are four different clearances; a "consent to shoot" note will not save a paid ad.
 
 <p><strong>Steps to run</strong></p>
 1. Likeness media/territory/term are written
@@ -64,10 +64,10 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 <p><strong>Likeness</strong>: shoot, copy, distribute, online communication, advertising, adaptation/AI synthesis; term, territory, media, exclusivity. <strong>Location</strong>: owner/manager permission; dates, areas, business impact, brand visibility, drones. <strong>Minors</strong>: written guardian consent with scope and term; content must not harm the minor. <strong>AI synthesis</strong>: training/generating a real face or voice needs separate consent and deep-synthesis/AI labeling compliance.</p>
 
 <p><strong>Process: collect before rolling</strong></p>
-<p>Put releases in the call sheet attachment: talent, guardian, location manager. For badges/IDs, separately tick “may be shown.” Ads/paid media add “paid media” and “recut” options. On set, photograph the signed release with the person for confirmation and archive it in the project legal folder. Without a release, do not put identifiable people into commercial footage.</p>
+<p>Put releases in the call sheet attachment: talent, guardian, location manager. For badges/IDs, separately tick "may be shown." Ads/paid media add "paid media" and "recut" options. On set, photograph the signed release with the person for confirmation and archive it in the project legal folder. Without a release, do not put identifiable people into commercial footage.</p>
 
 <p><strong>Common disputes: four traps</strong></p>
-<p><strong>“Street interview”</strong>: public space is not commercial consent; identifiable people in ads still need a release. <strong>“Ticket”</strong>: a ticket is not a commercial shoot permit; venues often require a separate license. <strong>“The child agreed”</strong>: a minor’s nod does not replace written guardian consent. <strong>“AI face swap”</strong>: face/voice swaps can involve likeness, voice, reputation, and AI labeling; an old release does not automatically cover it.</p>
+<p><strong>"Street interview"</strong>: public space is not commercial consent; identifiable people in ads still need a release. <strong>"Ticket"</strong>: a ticket is not a commercial shoot permit; venues often require a separate license. <strong>"The child agreed"</strong>: a minor’s nod does not replace written guardian consent. <strong>"AI face swap"</strong>: face/voice swaps can involve likeness, voice, reputation, and AI labeling; an old release does not automatically cover it.</p>
 
 <p><strong>Template: ten release items</strong></p>
 <p>Name/ID/contact; date and project; media (film/ad/paid/offline/overseas); territory and term; exclusivity; adaptation/AI synthesis; credit/anonymity; fee; guardian signature; location owner/manager stamp. Attach scope illustration and withdrawal terms.</p>
@@ -132,8 +132,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S02] [WIPO: Copyright FAQ](https://www.wipo.int/en/web/copyright/faq-copyright) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Scope” section against WIPO copyright FAQ, not Chinese statute; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S03] [NPC: Personal Information Protection Law](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Key terms: four releases” section against China's Personal Information Protection Law, not content copyright; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Process: collect before rolling” section against China's Civil Code, not industry custom; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S02] [WIPO: Copyright FAQ](https://www.wipo.int/en/web/copyright/faq-copyright) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Scope" section against WIPO copyright FAQ, not Chinese statute; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S03] [NPC: Personal Information Protection Law](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Key terms: four releases" section against China's Personal Information Protection Law, not content copyright; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Process: collect before rolling" section against China's Civil Code, not industry custom; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

@@ -16,8 +16,8 @@ canonical_path: /en/article/qc/
 status: published
 diagram: /images/diagrams/en/qc.svg
 diagram_alt: 'Structure diagram for QC: Black Frames, Frozen Frames, Dead Audio.'
-diagram_caption: Watch “Check black frames, freeze, audio dropouts, subtitle overflow,”
-  and “Use a calibrated monitor and headphones, not laptop”; judge whether removing
+diagram_caption: Watch "Check black frames, freeze, audio dropouts, subtitle overflow,"
+  and "Use a calibrated monitor and headphones, not laptop"; judge whether removing
   one shot makes the scene faster rather than muddier.
 difficulty: beginner
 stage: field-note
@@ -39,7 +39,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="qc-core">
   <img src="/images/diagrams/en/qc.svg" alt="Structure diagram for QC: Black Frames, Frozen Frames, Dead Audio.">
-  <figcaption>Watch “Check black frames, freeze, audio dropouts, subtitle overflow,” and “Use a calibrated monitor and headphones, not laptop”; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
+  <figcaption>Watch "Check black frames, freeze, audio dropouts, subtitle overflow," and "Use a calibrated monitor and headphones, not laptop"; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -62,13 +62,13 @@ Conclusion:QC follows a list: black frames, freezes, audio drops, subtitle overf
 <p>Before delivery log master filename, duration, resolution, frame rate, loudness, subtitle version, QC operator and date. Keep the platform upload separate; fix problems in the master.</p>
 
 <p><strong>Boundary</strong></p>
-<p>This page only covers “QC: Black Frames, Frozen Frames, Dead Audio”; it does not replace Room Tone: Do Not Let the Picture Live in a Vacuum, Rotoscoping: One Frame at a Time, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
+<p>This page only covers "QC: Black Frames, Frozen Frames, Dead Audio"; it does not replace Room Tone: Do Not Let the Picture Live in a Vacuum, Rotoscoping: One Frame at a Time, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
 
 ## Conditions
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Run the checklist: black frames, freeze frames, audio drops, subtitles outside safe area, channel swap | This page only covers “QC: Black Frames, Frozen Frames, Dead Audio”; it does not replace Room Tone: Do Not Let the Picture Live in a Vacuum, Rotoscoping: One Frame at a Time, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here. |
+| Core use | Summary and field note: Run the checklist: black frames, freeze frames, audio drops, subtitles outside safe area, channel swap | This page only covers "QC: Black Frames, Frozen Frames, Dead Audio"; it does not replace Room Tone: Do Not Let the Picture Live in a Vacuum, Rotoscoping: One Frame at a Time, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here. |
 | Field conditions | Field practice: Check black frames, freeze, audio dropouts, subtitle overflow, and left-right channels | Do not judge sound on laptop speakers; you will miss low end and dropouts |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
@@ -92,15 +92,15 @@ Conditions: QC follows a list: black frames
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “QC: Black Frames, Frozen Frames, Dead Audio” | Check black frames, freeze, audio dropouts, subtitle overflow, and left-right channels | Use a calibrated monitor and headphones, not laptop speakers. | Black frames and freezes: watch from head to tail at 1x and log timecode |
-| Do not judge sound on laptop speakers; you will miss low end and dropouts | Mark problems with timecode and fix the master, not the platform copy | Check 1 is only staged (“Black frames, freeze, and audio dropouts are timecoded and fixed | Dropouts and peaks: listen with headphones, not just the waveform; check left/right and phase. |
+| This page only covers "QC: Black Frames, Frozen Frames, Dead Audio" | Check black frames, freeze, audio dropouts, subtitle overflow, and left-right channels | Use a calibrated monitor and headphones, not laptop speakers. | Black frames and freezes: watch from head to tail at 1x and log timecode |
+| Do not judge sound on laptop speakers; you will miss low end and dropouts | Mark problems with timecode and fix the master, not the platform copy | Check 1 is only staged ("Black frames, freeze, and audio dropouts are timecoded and fixed | Dropouts and peaks: listen with headphones, not just the waveform; check left/right and phase. |
 | QC follows a list: black frames | QC is a full pass, not a spot check. | Do not judge sound on laptop speakers; you will miss low end and dropouts | Subtitles: check safe area, typos, line breaks, timing and forced subtitles |
 
 ## Failure and fix
 
 <p>Do not judge sound on laptop speakers; you will miss low end and dropouts.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Black frames, freeze, and audio dropouts are timecoded and fixed”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Subtitles stay in frame and left-right channels are correct”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not judge sound on laptop speakers; you will miss low end and dropouts.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Black frames, freeze, and audio dropouts are timecoded and fixed"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Subtitles stay in frame and left-right channels are correct"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not judge sound on laptop speakers; you will miss low end and dropouts.</li></ul>
 
 ## Check
 
@@ -112,7 +112,7 @@ Conditions: QC follows a list: black frames
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only “Check black frames, freeze, audio dropouts, subtitle overflow,”. Note one timecode and one difference before keeping it.</p>
+<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "Check black frames, freeze, audio dropouts, subtitle overflow,". Note one timecode and one difference before keeping it.</p>
 
 ## Reusable output
 
@@ -123,8 +123,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S28] [Netflix: Partner Help](https://partnerhelp.netflixstudios.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Delivery log” section against Netflix delivery help, not general platform rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S13] [DCI: Digital Cinema System Specification](https://www.dcimovies.com/dci-specification/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Do this” section against DCI digital-cinema specification, not streaming upload rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S28] [Netflix: Partner Help](https://partnerhelp.netflixstudios.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Delivery log" section against Netflix delivery help, not general platform rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S13] [DCI: Digital Cinema System Specification](https://www.dcimovies.com/dci-specification/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do this" section against DCI digital-cinema specification, not streaming upload rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

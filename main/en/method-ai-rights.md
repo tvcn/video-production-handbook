@@ -43,7 +43,7 @@ known_failures: "Terms, account plans, regions, platform rules and permission sc
 
 ## Start with the answer
 
-Separate “can be generated” from “can be used as agreed”. Check who owns the inputs, whether likeness and voice permissions cover generation, save generation and training terms, confirm the account plan and commercial scope, then verify distribution regions, platforms and disclosure. Pause delivery when evidence is missing. This page is a work checklist, not legal advice, and it does not guarantee a correct interpretation of any terms.
+Separate "can be generated" from "can be used as agreed". Check who owns the inputs, whether likeness and voice permissions cover generation, save generation and training terms, confirm the account plan and commercial scope, then verify distribution regions, platforms and disclosure. Pause delivery when evidence is missing. This page is a work checklist, not legal advice, and it does not guarantee a correct interpretation of any terms.
 
 ## When to use it
 
@@ -65,7 +65,7 @@ Use it for projects with traceable assets, obtainable written permissions and st
 2. **Check input licences.** Confirm downloading, uploading, modifying, generating and redistributing are permitted. Finding an image is not the same as finding a generation licence.
 3. **Separate likeness and voice.** Mark real person, fictional character or synthetic voice. For an identifiable real person, check generation, cloning, region, term and withdrawal conditions.
 4. **Archive service terms.** Record provider, account plan, URL, terms date and screenshots. Focus on input training, output use, modification, credit and prohibited uses.
-5. **Match account and project.** Compare paid advertising, client delivery and platform distribution with the account plan. “Downloadable” does not mean “commercially usable”.
+5. **Match account and project.** Compare paid advertising, client delivery and platform distribution with the account plan. "Downloadable" does not mean "commercially usable".
 6. **Check output similarity.** Look for identifiable real people, protected characters, trademarks, music fragments and uncleared client assets. Replace suspicious material or escalate it.
 7. **Write disclosure and delivery notes.** State the AI contribution as required by the client and platform across the film, thumbnail, subtitles and promotional copy. Do not use vague wording to conceal it.
 8. **Hold a release review.** Producer, asset owner and client approver sign each item. Mark gaps as paused. Include an evidence index in the internal handoff, not public copies of sensitive releases.
@@ -74,7 +74,7 @@ Evidence comes before use and style comes after release planning. Reversing the 
 
 ## Worked example: a fictional ad rights log
 
-Conditions: a 15-second ad for fictional coffee brand “Northbank” uses original illustrations, generated backgrounds and a signed actor's recorded voice processed with generative tools. Distribution is paid social media. The people, brand and permissions are teaching settings.
+Conditions: a 15-second ad for fictional coffee brand "Northbank" uses original illustrations, generated backgrounds and a signed actor's recorded voice processed with generative tools. Distribution is paid social media. The people, brand and permissions are teaching settings.
 
 | Item | What to check | Evidence in the teaching setup | Result and action |
 |---|---|---|---|
@@ -103,7 +103,7 @@ Final decision: replace the background photograph, use the enterprise plan, limi
 
 | Symptom | Actual cause | Fix |
 |---|---|---|
-| A release exists but delivery stalls | It says only “publicity” | Specify generation, media, region, term and credit |
+| A release exists but delivery stalls | It says only "publicity" | Specify generation, media, region, term and credit |
 | An actor withdraws | Voice reuse and withdrawal were not agreed | Pause reuse; renegotiate or replace the voice |
 | Client assets were uploaded | The contract did not cover model training | Stop upload; review confidentiality and training terms |
 | A free-plan output enters a commercial | Account and project are mismatched | Review and upgrade, then regenerate if needed |

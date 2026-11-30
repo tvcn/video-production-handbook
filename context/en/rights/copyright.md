@@ -63,7 +63,7 @@ The task is to produce a rights check that another person can audit before relea
 | Scope and duration | Licence text, order, annex, versioned terms | Keeping a price page but not the licence |
 | Music use | Synchronisation, communication, performance, paid media as applicable | Clearing the recording but not composition or recording rights |
 | Platform rules and disclosure | Local policy on publication day, account type | Treating no platform warning as clearance |
-| AI or synthetic involvement | Model terms, reference clearance, edit record, platform rules | Using “AI-assisted” as a universal disclaimer |
+| AI or synthetic involvement | Model terms, reference clearance, edit record, platform rules | Using "AI-assisted" as a universal disclaimer |
 
 The page suits producers, editors, designers and publishing staff. You should distinguish copyright, contractual permission, likeness and privacy, location conditions and platform rules. They can apply together but do not replace one another.
 
@@ -98,7 +98,7 @@ Use conditions precede asset selection. Buying first and asking later often reve
 
 | Category | First question | Evidence to retain | Common gap |
 |---|---|---|---|
-| Footage | Who photographed it, who owns it, and do commissioning or employment terms apply | Original file, capture record, contract or stock licence | “I shot it” becomes “I can license it however I like” |
+| Footage | Who photographed it, who owns it, and do commissioning or employment terms apply | Original file, capture record, contract or stock licence | "I shot it" becomes "I can license it however I like" |
 | Music | Who controls composition and recording; are synchronisation, communication and paid media allowed | Track, rightsholders, licence text, scope and term | A platform-library page without account or use records |
 | Fonts | Who uses them, in which medium, with embedding or source-file delivery | Licence version, order, licensee and output scope | A personal free licence enters commercial delivery |
 | Likeness | Who appears and whether they agreed to this use and term | Release, guardianship or agency basis, scope | Public visibility or event attendance becomes advertising consent |
@@ -166,7 +166,7 @@ Final decision: if all five evidence sets match the assumed scope, the plan can 
 | CC asset draws a complaint despite new title and credits | Attribution, licence link or ND conditions were not met | Restore required information; replace adapted ND material |
 | AI output has no traceable references | The reference board contained uncleared images or screenshots | Remove uncleared references, rebuild inputs and generate new candidates |
 | Rules fail after a platform change | Only the original platform was checked | Recheck new platform, region and use |
-| “Perpetual” appears in the register | No expiry was invented as a permanent grant | Change to unconfirmed and request a written term from the rightsholder |
+| "Perpetual" appears in the register | No expiry was invented as a permanent grant | Change to unconfirmed and request a written term from the rightsholder |
 
 ## Three checks
 

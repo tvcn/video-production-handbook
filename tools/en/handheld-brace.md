@@ -16,8 +16,8 @@ canonical_path: /en/article/handheld-brace/
 status: published
 diagram: /images/diagrams/en/handheld-brace.svg
 diagram_alt: 'Structure diagram for Handheld Brace: Three Contact Points.'
-diagram_caption: Watch “Press the chest against the camera back and” and “Support
-  the lens with the left hand as”; judge whether the spec maps to one concrete shooting
+diagram_caption: Watch "Press the chest against the camera back and" and "Support
+  the lens with the left hand as"; judge whether the spec maps to one concrete shooting
   problem.
 difficulty: beginner
 stage: field-note
@@ -34,7 +34,7 @@ source_kind: experience
 <h2>Diagram</h2>
 <figure data-media-id="handheld-brace-core">
   <img src="/images/diagrams/en/handheld-brace.svg" alt="Structure diagram for Handheld Brace: Three Contact Points.">
-  <figcaption>Watch “Press the chest against the camera back and” and “Support the lens with the left hand as”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+  <figcaption>Watch "Press the chest against the camera back and" and "Support the lens with the left hand as"; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -56,11 +56,11 @@ Conclusion:Find three contact points: chest, shoulder, elbow; three points stabi
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Use three contact points: the chest against the body, elbows into the ribs, the left hand under the lens | Handheld is not “as stable as possible.” A frozen frame looks like a tripod and loses presence; keep some breath, but no vertical bouncing |
+| Core use | Summary and field note: Use three contact points: the chest against the body, elbows into the ribs, the left hand under the lens | Handheld is not "as stable as possible." A frozen frame looks like a tripod and loses presence; keep some breath, but no vertical bouncing |
 | Field conditions | Field practice: Feet shoulder-width, knees soft | Do not hold the camera at arm's length; two contact points fail within ten seconds |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
-<p>Handheld is not “as stable as possible.” A frozen frame looks like a tripod and loses presence; keep some breath, but no vertical bouncing.</p>
+<p>Handheld is not "as stable as possible." A frozen frame looks like a tripod and loses presence; keep some breath, but no vertical bouncing.</p>
 
 ## Do this
 
@@ -82,15 +82,15 @@ Conditions: Find three contact points: chest
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Handheld is not “as stable as possible.” A frozen frame looks like a tripod and loses presence | Press the chest against the camera back and tuck the elbow to the ribs | Support the lens with the left hand as the third point | Chest, elbow, and left hand all make contact. |
-| Do not hold the camera at arm's length; two contact points fail within ten seconds | Shoot ten static seconds and play back for breathing motion. | Check 1 is only staged (“Chest, elbow, and left hand all make contact”) | Ten static seconds show only slight breathing, no big sway. |
+| Handheld is not "as stable as possible." A frozen frame looks like a tripod and loses presence | Press the chest against the camera back and tuck the elbow to the ribs | Support the lens with the left hand as the third point | Chest, elbow, and left hand all make contact. |
+| Do not hold the camera at arm's length; two contact points fail within ten seconds | Shoot ten static seconds and play back for breathing motion. | Check 1 is only staged ("Chest, elbow, and left hand all make contact") | Ten static seconds show only slight breathing, no big sway. |
 | Find three contact points: chest | Wide is steadier than long. | Do not hold the camera at arm&#x27;s length; two contact points fail within ten seconds | Arms are not extended and the center of gravity stays close |
 
 ## Failure and fix
 
 <p>Do not hold the camera at arm's length; two contact points fail within ten seconds.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Chest, elbow, and left hand all make contact”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Ten static seconds show only slight breathing, no big sway”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not hold the camera at arm&#x27;s length; two contact points fail within ten seconds.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Chest, elbow, and left hand all make contact"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Ten static seconds show only slight breathing, no big sway"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not hold the camera at arm&#x27;s length; two contact points fail within ten seconds.</li></ul>
 
 ## Reusable output
 
@@ -105,19 +105,19 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Chest, elbow, and left hand all make contact.</li><li>Ten static seconds show only slight breathing, no big sway.</li><li>Arms are not extended and the center of gravity stays close.</li></ul>
 
 
-> Intent split: this page covers the practical details of “Handheld Brace: Three Contact Points”; start with <a href="https://shoot.tvcn.org/article/stabilizer/">Stabilizer: Walk Like You Mean It</a> for the cluster-level judgement, then return here.
+> Intent split: this page covers the practical details of "Handheld Brace: Three Contact Points"; start with <a href="https://shoot.tvcn.org/article/stabilizer/">Stabilizer: Walk Like You Mean It</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “Press the chest against the camera back and”. Record two numbers: what you need and what the gear actually gives.</p>
+<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Press the chest against the camera back and". Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 3 production reviews under the listed software/camera versions and delivery platform; it covers the operating order for “Handheld Brace: Three Contact Points”, not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.
+Experience note:This page draws on 3 production reviews under the listed software/camera versions and delivery platform; it covers the operating order for "Handheld Brace: Three Contact Points", not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.
 <!-- SOURCES_END -->
 

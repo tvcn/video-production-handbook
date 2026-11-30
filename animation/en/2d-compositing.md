@@ -15,7 +15,7 @@ canonical_path: /en/article/2d-compositing/
 status: published
 diagram: /images/diagrams/en/2d-compositing.svg
 diagram_alt: 'Structure diagram for 2D Compositing: Separate Background, Character, Light.'
-diagram_caption: 'Watch “Use four layers: background, character, foreground, light effect.” and “Grade each layer separately and keep shadows off”; judge whether the speed split between foreground, midground and background reads in one move.'
+diagram_caption: 'Watch "Use four layers: background, character, foreground, light effect." and "Grade each layer separately and keep shadows off"; judge whether the speed split between foreground, midground and background reads in one move.'
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -36,7 +36,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="2d-compositing-core">
   <img src="/images/diagrams/en/2d-compositing.svg" alt="Structure diagram for 2D Compositing: Separate Background, Character, Light.">
-  <figcaption>Watch “Use four layers: background, character, foreground, light effect.” and “Grade each layer separately and keep shadows off”; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
+  <figcaption>Watch "Use four layers: background, character, foreground, light effect." and "Grade each layer separately and keep shadows off"; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -50,7 +50,7 @@ Conclusion:Separate background, character, and light. Flattened layers force a f
 <p>Check with a comparison frame: foreground and background blacks and whites must match; if not, it looks pasted on.</p>
 
 <p><strong>2D compositing: fix edges, then color, then light</strong></p>
-<p>Compositing problems are usually order problems, not “not enough effect.” Color before edge work magnifies edge fringes. Light before edge work covers seams. The order is: clean plate → edge → color match → light → output.</p>
+<p>Compositing problems are usually order problems, not "not enough effect." Color before edge work magnifies edge fringes. Light before edge work covers seams. The order is: clean plate → edge → color match → light → output.</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th>Step</th><th>Check</th><th>Failure signal</th></tr></thead><tbody>
 <tr><td>Edge</td><td>Inspect at 1:1 pixels</td><td>White/black fringe, jaggies</td></tr>
 <tr><td>Color</td><td>Skin and sky within one scene</td><td>Foreground warmer or greener than background</td></tr>
@@ -59,7 +59,7 @@ Conclusion:Separate background, character, and light. Flattened layers force a f
 </tbody></table></div>
 <h3>Project-level checks</h3>
 <ol><li>Toggle every element and make a list. One missing shadow or contact shadow makes the layer float.</li><li>Use the smallest edge setting, several light passes. One maxed-out pass eats detail.</li><li>Match color on neutral gray first, then skin. Eyes alone drift on a colored background.</li><li>Put the light pass on top but mask it behind foreground objects; otherwise light goes through walls.</li></ol>
-<p>Before delivery, ask someone else to watch ten seconds and answer only “what floats?” After staring for hours, you stop seeing seams.</p>
+<p>Before delivery, ask someone else to watch ten seconds and answer only "what floats?" After staring for hours, you stop seeing seams.</p>
 
 ## Conditions
 
@@ -93,14 +93,14 @@ Conditions: Separate background
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Compositing is not adding effects. | Use four layers: background, character, foreground, light effect. | Grade each layer separately and keep shadows off the character layer | Background, character, foreground, and light are separate layers with clear structure |
-| Do not draw everything on one layer; one change forces a full redraw | Composite position first, then light and shadow. | Check 1 is only staged (“Background, character, foreground, and light are separate layers with clear structure | Shadows live on their own layer, not baked into the character |
+| Do not draw everything on one layer; one change forces a full redraw | Composite position first, then light and shadow. | Check 1 is only staged ("Background, character, foreground, and light are separate layers with clear structure | Shadows live on their own layer, not baked into the character |
 | Separate background | Check with a comparison frame: foreground and background blacks and whites must match | Do not draw everything on one layer; one change forces a full redraw | Changing an action moves only the character layer; background and light stay |
 
 ## Failure and fix
 
 <p>Do not draw everything on one layer; one change forces a full redraw.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Background, character, foreground, and light are separate layers with clear structure”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Shadows live on their own layer, not baked into the character”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not draw everything on one layer; one change forces a full redraw.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Background, character, foreground, and light are separate layers with clear structure"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Shadows live on their own layer, not baked into the character"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not draw everything on one layer; one change forces a full redraw.</li></ul>
 
 ## Reusable output
 
@@ -116,13 +116,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “Grade each layer separately and keep shadows off”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
+<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only "Grade each layer separately and keep shadows off", and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S63] [Toon Boom: Documentation](https://docs.toonboom.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “2D compositing aligns line and color first” section against Toon Boom documentation, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “2D compositing: fix edges, then color, then light” section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S63] [Toon Boom: Documentation](https://docs.toonboom.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "2D compositing aligns line and color first" section against Toon Boom documentation, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "2D compositing: fix edges, then color, then light" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

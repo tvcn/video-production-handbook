@@ -78,7 +78,7 @@ Conditions: fictional 60-second, 24 fps, 48 kHz sequence with six dialogue lines
 |---|---|---|
 | 1 | 60 seconds × 24 fps = 1440 frames; listen twice to D02 without subtitles | Its word starts, negation and ending are complete, so it becomes the normal anchor |
 | 2 | D01 is soft and D04 loud relative to D02; compare peaks and perception, then use clip gain | Correct jumps without forcing all six lines to one height |
-| 3 | D03 has a plosive and ambience masks D05's “not”; inspect alternate takes and handles first | Treat D03 locally and replace D05 with a complete source; keep natural breaths |
+| 3 | D03 has a plosive and ambience masks D05's "not"; inspect alternate takes and handles first | Treat D03 locally and replace D05 with a complete source; keep natural breaths |
 | 4 | Add matched ambience; D05's word is missed again at 00:00:31:12 | Classify ambience masking instead of raising dialogue again |
 | 5 | Lower ambience around 31 seconds and inspect word starts | D05 is intelligible, ambience stays continuous and never drops to silence |
 | 6 | When music enters, D02 and D06 consonants blur; try a 6 dB music reduction under speech | Log the affected timecodes; 6 dB is only this round's starting point |
@@ -131,7 +131,7 @@ Download the dialogue premix and device-check record. It places the reference li
 > Intent split: this page handles premix dialogue clarity, natural dynamics, masking and device listening. Start with <a href="https://post.tvcn.org/en/article/loudness/">Loudness: Platform Target and True Peak</a> for the cluster judgement, then return here. Read sound for layer order and sound-post for final mixing and master measurement.
 
 <!-- INTENT_SCOPE -->
-<section><h2>Intent boundary</h2><p>This page only covers “Dialogue Mixing: Clarity, Natural Dynamics and Masking.” It does not repeat sound layering, ambience capture, final loudness/true-peak measurement or mastering.</p></section>
+<section><h2>Intent boundary</h2><p>This page only covers "Dialogue Mixing: Clarity, Natural Dynamics and Masking." It does not repeat sound layering, ambience capture, final loudness/true-peak measurement or mastering.</p></section>
 
 ## Limits
 

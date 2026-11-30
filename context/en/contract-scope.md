@@ -5,7 +5,7 @@ type: article
 lang: en
 translation_key: context.law.contract-scope
 translation_status: reviewed
-title: 'Contract Scope: Price the “One More Revision” Before It Happens'
+title: 'Contract Scope: Price the "One More Revision" Before It Happens'
 summary: The most common film contract dispute is not payment; it is scope. Unclear deliverables, revisions, rights, acceptance, and termination become unpaid overtime.
 slug: contract-scope
 aliases:
@@ -15,7 +15,7 @@ canonical_path: /en/article/contract-scope/
 status: published
 diagram: /images/diagrams/en/contract-scope.svg
 diagram_alt: Contract scope diagram
-diagram_caption: 'Diagram: eight items make “change order” possible.'
+diagram_caption: 'Diagram: eight items make "change order" possible.'
 difficulty: intermediate
 stage: handbook
 format: law
@@ -37,7 +37,7 @@ source_kind: sourced
 <h2>Diagram</h2>
 <figure data-media-id="contract-scope-core">
   <img src="/images/diagrams/en/contract-scope.svg" alt="Contract scope diagram">
-  <figcaption>Diagram: eight items make “change order” possible.</figcaption>
+  <figcaption>Diagram: eight items make "change order" possible.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -61,10 +61,10 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 <p>This page covers general commercial film contracts in China mainland; it is not legal advice. Have a lawyer review the actual client, platform, and subject. Minors, likeness, locations, and music need separate clearances.</p>
 
 <p><strong>Key terms: eight must-writes</strong></p>
-<p><strong>1. Deliverables</strong>: count, duration, ratio, subtitles, cover, vertical/horizontal, project files. Do not write “one video.” <strong>2. Revisions</strong>: rounds, scope per round, overage fee, client feedback window. <strong>3. Acceptance</strong>: script/storyboard/review sheet as the standard; days deemed approved. <strong>4. Rights</strong>: footage, music, fonts, AI-generated content; whether the client can recut or run paid ads. <strong>5. Payment</strong>: deposit, start, first cut, final; late interest. <strong>6. Termination</strong>: client cancel, force majeure, delay settlement. <strong>7. Liability</strong>: late delivery, non-payment, out-of-scope use. <strong>8. Confidentiality and credit</strong>: NDA, portfolio use, credit form.</p>
+<p><strong>1. Deliverables</strong>: count, duration, ratio, subtitles, cover, vertical/horizontal, project files. Do not write "one video." <strong>2. Revisions</strong>: rounds, scope per round, overage fee, client feedback window. <strong>3. Acceptance</strong>: script/storyboard/review sheet as the standard; days deemed approved. <strong>4. Rights</strong>: footage, music, fonts, AI-generated content; whether the client can recut or run paid ads. <strong>5. Payment</strong>: deposit, start, first cut, final; late interest. <strong>6. Termination</strong>: client cancel, force majeure, delay settlement. <strong>7. Liability</strong>: late delivery, non-payment, out-of-scope use. <strong>8. Confidentiality and credit</strong>: NDA, portfolio use, credit form.</p>
 
 <p><strong>Process: from quote to change order</strong></p>
-<p>Write a one-page Scope of Work before quoting; every line item maps to a deliverable. Hold a kickoff and name one approver. Use one revision sheet, marking “in scope/out of scope.” Issue a Change Order for out-of-scope work with cost and delay; get written approval before doing it. Check the delivery list before final; do not let “one more vertical cut” become a free default.</p>
+<p>Write a one-page Scope of Work before quoting; every line item maps to a deliverable. Hold a kickoff and name one approver. Use one revision sheet, marking "in scope/out of scope." Issue a Change Order for out-of-scope work with cost and delay; get written approval before doing it. Check the delivery list before final; do not let "one more vertical cut" become a free default.</p>
 
 <p><strong>Template: one-page Scope of Work</strong></p>
 <p>Project/client/producer/version date; objective and audience; deliverable table (count, duration, ratio, language, subtitles, cover, project files); stages and review gates; revision rounds and overage rate; footage/music rights; payment milestones; termination and force majeure; signatures. Attachments: references, storyboard, review sheet, asset list.</p>
@@ -97,12 +97,12 @@ Conditions: current China mainland statutes, platform rules and public cases; no
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | This page covers general commercial film contracts in China mainland statutes, platform rules and public cases | Deliverables have count, duration, ratio, language | Revision rounds and overage rate are written | Deliverables have count, duration, ratio, language. |
-| This page covers general commercial film contracts in China mainland statutes, platform rules and public cases | Acceptance standard and one approver | “It feels off” : no review sheet, subjective reversals. | Revision rounds and overage rate are written. |
-| The most common film contract dispute is not payment; | Quantify deliverables, set revision rounds and rates, name one approver | “It feels off” : no review sheet, subjective reversals. | Acceptance standard and one approver. |
+| This page covers general commercial film contracts in China mainland statutes, platform rules and public cases | Acceptance standard and one approver | "It feels off" : no review sheet, subjective reversals. | Revision rounds and overage rate are written. |
+| The most common film contract dispute is not payment; | Quantify deliverables, set revision rounds and rates, name one approver | "It feels off" : no review sheet, subjective reversals. | Acceptance standard and one approver. |
 
 ## Failure and fix
 
-<p><strong>“It feels off”</strong>: no review sheet, subjective reversals. Fix: script, reference, storyboard, and sample as stage gates. <strong>“Just a small change”</strong>: a structural change is a re-edit/re-shoot. Fix: price structural changes as a new version. <strong>“Launch first, pay later”</strong>: platform schedule forces the producer to front costs. Fix: payment before final, or watermarked low-res until acceptance.</p>
+<p><strong>"It feels off"</strong>: no review sheet, subjective reversals. Fix: script, reference, storyboard, and sample as stage gates. <strong>"Just a small change"</strong>: a structural change is a re-edit/re-shoot. Fix: price structural changes as a new version. <strong>"Launch first, pay later"</strong>: platform schedule forces the producer to front costs. Fix: payment before final, or watermarked low-res until acceptance.</p>
 
 ## Check
 
@@ -117,8 +117,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S02] [WIPO: Copyright FAQ](https://www.wipo.int/en/web/copyright/faq-copyright) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Scope” section against WIPO copyright FAQ, not Chinese statute; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S03] [NPC: Personal Information Protection Law](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Key terms: eight must-writes” section against China's Personal Information Protection Law, not content copyright; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Process: from quote to change order” section against China's Civil Code, not industry custom; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S02] [WIPO: Copyright FAQ](https://www.wipo.int/en/web/copyright/faq-copyright) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Scope" section against WIPO copyright FAQ, not Chinese statute; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S03] [NPC: Personal Information Protection Law](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Key terms: eight must-writes" section against China's Personal Information Protection Law, not content copyright; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Process: from quote to change order" section against China's Civil Code, not industry custom; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

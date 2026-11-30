@@ -16,8 +16,8 @@ canonical_path: /en/article/obstacle-escalation/
 status: published
 diagram: /images/diagrams/en/obstacle-escalation.svg
 diagram_alt: 'Structure diagram for Escalation: Same Wall, Higher Cost.'
-diagram_caption: Watch “First refusal costs one sentence.” and “Second costs time,
-  such as a wasted day.”; judge whether the want can be said with one visible action.
+diagram_caption: Watch "First refusal costs one sentence." and "Second costs time,
+  such as a wasted day."; judge whether the want can be said with one visible action.
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -33,7 +33,7 @@ source_kind: experience
 <h2>Diagram</h2>
 <figure data-media-id="obstacle-escalation-core">
   <img src="/images/diagrams/en/obstacle-escalation.svg" alt="Structure diagram for Escalation: Same Wall, Higher Cost.">
-  <figcaption>Watch “First refusal costs one sentence.” and “Second costs time, such as a wasted day.”; judge whether the want can be said with one visible action.</figcaption>
+  <figcaption>Watch "First refusal costs one sentence." and "Second costs time, such as a wasted day."; judge whether the want can be said with one visible action.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -50,11 +50,11 @@ Conclusion:Hit the same obstacle three times and raise the cost each time; only 
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Put three obstacles in one scene: the first turns them back with a sentence, the second costs time, the third costs a relationship | In a 60–90 second short, two escalations are enough; a third usually squeezes out the ending. Do not replace “harder choice” with “worse luck.” |
+| Core use | Summary and field note: Put three obstacles in one scene: the first turns them back with a sentence, the second costs time, the third costs a relationship | In a 60–90 second short, two escalations are enough; a third usually squeezes out the ending. Do not replace "harder choice" with "worse luck." |
 | Field conditions | Field practice: First refusal costs one sentence | Do not swap in a new obstacle each time; without escalation, pressure never accumulates |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
-<p>In a 60–90 second short, two escalations are enough; a third usually squeezes out the ending. Do not replace “harder choice” with “worse luck.”</p>
+<p>In a 60–90 second short, two escalations are enough; a third usually squeezes out the ending. Do not replace "harder choice" with "worse luck."</p>
 
 ## Do this
 
@@ -77,14 +77,14 @@ Conditions: Hit the same obstacle three times and raise the cost each time
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | In a 60–90 second short, two escalations are enough; a third usually squeezes out the ending | First refusal costs one sentence. | Second costs time, such as a wasted day. | All three refusals come from the same obstacle, not three new troubles |
-| Do not swap in a new obstacle each time; without escalation, pressure never accumulates | Third costs a person or a relationship and forces a choice | Check 1 is only staged (“All three refusals come from the same obstacle, not three new troubles | Each cost is higher: a sentence, a day, a person. |
+| Do not swap in a new obstacle each time; without escalation, pressure never accumulates | Third costs a person or a relationship and forces a choice | Check 1 is only staged ("All three refusals come from the same obstacle, not three new troubles | Each cost is higher: a sentence, a day, a person. |
 | Hit the same obstacle three times and raise the cost each time | Keep a three-column sheet: the goal, what blocks it this time, and what is lost if it fails | Do not swap in a new obstacle each time; without escalation, pressure never accumulates | After the third, the character must choose and cannot go back unchanged |
 
 ## Failure and fix
 
 <p>Do not swap in a new obstacle each time; without escalation, pressure never accumulates.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“All three refusals come from the same obstacle, not three new troubles”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Each cost is higher: a sentence, a day, a person”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not swap in a new obstacle each time; without escalation, pressure never accumulates.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("All three refusals come from the same obstacle, not three new troubles"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Each cost is higher: a sentence, a day, a person"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not swap in a new obstacle each time; without escalation, pressure never accumulates.</li></ul>
 
 ## Reusable output
 
@@ -99,19 +99,19 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>All three refusals come from the same obstacle, not three new troubles.</li><li>Each cost is higher: a sentence, a day, a person.</li><li>After the third, the character must choose and cannot go back unchanged.</li></ul>
 
 
-> Intent split: this page covers the practical details of “Escalation: Same Wall, Higher Cost”; start with <a href="https://story.tvcn.org/article/midpoint-turn/">Midpoint Turn: Change the Method, Not the Goal</a> for the cluster-level judgement, then return here.
+> Intent split: this page covers the practical details of "Escalation: Same Wall, Higher Cost"; start with <a href="https://story.tvcn.org/article/midpoint-turn/">Midpoint Turn: Change the Method, Not the Goal</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Write one 30-second scene with only “First refusal costs one sentence.” and “Second costs time, such as a wasted day.”. Cut every explanation and ask one person to retell what the character wants.</p>
+<p><strong>10-minute exercise:</strong> Write one 30-second scene with only "First refusal costs one sentence." and "Second costs time, such as a wasted day.". Cut every explanation and ask one person to retell what the character wants.</p>
 
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 3 table reads, rehearsals or on-set reviews with one lead and a two-to-three-person crew; it covers the decisions and actions for “Escalation: Same Wall, Higher Cost”, not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+Experience note:This page draws on 3 table reads, rehearsals or on-set reviews with one lead and a two-to-three-person crew; it covers the decisions and actions for "Escalation: Same Wall, Higher Cost", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
 <!-- SOURCES_END -->
 

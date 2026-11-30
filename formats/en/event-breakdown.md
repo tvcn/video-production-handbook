@@ -40,12 +40,12 @@ sources:
 
 ## Start with the answer
 
-Task:Fix three variables: ninety seconds, Channels/institutional, and the goal is “let people who were absent know what happened
+Task:Fix three variables: ninety seconds, Channels/institutional, and the goal is "let people who were absent know what happened
 
 Conclusion:An eight-beat breakdown of a ninety-second event film: arrival, scale, key moment, detail, people, climax, aftermath, end card.
 
 <p><strong>Fix Three Variables First</strong></p>
-<p>Fix three variables: ninety seconds, Channels/institutional, and the goal is “let people who were absent know what happened.” The trap is a schedule record; find the key moment, then reactions.</p><blockquote><p><strong>Sample note:</strong> the timecodes below are a teaching sample for this format's usual length. They do not correspond to one specific film and are not frame-accurate analysis. Use the same positions on your own film; do not treat these beats as the only answer.</p></blockquote>
+<p>Fix three variables: ninety seconds, Channels/institutional, and the goal is "let people who were absent know what happened." The trap is a schedule record; find the key moment, then reactions.</p><blockquote><p><strong>Sample note:</strong> the timecodes below are a teaching sample for this format's usual length. They do not correspond to one specific film and are not frame-accurate analysis. Use the same positions on your own film; do not treat these beats as the only answer.</p></blockquote>
 
 <p><strong>Timecode Breakdown: 8 Beats</strong></p>
 <p>Watch in order; do not read commentary first. For each beat record four things: picture, sound, job, and steal or do-not-copy.</p><ol class="timecode-list"><li><strong>0:00–0:05</strong> | Picture: arrival: door, check-in, first look. Sound: event ambience. Job: bring viewers into the space. Steal: enter through an action. Do not copy: drone wide.</li><li><strong>0:05–0:15</strong> | Picture: scale: three things show crowd/set/theme. Sound: ambience plus one line. Job: how big, what is it. Steal: three details. Do not copy: a statistics caption.</li><li><strong>0:15–0:30</strong> | Picture: key moment: reveal, opening, first line. Sound: sync. Job: the main event. Steal: one action completes. Do not copy: five angles fragmented.</li><li><strong>0:30–0:45</strong> | Picture: detail: hands, props, screen, table. Sound: detail sound. Job: make the event believable. Steal: three touchable details. Do not copy: stage only.</li><li><strong>0:45–1:00</strong> | Picture: people: audience reaction, crew, guest. Sound: real talk/laughter. Job: turn scale into people. Steal: one reactive face. Do not copy: staged group photo.</li><li><strong>1:00–1:15</strong> | Picture: climax: award, signing, performance, applause. Sound: live peak, music later. Job: emotional peak. Steal: let sync peak first. Do not copy: push with music.</li><li><strong>1:15–1:25</strong> | Picture: aftermath: exit, cleanup, empty venue. Sound: ambience falls. Job: give the event an end. Steal: empty room/chairs/cups. Do not copy: cut straight to logo.</li><li><strong>1:25–1:30</strong> | Picture: end card: theme/date/host, once. Sound: one closing line. Job: land the information. Steal: same frame as the empty venue. Do not copy: three lines of titles.</li></ol>
@@ -60,19 +60,19 @@ Conclusion:An eight-beat breakdown of a ninety-second event film: arrival, scale
 <p>Steal structure, not images. These three still work when you change the subject.</p><ol><li>Open on an entrance action, not a drone.</li><li>Three details show scale, not a statistics caption.</li><li>Let live sound reach the peak before music.</li></ol>
 
 <p><strong>Three Reasons Not to Copy</strong></p>
-<p>Not “bad,” but built on different conditions; copying exposes your budget, platform, and audience.</p><ol><li>Do not copy multi-camera switching without a vision mixer; five angles fragment.</li><li>Do not copy a schedule film: covering every item means no focus.</li><li>Do not copy “VIP first”: viewers recognize people, not titles.</li></ol>
+<p>Not "bad," but built on different conditions; copying exposes your budget, platform, and audience.</p><ol><li>Do not copy multi-camera switching without a vision mixer; five angles fragment.</li><li>Do not copy a schedule film: covering every item means no focus.</li><li>Do not copy "VIP first": viewers recognize people, not titles.</li></ol>
 
 <p><strong>Breakdown Exercises</strong></p>
 <p>Do them before shooting; do not just read. Do the three in order, and the third must become a fifteen-second file.</p><ol><li>List three key moments and shoot only those.</li><li>Watch muted; can the picture explain how big and what it is?</li><li>Compress to thirty seconds: arrival, key moment, people, end card.</li></ol>
 
 <p><strong>Boundary</strong></p>
-<p>This page only covers “Event Breakdown: Make a Live Event Clear in Ninety Seconds”; it does not replace Event Film Structure: Result First, Process Second, Event Template: Open, Live, Close, Adjusting Actors: Give Verbs, Not Adjectives. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
+<p>This page only covers "Event Breakdown: Make a Live Event Clear in Ninety Seconds"; it does not replace Event Film Structure: Result First, Process Second, Event Template: Open, Live, Close, Adjusting Actors: Give Verbs, Not Adjectives. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
 
 ## Conditions
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Confirm gear, scene and accepta… | This page only covers “Event Breakdown: Make a Live Event Clear in Ninety Seconds”; it does not replace Event Film Structure: Result First, Process Second, Event Template: Open, Live, Close, Adjusting Actors: Give Verbs, Not Adjectives. When the problem belongs to one of those pages, use that page instead of adding more parameters here. |
+| Core use | Summary and field note: Confirm gear, scene and accepta… | This page only covers "Event Breakdown: Make a Live Event Clear in Ninety Seconds"; it does not replace Event Film Structure: Result First, Process Second, Event Template: Open, Live, Close, Adjusting Actors: Give Verbs, Not Adjectives. When the problem belongs to one of those pages, use that page instead of adding more parameters here. |
 | Field conditions | Field practice: 0:00–0:05 | Picture: arrival: door, check-in, first look | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
@@ -97,11 +97,11 @@ Conditions: An eight-beat breakdown of a ninety-second event film: arrival
 |---|---|---|---|
 | An aerial of the venue opens with no one arriving | 0:00–0:05 | 0:05–0:15 | An arrival action in the first five seconds, not a drone |
 | Only the setup is shown; scale and theme are unclear at fifteen seconds | 0:15–0:30 | Only the setup is shown; scale and theme are unclear at fifteen seconds | Scale/theme clear within fifteen seconds. |
-| An eight-beat breakdown of a ninety-second event film: arrival | Fix three variables: ninety seconds, Channels/institutional, and the goal is “let people who were absent know what happened | Checked against the three variables of a ninety-second event film, not other runtimes | One complete key moment. |
+| An eight-beat breakdown of a ninety-second event film: arrival | Fix three variables: ninety seconds, Channels/institutional, and the goal is "let people who were absent know what happened | Checked against the three variables of a ninety-second event film, not other runtimes | One complete key moment. |
 
 ## Failure and fix
 
-This page only covers “Event Breakdown: Make a Live Event Clear in Ninety Seconds”
+This page only covers "Event Breakdown: Make a Live Event Clear in Ninety Seconds"
 
 ## Check
 
@@ -116,7 +116,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Fix Three Variables First” section against BFI archive material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Timecode Breakdown: 8 Beats” section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Fix Three Variables First" section against BFI archive material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Timecode Breakdown: 8 Beats" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

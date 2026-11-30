@@ -41,7 +41,7 @@ known_failures: "Known limits: the simplified geometric model omits lens aberrat
 
 ## Start with the answer
 
-The task is to turn “can the performer move through this shot?” into a distance interval you can check. With the calculator defaults as teaching assumptions—35mm, f/2.8, focus at 3m and CoC 0.03mm—the near limit is about 2.49m, the far limit about 3.76m and depth of field about 1.27m, shown by the page as roughly 1.3m.
+The task is to turn "can the performer move through this shot?" into a distance interval you can check. With the calculator defaults as teaching assumptions—35mm, f/2.8, focus at 3m and CoC 0.03mm—the near limit is about 2.49m, the far limit about 3.76m and depth of field about 1.27m, shown by the page as roughly 1.3m.
 
 Do not spend the entire 1.27m as blocking room. First confirm whether 3m was measured from the lens front, sensor plane or another reference. Reserve practical margin at both ends; if the performer leaves the interval, change blocking or focus before automatically stopping down.
 
@@ -110,7 +110,7 @@ Final decision: provisionally keep the 2.8–3.4m move without stopping down. If
 | Symptom | Actual cause | Fix |
 |---|---|---|
 | Page shows about 1.3m but hand calculation is nearer 1.7m | An old H+s or H−s formula omitted the −f correction | Recalculate with the page's H+s−f and H−s+f terms |
-| Depth suddenly becomes “infinity” | Focus distance reaches or exceeds the hyperfocal branch used here | Compare s with H and confirm whether that branch fits the shot |
+| Depth suddenly becomes &quot;infinity&quot; | Focus distance reaches or exceeds the hyperfocal branch used here | Compare s with H and confirm whether that branch fits the shot |
 | Subject softens while approaching | Blocking crossed the near limit or focus stayed at 3m | Redraw the near limit; shift focus or restrict travel |
 | Stopping down does not fix soft edges | Aberration, diffraction, format or viewing size became limiting | Compare tests at the original aperture and inspect lens/output conditions |
 | Phone and camera results differ greatly | Equivalent focal length, crop mode or CoC was mixed | Record actual focal length, crop factor and selected CoC |
@@ -119,7 +119,7 @@ Final decision: provisionally keep the 2.8–3.4m move without stopping down. If
 
 ### Avoid
 
-Do not enter a lens-front distance as though it were a sensor-plane distance. Do not assume “full frame” proves that 0.03mm suits this output. Do not reuse a reading after changing focal length, aperture, distance or lens. Do not use a calculator instead of follow-focus rehearsal.
+Do not enter a lens-front distance as though it were a sensor-plane distance. Do not assume &quot;full frame&quot; proves that 0.03mm suits this output. Do not reuse a reading after changing focal length, aperture, distance or lens. Do not use a calculator instead of follow-focus rehearsal.
 
 ## Acceptance checklist
 

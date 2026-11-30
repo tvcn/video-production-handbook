@@ -50,7 +50,7 @@ verified: 2026-11-28
 
 <h2>When to use it</h2>
 <div class="table-scroll"><table class="data-table"><caption>Conditions for a useful rough cut</caption><thead><tr><th>Condition</th><th>Where to confirm it</th><th>Common mistake or limit</th></tr></thead><tbody>
-<tr><td>A one-sentence story names one protagonist, one goal and the main obstacle</td><td>Script, shot plan or creative brief</td><td>Replacing action with “about family” or “full of suspense”, making every shot feel indispensable</td></tr>
+<tr><td>A one-sentence story names one protagonist, one goal and the main obstacle</td><td>Script, shot plan or creative brief</td><td>Replacing action with "about family" or "full of suspense", making every shot feel indispensable</td></tr>
 <tr><td>Coverage includes the goal, obstacle and outcome</td><td>Footage inventory, shot plan and photographed material</td><td>Using transitions and narration to bridge missing causality</td></tr>
 <tr><td>Reference and project versions are identified, including the timebase</td><td>Project settings, reference filename, frame rate and start timecode</td><td>Mixing 25 fps and 24 fps until change records cannot be reproduced</td></tr>
 <tr><td>Dialogue and action are legible without proxy artifacts</td><td>Timeline playback, proxy link status and key original clips</td><td>Mistaking stutter, wrong proxies or missing audio for pacing problems</td></tr>
@@ -58,7 +58,7 @@ verified: 2026-11-28
 </tbody></table></div>
 
 <h2>Before-and-after comparison</h2>
-<p>The comparison does not prove that shorter is better. It turns “it feels smoother” into observable changes. V0 below is an 80-second assembly in shot-plan order; V1 is a 57-second structural rough cut after removing a repeated action and tightening unnecessary waits.</p>
+<p>The comparison does not prove that shorter is better. It turns "it feels smoother" into observable changes. V0 below is an 80-second assembly in shot-plan order; V1 is a 57-second structural rough cut after removing a repeated action and tightening unnecessary waits.</p>
 <div class="table-scroll"><table class="data-table"><caption>Two versions of the same footage</caption><thead><tr><th>Comparison</th><th>V0: structural assembly</th><th>V1: structural rough cut</th><th>Basis for the decision</th></tr></thead><tbody>
 <tr><td>Runtime</td><td>00:01:20:00, or 80 seconds</td><td>00:00:57:00, or 57 seconds</td><td>23 seconds removed for repetition and waiting, not for a short-runtime target</td></tr>
 <tr><td>Shot count</td><td>8 shots</td><td>7 shots</td><td>One repeated pocket-search close-up removed; other shots receive in or out trims</td></tr>
@@ -77,7 +77,7 @@ verified: 2026-11-28
 <li>Mark before deleting. Move repeated, decorative or explanatory shots to a separate candidate track, watch the full cut and confirm that action and spatial relations still connect.</li>
 <li>Change one variable in a comparison. Keep sound, temporary music and picture version constant between original and revised versions so grading or volume changes cannot masquerade as structural improvement.</li>
 <li>Write a timecoded change record. Every entry needs version, shot, source in and out, new timeline in and out, duration change and reason. Recheck the whole timeline after ripple deletion.</li>
-<li>Accept through retelling, not preference. Ask a viewer to name the protagonist's goal, obstacle and result. When they cannot, locate the exact shot instead of writing “it feels off”.</li>
+<li>Accept through retelling, not preference. Ask a viewer to name the protagonist's goal, obstacle and result. When they cannot, locate the exact shot instead of writing "it feels off".</li>
 </ol>
 <p>Causality must precede pacing because shot length has meaning only after the information task is clear. A long shot with no new information remains dull when shortened; a key choice may need more time so viewers can understand it.</p>
 
@@ -93,7 +93,7 @@ verified: 2026-11-28
 <tr><td>S07 Maya runs to exit, outcome action</td><td>00:00:56:00–00:01:04:00</td><td>Trim out</td><td>00:00:56:00–00:01:01:00</td><td>00:00:42:00–00:00:47:00</td><td>−3 seconds</td></tr>
 <tr><td>S08 bus leaves, outcome and cost</td><td>00:01:04:00–00:01:20:00</td><td>Trim in and out</td><td>00:01:07:00–00:01:17:00</td><td>00:00:47:00–00:00:57:00</td><td>−6 seconds</td></tr>
 </tbody></table></div>
-<p>Arithmetic: 80−3−7−4−3−6=57 seconds. S03 repeats “the keys are missing” without changing action. S05 loses the wait before entry and the hesitation after the question. S08 keeps the consequence and removes the approach. If the brother's reaction communicates hesitation, keep it and trim elsewhere; if viewers cannot understand why he hands over the keys, restore his eyeline or hand movement from S04.</p>
+<p>Arithmetic: 80−3−7−4−3−6=57 seconds. S03 repeats "the keys are missing" without changing action. S05 loses the wait before entry and the hesitation after the question. S08 keeps the consequence and removes the approach. If the brother's reaction communicates hesitation, keep it and trim elsewhere; if viewers cannot understand why he hands over the keys, restore his eyeline or hand movement from S04.</p>
 
 <h2>Shot-removal decisions</h2>
 <div class="table-scroll"><table class="data-table"><caption>Keep, trim, move, delete or request coverage</caption><thead><tr><th>Situation</th><th>First action</th><th>Alternative</th><th>How to verify</th></tr></thead><tbody>
@@ -112,7 +112,7 @@ verified: 2026-11-28
 <tr><td>Music points, subtitles and dialogue drift after each change</td><td>Ripple deletion occurred on an unlocked sequence without checking linked clips</td><td>Duplicate the version, disable unnecessary links and recheck source timecodes against the reference</td></tr>
 <tr><td>A clip stutters in the project but plays normally elsewhere</td><td>Lost proxies, cache problems or media format created a false pacing issue</td><td>Relink originals or rebuild proxies before judging action and cut points; record software and media versions</td></tr>
 <tr><td>The ending is tighter but has no cost</td><td>Duration trimming removed the outcome and aftermath together</td><td>Keep the visible consequence of the choice and remove meaningless waiting before it</td></tr>
-<tr><td>A note says “the second section has no feeling”</td><td>The problem is not located in time or tied to an information gap</td><td>Rewrite it as a timecode, what viewers do not understand and what must be added or removed</td></tr>
+<tr><td>A note says "the second section has no feeling"</td><td>The problem is not located in time or tied to an information gap</td><td>Rewrite it as a timecode, what viewers do not understand and what must be added or removed</td></tr>
 </tbody></table></div>
 
 <h2>Acceptance checklist</h2>
@@ -134,7 +134,7 @@ verified: 2026-11-28
 
 <h2>Limits</h2>
 <ul>
-<li>“No meaningless shot longer than three seconds” is not a universal standard. The real test is whether information changes and viewers understand; action, observation and comic pauses need different treatment.</li>
+<li>"No meaningless shot longer than three seconds" is not a universal standard. The real test is whether information changes and viewers understand; action, observation and comic pauses need different treatment.</li>
 <li>This page covers structural assembly and shot removal, not fine cutting, grading, mixing, subtitles or sound design. Return to the relevant page when space, eyeline or accessibility exceeds this scope.</li>
 <li>The timecode example uses 25 fps non-drop-frame. At 23.976, 29.97 or another drop-frame setting, record the actual project standard rather than copying these seconds.</li>
 <li>The article claims no client screening or on-machine editing rerun. The 57-second result comes from subtraction in the example, not proof that every film should reach that duration.</li>

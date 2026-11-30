@@ -66,11 +66,11 @@ Writing the claim before examining evidence prevents an odd-looking image from s
 
 ## Worked example
 
-Conditions: assume a 38-second repost titled “a collision happened on this street today.” A longer 52-second version is found; the image has questionable text and the account page shows no advertising label. All names, durations and outcomes are hypothetical.
+Conditions: assume a 38-second repost titled "a collision happened on this street today." A longer 52-second version is found; the image has questionable text and the account page shows no advertising label. All names, durations and outcomes are hypothetical.
 
 | Step | Action | Result |
 |---|---|---|
-| 1 | Write the claim as “vehicles collided on a named street on a stated date” | Do not investigate an unverified narrated cause |
+| 1 | Write the claim as "vehicles collided on a named street on a stated date" | Do not investigate an unverified narrated cause |
 | 2 | Find only the 52-second version, not the original file | Record earlier excerpt; first post remains unknown |
 | 3 | Compare before and after; the repost removes the full deceleration before impact | The longer version does not support sudden loss of control |
 | 4 | The street sign cannot be read and no commercial relationship is found | Location unknown; interests marked not observed |

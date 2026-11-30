@@ -16,8 +16,8 @@ canonical_path: /en/article/night-practical/
 status: published
 diagram: /images/diagrams/en/night-practical.svg
 diagram_alt: 'Structure diagram for Night Practical: Balance the Lamp.'
-diagram_caption: Watch “Keep the practical in frame at 30 percent” and “Fill the face
-  from the side with a”; judge whether the spec maps to one concrete shooting problem.
+diagram_caption: Watch "Keep the practical in frame at 30 percent" and "Fill the face
+  from the side with a"; judge whether the spec maps to one concrete shooting problem.
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -39,7 +39,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="night-practical-core">
   <img src="/images/diagrams/en/night-practical.svg" alt="Structure diagram for Night Practical: Balance the Lamp.">
-  <figcaption>Watch “Keep the practical in frame at 30 percent” and “Fill the face from the side with a”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+  <figcaption>Watch "Keep the practical in frame at 30 percent" and "Fill the face from the side with a"; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -83,14 +83,14 @@ Conditions: Make the lamp in frame believable
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Night is not a brighter image. | Keep the practical in frame at 30 percent brightness. | Fill the face from the side with a small light. | The practical in frame sits near 30 percent without blowing out |
-| Do not lift the whole street; a flat night kills the practical motivation | Keep the background dark instead of lifting everything. | Check 1 is only staged (“The practical in frame sits near 30 percent without blowing out | The face is filled from the side, not flat frontal light |
+| Do not lift the whole street; a flat night kills the practical motivation | Keep the background dark instead of lifting everything. | Check 1 is only staged ("The practical in frame sits near 30 percent without blowing out | The face is filled from the side, not flat frontal light |
 | Make the lamp in frame believable | Play back a take and check shadows for blocks and flicker | Do not lift the whole street; a flat night kills the practical motivation | The background stays dark and does not become daytime. |
 
 ## Failure and fix
 
 <p>Do not lift the whole street; a flat night kills the practical motivation.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The practical in frame sits near 30 percent without blowing out”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The face is filled from the side, not flat frontal light”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not lift the whole street; a flat night kills the practical motivation.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The practical in frame sits near 30 percent without blowing out"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The face is filled from the side, not flat frontal light"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not lift the whole street; a flat night kills the practical motivation.</li></ul>
 
 ## Reusable output
 
@@ -106,17 +106,17 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “Keep the practical in frame at 30 percent”. Record two numbers: what you need and what the gear actually gives.</p>
+<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Keep the practical in frame at 30 percent". Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 7 minutes.</strong> This section does not repeat the method above. It adds three things: two conditions, a counterexample and a reusable model, so you can decide when to change the method.</p>
 ### Condition A: street or exterior
-<p>Street night starts with existing practicals: shop light boxes, street lamps, car lights, vending machines. Do not rig a lamp first; see what the location gives. Place the person where a practical reaches, then decide whether to fill. Practical direction is often bad but believable.</p><p>The biggest street problem is mixed colour: sodium orange, LED white, light-box green. Pick one key colour temperature and lock white balance; keep the other colours, do not neutralise everything. The “dirt” of night is sometimes information.</p>
+<p>Street night starts with existing practicals: shop light boxes, street lamps, car lights, vending machines. Do not rig a lamp first; see what the location gives. Place the person where a practical reaches, then decide whether to fill. Practical direction is often bad but believable.</p><p>The biggest street problem is mixed colour: sodium orange, LED white, light-box green. Pick one key colour temperature and lock white balance; keep the other colours, do not neutralise everything. The "dirt" of night is sometimes information.</p>
 ### Condition B: interior or small space
 <p>Interior night practicals are usually a table lamp, a screen, a fridge, a hallway light. Decide which one is key and turn the rest off or down; do not leave every light on or the room looks like day. Put the key side-back for an outline; lift the front with a small reflector.</p><p>Interior night easily becomes one black mass: shadows have no layers and the person merges with the background. Leave one low-power practical in the background, or a narrow light behind the person to separate the outline. Separation does not need brightness, only an edge.</p>
 ### Counterexample: the practical is too bright
-<p>To “see clearly”, the team swaps the table lamp for a 100W bulb. The room brightens and the night disappears. The person looks in an office, the background looks like day. The audience does not say exposure is wrong; they say it does not look like night.</p><p>The fix is not dimming until invisible; use a lower-watt bulb, soften it, move it farther. Let the practical look bright in frame but hit the person only half a stop. A practical should look like life, not a photo lamp.</p>
+<p>To "see clearly", the team swaps the table lamp for a 100W bulb. The room brightens and the night disappears. The person looks in an office, the background looks like day. The audience does not say exposure is wrong; they say it does not look like night.</p><p>The fix is not dimming until invisible; use a lower-watt bulb, soften it, move it farther. Let the practical look bright in frame but hit the person only half a stop. A practical should look like life, not a photo lamp.</p>
 ### Reusable model
 <p><strong>Practical → baseline → fill → separation.</strong> Find the location light, set exposure baseline, fill face or action, then separate the outline. Follow the order; do not rig a big lamp first.</p><p>Draw a light plot for every night scene: where the practical is, where the person is, where fill is, where separation is. The drawing outlasts memory when the camera moves.</p>
 <!-- DEEP_DIVE_END -->
@@ -124,7 +124,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Protect highlights, then lift the shadows” section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Protect highlights, then lift the shadows" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

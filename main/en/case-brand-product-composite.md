@@ -39,7 +39,7 @@ source_kind: experience
 
 ## Start with the answer
 
-The task is to prove one product claim in 30 seconds, using one office desk, one battery-powered portable coffee maker and six shots. The answer is not to shoot six flattering angles. It is to pass an **evidence gate** first: the original composite brief says “92°C coffee at your desk,” but a timer can record a 90-second wait without proving temperature. Without a verifiable temperature record, rewrite the line as non-numeric “hot coffee at your desk,” or obtain the measurement before shooting.
+The task is to prove one product claim in 30 seconds, using one office desk, one battery-powered portable coffee maker and six shots. The answer is not to shoot six flattering angles. It is to pass an **evidence gate** first: the original composite brief says "92°C coffee at your desk," but a timer can record a 90-second wait without proving temperature. Without a verifiable temperature record, rewrite the line as non-numeric "hot coffee at your desk," or obtain the measurement before shooting.
 
 The six shots answer six separate questions: why it is needed, whether it can be operated, how long it takes, what result is visible, whether it is convenient and whether someone would share it. Allocate the six durations to total 30 seconds. Check the evidence before polishing the images or delivery format.
 
@@ -69,11 +69,11 @@ This order stops expensive errors before the camera rolls: an unsupported number
 
 ## Worked example
 
-This is a **working-assumption calculation** based on the original anonymous composite, not measurements from a new shoot. Conditions: a portable coffee maker, one commuter, one colleague, one desk in a real office, battery power and a 30-second film. The original draft asks for “92°C coffee at your desk”; the rehearsal sequence is fill, press and wait 90 seconds. Neither 92°C nor 90 seconds has been retested for this page.
+This is a **working-assumption calculation** based on the original anonymous composite, not measurements from a new shoot. Conditions: a portable coffee maker, one commuter, one colleague, one desk in a real office, battery power and a 30-second film. The original draft asks for "92°C coffee at your desk"; the rehearsal sequence is fill, press and wait 90 seconds. Neither 92°C nor 90 seconds has been retested for this page.
 
 | Step | Calculation or action | Result |
 |---|---|---|
-| 1. Review the claim | A timer can support 90 seconds; 92°C needs separate temperature evidence | Remove 92°C without a temperature record and rewrite as “hot coffee” |
+| 1. Review the claim | A timer can support 90 seconds; 92°C needs separate temperature evidence | Remove 92°C without a temperature record and rewrite as "hot coffee" |
 | 2. Allocate six shots | 4 + 6 + 8 + 4 + 4 + 4 seconds | 30 seconds total, with no extra transition allowance |
 | 3. Assign shot jobs | Cold-coffee problem → fill and press → full wait → visible result → reset → share | Six distinct questions in a cause-and-effect order |
 | 4. Calculate the budget | Product and props 3,000 + location 4,000 + camera and light 8,000 + post 3,000 CNY | 18,000 CNY total, a scheduling assumption rather than a quote |

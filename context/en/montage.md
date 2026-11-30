@@ -61,12 +61,12 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 <ul><li>When cutting a passage, write what each shot should make the viewer conclude before choosing order.</li><li>Run a Kuleshov-style test: the same face followed by food, a body, a child; does the meaning change?</li><li>For trailers and ads, build the claim through shot relationships, not just the fastest images.</li></ul>
 
 <p><strong>Do not misread</strong></p>
-<p>Do not treat montage as “fast cutting.” Switches without cause and point of view are just noise.</p>
+<p>Do not treat montage as "fast cutting." Switches without cause and point of view are just noise.</p>
 
 <p><strong>Montage is not fast cutting; it is a third meaning born between two shots</strong></p>
 <p>The Kuleshov experiment: the same face, different following shots, different emotions read by viewers. Meaning is not inside one shot; it is between shots. Reducing montage to fast cutting turns it into a rhythm trick.</p>
 <h3>Common misreading</h3>
-<p>“Montage equals association” is incomplete. It also covers narrative ellipsis, parallel action, cross-cutting and conflict. Another misreading treats Soviet montage as the only origin; Griffith and others developed editing grammar in parallel.</p>
+<p>"Montage equals association" is incomplete. It also covers narrative ellipsis, parallel action, cross-cutting and conflict. Another misreading treats Soviet montage as the only origin; Griffith and others developed editing grammar in parallel.</p>
 <h3>One use today</h3>
 <p>When a scene feels wrong, do not add music first. Change one reaction shot or swap two shots; the meaning may change.</p>
 
@@ -77,7 +77,7 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Old problem and current use | Use it today: When cutting a passage, write what each shot should make the viewer conclude before choosing order | Do not treat montage as “fast cutting.” Switches without cause and point of view are just noise |
+| Old problem and current use | Use it today: When cutting a passage, write what each shot should make the viewer conclude before choosing order | Do not treat montage as "fast cutting." Switches without cause and point of view are just noise |
 | Field conditions | The Odessa Steps creates cause and effect with shots in different directions. Count durations and directions, not blood | Do not count cuts alone; opposing directions are where causality comes from. Regional note for US / UK / EU readers This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Film-history examples are kept in their original market context; distribution and rights clearance still follow your local law. Use it today Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do. Find one contemporary work and mark one old limit it inherited. Find one condition it no longer needs and say why. Write one thing it still cannot do today |
 | Source boundary | Source block and original links | A secondary account is a lead, not evidence |
 
@@ -101,7 +101,7 @@ Conditions: Windows 11 + Chrome; checked against public films, scripts and platf
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not treat montage as “fast cutting.” Switches without cause and point of view are just noise | Take the Odessa Steps sequence and log each shot's duration and direction | Pair opposite directions and see whether causality reads. | [ ] Each shot's duration and direction are logged, not just the total count |
+| Do not treat montage as "fast cutting." Switches without cause and point of view are just noise | Take the Odessa Steps sequence and log each shot's duration and direction | Pair opposite directions and see whether causality reads. | [ ] Each shot's duration and direction are logged, not just the total count |
 | Do not count cuts alone; opposing directions are where causality comes from | Do not watch only the violence; watch how editing organizes it | Do not count cuts alone; opposing directions are where causality comes from | [ ] A pair of opposing directions is identified and causality explained |
 | Montage cut unrelated shots together and let the audience build the cause | Log each shot duration and direction, find a reverse pair, then analyse the edit | Check against the three variables, not other films | [ ] Analysis focuses on edit organization, not just violence |
 
@@ -133,8 +133,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S10] [BFI: Film History and Moving Image Research](https://www.bfi.org.uk/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “How to use it now” section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S11] [Britannica: Photography](https://www.britannica.com/technology/photography) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Do not misread” section against Britannica photography entry, not a how-to manual; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S50] [Kodak: Motion Picture](https://www.kodak.com/en/motion/home) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Montage is not fast cutting; it is a third meaning born between two shots” section against Kodak film and motion-picture material, not digital settings; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S10] [BFI: Film History and Moving Image Research](https://www.bfi.org.uk/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "How to use it now" section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S11] [Britannica: Photography](https://www.britannica.com/technology/photography) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do not misread" section against Britannica photography entry, not a how-to manual; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S50] [Kodak: Motion Picture](https://www.kodak.com/en/motion/home) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Montage is not fast cutting; it is a third meaning born between two shots" section against Kodak film and motion-picture material, not digital settings; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

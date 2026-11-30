@@ -54,7 +54,7 @@ The task is to tell the audience who to see first, what to read second and where
 
 | Input or condition | Where to confirm it | Common mistake or limit |
 |---|---|---|
-| One-line narrative task | Script, shot list or shot purpose | Saying only “make it look good” |
+| One-line narrative task | Script, shot list or shot purpose | Saying only "make it look good" |
 | One subject and second cue | Director intent, character relationship | Two people, a lamp and a prop all demand the first look |
 | Gaze or movement direction | Blocking, action path | Filling the side toward which the person looks |
 | Foreground, middle and background jobs | Location observation, reference frames | Giving every layer equal priority or adding unrelated clutter |
@@ -65,7 +65,7 @@ Use it for shooting, shot review and single-setup corrections. The reader needs 
 
 ## How to do it
 
-1. Write “who does what, and what should the audience learn?” Name the character driving that sentence as the first look; queue everything else behind them.
+1. Write "who does what, and what should the audience learn?" Name the character driving that sentence as the first look; queue everything else behind them.
 2. Capture or pause one complete action and record the first, second and third look. Do not start with a grid overlay; inspect where attention actually lands.
 3. Compare the brightest, sharpest, moving and eye-bearing elements. If they point to different subjects, remove clutter, lower the background, change the action or move the subject.
 4. Establish gaze and movement direction, then reserve readable space ahead of the action. A left-of-centre subject is one solution for a rightward gaze, not a fixed formula.
@@ -89,7 +89,7 @@ Start with eye height, then decide where shoulders are cut. Avoid cuts that make
 
 ### One frame, one subject
 
-“One subject” means one narrative task, not one visible person. The test is whether the first look identifies who drives the moment. Background people are allowed, but brightness, action and contrast must not make them the accidental lead.
+"One subject" means one narrative task, not one visible person. The test is whether the first look identifies who drives the moment. Background people are allowed, but brightness, action and contrast must not make them the accidental lead.
 
 ### Foreground, middle, background
 

@@ -15,8 +15,8 @@ canonical_path: /en/article/boom-operator/
 status: published
 diagram: /images/diagrams/en/boom-operator.svg
 diagram_alt: 'Structure diagram for Boom Operator: Follow the Action, Not the Line.'
-diagram_caption: Watch “Follow the actor's hands and footsteps instead of” and “Stop
-  when the actor stops and keep the”; judge whether highlights, skin and sound survive
+diagram_caption: Watch "Follow the actor's hands and footsteps instead of" and "Stop
+  when the actor stops and keep the"; judge whether highlights, skin and sound survive
   together.
 difficulty: beginner
 stage: field-note
@@ -37,7 +37,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="boom-operator-core">
   <img src="/images/diagrams/en/boom-operator.svg" alt="Structure diagram for Boom Operator: Follow the Action, Not the Line.">
-  <figcaption>Watch “Follow the actor&#x27;s hands and footsteps instead of” and “Stop when the actor stops and keep the”; judge whether highlights, skin and sound survive together.</figcaption>
+  <figcaption>Watch "Follow the actor&#x27;s hands and footsteps instead of" and "Stop when the actor stops and keep the"; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -81,14 +81,14 @@ Conditions: The boom follows action
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Longer is not better. | Follow the actor's hands and footsteps instead of swinging on every line | Stop when the actor stops and keep the tip above the head through turns | The boom tip never enters frame and casts no edge shadow |
-| Do not swing the boom on every line; the tip will enter frame and the sound will shift | Review for the boom entering frame and dialogue masked by cloth or breath | Check 1 is only staged (“The boom tip never enters frame and casts no edge shadow | Dialogue level stays stable as the actor walks and turns. |
+| Do not swing the boom on every line; the tip will enter frame and the sound will shift | Review for the boom entering frame and dialogue masked by cloth or breath | Check 1 is only staged ("The boom tip never enters frame and casts no edge shadow | Dialogue level stays stable as the actor walks and turns. |
 | The boom follows action | Record ten seconds of room tone and a boom test each scene | Do not swing the boom on every line; the tip will enter frame and the sound will shift | The pole does not pump on every line and the voice does not shift direction |
 
 ## Failure and fix
 
 <p>Do not swing the boom on every line; the tip will enter frame and the sound will shift.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The boom tip never enters frame and casts no edge shadow”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Dialogue level stays stable as the actor walks and turns”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not swing the boom on every line; the tip will enter frame and the sound will shift.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The boom tip never enters frame and casts no edge shadow"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Dialogue level stays stable as the actor walks and turns"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not swing the boom on every line; the tip will enter frame and the sound will shift.</li></ul>
 
 ## Reusable output
 
@@ -104,12 +104,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only “Follow the actor's hands and footsteps instead of”. Compare highlights, skin and background; keep the one that is editable.</p>
+<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only "Follow the actor's hands and footsteps instead of". Compare highlights, skin and background; keep the one that is editable.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Boom operating is listening before lifting” section against BS.1770 loudness measurement, not microphone buying advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Boom operating is listening before lifting" section against BS.1770 loudness measurement, not microphone buying advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

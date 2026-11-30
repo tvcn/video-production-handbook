@@ -6,7 +6,7 @@ lang: en
 translation_key: tools.deep-lighting-safety
 translation_status: reviewed
 title: 'Lighting Safety: Power, Heat, Falls, Load'
-summary: 'Lighting safety is not “be careful”. It is calculating power, heat, falls and load. If any one exceeds the limit, the lamp should not go on.'
+summary: 'Lighting safety is not "be careful". It is calculating power, heat, falls and load. If any one exceeds the limit, the lamp should not go on.'
 slug: deep-lighting-safety
 aliases:
 - deep-lighting-safety
@@ -45,7 +45,7 @@ sources:
 
 Task:A small room, three 300W LEDs on one power strip, stands by the door, a carpet on the floor
 
-Conclusion:Lighting safety is not “be careful”. It is calculating power, heat, falls and load. If any one exceeds the limit, the lamp should not go on.
+Conclusion:Lighting safety is not "be careful". It is calculating power, heat, falls and load. If any one exceeds the limit, the lamp should not go on.
 
 <p><strong>On location</strong></p>
 <p>A small room, three 300W LEDs on one power strip, stands by the door, a carpet on the floor. No sandbags, an arm extended 1.2 metres, cables running from the door to the window. Mid-shoot someone trips on a cable; the stand wobbles and does not fall. The team laughs and keeps shooting.</p>
@@ -72,7 +72,7 @@ Power and circuits: three 300W lamps plus other gear exceed the safe margin of o
 
 ## Worked example
 
-Conditions: Lighting safety is not “be careful”.
+Conditions: Lighting safety is not "be careful".
 
 | Step | Operation | Observable result |
 |---|---|---|
@@ -87,11 +87,11 @@ Conditions: Lighting safety is not “be careful”.
 |---|---|---|---|
 | This checklist is for small interior and exterior shoots. | Power and circuits: three 300W lamps plus other gear exceed the safe margin of one 10A/220V circuit | Heat: the lamp head, softbox and cable connectors feel hot; LEDs heat too, do not assume otherwise. | Total power is calculated and split across circuits, not chained on one strip |
 | This checklist is for small interior and exterior shoots. | Fall: the longer the arm, the more counterweight; no sandbag, uneven floor and foot traffic are all fall conditions | Everything on one strip: the strip overheats and connectors melt; split the load across circuits. | Each stand has at least two sandbags and nobody stands under the arm |
-| Lighting safety is not “be careful”. | A small room, three 300W LEDs on one power strip, stands by the door, a carpet on the floor | Cables trip people: a line across a walkway is invisible to someone carrying a camera | No cable crosses a walkway and connectors face down. |
+| Lighting safety is not "be careful". | A small room, three 300W LEDs on one power strip, stands by the door, a carpet on the floor | Cables trip people: a line across a walkway is invisible to someone carrying a camera | No cable crosses a walkway and connectors face down. |
 
 ## Failure and fix
 
-<ul><li><strong>Everything on one strip:</strong> the strip overheats and connectors melt; it only feels “a bit warm” at first.</li><li><strong>No counterweight:</strong> the arm extends and the base is light; a passer-by touches it and the lamp falls.</li><li><strong>Cables trip people:</strong> a line across a walkway is invisible to someone carrying a camera; the person falls and the gear falls.</li></ul>
+<ul><li><strong>Everything on one strip:</strong> the strip overheats and connectors melt; it only feels "a bit warm" at first.</li><li><strong>No counterweight:</strong> the arm extends and the base is light; a passer-by touches it and the lamp falls.</li><li><strong>Cables trip people:</strong> a line across a walkway is invisible to someone carrying a camera; the person falls and the gear falls.</li></ul>
 
 ## Check
 
@@ -113,11 +113,11 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ### Counterexample: the stand falls and nobody steadies it
 <p>A stand by the door, arm over the walkway, no sandbag. Three people pass, the stand wobbles three times, nobody steadies it because everyone is busy. The fourth time it falls, hits the monitor, injures nobody, and stops the shoot for two hours.</p><p>The problem is not the fourth time; it is the first three. Make a rule that anyone can stop: if you see a wobbling stand, a cable across the path or a hot strip, call stop without the director's approval. Safety is not one person's job; it is a system that can be stopped.</p>
 ### Reusable model
-<p><strong>Power → heat → fall → load.</strong> Power decides whether it can go on; heat decides how long; fall decides who it hits; load decides whether it holds. Do them in order: power first, then hang. Do not hang first and look for power after.</p><p>Walk the set for sixty seconds before call: strips, cables, stands, sandbags, people under arms. If any item is uncertain, stop; do not “finish the shot first”. Safety is not the opposite of efficiency; it is the precondition.</p>
+<p><strong>Power → heat → fall → load.</strong> Power decides whether it can go on; heat decides how long; fall decides who it hits; load decides whether it holds. Do them in order: power first, then hang. Do not hang first and look for power after.</p><p>Walk the set for sixty seconds before call: strips, cables, stands, sandbags, people under arms. If any item is uncertain, stop; do not "finish the shot first". Safety is not the opposite of efficiency; it is the precondition.</p>
 <!-- DEEP_DIVE_END -->
 <!-- SOURCES_START -->
 ## Further reading
 
-- [S31] [ARRI Cine Systems: ARRI Cine Systems](https://www.arri.com/en/cine-systems) — accessed 2026-11-26. Used to check the terms, method or rule in the “What to look for” section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
-- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — accessed 2026-11-26. Used to check the terms, method or rule in the “Limits” section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
+- [S31] [ARRI Cine Systems: ARRI Cine Systems](https://www.arri.com/en/cine-systems) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
+- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — accessed 2026-11-26. Used to check the terms, method or rule in the "Limits" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
 <!-- SOURCES_END -->

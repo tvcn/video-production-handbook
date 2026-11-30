@@ -65,7 +65,7 @@ Use it for early file-size estimates, encoding-target comparisons and storage bu
 ## How to do it
 
 1. Lock the delivery version and record its final seconds; the default is 600, not total footage duration.
-2. State whether 4GB means “pure-video budget” or “all-content ceiling,” and confirm decimal GB.
+2. State whether 4GB means "pure-video budget" or "all-content ceiling," and confirm decimal GB.
 3. Enter 10 and 4. Record 53.3Mbps and retain 53.333… before rounding so later steps do not compound error.
 4. If 4GB includes everything, list audio, container, subtitle or proxy budgets independently. If unknown, use one explicitly stated planning allowance and only one deduction path.
 5. Record average, peak and control mode separately. CBR stays near a target; VBR may move above or below it, so complex shots need actual-file review.
@@ -126,7 +126,7 @@ Do not substitute resolution for bitrate; do not treat GiB as GB; do not use pea
 
 - [ ] Defaults remain 10 minutes and 4GB, with calculator and formula both giving about 53.3Mbps.
 - [ ] Page and record state that this result excludes audio, container and other extra tracks.
-- [ ] The decimal-GB unit and “pure-video” or “total-ceiling” boundary are written down.
+- [ ] The decimal-GB unit and "pure-video" or "total-ceiling" boundary are written down.
 - [ ] Average, peak and CBR/VBR are recorded separately; peak × duration is not used as file size.
 - [ ] The teaching 10% allowance is applied once and checked separately against actual track budgets.
 - [ ] The total-ceiling teaching path recalculates to a 3.6GB video budget and about 48Mbps.

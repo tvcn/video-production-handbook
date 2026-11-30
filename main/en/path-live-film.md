@@ -16,8 +16,8 @@ canonical_path: /en/article/path-live-film/
 status: published
 diagram: /images/diagrams/en/path-live-film.svg
 diagram_alt: Structure diagram for 14-Day Live-Action Short.
-diagram_caption: 'Watch “Days 1–2: Set scope : Write who wants” and “Days 3–4: Script
-  and board : One change”; judge whether the symptom can be restated as one observable
+diagram_caption: 'Watch "Days 1–2: Set scope : Write who wants" and "Days 3–4: Script
+  and board : One change"; judge whether the symptom can be restated as one observable
   sentence.'
 difficulty: intermediate
 stage: field-note
@@ -34,7 +34,7 @@ source_kind: experience
 <h2>Diagram</h2>
 <figure data-media-id="path-live-film-core">
   <img src="/images/diagrams/en/path-live-film.svg" alt="Structure diagram for 14-Day Live-Action Short.">
-  <figcaption>Watch “Days 1–2: Set scope : Write who wants” and “Days 3–4: Script and board : One change”; judge whether the symptom can be restated as one observable sentence.</figcaption>
+  <figcaption>Watch "Days 1–2: Set scope : Write who wants" and "Days 3–4: Script and board : One change"; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -111,6 +111,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This is an editorial path for “14-Day Live-Action Short”, drawing on 5 comparable projects and teaching cases; it gives order, outputs and checks, not a certification, job guarantee, quote or platform approval.
+Experience note:This is an editorial path for "14-Day Live-Action Short", drawing on 5 comparable projects and teaching cases; it gives order, outputs and checks, not a certification, job guarantee, quote or platform approval.
 <!-- SOURCES_END -->
 

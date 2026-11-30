@@ -15,8 +15,8 @@ canonical_path: /en/article/insert-shot/
 status: published
 diagram: /images/diagrams/en/insert-shot.svg
 diagram_alt: 'Structure diagram for Insert Shot: One Detail Beats One Line.'
-diagram_caption: 'Watch “List three filmable details per scene: fingers, cup” and
-  “Cut one in one to two seconds before”; judge whether the want can be said with
+diagram_caption: 'Watch "List three filmable details per scene: fingers, cup" and
+  "Cut one in one to two seconds before"; judge whether the want can be said with
   one visible action.'
 difficulty: beginner
 stage: field-note
@@ -37,7 +37,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="insert-shot-core">
   <img src="/images/diagrams/en/insert-shot.svg" alt="Structure diagram for Insert Shot: One Detail Beats One Line.">
-  <figcaption>Watch “List three filmable details per scene: fingers, cup” and “Cut one in one to two seconds before”; judge whether the want can be said with one visible action.</figcaption>
+  <figcaption>Watch "List three filmable details per scene: fingers, cup" and "Cut one in one to two seconds before"; judge whether the want can be said with one visible action.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -81,14 +81,14 @@ Conditions: An insert can replace a line: a shaking hand
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Inserts cannot replace a missing master. | List three filmable details per scene: fingers, cup rim, door gap | Cut one in one to two seconds before the key line | The insert carries a specific piece of information, not just beauty |
-| Do not use an insert as decoration; if it carries no information, cut it | Do not add explanation; let the detail speak. | Check 1 is only staged (“The insert carries a specific piece of information, not just beauty | It runs one to two seconds and cuts before the key line |
+| Do not use an insert as decoration; if it carries no information, cut it | Do not add explanation; let the detail speak. | Check 1 is only staged ("The insert carries a specific piece of information, not just beauty | It runs one to two seconds and cuts before the key line |
 | An insert can replace a line: a shaking hand | Shoot five seconds of head and tail around the action; one second at the center leaves no room. | Do not use an insert as decoration; if it carries no information, cut it | Remove it and information goes missing, proving it replaced a line |
 
 ## Failure and fix
 
 <p>Do not use an insert as decoration; if it carries no information, cut it.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The insert carries a specific piece of information, not just beauty”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“It runs one to two seconds and cuts before the key line”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use an insert as decoration; if it carries no information, cut it.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The insert carries a specific piece of information, not just beauty"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("It runs one to two seconds and cuts before the key line"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use an insert as decoration; if it carries no information, cut it.</li></ul>
 
 ## Reusable output
 
@@ -104,12 +104,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Write one 30-second scene with only “List three filmable details per scene: fingers, cup” and “Cut one in one to two seconds before”. Cut every explanation and ask one person to retell what the character wants.</p>
+<p><strong>10-minute exercise:</strong> Write one 30-second scene with only "List three filmable details per scene: fingers, cup" and "Cut one in one to two seconds before". Cut every explanation and ask one person to retell what the character wants.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Inserts are the edit's breath, not random scenery” section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against BFI archive material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Inserts are the edit's breath, not random scenery" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BFI archive material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

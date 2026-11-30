@@ -16,8 +16,8 @@ canonical_path: /en/article/rotoscoping/
 status: published
 diagram: /images/diagrams/en/rotoscoping.svg
 diagram_alt: 'Structure diagram for Rotoscoping: One Frame at a Time.'
-diagram_caption: 'Watch “Test five frames: hair, fingers, and a transparent” and “Check
-  each edge and confirm the mask does”; judge whether removing one shot makes the
+diagram_caption: 'Watch "Test five frames: hair, fingers, and a transparent" and "Check
+  each edge and confirm the mask does"; judge whether removing one shot makes the
   scene faster rather than muddier.'
 difficulty: beginner
 stage: field-note
@@ -34,7 +34,7 @@ source_kind: experience
 <h2>Diagram</h2>
 <figure data-media-id="rotoscoping-core">
   <img src="/images/diagrams/en/rotoscoping.svg" alt="Structure diagram for Rotoscoping: One Frame at a Time.">
-  <figcaption>Watch “Test five frames: hair, fingers, and a transparent” and “Check each edge and confirm the mask does”; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
+  <figcaption>Watch "Test five frames: hair, fingers, and a transparent" and "Check each edge and confirm the mask does"; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -78,14 +78,14 @@ Conditions: Rotoscoping is not one drag.
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Rotoscoping cannot replace performance. | Test five frames: hair, fingers, and a transparent object. | Check each edge and confirm the mask does not eat the subject | In the five-frame test, hair, fingers, and transparent edges are clean |
-| Do not use one mask for the whole shot; once the edge fails, every later frame needs rework | Only then cover the full shot; do not discover drift at frame 200 | Check 1 is only staged (“In the five-frame test, hair, fingers, and transparent edges are clean | The mask neither eats the subject nor leaves background on the edge |
+| Do not use one mask for the whole shot; once the edge fails, every later frame needs rework | Only then cover the full shot; do not discover drift at frame 200 | Check 1 is only staged ("In the five-frame test, hair, fingers, and transparent edges are clean | The mask neither eats the subject nor leaves background on the edge |
 | Rotoscoping is not one drag. | Edge hardness follows the plate: live action has motion blur, so keep some | Do not use one mask for the whole shot; once the edge fails, every later frame needs rework | After covering the shot, three random frames show no sudden warp or drift |
 
 ## Failure and fix
 
 <p>Do not use one mask for the whole shot; once the edge fails, every later frame needs rework.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“In the five-frame test, hair, fingers, and transparent edges are clean”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The mask neither eats the subject nor leaves background on the edge”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use one mask for the whole shot; once the edge fails, every later frame needs rework.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("In the five-frame test, hair, fingers, and transparent edges are clean"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The mask neither eats the subject nor leaves background on the edge"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use one mask for the whole shot; once the edge fails, every later frame needs rework.</li></ul>
 
 ## Reusable output
 
@@ -100,19 +100,19 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>In the five-frame test, hair, fingers, and transparent edges are clean.</li><li>The mask neither eats the subject nor leaves background on the edge.</li><li>After covering the shot, three random frames show no sudden warp or drift.</li></ul>
 
 
-> Intent split: this page covers the practical details of “Rotoscoping: One Frame at a Time”; start with <a href="https://post.tvcn.org/article/tracking/">Tracking: Put the Point on Something Real</a> for the cluster-level judgement, then return here.
+> Intent split: this page covers the practical details of "Rotoscoping: One Frame at a Time"; start with <a href="https://post.tvcn.org/article/tracking/">Tracking: Put the Point on Something Real</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only “Test five frames: hair, fingers, and a transparent”. Note one timecode and one difference before keeping it.</p>
+<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "Test five frames: hair, fingers, and a transparent". Note one timecode and one difference before keeping it.</p>
 
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 6 post-production reviews under the listed software versions, source formats and delivery platform; it covers the operating order for “Rotoscoping: One Frame at a Time”, not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.
+Experience note:This page draws on 6 post-production reviews under the listed software versions, source formats and delivery platform; it covers the operating order for "Rotoscoping: One Frame at a Time", not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.
 <!-- SOURCES_END -->
 

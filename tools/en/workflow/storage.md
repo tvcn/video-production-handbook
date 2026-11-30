@@ -81,7 +81,7 @@ Keep a manifest at the project root with project name, shoot dates, cameras, bit
 
 ## How to do it
 
-### An executable version of “back up today”
+### An executable version of "back up today"
 
 1. Stop writes before wrap: confirm the last clip has finished writing, then record card ID, file count and total size.
 2. Make three retained copies: card to work drive, work drive to offline drive, and offline drive to an off-site drive or cloud. Do not leave the off-site copy permanently connected at the shoot location.
@@ -171,7 +171,7 @@ The template covers copy locations, capacity arithmetic, checksum samples, resto
 <!-- SOURCES_START -->
 ## Sources and further reading
 
-- [S70] [FFmpeg: Documentation](https://ffmpeg.org/documentation.html) — Source-registry access date 2026-11-26. Used to check container, codec and frame-checksum terminology in “Capacity arithmetic” and “verification and restore”; it is not a backup specification and proves no drive or copy speed on this page.
-- [S29] [YouTube: Upload Encoding Recommendations](https://support.google.com/youtube/answer/1722171) — Source-registry access date 2026-11-26. Used to check output-file codec and playback terminology in “Project archive”; it does not set naming rules, copy counts or card-release decisions.
+- [S70] [FFmpeg: Documentation](https://ffmpeg.org/documentation.html) — Source-registry access date 2026-11-26. Used to check container, codec and frame-checksum terminology in "Capacity arithmetic" and "verification and restore"; it is not a backup specification and proves no drive or copy speed on this page.
+- [S29] [YouTube: Upload Encoding Recommendations](https://support.google.com/youtube/answer/1722171) — Source-registry access date 2026-11-26. Used to check output-file codec and playback terminology in "Project archive"; it does not set naming rules, copy counts or card-release decisions.
 - [S57] [Blackmagic: URSA Mini Pro 12K Specifications](https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs) — Source-registry access date 2026-11-26. Supports the instruction to obtain bitrate and recording mode from the specific device specification; the example is not claimed as a measurement from that camera.
 <!-- SOURCES_END -->

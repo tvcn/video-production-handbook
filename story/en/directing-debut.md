@@ -16,8 +16,8 @@ canonical_path: /en/article/directing-debut/
 status: published
 diagram: /images/diagrams/en/directing-debut.svg
 diagram_alt: 'Structure diagram for Directing Debut: Protect Performance Before Coverage.'
-diagram_caption: Watch “Schedule only one scene on day one.” and “Shoot a wide and
-  two close-ups so a”; judge whether the want can be said with one visible action.
+diagram_caption: Watch "Schedule only one scene on day one." and "Shoot a wide and
+  two close-ups so a"; judge whether the want can be said with one visible action.
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -37,18 +37,18 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="directing-debut-core">
   <img src="/images/diagrams/en/directing-debut.svg" alt="Structure diagram for Directing Debut: Protect Performance Before Coverage.">
-  <figcaption>Watch “Schedule only one scene on day one.” and “Shoot a wide and two close-ups so a”; judge whether the want can be said with one visible action.</figcaption>
+  <figcaption>Watch "Schedule only one scene on day one." and "Shoot a wide and two close-ups so a"; judge whether the want can be said with one visible action.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:Compress the must-get list to one page and delete every “nice to have” shot before rolling
+Task:Compress the must-get list to one page and delete every "nice to have" shot before rolling
 
 Conclusion:On a first directing job, protect the performance and the scene before chasing more coverage.
 
 <p><strong>Your first feature should be the one you can finish</strong></p>
-<p>Compress the must-get list to one page and delete every “nice to have” shot before rolling.</p>
+<p>Compress the must-get list to one page and delete every "nice to have" shot before rolling.</p>
 
 ## Conditions
 
@@ -81,14 +81,14 @@ Conditions: On a first directing job
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Low budget is not an excuse. | Schedule only one scene on day one. | Shoot a wide and two close-ups so a full performance exists | Day one has one scene and the actor gets full rehearsal time |
-| Do not schedule ten scenes on day one; more setups mean no complete performance | Simplify light and camera and leave time for rehearsal and another take | Check 1 is only staged (“Day one has one scene and the actor gets full rehearsal time | A wide and two close-ups exist, so more than one complete performance is usable |
-| On a first directing job | Compress the must-get list to one page and delete every “nice to have” shot before rolling | Do not schedule ten scenes on day one; more setups mean no complete performance | Light and setup count stay low enough to wrap on time |
+| Do not schedule ten scenes on day one; more setups mean no complete performance | Simplify light and camera and leave time for rehearsal and another take | Check 1 is only staged ("Day one has one scene and the actor gets full rehearsal time | A wide and two close-ups exist, so more than one complete performance is usable |
+| On a first directing job | Compress the must-get list to one page and delete every "nice to have" shot before rolling | Do not schedule ten scenes on day one; more setups mean no complete performance | Light and setup count stay low enough to wrap on time |
 
 ## Failure and fix
 
 <p>Do not schedule ten scenes on day one; more setups mean no complete performance.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Day one has one scene and the actor gets full rehearsal time”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“A wide and two close-ups exist, so more than one complete performance is usable”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not schedule ten scenes on day one; more setups mean no complete performance.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Day one has one scene and the actor gets full rehearsal time"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("A wide and two close-ups exist, so more than one complete performance is usable"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not schedule ten scenes on day one; more setups mean no complete performance.</li></ul>
 
 ## Reusable output
 
@@ -104,12 +104,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Write one 30-second scene with only “Schedule only one scene on day one.” and “Shoot a wide and two close-ups so a”. Cut every explanation and ask one person to retell what the character wants.</p>
+<p><strong>10-minute exercise:</strong> Write one 30-second scene with only "Schedule only one scene on day one." and "Shoot a wide and two close-ups so a". Cut every explanation and ask one person to retell what the character wants.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Your first feature should be the one you can finish” section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Your first feature should be the one you can finish" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

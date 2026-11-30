@@ -19,8 +19,8 @@ canonical_path: /en/article/sound-era/
 status: published
 diagram: /images/diagrams/en/sound-era.svg
 diagram_alt: 'Structure diagram for Sound Era: The Voice Arrived.'
-diagram_caption: Watch “Watch The Jazz Singer and count minutes of” and “Count how
-  many title cards remain.”; judge what old problem it replaced and what new limit
+diagram_caption: Watch "Watch The Jazz Singer and count minutes of" and "Count how
+  many title cards remain."; judge what old problem it replaced and what new limit
   it added.
 difficulty: beginner
 stage: field-note
@@ -41,7 +41,7 @@ source_kind: sourced
 <h2>Diagram</h2>
 <figure data-media-id="sound-era-core">
   <img src="/images/diagrams/en/sound-era.svg" alt="Structure diagram for Sound Era: The Voice Arrived.">
-  <figcaption>Watch “Watch The Jazz Singer and count minutes of” and “Count how many title cards remain.”; judge what old problem it replaced and what new limit it added.</figcaption>
+  <figcaption>Watch "Watch The Jazz Singer and count minutes of" and "Count how many title cards remain."; judge what old problem it replaced and what new limit it added.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -52,7 +52,7 @@ Task:Do not cover unintelligible dialogue with music.
 Conclusion:Sound turned cinema from watching action to hearing people, and forced studios to change how they shot.
 
 <p><strong>How to use it now</strong></p>
-<ul><li>Read dialogue aloud and break lines by breath and pause; do not trust how it looks on paper.</li><li>On set, solve mic distance, direction and noise floor before thinking about music.</li><li>When studying early sound, note how technical limits shaped camera language, not only “the first time we heard it.”</li></ul>
+<ul><li>Read dialogue aloud and break lines by breath and pause; do not trust how it looks on paper.</li><li>On set, solve mic distance, direction and noise floor before thinking about music.</li><li>When studying early sound, note how technical limits shaped camera language, not only "the first time we heard it."</li></ul>
 
 <p><strong>Do not misread</strong></p>
 <p>Do not cover unintelligible dialogue with music. Audiences accept silence; they do not accept guessing lines.</p>
@@ -60,12 +60,12 @@ Conclusion:Sound turned cinema from watching action to hearing people, and force
 <p><strong>Sound film did not add sound to silent film; it rewrote how films were shot</strong></p>
 <p>After 1927, synchronized sound made cameras heavy, reduced setups, and made actors speak on blocking. Sound was not a post add-on; it changed staging, sets and performance.</p>
 <h3>Common misreading</h3>
-<p>“Silent film vanished the moment sound arrived” is inaccurate. The transition took years; many cinemas still showed silents, and some films were part-sound. Another misreading says early sound films were all stagey; some directors broke the stage with movement and framing quickly.</p>
+<p>"Silent film vanished the moment sound arrived" is inaccurate. The transition took years; many cinemas still showed silents, and some films were part-sound. Another misreading says early sound films were all stagey; some directors broke the stage with movement and framing quickly.</p>
 <h3>One use today</h3>
 <p>Decide before the shoot whether you need sync sound. If yes, design camera and blocking around sound. If no, do not ask actors to pretend they are speaking.</p>
 
 <p><strong>Timeline</strong></p>
-<p>Three nodes only; each needs one “replaced” and one “added” line.</p><ul><li>1927: return to the text and name one old problem it replaced and one new limit it added.</li></ul><p><strong>Use it today</strong></p><p>Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit it inherited.</li><li>Find one condition it no longer needs and say why.</li><li>Write one thing it still cannot do today.</li></ul>
+<p>Three nodes only; each needs one "replaced" and one "added" line.</p><ul><li>1927: return to the text and name one old problem it replaced and one new limit it added.</li></ul><p><strong>Use it today</strong></p><p>Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit it inherited.</li><li>Find one condition it no longer needs and say why.</li><li>Write one thing it still cannot do today.</li></ul>
 
 <p><strong>Source boundary</strong></p>
 <p>This is interpretation, not a primary archive. Check years, people and statutes against the original links in <a href="../../about/">SOURCES.md</a>. A secondhand summary is a lead, not evidence.</p>
@@ -88,7 +88,7 @@ Conditions: Sound turned cinema from watching action to hearing people
 |---|---|---|
 | 1 | Read dialogue aloud and break lines by breath and pause; do not trust how it looks on paper | The Jazz Singer has only limited synchronized dialogue and song. |
 | 2 | On set, solve mic distance, direction and noise floor before thinking about music | Remaining title-card passages are counted. |
-| 3 | When studying early sound, note how technical limits shaped camera language, not only “the first time we heard it.” | A specific microphone constraint on camera or blocking is named. |
+| 3 | When studying early sound, note how technical limits shaped camera language, not only "the first time we heard it." | A specific microphone constraint on camera or blocking is named. |
 
 ## Decision table
 
@@ -122,20 +122,20 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>Exhibition:</strong> a cinema went from a piano or a band to an amplification system. Studios separated dialogue, music and effects, and mixing became its own craft.</p>
 <h2>Two conditions, two methods</h2>
 <p><strong>Silent exhibition:</strong> protect visual storytelling first; intertitles carry only necessary information; live music is planned around what the venue can actually do.</p>
-<p><strong>Sound cinema (after 1927):</strong> protect intelligible dialogue first, then music and ambience. Decide the microphone position before the shoot; do not plan to “clean it up later.”</p>
+<p><strong>Sound cinema (after 1927):</strong> protect intelligible dialogue first, then music and ambience. Decide the microphone position before the shoot; do not plan to "clean it up later."</p>
 <h2>Failure table</h2>
 <table class="spec-table col-3"><thead><tr><th>Failure</th><th>Why it happens</th><th>Fix first</th></tr></thead><tbody><tr><td>Treating sound as a post patch</td><td>No reference audio was recorded, so post does not know the room</td><td>Record 30 seconds of room tone before rolling; note the mic position</td></tr><tr><td>Clean dialogue, fake space</td><td>Only the voice was fixed; no ambience layer</td><td>Add room tone and action sound, then mix</td></tr><tr><td>Music from start to finish</td><td>Music is hiding location problems</td><td>Find a passage that works without music, then decide the entries</td></tr><tr><td>History written as a sudden technical win</td><td>Venue conversion, copyright and audience habits are ignored</td><td>Write technology, industry and exhibition in three columns</td></tr></tbody></table>
 <h2>Ten checks</h2>
-<ol><li>You can name the three levels of the transition: production, performance, exhibition.</li><li>You know how synchronous recording constrained camera and actor movement.</li><li>You can cite at least one transitional film from 1927–1930.</li><li>You can separate dialogue, music and ambience.</li><li>You know what a camera blimp does; it is not decoration.</li><li>You can explain why cinema amplification changed formats.</li><li>You can split “bad sound” into gear, workflow and story causes.</li><li>You know what room tone is used for in production and post.</li><li>You do not describe silent film as “having no sound”; it had live music and effects.</li><li>Dates and titles can be checked against public archives.</li></ol>
+<ol><li>You can name the three levels of the transition: production, performance, exhibition.</li><li>You know how synchronous recording constrained camera and actor movement.</li><li>You can cite at least one transitional film from 1927–1930.</li><li>You can separate dialogue, music and ambience.</li><li>You know what a camera blimp does; it is not decoration.</li><li>You can explain why cinema amplification changed formats.</li><li>You can split "bad sound" into gear, workflow and story causes.</li><li>You know what room tone is used for in production and post.</li><li>You do not describe silent film as "having no sound"; it had live music and effects.</li><li>Dates and titles can be checked against public archives.</li></ol>
 <h2>Alternative</h2>
-<p>If you do not have primary archives, do not make absolute claims such as “the first sound film.” Write a conditions note instead: technology, industry and audience, each with known facts and open questions. A history page explains change; it does not race for a record.</p>
+<p>If you do not have primary archives, do not make absolute claims such as "the first sound film." Write a conditions note instead: technology, industry and audience, each with known facts and open questions. A history page explains change; it does not race for a record.</p>
 </section>
 <!-- DEEP_DIVE_END -->
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S10] [BFI: Film History and Moving Image Research](https://www.bfi.org.uk/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Sound film did not add sound to silent film; it rewrote how films were shot” section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S11] [Britannica: Photography](https://www.britannica.com/technology/photography) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “How to use it now” section against Britannica photography entry, not a how-to manual; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S50] [Kodak: Motion Picture](https://www.kodak.com/en/motion/home) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Do not misread” section against Kodak film and motion-picture material, not digital settings; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S10] [BFI: Film History and Moving Image Research](https://www.bfi.org.uk/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Sound film did not add sound to silent film; it rewrote how films were shot" section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S11] [Britannica: Photography](https://www.britannica.com/technology/photography) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "How to use it now" section against Britannica photography entry, not a how-to manual; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S50] [Kodak: Motion Picture](https://www.kodak.com/en/motion/home) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do not misread" section against Kodak film and motion-picture material, not digital settings; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

@@ -50,7 +50,7 @@ Conclusion:Real-estate video is not a wide-angle building tour. Start with the l
 <p>Real-estate video is not a wide-angle building tour. Start with the life problem of who lives here, then prove it with space; every shot answers one living question.</p><p>Use it when there is one clear subject, one action, and a visible change in the final film. Do not use it when there is only a slogan, no person, and no process to shoot; go back to the brief before rolling.</p>
 
 <p><strong>Six beats: one job per beat</strong></p>
-<p>Write the six beats as six sentences, each answering “what does the viewer know now.” Shoot in order, but cut out of order; do not add empty shots to fill the structure.</p><ol><li>Doorway problem</li><li>Spatial route</li><li>One function</li><li>One detail</li><li>Light/time</li><li>Leaving</li></ol>
+<p>Write the six beats as six sentences, each answering "what does the viewer know now." Shoot in order, but cut out of order; do not add empty shots to fill the structure.</p><ol><li>Doorway problem</li><li>Spatial route</li><li>One function</li><li>One detail</li><li>Light/time</li><li>Leaving</li></ol>
 
 <p><strong>How to shoot it: six tasks</strong></p>
 <p>At least one primary shot per beat; do not shoot everything in one framing and rely on jump cuts. Shoot irreplaceable action first—hands, face, machine—then pickups.</p><ul><li>Doorway: keys/shoes/parcel</li><li>Route: door to window in one move</li><li>Function: one action proves it (cook/storage)</li><li>Detail: hand/material/edge</li><li>Light: same room morning/evening</li><li>Leaving: lights off/door closes, one question left</li></ul>
@@ -94,14 +94,14 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Check
 
-<p>Plan one shoot day plus one to two post days: capture light/time and circulation first, because both depend on the hour and an empty set; cut the six living questions before music. Check three things: each shot answers a living question, the circulation really walks through, and the functional detail matches who lives there. Do not accept “it looks premium.”</p>
+<p>Plan one shoot day plus one to two post days: capture light/time and circulation first, because both depend on the hour and an empty set; cut the six living questions before music. Check three things: each shot answers a living question, the circulation really walks through, and the functional detail matches who lives there. Do not accept "it looks premium."</p>
 
 <ul><li>Each of six beats is one clear sentence.</li><li>Beat one is a problem/action, not a logo.</li><li>At least one primary shot per beat.</li><li>Result has before/after or third party.</li><li>At least one irreplaceable action captured.</li><li>Six beats survive the rough cut.</li></ul>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “First decision: when to use it” section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Six beats: one job per beat” section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "First decision: when to use it" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Six beats: one job per beat" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

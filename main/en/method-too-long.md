@@ -15,8 +15,8 @@ canonical_path: /en/article/method-too-long/
 status: published
 diagram: /images/diagrams/en/method-too-long.svg
 diagram_alt: Structure diagram for The Film Is Too Long.
-diagram_caption: Watch “Label what new information each scene provides; cut” and “Merge
-  characters and locations that do the same”; judge whether the symptom can be restated
+diagram_caption: Watch "Label what new information each scene provides; cut" and "Merge
+  characters and locations that do the same"; judge whether the symptom can be restated
   as one observable sentence.
 difficulty: beginner
 stage: field-note
@@ -35,7 +35,7 @@ source_kind: experience
 <h2>Diagram</h2>
 <figure data-media-id="method-too-long-core">
   <img src="/images/diagrams/en/method-too-long.svg" alt="Structure diagram for The Film Is Too Long.">
-  <figcaption>Watch “Label what new information each scene provides; cut” and “Merge characters and locations that do the same”; judge whether the symptom can be restated as one observable sentence.</figcaption>
+  <figcaption>Watch "Label what new information each scene provides; cut" and "Merge characters and locations that do the same"; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -52,10 +52,10 @@ Conclusion:Find repetition: if one idea appears twice, cut the weaker instance.
 <p>If removing it breaks the character's motivation, the problem is structure, not length. Add an action or a line instead of forcing the platform runtime.</p>
 
 <p><strong>Boundary</strong></p>
-<p>This page only covers “The Film Is Too Long”; it does not replace The Transition Is Jarring, Wind Noise Outside, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
+<p>This page only covers "The Film Is Too Long"; it does not replace The Transition Is Jarring, Wind Noise Outside, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
 
 <p><strong>Alternative</strong></p>
-<p>If “Label what new information each scene provides; cut the scenes that provide none” is not the main problem, start with “Merge characters and locations that do the same job”; only upgrade after both hold.</p>
+<p>If "Label what new information each scene provides; cut the scenes that provide none" is not the main problem, start with "Merge characters and locations that do the same job"; only upgrade after both hold.</p>
 
 <p><strong>60-second test</strong></p>
 <p>Run one 60-second test against check 1: Every scene is labeled with its new information; scenes without any are cut. If check 2 (Characters and locations that do the same job are merged) does not change, do not add gear or budget.</p>
@@ -64,7 +64,7 @@ Conclusion:Find repetition: if one idea appears twice, cut the weaker instance.
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Find repeated information and cut the weaker one | This page only covers “The Film Is Too Long”; it does not replace The Transition Is Jarring, Wind Noise Outside, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
+| Core use | Summary and field note: Find repeated information and cut the weaker one | This page only covers "The Film Is Too Long"; it does not replace The Transition Is Jarring, Wind Noise Outside, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
 | Field conditions | Field practice: Story: the goal arrives late or there are too many subplots | Do not speed up or quick-cut your way through it; repeated information does not disappear when cut faster |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
@@ -88,7 +88,7 @@ Conditions: Find repetition: if one idea appears twice
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| The test audience checked their phones mid-film and one idea appears twice | Label what new information each scene provides; cut the scenes that provide none” is not the main problem, start with “Merge characters and locations that do the same job” | Merge characters and locations that do the same job. | Every scene is labeled with its new information; scenes without any are cut |
+| The test audience checked their phones mid-film and one idea appears twice | Label what new information each scene provides; cut the scenes that provide none" is not the main problem, start with "Merge characters and locations that do the same job" | Merge characters and locations that do the same job. | Every scene is labeled with its new information; scenes without any are cut |
 | Do not speed up or quick-cut your way through it; repeated information does not disappear when cut faster. | Run a test screening, note where attention drops, and cut thirty more seconds from there | Do not speed up or quick-cut your way through it; repeated information does not disappear when cut faster. | Characters and locations that do the same job are merged. |
 | Find repetition: if one idea appears twice | If removing it breaks the character's motivation, the problem is structure, not length | Do not speed up or quick-cut your way through it; repeated information does not disappear when cut faster. | Thirty more seconds came out after the test-screening attention dip. |
 
@@ -99,7 +99,7 @@ Conditions: Find repetition: if one idea appears twice
 | Symptom | Real cause | Fix |
 |---|---|---|
 | Do not speed up or quick-cut your way through it; repeated information does not disappear when cut faster | Speeding up or quick-cutting was used; repetition does not vanish when cut faster | Label new information per scene; cut the rest and merge characters doing the same job |
-| This page only covers “The Film Is Too Long”; it does not replace The Transition Is Jarring, Wind Noise Outside, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here | Length was blamed entirely on the edit | Separate story-long, cut-long and structure-long and treat each |
+| This page only covers "The Film Is Too Long"; it does not replace The Transition Is Jarring, Wind Noise Outside, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here | Length was blamed entirely on the edit | Separate story-long, cut-long and structure-long and treat each |
 | Speeding up and quick-cutting instead of deleting an idea that appears twice | Saying "too long" without noting the second where attention dropped | Log the drop point at the test screening and cut thirty more seconds from there |
 
 ## Reusable output
@@ -116,18 +116,18 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ## Deep dive
 <p><strong>About 8 minutes.</strong> This section does not repeat the method above. It adds three things: two conditions, a counterexample and a reusable model, so you can decide when to change the method.</p>
 ### Condition A: narrative short
-<p>A narrative short is usually too long not because shots are long, but because the change arrives late. Budget by act: first quarter setup, half development, quarter turn; each act needs a visible change. Without change, the audience feels slow even when shots are short.</p><p>Do not cut from the end first; cut the scene that repeats information. If two scenes both say “he is lonely”, remove the second; if two both say “the client is difficult”, remove the explanation. Keep change, remove repetition.</p>
+<p>A narrative short is usually too long not because shots are long, but because the change arrives late. Budget by act: first quarter setup, half development, quarter turn; each act needs a visible change. Without change, the audience feels slow even when shots are short.</p><p>Do not cut from the end first; cut the scene that repeats information. If two scenes both say "he is lonely", remove the second; if two both say "the client is difficult", remove the explanation. Keep change, remove repetition.</p>
 ### Condition B: platform version
 <p>A platform cut is too long because of the entry, not the story. The feed version removes setup and puts the person or problem in the first three seconds; the site version can keep setup but must give information in the first ten; the channel version follows the slot, not patience. Three lengths, not three stories.</p><p>Do not solve a platform cut with speed: 1.1x makes the audience breathless. Removing one complete passage works better than speeding the whole film.</p>
 ### Counterexample: trimming pauses, not scenes
 <p>A twelve-minute short needs to become eight. The editor trims one second from the head and tail of every shot and removes four minutes. It is shorter but still slow because two repeated scenes remain. The audience feels faster pacing but no movement.</p><p>The fix is not more trimming. Make a scene-information-change table: any scene with no new information goes entirely; any scene with change stays. Cutting scenes hurts, but it works better than speeding the film.</p>
 ### Reusable model
-<p><strong>Length budget → scene table → remove repetition → test screening.</strong> Allocate acts by length, list each scene's information and change, remove repeats, then screen and watch where attention drops. The drop is not impatience; it is repeated information.</p><p>Remove one scene at a time and watch. Remove three and the audience loses the thread. The test is “does the rest still work without it?” If yes, cut; if no, keep.</p>
+<p><strong>Length budget → scene table → remove repetition → test screening.</strong> Allocate acts by length, list each scene's information and change, remove repeats, then screen and watch where attention drops. The drop is not impatience; it is repeated information.</p><p>Remove one scene at a time and watch. Remove three and the audience loses the thread. The test is "does the rest still work without it?" If yes, cut; if no, keep.</p>
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 3 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for “The Film Is Too Long”, not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+Experience note:This page draws on 3 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "The Film Is Too Long", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
 <!-- SOURCES_END -->
 

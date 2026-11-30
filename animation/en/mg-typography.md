@@ -16,8 +16,8 @@ canonical_path: /en/article/mg-typography/
 status: published
 diagram: /images/diagrams/en/mg-typography.svg
 diagram_alt: 'Structure diagram for Motion Typography: Read, Then Move.'
-diagram_caption: Watch “Make a static version and check it at” and “Animate a six-frame
-  entrance using only position and”; judge whether the speed split between foreground,
+diagram_caption: Watch "Make a static version and check it at" and "Animate a six-frame
+  entrance using only position and"; judge whether the speed split between foreground,
   midground and background reads in one move.
 difficulty: beginner
 stage: field-note
@@ -42,7 +42,7 @@ source_kind: sourced
 <h2>Diagram</h2>
 <figure data-media-id="mg-typography-core">
   <img src="/images/diagrams/en/mg-typography.svg" alt="Structure diagram for Motion Typography: Read, Then Move.">
-  <figcaption>Watch “Make a static version and check it at” and “Animate a six-frame entrance using only position and”; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
+  <figcaption>Watch "Make a static version and check it at" and "Animate a six-frame entrance using only position and"; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -64,8 +64,8 @@ Conclusion:Type must read at rest before it moves; reading while moving cuts com
 <tr><td>Weights</td><td>Two maximum</td><td>Clear hierarchy</td></tr>
 </tbody></table></div>
 <h3>Project-level checks</h3>
-<ol><li>Check the font license for commercial use. Display and body fonts are licensed separately; “downloadable” is not “usable.”</li><li>Use two or three motions only: position, mask, weight change. Do not fly every letter.</li><li>In mixed Chinese/English, set English at 80–90% of the Chinese size on the same baseline.</li><li>Review at phone size; minimum type is 24px at 1080 width.</li></ol>
-<p>If the client asks for “all the type to move,” cut a five-second sample first. Too much motion eats the message.</p>
+<ol><li>Check the font license for commercial use. Display and body fonts are licensed separately; "downloadable" is not "usable."</li><li>Use two or three motions only: position, mask, weight change. Do not fly every letter.</li><li>In mixed Chinese/English, set English at 80–90% of the Chinese size on the same baseline.</li><li>Review at phone size; minimum type is 24px at 1080 width.</li></ol>
+<p>If the client asks for "all the type to move," cut a five-second sample first. Too much motion eats the message.</p>
 
 ## Conditions
 
@@ -89,7 +89,7 @@ Conditions: Windows 11; public Blender 4.x / After Effects 2025 workflows; not e
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Check the font license for commercial use. Display and body fonts are licensed separately; “downloadable” is not “usable.” | The static version reads at phone width and the longest line stays in frame |
+| 1 | Check the font license for commercial use. Display and body fonts are licensed separately; "downloadable" is not "usable." | The static version reads at phone width and the longest line stays in frame |
 | 2 | Use two or three motions only: position, mask, weight change. Do not fly every letter | The entrance moves only position and opacity, not rotation and scale together |
 | 3 | In mixed Chinese/English, set English at 80–90% of the Chinese size on the same baseline | Muted playback still communicates the order of information. |
 | 4 | Review at phone size; minimum type is 24px at 1080 width | The static version reads at phone width and the longest line stays in frame |
@@ -99,14 +99,14 @@ Conditions: Windows 11; public Blender 4.x / After Effects 2025 workflows; not e
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Type is not decoration. | Make a static version and check it at phone width. | Animate a six-frame entrance using only position and opacity. | The static version reads at phone width and the longest line stays in frame |
-| Do not use white flashes and pushes as universal transitions; unreadable type wastes the motion. | Do not add rotation, scale, and glow at once; protect the information | Check 1 is only staged (“The static version reads at phone width and the longest line stays in frame | The entrance moves only position and opacity, not rotation and scale together |
+| Do not use white flashes and pushes as universal transitions; unreadable type wastes the motion. | Do not add rotation, scale, and glow at once; protect the information | Check 1 is only staged ("The static version reads at phone width and the longest line stays in frame | The entrance moves only position and opacity, not rotation and scale together |
 | Type must read at rest before it moves; | One move per line: fade, rise or mask, not three at once | Do not use white flashes and pushes as universal transitions; unreadable type wastes the motion. | Muted playback still communicates the order of information. |
 
 ## Failure and fix
 
 <p>Do not use white flashes and pushes as universal transitions; unreadable type wastes the motion.</p><aside class="regional-note"><p><strong>Regional note for US / UK / EU readers</strong></p><p>This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Contracts, tax, insurance and consent rules differ by market; use the local currency and local counsel before signing or invoicing.</p></aside>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The static version reads at phone width and the longest line stays in frame”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The entrance moves only position and opacity, not rotation and scale together”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use white flashes and pushes as universal transitions; unreadable type wastes the motion.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The static version reads at phone width and the longest line stays in frame"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The entrance moves only position and opacity, not rotation and scale together"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use white flashes and pushes as universal transitions; unreadable type wastes the motion.</li></ul>
 
 ## Reusable output
 
@@ -122,12 +122,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “Animate a six-frame entrance using only position and”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
+<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only "Animate a six-frame entrance using only position and", and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “MG typography: grid first, animation second” section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Type animation is readable before beautiful” section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "MG typography: grid first, animation second" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Type animation is readable before beautiful" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

@@ -16,8 +16,8 @@ canonical_path: /en/article/nd-calculate/
 status: published
 diagram: /images/diagrams/en/nd-calculate.svg
 diagram_alt: 'Structure diagram for ND Calculation: Wide Open in Daylight.'
-diagram_caption: Watch “Set 1/50 and f/2.8.” and “Meter ambient EV with a meter or
-  the”; judge whether the spec maps to one concrete shooting problem.
+diagram_caption: Watch "Set 1/50 and f/2.8." and "Meter ambient EV with a meter or
+  the"; judge whether the spec maps to one concrete shooting problem.
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -38,18 +38,18 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="nd-calculate-core">
   <img src="/images/diagrams/en/nd-calculate.svg" alt="Structure diagram for ND Calculation: Wide Open in Daylight.">
-  <figcaption>Watch “Set 1/50 and f/2.8.” and “Meter ambient EV with a meter or the”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+  <figcaption>Watch "Set 1/50 and f/2.8." and "Meter ambient EV with a meter or the"; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:For “ND Calculation: Wide Open in Daylight”, check three directions first
+Task:For "ND Calculation: Wide Open in Daylight", check three directions first
 
 Conclusion:Set shutter and aperture, then calculate stops; guessing the filter leaves you dark nine times out of ten.
 
 <p><strong>Three causes</strong></p>
-<p>For “ND Calculation: Wide Open in Daylight”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Cause</th><th>Signal on set</th><th>Five-minute test</th></tr></thead><tbody><tr><td>ND labelling is inaccurate</td><td>The real stop differs by half a stop and exposure misses</td><td>Measure against a shutter baseline</td></tr><tr><td>Stacked filters</td><td>Two NDs stack into vignetting and colour shift</td><td>Use one filter; if stacking, test the edges</td></tr><tr><td>Wide-angle vignetting</td><td>A thick filter blocks light at the corners</td><td>Use a thin frame or larger diameter</td></tr></tbody></table></div>
+<p>For "ND Calculation: Wide Open in Daylight", check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Cause</th><th>Signal on set</th><th>Five-minute test</th></tr></thead><tbody><tr><td>ND labelling is inaccurate</td><td>The real stop differs by half a stop and exposure misses</td><td>Measure against a shutter baseline</td></tr><tr><td>Stacked filters</td><td>Two NDs stack into vignetting and colour shift</td><td>Use one filter; if stacking, test the edges</td></tr><tr><td>Wide-angle vignetting</td><td>A thick filter blocks light at the corners</td><td>Use a thin frame or larger diameter</td></tr></tbody></table></div>
 
 <p><strong>On-set diagnosis</strong></p>
 <ol><li>Set the baseline shutter and aperture without ND.</li><li>Add ND, keep aperture, lower shutter to target, and check whether highlights return to the pass line.</li><li>Shoot a white wall at the wide end and inspect corners for darkening or colour shift.</li></ol>
@@ -58,13 +58,13 @@ Conclusion:Set shutter and aperture, then calculate stops; guessing the filter l
 <p>ND calculation is not a formula recital; set baseline exposure, then measure the actual filter offset. The marked stop is only a starting point.</p><ol><li>Baseline: 1/50 at 25p; set aperture by depth of field.</li><li>Test each ND once and log its real light loss.</li><li>Prefer a single ND; if stacking, use thin frames and stop down one stop.</li><li>Check corners at the wide end and move to a larger diameter if needed.</li></ol>
 
 <p><strong>Boundary</strong></p>
-<p>This page only covers “ND Calculation: Wide Open in Daylight”; it does not replace ND Calculator: Change Filters Without Guessing, Lighting Gel: CTO, CTB, ND, Cross the Line and the Room Disappears. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
+<p>This page only covers "ND Calculation: Wide Open in Daylight"; it does not replace ND Calculator: Change Filters Without Guessing, Lighting Gel: CTO, CTB, ND, Cross the Line and the Room Disappears. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
 
 ## Conditions
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Set 1/50 and f/2.8, meter the scene EV, then calculate the stops to cut and choose the ND | This page only covers “ND Calculation: Wide Open in Daylight”; it does not replace ND Calculator: Change Filters Without Guessing, Lighting Gel: CTO, CTB, ND, Cross the Line and the Room Disappears. When the problem belongs to one of those pages, use that page instead of adding more parameters here. |
+| Core use | Summary and field note: Set 1/50 and f/2.8, meter the scene EV, then calculate the stops to cut and choose the ND | This page only covers "ND Calculation: Wide Open in Daylight"; it does not replace ND Calculator: Change Filters Without Guessing, Lighting Gel: CTO, CTB, ND, Cross the Line and the Room Disappears. When the problem belongs to one of those pages, use that page instead of adding more parameters here. |
 | Field conditions | Field practice: Set 1/50 and f/2.8 | Do not swap ND by look; wrong stops put the face two stops under |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
@@ -82,17 +82,17 @@ Reproduce once with this page's object: Set 1/50 and f/2.8.
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “ND Calculation: Wide Open in Daylight”, these three moves make it worse | Set 1/50 and f/2.8. | Meter ambient EV with a meter or the camera. | Shutter 1/50 and aperture f/2.8 are locked first. |
-| Do not swap ND by look; wrong stops put the face two stops under | Calculate the stops needed and fit the matching ND. | Check 1 is only staged (“Shutter 1/50 and aperture f/2.8 are locked first | Ambient EV is metered, not estimated. |
-| Set shutter and aperture | For “ND Calculation: Wide Open in Daylight”, check three directions first | With “ND Calculation: Wide Open in Daylight”, these three moves make it worse | Calculated stops match the ND used and exposure lands on target |
+| This page only covers "ND Calculation: Wide Open in Daylight", these three moves make it worse | Set 1/50 and f/2.8. | Meter ambient EV with a meter or the camera. | Shutter 1/50 and aperture f/2.8 are locked first. |
+| Do not swap ND by look; wrong stops put the face two stops under | Calculate the stops needed and fit the matching ND. | Check 1 is only staged ("Shutter 1/50 and aperture f/2.8 are locked first | Ambient EV is metered, not estimated. |
+| Set shutter and aperture | For "ND Calculation: Wide Open in Daylight", check three directions first | With "ND Calculation: Wide Open in Daylight", these three moves make it worse | Calculated stops match the ND used and exposure lands on target |
 
 ## Failure and fix
 
 <p>Do not swap ND by look; wrong stops put the face two stops under.</p>
 
-<p>With “ND Calculation: Wide Open in Daylight”, these three moves make it worse. Pick one replacement action and do not change three variables at once.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Failure</th><th>Why it gets worse</th><th>Replace with</th></tr></thead><tbody><tr><td>Trust the marking</td><td>The filter is half a stop off and highlights still clip</td><td>Calibrate by shooting</td></tr><tr><td>Stack two filters for three stops</td><td>Vignetting and colour shift arrive together</td><td>Use a single variable ND or a larger diameter</td></tr><tr><td>Ignore shutter</td><td>Pushing shutter to 1/1000 makes motion hard</td><td>ND first, shutter second</td></tr></tbody></table></div>
+<p>With "ND Calculation: Wide Open in Daylight", these three moves make it worse. Pick one replacement action and do not change three variables at once.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Failure</th><th>Why it gets worse</th><th>Replace with</th></tr></thead><tbody><tr><td>Trust the marking</td><td>The filter is half a stop off and highlights still clip</td><td>Calibrate by shooting</td></tr><tr><td>Stack two filters for three stops</td><td>Vignetting and colour shift arrive together</td><td>Use a single variable ND or a larger diameter</td></tr><tr><td>Ignore shutter</td><td>Pushing shutter to 1/1000 makes motion hard</td><td>ND first, shutter second</td></tr></tbody></table></div>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Shutter 1/50 and aperture f/2.8 are locked first”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Ambient EV is metered, not estimated”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not swap ND by look; wrong stops put the face two stops under.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Shutter 1/50 and aperture f/2.8 are locked first"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Ambient EV is metered, not estimated"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not swap ND by look; wrong stops put the face two stops under.</li></ul>
 
 ## Reusable output
 
@@ -102,7 +102,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Check
 
-<p>Acceptance is not “it feels better”; all four must be identifiable, playable and logged.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Log</th></tr></thead><tbody><tr><td>Baseline</td><td>Shutter/aperture/ISO recorded without ND</td><td>Exposure sheet</td></tr><tr><td>Actual stop</td><td>Each ND has a measured loss</td><td>Shot comparison</td></tr><tr><td>Vignetting</td><td>Corners do not darken noticeably at wide angle</td><td>White-wall test</td></tr><tr><td>Motion</td><td>Shutter stays near 1/50</td><td>Check motion blur</td></tr></tbody></table></div>
+<p>Acceptance is not "it feels better"; all four must be identifiable, playable and logged.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Log</th></tr></thead><tbody><tr><td>Baseline</td><td>Shutter/aperture/ISO recorded without ND</td><td>Exposure sheet</td></tr><tr><td>Actual stop</td><td>Each ND has a measured loss</td><td>Shot comparison</td></tr><tr><td>Vignetting</td><td>Corners do not darken noticeably at wide angle</td><td>White-wall test</td></tr><tr><td>Motion</td><td>Shutter stays near 1/50</td><td>Check motion blur</td></tr></tbody></table></div>
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Shutter 1/50 and aperture f/2.8 are locked first.</li><li><strong>2.</strong> Ambient EV is metered, not estimated.</li><li><strong>3.</strong> Calculated stops match the ND used and exposure lands on target.</li></ul>
 
@@ -110,12 +110,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “Set 1/50 and f/2.8.”. Record two numbers: what you need and what the gear actually gives.</p>
+<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Set 1/50 and f/2.8.". Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Do this” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do this" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

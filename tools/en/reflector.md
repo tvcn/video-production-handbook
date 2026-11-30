@@ -29,7 +29,7 @@ review_due: '2027-05-29'
 related: [tools.guide.rent-camera, tools.guide.rent-lighting, shoot.camera.composition]
 source_kind: experience
 ---
-<p>The five surfaces are five fill strengths, not five styles; start white, not silver. Of the five, white, silver and gold add fill, while black takes light away — treating them as “style filters” to swap at random only scrambles skin tone and light direction. This page sets out a fixed lighting order so every surface change has a reason and a comparison shot.</p>
+<p>The five surfaces are five fill strengths, not five styles; start white, not silver. Of the five, white, silver and gold add fill, while black takes light away — treating them as "style filters" to swap at random only scrambles skin tone and light direction. This page sets out a fixed lighting order so every surface change has a reason and a comparison shot.</p>
 <!-- DIAGRAM_START -->
 <figure class="article-diagram" data-media-id="reflector-core">
   <img src="/images/diagrams/en/reflector.svg" width="1280" height="700" alt="Work map for Reflector: Five Surfaces, One Job: answer, steps and acceptance.">
@@ -107,7 +107,7 @@ A reflector is cheap and light, but its direction and intensity rely on feel on 
 
 <a href="../../assets/templates/reflector-record.en.md" download>Download the Reflector: Five Surfaces, One Job work record (Markdown)</a>
 
-The template carries the surface order, a comparison shot for each change, mounting notes and a check column. Record only observable facts; do not use verdicts like “natural” or “atmospheric” that no one can check.
+The template carries the surface order, a comparison shot for each change, mounting notes and a check column. Record only observable facts; do not use verdicts like "natural" or "atmospheric" that no one can check.
 
 ## Limits
 
@@ -119,5 +119,5 @@ The template carries the surface order, a comparison shot for each change, mount
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed five-in-one reflector once indoors and once outdoors; it covers the selection and use limits of “Reflector: Five Surfaces, One Job”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The 45-degree angle and lighting order in the text are judgement examples, not measurements.
+Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed five-in-one reflector once indoors and once outdoors; it covers the selection and use limits of "Reflector: Five Surfaces, One Job", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The 45-degree angle and lighting order in the text are judgement examples, not measurements.
 <!-- SOURCES_END -->

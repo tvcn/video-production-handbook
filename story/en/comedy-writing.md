@@ -16,8 +16,8 @@ canonical_path: /en/article/comedy-writing/
 status: published
 diagram: /images/diagrams/en/comedy-writing.svg
 diagram_alt: 'Structure diagram for Comedy: Build the Expectation, Then Break It.'
-diagram_caption: Watch “Write the three steps the audience expects.” and “Replace
-  step two with something logical but wrong.”; judge whether the want can be said
+diagram_caption: Watch "Write the three steps the audience expects." and "Replace
+  step two with something logical but wrong."; judge whether the want can be said
   with one visible action.
 difficulty: beginner
 stage: field-note
@@ -39,18 +39,18 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="comedy-writing-core">
   <img src="/images/diagrams/en/comedy-writing.svg" alt="Structure diagram for Comedy: Build the Expectation, Then Break It.">
-  <figcaption>Watch “Write the three steps the audience expects.” and “Replace step two with something logical but wrong.”; judge whether the want can be said with one visible action.</figcaption>
+  <figcaption>Watch "Write the three steps the audience expects." and "Replace step two with something logical but wrong."; judge whether the want can be said with one visible action.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:For “Comedy: Build the Expectation, Then Break It”, check three directions first
+Task:For "Comedy: Build the Expectation, Then Break It", check three directions first
 
 Conclusion:Comedy lets the audience predict the next beat, then removes one crucial condition.
 
 <p><strong>Three causes</strong></p>
-<p>For “Comedy: Build the Expectation, Then Break It”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Cause</th><th>Signal on set</th><th>Five-minute test</th></tr></thead><tbody><tr><td>No expectation</td><td>The audience does not know what the character believes, so the joke has no target</td><td>Write one false belief the character trusts</td></tr><tr><td>Character is too clever</td><td>If the character knows it is funny, the audience does not laugh</td><td>Let them take a small thing seriously</td></tr><tr><td>Too slow</td><td>The setup runs long and attention leaves before the payoff</td><td>Compress the setup to three beats</td></tr></tbody></table></div>
+<p>For "Comedy: Build the Expectation, Then Break It", check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Cause</th><th>Signal on set</th><th>Five-minute test</th></tr></thead><tbody><tr><td>No expectation</td><td>The audience does not know what the character believes, so the joke has no target</td><td>Write one false belief the character trusts</td></tr><tr><td>Character is too clever</td><td>If the character knows it is funny, the audience does not laugh</td><td>Let them take a small thing seriously</td></tr><tr><td>Too slow</td><td>The setup runs long and attention leaves before the payoff</td><td>Compress the setup to three beats</td></tr></tbody></table></div>
 
 <p><strong>On-set diagnosis</strong></p>
 <ol><li>Mark setup and payoff. If the pattern is not repeated before the payoff, expectation is missing.</li><li>Ask someone who has not seen it whether they expected that; if not, the setup is too thin.</li><li>Cut half the lines before the joke and see whether it still works.</li></ol>
@@ -59,13 +59,13 @@ Conclusion:Comedy lets the audience predict the next beat, then removes one cruc
 <p>Comedy is not telling jokes; it is letting someone take an unwise task seriously. Build expectation, then let it fail in a concrete way.</p><ol><li>Use three beats: establish the rule, repeat it, break it.</li><li>Give the character a wrong method for a concrete problem: wrong key, wrong jacket.</li><li>Land the joke on an action or prop, not an explanation.</li><li>Put the second laugh on a reaction, not a line.</li></ol>
 
 <p><strong>Boundary</strong></p>
-<p>This page only covers “Comedy: Build the Expectation, Then Break It”; it does not replace Conflict: Both Sides Need a Point, Coverage board: shot sheet to animatic, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
+<p>This page only covers "Comedy: Build the Expectation, Then Break It"; it does not replace Conflict: Both Sides Need a Point, Coverage board: shot sheet to animatic, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
 
 ## Conditions
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Write the three steps the audience expects, then replace the second with something plausible but wrong | This page only covers “Comedy: Build the Expectation, Then Break It”; it does not replace Conflict: Both Sides Need a Point, Coverage board: shot sheet to animatic, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here. |
+| Core use | Summary and field note: Write the three steps the audience expects, then replace the second with something plausible but wrong | This page only covers "Comedy: Build the Expectation, Then Break It"; it does not replace Conflict: Both Sides Need a Point, Coverage board: shot sheet to animatic, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here. |
 | Field conditions | Field practice: Write the three steps the audience expects, then replace the second with something plausible but wrong | Do not explain the joke; when the character laughs, the audience stops |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
@@ -83,17 +83,17 @@ Reproduce once with this page's object: Write the three steps the audience expec
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Comedy: Build the Expectation, Then Break It” | Write the three steps the audience expects. | Replace step two with something logical but wrong. | The first two steps set a clear expectation and the third is predictable |
-| Do not explain the joke; when the character laughs, the audience stops | Do not explain the joke; let the character keep treating it seriously | Check 1 is only staged (“The first two steps set a clear expectation and the third is predictable | Only one condition breaks; the rest stays logical. |
-| Comedy lets the audience predict the next beat | For “Comedy: Build the Expectation, Then Break It”, check three directions first | With “Comedy: Build the Expectation, Then Break It”, these three moves make it worse | The character neither explains nor laughs and keeps treating the error seriously |
+| This page only covers "Comedy: Build the Expectation, Then Break It" | Write the three steps the audience expects. | Replace step two with something logical but wrong. | The first two steps set a clear expectation and the third is predictable |
+| Do not explain the joke; when the character laughs, the audience stops | Do not explain the joke; let the character keep treating it seriously | Check 1 is only staged ("The first two steps set a clear expectation and the third is predictable | Only one condition breaks; the rest stays logical. |
+| Comedy lets the audience predict the next beat | For "Comedy: Build the Expectation, Then Break It", check three directions first | With "Comedy: Build the Expectation, Then Break It", these three moves make it worse | The character neither explains nor laughs and keeps treating the error seriously |
 
 ## Failure and fix
 
 <p>Do not explain the joke; when the character laughs, the audience stops.</p>
 
-<p>With “Comedy: Build the Expectation, Then Break It”, these three moves make it worse. Pick one replacement action and do not change three variables at once.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Failure</th><th>Why it gets worse</th><th>Replace with</th></tr></thead><tbody><tr><td>Explain the joke</td><td>Telling the audience it is funny kills the laugh</td><td>Remove explanation and keep the action</td></tr><tr><td>Character performs funny</td><td>The audience watches the performance, not the person</td><td>Let them be serious</td></tr><tr><td>Long setup</td><td>Attention is gone by the payoff</td><td>Deliver the first change within three beats</td></tr></tbody></table></div>
+<p>With "Comedy: Build the Expectation, Then Break It", these three moves make it worse. Pick one replacement action and do not change three variables at once.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Failure</th><th>Why it gets worse</th><th>Replace with</th></tr></thead><tbody><tr><td>Explain the joke</td><td>Telling the audience it is funny kills the laugh</td><td>Remove explanation and keep the action</td></tr><tr><td>Character performs funny</td><td>The audience watches the performance, not the person</td><td>Let them be serious</td></tr><tr><td>Long setup</td><td>Attention is gone by the payoff</td><td>Deliver the first change within three beats</td></tr></tbody></table></div>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The first two steps set a clear expectation and the third is predictable”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Only one condition breaks; the rest stays logical”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not explain the joke; when the character laughs, the audience stops.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The first two steps set a clear expectation and the third is predictable"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Only one condition breaks; the rest stays logical"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not explain the joke; when the character laughs, the audience stops.</li></ul>
 
 ## Reusable output
 
@@ -103,7 +103,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Check
 
-<p>Acceptance is not “it feels better”; all four must be identifiable, playable and logged.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Log</th></tr></thead><tbody><tr><td>Expectation</td><td>Setup and payoff are identifiable</td><td>Mark each beat</td></tr><tr><td>Seriousness</td><td>The character does not know they are funny</td><td>Review with the actor</td></tr><tr><td>Rhythm</td><td>First change within three beats</td><td>Time it</td></tr><tr><td>Reaction</td><td>A reaction shot follows the joke</td><td>Playback</td></tr></tbody></table></div>
+<p>Acceptance is not "it feels better"; all four must be identifiable, playable and logged.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Log</th></tr></thead><tbody><tr><td>Expectation</td><td>Setup and payoff are identifiable</td><td>Mark each beat</td></tr><tr><td>Seriousness</td><td>The character does not know they are funny</td><td>Review with the actor</td></tr><tr><td>Rhythm</td><td>First change within three beats</td><td>Time it</td></tr><tr><td>Reaction</td><td>A reaction shot follows the joke</td><td>Playback</td></tr></tbody></table></div>
 
 <p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The first two steps set a clear expectation and the third is predictable.</li><li><strong>2.</strong> Only one condition breaks; the rest stays logical.</li><li><strong>3.</strong> The character neither explains nor laughs and keeps treating the error seriously.</li></ul>
 
@@ -111,12 +111,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Write one 30-second scene with only “Write the three steps the audience expects.” and “Replace step two with something logical but wrong.”. Cut every explanation and ask one person to retell what the character wants.</p>
+<p><strong>10-minute exercise:</strong> Write one 30-second scene with only "Write the three steps the audience expects." and "Replace step two with something logical but wrong.". Cut every explanation and ask one person to retell what the character wants.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Do this” section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do this" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

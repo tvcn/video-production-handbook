@@ -16,8 +16,8 @@ canonical_path: /en/article/rent-camera/
 status: published
 diagram: /images/diagrams/en/rent-camera.svg
 diagram_alt: 'Structure diagram for Renting a Camera: Insurance, Deposit, Check.'
-diagram_caption: Watch “At pickup, shoot 4K video of all six” and “Test recording,
-  autofocus, stabilization, ports, and batteries one”; judge whether the spec maps
+diagram_caption: Watch "At pickup, shoot 4K video of all six" and "Test recording,
+  autofocus, stabilization, ports, and batteries one"; judge whether the spec maps
   to one concrete shooting problem.
 difficulty: beginner
 stage: field-note
@@ -39,7 +39,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="rent-camera-core">
   <img src="/images/diagrams/en/rent-camera.svg" alt="Structure diagram for Renting a Camera: Insurance, Deposit, Check.">
-  <figcaption>Watch “At pickup, shoot 4K video of all six” and “Test recording, autofocus, stabilization, ports, and batteries one”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+  <figcaption>Watch "At pickup, shoot 4K video of all six" and "Test recording, autofocus, stabilization, ports, and batteries one"; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -83,14 +83,14 @@ Conditions: Insurance
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Do not save rent by taking an unfamiliar body. | At pickup, shoot 4K video of all six sides, mount, sensor, shutter, and screen | Test recording, autofocus, stabilization, ports, and batteries one by one. | Pickup video covers six sides, mount, sensor, shutter, and screen in 4K |
-| Do not rely on stills; video proves whether a mark was pre-existing or new | Shoot the same pass before returning and compare it with the pickup video | Check 1 is only staged (“Pickup video covers six sides, mount, sensor, shutter, and screen in 4K | Recording, autofocus, stabilization, ports, and batteries were tested. |
+| Do not rely on stills; video proves whether a mark was pre-existing or new | Shoot the same pass before returning and compare it with the pickup video | Check 1 is only staged ("Pickup video covers six sides, mount, sensor, shutter, and screen in 4K | Recording, autofocus, stabilization, ports, and batteries were tested. |
 | Insurance | Test card slots, sensor, audio and battery at pickup; do not discover it on set | Do not rely on stills; video proves whether a mark was pre-existing or new | The same pass is shot before return and compared. |
 
 ## Failure and fix
 
 <p>Do not rely on stills; video proves whether a mark was pre-existing or new.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Pickup video covers six sides, mount, sensor, shutter, and screen in 4K”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Recording, autofocus, stabilization, ports, and batteries were tested”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not rely on stills; video proves whether a mark was pre-existing or new.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Pickup video covers six sides, mount, sensor, shutter, and screen in 4K"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Recording, autofocus, stabilization, ports, and batteries were tested"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not rely on stills; video proves whether a mark was pre-existing or new.</li></ul>
 
 ## Reusable output
 
@@ -106,13 +106,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “At pickup, shoot 4K video of all six”. Record two numbers: what you need and what the gear actually gives.</p>
+<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "At pickup, shoot 4K video of all six". Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Rent by downtime cost, not day rate” section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Rent by downtime cost, not day rate" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

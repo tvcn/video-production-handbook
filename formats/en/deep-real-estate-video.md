@@ -43,12 +43,12 @@ sources:
 
 ## Start with the answer
 
-Task:A ninety-square-metre three-bedroom with good light and a long corridor. The client asks for “high-end”
+Task:A ninety-square-metre three-bedroom with good light and a long corridor. The client asks for "high-end"
 
 Conclusion:A real estate video is not a room sweep. It shows a route through daily life: from the entry to the chair, how the space is used.
 
 <p><strong>On location</strong></p>
-<p>A ninety-square-metre three-bedroom with good light and a long corridor. The client asks for “high-end”; the previous video sweeps from the entry to the main bedroom with a wide lens and piano music. The owner says it looks like a hotel, not a home. The agent says buyers cannot remember which room faces south.</p>
+<p>A ninety-square-metre three-bedroom with good light and a long corridor. The client asks for "high-end"; the previous video sweeps from the entry to the main bedroom with a wide lens and piano music. The owner says it looks like a hotel, not a home. The agent says buyers cannot remember which room faces south.</p>
 
 <p><strong>What to look for</strong></p>
 <ul><li><strong>Clear route:</strong> the viewer can repeat entry, shoes, living room, kitchen, bedroom in order.</li><li><strong>Credible scale:</strong> a person or a piece of furniture gives reference; wide angle alone makes rooms look falsely large.</li><li><strong>Visible function:</strong> each space has at least one use action: sit, boil water, open a cabinet, look out.</li><li><strong>Directional light:</strong> the viewer knows where light comes from; not every room is equally bright.</li></ul>
@@ -86,12 +86,12 @@ Conditions: A real estate video is not a room sweep.
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | A property video cannot replace listing facts: area, orientation, title and price come from text and the agent, not from images | Clear route: the viewer can repeat entry, shoes, living room, kitchen, bedroom in order | Credible scale: a person or a piece of furniture gives reference | After one viewing the viewer can sketch the route without rewinding |
-| A property video cannot replace listing facts: area, orientation, title and price come from text and the agent, not from images | Visible function: each space has at least one use action: sit, boil water, open a cabinet, look out | Wide sweep: every room appears, the viewer remembers “big” and not the layout | Each space has one use action, not an empty shot. |
-| A real estate video is not a room sweep. | A ninety-square-metre three-bedroom with good light and a long corridor. The client asks for “high-end” | Empty rooms only: no person, no furniture in use; the space has no scale and no life | A person or furniture gives scale reference. |
+| A property video cannot replace listing facts: area, orientation, title and price come from text and the agent, not from images | Visible function: each space has at least one use action: sit, boil water, open a cabinet, look out | Wide sweep: every room appears, the viewer remembers "big" and not the layout | Each space has one use action, not an empty shot. |
+| A real estate video is not a room sweep. | A ninety-square-metre three-bedroom with good light and a long corridor. The client asks for "high-end" | Empty rooms only: no person, no furniture in use; the space has no scale and no life | A person or furniture gives scale reference. |
 
 ## Failure and fix
 
-<ul><li><strong>Wide sweep:</strong> every room appears, the viewer remembers “big” and not the layout.</li><li><strong>Too fast:</strong> three seconds per room; the viewer cannot see before the cut. It feels like a listing app, not a viewing.</li><li><strong>Empty rooms only:</strong> no person, no furniture in use; the space has no scale and no life.</li></ul>
+<ul><li><strong>Wide sweep:</strong> every room appears, the viewer remembers "big" and not the layout.</li><li><strong>Too fast:</strong> three seconds per room; the viewer cannot see before the cut. It feels like a listing app, not a viewing.</li><li><strong>Empty rooms only:</strong> no person, no furniture in use; the space has no scale and no life.</li></ul>
 
 ## Reusable output
 
@@ -109,15 +109,15 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ### Condition A: owner-occupier
 <p>Owner-occupiers care how they will live daily, not how big the property is. The route starts from repeated actions: bedroom to kitchen in the morning, living room to balcony at night, where a guest sits. Shoot each repeated action once; the viewer connects the day.</p><p>Leave room for imperfection: a long corridor, little storage, a small second bedroom can be shown, not hidden. Buyers trust the advantages when they see the limits. Hiding defects leads to disappointment at the viewing and a slower sale.</p>
 ### Condition B: investment or rental
-<p>Investors care who will use it, for how long and whether it can change, not whether they like it. Show functional combinations: can it work from home, can a second room be partitioned, can the balcony be used. Do not only show finish. Prove each function with an action: open a laptop at the dining table, air bedding on the balcony.</p><p>Label visible and invisible: which finishes, furniture and styling are included, which are staging. Do not let a show flat imply the handover standard. The prettier the frame, the clearer the caption: “for display, not included in the price”.</p>
+<p>Investors care who will use it, for how long and whether it can change, not whether they like it. Show functional combinations: can it work from home, can a second room be partitioned, can the balcony be used. Do not only show finish. Prove each function with an action: open a laptop at the dining table, air bedding on the balcony.</p><p>Label visible and invisible: which finishes, furniture and styling are included, which are staging. Do not let a show flat imply the handover standard. The prettier the frame, the clearer the caption: "for display, not included in the price".</p>
 ### Counterexample: beautiful but the layout is unreadable
-<p>A property film uses drone, slider and slow motion with car-commercial music. After it, viewers remember a big living room and a bright kitchen but cannot say how the two bedrooms connect or where the bathroom is. There is no route, only shot display.</p><p>The fix is not a caption saying “master bedroom 18 sqm”. Have a person walk from the entry to the master, passing the bathroom and second bedroom; the camera follows and the order sticks. Put the number in the caption and the relationship in the body.</p>
+<p>A property film uses drone, slider and slow motion with car-commercial music. After it, viewers remember a big living room and a bright kitchen but cannot say how the two bedrooms connect or where the bathroom is. There is no route, only shot display.</p><p>The fix is not a caption saying "master bedroom 18 sqm". Have a person walk from the entry to the master, passing the bathroom and second bedroom; the camera follows and the order sticks. Put the number in the caption and the relationship in the body.</p>
 ### Reusable model
 <p><strong>Entry → route → function → decision.</strong> Entry tells the viewer where they are; route fixes the order; function shows life; decision asks whether they would live here. With all four, the film is not a room slideshow.</p><p>Before shooting, ask the agent to say in one sentence who this property suits. If they cannot, the film becomes generic. Define the person before the route; different buyers should get a different order in the same property.</p>
 <!-- DEEP_DIVE_END -->
 <!-- SOURCES_START -->
 ## Further reading
 
-- [S31] [ARRI Cine Systems: ARRI Cine Systems](https://www.arri.com/en/cine-systems) — accessed 2026-11-26. Used to check the terms, method or rule in the “What to look for” section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
-- [S29] [YouTube Upload Specs: YouTube Upload Specs](https://support.google.com/youtube/answer/1722171) — accessed 2026-11-26. Used to check the terms, method or rule in the “Limits” section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
+- [S31] [ARRI Cine Systems: ARRI Cine Systems](https://www.arri.com/en/cine-systems) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
+- [S29] [YouTube Upload Specs: YouTube Upload Specs](https://support.google.com/youtube/answer/1722171) — accessed 2026-11-26. Used to check the terms, method or rule in the "Limits" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.
 <!-- SOURCES_END -->

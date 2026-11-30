@@ -16,8 +16,8 @@ canonical_path: /en/article/follow-focus/
 status: published
 diagram: /images/diagrams/en/follow-focus.svg
 diagram_alt: 'Structure diagram for Follow Focus: One Hand Can Follow.'
-diagram_caption: Watch “Mark one, 1.5, and two meters on the” and “Have an assistant
-  walk while you pull focus”; judge whether the spec maps to one concrete shooting
+diagram_caption: Watch "Mark one, 1.5, and two meters on the" and "Have an assistant
+  walk while you pull focus"; judge whether the spec maps to one concrete shooting
   problem.
 difficulty: beginner
 stage: deep-guide
@@ -31,12 +31,12 @@ review_due: '2027-05-29'
 related: [tools.tutorial.follow-focus-practice, tools.calculators.fov, shoot.camera.composition]
 source_kind: experience
 ---
-<p>A follow focus gives marks and feel; autofocus is not reliable in darkness or fast motion. But its value is not “looking professional” — it is the ability to move focus from a near subject to a far one, steadily and one-handed, when you cannot let the camera guess. This page turns “can you follow focus” into a measurable drill with three floor marks and ten pulls.</p>
+<p>A follow focus gives marks and feel; autofocus is not reliable in darkness or fast motion. But its value is not "looking professional" — it is the ability to move focus from a near subject to a far one, steadily and one-handed, when you cannot let the camera guess. This page turns "can you follow focus" into a measurable drill with three floor marks and ten pulls.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="follow-focus-core">
   <img src="/images/diagrams/en/follow-focus.svg" alt="Structure diagram for Follow Focus: One Hand Can Follow.">
-  <figcaption>Watch “Mark one, 1.5, and two meters on the” and “Have an assistant walk while you pull focus”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+  <figcaption>Watch "Mark one, 1.5, and two meters on the" and "Have an assistant walk while you pull focus"; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
@@ -74,7 +74,7 @@ Conditions: a TVCN composite exercise, not a client case or a lab test; one lens
 | 3 | Assistant walks the marks; ten pulls | All ten landing points are recorded |
 | 4 | Count pulls within five centimetres | At least eight pass; autofocus failure conditions are named |
 
-Final decision: the follow focus is usable only when at least eight of ten pulls land within five centimetres. Otherwise fix the gear ratio, marking ring or mount clearance first; do not wave it through because “feel comes with practice”.
+Final decision: the follow focus is usable only when at least eight of ten pulls land within five centimetres. Otherwise fix the gear ratio, marking ring or mount clearance first; do not wave it through because "feel comes with practice".
 
 ## Decision table
 
@@ -96,7 +96,7 @@ Final decision: the follow focus is usable only when at least eight of ten pulls
 
 ## When you do not need a follow focus
 
-A follow focus earns its place for shots where focus must move to the operator's intent. If autofocus is already reliable, the subject moves slowly, or a wide lens with a small aperture gives such deep focus that near and far are both sharp, the follow focus is only added weight and steps. Put that effort into composition and exposure instead. Ask whether this scene has an intentional focus shift: if focus stays on one plane for the whole take, you do not need a follow focus. Do not give up a working autofocus for “cinematic” feel.
+A follow focus earns its place for shots where focus must move to the operator's intent. If autofocus is already reliable, the subject moves slowly, or a wide lens with a small aperture gives such deep focus that near and far are both sharp, the follow focus is only added weight and steps. Put that effort into composition and exposure instead. Ask whether this scene has an intentional focus shift: if focus stays on one plane for the whole take, you do not need a follow focus. Do not give up a working autofocus for "cinematic" feel.
 
 ## Check
 
@@ -110,7 +110,7 @@ A follow focus earns its place for shots where focus must move to the operator's
 
 <a href="../../assets/templates/follow-focus-record.en.md" download>Download the Follow Focus: One Hand Can Follow work record (Markdown)</a>
 
-The template carries floor marks, ten pull landings, error counts and autofocus failure notes. Record only observable facts; do not use verdicts like “feel” or “cinematic” that no one can check.
+The template carries floor marks, ten pull landings, error counts and autofocus failure notes. Record only observable facts; do not use verdicts like "feel" or "cinematic" that no one can check.
 
 ## Limits
 
@@ -122,5 +122,5 @@ The template carries floor marks, ten pull landings, error counts and autofocus 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed lens and follow focus once indoors and once outdoors; it covers the selection and use limits of “Follow Focus: One Hand Can Follow”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The five-centimetre error and floor marks in the text are judgement examples, not measurements.
+Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed lens and follow focus once indoors and once outdoors; it covers the selection and use limits of "Follow Focus: One Hand Can Follow", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The five-centimetre error and floor marks in the text are judgement examples, not measurements.
 <!-- SOURCES_END -->

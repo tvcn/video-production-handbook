@@ -16,8 +16,8 @@ canonical_path: /en/article/method-no-budget/
 status: published
 diagram: /images/diagrams/en/method-no-budget.svg
 diagram_alt: Structure diagram for Your Budget Is Zero.
-diagram_caption: Watch “Reduce the script to one or two locations” and “Use available
-  light, existing rooms, a phone, or”; judge whether the symptom can be restated as
+diagram_caption: Watch "Reduce the script to one or two locations" and "Use available
+  light, existing rooms, a phone, or"; judge whether the symptom can be restated as
   one observable sentence.
 difficulty: beginner
 stage: field-note
@@ -40,7 +40,7 @@ source_kind: sourced
 <h2>Diagram</h2>
 <figure data-media-id="method-no-budget-core">
   <img src="/images/diagrams/en/method-no-budget.svg" alt="Structure diagram for Your Budget Is Zero.">
-  <figcaption>Watch “Reduce the script to one or two locations” and “Use available light, existing rooms, a phone, or”; judge whether the symptom can be restated as one observable sentence.</figcaption>
+  <figcaption>Watch "Reduce the script to one or two locations" and "Use available light, existing rooms, a phone, or"; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -54,33 +54,33 @@ Conclusion:Cut scale, not structure; a simple film you can finish beats a better
 <p>Spend on what the audience feels most: sound, actors, one key prop. Do not spread it evenly across gear.</p>
 
 <p><strong>Zero-budget projects start with what you will not do</strong></p>
-<p>Zero budget is not “free filming.” It is trading existing resources for a presentable result. Before starting, write three boundaries: no gear rental, no paid talent, no exterior; or keep only one. Clear boundaries make completion possible.</p>
+<p>Zero budget is not "free filming." It is trading existing resources for a presentable result. Before starting, write three boundaries: no gear rental, no paid talent, no exterior; or keep only one. Clear boundaries make completion possible.</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th>Resource</th><th>What it trades for</th><th>Cost</th></tr></thead><tbody>
 <tr><td>Your skill</td><td>A 30-second film for the other side</td><td>Time, not cash</td></tr>
 <tr><td>Their location or product</td><td>A free set and props</td><td>A usable film in return</td></tr>
 <tr><td>Platform or community</td><td>Reach, cross-promotion, feedback</td><td>Not guaranteed clients</td></tr>
 </tbody></table></div>
 <h3>The right goal for zero budget</h3>
-<p>Not “a big film,” but “one complete process.” Cut scope to one location, one camera, one finished piece, one revision. Use a phone or the camera you own; do not chase specs. Spend the time on script, location sound and edit rhythm.</p>
+<p>Not "a big film," but "one complete process." Cut scope to one location, one camera, one finished piece, one revision. Use a phone or the camera you own; do not chase specs. Spend the time on script, location sound and edit rhythm.</p>
 <h3>Three zero-budget jobs to refuse</h3>
-<ul><li>A commercial brand that says “show us the result, then we'll talk money.” That is a spec pitch, not a collaboration.</li><li>A project that asks you to front location, gear or talent costs. Zero budget is not zero cost.</li><li>Client owns all rights and asks for unlimited revisions. With no budget, lock scope even harder.</li></ul>
+<ul><li>A commercial brand that says "show us the result, then we'll talk money." That is a spec pitch, not a collaboration.</li><li>A project that asks you to front location, gear or talent costs. Zero budget is not zero cost.</li><li>Client owns all rights and asks for unlimited revisions. With no budget, lock scope even harder.</li></ul>
 <p>If you do it, sign a one-page memo: who contributes what, where the film can be used, how credit reads, and when it ends. A zero-budget project still needs a delivery date, or it never ends.</p>
 
 <p><strong>Alternative</strong></p>
-<p>If “Locations and characters are reduced to one or two” is not the main problem, start with “The film is finished with available light, existing rooms, a phone, or borrowed gear”; only upgrade after both hold.</p>
+<p>If "Locations and characters are reduced to one or two" is not the main problem, start with "The film is finished with available light, existing rooms, a phone, or borrowed gear"; only upgrade after both hold.</p>
 
 <p><strong>60-second test</strong></p>
 <p>Run one 60-second test against check 1: Locations and characters are reduced to one or two. If check 2 (The film is finished with available light, existing rooms, a phone, or borrowed gear) does not change, do not add gear or budget.</p>
 
 <p><strong>When not to use</strong></p>
-<p>This page only covers “Your Budget Is Zero”; it does not replace You Have No Coverage, You Have No Lights, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
+<p>This page only covers "Your Budget Is Zero"; it does not replace You Have No Coverage, You Have No Lights, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
 
 ## Conditions
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Core use | Summary and field note: Cut crowds, night exteriors, and vehicles | Low cost is not roughness. The image can be simple, but sound must be audible and the story must change. Those are the floor, not budget lines |
-| Field conditions | Field practice: A commercial brand that says “show us the result, then we'll talk money | Do not hide behind “we will shoot it when we have money.” Make a version you can deliver now. Boundary This page only covers “Your Budget Is Zero”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first |
+| Field conditions | Field practice: A commercial brand that says "show us the result, then we'll talk money | Do not hide behind "we will shoot it when we have money." Make a version you can deliver now. Boundary This page only covers "Your Budget Is Zero"; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
 <p>Low cost is not roughness. The image can be simple, but sound must be audible and the story must change. Those are the floor, not budget lines.</p>
@@ -97,7 +97,7 @@ Conditions: Cut scale
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | A commercial brand that says “show us the result, then we'll talk money.” That is a spec pitch, not a collaboration | Locations and characters are reduced to one or two. |
+| 1 | A commercial brand that says "show us the result, then we'll talk money." That is a spec pitch, not a collaboration | Locations and characters are reduced to one or two. |
 | 2 | A project that asks you to front location, gear or talent costs. Zero budget is not zero cost | The film is finished with available light, existing rooms, a phone, or borrowed gear) does not change, do not add gear or budget |
 | 3 | Client owns all rights and asks for unlimited revisions. With no budget, lock scope even harder | Sound is clean, the crew ate, and the film can be delivered |
 
@@ -106,16 +106,16 @@ Conditions: Cut scale
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Low cost is not roughness. | Reduce the script to one or two locations and one or two characters | Use available light, existing rooms, a phone, or borrowed gear. | Locations and characters are reduced to one or two. |
-| Do not hide behind “we will shoot it when we have money | Spend what is left on sound and a meal for the crew | Do not hide behind “we will shoot it when we have money | The film is finished with available light, existing rooms, a phone, or borrowed gear) does not change, do not add gear or budget |
-| Cut scale | Spend on what the audience feels most: sound, actors, one key prop | This page only covers “Your Budget Is Zero”; it does not replace You Have No Coverage, You Have No Lights, 16mm: Cinema Left the Theater | Sound is clean, the crew ate, and the film can be delivered |
+| Do not hide behind "we will shoot it when we have money | Spend what is left on sound and a meal for the crew | Do not hide behind "we will shoot it when we have money | The film is finished with available light, existing rooms, a phone, or borrowed gear) does not change, do not add gear or budget |
+| Cut scale | Spend on what the audience feels most: sound, actors, one key prop | This page only covers "Your Budget Is Zero"; it does not replace You Have No Coverage, You Have No Lights, 16mm: Cinema Left the Theater | Sound is clean, the crew ate, and the film can be delivered |
 
 ## Failure and fix
 
-<p>Do not hide behind “we will shoot it when we have money.” Make a version you can deliver now.</p><p><strong>Boundary</strong></p><p>This page only covers “Your Budget Is Zero”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first.</p>
+<p>Do not hide behind "we will shoot it when we have money." Make a version you can deliver now.</p><p><strong>Boundary</strong></p><p>This page only covers "Your Budget Is Zero"; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first.</p>
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not hide behind “we will shoot it when we have money.” Make a version you can deliver now. Boundary This page only covers “Your Budget Is Zero”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first | "We will shoot when we have money" was used and no version was delivered | Shoot one deliverable version with one or two locations and characters |
+| Do not hide behind "we will shoot it when we have money." Make a version you can deliver now. Boundary This page only covers "Your Budget Is Zero"; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first | "We will shoot when we have money" was used and no version was delivered | Shoot one deliverable version with one or two locations and characters |
 | Low cost is not roughness. The image can be simple, but sound must be audible and the story must change. Those are the floor, not budget lines | Low cost was read as rough picture and acceptable sound | Use available light, existing rooms, a phone or borrowed gear; spend savings on sound and a meal |
 | Treating low cost as permission for a rough image and unclear sound | Saying "no money" without saying which of the three bottom lines was sacrificed | Check each: sound is clean, crew ate, film can be delivered |
 
@@ -147,8 +147,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S19] [Generative Adversarial Nets (2014)](https://arxiv.org/abs/1406.2661) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “With no budget, change scale, not standards” section against the original GAN paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S20] [Denoising Diffusion Probabilistic Models (2020)](https://arxiv.org/abs/2006.11239) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against the original DDPM paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S04] [CAC: Interim Measures for Generative AI Services](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Three failures” section against China's generative-AI service rules, not technical implementation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S19] [Generative Adversarial Nets (2014)](https://arxiv.org/abs/1406.2661) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "With no budget, change scale, not standards" section against the original GAN paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S20] [Denoising Diffusion Probabilistic Models (2020)](https://arxiv.org/abs/2006.11239) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against the original DDPM paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S04] [CAC: Interim Measures for Generative AI Services](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Three failures" section against China's generative-AI service rules, not technical implementation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

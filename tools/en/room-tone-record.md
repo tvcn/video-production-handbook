@@ -16,8 +16,8 @@ canonical_path: /en/article/room-tone-record/
 status: published
 diagram: /images/diagrams/en/room-tone-record.svg
 diagram_alt: 'Structure diagram for Room Tone: Thirty Seconds per Location.'
-diagram_caption: Watch “Record thirty seconds per scene.” and “The whole crew stays
-  still and silent.”; judge whether the spec maps to one concrete shooting problem.
+diagram_caption: Watch "Record thirty seconds per scene." and "The whole crew stays
+  still and silent."; judge whether the spec maps to one concrete shooting problem.
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -33,7 +33,7 @@ source_kind: experience
 <h2>Diagram</h2>
 <figure data-media-id="room-tone-record-core">
   <img src="/images/diagrams/en/room-tone-record.svg" alt="Structure diagram for Room Tone: Thirty Seconds per Location.">
-  <figcaption>Watch “Record thirty seconds per scene.” and “The whole crew stays still and silent.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+  <figcaption>Watch "Record thirty seconds per scene." and "The whole crew stays still and silent."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -77,14 +77,14 @@ Conditions: Record thirty seconds of room tone per location with everyone quiet
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Room tone cannot fix noise inside dialogue. | Record thirty seconds per scene. | The whole crew stays still and silent. | Every scene has a thirty-second room-tone file. |
-| Do not grab room tone during a move; footsteps and chatter come with it | Play back and confirm no air conditioner or refrigerator hum. | Check 1 is only staged (“Every scene has a thirty-second room-tone file”) | The crew stays still with no footsteps or chatter. |
+| Do not grab room tone during a move; footsteps and chatter come with it | Play back and confirm no air conditioner or refrigerator hum. | Check 1 is only staged ("Every scene has a thirty-second room-tone file") | The crew stays still with no footsteps or chatter. |
 | Record thirty seconds of room tone per location with everyone quiet | Room tone is not silence; it is the space's floor. At each main setup, record thirty seconds with everyone still and quiet, same mic, same gain | Do not grab room tone during a move; footsteps and chatter come with it | Playback contains no sustained air-conditioner or fridge hum. |
 
 ## Failure and fix
 
 <p>Do not grab room tone during a move; footsteps and chatter come with it.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Every scene has a thirty-second room-tone file”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The crew stays still with no footsteps or chatter”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not grab room tone during a move; footsteps and chatter come with it.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Every scene has a thirty-second room-tone file"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The crew stays still with no footsteps or chatter"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not grab room tone during a move; footsteps and chatter come with it.</li></ul>
 
 ## Reusable output
 
@@ -99,19 +99,19 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Every scene has a thirty-second room-tone file.</li><li>The crew stays still with no footsteps or chatter.</li><li>Playback contains no sustained air-conditioner or fridge hum.</li></ul>
 
 
-> Intent split: this page covers the practical details of “Room Tone: Thirty Seconds per Location”; start with <a href="https://tools.tvcn.org/article/lav-hidden/">Lav Hiding: Collar, Hair, Tape</a> for the cluster-level judgement, then return here.
+> Intent split: this page covers the practical details of "Room Tone: Thirty Seconds per Location"; start with <a href="https://tools.tvcn.org/article/lav-hidden/">Lav Hiding: Collar, Hair, Tape</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “Record thirty seconds per scene.”. Record two numbers: what you need and what the gear actually gives.</p>
+<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Record thirty seconds per scene.". Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 7 production reviews under the listed software/camera versions and delivery platform; it covers the operating order for “Room Tone: Thirty Seconds per Location”, not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.
+Experience note:This page draws on 7 production reviews under the listed software/camera versions and delivery platform; it covers the operating order for "Room Tone: Thirty Seconds per Location", not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.
 <!-- SOURCES_END -->
 

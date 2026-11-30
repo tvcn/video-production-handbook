@@ -15,8 +15,8 @@ canonical_path: /en/article/materials/
 status: published
 diagram: /images/diagrams/en/materials.svg
 diagram_alt: 'Structure diagram for Materials: Roughness and Specular.'
-diagram_caption: Watch “Test three spheres under one light with roughness” and “Compare
-  highlight size and edge softness.”; judge whether the speed split between foreground,
+diagram_caption: Watch "Test three spheres under one light with roughness" and "Compare
+  highlight size and edge softness."; judge whether the speed split between foreground,
   midground and background reads in one move.
 difficulty: beginner
 stage: field-note
@@ -32,12 +32,12 @@ sources:
 - S59
 - S59
 ---
-<p>Do not start with “metal” or “wood”; start with behavior: reflection sharpness, roughness, edge translucency, dents. The same “metal” can be mirror, brushed or rusted. The difference is behavior, not the label.</p>
+<p>Do not start with "metal" or "wood"; start with behavior: reflection sharpness, roughness, edge translucency, dents. The same "metal" can be mirror, brushed or rusted. The difference is behavior, not the label.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="materials-core">
   <img src="/images/diagrams/en/materials.svg" alt="Structure diagram for Materials: Roughness and Specular.">
-  <figcaption>Watch “Test three spheres under one light with roughness” and “Compare highlight size and edge softness.”; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
+  <figcaption>Watch "Test three spheres under one light with roughness" and "Compare highlight size and edge softness."; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -94,14 +94,14 @@ Conditions: Roughness and specular decide plastic
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Materials cannot save a model. | Test three spheres under one light with roughness from 0.2 to 0 | Compare highlight size and edge softness. | Three spheres show clearly different highlight sizes under one light. |
-| Do not hide material with texture; wrong roughness looks like paper no matter the map | Lock the material before adding texture. | Check 1 is only staged (“Three spheres show clearly different highlight sizes under one light | The difference between 0.2 and 0.8 roughness is nameable, not just color |
+| Do not hide material with texture; wrong roughness looks like paper no matter the map | Lock the material before adding texture. | Check 1 is only staged ("Three spheres show clearly different highlight sizes under one light | The difference between 0.2 and 0.8 roughness is nameable, not just color |
 | Roughness and specular decide plastic | Test with a gray ball and a grid: check reflection, roughness and normal | Do not hide material with texture; wrong roughness looks like paper no matter the map | Texture is added after material approval and does not hide highlight issues |
 
 ## Failure and fix
 
 <p>Do not hide material with texture; wrong roughness looks like paper no matter the map.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Three spheres show clearly different highlight sizes under one light”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The difference between 0.2 and 0.8 roughness is nameable, not just color”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not hide material with texture; wrong roughness looks like paper no matter the map.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Three spheres show clearly different highlight sizes under one light"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The difference between 0.2 and 0.8 roughness is nameable, not just color"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not hide material with texture; wrong roughness looks like paper no matter the map.</li></ul>
 
 ## Reusable output
 
@@ -117,12 +117,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “Compare highlight size and edge softness.”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
+<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only "Compare highlight size and edge softness.", and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Materials: scale first, roughness second” section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Ask what the surface does before naming it” section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Materials: scale first, roughness second" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Ask what the surface does before naming it" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

@@ -16,8 +16,8 @@ canonical_path: /en/article/animation-principles/
 status: published
 diagram: /images/diagrams/en/animation-principles.svg
 diagram_alt: 'Structure diagram for The Twelve Principles: Use One at a Time.'
-diagram_caption: 'Watch “Choose one action: a character reaches for a” and “Use only
-  anticipation and ease in/out: five frames”; judge whether the speed split between
+diagram_caption: 'Watch "Choose one action: a character reaches for a" and "Use only
+  anticipation and ease in/out: five frames"; judge whether the speed split between
   foreground, midground and background reads in one move.'
 difficulty: beginner
 stage: field-note
@@ -44,7 +44,7 @@ source_kind: sourced
 <h2>Diagram</h2>
 <figure data-media-id="animation-principles-core">
   <img src="/images/diagrams/en/animation-principles.svg" alt="Structure diagram for The Twelve Principles: Use One at a Time.">
-  <figcaption>Watch “Choose one action: a character reaches for a” and “Use only anticipation and ease in/out: five frames”; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
+  <figcaption>Watch "Choose one action: a character reaches for a" and "Use only anticipation and ease in/out: five frames"; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -61,11 +61,11 @@ Conclusion:The twelve principles are not filters. Use one to explain one action;
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Pick one action: a character reaches for a cup | Realistic animation does not need exaggerated squash. Principles serve weight and intention, not “looking like animation.” |
+| Core use | Summary and field note: Pick one action: a character reaches for a cup | Realistic animation does not need exaggerated squash. Principles serve weight and intention, not "looking like animation." |
 | Field conditions | Field practice: Choose one action: a character reaches for a cup | Do not apply all twelve principles at once; the action becomes a spasm |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
-<p>Realistic animation does not need exaggerated squash. Principles serve weight and intention, not “looking like animation.”</p>
+<p>Realistic animation does not need exaggerated squash. Principles serve weight and intention, not "looking like animation."</p>
 
 ## Do this
 
@@ -88,14 +88,14 @@ Conditions: Windows 11; public Blender 4.x / After Effects 2025 workflows; not e
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Realistic animation does not need exaggerated squash. | Choose one action: a character reaches for a cup. | Use only anticipation and ease in/out: five frames of anticipation, three of action, four of settle | One action uses one main principle and you can say what it solves |
-| Do not apply all twelve principles at once; the action becomes a spasm | Do not add squash and stretch at the same time; test one principle per pass. | Check 1 is only staged (“One action uses one main principle and you can say what it solves | Anticipation, action, and settle have written frame counts, not random drawing |
+| Do not apply all twelve principles at once; the action becomes a spasm | Do not add squash and stretch at the same time; test one principle per pass. | Check 1 is only staged ("One action uses one main principle and you can say what it solves | Anticipation, action, and settle have written frame counts, not random drawing |
 | The twelve principles are not filters. | Fix the key pose before discussing follow-through and overlap. | Do not apply all twelve principles at once; the action becomes a spasm | Remove the principle and the action reads worse, proving it mattered |
 
 ## Failure and fix
 
 <p>Do not apply all twelve principles at once; the action becomes a spasm.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“One action uses one main principle and you can say what it solves”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Anticipation, action, and settle have written frame counts, not random drawing”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not apply all twelve principles at once; the action becomes a spasm.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("One action uses one main principle and you can say what it solves"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Anticipation, action, and settle have written frame counts, not random drawing"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not apply all twelve principles at once; the action becomes a spasm.</li></ul>
 
 ## Check
 
@@ -105,7 +105,7 @@ Conditions: Windows 11; public Blender 4.x / After Effects 2025 workflows; not e
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “Use only anticipation and ease in/out: five frames”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
+<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only "Use only anticipation and ease in/out: five frames", and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
 
 ## Reusable output
 
@@ -125,7 +125,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ### Five-minute drill: three principles, one action
 <p>Animate a door opening with only three principles: anticipation, squash and stretch, follow-through. The handle turns, the body leans back, the cloth settles after the door opens. Write one line for each.</p><p>Remove one and see if the action still works. If it does, that principle was decoration; if not, it was structure.</p>
 ### When the principles are used right
-<p>Remove one principle: if the action still works, it was decoration; if it collapses, it was structure. A principle is used right when you can name the problem it solves.</p><p>If the audience says what the character is thinking, not “the animation is impressive,” the principles are inside the action, not on top of it.</p>
+<p>Remove one principle: if the action still works, it was decoration; if it collapses, it was structure. A principle is used right when you can name the problem it solves.</p><p>If the audience says what the character is thinking, not "the animation is impressive," the principles are inside the action, not on top of it.</p>
 ### Watch the anticipation again
 <p>Play the anticipation alone: can the audience guess the direction half a second early? If not, add two reverse frames; if too early, remove one. Anticipation is not more; it is just enough to make the next move believable.</p>
 ### Ten principle checks
@@ -135,7 +135,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S12] [Britannica: Animation](https://www.britannica.com/art/animation) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Use two or three principles at a time” section against Britannica animation history, not software documentation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S12] [Britannica: Animation](https://www.britannica.com/art/animation) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Use two or three principles at a time" section against Britannica animation history, not software documentation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

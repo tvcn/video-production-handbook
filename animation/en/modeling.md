@@ -16,8 +16,8 @@ canonical_path: /en/article/modeling/
 status: published
 diagram: /images/diagrams/en/modeling.svg
 diagram_alt: 'Structure diagram for Modeling: Silhouette Before Polygons.'
-diagram_caption: Watch “Render the model black and check the silhouette.” and “Subdivide
-  only after the outline identifies the character.”; judge whether the speed split
+diagram_caption: Watch "Render the model black and check the silhouette." and "Subdivide
+  only after the outline identifies the character."; judge whether the speed split
   between foreground, midground and background reads in one move.
 difficulty: beginner
 stage: field-note
@@ -38,7 +38,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="modeling-core">
   <img src="/images/diagrams/en/modeling.svg" alt="Structure diagram for Modeling: Silhouette Before Polygons.">
-  <figcaption>Watch “Render the model black and check the silhouette.” and “Subdivide only after the outline identifies the character.”; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
+  <figcaption>Watch "Render the model black and check the silhouette." and "Subdivide only after the outline identifies the character."; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -95,14 +95,14 @@ Conditions: Read the silhouette before polygon count.
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Polygon count is not precision. | Render the model black and check the silhouette. | Subdivide only after the outline identifies the character. | The black silhouette identifies the character without color or texture. |
-| Do not fix a silhouette with subdivision; more polygons will not make it recognizable | Allocate polygons by shot distance: more close, fewer far. | Check 1 is only staged (“The black silhouette identifies the character without color or texture | Subdivision happens after silhouette approval, not before. |
+| Do not fix a silhouette with subdivision; more polygons will not make it recognizable | Allocate polygons by shot distance: more close, fewer far. | Check 1 is only staged ("The black silhouette identifies the character without color or texture | Subdivision happens after silhouette approval, not before. |
 | Read the silhouette before polygon count. | Start with big planes, add edges gradually; do not begin with pores | Do not fix a silhouette with subdivision; more polygons will not make it recognizable | Close shots carry more polygons than wide shots by plan. |
 
 ## Failure and fix
 
 <p>Do not fix a silhouette with subdivision; more polygons will not make it recognizable.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The black silhouette identifies the character without color or texture”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Subdivision happens after silhouette approval, not before”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not fix a silhouette with subdivision; more polygons will not make it recognizable.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The black silhouette identifies the character without color or texture"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Subdivision happens after silhouette approval, not before"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not fix a silhouette with subdivision; more polygons will not make it recognizable.</li></ul>
 
 ## Reusable output
 
@@ -118,12 +118,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “Subdivide only after the outline identifies the character.”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
+<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only "Subdivide only after the outline identifies the character.", and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Modeling protects silhouette and thickness” section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Modeling protects silhouette and thickness" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

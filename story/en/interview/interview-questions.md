@@ -6,7 +6,7 @@ lang: en
 translation_key: story.interview.interview-questions
 translation_status: reviewed
 translation_reviewed: 2026-11-28
-title: "Stop Asking “How Did You Feel”: Ask for an Action"
+title: "Stop Asking \"How Did You Feel\": Ask for an Action"
 summary: "Turn broad feelings into locatable time, action, objects and exact words; follow concrete nouns after a short pause, log consent on set and verify facts before using a quotation."
 slug: interview-questions
 aliases: [interview-questions]
@@ -43,16 +43,16 @@ related: [story.screenplay.logline, story.story.midpoint-turn, shoot.camera.comp
 
 **Task:** prepare questions for a roughly 30-minute interview and obtain evidence passages that return to an original question, timecode and consent scope.
 
-**Answer:** do not stop at “How did you feel?” Ask when, where, the first action and the specific object, then follow a noun from the answer. A first pause of about three seconds can create room, but do not take the turn back. Only answers with locatable detail enter the candidate pool. Private, uncertain or insufficiently cleared material must be followed up, verified or removed.
+**Answer:** do not stop at "How did you feel?" Ask when, where, the first action and the specific object, then follow a noun from the answer. A first pause of about three seconds can create room, but do not take the turn back. Only answers with locatable detail enter the candidate pool. Private, uncertain or insufficiently cleared material must be followed up, verified or removed.
 
 ## When to use it
 
 | Input or condition | Where to confirm it | Common mistake or limit |
 |---|---|---|
-| The one decision the film must support | Film question, outline, edit objective | A topic such as “life” with no change the audience must understand |
+| The one decision the film must support | Film question, outline, edit objective | A topic such as "life" with no change the audience must understand |
 | The subject's relationship to that decision | Pre-interview, biography, public records | Treating an observer as a firsthand witness |
 | Memory access | Pre-interview, dates and objects, language habits | Applying pressure or treating uncertainty as dishonesty |
-| Consent and privacy boundaries | Pre-recording explanation, written or recorded agreement, local requirements | Asking only “May I film?” without covering platform, anonymity and off-limit topics |
+| Consent and privacy boundaries | Pre-recording explanation, written or recorded agreement, local requirements | Asking only "May I film?" without covering platform, anonymity and off-limit topics |
 | Time and equipment | Schedule, audio settings, headphone check | An overlong question list or continuing long answers with damaged sound |
 | Language and subtitles | Preferred language, translation plan | Asking complex follow-ups in a language the subject does not command |
 
@@ -60,12 +60,12 @@ This page suits documentary, portrait and oral-history interviews. It does not c
 
 ## How to do it
 
-1. Write the film's question in one sentence, such as “Why did she close the repair shop?” Map every question to a decision, obstacle or consequence; remove questions with no mapping.
+1. Write the film's question in one sentence, such as "Why did she close the repair shop?" Map every question to a decision, obstacle or consequence; remove questions with no mapping.
 2. Before recording, confirm use, platform, territory, credit, off-limit topics, withdrawal contact and third-party information. Mark non-public material separately instead of mixing it into the main question list.
 3. Turn a broad question into an experience entry: which day, where, what did you do first, who was present and what was at hand. Ask one item at a time rather than stacking five questions.
-4. Follow a specific noun from the pre-interview or answer: “That key you mentioned, where was it?” “Who spoke first?” Let the subject supply context instead of agreeing with the interviewer's explanation.
+4. Follow a specific noun from the pre-interview or answer: "That key you mentioned, where was it?" "Who spoke first?" Let the subject supply context instead of agreeing with the interviewer's explanation.
 5. When an answer stops, wait about three seconds with natural attention and note-taking. If distress is visible, stop immediately and ask whether to continue; three seconds is a starting technique, not an emotional tool.
-6. Ask meaning after detail: “Looking back, what mattered most then?” Give memory somewhere to land before interpretation so the interviewer's judgment is not inserted into the answer.
+6. Ask meaning after detail: "Looking back, what mattered most then?" Give memory somewhere to land before interpretation so the interviewer's judgment is not inserted into the answer.
 7. Log timecode, take, original question, concrete detail, pause, sound issue and consent scope during the session. Add corrections as they happen instead of rebuilding the record from memory.
 8. Before wrap, verify names, places, dates, amounts and units, then ask what cannot be published. Mark unresolved facts as pending; do not turn them into certainty.
 9. Before editing, check whether each candidate quotation preserves meaning, returns to its original question and matches the inserted image. Follow up when evidence is missing; never pass staged or generated images off as location evidence.
@@ -74,7 +74,7 @@ This order fixes the question and boundaries before entering memory and producin
 
 ### Ask what happened that day
 
-Replace “How was that day?” with “What time did you leave that morning, and what did you do first?” One question opens one scene without asking for a life summary.
+Replace "How was that day?" with "What time did you leave that morning, and what did you do first?" One question opens one scene without asking for a life summary.
 
 ### Leave three seconds of silence
 
@@ -90,17 +90,17 @@ Action gives memory a handle, an object gives detail a location and exact words 
 
 ## Worked example
 
-Conditions: a composite example written by TVCN, not a real subject or client case; topic: “Why close a community repair shop after twelve years”; one 30-minute interview; one subject, one interviewer, one main camera and a lavalier microphone. Every sample answer below is written for demonstration and is not a quotation from a real person.
+Conditions: a composite example written by TVCN, not a real subject or client case; topic: "Why close a community repair shop after twelve years"; one 30-minute interview; one subject, one interviewer, one main camera and a lavalier microphone. Every sample answer below is written for demonstration and is not a quotation from a real person.
 
 Timing budget: consent and condition check 3 minutes, background warm-up 4, key scene 8, detail follow-ups 7, fact verification 4, boundary check and close 4, for 30 minutes total.
 
 | Step | Question or action | Expected record |
 |---|---|---|
-| 1 | Replace “How did closing feel?” with “What did you do first before opening on the last day?” | One concrete scene and the first action |
-| 2 | Written sample answer: “I turned the price board outside facedown first, then reached for the key on the left side of the counter.” | Action order: turn board, reach for key; objects: price board, left side of counter |
-| 3 | Ask “After you turned the board, who did you see?” | Person present, eyeline or exact words; change the question if no detail appears |
-| 4 | Written sample answer: “Old Chen stood across the street. He said, ‘Don't start too early tomorrow.’ I did not turn around.” | Traceable relationship, exact words and the action of not turning |
-| 5 | Ask “Looking back, which step was hardest?” | The subject's own interpretation, not the interviewer's conclusion |
+| 1 | Replace "How did closing feel?" with "What did you do first before opening on the last day?" | One concrete scene and the first action |
+| 2 | Written sample answer: "I turned the price board outside facedown first, then reached for the key on the left side of the counter." | Action order: turn board, reach for key; objects: price board, left side of counter |
+| 3 | Ask "After you turned the board, who did you see?" | Person present, eyeline or exact words; change the question if no detail appears |
+| 4 | Written sample answer: "Old Chen stood across the street. He said, ‘Don't start too early tomorrow.’ I did not turn around." | Traceable relationship, exact words and the action of not turning |
+| 5 | Ask "Looking back, which step was hardest?" | The subject's own interpretation, not the interviewer's conclusion |
 | 6 | Verify shop name, closing date, years in business and permission to name the neighbor | Confirmed facts and pending items in separate columns |
 | 7 | Design a 45-second candidate: 18 seconds of action answer, 2-second pause, 5-second interior insert, 8-second neighbor answer, 4 seconds of room tone and 8-second closing reflection | 45 seconds total; an insert must be from the same location or have its source disclosed |
 
@@ -112,7 +112,7 @@ Sample question ladder:
 | Were you sad to leave? | Which object did you pack last? | Where was it, and how long did you hold it? | Why did you leave it until last? |
 | Did your family support you? | When you first told them, who was present? | What exactly did the person say, and what did you do? | How did the relationship change afterward? |
 
-Final decision: build the candidate around turning the price board, the key, the neighbor's exact words and not turning around. If the closing date cannot be verified, omit it from subtitles. If the neighbor's name is not cleared, use “neighbor” and record why. The timing is a design budget, not a guaranteed interview result.
+Final decision: build the candidate around turning the price board, the key, the neighbor's exact words and not turning around. If the closing date cannot be verified, omit it from subtitles. If the neighbor's name is not cleared, use "neighbor" and record why. The timing is a design budget, not a guaranteed interview result.
 
 ## Decision table
 
@@ -120,7 +120,7 @@ Final decision: build the candidate around turning the price board, the key, the
 |---|---|---|---|
 | Every answer is a general feeling | Return to a specific time and first action | Invite the subject to look at a related object | The answer contains a person, place, action or exact words |
 | The subject speaks very fast | Reflect one detail and ask for the order | Ask them to restart at the moment they entered | Action order and timecode can be matched |
-| The interviewer wants to complete the story | Ask only “What happened next?” or “Who was there?” | Record the hypothesis separately for fact-checking | The candidate quote contains no information the subject never said |
+| The interviewer wants to complete the story | Ask only "What happened next?" or "Who was there?" | Record the hypothesis separately for fact-checking | The candidate quote contains no information the subject never said |
 | The subject pauses and appears distressed | Stop probing and ask whether to continue | Move to a safe topic or end recording | The subject clearly chooses continue, pause or stop |
 | Vivid detail cannot be published | Mark it separately and stop using it | Ask about a publishable process instead | No identifying information from that passage remains in the edit |
 | A date or name is uncertain | Mark it pending and seek a record source | Remove the uncertain subtitle and keep a passage that does not depend on it | The verifier and source are logged |
@@ -130,9 +130,9 @@ Final decision: build the candidate around turning the price board, the key, the
 
 | Symptom | Actual cause | Fix |
 |---|---|---|
-| Ten questions produce ten summaries | The questions ask for conclusions without opening a scene | Ask “which day, where, what first,” one item at a time |
+| Ten questions produce ten summaries | The questions ask for conclusions without opening a scene | Ask "which day, where, what first," one item at a time |
 | The interviewer speaks more than the subject | Explanations and examples fill every pause | Wait three seconds and reflect only one noun the subject used |
-| The answer sounds written by the interviewer | Follow-ups introduced an unconfirmed cause | Remove leading wording and ask “What did you see first?” |
+| The answer sounds written by the interviewer | Follow-ups introduced an unconfirmed cause | Remove leading wording and ask "What did you see first?" |
 | Rich detail cannot be edited | No original question or timecode was logged | Add the record on set; do not use candidates that cannot be located |
 | The subject becomes increasingly uneasy | An off-limit topic or repeated personal probing was reached | Stop, confirm the boundary and end recording if necessary |
 | A subtitle contains the wrong name or amount | Names and numbers were not read back before wrap | Mark pending and verify with the person or a reliable record |
@@ -172,7 +172,7 @@ The template contains the film question, consent boundary, question ladder, fiel
 
 ### Boundary
 
-Separate “recordable,” “quotable” and “publishable.” Permission to record does not imply permission to broadcast, and clearance for one passage does not clear the subject's name, employer or family information.
+Separate "recordable," "quotable" and "publishable." Permission to record does not imply permission to broadcast, and clearance for one passage does not clear the subject's name, employer or family information.
 
 > Intent split: this page covers interview questions, detail follow-ups and consent; read [Interview Structure: The Question Matters More](https://story.tvcn.org/en/article/interview-structure/) first for the cluster-level judgement, then return here.
 

@@ -63,11 +63,11 @@ Use it for one-person or two-person interviews, product demonstrations, handwork
 
 ## Shooting alone starts with shots that need no second pair of hands
 
-“No second pair of hands” does not mean doing everything simultaneously. It means sequencing the work: the operator finishes framing, focus, exposure and sound before the performer handles only the action. If an action genuinely needs a third person for safety or continuity, reduce it, change the position or add a person. Luck is not a safety control.
+"No second pair of hands" does not mean doing everything simultaneously. It means sequencing the work: the operator finishes framing, focus, exposure and sound before the performer handles only the action. If an action genuinely needs a third person for safety or continuity, reduce it, change the position or add a person. Luck is not a safety control.
 
 ## How to do it
 
-1. **Write the shot as one filmable sentence.** For example: “The person enters from left, stops at the table and places the cup on the mark.” Name the single fact the viewer should learn.
+1. **Write the shot as one filmable sentence.** For example: "The person enters from left, stops at the table and places the cup on the mark." Name the single fact the viewer should learn.
 2. **Block before placing equipment.** Mark entry, action and stop with tape, then walk the route twice without equipment. Check that the performer will not touch the tripod, leave frame or need to operate the camera.
 3. **Lock repeatable camera conditions.** Set recording format, frame rate, shutter, white balance and exposure. Lock them where possible; otherwise write down the settings. Record ten seconds to check duration, storage, battery and heat under real conditions.
 4. **Focus at the action point, then step out.** Focus on the performer or an equal-height stand-in and check the nearest and farthest positions. For shallow depth, stop down or change distance before rolling rather than pulling focus during the walk. Confirm any focus-assist result in a recorded clip.
@@ -115,7 +115,7 @@ The final decision is a locked camera with preset focus, not an unattended secon
 | The wide shows space but no usable detail exists | One focal length and one take were expected to provide all coverage | Repeat the unchanged action in a medium and hand insert |
 | Every take has a different rhythm | There was no timing reference or action mark | Use a beat or cue for the start, change only speed per take and log it |
 | The performer collides with the camera route | Equipment was placed before the route was walked | Remove the equipment, repeat the blocking and then choose the camera position and marks |
-| Both “backups” came from one card | Folders were copied without independent storage | Copy to separate physical media, open samples and reconcile file counts |
+| Both "backups" came from one card | Folders were copied without independent storage | Copy to separate physical media, open samples and reconcile file counts |
 
 ## Acceptance checklist
 

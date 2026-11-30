@@ -50,7 +50,7 @@ Deliver one eight-minute interview film, the complete 45-minute recording, confi
 
 | Input or condition | Where to confirm it | Common mistake or limit |
 |---|---|---|
-| Platforms, term, territory and paid promotion | Itemised permission page confirmed by both parties | Saying only “for promotion” without scope |
+| Platforms, term, territory and paid promotion | Itemised permission page confirmed by both parties | Saying only "for promotion" without scope |
 | Whether name, face, voice and workplace are public | Separate permission items checked on site | Assuming participation makes everything public |
 | Third-party names, client material and screen content | Subject markers, frame scan and privacy log | Treating a contract or chat screen as set dressing |
 | Pause, off-record and withdrawal process | Pre-roll explanation and on-site agreement | Letting the editor interpret an ambiguous withdrawal |
@@ -113,7 +113,7 @@ Capacity: 2 cameras × 100 Mb/s × 2,700 seconds ÷ 8 = 67.5 GB of picture; two-
 
 | Symptom | Actual cause | Fix |
 |---|---|---|
-| Release cannot be decided after the shoot | Permission said only “promotion”, leaving purpose and identity unclear | Stop release, complete permission or remove unconfirmed content and repeat QC |
+| Release cannot be decided after the shoot | Permission said only "promotion", leaving purpose and identity unclear | Stop release, complete permission or remove unconfirmed content and repeat QC |
 | Answers are vivid but no structure emerges | Questions followed biography instead of objects and causality | Mark object, step, choice, failure and change, then rebuild question cards |
 | Camera A is fine but all usable sound is lost | Primary and backup came from the same failure chain | Take independent backup sound on B and test by disconnecting the primary |
 | The subject repeats answers whenever the side camera changes | Technical operation entered the answer window | Lock both cameras, test early and monitor rather than operate during answers |

@@ -16,8 +16,8 @@ canonical_path: /en/article/matte-box/
 status: published
 diagram: /images/diagrams/en/matte-box.svg
 diagram_alt: 'Structure diagram for Matte Box: Filters and Stray Light.'
-diagram_caption: Watch “Shoot black velvet in backlight and check the” and “Rotate
-  the filter and check for vignetting.”; judge whether the spec maps to one concrete
+diagram_caption: Watch "Shoot black velvet in backlight and check the" and "Rotate
+  the filter and check for vignetting."; judge whether the spec maps to one concrete
   shooting problem.
 difficulty: beginner
 stage: deep-guide
@@ -36,7 +36,7 @@ source_kind: experience
 <h2>Diagram</h2>
 <figure data-media-id="matte-box-core">
   <img src="/images/diagrams/en/matte-box.svg" alt="Structure diagram for Matte Box: Filters and Stray Light.">
-  <figcaption>Watch “Shoot black velvet in backlight and check the” and “Rotate the filter and check for vignetting.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+  <figcaption>Watch "Shoot black velvet in backlight and check the" and "Rotate the filter and check for vignetting."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
@@ -53,7 +53,7 @@ Conclusion: block first, insert filters second. Test for leaks by shooting black
 |---|---|---|
 | Backlight, hard side light, or a direct source in frame | The light setup; whether light hits the lens directly | On an overcast day a leak is invisible — run the test in backlight |
 | Widest focal length and number of stacked filters | The lens's widest setting and how many filters you plan to load | Wide angle plus stacked filters clips corners most easily; test the widest first |
-| Whether the box, flags and top brow lock firmly | Latches and seams seated properly | A loose flag is itself a leak source, not a “filter problem” |
+| Whether the box, flags and top brow lock firmly | Latches and seams seated properly | A loose flag is itself a leak source, not a "filter problem" |
 | Source boundary | Experience note at the foot of the page | This page does not cover a specific model's price, mount compatibility or unit-level QC |
 
 ## Do this
@@ -70,7 +70,7 @@ Two independent tests with separate verdicts. Do not change both at once.
 
 4. Load the filters you intend to use and zoom to the widest focal length (for a prime, use your widest lens).
 5. Rotate an adjustable polarizer or ND a full turn and watch the corners for vignetting that moves with the rotation.
-6. Add and remove filters one at a time; note at “how many filters + which focal length” the clipping starts. That is the boundary of this rig.
+6. Add and remove filters one at a time; note at "how many filters + which focal length" the clipping starts. That is the boundary of this rig.
 
 ## Worked example
 
@@ -84,7 +84,7 @@ Conditions: a TVCN composite exercise, not a client case or a lab test; one ordi
 | 4 | Load one polarizer, rotate at the widest setting | Whether corners show vignetting that changes with rotation |
 | 5 | Add two NDs and rotate again | Clipping starts earlier; note the critical filter count and focal length |
 
-Final decision: keep the rig that “does not leak after sealing + does not clip at the widest with the current filters.” Otherwise remove a filter, switch to thinner filters, or use a lens hood instead.
+Final decision: keep the rig that "does not leak after sealing + does not clip at the widest with the current filters." Otherwise remove a filter, switch to thinner filters, or use a lens hood instead.
 
 ## Decision table
 
@@ -93,7 +93,7 @@ Final decision: keep the rig that “does not leak after sealing + does not clip
 | A bright edge appears on backlit black velvet | Trace it to a specific seam and seal with cloth or tape | Replace the leaking box | Reshoot at the same angle; the edge disappears |
 | Corners darken at a certain polarizer angle, moving as it turns | Remove one filter, or switch to thinner filters | Use only at non-widest focal lengths | Add/remove filters; the vignetting shrinks as the stack thins |
 | Travel light, fast lens changes, or on a gimbal | Put the box away; use a lens hood and round filters | Keep only one thin ND | From bag to rolling takes no longer than a normal lens change |
-| “No leak” judged in soft overcast light | Move to backlight or hard side light and retest | Reproduce with a lamp from behind and to the side | No bright edge under hard light either |
+| "No leak" judged in soft overcast light | Move to backlight or hard side light and retest | Reproduce with a lamp from behind and to the side | No bright edge under hard light either |
 
 ## Failure and fix
 
@@ -102,11 +102,11 @@ Final decision: keep the rig that “does not leak after sealing + does not clip
 | Black velvet edge glows in backlight | A box seam or flag is not locked; light enters through the gap | Check each latch and seal the gap; do not darken it in post |
 | Corners darken at one polarizer angle | The filter rim is too thick and cuts into the image circle at the widest setting | Remove a filter or use thinner rims; note the critical focal length |
 | No leak in the test, but flare at the live shoot | The test light was too soft to reproduce direct light | Retest in backlight, or add a lamp from behind and to the side |
-| Lens changes slow down and you miss shots | The mobility cost was ignored | Use a lens hood and round filters for this shoot; do not chase a “professional look” |
+| Lens changes slow down and you miss shots | The mobility cost was ignored | Use a lens hood and round filters for this shoot; do not chase a "professional look" |
 
 ## Why test blocking and filtering separately
 
-Light leaks and vignetting are different physical events, yet both show up as “the frame looks wrong.” A leak is light entering through a gap in the box, before the filters, and is fixed by sealing. Vignetting is a filter rim blocking the edge of the image circle, at the filter layer, and is fixed by removing filters or using thinner rims. If you change the seal and the filters in the same test, a better frame will not tell you which step helped — and you start over on the next lens. Separating the tests makes every fix traceable.
+Light leaks and vignetting are different physical events, yet both show up as "the frame looks wrong." A leak is light entering through a gap in the box, before the filters, and is fixed by sealing. Vignetting is a filter rim blocking the edge of the image circle, at the filter layer, and is fixed by removing filters or using thinner rims. If you change the seal and the filters in the same test, a better frame will not tell you which step helped — and you start over on the next lens. Separating the tests makes every fix traceable.
 
 ## When not to bring a matte box
 
@@ -116,7 +116,7 @@ A more expensive box is not automatically better. For light travel, fast lens ch
 
 - [ ] No visible bright edge in the backlit velvet test, or the edge was sealed and retested clean
 - [ ] Filter rotated a full turn with no vignetting that follows the rotation
-- [ ] Note recorded for “how many filters + which focal length” starts the clipping
+- [ ] Note recorded for "how many filters + which focal length" starts the clipping
 - [ ] Before/after records exist for each fix (sealing, removing filters)
 - [ ] Decided whether this shoot is worth carrying the box (mobility cost)
 
@@ -136,5 +136,5 @@ The template carries a condition sheet, logs for both tests, failure attribution
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed focal lengths and filter combinations once in backlight and once in soft light; it covers the selection and use limits of “Matte Box: Filters and Stray Light”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Focal lengths and filter counts in the text are judgement examples, not measurements.
+Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed focal lengths and filter combinations once in backlight and once in soft light; it covers the selection and use limits of "Matte Box: Filters and Stray Light", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Focal lengths and filter counts in the text are judgement examples, not measurements.
 <!-- SOURCES_END -->

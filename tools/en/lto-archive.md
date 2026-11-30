@@ -16,8 +16,8 @@ canonical_path: /en/article/lto-archive/
 status: published
 diagram: /images/diagrams/en/lto-archive.svg
 diagram_alt: 'Structure diagram for LTO Archive: Cold, Cheap, Slow.'
-diagram_caption: Watch “Time a 1 TB restore from LTO to” and “If it exceeds the project
-  cycle, it cannot”; judge whether the spec maps to one concrete shooting problem.
+diagram_caption: Watch "Time a 1 TB restore from LTO to" and "If it exceeds the project
+  cycle, it cannot"; judge whether the spec maps to one concrete shooting problem.
 difficulty: beginner
 stage: deep-guide
 depth: deep
@@ -35,7 +35,7 @@ source_kind: experience
 <h2>Diagram</h2>
 <figure data-media-id="lto-archive-core">
   <img src="/images/diagrams/en/lto-archive.svg" alt="Structure diagram for LTO Archive: Cold, Cheap, Slow.">
-  <figcaption>Watch “Time a 1 TB restore from LTO to” and “If it exceeds the project cycle, it cannot”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+  <figcaption>Watch "Time a 1 TB restore from LTO to" and "If it exceeds the project cycle, it cannot"; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
@@ -44,7 +44,7 @@ source_kind: experience
 
 Task: with one 1 TB restore timing and one cost-per-TB calculation, check LTO's retrieval speed and long-term cost separately, then decide whether it belongs in cold storage or as a working disk.
 
-Conclusion: LTO suits long-term cold archive, not same-day editing. First time how long a 1 TB restore to disk takes — beyond the project cycle it cannot be a working disk; only once restore time is acceptable do you calculate cost per TB and storage conditions (generation compatibility, catalogue and checksums, two off-site copies). Reverse the order and the “tape is cheap” argument will mislead you.
+Conclusion: LTO suits long-term cold archive, not same-day editing. First time how long a 1 TB restore to disk takes — beyond the project cycle it cannot be a working disk; only once restore time is acceptable do you calculate cost per TB and storage conditions (generation compatibility, catalogue and checksums, two off-site copies). Reverse the order and the "tape is cheap" argument will mislead you.
 
 ## Conditions
 
@@ -99,11 +99,11 @@ Final decision: adopt LTO as cold storage only when restore time is within the c
 
 ## Why restore time comes before cost per TB
 
-Tape's low per-TB price is its advantage for cold storage — but only while you rarely retrieve it. LTO reads sequentially, so restoring 1 TB takes hours, which is exactly why it cannot be a working disk: today's cut cannot wait. If you buy tape on the per-TB price and then discover restore is too slow, you end up buying a working-disk setup as well — more expensive overall. Measure restore time first, confirm it fits the project cycle, then calculate per-TB cost, so that “cheap” applies to the right job: long-term cold storage.
+Tape's low per-TB price is its advantage for cold storage — but only while you rarely retrieve it. LTO reads sequentially, so restoring 1 TB takes hours, which is exactly why it cannot be a working disk: today's cut cannot wait. If you buy tape on the per-TB price and then discover restore is too slow, you end up buying a working-disk setup as well — more expensive overall. Measure restore time first, confirm it fits the project cycle, then calculate per-TB cost, so that "cheap" applies to the right job: long-term cold storage.
 
 ## When LTO is not economical
 
-When you need random access, frequent edits, or a project under 10TB, LTO's cost and complexity are not worth it: the drive, tapes, archival software and off-site process are all extra burden. Start with drives plus cold cloud, and move to tape only when the archive has genuinely grown and the footage is “write once, rarely read.” The only test that matters is this: does the retrieval frequency of this batch and the wait you can tolerate match tape's cold-storage nature? If it is long-term archive you rarely touch, LTO pays off; if you pull it daily, keep it on disk.
+When you need random access, frequent edits, or a project under 10TB, LTO's cost and complexity are not worth it: the drive, tapes, archival software and off-site process are all extra burden. Start with drives plus cold cloud, and move to tape only when the archive has genuinely grown and the footage is "write once, rarely read." The only test that matters is this: does the retrieval frequency of this batch and the wait you can tolerate match tape's cold-storage nature? If it is long-term archive you rarely touch, LTO pays off; if you pull it daily, keep it on disk.
 
 ## Check
 
@@ -123,10 +123,10 @@ The template carries a condition sheet, logs for restore and cost, failure attri
 
 - This page draws on anonymised, composite gear trials and on-set playbacks, not a laboratory test, and does not correspond to any single model.
 - It does not cover a specific model's price, warranty, firmware compatibility or unit-level QC; check official specs, rental-house tests and return terms.
-- Restore time and cost per TB are two independent judgments; this page measures restore before cost and does not carry the “cheap” result over to usability.
+- Restore time and cost per TB are two independent judgments; this page measures restore before cost and does not carry the "cheap" result over to usability.
 - Archive size, access frequency and storage conditions shift the thresholds; accept against measured restore and budget on the target project.
 
-> Intent split: this page covers the practical details of “LTO Archive: Cold, Cheap, Slow”; start with <a href="https://tools.tvcn.org/article/buy-storage/">Buying Project Storage: Speed, Capacity, and Backup</a> for the cluster-level judgement, then return here.
+> Intent split: this page covers the practical details of "LTO Archive: Cold, Cheap, Slow"; start with <a href="https://tools.tvcn.org/article/buy-storage/">Buying Project Storage: Speed, Capacity, and Backup</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
 
@@ -135,5 +135,5 @@ The template carries a condition sheet, logs for restore and cost, failure attri
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed LTO generations and capacities once indoors and once outdoors; it covers the selection and use limits of “LTO Archive: Cold, Cheap, Slow”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Capacities, durations and cost-per-TB figures in the text are judgement examples, not measurements.
+Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed LTO generations and capacities once indoors and once outdoors; it covers the selection and use limits of "LTO Archive: Cold, Cheap, Slow", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Capacities, durations and cost-per-TB figures in the text are judgement examples, not measurements.
 <!-- SOURCES_END -->

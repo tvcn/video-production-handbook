@@ -15,8 +15,8 @@ canonical_path: /en/article/softbox/
 status: published
 diagram: /images/diagrams/en/softbox.svg
 diagram_alt: 'Structure diagram for Softbox: Size Decides Softness.'
-diagram_caption: Watch “Same light, softbox at 0.8 and 1.5 meters.” and “Shoot one
-  frame at each distance.”; judge whether the spec maps to one concrete shooting problem.
+diagram_caption: Watch "Same light, softbox at 0.8 and 1.5 meters." and "Shoot one
+  frame at each distance."; judge whether the spec maps to one concrete shooting problem.
 difficulty: beginner
 stage: deep-guide
 depth: deep
@@ -34,7 +34,7 @@ source_kind: experience
 <h2>Diagram</h2>
 <figure data-media-id="softbox-core">
   <img src="/images/diagrams/en/softbox.svg" alt="Structure diagram for Softbox: Size Decides Softness.">
-  <figcaption>Watch “Same light, softbox at 0.8 and 1.5 meters.” and “Shoot one frame at each distance.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+  <figcaption>Watch "Same light, softbox at 0.8 and 1.5 meters." and "Shoot one frame at each distance."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
@@ -131,7 +131,7 @@ The template has a condition sheet, logs for the distance and area tests, failur
 - The distance and size thresholds change with the fixture, the bounce surface and the subject; this page offers a method, not universal numbers.
 - Verify against playback and the delivery standard on the target project.
 
-> Intent split: this page covers the practical details of “Softbox: Size Decides Softness”; start with <a href="https://tools.tvcn.org/article/buy-light-kit/">Buying a Light Kit: Soft Before Bright</a> for the cluster-level judgement, then return here.
+> Intent split: this page covers the practical details of "Softbox: Size Decides Softness"; start with <a href="https://tools.tvcn.org/article/buy-light-kit/">Buying a Light Kit: Soft Before Bright</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
 
@@ -140,5 +140,5 @@ The template has a condition sheet, logs for the distance and area tests, failur
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note: this page draws on anonymously composited gear trials and on-set playbacks under the listed box and distance combinations, once in backlight and once in soft light; it covers the selection and use limits of “Softbox: Size Decides Softness”, not an external laboratory test, and does not apply to unlisted models, unit-level QC, warranty/rental contracts or safety certification. Distances and sizes are judgement examples, not measured results.
+Experience note: this page draws on anonymously composited gear trials and on-set playbacks under the listed box and distance combinations, once in backlight and once in soft light; it covers the selection and use limits of "Softbox: Size Decides Softness", not an external laboratory test, and does not apply to unlisted models, unit-level QC, warranty/rental contracts or safety certification. Distances and sizes are judgement examples, not measured results.
 <!-- SOURCES_END -->

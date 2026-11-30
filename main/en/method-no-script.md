@@ -16,8 +16,8 @@ canonical_path: /en/article/method-no-script/
 status: published
 diagram: /images/diagrams/en/method-no-script.svg
 diagram_alt: Structure diagram for You Cannot Write a Script.
-diagram_caption: Watch “For each panel write “who does what,” with” and “Give each
-  panel a shootable location, prop, and”; judge whether the symptom can be restated
+diagram_caption: Watch "For each panel write "who does what," with" and "Give each
+  panel a shootable location, prop, and"; judge whether the symptom can be restated
   as one observable sentence.
 difficulty: beginner
 stage: field-note
@@ -34,7 +34,7 @@ source_kind: experience
 <h2>Diagram</h2>
 <figure data-media-id="method-no-script-core">
   <img src="/images/diagrams/en/method-no-script.svg" alt="Structure diagram for You Cannot Write a Script.">
-  <figcaption>Watch “For each panel write “who does what,” with” and “Give each panel a shootable location, prop, and”; judge whether the symptom can be restated as one observable sentence.</figcaption>
+  <figcaption>Watch "For each panel write "who does what," with" and "Give each panel a shootable location, prop, and"; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -51,10 +51,10 @@ Conclusion:If you cannot write a script, board eight shots with one action each;
 <p>Do not improvise without an ending. Improvisation works inside a clear goal and obstacle; it cannot replace structure. Write one page first, then let actors move inside it.</p>
 
 <p><strong>Boundary</strong></p>
-<p>This page only covers “You Cannot Write a Script”; it does not replace You Only Have One Room, The Highlights Are Gone, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
+<p>This page only covers "You Cannot Write a Script"; it does not replace You Only Have One Room, The Highlights Are Gone, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
 
 <p><strong>Alternative</strong></p>
-<p>If “Each of the eight panels has one action and no emotion adjectives” is not the main problem, start with “Every panel has a location, prop, and time you can shoot”; only upgrade after both hold.</p>
+<p>If "Each of the eight panels has one action and no emotion adjectives" is not the main problem, start with "Every panel has a location, prop, and time you can shoot"; only upgrade after both hold.</p>
 
 <p><strong>60-second test</strong></p>
 <p>Run one 60-second test against check 1: Each of the eight panels has one action and no emotion adjectives. If check 2 (Every panel has a location, prop, and time you can shoot) does not change, do not add gear or budget.</p>
@@ -63,7 +63,7 @@ Conclusion:If you cannot write a script, board eight shots with one action each;
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Draw eight panels, one action each, no dialogue | This page only covers “You Cannot Write a Script”; it does not replace You Only Have One Room, The Highlights Are Gone, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
+| Core use | Summary and field note: Draw eight panels, one action each, no dialogue | This page only covers "You Cannot Write a Script"; it does not replace You Only Have One Room, The Highlights Are Gone, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here |
 | Field conditions | Field practice: Who: a specific person with a job, an age or an action already in progress | Do not start with pages of dialogue; lines without action play like a reading on set |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
@@ -71,7 +71,7 @@ Conclusion:If you cannot write a script, board eight shots with one action each;
 
 <p>Draw eight panels, one action each, no dialogue. Tell it in order; if it does not flow, change a panel.</p>
 
-<p>If you cannot write a script, write an eight-panel shot board, one action per panel. Action forces dialogue, not the other way around.</p><ol><li>For each panel write “who does what,” with no emotion or explanation.</li><li>Give each panel a shootable location, prop, and time.</li><li>Read the eight panels in order, cut repeated information, and add one action wherever cause and effect are missing.</li></ol>
+<p>If you cannot write a script, write an eight-panel shot board, one action per panel. Action forces dialogue, not the other way around.</p><ol><li>For each panel write "who does what," with no emotion or explanation.</li><li>Give each panel a shootable location, prop, and time.</li><li>Read the eight panels in order, cut repeated information, and add one action wherever cause and effect are missing.</li></ol>
 
 ## Worked example
 
@@ -79,7 +79,7 @@ Conditions: If you cannot write a script
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Who: a specific person with a job, an age or an action already in progress | Each of the eight panels has one action and no emotion adjectives” is not the main problem, start with “Every panel has a location, prop, and time you can shoot” |
+| 1 | Who: a specific person with a job, an age or an action already in progress | Each of the eight panels has one action and no emotion adjectives" is not the main problem, start with "Every panel has a location, prop, and time you can shoot" |
 | 2 | Want: a goal that can be completed today and seen on screen | Every panel has a location, prop, and time you can shoot) does not change, do not add gear or budget |
 | 3 | Blocked by: a specific person, rule, deadline or their own fear | Read in order, cause and effect are clear and repeats are gone |
 
@@ -87,7 +87,7 @@ Conditions: If you cannot write a script
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Ten pages of dialogue were written but an outsider cannot say who wants what | For each panel write “who does what,” with no emotion or explanation | Give each panel a shootable location, prop, and time. | Each of the eight panels has one action and no emotion adjectives” is not the main problem, start with “Every panel has a location, prop, and time you can shoot” |
+| Ten pages of dialogue were written but an outsider cannot say who wants what | For each panel write "who does what," with no emotion or explanation | Give each panel a shootable location, prop, and time. | Each of the eight panels has one action and no emotion adjectives" is not the main problem, start with "Every panel has a location, prop, and time you can shoot" |
 | Do not start with pages of dialogue; lines without action play like a reading on set | Read the eight panels in order, cut repeated information, and add one action wherever cause and effect are missing | Do not start with pages of dialogue; lines without action play like a reading on set | Every panel has a location, prop, and time you can shoot) does not change, do not add gear or budget |
 | If you cannot write a script | Do not improvise without an ending. | Do not start with pages of dialogue; lines without action play like a reading on set | Read in order, cause and effect are clear and repeats are gone |
 
@@ -98,7 +98,7 @@ Conditions: If you cannot write a script
 | Symptom | Real cause | Fix |
 |---|---|---|
 | Do not start with pages of dialogue; lines without action play like a reading on set | Pages of dialogue came first with no action, so it plays like a reading | Draw eight panels, each "who does what" with no emotion |
-| This page only covers “You Cannot Write a Script”; it does not replace You Only Have One Room, The Highlights Are Gone, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here | "Cannot write" was read as needing more pages | Give each panel a shootable location, prop and time; read and cut repeats |
+| This page only covers "You Cannot Write a Script"; it does not replace You Only Have One Room, The Highlights Are Gone, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here | "Cannot write" was read as needing more pages | Give each panel a shootable location, prop and time; read and cut repeats |
 | Writing pages of dialogue first, or ten pages that never say who wants what | Saying "structure is unclear" without saying which panel lacks cause | Read the eight panels in order, add an action where cause is missing; no improvising without an ending |
 
 ## Reusable output
@@ -114,6 +114,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 5 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for “You Cannot Write a Script”, not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+Experience note:This page draws on 5 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "You Cannot Write a Script", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
 <!-- SOURCES_END -->
 

@@ -16,8 +16,8 @@ canonical_path: /en/article/exposure-check/
 status: published
 diagram: /images/diagrams/en/exposure-check.svg
 diagram_alt: 'Structure diagram for Exposure Check: Waveform, Zebra, False Color.'
-diagram_caption: Watch “Shoot a ten-second test before the first take.” and “Waveform
-  for highlights, zebra at 95 percent for”; judge whether the spec maps to one concrete
+diagram_caption: Watch "Shoot a ten-second test before the first take." and "Waveform
+  for highlights, zebra at 95 percent for"; judge whether the spec maps to one concrete
   shooting problem.
 difficulty: beginner
 stage: field-note
@@ -34,7 +34,7 @@ source_kind: experience
 <h2>Diagram</h2>
 <figure data-media-id="exposure-check-core">
   <img src="/images/diagrams/en/exposure-check.svg" alt="Structure diagram for Exposure Check: Waveform, Zebra, False Color.">
-  <figcaption>Watch “Shoot a ten-second test before the first take.” and “Waveform for highlights, zebra at 95 percent for”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+  <figcaption>Watch "Shoot a ten-second test before the first take." and "Waveform for highlights, zebra at 95 percent for"; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -51,11 +51,11 @@ Conclusion:Check exposure in order: waveform for distribution, zebra for highlig
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Shoot a ten-second test: waveform for highlights, zebra at 95 percent for the face, false color for the sky | “Correct exposure” is not one number. Backlight, night and stylized low contrast have different references. Set intention before exposure |
+| Core use | Summary and field note: Shoot a ten-second test: waveform for highlights, zebra at 95 percent for the face, false color for the sky | "Correct exposure" is not one number. Backlight, night and stylized low contrast have different references. Set intention before exposure |
 | Field conditions | Field practice: Waveform: skin at 60–75%, white wall under 95% | Do not trust the onboard screen alone; clipped highlights do not come back in post |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
-<p>“Correct exposure” is not one number. Backlight, night and stylized low contrast have different references. Set intention before exposure.</p>
+<p>"Correct exposure" is not one number. Backlight, night and stylized low contrast have different references. Set intention before exposure.</p>
 
 ## Do this
 
@@ -77,15 +77,15 @@ Conditions: Check exposure in order: waveform for distribution
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| “Correct exposure” is not one number. | Shoot a ten-second test before the first take. | Waveform for highlights, zebra at 95 percent for faces, false color for sky | Waveform: skin at 60–75%, white wall under 95%. |
-| Do not trust the onboard screen alone; clipped highlights do not come back in post | Only roll the first take after all three pass. | Check 1 is only staged (“Waveform, zebra, and false color are all checked in a ten-second test | Zebra at 95%: if it appears, stop down a stop or add ND |
+| "Correct exposure" is not one number. | Shoot a ten-second test before the first take. | Waveform for highlights, zebra at 95 percent for faces, false color for sky | Waveform: skin at 60–75%, white wall under 95%. |
+| Do not trust the onboard screen alone; clipped highlights do not come back in post | Only roll the first take after all three pass. | Check 1 is only staged ("Waveform, zebra, and false color are all checked in a ten-second test | Zebra at 95%: if it appears, stop down a stop or add ND |
 | Check exposure in order: waveform for distribution | Use false color or zebra for highlights and waveform for skin | Do not trust the onboard screen alone; clipped highlights do not come back in post | False color: skin should sit in one color zone. |
 
 ## Failure and fix
 
 <p>Do not trust the onboard screen alone; clipped highlights do not come back in post.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Waveform, zebra, and false color are all checked in a ten-second test”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Highlights stay below the waveform ceiling and faces sit within 95 percent zebra”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not trust the onboard screen alone; clipped highlights do not come back in post.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Waveform, zebra, and false color are all checked in a ten-second test"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Highlights stay below the waveform ceiling and faces sit within 95 percent zebra"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not trust the onboard screen alone; clipped highlights do not come back in post.</li></ul>
 
 ## Reusable output
 
@@ -104,19 +104,19 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Waveform, zebra, and false color are all checked in a ten-second test.</li><li>Highlights stay below the waveform ceiling and faces sit within 95 percent zebra.</li><li>The first take rolls only after all three pass, with a test file.</li></ul>
 
 
-> Intent split: this page covers the practical details of “Exposure Check: Waveform, Zebra, False Color”; start with <a href="https://tools.tvcn.org/article/nd-calculate/">ND Calculation: Wide Open in Daylight</a> for the cluster-level judgement, then return here.
+> Intent split: this page covers the practical details of "Exposure Check: Waveform, Zebra, False Color"; start with <a href="https://tools.tvcn.org/article/nd-calculate/">ND Calculation: Wide Open in Daylight</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “Shoot a ten-second test before the first take.”. Record two numbers: what you need and what the gear actually gives.</p>
+<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Shoot a ten-second test before the first take.". Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 6 production reviews under the listed software/camera versions and delivery platform; it covers the operating order for “Exposure Check: Waveform, Zebra, False Color”, not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.
+Experience note:This page draws on 6 production reviews under the listed software/camera versions and delivery platform; it covers the operating order for "Exposure Check: Waveform, Zebra, False Color", not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.
 <!-- SOURCES_END -->
 

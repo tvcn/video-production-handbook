@@ -15,8 +15,8 @@ canonical_path: /en/article/shutter-angle/
 status: published
 diagram: /images/diagrams/en/shutter-angle.svg
 diagram_alt: 'Structure diagram for Shutter Angle: The Amount of Blur.'
-diagram_caption: Watch “At 25p, use 180 degrees, which is 1/50.” and “Use 90 degrees
-  for crisper action or 360”; judge whether highlights, skin and sound survive together.
+diagram_caption: Watch "At 25p, use 180 degrees, which is 1/50." and "Use 90 degrees
+  for crisper action or 360"; judge whether highlights, skin and sound survive together.
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -39,7 +39,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="shutter-angle-core">
   <img src="/images/diagrams/en/shutter-angle.svg" alt="Structure diagram for Shutter Angle: The Amount of Blur.">
-  <figcaption>Watch “At 25p, use 180 degrees, which is 1/50.” and “Use 90 degrees for crisper action or 360”; judge whether highlights, skin and sound survive together.</figcaption>
+  <figcaption>Watch "At 25p, use 180 degrees, which is 1/50." and "Use 90 degrees for crisper action or 360"; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -83,14 +83,14 @@ Conditions: Shutter angle controls motion blur.
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Shutter is not an exposure tool. | At 25p, use 180 degrees, which is 1/50. | Use 90 degrees for crisper action or 360 degrees for more smear | Shutter is calculated from frame rate and angle, not guessed. |
-| Do not use 180 degrees for every action, and do not let shutter fight 50Hz lighting | Test under 50Hz lights and confirm there is no flicker or banding | Check 1 is only staged (“Shutter is calculated from frame rate and angle, not guessed | Motion blur matches the choice: crisp action or softer smear. |
+| Do not use 180 degrees for every action, and do not let shutter fight 50Hz lighting | Test under 50Hz lights and confirm there is no flicker or banding | Check 1 is only staged ("Shutter is calculated from frame rate and angle, not guessed | Motion blur matches the choice: crisp action or softer smear. |
 | Shutter angle controls motion blur. | Match mains: in 50Hz regions use 1/50 or 1/100, not 1/60, to avoid rolling bands | Do not use 180 degrees for every action, and do not let shutter fight 50Hz lighting | Playback under location lights shows no flicker, banding, or rolling bars |
 
 ## Failure and fix
 
 <p>Do not use 180 degrees for every action, and do not let shutter fight 50Hz lighting.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Shutter is calculated from frame rate and angle, not guessed”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Motion blur matches the choice: crisp action or softer smear”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use 180 degrees for every action, and do not let shutter fight 50Hz lighting.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Shutter is calculated from frame rate and angle, not guessed"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Motion blur matches the choice: crisp action or softer smear"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use 180 degrees for every action, and do not let shutter fight 50Hz lighting.</li></ul>
 
 ## Reusable output
 
@@ -106,7 +106,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only “At 25p, use 180 degrees, which is 1/50.”. Compare highlights, skin and background; keep the one that is editable.</p>
+<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only "At 25p, use 180 degrees, which is 1/50.". Compare highlights, skin and background; keep the one that is editable.</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive
@@ -126,8 +126,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “180 degrees is a start, not a law” section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "180 degrees is a start, not a law" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

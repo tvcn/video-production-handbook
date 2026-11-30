@@ -16,8 +16,8 @@ canonical_path: /en/article/title-design/
 status: published
 diagram: /images/diagrams/en/title-design.svg
 diagram_alt: 'Structure diagram for Title Design: Readable Before Cool.'
-diagram_caption: Watch “Keep two or three characters per line and” and “Start with
-  white type on black; add font,”; judge whether removing one shot makes the scene
+diagram_caption: Watch "Keep two or three characters per line and" and "Start with
+  white type on black; add font,"; judge whether removing one shot makes the scene
   faster rather than muddier.
 difficulty: beginner
 stage: field-note
@@ -34,12 +34,12 @@ sources:
 - S30
 - S30
 ---
-<p>A good title tells the right viewer in half a second what the film is and what it does for them. Write one “content title” and one “hook title,” then merge. Do not start with trending words.</p>
+<p>A good title tells the right viewer in half a second what the film is and what it does for them. Write one "content title" and one "hook title," then merge. Do not start with trending words.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="title-design-core">
   <img src="/images/diagrams/en/title-design.svg" alt="Structure diagram for Title Design: Readable Before Cool.">
-  <figcaption>Watch “Keep two or three characters per line and” and “Start with white type on black; add font,”; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
+  <figcaption>Watch "Keep two or three characters per line and" and "Start with white type on black; add font,"; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -56,11 +56,11 @@ Conclusion:Title design must be readable before it is cool; if the name is misse
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Set the title in lines of two or three characters and test the longest line at phone width | Do not replace content with bait. Exaggeration is allowed; lying is not. Swap “shocking” for a concrete result; clicks may drop, completion rises |
+| Core use | Summary and field note: Set the title in lines of two or three characters and test the longest line at phone width | Do not replace content with bait. Exaggeration is allowed; lying is not. Swap "shocking" for a concrete result; clicks may drop, completion rises |
 | Field conditions | Field practice: Keep two or three characters per line and measure the longest line at phone width | Do not pair a thin typeface with a busy background; unreadable is failed |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
-<p>Do not replace content with bait. Exaggeration is allowed; lying is not. Swap “shocking” for a concrete result; clicks may drop, completion rises.</p>
+<p>Do not replace content with bait. Exaggeration is allowed; lying is not. Swap "shocking" for a concrete result; clicks may drop, completion rises.</p>
 
 ## Do this
 
@@ -83,14 +83,14 @@ Conditions: Title design must be readable before it is cool;
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Do not replace content with bait. | Keep two or three characters per line and measure the longest line at phone width | Start with white type on black; add font, texture, and motion only after it reads | The title reads on a phone without zoom and the longest line stays in frame |
-| Do not pair a thin typeface with a busy background; unreadable is failed. | Watch it on a phone without zooming and confirm it stays inside the safe area | Check 1 is only staged (“The title reads on a phone without zoom and the longest line stays in frame | The white-on-black version works first and the styled version does not shrink the type |
+| Do not pair a thin typeface with a busy background; unreadable is failed. | Watch it on a phone without zooming and confirm it stays inside the safe area | Check 1 is only staged ("The title reads on a phone without zoom and the longest line stays in frame | The white-on-black version works first and the styled version does not shrink the type |
 | Title design must be readable before it is cool; | Every promise in the title must be paid in the film | Do not pair a thin typeface with a busy background; unreadable is failed. | Three screenshots and a type-size sheet show the minimum size and safe area |
 
 ## Failure and fix
 
 <p>Do not pair a thin typeface with a busy background; unreadable is failed.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The title reads on a phone without zoom and the longest line stays in frame”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The white-on-black version works first and the styled version does not shrink the type”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not pair a thin typeface with a busy background; unreadable is failed.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The title reads on a phone without zoom and the longest line stays in frame"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The white-on-black version works first and the styled version does not shrink the type"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not pair a thin typeface with a busy background; unreadable is failed.</li></ul>
 
 ## Reusable output
 
@@ -106,13 +106,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only “Keep two or three characters per line and”. Note one timecode and one difference before keeping it.</p>
+<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "Keep two or three characters per line and". Note one timecode and one difference before keeping it.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S34] [Adobe: Premiere Pro Guide](https://helpx.adobe.com/premiere-pro/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “A title explains first, then attracts” section against official Premiere Pro guide, not a verdict on workflow quality; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S60] [Apple: Final Cut Pro Guide](https://support.apple.com/guide/final-cut-pro/welcome/mac) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against official Final Cut Pro guide, not a verdict on workflow quality; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S30] [DaVinci Resolve: Official Documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against official Resolve product/documentation entry, not a third-party tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S34] [Adobe: Premiere Pro Guide](https://helpx.adobe.com/premiere-pro/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A title explains first, then attracts" section against official Premiere Pro guide, not a verdict on workflow quality; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S60] [Apple: Final Cut Pro Guide](https://support.apple.com/guide/final-cut-pro/welcome/mac) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against official Final Cut Pro guide, not a verdict on workflow quality; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S30] [DaVinci Resolve: Official Documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against official Resolve product/documentation entry, not a third-party tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

@@ -16,8 +16,8 @@ canonical_path: /en/article/scene-description/
 status: published
 diagram: /images/diagrams/en/scene-description.svg
 diagram_alt: 'Structure diagram for Scene Description: Only What the Camera Can See.'
-diagram_caption: Watch “Rewrite one page to visible and audible facts:” and “Delete
-  “he is anxious” and replace it with”; judge whether the want can be said with one
+diagram_caption: Watch "Rewrite one page to visible and audible facts:" and "Delete
+  "he is anxious" and replace it with"; judge whether the want can be said with one
   visible action.
 difficulty: beginner
 stage: field-note
@@ -35,12 +35,12 @@ sources:
 - S42
 
 ---
-<p>Scene description is not novelistic atmosphere. Write “one unwashed cup on the table, another soaking in the sink,” not “she feels her life out of control.” The first can be shot; the second can only be acted.</p>
+<p>Scene description is not novelistic atmosphere. Write "one unwashed cup on the table, another soaking in the sink," not "she feels her life out of control." The first can be shot; the second can only be acted.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="scene-description-core">
   <img src="/images/diagrams/en/scene-description.svg" alt="Structure diagram for Scene Description: Only What the Camera Can See.">
-  <figcaption>Watch “Rewrite one page to visible and audible facts:” and “Delete “he is anxious” and replace it with”; judge whether the want can be said with one visible action.</figcaption>
+  <figcaption>Watch "Rewrite one page to visible and audible facts:" and "Delete "he is anxious" and replace it with"; judge whether the want can be said with one visible action.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -67,7 +67,7 @@ Conclusion:Describe only what the camera can see: light, action, objects, sound.
 
 <p>Rewrite one page as only what can be seen and heard: who sits where, what is in hand, what sound comes through the window. Delete he is anxious; let the actor show it by bouncing a knee or checking a watch.</p>
 
-<p>Scene description writes only what the camera can see and the mic can hear: light, action, objects, sound. Psychology belongs to the actor.</p><ol><li>Rewrite one page to visible and audible facts: who sits where, what is in hand, what sounds outside.</li><li>Delete “he is anxious” and replace it with an action: bouncing a leg, checking the door.</li><li>Read it once and confirm every line can be captured by camera or recorder.</li></ol>
+<p>Scene description writes only what the camera can see and the mic can hear: light, action, objects, sound. Psychology belongs to the actor.</p><ol><li>Rewrite one page to visible and audible facts: who sits where, what is in hand, what sounds outside.</li><li>Delete "he is anxious" and replace it with an action: bouncing a leg, checking the door.</li><li>Read it once and confirm every line can be captured by camera or recorder.</li></ol>
 
 ## Worked example
 
@@ -76,22 +76,22 @@ Conditions: Describe only what the camera can see: light
 | Step | Operation | Observable result |
 |---|---|---|
 | 1 | Rewrite one page to visible and audible facts: who sits where, what is in hand, what sounds outside | Every description can be shot or recorded; no interior monologue remains |
-| 2 | Delete “he is anxious” and replace it with an action: bouncing a leg, checking the door | States like anxiety or hesitation are replaced with concrete actions. |
+| 2 | Delete "he is anxious" and replace it with an action: bouncing a leg, checking the door | States like anxiety or hesitation are replaced with concrete actions. |
 | 3 | Read it once and confirm every line can be captured by camera or recorder | A DP and a sound recordist can mark setups and sounds from one page |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Shootable is not a list. | Rewrite one page to visible and audible facts: who sits where, what is in hand, what sounds outside | Delete “he is anxious” and replace it with an action: bouncing a leg, checking the door | Every description can be shot or recorded; no interior monologue remains |
-| Do not let the character speak the theme; once spoken, the scene dies | Read it once and confirm every line can be captured by camera or recorder | Check 1 is only staged (“Every description can be shot or recorded | States like anxiety or hesitation are replaced with concrete actions. |
+| Shootable is not a list. | Rewrite one page to visible and audible facts: who sits where, what is in hand, what sounds outside | Delete "he is anxious" and replace it with an action: bouncing a leg, checking the door | Every description can be shot or recorded; no interior monologue remains |
+| Do not let the character speak the theme; once spoken, the scene dies | Read it once and confirm every line can be captured by camera or recorder | Check 1 is only staged ("Every description can be shot or recorded | States like anxiety or hesitation are replaced with concrete actions. |
 | Describe only what the camera can see: light | Keep each paragraph to one or two actions and leave room for the director and art department | Do not let the character speak the theme; once spoken, the scene dies | A DP and a sound recordist can mark setups and sounds from one page |
 
 ## Failure and fix
 
 <p>Do not let the character speak the theme; once spoken, the scene dies.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Every description can be shot or recorded; no interior monologue remains”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“States like anxiety or hesitation are replaced with concrete actions”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not let the character speak the theme; once spoken, the scene dies.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Every description can be shot or recorded; no interior monologue remains"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("States like anxiety or hesitation are replaced with concrete actions"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not let the character speak the theme; once spoken, the scene dies.</li></ul>
 
 ## Reusable output
 
@@ -107,21 +107,21 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Write one 30-second scene with only “Rewrite one page to visible and audible facts:” and “Delete “he is anxious” and replace it with”. Cut every explanation and ask one person to retell what the character wants.</p>
+<p><strong>10-minute exercise:</strong> Write one 30-second scene with only "Rewrite one page to visible and audible facts:" and "Delete "he is anxious" and replace it with". Cut every explanation and ask one person to retell what the character wants.</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive
 <p><strong>About 5 minutes.</strong> A scene description writes only what the camera can see. What the audience sees is what the script actually says.</p>
 ### Cut the inner adjectives
-<p>Do not write “she is anxious.” Write “she opens the bottle, closes it again, and never drinks.” Action gives the actor something to play and the camera something to see.</p><p>Do not write “an oppressive mood.” Write “the window is shut; two cups on the table, one still steaming.”</p>
+<p>Do not write "she is anxious." Write "she opens the bottle, closes it again, and never drinks." Action gives the actor something to play and the camera something to see.</p><p>Do not write "an oppressive mood." Write "the window is shut; two cups on the table, one still steaming."</p>
 ### Write space and props
-<p>Two cups, a half-open box, a dent in the sofa: these do more than “the room is messy.” A prop must be visible to the camera and touchable by the actor.</p><p>A prop should do work the first time it appears. If it is only background, cut it; do not make art department build furniture for nothing.</p>
+<p>Two cups, a half-open box, a dent in the sofa: these do more than "the room is messy." A prop must be visible to the camera and touchable by the actor.</p><p>A prop should do work the first time it appears. If it is only background, cut it; do not make art department build furniture for nothing.</p>
 ### One action per paragraph
 <p>Opening the door, sitting, speaking: three paragraphs. Put three actions in one and the actor rushes while the edit finds no cut point.</p><p>Leave a blank line between actions so the director and actor can both see the breath.</p>
 ### Make it readable for the actor
-<p>Read your own page and answer three questions: where are the hands, where do the feet go, who does the eyes look at? If you cannot answer, the actor will guess on set.</p><p>Replace abstractions with filmable nouns and verbs: cup, door gap, corridor, put down, hold for two seconds.</p><p>If a description runs past three lines, it usually holds two actions; split it so each paragraph has one. State where a prop is and what it is doing: on the table, in the hand, on the floor. The actor should not have to ask art department.</p><p>Rewrite light and sound at every new location; do not save words with “same as above.” When director and camera disagree, fix the description instead of arguing on set.</p>
+<p>Read your own page and answer three questions: where are the hands, where do the feet go, who does the eyes look at? If you cannot answer, the actor will guess on set.</p><p>Replace abstractions with filmable nouns and verbs: cup, door gap, corridor, put down, hold for two seconds.</p><p>If a description runs past three lines, it usually holds two actions; split it so each paragraph has one. State where a prop is and what it is doing: on the table, in the hand, on the floor. The actor should not have to ask art department.</p><p>Rewrite light and sound at every new location; do not save words with "same as above." When director and camera disagree, fix the description instead of arguing on set.</p>
 ### The three-line check
-<p>Read three lines per paragraph: does the first have action, the second space, the third sound or light? If none, the paragraph is only explanation.</p><p>Cut “then” and “begins”; actions happen in order by themselves. Leave a blank line so the editor and actor can breathe.</p>
+<p>Read three lines per paragraph: does the first have action, the second space, the third sound or light? If none, the paragraph is only explanation.</p><p>Cut "then" and "begins"; actions happen in order by themselves. Leave a blank line so the editor and actor can breathe.</p>
 ### Ten scene-description checks
 <ul><li>One action per paragraph</li><li>No inner adjectives</li><li>No empty mood words</li><li>Every action is filmable</li><li>Props do work on first appearance</li><li>Space relationships are clear</li><li>Light and sound are visible or audible</li><li>Blank lines between actions</li><li>Full name on first appearance</li><li>Read it once; the actor knows where the hands go</li></ul><p>A scene description is not prose; it is a construction drawing for the camera and the actor.</p>
 <!-- DEEP_DIVE_END -->
@@ -129,7 +129,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Write only what the camera can see and hear” section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Write only what the camera can see and hear" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

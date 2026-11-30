@@ -16,8 +16,8 @@ canonical_path: /en/article/practical-light/
 status: published
 diagram: /images/diagrams/en/practical-light.svg
 diagram_alt: 'Structure diagram for Practical Light: Use the Lamp in the Frame.'
-diagram_caption: Watch “Keep the practical visibly on but dim it” and “Light the face
-  with a separate small lamp;”; judge whether highlights, skin and sound survive together.
+diagram_caption: Watch "Keep the practical visibly on but dim it" and "Light the face
+  with a separate small lamp;"; judge whether highlights, skin and sound survive together.
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -37,7 +37,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="practical-light-core">
   <img src="/images/diagrams/en/practical-light.svg" alt="Structure diagram for Practical Light: Use the Lamp in the Frame.">
-  <figcaption>Watch “Keep the practical visibly on but dim it” and “Light the face with a separate small lamp;”; judge whether highlights, skin and sound survive together.</figcaption>
+  <figcaption>Watch "Keep the practical visibly on but dim it" and "Light the face with a separate small lamp;"; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -81,14 +81,14 @@ Conditions: A lamp in frame must actually turn on
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | A practical is not a key light. | Keep the practical visibly on but dim it to 20 or 30 percent | Light the face with a separate small lamp; the practical motivates the background | The practical is visibly on without clipping into a white block |
-| Do not make the visible bulb the only key; it cannot light the face and will clip | Check that the bulb does not clip and does not light the whole room | Check 1 is only staged (“The practical is visibly on without clipping into a white block | A separate lamp shapes the face while the practical motivates the background |
+| Do not make the visible bulb the only key; it cannot light the face and will clip | Check that the bulb does not clip and does not light the whole room | Check 1 is only staged ("The practical is visibly on without clipping into a white block | A separate lamp shapes the face while the practical motivates the background |
 | A lamp in frame must actually turn on | Check flicker with phone slow motion; rolling bands mean change the lamp or shutter | Do not make the visible bulb the only key; it cannot light the face and will clip | Turn the practical off and the face is still supported by its key |
 
 ## Failure and fix
 
 <p>Do not make the visible bulb the only key; it cannot light the face and will clip.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The practical is visibly on without clipping into a white block”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“A separate lamp shapes the face while the practical motivates the background”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not make the visible bulb the only key; it cannot light the face and will clip.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The practical is visibly on without clipping into a white block"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("A separate lamp shapes the face while the practical motivates the background"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not make the visible bulb the only key; it cannot light the face and will clip.</li></ul>
 
 ## Reusable output
 
@@ -104,12 +104,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only “Keep the practical visibly on but dim it”. Compare highlights, skin and background; keep the one that is editable.</p>
+<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only "Keep the practical visibly on but dim it". Compare highlights, skin and background; keep the one that is editable.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Practicals must be believable and controllable” section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Practicals must be believable and controllable" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

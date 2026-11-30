@@ -16,8 +16,8 @@ canonical_path: /en/article/keying/
 status: published
 diagram: /images/diagrams/en/keying.svg
 diagram_alt: 'Structure diagram for Keying: Edge First, Color Second.'
-diagram_caption: Watch “Check hair, fingers, and a transparent glass edge.” and “Do
-  a rough and then a fine pass,”; judge whether removing one shot makes the scene
+diagram_caption: Watch "Check hair, fingers, and a transparent glass edge." and "Do
+  a rough and then a fine pass,"; judge whether removing one shot makes the scene
   faster rather than muddier.
 difficulty: beginner
 stage: field-note
@@ -34,7 +34,7 @@ source_kind: experience
 <h2>Diagram</h2>
 <figure data-media-id="keying-core">
   <img src="/images/diagrams/en/keying.svg" alt="Structure diagram for Keying: Edge First, Color Second.">
-  <figcaption>Watch “Check hair, fingers, and a transparent glass edge.” and “Do a rough and then a fine pass,”; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
+  <figcaption>Watch "Check hair, fingers, and a transparent glass edge." and "Do a rough and then a fine pass,"; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -90,7 +90,7 @@ Conditions: Keying checks edges before color.
 
 <ol><li>Hair becomes a hard block: raise matte detail, do not just lower tolerance; roto the fine strands separately.</li><li>Edges chatter in motion: check shutter and motion blur; fix per frame, not with overall blur.</li><li>Green spill on the face: lower screen brightness first, then suppress spill; do not desaturate the whole face.</li><li>Transparent objects vanish: split the layer and keep refraction and edge highlights.</li></ol>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Hair, fingers, and transparent edges show no hard cut or jagged line”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The edge tracks through motion without jitter or drift”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not fix flaws at 400 percent that nobody sees at delivery size.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Hair, fingers, and transparent edges show no hard cut or jagged line"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The edge tracks through motion without jitter or drift"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not fix flaws at 400 percent that nobody sees at delivery size.</li></ul>
 
 ## Reusable output
 
@@ -107,19 +107,19 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Hair, fingers, and transparent edges show no hard cut or jagged line.</li><li>The edge tracks through motion without jitter or drift.</li><li>At delivery size there is no green spill or black fringe.</li></ul>
 
 
-> Intent split: this page covers the practical details of “Keying: Edge First, Color Second”; start with <a href="https://post.tvcn.org/article/tracking/">Tracking: Put the Point on Something Real</a> for the cluster-level judgement, then return here.
+> Intent split: this page covers the practical details of "Keying: Edge First, Color Second"; start with <a href="https://post.tvcn.org/article/tracking/">Tracking: Put the Point on Something Real</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only “Check hair, fingers, and a transparent glass edge.”. Note one timecode and one difference before keeping it.</p>
+<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "Check hair, fingers, and a transparent glass edge.". Note one timecode and one difference before keeping it.</p>
 
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 6 post-production reviews under the listed software versions, source formats and delivery platform; it covers the operating order for “Keying: Edge First, Color Second”, not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.
+Experience note:This page draws on 6 post-production reviews under the listed software versions, source formats and delivery platform; it covers the operating order for "Keying: Edge First, Color Second", not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.
 <!-- SOURCES_END -->
 

@@ -16,8 +16,8 @@ canonical_path: /en/article/prop-continuity/
 status: published
 diagram: /images/diagrams/en/prop-continuity.svg
 diagram_alt: 'Structure diagram for Prop Continuity: Photograph the Table.'
-diagram_caption: Watch “Photograph the table, hands, and wardrobe before the” and
-  “Shoot the same frames at the end of”; judge whether highlights, skin and sound
+diagram_caption: Watch "Photograph the table, hands, and wardrobe before the" and
+  "Shoot the same frames at the end of"; judge whether highlights, skin and sound
   survive together.
 difficulty: beginner
 stage: field-note
@@ -38,7 +38,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="prop-continuity-core">
   <img src="/images/diagrams/en/prop-continuity.svg" alt="Structure diagram for Prop Continuity: Photograph the Table.">
-  <figcaption>Watch “Photograph the table, hands, and wardrobe before the” and “Shoot the same frames at the end of”; judge whether highlights, skin and sound survive together.</figcaption>
+  <figcaption>Watch "Photograph the table, hands, and wardrobe before the" and "Shoot the same frames at the end of"; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -55,11 +55,11 @@ Conclusion:Continuity lives in photos: shoot the table, hands, and wardrobe befo
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Photograph the tabletop, the hands, and the wardrobe before rolling | Continuity is not OCD. The audience will not count water level, but they feel “that changed.” Protect only what they notice |
+| Core use | Summary and field note: Photograph the tabletop, the hands, and the wardrobe before rolling | Continuity is not OCD. The audience will not count water level, but they feel "that changed." Protect only what they notice |
 | Field conditions | Field practice: Photograph the table, hands, and wardrobe before the take, noting the cup handle direction | Do not trust memory for cups and wardrobe; photos are more reliable |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
-<p>Continuity is not OCD. The audience will not count water level, but they feel “that changed.” Protect only what they notice.</p>
+<p>Continuity is not OCD. The audience will not count water level, but they feel "that changed." Protect only what they notice.</p>
 
 ## Do this
 
@@ -82,14 +82,14 @@ Conditions: Continuity lives in photos: shoot the table
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Continuity is not OCD. | Photograph the table, hands, and wardrobe before the take, noting the cup handle direction | Shoot the same frames at the end of each scene and compare side by side | Cup handle, collar, and table objects face the same way across cuts |
-| Do not trust memory for cups and wardrobe; photos are more reliable | If something moved, reset it or shoot an insert that hides the break | Check 1 is only staged (“Cup handle, collar, and table objects face the same way across cuts | Every scene has before-and-after continuity photos. |
+| Do not trust memory for cups and wardrobe; photos are more reliable | If something moved, reset it or shoot an insert that hides the break | Check 1 is only staged ("Cup handle, collar, and table objects face the same way across cuts | Every scene has before-and-after continuity photos. |
 | Continuity lives in photos: shoot the table | Keep doubles of consumables: food, drinks, cigarettes, breakables. | Do not trust memory for cups and wardrobe; photos are more reliable | A break is either reset or covered by an insert, not ignored |
 
 ## Failure and fix
 
 <p>Do not trust memory for cups and wardrobe; photos are more reliable.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Cup handle, collar, and table objects face the same way across cuts”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Every scene has before-and-after continuity photos”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not trust memory for cups and wardrobe; photos are more reliable.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Cup handle, collar, and table objects face the same way across cuts"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Every scene has before-and-after continuity photos"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not trust memory for cups and wardrobe; photos are more reliable.</li></ul>
 
 ## Reusable output
 
@@ -105,12 +105,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only “Photograph the table, hands, and wardrobe before the”. Compare highlights, skin and background; keep the one that is editable.</p>
+<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only "Photograph the table, hands, and wardrobe before the". Compare highlights, skin and background; keep the one that is editable.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Prop continuity uses photos and a sheet, not memory” section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Prop continuity uses photos and a sheet, not memory" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

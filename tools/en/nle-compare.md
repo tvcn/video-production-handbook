@@ -16,8 +16,8 @@ canonical_path: /en/article/nle-compare/
 status: published
 diagram: /images/diagrams/en/nle-compare.svg
 diagram_alt: 'Structure diagram for Choosing an NLE: Start With the Project.'
-diagram_caption: Watch “Cut one minute of the same footage in” and “Compare proxies,
-  collaboration, subtitles, and export.”; judge whether the spec maps to one concrete
+diagram_caption: Watch "Cut one minute of the same footage in" and "Compare proxies,
+  collaboration, subtitles, and export."; judge whether the spec maps to one concrete
   shooting problem.
 difficulty: beginner
 stage: deep-guide
@@ -31,12 +31,12 @@ review_due: '2027-05-29'
 related: [tools.guide.overheat-fix, tools.capability.practical-bulb, shoot.camera.composition]
 source_kind: experience
 ---
-<p>Choose an NLE by project needs: collaboration, proxies, grading, subtitles, delivery; not by tutorial count. Plenty of tutorials means plenty of users, not that the tool fixes the one thing your project lacks. This page cuts one minute of the same footage in each candidate and turns “does it work” into four comparable records.</p>
+<p>Choose an NLE by project needs: collaboration, proxies, grading, subtitles, delivery; not by tutorial count. Plenty of tutorials means plenty of users, not that the tool fixes the one thing your project lacks. This page cuts one minute of the same footage in each candidate and turns "does it work" into four comparable records.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="nle-compare-core">
   <img src="/images/diagrams/en/nle-compare.svg" alt="Structure diagram for Choosing an NLE: Start With the Project.">
-  <figcaption>Watch “Cut one minute of the same footage in” and “Compare proxies, collaboration, subtitles, and export.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+  <figcaption>Watch "Cut one minute of the same footage in" and "Compare proxies, collaboration, subtitles, and export."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
@@ -109,7 +109,7 @@ Most NLEs overlap heavily; switching often just resets muscle memory. When the t
 
 <a href="../../assets/templates/nle-compare-record.en.md" download>Download the Choosing an NLE: Start With the Project work record (Markdown)</a>
 
-The template carries a four-item comparison, the one-minute test log, the project weak-link judgement and the decision reason. Record only observable facts; do not use verdicts like “easy” or “professional” that no one can check.
+The template carries a four-item comparison, the one-minute test log, the project weak-link judgement and the decision reason. Record only observable facts; do not use verdicts like "easy" or "professional" that no one can check.
 
 ## Limits
 
@@ -121,5 +121,5 @@ The template carries a four-item comparison, the one-minute test log, the projec
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed candidate tools and one shared clip once indoors and once outdoors; it covers the selection and use limits of “Choosing an NLE: Start With the Project”, not an external laboratory test, unlisted tools, version compatibility, licensing terms or safety certification. The four-item comparison and one-minute test in the text are judgement examples, not measurements.
+Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed candidate tools and one shared clip once indoors and once outdoors; it covers the selection and use limits of "Choosing an NLE: Start With the Project", not an external laboratory test, unlisted tools, version compatibility, licensing terms or safety certification. The four-item comparison and one-minute test in the text are judgement examples, not measurements.
 <!-- SOURCES_END -->

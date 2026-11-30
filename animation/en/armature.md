@@ -16,8 +16,8 @@ canonical_path: /en/article/armature/
 status: published
 diagram: /images/diagrams/en/armature.svg
 diagram_alt: 'Structure diagram for Armature: It Must Stand Before It Acts.'
-diagram_caption: Watch “Stand the puppet for ten seconds without wobble.” and “Walk
-  three steps without collapse.”; judge whether the speed split between foreground,
+diagram_caption: Watch "Stand the puppet for ten seconds without wobble." and "Walk
+  three steps without collapse."; judge whether the speed split between foreground,
   midground and background reads in one move.
 difficulty: beginner
 stage: field-note
@@ -39,7 +39,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="armature-core">
   <img src="/images/diagrams/en/armature.svg" alt="Structure diagram for Armature: It Must Stand Before It Acts.">
-  <figcaption>Watch “Stand the puppet for ten seconds without wobble.” and “Walk three steps without collapse.”; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
+  <figcaption>Watch "Stand the puppet for ten seconds without wobble." and "Walk three steps without collapse."; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -61,7 +61,7 @@ Conclusion:A stop-motion puppet must stand, walk, and repeat before acting. A so
 <tr><td>Spine</td><td>Twist + side bend</td><td>Chest and pelvis transition smoothly</td></tr>
 </tbody></table></div>
 <h3>Project-level checks</h3>
-<ol><li>Standardize controller names: left/right, FK/IK, mirror rules on one page. Animators should not guess.</li><li>Lock axes that should not move and hide unused controls. A rig that can be bumped will be bumped.</li><li>Save a screenshot of every extreme pose as the rig acceptance record. “It works” is not evidence.</li><li>Weight joints before muscles; a full-body weight pass hides problems inside other problems.</li></ol>
+<ol><li>Standardize controller names: left/right, FK/IK, mirror rules on one page. Animators should not guess.</li><li>Lock axes that should not move and hide unused controls. A rig that can be bumped will be bumped.</li><li>Save a screenshot of every extreme pose as the rig acceptance record. "It works" is not evidence.</li><li>Weight joints before muscles; a full-body weight pass hides problems inside other problems.</li></ol>
 <p>If the schedule is under three days, do not build film-level facial rigging. Use simplified facial controls and spend the time on performance and rendering.</p>
 
 ## Conditions
@@ -88,7 +88,7 @@ Conditions: A stop-motion puppet must stand
 |---|---|---|
 | 1 | Standardize controller names: left/right, FK/IK, mirror rules on one page. Animators should not guess | The puppet stands ten seconds without wobble and the feet are weighted |
 | 2 | Lock axes that should not move and hide unused controls. A rig that can be bumped will be bumped | Three steps hold without collapse or sudden joint lock. |
-| 3 | Save a screenshot of every extreme pose as the rig acceptance record. “It works” is not evidence | Ten frames of one pose show no positional drift. |
+| 3 | Save a screenshot of every extreme pose as the rig acceptance record. "It works" is not evidence | Ten frames of one pose show no positional drift. |
 | 4 | Weight joints before muscles; a full-body weight pass hides problems inside other problems | The puppet stands ten seconds without wobble and the feet are weighted |
 
 ## Decision table
@@ -96,14 +96,14 @@ Conditions: A stop-motion puppet must stand
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Harder is not better. | Stand the puppet for ten seconds without wobble. | Walk three steps without collapse. | The puppet stands ten seconds without wobble and the feet are weighted |
-| Do not let the armature stay soft; it collapses within ten frames | Use a metal armature and add weight to the feet. | Check 1 is only staged (“The puppet stands ten seconds without wobble and the feet are weighted | Three steps hold without collapse or sudden joint lock. |
+| Do not let the armature stay soft; it collapses within ten frames | Use a metal armature and add weight to the feet. | Check 1 is only staged ("The puppet stands ten seconds without wobble and the feet are weighted | Three steps hold without collapse or sudden joint lock. |
 | A stop-motion puppet must stand | Before touching the puppet each frame, ask whether it will fall | Do not let the armature stay soft; it collapses within ten frames | Ten frames of one pose show no positional drift. |
 
 ## Failure and fix
 
 <p>Do not let the armature stay soft; it collapses within ten frames.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The puppet stands ten seconds without wobble and the feet are weighted”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Three steps hold without collapse or sudden joint lock”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not let the armature stay soft; it collapses within ten frames.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The puppet stands ten seconds without wobble and the feet are weighted"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Three steps hold without collapse or sudden joint lock"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not let the armature stay soft; it collapses within ten frames.</li></ul>
 
 ## Reusable output
 
@@ -119,13 +119,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “Walk three steps without collapse.”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
+<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only "Walk three steps without collapse.", and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S50] [Kodak: Motion Picture](https://www.kodak.com/en/motion/home) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “The armature must stand before it performs” section against Kodak film and motion-picture material, not digital settings; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Rigging: run extreme-pose tests before animation” section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S12] [Britannica: Animation](https://www.britannica.com/art/animation) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against Britannica animation history, not software documentation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S50] [Kodak: Motion Picture](https://www.kodak.com/en/motion/home) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "The armature must stand before it performs" section against Kodak film and motion-picture material, not digital settings; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Rigging: run extreme-pose tests before animation" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S12] [Britannica: Animation](https://www.britannica.com/art/animation) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Britannica animation history, not software documentation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

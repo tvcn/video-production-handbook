@@ -105,7 +105,7 @@ source_kind: sourced
 <tr><td>00:00:02,000–00:00:04,800</td><td>LIN: The keys aren't on the table.</td><td>LIN: Las llaves no están en la mesa.</td><td>28÷2.8=10.00; 29÷2.8=10.36. Keep both as complete sentences.</td></tr>
 <tr><td>00:00:07,200–00:00:09,600</td><td>[Door slams]</td><td>[Puerta se cierra de golpe]</td><td>11÷2.4=4.58 for English; synchronize both with the off-screen sound.</td></tr>
 </tbody></table></div>
-<p>Description runs from 00:00:18,000 to 00:00:22,000, where the exercise has no dialogue. The script reads “Lin sweeps both hands across the empty table, then turns toward the door.” The mix enters only in that window and stays silent elsewhere. If real dialogue fills the gap, shorten the description, move it or supply a separate described version; never cover a key line to fit.</p>
+<p>Description runs from 00:00:18,000 to 00:00:22,000, where the exercise has no dialogue. The script reads "Lin sweeps both hands across the empty table, then turns toward the door." The mix enters only in that window and stays silent elsewhere. If real dialogue fills the gap, shorten the description, move it or supply a separate described version; never cover a key line to fit.</p>
 <p>The final decision is separate tracks, not burned-in bilingual text. If the target player cannot expose subtitles and description together, ship a main version and a described version and document how viewers reach each one.</p>
 
 <h2>Failures and fixes</h2>

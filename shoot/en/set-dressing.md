@@ -16,8 +16,8 @@ canonical_path: /en/article/set-dressing/
 status: published
 diagram: /images/diagrams/en/set-dressing.svg
 diagram_alt: 'Structure diagram for Set Dressing: Props Tell the Character.'
-diagram_caption: 'Watch “Write one origin line per prop: who bought” and “Shoot a
-  wide plus details of the table,”; judge whether highlights, skin and sound survive
+diagram_caption: 'Watch "Write one origin line per prop: who bought" and "Shoot a
+  wide plus details of the table,"; judge whether highlights, skin and sound survive
   together.'
 difficulty: beginner
 stage: field-note
@@ -38,7 +38,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="set-dressing-core">
   <img src="/images/diagrams/en/set-dressing.svg" alt="Structure diagram for Set Dressing: Props Tell the Character.">
-  <figcaption>Watch “Write one origin line per prop: who bought” and “Shoot a wide plus details of the table,”; judge whether highlights, skin and sound survive together.</figcaption>
+  <figcaption>Watch "Write one origin line per prop: who bought" and "Shoot a wide plus details of the table,"; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -82,14 +82,14 @@ Conditions: Set dressing is not shopping for pretty objects;
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Dressing must not steal performance. | Write one origin line per prop: who bought it, how long they kept it, why it stayed | Shoot a wide plus details of the table, hands, and wardrobe before rolling | Every prop left in frame has an origin line you can say aloud |
-| Do not turn the set into a junk shop; too much information means none | Remove props that neither move the action nor explain the character | Check 1 is only staged (“Every prop left in frame has an origin line you can say aloud | Wide and detail photos match and props do not drift between setups |
+| Do not turn the set into a junk shop; too much information means none | Remove props that neither move the action nor explain the character | Check 1 is only staged ("Every prop left in frame has an origin line you can say aloud | Wide and detail photos match and props do not drift between setups |
 | Set dressing is not shopping for pretty objects; | Keep one foreground object for blocking and one empty background area to breathe | Do not turn the set into a junk shop; too much information means none | At least one non-action decoration was removed so the frame reads more clearly |
 
 ## Failure and fix
 
 <p>Do not turn the set into a junk shop; too much information means none.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Every prop left in frame has an origin line you can say aloud”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Wide and detail photos match and props do not drift between setups”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not turn the set into a junk shop; too much information means none.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Every prop left in frame has an origin line you can say aloud"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Wide and detail photos match and props do not drift between setups"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not turn the set into a junk shop; too much information means none.</li></ul>
 
 ## Reusable output
 
@@ -105,12 +105,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only “Write one origin line per prop: who bought”. Compare highlights, skin and background; keep the one that is editable.</p>
+<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only "Write one origin line per prop: who bought". Compare highlights, skin and background; keep the one that is editable.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Dressing answers who lives here” section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Dressing answers who lives here" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

@@ -42,7 +42,7 @@ known_failures: "Known limits: three acts are not the only structure and set no 
 
 ## Start with the answer
 
-Three-act structure is not “the first quarter, the middle half and the last quarter.” It is three sets of functions: act one moves the character from an existing state into a goal; act two raises the same obstacle and forces a different method; act three makes accumulated causality demand an unavoidable choice and consequence. Check each act through function, turn and causality, never minutes alone. If act three is solved by a new character, rule or revelation, the earlier acts usually failed to make the choice necessary.
+Three-act structure is not "the first quarter, the middle half and the last quarter." It is three sets of functions: act one moves the character from an existing state into a goal; act two raises the same obstacle and forces a different method; act three makes accumulated causality demand an unavoidable choice and consequence. Check each act through function, turn and causality, never minutes alone. If act three is solved by a new character, rule or revelation, the earlier acts usually failed to make the choice necessary.
 
 ## When to use it
 
@@ -52,7 +52,7 @@ Three-act structure is not “the first quarter, the middle half and the last qu
 | Opening and closing states differ | First action, last action and relationship position | Many events return to the same state |
 | Trigger forces action | Deadline, loss, promise or new information | Character suddenly decides to pursue a dream |
 | Act two serves one core obstacle | Obstacle list and method-change record | Unrelated people and subplots accumulate |
-| Turns follow from causes | Scene-by-scene “because, therefore” links | Reversals arrive because time has passed |
+| Turns follow from causes | Scene-by-scene "because, therefore" links | Reversals arrive because time has passed |
 | Act three uses established resources and rules | Existing people, objects, abilities and limits | A rescuer or new rule solves the ending |
 | Final choice has a cost | Win, loss and compromise outcomes | A decision is announced without consequence |
 
@@ -60,14 +60,14 @@ Use this for linear shorts, commercial narrative and pre-rehearsal structure dia
 
 ## How to do it
 
-1. Write the core causal sentence. “Because the character wants X, obstacle Y appears; because the old method fails, the method changes; because change has a cost, the ending is clear.”
+1. Write the core causal sentence. "Because the character wants X, obstacle Y appears; because the old method fails, the method changes; because change has a cost, the ending is clear."
 2. Establish the act-one starting state. Show the existing condition and default choice through action, not a page of biography or world exposition.
 3. Add the trigger. Choose a deadline, loss, promise or revelation that prevents the character from staying unchanged, and make the goal concrete.
-4. Design act-two pressure. Arrange “attempt—partial success—larger backlash” around the same obstacle; raise consequences rather than adding random people.
+4. Design act-two pressure. Arrange "attempt—partial success—larger backlash" around the same obstacle; raise consequences rather than adding random people.
 5. Set the midpoint method change. Let a fact invalidate the old assumption and force an opposite or more dangerous approach; the goal may stay while the method changes.
 6. Create failure and the low point. Let act-two choices cause the largest loss and remove an old retreat, so act three must be decided by the character.
 7. Complete act three with existing resources. Use only established people, objects, abilities and rules, and force a choice between two real costs.
-8. Recheck function and causality. Ask of every scene “because of what, therefore what, and what breaks if this is removed?” Then inspect each act's job without looking at minutes.
+8. Recheck function and causality. Ask of every scene "because of what, therefore what, and what breaks if this is removed?" Then inspect each act's job without looking at minutes.
 
 Decide function and turns before scene length. Three acts matter because departure, pressure and consequence interlock, not because runtime is divided into three blocks.
 
@@ -123,7 +123,7 @@ Act one completes departure, act two completes pressure and method change, and a
 
 ## Reusable output
 
-Download the three-act function and causality record. Fill “start—trigger—pressure—midpoint—low point—choice” by scene and write a because-therefore link for each. Minutes are not the primary acceptance measure; the example is original fictional teaching material.
+Download the three-act function and causality record. Fill "start—trigger—pressure—midpoint—low point—choice" by scene and write a because-therefore link for each. Minutes are not the primary acceptance measure; the example is original fictional teaching material.
 
 <a href="../../../assets/templates/three-act-record.en.md" download>Download the three-act function and causality record (Markdown)</a>
 

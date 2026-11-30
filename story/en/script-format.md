@@ -16,8 +16,8 @@ canonical_path: /en/article/script-format/
 status: published
 diagram: /images/diagrams/en/script-format.svg
 diagram_alt: 'Structure diagram for Script Format: Make the Whole Crew Read It.'
-diagram_caption: Watch “Open every scene with interior or exterior, location,” and
-  “Keep action blocks under four lines; capitalize a”; judge whether the want can
+diagram_caption: Watch "Open every scene with interior or exterior, location," and
+  "Keep action blocks under four lines; capitalize a"; judge whether the want can
   be said with one visible action.
 difficulty: beginner
 stage: field-note
@@ -40,7 +40,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="script-format-core">
   <img src="/images/diagrams/en/script-format.svg" alt="Structure diagram for Script Format: Make the Whole Crew Read It.">
-  <figcaption>Watch “Open every scene with interior or exterior, location,” and “Keep action blocks under four lines; capitalize a”; judge whether the want can be said with one visible action.</figcaption>
+  <figcaption>Watch "Open every scene with interior or exterior, location," and "Keep action blocks under four lines; capitalize a"; judge whether the want can be said with one visible action.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -51,7 +51,7 @@ Task:Do not put unfilmable psychology in dialogue.
 Conclusion:Script format is not for a literary prize; it helps camera, sound, and edit find information at a glance.
 
 <p><strong>A script is a working document</strong></p>
-<p>Do not put unfilmable psychology in dialogue. Change “she is hesitant” into “she picks up the keys, then puts them back.”</p>
+<p>Do not put unfilmable psychology in dialogue. Change "she is hesitant" into "she picks up the keys, then puts them back."</p>
 
 ## Conditions
 
@@ -84,14 +84,14 @@ Conditions: Script format is not for a literary prize;
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | A short film script does not need every shot, but every scene needs a want, an obstacle and a turn | Open every scene with interior or exterior, location, and time. | Keep action blocks under four lines; capitalize a character name on first appearance | Every scene has interior or exterior, location, and time with continuous numbering |
-| Do not write a novel; if the crew cannot find scene numbers and sound cues, the set will miss them | Put door, phone, and footstep cues into the action so sound knows what to capture | Check 1 is only staged (“Every scene has interior or exterior, location, and time with continuous numbering | Action blocks stay under four lines and first character names are capitalized |
+| Do not write a novel; if the crew cannot find scene numbers and sound cues, the set will miss them | Put door, phone, and footstep cues into the action so sound knows what to capture | Check 1 is only staged ("Every scene has interior or exterior, location, and time with continuous numbering | Action blocks stay under four lines and first character names are capitalized |
 | Script format is not for a literary prize; | Do not put unfilmable psychology in dialogue. | Do not write a novel; if the crew cannot find scene numbers and sound cues, the set will miss them | Sound can mark at least three cues to record from the script |
 
 ## Failure and fix
 
 <p>Do not write a novel; if the crew cannot find scene numbers and sound cues, the set will miss them.</p><aside class="regional-note"><p><strong>Regional note for US / UK / EU readers</strong></p><p>This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Contracts, tax, insurance and consent rules differ by market; use the local currency and local counsel before signing or invoicing.</p></aside>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Every scene has interior or exterior, location, and time with continuous numbering”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Action blocks stay under four lines and first character names are capitalized”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not write a novel; if the crew cannot find scene numbers and sound cues, the set will miss them.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Every scene has interior or exterior, location, and time with continuous numbering"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Action blocks stay under four lines and first character names are capitalized"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not write a novel; if the crew cannot find scene numbers and sound cues, the set will miss them.</li></ul>
 
 ## Reusable output
 
@@ -107,7 +107,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Write one 30-second scene with only “Open every scene with interior or exterior, location,” and “Keep action blocks under four lines; capitalize a”. Cut every explanation and ask one person to retell what the character wants.</p>
+<p><strong>10-minute exercise:</strong> Write one 30-second scene with only "Open every scene with interior or exterior, location," and "Keep action blocks under four lines; capitalize a". Cut every explanation and ask one person to retell what the character wants.</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive
@@ -115,9 +115,9 @@ The template has a condition sheet, step log, failure attribution and acceptance
 ### One page, five people using it at once
 <p>The director looks for action, the camera department for space, sound for lines, art for props, and the editor for scenes. A script is not literature; it is a work order five people can read at once.</p><p>A scene heading carries four facts: interior or exterior, location, time. Action describes only what the camera can see, and a character name is capitalized on first appearance. Keep each dialogue line under roughly thirty-five Chinese characters; long lines make actors gasp and subtitles overflow.</p><blockquote>INT. KITCHEN — NIGHT<br>The kettle whistles. She kills the flame, picks up her phone, and deletes the message she just wrote.</blockquote>
 ### Rewrite only three kinds of words
-<p>Cut explanatory adjectives, repeated names, and inner states the actor can play. Change “she angrily slams the door” to “she slams the door; it bounces back once.” Precise action gives the actor something to do.</p><p>Solve one class of problem per pass: one pass removes explanation, the next fixes pace, the next rewrites lines. Change three things at once and tomorrow you will not know who wrote which line.</p>
+<p>Cut explanatory adjectives, repeated names, and inner states the actor can play. Change "she angrily slams the door" to "she slams the door; it bounces back once." Precise action gives the actor something to do.</p><p>Solve one class of problem per pass: one pass removes explanation, the next fixes pace, the next rewrites lines. Change three things at once and tomorrow you will not know who wrote which line.</p>
 ### Do not drop scene headings; the edit finds footage by them
-<p>Scene numbers are not for the director; they let script supervisors, editors, and post find footage. Start a new scene whenever time or place changes. Never replace a heading with “later.”</p><p>Separate day and night inside the same location. An editor looking for “kitchen night” does not want to read a page of prose.</p>
+<p>Scene numbers are not for the director; they let script supervisors, editors, and post find footage. Start a new scene whenever time or place changes. Never replace a heading with "later."</p><p>Separate day and night inside the same location. An editor looking for "kitchen night" does not want to read a page of prose.</p>
 ### Page count and shoot days
 <p>A page is roughly a minute on screen, but takes one to three hours on set depending on setups, cast, and weather. Three pages of dialogue are not automatically one day.</p><p>Schedule by pages times difficulty, not by scene count. Ten empty shots can take half a day; one crowd scene can take two.</p>
 ### Ten checks before you print
@@ -127,7 +127,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “A script is a working document” section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A script is a working document" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

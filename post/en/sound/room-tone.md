@@ -48,14 +48,14 @@ Ambience carries the space, not just the gap between lines. Record with the same
 | Input or condition | Where to confirm it | Common mistake or limit |
 |---|---|---|
 | Each space has traceable recordings | Sound report, filenames and recording log | Using one generic bed for the whole film |
-| Microphone settings match dialogue | Model, position, pattern, distance and wind protection | Moving the mic somewhere “quieter” and changing the timbre |
+| Microphone settings match dialogue | Model, position, pattern, distance and wind protection | Moving the mic somewhere "quieter" and changing the timbre |
 | Gain and device state are logged | Recorder gain, filters, power and sample rate | Logging only the filename and losing the reason for differences |
 | Steady sound can be separated from events | Continuous listening with footsteps, speech and starts marked | Looping a passage that contains events as pure tone |
 | Cuts have editable handles | Source handles, shared ambience and overlap range | Cutting ambience directly against a dialogue ending |
 | Transition job is explicit | Time, place, relationship and sound brief | Raising music at every scene change without explaining space |
 | Permission and privacy boundaries are clear | Location release, participant consent and sensitive-content list | Switching equipment off without consent or covertly capturing speech |
 
-Use this for interior/exterior dialogue, interviews, documentary and short films that need matched space. First lock the picture version and each scene's sound job. If room-tone recording is not permitted, document the limit and consider matched pickup recording or a different approach; do not assume “quieter is always fine.”
+Use this for interior/exterior dialogue, interviews, documentary and short films that need matched space. First lock the picture version and each scene's sound job. If room-tone recording is not permitted, document the limit and consider matched pickup recording or a different approach; do not assume "quieter is always fine."
 
 ## How to do it
 
@@ -68,7 +68,7 @@ Use this for interior/exterior dialogue, interviews, documentary and short films
 7. Design the transition. Decide whether it is continuous time, an adjacent space, an explicit time jump or a subjective break. Use continuation, a short bridge, contrast or a deliberate gap accordingly; add music only after that job works.
 8. Review audio-only and archive. Listen through scenes and cuts with eyes closed; note space changes, floors reaching zero and audible loops. Save source recordings, used ranges and permission records.
 
-Matching comes first because a “cleaner” substitute can still replace the room's timbre. Transition design comes later because a continuous floor removes the break, while the sound job explains why the audience has arrived somewhere new.
+Matching comes first because a "cleaner" substitute can still replace the room's timbre. Transition design comes later because a continuous floor removes the break, while the sound job explains why the audience has arrived somewhere new.
 
 ## Worked example: 40 seconds of interior dialogue
 
@@ -77,15 +77,15 @@ Conditions: fictional 40-second, 24 fps, 48 kHz sequence with two office convers
 | Step | Calculation or action | Result |
 |---|---|---|
 | 1 | 40 seconds × 24 fps = 960 frames; list dialogue gaps, the office-to-corridor cut and the corridor line ending | Separate positions needing continuity from positions needing a space change |
-| 2 | Check RT01 against office dialogue mic position, pattern and gain; check RT02 the same way | Each recording matches its own space; “both indoors” is not enough |
+| 2 | Check RT01 against office dialogue mic position, pattern and gain; check RT02 the same way | Each recording matches its own space; "both indoors" is not enough |
 | 3 | RT01 has paper handling at 00:00:08–00:00:11; select an event-free stable section and log the exclusion | Do not treat an event as a room feature to loop |
 | 4 | Extend office tone across the cut and try a 6-frame crossfade: 6 ÷ 24 = 0.25 seconds | The floor crosses the picture cut without an audio-only drop |
-| 5 | At 00:00:21:00, let the office floor fall before corridor tone establishes itself | The space change reads without a “two rooms at once” overlap |
+| 5 | At 00:00:21:00, let the office floor fall before corridor tone establishes itself | The space change reads without a "two rooms at once" overlap |
 | 6 | Bring the corridor entrance sound 12 frames early: 12 ÷ 24 = 0.50 seconds; retain the natural door or step | A sound-bridge candidate whose lead is adjusted to picture and action |
 | 7 | Compare continuation, crossfade and break versions, changing only the transition; choose the hardest line in each space | Select the version that locates the change without masking consonants |
 | 8 | Listen through with eyes closed and inspect permission logs; archive RT01/RT02 sources and used ranges | Continuity, transition purpose and recording provenance are reviewable |
 
-The final choice keeps RT01 under the office material, uses a 12-frame bridge to establish the corridor, then hands over to RT02. If the early door sound reveals offscreen information too soon, remove the bridge. If corridor tone contains a private conversation, mark it unusable and obtain permission again or find a compliant alternative—do not use noise reduction to “clean” an ethical problem.
+The final choice keeps RT01 under the office material, uses a 12-frame bridge to establish the corridor, then hands over to RT02. If the early door sound reveals offscreen information too soon, remove the bridge. If corridor tone contains a private conversation, mark it unusable and obtain permission again or find a compliant alternative—do not use noise reduction to "clean" an ethical problem.
 
 ## Decision table
 
@@ -108,7 +108,7 @@ The final choice keeps RT01 under the office material, uses a 12-frame bridge to
 | A sound repeats every few seconds | A short loop contains an event or strong periodic feature | Use longer stable material, exclude the event and move overlaps |
 | Office and corridor sound like one room | One bed was reused everywhere | Use scene-matched ambience and design the transition |
 | Transition music makes the space feel faker | Music replaces spatial and causal explanation | Build the no-music bridge or contrast, then reconsider music |
-| A “perfect” empty room after equipment was killed | The location changed without permission | Restore the state and re-record with logged conditions |
+| A "perfect" empty room after equipment was killed | The location changed without permission | Restore the state and re-record with logged conditions |
 | Private speech remains a worry after denoising | An ethical issue was treated as a tonal one | Mark unusable; obtain permission again or replace the source |
 
 ## Acceptance checklist
@@ -131,7 +131,7 @@ Download the ambience match and scene-transition record. It keeps matched record
 > Intent split: this page handles ambience capture conditions, cut continuity and scene transitions. Start with <a href="https://post.tvcn.org/en/article/loudness/">Loudness: Platform Target and True Peak</a> for the cluster judgement, then return here. Read sound for layer order and sound-post for final mix, masters and delivery measurement.
 
 <!-- INTENT_SCOPE -->
-<section><h2>Intent boundary</h2><p>This page only covers “Room Tone: Match the Recording, Hold the Cut, Shape the Transition.” It does not handle dialogue-performance repair, music arrangement, bus loudness, true peak or mastering certification.</p></section>
+<section><h2>Intent boundary</h2><p>This page only covers "Room Tone: Match the Recording, Hold the Cut, Shape the Transition." It does not handle dialogue-performance repair, music arrangement, bus loudness, true peak or mastering certification.</p></section>
 
 ## Limits
 

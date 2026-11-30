@@ -16,8 +16,8 @@ canonical_path: /en/article/mg-transition/
 status: published
 diagram: /images/diagrams/en/mg-transition.svg
 diagram_alt: 'Structure diagram for Motion Graphics Transition: Shape to Shape.'
-diagram_caption: 'Watch “Choose a shape pair: circle to square, line” and “Complete
-  the morph in eight to twelve frames.”; judge whether the speed split between foreground,
+diagram_caption: 'Watch "Choose a shape pair: circle to square, line" and "Complete
+  the morph in eight to twelve frames."; judge whether the speed split between foreground,
   midground and background reads in one move.'
 difficulty: beginner
 stage: field-note
@@ -38,18 +38,18 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="mg-transition-core">
   <img src="/images/diagrams/en/mg-transition.svg" alt="Structure diagram for Motion Graphics Transition: Shape to Shape.">
-  <figcaption>Watch “Choose a shape pair: circle to square, line” and “Complete the morph in eight to twelve frames.”; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
+  <figcaption>Watch "Choose a shape pair: circle to square, line" and "Complete the morph in eight to twelve frames."; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:Write “from what to what” before animating; do not let a preset decide the content
+Task:Write "from what to what" before animating; do not let a preset decide the content
 
 Conclusion:A graphic transition morphs one shape into another, not a white flash or random push.
 
 <p><strong>A transition must carry information, not hide a cut</strong></p>
-<p>Write “from what to what” before animating; do not let a preset decide the content.</p>
+<p>Write "from what to what" before animating; do not let a preset decide the content.</p>
 
 ## Conditions
 
@@ -82,14 +82,14 @@ Conditions: A graphic transition morphs one shape into another
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | A transition cannot hide a structural problem. | Choose a shape pair: circle to square, line to arrow. | Complete the morph in eight to twelve frames. | The same shape morphs across the transition instead of hard-cutting. |
-| Do not use white flashes and pushes as universal transitions; if shapes do not connect, the audience loses the thread. | Do not use a white flash; the information on both sides must connect | Check 1 is only staged (“The same shape morphs across the transition instead of hard-cutting | The morph completes in eight to twelve frames at a readable speed |
-| A graphic transition morphs one shape into another | Write “from what to what” before animating; do not let a preset decide the content | Do not use white flashes and pushes as universal transitions; if shapes do not connect, the audience loses the thread. | Without a white flash, information still connects and the audience knows where they are |
+| Do not use white flashes and pushes as universal transitions; if shapes do not connect, the audience loses the thread. | Do not use a white flash; the information on both sides must connect | Check 1 is only staged ("The same shape morphs across the transition instead of hard-cutting | The morph completes in eight to twelve frames at a readable speed |
+| A graphic transition morphs one shape into another | Write "from what to what" before animating; do not let a preset decide the content | Do not use white flashes and pushes as universal transitions; if shapes do not connect, the audience loses the thread. | Without a white flash, information still connects and the audience knows where they are |
 
 ## Failure and fix
 
 <p>Do not use white flashes and pushes as universal transitions; if shapes do not connect, the audience loses the thread.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The same shape morphs across the transition instead of hard-cutting”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The morph completes in eight to twelve frames at a readable speed”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use white flashes and pushes as universal transitions; if shapes do not connect, the audience loses the thread.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The same shape morphs across the transition instead of hard-cutting"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The morph completes in eight to twelve frames at a readable speed"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use white flashes and pushes as universal transitions; if shapes do not connect, the audience loses the thread.</li></ul>
 
 ## Reusable output
 
@@ -105,12 +105,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “Complete the morph in eight to twelve frames.”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
+<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only "Complete the morph in eight to twelve frames.", and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “A transition must carry information, not hide a cut” section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A transition must carry information, not hide a cut" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

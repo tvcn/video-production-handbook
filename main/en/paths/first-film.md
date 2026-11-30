@@ -79,7 +79,7 @@ Conditions: assume a beginner filming a roommate searching for keys in one livin
 | 4 | On day 5, one panel is still missing, so remove panel 4 | 75 − 10 = 65 seconds, still within target |
 | 5 | A viewer recalls the character and the found-key ending; sound and two-device playback pass | Deliver a 65-second v1 instead of shooting more |
 
-The final decision is to deliver this 65-second version and write “shoot the ending first next time” in the review. If the viewer cannot say who wants the keys, return to panel 2 and add a visible search action. If dialogue is unclear, re-record that panel rather than covering it with music.
+The final decision is to deliver this 65-second version and write "shoot the ending first next time" in the review. If the viewer cannot say who wants the keys, return to panel 2 and add a visible search action. If dialogue is unclear, re-record that panel rather than covering it with music.
 
 ## Decision table
 

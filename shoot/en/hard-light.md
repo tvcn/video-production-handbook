@@ -16,8 +16,8 @@ canonical_path: /en/article/hard-light/
 status: published
 diagram: /images/diagrams/en/hard-light.svg
 diagram_alt: 'Structure diagram for Hard Light: The Shadow Is the Shape.'
-diagram_caption: Watch “Place the hard source to the side so” and “Watch whether the
-  shadow cuts across an eye”; judge whether highlights, skin and sound survive together.
+diagram_caption: Watch "Place the hard source to the side so" and "Watch whether the
+  shadow cuts across an eye"; judge whether highlights, skin and sound survive together.
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -37,7 +37,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="hard-light-core">
   <img src="/images/diagrams/en/hard-light.svg" alt="Structure diagram for Hard Light: The Shadow Is the Shape.">
-  <figcaption>Watch “Place the hard source to the side so” and “Watch whether the shadow cuts across an eye”; judge whether highlights, skin and sound survive together.</figcaption>
+  <figcaption>Watch "Place the hard source to the side so" and "Watch whether the shadow cuts across an eye"; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -54,17 +54,17 @@ Conclusion:Hard light is not ugly; shadows shape the space. The problem is usual
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Use the hard source as a side light and watch where the shadow lands | Hard is not “no lighting.” It needs more precise placement and control; a wrong shadow direction looks like an accident |
+| Core use | Summary and field note: Use the hard source as a side light and watch where the shadow lands | Hard is not "no lighting." It needs more precise placement and control; a wrong shadow direction looks like an accident |
 | Field conditions | Field practice: Place the hard source to the side so the shadow falls on the wall or background | Do not fire hard light straight into the face; the shadow becomes a stain on the skin |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
-<p>Hard is not “no lighting.” It needs more precise placement and control; a wrong shadow direction looks like an accident.</p>
+<p>Hard is not "no lighting." It needs more precise placement and control; a wrong shadow direction looks like an accident.</p>
 
 ## Do this
 
 <p>Use the hard source as a side light and watch where the shadow lands. If it cuts across an eye or the mouth, move the lamp or the actor by ten centimeters.</p>
 
-<p>Hard light is not “ugly”; it divides space with shadow. The usual problem is a shadow in the wrong place. Use it as side light and watch the edge.</p><ol><li>Place the hard source to the side so the shadow falls on the wall or background.</li><li>Watch whether the shadow cuts across an eye or the mouth.</li><li>If it hits a feature, move the lamp or actor ten centimeters and shoot again.</li></ol>
+<p>Hard light is not "ugly"; it divides space with shadow. The usual problem is a shadow in the wrong place. Use it as side light and watch the edge.</p><ol><li>Place the hard source to the side so the shadow falls on the wall or background.</li><li>Watch whether the shadow cuts across an eye or the mouth.</li><li>If it hits a feature, move the lamp or actor ten centimeters and shoot again.</li></ol>
 
 ## Worked example
 
@@ -80,15 +80,15 @@ Conditions: Hard light is not ugly;
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Hard is not “no lighting.” It needs more precise placement and control | Place the hard source to the side so the shadow falls on the wall or background | Watch whether the shadow cuts across an eye or the mouth | The shadow falls on the background or wall and becomes part of the composition |
-| Do not fire hard light straight into the face; the shadow becomes a stain on the skin | If it hits a feature, move the lamp or actor ten centimeters and shoot again | Check 1 is only staged (“The shadow falls on the background or wall and becomes part of the composition | Eyes and mouth are not cut by shadow and features remain readable |
+| Hard is not "no lighting." It needs more precise placement and control | Place the hard source to the side so the shadow falls on the wall or background | Watch whether the shadow cuts across an eye or the mouth | The shadow falls on the background or wall and becomes part of the composition |
+| Do not fire hard light straight into the face; the shadow becomes a stain on the skin | If it hits a feature, move the lamp or actor ten centimeters and shoot again | Check 1 is only staged ("The shadow falls on the background or wall and becomes part of the composition | Eyes and mouth are not cut by shadow and features remain readable |
 | Hard light is not ugly; | Hard light suits power, conflict and texture. | Do not fire hard light straight into the face; the shadow becomes a stain on the skin | The fix moved the lamp or actor ten centimeters instead of swapping in a softbox |
 
 ## Failure and fix
 
 <p>Do not fire hard light straight into the face; the shadow becomes a stain on the skin.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The shadow falls on the background or wall and becomes part of the composition”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Eyes and mouth are not cut by shadow and features remain readable”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not fire hard light straight into the face; the shadow becomes a stain on the skin.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The shadow falls on the background or wall and becomes part of the composition"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Eyes and mouth are not cut by shadow and features remain readable"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not fire hard light straight into the face; the shadow becomes a stain on the skin.</li></ul>
 
 ## Reusable output
 
@@ -104,12 +104,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only “Place the hard source to the side so”. Compare highlights, skin and background; keep the one that is editable.</p>
+<p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only "Place the hard source to the side so". Compare highlights, skin and background; keep the one that is editable.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Hard light is read at the shadow edge” section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Hard light is read at the shadow edge" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

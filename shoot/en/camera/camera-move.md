@@ -47,7 +47,7 @@ related: [shoot.camera.composition, shoot.coverage.coverage, post.color.color]
 
 | Input or condition | Where to confirm it | Common mistake or limit |
 |---|---|---|
-| Information or emotion that must change | Script, shot list, director's one-sentence intention | Writing only “make it premium” without defining the difference |
+| Information or emotion that must change | Script, shot list, director's one-sentence intention | Writing only "make it premium" without defining the difference |
 | Subject action and walking speed | Blocking, on-set walk-through, timed action | Moving at the operator's pace instead of the subject's |
 | Available path and obstructions | Site measurement, equipment layout, safety review | Looking only through the viewfinder and missing cables or people |
 | Support and operator | Stabilizer, dolly, slider or handheld plan | Assuming movable equipment guarantees a repeatable safe path |
@@ -82,7 +82,7 @@ Conditions: a workflow calculation written by TVCN, not a client project or equi
 
 | Step | Calculation or action | Result |
 |---|---|---|
-| 1 | Write the task: begin with “someone is behind the door”; end with “the evidence is on the table” | Choose reveal; do not add follow or push-in |
+| 1 | Write the task: begin with "someone is behind the door"; end with "the evidence is on the table" | Choose reveal; do not add follow or push-in |
 | 2 | Split six seconds into 0.5 s launch, 4 s travel and 1.5 s stop | 12 frames launch, 96 frames travel, 36 frames stop |
 | 3 | Calculate average speed: 1.2 m ÷ 4 s | Planned average is about 0.3 m/s; launch and braking are not uniform speed |
 | 4 | Mark the door gap at the start and the evidence at the end; tape camera and subject positions | Both compositions are repeatable and the path misses people |

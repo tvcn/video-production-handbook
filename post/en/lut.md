@@ -16,8 +16,8 @@ canonical_path: /en/article/lut/
 status: published
 diagram: /images/diagrams/en/lut.svg
 diagram_alt: 'Structure diagram for LUT: A Starting Point, Not a Finish.'
-diagram_caption: Watch “Balance exposure and white balance before the LUT.” and “Check
-  whether blacks lifted or highlights picked up”; judge whether removing one shot
+diagram_caption: Watch "Balance exposure and white balance before the LUT." and "Check
+  whether blacks lifted or highlights picked up"; judge whether removing one shot
   makes the scene faster rather than muddier.
 difficulty: beginner
 stage: field-note
@@ -39,7 +39,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="lut-core">
   <img src="/images/diagrams/en/lut.svg" alt="Structure diagram for LUT: A Starting Point, Not a Finish.">
-  <figcaption>Watch “Balance exposure and white balance before the LUT.” and “Check whether blacks lifted or highlights picked up”; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
+  <figcaption>Watch "Balance exposure and white balance before the LUT." and "Check whether blacks lifted or highlights picked up"; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -62,13 +62,13 @@ Conclusion:A LUT is a start, not a finish. Return to primary correction and chec
 <p>Log LUT name, input colour space, strength, node position, output transform and viewing standard. Watch the whole timeline in Rec.709 before delivery, not a single frame.</p>
 
 <p><strong>Boundary</strong></p>
-<p>This page only covers “LUT: A Starting Point, Not a Finish”; it does not replace Mastering: One File to Rule the Delivery, Mixing: Land the Dialogue Before the Music, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
+<p>This page only covers "LUT: A Starting Point, Not a Finish"; it does not replace Mastering: One File to Rule the Delivery, Mixing: Land the Dialogue Before the Music, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
 
 ## Conditions
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Balance exposure and white balance before the LUT | This page only covers “LUT: A Starting Point, Not a Finish”; it does not replace Mastering: One File to Rule the Delivery, Mixing: Land the Dialogue Before the Music, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here. |
+| Core use | Summary and field note: Balance exposure and white balance before the LUT | This page only covers "LUT: A Starting Point, Not a Finish"; it does not replace Mastering: One File to Rule the Delivery, Mixing: Land the Dialogue Before the Music, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here. |
 | Field conditions | Field practice: Balance exposure and white balance before the LUT | Do not use a LUT as a repair; it only tints the problem one color |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
@@ -92,15 +92,15 @@ Conditions: A LUT is a start
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “LUT: A Starting Point, Not a Finish” | Balance exposure and white balance before the LUT. | Check whether blacks lifted or highlights picked up a cast. | Before the LUT: exposure is correct and white balance neutral; black level neither lifts nor crushes on the waveform. |
-| Do not use a LUT as a repair; it only tints the problem one color | Fix in primary and then decide how much LUT strength to keep | Check 1 is only staged (“The footage is correctly exposed and neutral before the LUT | After the LUT: highlights are not visibly tinted and skin has not gone uniformly orange or green |
+| This page only covers "LUT: A Starting Point, Not a Finish" | Balance exposure and white balance before the LUT. | Check whether blacks lifted or highlights picked up a cast. | Before the LUT: exposure is correct and white balance neutral; black level neither lifts nor crushes on the waveform. |
+| Do not use a LUT as a repair; it only tints the problem one color | Fix in primary and then decide how much LUT strength to keep | Check 1 is only staged ("The footage is correctly exposed and neutral before the LUT | After the LUT: highlights are not visibly tinted and skin has not gone uniformly orange or green |
 | A LUT is a start | Separate three kinds: technical LUT (Log→Rec.709, colour-space conversion), creative LUT (a look) and calibration LUT (monitor or printer) | Do not use a LUT as a repair; it only tints the problem one color | At 50% LUT strength the image still holds; that proves the base grade is right |
 
 ## Failure and fix
 
 <p>Do not use a LUT as a repair; it only tints the problem one color.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The footage is correctly exposed and neutral before the LUT”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“After the LUT, blacks are not lifted and highlights show no obvious cast”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use a LUT as a repair; it only tints the problem one color.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The footage is correctly exposed and neutral before the LUT"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("After the LUT, blacks are not lifted and highlights show no obvious cast"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use a LUT as a repair; it only tints the problem one color.</li></ul>
 
 ## Reusable output
 
@@ -118,13 +118,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only “Balance exposure and white balance before the LUT.”. Note one timecode and one difference before keeping it.</p>
+<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "Balance exposure and white balance before the LUT.". Note one timecode and one difference before keeping it.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S24] [ACESCentral: ACES](https://acescentral.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against ACES color specification, not a grading tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S25] [ITU-R BT.709](https://www.itu.int/rec/R-REC-BT.709/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Do this” section against BT.709 HD television parameters, not on-set exposure advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S30] [DaVinci Resolve: Official Documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Node order” section against official Resolve product/documentation entry, not a third-party tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S24] [ACESCentral: ACES](https://acescentral.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against ACES color specification, not a grading tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S25] [ITU-R BT.709](https://www.itu.int/rec/R-REC-BT.709/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do this" section against BT.709 HD television parameters, not on-set exposure advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S30] [DaVinci Resolve: Official Documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Node order" section against official Resolve product/documentation entry, not a third-party tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

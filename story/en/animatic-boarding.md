@@ -16,8 +16,8 @@ canonical_path: /en/article/animatic-boarding/
 status: published
 diagram: /images/diagrams/en/animatic-boarding.svg
 diagram_alt: 'Structure diagram for Animatic: Time the Scene Before You Draw It.'
-diagram_caption: Watch “Record the dialogue on a phone and time” and “Write seconds
-  into every panel, then draw.”; judge whether the want can be said with one visible
+diagram_caption: Watch "Record the dialogue on a phone and time" and "Write seconds
+  into every panel, then draw."; judge whether the want can be said with one visible
   action.
 difficulty: beginner
 stage: field-note
@@ -38,7 +38,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="animatic-boarding-core">
   <img src="/images/diagrams/en/animatic-boarding.svg" alt="Structure diagram for Animatic: Time the Scene Before You Draw It.">
-  <figcaption>Watch “Record the dialogue on a phone and time” and “Write seconds into every panel, then draw.”; judge whether the want can be said with one visible action.</figcaption>
+  <figcaption>Watch "Record the dialogue on a phone and time" and "Write seconds into every panel, then draw."; judge whether the want can be said with one visible action.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -82,14 +82,14 @@ Conditions: An animatic fixes shot length and cut points first;
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | An animatic is not a final. | Record the dialogue on a phone and time it at real speaking speed | Write seconds into every panel, then draw. | Every shot duration comes from recorded speech at real speed, not a guess |
-| Do not draw pretty frames before timing; wrong rhythm forces a redraw | Keep total length within 110 percent of the target. | Check 1 is only staged (“Every shot duration comes from recorded speech at real speed, not a guess | Each panel has a duration and total length stays within 110 percent of target |
+| Do not draw pretty frames before timing; wrong rhythm forces a redraw | Keep total length within 110 percent of the target. | Check 1 is only staged ("Every shot duration comes from recorded speech at real speed, not a guess | Each panel has a duration and total length stays within 110 percent of target |
 | An animatic fixes shot length and cut points first; | Use simple lines and temp sound to test whether actions connect | Do not draw pretty frames before timing; wrong rhythm forces a redraw | Playback at those seconds lines up with the intended cut points |
 
 ## Failure and fix
 
 <p>Do not draw pretty frames before timing; wrong rhythm forces a redraw.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Every shot duration comes from recorded speech at real speed, not a guess”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Each panel has a duration and total length stays within 110 percent of target”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not draw pretty frames before timing; wrong rhythm forces a redraw.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Every shot duration comes from recorded speech at real speed, not a guess"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Each panel has a duration and total length stays within 110 percent of target"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not draw pretty frames before timing; wrong rhythm forces a redraw.</li></ul>
 
 ## Reusable output
 
@@ -105,12 +105,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Write one 30-second scene with only “Record the dialogue on a phone and time” and “Write seconds into every panel, then draw.”. Cut every explanation and ask one person to retell what the character wants.</p>
+<p><strong>10-minute exercise:</strong> Write one 30-second scene with only "Record the dialogue on a phone and time" and "Write seconds into every panel, then draw.". Cut every explanation and ask one person to retell what the character wants.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Animatic sets shot length first” section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against BFI archive material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Animatic sets shot length first" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BFI archive material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

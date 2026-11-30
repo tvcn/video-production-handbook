@@ -79,7 +79,7 @@ The delivery is twelve 1080x1920 masters of 120 seconds, twelve 60-second summar
 7. **Close continuity episode by episode.** At the end of each episode, photograph wardrobe, props and lamp reset. Compare those references side by side before the next episode. Cut one master before batch-editing all twelve.
 8. **Derive summaries and platform versions from the master.** Extract the four approved segments by timecode instead of selecting contradictory new takes. Check phone obstruction, caption speed, cover frame and file version separately, then verify two copies before delivery.
 
-This sequence changes the objective from “each episode looks good” to “the whole series remains continuous.” If step 3 has no room master, batching copies one small error twelve times. If the end of episode 7 conflicts with the start of episode 8, fix the state sheet first rather than deleting the visible problem from a summary.
+This sequence changes the objective from "each episode looks good" to "the whole series remains continuous." If step 3 has no room master, batching copies one small error twelve times. If the end of episode 7 conflicts with the start of episode 8, fix the state sheet first rather than deleting the visible problem from a summary.
 
 ## Worked example: twelve episodes, four days and capacity
 

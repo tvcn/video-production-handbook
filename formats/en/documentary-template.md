@@ -15,7 +15,7 @@ canonical_path: /en/article/documentary-template/
 status: published
 diagram: /images/diagrams/en/documentary-template.svg
 diagram_alt: 'Structure diagram for Documentary Template: One Person, One Thing, One Change.'
-diagram_caption: Watch “Choose one person and one task in progress.” and “Shoot the task before the interview.”; judge whether the reason given in the first three seconds still holds at the end.
+diagram_caption: Watch "Choose one person and one task in progress." and "Shoot the task before the interview."; judge whether the reason given in the first three seconds still holds at the end.
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -35,30 +35,30 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="documentary-template-core">
   <img src="/images/diagrams/en/documentary-template.svg" alt="Structure diagram for Documentary Template: One Person, One Thing, One Change.">
-  <figcaption>Watch “Choose one person and one task in progress.” and “Shoot the task before the interview.”; judge whether the reason given in the first three seconds still holds at the end.</figcaption>
+  <figcaption>Watch "Choose one person and one task in progress." and "Shoot the task before the interview."; judge whether the reason given in the first three seconds still holds at the end.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
 
-Task:This page only covers “Documentary Template: One Person, One Thing, One Change”
+Task:This page only covers "Documentary Template: One Person, One Thing, One Change"
 
 Conclusion:One person, one concrete task, one visible change. Do not start with an era.
 
 <p><strong>A usable 60-second segment table</strong></p>
-<div class="table-wrap"><table class="template-table"><thead><tr><th>Segment</th><th>Time</th><th>Picture</th><th>Sound / pass line</th></tr></thead><tbody><tr><td>Person and task</td><td>0–10s</td><td>The person is already working, not standing for an interview</td><td>Ambience first; no explanatory music</td></tr><tr><td>Process</td><td>10–30s</td><td>Continuous action shows steps and difficulty</td><td>Keep sync sound; interview only supports</td></tr><tr><td>Change</td><td>30–45s</td><td>A visible result: finished, failed, changed decision</td><td>Do not let the subject say “I changed”</td></tr><tr><td>Aftermath</td><td>45–60s</td><td>The first action or space after the change</td><td>One true line; no era summary</td></tr></tbody></table></div>
+<div class="table-wrap"><table class="template-table"><thead><tr><th>Segment</th><th>Time</th><th>Picture</th><th>Sound / pass line</th></tr></thead><tbody><tr><td>Person and task</td><td>0–10s</td><td>The person is already working, not standing for an interview</td><td>Ambience first; no explanatory music</td></tr><tr><td>Process</td><td>10–30s</td><td>Continuous action shows steps and difficulty</td><td>Keep sync sound; interview only supports</td></tr><tr><td>Change</td><td>30–45s</td><td>A visible result: finished, failed, changed decision</td><td>Do not let the subject say "I changed"</td></tr><tr><td>Aftermath</td><td>45–60s</td><td>The first action or space after the change</td><td>One true line; no era summary</td></tr></tbody></table></div>
 
 <p><strong>Fill three lines before rolling</strong></p>
-<ul><li><strong>One person:</strong> name and one task for today.</li><li><strong>One change:</strong> what looks different on camera? Not “he grew.”</li><li><strong>What not to shoot:</strong> list three things that would turn it into an ad.</li></ul>
+<ul><li><strong>One person:</strong> name and one task for today.</li><li><strong>One change:</strong> what looks different on camera? Not "he grew."</li><li><strong>What not to shoot:</strong> list three things that would turn it into an ad.</li></ul>
 
 <p><strong>Boundary</strong></p>
-<p>This page only covers “Documentary Template: One Person, One Thing, One Change”; it does not replace Event Breakdown: Make a Live Event Clear in Ninety Seconds, Event Film Structure: Result First, Process Second, The One-Line Story: Who Wants What, and What Stands in the Way. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
+<p>This page only covers "Documentary Template: One Person, One Thing, One Change"; it does not replace Event Breakdown: Make a Live Event Clear in Ninety Seconds, Event Film Structure: Result First, Process Second, The One-Line Story: Who Wants What, and What Stands in the Way. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
 
 ## Conditions
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: One person, one ongoing task, one visible change | This page only covers “Documentary Template: One Person, One Thing, One Change”; it does not replace Event Breakdown: Make a Live Event Clear in Ninety Seconds, Event Film Structure: Result First, Process Second, The One-Line Story: Who Wants What, and What Stands in the Way. When the problem belongs to one of those pages, use that page instead of adding more parameters here. |
+| Core use | Summary and field note: One person, one ongoing task, one visible change | This page only covers "Documentary Template: One Person, One Thing, One Change"; it does not replace Event Breakdown: Make a Live Event Clear in Ninety Seconds, Event Film Structure: Result First, Process Second, The One-Line Story: Who Wants What, and What Stands in the Way. When the problem belongs to one of those pages, use that page instead of adding more parameters here. |
 | Field conditions | Field practice: One person: name and one task for today | Do not start with historical background; that is usually a thesis, not a film |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
@@ -75,22 +75,22 @@ Conditions: One person
 | Step | Operation | Observable result |
 |---|---|---|
 | 1 | One person: name and one task for today | The film has one person and one task in progress. |
-| 2 | One change: what looks different on camera? Not “he grew.” | Interview does not open the piece; action comes first. |
+| 2 | One change: what looks different on camera? Not "he grew." | Interview does not open the piece; action comes first. |
 | 3 | What not to shoot: list three things that would turn it into an ad | A visible change occurs, not only the subject saying so. |
 
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Documentary Template: One Person, One Thing, One Change” | Choose one person and one task in progress. | Shoot the task before the interview. | The film has one person and one task in progress. |
-| Do not start with historical background; that is usually a thesis, not a film | Wait for a visible change before fixing the structure. | Check 1 is only staged (“The film has one person and one task in progress | Interview does not open the piece; action comes first. |
-| One person | This page only covers “Documentary Template: One Person, One Thing, One Change” | Do not start with historical background; that is usually a thesis, not a film | A visible change occurs, not only the subject saying so. |
+| This page only covers "Documentary Template: One Person, One Thing, One Change" | Choose one person and one task in progress. | Shoot the task before the interview. | The film has one person and one task in progress. |
+| Do not start with historical background; that is usually a thesis, not a film | Wait for a visible change before fixing the structure. | Check 1 is only staged ("The film has one person and one task in progress | Interview does not open the piece; action comes first. |
+| One person | This page only covers "Documentary Template: One Person, One Thing, One Change" | Do not start with historical background; that is usually a thesis, not a film | A visible change occurs, not only the subject saying so. |
 
 ## Failure and fix
 
 <p>Do not start with historical background; that is usually a thesis, not a film.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The film has one person and one task in progress”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Interview does not open the piece; action comes first”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not start with historical background; that is usually a thesis, not a film.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The film has one person and one task in progress"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Interview does not open the piece; action comes first"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not start with historical background; that is usually a thesis, not a film.</li></ul>
 
 ## Check
 
@@ -99,13 +99,13 @@ Conditions: One person
 <ul><li>The film has one person and one task in progress.</li><li>Interview does not open the piece; action comes first.</li><li>A visible change occurs, not only the subject saying so.</li></ul>
 
 
-> Intent split: this page covers the practical details of “Documentary Template: One Person, One Thing, One Change”; start with <a href="https://formats.tvcn.org/article/music-video-template/">Music Video Template: Verse, Chorus, Memory</a> for the cluster-level judgement, then return here.
+> Intent split: this page covers the practical details of "Documentary Template: One Person, One Thing, One Change"; start with <a href="https://formats.tvcn.org/article/music-video-template/">Music Video Template: Verse, Chorus, Memory</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Break down one 30-second reference, mark the timecodes for “Choose one person and one task in progress.” and “Shoot the task before the interview.”, then answer: if one disappeared, would the film still hold?</p>
+<p><strong>10-minute exercise:</strong> Break down one 30-second reference, mark the timecodes for "Choose one person and one task in progress." and "Shoot the task before the interview.", then answer: if one disappeared, would the film still hold?</p>
 
 <!-- INTENT_SCOPE -->
 
@@ -118,7 +118,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “A usable 60-second segment table” section against BFI archive material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Fill three lines before rolling” section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A usable 60-second segment table" section against BFI archive material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Fill three lines before rolling" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

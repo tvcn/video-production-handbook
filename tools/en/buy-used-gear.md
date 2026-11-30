@@ -6,7 +6,7 @@ lang: en
 translation_key: tools.guide.buy-used-gear
 translation_status: reviewed
 title: 'Buying Used Gear: Shutter, Sensor, and Service'
-summary: Used is not “cheap”; it is risk priced in. Check shutter, sensor, ports, and service history before negotiating. Without a test shoot and return terms, walk away.
+summary: Used is not "cheap"; it is risk priced in. Check shutter, sensor, ports, and service history before negotiating. Without a test shoot and return terms, walk away.
 slug: buy-used-gear
 aliases:
 - buy-used-gear
@@ -45,13 +45,13 @@ source_kind: sourced
 
 Task: use one reproducible check to turn Buying Used Gear: Shutter, Sensor, and Service from a spec sheet into a purchase decision you can put in a project file.
 
-Conclusion: Used is not “cheap”; it is risk priced in. Check shutter, sensor, ports, and service history before negotiating. Without a test shoot and return terms, walk away. Confirm the real rig and conditions first, then tick every item in the check table. Do not buy on price or a single spec when any item fails.
+Conclusion: Used is not "cheap"; it is risk priced in. Check shutter, sensor, ports, and service history before negotiating. Without a test shoot and return terms, walk away. Confirm the real rig and conditions first, then tick every item in the check table. Do not buy on price or a single spec when any item fails.
 
 ## Conditions
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Verifiable history | Start with the answer: shutter, sensor, ports, repair record | “Nine-tenths new” with nothing to check |
+| Verifiable history | Start with the answer: shutter, sensor, ports, repair record | "Nine-tenths new" with nothing to check |
 | Test conditions | Check table: test shoot, dead pixels, focus, stabilisation | No on-site test; dead pixels found at home |
 | Return terms | Written return window, invoice, warranty transfer | Verbal promise with no return clause: too risky at any price |
 Review setup: Windows 11 workstation + iPhone 13, Chrome 131; bodies/lenses checked against public specs and short samples, not lab instruments.
@@ -88,15 +88,15 @@ The template has a condition sheet, item-by-item checks, a failure record and an
 <h2>First decision: which link is missing</h2><p>Check known faults and repair cost: some bodies have shutter/mainboard/slot issues. Used is worth the risk below 60% of new; below 50% usually hides something. For lenses, check fungus, scratches, and AF motor; for bodies, shutter, sensor, ports, and slots.</p><p><strong>Fits:</strong></p><ul><li>Limited budget, previous flagship</li><li>Test shoot/in-person OK</li><li>Repair channel available</li></ul><p><strong>Does not fit:</strong></p><ul><li>Need new warranty</li><li>No test/return</li><li>Risky model/grey import</li></ul><h2>Test protocol: reproducible, no invented scores</h2><p>Meet with a laptop and card: shoot a white wall for dead pixels, 30-second exposure for hot noise, video for rolling shutter/AF, test HDMI/USB/slots, and check shutter count and serial.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Reference/log</th></tr></thead><tbody><tr><td>Shutter</td><td>Below 50% of rated life</td><td>Shutter count</td></tr><tr><td>Sensor</td><td>No dead pixels on white wall and no abnormal hot pixels in long exposure</td><td>White wall/30 seconds</td></tr><tr><td>Interface</td><td>HDMI/USB/Each slot works normally</td><td>On-site test</td></tr><tr><td>Repair</td><td>Serial number traceable with service record</td><td>Official/third party</td></tr><tr><td>Price</td><td>New unit–75% Below</td><td>Market price comparison</td></tr></tbody></table></div><h2>Price bands: total cost of ownership first</h2><p>Look beyond the sticker: cards, batteries, adapters, gimbal, stands, software subscriptions, and repair. Bands describe the minimum kit for a real project type, not toy pricing.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Tier</th><th>Reference</th><th>Includes</th><th>Watch</th></tr></thead><tbody><tr><td>Entry</td><td>¥1,000–3,000</td><td>Previous APS-C/lens</td><td>Shutter/sensor risk</td></tr><tr><td>Main</td><td>¥3,000–8,000</td><td>Previous full-frame/pro lens</td><td>Service/accessories</td></tr><tr><td>Advanced</td><td>¥8,000–20,000</td><td>Used cinema/pro lens</td><td>Test/maintenance</td></tr></tbody></table></div><p>Prices are China mainland channel references as of November 2026; tax and quotes vary. Not buying advice.</p><h2>Alternatives and upgrades: do not add money on the wrong axis</h2><ul><li>Rent a month first</li><li>Buy official refurbished</li><li>New entry instead of old flagship</li></ul><h2>Buying steps: bring footage, not spec sheets</h2><p>Run these in order before paying. If one fails, do not tell yourself post will fix it.</p><ol><li>Check known faults/repair cost</li><li>White wall/long exposure</li><li>Test each port/slot</li><li>Check shutter/serial</li><li>Write return/warranty terms</li></ol><h2>Check</h2><ul><li>Shutter under 50% life.</li><li>Sensor has no dead pixels/scratches/fungus.</li><li>All ports/slots work.</li><li>Serial is checkable.</li><li>Price below 60–75% of new.</li><li>Test/return terms exist.</li></ul>
 
 
-> Intent split: this page covers the practical details of “Buying Used Gear: Shutter, Sensor, and Service”; start with <a href="https://tools.tvcn.org/article/buy-camera-budget/">Buying a Camera: Budget Before Body</a> for the cluster-level judgement, then return here.
+> Intent split: this page covers the practical details of "Buying Used Gear: Shutter, Sensor, and Service"; start with <a href="https://tools.tvcn.org/article/buy-camera-budget/">Buying a Camera: Budget Before Body</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “First decision: which link is missing” section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Buying steps: bring footage, not spec sheets” section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Test protocol: reproducible, no invented scores” section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "First decision: which link is missing" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Buying steps: bring footage, not spec sheets" section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Test protocol: reproducible, no invented scores" section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

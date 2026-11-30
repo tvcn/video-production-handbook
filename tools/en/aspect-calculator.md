@@ -52,7 +52,7 @@ The task is to turn an aspect ratio into explicit retained pixels, then decide w
 | Input or condition | Where to confirm it | Common mistake or limit |
 |---|---|---|
 | Source 3840×2160 | Source-file properties, camera specification or timeline information | Treating proxy resolution as the master size |
-| Target ratio 9:16 | Delivery list or project brief | Replacing an explicit ratio with “vertical” |
+| Target ratio 9:16 | Delivery list or project brief | Replacing an explicit ratio with "vertical" |
 | Target pixels and frame rate | Recipient's current written specification | Assuming matching ratios mean matching delivery settings |
 | Pixel aspect and display ratio | Source interpretation and editing/encoding settings | Ignoring non-square pixels or misinterpreting them |
 | Subject and action range | Full-clip playback, rehearsal marks and storyboard | Locking the crop from a poster frame or first frame |
@@ -67,7 +67,7 @@ Use it to compare inscribed square, 4:5 and 9:16 crops from landscape masters an
 2. Write target ratio and target pixels from the delivery list. Treat 9:16 as the geometric target and 1080×1920 as a separately declared teaching delivery assumption.
 3. Compare source ratio 3840÷2160 with target ratio 9÷16. The source is wider, so keep height and crop width.
 4. Keep 2160 height and calculate 2160×9÷16 = 1215 width; record the widget's integer result as 1215×2160.
-5. Recalculate total crop and retained pixel share instead of describing the result as “half the height” or a small side trim.
+5. Recalculate total crop and retained pixel share instead of describing the result as "half the height" or a small side trim.
 6. Play the complete action and position the horizontal crop window so the subject, hands, props and critical eyeline survive the full movement.
 7. Check the target pixels for downscaling. Here 1215×2160 to 1080×1920 is proportional downscaling, but actual encoding quality still needs review.
 8. Overlay target subtitle and interface-occlusion previews, inspect line breaks, safe areas and possible secondary crop, then export a sample for sign-off.
@@ -127,7 +127,7 @@ Do not call the maximum crop safe composition. Do not decide a whole shot from o
 - [ ] Target 9:16 and delivery pixels are recorded separately; 1080×1920 is labelled as a teaching assumption.
 - [ ] Ratio comparison is correct and the rounded retained size is reproducible as 1215×2160.
 - [ ] Total horizontal crop is 2625px and centred crop is about 1312.5px per side.
-- [ ] Retained pixels are 2,624,400, about 31.64%, with about 68.36% removed rather than a vague “half.”
+- [ ] Retained pixels are 2,624,400, about 31.64%, with about 68.36% removed rather than a vague "half."
 - [ ] Crop position follows full action; subject, hands, props and critical eyeline remain visible.
 - [ ] Subtitles, interface occlusion and possible secondary crop are checked in the target aspect.
 - [ ] Exported sample size, ratio and appearance pass review; the example is not presented as platform guidance.

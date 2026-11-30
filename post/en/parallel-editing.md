@@ -16,8 +16,8 @@ canonical_path: /en/article/parallel-editing/
 status: published
 diagram: /images/diagrams/en/parallel-editing.svg
 diagram_alt: 'Structure diagram for Parallel Editing: When Do Two Lines Meet?.'
-diagram_caption: 'Watch “Give each line a countdown: A has ten” and “Cross when the
-  audience starts calculating, not every”; judge whether removing one shot makes the
+diagram_caption: 'Watch "Give each line a countdown: A has ten" and "Cross when the
+  audience starts calculating, not every"; judge whether removing one shot makes the
   scene faster rather than muddier.'
 difficulty: beginner
 stage: field-note
@@ -39,7 +39,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="parallel-editing-core">
   <img src="/images/diagrams/en/parallel-editing.svg" alt="Structure diagram for Parallel Editing: When Do Two Lines Meet?.">
-  <figcaption>Watch “Give each line a countdown: A has ten” and “Cross when the audience starts calculating, not every”; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
+  <figcaption>Watch "Give each line a countdown: A has ten" and "Cross when the audience starts calculating, not every"; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -83,14 +83,14 @@ Conditions: Parallel editing is not back-and-forth;
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | More intercutting is not more tension. | Give each line a countdown: A has ten minutes, B has three | Cross when the audience starts calculating, not every ten seconds. | Each line has a readable countdown so the audience can calculate who arrives first |
-| Do not cut back and forth for technique; without a countdown, the cross has no pressure | After the cross, let the lines share an object, sound, or action | Check 1 is only staged (“Each line has a readable countdown so the audience can calculate who arrives first | The cross happens at rising pressure, not at even intervals. |
+| Do not cut back and forth for technique; without a countdown, the cross has no pressure | After the cross, let the lines share an object, sound, or action | Check 1 is only staged ("Each line has a readable countdown so the audience can calculate who arrives first | The cross happens at rising pressure, not at even intervals. |
 | Parallel editing is not back-and-forth; | Give the lines different rhythms—one slow, one fast—and connect on action, sound or graphic match so the viewer does not get lost | Do not cut back and forth for technique; without a countdown, the cross has no pressure | After the cross, the lines share an element instead of running separately |
 
 ## Failure and fix
 
 <p>Do not cut back and forth for technique; without a countdown, the cross has no pressure.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Each line has a readable countdown so the audience can calculate who arrives first”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The cross happens at rising pressure, not at even intervals”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not cut back and forth for technique; without a countdown, the cross has no pressure.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Each line has a readable countdown so the audience can calculate who arrives first"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The cross happens at rising pressure, not at even intervals"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not cut back and forth for technique; without a countdown, the cross has no pressure.</li></ul>
 
 ## Reusable output
 
@@ -106,13 +106,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only “Give each line a countdown: A has ten”. Note one timecode and one difference before keeping it.</p>
+<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "Give each line a countdown: A has ten". Note one timecode and one difference before keeping it.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S34] [Adobe: Premiere Pro Guide](https://helpx.adobe.com/premiere-pro/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Parallel editing needs a shared problem, not constant switching” section against official Premiere Pro guide, not a verdict on workflow quality; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S60] [Apple: Final Cut Pro Guide](https://support.apple.com/guide/final-cut-pro/welcome/mac) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against official Final Cut Pro guide, not a verdict on workflow quality; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S30] [DaVinci Resolve: Official Documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against official Resolve product/documentation entry, not a third-party tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S34] [Adobe: Premiere Pro Guide](https://helpx.adobe.com/premiere-pro/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Parallel editing needs a shared problem, not constant switching" section against official Premiere Pro guide, not a verdict on workflow quality; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S60] [Apple: Final Cut Pro Guide](https://support.apple.com/guide/final-cut-pro/welcome/mac) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against official Final Cut Pro guide, not a verdict on workflow quality; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S30] [DaVinci Resolve: Official Documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against official Resolve product/documentation entry, not a third-party tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

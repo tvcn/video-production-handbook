@@ -16,8 +16,8 @@ canonical_path: /en/article/stop-motion-set/
 status: published
 diagram: /images/diagrams/en/stop-motion-set.svg
 diagram_alt: 'Structure diagram for Stop-Motion Set: Scale and Perspective.'
-diagram_caption: Watch “Measure the puppet height.” and “Calculate set size from the
-  shot perspective.”; judge whether the speed split between foreground, midground
+diagram_caption: Watch "Measure the puppet height." and "Calculate set size from the
+  shot perspective."; judge whether the speed split between foreground, midground
   and background reads in one move.
 difficulty: beginner
 stage: field-note
@@ -39,7 +39,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="stop-motion-set-core">
   <img src="/images/diagrams/en/stop-motion-set.svg" alt="Structure diagram for Stop-Motion Set: Scale and Perspective.">
-  <figcaption>Watch “Measure the puppet height.” and “Calculate set size from the shot perspective.”; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
+  <figcaption>Watch "Measure the puppet height." and "Calculate set size from the shot perspective."; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -94,14 +94,14 @@ Conditions: Set puppet scale first
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | More set is not better. | Shoot a ten-frame test: does the hand block light or hit the set | Clamp every light and mark its position; after a move you must return to the same mark | Puppet height and set size have a conversion record. |
-| Do not build the set by feel; one door next to the puppet reveals the scale | Lock exposure and white balance in the capture software; disable camera automation | Check 1 is only staged (“Puppet height and set size have a conversion record | One perspective line runs camera to background and key objects align |
+| Do not build the set by feel; one door next to the puppet reveals the scale | Lock exposure and white balance in the capture software; disable camera automation | Check 1 is only staged ("Puppet height and set size have a conversion record | One perspective line runs camera to background and key objects align |
 | Set puppet scale first | More set is not better. | Do not build the set by feel; one door next to the puppet reveals the scale | The puppet reads correctly beside door and table without hiding it |
 
 ## Failure and fix
 
 <p>Do not build the set by feel; one door next to the puppet reveals the scale.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Puppet height and set size have a conversion record”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“One perspective line runs camera to background and key objects align”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not build the set by feel; one door next to the puppet reveals the scale.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Puppet height and set size have a conversion record"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("One perspective line runs camera to background and key objects align"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not build the set by feel; one door next to the puppet reveals the scale.</li></ul>
 
 ## Reusable output
 
@@ -117,13 +117,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “Calculate set size from the shot perspective.”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
+<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only "Calculate set size from the shot perspective.", and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S50] [Kodak: Motion Picture](https://www.kodak.com/en/motion/home) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “A stop-motion set must fit a hand” section against Kodak film and motion-picture material, not digital settings; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Stop-motion sets: scale first, light second” section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S12] [Britannica: Animation](https://www.britannica.com/art/animation) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against Britannica animation history, not software documentation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S50] [Kodak: Motion Picture](https://www.kodak.com/en/motion/home) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A stop-motion set must fit a hand" section against Kodak film and motion-picture material, not digital settings; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Stop-motion sets: scale first, light second" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S12] [Britannica: Animation](https://www.britannica.com/art/animation) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Britannica animation history, not software documentation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

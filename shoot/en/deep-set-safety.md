@@ -54,7 +54,7 @@ Conclusion: set the input with No cable crosses a walkway untaped and every stan
 |---|---|---|
 | Input for Set Safety: Cables, Heights, Roads | Single page, material list and on-site record | Do not let one person carry a light stand; if it falls, nobody ca… |
 | Intermediate result of Risk Assessment: Fill One Page Before You Roll | Single page, sample or project file | Do not fill the form and lock it in a drawer; if nobody heard it… |
-| Hand-off gate of Permits: Parks, Transit, Shops | Single page and a third review | Do not treat “we'll shoot quickly and leave” as permission; secur… |
+| Hand-off gate of Permits: Parks, Transit, Shops | Single page and a third review | Do not treat "we'll shoot quickly and leave" as permission; secur… |
 | Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
 | Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
 
@@ -128,6 +128,6 @@ The template contains a condition sheet, an A/B variable log, three gate checks,
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S18] [CMSI: Dangerous Documentaries](https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Problem” section against documentary risk and ethics handbook, not legal advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S36] [NRTA: Official Site](https://www.nrta.gov.cn/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Judgement” section against NRTA official site, not permit agency service; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S18] [CMSI: Dangerous Documentaries](https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against documentary risk and ethics handbook, not legal advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S36] [NRTA: Official Site](https://www.nrta.gov.cn/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Judgement" section against NRTA official site, not permit agency service; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->

@@ -15,8 +15,8 @@ canonical_path: /en/article/sync-multicam/
 status: published
 diagram: /images/diagrams/en/sync-multicam.svg
 diagram_alt: 'Structure diagram for Multicam Sync: Timecode and Clap.'
-diagram_caption: Watch “Sync timecode, then clap once more.” and “Build a multicam
-  clip in the edit.”; judge whether the spec maps to one concrete shooting problem.
+diagram_caption: Watch "Sync timecode, then clap once more." and "Build a multicam
+  clip in the edit."; judge whether the spec maps to one concrete shooting problem.
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -31,12 +31,12 @@ sources:
 - S67
 - S67
 ---
-<p>Without timecode, use a clap, a line or a flash seen by every camera. Align by audio waveform in the edit; do not drag by “looks close.”</p>
+<p>Without timecode, use a clap, a line or a flash seen by every camera. Align by audio waveform in the edit; do not drag by "looks close."</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="sync-multicam-core">
   <img src="/images/diagrams/en/sync-multicam.svg" alt="Structure diagram for Multicam Sync: Timecode and Clap.">
-  <figcaption>Watch “Sync timecode, then clap once more.” and “Build a multicam clip in the edit.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+  <figcaption>Watch "Sync timecode, then clap once more." and "Build a multicam clip in the edit."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -50,7 +50,7 @@ Conclusion:Sync timecode first, clap as backup; with both, the edit can cut conf
 <p>Match frame rate, shutter and audio sample rate before rolling. Mixed frame rates force speed changes that break sound sync.</p>
 
 <p><strong>Multi-camera sync: timecode first, clap as backup</strong></p>
-<p>The fear is “looks aligned but is two frames off.” Jam timecode if available; if not, clap on every camera. Align waveforms first, then trim frames.</p>
+<p>The fear is "looks aligned but is two frames off." Jam timecode if available; if not, clap on every camera. Align waveforms first, then trim frames.</p>
 <ol><li>Set one frame rate and timecode before rolling. Do not mix frame rates on one timeline.</li><li>Clap three times, one second apart, on every camera. Align on the first clap in post.</li><li>After sync, pick a random action and check each camera. One frame is acceptable; two or more means drift.</li></ol>
 <p>Acceptance: all cameras film a stopwatch, pause on the same frame; readings should match. If not, return to timecode or frame rate.</p>
 
@@ -85,14 +85,14 @@ Conditions: Sync timecode first
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Syncing once is not syncing forever. | Sync timecode, then clap once more. | Build a multicam clip in the edit. | All cameras share timecode with a clap backup. |
-| Do not rely on timecode alone; one camera off-code throws the whole multicam group | Switch by the camera map, not memory. | Check 1 is only staged (“All cameras share timecode with a clap backup”) | A multicam clip exists with the correct camera count. |
+| Do not rely on timecode alone; one camera off-code throws the whole multicam group | Switch by the camera map, not memory. | Check 1 is only staged ("All cameras share timecode with a clap backup") | A multicam clip exists with the correct camera count. |
 | Sync timecode first | Match frame rate, shutter and audio sample rate before rolling. Mixed frame rates force speed changes that break sound sync | Do not rely on timecode alone; one camera off-code throws the whole multicam group | Switching follows the camera map and every shot&#x27;s source is nameable |
 
 ## Failure and fix
 
 <p>Do not rely on timecode alone; one camera off-code throws the whole multicam group.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“All cameras share timecode with a clap backup”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“A multicam clip exists with the correct camera count”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not rely on timecode alone; one camera off-code throws the whole multicam group.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("All cameras share timecode with a clap backup"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("A multicam clip exists with the correct camera count"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not rely on timecode alone; one camera off-code throws the whole multicam group.</li></ul>
 
 ## Reusable output
 
@@ -108,12 +108,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only “Sync timecode, then clap once more.”. Record two numbers: what you need and what the gear actually gives.</p>
+<p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Sync timecode, then clap once more.". Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Multi-camera sync: timecode first, clap as backup” section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S67] [IETF: RFC 8216 (HLS)](https://datatracker.ietf.org/doc/html/rfc8216) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Give multicam one shared event” section against HLS protocol spec, not live-operations advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Multi-camera sync: timecode first, clap as backup" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S67] [IETF: RFC 8216 (HLS)](https://datatracker.ietf.org/doc/html/rfc8216) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Give multicam one shared event" section against HLS protocol spec, not live-operations advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

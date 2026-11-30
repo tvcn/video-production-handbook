@@ -66,10 +66,10 @@ Translate the limits into rules: filming follows production windows; real action
 
 ## How to do it
 
-1. **Write one claim to prove.** For example: “A batch is sampled, produced, inspected and delivered.” Every key word needs an observable action or a record that may be published.
+1. **Write one claim to prove.** For example: "A batch is sampled, produced, inspected and delivered." Every key word needs an observable action or a record that may be published.
 2. **Choose the spine object.** Prefer an order, batch or serial identifier. If it cannot be public, use a consistent alias and retain the internal mapping in production records. Every shot must return to the same object.
 3. **Map departmental handoffs.** For each department, record what it receives, does, passes on and who confirms it. Confirm that the physical and procedural handoff exists before designing a camera position.
-4. **Turn claims into action sentences.** R&D is not “advanced technology” but a parameter adjustment and sample record. Production is not “strong capacity” but a visible process step. Quality is not “reliable” but an inspection and release shown within permitted limits. After-sales is not “caring service” but response, installation or delivery.
+4. **Turn claims into action sentences.** R&D is not "advanced technology" but a parameter adjustment and sample record. Production is not "strong capacity" but a visible process step. Quality is not "reliable" but an inspection and release shown within permitted limits. After-sales is not "caring service" but response, installation or delivery.
 5. **Set permission and information boundaries.** List screens, drawings, customer data, badges, equipment numbers and speech that cannot appear. Replace permitted props and labels before rolling rather than discovering the problem in post.
 6. **Rehearse before coverage.** Let the real operator work at normal speed while the director changes framing and permissible performance scale, not the procedure. Obtain a complete action, a handoff detail and usable sound for each department.
 7. **Cut the order first.** Arrange object changes and evidence before departmental balance. If a passage needs captions to explain why it belongs to the others, return for coverage or remove it.
@@ -156,12 +156,12 @@ Download the [corporate composite spine and evidence record (Markdown)](../../..
 
 - This is an anonymous composite method case, not one client retrospective. It claims no real company, project count, budget, schedule, client approval, view count or conversion result.
 - The order, O-01, three minutes, 25fps and 4500 frames are hypothetical calculations. Real projects may use different objects, durations and evidence.
-- “Do not stop the line” is a conservative filming principle, not permission to bypass factory safety, confidentiality, labour or site-management rules. Local approval controls the work.
+- "Do not stop the line" is a conservative filming principle, not permission to bypass factory safety, confidentiality, labour or site-management rules. Local approval controls the work.
 - Corporate communication does not replace product substantiation, certification or legal review. Publishable facts, participant consent and delivery specifications require project-specific confirmation.
 - Final acceptance requires an understandable spine, accurate and authorised actions, and compliant delivery files. Strong pictures cannot substitute for any of the three.
 
 <!-- SOURCES_START -->
 ## Experience note
 
-This page retains the former “anonymous composite corporate case” format but no longer treats its unverifiable client, budget, line-stoppage duration, revision count or outcome as fact. The workflow, order spine and three-minute structure are method synthesis and substitution calculations, not a completed TVCN client project. No external laboratory test, client feedback or communication-performance data is claimed. A new project must record its real object, permissions, location constraints and acceptance results.
+This page retains the former "anonymous composite corporate case" format but no longer treats its unverifiable client, budget, line-stoppage duration, revision count or outcome as fact. The workflow, order spine and three-minute structure are method synthesis and substitution calculations, not a completed TVCN client project. No external laboratory test, client feedback or communication-performance data is claimed. A new project must record its real object, permissions, location constraints and acceptance results.
 <!-- SOURCES_END -->

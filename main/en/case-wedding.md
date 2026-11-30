@@ -16,8 +16,8 @@ canonical_path: /en/article/case-wedding/
 status: published
 diagram: /images/diagrams/en/case-wedding.svg
 diagram_alt: 'Structure diagram for Wedding Case: Vows Cannot Be Reshot.'
-diagram_caption: 'Watch “Format: six-minute wedding film” and “Crew: two (two cameras
-  + sound)”; judge whether the symptom can be restated as one observable sentence.'
+diagram_caption: 'Watch "Format: six-minute wedding film" and "Crew: two (two cameras
+  + sound)"; judge whether the symptom can be restated as one observable sentence.'
 difficulty: intermediate
 stage: field-note
 format: case-study
@@ -33,7 +33,7 @@ source_kind: experience
 <h2>Diagram</h2>
 <figure data-media-id="case-wedding-core">
   <img src="/images/diagrams/en/case-wedding.svg" alt="Structure diagram for Wedding Case: Vows Cannot Be Reshot.">
-  <figcaption>Watch “Format: six-minute wedding film” and “Crew: two (two cameras + sound)”; judge whether the symptom can be restated as one observable sentence.</figcaption>
+  <figcaption>Watch "Format: six-minute wedding film" and "Crew: two (two cameras + sound)"; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -111,6 +111,6 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note: this page draws on 3 client brief and project review reviews under a one- or two-to-three-person team with a fixed budget and schedule; it discusses “Wedding Case: Vows Cannot Be Reshot”; no external laboratory test was run, and the conclusion may not transfer when conditions change.
+Experience note: this page draws on 3 client brief and project review reviews under a one- or two-to-three-person team with a fixed budget and schedule; it discusses "Wedding Case: Vows Cannot Be Reshot"; no external laboratory test was run, and the conclusion may not transfer when conditions change.
 <!-- SOURCES_END -->
 

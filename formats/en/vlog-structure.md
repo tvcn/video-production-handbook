@@ -16,8 +16,8 @@ canonical_path: /en/article/vlog-structure/
 status: published
 diagram: /images/diagrams/en/vlog-structure.svg
 diagram_alt: 'Structure diagram for Vlog Structure: Give the Place a Reason.'
-diagram_caption: Watch “Give a concrete reason in the first ten” and “Let one person
-  do one specific thing instead”; judge whether the reason given in the first three
+diagram_caption: Watch "Give a concrete reason in the first ten" and "Let one person
+  do one specific thing instead"; judge whether the reason given in the first three
   seconds still holds at the end.
 difficulty: beginner
 stage: field-note
@@ -40,12 +40,12 @@ known_failures: 'Known failures: composite samples are not client proof; platfor
 verified: 2026-11-22
 source_kind: sourced
 ---
-<p>A vlog opens with “why I came here,” not an aerial landscape. State the reason in one line, then cut to the first action. Once the audience has a question, they tolerate the empty stretches of travel.</p>
+<p>A vlog opens with "why I came here," not an aerial landscape. State the reason in one line, then cut to the first action. Once the audience has a question, they tolerate the empty stretches of travel.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="vlog-structure-core">
   <img src="/images/diagrams/en/vlog-structure.svg" alt="Structure diagram for Vlog Structure: Give the Place a Reason.">
-  <figcaption>Watch “Give a concrete reason in the first ten” and “Let one person do one specific thing instead”; judge whether the reason given in the first three seconds still holds at the end.</figcaption>
+  <figcaption>Watch "Give a concrete reason in the first ten" and "Let one person do one specific thing instead"; judge whether the reason given in the first three seconds still holds at the end.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -62,11 +62,11 @@ Conclusion:Give the place a reason before making it pretty; without reason, scen
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Give a concrete reason in the first ten seconds, such as a friend waiting at this shop | A vlog is not a diary. Every section must answer “why shoot this now.” If it cannot, cut it |
+| Core use | Summary and field note: Give a concrete reason in the first ten seconds, such as a friend waiting at this shop | A vlog is not a diary. Every section must answer "why shoot this now." If it cannot, cut it |
 | Field conditions | Field practice: Give a concrete reason in the first ten seconds, such as a friend waiting at this shop | Do not score the whole piece; ambient sound is the place. 20-second audio demo: one check point and the most common failure. Transcript and steps are in the article |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
-<p>A vlog is not a diary. Every section must answer “why shoot this now.” If it cannot, cut it.</p>
+<p>A vlog is not a diary. Every section must answer "why shoot this now." If it cannot, cut it.</p>
 
 ## Do this
 
@@ -89,14 +89,14 @@ Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iP
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | A vlog is not a diary. | Give a concrete reason in the first ten seconds, such as a friend waiting at this shop | Let one person do one specific thing instead of only flying drone shots | The first ten seconds name a concrete reason for visiting. |
-| Do not score the whole piece; ambient sound is the place | Keep one quiet moment and let ambient sound speak. | Check 1 is only staged (“The first ten seconds name a concrete reason for visiting | At least one person does a visible thing, not just scenery |
+| Do not score the whole piece; ambient sound is the place | Keep one quiet moment and let ambient sound speak. | Check 1 is only staged ("The first ten seconds name a concrete reason for visiting | At least one person does a visible thing, not just scenery |
 | Give the place a reason before making it pretty; | The middle needs at least one unplanned person or event; the end needs a visible small change, even deciding to stay for one meal. | Do not score the whole piece; ambient sound is the place | One stretch runs without score and lets location sound through. |
 
 ## Failure and fix
 
 <p>Do not score the whole piece; ambient sound is the place.</p><figure class="article-audio"><audio controls preload="none" src="../../../assets/audio/en/fmt-vlog.en.mp3"></audio><figcaption>20-second audio demo: one check point and the most common failure. Transcript and steps are in the article.</figcaption></figure>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The first ten seconds name a concrete reason for visiting”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“At least one person does a visible thing, not just scenery”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not score the whole piece; ambient sound is the place.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The first ten seconds name a concrete reason for visiting"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("At least one person does a visible thing, not just scenery"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not score the whole piece; ambient sound is the place.</li></ul>
 
 ## Reusable output
 
@@ -112,7 +112,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Break down one 30-second reference, mark the timecodes for “Give a concrete reason in the first ten” and “Let one person do one specific thing instead”, then answer: if one disappeared, would the film still hold?</p>
+<p><strong>10-minute exercise:</strong> Break down one 30-second reference, mark the timecodes for "Give a concrete reason in the first ten" and "Let one person do one specific thing instead", then answer: if one disappeared, would the film still hold?</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive
@@ -134,8 +134,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Give the place a reason before the scenery” section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S15] [TikTok: Community Guidelines](https://www.tiktok.com/community-guidelines/en/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against TikTok community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Give the place a reason before the scenery" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S15] [TikTok: Community Guidelines](https://www.tiktok.com/community-guidelines/en/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against TikTok community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

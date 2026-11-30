@@ -16,8 +16,8 @@ canonical_path: /en/article/multilingual-subtitles/
 status: published
 diagram: /images/diagrams/en/multilingual-subtitles.svg
 diagram_alt: 'Structure diagram for Multilingual Subtitles: One Language at a Time.'
-diagram_caption: Watch “One language per line.” and “Use selectable tracks or two
-  independent versions.”; judge whether removing one shot makes the scene faster rather
+diagram_caption: Watch "One language per line." and "Use selectable tracks or two
+  independent versions."; judge whether removing one shot makes the scene faster rather
   than muddier.
 difficulty: beginner
 stage: field-note
@@ -38,7 +38,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="multilingual-subtitles-core">
   <img src="/images/diagrams/en/multilingual-subtitles.svg" alt="Structure diagram for Multilingual Subtitles: One Language at a Time.">
-  <figcaption>Watch “One language per line.” and “Use selectable tracks or two independent versions.”; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
+  <figcaption>Watch "One language per line." and "Use selectable tracks or two independent versions."; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -82,14 +82,14 @@ Conditions: Do not stack two languages in one line;
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Translation is not word replacement. | One language per line. | Use selectable tracks or two independent versions. | Each line holds one language with no stacked bilingual text. |
-| Do not squeeze bilingual text into two small lines; neither reads | Check type size and line count; do not squeeze bilingual text into two tiny lines | Check 1 is only staged (“Each line holds one language with no stacked bilingual text | Tracks switch independently, or each version is complete on its own |
+| Do not squeeze bilingual text into two small lines; neither reads | Check type size and line count; do not squeeze bilingual text into two tiny lines | Check 1 is only staged ("Each line holds one language with no stacked bilingual text | Tracks switch independently, or each version is complete on its own |
 | Do not stack two languages in one line; | Check line breaks per track: about 16–18 Chinese characters or 42 Latin characters per line | Do not squeeze bilingual text into two small lines; neither reads | Type size and line count remain readable on a phone without shrinking for both languages |
 
 ## Failure and fix
 
 <p>Do not squeeze bilingual text into two small lines; neither reads.</p><aside class="regional-note"><p><strong>Regional note for US / UK / EU readers</strong></p><p>This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Contracts, tax, insurance and consent rules differ by market; use the local currency and local counsel before signing or invoicing.</p></aside>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Each line holds one language with no stacked bilingual text”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Tracks switch independently, or each version is complete on its own”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not squeeze bilingual text into two small lines; neither reads.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Each line holds one language with no stacked bilingual text"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Tracks switch independently, or each version is complete on its own"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not squeeze bilingual text into two small lines; neither reads.</li></ul>
 
 ## Reusable output
 
@@ -105,12 +105,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only “One language per line.”. Note one timecode and one difference before keeping it.</p>
+<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "One language per line.". Note one timecode and one difference before keeping it.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S68] [W3C: WebVTT](https://www.w3.org/TR/webvtt1/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “One track per language, never mixed” section against WebVTT caption format, not platform review rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S06] [W3C: Captions and Subtitles](https://www.w3.org/WAI/media/av/captions/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against W3C caption guidance, not platform review rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S68] [W3C: WebVTT](https://www.w3.org/TR/webvtt1/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "One track per language, never mixed" section against WebVTT caption format, not platform review rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S06] [W3C: Captions and Subtitles](https://www.w3.org/WAI/media/av/captions/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against W3C caption guidance, not platform review rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

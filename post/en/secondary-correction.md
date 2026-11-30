@@ -16,8 +16,8 @@ canonical_path: /en/article/secondary-correction/
 status: published
 diagram: /images/diagrams/en/secondary-correction.svg
 diagram_alt: 'Structure diagram for Secondary Correction: Change One Area.'
-diagram_caption: 'Watch “Choose one region: face or sky.” and “Feather the qualifier
-  10 to 20 pixels and”; judge whether removing one shot makes the scene faster rather
+diagram_caption: 'Watch "Choose one region: face or sky." and "Feather the qualifier
+  10 to 20 pixels and"; judge whether removing one shot makes the scene faster rather
   than muddier.'
 difficulty: beginner
 stage: field-note
@@ -39,7 +39,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="secondary-correction-core">
   <img src="/images/diagrams/en/secondary-correction.svg" alt="Structure diagram for Secondary Correction: Change One Area.">
-  <figcaption>Watch “Choose one region: face or sky.” and “Feather the qualifier 10 to 20 pixels and”; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
+  <figcaption>Watch "Choose one region: face or sky." and "Feather the qualifier 10 to 20 pixels and"; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -83,14 +83,14 @@ Conditions: Secondary correction changes one area: skin
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Secondary is not a local filter. | Choose one region: face or sky. | Feather the qualifier 10 to 20 pixels and keep the change under five percent | Only one region moved and neighboring colors are untouched. |
-| Do not change five regions at once; every edge leaves a trace | Toggle the node and check for halo or color patch at the edge | Check 1 is only staged (“Only one region moved and neighboring colors are untouched | Feathering looks natural with no halo, jagged edge, or patch. |
+| Do not change five regions at once; every edge leaves a trace | Toggle the node and check for halo or color patch at the edge | Check 1 is only staged ("Only one region moved and neighboring colors are untouched | Feathering looks natural with no halo, jagged edge, or patch. |
 | Secondary correction changes one area: skin | One node, one purpose, named clearly. | Do not change five regions at once; every edge leaves a trace | With the node off, the audience cannot tell which area was isolated |
 
 ## Failure and fix
 
 <p>Do not change five regions at once; every edge leaves a trace.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Only one region moved and neighboring colors are untouched”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Feathering looks natural with no halo, jagged edge, or patch”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not change five regions at once; every edge leaves a trace.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Only one region moved and neighboring colors are untouched"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Feathering looks natural with no halo, jagged edge, or patch"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not change five regions at once; every edge leaves a trace.</li></ul>
 
 ## Reusable output
 
@@ -106,13 +106,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only “Choose one region: face or sky.”. Note one timecode and one difference before keeping it.</p>
+<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "Choose one region: face or sky.". Note one timecode and one difference before keeping it.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S24] [ACESCentral: ACES](https://acescentral.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Secondary only changes the selected area” section against ACES color specification, not a grading tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S25] [ITU-R BT.709](https://www.itu.int/rec/R-REC-BT.709/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against BT.709 HD television parameters, not on-set exposure advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S30] [DaVinci Resolve: Official Documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against official Resolve product/documentation entry, not a third-party tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S24] [ACESCentral: ACES](https://acescentral.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Secondary only changes the selected area" section against ACES color specification, not a grading tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S25] [ITU-R BT.709](https://www.itu.int/rec/R-REC-BT.709/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BT.709 HD television parameters, not on-set exposure advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S30] [DaVinci Resolve: Official Documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against official Resolve product/documentation entry, not a third-party tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

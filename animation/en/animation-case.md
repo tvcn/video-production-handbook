@@ -16,8 +16,8 @@ canonical_path: /en/article/animation-case/
 status: published
 diagram: /images/diagrams/en/animation-case.svg
 diagram_alt: 'Structure diagram for Animation Case: From Board to Final.'
-diagram_caption: Watch “Compare three board panels, animatic timing, layout camera,”
-  and “Log one decision and one rework per stage.”; judge whether the speed split
+diagram_caption: Watch "Compare three board panels, animatic timing, layout camera,"
+  and "Log one decision and one rework per stage."; judge whether the speed split
   between foreground, midground and background reads in one move.
 difficulty: beginner
 stage: field-note
@@ -34,12 +34,12 @@ sources:
 - S59
 - S63
 ---
-<p>When studying an animation case, note three limits first: budget, schedule, team size. Style is the result of those limits, not the starting point. Translate “beautiful” into trade-offs: fewer characters, fewer sets, repeated shots, limited frame rate.</p>
+<p>When studying an animation case, note three limits first: budget, schedule, team size. Style is the result of those limits, not the starting point. Translate "beautiful" into trade-offs: fewer characters, fewer sets, repeated shots, limited frame rate.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="animation-case-core">
   <img src="/images/diagrams/en/animation-case.svg" alt="Structure diagram for Animation Case: From Board to Final.">
-  <figcaption>Watch “Compare three board panels, animatic timing, layout camera,” and “Log one decision and one rework per stage.”; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
+  <figcaption>Watch "Compare three board panels, animatic timing, layout camera," and "Log one decision and one rework per stage."; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -60,7 +60,7 @@ Conclusion:Review the case through board, animatic, layout, animation, lighting,
 
 <p>Compare stage by stage: three board panels, animatic timing, layout camera, animation keys, light, and comp. Log one change per stage.</p>
 
-<p>An animation case study compares boards, animatic, layout, animation, light, and comp stage by stage, not just praising the final.</p><ol><li>Compare three board panels, animatic timing, layout camera, keyframes, light, comp.</li><li>Log one decision and one rework per stage.</li><li>State what can be reused, not just “it looks good.”</li></ol>
+<p>An animation case study compares boards, animatic, layout, animation, light, and comp stage by stage, not just praising the final.</p><ol><li>Compare three board panels, animatic timing, layout camera, keyframes, light, comp.</li><li>Log one decision and one rework per stage.</li><li>State what can be reused, not just "it looks good."</li></ol>
 
 ## Worked example
 
@@ -71,14 +71,14 @@ Reproduce once with this page's object: Compare three board panels, animatic tim
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Do not just save the image. | Compare three board panels, animatic timing, layout camera, keyframes, light, comp | Log one decision and one rework per stage. | All six stages are compared, not just final stills. |
-| Do not look only at the final; the final hides the rework | State what can be reused, not just “it looks good.” | Check 1 is only staged (“All six stages are compared, not just final stills | Each stage logs one decision and one rework. |
+| Do not look only at the final; the final hides the rework | State what can be reused, not just "it looks good." | Check 1 is only staged ("All six stages are compared, not just final stills | Each stage logs one decision and one rework. |
 | Review the case through board | Then trace one action: how many frames, key poses, reused assets | Do not look only at the final; the final hides the rework | At least one reusable step is written so another person can follow it |
 
 ## Failure and fix
 
 <p>Do not look only at the final; the final hides the rework.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“All six stages are compared, not just final stills”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Each stage logs one decision and one rework”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not look only at the final; the final hides the rework.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("All six stages are compared, not just final stills"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Each stage logs one decision and one rework"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not look only at the final; the final hides the rework.</li></ul>
 
 ## Reusable output
 
@@ -94,13 +94,13 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “Log one decision and one rework per stage.”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
+<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only "Log one decision and one rework per stage.", and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Read constraints before style in a case study” section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S63] [Toon Boom: Documentation](https://docs.toonboom.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against Toon Boom documentation, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Read constraints before style in a case study" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S63] [Toon Boom: Documentation](https://docs.toonboom.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Toon Boom documentation, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

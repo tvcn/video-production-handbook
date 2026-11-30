@@ -47,7 +47,7 @@ Conclusion: light means one lens, one card and one battery for the whole walk; t
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Light | On-site sheet, material or equipment list | Do not carry three lenses “just in case”; after half a day you cannot shoot anything |
+| Light | On-site sheet, material or equipment list | Do not carry three lenses "just in case"; after half a day you cannot shoot anything |
 | Full | Project spec, delivery platform requirement | The delivery checklist was not ticked item by item |
 | Leave behind | Risk level, client or platform terms | The failure record was missing |
 | Record and playback | Same sheet and same material | Recording conclusions without ticks prevents review |
@@ -83,7 +83,7 @@ Final decision: keep the fallback that passes all tiers. Replace it only when th
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Three lenses “just in case” made the bag uncarryable by midday | Carry one body and one lens after weighing the bag | Return to the Light list and keep one focal length | The bag survives a full-day walk and holds one lens |
+| Three lenses "just in case" made the bag uncarryable by midday | Carry one body and one lens after weighing the bag | Return to the Light list and keep one focal length | The bag survives a full-day walk and holds one lens |
 | Batteries and ND sat at the bottom of the pack and needed a repack to reach | Keep batteries, ND and gimbal in the waist bag for one-hand access | Move the used accessories into an outer pocket | A spare battery is reachable without putting the camera down |
 | The Full tier was not ticked and a battery was missing on arrival | The three tiers were not checked item by item | Pack the night before and run the sheet a second time | No blank boxes remain and the Leave behind list is empty |
 | Another traveller packs a completely different bag from the same list | The list names items but not quantities or positions | Have the other person pack from the same sheet on the same route | Both bags land within half a kilo of each other |
@@ -120,5 +120,5 @@ The template has a three-tier condition sheet, an A/B variable log, item-by-item
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note:This page draws on 5 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for “Travel Kit”, not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
+Experience note:This page draws on 5 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "Travel Kit", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.
 <!-- SOURCES_END -->

@@ -56,7 +56,7 @@ One window can be the key, but decide which side of the person it lights before 
 | Window size, distance and orientation | Location observation, distance measurement | Treating the window as a backdrop rather than a source |
 | Direct, overcast or mixed light | Observation, illuminance or colour-temperature measurement | Ignoring the difference between hard and diffused light |
 | Subject movement range | Blocking, performance needs | Sacrificing key action or eyeline for the light |
-| Lighting-ratio target | Shot brief, comparable same-point meter readings | Treating “a little fill” as a verifiable result |
+| Lighting-ratio target | Shot brief, comparable same-point meter readings | Treating "a little fill" as a verifiable result |
 | Room-light and window relationship | Switch test, white balance, colour meter | Letting two colour sources act as key |
 | Background control | Curtains, switches, camera choices | Assuming a bright face makes the whole frame work |
 | Target viewing standard | Delivery specification, calibrated monitor | Judging skin on an uncalibrated screen |

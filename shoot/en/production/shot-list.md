@@ -64,13 +64,13 @@ Add a fallback column to every row: reverse, close-up, insert, sound. When the m
 The ten extra seconds you grab on the day are what save you in the edit. A shot list is not there to fill the schedule. It is there to get the few pieces that cut into a film.
 
 <p><strong>Boundary</strong></p>
-<p>This page only covers “Write a Shot List Someone Else Can Run”; it does not replace Shot Size: Decide How Much the Audience Sees, Shutter Angle: The Amount of Blur, Color: Match First, Style Second. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
+<p>This page only covers "Write a Shot List Someone Else Can Run"; it does not replace Shot Size: Decide How Much the Audience Sees, Shutter Angle: The Amount of Blur, Color: Match First, Style Second. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
 
 ## Conditions
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Confirm gear, scene and acceptance first | This page only covers “Write a Shot List Someone Else Can Run”; it does not replace Shot Size: Decide How Much the Audience Sees, Shutter Angle: The Amount of Blur, Color: Match First, Style Second. When the problem belongs to one of those pages, use that page instead of adding more parameters here. |
+| Core use | Summary and field note: Confirm gear, scene and acceptance first | This page only covers "Write a Shot List Someone Else Can Run"; it does not replace Shot Size: Decide How Much the Audience Sees, Shutter Angle: The Amount of Blur, Color: Match First, Style Second. When the problem belongs to one of those pages, use that page instead of adding more parameters here. |
 | Field conditions | Field practice: Write a Shot List Someone Else Can Run | Conclusions may fail when conditions change |
 | Source boundary | Source block and original links | The experience note covers listed conditions only, not a lab test |
 
@@ -124,8 +124,8 @@ Leave one blank page at the end for what you find on set. The unplanned shots ar
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Order by camera and light” section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Give every row a fallback” section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Check the list before wrap” section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Order by camera and light" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Give every row a fallback" section against ALEXA 35 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Check the list before wrap" section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

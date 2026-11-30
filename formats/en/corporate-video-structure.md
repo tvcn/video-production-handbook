@@ -50,7 +50,7 @@ Conclusion:Corporate video is not a company profile. Write a question the viewer
 <p>Corporate video is not a company profile. Write a question the viewer wants answered, then prove with one person and one action that the company solves it.</p><p>Use it when there is one clear subject, one action, and a visible change in the final film. Do not use it when there is only a slogan, no person, and no process to shoot; go back to the brief before rolling.</p>
 
 <p><strong>Six beats: one job per beat</strong></p>
-<p>Write the six beats as six sentences, each answering “what does the viewer know now.” Shoot in order, but cut out of order; do not add empty shots to fill the structure.</p><ol><li>A concrete problem</li><li>One person enters</li><li>Old way fails</li><li>Company intervenes</li><li>Verifiable result</li><li>One next step</li></ol>
+<p>Write the six beats as six sentences, each answering "what does the viewer know now." Shoot in order, but cut out of order; do not add empty shots to fill the structure.</p><ol><li>A concrete problem</li><li>One person enters</li><li>Old way fails</li><li>Company intervenes</li><li>Verifiable result</li><li>One next step</li></ol>
 
 <p><strong>How to shoot it: six tasks</strong></p>
 <p>At least one primary shot per beat; do not shoot everything in one framing and rely on jump cuts. Shoot irreplaceable action first—hands, face, machine—then pickups.</p><ul><li>Problem: hands/desk close-up, no logo</li><li>Person: medium, act before talking</li><li>Failure: repeat the action, slow the cut</li><li>Intervention: product/process in one shot</li><li>Result: before/after or third-party proof</li><li>End: person leaves, one action remains</li></ul>
@@ -84,7 +84,7 @@ Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iP
 
 ## Failure and fix
 
-<p><strong>1. Logo/drone first</strong>: beat one has no person and no problem. Replace it with a hand or desk action. <strong>2. Narration in every beat</strong>: the voiceover says the person and the failure, leaving the image as decoration. Let the person fail once on camera and keep one line of voiceover. <strong>3. Unverifiable result</strong>: “more efficient” is not proof. Shoot a before/after or one third-party record that can be checked.</p>
+<p><strong>1. Logo/drone first</strong>: beat one has no person and no problem. Replace it with a hand or desk action. <strong>2. Narration in every beat</strong>: the voiceover says the person and the failure, leaving the image as decoration. Let the person fail once on camera and keep one line of voiceover. <strong>3. Unverifiable result</strong>: "more efficient" is not proof. Shoot a before/after or one third-party record that can be checked.</p>
 
 ## Reusable output
 
@@ -94,14 +94,14 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Check
 
-<p>Plan one shoot day plus two to three post days: capture the person and the failed old way first, pickups second; cut the six beats before sound. Check only three things: each beat is one sentence, beat one is a problem rather than a logo, and the result has a checkable before/after. Do not accept “it feels premium.”</p>
+<p>Plan one shoot day plus two to three post days: capture the person and the failed old way first, pickups second; cut the six beats before sound. Check only three things: each beat is one sentence, beat one is a problem rather than a logo, and the result has a checkable before/after. Do not accept "it feels premium."</p>
 
 <ul><li>Each of six beats is one clear sentence.</li><li>Beat one is a problem/action, not a logo.</li><li>At least one primary shot per beat.</li><li>Result has before/after or third party.</li><li>At least one irreplaceable action captured.</li><li>Six beats survive the rough cut.</li></ul>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “First decision: when to use it” section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Six beats: one job per beat” section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "First decision: when to use it" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Six beats: one job per beat" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

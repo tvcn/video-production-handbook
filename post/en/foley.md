@@ -16,8 +16,8 @@ canonical_path: /en/article/foley/
 status: published
 diagram: /images/diagrams/en/foley.svg
 diagram_alt: 'Structure diagram for Foley: Steps, Cloth, Doors.'
-diagram_caption: Watch “Record footsteps, cloth rub, and door handles after” and “Mute
-  the picture and sync each sound to”; judge whether removing one shot makes the scene
+diagram_caption: Watch "Record footsteps, cloth rub, and door handles after" and "Mute
+  the picture and sync each sound to"; judge whether removing one shot makes the scene
   faster rather than muddier.
 difficulty: beginner
 stage: field-note
@@ -40,7 +40,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="foley-core">
   <img src="/images/diagrams/en/foley.svg" alt="Structure diagram for Foley: Steps, Cloth, Doors.">
-  <figcaption>Watch “Record footsteps, cloth rub, and door handles after” and “Mute the picture and sync each sound to”; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
+  <figcaption>Watch "Record footsteps, cloth rub, and door handles after" and "Mute the picture and sync each sound to"; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -54,7 +54,7 @@ Conclusion:Foley does not add ambience; it rebuilds the sound of visible action:
 <p>Layer contact, movement and ambience separately and mix them independently; do not put everything on one track.</p>
 
 <p><strong>Foley in three layers: feet, cloth, props</strong></p>
-<p>Foley is not “add sound effects”; it makes on-screen action carry audible weight. Feet first, cloth second, prop contact last. Record them separately so post can adjust.</p>
+<p>Foley is not "add sound effects"; it makes on-screen action carry audible weight. Feet first, cloth second, prop contact last. Record them separately so post can adjust.</p>
 <ol><li>Feet by surface: wood, concrete, carpet. Record one foot at a time, not both.</li><li>Cloth only on visible movement, never a continuous bed; keep it 12–18dB under dialogue.</li><li>Door handles, cups and paper on a close mic, dry. Leave reverb to the mix.</li></ol>
 <p>Acceptance: with music off, Foley and dialogue alone should tell you body weight and surface. If not, add feet first.</p>
 
@@ -62,11 +62,11 @@ Conclusion:Foley does not add ambience; it rebuilds the sound of visible action:
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Core use | Summary and field note: Record footsteps, cloth rustle, and a door handle after the shoot | Foley is not “more sound equals richer.” Do not add actions the picture does not show; the audience feels the separation |
+| Core use | Summary and field note: Record footsteps, cloth rustle, and a door handle after the shoot | Foley is not "more sound equals richer." Do not add actions the picture does not show; the audience feels the separation |
 | Field conditions | Field practice: Feet by surface: wood, concrete, carpet | Do not fill every quiet beat with Foley; silence has weight too |
 | Source boundary | Source block and original links | The note covers listed conditions only, not a lab test |
 
-<p>Foley is not “more sound equals richer.” Do not add actions the picture does not show; the audience feels the separation.</p>
+<p>Foley is not "more sound equals richer." Do not add actions the picture does not show; the audience feels the separation.</p>
 
 ## Do this
 
@@ -88,15 +88,15 @@ Conditions: Foley does not add ambience;
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Foley is not “more sound equals richer.” Do not add actions the picture does not show | Record footsteps, cloth rub, and door handles after the shoot. | Mute the picture and sync each sound to the action. | Footsteps, cloth, and door handles each land on a specific action |
-| Do not fill every quiet beat with Foley; silence has weight too | Mix under ambience and dialogue; Foley must not mask words. | Check 1 is only staged (“Footsteps, cloth, and door handles each land on a specific action | With the picture muted, every action has a sound and none arrives half a frame early |
+| Foley is not "more sound equals richer." Do not add actions the picture does not show | Record footsteps, cloth rub, and door handles after the shoot. | Mute the picture and sync each sound to the action. | Footsteps, cloth, and door handles each land on a specific action |
+| Do not fill every quiet beat with Foley; silence has weight too | Mix under ambience and dialogue; Foley must not mask words. | Check 1 is only staged ("Footsteps, cloth, and door handles each land on a specific action | With the picture muted, every action has a sound and none arrives half a frame early |
 | Foley does not add ambience; | Layer contact, movement and ambience separately and mix them independently; do not put everything on one track. | Do not fill every quiet beat with Foley; silence has weight too | Under dialogue, words stay clear and Foley does not fight the midrange |
 
 ## Failure and fix
 
 <p>Do not fill every quiet beat with Foley; silence has weight too.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Footsteps, cloth, and door handles each land on a specific action”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“With the picture muted, every action has a sound and none arrives half a frame early”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not fill every quiet beat with Foley; silence has weight too.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Footsteps, cloth, and door handles each land on a specific action"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("With the picture muted, every action has a sound and none arrives half a frame early"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not fill every quiet beat with Foley; silence has weight too.</li></ul>
 
 ## Reusable output
 
@@ -112,7 +112,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only “Record footsteps, cloth rub, and door handles after”. Note one timecode and one difference before keeping it.</p>
+<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "Record footsteps, cloth rub, and door handles after". Note one timecode and one difference before keeping it.</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive
@@ -136,7 +136,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Sync to action before getting creative” section against BS.1770 loudness measurement, not microphone buying advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S35] [Avid: Resource Center](https://www.avid.com/resource-center) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against Avid resource center, not an independent review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Sync to action before getting creative" section against BS.1770 loudness measurement, not microphone buying advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S35] [Avid: Resource Center](https://www.avid.com/resource-center) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Avid resource center, not an independent review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

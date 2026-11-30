@@ -6,7 +6,7 @@ lang: en
 translation_key: tools.guide.buy-batteries
 translation_status: reviewed
 title: 'Buying Batteries: Capacity, Communication, and Safety'
-summary: A battery is not “it powers on.” Third-party packs may hide percentage, cut out, or swell. On a shoot day, batteries are safety equipment, not a place to save.
+summary: A battery is not "it powers on." Third-party packs may hide percentage, cut out, or swell. On a shoot day, batteries are safety equipment, not a place to save.
 slug: buy-batteries
 aliases:
 - buy-batteries
@@ -44,7 +44,7 @@ source_kind: sourced
 
 Task: use one reproducible check to turn Buying Batteries: Capacity, Communication, and Safety from a spec sheet into a purchase decision you can put in a project file.
 
-Conclusion: A battery is not “it powers on.” Third-party packs may hide percentage, cut out, or swell. On a shoot day, batteries are safety equipment, not a place to save. Confirm the real rig and conditions first, then tick every item in the check table. Do not buy on price or a single spec when any item fails.
+Conclusion: A battery is not "it powers on." Third-party packs may hide percentage, cut out, or swell. On a shoot day, batteries are safety equipment, not a place to save. Confirm the real rig and conditions first, then tick every item in the check table. Do not buy on price or a single spec when any item fails.
 
 ## Conditions
 
@@ -89,7 +89,7 @@ The template has a condition sheet, item-by-item checks, a failure record and an
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “First decision: which link is missing” section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Test protocol: reproducible, no invented scores” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "First decision: which link is missing" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S29] [YouTube: Upload Encoding Specs](https://support.google.com/youtube/answer/1722171) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Test protocol: reproducible, no invented scores" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

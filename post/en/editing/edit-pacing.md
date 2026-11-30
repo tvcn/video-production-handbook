@@ -56,7 +56,7 @@ The 40-second to 31-second example below is fictional teaching material for dele
 
 | Input or condition | Where to confirm it | Common mistake or limit |
 |---|---|---|
-| Each scene can be stated as one main question | Script, shot plan, edit brief or director's note | Replacing a specific question with “bad pacing”, then accelerating every shot |
+| Each scene can be stated as one main question | Script, shot plan, edit brief or director's note | Replacing a specific question with "bad pacing", then accelerating every shot |
 | Visible action has a beginning, change and result | Frame-by-frame playback of source clips | Expecting effects transitions to create action that was never photographed |
 | Key shots have enough source handles | Media before and after the selected in and out points | Cutting off an action start or reaction end to hit an average duration |
 | Frame rate and start timecode are recorded | Sequence settings and project specification | Copying 25 fps frame counts into a 24 fps or 29.97 fps sequence |
@@ -68,7 +68,7 @@ Use this after causality is clear in narrative shorts, interviews and product fi
 ## How to do it
 
 1. Watch once with narration and temporary music muted. Mark every moment where you want to skip, rewind or ask why a character acts. Record only the timecode and missing information before changing cuts.
-2. Write one “question—answer—new question” line per shot. For example: “Where are the keys—the pocket is empty—were they left in the kitchen”. Shots with no new information enter the repetition bin.
+2. Write one "question—answer—new question" line per shot. For example: "Where are the keys—the pocket is empty—were they left in the kitchen". Shots with no new information enter the repetition bin.
 3. Remove repeated explanation and empty waiting first. Keep shots that carry causality, screen direction or a character choice; watch the full sequence afterward to confirm action still connects.
 4. Find the frame where visible action changes. Prioritize contact with a prop, an eye turn, a weight shift, a footfall or recognition. A drumbeat is not automatically a cut point.
 5. Hold reactions that carry recognition or emotional change. After short-shot clusters, ask whether viewers have understood; hold when they need processing time and cut when they do not. Do not replace judgement with a fixed duration.
@@ -136,7 +136,7 @@ The record template separates pacing judgement into a question chain, shot durat
 ## Boundary
 
 - The 25 fps timecodes serve this example only. Recalculate for 23.976, 24, 29.97 and drop-frame sequences instead of copying frame counts.
-- “One reaction after three to five short shots” is a diagnostic starting point, not a universal law. Action density, information, comic pauses and viewing devices change the treatment.
+- "One reaction after three to five short shots" is a diagnostic starting point, not a universal law. Action density, information, comic pauses and viewing devices change the treatment.
 - This page does not replace rough cutting, sound design, mixing or subtitles. Missing motivation or geography must be repaired in structure or footage, not hidden by faster cuts.
 - The example claims no client screening, retention improvement or on-machine rerun. Thirty-one seconds demonstrates arithmetic for the given fictional footage, not a target for every film.
 - Official software documentation supports timeline, trimming and playback terminology, not the claim that these pacing rules necessarily improve a film.

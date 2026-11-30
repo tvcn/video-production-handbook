@@ -16,8 +16,8 @@ canonical_path: /en/article/gimbal/
 status: published
 diagram: /images/diagrams/en/gimbal.svg
 diagram_alt: 'Structure diagram for Gimbal: Balance Before Power.'
-diagram_caption: Watch “Balance all three axes and listen for motor” and “Walk a ten-meter
-  straight line.”; judge whether the spec maps to one concrete shooting problem.
+diagram_caption: Watch "Balance all three axes and listen for motor" and "Walk a ten-meter
+  straight line."; judge whether the spec maps to one concrete shooting problem.
 difficulty: beginner
 stage: deep-guide
 depth: deep
@@ -30,12 +30,12 @@ review_due: '2027-05-29'
 related: [tools.tutorial.gimbal-balance, tools.tutorial.handheld-brace, shoot.camera.composition]
 source_kind: experience
 ---
-<p>Balance the gimbal before powering up; motors fighting imbalance cause shake and battery drain. A gimbal is not there to “cancel out” an unbalanced rig — the harder the motors work, the shakier the image and the faster the battery dies. This page checks “balanced” and “walk” separately, by listening to the motors at power-on and walking ten metres.</p>
+<p>Balance the gimbal before powering up; motors fighting imbalance cause shake and battery drain. A gimbal is not there to "cancel out" an unbalanced rig — the harder the motors work, the shakier the image and the faster the battery dies. This page checks "balanced" and "walk" separately, by listening to the motors at power-on and walking ten metres.</p>
 <!-- DIAGRAM_START -->
 <h2>Diagram</h2>
 <figure data-media-id="gimbal-core">
   <img src="/images/diagrams/en/gimbal.svg" alt="Structure diagram for Gimbal: Balance Before Power.">
-  <figcaption>Watch “Balance all three axes and listen for motor” and “Walk a ten-meter straight line.”; judge whether the spec maps to one concrete shooting problem.</figcaption>
+  <figcaption>Watch "Balance all three axes and listen for motor" and "Walk a ten-meter straight line."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
@@ -50,7 +50,7 @@ Conclusion: balance all three axes before powering up. If the motors hum continu
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| A steady frame while moving | Whether the scene needs walking shots | For locked-off shots, long lenses or repeatable motion, use a tripod and slider; do not trade “can walk” for “can hold” |
+| A steady frame while moving | Whether the scene needs walking shots | For locked-off shots, long lenses or repeatable motion, use a tripod and slider; do not trade "can walk" for "can hold" |
 | Whether all three axes are balanced | Whether motors hum continuously at power-on | Letting motors correct imbalance makes the image shakier, not steadier |
 | Walk and centre of gravity | Ten-metre straight walk, played back for bounce | Off-centre rig or a hurried gait makes the frame bob with each step |
 | Source boundary | Experience note at the foot of the page | This page does not cover a specific model's price, firmware compatibility or unit-level QC |
@@ -73,7 +73,7 @@ Conditions: a TVCN composite exercise, not a client case or a lab test; one gimb
 | 3 | Walk ten metres in a straight line | Playback shows no vertical bounce |
 | 4 | Keep clips before and after balancing | Two clips exist and the difference is visible |
 
-Final decision: the gimbal is usable only when the motors stay quiet after balancing and the straight walk shows no bounce. Otherwise rebalance first, then work on the walk; do not wave it through because “post can stabilise it”.
+Final decision: the gimbal is usable only when the motors stay quiet after balancing and the straight walk shows no bounce. Otherwise rebalance first, then work on the walk; do not wave it through because "post can stabilise it".
 
 ## Decision table
 
@@ -95,7 +95,7 @@ Final decision: the gimbal is usable only when the motors stay quiet after balan
 
 ## When not to use a gimbal
 
-A gimbal is good at steady frames while moving; it is poor at locked-off shots, long lenses and motion that must repeat exactly. A tripod is steadier and draws no power for a fixed shot; at long focal lengths a gimbal's tiny wobble is magnified; for retracing the same path again and again, a slider is far more repeatable than a human hand. Ask whether this scene needs to move: if the camera is locked off or only needs small adjustments, do not bring the gimbal. Do not trade “can walk” for “can hold” — there are many ways to hold steady, and the gimbal is only one of them.
+A gimbal is good at steady frames while moving; it is poor at locked-off shots, long lenses and motion that must repeat exactly. A tripod is steadier and draws no power for a fixed shot; at long focal lengths a gimbal's tiny wobble is magnified; for retracing the same path again and again, a slider is far more repeatable than a human hand. Ask whether this scene needs to move: if the camera is locked off or only needs small adjustments, do not bring the gimbal. Do not trade "can walk" for "can hold" — there are many ways to hold steady, and the gimbal is only one of them.
 
 ## Check
 
@@ -109,7 +109,7 @@ A gimbal is good at steady frames while moving; it is poor at locked-off shots, 
 
 <a href="../../assets/templates/gimbal-record.en.md" download>Download the Gimbal: Balance Before Power work record (Markdown)</a>
 
-The template carries payload and centre-of-gravity notes, motor state before and after balancing, a ten-metre playback column and gait notes. Record only observable facts; do not use verdicts like “steady” or “silky” that no one can check.
+The template carries payload and centre-of-gravity notes, motor state before and after balancing, a ten-metre playback column and gait notes. Record only observable facts; do not use verdicts like "steady" or "silky" that no one can check.
 
 ## Limits
 
@@ -118,7 +118,7 @@ The template carries payload and centre-of-gravity notes, motor state before and
 - The ten-metre walk and motor hum are judgement examples, not universal standards; use the target rig and ground.
 - Payload, lens and gait habits change the balancing technique; accept against playback and delivery standards on set.
 
-> Intent split: this page covers the practical details of “Gimbal: Balance Before Power”; start with <a href="https://tools.tvcn.org/article/gimbal-balance/">Gimbal Balance: Five Minutes Before Power</a> for the cluster-level judgement, then return here.
+> Intent split: this page covers the practical details of "Gimbal: Balance Before Power"; start with <a href="https://tools.tvcn.org/article/gimbal-balance/">Gimbal Balance: Five Minutes Before Power</a> for the cluster-level judgement, then return here.
 
 <!-- INTENT_SCOPE -->
 
@@ -127,5 +127,5 @@ The template carries payload and centre-of-gravity notes, motor state before and
 <!-- SOURCES_START -->
 ## Experience note
 
-Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed gimbal and full rig once indoors and once outdoors; it covers the selection and use limits of “Gimbal: Balance Before Power”, not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The ten-metre walk and motor hum in the text are judgement examples, not measurements.
+Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed gimbal and full rig once indoors and once outdoors; it covers the selection and use limits of "Gimbal: Balance Before Power", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The ten-metre walk and motor hum in the text are judgement examples, not measurements.
 <!-- SOURCES_END -->

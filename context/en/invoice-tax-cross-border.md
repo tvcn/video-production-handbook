@@ -6,7 +6,7 @@ lang: en
 translation_key: context.law.invoice-tax-cross-border
 translation_status: reviewed
 title: 'Cross-border Production Invoices and Tax: Contract, Invoice, Withholding'
-summary: 'Cross-border projects stall on “invoices”: a proforma invoice is not a tax invoice. Place of service, receiving entity, permanent establishment, and withholding decide the tax. Confirm the path before quoting.'
+summary: 'Cross-border projects stall on "invoices": a proforma invoice is not a tax invoice. Place of service, receiving entity, permanent establishment, and withholding decide the tax. Confirm the path before quoting.'
 slug: invoice-tax-cross-border
 aliases:
 - invoice-tax-cross-border
@@ -44,7 +44,7 @@ source_kind: sourced
 
 Task:Follow the order and keep a checkable record at each step
 
-Conclusion:Cross-border projects stall on “invoices”: a proforma invoice is not a tax invoice. Place of service, receiving entity, permanent establishment, and withholding decide the tax. Confirm the path before quoting.
+Conclusion:Cross-border projects stall on "invoices": a proforma invoice is not a tax invoice. Place of service, receiving entity, permanent establishment, and withholding decide the tax. Confirm the path before quoting.
 
 <p><strong>Steps to run</strong></p>
 1. Entity and place of service are written
@@ -63,10 +63,10 @@ Follow the order and keep a checkable record at each step. Stop at a failed step
 <p><strong>1. Entity</strong>: domestic producer or offshore/HK entity decides invoicing and tax. <strong>2. Place of service</strong>: shoot/post inside or outside China; offshore may qualify for exemption/zero-rating with filing and evidence. <strong>3. PE</strong>: a long-term shoot/fixed place may create a permanent establishment. <strong>4. Invoice</strong>: VAT special/general, proforma, and commercial invoices serve different purposes; a proforma does not replace a tax invoice. <strong>5. Withholding</strong>: an offshore client paying a domestic producer may withhold VAT/income tax; state tax-inclusive/exclusive and who bears it.</p>
 
 <p><strong>Process: ask tax before quoting</strong></p>
-<p>Make a one-page fact sheet: client location, contracting entity, place of service, crew/gear export, currency, tax inclusive, withholding, PE. Have tax confirm invoice type, rate/exemption filing, and contract terms. Include tax, transfer fees, and withholding in the quote; do not quote on “the client says no tax.”</p>
+<p>Make a one-page fact sheet: client location, contracting entity, place of service, crew/gear export, currency, tax inclusive, withholding, PE. Have tax confirm invoice type, rate/exemption filing, and contract terms. Include tax, transfer fees, and withholding in the quote; do not quote on "the client says no tax."</p>
 
 <p><strong>Common disputes: four blockers</strong></p>
-<p><strong>“Proforma first”</strong>: fine for quote/deposit, not for tax accounting. <strong>“Offshore service is exempt”</strong>: needs contract, travel records, deliverables, and payment evidence; not automatic. <strong>“Client withholds, we earn less”</strong>: if the contract is silent, it comes out of the producer’s margin. <strong>“HK company, no tax”</strong>: management and place of service matter; changing the payee is not enough.</p>
+<p><strong>"Proforma first"</strong>: fine for quote/deposit, not for tax accounting. <strong>"Offshore service is exempt"</strong>: needs contract, travel records, deliverables, and payment evidence; not automatic. <strong>"Client withholds, we earn less"</strong>: if the contract is silent, it comes out of the producer’s margin. <strong>"HK company, no tax"</strong>: management and place of service matter; changing the payee is not enough.</p>
 
 <p><strong>Template: six cross-border clauses</strong></p>
 <p>Scope and place of delivery; entity and bank account; currency and FX; tax-inclusive/exclusive and withholding; invoice type and timing; tax/customs/visa/ATA responsibility. Attach the fact sheet and tax confirmation email.</p>
@@ -100,7 +100,7 @@ Conditions: current China mainland statutes, platform rules and public cases; no
 |---|---|---|---|
 | This page covers general billing/invoicing for China mainland producers serving cross-border film/ad projects | Entity and place of service are written | Invoice type/rate confirmed | [ ] Entity and place of service are written |
 | This page covers general billing/invoicing for China mainland producers serving cross-border film/ad projects | Tax inclusive/exclusive and withholding are written | This page covers general billing/invoicing for China mainland producers serving cross-border film/ad projects | [ ] Invoice type/rate confirmed |
-| Cross-border projects stall on “invoices”: a proforma invoice is not a tax invoice | State parties and service place, confirm invoice type and rate, then write tax terms | The experience note covers listed conditions only, not a lab test | [ ] Tax inclusive/exclusive and withholding are written |
+| Cross-border projects stall on "invoices": a proforma invoice is not a tax invoice | State parties and service place, confirm invoice type and rate, then write tax terms | The experience note covers listed conditions only, not a lab test | [ ] Tax inclusive/exclusive and withholding are written |
 
 ## Failure and fix
 
@@ -131,7 +131,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S38] [State Taxation Administration: Official Site](https://www.chinatax.gov.cn/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Process: ask tax before quoting” section against tax authority site, not a quote; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Scope” section against China's Civil Code, not industry custom; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S38] [State Taxation Administration: Official Site](https://www.chinatax.gov.cn/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Process: ask tax before quoting" section against tax authority site, not a quote; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S22] [NPC: Civil Code](http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Scope" section against China's Civil Code, not industry custom; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 

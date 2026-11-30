@@ -16,8 +16,8 @@ canonical_path: /en/article/ensemble-scene/
 status: published
 diagram: /images/diagrams/en/ensemble-scene.svg
 diagram_alt: 'Structure diagram for Ensemble Scene: Give Everyone a Task.'
-diagram_caption: Watch “Give each person an action and a goal:” and “Fill one page
-  before rolling so nobody stands”; judge whether the want can be said with one visible
+diagram_caption: Watch "Give each person an action and a goal:" and "Fill one page
+  before rolling so nobody stands"; judge whether the want can be said with one visible
   action.
 difficulty: beginner
 stage: field-note
@@ -38,7 +38,7 @@ sources:
 <h2>Diagram</h2>
 <figure data-media-id="ensemble-scene-core">
   <img src="/images/diagrams/en/ensemble-scene.svg" alt="Structure diagram for Ensemble Scene: Give Everyone a Task.">
-  <figcaption>Watch “Give each person an action and a goal:” and “Fill one page before rolling so nobody stands”; judge whether the want can be said with one visible action.</figcaption>
+  <figcaption>Watch "Give each person an action and a goal:" and "Fill one page before rolling so nobody stands"; judge whether the want can be said with one visible action.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -82,14 +82,14 @@ Conditions: In an ensemble scene everyone has a task;
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Ensemble is not equal dialogue. | Give each person an action and a goal: find keys, avoid a call, wait for someone | Fill one page before rolling so nobody stands empty in the background | Everyone in frame has an action and a goal; nobody stands empty |
-| Do not line up extras waiting for lines; an empty background makes the space fake | Let the actions interfere so relationships appear. | Check 1 is only staged (“Everyone in frame has an action and a goal | At least two actions interfere and a relationship becomes visible. |
+| Do not line up extras waiting for lines; an empty background makes the space fake | Let the actions interfere so relationships appear. | Check 1 is only staged ("Everyone in frame has an action and a goal | At least two actions interfere and a relationship becomes visible. |
 | In an ensemble scene everyone has a task; | Give each person a continuous action—pour water, collect cups, flick a lighter | Do not line up extras waiting for lines; an empty background makes the space fake | Remove any one action and the space visibly empties. |
 
 ## Failure and fix
 
 <p>Do not line up extras waiting for lines; an empty background makes the space fake.</p>
 
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Everyone in frame has an action and a goal; nobody stands empty”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“At least two actions interfere and a relationship becomes visible”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not line up extras waiting for lines; an empty background makes the space fake.</li></ul>
+<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Everyone in frame has an action and a goal; nobody stands empty"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("At least two actions interfere and a relationship becomes visible"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not line up extras waiting for lines; an empty background makes the space fake.</li></ul>
 
 ## Reusable output
 
@@ -105,12 +105,12 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Write one 30-second scene with only “Give each person an action and a goal:” and “Fill one page before rolling so nobody stands”. Cut every explanation and ask one person to retell what the character wants.</p>
+<p><strong>10-minute exercise:</strong> Write one 30-second scene with only "Give each person an action and a goal:" and "Fill one page before rolling so nobody stands". Cut every explanation and ask one person to retell what the character wants.</p>
 
 <!-- SOURCES_START -->
 ## References and further reading
 
-- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Ensemble scenes start with who watches whom” section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
-- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Ensemble scenes start with who watches whom" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
+- [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.
 <!-- SOURCES_END -->
 
