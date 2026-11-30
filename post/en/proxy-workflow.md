@@ -70,19 +70,25 @@ Conclusion:Proxies do not lower the final quality; they let the edit move. Keep 
 
 ## Do this
 
-<p>Use ProRes Proxy or quarter-resolution proxies on a separate SSD. Lock the originals as read-only, edit only proxies, and relink before delivery.</p>
+<p>Three cameras of 4K originals will not cut smoothly. Proxies make the edit move; they do not lower the master. Test 3 streams on 1 machine, generate quarter-resolution proxies, and sample 3 shots after relinking so 0 proxy files reach the master.</p>
 
-<p>Proxies do not lower delivery quality; they let the edit run. Originals stay untouched beside them.</p><ol><li>Generate ProRes Proxy or quarter-resolution files on a separate SSD.</li><li>Set the originals to read-only and edit only against proxies.</li><li>Relink to originals before delivery and confirm no proxy slipped into the master.</li></ol>
+<ol><li>Test 3 4K streams on 1 machine before generating proxies</li><li>Generate quarter-resolution proxies and keep original filename, timecode and reel</li><li>Put proxies on a separate SSD and set originals read-only</li><li>Cut all 3 cameras against proxies and record 3 in-points</li><li>Relink to originals and sample 3 random shots for resolution and detail</li><li>Check media links once more before export</li></ol>
 
 ## Worked example
 
-Conditions: Windows 11 (RTX 3060) + macOS 14 (M1); re-run in DaVinci Resolve 20 and Premiere Pro 2025; results vary by machine.
+Conditions: a composite drill of 3 cameras of 4K originals, quarter-resolution proxies on a separate SSD, 3 streams played on 1 machine and 3 random shots checked after relinking, not a client case.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Generate ProRes Proxy or quarter-resolution files on a separate SSD | Proxies and originals live on separate drives and the originals are read-only |
-| 2 | Set the originals to read-only and edit only against proxies | The timeline references proxies only, with one-to-one names and paths. |
-| 3 | Relink to originals before delivery and confirm no proxy slipped into the master | After relinking, three random shots return to original resolution and detail |
+| 1 | Test 3 4K streams on 1 machine before generating proxies | at least 2 of 3 streams drop frames, confirming the need for proxies |
+| 2 | Generate quarter-resolution proxies and keep original filename, timecode and reel | 3 cameras each get 1 proxy set with 0 renamed files |
+| 3 | Put proxies on a separate SSD and set originals read-only | 2 file types on 2 drives with 0 writes to originals |
+| 4 | Cut all 3 cameras against proxies and record 3 in-points | 3 streams play with 0 dropped frames and 3 in-points remain traceable |
+| 5 | Relink to originals and sample 3 random shots for resolution and detail | 3 shots return to 4K with 0 proxies left in the master |
+| 6 | Check media links once more before export | 0 links point to proxies and 1 list records the relink |
+
+Failure contrast: if step 5 relinks only 1 of 3 shots before export, 2 shots stay soft in the finished file. All 3 sampled shots must return to 4K before mastering.
+Final decision: 3 proxy sets map one-to-one, 3 streams play with 0 drops, 3 sampled shots return to 4K and 0 master links point to proxies; never deliver proxies in place of originals.
 
 ## Decision table
 
@@ -94,9 +100,7 @@ Conditions: Windows 11 (RTX 3060) + macOS 14 (M1); re-run in DaVinci Resolve 20 
 
 ## Failure and fix
 
-<p>Do not treat proxies as masters; deliver before relinking and the quality shows.</p>
-
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Proxies and originals live on separate drives and the originals are read-only"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The timeline references proxies only, with one-to-one names and paths"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not treat proxies as masters; deliver before relinking and the quality shows.</li></ul>
+<ul><li><strong>Proxy as master:</strong>delivery before relinking leaves 1 of 3 shots soft; check that 0 master links point to proxies.</li><li><strong>Renamed or retimed files:</strong>relink turns into a manual hunt and 3 cameras no longer match; keep filename, timecode and reel on every proxy.</li><li><strong>Only 1 shot relinked:</strong>the other 2 stay at quarter resolution; sample 3 shots and confirm all return to 4K.</li></ul>
 
 ## Reusable output
 

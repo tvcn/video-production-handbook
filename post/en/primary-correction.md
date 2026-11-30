@@ -70,19 +70,25 @@ Conclusion:Primary correction fixes exposure and white balance first. Do not hid
 
 ## Do this
 
-<p>Shoot a grey or color card first: set black to 0 to 5 and white below 100. Match every shot in the scene, then check the skin line.</p>
+<p>Two cameras cover one scene and 4 shots jump when cut together: one looks green, another red. Primary correction only unifies exposure and white balance. Set black from 0-5 and white at or below 100 on a gray chart, then discuss style.</p>
 
-<p>Primary correction fixes exposure and white balance before style.</p><ol><li>Shoot a gray or color chart; set black to 0 to 5 and white below 100.</li><li>Match every shot in the scene for exposure and white balance, then check the skin line.</li><li>Add contrast and style only after the technical problems are gone.</li></ol>
+<ol><li>Shoot 1 gray chart and read black and white on the scope</li><li>Match exposure across 4 shots and record 4 mid-gray readings</li><li>Set 1 white balance from the same chart and check the skin line</li><li>Add contrast only after the technical fix, keeping black at 0-5</li><li>Check once with the style LUT off and once with it on</li><li>Export 1 frame from each of the 2 cameras</li></ol>
 
 ## Worked example
 
-Conditions: Windows 11 (RTX 3060) + macOS 14 (M1); re-run in DaVinci Resolve 20 and Premiere Pro 2025; results vary by machine.
+Conditions: a composite drill of 2 cameras and 4 shots in one scene, black at 0-5 and white at or below 100 on a gray chart, 4 skin lines in 1 region, and 1 check with the style LUT off, not a client case.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Shoot a gray or color chart; set black to 0 to 5 and white below 100 | Black and white levels match across the scene and cuts do not jump |
-| 2 | Match every shot in the scene for exposure and white balance, then check the skin line | Skin sits on the same vector line with no green or red drift between shots |
-| 3 | Add contrast and style only after the technical problems are gone | Turn off the style LUT and the image still holds technically |
+| 1 | Shoot 1 gray chart and read black and white on the scope | 2 readings inside 0-5 and 100 or below with 0 guesses by eye |
+| 2 | Match exposure across 4 shots and record 4 mid-gray readings | 4 readings within 2 IRE of each other with 0 brightness jumps at cuts |
+| 3 | Set 1 white balance from the same chart and check the skin line | 4 skin lines in 1 region with 0 green or red shots |
+| 4 | Add contrast only after the technical fix, keeping black at 0-5 | 0 clipped blacks and 0 crushed shadow details on the scope |
+| 5 | Check once with the style LUT off and once with it on | 1 pass holds without the LUT and 0 differences beyond style |
+| 6 | Export 1 frame from each of the 2 cameras | 2 frames within 2 IRE at white with 0 split skin lines |
+
+Failure contrast: if step 5 uses the LUT to hide a color cast, skin lines from 2 cameras land in 2 regions. Reset white balance on the chart and bring 4 lines into 1 region before adding style.
+Final decision: black 0-5, white at or below 100, 4 shots within 2 IRE and the image holding with the LUT off; different lens sizes may differ in brightness but the base has 0 drift.
 
 ## Decision table
 
@@ -94,9 +100,7 @@ Conditions: Windows 11 (RTX 3060) + macOS 14 (M1); re-run in DaVinci Resolve 20 
 
 ## Failure and fix
 
-<p>Do not use a LUT to hide technical problems; it makes them look prettier.</p>
-
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Black and white levels match across the scene and cuts do not jump"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Skin sits on the same vector line with no green or red drift between shots"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use a LUT to hide technical problems; it makes them look prettier.</li></ul>
+<ul><li><strong>LUT hides a cast:</strong>skin lines from 2 cameras land in 2 regions and a heavier look makes it worse; reset 1 white balance on the chart.</li><li><strong>Black pushed below 0:</strong>shadow detail crushes into one block and the scope clips; pull black back to 0-5 before anything else.</li><li><strong>Separate balance for every shot:</strong>4 skin lines drift apart and cuts jump more; set 1 base on the same chart, then check each shot.</li></ul>
 
 ## Reusable output
 

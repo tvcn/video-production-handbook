@@ -66,19 +66,25 @@ Conclusion:Set folders and naming before software; if the app changes, the media
 
 ## Do this
 
-<p>Create 01_media, 02_project, 03_exports, and 04_docs at the root. Name files date_scene_camera; never final version.</p>
+<p>If a new person cannot find the originals and the latest project within 5 minutes, the structure does not exist. Keep 4 root folders, name files date_scene_shot_version, make 3 backups the same day, and the paths still work when the app changes.</p>
 
-<p>Project structure fixes folders and names so the media survives a software change.</p><ol><li>Create 01_media, 02_project, 03_exports, and 04_docs at the root.</li><li>Name files date_scene_camera, never "final".</li><li>Keep proxies and originals separate and back up the same day.</li></ol>
+<ol><li>Create 4 root folders: 01_media, 02_project, 03_exports, 04_docs</li><li>Sort media by 2 dates and 3 scenes and name files date_scene_shot_version</li><li>Set originals read-only and keep proxies in a subfolder</li><li>Make 3 backups the same day: local, drive and cloud</li><li>Ask a second person to find originals and the latest project in 5 minutes</li><li>Open the project on 1 other machine using the same paths</li></ol>
 
 ## Worked example
 
-Conditions: Set folders and naming before software;
+Conditions: a composite drill of 1 project with 4 root folders, 5 sortable filenames, 3 same-day backups and a 2-person handoff with a 5-minute search, not a client case.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Create 01_media, 02_project, 03_exports, and 04_docs at the root | The four root folders exist and media, project, exports, and docs each live in place |
-| 2 | Name files date_scene_camera, never "final" | Filenames carry date, scene, and camera and sort cleanly. |
-| 3 | Keep proxies and originals separate and back up the same day | On another machine or app, the path still leads to the original media |
+| 1 | Create 4 root folders: 01_media, 02_project, 03_exports, 04_docs | 4 folders present with 0 loose files at the root |
+| 2 | Sort media by 2 dates and 3 scenes and name files date_scene_shot_version | 5 filenames sort cleanly with 0 files called final |
+| 3 | Set originals read-only and keep proxies in a subfolder | 2 file types separated with 0 writes to the originals |
+| 4 | Make 3 backups the same day: local, drive and cloud | 3 backups stamped the same day with 0 missing copies |
+| 5 | Ask a second person to find originals and the latest project in 5 minutes | 2 targets found within 5 minutes with 0 verbal hints |
+| 6 | Open the project on 1 other machine using the same paths | 0 relinks and 0 missing files |
+
+Failure contrast: if step 5 leaves media on the desktop, 0 paths survive a machine change. Return to 4 root folders, rename 5 files date_scene_shot_version and let 1 person repeat the 5-minute check.
+Final decision: 4 root folders, 5 sortable filenames, 3 same-day backups and 2 targets found in 5 minutes; when the app changes, 0 paths break.
 
 ## Decision table
 
@@ -90,9 +96,7 @@ Conditions: Set folders and naming before software;
 
 ## Failure and fix
 
-<p>Do not leave media on the desktop; a system reinstall erases it.</p>
-
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The four root folders exist and media, project, exports, and docs each live in place"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Filenames carry date, scene, and camera and sort cleanly"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not leave media on the desktop; a system reinstall erases it.</li></ul>
+<ul><li><strong>Media on the desktop:</strong>0 paths survive a reinstall; move media into 01_media by date and scene.</li><li><strong>Files called final:</strong>2 of 5 files carry the word final and nobody knows which is latest; rename them date_scene_shot_version.</li><li><strong>Proxies beside originals:</strong>originals get overwritten and 0 files can be traced at relink; set originals read-only and move proxies to a subfolder.</li></ul>
 
 ## Check
 

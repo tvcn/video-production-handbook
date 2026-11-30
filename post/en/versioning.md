@@ -66,19 +66,25 @@ Conclusion:Name versions by date, platform, duration, and change reason. Never '
 
 ## Do this
 
-<p>Name files date_platform_duration_v3 and log every change: what changed, why, and who approved it.</p>
+<p>A work folder holding v1, v2, v3 and a file called latest tells nobody which version is the master after 3 months. Put 4 fields in the name (date_platform_duration_v3), write 1 reason per change, and keep only the current and previous versions in the work folder.</p>
 
-<p>Version names carry date, platform, duration, and reason, never "final really final."</p><ol><li>Name files date_platform_duration_v3, e.g. 20261122_web_60s_v3.</li><li>Log what changed, why, and who approved it.</li><li>Keep one current delivery and archive the rest; do not rely on memory.</li></ol>
+<ol><li>Name the first export 20261122_web_60s_v1, never final</li><li>Give each change 1 purpose and export the next version at once</li><li>Write 3 log rows: what changed, why, and who approved it</li><li>Keep v3 and v2 in the work folder and archive v1</li><li>Pick v1 and v3 and name 3 differences</li><li>State v3 as the master and attach 1 change log</li></ol>
 
 ## Worked example
 
-Conditions: Name versions by date
+Conditions: a composite drill of a 60-second web cut exported as v1, v2 and v3, with 3 change-log rows, v3 and v2 in the work folder and v1 archived, not a client case.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Name files date_platform_duration_v3, e.g. 20261122_web_60s_v3 | The filename contains date, platform, duration, and version and sorts cleanly |
-| 2 | Log what changed, why, and who approved it | The log shows why each change happened and who approved it |
-| 3 | Keep one current delivery and archive the rest; do not rely on memory | Pick an old version and you can state how it differs from the current one |
+| 1 | Name the first export 20261122_web_60s_v1, never final | 1 filename carries 4 fields: date, platform, duration and version |
+| 2 | Give each change 1 purpose and export the next version at once | 3 exports match 3 purposes with 0 casual extra edits |
+| 3 | Write 3 log rows: what changed, why, and who approved it | 3 rows answer 3 questions with 0 rows saying only optimized |
+| 4 | Keep v3 and v2 in the work folder and archive v1 | 2 current files plus 1 archived file with 0 files named latest |
+| 5 | Pick v1 and v3 and name 3 differences | 3 differences trace to the log with 0 answers from memory |
+| 6 | State v3 as the master and attach 1 change log | 1 master and 1 log with 0 wrong files opened by the client |
+
+Failure contrast: if step 4 leaves v1, v2 and v3 together under a name like latest, 0 people can tell which is the master after 3 months. Keep v3 and v2, archive v1 and attach 1 log with 3 rows.
+Final decision: 4 fields in the filename, 3 log rows, 2 current files plus 1 archive and 0 wrong files opened; 10 versions in a day with no reasons recorded equal 0 versions.
 
 ## Decision table
 
@@ -90,9 +96,7 @@ Conditions: Name versions by date
 
 ## Failure and fix
 
-<p>Do not use "latest" as a filename; in three months nobody knows what it is latest over.</p>
-
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The filename contains date, platform, duration, and version and sorts cleanly"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The log shows why each change happened and who approved it"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use "latest" as a filename; in three months nobody knows what it is latest over.</li></ul>
+<ul><li><strong>final final:</strong>the name carries mood instead of facts and nobody knows which is latest; use date_platform_duration_v3.</li><li><strong>Only the word optimized:</strong>3 log rows cannot answer why the change happened and 0 approvers are named; write what, why and who in every row.</li><li><strong>Every version in the work folder:</strong>v1, v2 and v3 sit together and the client opens the wrong one; keep 2 current files and archive v1.</li></ul>
 
 ## Check
 

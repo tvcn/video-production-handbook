@@ -63,19 +63,24 @@ Conclusion:Fine cutting is not adding effects; it smooths every cut, breath, and
 
 ## Do this
 
-<p>Find three rough edges per scene: a cut half a frame early, overlapping breaths, an extra second of air. Then let a stranger watch and note when they check their phone.</p>
+<p>A 40-second interview leaves 3 burrs in the rough cut: a cut half a frame early, an overlapping breath, and an empty shot 1 second too long. Viewers cannot name the problem, but half of them check a phone; the fault sits in the joins, not the structure.</p>
 
-<p>Fine cut is not adding effects; it smooths every cut, breath, and extra half-second.</p><ol><li>Find three burrs per scene: a cut half a frame early, overlapping breath, an empty shot one second long.</li><li>Fix only those three categories without adding shots.</li><li>Show a stranger and note when they check their phone; fix that second.</li></ol>
+<ol><li>Cut the 40-second scene into 4 segments, each carrying 1 idea</li><li>Mark the 3 burr types: early cut, overlapped breath, empty shot</li><li>Push the early cut back by half a frame, leave 0.3 seconds of breath, trim the empty shot from 1.5 to 0.5 seconds</li><li>Fix only those 3 cuts; add no shots and no transitions</li><li>Let 2 strangers watch once and note the second they check a phone</li></ol>
 
 ## Worked example
 
-Conditions: Fine cutting is not adding effects;
+Conditions: a composite drill of a 40-second interview with 3 burrs (a cut half a frame early, an overlapping breath, an empty shot 1 second too long) and 2 viewers watching once each, not a client case.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Find three burrs per scene: a cut half a frame early, overlapping breath, an empty shot one second long | Each scene loses at least three specific burrs and cuts no longer bite |
-| 2 | Fix only those three categories without adding shots | Breaths and pauses connect without a line being cut in half |
-| 3 | Show a stranger and note when they check their phone; fix that second | The stranger checks the phone less, or you can name why the drag remains |
+| 1 | Cut the 40-second scene into 4 segments, each carrying 1 idea | 4 segments with 1 idea each and 0 repeated lines |
+| 2 | Mark the 3 burr types: early cut, overlapped breath, empty shot | 3 points with 0 guessed beats |
+| 3 | Push the early cut back by half a frame, leave 0.3 seconds of breath, trim the empty shot from 1.5 to 0.5 seconds | 0.3 seconds of breath with 0.5 seconds left in the empty shot |
+| 4 | Fix only those 3 cuts; add no shots and no transitions | runtime falls from 40 to 38.5 seconds with 0 added shots |
+| 5 | Let 2 strangers watch once and note the second they check a phone | 2 viewers finish the 38.5 seconds with 0 phone checks or a stated reason |
+
+Failure contrast: if step 3 removes every breath, the 40 seconds drop to 34 and the person sounds like a machine. Restore 0.3 seconds between lines and fix only the 3 burr types.
+Final decision: 3 burrs fixed, 0.3 seconds of breath, 0 added shots and 2 viewers with 0 phone checks; if a line needs a caption to make sense, go back to the rough cut.
 
 ## Decision table
 
@@ -87,9 +92,7 @@ Conditions: Fine cutting is not adding effects;
 
 ## Failure and fix
 
-<p>Do not hide structure problems with fancy transitions; a wipe cannot save a drag.</p>
-
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Each scene loses at least three specific burrs and cuts no longer bite"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Breaths and pauses connect without a line being cut in half"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not hide structure problems with fancy transitions; a wipe cannot save a drag.</li></ul>
+<ul><li><strong>Early cut:</strong>the last syllable is clipped and the join bites; push the cut back by half a frame and check the breath.</li><li><strong>All breath removed:</strong>40 seconds drop to 34 and the person sounds like a machine; restore 0.3 seconds in every segment.</li><li><strong>Transitions cover a drag:</strong>an empty shot 1 second too long becomes a flashy transition and the pace gets worse; trim it to 0.5 seconds with 0 new transitions.</li></ul>
 
 ## Reusable output
 

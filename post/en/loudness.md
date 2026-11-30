@@ -69,19 +69,25 @@ Conclusion:Deliver to the platform's loudness target and leave true-peak headroo
 
 ## Do this
 
-<p>Platforms often target -14 LUFS with a -1 dB true peak. Mix to the target, leave 0.5 to 1 dB headroom, and do not slam the limiter.</p>
+<p>A 60-second delivery sounds right in headphones but fails the platform check. Loudness is not pushing the fader up: set 1 read at -14 LUFS, leave 0.5-1 dB of margin below true peak, then confirm on a phone speaker.</p>
 
-<p>Deliver to the platform loudness target and leave true-peak headroom. Loud is not better.</p><ol><li>Mix to the platform target, commonly -14 LUFS.</li><li>Set true peak at -1 dB and leave another 0.5 to 1 dB of margin.</li><li>Do not slam the limiter; go back to dialogue and dynamics.</li></ol>
+<ol><li>Measure the 60-second mix once against the -14 LUFS target</li><li>Measure again 30 seconds later and record 2 true-peak readings</li><li>Leave 0.5-1 dB of margin below -1 dBTP and export 1 master</li><li>Sample 2 dialogue passages and 1 music passage for short-term levels</li><li>Play once on a phone speaker, then read the meter again</li><li>If over target, return to dialogue and dynamics instead of the limiter</li></ol>
 
 ## Worked example
 
-Conditions: Windows 11 (RTX 3060) + macOS 14 (M1); re-run in DaVinci Resolve 20 and Premiere Pro 2025; results vary by machine.
+Conditions: a composite drill of a 60-second web delivery at -14 LUFS, true peak at -1 dBTP with 0.5-1 dB of margin, 2 meter reads and 1 phone-speaker check, not a client case.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Mix to the platform target, commonly -14 LUFS | Integrated loudness sits near the platform target, not guessed by ear |
-| 2 | Set true peak at -1 dB and leave another 0.5 to 1 dB of margin | True peak stays at or below -1 dB with no continuous red |
-| 3 | Do not slam the limiter; go back to dialogue and dynamics | Dialogue stays clear and music or ambience does not flatten the dynamics |
+| 1 | Measure the 60-second mix once against the -14 LUFS target | 1 read lands within 1 LUFS of target with 0 guesses by ear |
+| 2 | Measure again 30 seconds later and record 2 true-peak readings | 2 readings at or below -1 dBTP with 0.5 dB or less between them |
+| 3 | Leave 0.5-1 dB of margin below -1 dBTP and export 1 master | 1 export at -1.5 to -2.0 dBTP with 0 seconds of continuous red |
+| 4 | Sample 2 dialogue passages and 1 music passage for short-term levels | 2 dialogue passages in the same range with 0 words masked by music |
+| 5 | Play once on a phone speaker, then read the meter again | 2 dialogue passages stay clear with 0 level breaches |
+| 6 | If over target, return to dialogue and dynamics instead of the limiter | limiter gain reduction stays at or under 1 dB with 0 flattened passages |
+
+Failure contrast: if step 3 slams the limiter to 0 dBTP, music flattens dialogue. Return to the -14 LUFS mix, leave 0.5-1 dB of margin and export 1 new master.
+Final decision: 2 reads within 1 LUFS of -14, 2 true-peak readings at or below -1 dBTP, 0.5-1 dB of margin and no more than 1 dB of limiter reduction; otherwise remix before delivery.
 
 ## Decision table
 
@@ -93,9 +99,7 @@ Conditions: Windows 11 (RTX 3060) + macOS 14 (M1); re-run in DaVinci Resolve 20 
 
 ## Failure and fix
 
-<p>Do not treat loudness as competition; a flattened limiter makes dialogue tiring.</p>
-
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Integrated loudness sits near the platform target, not guessed by ear"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("True peak stays at or below -1 dB with no continuous red"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not treat loudness as competition; a flattened limiter makes dialogue tiring.</li></ul>
+<ul><li><strong>Slam to 0 dBTP:</strong>the limiter flattens music and dialogue turns muddy; go back to the mix, set -1 dBTP and keep 0.5-1 dB of margin.</li><li><strong>Average only:</strong>the -14 LUFS average passes while transients hit 0 dBTP; take 2 true-peak readings as well.</li><li><strong>Mix in headphones only:</strong>headphones and a phone differ by 1 perceptible step and 2 dialogue lines vanish on the small speaker; check once on a phone.</li></ul>
 
 ## Reusable output
 

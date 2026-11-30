@@ -65,19 +65,25 @@ Conclusion:Music does not run wall to wall; it enters, exits, and leaves space a
 
 ## Do this
 
-<p>Mark the action beats: door opens, turn, sit. Bring music in on the first, change it on the second, and take it out on the third.</p>
+<p>In a 45-second scene music runs from the first second to the last: the audience hears the mood but does not see the action. Music is not emotional glue. Mark 3 action points (a door opens, a turn, a sit-down) and let the music enter, change and exit once each.</p>
 
-<p>Music is not wall-to-wall; it enters, changes, and exits at action turns.</p><ol><li>Mark action points: door opens, turn, sit down.</li><li>Bring music in at the first point, change at the second, and exit at the third.</li><li>Leave one breath without music and let ambience take over.</li></ol>
+<ol><li>Watch 45 seconds muted and mark 3 action points</li><li>Lay 1 temp music track with an entrance, change and exit at the 3 points</li><li>Duck music 6-10 dB under 2 dialogue lines</li><li>Leave 1 breath of 3-4 seconds after the turn with ambience alone</li><li>Play once with music off and once with music on</li><li>Replace the temp with the final cue and remark the 3 points</li></ol>
 
 ## Worked example
 
-Conditions: Music does not run wall to wall;
+Conditions: a composite drill of a 45-second scene with 3 action points (door opens, turn, sit-down), music entering at the first, changing at the second and exiting at the third, plus 1 breath of 3-4 seconds, not a client case.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Mark action points: door opens, turn, sit down | Music has at least one clear entrance, change, and exit. |
-| 2 | Bring music in at the first point, change at the second, and exit at the third | The three action points line up with musical changes instead of arbitrary beats |
-| 3 | Leave one breath without music and let ambience take over | The silent passage works on ambience alone and does not feel like a dropout |
+| 1 | Watch 45 seconds muted and mark 3 action points | 3 points marked with 0 beats guessed from the temp track |
+| 2 | Lay 1 temp music track with an entrance, change and exit at the 3 points | 3 changes aligned to 3 actions with 0 entries before the action |
+| 3 | Duck music 6-10 dB under 2 dialogue lines | 2 lines with 0 lost words and 0 midrange fights |
+| 4 | Leave 1 breath of 3-4 seconds after the turn with ambience alone | 1 unscored passage with 0 dropouts in the room tone |
+| 5 | Play once with music off and once with music on | 2 passes with all 3 actions intact and 0 emotions explained by music |
+| 6 | Replace the temp with the final cue and remark the 3 points | 3 changes still aligned with 0 edit points moved |
+
+Failure contrast: if step 2 scores all 45 seconds, 0 breaths remain and the audience hears mood instead of action. Return to 3 points with 1 change each and keep a 3-4 second passage unscored.
+Final decision: 3 points with 1 change each, 2 dialogue lines with 0 lost words, 1 breath of 3-4 seconds and 0 edit points moved after replacement; if music has to explain an action, recut the action first.
 
 ## Decision table
 
@@ -89,9 +95,7 @@ Conditions: Music does not run wall to wall;
 
 ## Failure and fix
 
-<p>Do not fill every gap with music; without an exit, the entrance has no power.</p>
-
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Music has at least one clear entrance, change, and exit"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The three action points line up with musical changes instead of arbitrary beats"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not fill every gap with music; without an exit, the entrance has no power.</li></ul>
+<ul><li><strong>Music over all 45 seconds:</strong>0 breaths remain and the audience hears mood instead of action; use 3 points with 1 change each and 1 unscored passage of 3-4 seconds.</li><li><strong>Music fights the midrange:</strong>2 dialogue lines lose words; duck the music 6-10 dB and check both lines again.</li><li><strong>Beats guessed from the temp:</strong>music changes before the door opens; mark 3 points with picture muted before laying the track.</li></ul>
 
 ## Reusable output
 

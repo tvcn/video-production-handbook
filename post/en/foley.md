@@ -70,19 +70,25 @@ Conclusion:Foley does not add ambience; it rebuilds the sound of visible action:
 
 ## Do this
 
-<p>Record footsteps, cloth rustle, and a door handle after the shoot. Match them in silence, then mix under room tone without covering dialogue.</p>
+<p>A 30-second hallway scene shows 3 action types: footsteps, cloth rub and a door handle. The mix sounds muddy not because sound is missing but because too much of it covers the words; Foley only covers what the picture shows.</p>
 
-<p>Foley is not background sound; it rebuilds the action in the frame: steps, cloth, door handles.</p><ol><li>Record footsteps, cloth rub, and door handles after the shoot.</li><li>Mute the picture and sync each sound to the action.</li><li>Mix under ambience and dialogue; Foley must not mask words.</li></ol>
+<ol><li>Watch 30 seconds muted and mark 3 visible action types</li><li>Record 3 floor types separately, one foot at a time</li><li>Keep cloth rub only on visible movement, 12-18 dB under dialogue</li><li>Record the door handle and cup dry on a close mic, with no reverb</li><li>Sync once with picture muted, then once with sound on</li><li>Mix under ambience and dialogue, then check 2 dialogue lines</li></ol>
 
 ## Worked example
 
-Conditions: Foley does not add ambience;
+Conditions: a composite drill of a 30-second hallway scene with 3 visible action types (footsteps, cloth rub, a door handle), 1 dry close-mic take and cloth 12-18 dB under dialogue, not a client case.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Feet by surface: wood, concrete, carpet. Record one foot at a time, not both | Footsteps, cloth, and door handles each land on a specific action |
-| 2 | Cloth only on visible movement, never a continuous bed; keep it 12–18dB under dialogue | With the picture muted, every action has a sound and none arrives half a frame early |
-| 3 | Door handles, cups and paper on a close mic, dry. Leave reverb to the mix | Under dialogue, words stay clear and Foley does not fight the midrange |
+| 1 | Watch 30 seconds muted and mark 3 visible action types | 3 action types marked with 0 sounds for unseen actions |
+| 2 | Record 3 floor types separately, one foot at a time | 3 floors with 1 take each and 0 double-foot recordings |
+| 3 | Keep cloth rub only on visible movement, 12-18 dB under dialogue | 2 takes give 1 usable take with 0 words covered |
+| 4 | Record the door handle and cup dry on a close mic, with no reverb | 1 dry take with 0 added reverb |
+| 5 | Sync once with picture muted, then once with sound on | 1 sound per action with 0 sounds arriving half a frame early |
+| 6 | Mix under ambience and dialogue, then check 2 dialogue lines | 2 lines with 0 lost words and 0 midrange fights |
+
+Failure contrast: if step 3 lays cloth rub under the whole 30 seconds, dialogue loses words in the midrange. Pull it back to 12-18 dB under dialogue and keep 1 layer only on visible movement.
+Final decision: 3 action types covered, cloth 12-18 dB under dialogue, 1 dry take with 0 reverb and 2 checked lines with 0 lost words; delete sounds for actions the picture never shows.
 
 ## Decision table
 
@@ -94,9 +100,7 @@ Conditions: Foley does not add ambience;
 
 ## Failure and fix
 
-<p>Do not fill every quiet beat with Foley; silence has weight too.</p>
-
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Footsteps, cloth, and door handles each land on a specific action"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("With the picture muted, every action has a sound and none arrives half a frame early"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not fill every quiet beat with Foley; silence has weight too.</li></ul>
+<ul><li><strong>Cloth under everything:</strong>rub runs through all 30 seconds and covers dialogue; keep 1 layer on visible movement, 12-18 dB below dialogue.</li><li><strong>Both feet at once:</strong>3 floor types blur into one thud; record 1 foot per take and keep 1 take for each of 3 floors.</li><li><strong>Reverb on Foley:</strong>close sounds drift away from the picture; use 1 dry take and leave reverb to the final mix.</li></ul>
 
 ## Reusable output
 
