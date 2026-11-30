@@ -1,7 +1,7 @@
 # TVCN 内容仓索引 / Content Index
 
-> 1012 个 Markdown，506 对中英内容，8 个内容站，1012 篇 published，1012 个图解引用（531 个 SVG）。
-> 1012 Markdown files, 506 bilingual pairs, 8 content sites, 1012 published, 1012 diagram references (531 SVG files).
+> 1014 个 Markdown，507 对中英内容，8 个内容站，1014 篇 published，1014 个图解引用（532 个 SVG）。
+> 1014 Markdown files, 507 bilingual pairs, 8 content sites, 1014 published, 1014 diagram references (532 SVG files).
 
 本页由 `build/make-content-index.py` 生成；不要手改。机器可读版本见 [`index.json`](index.json)，仓库说明见 [`README.md`](README.md)。
 
@@ -200,7 +200,7 @@
 | 影像史与素养 / History & Literacy | [有声片：观众第一次听见对白](context/zh/sound-era.md) | [Sound Era: The Voice Arrived](context/en/sound-era.md) | 8 | [sound-era.md](context/zh/sound-era.md) | [sound-era.md](context/en/sound-era.md) |
 | 影像史与素养 / History & Literacy | [深伪识别：看脸之外看什么](context/zh/deepfake.md) | [Deepfake Detection: Look Beyond the Face](context/en/deepfake.md) | 8 | [deepfake.md](context/zh/deepfake.md) | [deepfake.md](context/en/deepfake.md) |
 
-## 中文 / Chinese（506 篇）
+## 中文 / Chinese（507 篇）
 
 ### 主站 · Main（77 篇）
 
@@ -337,7 +337,7 @@
 | [镜头表：镜号、景别、动作、时长](story/zh/shot-sheet.md) | 文章 / Article | /article/shot-sheet/ | [shot-sheet.md](story/zh/shot-sheet.md) |
 | [分镜表：把一句话拆成 8 个能拍的镜头](story/zh/storyboard/storyboard.md) | 文章 / Article | /article/storyboard/ | [storyboard.md](story/zh/storyboard/storyboard.md) |
 
-### 拍摄 · Shooting（50 篇）
+### 拍摄 · Shooting（51 篇）
 
 | 标题 / Title | 类型 / Type | 路径 / Path | 文件 / File |
 | --- | --- | --- | --- |
@@ -349,6 +349,7 @@
 | [构图：先让观众知道看哪里](shoot/zh/camera/composition.md) | 文章 / Article | /article/composition/ | [composition.md](shoot/zh/camera/composition.md) |
 | [曝光三角：先把高光保住](shoot/zh/camera/exposure.md) | 文章 / Article | /article/exposure/ | [exposure.md](shoot/zh/camera/exposure.md) |
 | [帧率：动作与慢动作](shoot/zh/frame-rate.md) | 文章 / Article | /article/frame-rate/ | [frame-rate.md](shoot/zh/frame-rate.md) |
+| [延时摄影：定间隔，锁曝光](shoot/zh/interval-shooting.md) | 文章 / Article | /article/interval-shooting/ | [interval-shooting.md](shoot/zh/interval-shooting.md) |
 | [焦距：先决定观众站多远](shoot/zh/camera/lens-distance.md) | 文章 / Article | /article/lens-distance/ | [lens-distance.md](shoot/zh/camera/lens-distance.md) |
 | [ND 滤镜：白天大光圈怎么拍](shoot/zh/nd-filter.md) | 文章 / Article | /article/nd-filter/ | [nd-filter.md](shoot/zh/nd-filter.md) |
 | [传感器尺寸：画幅决定什么](shoot/zh/sensor-size.md) | 文章 / Article | /article/sensor-size/ | [sensor-size.md](shoot/zh/sensor-size.md) |
@@ -748,7 +749,7 @@
 | [赞助披露：广告要让人看见](context/zh/sponsorship-disclosure.md) | 素养 / Literacy | /article/sponsorship-disclosure/ | [sponsorship-disclosure.md](context/zh/sponsorship-disclosure.md) |
 | [数据视频：图表有没有骗人](context/zh/statistics-video.md) | 素养 / Literacy | /article/statistics-video/ | [statistics-video.md](context/zh/statistics-video.md) |
 
-## English（506 篇）
+## English（507 篇）
 
 ### 主站 · Main（77 篇）
 
@@ -885,7 +886,7 @@
 | [Shot Sheet: Number, Framing, Action, Duration](story/en/shot-sheet.md) | 文章 / Article | /en/article/shot-sheet/ | [shot-sheet.md](story/en/shot-sheet.md) |
 | [The Shot Sheet: Turn One Line into Eight Shootable Shots](story/en/storyboard/storyboard.md) | 文章 / Article | /en/article/storyboard/ | [storyboard.md](story/en/storyboard/storyboard.md) |
 
-### 拍摄 · Shooting（50 篇）
+### 拍摄 · Shooting（51 篇）
 
 | 标题 / Title | 类型 / Type | 路径 / Path | 文件 / File |
 | --- | --- | --- | --- |
@@ -897,6 +898,7 @@
 | [Composition: Tell the Eye Where to Look](shoot/en/camera/composition.md) | 文章 / Article | /en/article/composition/ | [composition.md](shoot/en/camera/composition.md) |
 | [The Exposure Triangle: Protect the Highlights First](shoot/en/camera/exposure.md) | 文章 / Article | /en/article/exposure/ | [exposure.md](shoot/en/camera/exposure.md) |
 | [Frame Rate: Motion and Slow Motion](shoot/en/frame-rate.md) | 文章 / Article | /en/article/frame-rate/ | [frame-rate.md](shoot/en/frame-rate.md) |
+| [Time-lapse: Set the Interval, Lock Exposure](shoot/en/interval-shooting.md) | 文章 / Article | /en/article/interval-shooting/ | [interval-shooting.md](shoot/en/interval-shooting.md) |
 | [Focal Length: Decide How Close the Audience Stands](shoot/en/camera/lens-distance.md) | 文章 / Article | /en/article/lens-distance/ | [lens-distance.md](shoot/en/camera/lens-distance.md) |
 | [ND Filter: Wide Open in Daylight](shoot/en/nd-filter.md) | 文章 / Article | /en/article/nd-filter/ | [nd-filter.md](shoot/en/nd-filter.md) |
 | [Sensor Size: What the Frame Really Changes](shoot/en/sensor-size.md) | 文章 / Article | /en/article/sensor-size/ | [sensor-size.md](shoot/en/sensor-size.md) |

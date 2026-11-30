@@ -2,11 +2,11 @@
   "schema_version": 1,
   "content_site": "tvcn",
   "counts": {
-    "documents": 1012,
-    "pairs": 506,
+    "documents": 1014,
+    "pairs": 507,
     "sites": 8,
-    "published": 1012,
-    "diagrams": 1012,
+    "published": 1014,
+    "diagrams": 1014,
     "deep_documents": 374,
     "deep_pairs": 187
   },
@@ -27,7 +27,7 @@
       "id": "shoot",
       "zh": "拍摄",
       "en": "Shooting",
-      "pairs": 50
+      "pairs": 51
     },
     {
       "id": "post",
@@ -4322,6 +4322,38 @@
       "depth": "deep",
       "deep_minutes": "5",
       "file": "shoot/en/frame-rate.md"
+    },
+    {
+      "id": "shoot.camera.interval-shooting",
+      "translation_key": "shoot.camera.interval-shooting",
+      "lang": "zh",
+      "site": "shoot",
+      "type": "article",
+      "title": "延时摄影：定间隔，锁曝光",
+      "summary": "延时摄影先在开机前算“间隔 × 时长 ÷ 帧率 = 成片秒数”，再锁曝光与白平衡；相邻帧亮度跳变，成片就废了。",
+      "slug": "interval-shooting",
+      "canonical_path": "/article/interval-shooting/",
+      "status": "published",
+      "diagram": "/images/diagrams/zh/interval-shooting.svg",
+      "depth": "",
+      "deep_minutes": "",
+      "file": "shoot/zh/interval-shooting.md"
+    },
+    {
+      "id": "shoot.camera.interval-shooting",
+      "translation_key": "shoot.camera.interval-shooting",
+      "lang": "en",
+      "site": "shoot",
+      "type": "article",
+      "title": "Time-lapse: Set the Interval, Lock Exposure",
+      "summary": "For time-lapse, work out interval x duration / frame rate = clip seconds before you start, then lock exposure and white balance; if adjacent frames jump in brightness, the clip is spoiled.",
+      "slug": "interval-shooting",
+      "canonical_path": "/en/article/interval-shooting/",
+      "status": "published",
+      "diagram": "/images/diagrams/en/interval-shooting.svg",
+      "depth": "",
+      "deep_minutes": "",
+      "file": "shoot/en/interval-shooting.md"
     },
     {
       "id": "shoot.camera.lens-distance",
