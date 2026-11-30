@@ -45,9 +45,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: in one working session, join Career & Clients, How to Get the First Client and Your Quote Is Too Low into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
+Task: join client profile, first-client quote and portfolio into a loop that can be ticked item by item.
 
-Conclusion: set the input with The client profile names industry, budget range, and cadence, run one minimal action with The portfolio reads in thirty seconds, and judge hand-off with The showreel uses only your shots and does not inflate roles. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+Conclusion: set the input with "the client profile names industry, budget range and cadence", check the action with "the portfolio reads in 30 seconds", and judge hand-off with "the showreel uses only your shots and does not inflate roles". If any one fails, repair that point; do not hide it inside the longer chain.
 
 ## Conditions
 
@@ -63,27 +63,25 @@ This page is for creators who know the three single pages and need to join them 
 
 ## How to do it
 
-1. Write material, environment and acceptance in three rows; copy The client profile names industry, budget range, and cadence into the first row.
-2. Run only Career & Clients for 20 minutes. Do not add the method from How to Get the First Client.
-3. Attach How to Get the First Client: treat The portfolio reads in thirty seconds as a mid-point gate and stop there if it fails.
-4. Use Your Quote Is Too Low as a control and judge the visible change with The showreel uses only your shots and does not inflate roles.
-5. Change one variable per round; archive the failed and successful versions together.
-6. Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.
-
-This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.
+1. Write the client profile as 3 tickable boxes — industry, budget band, cadence — each with 1 date.
+2. Cut 1 portfolio of 30 seconds; ask 1 stranger what you do after watching, and re-cut if they cannot say.
+3. Split the first quote into 4 parts and write the revision count as a number before replying; do not discuss a low package price.
+4. Keep only shots you filmed and graded in the showreel, label the role on each, and be able to name 2 roles on any 1 sampled shot.
+5. Put 6 contract terms and 1 sole approver in writing, with dated payment milestones and each revision mapped to a term number.
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.
+Conditions: TVCN-written drill, not a client case or a measurement. Client profile has 3 dated boxes, portfolio runs 30 seconds, quote has 4 parts plus a revision count, contract has 6 terms and 1 approver.
 
-| Step | Operation | Result and check |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Write the condition sheet with The client profile names industry, budget range, and cadence and lock material and equipment | Three rows complete; another person can restate the input |
-| 2 | Make version A using only Career & Clients | Continue only when The client profile names industry, budget range, and cadence holds |
-| 3 | Make version B by adding How to Get the First Client and checking The portfolio reads in thirty seconds | The two versions differ in one variable |
-| 4 | Review with Your Quote Is Too Low against The showreel uses only your shots and does not inflate roles | Keep the change if a difference is observable; otherwise revert |
+| 1 | Profile: industry, budget band, cadence, 3 boxes each with 1 date | All 3 dated; another person reads the client |
+| 2 | Cut 1 portfolio of 30 seconds; ask 1 person to retell | They say what you do within 30 seconds |
+| 3 | Split quote into 4 parts; write revision count as 2 | All 4 parts and the count are pointed to in the contract |
+| 4 | Showreel keeps your shots only; sample 1 shot with roles | That shot names 2 roles: filming and grading |
+| 5 | Contract 6 terms plus 1 approver, dated milestones | 6 terms complete; each revision maps to 1 term number |
 
-Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.
+Failure contrast: if the quote is still pushed to cost in step 3, return to "revision rounds and overage rate are written" and put 4 parts and the count in the contract before sending 1 revised quote. Do not mass-message "I make videos"; none of the 3 profile boxes could then be ticked.
 
 ## Decision table
 
@@ -105,20 +103,15 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 ## Acceptance checklist
 
-- [ ] The client profile names industry, budget range, and cadence
-- [ ] The portfolio reads in thirty seconds
+- [ ] The client profile names industry, budget range and cadence — 3 items
+- [ ] The portfolio reads in 30 seconds
 - [ ] The showreel uses only your shots and does not inflate roles
-- [ ] The quote has four parts and a numeric revision count
-- [ ] The contract has six clauses and payment dates
-- [ ] Every delivery item is ticked; out-of-scope work is re-quoted
-- [ ] All three gates (The client profile names industry, budget range, and cadence; The portfolio reads in thirty seconds; The showreel uses only your shots and does not inflate roles) were checked and ticked in the record.
-- [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
+- [ ] Quote split into 4 parts with a revision count; 6 contract terms and 1 sole approver
+- [ ] Every criterion and drill result is ticked; profiles and contracts are archived with a traceable failure reason.
 
 ## Reusable output
 
-<a href="../../../assets/templates/deep-client-career-record.en.md" download>Download the Client career: career, first client, quote record template (Markdown)</a>
-
-The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.
+<a href="../../assets/templates/deep-client-career-record.en.md" download>Download the client-career record template (Markdown)</a> Page-specific fields: 3 profile boxes with dates, 30-second portfolio retelling, 4 quote parts and revision count, 2 roles on 1 sampled showreel shot, 6 contract terms and 1 approver. Record only observable facts, not "looks professional".
 
 ## Boundaries
 

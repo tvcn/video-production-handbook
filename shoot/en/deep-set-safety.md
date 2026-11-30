@@ -44,9 +44,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: in one working session, join Set Safety: Cables, Heights, Roads, Risk Assessment: Fill One Page Before You Roll and Permits: Parks, Transit, Shops into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
+Task: walk through set safety before rolling and hand off a record that lets any crew member state the emergency information from memory.
 
-Conclusion: set the input with No cable crosses a walkway untaped and every stand is sandbagged, run one minimal action with High stands have a spotter and everyone near the road wears hi-vis, and judge hand-off with Any crew member can name the nearest hospital, assembly point, and on-set contact. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+Conclusion: set the input with "no cable crosses a walkway untaped and every stand is sandbagged", check the action with "high stands have a spotter and everyone near the road wears hi-vis", and judge hand-off with "any crew member can name the nearest hospital, assembly point and on-set contact". If any one fails, stop and fix that point; do not hide it behind a fast shoot.
 
 ## Conditions
 
@@ -62,27 +62,27 @@ This page is for creators who know the three single pages and need to join them 
 
 ## How to do it
 
-1. Write material, environment and acceptance in three rows; copy No cable crosses a walkway untaped and every stand is sandbagged into the first row.
-2. Run only Set Safety: Cables, Heights, Roads for 20 minutes. Do not add the method from Risk Assessment: Fill One Page Before You Roll.
-3. Attach Risk Assessment: Fill One Page Before You Roll: treat High stands have a spotter and everyone near the road wears hi-vis as a mid-point gate and stop there if it fails.
-4. Use Permits: Parks, Transit, Shops as a control and judge the visible change with Any crew member can name the nearest hospital, assembly point, and on-set contact.
-5. Change one variable per round; archive the failed and successful versions together.
-6. Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.
-
-This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.
+1. Move stands in pairs and sandbag them the moment they land; tape walkway cables to the edge and keep 1 walkway of 1 meter clear.
+2. Walk one lap around the set counting sandbags and bare cables; fix any missing item before rolling.
+3. Assign 1 spotter to each high stand and hi-vis to everyone near the road; call out both items aloud before rolling.
+4. Fill the risk form but do not lock it away: have each person repeat the nearest hospital, assembly point and on-set contact once before rolling.
+5. Confirm the venue permit scope in writing and put it in the call sheet; a clear refusal means change location, not shoot fast and leave.
+6. Archive set photos, sandbag count and the contact list; ask the next person to point out the nearest exit.
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.
+Conditions: TVCN-written drill, not a client case or a field test. Keep 1 walkway of 1 meter clear, sandbag every stand and assign 1 spotter to high stands; the risk form is read aloud once before rolling and only one hazard is fixed at a time.
 
-| Step | Operation | Result and check |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Write the condition sheet with No cable crosses a walkway untaped and every stand is sandbagged and lock material and equipment | Three rows complete; another person can restate the input |
-| 2 | Make version A using only Set Safety: Cables, Heights, Roads | Continue only when No cable crosses a walkway untaped and every stand is sandbagged holds |
-| 3 | Make version B by adding Risk Assessment: Fill One Page Before You Roll and checking High stands have a spotter and everyone near the road wears hi-vis | The two versions differ in one variable |
-| 4 | Review with Permits: Parks, Transit, Shops against Any crew member can name the nearest hospital, assembly point, and on-set contact | Keep the change if a difference is observable; otherwise revert |
+| 1 | Move stands in pairs, sandbag on landing, tape cables, keep 1 walkway of 1 meter clear | No bare cable crosses the walkway; 1 person can pass |
+| 2 | Walk 1 lap counting sandbags and cables; fix any gap | Every stand has 1 sandbag and no tripping cable |
+| 3 | 1 spotter per high stand, hi-vis near the road | 1 spotter is in place and hi-vis is visible |
+| 4 | Read the risk form, each person repeats emergency info once | Any crew member names 3 items: hospital, assembly point, contact |
+| 5 | Put permit scope in the call sheet; leave if refused | A permit can be shown at 1 on-site check |
+| 6 | Attach set photos, sandbag count and contacts; ask for 1 nearest exit | The next person names 2 items without the sheet |
 
-Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.
+Failure contrast: if someone cannot repeat the assembly point in step 4, return to "read the risk form aloud before rolling" and stop to read it 1 more time before starting. Do not fill the form and lock it in a drawer; a form nobody heard is no safety record, and 1 minute of speed cannot be traced after an incident.
 
 ## Decision table
 
@@ -106,18 +106,14 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 - [ ] No cable crosses a walkway untaped and every stand is sandbagged
 - [ ] High stands have a spotter and everyone near the road wears hi-vis
-- [ ] Any crew member can name the nearest hospital, assembly point, and on-set contact
-- [ ] Tape every cable
-- [ ] Keep the walkway clear
-- [ ] No chairs as stands
-- [ ] All three gates (No cable crosses a walkway untaped and every stand is sandbagged; High stands have a spotter and everyone near the road wears hi-vis; Any crew member can name the nearest hospital, assembly point, and on-set contact) were checked and ticked in the record.
-- [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
+- [ ] Any crew member can name the nearest hospital, assembly point and on-set contact
+- [ ] 1 walkway of 1 meter is clear and 1 lap found and fixed every hazard before rolling
+- [ ] Permit scope is in the call sheet and can be shown on site
+- [ ] Every criterion and drill result is ticked; set photos, sandbag count and contacts are archived with a traceable failure reason.
 
 ## Reusable output
 
-<a href="../../../assets/templates/deep-set-safety-record.en.md" download>Download the Set safety: risk, permit, wrap record template (Markdown)</a>
-
-The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.
+<a href="../../assets/templates/deep-set-safety-record.en.md" download>Download the set-safety record template (Markdown)</a> Page-specific fields: 1-meter clear walkway and bare-cable count, sandbags per stand, 1 spotter for high stands, hi-vis near the road, each person repeating emergency info once, permit scope and set photos. Copy one per setup and record only observable facts, not "be careful".
 
 ## Boundaries
 

@@ -45,9 +45,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: in one working session, join first-film, You Only Have a Vague Idea and Career & Clients into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
+Task: compress a vague idea into a shootable sentence and hand off a record where 3 shots connect and 1 location suffices.
 
-Conclusion: set the input with One sentence names who wants what and what blocks them, run one minimal action with The three test shots cut together without voice-over, and judge hand-off with Unshootable settings are gone; what remains fits one location. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+Conclusion: set the input with "one sentence names who wants what and what blocks them", check the action with "3 test shots cut together without voice-over", and judge hand-off with "unshootable settings are gone; what remains fits 1 location". If any one fails, repair that point; do not hide it inside the longer chain.
 
 ## Conditions
 
@@ -63,27 +63,25 @@ This page is for creators who know the three single pages and need to join them 
 
 ## How to do it
 
-1. Write material, environment and acceptance in three rows; copy One sentence names who wants what and what blocks them into the first row.
-2. Run only first-film for 20 minutes. Do not add the method from You Only Have a Vague Idea.
-3. Attach You Only Have a Vague Idea: treat The three test shots cut together without voice-over as a mid-point gate and stop there if it fails.
-4. Use Career & Clients as a control and judge the visible change with Unshootable settings are gone; what remains fits one location.
-5. Change one variable per round; archive the failed and successful versions together.
-6. Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.
-
-This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.
+1. Compress the idea to 1 sentence: who wants what and what blocks them; have a third reader name the protagonist and the obstacle.
+2. Shoot only 3 action shots and cut them in causal order; muted playback must still show who acted first.
+3. Delete as many external settings as the script lists and keep actions that fit 1 location; the call sheet names 1 place only.
+4. Cut the film to 60 seconds and ship 1 finished cut in 1 weekend to earn the next chance.
+5. Archive the sentence, 3-shot order, 1 location and the deadline so someone can reproduce the version.
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.
+Conditions: TVCN-written drill, not a client case or a measurement. The idea is 1 sentence, only 3 action shots are filmed, the call sheet has 1 location and the film runs 60 seconds.
 
-| Step | Operation | Result and check |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Write the condition sheet with One sentence names who wants what and what blocks them and lock material and equipment | Three rows complete; another person can restate the input |
-| 2 | Make version A using only first-film | Continue only when One sentence names who wants what and what blocks them holds |
-| 3 | Make version B by adding You Only Have a Vague Idea and checking The three test shots cut together without voice-over | The two versions differ in one variable |
-| 4 | Review with Career & Clients against Unshootable settings are gone; what remains fits one location | Keep the change if a difference is observable; otherwise revert |
+| 1 | Idea in 1 sentence: who wants what, what blocks them | A third reader names 2 items: protagonist and obstacle |
+| 2 | Shoot 3 action shots, cut in causal order | Muted playback still shows who acted first |
+| 3 | Delete unshootable settings; call sheet keeps 1 location | No more than 3 shots at 1 place |
+| 4 | Cut to 60 seconds, ship 1 cut in 1 weekend | A clear deadline and the cut reaches the recipient |
+| 5 | Attach sentence, 3-shot order, 1 location and deadline | Another person reproduces the version without asking |
 
-Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.
+Failure contrast: if the 3 shots lose causality when muted in step 2, return to "cut together without voice-over" and reshoot the 1 middle shot at another location. Do not write backstory and world-building first; that leaves 1 shootable scene at roll time.
 
 ## Decision table
 
@@ -106,19 +104,14 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 ## Acceptance checklist
 
 - [ ] One sentence names who wants what and what blocks them
-- [ ] The three test shots cut together without voice-over
-- [ ] Unshootable settings are gone; what remains fits one location
-- [ ] The client profile names industry, budget range, and cadence
-- [ ] The portfolio reads in thirty seconds
-- [ ] The showreel uses only your shots and does not inflate roles
-- [ ] All three gates (One sentence names who wants what and what blocks them; The three test shots cut together without voice-over; Unshootable settings are gone; what remains fits one location) were checked and ticked in the record.
-- [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
+- [ ] 3 test shots cut together without voice-over
+- [ ] Unshootable settings are gone; what remains fits 1 location
+- [ ] Call sheet names 1 location and no more than 3 shots; the film runs 60 seconds
+- [ ] Every criterion and drill result is ticked; sentence, shot order and deadline are archived with a traceable failure reason.
 
 ## Reusable output
 
-<a href="../../../assets/templates/deep-first-film-record.en.md" download>Download the First film: first film, first idea, career record template (Markdown)</a>
-
-The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.
+<a href="../../assets/templates/deep-first-film-record.en.md" download>Download the first-film record template (Markdown)</a> Page-specific fields: 1 sentence of want and obstacle, causal order of 3 action shots, 1 location with no more than 3 shots, 60-second runtime and deadline, causal readability on muted playback. Record only observable facts, not "feels disjointed".
 
 ## Boundaries
 

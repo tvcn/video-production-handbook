@@ -45,9 +45,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: in one working session, join Handheld: Let Breathing Into the Frame, Stabilizer: Walk Like You Mean It and Coverage: Do Not Shoot One Angle into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
+Task: lock focus length, cadence and shot size on one walking take, and hand off a record that lets someone reproduce the same rhythm under the same conditions.
 
-Conclusion: set the input with Three steps in ten seconds stays even with no sudden vertical jump, run one minimal action with The breath comes from the body, not from arm shaking, and judge hand-off with The horizon and the actor's head do not drift continuously. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+Conclusion: set the input with "10-second three-step takes at 24mm and 50mm stay within 2 percent vertical drift", check the action with "the head stays near the upper third and drifts less than 2 percent of frame height", and judge hand-off with "breathing lands every 3-4 seconds with no unmotivated stop or sudden speed-up". If any one fails, repair that point on its own page; do not hide it inside the longer chain.
 
 ## Conditions
 
@@ -63,27 +63,27 @@ This page is for creators who know the three single pages and need to join them 
 
 ## How to do it
 
-1. Write material, environment and acceptance in three rows; copy Three steps in ten seconds stays even with no sudden vertical jump into the first row.
-2. Run only Handheld: Let Breathing Into the Frame for 20 minutes. Do not add the method from Stabilizer: Walk Like You Mean It.
-3. Attach Stabilizer: Walk Like You Mean It: treat The breath comes from the body, not from arm shaking as a mid-point gate and stop there if it fails.
-4. Use Coverage: Do Not Shoot One Angle as a control and judge the visible change with The horizon and the actor's head do not drift continuously.
-5. Change one variable per round; archive the failed and successful versions together.
-6. Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.
-
-This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.
+1. Feet shoulder-width, elbows against the ribs: shoot 10 seconds of three steps at 24mm, draw a horizontal line on playback and measure drift against 2 percent of frame height.
+2. Shoot the same walk at 50mm for 10 seconds of three steps; only the focal length changes. Compare head position near the upper third.
+3. Set a ten-seconds-three-steps cadence and absorb rise with the knees to keep vertical drift under 2 percent of frame height.
+4. Mark each breath at 3-4 seconds and check playback for any unmotivated stop or acceleration.
+5. Add one reverse medium so wide, medium and hand close-up each carry different information and every cut has a reason.
+6. Archive focal length, step count, breath points and the failed take; ask the next person to re-shoot 10 seconds from the record.
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.
+Conditions: TVCN-written drill, not a client case or a field test. The same walk is shot at 24mm and 50mm for 10 seconds of three steps each; focal length is the only variable. Remove vertical bounce first, then fix the breathing rhythm.
 
-| Step | Operation | Result and check |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Write the condition sheet with Three steps in ten seconds stays even with no sudden vertical jump and lock material and equipment | Three rows complete; another person can restate the input |
-| 2 | Make version A using only Handheld: Let Breathing Into the Frame | Continue only when Three steps in ten seconds stays even with no sudden vertical jump holds |
-| 3 | Make version B by adding Stabilizer: Walk Like You Mean It and checking The breath comes from the body, not from arm shaking | The two versions differ in one variable |
-| 4 | Review with Coverage: Do Not Shoot One Angle against The horizon and the actor's head do not drift continuously | Keep the change if a difference is observable; otherwise revert |
+| 1 | 24mm, feet shoulder-width, 10 seconds of three steps; draw a level line on playback | Vertical drift stays within 2 percent of frame height; cadence is readable |
+| 2 | 50mm on the same walk, 10 seconds of three steps, only focal length changed | Head stays near the upper third; both takes drift under 2 percent |
+| 3 | Ten-seconds-three-steps cadence, knees absorbing rise, play back once | Even steps with no sudden vertical lift |
+| 4 | Mark breaths at 3-4 seconds and check for stops | Each breath interval is 3-4 seconds with no unmotivated acceleration |
+| 5 | Add one reverse medium and cut it with the wide | The two sizes carry different information; the cut has a reason |
+| 6 | Attach focal length, steps, breath points and failed take; ask for a 10-second re-shoot | The next person reproduces the rhythm without reading notes |
 
-Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.
+Failure contrast: if the 24mm take in step 3 drifts beyond 2 percent of frame height, return to "knees absorb step rise, elbows against ribs" and walk 10 seconds of three steps on body power with the gimbal off. Do not reach for a more expensive gimbal to hide short steps; switching focal length only makes the drift larger.
 
 ## Decision table
 
@@ -105,20 +105,16 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 ## Acceptance checklist
 
-- [ ] Three steps in ten seconds stays even with no sudden vertical jump
-- [ ] The breath comes from the body, not from arm shaking
-- [ ] The horizon and the actor's head do not drift continuously
-- [ ] Wide, medium, close-up, and insert all have at least one usable take
-- [ ] The hand or prop insert carries a story beat without voice-over
-- [ ] Every information beat has two usable sizes on the timeline; a missing one triggers a pickup
-- [ ] All three gates (Three steps in ten seconds stays even with no sudden vertical jump; The breath comes from the body, not from arm shaking; The horizon and the actor's head do not drift continuously) were checked and ticked in the record.
-- [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
+- [ ] 10-second three-step takes at 24mm and 50mm stay within 2 percent vertical drift
+- [ ] The head stays near the upper third and drifts less than 2 percent of frame height
+- [ ] Breathing lands every 3-4 seconds with no unmotivated stop or sudden speed-up
+- [ ] Wide, medium and hand close-up each carry different information and the cut has a reason
+- [ ] A second person re-shoots 10 seconds from the record and matches the rhythm
+- [ ] Every criterion and drill result is ticked; focal length, steps, breath points and the failed take are archived with a traceable failure reason.
 
 ## Reusable output
 
-<a href="../../../assets/templates/deep-camera-move-record.en.md" download>Download the Camera move: handheld, stabiliser, coverage record template (Markdown)</a>
-
-The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.
+<a href="../../assets/templates/deep-camera-move-record.en.md" download>Download the camera-move record template (Markdown)</a> Page-specific fields: 24mm and 50mm 10-second three-step drift (under 2 percent), head position in the upper third with 2 percent drift, 3-4 second breath points, cadence and focal-length log, failed-take path. Copy one per setup and record only observable facts, not verdicts like "natural" or "wrong".
 
 ## Boundaries
 

@@ -44,9 +44,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: in one working session, join Hard Light: The Shadow Is the Shape, Mixed Light: Keep the Two Temperatures and Practical Light: Use the Lamp in the Frame into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
+Task: fix the direction of a hard-light shadow and hand off a record that lets someone place the lamp in the same spot and land the same shadow.
 
-Conclusion: set the input with The shadow falls on the background or wall and becomes part of the composition, run one minimal action with Eyes and mouth are not cut by shadow and features remain readable, and judge hand-off with The fix moved the lamp or actor ten centimeters instead of swapping in a softbox. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+Conclusion: set the input with "the shadow falls on the background or wall and becomes part of the composition", check the action with "eyes and mouth are not cut by shadow and features remain readable", and judge hand-off with "the fix moved the lamp or actor 10 cm instead of swapping in a softbox". If any one fails, repair that point; do not hide it inside the longer chain.
 
 ## Conditions
 
@@ -62,27 +62,25 @@ This page is for creators who know the three single pages and need to join them 
 
 ## How to do it
 
-1. Write material, environment and acceptance in three rows; copy The shadow falls on the background or wall and becomes part of the composition into the first row.
-2. Run only Hard Light: The Shadow Is the Shape for 20 minutes. Do not add the method from Mixed Light: Keep the Two Temperatures.
-3. Attach Mixed Light: Keep the Two Temperatures: treat Eyes and mouth are not cut by shadow and features remain readable as a mid-point gate and stop there if it fails.
-4. Use Practical Light: Use the Lamp in the Frame as a control and judge the visible change with The fix moved the lamp or actor ten centimeters instead of swapping in a softbox.
-5. Change one variable per round; archive the failed and successful versions together.
-6. Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.
-
-This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.
+1. Put the lamp behind and to the side so the shadow falls on the background wall; sketch the lamp position and shadow landing point before touching a softbox.
+2. Shoot one frame and check whether the nose shadow joins the mouth. If it does, move the lamp back 10 cm and re-shoot; continue only when features read.
+3. Keep the cool window and warm bulb apart; lock white balance to one source and shoot one comparison of each.
+4. Let the in-frame bulb stay a practical: add one weak fill for the actor, drop the bulb 1 stop and re-shoot to confirm the face is not blown.
+5. Archive lamp angle, distance, shadow landing point and white-balance choice so the next person can place the lamp from the record.
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.
+Conditions: TVCN-written drill, not a client case or a field test. The lamp starts 45 degrees behind and to the side and moves 10 cm at a time; the warm and cool sources each keep 1 frame, and the softbox is not used until shadow direction is confirmed.
 
-| Step | Operation | Result and check |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Write the condition sheet with The shadow falls on the background or wall and becomes part of the composition and lock material and equipment | Three rows complete; another person can restate the input |
-| 2 | Make version A using only Hard Light: The Shadow Is the Shape | Continue only when The shadow falls on the background or wall and becomes part of the composition holds |
-| 3 | Make version B by adding Mixed Light: Keep the Two Temperatures and checking Eyes and mouth are not cut by shadow and features remain readable | The two versions differ in one variable |
-| 4 | Review with Practical Light: Use the Lamp in the Frame against The fix moved the lamp or actor ten centimeters instead of swapping in a softbox | Keep the change if a difference is observable; otherwise revert |
+| 1 | Lamp 45 degrees behind and to the side; sketch position, shoot 1 frame | Shadow lands at 1 point on the wall, not on the face |
+| 2 | Nose shadow joins mouth: move lamp back 10 cm and re-shoot 1 frame | Eyes and mouth are not cut; features stay readable |
+| 3 | Lock white balance to window, then to bulb, 1 frame each | Warm and cool zones read; skin does not turn grey |
+| 4 | Drop bulb 1 stop, add 1 weak fill, shoot 1 frame | Bulb is not a blown white block; the face has gradation |
+| 5 | Attach lamp map, 10 cm adjustment and shadow point; ask for 1 re-place | The next person points to where the shadow lands, with 1 look and no softbox |
 
-Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.
+Failure contrast: if the bulb blows to a white block in step 4 and the face has no light, return to "practical is shape only, add a separate fill" and drop the bulb 1 stop while lighting the face with 1 weak fill. Do not swap in a larger softbox before the shadow direction is confirmed; that erases the hard shadow and the style change cannot be traced.
 
 ## Decision table
 
@@ -106,18 +104,14 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 - [ ] The shadow falls on the background or wall and becomes part of the composition
 - [ ] Eyes and mouth are not cut by shadow and features remain readable
-- [ ] The fix moved the lamp or actor ten centimeters instead of swapping in a softbox
+- [ ] The fix moved the lamp or actor 10 cm instead of swapping in a softbox
 - [ ] The frame shows a cool window and a warm bulb as an intentional contrast
-- [ ] Skin stays neutral without a green or yellow cast on one side
-- [ ] One white balance was not used to erase both sources into one color
-- [ ] All three gates (The shadow falls on the background or wall and becomes part of the composition; Eyes and mouth are not cut by shadow and features remain readable; The fix moved the lamp or actor ten centimeters instead of swapping in a softbox) were checked and ticked in the record.
-- [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
+- [ ] After dropping the bulb 1 stop it is not a blown block and the face has gradation
+- [ ] Every criterion and drill result is ticked; lamp position, 10 cm adjustment and shadow landing point are archived with a traceable failure reason.
 
 ## Reusable output
 
-<a href="../../../assets/templates/deep-hard-light-record.en.md" download>Download the Hard light on location: hard, mixed, practical record template (Markdown)</a>
-
-The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.
+<a href="../../assets/templates/deep-hard-light-record.en.md" download>Download the hard-light record template (Markdown)</a> Page-specific fields: behind-side lamp map and shadow landing point, whether features are cut, 10 cm adjustment log, white-balance lock for two sources, bulb drop of 1 stop and fill record. Copy one per setup and record only observable facts.
 
 ## Boundaries
 

@@ -45,9 +45,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: in one working session, join Multicam Sync: Timecode and a Camera Map, Coverage: Do Not Shoot One Angle and Blocking: Let the Body Tell the Story into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
+Task: cover one conversation with three cameras A, B and C, and hand off a record that lets someone identify each camera from the map and align all three frame-accurately.
 
-Conclusion: set the input with The map shows what A, B, and C each cover with no duplicate size, run one minimal action with All three angles align frame-accurately on the timeline, and judge hand-off with Each angle offers different information, so cuts have a reason. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+Conclusion: set the input with "the map shows what A, B and C each cover with no duplicate size", check the action with "all three angles align frame-accurately on the timeline", and judge hand-off with "each angle offers different information, so cuts have a reason". If any one fails, repair that point; do not hide it inside the longer chain.
 
 ## Conditions
 
@@ -63,27 +63,25 @@ This page is for creators who know the three single pages and need to join them 
 
 ## How to do it
 
-1. Write material, environment and acceptance in three rows; copy The map shows what A, B, and C each cover with no duplicate size into the first row.
-2. Run only Multicam Sync: Timecode and a Camera Map for 20 minutes. Do not add the method from Coverage: Do Not Shoot One Angle.
-3. Attach Coverage: Do Not Shoot One Angle: treat All three angles align frame-accurately on the timeline as a mid-point gate and stop there if it fails.
-4. Use Blocking: Let the Body Tell the Story as a control and judge the visible change with Each angle offers different information, so cuts have a reason.
-5. Change one variable per round; archive the failed and successful versions together.
-6. Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.
-
-This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.
+1. Draw a camera map: A wide, B reverse medium, C hand insert, one distinct size each, with no two cameras duplicated.
+2. Sync all three cameras to one timecode and slate once before the take; align the three sources frame-accurately on playback.
+3. Let the two people walk and talk while cameras follow the action; check that body orientation supports the conversation instead of a poster pose.
+4. Cut 1 clip of 10 seconds from each camera and check whether wide, reverse and hand insert each carry different information.
+5. Archive the camera map, timecode method and each camera role so the next person can name A, B and C from the map.
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.
+Conditions: TVCN-written drill, not a client case or a field test. Three cameras cover the same conversation: A wide, B reverse medium, C hand insert, synced to 1 timecode, with 1 clip of 10 seconds cut from each. Duplicate sizes are the one variable to eliminate.
 
-| Step | Operation | Result and check |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Write the condition sheet with The map shows what A, B, and C each cover with no duplicate size and lock material and equipment | Three rows complete; another person can restate the input |
-| 2 | Make version A using only Multicam Sync: Timecode and a Camera Map | Continue only when The map shows what A, B, and C each cover with no duplicate size holds |
-| 3 | Make version B by adding Coverage: Do Not Shoot One Angle and checking All three angles align frame-accurately on the timeline | The two versions differ in one variable |
-| 4 | Review with Blocking: Let the Body Tell the Story against Each angle offers different information, so cuts have a reason | Keep the change if a difference is observable; otherwise revert |
+| 1 | Draw the map: A wide, B reverse medium, C hand insert, 3 distinct sizes | No 2 cameras share a size; each role is readable |
+| 2 | Sync 1 timecode, slate once, align 3 sources frame-accurately | No offset; any cut point matches the same instant |
+| 3 | Two people walk and talk, cameras follow; cut 1 clip of 10 seconds each | Body orientation supports the conversation; no poster pose |
+| 4 | Check the 3 sizes each carry 1 different information | Hand insert carries 1 beat without voice-over |
+| 5 | Attach map and timecode method; ask the next person to name 3 cameras | They name A, B and C without 1 guess |
 
-Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.
+Failure contrast: if camera B and A are both wide in step 1, return to "each size carries different information" and change B to a reverse medium, then redraw the map. Do not add 1 fourth camera to fake coverage; two cameras on the same size only duplicate footage and give the cut even less reason.
 
 ## Decision table
 
@@ -105,20 +103,16 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 ## Acceptance checklist
 
-- [ ] The map shows what A, B, and C each cover with no duplicate size
+- [ ] The map shows what A, B and C each cover with no duplicate size
 - [ ] All three angles align frame-accurately on the timeline
 - [ ] Each angle offers different information, so cuts have a reason
-- [ ] Wide, medium, close-up, and insert all have at least one usable take
-- [ ] The hand or prop insert carries a story beat without voice-over
-- [ ] Every information beat has two usable sizes on the timeline; a missing one triggers a pickup
-- [ ] All three gates (The map shows what A, B, and C each cover with no duplicate size; All three angles align frame-accurately on the timeline; Each angle offers different information, so cuts have a reason) were checked and ticked in the record.
-- [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
+- [ ] Wide, medium, close-up and insert each have at least 1 usable take
+- [ ] For each 10-second clip, every information beat has 2 usable sizes
+- [ ] Every criterion and drill result is ticked; the camera map, timecode method and roles are archived with a traceable failure reason.
 
 ## Reusable output
 
-<a href="../../../assets/templates/deep-multicam-record.en.md" download>Download the Multicam: sync, coverage, blocking record template (Markdown)</a>
-
-The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.
+<a href="../../assets/templates/deep-multicam-record.en.md" download>Download the multicam record template (Markdown)</a> Page-specific fields: A/B/C camera map with 1 distinct size each, timecode sync and frame-accurate alignment, 1 clip of 10 seconds per camera, information difference between sizes, blocking that supports the conversation, independent beat in the hand insert. Copy one per setup and record only observable facts.
 
 ## Boundaries
 

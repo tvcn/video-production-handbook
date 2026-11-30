@@ -45,9 +45,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: in one working session, join Dual-System Sound: Slate and Timecode, Wireless Lav: Hide It, Back It Up and Boom Operator: Follow the Action, Not the Line into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
+Task: sync picture and sound with claps and timecode, and hand off a record that lets someone complete the sync from the same point.
 
-Conclusion: set the input with Every take starts with three claps visible and audible, run one minimal action with Timecode or slate notes are complete enough for post to match audio by scene, and judge hand-off with After sync, playback stays in lip-sync from head to tail. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+Conclusion: set the input with "every take starts with 3 claps visible and audible", check the action with "timecode or slate notes are complete enough for post to match audio by scene", and judge hand-off with "after sync, playback stays in lip-sync from head to tail". If any one fails, repair that link; do not hide it inside the longer chain.
 
 ## Conditions
 
@@ -63,27 +63,27 @@ This page is for creators who know the three single pages and need to join them 
 
 ## How to do it
 
-1. Write material, environment and acceptance in three rows; copy Every take starts with three claps visible and audible into the first row.
-2. Run only Dual-System Sound: Slate and Timecode for 20 minutes. Do not add the method from Wireless Lav: Hide It, Back It Up.
-3. Attach Wireless Lav: Hide It, Back It Up: treat Timecode or slate notes are complete enough for post to match audio by scene as a mid-point gate and stop there if it fails.
-4. Use Boom Operator: Follow the Action, Not the Line as a control and judge the visible change with After sync, playback stays in lip-sync from head to tail.
-5. Change one variable per round; archive the failed and successful versions together.
-6. Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.
-
-This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.
+1. Start every take with 3 claps recorded on both picture and sound; do not rely on waveform auto-align.
+2. At a new setup, clap first, then slate with readable words, then shoot the camera timecode, in that fixed order.
+3. Fix the lavalier on clothing rather than in a pocket and record 1 separate backup track for the main speaker.
+4. Follow the action with the boom, not the dialogue; hold the boom still through 1 line and confirm the tip stays out of frame.
+5. Sync 1 take with the clap point and play it end to end to check for lip drift.
+6. Archive clap points, timecode and the backup-track note so the next person can sync 1 take using only the clap.
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.
+Conditions: TVCN-written drill, not a client case or a field test. Every take opens with 3 claps as the sync point; a new setup follows clap-slate-timecode in that order; the main speaker gets 1 backup track and one variable is introduced at a time.
 
-| Step | Operation | Result and check |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Write the condition sheet with Every take starts with three claps visible and audible and lock material and equipment | Three rows complete; another person can restate the input |
-| 2 | Make version A using only Dual-System Sound: Slate and Timecode | Continue only when Every take starts with three claps visible and audible holds |
-| 3 | Make version B by adding Wireless Lav: Hide It, Back It Up and checking Timecode or slate notes are complete enough for post to match audio by scene | The two versions differ in one variable |
-| 4 | Review with Boom Operator: Follow the Action, Not the Line against After sync, playback stays in lip-sync from head to tail | Keep the change if a difference is observable; otherwise revert |
+| 1 | Open the take with 3 claps on picture and sound | Waveform and picture each carry 1 clear sync point |
+| 2 | New setup: clap, slate, timecode in 3 steps | Slate words are readable; 2 items, scene and timecode, are findable |
+| 3 | Fix the lavalier, add 1 backup track for 1 person | No pocket rustle; a lost track still has 1 copy |
+| 4 | Hold the boom still through 1 line | Tip stays out of frame and the level does not swim |
+| 5 | Sync 1 take with the clap, play 1 full pass end to end | Lip-sync holds head to tail; the sync point still matches |
+| 6 | Attach clap points, timecode and 1 backup note; ask for 1 take to be synced | The next person syncs without 1 line of notes |
 
-Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.
+Failure contrast: if lips drift during full playback in step 5, return to "use claps and timecode, not waveform guessing" and rebuild the sync from the 3 claps at the head of the take. Do not nudge the waveform back 1 time to fake it; that only pushes the second half further out.
 
 ## Decision table
 
@@ -105,20 +105,16 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 ## Acceptance checklist
 
-- [ ] Every take starts with three claps visible and audible
+- [ ] Every take starts with 3 claps visible and audible
 - [ ] Timecode or slate notes are complete enough for post to match audio by scene
 - [ ] After sync, playback stays in lip-sync from head to tail
-- [ ] At a new setup, clap first: sharp and close to the mic
-- [ ] Then slate so the words are readable
-- [ ] Then shoot the timecode on camera
-- [ ] All three gates (Every take starts with three claps visible and audible; Timecode or slate notes are complete enough for post to match audio by scene; After sync, playback stays in lip-sync from head to tail) were checked and ticked in the record.
-- [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
+- [ ] A new setup follows clap, slate, timecode in 3 steps with 1 backup track per main speaker
+- [ ] The boom holds still through 1 line and the tip stays out of frame
+- [ ] Every criterion and drill result is ticked; clap points, timecode and backup-track notes are archived with a traceable failure reason.
 
 ## Reusable output
 
-<a href="../../../assets/templates/deep-sound-rig-record.en.md" download>Download the Sound rig: dual system, wireless, boom record template (Markdown)</a>
-
-The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.
+<a href="../../assets/templates/deep-sound-rig-record.en.md" download>Download the sound-boom record template (Markdown)</a> Page-specific fields: 3-clap sync point per take, clap-slate-timecode 3-step order, 1 backup track per main speaker, boom held still through 1 line, full-playback lip drift check. Copy one per setup and record only observable facts, not "synced" or "close enough".
 
 ## Boundaries
 

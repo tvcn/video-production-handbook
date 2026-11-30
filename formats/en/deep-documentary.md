@@ -44,9 +44,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: in one working session, join Documentary Template: One Person, One Thing, One Change, Documentary Breakdown: One Person, One Event, One Change and Documentary Ethics: Filming Vulnerable People into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
+Task: join one person, one task and one change into a loop with both evidence and ethical limits.
 
-Conclusion: set the input with The film has one person and one task in progress, run one minimal action with Interview does not open the piece; action comes first, and judge hand-off with A visible change occurs, not only the subject saying so. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+Conclusion: set the input with "the film has 1 person and 1 task in progress", check the action with "interview does not open the piece; action comes first", and judge hand-off with "1 visible change occurs, not only the subject saying so". If any one fails, repair that point; do not hide it inside the longer chain.
 
 ## Conditions
 
@@ -62,27 +62,25 @@ This page is for creators who know the three single pages and need to join them 
 
 ## How to do it
 
-1. Write material, environment and acceptance in three rows; copy The film has one person and one task in progress into the first row.
-2. Run only Documentary Template: One Person, One Thing, One Change for 20 minutes. Do not add the method from Documentary Breakdown: One Person, One Event, One Change.
-3. Attach Documentary Breakdown: One Person, One Event, One Change: treat Interview does not open the piece; action comes first as a mid-point gate and stop there if it fails.
-4. Use Documentary Ethics: Filming Vulnerable People as a control and judge the visible change with A visible change occurs, not only the subject saying so.
-5. Change one variable per round; archive the failed and successful versions together.
-6. Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.
-
-This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.
+1. Show someone doing something in the first 10 seconds; make person, place and task clear within 30 seconds and put the background into 1 caption after the first action.
+2. Make the first shot an action rather than a talking face; split the interview into 2 lines placed after the action.
+3. Write down who will see the film online and which shots need a second confirmation; match the rights log to every shot that appears.
+4. Film 1 visible change — an object changes hands, a space changes, or a relationship action; keep 2 same-angle frames at 2 points in time.
+5. Archive the person, task, 2-point frames and rights log so someone can reproduce the version.
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.
+Conditions: TVCN-written drill, not a client case or a measurement. Show an action in the first 10 seconds, establish person, place and task within 30, and compare 2 time points for 1 visible change.
 
-| Step | Operation | Result and check |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Write the condition sheet with The film has one person and one task in progress and lock material and equipment | Three rows complete; another person can restate the input |
-| 2 | Make version A using only Documentary Template: One Person, One Thing, One Change | Continue only when The film has one person and one task in progress holds |
-| 3 | Make version B by adding Documentary Breakdown: One Person, One Event, One Change and checking Interview does not open the piece; action comes first | The two versions differ in one variable |
-| 4 | Review with Documentary Ethics: Filming Vulnerable People against A visible change occurs, not only the subject saying so | Keep the change if a difference is observable; otherwise revert |
+| 1 | First 10 seconds show 1 person working; 3 items clear within 30 seconds | With sound off, a viewer says who is where doing what |
+| 2 | First shot is an action; interview split into 2 later lines | First shot is action, not a talking face |
+| 3 | Rights log matches every appearing shot | Each of the shots is found in the rights log |
+| 4 | Shoot 2 same-angle frames for 1 change | The 2 frames show a visible change side by side |
+| 5 | Attach person, task, 2 time points and rights log | Another person reproduces the version without asking |
 
-Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.
+Failure contrast: if the subject only says "I changed" in step 4 and the picture shows nothing, return to "1 visible change occurs" and reshoot 2 time points around an object handover or a space change. Do not open on historical background; the person has not appeared and 30 seconds cannot say who is where doing what.
 
 ## Decision table
 
@@ -104,20 +102,15 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 ## Acceptance checklist
 
-- [ ] The film has one person and one task in progress
+- [ ] The film has 1 person and 1 task in progress
 - [ ] Interview does not open the piece; action comes first
-- [ ] A visible change occurs, not only the subject saying so
-- [ ] An action is happening in the first ten seconds
-- [ ] Person, place, and task are clear within thirty seconds
-- [ ] Want is filmable, not abstract
-- [ ] All three gates (The film has one person and one task in progress; Interview does not open the piece; action comes first; A visible change occurs, not only the subject saying so) were checked and ticked in the record.
-- [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
+- [ ] 1 visible change occurs, not only the subject saying so
+- [ ] Action in the first 10 seconds, 3 items within 30, 2 comparable time points
+- [ ] Every criterion and drill result is ticked; rights log and 2-point frames are archived with a traceable failure reason.
 
 ## Reusable output
 
-<a href="../../../assets/templates/deep-documentary-record.en.md" download>Download the Documentary: template, breakdown, ethics record template (Markdown)</a>
-
-The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.
+<a href="../../assets/templates/deep-documentary-record.en.md" download>Download the documentary record template (Markdown)</a> Page-specific fields: action in the first 10 seconds, 3 items of person/place/task within 30 seconds, position of 2 interview lines, 2 same-angle frames for 1 visible change, rights log matched shot by shot. Record only observable facts, not "they grew".
 
 ## Boundaries
 

@@ -45,9 +45,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: in one working session, join copyright, Contract Scope: Price the "One More Revision" Before It Happens and Music Licensing: Sync, Performance, and Platform Libraries into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
+Task: join copyright, contract scope and music licensing into a loop where every right can be traced to a clause.
 
-Conclusion: set the input with Deliverables have count, duration, ratio, language, run one minimal action with Revision rounds and overage rate are written, and judge hand-off with Acceptance standard and one approver. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+Conclusion: set the input with "deliverables have count, duration, ratio and language", check the action with "revision rounds and overage rate are written", and judge hand-off with "acceptance standard and one approver". If any one fails, repair that point; do not hide it inside the longer chain.
 
 ## Conditions
 
@@ -63,27 +63,25 @@ This page is for creators who know the three single pages and need to join them 
 
 ## How to do it
 
-1. Write material, environment and acceptance in three rows; copy Deliverables have count, duration, ratio, language into the first row.
-2. Run only copyright for 20 minutes. Do not add the method from Contract Scope: Price the "One More Revision" Before It Happens.
-3. Attach Contract Scope: Price the "One More Revision" Before It Happens: treat Revision rounds and overage rate are written as a mid-point gate and stop there if it fails.
-4. Use Music Licensing: Sync, Performance, and Platform Libraries as a control and judge the visible change with Acceptance standard and one approver.
-5. Change one variable per round; archive the failed and successful versions together.
-6. Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.
-
-This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.
+1. Split copyright, contract and music licence into 3 columns — use, term and territory; a missing column is not cleared, and each right must match clause wording.
+2. State included revision rounds and the overage rate in the quote; do only contracted rounds and issue 1 separate confirmation for more.
+3. For platform-library music, check the licensed-platform list; if the delivery platform is absent, swap 1 track or buy the licence.
+4. Name 1 approver and an acceptance standard; file other notes and attach only that 1 approval to the final cut.
+5. Put the 4 deliverable items — count, duration, ratio, language — and payment milestones in the record so anyone can check clause by clause.
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.
+Conditions: TVCN-written drill, not a client case or a field test. Each right is split into 3 columns; the quote states 2 included revision rounds plus an overage rate, and the final cut carries 1 approver only.
 
-| Step | Operation | Result and check |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Write the condition sheet with Deliverables have count, duration, ratio, language and lock material and equipment | Three rows complete; another person can restate the input |
-| 2 | Make version A using only copyright | Continue only when Deliverables have count, duration, ratio, language holds |
-| 3 | Make version B by adding Contract Scope: Price the "One More Revision" Before It Happens and checking Revision rounds and overage rate are written | The two versions differ in one variable |
-| 4 | Review with Music Licensing: Sync, Performance, and Platform Libraries against Acceptance standard and one approver | Keep the change if a difference is observable; otherwise revert |
+| 1 | Split each right into 3 columns; a missing one is not cleared | Each column matches 1 piece of clause wording |
+| 2 | Quote 2 rounds and an overage rate; extra work gets 1 new form | Revision records line up with priced rounds |
+| 3 | Check the library platform list; swap 1 track if uncovered | Track, platform and term sit on 1 line |
+| 4 | Name 1 approver, file other notes | Final cut carries 1 approval and no conflict |
+| 5 | Log 4 deliverable items in the table | All 4 have values and trace back to clauses |
 
-Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.
+Failure contrast: if the final cut carries conflicting notes from 2 approvers in step 4, return to "acceptance standard and one approver" and name 1 approver while turning the other note into the next revision round. Do not treat "cleared" said aloud as clearance; a missing column out of 3 means it is not cleared.
 
 ## Decision table
 
@@ -105,20 +103,15 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 ## Acceptance checklist
 
-- [ ] Deliverables have count, duration, ratio, language
-- [ ] Revision rounds and overage rate are written
-- [ ] Acceptance standard and one approver
-- [ ] Footage/music/font/AI rights are written
-- [ ] Payment covers cost
-- [ ] Termination and force majeure are workable
-- [ ] All three gates (Deliverables have count, duration, ratio, language; Revision rounds and overage rate are written; Acceptance standard and one approver) were checked and ticked in the record.
-- [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
+- [ ] Deliverables have 4 items: count, duration, ratio, language
+- [ ] Revision rounds (2) and overage rate are written
+- [ ] Acceptance standard and 1 approver; the final cut carries 1 approval
+- [ ] Material, music, font and AI licences are written, each split into 3 columns
+- [ ] Every criterion and drill result is ticked; clause sources are archived with a traceable failure reason.
 
 ## Reusable output
 
-<a href="../../../assets/templates/deep-copyright-chain-record.en.md" download>Download the Copyright chain: copyright, contract, music record template (Markdown)</a>
-
-The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.
+<a href="../../assets/templates/deep-copyright-chain-record.en.md" download>Download the copyright-chain record template (Markdown)</a> Page-specific fields: use/term/territory 3 columns per right, 2 included revisions plus overage, 1-line library platform check, 1 approver, 4 deliverable values. Record only observable facts, not "cleared" without a clause reference.
 
 ## Boundaries
 

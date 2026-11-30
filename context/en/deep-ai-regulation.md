@@ -44,9 +44,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: in one working session, join AI Content Labels: Explicit, Implicit, and Platform Duties, Deepfake Detection: Look Beyond the Face and Data Security: Client Privacy and Leaks into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
+Task: join AI labels, deepfake detection and delivery safety into one auditable loop with records that align item by item.
 
-Conclusion: set the input with Explicit label is visible/audible, run one minimal action with Implicit label and metadata are retained, and judge hand-off with Editing did not remove/tamper labels. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+Conclusion: set the input with "explicit labels are visible or audible", check the action with "implicit labels and metadata are retained", and judge hand-off with "editing did not remove or tamper with labels". If any one fails, repair that point; do not hide it inside the longer chain.
 
 ## Conditions
 
@@ -62,27 +62,25 @@ This page is for creators who know the three single pages and need to join them 
 
 ## How to do it
 
-1. Write material, environment and acceptance in three rows; copy Explicit label is visible/audible into the first row.
-2. Run only AI Content Labels: Explicit, Implicit, and Platform Duties for 20 minutes. Do not add the method from Deepfake Detection: Look Beyond the Face.
-3. Attach Deepfake Detection: Look Beyond the Face: treat Implicit label and metadata are retained as a mid-point gate and stop there if it fails.
-4. Use Data Security: Client Privacy and Leaks as a control and judge the visible change with Editing did not remove/tamper labels.
-5. Change one variable per round; archive the failed and successful versions together.
-6. Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.
-
-This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.
+1. Log each generated shot; put the on-screen label, credit note and project metadata in one table and sample 3 shots to check alignment.
+2. Capture 1 file-properties screenshot before and after export and compare the implicit label fields; re-export and write the tags back if a field is missing.
+3. Have reviewers record 4 error types at 1 shared timecode: lip sync, reflections, background text, audio sync; two reviewers must point to the same one.
+4. Return the disputed shot to the uncomposited source and replace it with 1 authorised original, without changing the picture content.
+5. Separate rejects from finals; list only authorised material and clearance records in the delivery manifest so filenames match the licence list item by item.
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.
+Conditions: TVCN-written drill, not a client case or a field test. Sample 3 generated shots for label checks, keep 1 property screenshot on each side of export, and record 4 error types at 1 shared timecode.
 
-| Step | Operation | Result and check |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Write the condition sheet with Explicit label is visible/audible and lock material and equipment | Three rows complete; another person can restate the input |
-| 2 | Make version A using only AI Content Labels: Explicit, Implicit, and Platform Duties | Continue only when Explicit label is visible/audible holds |
-| 3 | Make version B by adding Deepfake Detection: Look Beyond the Face and checking Implicit label and metadata are retained | The two versions differ in one variable |
-| 4 | Review with Data Security: Client Privacy and Leaks against Editing did not remove/tamper labels | Keep the change if a difference is observable; otherwise revert |
+| 1 | Sample 3 generated shots, align on-screen label, credit and metadata | Each of the 3 shots has 1 matching record |
+| 2 | Capture 1 property screenshot before and after export | Both screenshots show the same label fields, none missing |
+| 3 | Two reviewers log 4 error types at 1 timecode | They point to the same 1 mismatch |
+| 4 | Return disputed shot to source, swap in 1 authorised take | New take has a licence record; the picture is unchanged |
+| 5 | Separate rejects and finals; match manifest to licence list | 0 extra filenames in the delivery manifest |
 
-Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.
+Failure contrast: if 1 implicit label field disappears after export in step 2, return to "implicit labels and metadata are retained" and re-export with the tags written back, keeping 2 screenshots to compare. Do not replace per-shot labels with one general disclaimer; sampling 3 shots would then find no matching record.
 
 ## Decision table
 
@@ -104,20 +102,16 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 ## Acceptance checklist
 
-- [ ] Explicit label is visible/audible
-- [ ] Implicit label and metadata are retained
-- [ ] Editing did not remove/tamper labels
-- [ ] Re-synthesis is relabeled
-- [ ] Platform declaration and screenshot archived
-- [ ] Likeness/voice/music clearances complete
-- [ ] All three gates (Explicit label is visible/audible; Implicit label and metadata are retained; Editing did not remove/tamper labels) were checked and ticked in the record.
-- [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
+- [ ] Explicit labels are visible or audible
+- [ ] Implicit labels and metadata are retained, with 1 screenshot each side of export
+- [ ] Editing did not remove or tamper with labels
+- [ ] 3 sampled shots each match 1 record in film, log and project file
+- [ ] Two reviewers point to the same mismatch at 1 timecode
+- [ ] Every criterion and drill result is ticked; labels and licences are archived with a traceable failure reason.
 
 ## Reusable output
 
-<a href="../../../assets/templates/deep-ai-regulation-record.en.md" download>Download the AI compliance: labelling, deepfakes, data record template (Markdown)</a>
-
-The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.
+<a href="../../assets/templates/deep-ai-regulation-record.en.md" download>Download the AI-compliance record template (Markdown)</a> Page-specific fields: 3 sampled shots aligned across label, credit and metadata, 2 property screenshots across export, 4 error types at 1 timecode, 1 authorised replacement for the disputed shot, reject-clearance record. Record only observable facts, not verdicts like "roughly compliant".
 
 ## Boundaries
 

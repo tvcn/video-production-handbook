@@ -45,9 +45,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: in one working session, join Log Footage: Shoot for the Grade, False Color: Find the Clip at a Glance and ND Filter: Wide Open in Daylight into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
+Task: set Log exposure with a grey card and waveform, and hand off a record that post can restore with one transform and a new editor can read as intent.
 
-Conclusion: set the input with Skin sits slightly above middle gray, shadows are not crushed, and highlights are unclipped, run one minimal action with A color chart was shot for every setup and post can apply one transform, and judge hand-off with You can state the exposure intent of the Log take instead of "we'll fix it later.". If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+Conclusion: set the input with "skin sits slightly above middle gray, shadows are not crushed, highlights are unclipped", check the action with "a color chart was shot for every setup and post can apply one transform", and judge hand-off with "you can state the exposure intent instead of fixing it later". If any one fails, repair that point; do not hide it inside the longer chain.
 
 ## Conditions
 
@@ -63,27 +63,25 @@ This page is for creators who know the three single pages and need to join them 
 
 ## How to do it
 
-1. Write material, environment and acceptance in three rows; copy Skin sits slightly above middle gray, shadows are not crushed, and highlights are unclipped into the first row.
-2. Run only Log Footage: Shoot for the Grade for 20 minutes. Do not add the method from False Color: Find the Clip at a Glance.
-3. Attach False Color: Find the Clip at a Glance: treat A color chart was shot for every setup and post can apply one transform as a mid-point gate and stop there if it fails.
-4. Use ND Filter: Wide Open in Daylight as a control and judge the visible change with You can state the exposure intent of the Log take instead of "we'll fix it later.".
-5. Change one variable per round; archive the failed and successful versions together.
-6. Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.
-
-This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.
+1. Set exposure with a grey card so the face sits about 1 stop above middle grey; on the waveform, highlights do not clip and shadows are not crushed.
+2. Open false colour and treat red as a warning: pull back 1 stop at the brightest area and confirm no large red outside windows and bulbs.
+3. Shoot 1 frame of the colour chart before each setup, then the subject, so post can apply one transform across all setups.
+4. When adding ND in daylight, log the stop and correct aperture or shutter by 1 stop so the image does not go dark.
+5. Write the exposure intent in one sentence, attach the grey-card frame and waveform still, and ask the next editor to restore it once.
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.
+Conditions: TVCN-written drill, not a client case or a field test. The face sits about 1 stop above middle grey; pull back 1 stop at the brightest area to test clipping; shoot 1 chart frame per setup and log ND stop with the exposure triangle.
 
-| Step | Operation | Result and check |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Write the condition sheet with Skin sits slightly above middle gray, shadows are not crushed, and highlights are unclipped and lock material and equipment | Three rows complete; another person can restate the input |
-| 2 | Make version A using only Log Footage: Shoot for the Grade | Continue only when Skin sits slightly above middle gray, shadows are not crushed, and highlights are unclipped holds |
-| 3 | Make version B by adding False Color: Find the Clip at a Glance and checking A color chart was shot for every setup and post can apply one transform | The two versions differ in one variable |
-| 4 | Review with ND Filter: Wide Open in Daylight against You can state the exposure intent of the Log take instead of "we'll fix it later." | Keep the change if a difference is observable; otherwise revert |
+| 1 | Grey card: face about 1 stop above middle grey, pull back 1 stop at highlights | Waveform shows the face 1 stop above middle grey; no clipped highlights or crushed shadows |
+| 2 | False colour open, pull back 1 stop at the brightest area, read 1 map | No large red warning outside windows and bulbs |
+| 3 | Shoot 1 chart frame per setup, then 1 frame of the subject | Post applies 1 transform and setups stay colour-consistent |
+| 4 | Log 1 ND stop, correct aperture or shutter by 1 stop | Playback is not dark and the exposure intent still reads |
+| 5 | Attach chart frame, waveform still and 1-sentence intent; ask for 1 restore | Two editors land within 1 stop of each other |
 
-Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.
+Failure contrast: if the shadows turn noisy when lifted in step 1, return to "do not underexpose at capture, leave shadow information" and use the grey card to bring the face back to 1 stop above middle grey. Do not treat the false-colour map as a look to rescue noise; that loses the highlight headroom as well.
 
 ## Decision table
 
@@ -105,20 +103,16 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 ## Acceptance checklist
 
-- [ ] Skin sits slightly above middle gray, shadows are not crushed, and highlights are unclipped
+- [ ] Skin sits slightly above middle gray, shadows are not crushed, highlights are unclipped
 - [ ] A color chart was shot for every setup and post can apply one transform
-- [ ] You can state the exposure intent of the Log take instead of "we'll fix it later."
-- [ ] The face sits in the skin zone with no red patch
-- [ ] Sky and windows are not red and highlights retain gradation
-- [ ] The fix came from light or ND, not from pushing ISO
-- [ ] All three gates (Skin sits slightly above middle gray, shadows are not crushed, and highlights are unclipped; A color chart was shot for every setup and post can apply one transform; You can state the exposure intent of the Log take instead of "we'll fix it later.") were checked and ticked in the record.
-- [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
+- [ ] The exposure intent can be stated instead of fixed later
+- [ ] After pulling back 1 stop, windows, bulbs and white walls keep gradation
+- [ ] The face sits about 1 stop above middle grey and two editors land within 1 stop
+- [ ] Every criterion and drill result is ticked; chart frame, waveform still and exposure intent are archived with a traceable failure reason.
 
 ## Reusable output
 
-<a href="../../../assets/templates/deep-log-exposure-record.en.md" download>Download the Log and exposure: waveform, false colour, ND record template (Markdown)</a>
-
-The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.
+<a href="../../assets/templates/deep-log-exposure-record.en.md" download>Download the Log and exposure record template (Markdown)</a> Page-specific fields: waveform reading for the face 1 stop above middle grey, false-colour change after pulling back 1 stop, 1 chart frame per setup, ND stop and exposure-triangle correction, 1-sentence exposure intent. Copy one per setup and record only observable facts.
 
 ## Boundaries
 

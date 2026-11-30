@@ -46,9 +46,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: in one working session, join 1839, 1895 and photo-history into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
+Task: join the three nodes of image history into a loop that can be retold and traced to conditions.
 
-Conclusion: set the input with The condition from 1839 fits on one line and can be repeated by someone else, run one minimal action with Only one variable changes and the other page's result still reproduces, and judge hand-off with A failure is recorded as condition, action and result, not a feeling. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+Conclusion: set the input with "the 1839 condition fits on one line and can be retold", check the action with "only one variable changes and the other page still reproduces", and judge hand-off with "a failure is recorded as condition, action and result, not a feeling". If any one fails, repair that point; do not hide it inside the longer chain.
 
 ## Conditions
 
@@ -64,27 +64,25 @@ This page is for creators who know the three single pages and need to join them 
 
 ## How to do it
 
-1. Write material, environment and acceptance in three rows; copy The condition from 1839 fits on one line and can be repeated by someone else into the first row.
-2. Run only 1839 for 20 minutes. Do not add the method from 1895.
-3. Attach 1895: treat Only one variable changes and the other page's result still reproduces as a mid-point gate and stop there if it fails.
-4. Use photo-history as a control and judge the visible change with A failure is recorded as condition, action and result, not a feeling.
-5. Change one variable per round; archive the failed and successful versions together.
-6. Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.
-
-This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.
+1. Write the 1839 imaging medium, exposure condition and viewing method in 1 line; have the next person retell it and name the matching year.
+2. For 1895, separate captured records from paid public screening and list 2 conditions each — equipment and audience; explain 1 before expanding.
+3. Change only the screening condition, make 2 versions and confirm the other page still reproduces its result.
+4. Write each failure in 3 lines — condition, action, result — tagged to 1839, 1895 or photo history; keep only the 1 item that can be located to a year.
+5. Write the 2 differences between a still photo and continuous frames — time and viewing — before deciding whether an analogy holds.
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.
+Conditions: TVCN-written drill, not a client case or a field test. The 1839 condition is 1 line; 1895 changes only the screening variable across 2 versions; each failure takes 3 lines with 1 year tag.
 
-| Step | Operation | Result and check |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Write the condition sheet with The condition from 1839 fits on one line and can be repeated by someone else and lock material and equipment | Three rows complete; another person can restate the input |
-| 2 | Make version A using only 1839 | Continue only when The condition from 1839 fits on one line and can be repeated by someone else holds |
-| 3 | Make version B by adding 1895 and checking Only one variable changes and the other page's result still reproduces | The two versions differ in one variable |
-| 4 | Review with photo-history against A failure is recorded as condition, action and result, not a feeling | Keep the change if a difference is observable; otherwise revert |
+| 1 | Write 1839 medium, exposure, viewing in 1 line; ask for a retelling | The other person retells 1 line and names 1839 |
+| 2 | Split 1895 into capture and paid screening, 2 conditions each | 2 conditions stay separate, not merged into 1 |
+| 3 | Change only screening condition across 2 versions | Versions differ in 1 item; the other page still reproduces |
+| 4 | Write 1 failure in 3 lines with 1 year tag | 3 lines complete, no feeling verdict |
+| 5 | Write 2 differences in time and viewing | One conclusion is named as still-only |
 
-Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.
+Failure contrast: if a failure in step 4 is written only as "looks wrong", return to "condition, action, result" and expand it to 3 lines with 1 year tag. Do not tell image history as a year list; without technical conditions nothing traces back to 1839 or 1895.
 
 ## Decision table
 
@@ -106,18 +104,15 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 ## Acceptance checklist
 
-- [ ] The condition from 1839 fits on one line and can be repeated by someone else
-- [ ] Only one variable changes and the other page's result still reproduces
-- [ ] A failure is recorded as condition, action and result, not a feeling
-- [ ] A colleague can reproduce the same version without asking you
-- [ ] All three gates (The condition from 1839 fits on one line and can be repeated by someone else; Only one variable changes and the other page's result still reproduces; A failure is recorded as condition, action and result, not a feeling) were checked and ticked in the record.
-- [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
+- [ ] The 1839 condition fits on 1 line and can be retold
+- [ ] Only 1 screening variable changes and the other page still reproduces
+- [ ] A failure is written as 3 lines, not a feeling
+- [ ] A colleague can reproduce the same version from the record without asking
+- [ ] Every criterion and drill result is ticked; years and conditions are archived with a traceable failure reason.
 
 ## Reusable output
 
-<a href="../../../assets/templates/deep-image-history-record.en.md" download>Download the Image history: 1839, 1895, photography record template (Markdown)</a>
-
-The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.
+<a href="../../assets/templates/deep-image-history-record.en.md" download>Download the image-history record template (Markdown)</a> Page-specific fields: 1 line for the 1839 condition, 2 conditions for 1895 equipment and audience, 2 versions differing in 1 screening variable, 3-line failure with 1 year tag, 2 differences between still and continuous frames. Record only observable facts, not "feels like".
 
 ## Boundaries
 

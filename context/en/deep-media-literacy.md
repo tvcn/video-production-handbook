@@ -45,9 +45,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: in one working session, join media-literacy, Source Check: Who Posted It First? and Algorithm Feed: Why the Same Thing Again? into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
+Task: join source checking and the algorithm feed into a loop that finds a second independent source.
 
-Conclusion: set the input with The earliest account, original file, and timestamp are saved, run one minimal action with Reverse image or keyframe search found a second independent source, and judge hand-off with At least three of four match: time, place, weather, signage. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+Conclusion: set the input with "the earliest account, original file and timestamp are saved", check the action with "reverse image or keyframe search found a second independent source", and judge hand-off with "at least 3 of 4 match: time, place, weather, signage". If any one fails, repair that point; do not hide it inside the longer chain.
 
 ## Conditions
 
@@ -63,27 +63,25 @@ This page is for creators who know the three single pages and need to join them 
 
 ## How to do it
 
-1. Write material, environment and acceptance in three rows; copy The earliest account, original file, and timestamp are saved into the first row.
-2. Run only media-literacy for 20 minutes. Do not add the method from Source Check: Who Posted It First?.
-3. Attach Source Check: Who Posted It First?: treat Reverse image or keyframe search found a second independent source as a mid-point gate and stop there if it fails.
-4. Use Algorithm Feed: Why the Same Thing Again? as a control and judge the visible change with At least three of four match: time, place, weather, signage.
-5. Change one variable per round; archive the failed and successful versions together.
-6. Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.
-
-This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.
+1. Save 3 items — earliest account, original file, timestamp — so a second person can open them in order; mark the claim unverified if no original is found.
+2. Use reverse image or keyframe search to find a 2nd independent source; put the screenshot, original link and search steps in 1 record.
+3. Check 4 items — time, place, weather, signage; accept only when at least 3 match and flag any mismatch as pending.
+4. Log your own watch time and interactions, then compare a 2nd account or time window and write down at least 2 repeat-driving behaviours.
+5. Archive the 4 checks and pending notes; ask the next person to find the same 2nd source from the record.
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.
+Conditions: TVCN-written drill, not a client case or a field test. Save 3 items first, check 4 items with at least 3 matching, and compare a 2nd account for the feed.
 
-| Step | Operation | Result and check |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Write the condition sheet with The earliest account, original file, and timestamp are saved and lock material and equipment | Three rows complete; another person can restate the input |
-| 2 | Make version A using only media-literacy | Continue only when The earliest account, original file, and timestamp are saved holds |
-| 3 | Make version B by adding Source Check: Who Posted It First? and checking Reverse image or keyframe search found a second independent source | The two versions differ in one variable |
-| 4 | Review with Algorithm Feed: Why the Same Thing Again? against At least three of four match: time, place, weather, signage | Keep the change if a difference is observable; otherwise revert |
+| 1 | Save 3 items: earliest account, original file, timestamp | All 3 exist and a second person opens them in order |
+| 2 | Reverse image search finds a 2nd independent source | Screenshot, link and steps sit in 1 record |
+| 3 | Check 4 items: time, place, weather, signage | At least 3 match; 1 mismatch flagged pending |
+| 4 | Compare a 2nd account for the feed | 2 repeat-driving behaviours written down |
+| 5 | Attach 4 checks and pending notes; ask for a re-find | The next person finds the same 2nd source |
 
-Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.
+Failure contrast: if only 2 of 4 items match in step 3, return to "at least three of four match" and flag the 1 mismatch as pending rather than citing it as fact. Do not treat share count as evidence; without the 2 items of earliest account and original file, the claim stays unverified.
 
 ## Decision table
 
@@ -105,20 +103,16 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 ## Acceptance checklist
 
-- [ ] The earliest account, original file, and timestamp are saved
-- [ ] Reverse image or keyframe search found a second independent source
-- [ ] At least three of four match: time, place, weather, signage
-- [ ] A screenshot is not the original
-- [ ] Find the earliest publisher
-- [ ] Find the original file and full version
-- [ ] All three gates (The earliest account, original file, and timestamp are saved; Reverse image or keyframe search found a second independent source; At least three of four match: time, place, weather, signage) were checked and ticked in the record.
-- [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
+- [ ] The earliest account, original file and timestamp — 3 items — are saved
+- [ ] Reverse image or keyframe search found a 2nd independent source
+- [ ] At least 3 of 4 items match: time, place, weather, signage
+- [ ] Screenshots are not treated as originals; the first poster and original file are found
+- [ ] A 2nd account yields 2 repeat-driving behaviours
+- [ ] Every criterion and drill result is ticked; 4 checks and pending notes are archived with a traceable failure reason.
 
 ## Reusable output
 
-<a href="../../../assets/templates/deep-media-literacy-record.en.md" download>Download the Media literacy: literacy, sources, algorithms record template (Markdown)</a>
-
-The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.
+<a href="../../assets/templates/deep-media-literacy-record.en.md" download>Download the media-literacy check record (Markdown)</a> Page-specific fields: 3 items for earliest account, original file and timestamp, search steps for the 2nd source, 4 checks with at least 3 matching, 2 repeat behaviours from a 2nd account, pending flags. Record only observable facts, not "many people shared it".
 
 ## Boundaries
 

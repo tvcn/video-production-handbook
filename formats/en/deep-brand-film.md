@@ -44,9 +44,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: in one working session, join Brand Film Template: Stance, Evidence, Landing, Brand Film Breakdown: Build a World in Ninety Seconds and Corporate Video Structure: Six Beats into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
+Task: join claim, evidence and landing into a loop that can be opposed and checked, and hand off a record that holds up across 90 seconds.
 
-Conclusion: set the input with The claim can be opposed and a counterexample exists, run one minimal action with Evidence is specific to one person and one action, and judge hand-off with The ending lands on an action, not a slogan. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+Conclusion: set the input with "the claim can be opposed and 1 counterexample exists", check the action with "evidence is specific to 1 person and 1 action", and judge hand-off with "the ending lands on 1 action, not a slogan". If any one fails, repair that point; do not hide it inside the longer chain.
 
 ## Conditions
 
@@ -62,27 +62,25 @@ This page is for creators who know the three single pages and need to join them 
 
 ## How to do it
 
-1. Write material, environment and acceptance in three rows; copy The claim can be opposed and a counterexample exists into the first row.
-2. Run only Brand Film Template: Stance, Evidence, Landing for 20 minutes. Do not add the method from Brand Film Breakdown: Build a World in Ninety Seconds.
-3. Attach Brand Film Breakdown: Build a World in Ninety Seconds: treat Evidence is specific to one person and one action as a mid-point gate and stop there if it fails.
-4. Use Corporate Video Structure: Six Beats as a control and judge the visible change with The ending lands on an action, not a slogan.
-5. Change one variable per round; archive the failed and successful versions together.
-6. Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.
-
-This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.
+1. Open with 1 action already in progress in the first 5 seconds and let 1 specific person carry the problem; move the logo to the landing.
+2. Rewrite the claim as 1 sentence someone could oppose and name 1 counterexample; with the brand covered, a viewer can still say what the person wants.
+3. Cut the evidence to 1 person and 1 action they complete; with eyes closed a listener can say what that person did.
+4. Land the ending on 1 visible action — press, hand over, open or walk away; push the slogan into a caption so muted playback shows the action completed.
+5. Archive the claim, counterexample, 1-person-1-action evidence and ending action so someone can reproduce the 90-second structure.
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.
+Conditions: TVCN-written drill, not a client case or a measurement. Open with an action in the first 5 seconds, run the film to 90 seconds, keep evidence to 1 person and 1 action, and land on 1 visible action.
 
-| Step | Operation | Result and check |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Write the condition sheet with The claim can be opposed and a counterexample exists and lock material and equipment | Three rows complete; another person can restate the input |
-| 2 | Make version A using only Brand Film Template: Stance, Evidence, Landing | Continue only when The claim can be opposed and a counterexample exists holds |
-| 3 | Make version B by adding Brand Film Breakdown: Build a World in Ninety Seconds and checking Evidence is specific to one person and one action | The two versions differ in one variable |
-| 4 | Review with Corporate Video Structure: Six Beats against The ending lands on an action, not a slogan | Keep the change if a difference is observable; otherwise revert |
+| 1 | First 5 seconds show 1 ongoing action; logo moves to landing | With the brand covered, a viewer says what the person wants |
+| 2 | Claim rewritten as 1 opposable sentence with 1 counterexample | A viewer names who objects and the 1 counterexample |
+| 3 | Evidence cut to 1 person completing 1 action | A listener with eyes closed says what that person did |
+| 4 | Ending lands on 1 action, slogan becomes a caption | Muted playback shows the action completed |
+| 5 | Attach claim, counterexample, evidence and ending action | Another person reproduces the 90-second structure |
 
-Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.
+Failure contrast: if the ending relies on a slogan in step 4, return to "the ending lands on an action" and reshoot with 1 visible action such as pressing or handing over. Do not open on a logo or drone shot; the first 5 seconds would leave the viewer not knowing who is in the film and the 90-second world would never form.
 
 ## Decision table
 
@@ -104,20 +102,15 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 ## Acceptance checklist
 
-- [ ] The claim can be opposed and a counterexample exists
-- [ ] Evidence is specific to one person and one action
-- [ ] The ending lands on an action, not a slogan
-- [ ] An action is already happening in the first five seconds, not a drone
-- [ ] The want is one object or action
-- [ ] Obstacle comes from the real world, not a fake villain
-- [ ] All three gates (The claim can be opposed and a counterexample exists; Evidence is specific to one person and one action; The ending lands on an action, not a slogan) were checked and ticked in the record.
-- [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
+- [ ] The claim can be opposed and 1 counterexample exists
+- [ ] Evidence is specific to 1 person and 1 action
+- [ ] The ending lands on 1 action, not a slogan
+- [ ] The first 5 seconds carry an action and the 90-second structure is complete
+- [ ] Every criterion and drill result is ticked; claim, counterexample and ending action are archived with a traceable failure reason.
 
 ## Reusable output
 
-<a href="../../../assets/templates/deep-brand-film-record.en.md" download>Download the Brand film: template, breakdown, corporate structure record template (Markdown)</a>
-
-The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.
+<a href="../../assets/templates/deep-brand-film-record.en.md" download>Download the brand-film record template (Markdown)</a> Page-specific fields: action in the first 5 seconds, 1 opposable claim with 1 counterexample, evidence of 1 person and 1 action, 1 visible ending action, 90-second structure check. Record only observable facts, not "craftsmanship".
 
 ## Boundaries
 
