@@ -95,9 +95,9 @@ Conditions: A nine-beat breakdown of a ninety-second brand film: world
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Brand Film Breakdown: Build a World in Ninety Seconds” | 0:00–0:05 | 0:05–0:15 | An action is already happening in the first five seconds, not a drone |
-| This page only covers “Brand Film Breakdown: Build a World in Ninety Seconds” | 0:15–0:25 | This page only covers “Brand Film Breakdown: Build a World in Ninety Seconds” | The want is one object or action. |
-| A nine-beat breakdown of a ninety-second brand film: world | Fix three variables: ninety seconds, brand film rather than product ad, and one value made visible through action | The note covers listed conditions only, not a lab test | Obstacle comes from the real world, not a fake villain. |
+| An aerial establishing shot opens and nobody knows who wants what | 0:00–0:05 | 0:05–0:15 | An action is already happening in the first five seconds, not a drone |
+| The first fifteen seconds only show the world; the want never appears | 0:15–0:25 | The first fifteen seconds only show the world; the want never appears | The want is one object or action. |
+| A nine-beat breakdown of a ninety-second brand film: world | Fix three variables: ninety seconds, brand film rather than product ad, and one value made visible through action | Checked against the three variables of a ninety-second brand film, not other runtimes | Obstacle comes from the real world, not a fake villain. |
 
 ## Failure and fix
 

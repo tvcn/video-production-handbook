@@ -89,19 +89,19 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not start with backstory and world-building; a setting you can… | Rewrite row one of the condition sheet as a tickable version of One sentence names who wants what and what blocks them | Return to the single page first-film | A third person can restate the input |
-| Only the result is kept, not the condition | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
-| A first film is not proof that you can shoot; it is one finishable project that earns the next chance. | Rewrite Unshootable settings are gone; what remains fits one location as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
-| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+| Backstory and world-building fill the page but there is no scene to shoot | Compress the idea to one sentence: who wants what, and what blocks them | Return to first-film and delete only the settings that cannot be shot | A third reader can name the protagonist and the obstacle from one sentence |
+| Three test shots only make sense with voice-over | Shoot three action shots and cut them in causal order | Reshoot the middle shot at another location | Muted playback still shows who acted first |
+| The script lists five locations but only one is available | Drop unshootable settings and keep actions that fit one location | Restage the key action with objects on a table | The call sheet names one location and no more than three shots |
+| The first film tries to prove skill and never ships | Finish one weekend-scale project that earns the next chance | Cut it to 60 seconds and deliver a single final file | The cut has a delivery date and reached the named recipient |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not start with backstory and world-building; a setting you can… | Input conditions were never written in a checkable form | Rewrite row one with One sentence names who wants what and what blocks them |
-| Only the result is kept, not the condition | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
-| A first film is not proof that you can shoot; it is one finishable project that earns the next chance. | The acceptance line states a conclusion, not an observable signal | Rewrite Unshootable settings are gone; what remains fits one location as a concrete action or state |
-| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+| The script grows to three pages and changes keep arriving on shoot day | Settings were never filtered by whether they can be shot | Delete each setting that needs an extra location or effect |
+| The edit needs narration to explain the order | Test shots were not arranged by action and consequence | Recut so each action causes the next |
+| A friend likes it but cannot say what the lead wants | The sentence holds mood but no want and no obstacle | Rewrite it as “who wants what and what blocks them” |
+| The first film earns no next job | The deliverable had no deadline and no named recipient | Set a delivery date and send the cut to a specific person |
 
 ## Acceptance checklist
 

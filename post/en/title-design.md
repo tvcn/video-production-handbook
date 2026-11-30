@@ -83,8 +83,8 @@ Conditions: Title design must be readable before it is cool;
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Do not replace content with bait. | Keep two or three characters per line and measure the longest line at phone width | Start with white type on black; add font, texture, and motion only after it reads | The title reads on a phone without zoom and the longest line stays in frame |
-| Do not pair a thin typeface with a busy background… | Watch it on a phone without zooming and confirm it stays inside the safe area | Check 1 is only staged (“The title reads on a phone without zoom and the longest line stays in frame | The white-on-black version works first and the styled version does not shrink the type |
-| Title design must be readable before it is cool; | Every promise in the title must be paid in the film | Do not pair a thin typeface with a busy background… | Three screenshots and a type-size sheet show the minimum size and safe area |
+| Do not pair a thin typeface with a busy background; unreadable is failed. | Watch it on a phone without zooming and confirm it stays inside the safe area | Check 1 is only staged (“The title reads on a phone without zoom and the longest line stays in frame | The white-on-black version works first and the styled version does not shrink the type |
+| Title design must be readable before it is cool; | Every promise in the title must be paid in the film | Do not pair a thin typeface with a busy background; unreadable is failed. | Three screenshots and a type-size sheet show the minimum size and safe area |
 
 ## Failure and fix
 

@@ -80,9 +80,9 @@ Conditions: Keying checks edges before color.
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace other pages | Check hair, fingers, and a transparent glass edge. | Do a rough and then a fine pass, adding one to two pixels of feather | At delivery size, hair, fingers and transparent objects have no hard cut, jagged edge or black line |
-| Do not fix flaws at 400 percent that nobody sees at delivery size | Fix spill and review at delivery size, not at 400 percent | Hair becomes a hard block: raise matte detail, do not just lower tolerance | Edges track the subject in motion; no frame jumps or sticks |
-| Keying checks edges before color. | Do not force one keyer on glass, gauze and smoke. Split layers | Do not fix flaws at 400 percent that nobody sees at delivery size | No green bounce on face and shoulders; a white collar stays white |
+| Hair turns into a hard block and fine strands disappear | Raise matte detail and roto fine strands separately | Do a rough and then a fine pass, adding one to two pixels of feather | At delivery size hair edges have no hard cut or jagged line. |
+| Edges chatter in motion, jumping one frame and sticking the next | Check shutter and motion blur and fix frame by frame | Hair becomes a hard block: raise matte detail, do not just lower tolerance | Edges track the subject through motion without jumps. |
+| Green spill reaches the face and a white collar turns green | Lower screen brightness first, then suppress the spill | Do not fix flaws at 400 percent that nobody sees at delivery size | No green bounce on face or shoulders; a white collar stays white. |
 
 ## Failure and fix
 

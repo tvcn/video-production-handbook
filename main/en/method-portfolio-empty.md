@@ -116,9 +116,9 @@ Conditions: Make three 30-second proof films: a person
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not use a travel montage as a portfolio; the client cannot see what you can do. Boundary This page only covers “You Have No Portfolio”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first | A key condition was ignored | Record conditions and repeat once |
-| Do not label exercises as commercial cases. Invented clients, fake data or claiming others' shots invalidates the whole portfolio once noticed | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
-| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| Do not use a travel montage as a portfolio; the client cannot see what you can do. Boundary This page only covers “You Have No Portfolio”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first | Exercises and other people's shots were labelled as commercial cases | Show only shots you own and let each film prove one skill |
+| Do not label exercises as commercial cases. Invented clients, fake data or claiming others' shots invalidates the whole portfolio once noticed | The portfolio was treated as a pile of films | Make three thirty-second proof films: a person, an object, a story |
+| Passing a travel montage or exercises off as commercial work | Saying "few films" with no goal, method, result and failure written | Attach a one-page breakdown to each; shoot all on one setting for consistent quality |
 
 ## Reusable output
 

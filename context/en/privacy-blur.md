@@ -95,7 +95,7 @@ Conditions: Blurring is not politeness;
 |---|---|---|---|
 | Blurring is not consent. | Find house numbers, plates, medical records, and minors frame by frame | Cover reflections and water mirroring, not just the subject. | [ ] Addresses, plates, records, and minors are checked frame by frame |
 | Do not blur only the subject; a plate in a reflection is still readable | Play back after treatment to confirm nothing readable remains. | Do not blur only the subject; a plate in a reflection is still readable | [ ] Reflections and mirrored surfaces are covered too |
-| Blurring is not politeness; | Follow the order and keep a checkable record at each step | This English page keeps mainland-China examples where they are part of the method | [ ] Playback reveals no readable sensitive information |
+| Blurring is not politeness; | Check address, plate, record and minors, cover reflections, then review | This English page keeps mainland-China examples where they are part of the method | [ ] Playback reveals no readable sensitive information |
 
 ## Failure and fix
 
@@ -103,9 +103,9 @@ Conditions: Blurring is not politeness;
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Blurring is not consent. A recognizable person in public may still need a likeness release for commercial use; blur lowers recognition, not the legal requirement | A secondary account was treated as primary evidence | Check each claim against the source block |
-| Do not blur only the subject; a plate in a reflection is still readable. Regional note for US / UK / EU readers This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Film-history examples are kept in their original market context; distribution and rights clearance still follow your local law | Scene or material conditions were ignored | Record conditions and repeat once |
-| Style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| Only the face is blurred while address, plate and record are not checked | One class of sensitive data was treated as all | Check address, plate, medical record and minors frame by frame |
+| Information in reflections and shadows is missed | The note stays on the main image with no checkable surface | Check background reflections and cover them too |
+| Saying "blurred" while readable information remains | The note stops at the act with no observable result | Review the full playback and confirm nothing sensitive is readable |
 
 ## Reusable output
 

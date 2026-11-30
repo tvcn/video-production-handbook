@@ -101,7 +101,7 @@ Conditions: The Lumière brothers projected a train arriving
 |---|---|---|---|
 | Do not treat a fixed camera as laziness. | Lock the camera and let the train approach on a diagonal into depth | Do not cut; hold one long take. | [ ] The camera is locked and the train enters on a diagonal into depth |
 | Do not attribute the reaction to 3D; it is a train coming toward the camera | Note that the fear comes from motion toward the lens, not 3D | Do not attribute the reaction to 3D; it is a train coming toward the camera | [ ] No cut occurs; one long take carries the shot |
-| The Lumière brothers projected a train arriving | Follow the order and keep a checkable record at each step | Do not attribute the reaction to 3D; it is a train coming toward the camera | [ ] The fear comes from motion toward the lens, not stereoscopy |
+| The Lumière brothers projected a train arriving | Fixed camera with depth entry, no cuts, then state the source of fear | Do not attribute the reaction to 3D; it is a train coming toward the camera | [ ] The fear comes from motion toward the lens, not stereoscopy |
 
 ## Failure and fix
 
@@ -109,9 +109,9 @@ Conditions: The Lumière brothers projected a train arriving
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not treat a fixed camera as laziness. It demands blocking, light and action that work inside one frame | A secondary account was treated as primary evidence | Check each claim against the source block |
-| Do not attribute the reaction to 3D; it is a train coming toward the camera | Scene or material conditions were ignored | Record conditions and repeat once |
-| Style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| The train is described as 3D, ignoring the fixed camera | Conditions were replaced by modern viewing with no reconstruction | Confirm the fixed camera and diagonal depth entry, then watch reactions |
+| Saying "the audience fled" without noticing there is no cut | The note stays at anecdote with no checkable shot structure | Confirm a single long take with no cuts |
+| Saying "3D is scary" without naming motion toward the camera | The note stops at a technical word with no observable direction | State that fear came from motion toward the camera, not 3D |
 
 ## Reusable output
 

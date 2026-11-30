@@ -98,7 +98,7 @@ Conditions: Smartphone video made the camera wearable;
 |---|---|---|---|
 | Do not use “shot on phone” as an excuse for low cost | Shoot the same scene on a phone and a large-format camera | Watch HDR, stabilization, and night-mode algorithm traces. | [ ] Phone and large-format footage cover the same scene |
 | Do not light a phone like a cinema camera; high contrast makes the algorithm smear | Do not copy large-format lighting; phones cannot hold that contrast. | Do not light a phone like a cinema camera; high contrast makes the algorithm smear | [ ] Specific HDR, stabilization, or night-mode artifacts are named |
-| Smartphone video made the camera wearable; | Follow the order and keep a checkable record at each step | Write one thing it still cannot do today. | [ ] Phone lighting stays within its contrast range instead of copying cinema |
+| Smartphone video made the camera wearable; | Shoot two comparable clips, point to algorithm traces, then light within its range | Check against the three variables, not other bodies | [ ] Phone lighting stays within its contrast range instead of copying cinema |
 
 ## Failure and fix
 
@@ -106,9 +106,9 @@ Conditions: Smartphone video made the camera wearable;
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not use “shot on phone” as an excuse for low cost. It still needs light, sound and blocking; only the device is smaller | A secondary account was treated as primary evidence | Check each claim against the source block |
-| Do not light a phone like a cinema camera; high contrast makes the algorithm smear. Use it today Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do. Find one contemporary work and mark one old limit it inherited. Find one condition it no longer needs and say why. Write one thing it still cannot do today | Scene or material conditions were ignored | Record conditions and repeat once |
-| Style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| A phone is compared to a large sensor with no matched clips | Conditions were ignored with no same-scene control | Shoot a phone and a large-sensor clip of one scene |
+| Saying "phones are great" without naming HDR, stabilisation or night traces | The note stays at an impression with no checkable trace | Point to a specific HDR, stabilisation or night-mode trace |
+| Large-sensor lighting is copied onto a phone and contrast clips | Conditions were ignored with no control for the phone | Light the phone within its ability instead of copying large-sensor setups |
 
 ## Reusable output
 

@@ -87,7 +87,7 @@ Conditions: No actors?
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “You Cannot Find Actors”; it does not replace Your Budget Is Zero, You Have No Coverage, 16mm: Cinema Left the Theater | Break the character into four shootable parts: hands, back, profile, shadow | Find someone willing to do a real task: cook, repair, walk | You have hands, back, profile, and shadow shots. |
+| Three auditions all felt "unnatural" — the role needed carrying things, not lines | Break the character into four shootable parts: hands, back, profile, shadow | Find someone willing to do a real task: cook, repair, walk | You have hands, back, profile, and shadow shots. |
 | Do not ask a non-actor to “play sad.” Ask them to find keys or wait for water to boil | Record breath, footsteps, and room tone while they work; let sound fill in the person | Do not ask a non-actor to “play sad.” Ask them to find keys or wait for water to boil | The non-actor performs a real task, not an emotion at the lens) does not change, do not add gear or budget |
 | No actors? | Complex crying, long speeches, precise blocking or intimacy carry high risk with an untrained performer | Do not ask a non-actor to “play sad.” Ask them to find keys or wait for water to boil | Breath, footsteps, and room tone carry the character. |
 
@@ -97,9 +97,9 @@ Conditions: No actors?
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not ask a non-actor to “play sad.” Ask them to find keys or wait for water to boil; emotion arrives on its own | A key condition was ignored | Record conditions and repeat once |
-| This page only covers “You Cannot Find Actors”; it does not replace Your Budget Is Zero, You Have No Coverage, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
-| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| Do not ask a non-actor to “play sad.” Ask them to find keys or wait for water to boil; emotion arrives on its own | A non-actor was asked to "play sad" and given emotion instead of action | Have them find keys or wait for the kettle — a concrete task replaces emotion |
+| This page only covers “You Cannot Find Actors”; it does not replace Your Budget Is Zero, You Have No Coverage, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here | "We cannot find actors" was treated as a reason to stop | Break the role into four shootable parts: hands, back, profile, shadow |
+| Asking an untrained person to play complex emotion, or stopping because no actor showed up | Saying "he cannot act" without recording how he sounds while working | Record breath, footsteps and room tone; cast a real actor for complex crying or long speeches |
 
 ## Reusable output
 

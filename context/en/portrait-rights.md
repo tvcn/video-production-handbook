@@ -101,15 +101,15 @@ Conditions: current China mainland statutes, platform rules and public cases; no
 |---|---|---|---|
 | This page covers personality and location clearances for commercial shoots in China mainland | Likeness media/territory/term are written | Location is signed by owner/manager | [ ] Likeness media/territory/term are written |
 | This page covers personality and location clearances for commercial shoots in China mainland | Minor has written guardian consent | This page covers personality and location clearances for commercial shoots in China mainland | [ ] Location is signed by owner/manager |
-| Consent to be filmed is not consent to be used commercially | Follow the order and keep a checkable record at each step | The experience note covers listed conditions only, not a lab test | [ ] Minor has written guardian consent |
+| Consent to be filmed is not consent to be used commercially | State media, region and term, get venue owner signature, then guardian consent | The experience note covers listed conditions only, not a lab test | [ ] Minor has written guardian consent |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Conclusions may fail when conditions change | A key condition was ignored | Record conditions and repeat once |
-| This page covers personality and location clearances for commercial shoots in China mainland; it is not legal advice. News/public interest, public figures, minors, and AI face swaps are more complex; have a lawyer review. The Civil Code personality rights chapter governs likeness; check the current text | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
-| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| An identifiable person in a street interview is used in an ad with no release | A public place was mistaken for commercial permission | Obtain a portrait release before commercial use |
+| A ticket is treated as venue permission with no owner signature | Conditions were ignored with no checkable signer | Get the owner or manager to sign, stating scope and time |
+| Saying "they said yes" with no guardian consent for a minor | The note stays at verbal consent with nothing checkable | Get written guardian consent for minors or do not shoot |
 
 ## Reusable output
 

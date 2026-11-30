@@ -89,19 +89,19 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not shake for style; movement without reason steals the perfor… | Rewrite row one of the condition sheet as a tickable version of Three steps in ten seconds stays even with no sudden vertical jump | Return to the single page Handheld: Let Breathing Into the Frame | A third person can restate the input |
-| Do not take tiny steps or twist the waist; a gimbal smooths micro… | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
-| Do not shoot the whole scene in one size; that is repetition, not… | Rewrite The horizon and the actor's head do not drift continuously as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
-| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+| Handheld footage bounces and the subject jumps with every step | Stand feet shoulder-width, elbows against the ribs, breathe between steps | Turn off the gimbal and walk three steps on body power alone | 10-second three-step takes at 24mm stay within 2 percent vertical drift |
+| The gimbal turns small tremor into big vertical bounces | Set a ten-seconds-three-steps cadence and absorb rise with the knees | Switch to a shoulder-mounted close shot and walk only two steps | Playback shows an even step with no sudden vertical lift |
+| The whole scene holds one size — steady but like surveillance | Give A/B/C a wide, a medium, and a hand close-up | Add just one reverse medium first | In the cut each size carries different information and the cut has a reason |
+| The next person shoots a different rhythm from the record | Attach focal length, step count, breath points, and the failed take | Have them replay only the 24mm, three steps in ten seconds case | Without explanation they can name where the rhythm breaks |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not shake for style; movement without reason steals the perfor… | Input conditions were never written in a checkable form | Rewrite row one with Three steps in ten seconds stays even with no sudden vertical jump |
-| Do not take tiny steps or twist the waist; a gimbal smooths micro… | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
-| Do not shoot the whole scene in one size; that is repetition, not… | The acceptance line states a conclusion, not an observable signal | Rewrite The horizon and the actor's head do not drift continuously as a concrete action or state |
-| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+| The frame drums and the subject bounces | Tiny steps or a twisted waist left the foot bounce unabsorbed | Return to shoulder-width stance, elbows in, breathe between steps, reshoot |
+| The gimbal amplifies the vertical rise | Only the gimbal damping was tuned, not the walking cadence | Walk to a ten-seconds-three-steps beat with soft knees, then check the horizon |
+| Stable clips still cut like a single static camera | All three cameras covered the same size | Add a camera at a different size so each angle carries new information |
+| The next person cannot reproduce the breathing rhythm | The note says only "steady handheld" with no focal length, steps, or breath | Attach the three tickable criteria and the failed take, reshoot under the same conditions |
 
 ## Acceptance checklist
 

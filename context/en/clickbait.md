@@ -94,7 +94,7 @@ Conditions: Clickbait promises a strong result and delivers a weak example;
 |---|---|---|---|
 | A hook may create suspense, not false facts. | Rewrite the title as a promise and the body as evidence | Check whether they describe the same thing and whether the evidence supports the promise | [ ] The title is rewritten as a promise and the body as evidence |
 | Do not just call the title exaggerated; name the evidence the body is missing | If the title promises A and the body gives B, it is clickbait | Do not just call the title exaggerated; name the evidence the body is missing | [ ] They describe the same thing and the evidence supports the promise |
-| Clickbait promises a strong result and delivers a weak example; | Follow the order and keep a checkable record at each step | Do not just call the title exaggerated; name the evidence the body is missing | [ ] You can name where the title promises A and the body gives B |
+| Clickbait promises a strong result and delivers a weak example; | Write title as a promise, body as evidence, then check they match | Do not just call the title exaggerated; name the evidence the body is missing | [ ] You can name where the title promises A and the body gives B |
 
 ## Failure and fix
 
@@ -102,9 +102,9 @@ Conditions: Clickbait promises a strong result and delivers a weak example;
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| A hook may create suspense, not false facts. If the title says “failed” and the film succeeds, that is not suspense; it is deception | A secondary account was treated as primary evidence | Check each claim against the source block |
-| Do not just call the title exaggerated; name the evidence the body is missing | Scene or material conditions were ignored | Record conditions and repeat once |
-| Style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| The title and body are not the same thing and viewers bounce | Clicks were treated as the goal with no promise-evidence check | Rewrite title as a promise and body as evidence, then compare line by line |
+| Evidence cannot support the title so emotion words fill the gap | Conditions were replaced by style words with no checkable support | Check each promise for body evidence; delete or rewrite what lacks it |
+| Saying "clickbait" without naming promise A and body B | The critique stops at a label with no observable contrast | Mark every place the title promises A and the body gives B, then rewrite |
 
 ## Reusable output
 

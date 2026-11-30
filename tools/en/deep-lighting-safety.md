@@ -85,8 +85,8 @@ Conditions: Lighting safety is not “be careful”.
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This checklist is for small interior and exterior shoots. | Power and circuits: three 300W lamps plus other gear exceed the safe margin of one 10A/220V circuit | Heat: the lamp head, softbox and cable connectors feel hot… | Total power is calculated and split across circuits, not chained on one strip |
-| This checklist is for small interior and exterior shoots. | Fall: the longer the arm, the more counterweight; no sandbag, uneven floor and foot traffic are all fall conditions | Everything on one strip: the strip overheats and connectors melt… | Each stand has at least two sandbags and nobody stands under the arm |
+| This checklist is for small interior and exterior shoots. | Power and circuits: three 300W lamps plus other gear exceed the safe margin of one 10A/220V circuit | Heat: the lamp head, softbox and cable connectors feel hot; LEDs heat too, do not assume otherwise. | Total power is calculated and split across circuits, not chained on one strip |
+| This checklist is for small interior and exterior shoots. | Fall: the longer the arm, the more counterweight; no sandbag, uneven floor and foot traffic are all fall conditions | Everything on one strip: the strip overheats and connectors melt; split the load across circuits. | Each stand has at least two sandbags and nobody stands under the arm |
 | Lighting safety is not “be careful”. | A small room, three 300W LEDs on one power strip, stands by the door, a carpet on the floor | Cables trip people: a line across a walkway is invisible to someone carrying a camera | No cable crosses a walkway and connectors face down. |
 
 ## Failure and fix

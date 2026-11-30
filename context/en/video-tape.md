@@ -99,7 +99,7 @@ Conditions: Video tape freed television from live-only and made recording
 |---|---|---|---|
 | Do not treat tape softness and noise as a “retro filter | Edit linearly, without jumping back. | Log each hard cut. | [ ] The edit proceeds linearly with no jump back |
 | Do not read tape with nonlinear assumptions; it cannot jump back, and one change re-records what follows | Look for tape artifacts in old programs, such as wobble and color edges | Do not read tape with nonlinear assumptions; it cannot jump back, and one change re-records what follows | [ ] Every hard cut has a logged position |
-| Video tape freed television from live-only and made recording | Follow the order and keep a checkable record at each step | Write one thing it still cannot do today. | [ ] At least one tape artifact is named, such as wobble or color edging |
+| Video tape freed television from live-only and made recording | Edit linearly, log every hard cut, then name one tape artifact | Check against the three variables, not other media | [ ] At least one tape artifact is named, such as wobble or color edging |
 
 ## Failure and fix
 
@@ -107,9 +107,9 @@ Conditions: Video tape freed television from live-only and made recording
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not treat tape softness and noise as a “retro filter.” They are the result of a medium and signal chain, not a universal style | A secondary account was treated as primary evidence | Check each claim against the source block |
-| Do not read tape with nonlinear assumptions; it cannot jump back, and one change re-records what follows. Use it today Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do. Find one contemporary work and mark one old limit it inherited. Find one condition it no longer needs and say why. Write one thing it still cannot do today | Scene or material conditions were ignored | Record conditions and repeat once |
-| Style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| Nonlinear habits are applied to tape as if it could jump back | Conditions were ignored with no linear workflow | Edit in linear order without jumping back |
+| Saying "edit done" with no hard-cut positions | The note stays at the result with no checkable position | Log the position of every hard cut |
+| Saying "vintage look" with no jitter or colour fringe | The note stops at style words with no observable artifact | Name one tape artifact such as jitter or colour fringing |
 
 ## Reusable output
 

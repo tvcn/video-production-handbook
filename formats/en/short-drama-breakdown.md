@@ -91,9 +91,9 @@ Conditions: An eight-beat breakdown of a thirty-second short drama: image hook
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Short Drama Breakdown: One Turn in Thirty Seconds” | 0:00–0:02 | 0:02–0:05 | An odd action in the first two seconds. |
-| This page only covers “Short Drama Breakdown: One Turn in Thirty Seconds” | 0:05–0:10 | This page only covers “Short Drama Breakdown: One Turn in Thirty Seconds” | The first twenty-five seconds serve one false answer. |
-| An eight-beat breakdown of a thirty-second short drama: image hook | Fix three variables: thirty seconds, Douyin/Kuaishou, and the goal is believe A for twenty-five seconds, accept B in five | The note covers listed conditions only, not a lab test | Setup uses three facts. |
+| The opening sets up a world with no odd action in two seconds | 0:00–0:02 | 0:02–0:05 | An odd action in the first two seconds. |
+| The first twenty-five seconds offer two answers so no false lead holds | 0:05–0:10 | The first twenty-five seconds offer two answers so no false lead holds | The first twenty-five seconds serve one false answer. |
+| An eight-beat breakdown of a thirty-second short drama: image hook | Fix three variables: thirty seconds, Douyin/Kuaishou, and the goal is believe A for twenty-five seconds, accept B in five | Checked against the three variables of a thirty-second short drama, not other runtimes | Setup uses three facts. |
 
 ## Failure and fix
 

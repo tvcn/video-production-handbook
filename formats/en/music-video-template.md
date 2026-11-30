@@ -84,9 +84,9 @@ Conditions: Verse
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Music Video Template: Verse, Chorus, Memory”… | Let the verse establish space and location. | Give the chorus one repeatable memory action. | The verse establishes where the person is. |
+| This page only covers “Music Video Template: Verse, Chorus, Memory”; use the matching page when the problem belongs elsewhere. | Let the verse establish space and location. | Give the chorus one repeatable memory action. | The verse establishes where the person is. |
 | Do not make the bridge just a volume drop; without a visual turn, it is forgotten | Let the bridge turn by changing space or relationship. | Check 1 is only staged (“The verse establishes where the person is”) | The chorus hook appears at least twice and is memorable. |
-| Verse | This page only covers “Music Video Template: Verse, Chorus, Memory”… | Do not make the bridge just a volume drop; without a visual turn, it is forgotten | The bridge changes space or relationship, not just volume. |
+| Verse | This page only covers “Music Video Template: Verse, Chorus, Memory”; use the matching page when the problem belongs elsewhere. | Do not make the bridge just a volume drop; without a visual turn, it is forgotten | The bridge changes space or relationship, not just volume. |
 
 ## Failure and fix
 

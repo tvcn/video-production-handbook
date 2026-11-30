@@ -93,7 +93,7 @@ Conditions: A location release states hours
 |---|---|---|---|
 | Verbal yes is not a permit. | State dates, hours, and exact areas. | State allowed disruption, such as how many passages may be closed | [ ] The release states dates, hours, and exact areas |
 | Do not write only “permission to shoot”; without time, area, and damage terms, the set argues | State damage liability, footage use, and an on-site contact. | Do not write only “permission to shoot”; without time, area, and damage terms, the set argues | [ ] Disruption has numbers, such as passages closed |
-| A location release states hours | Follow the order and keep a checkable record at each step | This English page keeps mainland-China examples where they are part of the method | [ ] Damage liability, footage use, and an on-site contact are present |
+| A location release states hours | State date, time and area, quantify disruption, then complete liability and contact | This English page keeps mainland-China examples where they are part of the method | [ ] Damage liability, footage use, and an on-site contact are present |
 
 ## Failure and fix
 
@@ -101,9 +101,9 @@ Conditions: A location release states hours
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Verbal yes is not a permit. Landlord, property manager, shop owner and neighbors may hold different rights; “I know the owner” does not cover everyone | A secondary account was treated as primary evidence | Check each claim against the source block |
-| Do not write only “permission to shoot”; without time, area, and damage terms, the set argues. Regional note for US / UK / EU readers This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Film-history examples are kept in their original market context; distribution and rights clearance still follow your local law | Scene or material conditions were ignored | Record conditions and repeat once |
-| Style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| A ticket is treated as permission with no owner signature | Purchase was mistaken for authorisation with no checkable signer | Get the owner or manager to sign, stating date, time and area |
+| Road closures and impact have no numbers, so conflict starts | Conditions were ignored with no quantified disruption | Write the disruption scope, such as lanes closed and households affected |
+| Saying "it is arranged" with no liability or usage terms | The note stays verbal with no checkable clause | Write liability, usage rights and an on-site contact |
 
 ## Reusable output
 

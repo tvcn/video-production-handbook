@@ -95,9 +95,9 @@ Conditions: An eight-beat breakdown of a three-minute documentary: action
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Documentary Breakdown: One Person, One Event, One Change” | 0:00–0:10 | 0:10–0:30 | An action is happening in the first ten seconds. |
-| This page only covers “Documentary Breakdown: One Person, One Event, One Change” | 0:30–0:55 | This page only covers “Documentary Breakdown: One Person, One Event, One Change” | Person, place, and task are clear within thirty seconds. |
-| An eight-beat breakdown of a three-minute documentary: action | Fix three variables: three minutes, Bilibili/Channels, and the goal is not “profile a person” but “see what changed | The note covers listed conditions only, not a lab test | Want is filmable, not abstract. |
+| Titles narrate the background and no action is happening | 0:00–0:10 | 0:10–0:30 | An action is happening in the first ten seconds. |
+| Thirty seconds in, the want is still invisible | 0:30–0:55 | Thirty seconds in, the want is still invisible | Person, place, and task are clear within thirty seconds. |
+| An eight-beat breakdown of a three-minute documentary: action | Fix three variables: three minutes, Bilibili/Channels, and the goal is not “profile a person” but “see what changed | Checked against the three variables of a three-minute documentary, not other lengths | Want is filmable, not abstract. |
 
 ## Failure and fix
 

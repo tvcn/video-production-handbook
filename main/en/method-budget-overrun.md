@@ -103,7 +103,7 @@ Conditions: Stop nonessential gear first;
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “The Budget Is Over”; it does not replace The Client Keeps Revising, The Color Is Off, 16mm: Cinema Left the Theater | List spending as incurred and pending; cut pending nonessentials first. | Compare with the original budget and name the scope change: extra locations, days, revision rounds” | Spending is split into incurred and pending; pending nonessentials are cut |
+| The client added two scenes but the price did not move; overrun starts with gear and days | List spending as incurred and pending; cut pending nonessentials first. | Compare with the original budget and name the scope change: extra locations, days, revision rounds” | Spending is split into incurred and pending; pending nonessentials are cut |
 | Do not fill the hole with a lower price; the next job gets harder | Quote the addition to the client; do not absorb it silently | Do not fill the hole with a lower price; the next job gets harder | The scope change is named: locations, days, or revision rounds. |
 | Stop nonessential gear first; | Split the budget into prep, shoot, post and contingency. | Do not fill the hole with a lower price; the next job gets harder | The addition is quoted to the client, not absorbed. |
 
@@ -113,9 +113,9 @@ Conditions: Stop nonessential gear first;
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not fill the hole with a lower price; the next job gets harder | A key condition was ignored | Record conditions and repeat once |
-| This page only covers “The Budget Is Over”; it does not replace The Client Keeps Revising, The Color Is Off, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
-| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| Do not fill the hole with a lower price; the next job gets harder | Only the total was read; incurred and pending costs were not separated | List incurred and pending costs and cut pending nonessentials first |
+| This page only covers “The Budget Is Over”; it does not replace The Client Keeps Revising, The Color Is Off, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here | A low price was used to fill the hole and the addition was absorbed | Quote the addition to the client and write it into the contract; stop nonessential gear if safety or delivery is at risk |
+| Staring at the total price, cutting all the way into insurance and safety | Saying "over budget" without naming locations, days, or revision rounds | Locate the overrun in prep/shoot/post and list one observable cut for each |
 
 ## Reusable output
 

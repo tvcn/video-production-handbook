@@ -88,19 +88,19 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not fire hard light straight into the face; the shadow becomes… | Rewrite row one of the condition sheet as a tickable version of The shadow falls on the background or wall and becomes part of the composition | Return to the single page Hard Light: The Shadow Is the Shape | A third person can restate the input |
-| Do not white-balance every source to white; fighting temperatures… | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
-| Do not make the visible bulb the only key; it cannot light the fa… | Rewrite The fix moved the lamp or actor ten centimeters instead of swapping in a softbox as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
-| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+| Hard light hits the face head-on and leaves a dark patch under the nose | Move the lamp behind and to the side so the shadow falls on the background wall | Turn the actor's head ten degrees and see if the shadow leaves the face | The shadow lands on the wall, not the face; the nose shadow does not join the mouth |
+| Every temperature is balanced to white and the space goes flat | Keep the warm/cool difference and lock white balance to one source | Switch off one lamp first and look for layering | Playback shows distinct warm and cool zones; skin stays neutral |
+| The bulb in frame is the only key and the face blows out | Add a weak soft fill for the actor; let the bulb stay as a practical | Lower the bulb by one stop only | The bulb is not a blown white block and the face holds detail |
+| The next person swaps in a softbox and the style collapses | Record lamp position, distance, and where the shadow lands | Have them move the lamp only ten centimetres and replay | They can point to where the shadow falls and never change the modifier |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not fire hard light straight into the face; the shadow becomes… | Input conditions were never written in a checkable form | Rewrite row one with The shadow falls on the background or wall and becomes part of the composition |
-| Do not white-balance every source to white; fighting temperatures… | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
-| Do not make the visible bulb the only key; it cannot light the fa… | The acceptance line states a conclusion, not an observable signal | Rewrite The fix moved the lamp or actor ten centimeters instead of swapping in a softbox as a concrete action or state |
-| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+| A hard shadow like a blot appears on the face | The lamp faces the subject and the shadow falls on the skin | Move the lamp behind and to the side; confirm the shadow reaches the background |
+| The space looks flat with no volume | All sources were balanced to one white point, erasing the temperature gap | Preserve the warm/cool gap and lock white balance to one source |
+| The bulb blows to a white block while the face stays dark | The on-screen practical was used as the only key | Give the actor a separate weak fill; keep the practical for shape only |
+| The look changes on reproduction | The note says "hard light" but not the position or shadow landing point | Attach a lamp diagram, distance, and shadow point; rebuild under the same conditions |
 
 ## Acceptance checklist
 

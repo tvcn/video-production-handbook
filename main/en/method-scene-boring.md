@@ -86,7 +86,7 @@ Conditions: If a scene changes nothing
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “A Scene Has No Change”; it does not replace You Are Shooting Alone, The Opening Is Too Slow, 16mm: Cinema Left the Theater | Write the state at the start and the state at the end | Take an object away, close a door, or say the line that changes the relationship” | The start and end states are written down and they differ |
+| A scene ran three pages but the character ends exactly where they began | Write the state at the start and the state at the end | Take an object away, close a door, or say the line that changes the relationship” | The start and end states are written down and they differ |
 | Do not keep a static scene alive with “mood.” | If the state is unchanged, cut the scene and fold its information into the next one | Do not keep a static scene alive with “mood.” | An object, a door, or a line changes the relationship. |
 | If a scene changes nothing | If the scene changes neither character nor information, deleting it is stronger than adding action | Do not keep a static scene alive with “mood.” | If the state did not change, the scene is cut or merged |
 
@@ -96,9 +96,9 @@ Conditions: If a scene changes nothing
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not keep a static scene alive with “mood.” | A key condition was ignored | Record conditions and repeat once |
-| This page only covers “A Scene Has No Change”; it does not replace You Are Shooting Alone, The Opening Is Too Slow, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
-| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| Do not keep a static scene alive with “mood.” | "Mood" was used to keep a scene with no change | Write the start and end state; they must differ, otherwise cut and merge |
+| This page only covers “A Scene Has No Change”; it does not replace You Are Shooting Alone, The Opening Is Too Slow, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here | "Nothing changes" was blamed on the actor | Add an object, a door or a line that changes the relationship |
+| Using mood and music to prop up a scene whose start and end states are identical | Saying "this scene is boring" without naming the state that did not move | Write the before/after state in one line; fold its information into the next scene |
 
 ## Reusable output
 

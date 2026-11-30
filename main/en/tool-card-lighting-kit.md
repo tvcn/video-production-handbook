@@ -82,19 +82,19 @@ Final decision: keep the fallback that passes all tiers. Replace it only when th
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not buy a second light first; without one direction, the second only fights it | Rewrite the minimum condition as a tickable version of one dimmable COB, one 60–90cm softbox, one stand, two sandbags. Enough for a single interior interview | Return to the basic sheet | A third person can restate the input |
-| The delivery checklist was not ticked item by item | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Records differ in one variable only |
-| The failure record was missing | Rewrite a second matched light for backup or fill, plus extension cables and independent power; one missing outlet does not stop the shoot as a visible or audible action | Use a stricter check | The change is visible without explanation |
-| The next person cannot repeat the check | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+| A second light was bought before the first had a direction | Get a usable half-body setup from one light and a softbox | Return to the basic sheet and adjust only the first light | The half-body frame shows a clear key direction |
+| Shadows are crushed and a second lamp only creates another | Fill the shadows with a reflector before adding light | Move the softbox half a metre closer and shoot another take | Fabric detail shows in the shadows with no second shadow |
+| The stand was not sandbagged and moves when nudged | Two sandbags hold the stand steady | Move near a wall and secure the stand with a strap | A nudge leaves the stand in the same position in frame |
+| Another operator gets a completely different ratio | Light distance, angle and softbox size were not written down | Have the other operator rebuild from the same sheet | Both frames show the nose shadow falling the same way |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not buy a second light first; without one direction, the second only fights it | The minimum tier was never written in a checkable form | Rewrite row one with one dimmable COB, one 60–90cm softbox, one stand, two sandbags. Enough for a single interior interview |
-| The delivery checklist was not ticked item by item | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
-| The failure record was missing | The acceptance line states a conclusion, not an observable signal | Rewrite a second matched light for backup or fill, plus extension cables and independent power; one missing outlet does not stop the shoot as a concrete action or state |
-| The checklist was not ticked item by item | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+| Half the face is lit and the other half is black | The key direction was never set first | Set one key direction before deciding on fill |
+| Two shadows appear in the frame | Two lights fire with no clear lead | Remove the second light and fill with a reflector |
+| A gust tips the stand by the window | No sandbags were on the stand | Load two sandbags and check them before wrap |
+| The reshoot looks flatter than the first | Distance and softbox size were not recorded | Write light distance, angle and softbox size into the sheet |
 
 ## Acceptance checklist
 

@@ -100,15 +100,15 @@ Conditions: current China mainland statutes, platform rules and public cases; no
 |---|---|---|---|
 | This page covers general billing/invoicing for China mainland producers serving cross-border film/ad projects | Entity and place of service are written | Invoice type/rate confirmed | [ ] Entity and place of service are written |
 | This page covers general billing/invoicing for China mainland producers serving cross-border film/ad projects | Tax inclusive/exclusive and withholding are written | This page covers general billing/invoicing for China mainland producers serving cross-border film/ad projects | [ ] Invoice type/rate confirmed |
-| Cross-border projects stall on “invoices”: a proforma invoice is not a tax invoice | Follow the order and keep a checkable record at each step | The experience note covers listed conditions only, not a lab test | [ ] Tax inclusive/exclusive and withholding are written |
+| Cross-border projects stall on “invoices”: a proforma invoice is not a tax invoice | State parties and service place, confirm invoice type and rate, then write tax terms | The experience note covers listed conditions only, not a lab test | [ ] Tax inclusive/exclusive and withholding are written |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Conclusions may fail when conditions change | A key condition was ignored | Record conditions and repeat once |
-| This page covers general billing/invoicing for China mainland producers serving cross-border film/ad projects; it is not tax or legal advice. Rates, exemption/zero-rating, withholding, and permanent establishment depend on facts; a CPA/tax adviser must review | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
-| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| Parties and service place are unclear so tax jurisdiction is open | Terms stayed verbal with no checkable parties | Write parties and service place, then judge the applicable rule |
+| Invoice type and rate are guessed and gross is treated as net | Conditions were ignored with no confirmed ticket | Confirm invoice type and rate, and state gross versus net |
+| Saying "just issue an invoice" with no withholding agreement | The note stops at the act with no checkable responsibility | State who bears withholding and have a professional review if needed |
 
 ## Reusable output
 

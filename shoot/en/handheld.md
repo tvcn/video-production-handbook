@@ -82,12 +82,11 @@ Conditions: Handheld is not random shake;
 | 3 | Review: it should feel like breathing, not an earthquake | Breath cycle every 3–4 seconds; no unexplained stop or acceleration. |
 
 ## Decision table
-
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace other pages | Stand feet shoulder-width apart and keep elbows against the ribs, and breathe between takes | Walk three steps in ten seconds and let the body carry the camera, not the arms | Shoot 10-second three-step takes at 24mm and 50mm; horizon drift under 2% of frame height |
-| Do not shake for style; movement without reason steals the performance | Review: it should feel like breathing, not an earthquake. | Check 1 is only staged (“Three steps in ten seconds stays even with no sudden vertical jump | Keep the head near the upper third; vertical drift under 2% of frame height |
-| Handheld is not random shake; | Handheld works for walking with a subject, tight spaces and reactive coverage | Do not shake for style; movement without reason steals the performance | Breath cycle every 3–4 seconds; no unexplained stop or acceleration. |
+| Walking footage shakes like an earthquake, not a breath | Stand feet shoulder-width apart, elbows against the ribs, breathe between takes | Walk three steps in ten seconds and let the body carry the camera, not the arms | 10-second three-step takes at 24mm and 50mm keep horizon drift under 2 percent of frame height |
+| Steady at 24mm but unsteady once pushed to 50mm | Review: it should feel like breathing, not an earthquake | Steady only the head near the upper third first | The head stays near the upper third with drift under 2 percent |
+| Handheld suits walking with a subject, tight spaces and reactive coverage | Breathe every 3–4 seconds with no unexplained stop | Do not shake for style; movement without reason steals the performance | Playback shows a 3–4 second breath cycle and no unexplained stop or acceleration |
 
 ## Failure and fix
 

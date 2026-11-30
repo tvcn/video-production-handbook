@@ -99,8 +99,8 @@ Conditions: Windows 11; public Blender 4.x / After Effects 2025 workflows; not e
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Type is not decoration. | Make a static version and check it at phone width. | Animate a six-frame entrance using only position and opacity. | The static version reads at phone width and the longest line stays in frame |
-| Do not use white flashes and pushes as universal transitions… | Do not add rotation, scale, and glow at once; protect the information | Check 1 is only staged (“The static version reads at phone width and the longest line stays in frame | The entrance moves only position and opacity, not rotation and scale together |
-| Type must read at rest before it moves; | One move per line: fade, rise or mask, not three at once | Do not use white flashes and pushes as universal transitions… | Muted playback still communicates the order of information. |
+| Do not use white flashes and pushes as universal transitions; unreadable type wastes the motion. | Do not add rotation, scale, and glow at once; protect the information | Check 1 is only staged (“The static version reads at phone width and the longest line stays in frame | The entrance moves only position and opacity, not rotation and scale together |
+| Type must read at rest before it moves; | One move per line: fade, rise or mask, not three at once | Do not use white flashes and pushes as universal transitions; unreadable type wastes the motion. | Muted playback still communicates the order of information. |
 
 ## Failure and fix
 

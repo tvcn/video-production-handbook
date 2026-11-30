@@ -101,8 +101,8 @@ Conditions: Windows 11 + Chrome; checked against public films, scripts and platf
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Do not treat the camera obscura as a “retro filter.” It is an imaging principle, not a visual style | Build one from a shoebox: 0.5 mm pinhole, screen 15 cm from the hole | Check that the image is inverted and measure its size. | [ ] The shoebox projects an inverted image with a 0 |
-| Do not call the camera obscura the invention of photography… | Double the pinhole and observe the trade between brightness and sharpness | Do not call the camera obscura the invention of photography… | [ ] Image size is measured and related to hole distance |
-| The camera obscura already knew light could form an image; | Follow the order and keep a checkable record at each step | Write one thing it still cannot do today. | [ ] Doubling the hole brightens but softens the image, and the trade is recorded |
+| Do not call the camera obscura the invention of photography; it forms an image but cannot fix it. | Double the pinhole and observe the trade between brightness and sharpness | Do not call the camera obscura the invention of photography; it forms an image but cannot fix it. | [ ] Image size is measured and related to hole distance |
+| The camera obscura already knew light could form an image; | Build the shoe-box, measure image vs pinhole distance, then widen the hole | Check against the three variables of the dark box, not other devices | [ ] Doubling the hole brightens but softens the image, and the trade is recorded |
 
 ## Failure and fix
 
@@ -110,9 +110,9 @@ Conditions: Windows 11 + Chrome; checked against public films, scripts and platf
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not treat the camera obscura as a “retro filter.” It is an imaging principle, not a visual style | A secondary account was treated as primary evidence | Check each claim against the source block |
-| Do not call the camera obscura the invention of photography; it forms an image but cannot fix it. Use it today Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do. Find one contemporary work and mark one old limit it inherited. Find one condition it no longer needs and say why. Write one thing it still cannot do today | Scene or material conditions were ignored | Record conditions and repeat once |
-| Style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| The principle is explained with no inverted image produced | Conditions were replaced by a verbal account | Build a shoe-box dark box and confirm an inverted image first |
+| Saying "there is an inverted image" without measuring it | The note stays at the phenomenon with no measure | Measure image size against pinhole distance and explain the relation |
+| Saying "pinhole imaging" with no record of the bright-blur trade | The note stops at a term with no observable trade | Widen the pinhole and record that the image brightens but blurs |
 
 ## Reusable output
 

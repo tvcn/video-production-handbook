@@ -81,8 +81,8 @@ Conditions: One scene delivers one change;
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | If the story still works with a scene removed, that scene is atmosphere, not sequence | Scene one states the goal so the audience knows what is wanted | Scene two blocks it and makes conditions worse. | Each of the three scenes has one change stated as “from what to what |
-| Do not let three scenes repeat one piece of information… | Scene three forces a choice and changes what the next scene can be | Check 1 is only staged (“Each of the three scenes has one change stated as “from what to what | Every scene ending changes the conditions of the next. |
-| One scene delivers one change; | Connect scenes with action, not captions: he closes a door and the next scene starts outside it | Do not let three scenes repeat one piece of information… | Remove any scene and the sequence breaks, not just loses color |
+| Do not let three scenes repeat one piece of information; without changing conditions, the sequence stalls. | Scene three forces a choice and changes what the next scene can be | Check 1 is only staged (“Each of the three scenes has one change stated as “from what to what | Every scene ending changes the conditions of the next. |
+| One scene delivers one change; | Connect scenes with action, not captions: he closes a door and the next scene starts outside it | Do not let three scenes repeat one piece of information; without changing conditions, the sequence stalls. | Remove any scene and the sequence breaks, not just loses color |
 
 ## Failure and fix
 

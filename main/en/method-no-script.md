@@ -87,7 +87,7 @@ Conditions: If you cannot write a script
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “You Cannot Write a Script”; it does not replace You Only Have One Room, The Highlights Are Gone, 16mm: Cinema Left the Theater | For each panel write “who does what,” with no emotion or explanation | Give each panel a shootable location, prop, and time. | Each of the eight panels has one action and no emotion adjectives” is not the main problem, start with “Every panel has a location, prop, and time you can shoot” |
+| Ten pages of dialogue were written but an outsider cannot say who wants what | For each panel write “who does what,” with no emotion or explanation | Give each panel a shootable location, prop, and time. | Each of the eight panels has one action and no emotion adjectives” is not the main problem, start with “Every panel has a location, prop, and time you can shoot” |
 | Do not start with pages of dialogue; lines without action play like a reading on set | Read the eight panels in order, cut repeated information, and add one action wherever cause and effect are missing | Do not start with pages of dialogue; lines without action play like a reading on set | Every panel has a location, prop, and time you can shoot) does not change, do not add gear or budget |
 | If you cannot write a script | Do not improvise without an ending. | Do not start with pages of dialogue; lines without action play like a reading on set | Read in order, cause and effect are clear and repeats are gone |
 
@@ -97,9 +97,9 @@ Conditions: If you cannot write a script
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not start with pages of dialogue; lines without action play like a reading on set | A key condition was ignored | Record conditions and repeat once |
-| This page only covers “You Cannot Write a Script”; it does not replace You Only Have One Room, The Highlights Are Gone, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
-| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| Do not start with pages of dialogue; lines without action play like a reading on set | Pages of dialogue came first with no action, so it plays like a reading | Draw eight panels, each "who does what" with no emotion |
+| This page only covers “You Cannot Write a Script”; it does not replace You Only Have One Room, The Highlights Are Gone, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here | "Cannot write" was read as needing more pages | Give each panel a shootable location, prop and time; read and cut repeats |
+| Writing pages of dialogue first, or ten pages that never say who wants what | Saying "structure is unclear" without saying which panel lacks cause | Read the eight panels in order, add an action where cause is missing; no improvising without an ending |
 
 ## Reusable output
 

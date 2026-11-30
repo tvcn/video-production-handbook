@@ -88,7 +88,7 @@ Conditions: In LED volume work
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “LED Volume: Track First, Light Second”… | Shoot a pan and a push-in to check background tracking and latency | Match the on-set light direction to the background source before brightness | Ten-second pan and push-in: no lag, drift or frame jump at the background edge |
+| This page only covers “LED Volume: Track First, Light Second”; use the matching page when the problem belongs elsewhere. | Shoot a pan and a push-in to check background tracking and latency | Match the on-set light direction to the background source before brightness | Ten-second pan and push-in: no lag, drift or frame jump at the background edge |
 | Do not build the pretty background first; if tracking drifts, all of it is wasted | Grade last and confirm no scan lines, drift, or color shift in the background | Tracking drift: the background looks like a sticker and slips when the actor moves | Actor at 1.5m from the wall: no visible green/blue spill on the face |
 | In LED volume work | Match the LED wall refresh to the camera shutter before judging the image | Do not build the pretty background first; if tracking drifts, all of it is wasted | No scan lines or moiré at delivery size; artefacts visible only at 100% are not a failure |
 

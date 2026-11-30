@@ -83,9 +83,9 @@ Reproduce once with this page's object: Three copies are not three drives in one
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace other pages | Three copies are not three drives in one bag. | Label each copy: project, date, contents, checksum filename. | Every card copy has a checksum manifest. |
-| This page solves one concrete problem and does not replace other pages | Three copies are not three drives in one bag. | On a location shoot, the DIT made three copies, all in one hotel room: two drives and a laptop | At least three copies, not in one physical location. |
-| DIT is not card copying. | Follow the order and keep a checkable record at each step | The only fix was a re-shoot. | Original folders kept; renames logged. |
+| Three copies sit in the same hotel room | Separate them: carried, hotel safe, shipped or uploaded that day | Label each copy: project, date, contents, checksum filename | At least three copies, not in one physical location. |
+| Power fails, the laptop drains and both drives soak in one bag | Generate a checksum manifest the moment a card is copied | On a location shoot, the DIT made three copies, all in one hotel room | Every card copy has a manifest and original folder names are kept. |
+| Copying cards is not the same as finishing the backup | Read one copy back on a different machine | The only fix was a re-shoot | A random copy can be read back on another device. |
 
 ## Failure and fix
 

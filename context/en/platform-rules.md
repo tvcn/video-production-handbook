@@ -99,7 +99,7 @@ Conditions: Windows 11 + Chrome; checked against public films, scripts and platf
 |---|---|---|---|
 | Rules change and enforcement varies. | Check for reposted or re-edited material; add your own narration, footage, or verifiable material | Remove absolute and promise-based claims; replace them with something testable. | [ ] Reposted or re-edited material now carries narration, original footage, or verifiable material |
 | Do not change only the title; images and claims trigger limits too | Drop like-and-comment bait, and mask or explain sensitive images. | Do not change only the title; images and claims trigger limits too | [ ] Absolute and promise-based claims are replaced with testable statements |
-| Platform limits are not magic: reposts | Follow the order and keep a checkable record at each step | Do not change only the title; images and claims trigger limits too | [ ] Engagement bait is gone and sensitive images are masked or explained |
+| Platform limits are not magic: reposts | Add first-hand material, delete absolute claims, then remove bait and mask sensitive | Do not change only the title; images and claims trigger limits too | [ ] Engagement bait is gone and sensitive images are masked or explained |
 
 ## Failure and fix
 
@@ -107,9 +107,9 @@ Conditions: Windows 11 + Chrome; checked against public films, scripts and platf
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Rules change and enforcement varies. “Someone else posted it” is not permission. Test on your own account with a small post and keep the appeal record | A secondary account was treated as primary evidence | Check each claim against the source block |
-| Do not change only the title; images and claims trigger limits too | Scene or material conditions were ignored | Record conditions and repeat once |
-| Style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| Repost or re-cut has no own material and is judged duplicate | Conditions were ignored with no checkable original part | Add narration, footage or verifiable material before submitting |
+| Titles use absolute and promise words and fail review | Habits replaced claims with no checkable wording | Delete absolute and promise words; use verifiable statements |
+| Saying "throttled" without naming bait or sensitive frames | The note stops at the result with no observable violation | Remove baiting interaction and mask or explain sensitive frames |
 
 ## Reusable output
 

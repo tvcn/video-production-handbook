@@ -115,15 +115,15 @@ Conditions: In 1839 you sat still for dozens of seconds.
 |---|---|---|---|
 | This page only covers “From Daguerreotype to Phone: Five Turns in Photography” | Giving the invention to one person. | Judging early processes by today's sharpness. | [ ] From Daguerreotype to Phone: Five Turns in Photography |
 | This page only covers “From Daguerreotype to Phone: Five Turns in Photography” | Listing dates without materials or circulation. | Giving the invention to one person. | [ ] Source boundary and conditions are written down |
-| In 1839 you sat still for dozens of seconds. | Follow the order and keep a checkable record at each step | Listing dates without materials or circulation. | You can say what happened in 1839, 1888, 1925, 1975, and 2007 |
+| In 1839 you sat still for dozens of seconds. | State the five turns, check the source, then place 1839 | Listing dates without materials or circulation. | You can say what happened in 1839, 1888, 1925, 1975, and 2007 |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Conclusions may fail when conditions change | A key condition was ignored | Record conditions and repeat once |
-| This page only covers “From Daguerreotype to Phone: Five Turns in Photography”; it does not replace Platform Rules: What Gets Throttled, Likeness, Location, and Minors: What a Release Must Say, Documentary Template: One Person, One Thing, One Change. When the problem belongs to one of those pages, use that page instead of adding more parameters here | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
-| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| Photo history is told as a straight line, missing the five turns | Conditions were simplified with no staged check | Go through the five turns from silver plate to phone |
+| Only devices are named with no change per turn | The note stays at names with no checkable change | State the condition and result of each turn |
+| Saying "progress" without placing 1839 | The note stops at adjectives with no observable node | Place 1839 among the five turns and return to the source |
 
 <p>The three common failures in photography-history writing are not just “wrong date”:</p><ul><li><strong>1. Giving the invention to one person.</strong> The 1839 announcement sits on different lines of work by Daguerre, Niépce and Talbot; one name turns technical competition into a hero story.</li><li><strong>2. Judging early processes by today's sharpness.</strong> Daguerreotype, calotype and wet plate each had material and exposure limits; modern pixel standards hide the real constraints.</li><li><strong>3. Listing dates without materials or circulation.</strong> A process works only through its sensitive material, exposure time, viewing method and reproduction cost; drop one and the timeline becomes an empty shell.</li></ul>
 

@@ -99,7 +99,7 @@ Conditions: Technicolor was not natural color;
 |---|---|---|---|
 | Do not equate high saturation with Technicolor. | See how a beam splitter records three colors at once. | Compare a red garment with skin tone. | [ ] The three-strip beam-splitter process is described |
 | Do not treat Technicolor as faithful reproduction; its red is designed | Decide whether color serves spectacle or realism. | Do not treat Technicolor as faithful reproduction; its red is designed | [ ] Red garment and skin tone are sampled separately |
-| Technicolor was not natural color; | Follow the order and keep a checkable record at each step | Write one thing it still cannot do today. | [ ] A shot shows whether color serves spectacle or realism |
+| Technicolor was not natural color; | State three-strip process, sample red and skin, then judge spectacle or truth | Check against the three variables, not other processes | [ ] A shot shows whether color serves spectacle or realism |
 
 ## Failure and fix
 
@@ -107,9 +107,9 @@ Conditions: Technicolor was not natural color;
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not equate high saturation with Technicolor. Its core was controlled separation and stable projection, not a preset | A secondary account was treated as primary evidence | Check each claim against the source block |
-| Do not treat Technicolor as faithful reproduction; its red is designed. Use it today Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do. Find one contemporary work and mark one old limit it inherited. Find one condition it no longer needs and say why. Write one thing it still cannot do today | Scene or material conditions were ignored | Record conditions and repeat once |
-| Style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| Technicolor is treated as modern grading, ignoring the three-strip process | Conditions were ignored with no checkable process | State how three colours were recorded at once |
+| Saying "vivid colour" without sampling red cloth and skin | The note stays at an impression with no checkable sample | Sample a red garment and skin tone separately |
+| Saying "colour is stunning" with no spectacle-versus-truth judgement | The note stops at adjectives with no observable shot | Use one shot to judge whether colour is spectacle or truth |
 
 ## Reusable output
 

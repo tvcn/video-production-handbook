@@ -94,7 +94,7 @@ Conditions: Separate scene
 |---|---|---|---|
 | Unverified information does not get a certain tone or sentimental music | Label which part is the reporter on scene and which is a user repost | Find a second independent source, the original uploader, and the time and place | [ ] Reporter footage and user reposts are labeled |
 | Do not treat a repost as first-hand footage; show the source chain | Mark unverified images as unverified and do not attach a definite conclusion | Do not treat a repost as first-hand footage; show the source chain | [ ] A second independent source, original uploader, time, and place were sought |
-| Separate scene | Follow the order and keep a checkable record at each step | Do not treat a repost as first-hand footage; show the source chain | [ ] Unverified images are marked unverified with no definite conclusion |
+| Separate scene | Mark reporter versus repost, find a second source, then tag unverified | Do not treat a repost as first-hand footage; show the source chain | [ ] Unverified images are marked unverified with no definite conclusion |
 
 ## Failure and fix
 
@@ -102,9 +102,9 @@ Conditions: Separate scene
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Unverified information does not get a certain tone or sentimental music. Editing can clarify complexity; it cannot turn uncertainty into certainty | A secondary account was treated as primary evidence | Check each claim against the source block |
-| Do not treat a repost as first-hand footage; show the source chain | Scene or material conditions were ignored | Record conditions and repeat once |
-| Style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| A repost is shown as on-site footage with no source mark | Conditions were ignored with no reporter-repost split | Mark reporter footage and reposts before judging credibility |
+| Only one side is heard with no second source or original upload | The note stays at a single source with no cross-check | Find a second independent source, original uploader, time and place |
+| Saying "it is true" with a definite conclusion and no check | The note stops at attitude with no observable verification | Tag unverified footage "unverified" and give no definite conclusion |
 
 ## Reusable output
 

@@ -87,9 +87,9 @@ Conditions: Live kit: camera
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Live Streaming Kit”; it does not replace Backup Three-Piece Kit, Travel Kit, 16mm: Cinema Left the Theater | Camera, capture card, wired network, hotspot backup, and local recording. Rehearse one network drop | Camera, capture card, wired network, hotspot backup, and local recording. Rehearse one network drop | [ ] The stream runs wired and the backup hotspot is speed-tested |
+| Venue Wi-Fi is the only stream path and one drop erases the whole show | Camera, capture card, wired network, hotspot backup, and local recording. Rehearse one network drop | Camera, capture card, wired network, hotspot backup, and local recording. Rehearse one network drop | [ ] The stream runs wired and the backup hotspot is speed-tested |
 | Do not rely on venue Wi-Fi alone; one drop erases the stream | Camera, capture card, wired network, hotspot backup, and local recording. Rehearse one network drop | Do not rely on venue Wi-Fi alone; one drop erases the stream | [ ] A complete local recording exists alongside the stream |
-| Live kit: camera | Follow the order and keep a checkable record at each step | Do not rely on venue Wi-Fi alone; one drop erases the stream | [ ] The disconnect drill logs switchover and recovers within ten seconds |
+| Live kit: camera | Speed-test camera, capture card, wired network, hotspot and local recording in order | Do not rely on venue Wi-Fi alone; one drop erases the stream | [ ] The disconnect drill logs switchover and recovers within ten seconds |
 
 ## Failure and fix
 
@@ -97,9 +97,9 @@ Conditions: Live kit: camera
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not rely on venue Wi-Fi alone; one drop erases the stream | A key condition was ignored | Record conditions and repeat once |
-| This page only covers “Live Streaming Kit”; it does not replace Backup Three-Piece Kit, Travel Kit, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## Experience note Experience note:This page draws on 3 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for “Live Streaming Kit”, not an external laboratory test, multi-camera, union crews, stunts or high-risk sets | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
-| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| Relying on venue Wi-Fi alone, or treating a live stream as a backup | Venue Wi-Fi treated as the sole network with no drop plan | Camera, capture card, wired network, hotspot backup, local recording — speed-test before going live |
+| This page only covers “Live Streaming Kit”; it does not replace Backup Three-Piece Kit, Travel Kit, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## Experience note Experience note:This page draws on 3 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for “Live Streaming Kit”, not an external laboratory test, multi-camera, union crews, stunts or high-risk sets | A working stream was mistaken for a backup | Record a full local file alongside the stream and rehearse one network drop |
+| Saying "the network is shaky" with no switchover seconds or recovery record | Saying "the network is shaky" with no switchover seconds or recovery record | Log the disconnect drill; switching and recovery within ten seconds is the pass mark |
 
 ## Reusable output
 

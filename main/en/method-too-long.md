@@ -88,9 +88,9 @@ Conditions: Find repetition: if one idea appears twice
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “The Film Is Too Long”; it does not replace The Transition Is Jarring, Wind Noise Outside, 16mm: Cinema Left the Theater | Label what new information each scene provides; cut the scenes that provide none” is not the main problem, start with “Merge characters and locations that do the same job” | Merge characters and locations that do the same job. | Every scene is labeled with its new information; scenes without any are cut |
-| Do not speed up or quick-cut your way through it… | Run a test screening, note where attention drops, and cut thirty more seconds from there | Do not speed up or quick-cut your way through it… | Characters and locations that do the same job are merged. |
-| Find repetition: if one idea appears twice | If removing it breaks the character's motivation, the problem is structure, not length | Do not speed up or quick-cut your way through it… | Thirty more seconds came out after the test-screening attention dip. |
+| The test audience checked their phones mid-film and one idea appears twice | Label what new information each scene provides; cut the scenes that provide none” is not the main problem, start with “Merge characters and locations that do the same job” | Merge characters and locations that do the same job. | Every scene is labeled with its new information; scenes without any are cut |
+| Do not speed up or quick-cut your way through it; repeated information does not disappear when cut faster. | Run a test screening, note where attention drops, and cut thirty more seconds from there | Do not speed up or quick-cut your way through it; repeated information does not disappear when cut faster. | Characters and locations that do the same job are merged. |
+| Find repetition: if one idea appears twice | If removing it breaks the character's motivation, the problem is structure, not length | Do not speed up or quick-cut your way through it; repeated information does not disappear when cut faster. | Thirty more seconds came out after the test-screening attention dip. |
 
 ## Failure and fix
 
@@ -98,9 +98,9 @@ Conditions: Find repetition: if one idea appears twice
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not speed up or quick-cut your way through it; repeated information does not disappear when cut faster | A key condition was ignored | Record conditions and repeat once |
-| This page only covers “The Film Is Too Long”; it does not replace The Transition Is Jarring, Wind Noise Outside, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
-| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| Do not speed up or quick-cut your way through it; repeated information does not disappear when cut faster | Speeding up or quick-cutting was used; repetition does not vanish when cut faster | Label new information per scene; cut the rest and merge characters doing the same job |
+| This page only covers “The Film Is Too Long”; it does not replace The Transition Is Jarring, Wind Noise Outside, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here | Length was blamed entirely on the edit | Separate story-long, cut-long and structure-long and treat each |
+| Speeding up and quick-cutting instead of deleting an idea that appears twice | Saying "too long" without noting the second where attention dropped | Log the drop point at the test screening and cut thirty more seconds from there |
 
 ## Reusable output
 

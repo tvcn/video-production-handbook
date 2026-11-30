@@ -96,7 +96,7 @@ Conditions: Layout locks camera
 |---|---|---|---|
 | Layout is not the final shot. | Lock three things: camera, character scale, asset version. | Write the version number in the file header. | Camera, character scale, and asset version are locked and versioned. |
 | Do not leave the camera live in layout; changing it after animation starts is rework | Animate to the layout without changing the camera. | Check 1 is only staged (“Camera, character scale, and asset version are locked and versioned | The file header shows version and dependencies so animators do not guess |
-| Layout locks camera | Block a playblast with simple boxes, check occlusion and silhouette… | Do not leave the camera live in layout; changing it after animation starts is rework | Animation does not change the camera and the final shot matches layout |
+| Layout locks camera | Block a playblast with simple boxes, check occlusion and silhouette; do not add detail. | Do not leave the camera live in layout; changing it after animation starts is rework | Animation does not change the camera and the final shot matches layout |
 
 ## Failure and fix
 

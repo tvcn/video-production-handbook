@@ -77,8 +77,8 @@ Conditions: Offload
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | The media station is not an edit bay. | Set a table with card reader, SSD, laptop, and labels. | Verify checksum after copying. | An on-set table has reader, SSD, laptop, and labels. |
-| Do not take cards back to the studio to sort… | Name by scene and shot. | Check 1 is only staged (“An on-set table has reader, SSD, laptop, and labels | Every card copy gets a checksum verification. |
-| Offload | The media station is not an edit bay. | Do not take cards back to the studio to sort… | Media is named by scene and shot and needs no later sorting |
+| Do not take cards back to the studio to sort; unnamed on-set media doubles post time. | Name by scene and shot. | Check 1 is only staged (“An on-set table has reader, SSD, laptop, and labels | Every card copy gets a checksum verification. |
+| Offload | The media station is not an edit bay. | Do not take cards back to the studio to sort; unnamed on-set media doubles post time. | Media is named by scene and shot and needs no later sorting |
 
 ## Failure and fix
 

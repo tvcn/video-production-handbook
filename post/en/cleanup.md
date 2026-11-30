@@ -81,7 +81,7 @@ Conditions: Cleanup removes the mistake
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Do not erase story information. | List what must stay: faces, text, action. | Erase only the error object, not the background texture. | Faces, text, and action remain; only the error object is gone |
-| Do not erase information for cleanliness; lose a face or text and the shot is useless | Review at 100 and 50 percent to confirm the patch disappears | Check 1 is only staged (“Faces, text, and action remain… | The patch disappears at 100 and 50 percent and texture connects |
+| Do not erase information for cleanliness; lose a face or text and the shot is useless | Review at 100 and 50 percent to confirm the patch disappears | Check 1 is only staged (“Faces, text, and action remain; only the error object is gone”); another camera position or location exposes it. | The patch disappears at 100 and 50 percent and texture connects |
 | Cleanup removes the mistake | Match grain, noise and motion blur. | Do not erase information for cleanliness; lose a face or text and the shot is useless | A before-and-after shows what was removed rather than a full repaint |
 
 ## Failure and fix

@@ -82,7 +82,7 @@ Conditions: Fine cutting is not adding effects;
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Shorter is not automatically better. | Find three burrs per scene: a cut half a frame early, overlapping breath, an empty shot one second long | Fix only those three categories without adding shots. | Each scene loses at least three specific burrs and cuts no longer bite |
-| Do not hide structure problems with fancy transitions; a wipe cannot save a drag | Show a stranger and note when they check their phone… | Check 1 is only staged (“Each scene loses at least three specific burrs and cuts no longer bite | Breaths and pauses connect without a line being cut in half |
+| Do not hide structure problems with fancy transitions; a wipe cannot save a drag | Show a stranger and note when they check their phone; fix that second. | Check 1 is only staged (“Each scene loses at least three specific burrs and cuts no longer bite | Breaths and pauses connect without a line being cut in half |
 | Fine cutting is not adding effects; | After every cut ask what the audience knows less. | Do not hide structure problems with fancy transitions; a wipe cannot save a drag | The stranger checks the phone less, or you can name why the drag remains |
 
 ## Failure and fix

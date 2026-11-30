@@ -92,7 +92,7 @@ Conditions: DSLR video put big sensors and interchangeable lenses in ordinary ha
 |---|---|---|---|
 | Do not mistake a blurred background for story depth. | Shoot shallow depth and low light on a 5D Mark II | Whip pan to expose rolling shutter. | [ ] Shallow depth and low-light performance are visible |
 | Do not look only at shallow depth; rolling shutter, moiré, and onboard audio are the cost | Shoot fine patterns for moiré and record audio separately. | Do not look only at shallow depth; rolling shutter, moiré, and onboard audio are the cost | [ ] Rolling shutter appears in a whip pan and is recorded |
-| DSLR video put big sensors and interchangeable lenses in ordinary hands | Follow the order and keep a checkable record at each step | Write one thing it still cannot do today. | [ ] Fine patterns show moiré, and audio is recorded separately |
+| DSLR video put big sensors and interchangeable lenses in ordinary hands | Shoot shallow depth and low light, pan for jelly, check moire and record audio | Check against the three variables, not other bodies | [ ] Fine patterns show moiré, and audio is recorded separately |
 
 ## Failure and fix
 
@@ -100,9 +100,9 @@ Conditions: DSLR video put big sensors and interchangeable lenses in ordinary ha
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not mistake a blurred background for story depth. Depth of field is a visual tool, not content | A secondary account was treated as primary evidence | Check each claim against the source block |
-| Do not look only at shallow depth; rolling shutter, moiré, and onboard audio are the cost. Use it today Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do. Find one contemporary work and mark one old limit it inherited. Find one condition it no longer needs and say why. Write one thing it still cannot do today | Scene or material conditions were ignored | Record conditions and repeat once |
-| Style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| A DSLR is treated as a cinema camera without checking depth or low light | Conditions were replaced by a body label with no shot | Shoot to confirm shallow depth and low light before choosing a use |
+| Jelly in a fast pan is found only in the final cut | The note stays at specs with no observable distortion | Pan fast, capture the jelly effect and record it |
+| Saying "good image" without checking moire or in-camera audio | The note stops at style words with no observable defect | Check fine texture for moire and record audio separately |
 
 ## Reusable output
 

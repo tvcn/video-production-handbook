@@ -82,9 +82,9 @@ Conditions: Stance
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Brand Film Template: Stance, Evidence, Landing”… | Write a claim someone could oppose. | Prove it with one specific person. | The claim can be opposed and a counterexample exists. |
+| This page only covers “Brand Film Template: Stance, Evidence, Landing”; use the matching page when the problem belongs elsewhere. | Write a claim someone could oppose. | Prove it with one specific person. | The claim can be opposed and a counterexample exists. |
 | Do not use dream or craftsmanship as the claim; without evidence they are only words | Land on an action, not a slogan. | Check 1 is only staged (“The claim can be opposed and a counterexample exists | Evidence is specific to one person and one action. |
-| Stance | This page only covers “Brand Film Template: Stance, Evidence, Landing”… | Do not use dream or craftsmanship as the claim; without evidence they are only words | The ending lands on an action, not a slogan. |
+| Stance | This page only covers “Brand Film Template: Stance, Evidence, Landing”; use the matching page when the problem belongs elsewhere. | Do not use dream or craftsmanship as the claim; without evidence they are only words | The ending lands on an action, not a slogan. |
 
 ## Failure and fix
 

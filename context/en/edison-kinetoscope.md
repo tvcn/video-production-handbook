@@ -95,7 +95,7 @@ Conditions: The Kinetoscope put moving images in a box for one viewer
 |---|---|---|---|
 | Do not force a modern short into a loop cabinet for “retro” effect | Build a box model with a peephole. | Keep the film around twenty seconds and loop it. | [ ] The model has a peephole and admits one viewer at a time |
 | Do not describe it as projection; the Kinetoscope is a single-viewer peep box | Admit one viewer at a time and record the reaction. | Do not describe it as projection; the Kinetoscope is a single-viewer peep box | [ ] The film runs about twenty seconds and loops |
-| The Kinetoscope put moving images in a box for one viewer | Follow the order and keep a checkable record at each step | Write one thing it still cannot do today. | [ ] It differs from projection: no screen and no collective audience |
+| The Kinetoscope put moving images in a box for one viewer | Build a peephole for one viewer, loop about twenty seconds, then state the difference | Check against the three variables, not other projection | [ ] It differs from projection: no screen and no collective audience |
 
 ## Failure and fix
 
@@ -103,9 +103,9 @@ Conditions: The Kinetoscope put moving images in a box for one viewer
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not force a modern short into a loop cabinet for “retro” effect; ask whether the viewing situation actually needs it | A secondary account was treated as primary evidence | Check each claim against the source block |
-| Do not describe it as projection; the Kinetoscope is a single-viewer peep box. Use it today Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do. Find one contemporary work and mark one old limit it inherited. Find one condition it no longer needs and say why. Write one thing it still cannot do today | Scene or material conditions were ignored | Record conditions and repeat once |
-| Style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| The kinetoscope is described as a big screen, losing the viewing method | Conditions were replaced by modern habits with no peephole | Build a peephole for one viewer at a time before explaining |
+| Saying "it moves" without noticing runtime and loop | The note stays at the phenomenon with no checkable duration | Keep the film about twenty seconds and loop it to confirm the rhythm |
+| Saying "early film" without naming the absence of a screen and crowd | The note stops at a period label with no observable difference | State the difference from projection: no screen and no collective audience |
 
 ## Reusable output
 

@@ -82,8 +82,8 @@ Conditions: A graphic transition morphs one shape into another
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | A transition cannot hide a structural problem. | Choose a shape pair: circle to square, line to arrow. | Complete the morph in eight to twelve frames. | The same shape morphs across the transition instead of hard-cutting. |
-| Do not use white flashes and pushes as universal transitions… | Do not use a white flash; the information on both sides must connect | Check 1 is only staged (“The same shape morphs across the transition instead of hard-cutting | The morph completes in eight to twelve frames at a readable speed |
-| A graphic transition morphs one shape into another | Write “from what to what” before animating; do not let a preset decide the content | Do not use white flashes and pushes as universal transitions… | Without a white flash, information still connects and the audience knows where they are |
+| Do not use white flashes and pushes as universal transitions; if shapes do not connect, the audience loses the thread. | Do not use a white flash; the information on both sides must connect | Check 1 is only staged (“The same shape morphs across the transition instead of hard-cutting | The morph completes in eight to twelve frames at a readable speed |
+| A graphic transition morphs one shape into another | Write “from what to what” before animating; do not let a preset decide the content | Do not use white flashes and pushes as universal transitions; if shapes do not connect, the audience loses the thread. | Without a white flash, information still connects and the audience knows where they are |
 
 ## Failure and fix
 

@@ -88,7 +88,7 @@ Conditions: Windows 11; public Blender 4.x / After Effects 2025 workflows; not e
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Realistic animation does not need exaggerated squash. | Choose one action: a character reaches for a cup. | Use only anticipation and ease in/out: five frames of anticipation, three of action, four of settle | One action uses one main principle and you can say what it solves |
-| Do not apply all twelve principles at once; the action becomes a spasm | Do not add squash and stretch at the same time… | Check 1 is only staged (“One action uses one main principle and you can say what it solves | Anticipation, action, and settle have written frame counts, not random drawing |
+| Do not apply all twelve principles at once; the action becomes a spasm | Do not add squash and stretch at the same time; test one principle per pass. | Check 1 is only staged (“One action uses one main principle and you can say what it solves | Anticipation, action, and settle have written frame counts, not random drawing |
 | The twelve principles are not filters. | Fix the key pose before discussing follow-through and overlap. | Do not apply all twelve principles at once; the action becomes a spasm | Remove the principle and the action reads worse, proving it mattered |
 
 ## Failure and fix

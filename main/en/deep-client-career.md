@@ -89,19 +89,19 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not mass-message “I make videos”; a specific plan beats a self… | Rewrite row one of the condition sheet as a tickable version of The client profile names industry, budget range, and cadence | Return to the single page Career & Clients | A third person can restate the input |
-| Do not say “let me win it first”; the low price becomes the new s… | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
-| Only the result is kept, not the condition | Rewrite The showreel uses only your shots and does not inflate roles as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
-| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+| A mass message says “I make videos” and the client cannot name one problem you solved | Write industry, budget band and posting cadence as three tickable boxes in the client profile | Go back to Career & Clients and rewrite only the first input line | At the third review each profile box carries a date |
+| The first quote sits at cost and the client treats that price as the standard | Split the quote into four parts and write the revision count as a number | Run a 30-second portfolio test before discussing a package price | Every quote part and the revision number can be pointed to in the contract |
+| The showreel includes team shots and nobody can say which part you owned | Keep only shots you filmed and graded, and label the role on each one | Record one 30-second version from a closer observation point | Pick any clip and name the shooter and the colourist |
+| The client rejects the cut as “off” and the contract names no single approver | Write six clauses and one approver into the contract with dated payment milestones | Use script, reference film, shot list and sample cut as staged approval items | All six clauses are present and each revision maps to a clause number |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not mass-message “I make videos”; a specific plan beats a self… | Input conditions were never written in a checkable form | Rewrite row one with The client profile names industry, budget range, and cadence |
-| Do not say “let me win it first”; the low price becomes the new s… | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
-| Only the result is kept, not the condition | The acceptance line states a conclusion, not an observable signal | Rewrite The showreel uses only your shots and does not inflate roles as a concrete action or state |
-| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+| A mass message brings only price enquiries | The profile says “brands” or “all companies”, with no industry or budget band | List three name sets by industry, budget band and cadence before sending a plan |
+| The next order is priced at the first discount | The quote was never split and revisions were never counted | Put four quote parts and a numeric revision count in the contract; re-quote out-of-scope work |
+| The hand-off credits team shots as your work | Roles were not labelled along the showreel | Keep only your own filmed and graded shots and state the role on each |
+| The third review still cannot explain what failed | Fallback and candidate were mixed and no variable was logged | Store both versions separately and record the single changed variable |
 
 ## Acceptance checklist
 

@@ -96,9 +96,9 @@ Conditions: Weak thumbnails usually lack an action;
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “The Thumbnail Gets No Clicks”; it does not replace The Title Says Nothing, The Film Is Too Long, 16mm: Cinema Left the Theater | Choose a frame with a person, an action, and contrast… | Scale the subject to at least a third of the frame and darken the background” | [ ] The thumbnail has a person, an action, and contrast |
+| The thumbnail is empty scenery plus big text and yields nothing at phone size | Choose a frame with a person, an action, and contrast; scale the subject to at least a third of the frame and darken the background. | Scale the subject to at least a third of the frame and darken the background” | [ ] The thumbnail has a person, an action, and contrast |
 | Do not pile on giant text and arrows; the thumbnail tells a story before it shows style | Shrink it to phone size and check in three seconds: can you say who is doing what | Do not pile on giant text and arrows; the thumbnail tells a story before it shows style | [ ] The subject fills at least a third and the background is darker |
-| Weak thumbnails usually lack an action; | Follow the order and keep a checkable record at each step | Do not pile on giant text and arrows; the thumbnail tells a story before it shows style | [ ] At phone size, three seconds is enough to say who is doing what |
+| Weak thumbnails usually lack an action; | Shrink to phone size for three seconds and check who is doing what | Do not pile on giant text and arrows; the thumbnail tells a story before it shows style | [ ] At phone size, three seconds is enough to say who is doing what |
 
 ## Failure and fix
 
@@ -106,9 +106,9 @@ Conditions: Weak thumbnails usually lack an action;
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not pile on giant text and arrows; the thumbnail tells a story before it shows style | A key condition was ignored | Record conditions and repeat once |
-| This page only covers “The Thumbnail Gets No Clicks”; it does not replace The Title Says Nothing, The Film Is Too Long, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
-| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| Do not pile on giant text and arrows; the thumbnail tells a story before it shows style | Big text and arrows were piled on; the frame sells style before story | Pick a frame with a person, an action and contrast, subject over a third of frame |
+| This page only covers “The Thumbnail Gets No Clicks”; it does not replace The Title Says Nothing, The Film Is Too Long, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here | No clicks were blamed on the platform | Check post time, title keywords and first frame before changing only the image |
+| Piling big text and arrows on a frame that shows nothing at phone size | Saying "the thumbnail looks bad" with no three-second test | Shrink to phone size for three seconds; it must say who is doing what |
 
 ## Reusable output
 

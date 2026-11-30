@@ -96,7 +96,7 @@ Conditions: Use key
 |---|---|---|---|
 | HDRI is not universal. | Turn off HDRI and shape with the key only. | Add fill and rim. | With HDRI off, the key already defines form. |
 | Do not start with HDRI; environment light hides the form. | Bring HDRI in at 20 to 30 percent to fill the environment | Check 1 is only staged (“With HDRI off, the key already defines form”) | Fill and rim do their jobs without flattening the key. |
-| Use key | For every added light, name the real source it replaces… | Do not start with HDRI; environment light hides the form. | HDRI stays at 20 to 30 percent and does not take over |
+| Use key | For every added light, name the real source it replaces; if none, delete it. | Do not start with HDRI; environment light hides the form. | HDRI stays at 20 to 30 percent and does not take over |
 
 ## Failure and fix
 

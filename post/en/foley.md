@@ -90,7 +90,7 @@ Conditions: Foley does not add ambience;
 |---|---|---|---|
 | Foley is not “more sound equals richer.” Do not add actions the picture does not show | Record footsteps, cloth rub, and door handles after the shoot. | Mute the picture and sync each sound to the action. | Footsteps, cloth, and door handles each land on a specific action |
 | Do not fill every quiet beat with Foley; silence has weight too | Mix under ambience and dialogue; Foley must not mask words. | Check 1 is only staged (“Footsteps, cloth, and door handles each land on a specific action | With the picture muted, every action has a sound and none arrives half a frame early |
-| Foley does not add ambience; | Layer contact, movement and ambience separately and mix them independently… | Do not fill every quiet beat with Foley; silence has weight too | Under dialogue, words stay clear and Foley does not fight the midrange |
+| Foley does not add ambience; | Layer contact, movement and ambience separately and mix them independently; do not put everything on one track. | Do not fill every quiet beat with Foley; silence has weight too | Under dialogue, words stay clear and Foley does not fight the midrange |
 
 ## Failure and fix
 

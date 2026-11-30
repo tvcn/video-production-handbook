@@ -85,7 +85,7 @@ Conditions: Removing lines is not a silent scene.
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Silent scenes are not for every format. | The audience can name the want: not “he is sad” but “he wants the coworker to accept him” or “he wants the call from home” | The action meets resistance: the lunchbox is taken, the phone does not ring, the name is painted over | A stranger can say what the character wants after one viewing |
-| Silent scenes are not for every format. | The ending changes: what he starts doing, he stops doing… | Explaining with titles or voice-over: the image has already played, then a line says “he is lonely” | At least one visible obstacle exists, and the character tries twice |
+| Silent scenes are not for every format. | The ending changes: what he starts doing, he stops doing; the audience sees a decision, not a sequence of tasks. | Explaining with titles or voice-over: the image has already played, then a line says “he is lonely” | At least one visible obstacle exists, and the character tries twice |
 | Removing lines is not a silent scene. | A two-minute short follows a mover who does not speak the local language | Expression instead of action: the actor looks sad and does nothing | The ending has a change in action, not an emotional summary |
 
 ## Failure and fix

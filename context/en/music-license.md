@@ -98,15 +98,15 @@ Conditions: current China mainland statutes, platform rules and public cases; no
 |---|---|---|---|
 | This page covers music clearance for commercial video in China mainland | Use, media, territory, term are written | Composition and master cleared separately | [ ] Music Licensing: Sync, Performance, and Platform Libraries |
 | This page covers music clearance for commercial video in China mainland | Platform library scope is confirmed | This page covers music clearance for commercial video in China mainland | [ ] Source boundary and conditions are written down |
-| “I bought the song” does not mean “I can use it commercially | Follow the order and keep a checkable record at each step | The experience note covers listed conditions only, not a lab test | Use, media, territory, term are written. |
+| “I bought the song” does not mean “I can use it commercially | State use, media, region and term, license writing and recording, then check library | The experience note covers listed conditions only, not a lab test | Use, media, territory, term are written. |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Conclusions may fail when conditions change | A key condition was ignored | Record conditions and repeat once |
-| This page covers music clearance for commercial video in China mainland; it is not legal advice. Confirm by territory, platform, duration, and paid media; overseas distribution involves local collecting societies | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
-| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| Only the recording was licensed and the film was pulled | One license was treated as all with no checkable scope | Obtain both composition and master licenses |
+| Use, media and region are missing so the film exceeds scope | Terms stayed verbal with no checkable boundaries | Write use, media, region and term; renegotiate beyond them |
+| Saying "music bought" without checking the platform library | The note stops at the act with no checkable catalogue | Confirm the platform library scope before publishing |
 
 ## Reusable output
 

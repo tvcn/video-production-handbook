@@ -98,7 +98,7 @@ Conditions: Windows 11 + Chrome; checked against public films, scripts and platf
 |---|---|---|---|
 | Auto captions do not go live unchecked. | Label speakers and name them when voices change. | Write key sounds as [door slam], [footsteps approaching]. | [ ] Speaker labels appear when voices change |
 | Do not caption dialogue only; missing door slams, footsteps, and tone breaks the story for deaf viewers | Keep under nine characters per second and mark tone in words | Do not caption dialogue only; missing door slams, footsteps, and tone breaks the story for deaf viewers | [ ] At least three key sounds are bracketed |
-| Accessible captions tell Deaf viewers who speaks | Follow the order and keep a checkable record at each step | Do not caption dialogue only; missing door slams, footsteps, and tone breaks the story for deaf viewers | [ ] Rate stays under nine characters per second and tone is written |
+| Accessible captions tell Deaf viewers who speaks | Add speaker labels, bracket key sounds, then check speed and tone | Do not caption dialogue only; missing door slams, footsteps, and tone breaks the story for deaf viewers | [ ] Rate stays under nine characters per second and tone is written |
 
 ## Failure and fix
 
@@ -106,9 +106,9 @@ Conditions: Windows 11 + Chrome; checked against public films, scripts and platf
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not caption dialogue only; missing door slams, footsteps, and tone breaks the story for deaf viewers | A key condition was ignored | Record conditions and repeat once |
-| This is interpretation, not a primary archive. Check years, people and statutes against the original links in SOURCES.md . A secondhand summary is a lead, not evidence | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
-| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| Only dialogue is captioned with no speaker label | Accessibility was treated as a format option | Add speaker labels and bracket three key sound effects |
+| Speed and tone are not marked, so the reading is flat | The caption was not re-checked after conditions changed | Cut to nine characters per second, mark tone, and listen all the way through |
+| Saying "captions exist" with no checkable labels or effects | Quality is measured by presence, not by replacing hearing | Fill labels, effects and tone against the checklist before publishing |
 
 ## Reusable output
 

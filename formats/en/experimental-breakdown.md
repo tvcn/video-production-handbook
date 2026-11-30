@@ -92,9 +92,9 @@ Conditions: An eight-beat breakdown of a four-minute experimental film: pre-rule
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace other pages | 0:00–0:10 | 0:10–0:20 | The rule is established in the first twenty seconds. |
-| This page solves one concrete problem and does not replace other pages | 0:20–0:60 | This page solves one concrete problem and does not replace other pages | The first repetition is complete, not fragmented. |
-| An eight-beat breakdown of a four-minute experimental film: pre-rule | Fix three variables: four minutes, festival/art platform, and the goal is “the viewer can name the rule and the break | The note covers listed conditions only, not a lab test | One variable changes per repetition. |
+| The opening piles on shots with no repeatable rule | 0:00–0:10 | 0:10–0:20 | The rule is established in the first twenty seconds. |
+| Every beat looks different with no complete first repetition | 0:20–0:60 | Every beat looks different with no complete first repetition | The first repetition is complete, not fragmented. |
+| An eight-beat breakdown of a four-minute experimental film: pre-rule | Fix three variables: four minutes, festival/art platform, and the goal is “the viewer can name the rule and the break | Checked against the three variables of a four-minute experimental film, not other runtimes | One variable changes per repetition. |
 
 ## Failure and fix
 

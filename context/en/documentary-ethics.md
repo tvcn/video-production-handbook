@@ -94,7 +94,7 @@ Conditions: Ask three things: does he know the consequence
 |---|---|---|---|
 | Real does not mean pushing the lens into a face. You can refuse to shoot, stop, or delete footage | Explain in plain language who will see the film after release | State in writing that they can withdraw at any time. | [ ] Release scope and consequences are explained in plain language |
 | Do not treat “he agreed” as ethical clearance; he may not know who sees it after release | Predict possible harm after release; if unclear, do not shoot. | Do not treat “he agreed” as ethical clearance; he may not know who sees it after release | [ ] Withdrawal is written and available at any time |
-| Ask three things: does he know the consequence | Follow the order and keep a checkable record at each step | Do not treat “he agreed” as ethical clearance; he may not know who sees it after release | [ ] At least one potential harm and response are written |
+| Ask three things: does he know the consequence | Explain in their words, put withdrawal in writing, then name one harm | Do not treat “he agreed” as ethical clearance; he may not know who sees it after release | [ ] At least one potential harm and response are written |
 
 ## Failure and fix
 
@@ -102,9 +102,9 @@ Conditions: Ask three things: does he know the consequence
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Real does not mean pushing the lens into a face. You can refuse to shoot, stop, or delete footage. Documentary power is not bought with harm | A secondary account was treated as primary evidence | Check each claim against the source block |
-| Do not treat “he agreed” as ethical clearance; he may not know who sees it after release | Scene or material conditions were ignored | Record conditions and repeat once |
-| Style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| Jargon was used and the subject never understood the release | A signature was treated as understanding | Explain scope and consequences in their words, then confirm understanding |
+| Withdrawal is only verbal and cannot be used at any time | The condition was ignored with no written mechanism | Put withdrawal in writing and keep it available at any time |
+| Saying "it is real footage" with no checkable harm assessment | The note stops at truth with no response to harm | Name one potential harm and its response; do not shoot if unclear |
 
 ## Reusable output
 

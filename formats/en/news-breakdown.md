@@ -92,9 +92,9 @@ Conditions: An eight-beat breakdown of a ninety-second news feature: verified fa
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace other pages | 0:00–0:05 | 0:05–0:15 | The first five seconds are a verified fact. |
-| This page solves one concrete problem and does not replace other pages | 0:15–0:30 | This page solves one concrete problem and does not replace other pages | The place has three geographic details, not staging. |
-| An eight-beat breakdown of a ninety-second news feature: verified fact | Fix three variables: ninety seconds, institutional/news platform, and the goal is separating known, unknown, and inferred | The note covers listed conditions only, not a lab test | Witness is in sync, not concluded for. |
+| A title package opens and no verified fact lands in five seconds | 0:00–0:05 | 0:05–0:15 | The first five seconds are a verified fact. |
+| The location is a single wide with no geographic detail | 0:15–0:30 | The location is a single wide with no geographic detail | The place has three geographic details, not staging. |
+| An eight-beat breakdown of a ninety-second news feature: verified fact | Fix three variables: ninety seconds, institutional/news platform, and the goal is separating known, unknown, and inferred | Checked against the three variables of a ninety-second news feature, not other runtimes | Witness is in sync, not concluded for. |
 
 ## Failure and fix
 

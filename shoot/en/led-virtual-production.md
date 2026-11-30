@@ -88,12 +88,11 @@ The background the actor must see is worth a wall
 Reproduce once with this page's object: The background the actor must see is worth a wall
 
 ## Decision table
-
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “LED Virtual Production: Wall, Tracking, Sync, and Color” | The background the actor must see is worth a wall | Tracking records camera, focal length, and distortion | The background the actor must see is worth a wall. |
-| This page only covers “LED Virtual Production: Wall, Tracking, Sync, and Color” | Latency is tested with a moving object and lip sync | A car ad set the wall bright for the background but did not fill the actor | Tracking records camera, focal length, and distortion. |
-| LED virtual production is not swapping a backdrop for a screen | Follow the order and keep a checkable record at each step | The fix was two stops down on the wall, a soft fill on the actor, and a re-shoot of the push-in | Latency is tested with a moving object and lip sync. |
+| The whole background is composited later and the actor has nothing to react to | Only a background the actor must see is worth a wall | Tracking records camera, focal length, and distortion | The wall supplies what the actor must see and the frame edges hold up |
+| The wall was set bright for the background but the actor's face was never filled | Test latency with a moving object and lip sync first | A car ad set the wall bright for the background but did not fill the actor | Tracking records camera, focal length and distortion; the background holds on a push-in |
+| LED virtual production is not swapping a backdrop for a screen | Measure wall-to-tracking latency with a moving object and lip sync before building | The fix was two stops down on the wall, a soft fill on the actor, and a re-shoot of the push-in | Lip sync matches picture and no wall colour bounces onto the actor |
 
 ## Failure and fix
 

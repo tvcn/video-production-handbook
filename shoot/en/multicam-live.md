@@ -86,12 +86,11 @@ Every camera has one role, and at least one holds the wide
 Reproduce once with this page's object: Every camera has one role, and at least one holds the wide
 
 ## Decision table
-
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Multicam and Live: Lock Timecode, Return, and Recording First” | Every camera has one role, and at least one holds the wide | All cameras share frame rate, shutter, and white balance | Every camera has one role, and at least one holds the wide |
-| This page only covers “Multicam and Live: Lock Timecode, Return, and Recording First” | Timecode or clap sync is proven in rehearsal | Run one full rehearsal before recording: the director calls “camera three standby,” every operator answers, tally lights, and return appears | All cameras share frame rate, shutter, and white balance. |
-| Multicam is not more cameras. | Follow the order and keep a checkable record at each step | The real cost was not one timecode cable; it was three people aligning waveforms for two days | Timecode or clap sync is proven in rehearsal. |
+| Three cameras shoot independently and nobody owns the wide | Give every camera one role and keep at least one on the wide | Prepare three failure plans: which line to swap if one dies | Every camera has one role and at least one holds the wide |
+| Same frame rate, shutter and white balance but no one has proven timecode | In rehearsal the director calls camera three standby and each operator answers | Run this through a two-hour industry forum rehearsal | All cameras share frame rate, shutter, and white balance |
+| Multicam is not more cameras | In rehearsal confirm each answer, tally light, and return feed | The real cost was not one timecode cable; it was three people aligning waveforms for two days | Timecode or clap sync is proven in rehearsal |
 
 ## Failure and fix
 

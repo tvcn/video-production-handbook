@@ -82,19 +82,19 @@ Final decision: keep the fallback that passes all tiers. Replace it only when th
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not bring only a shotgun; indoor dialogue without a lav backup dies in a draft | Rewrite the minimum condition as a tickable version of shotgun into camera, lav backed up on a phone or second body; only for a quiet interior and one speaker | Return to the basic sheet | A third person can restate the input |
-| The delivery checklist was not ticked item by item | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Records differ in one variable only |
-| The failure record was missing | Rewrite add a second lav, a backup recorder and timecode; one broken chain does not end the shoot as a visible or audible action | Use a stricter check | The change is visible without explanation |
-| The next person cannot repeat the check | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+| Indoor dialogue used only a shotgun and a gust ruined the take | Record shotgun and lav at once so each track stands alone | Return to the basic sheet and add the lav backup first | Mute either track and the dialogue still reads clearly |
+| The 30-second test skipped the noise floor and the air conditioner dominates the cut | Record 30 seconds of room tone and set gain from that reading | Repeat the test in a quieter room | The level gap between room tone and voice is written in the record |
+| Nobody wore headphones; the meters looked fine but the take clipped | Assign one person to monitor on headphones through the take | Recheck one dialogue passage with headphones on | The monitoring note records the timecode of the clip |
+| Another person bought the same model and still gets unusable audio | The sheet lists the model but not placement, distance or room | Rerecord from the same position with the other person | Placement distance and room size are written into the configuration sheet |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not bring only a shotgun; indoor dialogue without a lav backup dies in a draft | The minimum tier was never written in a checkable form | Rewrite row one with shotgun into camera, lav backed up on a phone or second body; only for a quiet interior and one speaker |
-| The delivery checklist was not ticked item by item | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
-| The failure record was missing | The acceptance line states a conclusion, not an observable signal | Rewrite add a second lav, a backup recorder and timecode; one broken chain does not end the shoot as a concrete action or state |
-| The checklist was not ticked item by item | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+| Wind covers the words outdoors | The shotgun has no wind protection and no lav was running | Fit a windshield and run a lav track at the same time |
+| Both backup tracks sound identical and offer no edit choice | Both microphones sat in the same place | Clip the lav inside the collar and separate it from the shotgun |
+| Meters stayed out of the red but playback clips | No one listened in real time | Assign a headphone monitor and log the timecode of any clip |
+| The gain setting is gone when the take needs a repair | The configuration sheet only lists the model | Add gain, placement, distance and room to the sheet |
 
 ## Acceptance checklist
 

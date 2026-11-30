@@ -87,7 +87,7 @@ Conditions: Cut the first thirty seconds and start where someone is already acti
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “The Opening Is Too Slow”; it does not replace The Subtitles Are Hard to Read, The Thumbnail Gets No Clicks, 16mm: Cinema Left the Theater | Find the first shot where the character must act, and start there | Split the backstory into two or three beats and hide them inside later actions | The film starts where the character is already doing something. |
+| The first two minutes explain the world and the viewer has already scrolled | Find the first shot where the character must act, and start there | Split the backstory into two or three beats and hide them inside later actions | The film starts where the character is already doing something. |
 | Do not narrate the backstory in voice-over or titles; the audience came to watch action | Keep only one question and one action in the first thirty seconds | Do not narrate the backstory in voice-over or titles; the audience came to watch action | The first thirty seconds hold one question and one action. |
 | Cut the first thirty seconds and start where someone is already acting | If the character is not established, speeding up only makes it less clear | Do not narrate the backstory in voice-over or titles; the audience came to watch action | Backstory is split into two or three beats inside later actions |
 
@@ -97,9 +97,9 @@ Conditions: Cut the first thirty seconds and start where someone is already acti
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not narrate the backstory in voice-over or titles; the audience came to watch action | A key condition was ignored | Record conditions and repeat once |
-| This page only covers “The Opening Is Too Slow”; it does not replace The Subtitles Are Hard to Read, The Thumbnail Gets No Clicks, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
-| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| Do not narrate the backstory in voice-over or titles; the audience came to watch action | Voice-over or titles narrated the backstory; viewers came to see things happen | Start where the character is already doing something; one question and one action in thirty seconds |
+| This page only covers “The Opening Is Too Slow”; it does not replace The Subtitles Are Hard to Read, The Thumbnail Gets No Clicks, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here | "Slow" was treated as an editing-speed problem | Find the first shot where the character must act and open there |
+| Narrating all the backstory in voice-over and titles while viewers came to see action | Saying "pacing is slow" without marking which seconds hold backstory | Split backstory into two or three beats hidden in later actions |
 
 ## Reusable output
 

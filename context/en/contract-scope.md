@@ -98,7 +98,7 @@ Conditions: current China mainland statutes, platform rules and public cases; no
 |---|---|---|---|
 | This page covers general commercial film contracts in China mainland statutes, platform rules and public cases | Deliverables have count, duration, ratio, language | Revision rounds and overage rate are written | Deliverables have count, duration, ratio, language. |
 | This page covers general commercial film contracts in China mainland statutes, platform rules and public cases | Acceptance standard and one approver | “It feels off” : no review sheet, subjective reversals. | Revision rounds and overage rate are written. |
-| The most common film contract dispute is not payment; | Follow the order and keep a checkable record at each step | “It feels off” : no review sheet, subjective reversals. | Acceptance standard and one approver. |
+| The most common film contract dispute is not payment; | Quantify deliverables, set revision rounds and rates, name one approver | “It feels off” : no review sheet, subjective reversals. | Acceptance standard and one approver. |
 
 ## Failure and fix
 

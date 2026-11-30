@@ -94,7 +94,7 @@ Conditions: Editing manipulation often removes one sentence;
 |---|---|---|---|
 | A cut is not automatically deception. | Find the unedited footage or full interview and watch ten seconds on each side | Mark the removed premise, the opposing view, and the time gap | [ ] The unedited footage or full interview was found and ten seconds on each side watched |
 | Do not just say “it was edited”; name what was removed and how the meaning changed | Ask whether the conclusion changes without that line; if it does, it is manipulation | Do not just say “it was edited”; name what was removed and how the meaning changed | [ ] The removed premise, opposing view, and time gap are marked |
-| Editing manipulation often removes one sentence; | Follow the order and keep a checkable record at each step | Do not just say “it was edited”; name what was removed and how the meaning changed | [ ] You can say whether the conclusion changes without that line |
+| Editing manipulation often removes one sentence; | Find the raw cut, tag dropped premises and objections, then say if the conclusion changed | Do not just say “it was edited”; name what was removed and how the meaning changed | [ ] You can say whether the conclusion changes without that line |
 
 ## Failure and fix
 
@@ -102,9 +102,9 @@ Conditions: Editing manipulation often removes one sentence;
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| A cut is not automatically deception. Normal editing removes time; the test is whether the removal changes meaning, not whether it was cut | A secondary account was treated as primary evidence | Check each claim against the source block |
-| Do not just say “it was edited”; name what was removed and how the meaning changed | Scene or material conditions were ignored | Record conditions and repeat once |
-| Style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| The edited clip is treated as fact with no raw material seen | Conditions were ignored with no comparable source | Find the uncut reel or full interview and watch ten seconds either side |
+| Saying "badly cut" without naming the dropped premise or objection | The note stays at a judgement with no checkable edit | Tag the dropped premise, objection and time span |
+| Saying "biased" without saying whether the conclusion changed | The note stops at a label with no observable difference | Say whether the conclusion changed after the cut, then judge |
 
 ## Reusable output
 

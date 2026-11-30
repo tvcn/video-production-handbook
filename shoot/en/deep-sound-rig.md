@@ -89,19 +89,19 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not rely on waveform auto-align; without a clap or timecode, d… | Rewrite row one of the condition sheet as a tickable version of Every take starts with three claps visible and audible | Return to the single page Dual-System Sound: Slate and Timecode | A third person can restate the input |
-| Do not drop the transmitter in a pocket or record one track; rub … | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
-| Do not swing the boom on every line; the tip will enter frame and… | Rewrite After sync, playback stays in lip-sync from head to tail as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
-| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+| Waveform auto-align keeps drifting as you fix it | Start every take with three claps as a sync point | Align one clip using only the clap point | Every take opens with three visible and audible claps |
+| A transmitter in a pocket on one track leaves no backup for rubbing or loss | Fix the lavalier and record a separate backup track | Add a backup for one person first | After sync, full playback stays in lip-sync from head to tail |
+| Swinging the boom on every line puts the tip in frame | Follow the action with the boom, not the dialogue | Hold the boom still through one line first | Playback keeps the tip out of frame and the level steady |
+| The next person cannot sync sound to picture | Attach clap points, timecode, and the backup-track note | Have them align one clip using only the claps | Without explanation they complete the sync |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not rely on waveform auto-align; without a clap or timecode, d… | Input conditions were never written in a checkable form | Rewrite row one with Every take starts with three claps visible and audible |
-| Do not drop the transmitter in a pocket or record one track; rub … | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
-| Do not swing the boom on every line; the tip will enter frame and… | The acceptance line states a conclusion, not an observable signal | Rewrite After sync, playback stays in lip-sync from head to tail as a concrete action or state |
-| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+| Lip-sync drifts further with every correction | No clap or timecode; alignment was guessed from waveforms | Open every take with three claps to create a sync point |
+| Cloth rub or a whole track is lost | Transmitter in a pocket with no duplicate track | Fix the lavalier and record a separate backup track |
+| The boom tip enters frame and the level swells and drops | The boom followed each line of dialogue | Follow the action with the boom and hold a steady distance |
+| The next person cannot match sound to picture | No sync record was kept on set | Attach clap points, timecode, and the backup-track note |
 
 ## Acceptance checklist
 

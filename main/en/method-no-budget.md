@@ -115,9 +115,9 @@ Conditions: Cut scale
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not hide behind “we will shoot it when we have money.” Make a version you can deliver now. Boundary This page only covers “Your Budget Is Zero”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first | A key condition was ignored | Record conditions and repeat once |
-| Low cost is not roughness. The image can be simple, but sound must be audible and the story must change. Those are the floor, not budget lines | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
-| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| Do not hide behind “we will shoot it when we have money.” Make a version you can deliver now. Boundary This page only covers “Your Budget Is Zero”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first | "We will shoot when we have money" was used and no version was delivered | Shoot one deliverable version with one or two locations and characters |
+| Low cost is not roughness. The image can be simple, but sound must be audible and the story must change. Those are the floor, not budget lines | Low cost was read as rough picture and acceptable sound | Use available light, existing rooms, a phone or borrowed gear; spend savings on sound and a meal |
+| Treating low cost as permission for a rough image and unclear sound | Saying "no money" without saying which of the three bottom lines was sacrificed | Check each: sound is clean, crew ate, film can be delivered |
 
 ## Reusable output
 

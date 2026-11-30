@@ -94,7 +94,7 @@ Conditions: Data security covers drives
 |---|---|---|---|
 | Encryption is not magic. | Encrypt portable drives and set per-project cloud permissions. | Do not forward raw files in chat; send controlled links. | [ ] Portable drives are encrypted and cloud access is project-scoped |
 | Do not treat rushes as disposable; they contain client privacy too | Treat rushes and backups as client-private too. | Do not treat rushes as disposable; they contain client privacy too | [ ] Raw files are not forwarded in chat; controlled links are used |
-| Data security covers drives | Follow the order and keep a checkable record at each step | This English page keeps mainland-China examples where they are part of the method | [ ] Rushes and backups follow the same privacy rules as the final cut |
+| Data security covers drives | Encrypt drives, tier cloud access, then apply the same rules to outtakes | This English page keeps mainland-China examples where they are part of the method | [ ] Rushes and backups follow the same privacy rules as the final cut |
 
 ## Failure and fix
 
@@ -102,9 +102,9 @@ Conditions: Data security covers drives
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not treat rushes as disposable; they contain client privacy too. Regional note for US / UK / EU readers This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Film-history examples are kept in their original market context; distribution and rights clearance still follow your local law | A key condition was ignored | Record conditions and repeat once |
-| This is interpretation, not a primary archive. Check years, people and statutes against the original links in SOURCES.md . A secondhand summary is a lead, not evidence | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
-| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| Originals are forwarded in chat and control is lost | Convenience became the default with no controlled link | Use controlled links and tier cloud access by project |
+| Outtakes and backups are unencrypted while masters are locked | Only active media was protected, a checkable gap | Encrypt drives and apply the same privacy rules to outtakes and backups |
+| Saying "we are careful" with no checkable measures | The note stops at attitude with no access record | Audit encryption, access and links; fix any gap |
 
 ## Reusable output
 

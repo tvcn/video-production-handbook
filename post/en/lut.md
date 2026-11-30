@@ -84,7 +84,7 @@ Conditions: A LUT is a start
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Balance exposure and white balance before the LUT | Before the LUT: exposure is correct and white balance neutral… |
+| 1 | Balance exposure and white balance before the LUT | Before the LUT: exposure is correct and white balance neutral; black level neither lifts nor crushes on the waveform. |
 | 2 | Check whether blacks lifted or highlights picked up a cast | After the LUT: highlights are not visibly tinted and skin has not gone uniformly orange or green |
 | 3 | Fix in primary and then decide how much LUT strength to keep | At 50% LUT strength the image still holds; that proves the base grade is right |
 
@@ -92,7 +92,7 @@ Conditions: A LUT is a start
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “LUT: A Starting Point, Not a Finish” | Balance exposure and white balance before the LUT. | Check whether blacks lifted or highlights picked up a cast. | Before the LUT: exposure is correct and white balance neutral… |
+| This page only covers “LUT: A Starting Point, Not a Finish” | Balance exposure and white balance before the LUT. | Check whether blacks lifted or highlights picked up a cast. | Before the LUT: exposure is correct and white balance neutral; black level neither lifts nor crushes on the waveform. |
 | Do not use a LUT as a repair; it only tints the problem one color | Fix in primary and then decide how much LUT strength to keep | Check 1 is only staged (“The footage is correctly exposed and neutral before the LUT | After the LUT: highlights are not visibly tinted and skin has not gone uniformly orange or green |
 | A LUT is a start | Separate three kinds: technical LUT (Log→Rec.709, colour-space conversion), creative LUT (a look) and calibration LUT (monitor or printer) | Do not use a LUT as a repair; it only tints the problem one color | At 50% LUT strength the image still holds; that proves the base grade is right |
 

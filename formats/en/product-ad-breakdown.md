@@ -95,9 +95,9 @@ Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iP
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace other pages | 0:00–0:03 | 0:03–0:08 | The first three seconds show a concrete problem, not a turntable |
-| This page solves one concrete problem and does not replace other pages | 0:08–0:12 | This page solves one concrete problem and does not replace other pages | Product enters no earlier than five seconds. |
-| A nine-beat breakdown of a sixty-second product ad: problem | Fix three variables first: sixty seconds, feed/commerce platform, and one goal (finish, remember, or buy) | The note covers listed conditions only, not a lab test | One same-setup, verifiable proof exists mid-section. |
+| A logo and product close-up open with no problem in three seconds | 0:00–0:03 | 0:03–0:08 | The first three seconds show a concrete problem, not a turntable |
+| Every beat praises the product with no same-setup proof | 0:08–0:12 | Every beat praises the product with no same-setup proof | Product enters no earlier than five seconds. |
+| A nine-beat breakdown of a sixty-second product ad: problem | Fix three variables first: sixty seconds, feed/commerce platform, and one goal (finish, remember, or buy) | Checked against the three variables of a sixty-second feed ad, not other channels | One same-setup, verifiable proof exists mid-section. |
 
 ## Failure and fix
 

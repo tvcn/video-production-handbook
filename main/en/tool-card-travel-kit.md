@@ -83,19 +83,19 @@ Final decision: keep the fallback that passes all tiers. Replace it only when th
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not carry three lenses “just in case”; after half a day you cannot shoot anything | Rewrite the minimum condition as a tickable version of one body, one 24–70mm-equivalent zoom, one small shotgun or lav, one ND, two cards, one SSD, one lightweight reversing tripod | Return to the basic sheet | A third person can restate the input |
-| The delivery checklist was not ticked item by item | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Records differ in one variable only |
-| The failure record was missing | Rewrite a drone with no shot plan, a third duplicate focal length, and lights the location cannot power as a visible or audible action | Use a stricter check | The change is visible without explanation |
-| The next person cannot repeat the check | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+| Three lenses “just in case” made the bag uncarryable by midday | Carry one body and one lens after weighing the bag | Return to the Light list and keep one focal length | The bag survives a full-day walk and holds one lens |
+| Batteries and ND sat at the bottom of the pack and needed a repack to reach | Keep batteries, ND and gimbal in the waist bag for one-hand access | Move the used accessories into an outer pocket | A spare battery is reachable without putting the camera down |
+| The Full tier was not ticked and a battery was missing on arrival | The three tiers were not checked item by item | Pack the night before and run the sheet a second time | No blank boxes remain and the Leave behind list is empty |
+| Another traveller packs a completely different bag from the same list | The list names items but not quantities or positions | Have the other person pack from the same sheet on the same route | Both bags land within half a kilo of each other |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not carry three lenses “just in case”; after half a day you cannot shoot anything | The minimum tier was never written in a checkable form | Rewrite row one with one body, one 24–70mm-equivalent zoom, one small shotgun or lav, one ND, two cards, one SSD, one lightweight reversing tripod |
-| The delivery checklist was not ticked item by item | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
-| The failure record was missing | The acceptance line states a conclusion, not an observable signal | Rewrite a drone with no shot plan, a third duplicate focal length, and lights the location cannot power as a concrete action or state |
-| The checklist was not ticked item by item | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+| A lens is left at the hotel halfway through the walk | Too many focal lengths made the choice unclear at pack time | Keep one focal length and write the rest in Leave behind |
+| The decisive moment passes while a battery is being found | Batteries were not kept where one hand can reach them | Keep two batteries in the outer waist pocket |
+| The gimbal is overweight or left out | The three-tier sheet was not checked before departure | Tick every item and confirm the Leave behind column is empty |
+| A companion packs twice as much from the same sheet | Quantities and positions were never written down | Write quantity and carrying position for every item |
 
 ## Acceptance checklist
 

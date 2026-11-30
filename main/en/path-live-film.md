@@ -86,17 +86,17 @@ Conditions: Take a 3–8 minute live-action short from scope to delivery in four
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace other pages | Days 1–2: Set scope : Write who wants what and what blocks them | Days 3–4: Script and board : One change per scene: who gains or loses what | The film runs three to eight minutes and has one clear change |
-| This page solves one concrete problem and does not replace other pages | Days 5–6: Crew, location, permits : Confirm cast to the hour, not just the day | This page solves one concrete problem and does not replace other pages | Every shoot day has a safe master and a Plan B |
-| Take a 3–8 minute live-action short from scope to delivery in fourteen days with two to four people, one camera, and one mic | Fourteen days split into six stages: the first eight are paper and prep, days nine to twelve shoot, the last two are post and delivery | The note covers listed conditions only, not a lab test | Dialogue is audible without subtitles and ambience is continuous. |
+| Two people try to recreate a full crew and the script is still unlocked on day one | Write who wants what and what blocks them before day three | Cut the cast to people who can be confirmed to the hour | The film runs three to eight minutes with one clear change |
+| Permits and locations are still open when the shoot days begin | Confirm cast, location and permits on days five and six | Move the shoot to a single room with a written Plan B | Every shoot day has a safe master and a backup setup |
+| Dialogue was recorded but ambience jumps between cuts | Record a room tone at every setup and keep one mic in the chain | Rerecord the single line on the quietest available channel | Dialogue is audible without subtitles and room tone stays continuous |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Conclusions may fail when conditions change | A key condition was ignored | Record conditions and repeat once |
-| This page solves one concrete problem and does not replace other pages | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
-| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| Treating the flow as a big crew, unlocking the script late, or no safe shot on a shoot day | "Full process" read as "big crew" with every role filled | A two-to-four person crew, one camera and one mic; one deliverable per stage |
+| Fourteen days read as a big crew with every role filled | The script is not locked before roll and the plan is to improvise on set | Count fourteen days backwards into six stages; lock script, setups and permits in the first eight |
+| Only shoot days are planned; backups, sound and Plan B are missing | Only shoot days are planned; backups, sound and Plan B are missing | Give every shoot day a safe master and a Plan B; dialogue audible without subtitles |
 
 ## Reusable output
 

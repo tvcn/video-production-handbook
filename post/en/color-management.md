@@ -89,9 +89,9 @@ Reproduce once with this page's object: Every source has a named input transform
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace other pages | Every source has a named input transform | Working, display, and delivery spaces are written separately | Every source has a named input transform. |
-| This page solves one concrete problem and does not replace other pages | One creative LUT sits on the correct node | A three-camera interview used three camera models and one “film LUT” on all sources | Working, display, and delivery spaces are written separately. |
-| Color management is not applying a cinematic LUT. | Follow the order and keep a checkable record at each step | The fix is per-camera input transforms into one working space, then one creative LUT | One creative LUT sits on the correct node. |
+| Three cameras shot one interview but skin tones do not match | Name each camera's input transform before unifying the working space | Working, display, and delivery spaces are written separately | Every source has a named input transform and cuts hold color. |
+| A style LUT sits on Log footage and highlights are crushed twice | Keep one creative LUT on the correct node | A three-camera interview used three camera models and one film LUT on all sources | With the style LUT off, the image still holds and highlights are processed once. |
+| The client says the picture is off but the screen is untested | Check on a calibrated monitor with grey and colour charts | The fix is per-camera input transforms into one working space, then one creative LUT | Greyscale and skin pass under the same display transform. |
 
 ## Failure and fix
 

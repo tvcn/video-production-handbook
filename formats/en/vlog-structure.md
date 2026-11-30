@@ -90,7 +90,7 @@ Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iP
 |---|---|---|---|
 | A vlog is not a diary. | Give a concrete reason in the first ten seconds, such as a friend waiting at this shop | Let one person do one specific thing instead of only flying drone shots | The first ten seconds name a concrete reason for visiting. |
 | Do not score the whole piece; ambient sound is the place | Keep one quiet moment and let ambient sound speak. | Check 1 is only staged (“The first ten seconds name a concrete reason for visiting | At least one person does a visible thing, not just scenery |
-| Give the place a reason before making it pretty; | The middle needs at least one unplanned person or event… | Do not score the whole piece; ambient sound is the place | One stretch runs without score and lets location sound through. |
+| Give the place a reason before making it pretty; | The middle needs at least one unplanned person or event; the end needs a visible small change, even deciding to stay for one meal. | Do not score the whole piece; ambient sound is the place | One stretch runs without score and lets location sound through. |
 
 ## Failure and fix
 

@@ -82,7 +82,7 @@ Conditions: An insert can replace a line: a shaking hand
 |---|---|---|---|
 | Inserts cannot replace a missing master. | List three filmable details per scene: fingers, cup rim, door gap | Cut one in one to two seconds before the key line | The insert carries a specific piece of information, not just beauty |
 | Do not use an insert as decoration; if it carries no information, cut it | Do not add explanation; let the detail speak. | Check 1 is only staged (“The insert carries a specific piece of information, not just beauty | It runs one to two seconds and cuts before the key line |
-| An insert can replace a line: a shaking hand | Shoot five seconds of head and tail around the action… | Do not use an insert as decoration; if it carries no information, cut it | Remove it and information goes missing, proving it replaced a line |
+| An insert can replace a line: a shaking hand | Shoot five seconds of head and tail around the action; one second at the center leaves no room. | Do not use an insert as decoration; if it carries no information, cut it | Remove it and information goes missing, proving it replaced a line |
 
 ## Failure and fix
 

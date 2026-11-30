@@ -83,8 +83,8 @@ Conditions: Cool it
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Overheating is not “broken.” It appears with heat, direct sun and high bitrate together | Lower resolution or bitrate and turn off in-body stabilization and long monitoring | Open the battery door or add a heat sink; keep the body out of direct sun | Resolution or bitrate is lower and stabilization and long monitoring are off |
-| Do not use a wet towel or ice pack directly… | Stop for five minutes every twenty and shoot in shorter blocks | Check 1 is only staged (“Resolution or bitrate is lower and stabilization and long monitoring are off | The battery door or heat sink is handled and the body is out of direct sun |
-| Cool it | Do not blow a fan directly at the sensor; it adds vibration and dust | Do not use a wet towel or ice pack directly… | The camera stops five minutes every twenty and shoots in blocks |
+| Do not use a wet towel or ice pack directly; condensation shorts the camera. | Stop for five minutes every twenty and shoot in shorter blocks | Check 1 is only staged (“Resolution or bitrate is lower and stabilization and long monitoring are off | The battery door or heat sink is handled and the body is out of direct sun |
+| Cool it | Do not blow a fan directly at the sensor; it adds vibration and dust | Do not use a wet towel or ice pack directly; condensation shorts the camera. | The camera stops five minutes every twenty and shoots in blocks |
 
 ## Failure and fix
 

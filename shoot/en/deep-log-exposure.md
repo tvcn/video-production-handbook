@@ -89,19 +89,19 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not treat a flat image as a style; without correct exposure an… | Rewrite row one of the condition sheet as a tickable version of Skin sits slightly above middle gray, shadows are not crushed, and highlights are unclipped | Return to the single page Log Footage: Shoot for the Grade | A third person can restate the input |
-| Do not treat false color as a look; red is a warning, not a style… | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
-| Do not add ND and leave aperture or shutter uncorrected; do not c… | Rewrite You can state the exposure intent of the Log take instead of “we'll fix it later.” as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
-| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+| Flat Log footage is treated as a style and cannot be rescued | Set exposure with a grey card so the face sits just above middle grey | Pull back one stop at the brightest area and check for clipping | On the waveform the face sits just above middle grey; highlights do not clip and shadows are not crushed |
+| False colour is used as a look and red covers the frame | Treat red as a warning that finds the first clipping area | Drop exposure one stop, then read the false-colour map again | No large red areas remain outside windows and bulbs |
+| ND was added without correcting exposure and the image is dark | Log aperture and shutter at the moment ND goes on | Use only variable ND, one stop at a time | Playback lets you state the exposure intent instead of "we'll fix it later" |
+| Two people expose the same clip differently | Attach the grey-card frame, a waveform grab, and the exposure intent | Have them reset once using only "face just above middle grey" | The two exposures differ by no more than one stop |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not treat a flat image as a style; without correct exposure an… | Input conditions were never written in a checkable form | Rewrite row one with Skin sits slightly above middle gray, shadows are not crushed, and highlights are unclipped |
-| Do not treat false color as a look; red is a warning, not a style… | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
-| Do not add ND and leave aperture or shutter uncorrected; do not c… | The acceptance line states a conclusion, not an observable signal | Rewrite You can state the exposure intent of the Log take instead of “we'll fix it later.” as a concrete action or state |
-| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+| Lifting flat footage fills the shadows with noise | The shot was deliberately underexposed with no shadow information | Reset exposure with a grey card and keep shadows out of crushed black |
+| False colour is solid red with no highlight headroom | The false-colour map was used as style reference, not to find clipping | Find the first clipping area on the waveform and lower exposure |
+| Wide open in daylight with ND leaves the image dark | ND was added without restoring aperture or shutter | Log the ND stop and correct the exposure triangle together |
+| Post cannot infer the exposure intent | No grey-card frame or exposure note was kept on set | Attach the grey-card frame, waveform grab, and a one-line exposure intent |
 
 ## Acceptance checklist
 

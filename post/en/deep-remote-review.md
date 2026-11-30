@@ -86,7 +86,7 @@ Conditions: Remote review is not sending a link.
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | This suits commercial projects with multiple decision-makers and versions. | Version is not unique: the link overwrites, the filename has no version, and the client is not watching what the editor is changing | Notes have no timecode: “too slow here” has no minute and second, so the editor guesses across the whole film | Each review has one read-only link with version and date in the filename |
-| This suits commercial projects with multiple decision-makers and versions. | No decision owner: three people can comment and nobody can say “this does not change” | File named `final`: three days later come `final2` and `final_really`… | Every note maps to a timecode and a version. |
+| This suits commercial projects with multiple decision-makers and versions. | No decision owner: three people can comment and nobody can say “this does not change” | File named `final`: three days later come `final2` and `final_really`; nobody knows which version was approved. | Every note maps to a timecode and a version. |
 | Remote review is not sending a link. | A six-minute brand film has three client decision-makers: brand manager, founder and platform operator | Multiple people edit: the brand manager asks for one change, the founder asks to reverse it | There is one consolidated table signed off by a decision owner |
 
 ## Failure and fix

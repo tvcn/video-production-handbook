@@ -82,9 +82,9 @@ Conditions: change.
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace other pages | Open with the reason for departure. | Capture the person or event encountered, letting surprise in. | The opening states why the trip happens before scenery. |
-| Do not put the change only in voiceover; if the picture does not change, viewers do not believe it | Land on a small change, such as deciding to stay for a meal | Check 1 is only staged (“The opening states why the trip happens before scenery | The middle includes an unplanned person or event. |
-| change. | Reason: why this place, this time? One line. | Do not put the change only in voiceover; if the picture does not change, viewers do not believe it | The ending shows a visible small change without voiceover finishing it |
+| An aerial landscape opens the vlog and the reason for the trip is missing | Open with one line: why this place, this time | Start on the person already moving, with ambience under the line | The first five seconds state a reason, not a skyline |
+| The middle follows the plan only and nobody unexpected appears | Leave room for a real encounter: a question, a purchase or a refusal | Keep the unexpected sync sound in the cut | A named person or event enters between twenty and forty seconds |
+| Voice-over announces the change but the picture stays the same | End on a visible small decision, such as staying for a meal | Use the return action as the closing beat | The change happens on screen and no narrator finishes it |
 
 ## Failure and fix
 

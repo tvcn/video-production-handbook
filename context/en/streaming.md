@@ -99,7 +99,7 @@ Conditions: Streaming turned viewing from a schedule into a list
 |---|---|---|---|
 | Do not cut every film into the same opening for recommendations | Compare runtimes for the same genre on streaming and TV. | Count what the first thirty seconds deliver. | [ ] Runtime differences between streaming and TV are named |
 | Do not open streaming like a theatrical film; viewers can swipe away at any second | See how list recommendation changes a first episode's opening. | Do not open streaming like a theatrical film; viewers can swipe away at any second | [ ] The first thirty seconds carry a hook, not credits |
-| Streaming turned viewing from a schedule into a list | Follow the order and keep a checkable record at each step | Write one thing it still cannot do today. | [ ] One concrete effect of list recommendation on the opening is identified |
+| Streaming turned viewing from a schedule into a list | State runtime gap, check a thirty-second hook, then name one list effect | Check against the three variables, not other channels | [ ] One concrete effect of list recommendation on the opening is identified |
 
 ## Failure and fix
 
@@ -107,9 +107,9 @@ Conditions: Streaming turned viewing from a schedule into a list
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not cut every film into the same opening for recommendations. The entry must be clear; not every film needs a three-second twist | A secondary account was treated as primary evidence | Check each claim against the source block |
-| Do not open streaming like a theatrical film; viewers can swipe away at any second. Use it today Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do. Find one contemporary work and mark one old limit it inherited. Find one condition it no longer needs and say why. Write one thing it still cannot do today | Scene or material conditions were ignored | Record conditions and repeat once |
-| Style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| TV pacing is copied to streaming with no runtime change | Conditions were ignored with no channel comparison | State the runtime gap for the same genre on streaming and TV |
+| The opening is credits with no hook in thirty seconds | The note stays at habit with no checkable opening | Put a clear hook in the first thirty seconds, not credits |
+| Saying "streaming is different" with no structural effect | The note stops at a label with no observable change | Name one concrete way list recommendations shape the opening |
 
 ## Reusable output
 

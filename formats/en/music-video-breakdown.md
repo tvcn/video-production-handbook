@@ -92,9 +92,9 @@ Conditions: A nine-beat breakdown of a three-and-a-half-minute music video: intr
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace other pages | 0:00–0:10 | 0:10–0:30 | A repeatable motif in the first ten seconds. |
-| This page solves one concrete problem and does not replace other pages | 0:30–0:50 | This page solves one concrete problem and does not replace other pages | Verse gives space, not a new location per line. |
-| A nine-beat breakdown of a three-and-a-half-minute music video: intro motif | Fix three variables: three and a half minutes, music platform/Channels, and the goal is image escalating with the song | The note covers listed conditions only, not a lab test | Pre-chorus narrows framing/space. |
+| The opening stacks shots with no repeatable motif in ten seconds | 0:00–0:10 | 0:10–0:30 | A repeatable motif in the first ten seconds. |
+| Every line changes location so the verse has no breathing space | 0:30–0:50 | Every line changes location so the verse has no breathing space | Verse gives space, not a new location per line. |
+| A nine-beat breakdown of a three-and-a-half-minute music video: intro motif | Fix three variables: three and a half minutes, music platform/Channels, and the goal is image escalating with the song | Checked against the three variables of a three-and-a-half-minute video, not other runtimes | Pre-chorus narrows framing/space. |
 
 ## Failure and fix
 

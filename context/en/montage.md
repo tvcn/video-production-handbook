@@ -103,7 +103,7 @@ Conditions: Windows 11 + Chrome; checked against public films, scripts and platf
 |---|---|---|---|
 | Do not treat montage as “fast cutting.” Switches without cause and point of view are just noise | Take the Odessa Steps sequence and log each shot's duration and direction | Pair opposite directions and see whether causality reads. | [ ] Each shot's duration and direction are logged, not just the total count |
 | Do not count cuts alone; opposing directions are where causality comes from | Do not watch only the violence; watch how editing organizes it | Do not count cuts alone; opposing directions are where causality comes from | [ ] A pair of opposing directions is identified and causality explained |
-| Montage cut unrelated shots together and let the audience build the cause | Follow the order and keep a checkable record at each step | Write one thing it still cannot do today. | [ ] Analysis focuses on edit organization, not just violence |
+| Montage cut unrelated shots together and let the audience build the cause | Log each shot duration and direction, find a reverse pair, then analyse the edit | Check against the three variables, not other films | [ ] Analysis focuses on edit organization, not just violence |
 
 ## Failure and fix
 
@@ -111,9 +111,9 @@ Conditions: Windows 11 + Chrome; checked against public films, scripts and platf
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not treat montage as “fast cutting.” Switches without cause and point of view are just noise | A secondary account was treated as primary evidence | Check each claim against the source block |
-| Do not count cuts alone; opposing directions are where causality comes from. Regional note for US / UK / EU readers This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Film-history examples are kept in their original market context; distribution and rights clearance still follow your local law. Use it today Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do. Find one contemporary work and mark one old limit it inherited. Find one condition it no longer needs and say why. Write one thing it still cannot do today | Scene or material conditions were ignored | Record conditions and repeat once |
-| Style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| Only the total shot count is kept with no duration or direction | Conditions were simplified with no per-shot record | Log each shot’s duration and movement, not just the total |
+| Saying "hard cut" without naming a pair of opposite directions | The note stays at an impression with no checkable causality | Mark a pair of reverse-direction shots and explain how viewers read cause |
+| Only the violent scene is described, not the editing organisation | The note stops at content with no observable organisation | Put the analysis on the editing organisation, then discuss the scene |
 
 ## Reusable output
 

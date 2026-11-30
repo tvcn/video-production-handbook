@@ -86,17 +86,17 @@ Conditions: Turn an idea into a repeatable line
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace other pages | One line: who wants what : Each line under forty Chinese characters with one concrete action and one obstacle | Want and stakes: what losing costs : The want must be concrete: a job, a room, a person turning around | The line is repeatable and ends on an action. |
-| This page solves one concrete problem and does not replace other pages | Three scenes: one change each : Scene one sets the want, scene two raises the same obstacle, scene three changes the approach | This page solves one concrete problem and does not replace other pages | Every scene changes; removing one breaks the story. |
-| Turn an idea into a repeatable line | Six steps only: one line, want and stakes, three scenes, eight to twelve shots, table read, rewrite | The note covers listed conditions only, not a lab test | One main action per shot. |
+| “A story about loneliness” produced explanation instead of one action | Write one line under forty characters with an action and an obstacle | Pick a concrete want such as a job, a room or a person turning around | The line ends on an action a camera can show |
+| A scene can be removed and the story still makes sense | Give each of the three scenes one change: set the want, raise the obstacle, change the approach | Merge two scenes and rewrite the surviving one | Removing any scene breaks the chain |
+| A shot description needs a paragraph of explanation | Limit the eight to twelve shots to one main action each | Read the shot list aloud before the table read | One main action per shot is visible without narration |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Conclusions may fail when conditions change | A key condition was ignored | Record conditions and repeat once |
-| This page solves one concrete problem and does not replace other pages | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
-| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| Starting from theme, cramming two changes into one scene, or never writing the repeatable line | Starting from the theme and deciding what to express — it writes as voice-over | Rewrite as "who wants what," under forty characters, ending on an action |
+| Two changes crammed into one scene, or a theme written as voice-over | Two changes crammed into one scene so the focus is lost | Three scenes, one change each; remove any one and the story breaks |
+| Keeping the idea in the head instead of writing a repeatable six steps | Keeping the idea in the head instead of writing a repeatable six steps | One line, want and stakes, three scenes, eight panels, one action per shot |
 
 ## Reusable output
 

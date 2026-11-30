@@ -81,7 +81,7 @@ Conditions: One line carries one claim.
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Decoration cannot replace data. | Each line carries one variable only. | Draw the line static first, then grow it with data. | Each line maps to one variable and its title names it |
-| Do not make one line tell three things; the audience remembers none | Do not add labels and icons at the same time… | Check 1 is only staged (“Each line maps to one variable and its title names it | The line grows with the number instead of finishing before data |
+| Do not make one line tell three things; the audience remembers none | Do not add labels and icons at the same time; let the line speak. | Check 1 is only staged (“Each line maps to one variable and its title names it | The line grows with the number instead of finishing before data |
 | One line carries one claim. | Make a static version and ask a colleague to state the conclusion in five seconds | Do not make one line tell three things; the audience remembers none | Muted playback lets you repeat what each line says. |
 
 ## Failure and fix

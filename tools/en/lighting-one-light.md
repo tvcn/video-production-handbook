@@ -83,7 +83,7 @@ Conditions: Set direction first: 45 degrees
 |---|---|---|---|
 | One light is not flat. | Place the light at 45 degrees, one meter from the face | Shoot one frame and watch the nose shadow. | The light sits at 45 degrees, one meter away, with position logged |
 | Do not change softboxes first; without direction, every size is a different wrong | Then decide the softbox size. | Check 1 is only staged (“The light sits at 45 degrees, one meter away, with position logged | The nose shadow clearly shows light direction. |
-| Set direction first: 45 degrees | Shoot a test and read the nose and jaw shadow… | Do not change softboxes first; without direction, every size is a different wrong | Softbox size is chosen after direction is confirmed. |
+| Set direction first: 45 degrees | Shoot a test and read the nose and jaw shadow; the shape tells the audience the mood. | Do not change softboxes first; without direction, every size is a different wrong | Softbox size is chosen after direction is confirmed. |
 
 ## Failure and fix
 

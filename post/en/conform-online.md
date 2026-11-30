@@ -92,9 +92,9 @@ Reproduce once with this page's object: EDL/XML timecode, frame rate, and reel m
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Conform and Online: Relink, Round-Trip, and Master” | EDL/XML timecode, frame rate, and reel match | Every cut has at least 12 frames of handles | EDL/XML timecode, frame rate, and reel match. |
-| This page only covers “Conform and Online: Relink, Round-Trip, and Master” | Shot check covers source, in/out, speed, and transform | An ad edit used 120% speed changes and heavy nesting. The XML opened in the grade with the right duration, but every speed change pulled the wrong frames and transitions stretched | Every cut has at least 12 frames of handles. |
-| Conform is not opening the edit in another app. | Follow the order and keep a checkable record at each step | The problem was not the software; speed and nests were not flattened and handles were missing | Shot check covers source, in/out, speed, and transform. |
+| The XML opens at the right duration but every speed change pulls wrong frames | Flatten speed ramps and nests before export | Every cut has at least 12 frames of handles | Shot-by-shot check of source, in/out, speed and transform matches frame numbers. |
+| Two days of grading pass before the client sees the wrong action | Match EDL/XML timecode, frame rate and reel | An ad edit used 120% speed changes and heavy nesting | Timecode, frame rate and reel agree on both sides. |
+| A timeline opening in another app does not mean it can be rebuilt | Keep handles on every cut and play back shot by shot | The problem was not the software; speed and nests were not flattened and handles were missing | Every cut carries at least 12 frames of handles for the round-trip. |
 
 ## Failure and fix
 

@@ -117,9 +117,9 @@ Conditions: Cut shots and locations
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not trade sleep or backup for time; a failure costs more. Boundary This page only covers “There Is No Time”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first | A key condition was ignored | Record conditions and repeat once |
-| Rushing does not mean cutting sound and QC. When time is short, cut scope, not acceptance; a film without sound and QC is not delivered | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
-| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| Do not trade sleep or backup for time; a failure costs more. Boundary This page only covers “There Is No Time”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first | Sleep and backups were traded for time instead of cutting scope | Split must-have from nice-to-have, protect backup and meal time |
+| Rushing does not mean cutting sound and QC. When time is short, cut scope, not acceptance; a film without sound and QC is not delivered | Rushing was read as deleting sound and QC | Write the latest decision dates; change location if not locked, never drop sound or QC |
+| Rushing on lost sleep and skipped backups until one failure undoes everything | Saying "no time" without listing which scenes and setups were merged | Write a merge list: which two scenes and which two setups become one |
 
 ## Check
 

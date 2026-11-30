@@ -92,7 +92,7 @@ Conditions: Muybridge lined up cameras to split a horse's gait and showed a mome
 |---|---|---|---|
 | Do not treat frame-by-frame reference as a style filter. | Place 24 cameras along the track, each firing once. | Put a grid behind the subject to compare positions frame by frame | [ ] Twenty-four cameras line the track and each fires once |
 | Do not treat The Horse in Motion as one continuous camera | View the 24 frames in order, not as one continuous camera | Do not treat The Horse in Motion as one continuous camera | [ ] The background grid aligns leg positions frame by frame |
-| Muybridge lined up cameras to split a horse's gait and showed a moment the eye could not catch | Follow the order and keep a checkable record at each step | Write one thing it still cannot do today. | [ ] Sequential playback identifies when all four hooves leave the ground |
+| Muybridge lined up cameras to split a horse's gait and showed a moment the eye could not catch | State 24 cameras in a row, align with the grid, then find all hooves off ground | Check against the three variables, not other experiments | [ ] Sequential playback identifies when all four hooves leave the ground |
 
 ## Failure and fix
 
@@ -100,9 +100,9 @@ Conditions: Muybridge lined up cameras to split a horse's gait and showed a mome
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not treat frame-by-frame reference as a style filter. Its value is believable motion, not an aged look | A secondary account was treated as primary evidence | Check each claim against the source block |
-| Do not treat The Horse in Motion as one continuous camera; it is 24 cameras each exposing once. Use it today Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do. Find one contemporary work and mark one old limit it inherited. Find one condition it no longer needs and say why. Write one thing it still cannot do today | Scene or material conditions were ignored | Record conditions and repeat once |
-| Style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| Continuous photography is described as one shot, ignoring 24 cameras | Conditions were ignored with no checkable apparatus | State that 24 cameras lined the track, each triggered once |
+| Saying "the horse runs" without using the background grid | The note stays at the phenomenon with no checkable reference | Align each frames leg position against the background grid |
+| Saying "motion study" without naming when all hooves leave ground | The note stops at jargon with no observable node | Play in order and name when all four hooves are off the ground |
 
 ## Reusable output
 

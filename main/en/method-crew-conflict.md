@@ -105,7 +105,7 @@ Conditions: Stop for ten minutes and write who is waiting on whom
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “The Crew Is Fighting”; it does not replace The Shadows Are Dirty, There Is No Time, 16mm: Cinema Left the Theater | Have each side write one line: what I am waiting for, where I am stuck | Turn it into tasks and order: who goes first, who follows, by what time | Each side wrote “what I am waiting for, where I am stuck |
+| Director and cinematographer talk past each other and the crew waits for a decision until dark | Have each side write one line: what I am waiting for, where I am stuck | Turn it into tasks and order: who goes first, who follows, by what time | Each side wrote “what I am waiting for, where I am stuck |
 | Do not smooth it over with “we all want the film to be good” | Name one decision maker; everyone else executes. | Do not smooth it over with “we all want the film to be good” | The problem became tasks and an order. |
 | Stop for ten minutes and write who is waiting on whom | Before rolling, each lead states the most important shot, the most likely failure and who they need | Do not smooth it over with “we all want the film to be good” | One decision maker is named and the review happens after wrap |
 
@@ -115,9 +115,9 @@ Conditions: Stop for ten minutes and write who is waiting on whom
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not smooth it over with “we all want the film to be good”; unresolved waiting starts the fight again | A key condition was ignored | Record conditions and repeat once |
-| This page only covers “The Crew Is Fighting”; it does not replace The Shadows Are Dirty, There Is No Time, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
-| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| Do not smooth it over with “we all want the film to be good”; unresolved waiting starts the fight again | Both sides argued feelings without writing who they wait for and where they are stuck | Have each write "what I am waiting for, where I am stuck" and turn it into tasks and order |
+| This page only covers “The Crew Is Fighting”; it does not replace The Shadows Are Dirty, There Is No Time, 16mm: Cinema Left the Theater. When the problem belongs to one of those pages, use that page instead of adding more parameters here | "We all want a good film" was used to smooth it over with no decision maker | Name one decision maker; when views clash, shoot both and decide on playback |
+| Arguing who is right instead of writing who waits on whom | Saying "communication broke down" without naming the undecided call | List the day's decisions with one name each and review after wrap |
 
 ## Reusable output
 

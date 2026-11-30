@@ -92,7 +92,7 @@ Conditions: VFX moved from glass paintings and miniatures to CG;
 |---|---|---|---|
 | Do not bury a wrong plate under more layers. | Build a timeline across glass painting, miniatures, optical compositing, CG. | Inspect Star Wars optical printer traces, such as matte lines. | [ ] The timeline covers glass painting, miniatures, optical compositing, and CG |
 | Do not write VFX history as software versions; the problem stayed, only tools changed | Log one problem each era could not solve and the next one did | Do not write VFX history as software versions; the problem stayed, only tools changed | [ ] One optical-printer artifact in Star Wars is identified |
-| VFX moved from glass paintings and miniatures to CG; | Follow the order and keep a checkable record at each step | Write one thing it still cannot do today. | [ ] Each era names a problem unsolved then and solved later |
+| VFX moved from glass paintings and miniatures to CG; | Cover four eras, find one optical print trace, then write one solved problem | Check against the three variables, not other processes | [ ] Each era names a problem unsolved then and solved later |
 
 ## Failure and fix
 
@@ -100,9 +100,9 @@ Conditions: VFX moved from glass paintings and miniatures to CG;
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not bury a wrong plate under more layers. If the plate is wrong, a finer composite only looks faker | A secondary account was treated as primary evidence | Check each claim against the source block |
-| Do not write VFX history as software versions; the problem stayed, only tools changed. Use it today Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do. Find one contemporary work and mark one old limit it inherited. Find one condition it no longer needs and say why. Write one thing it still cannot do today | Scene or material conditions were ignored | Record conditions and repeat once |
-| Style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| VFX history starts at CG, missing matte painting, miniatures and optical | Conditions were simplified with no staged check | Cover glass matte, miniatures, optical compositing and CG |
+| Saying "realistic effects" with no optical print trace | The note stays at the result with no checkable trace | Find one optical printing trace in a Star Wars shot |
+| Only achievements are told with no then-unsolved problem | The note stops at praise with no observable problem | Write one problem unsolved at the time and solved later |
 
 ## Reusable output
 

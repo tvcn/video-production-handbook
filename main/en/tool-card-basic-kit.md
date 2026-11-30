@@ -78,7 +78,7 @@ Conditions: Minimum kit: a camera
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace other pages | A body, standard zoom, tripod, and lav. | A body, standard zoom, tripod, and lav. | Each of four items maps to one named capability. |
+| A camera body was picked first while the four jobs it must do were never written | A body, standard zoom, tripod, and lav. | A body, standard zoom, tripod, and lav. | Each of four items maps to one named capability. |
 | Do not pick a camera body first; write the four jobs it must do | A body, standard zoom, tripod, and lav. | Do not pick a camera body first; write the four jobs it must do | Storage and batteries take about 20 percent of budget. |
 | Minimum kit: a camera | If the bottleneck is script, blocking or editing, a fourth lens will not help | Do not pick a camera body first; write the four jobs it must do | Every missing item has a workable substitute. |
 
@@ -88,9 +88,9 @@ Conditions: Minimum kit: a camera
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not pick a camera body first; write the four jobs it must do | A key condition was ignored | Record conditions and repeat once |
-| This page solves one concrete problem and does not replace other pages | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
-| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| Picking the body first, or blaming weak work only on equipment | Choosing by brand and specs let the body eat the whole budget | Write the four jobs first: shoot steady, record sound, store cards |
+| Picking a body by brand and specs let it eat the budget | "Not enough gear" was treated as the only reason a film looks weak | When the bottleneck is script, blocking or editing, do not buy a fourth lens |
+| Treating the model number as the answer without saying how the four jobs get done | Saying "gear is missing" with no substitute written for any item | Body, standard zoom, tripod and lav each map to one capability; write a fallback per gap |
 
 ## Reusable output
 

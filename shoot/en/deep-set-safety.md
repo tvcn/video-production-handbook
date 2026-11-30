@@ -88,19 +88,19 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not let one person carry a light stand; if it falls, nobody ca… | Rewrite row one of the condition sheet as a tickable version of No cable crosses a walkway untaped and every stand is sandbagged | Return to the single page Set Safety: Cables, Heights, Roads | A third person can restate the input |
-| Do not fill the form and lock it in a drawer; if nobody heard it… | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
-| Do not treat “we'll shoot quickly and leave” as permission; secur… | Rewrite Any crew member can name the nearest hospital, assembly point, and on-set contact as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
-| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+| One person carries a light stand and nobody can catch it if it falls | Move stands in pairs and sandbag them the moment they land | Check first only that walkway cables are taped down | No bare cable crosses a walkway and every stand is sandbagged |
+| The risk form is filled and locked away and nobody has heard it | Read it aloud before rolling and have each person repeat the key points | Read out only the single most relevant risk | Any crew member can name the nearest hospital, assembly point, and on-set contact |
+| "We'll shoot quickly and leave" is treated as permission | Confirm the venue's permitted scope in advance and write it in the call sheet | Ask one plain question: may we film here | A permit can be shown on site; a clear refusal means you leave |
+| The next person does not know the emergency procedure | Post the emergency contact and assembly point on site | Have them point to the nearest exit | Without reading the form they can name the contact and assembly point |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not let one person carry a light stand; if it falls, nobody ca… | Input conditions were never written in a checkable form | Rewrite row one with No cable crosses a walkway untaped and every stand is sandbagged |
-| Do not fill the form and lock it in a drawer; if nobody heard it… | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
-| Do not treat “we'll shoot quickly and leave” as permission; secur… | The acceptance line states a conclusion, not an observable signal | Rewrite Any crew member can name the nearest hospital, assembly point, and on-set contact as a concrete action or state |
-| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+| A light stand falls and hits someone | A heavy stand was carried alone and never sandbagged | Carry in pairs, sandbag on landing, then power the lamp |
+| Nobody knows who to call when something happens | The risk form was never read aloud | Read it before rolling and have each person repeat the emergency details |
+| Security removes you and the footage is at risk | "Shooting fast" was mistaken for permission | Get explicit permission first or change location |
+| Safety steps differ on reproduction | The note says only "be careful" | Attach site photos, sandbags, and the contact list |
 
 ## Acceptance checklist
 

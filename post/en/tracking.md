@@ -89,8 +89,8 @@ Conditions: Put tracking points on real
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | This page only covers “Tracking: Put the Point on Something Real” | Place three points: a textured corner, a high-contrast mark, and a backup | Switch to manual keys when a point is occluded. | Reprojection error at delivery size is 1–2px or less; no slide at 200% |
-| Do not put points on a flat wall or mirror… | Play the whole shot and check for drift or sliding. | Flat wall: no texture, so the tracker drifts. | Play the full shot: no scale drift, foot slide or sudden point jump |
-| Put tracking points on real | Choose textured, high-contrast, non-repeating features: a wall corner, label, screw or floor pattern | Do not put points on a flat wall or mirror… | Occlusion sections have manual keys and no hard transition. |
+| Do not put points on a flat wall or mirror; the tracker has nothing to grab. | Play the whole shot and check for drift or sliding. | Flat wall: no texture, so the tracker drifts. | Play the full shot: no scale drift, foot slide or sudden point jump |
+| Put tracking points on real | Choose textured, high-contrast, non-repeating features: a wall corner, label, screw or floor pattern | Do not put points on a flat wall or mirror; the tracker has nothing to grab. | Occlusion sections have manual keys and no hard transition. |
 
 ## Failure and fix
 

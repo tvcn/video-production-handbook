@@ -88,9 +88,9 @@ Reproduce once with this page's object: Dialogue is clear without captions
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace other pages | Dialogue is clear without captions | Ambience is continuous across every cut | Dialogue is clear without captions. |
-| This page solves one concrete problem and does not replace other pages | Effects match screen direction | A brand film laid full music in the rough cut because the client “felt” it | Ambience is continuous across every cut. |
-| Sound post does not start with music. | Follow the order and keep a checkable record at each step | Music is not a cover-up. | Effects match screen direction. |
+| Music fills the rough cut and buries dialogue in the final mix | Clean dialogue first, then rebuild music in sections | Ambience is continuous across every cut | Dialogue is clear without captions. |
+| Pulling music down globally leaves the film flat | Save music for the end and leave room for dynamics | A brand film laid full music in the rough cut because the client felt it | Effects match screen direction and music has dynamics. |
+| The client feels the music is covering weak dialogue or ambience | Fix dialogue first, then ambience, before adding music | Music is not a cover-up | With music off, dialogue and ambience still hold. |
 
 ## Failure and fix
 

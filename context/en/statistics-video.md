@@ -94,7 +94,7 @@ Conditions: Check where the axis starts
 |---|---|---|---|
 | Charts are not decoration. | See whether the vertical axis starts at zero; truncation exaggerates difference | Find the denominator and sample size, and confirm the same definition across groups | [ ] The vertical axis start is checked |
 | Do not read only the bar heights; look at what the chart leaves out | Redraw the chart yourself; if the numbers do not match, label it unverifiable | Do not read only the bar heights; look at what the chart leaves out | [ ] Denominator, sample size, and definitions are confirmed |
-| Check where the axis starts | Follow the order and keep a checkable record at each step | Do not read only the bar heights; look at what the chart leaves out | [ ] The chart was redrawn; mismatches are labeled unverifiable |
+| Check where the axis starts | Check axis from zero, confirm denominator and sample, then redraw | Do not read only the bar heights; look at what the chart leaves out | [ ] The chart was redrawn; mismatches are labeled unverifiable |
 
 ## Failure and fix
 
@@ -102,9 +102,9 @@ Conditions: Check where the axis starts
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Charts are not decoration. Do not change color, scale or add 3D for beauty; every visual choice must map to a data relationship | A secondary account was treated as primary evidence | Check each claim against the source block |
-| Do not read only the bar heights; look at what the chart leaves out | Scene or material conditions were ignored | Record conditions and repeat once |
-| Style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| The axis does not start at zero and the gap looks larger | Conditions were ignored with no axis check | Check whether the vertical axis starts at zero before judging |
+| Only the conclusion is quoted with no denominator or sample | The note stays at numbers with no checkable basis | Confirm denominator, sample size and comparison basis |
+| Saying "data speaks" without redrawing the chart | The note stops at authority with no observable check | Redraw it yourself and mark "unverified" if numbers disagree |
 
 ## Reusable output
 

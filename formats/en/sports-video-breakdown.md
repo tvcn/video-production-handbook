@@ -98,9 +98,9 @@ Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iP
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Sports Film Breakdown: Six Beats in Practice” | Labeled composite, not a real client | Picture and sound serve the same job per beat | Labeled composite, not a real client. |
-| This page only covers “Sports Film Breakdown: Six Beats in Practice” | At least one before/after is checkable | This page only covers “Sports Film Breakdown: Six Beats in Practice” | Picture and sound serve the same job per beat. |
-| Composite sample: break sports film into six beats and read picture, sound, and the pass line beat by beat | Follow the order and keep a checkable record at each step | The note covers listed conditions only, not a lab test | At least one before/after is checkable. |
+| The film opens on a slogan instead of a training action | Labeled composite, not a real client | Picture and sound serve the same job per beat | Labeled composite, not a real client. |
+| Each beat is only a pose with no failure and repetition | At least one before/after is checkable | Each beat is only a pose with no failure and repetition | Picture and sound serve the same job per beat. |
+| Composite sample: break sports film into six beats and read picture, sound, and the pass line beat by beat | Check picture, sound, duration and pass line beat by beat; keep a rollback version | Marked as a labeled composite of six beats, not a real client lab test | At least one before/after is checkable. |
 
 ## Failure and fix
 

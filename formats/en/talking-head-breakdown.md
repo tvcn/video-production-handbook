@@ -96,9 +96,9 @@ Conditions: An eight-beat breakdown of a sixty-second talking head: claim
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Talking Head Breakdown: Hold Attention for Sixty Seconds” | 0:00–0:03 | 0:03–0:10 | First line is the claim, not an intro. |
-| This page only covers “Talking Head Breakdown: Hold Attention for Sixty Seconds” | 0:10–0:18 | This page only covers “Talking Head Breakdown: Hold Attention for Sixty Seconds” | A reason lands within ten seconds. |
-| An eight-beat breakdown of a sixty-second talking head: claim | Fix three variables: sixty seconds, Douyin/Channels, and the goal is the viewer can repeat one conclusion | The note covers listed conditions only, not a lab test | Two examples each have one person/action/result. |
+| A self-introduction opens instead of a claim in the first line | 0:00–0:03 | 0:03–0:10 | First line is the claim, not an intro. |
+| Ten seconds in, no reason has landed and the example is abstract | 0:10–0:18 | Ten seconds in, no reason has landed and the example is abstract | A reason lands within ten seconds. |
+| An eight-beat breakdown of a sixty-second talking head: claim | Fix three variables: sixty seconds, Douyin/Channels, and the goal is the viewer can repeat one conclusion | Checked against the three variables of a sixty-second talking head, not other runtimes | Two examples each have one person/action/result. |
 
 ## Failure and fix
 

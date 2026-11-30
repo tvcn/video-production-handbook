@@ -86,17 +86,17 @@ Conditions: From portfolio
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace other pages | Step 1: Target client : Not “brands” or “all companies.” Write “a local coffee-shop owner who needs three vertical videos a month and has no shoot time | Step 2: Portfolio : A portfolio is not a pile… | The client profile names industry, budget range, and cadence. |
-| This page solves one concrete problem and does not replace other pages | Step 3: Showreel : A showreel is proof, not a trailer | This page solves one concrete problem and does not replace other pages | The portfolio reads in thirty seconds. |
-| From portfolio | Client work is not “I can do everything”; it is making one target client see which problem you solve in thirty seconds | The note covers listed conditions only, not a lab test | The showreel uses only your shots and does not inflate roles |
+| The bio says “I can do everything” and the client cannot name a problem you solved | Name one target client: a coffee-shop owner needing three vertical videos a month | Open the portfolio page and pick one client type before adding work | The named profile includes industry, cadence and who has no shoot time |
+| The showreel is a trailer with no visible part you owned | Cut thirty seconds from shots you filmed and graded, with roles stated | Show one finished case instead of a montage of everything | A viewer can name your exact part after one pass |
+| A discount won the first job and the next job inherits that price | Put four quote parts and a numeric revision count into the contract | Quote the out-of-scope change separately before starting | Each revision maps to a written clause and price |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Conclusions may fail when conditions change | A key condition was ignored | Record conditions and repeat once |
-| This page solves one concrete problem and does not replace other pages | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
-| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| Selling "I can do everything," or starting with no deposit and only verbal milestones | Target client written as "brands" or "all companies" — a match for nobody | Profile the client by industry, budget band and cadence, then build three name lists |
+| The showreel is a trailer, packed with shots but hiding which part you owned | The showreel is a trailer full of shots with no clear part you owned | Show only shots you shot and graded; thirty seconds must say what you do |
+| Work won on verbal "I can do it all" that cannot be delivered | Work won on verbal "I can do it all" that cannot be delivered | Prove each capability with one real case; scope and price written into the contract |
 
 ## Check
 

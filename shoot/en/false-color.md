@@ -85,12 +85,11 @@ Conditions: False color turns brightness into bands
 | 3 | Change light or add ND first; do not raise ISO to compensate | Black clothing still shows folds; shadows are not a single black mass |
 
 ## Decision table
-
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace other pages | Put the face in the skin-tone zone with no red warning | Keep the sky out of red so highlight detail survives. | The face sits in the skin-tone band with no red patch |
-| Do not treat false color as a look; red is a warning, not a style | Change light or add ND first; do not raise ISO to compensate | Check 1 is only staged (“The face sits in the skin-tone band with no red patch | Windows, bulbs and white walls retain layers; highlights are not a flat white block |
-| False color turns brightness into bands | False colour is not a universal standard: brands map 70–90% luminance to different colours | Do not treat false color as a look; red is a warning, not a style | Black clothing still shows folds; shadows are not a single black mass |
+| The face reads fine but the window is already pure white | Put the face in the skin-tone zone with no red warning | Keep the sky out of red so highlight detail survives | The face sits in the skin-tone band with no red patch |
+| Red is treated as a look and the frame turns solid red | Change light or add ND first; do not raise ISO to compensate | Stop at only "the face is in the skin-tone band" and call it done | Windows, bulbs and white walls retain layers; highlights are not a flat white block |
+| False colour bands brightness and bodies map it differently | Confirm this body's false-colour scale before judging the skin band | Do not treat red as a style; lower the brightest area first | Black clothing still shows folds; shadows are not a single black mass |
 
 ## Failure and fix
 

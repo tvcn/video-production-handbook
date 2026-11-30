@@ -82,7 +82,7 @@ Conditions: Windows 11 workstation; Sony FX3 / Canon R5 public menus and samples
 |---|---|---|
 | 1 | Shoot a wide that explains the whole scene, at least two takes | Wide, medium, close-up, and insert all have at least one usable take |
 | 2 | Add medium, close-up, and hand inserts, at least two takes per size | The hand or prop insert carries a story beat without voice-over |
-| 3 | Shoot reverse angles and transitions, then review in order to confirm every beat has an alternative | Every information beat has two usable sizes on the timeline… |
+| 3 | Shoot reverse angles and transitions, then review in order to confirm every beat has an alternative | Every information beat has two usable sizes on the timeline; a missing one triggers a pickup. |
 
 ## Decision table
 
@@ -90,7 +90,7 @@ Conditions: Windows 11 workstation; Sony FX3 / Canon R5 public menus and samples
 |---|---|---|---|
 | More angles do not equal an editable scene. | Shoot a wide that explains the whole scene, at least two takes | Add medium, close-up, and hand inserts, at least two takes per size | Wide, medium, close-up, and insert all have at least one usable take |
 | Do not shoot the whole scene in one size; that is repetition, not coverage | Shoot reverse angles and transitions, then review in order to confirm every beat has an alternative | Check 1 is only staged (“Wide, medium, close-up, and insert all have at least one usable take | The hand or prop insert carries a story beat without voice-over |
-| Coverage is not more takes; | Before the shoot, list coverage as master–reverse–insert, and write what must be captured to pass | Do not shoot the whole scene in one size; that is repetition, not coverage | Every information beat has two usable sizes on the timeline… |
+| Coverage is not more takes; | Before the shoot, list coverage as master–reverse–insert, and write what must be captured to pass | Do not shoot the whole scene in one size; that is repetition, not coverage | Every information beat has two usable sizes on the timeline; a missing one triggers a pickup. |
 
 ## Failure and fix
 

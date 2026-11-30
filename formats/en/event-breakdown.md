@@ -95,9 +95,9 @@ Conditions: An eight-beat breakdown of a ninety-second event film: arrival
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Event Breakdown: Make a Live Event Clear in Ninety Seconds” | 0:00–0:05 | 0:05–0:15 | An arrival action in the first five seconds, not a drone |
-| This page only covers “Event Breakdown: Make a Live Event Clear in Ninety Seconds” | 0:15–0:30 | This page only covers “Event Breakdown: Make a Live Event Clear in Ninety Seconds” | Scale/theme clear within fifteen seconds. |
-| An eight-beat breakdown of a ninety-second event film: arrival | Fix three variables: ninety seconds, Channels/institutional, and the goal is “let people who were absent know what happened | The note covers listed conditions only, not a lab test | One complete key moment. |
+| An aerial of the venue opens with no one arriving | 0:00–0:05 | 0:05–0:15 | An arrival action in the first five seconds, not a drone |
+| Only the setup is shown; scale and theme are unclear at fifteen seconds | 0:15–0:30 | Only the setup is shown; scale and theme are unclear at fifteen seconds | Scale/theme clear within fifteen seconds. |
+| An eight-beat breakdown of a ninety-second event film: arrival | Fix three variables: ninety seconds, Channels/institutional, and the goal is “let people who were absent know what happened | Checked against the three variables of a ninety-second event film, not other runtimes | One complete key moment. |
 
 ## Failure and fix
 

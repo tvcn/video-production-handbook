@@ -87,12 +87,11 @@ Conditions: A shot list says what comes first
 | 1 | Write a Shot List Someone Else Can Run | [ ] Write a Shot List Someone Else Can Run |
 
 ## Decision table
-
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Write a Shot List Someone Else Can Run” | Write a Shot List Someone Else Can Run | Write a Shot List Someone Else Can Run | [ ] Write a Shot List Someone Else Can Run |
-| This page only covers “Write a Shot List Someone Else Can Run” | Write a Shot List Someone Else Can Run | This page only covers “Write a Shot List Someone Else Can Run” | [ ] Source boundary and conditions are written down |
-| A shot list says what comes first | Follow the order and keep a checkable record at each step | The experience note covers listed conditions only, not a lab test | The list is grouped by camera and light, not script pages |
+| The list follows script pages and the camera and light crews cannot run it | Group by camera and light setup; for each group write shot, size and duration | Block only the first camera group so lighting can work from the list | A different gaffer can light in list order without asking the director |
+| The wide was covered but backup angles and pickups were not written and are missed at wrap | Write a fallback action for every shot | Mark the three must-have shots and list the rest as droppable | The list states its sequencing basis and the day's light conditions |
+| A shot list says what comes first, how long, and what to do when it cannot be shot | Sequence by light first, then lock camera order and tick each item | A list is a plan, not a field measurement; recheck light on arrival | The list is grouped by camera and light, not script pages |
 
 ## Failure and fix
 

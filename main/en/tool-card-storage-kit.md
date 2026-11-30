@@ -83,19 +83,19 @@ Final decision: keep the fallback that passes all tiers. Replace it only when th
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not format the card after one copy; at that moment you have no backup | Rewrite the minimum condition as a tickable version of one working SSD, one on-set drive, one drive or cloud copy taken away after the shoot | Return to the basic sheet | A third person can restate the input |
-| The delivery checklist was not ticked item by item | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Records differ in one variable only |
-| The failure record was missing | Rewrite checksums, version naming, restore log, media rotation; anyone can find and open the original footage a month later as a visible or audible action | Use a stricter check | The change is visible without explanation |
-| The next person cannot repeat the check | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+| The card was formatted with one copy and the backup did not exist yet | Write one copy to SSD and one to a hard drive, then match file counts | Return to the basic sheet and finish the second copy before clearing the card | Both folders match in count and the check carries a timestamp |
+| Verification was skipped and files were damaged days later | No same-day check was logged | Recopy the damaged file and verify it again | The log holds a result for every file |
+| Both copies sit on the same machine and leave together | No offsite or third-party copy was made | Hand one copy to another person | One of the three copies is outside the shoot location |
+| The next operator cannot tell which copy is current | Write times and verification results were never marked | Cross-check the same batch once more | The sheet names the copy to use |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not format the card after one copy; at that moment you have no backup | The minimum tier was never written in a checkable form | Rewrite row one with one working SSD, one on-set drive, one drive or cloud copy taken away after the shoot |
-| The delivery checklist was not ticked item by item | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
-| The failure record was missing | The acceptance line states a conclusion, not an observable signal | Rewrite checksums, version naming, restore log, media rotation; anyone can find and open the original footage a month later as a concrete action or state |
-| The checklist was not ticked item by item | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+| A shot is missing after the card was cleared | Only one copy existed and counts were never compared | Finish two copies and match counts before clearing |
+| A file will not open after verification was skipped | Files were not checked the same day | Verify the same day, save results and recopy damaged files at once |
+| All three copies are in one room | No offsite or third-party holder was arranged | Send the third copy elsewhere or hand it to another person |
+| The successor opens the wrong version | No write time and no final confirmation mark | Mark the confirmed copy on the sheet |
 
 ## Acceptance checklist
 

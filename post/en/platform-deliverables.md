@@ -92,9 +92,9 @@ Reproduce once with this page's object: One master; every platform version trace
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Platform Deliverables: One Master, Many Safe Areas” | One master; every platform version traces back | Each platform has frame, runtime, caption, and loudness specs | One master; every platform version traces back. |
-| This page only covers “Platform Deliverables: One Master, Many Safe Areas” | Vertical is recomposed, not center-cropped | A product ad was cut in 16:9 with the product at frame right | Each platform has frame, runtime, caption, and loudness specs. |
-| One master everywhere is the most expensive shortcut. | Follow the order and keep a checkable record at each step | The fix is recomposition, not a product close-up sticker. | Vertical is recomposed, not center-cropped. |
+| A center crop of the 16:9 master leaves half the product out | Shoot a vertical medium on set and recompose in post | Each platform has frame, runtime, caption, and loudness specs | Vertical is recomposed, not center-cropped; the subject stays whole. |
+| After upload the first three seconds show nothing for sale and completion halves | Write frame, runtime, caption and loudness specs per platform | A product ad was cut in 16:9 with the product at frame right | Every platform version traces back to one master. |
+| One master everywhere looks easy but costs the most | Keep one master and check each platform version | The fix is recomposition, not a product close-up sticker | Frame, runtime, captions and loudness pass on every version. |
 
 ## Failure and fix
 

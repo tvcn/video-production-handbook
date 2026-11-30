@@ -92,9 +92,9 @@ Reproduce once with this page's object: Reuse value is defined before archiving
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Archive and Asset Reuse: Make the Next Film Faster” | Reuse value is defined before archiving | Five parts present: project/media/LUT/rights/index | Reuse value is defined before archiving. |
-| This page only covers “Archive and Asset Reuse: Make the Next Film Faster” | Project opens offline and media relinks | A brand project archived only the project and proxies; source stayed on an old drive | Five parts present: project/media/LUT/rights/index. |
-| Archiving is not dragging a folder onto a drive. | Follow the order and keep a checkable record at each step | The fix is not a new drive; it is a restore test at archive time | Project opens offline and media relinks. |
+| A client asks for a re-cut three years later — can the archive restore | Name the reuse case before closing the archive | Five parts present: project/media/LUT/rights/index | A written reuse case exists before the drive is stored. |
+| The archive holds project and proxies but the source stayed on an old drive | Open the project offline and relink every clip | A brand project archived only the project and proxies; source stayed on an old drive | Project opens offline with all five parts and media relinks. |
+| Archiving is not dragging a folder onto a drive. | Restore the archive on a second machine and grade one clip | The fix is not a new drive; it is a restore test at archive time | A restore test passes on a machine that never made the archive. |
 
 ## Failure and fix
 

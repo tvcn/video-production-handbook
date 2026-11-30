@@ -81,8 +81,8 @@ Conditions: An ND filter does not darken a picture;
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | ND is not a substitute for stopping down. | At noon, f/2.8, ISO 100, start with a 6-stop ND. | If shutter is still above 1/50, add 3 stops until it returns to target | At wide aperture in daylight, shutter stays near 1/50 and depth of field is not sacrificed |
-| Do not add ND and leave aperture or shutter uncorrected… | With a variable ND, start at the lightest setting and increase gradually to avoid cross patterns | Check 1 is only staged (“At wide aperture in daylight, shutter stays near 1/50 and depth of field is not sacrificed | The variable ND shows no cross pattern or color shift. |
-| An ND filter does not darken a picture; | ND is not a substitute for stopping down. | Do not add ND and leave aperture or shutter uncorrected… | Highlights are protected without underexposing the whole frame. |
+| Do not add ND and leave aperture or shutter uncorrected; do not crank a variable ND to its darkest setting. | With a variable ND, start at the lightest setting and increase gradually to avoid cross patterns | Check 1 is only staged (“At wide aperture in daylight, shutter stays near 1/50 and depth of field is not sacrificed | The variable ND shows no cross pattern or color shift. |
+| An ND filter does not darken a picture; | ND is not a substitute for stopping down. | Do not add ND and leave aperture or shutter uncorrected; do not crank a variable ND to its darkest setting. | Highlights are protected without underexposing the whole frame. |
 
 ## Failure and fix
 

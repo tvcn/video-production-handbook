@@ -95,9 +95,9 @@ Conditions: An eleven-beat breakdown of a six-minute wedding film: prep
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Wedding Breakdown: Six Minutes Without a Checklist” | 0:00–0:10 | 0:10–0:25 | Entrance, rings, and vows each have a safe camera. |
-| This page only covers “Wedding Breakdown: Six Minutes Without a Checklist” | 0:25–0:45 | This page only covers “Wedding Breakdown: Six Minutes Without a Checklist” | Vows have independent audio; music does not cover. |
-| An eleven-beat breakdown of a six-minute wedding film: prep | Fix three variables: six minutes, private/RED, and the goal is see two people, not a schedule | The note covers listed conditions only, not a lab test | Family reactions are not staged. |
+| The film becomes a checklist and misses the small preparatory gestures | 0:00–0:10 | 0:10–0:25 | Entrance, rings, and vows each have a safe camera. |
+| The ceremony is only wide shots with no independent vows audio | 0:25–0:45 | The ceremony is only wide shots with no independent vows audio | Vows have independent audio; music does not cover. |
+| An eleven-beat breakdown of a six-minute wedding film: prep | Fix three variables: six minutes, private/RED, and the goal is see two people, not a schedule | Checked against the three variables of a six-minute wedding film, not other runtimes | Family reactions are not staged. |
 
 ## Failure and fix
 

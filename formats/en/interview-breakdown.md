@@ -91,9 +91,9 @@ Conditions: A nine-beat breakdown of a three-minute interview: answer hook
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Interview Breakdown: Make a Person Land in Three Minutes” | 0:00–0:08 | 0:08–0:25 | The first line within eight seconds is an answer/conflict, not an intro |
-| This page only covers “Interview Breakdown: Make a Person Land in Three Minutes” | 0:25–0:50 | This page only covers “Interview Breakdown: Make a Person Land in Three Minutes” | The person is working within twenty-five seconds. |
-| A nine-beat breakdown of a three-minute interview: answer hook | Fix three variables: three minutes, Bilibili/Channels, and the goal is the person stands on their own, not the host finishing questions | The note covers listed conditions only, not a lab test | Questions are cut; answers remain. |
+| A self-introduction opens and no real answer lands in eight seconds | 0:00–0:08 | 0:08–0:25 | The first line within eight seconds is an answer/conflict, not an intro |
+| Only the face is shown; twenty-five seconds in, the work is unclear | 0:25–0:50 | Only the face is shown; twenty-five seconds in, the work is unclear | The person is working within twenty-five seconds. |
+| A nine-beat breakdown of a three-minute interview: answer hook | Fix three variables: three minutes, Bilibili/Channels, and the goal is the person stands on their own, not the host finishing questions | Checked against the three variables of a three-minute interview, not other lengths | Questions are cut; answers remain. |
 
 ## Failure and fix
 

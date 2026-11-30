@@ -83,19 +83,19 @@ Final decision: keep the fallback that passes all tiers. Replace it only when th
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not check captions only; failed contrast and flashing make the picture unwatchable | Rewrite the minimum condition as a tickable version of an accurate caption file, readable caption styling, text for essential information | Return to the basic sheet | A third person can restate the input |
-| Unedited auto-captions, description that only narrates the image, and contrast judged by eye do not count. Accessibility is a delivery spec, not a favor | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Records differ in one variable only |
-| The delivery checklist was not ticked item by item | Rewrite multilingual captions, described audio mix, flash testing, tests with real users as a visible or audible action | Use a stricter check | The change is visible without explanation |
-| The next person cannot repeat the check | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+| Captions were delivered but contrast and flashing fail in the player | Tick all five Minimum items and measure text contrast with a tool | Return to the basic sheet and repair captions and contrast first | No blank boxes in the five-item sheet; flash check has a saved capture |
+| Auto-captions went out uncorrected and key sounds have no text | Use a corrected caption file that names speakers and key sounds | Compare a 30-second clip against a manual transcript | A sampled clip names the speaker and describes the sound |
+| The delivery record says “checked” with no failed item | Log failed items for captions, contrast, description and loudness in Working tier | Retest the failed item on a second device | Each failed item carries a time and a device name |
+| Two people tick the same sheet differently | Record the test file, device model and platform version with the sheet | Cross-check the same material once more | Both tick sheets agree item by item, with notes on differences |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not check captions only; failed contrast and flashing make the picture unwatchable | The minimum tier was never written in a checkable form | Rewrite row one with an accurate caption file, readable caption styling, text for essential information |
-| Unedited auto-captions, description that only narrates the image, and contrast judged by eye do not count. Accessibility is a delivery spec, not a favor | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
-| The delivery checklist was not ticked item by item | The acceptance line states a conclusion, not an observable signal | Rewrite multilingual captions, described audio mix, flash testing, tests with real users as a concrete action or state |
-| The checklist was not ticked item by item | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+| Captions read fine but viewers miss a key sound | Only dialogue was captioned; sound cues were left out | Add speaker names and key sound descriptions |
+| Contrast was judged by eye and fails on another screen | No tool was used and no background value was recorded | Measure text and background with a contrast tool and log the values |
+| Flashing check was skipped and the platform limited the video | The five pre-delivery items were not all ticked | Run the flash check and save the detector output |
+| The Insured clauses never reached the contract | The sheet was used without checking client or platform terms | Map each client or platform clause onto a sheet item |
 
 ## Acceptance checklist
 

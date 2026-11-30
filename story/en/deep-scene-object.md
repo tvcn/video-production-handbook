@@ -84,7 +84,7 @@ Conditions: A prop is not background.
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Not every scene needs a prop. | Active use: the prop is not just placed in frame; someone picks it up, puts it down or hands it over | Change: water spills, the cup cracks, the key changes hands… | The prop is actively used by at least one character, and the use changes where the dialogue goes |
+| Not every scene needs a prop. | Active use: the prop is not just placed in frame; someone picks it up, puts it down or hands it over | Change: water spills, the cup cracks, the key changes hands; the change shows the relationship is no longer the same. | The prop is actively used by at least one character, and the use changes where the dialogue goes |
 | Not every scene needs a prop. | Remains at the end: the prop does not need an explanation, but it stays on the table, in a pocket or by the door, and the audience completes the thought | Decorative props: ten objects sit on the table and none is used | The prop changes once in a visible way. |
 | A prop is not background. | A break-up scene in a kitchen runs three pages: why don't you look at me, what have I done for us, can we try again | Using the prop as an emotion mark: a character smashes a cup and nothing follows | The prop remains in frame at the end without being explained in dialogue |
 

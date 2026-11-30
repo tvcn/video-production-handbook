@@ -86,17 +86,17 @@ Conditions: Release is a pipeline
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace other pages | Step 1: Master : The master never changes; every platform cut derives from it | Step 2: Platform specs : Do not rely on memory… | One master; platform cuts trace back. |
-| This page solves one concrete problem and does not replace other pages | Step 3: Title and cover : The title promises only what the film delivers: who, what happens, what result | This page solves one concrete problem and does not replace other pages | Each platform has its own spec. |
-| Release is a pipeline | Lock the master, derive platform cuts, then write titles and covers | The note covers listed conditions only, not a lab test | The title promises only what the film delivers. |
+| One master was pushed everywhere and the vertical crop cut the subject in half | Lock one master and derive each platform cut from that file | Open the platform spec sheet before making any crop | Every platform cut traces to the named master |
+| A cover was designed before the deliverable was fixed | Write a title that promises who, what happens and the result on screen | Draft the cover after the master is locked | The title names only what the film actually shows |
+| Captions were added after launch and the first day of comments was lost | Check captions, loudness and search text against each platform spec | Pull the first cut from the platform instead of the master | Each platform has a checked spec row before release |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Conclusions may fail when conditions change | A key condition was ignored | Record conditions and repeat once |
-| This page solves one concrete problem and does not replace other pages | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
-| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| One cut for all platforms, a cover rushed on upload day, or a title the film cannot keep | The master was revised repeatedly and platform cuts cannot trace back | Lock the master and derive every platform cut from it with logged settings |
+| Platforms treated as one pipe, the same title and cover copied everywhere | Platforms treated as one pipe and the same title and cover copied everywhere | Write a separate spec per platform: frame, runtime, captions, loudness |
+| A title the film cannot keep, with the cover rushed on upload day | Titles and covers made on upload day, promising what the film lacks | Promise only what is in the film; lock master, then derive, then write copy |
 
 ## Check
 

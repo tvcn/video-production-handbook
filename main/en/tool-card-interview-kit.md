@@ -83,19 +83,19 @@ Final decision: keep the fallback that passes all tiers. Replace it only when th
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not set both cameras to the same framing; the edit has no choices | Rewrite the minimum condition as a tickable version of main camera on a medium shot, second camera on a wide; lav into the main, on-camera mic on the second as reference only | Return to the basic sheet | A third person can restate the input |
-| The delivery checklist was not ticked item by item | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Records differ in one variable only |
-| The failure record was missing | Rewrite separate recorder, third lav, spare batteries and a spare card; a main-camera failure does not stop the interview as a visible or audible action | Use a stricter check | The change is visible without explanation |
-| The next person cannot repeat the check | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+| Both cameras share one framing and the edit has no choice | Set A to mid-shot and B to close-up with a clear difference | Return to the basic sheet and move camera B first | Cut twice on the same line and the framings differ |
+| Shotgun and lav were mixed into one track and the guest turning broke it | Record shotgun and lav separately, each usable alone | Reposition the lav and rerun 30 seconds | Mute either track and the full sentence still reads |
+| The two cameras drift out of sync and the lips do not match | Clap before the take and check both timecodes | Use one handclap in sync sound as the alignment mark | The end of the same line lands within one frame on both tracks |
+| Another operator sets both cameras to the same image | Camera distance and framing were never written down | Have the other operator set up from the sheet in the same room | Both mid-shot and close-up cut together cleanly |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not set both cameras to the same framing; the edit has no choices | The minimum tier was never written in a checkable form | Rewrite row one with main camera on a medium shot, second camera on a wide; lav into the main, on-camera mic on the second as reference only |
-| The delivery checklist was not ticked item by item | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
-| The failure record was missing | The acceptance line states a conclusion, not an observable signal | Rewrite separate recorder, third lav, spare batteries and a spare card; a main-camera failure does not stop the interview as a concrete action or state |
-| The checklist was not ticked item by item | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+| The edit offers only one angle | Both cameras used the same framing | Set one mid-shot and one close-up, then reshoot the first minute |
+| The lav rubs the jacket when the guest turns | The lav was fixed in the wrong place | Hide the lav inside the collar and secure it with a clip |
+| The two audio tracks do not line up with lips | No clap or handclap marked the start | Clap before each passage and log the timecode |
+| The backup camera cards were never copied | The checklist was not ticked before leaving | Tick both card counts on the sheet before wrap |
 
 ## Acceptance checklist
 

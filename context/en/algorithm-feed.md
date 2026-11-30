@@ -94,7 +94,7 @@ Conditions: Feeds amplify what holds attention;
 |---|---|---|---|
 | Do not trade content boundaries for the algorithm. | Use two accounts on the same topic for ten minutes each and log the first twenty posts | Mark repeated accounts, viewpoints, and emotions, then compare. | [ ] Two accounts watched the same topic for ten minutes each and logged twenty posts |
 | Do not mistake the feed for the world; it reflects your watch time | Search the opposite view and clear interest tags; watch how recommendations change | Do not mistake the feed for the world; it reflects your watch time | [ ] Repeated accounts, viewpoints, and emotions are marked |
-| Feeds amplify what holds attention; | Follow the order and keep a checkable record at each step | Do not mistake the feed for the world; it reflects your watch time | [ ] The opposite view was searched, tags cleared, and feed changes observed |
+| Feeds amplify what holds attention; | Scroll two accounts ten minutes, tag repeats, then clear tags and search opposites | Do not mistake the feed for the world; it reflects your watch time | [ ] The opposite view was searched, tags cleared, and feed changes observed |
 
 ## Failure and fix
 
@@ -102,9 +102,9 @@ Conditions: Feeds amplify what holds attention;
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not trade content boundaries for the algorithm. Platforms change; account trust does not come back automatically. Traffic bought with violations is repaid next time | A secondary account was treated as primary evidence | Check each claim against the source block |
-| Do not mistake the feed for the world; it reflects your watch time | Scene or material conditions were ignored | Record conditions and repeat once |
-| Style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| One account is read and the algorithm is declared understood | A single sample with no control or tag clearing | Run a second account for ten minutes and compare the first twenty posts |
+| Seeing content is mistaken for choosing it; no repeats or moods tagged | The observation stays at a general impression | Tag repeat accounts, views and emotions, then watch the feed shift |
+| Saying "the algorithm is powerful" with no observable change | The note stops at a label with no before/after record | Search an opposite view, clear tags, then record how recommendations change |
 
 ## Reusable output
 

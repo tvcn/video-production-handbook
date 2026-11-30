@@ -84,9 +84,9 @@ Conditions: AI workflow: script
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace other pages | Script, reference, generator, upscale, comp, and label. | Script, reference, generator, upscale, comp, and label. | [ ] The same character across three angles keeps face, hair, wardrobe and light direction |
+| The same character changes face, hair and clothes across angles — so you keep rerolling | Script, reference, generator, upscale, comp, and label. | Script, reference, generator, upscale, comp, and label. | [ ] The same character across three angles keeps face, hair, wardrobe and light direction |
 | Do not keep rerolling generations; without script and references, a good roll is still unusable | Script, reference, generator, upscale, comp, and label. | Do not keep rerolling generations; without script and references, a good roll is still unusable | [ ] A continuous five-second move shows no warping, flicker or limb fusion |
-| AI workflow: script | Follow the order and keep a checkable record at each step | Do not keep rerolling generations; without script and references, a good roll is still unusable | [ ] Output files, model version, prompts and rights sources are all findable in the project record |
+| AI workflow: script | Follow script, reference, generator, upscale, comp and label with an output at each step | Do not keep rerolling generations; without script and references, a good roll is still unusable | [ ] Output files, model version, prompts and rights sources are all findable in the project record |
 
 ## Failure and fix
 
@@ -94,9 +94,9 @@ Conditions: AI workflow: script
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not keep rerolling generations; without script and references, a good roll is still unusable | A key condition was ignored | Record conditions and repeat once |
-| This page solves one concrete problem and does not replace other pages | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
-| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| The same character drifts across angles, or rerolling without script and references | Generation started with no script or references, so a good roll cannot join a continuous cut | Fix script and character references first, then run the six steps with a checkable record |
+| Only prompts and style words were tuned and the character shifts across cuts | Only prompts and style words were tuned, with no observable continuity test | Follow script, reference, generator, upscale, comp and label; keep an output at each step |
+| Saying "AI is unstable" with no model version or prompt record | Saying "AI is unstable" with no model version, prompt or rights record | Log output files, model version, prompts and rights sources; inspect a five-second move frame by frame |
 
 ## Reusable output
 

@@ -93,8 +93,8 @@ Conditions: Disclose sponsorship before the recommendation
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Disclosure does not automatically destroy trust; hiding the relationship and being caught does | Say “this video is sponsored by X” in the first three seconds or the first line of voice-over | Add an on-screen label and repeat it in the first line of the description | [ ] The first three seconds or first voice-over line discloses the sponsor |
-| Do not use “thanks for the support” instead of “sponsored”… | State whether the sponsor reviewed or changed the content; do not hide the interest | Do not use “thanks for the support” instead of “sponsored”… | [ ] An on-screen label and the first description line repeat it |
-| Disclose sponsorship before the recommendation | Follow the order and keep a checkable record at each step | Do not use “thanks for the support” instead of “sponsored”… | [ ] It states whether the sponsor reviewed or changed the content |
+| Do not use “thanks for the support” instead of “sponsored”; the audience needs to know who paid. | State whether the sponsor reviewed or changed the content; do not hide the interest | Do not use “thanks for the support” instead of “sponsored”; the audience needs to know who paid. | [ ] An on-screen label and the first description line repeat it |
+| Disclose sponsorship before the recommendation | Say sponsor in first three seconds, repeat in corner and bio, then state review | Do not use “thanks for the support” instead of “sponsored”; the audience needs to know who paid. | [ ] It states whether the sponsor reviewed or changed the content |
 
 ## Failure and fix
 
@@ -102,9 +102,9 @@ Conditions: Disclose sponsorship before the recommendation
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Disclosure does not automatically destroy trust; hiding the relationship and being caught does. Do not stage an ad as an independent review; that is the fastest way to lose the audience | A secondary account was treated as primary evidence | Check each claim against the source block |
-| Do not use “thanks for the support” instead of “sponsored”; the audience needs to know who paid | Scene or material conditions were ignored | Record conditions and repeat once |
-| Style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| The sponsor appears only in an end card with no early disclosure | Conditions were ignored with exposure mistaken for disclosure | State the sponsor in the first three seconds or first line |
+| Corner and bio are missing so viewers cannot see it | The condition stays in one place with no checkable repeat | Repeat the disclosure in the corner and first bio line |
+| Saying "they paid" while hiding review or edits | The note stops at the deal with no observable interest | State whether the sponsor reviewed or edited; hide no interest |
 
 ## Reusable output
 

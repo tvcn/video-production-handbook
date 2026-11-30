@@ -81,8 +81,8 @@ Conditions: A permit is not paper;
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | A small crew is not a waiver. | Ask: can we set a light, can we block the pavement, can we show the storefront | Put the answers and permit contact in the call sheet and mark restricted areas | Lighting, pavement, and storefront questions all have clear answers. |
-| Do not treat “we'll shoot quickly and leave” as permission… | If one answer is unclear, change the shot or the plan | Check 1 is only staged (“Lighting, pavement, and storefront questions all have clear answers | The call sheet lists the permit contact, valid hours, and restricted areas |
-| A permit is not paper; | Put permit number, contact, valid window and restrictions on the call sheet so everyone knows what not to touch | Do not treat “we&#x27;ll shoot quickly and leave” as permission… | If one item was denied, the shot or plan changed instead of being forced on location |
+| Do not treat “we'll shoot quickly and leave” as permission; security can stop both the camera and the footage. | If one answer is unclear, change the shot or the plan | Check 1 is only staged (“Lighting, pavement, and storefront questions all have clear answers | The call sheet lists the permit contact, valid hours, and restricted areas |
+| A permit is not paper; | Put permit number, contact, valid window and restrictions on the call sheet so everyone knows what not to touch | Do not treat “we&#x27;ll shoot quickly and leave” as permission; security can stop both the camera and the footage. | If one item was denied, the shot or plan changed instead of being forced on location |
 
 ## Failure and fix
 

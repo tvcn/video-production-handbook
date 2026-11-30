@@ -98,9 +98,9 @@ Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iP
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Corporate Video Breakdown: Six Beats in Practice” | Labeled composite, not a real client | Picture and sound serve the same job per beat | Labeled composite, not a real client. |
-| This page only covers “Corporate Video Breakdown: Six Beats in Practice” | At least one before/after is checkable | This page only covers “Corporate Video Breakdown: Six Beats in Practice” | Picture and sound serve the same job per beat. |
-| Composite sample: break corporate video into six beats and read picture, sound, and the pass line beat by beat | Follow the order and keep a checkable record at each step | The note covers listed conditions only, not a lab test | At least one before/after is checkable. |
+| The video opens on the logo and factory instead of a person | Labeled composite, not a real client | Picture and sound serve the same job per beat | Labeled composite, not a real client. |
+| Each beat only describes a department with no checkable before/after | At least one before/after is checkable | Each beat only describes a department with no checkable before/after | Picture and sound serve the same job per beat. |
+| Composite sample: break corporate video into six beats and read picture, sound, and the pass line beat by beat | Check picture, sound, duration and pass line beat by beat; keep a rollback version | Marked as a labeled composite of six beats, not a real client lab test | At least one before/after is checkable. |
 
 ## Failure and fix
 

@@ -96,9 +96,9 @@ Conditions: An eight-beat breakdown of a ninety-second travel vlog: action
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Vlog Breakdown: One Discovery in Ninety Seconds” | 0:00–0:03 | 0:03–0:10 | Action in the first three seconds, not a drone. |
-| This page only covers “Vlog Breakdown: One Discovery in Ninety Seconds” | 0:10–0:25 | This page only covers “Vlog Breakdown: One Discovery in Ninety Seconds” | Within ten seconds: where, with whom, what for. |
-| An eight-beat breakdown of a ninety-second travel vlog: action | Fix three variables: ninety seconds, RED/Douyin, and the goal is one discovery | The note covers listed conditions only, not a lab test | One thing per location. |
+| An aerial of scenery opens with no action in three seconds | 0:00–0:03 | 0:03–0:10 | Action in the first three seconds, not a drone. |
+| Ten seconds in, where, with whom and what for are still unknown | 0:10–0:25 | Ten seconds in, where, with whom and what for are still unknown | Within ten seconds: where, with whom, what for. |
+| An eight-beat breakdown of a ninety-second travel vlog: action | Fix three variables: ninety seconds, RED/Douyin, and the goal is one discovery | Checked against the three variables of a ninety-second travel vlog, not other runtimes | One thing per location. |
 
 ## Failure and fix
 

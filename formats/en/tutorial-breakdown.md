@@ -95,9 +95,9 @@ Conditions: A ten-beat breakdown of a five-minute tutorial: result
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page only covers “Tutorial Breakdown: Teach in Five Minutes”; use the matching page when the problem belongs elsewhere | 0:00–0:10 | 0:10–0:25 | Finished result in the first ten seconds. |
-| This page only covers “Tutorial Breakdown: Teach in Five Minutes”; use the matching page when the problem belongs elsewhere | 0:25–0:55 | This page only covers “Tutorial Breakdown: Teach in Five Minutes”; use the matching page when the problem belongs elsewhere | Materials fit in one frame. |
-| A ten-beat breakdown of a five-minute tutorial: result | Fix three variables: five minutes, Bilibili/Channels, and the goal is the viewer can do it | The note covers listed conditions only, not a lab test | Three steps, each a complete action. |
+| A table of contents opens and the finished result is absent for ten seconds | 0:00–0:10 | 0:10–0:25 | Finished result in the first ten seconds. |
+| Materials do not fit one frame so the tools stay unclear | 0:25–0:55 | Materials do not fit one frame so the tools stay unclear | Materials fit in one frame. |
+| A ten-beat breakdown of a five-minute tutorial: result | Fix three variables: five minutes, Bilibili/Channels, and the goal is the viewer can do it | Checked against the three variables of a five-minute tutorial, not other runtimes | Three steps, each a complete action. |
 
 ## Failure and fix
 

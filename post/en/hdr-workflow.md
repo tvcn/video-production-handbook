@@ -89,9 +89,9 @@ Reproduce once with this page's object: Platform and HDR standard are written do
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| This page solves one concrete problem and does not replace other pages | Platform and HDR standard are written down | Highlights are protected; grey and white cards exist per scene | Platform and HDR standard are written down. |
-| This page solves one concrete problem and does not replace other pages | HDR grade sets white point before highlight roll-off | A city night piece was shot for SDR with blown windows, then brightened and contrasted and called HDR | Highlights are protected; grey and white cards exist per scene. |
-| HDR is not brightening SDR. | Follow the order and keep a checkable record at each step | The only fix is the source: no highlight information means no HDR | HDR grade sets white point before highlight roll-off. |
+| The platform wants HDR but the source was shot for SDR with blown windows | Confirm the capture kept highlight information | Highlights are protected; grey and white cards exist per scene | Highlight areas still hold detail and charts can be checked. |
+| After lifting and adding contrast, neon has no colour and the sky has no layers | Set the white point before highlight roll-off | A city night piece was shot for SDR with blown windows, then brightened and contrasted and called HDR | Highlights roll off smoothly after the white point is fixed. |
+| An HDR label cannot hide a capture limit | Write down the platform and HDR standard before choosing a version | The only fix is the source: no highlight information means no HDR | After transcode the HDR version differs visibly from the SDR version. |
 
 ## Failure and fix
 

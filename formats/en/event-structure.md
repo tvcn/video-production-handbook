@@ -95,8 +95,8 @@ Reproduce once with this page's object: Give the result in the first ten seconds
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | An event film is neither news nor a brand ad. It can move fast, but it cannot invent a result | Give the result in the first ten seconds: attendance, sales, or closing | Then three on-site highlights. | The first ten seconds give a measurable or visible result. |
-| Do not cut the event into a list of officials… | End with time, place, and action. | Check 1 is only staged (“The first ten seconds give a measurable or visible result | The middle has three on-site highlights, not speeches. |
-| Result first | Pick three different highlights in the middle, one shot each. Do not give every guest speech equal time | Do not cut the event into a list of officials… | The ending states time, place, and how to join. |
+| Do not cut the event into a list of officials; viewers need to know what happened. | End with time, place, and action. | Check 1 is only staged (“The first ten seconds give a measurable or visible result | The middle has three on-site highlights, not speeches. |
+| Result first | Pick three different highlights in the middle, one shot each. Do not give every guest speech equal time | Do not cut the event into a list of officials; viewers need to know what happened. | The ending states time, place, and how to join. |
 
 ## Failure and fix
 

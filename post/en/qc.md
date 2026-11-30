@@ -85,7 +85,7 @@ Conditions: QC follows a list: black frames
 | Step | Operation | Observable result |
 |---|---|---|
 | 1 | Check black frames, freeze, audio dropouts, subtitle overflow, and left-right channels | Black frames and freezes: watch from head to tail at 1x and log timecode |
-| 2 | Use a calibrated monitor and headphones, not laptop speakers | Dropouts and peaks: listen with headphones, not just the waveform… |
+| 2 | Use a calibrated monitor and headphones, not laptop speakers | Dropouts and peaks: listen with headphones, not just the waveform; check left/right and phase. |
 | 3 | Mark problems with timecode and fix the master, not the platform copy | Subtitles: check safe area, typos, line breaks, timing and forced subtitles |
 
 ## Decision table
@@ -93,7 +93,7 @@ Conditions: QC follows a list: black frames
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | This page only covers “QC: Black Frames, Frozen Frames, Dead Audio” | Check black frames, freeze, audio dropouts, subtitle overflow, and left-right channels | Use a calibrated monitor and headphones, not laptop speakers. | Black frames and freezes: watch from head to tail at 1x and log timecode |
-| Do not judge sound on laptop speakers; you will miss low end and dropouts | Mark problems with timecode and fix the master, not the platform copy | Check 1 is only staged (“Black frames, freeze, and audio dropouts are timecoded and fixed | Dropouts and peaks: listen with headphones, not just the waveform… |
+| Do not judge sound on laptop speakers; you will miss low end and dropouts | Mark problems with timecode and fix the master, not the platform copy | Check 1 is only staged (“Black frames, freeze, and audio dropouts are timecoded and fixed | Dropouts and peaks: listen with headphones, not just the waveform; check left/right and phase. |
 | QC follows a list: black frames | QC is a full pass, not a spot check. | Do not judge sound on laptop speakers; you will miss low end and dropouts | Subtitles: check safe area, typos, line breaks, timing and forced subtitles |
 
 ## Failure and fix

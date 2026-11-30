@@ -89,19 +89,19 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not put two cameras on the same size; multicam is not duplicat… | Rewrite row one of the condition sheet as a tickable version of The map shows what A, B, and C each cover with no duplicate size | Return to the single page Multicam Sync: Timecode and a Camera Map | A third person can restate the input |
-| Do not shoot the whole scene in one size; that is repetition, not… | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
-| Do not pose people like a poster; a false body makes a false rela… | Rewrite Each angle offers different information, so cuts have a reason as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
-| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+| Two cameras cover the same size and the footage is redundant | Draw a camera map first and assign a distinct size to A/B/C | Change only camera B to a medium | The map shows no duplicated size |
+| All three cameras shoot wides and the cuts have no reason | Give each camera different information: wide, reverse, hands | Add just one hand close-up first | Each angle carries distinct information and the cut has a reason |
+| People are posed like a poster and the relationship reads false | Let the two walk and talk while cameras follow the action | Have only one of them turn away first | Playback shows body orientation supporting the conversation |
+| The next person cannot match the cameras to the map | Attach the camera map, timecode sync method, and each role | Have them identify each camera from the map | They can say what A, B, and C each cover |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not put two cameras on the same size; multicam is not duplicat… | Input conditions were never written in a checkable form | Rewrite row one with The map shows what A, B, and C each cover with no duplicate size |
-| Do not shoot the whole scene in one size; that is repetition, not… | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
-| Do not pose people like a poster; a false body makes a false rela… | The acceptance line states a conclusion, not an observable signal | Rewrite Each angle offers different information, so cuts have a reason as a concrete action or state |
-| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+| Multicam cuts look like redundant coverage | Two cameras covered the same size | Reassign sizes from the map and remove the duplicate |
+| Cuts have no motive and look chaotic | Every camera was shooting a wide | Give each camera a different level of information |
+| People look staged and the relationship is false | Subjects were frozen for composition | Let them move and have cameras follow the action |
+| On site nobody matches cameras and post cannot find clips | No camera map and no timecode record | Add a camera map and sync record; file clips by the map |
 
 ## Acceptance checklist
 

@@ -117,9 +117,9 @@ Conditions: Write the objective in one sentence and test every revision against 
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not accept every note under “the client is always right”; unlimited revisions sink the project. Boundary This page only covers “The Client Keeps Revising”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first | A key condition was ignored | Record conditions and repeat once |
-| Do not hide scope creep behind “the client is always right.” Professionalism is showing the cost of each choice, not unlimited compliance | A one-page conclusion was used in another scene | Read the matching page instead of adding more specs here |
-| Specs or style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| Do not accept every note under “the client is always right”; unlimited revisions sink the project. Boundary This page only covers “The Client Keeps Revising”; it does not replace pricing, contract review, or the creative brief. If the problem belongs to another page in the related list, use that page first | The brief has no "makes whom do what" line to check against | Add one confirmed goal line and check every revision against it |
+| Do not hide scope creep behind “the client is always right.” Professionalism is showing the cost of each choice, not unlimited compliance | "The client is always right" was used to accept every note | Take notes in rounds, one category per round; quote extra rounds |
+| Treating every note as a new direction until the goal blurs | Saying "change it again" without saying whether the goal or a preference changed | Log one line per round: what changed and whether the goal got clearer |
 
 ## Reusable output
 

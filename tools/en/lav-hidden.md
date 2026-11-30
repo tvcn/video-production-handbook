@@ -86,8 +86,8 @@ Conditions: Try collar
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
 | Invisible is not audible. | Try the collar, then the hair. | Use medical tape for shock isolation. | The lav tries collar then hair with positions logged. |
-| Do not stuff the lav into a collar and stop… | Do not use ordinary tape; it tears clothing and leaves residue | Check 1 is only staged (“The lav tries collar then hair with positions logged | Medical tape secures it, not ordinary tape. |
-| Try collar | Record the actor turning, raising an arm and sitting; play back for rustle | Do not stuff the lav into a collar and stop… | After wardrobe changes the lav is re-hidden and rustle-tested. |
+| Do not stuff the lav into a collar and stop; fabric rustle covers dialogue. | Do not use ordinary tape; it tears clothing and leaves residue | Check 1 is only staged (“The lav tries collar then hair with positions logged | Medical tape secures it, not ordinary tape. |
+| Try collar | Record the actor turning, raising an arm and sitting; play back for rustle | Do not stuff the lav into a collar and stop; fabric rustle covers dialogue. | After wardrobe changes the lav is re-hidden and rustle-tested. |
 
 ## Failure and fix
 

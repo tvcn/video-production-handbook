@@ -97,7 +97,7 @@ Conditions: Digital cinema removed film from projection;
 |---|---|---|---|
 | Do not hide a digital master's color-management error under a film-grain preset | Check whether the projector is DCI 2K or 4K. | Confirm P3 gamut and the server key's validity window. | [ ] Projection resolution is identified as DCI 2K or 4K |
 | Do not assume digital projection has no limits; an expired key cancels the show | Note the absence of film weave but the presence of compression and key limits | Do not assume digital projection has no limits; an expired key cancels the show | [ ] P3 gamut and key validity are recorded |
-| Digital cinema removed film from projection; | Follow the order and keep a checkable record at each step | Write one thing it still cannot do today. | [ ] One new digital failure point is named, such as key or compression |
+| Digital cinema removed film from projection; | Confirm DCI 2K or 4K, log P3 and key expiry, then name one new failure | Check against the three variables, not other distribution | [ ] One new digital failure point is named, such as key or compression |
 
 ## Failure and fix
 
@@ -105,9 +105,9 @@ Conditions: Digital cinema removed film from projection;
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not hide a digital master's color-management error under a film-grain preset. Pass the standard chain first, then discuss style | A secondary account was treated as primary evidence | Check each claim against the source block |
-| Do not assume digital projection has no limits; an expired key cancels the show. Use it today Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do. Find one contemporary work and mark one old limit it inherited. Find one condition it no longer needs and say why. Write one thing it still cannot do today | Scene or material conditions were ignored | Record conditions and repeat once |
-| Style labels replace observable criteria | No concrete action or check was written | Rewrite as steps and acceptance lines |
+| The plan only says "digital" with no 2K or 4K | Specs stayed verbal with no checkable projection parameters | Write DCI 2K or 4K explicitly into the delivery spec |
+| Key expiry or gamut fails on the day with no pre-check | Conditions changed with no record of key and colour | Log P3 gamut and key expiry, then pre-check before the show |
+| Saying "digital benefits" with no new failure point | The note stops at advantages with no observable failure condition | Name one new failure of digital projection, such as key or compression |
 
 ## Reusable output
 
