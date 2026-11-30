@@ -65,15 +65,18 @@ Conclusion: choose by project, not reputation. If several people edit at once, c
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a lab test; one clip, three candidates, one minute each.
+Conditions: a TVCN composite exercise, not a client case or a lab test. 1 clip with camera format and audio, 3 candidate apps cutting 1 minute each, walking through import, proxies, subtitles and export, with 4 items scored.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Cut one minute of the same footage in three apps | All three complete a one-minute cut |
-| 2 | Compare proxies, collaboration, subtitles and export | Four items each have a comparison record and differences are named |
-| 3 | Decide by the project's weakest requirement | The reason cites the project's weak link, not popularity |
+| 1 | Import the same clip into 3 apps once each and log transcoding | 3 import records exist with 0 forced transcodes |
+| 2 | Cut 1 minute in each app and generate proxies | 3 apps finish 1 minute and 3 proxy times are logged |
+| 3 | Compare proxies, collaboration, subtitles and export across 3 apps in 4 items | 4 items each have 1 comparison line and the differences are named |
+| 4 | Export 1 master in the chosen app before delivery and check subtitles and platform format | 2 delivery items, subtitles and master, pass in 1 check |
+| 5 | Decide on the project's 1 weakest item, not tutorial counts | 1 reason cites a project gap, not the popularity of 3 apps |
 
-Final decision: pick the tool that performs best on the project's weakest item. If the current tool handles all four adequately, do not switch — the time spent relearning counts against delivery.
+Failure contrast: if step 3 picks an app with the most tutorials but no collaboration, the choice ignored the project gap. Return to the 4 items and re-decide on the 1 weakest item in 1 pass; do not reset the whole team's muscle memory.
+Final decision: choose the app strongest on the 1 weakest project item. If the current app handles all 4 adequately, keep it and count relearning time against delivery.
 
 ## Decision table
 

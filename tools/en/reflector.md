@@ -62,16 +62,18 @@ Conclusion: place the white side at about 45 degrees on the shadow side and shoo
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a lab test; one portrait setup and one five-in-one reflector.
+Conditions: a TVCN composite exercise, not a client case or lab test. 1 portrait setup, 1 five-in-one reflector; try the white side at 45 degrees on the shadow side first, shoot 1 frame per surface and fix the board on a stand outdoors.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | White side at 45 degrees on the shadow side; shoot | A white-side sample exists, shadows lift and the nose shadow remains |
-| 2 | If insufficient, switch to silver at the same angle | Silver is used only after white proves insufficient; two shots compare |
-| 3 | Gold only when warmth is wanted | Gold is not default, or has a recorded reason |
-| 4 | Black side to remove light; secure the board | The face keeps direction and the board stays steady in wind |
+| 1 | Place the white side at 45 degrees on the shadow side and shoot 1 frame | A white-side sample exists with lifted shadows and 1 nose shadow kept |
+| 2 | Switch to silver only after white falls short and shoot 1 frame at the same angle | Silver follows white in 1 pass and 2 frames can be compared |
+| 3 | Use gold only with 1 recorded reason for warmth | Gold is not default, or has 1 warm-tone reason logged |
+| 4 | Use black to darken 1 side when the face looks flat and secure the board | The face keeps direction and the board has 0 movement in wind |
+| 5 | Fix the board on a stand and keep the 1-pass order across 4 surfaces | 4 surfaces each have 1 sample and the order matches the record |
 
-Final decision: keep the simplest setup where white is enough; move to silver only if white genuinely falls short, and to gold only with a deliberate warmth intent. Do not treat surface changes as style experiments.
+Failure contrast: if step 2 skipped white and went straight to gold, skin warms up and is hard to bring back to neutral. Return to white and shoot 1 more frame; do not treat surface changes as style experiments.
+Final decision: keep the simplest setup where white is enough; silver only if white genuinely falls short, gold only with a warmth intent, black only when the face is flattened.
 
 ## Decision table
 

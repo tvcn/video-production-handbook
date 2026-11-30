@@ -64,16 +64,18 @@ One walking exercise, three steps:
 
 ## Worked example
 
-Conditions: a TVCN composite drill, not a client case or lab test; one person, one prime, three positions.
+Conditions: a TVCN composite drill, not a client case or lab test. 1 person, 1 35mm prime and 3 positions; walk 2 metres forward and back with no zoom, then choose between 2 candidates, 24 and 50, from real standing distances.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Shoot the same half-body portrait at 35mm | One person in three positions, focal length unchanged |
-| 2 | Walk two meters forward and back to find the frame | The background and perspective change from the two meters can be described |
-| 3 | Compare the three positions | Background compression differs, subject is sharp in each |
-| 4 | Decide 24 vs 50 from the walking exercise | The decision comes from real standing distances, not review videos |
+| 1 | Shoot the same half-body portrait at 35mm in 3 positions | 1 person has 3 frames with the focal length unchanged at 35mm |
+| 2 | Walk 2 metres forward and back to find 2 more frames | 2 changes in background and perspective are named in 1 check |
+| 3 | Compare the 3 frames side by side | 3 backgrounds compress differently and the subject stays sharp |
+| 4 | Decide between 2 candidates, 24 and 50, from measured standing distance | 1 reason cites the real distance, not a review video |
+| 5 | Re-level the gimbal in 1 pass after fitting a heavy prime | 3 axes stay put when released with 0 motor hum |
 
-Final decision: choose focal length from the walking experience; if the space cannot be walked and many shot sizes are needed fast, switch to a zoom.
+Failure contrast: if step 2 used a tripod and all 3 frames look the same, the prime's value was lost. Leave the tripod, walk 2 metres and shoot 2 more frames; do not pick a focal length from reviews.
+Final decision: choose from the walking exercise between 24 and 50; if the space cannot be walked and many shot sizes are needed fast, use a zoom.
 
 ## Decision table
 

@@ -65,17 +65,19 @@ In order, leaving a checkable record at each step:
 
 ## Worked example
 
-Conditions: a TVCN composite drill, not a client case or lab test; a three-person project team.
+Conditions: a TVCN composite drill, not a client case or lab test. A 3-person team with 2 editors and 1 client, 1 NAS with 2 mirrored disks, 30-day snapshots and 1 offline drive; 2 people write 1 file at once and power is unplugged in 1 check.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Create user groups, editors read/write, clients read-only | A permission table is visible; not everyone can write |
-| 2 | Enable the bin, delete a file and recover it | The deleted file is restored from the bin |
-| 3 | Have two people write the same file | A conflict warning or lock appears; no silent overwrite |
-| 4 | Restore last week's version from a snapshot | The old version opens with correct content |
-| 5 | Unplug the NAS and open the offline copy | Media on the offline drive is readable without the NAS |
+| 1 | Create 3 accounts: 2 editors read/write, 1 client read-only, and keep 1 permission table | 3 roles are visible in 2 checks and the client has 0 write permissions |
+| 2 | Enable the bin and 30-day snapshots, delete 1 test file and recover it | 1 file returns from the bin and 30 days of snapshots are active |
+| 3 | Have 2 people write the same file at once and watch for 1 conflict warning | 1 conflict warning or lock appears with 0 silent overwrites in 2 checks |
+| 4 | Restore 1 version from a snapshot 7 days old | 1 old version opens with content matching the record |
+| 5 | Unplug the NAS in 1 check and open media on the offline drive | 1 offline copy is readable with 0 dependence on the NAS |
+| 6 | Check the 2-disk mirror and rehearse 1 failed-disk rebuild | 2 disks mirror correctly and 1 rebuild finishes |
 
-Final decision: pass all five and the NAS serves as a collaboration drive with independent backup; fail any one and fix it before the whole team goes live.
+Failure contrast: if step 3 shows no conflict when 2 people write 1 file, write access is too broad. Revoke the extra write permissions and retest in 1 pass; do not leave it for later.
+Final decision: all 5 checks, permissions, bin, conflict, snapshot and offline copy, must pass before the NAS serves as a collaboration drive; fix any failing item first.
 
 ## Decision table
 

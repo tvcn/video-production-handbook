@@ -70,13 +70,18 @@ Conclusion:Make the lamp in frame believable, then add a small face light; a big
 
 ## Worked example
 
-Conditions: Make the lamp in frame believable
+Conditions: a TVCN composite drill, not a client case or lab test. 1 indoor night take with 1 practical in frame at 30 percent brightness, 1 small side light for the face, a dark background, and 10 seconds of playback to inspect shadows.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Keep the practical in frame at 30 percent brightness | The practical in frame sits near 30 percent without blowing out |
-| 2 | Fill the face from the side with a small light | The face is filled from the side, not flat frontal light |
-| 3 | Keep the background dark instead of lifting everything | The background stays dark and does not become daytime. |
+| 1 | Keep the practical in frame at 30 percent brightness and shoot 1 frame | The lamp does not clip and 30 percent is logged in 1 check |
+| 2 | Fill the face from 45 degrees to the side with 1 small light, leaving the background dark, and shoot 1 frame | The face has a side direction and 0 background lift in 2 checks |
+| 3 | Play back 10 seconds and watch 2 things in the shadows: blocks and flicker | 0 colour blocks and 0 flicker in 10 seconds, or 1 time is logged |
+| 4 | If shadows break, add 1 stop of ambient or a wider latitude mode and replay 10 seconds | The blocks are gone in 1 replay and blacks still fall to black |
+| 5 | Compare 2 frames before and after the fix, changing 1 on-set condition | The frame is not lifted into daytime and 1 practical remains the only bright source |
+
+Failure contrast: if step 3 shows blocks or flicker in the shadows, latitude is too low. Add 1 stop of ambient or switch modes and replay 10 seconds; do not lift shadows in post, which amplifies noise with the blocks.
+Final decision: the practical holds 30 percent without clipping, 10 seconds of playback show 0 blocks and 0 flicker, and the background stays dark; all 3 checks must pass.
 
 ## Decision table
 

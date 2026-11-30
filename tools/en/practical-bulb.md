@@ -65,17 +65,18 @@ Test in order, one frame as evidence each:
 
 ## Worked example
 
-Conditions: a TVCN composite drill, not a client case or lab test; one indoor table-lamp scene.
+Conditions: a TVCN composite drill, not a client case or lab test. 1 indoor table lamp, 1 dimmable bulb, 1 dimmer and 1 grey card; set the bulb to 3200K within 0.5 stop of the key, sweep 100 percent to 10 percent in 5 steps, then play back 10 seconds.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Set the bulb to 3200K and compare with the key | Colour is within half a stop, not two different spaces |
-| 2 | Dim to 30% | The lamp in frame no longer blows out and still reads as a motivated source |
-| 3 | Shoot each step from 100% to 10% | No shift or flicker at low output, or the failing steps are identified |
-| 4 | Shoot skin and red cloth | Skin is not grey and red stays clean; rendering is acceptable |
-| 5 | Shoot ten seconds and play back | No rolling bars around the bulb and skin is not green |
+| 1 | Set the bulb to 3200K and compare with the key using 1 grey card frame | The gap is within 0.5 stop in 1 check, not two different spaces |
+| 2 | Dim to 30 percent and shoot 1 frame | The lamp in frame no longer clips and still reads as motivated in 1 check |
+| 3 | Shoot 5 steps from 100 percent down to 10 percent, 1 frame each | 0 flicker or shift at low output, or 1 failing step is named |
+| 4 | Shoot skin and red cloth frames and play back 10 seconds | Skin is not grey, red stays clean and 0 rolling bars appear in 10 seconds |
+| 5 | Skip the failing step and reshoot once | 0 flicker at the new setting and colour still matches the key in 1 check |
 
-Final decision: a bulb that stays steady at low output, matches the key and renders skin well is a motivated source; fail any item and change the bulb or set the shutter to a multiple of the local mains frequency.
+Failure contrast: if step 3 shows bars or a colour shift at one of the 5 steps, a cheap LED is failing at low output. Skip that step and shoot 1 more frame, or set the shutter to a multiple of the mains frequency; post denoise will not clean it fully.
+Final decision: 5 dimming steps without flicker, colour within 0.5 stop and clean skin and red are required; fail any one and change the bulb or the shutter.
 
 ## Decision table
 

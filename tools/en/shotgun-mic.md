@@ -68,17 +68,18 @@ One distance-series test, to hear how close is close enough.
 
 ## Worked example
 
-Conditions: a TVCN-authored composite drill, not a client case or lab measurement; one shotgun in a furnished room, same speaker, same line, distance as the only change.
+Conditions: a TVCN-authored composite drill, not a client case or lab measurement. 1 shotgun on a shock mount with wind protection, 1 speaker in a furnished room reading 1 fixed line, with distance as the only change across 3 points: 1, 2 and 3 metres.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Same line at one meter | Dialogue clear; ambience audible but not competing |
-| 2 | Same line at two meters | Dialogue still intelligible, ambience ratio rising |
-| 3 | Same line at three meters | On playback, dialogue is buried and words start to drop |
-| 4 | Try noise reduction on the three-meter take | Noise floor drops, but the missing words do not return |
-| 5 | Move a boom to one meter for the over-limit shots | Dialogue is clear again, the ratio restored |
+| 1 | Record the line at 1 metre in 1 take | Dialogue is clear and ambience stays behind it in 1 check |
+| 2 | Step back to 2 metres and record the same line | Dialogue stays intelligible and the ambience ratio rises by 1 step |
+| 3 | Step back to 3 metres, record the same line and play back once | Words start to drop and dialogue is buried in 1 replay |
+| 4 | Try denoise once on the 3-metre take | The noise floor falls but 0 missing words return |
+| 5 | Move a boom to 1 metre for shots over the 2-metre ceiling | Dialogue is clear again and the ratio is restored in 1 take |
 
-Final decision: set two meters as this scene's ceiling; beyond it use a lav or boom. Denoising is for finishing, not rescue.
+Failure contrast: if 3-metre dialogue cannot be rescued by denoise, distance attenuated dialogue and ambience together. Move the mic inside 2 metres or switch to a lav and record 1 new take; post cannot restore lost words.
+Final decision: set 2 metres as this scene's ceiling; beyond it use a lav or boom. Denoise is for finishing, not rescue.
 
 ## Decision table
 

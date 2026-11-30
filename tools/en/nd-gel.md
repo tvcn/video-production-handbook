@@ -65,16 +65,18 @@ In order, with one frame as evidence at each step:
 
 ## Worked example
 
-Conditions: a TVCN composite drill, not a client case or lab test; one mixed window-and-lamp scene.
+Conditions: a TVCN composite drill, not a client case or lab test. 1 window and 1 lamp in a mixed scene, with CTO, CTB and ND gels; add 1/4 strength at a time, stack at most 2 layers and shoot 1 frame per step.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Label CTO, CTB and ND with name and strength | In the dark they are told apart by label, not colour |
-| 2 | CTO on the window, CTB on the lamp, shoot one frame each | The two samples show comparable colour shifts in the right direction |
-| 3 | Shoot white paper before and after adding ND | Colour temperature is unchanged; only brightness differs |
-| 4 | Reduce to the minimum number of layers and shoot | No green cast, no vignette, detail remains usable |
+| 1 | Label CTO, CTB and ND with 1 name and strength tag each | 3 gel types are told apart by label in 1 check, with 0 guesses by colour |
+| 2 | Add 1/4 CTO on the window and 1/4 CTB on the lamp, shoot 1 frame each | 2 samples show the expected direction in 2 checks |
+| 3 | Shoot white paper before and after ND in 2 frames and read the colour temperature | 0 colour change and 1 brightness change across 2 frames |
+| 4 | If more than 2 layers are needed, switch to 1 strong ND | Layers drop below 2 in 1 pass with 0 green cast and 0 vignette |
+| 5 | Keep the gel 2 cm from the lamp and shoot 1 frame | 0 melted edges in 1 frame and detail stays usable |
 
-Final decision: keep the smallest combination that reaches the target colour without cast or vignette; if more than two layers are needed, switch to a single strong ND.
+Failure contrast: if skin turns too yellow in step 2, too much gel was added at once. Step back to 1/4 and shoot 1 more frame after white balance; do not stack more gel.
+Final decision: keep the smallest combination that hits the target with 2 layers or fewer, 0 cast and 0 vignette; more than 2 layers means 1 strong ND.
 
 ## Decision table
 
