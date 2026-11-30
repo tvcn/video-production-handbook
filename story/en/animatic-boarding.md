@@ -77,6 +77,8 @@ Conditions: An animatic fixes shot length and cut points first;
 | 2 | Write seconds into every panel, then draw | Each panel has a duration and total length stays within 110 percent of target |
 | 3 | Keep total length within 110 percent of the target | Playback at those seconds lines up with the intended cut points |
 
+Recompute: record the lines at real speed, write the seconds into the board, keep a scene of 30 seconds within 110% of target, and play 1 pass to check the cut points.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

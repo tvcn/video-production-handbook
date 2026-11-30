@@ -94,6 +94,8 @@ Conditions: composite sample of an amateur runner preparing for a city half mara
 | 3 | Tipping point | Breathing and footfall are visible and audible in one shot. |
 | 4 | Aftermath | A physical reaction follows the score. |
 
+Recompute: cut the half-marathon sample into 6 sections from 00:00 to 01:45, repeat the same road 3 times, and give 1 body shot every 15 seconds.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

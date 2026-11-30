@@ -78,6 +78,9 @@ Conclusion:ProRes is for archive and regrading, not direct upload everywhere; bi
 
 Reproduce once with this page's object: Archive in ProRes 422 HQ.
 
+
+Recompute: archive in ProRes 422 HQ, deliver 422, export a separate H.264 for the platform, reserve 2 times the space, and verify 60 seconds of footage over 10 minutes.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

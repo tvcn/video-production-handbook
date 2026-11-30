@@ -88,6 +88,8 @@ Conditions: A LUT is a start
 | 2 | Check whether blacks lifted or highlights picked up a cast | After the LUT: highlights are not visibly tinted and skin has not gone uniformly orange or green |
 | 3 | Fix in primary and then decide how much LUT strength to keep | At 50% LUT strength the image still holds; that proves the base grade is right |
 
+Recompute: separate 3 LUT types, lower strength to 50%, and check 30 seconds of footage for 10 minutes so highlights and skin still hold.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

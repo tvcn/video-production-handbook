@@ -86,6 +86,8 @@ Teaching conditions: an outdoor two-person interview uses a lav about 20 centime
 | 7 | Listen to the complete sentence on headphones | Key words are clear; mark usable |
 | 8 | Retain original and compare light denoise | Speech stays natural; keep field version |
 
+Recompute: test 3 positions with the same sentence and gain, record 10 seconds per sentence at about 20 centimetres, and keep only placements that stay clear across 8 steps.
+
 If key words remain unclear beside the wall, do not stack more denoise; record a pickup, move again or replace the line with visual explanation.
 
 ## Decision table

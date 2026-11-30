@@ -78,6 +78,9 @@ Conclusion:Set shutter and aperture, then calculate stops; guessing the filter l
 
 Reproduce once with this page's object: Set 1/50 and f/2.8.
 
+
+Recompute: lock 1/50 at f/2.8, measure each ND with 5 minutes of testing, record 30 seconds per filter, and spend 10 minutes logging the needed and measured stops.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

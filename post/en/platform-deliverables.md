@@ -88,6 +88,9 @@ One master; every platform version traces back
 
 Reproduce once with this page's object: One master; every platform version traces back
 
+
+Recompute: derive 2 platform versions from 1 master, play all 3 caption types, keep landscape captions inside 90% safe area, and show what is for sale in the first 3 seconds.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

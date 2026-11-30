@@ -94,6 +94,8 @@ Conditions: composite sample of a 90 m² renovation; previewed on MacBook Pro M1
 | 3 | One function | A counter detail matches a real action. |
 | 4 | Light/time | The natural-light hour matches the room orientation. |
 
+Recompute: cut the flat sample into 6 sections from 00:00 to 01:40, give 1 close shot every 15 seconds, and walk from door to kitchen in 1 shot.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

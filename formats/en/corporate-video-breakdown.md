@@ -94,6 +94,8 @@ Conditions: composite sample of a cold-chain warehouse told in six beats; previe
 | 3 | Intervention and result | At least one checkable before/after or third-party record. |
 | 4 | Key location sound | Cold-store ambience recorded separately, not buried by music. |
 
+Recompute: cut the composite sample into 6 sections from 00:00 to 01:45, give 1 shot of a hand every 15 seconds, and keep 1 checkable before-and-after moment.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

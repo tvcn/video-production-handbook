@@ -81,6 +81,9 @@ Four stop-shoot lines are written
 
 Reproduce once with this page's object: Four stop-shoot lines are written
 
+
+Recompute: write 4 stop-work items first, cap 5 budget blocks, reserve 15% as contingency, and specify 2 rounds of rough cut plus 1 round of fine cut and 1 round of subtitles.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

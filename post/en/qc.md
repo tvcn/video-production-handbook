@@ -88,6 +88,8 @@ Conditions: QC follows a list: black frames
 | 2 | Use a calibrated monitor and headphones, not laptop speakers | Dropouts and peaks: listen with headphones, not just the waveform; check left/right and phase. |
 | 3 | Mark problems with timecode and fix the master, not the platform copy | Subtitles: check safe area, typos, line breaks, timing and forced subtitles |
 
+Recompute: check 6 items at 1x, review only 10 minutes at a time, and recheck a 30-second clip on a calibrated monitor instead of laptop speakers.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
