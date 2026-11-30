@@ -35,6 +35,11 @@ source_kind: experience
   <img src="/images/diagrams/zh/ai-audio-tool.svg" alt="AI 音频工具：授权与音质的结构示意图。">
   <figcaption>看“让工具读一段 30 秒台词”和“听齿音、断句和尾音”两处，判断这个参数能不能对应到一个具体的拍摄问题。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="music-license-core">
+  <img src="/images/diagrams/zh/music-license.svg" width="1280" height="720" alt="AI 音频工具：授权与音质与音乐授权：同步权、表演权与平台曲库的对照示意图。">
+  <figcaption>对照<a href="https://context.tvcn.org/article/music-license/">音乐授权：同步权、表演权与平台曲库</a>：看同步权、表演权与平台曲库分别覆盖什么；再回本页核自己用的克隆声音授权范围写没写清，只听音色像不像不算。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
 

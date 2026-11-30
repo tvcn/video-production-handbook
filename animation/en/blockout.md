@@ -42,6 +42,11 @@ sources:
   <img src="/images/diagrams/en/blockout.svg" alt="Structure diagram for Blockout: Proportions and Camera First.">
   <figcaption>Watch "Use box figures to set head, chest, and" and "Lock the camera and a ten-second duration."; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="3d-pipeline-core">
+  <img src="/images/diagrams/en/3d-pipeline.svg" width="1280" height="720" alt="Comparison diagram of Blockout: Proportions and Camera First and The 3D Pipeline: Blockout to Render.">
+  <figcaption>Compare <a href="https://animation.tvcn.org/en/article/3d-pipeline/">The 3D Pipeline: Blockout to Render</a>: see what blockout, the first gate of the pipeline, must hand over, then verify here that proportion, camera position and duration were fixed first; detailing first is the start of rework.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

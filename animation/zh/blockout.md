@@ -39,6 +39,11 @@ sources:
   <img src="/images/diagrams/zh/blockout.svg" alt="Blockout：先定比例和机位的结构示意图。">
   <figcaption>看“用盒子人定比例：头、胸、骨盆三块”和“先锁机位和 10 秒时长”两处，核对本页“Blockout 先定比例、机位和时长，不建模细节”是否在同一次回放里成立；只说有变化不算通过。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="3d-pipeline-core">
+  <img src="/images/diagrams/zh/3d-pipeline.svg" width="1280" height="720" alt="Blockout：先定比例和机位与3D 动画管线：从 blockout 到渲染的对照示意图。">
+  <figcaption>对照<a href="https://animation.tvcn.org/article/3d-pipeline/">3D 动画管线：从 blockout 到渲染</a>：看 Blockout 作为管线第一道门要交出什么；再回本页核自己的比例、机位和时长是不是先定下来，先做细节就是返工的开始。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

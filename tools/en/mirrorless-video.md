@@ -36,6 +36,11 @@ source_kind: experience
   <img src="/images/diagrams/en/mirrorless-video.svg" alt="Structure diagram for Mirrorless for Video: Heat, Rolling Shutter, Crop.">
   <figcaption>Watch "whether 30 minutes of continuous recording overheats" and "pan a railing for rolling shutter, switch to 60p for crop"; judge whether this body can shoot your video.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="dslr-video-core">
+  <img src="/images/diagrams/en/dslr-video.svg" width="1280" height="720" alt="Comparison diagram of Mirrorless for Video: Heat, Rolling Shutter, Crop and DSLR Video: The Cinematic Look Went Downmarket.">
+  <figcaption>Compare <a href="https://context.tvcn.org/en/article/dslr-video/">DSLR Video: The Cinematic Look Went Downmarket</a>: see what a DSLR gives up for video and where its "cinematic" look comes from, then verify here that you checked the mirrorless body for overheating, rolling shutter and crop before judging image quality.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
 

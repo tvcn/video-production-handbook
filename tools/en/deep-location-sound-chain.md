@@ -40,6 +40,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/deep-location-sound-chain.svg" width="1280" height="720" alt="Decision map for Location sound chain: mic to backup: conditions, three gates, same-condition comparison and acceptance.">
   <figcaption>Read from Field Recorder: 32-Bit Is Not Magic on the left: set the input with Quiet dialogue peaks near -12 dB with audible noise floor, act with Deliberate clipping is recovered to intelligibility in 32-bit, and accept with A wind test proves float cannot rescue wind-eaten dialogue. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="field-recorder-core">
+  <img src="/images/diagrams/en/field-recorder.svg" width="1280" height="720" alt="Comparison diagram of Location sound chain: mic to backup and Field Recorder: 32-Bit Is Not Magic.">
+  <figcaption>Compare <a href="https://tools.tvcn.org/en/article/field-recorder/">Field Recorder: 32-Bit Is Not Magic</a>: see how 32-bit float in a field recorder gives the whole chain headroom, then verify here that your mic, wireless, recorder, backup and slate form one chain; upgrading a single microphone does not count.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

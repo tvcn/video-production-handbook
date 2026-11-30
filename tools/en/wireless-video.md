@@ -36,6 +36,11 @@ source_kind: experience
   <img src="/images/diagrams/en/wireless-video.svg" width="1280" height="700" alt="Work map for Wireless Video: Latency and Interference: answer, steps and acceptance.">
   <figcaption>Read from the answer: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not a lab test or vendor claim.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="buy-wireless-lav-core">
+  <img src="/images/diagrams/en/buy-wireless-lav.svg" width="1280" height="720" alt="Comparison diagram of Wireless Video: Latency and Interference and Buying Wireless Lavs: Range, Dropouts, and Latency.">
+  <figcaption>Compare <a href="https://tools.tvcn.org/en/article/buy-wireless-lav/">Buying Wireless Lavs: Range, Dropouts, and Latency</a>: see how range, dropouts and latency are measured for a wireless lav, then verify here that you measured latency and interference on the video link before deciding who gets the feed; a dropped signal stops the set.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
 

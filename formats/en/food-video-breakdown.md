@@ -40,6 +40,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/food-video-breakdown.svg" alt="Food &amp; Table breakdown diagram">
   <figcaption>Diagram: time, beat, picture, sound, and job aligned in five columns.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="food-video-structure-core">
+  <img src="/images/diagrams/en/food-video-structure.svg" width="1280" height="720" alt="Comparison diagram of Food & Table Breakdown: Six Beats in Practice and Food & Table Structure: Six Beats.">
+  <figcaption>Compare <a href="https://formats.tvcn.org/en/article/food-video-structure/">Food & Table Structure: Six Beats</a>: see how picture, sound and the pass line land in each of the six beats, then verify here that every segment of your own breakdown has a checkable action; listing dishes is not enough.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

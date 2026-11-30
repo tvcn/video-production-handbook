@@ -42,6 +42,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/deepfake.svg" alt="深伪识别：看脸之外看什么的结构示意图。">
   <figcaption>看“逐帧看五秒：牙齿是否一排、耳朵是否对称、眨眼是否自然”和“看背景文字、招牌和眼镜反光是否连贯”两处，判断它替代了什么旧办法，又新增了什么限制。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-ai-regulation-core">
+  <img src="/images/diagrams/zh/deep-ai-regulation.svg" width="1280" height="720" alt="深伪识别：看脸之外看什么与AI 合规：标识、深伪、数据的对照示意图。">
+  <figcaption>对照<a href="https://context.tvcn.org/article/deep-ai-regulation/">AI 合规：标识、深伪、数据</a>：看标识、深伪与数据三项合规要求；再回本页核自己的识别点有没有覆盖牙齿、耳朵、眨眼、背景文字和光影方向，只看脸不算。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

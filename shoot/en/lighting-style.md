@@ -46,6 +46,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/lighting-style.svg" alt="Structure diagram for Lighting Style: Soft, Hard, Natural.">
   <figcaption>Watch "Choose one reference: soft source, hard source, or" and "Shoot three intensities from that direction and compare"; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="nd-gel-core">
+  <img src="/images/diagrams/en/nd-gel.svg" width="1280" height="720" alt="Comparison diagram of Lighting Style: Soft, Hard, Natural and Lighting Gel: CTO, CTB, ND.">
+  <figcaption>Compare <a href="https://tools.tvcn.org/en/article/nd-gel/">Lighting Gel: CTO, CTB, ND</a>: see how CTO, CTB and ND gels actively control colour temperature and exposure, then verify here that your style picks one direction among soft, hard and natural; wanting all three leaves no attitude.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

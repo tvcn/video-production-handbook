@@ -38,6 +38,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/dual-system-sound.svg" alt="双系统录音：合板不靠猜的结构示意图。">
   <figcaption>看“开机时拍三次手，让摄影机和录音机都收到”和“让录音机对时间码，或每条结尾报一次场号和镜号”两处，判断高光、肤色和声音有没有被同时保住。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-sound-rig-core">
+  <img src="/images/diagrams/zh/deep-sound-rig.svg" width="1280" height="720" alt="双系统录音：合板不靠猜与声音吊杆：双系统、无线、杆操的对照示意图。">
+  <figcaption>对照<a href="https://shoot.tvcn.org/article/deep-sound-rig/">声音吊杆：双系统、无线、杆操</a>：看双系统与无线备份怎么同场记录；再回本页核自己的同步方式是拍手还是时间码，两样都没有就只能猜。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

@@ -39,6 +39,11 @@ sources:
   <img src="/images/diagrams/en/deep-real-estate-video.svg" alt="Check entry, route, function and decision. If the camera only sweeps rooms and nobody walks, the viewer will not remember the layout.">
   <figcaption>Check entry, route, function and decision. If the camera only sweeps rooms and nobody walks, the viewer will not remember the layout.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="real-estate-video-structure-core">
+  <img src="/images/diagrams/en/real-estate-video-structure.svg" width="1280" height="720" alt="Comparison diagram of Real Estate Video: Turn a Floor Plan into a Route and Real Estate & Space Structure: Six Beats.">
+  <figcaption>Compare <a href="https://formats.tvcn.org/en/article/real-estate-video-structure/">Real Estate & Space Structure: Six Beats</a>: see how the walk from entry to sitting is split into six shots, then verify here that your own path can actually be walked through; pretty empty rooms do not count.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

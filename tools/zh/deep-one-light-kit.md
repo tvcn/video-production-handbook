@@ -40,6 +40,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/deep-one-light-kit.svg" width="1280" height="720" alt="单灯套装：柔光、反光、色温 决策图：从条件经三道门槛到同条件对照与验收。">
   <figcaption>从左侧「单灯人像：先有方向」向右看：先用「灯在 45 度、距人脸 1 米，有位置记录」定输入，再用「鼻子影子方向明确，能看出光从哪来」做动作，最后用「柔光箱大小是在方向确认后才决定的」验收；任一门槛不成立就回到对应单页。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="reflector-core">
+  <img src="/images/diagrams/zh/reflector.svg" width="1280" height="720" alt="单灯套装：柔光、反光、色温与反光板：五合一怎么用的对照示意图。">
+  <figcaption>对照<a href="https://tools.tvcn.org/article/reflector/">反光板：五合一怎么用</a>：看五合一反光板怎么改变反光位置；再回本页核自己这盏灯的柔光面积、反光位置和色温是不是统一，只买灯不布反光不算。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

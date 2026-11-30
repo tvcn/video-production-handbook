@@ -36,6 +36,11 @@ source_kind: experience
   <img src="/images/diagrams/en/fluid-head.svg" alt="Structure diagram for Fluid Head: Pan and Tilt Need Drag.">
   <figcaption>Watch "Mount the full rig and set damping." and "Do a three-second start, five-second pan, three-second stop."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="buy-tripod-fluid-core">
+  <img src="/images/diagrams/en/buy-tripod-fluid.svg" width="1280" height="720" alt="Comparison diagram of Fluid Head: Pan and Tilt Need Drag and Buying a Fluid Head: Drag, Counterbalance, and Return.">
+  <figcaption>Compare <a href="https://tools.tvcn.org/en/article/buy-tripod-fluid/">Buying a Fluid Head: Drag, Counterbalance, and Return</a>: see how damping, balance and recoil are tested on location, then verify here that your own starts and stops are smooth; a head that flies off on touch does not pass.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
 

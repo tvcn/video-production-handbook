@@ -40,6 +40,11 @@ sources:
   <img src="/images/diagrams/zh/project-structure.svg" alt="项目结构：文件夹比软件重要的结构示意图。">
   <figcaption>看“根目录建 01_media、02_project、03_exports、04_docs”和“文件名用日期_场次_机位，别用“最终版”两处，判断剪掉一个镜头后，节奏是更快还是更乱。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-asset-management-core">
+  <img src="/images/diagrams/zh/deep-asset-management.svg" width="1280" height="720" alt="项目结构：文件夹比软件重要与资产管理：结构、代理、版本的对照示意图。">
+  <figcaption>对照<a href="https://post.tvcn.org/article/deep-asset-management/">资产管理：结构、代理、版本</a>：看结构、代理、版本怎么组织文件夹；再回本页核自己的命名在软件换了以后还找不找得到素材，找不到就是结构没定好。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

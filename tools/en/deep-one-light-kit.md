@@ -40,6 +40,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/deep-one-light-kit.svg" width="1280" height="720" alt="Decision map for One-light kit: softbox, reflector, colour: conditions, three gates, same-condition comparison and acceptance.">
   <figcaption>Read from One-Light Portrait: Direction First on the left: set the input with The light sits at 45 degrees, one meter away, with position logged, act with The nose shadow clearly shows light direction, and accept with Softbox size is chosen after direction is confirmed. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="reflector-core">
+  <img src="/images/diagrams/en/reflector.svg" width="1280" height="720" alt="Comparison diagram of One-light kit: softbox, reflector, colour and Reflector: Five Surfaces, One Job.">
+  <figcaption>Compare <a href="https://tools.tvcn.org/en/article/reflector/">Reflector: Five Surfaces, One Job</a>: see how a five-in-one reflector changes the position of bounce light, then verify here that your single lamp has matched diffusion area, bounce position and colour temperature; buying the lamp without placing the bounce does not count.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

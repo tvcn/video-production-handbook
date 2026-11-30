@@ -37,6 +37,11 @@ source_kind: experience
   <img src="/images/diagrams/en/ai-audio-tool.svg" alt="Structure diagram for AI Audio Tool: Rights and Quality.">
   <figcaption>Watch "Have it read a thirty-second line." and "Listen for sibilance, pauses, and tails."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="music-license-core">
+  <img src="/images/diagrams/en/music-license.svg" width="1280" height="720" alt="Comparison diagram of AI Audio Tool: Rights and Quality and Music Licensing: Sync, Performance, and Platform Libraries.">
+  <figcaption>Compare <a href="https://context.tvcn.org/en/article/music-license/">Music Licensing: Sync, Performance, and Platform Libraries</a>: see what sync rights, performance rights and platform libraries each cover, then verify here that the licence scope of your cloned voice is written down; a convincing timbre is not enough.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
 

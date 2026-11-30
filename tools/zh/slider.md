@@ -35,6 +35,11 @@ source_kind: experience
   <img src="/images/diagrams/zh/slider.svg" alt="滑轨：起停与声音的结构示意图。">
   <figcaption>看“滑轨上放一杯水，慢起慢停”和“回放听轮子声”两处，判断这个参数能不能对应到一个具体的拍摄问题。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="buy-tripod-fluid-core">
+  <img src="/images/diagrams/zh/buy-tripod-fluid.svg" width="1280" height="720" alt="滑轨：起停与声音与购买液压云台：阻尼、平衡与回弹的对照示意图。">
+  <figcaption>对照<a href="https://tools.tvcn.org/article/buy-tripod-fluid/">购买液压云台：阻尼、平衡与回弹</a>：看液压云台的阻尼、平衡与回弹怎么让起停变顺；再回本页核自己的滑轨是不是慢起、匀走、缓停，轮子声进了对白就不算。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
 

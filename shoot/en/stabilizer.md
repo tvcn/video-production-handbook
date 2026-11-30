@@ -41,6 +41,11 @@ sources:
   <img src="/images/diagrams/en/stabilizer.svg" alt="Structure diagram for Stabilizer: Walk Like You Mean It.">
   <figcaption>Watch "Bend the knees, land heel first, and walk" and "Walk twenty meters without the rig to find"; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-camera-move-core">
+  <img src="/images/diagrams/en/deep-camera-move.svg" width="1280" height="720" alt="Comparison diagram of Stabilizer: Walk Like You Mean It and Camera move: handheld, stabiliser, coverage.">
+  <figcaption>Compare <a href="https://shoot.tvcn.org/en/article/deep-camera-move/">Camera move: handheld, stabiliser, coverage</a>: see how a covering shot joins a stabilized segment, then verify here that your steps land heel-first at even speed; choppy steps are not steady.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

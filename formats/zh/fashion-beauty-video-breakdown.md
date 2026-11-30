@@ -40,6 +40,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/fashion-beauty-video-breakdown.svg" alt="时尚美妆拉片专题图解">
   <figcaption>示意：时间、段落、画面、声音、作用，五列对齐看。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="fashion-beauty-video-structure-core">
+  <img src="/images/diagrams/zh/fashion-beauty-video-structure.svg" width="1280" height="720" alt="时尚美妆拉片：六个段落怎么落地与时尚美妆结构：六个拍点的对照示意图。">
+  <figcaption>对照<a href="https://formats.tvcn.org/article/fashion-beauty-video-structure/">时尚美妆结构：六个拍点</a>：看六段各自的画面与声音怎么分工；再回本页核自己的拆解有没有逐段通过线，只说风格不算。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

@@ -46,6 +46,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/rigging.svg" alt="Structure diagram for Rigging: Make the Joints Turn.">
   <figcaption>Watch "Rotate shoulder, elbow, and knee, ten frames each." and "If the mesh collapses, fix weights before adding"; judge whether the speed split between foreground, midground and background reads in one move.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-rig-handoff-core">
+  <img src="/images/diagrams/en/deep-rig-handoff.svg" width="1280" height="720" alt="Comparison diagram of Rigging: Make the Joints Turn and Rig handoff: from movable to deliverable.">
+  <figcaption>Compare <a href="https://animation.tvcn.org/en/article/deep-rig-handoff/">Rig handoff: from movable to deliverable</a>: see how a rig handoff turns "pullable" into "handover-ready", then verify here that your joints turn correctly first; fine weights are useless if the joint will not turn.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

@@ -46,6 +46,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/deepfake.svg" alt="Structure diagram for Deepfake Detection: Look Beyond the Face.">
   <figcaption>Watch "Step through five seconds: are teeth a single" and "Check background text, signs, and reflections in glasses"; judge what old problem it replaced and what new limit it added.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-ai-regulation-core">
+  <img src="/images/diagrams/en/deep-ai-regulation.svg" width="1280" height="720" alt="Comparison diagram of Deepfake Detection: Look Beyond the Face and AI compliance: labelling, deepfakes, data.">
+  <figcaption>Compare <a href="https://context.tvcn.org/en/article/deep-ai-regulation/">AI compliance: labelling, deepfakes, data</a>: see the labelling, deepfake and data requirements, then verify here that your detection covers teeth, ears, blinking, background text and light direction; looking at the face alone does not count.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

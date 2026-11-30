@@ -38,6 +38,11 @@ source_kind: experience
   <img src="/images/diagrams/en/speedbooster.svg" alt="Structure diagram for Speed Booster: Wider Angle, Faster Aperture.">
   <figcaption>Watch "Same position and lens, shoot with and without" and "Compare angle, exposure, and corner sharpness."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="buy-lens-first-core">
+  <img src="/images/diagrams/en/buy-lens-first.svg" width="1280" height="720" alt="Comparison diagram of Speed Booster: Wider Angle, Faster Aperture and Buy the Lens First: Focal Length, Aperture, Breathing.">
+  <figcaption>Compare <a href="https://tools.tvcn.org/en/article/buy-lens-first/">Buy the Lens First: Focal Length, Aperture, Breathing</a>: see how focal length, aperture and breathing trade off, then verify here that after adding the speed booster the edges hold and the aperture really gains about one stop; counting the multiplier alone is not enough.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
 

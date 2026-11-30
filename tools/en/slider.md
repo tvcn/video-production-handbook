@@ -37,6 +37,11 @@ source_kind: experience
   <img src="/images/diagrams/en/slider.svg" alt="Structure diagram for Slider: Start and Stop Quietly.">
   <figcaption>Watch "Put a cup of water on the slider" and "Play back for wheel noise."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="buy-tripod-fluid-core">
+  <img src="/images/diagrams/en/buy-tripod-fluid.svg" width="1280" height="720" alt="Comparison diagram of Slider: Start and Stop Quietly and Buying a Fluid Head: Drag, Counterbalance, and Return.">
+  <figcaption>Compare <a href="https://tools.tvcn.org/en/article/buy-tripod-fluid/">Buying a Fluid Head: Drag, Counterbalance, and Return</a>: see how a fluid head's drag, counterbalance and return make starts and stops smooth, then verify here that your slider starts slowly, travels evenly and stops gently; wheel noise in the dialogue does not count.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
 

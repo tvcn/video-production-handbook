@@ -35,6 +35,11 @@ source_kind: experience
   <img src="/images/diagrams/zh/wireless-video.svg" width="1280" height="700" alt="无线图传：延迟与干扰 工作图：结论、步骤与验收">
   <figcaption>从结论向右看：先确认条件，再按步骤复现，最后用验收清单判断能否使用。图中为 TVCN 原创教学示意，不是实测数据或厂商宣称。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="buy-wireless-lav-core">
+  <img src="/images/diagrams/zh/buy-wireless-lav.svg" width="1280" height="720" alt="无线图传：延迟与干扰与购买无线领夹：距离、断点与延迟的对照示意图。">
+  <figcaption>对照<a href="https://tools.tvcn.org/article/buy-wireless-lav/">购买无线领夹：距离、断点与延迟</a>：看无线领夹的距离、断点与延迟怎么量；再回本页核自己的图传是不是先测了延迟和干扰，再决定给导演还是跟焦，信号断了现场就停。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
 

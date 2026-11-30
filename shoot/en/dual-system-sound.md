@@ -40,6 +40,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/dual-system-sound.svg" alt="Structure diagram for Dual-System Sound: Slate and Timecode.">
   <figcaption>Watch "Clap three times at the head so camera" and "Jam timecode or announce the scene and take"; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-sound-rig-core">
+  <img src="/images/diagrams/en/deep-sound-rig.svg" width="1280" height="720" alt="Comparison diagram of Dual-System Sound: Slate and Timecode and Sound rig: dual system, wireless, boom.">
+  <figcaption>Compare <a href="https://shoot.tvcn.org/en/article/deep-sound-rig/">Sound rig: dual system, wireless, boom</a>: see how dual-system and wireless backup are recorded together, then verify here whether your sync is a clap or timecode; without either, post can only guess.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

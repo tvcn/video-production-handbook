@@ -39,6 +39,11 @@ sources:
   <img src="/images/diagrams/zh/deep-real-estate-video.svg" alt="看“入口、动线、功能、决定”四段；如果镜头只是在房间里扫，没有人物走路，观众记不住户型。">
   <figcaption>看“入口、动线、功能、决定”四段；如果镜头只是在房间里扫，没有人物走路，观众记不住户型。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="real-estate-video-structure-core">
+  <img src="/images/diagrams/zh/real-estate-video-structure.svg" width="1280" height="720" alt="房产空间：把户型拍成动线与房产空间结构：六个拍点的对照示意图。">
+  <figcaption>对照<a href="https://formats.tvcn.org/article/real-estate-video-structure/">房产空间结构：六个拍点</a>：看从进门到坐下的动线怎么拆成六个镜头；再回本页核自己的动线是不是一条能被走出来的路径，只是漂亮空镜不算。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

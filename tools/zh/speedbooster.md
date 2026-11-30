@@ -35,6 +35,11 @@ source_kind: experience
   <img src="/images/diagrams/zh/speedbooster.svg" alt="增光减焦：画幅与光圈的结构示意图。">
   <figcaption>看“同机位同镜头，装与不装各拍一张”和“比较视角、进光量和四角锐度”两处，判断这个参数能不能对应到一个具体的拍摄问题。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="buy-lens-first-core">
+  <img src="/images/diagrams/zh/buy-lens-first.svg" width="1280" height="720" alt="增光减焦：画幅与光圈与先买镜头：焦段、光圈与呼吸的对照示意图。">
+  <figcaption>对照<a href="https://tools.tvcn.org/article/buy-lens-first/">先买镜头：焦段、光圈与呼吸</a>：看焦段、光圈与呼吸怎么权衡；再回本页核自己加增光减焦后边缘有没有变软、光圈是不是真快了约一档，只算倍数不算。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
 

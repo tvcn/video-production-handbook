@@ -39,6 +39,11 @@ sources:
   <img src="/images/diagrams/zh/script-format.svg" alt="剧本格式：让全组读得懂的结构示意图。">
   <figcaption>看“每场开头写清内外景、地点、时间”和“动作段落不超过四行，第一次出现的人物名全大写”两处，判断人物想要的東西能不能用一个动作说出来。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-short-drama-core">
+  <img src="/images/diagrams/zh/deep-short-drama.svg" width="1280" height="720" alt="剧本格式：让全组读得懂与短剧：模板、拆解、剧本的对照示意图。">
+  <figcaption>对照<a href="https://formats.tvcn.org/article/deep-short-drama/">短剧：模板、拆解、剧本</a>：看模板、拆解与剧本的格式怎么服务现场；再回本页核自己的剧本能不能让摄影、录音和剪辑一眼找到信息，写得漂亮但找不到不算。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

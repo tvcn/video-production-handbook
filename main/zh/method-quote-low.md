@@ -40,6 +40,11 @@ sources:
   <img src="/images/diagrams/zh/method-quote-low.svg" alt="报价太低的结构示意图。">
   <figcaption>看“算保本价：天数乘日费，加设备、场地、后期和税”和“加百分之十到二十的风险，写清修改轮次和超时费”两处，判断症状能不能被复述成一句可观察的话。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="budget-quote-core">
+  <img src="/images/diagrams/zh/budget-quote.svg" width="1280" height="720" alt="报价太低与预算与报价：把风险写进数字的对照示意图。">
+  <figcaption>对照<a href="https://tools.tvcn.org/article/budget-quote/">预算与报价：把风险写进数字</a>：看五块预算与报价边界怎么逐项落数；再回本页核自己的报价有没有算天数、设备、后期和修改次数，只报一个总价不算。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

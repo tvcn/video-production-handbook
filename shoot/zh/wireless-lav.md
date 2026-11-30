@@ -39,6 +39,11 @@ sources:
   <img src="/images/diagrams/zh/wireless-lav.svg" alt="无线领夹：藏麦与备份的结构示意图。">
   <figcaption>看“把咪头藏在领口下十厘米，用医用胶带固定”和“发射器放在后腰，录一条备份轨”两处，判断高光、肤色和声音有没有被同时保住。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="buy-wireless-lav-core">
+  <img src="/images/diagrams/zh/buy-wireless-lav.svg" width="1280" height="720" alt="无线领夹：藏麦与备份与购买无线领夹：距离、断点与延迟的对照示意图。">
+  <figcaption>对照<a href="https://tools.tvcn.org/article/buy-wireless-lav/">购买无线领夹：距离、断点与延迟</a>：看距离、断点与延迟三项怎么量；再回本页核自己的藏麦与备用轨是否都在，只藏不备份不算。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

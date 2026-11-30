@@ -43,6 +43,11 @@ sources:
   <img src="/images/diagrams/en/project-structure.svg" alt="Structure diagram for Project Structure: Folders Beat Software.">
   <figcaption>Watch "Create 01_media, 02_project, 03_exports, and 04_docs at the" and "Name files date_scene_camera, never "final"."; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-asset-management-core">
+  <img src="/images/diagrams/en/deep-asset-management.svg" width="1280" height="720" alt="Comparison diagram of Project Structure: Folders Beat Software and Asset management: structure, proxies, versions.">
+  <figcaption>Compare <a href="https://post.tvcn.org/en/article/deep-asset-management/">Asset management: structure, proxies, versions</a>: see how structure, proxies and versions organize folders, then verify here that your files can still be found after switching software; if not, the structure was never set.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

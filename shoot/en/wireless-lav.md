@@ -42,6 +42,11 @@ sources:
   <img src="/images/diagrams/en/wireless-lav.svg" alt="Structure diagram for Wireless Lav: Hide It, Back It Up.">
   <figcaption>Watch "Hide the capsule ten centimeters below the collar" and "Put the transmitter at the lower back and"; judge whether highlights, skin and sound survive together.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="buy-wireless-lav-core">
+  <img src="/images/diagrams/en/buy-wireless-lav.svg" width="1280" height="720" alt="Comparison diagram of Wireless Lav: Hide It, Back It Up and Buying Wireless Lavs: Range, Dropouts, and Latency.">
+  <figcaption>Compare <a href="https://tools.tvcn.org/en/article/buy-wireless-lav/">Buying Wireless Lavs: Range, Dropouts, and Latency</a>: see how distance, dropouts and latency are measured, then verify here that both the hiding and the backup track are in place; hiding alone does not count.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

@@ -39,6 +39,11 @@ sources:
   <img src="/images/diagrams/zh/ending-choice.svg" alt="结尾：停在选择之后的结构示意图。">
   <figcaption>看“最后一个镜头拍选择后的动作：放下钥匙、关上门、转身走”和“不要补旁白说明他为什么这样做”两处，判断人物想要的東西能不能用一个动作说出来。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="voice-over-core">
+  <img src="/images/diagrams/zh/voice-over.svg" width="1280" height="720" alt="结尾：停在选择之后与旁白：别替观众总结的对照示意图。">
+  <figcaption>对照<a href="https://story.tvcn.org/article/voice-over/">旁白：别替观众总结</a>：看旁白哪里该留白、不替观众总结；再回本页核自己的结尾是不是停在选择之后，再加一段解释就把观众那句说没了。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

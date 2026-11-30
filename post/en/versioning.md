@@ -43,6 +43,11 @@ sources:
   <img src="/images/diagrams/en/versioning.svg" alt="Structure diagram for Versioning: Never Name It Final.">
   <figcaption>Watch "Name files date_platform_duration_v3, e.g. 20261122_web_60s_v3." and "Log what changed, why, and who approved it."; judge whether removing one shot makes the scene faster rather than muddier.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-asset-management-core">
+  <img src="/images/diagrams/en/deep-asset-management.svg" width="1280" height="720" alt="Comparison diagram of Versioning: Never Name It Final and Asset management: structure, proxies, versions.">
+  <figcaption>Compare <a href="https://post.tvcn.org/en/article/deep-asset-management/">Asset management: structure, proxies, versions</a>: see how structure, proxies and versions are separated, then verify here that your file names carry date, platform, duration and change reason; "final" alone does not count.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

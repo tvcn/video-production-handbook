@@ -35,6 +35,11 @@ source_kind: experience
   <img src="/images/diagrams/zh/mirrorless-video.svg" alt="微单拍视频：过热、果冻、裁切的结构示意图。">
   <figcaption>看“连续录 30 分钟过不过热”和“横摇栏杆看果冻、切 60p 看裁切”两处，判断这台微单能不能拍你的视频。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="dslr-video-core">
+  <img src="/images/diagrams/zh/dslr-video.svg" width="1280" height="720" alt="微单拍视频：过热、果冻、裁切与单反拍视频：电影感下沉的对照示意图。">
+  <figcaption>对照<a href="https://context.tvcn.org/article/dslr-video/">单反拍视频：电影感下沉</a>：看单反机身在视频上做了什么取舍、“电影感”从哪来；再回本页核微单的过热、果冻、裁画幅三项是不是先查清，只比画质不查这三项不算。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
 

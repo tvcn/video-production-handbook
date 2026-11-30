@@ -40,6 +40,11 @@ sources:
   <img src="/images/diagrams/zh/versioning.svg" alt="版本管理：别用“final 真的 final”的结构示意图。">
   <figcaption>看“文件名用日期_平台_时长_v3，例如 20261122_web_60s_v3”和“改动写进版本表：改了什么、为什么、谁批准”两处，判断剪掉一个镜头后，节奏是更快还是更乱。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-asset-management-core">
+  <img src="/images/diagrams/zh/deep-asset-management.svg" width="1280" height="720" alt="版本管理：别用“final 真的 final”与资产管理：结构、代理、版本的对照示意图。">
+  <figcaption>对照<a href="https://post.tvcn.org/article/deep-asset-management/">资产管理：结构、代理、版本</a>：看结构、代理、版本三层怎么分；再回本页核自己的文件名有没有日期、平台、时长和改动原因，只写 final 不算。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

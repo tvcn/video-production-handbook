@@ -40,6 +40,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/deep-location-sound-chain.svg" width="1280" height="720" alt="现场声音链：从麦克风到备份 决策图：从条件经三道门槛到同条件对照与验收。">
   <figcaption>从左侧「录音机：32-bit 浮点」向右看：先用「小声对白峰值在 -12 dB 左右，底噪可听」定输入，再用「故意削波后 32-bit 能恢复可懂度」做动作，最后用「风噪测试证明浮点救不回被风吞掉的对白」验收；任一门槛不成立就回到对应单页。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="field-recorder-core">
+  <img src="/images/diagrams/zh/field-recorder.svg" width="1280" height="720" alt="现场声音链：从麦克风到备份与录音机：32-bit 浮点的对照示意图。">
+  <figcaption>对照<a href="https://tools.tvcn.org/article/field-recorder/">录音机：32-bit 浮点</a>：看录音机的 32 位浮点怎么给整条链留余量；再回本页核自己的麦克风、无线、录音机、备份和场记有没有接成一条链，只升级一支麦克风不算。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

@@ -41,6 +41,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/deep-sound-rig.svg" width="1280" height="720" alt="Decision map for Sound rig: dual system, wireless, boom: conditions, three gates, same-condition comparison and acceptance.">
   <figcaption>Read from Dual-System Sound: Slate and Timecode on the left: set the input with Every take starts with three claps visible and audible, act with Timecode or slate notes are complete enough for post to match audio by scene, and accept with After sync, playback stays in lip-sync from head to tail. Return to the single page when a gate fails. Original TVCN diagram, not a photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-location-sound-chain-core">
+  <img src="/images/diagrams/en/deep-location-sound-chain.svg" width="1280" height="720" alt="Comparison diagram of Sound rig: dual system, wireless, boom and Location sound chain: mic to backup.">
+  <figcaption>Compare <a href="https://tools.tvcn.org/en/article/deep-location-sound-chain/">Location sound chain: mic to backup</a>: see how each link from mic to backup connects, then verify here that dual-system, wireless backup and boom position hold; one expensive mic is not enough.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

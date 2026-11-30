@@ -40,6 +40,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/fashion-beauty-video-breakdown.svg" alt="Fashion &amp; Beauty breakdown diagram">
   <figcaption>Diagram: time, beat, picture, sound, and job aligned in five columns.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="fashion-beauty-video-structure-core">
+  <img src="/images/diagrams/en/fashion-beauty-video-structure.svg" width="1280" height="720" alt="Comparison diagram of Fashion & Beauty Breakdown: Six Beats in Practice and Fashion & Beauty Structure: Six Beats.">
+  <figcaption>Compare <a href="https://formats.tvcn.org/en/article/fashion-beauty-video-structure/">Fashion & Beauty Structure: Six Beats</a>: see how each of the six segments assigns picture and sound, then verify here that your own breakdown has a pass line for every segment; naming a style is not enough.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

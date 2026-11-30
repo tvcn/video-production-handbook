@@ -40,6 +40,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/food-video-breakdown.svg" alt="美食桌面拉片专题图解">
   <figcaption>示意：时间、段落、画面、声音、作用，五列对齐看。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="food-video-structure-core">
+  <img src="/images/diagrams/zh/food-video-structure.svg" width="1280" height="720" alt="美食桌面拉片：六个段落怎么落地与美食桌面结构：六个拍点的对照示意图。">
+  <figcaption>对照<a href="https://formats.tvcn.org/article/food-video-structure/">美食桌面结构：六个拍点</a>：看六拍的画面、声音与通过线怎么逐段落地；再回本页核自己的拆解是否每段都有可核对的动作，只列菜名不算。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

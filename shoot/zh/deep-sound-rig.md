@@ -41,6 +41,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/deep-sound-rig.svg" width="1280" height="720" alt="声音吊杆：双系统、无线、杆操 决策图：从条件经三道门槛到同条件对照与验收。">
   <figcaption>从左侧「双系统录音：合板不靠猜」向右看：先用「每条素材的开头有三次拍手，画面和声音都能看到」定输入，再用「时间码或场号记录完整，后期能按场次找到对应音频」做动作，最后用「对齐后整条播放，唇音没有越走越偏」验收；任一门槛不成立就回到对应单页。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-location-sound-chain-core">
+  <img src="/images/diagrams/zh/deep-location-sound-chain.svg" width="1280" height="720" alt="声音吊杆：双系统、无线、杆操与现场声音链：从麦克风到备份的对照示意图。">
+  <figcaption>对照<a href="https://tools.tvcn.org/article/deep-location-sound-chain/">现场声音链：从麦克风到备份</a>：看从麦克风到备份的每一环怎么接；再回本页核自己的双系统、无线备份和杆操位置是否成立，只靠一支贵麦克风不算。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

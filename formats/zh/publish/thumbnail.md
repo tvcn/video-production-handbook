@@ -42,6 +42,11 @@ verified: 2026-11-28
   <img src="/images/diagrams/zh/thumbnail.svg" width="1280" height="720" alt="封面决策图：先确认主体和正片承诺，再按 1280×720 母版计算小样，检查 16:9、1:1、9:16 裁切，最后记录两秒辨识测试与发布规格。">
   <figcaption>看左侧母版到 200 像素小样的比例，再看中间三种裁切是否保留主体；右侧测试只记录实际看到的内容，不把审美票当点击数据。图中为 TVCN 原创尺寸与决策示意，不是平台界面或测试截图。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="method-thumbnail-weak-core">
+  <img src="/images/diagrams/zh/method-thumbnail-weak.svg" width="1280" height="720" alt="封面缩到 200 像素，还认得出吗与封面没人点的对照示意图。">
+  <figcaption>对照<a href="https://tvcn.org/article/method-thumbnail-weak/">封面没人点</a>：看“封面没人点”的失败归因怎么定主体与承诺；再回本页核自己的 200 像素黑白稿和裁切检查有没有做，凭大图审美不算。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 <h2>任务与结论</h2>

@@ -41,6 +41,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/lighting-style.svg" alt="灯光风格：柔、硬、自然的结构示意图。">
   <figcaption>看“先选一个参考：柔光、硬光或窗光，只用一个方向”和“用同一方向拍三档强度，比较脸上结构”两处，判断高光、肤色和声音有没有被同时保住。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="nd-gel-core">
+  <img src="/images/diagrams/zh/nd-gel.svg" width="1280" height="720" alt="灯光风格：柔、硬、自然与灯光色纸：CTO、CTB、ND的对照示意图。">
+  <figcaption>对照<a href="https://tools.tvcn.org/article/nd-gel/">灯光色纸：CTO、CTB、ND</a>：看 CTO、CTB 与 ND 色纸怎么主动控制色温与曝光；再回本页核自己的风格是不是只选了柔、硬、自然其中一个方向，三个都要就没有态度。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

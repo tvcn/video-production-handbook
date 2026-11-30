@@ -34,6 +34,11 @@ source_kind: experience
   <img src="/images/diagrams/zh/fluid-head.svg" alt="液压云台：三脚架怎么跟的结构示意图。">
   <figcaption>看“装完整机器，调好阻尼”和“做做一次 3 秒起幅、5 秒横摇、3 秒落幅，判断这台云台能不能摇得平顺、起停不顿”两处，判断这个参数能不能对应到一个具体的拍摄问题。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="buy-tripod-fluid-core">
+  <img src="/images/diagrams/zh/buy-tripod-fluid.svg" width="1280" height="720" alt="液压云台：三脚架怎么跟与购买液压云台：阻尼、平衡与回弹的对照示意图。">
+  <figcaption>对照<a href="https://tools.tvcn.org/article/buy-tripod-fluid/">购买液压云台：阻尼、平衡与回弹</a>：看阻尼、平衡与回弹三项怎么在现场验；再回本页核自己的起停是不是顺，一碰就飞就不算通过。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
 

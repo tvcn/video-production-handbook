@@ -42,6 +42,11 @@ sources:
   <img src="/images/diagrams/en/script-format.svg" alt="Structure diagram for Script Format: Make the Whole Crew Read It.">
   <figcaption>Watch "Open every scene with interior or exterior, location," and "Keep action blocks under four lines; capitalize a"; judge whether the want can be said with one visible action.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-short-drama-core">
+  <img src="/images/diagrams/en/deep-short-drama.svg" width="1280" height="720" alt="Comparison diagram of Script Format: Make the Whole Crew Read It the Same Way and Short drama: template, breakdown, script.">
+  <figcaption>Compare <a href="https://formats.tvcn.org/en/article/deep-short-drama/">Short drama: template, breakdown, script</a>: see how template, breakdown and script format serve the set, then verify here that your script lets camera, sound and editing find information at a glance; beautiful prose that cannot be found does not count.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

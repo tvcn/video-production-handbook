@@ -42,6 +42,11 @@ sources:
   <img src="/images/diagrams/en/method-quote-low.svg" alt="Structure diagram for Your Quote Is Too Low.">
   <figcaption>Watch "Calculate break-even: days times day rate plus gear," and "Add ten to twenty percent risk, and state"; judge whether the symptom can be restated as one observable sentence.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="budget-quote-core">
+  <img src="/images/diagrams/en/budget-quote.svg" width="1280" height="720" alt="Comparison diagram of Your Quote Is Too Low and Budget and Quote: Put Risk into the Number.">
+  <figcaption>Compare <a href="https://tools.tvcn.org/en/article/budget-quote/">Budget and Quote: Put Risk into the Number</a>: see how each of the five budget blocks is calculated, then verify here that your quote counts days, gear, post and revision rounds; a single total price does not count.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

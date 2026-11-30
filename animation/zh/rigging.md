@@ -41,6 +41,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/rigging.svg" alt="绑定：让关节能转的结构示意图。">
   <figcaption>看“先先转肩、肘、膝三个关节，各拍 10 帧”和“如果网格塌陷，先调权重，不要加更多骨骼”两处，核对本页“绑定先让关节转得对，再让皮肤变形好看”是否在同一次回放里成立；只说有变化不算通过。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-rig-handoff-core">
+  <img src="/images/diagrams/zh/deep-rig-handoff.svg" width="1280" height="720" alt="绑定：让关节能转与绑定交接：把“能拉”做成“能交”的对照示意图。">
+  <figcaption>对照<a href="https://animation.tvcn.org/article/deep-rig-handoff/">绑定交接：把“能拉”做成“能交”</a>：看绑定交接怎么把“能拉”做成“能交”；再回本页核自己的关节是不是先转对了，权重再细但关节转不动就没用。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论

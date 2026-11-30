@@ -41,6 +41,11 @@ sources:
   <img src="/images/diagrams/en/ending-choice.svg" alt="Structure diagram for Ending: Stop After the Choice.">
   <figcaption>Watch "Make the last shot an action after the" and "Do not add voice-over explaining why."; judge whether the want can be said with one visible action.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="voice-over-core">
+  <img src="/images/diagrams/en/voice-over.svg" width="1280" height="720" alt="Comparison diagram of Ending: Stop After the Choice and Voice-Over: Do Not Summarize What the Picture Already Says.">
+  <figcaption>Compare <a href="https://story.tvcn.org/en/article/voice-over/">Voice-Over: Do Not Summarize What the Picture Already Says</a>: see what a voice-over should leave out rather than summarize, then verify here that your ending stops after the choice; one more line of explanation takes away the audience's own.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer

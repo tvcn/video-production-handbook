@@ -43,6 +43,11 @@ verified: 2026-11-28
   <img src="/images/diagrams/en/thumbnail.svg" width="1280" height="720" alt="Thumbnail decision flow: define subject and film promise, calculate a 200-pixel proof from a 1280 by 720 master, inspect 16:9, 1:1 and 9:16 crops, then record recognition and delivery specifications.">
   <figcaption>Check the master-to-proof scale on the left and subject survival in the three center crops; the right-hand test records only what people actually report, never treating preference as click data. Original TVCN dimension and decision diagram, not a platform interface or test screenshot.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="method-thumbnail-weak-core">
+  <img src="/images/diagrams/en/method-thumbnail-weak.svg" width="1280" height="720" alt="Comparison diagram of Does the Cover Still Read at 200 Pixels? and The Thumbnail Gets No Clicks.">
+  <figcaption>Compare <a href="https://tvcn.org/en/article/method-thumbnail-weak/">The Thumbnail Gets No Clicks</a>: see how the "nobody clicks" failure fixes subject and promise first, then verify here that the 200-pixel greyscale and crop checks were done; judging by the full-size image does not count.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 <h2>Task and answer</h2>

@@ -39,6 +39,11 @@ sources:
   <img src="/images/diagrams/zh/stabilizer.svg" alt="稳定器：走路的节奏的结构示意图。">
   <figcaption>看“膝盖微屈，脚跟先落地，走直线”和“上机器前先空走二十米，找到匀速”两处，判断高光、肤色和声音有没有被同时保住。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-camera-move-core">
+  <img src="/images/diagrams/zh/deep-camera-move.svg" width="1280" height="720" alt="稳定器：走路的节奏与运镜：手持、稳定器、覆盖的对照示意图。">
+  <figcaption>对照<a href="https://shoot.tvcn.org/article/deep-camera-move/">运镜：手持、稳定器、覆盖</a>：看覆盖镜头怎么接住稳定段；再回本页核自己的步态是不是脚跟着地、速度均匀，碎步就不算稳。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论
