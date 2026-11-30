@@ -44,6 +44,11 @@ verified: 2026-11-28
   <img src="/images/diagrams/en/vertical-drama.svg" width="1280" height="720" alt="A 30-second vertical two-person scene timeline, character information gap and face-high hands-low framing, with a decision that the turn must change control.">
   <figcaption>Allocate want, false answer, clue and turn on the right, then compare the vertical framing on the left; if the turn does not change who controls whom, repair the action instead of adding a second reversal. Original TVCN explanatory diagram, not footage.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="case-short-drama-composite-core">
+  <img src="/images/diagrams/en/case-short-drama-composite.svg" width="1280" height="720" alt="Comparison diagram of vertical drama and a short-drama composite case.">
+  <figcaption>Compare the hook, safe area and continuity checks in <a href="https://tvcn.org/en/article/case-short-drama-composite/">the short-drama composite case</a>: check whether the 30-second turn changes the control relationship and clears platform overlays, then count the information gap in the first three seconds here; vertical framing alone is not a pass.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
@@ -155,6 +160,8 @@ Download the [30-second vertical-drama design and acceptance record](../../../as
 - Final acceptance uses target-phone legibility, complete 30-second material and the project's clearance list. Platform rules constrain publication; they do not prove the drama works.
 
 <!-- SOURCES_START -->
+Read [Structural Turns](https://story.tvcn.org/en/article/deep-structure-turn/) upstream, [Shot-Size Record](https://shoot.tvcn.org/en/article/shot-size/) downstream and [Short Drama](https://formats.tvcn.org/en/article/deep-short-drama/) sideways.
+
 ## Sources / Experience note
 
 - [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Relevance reviewed 2026-11-28. Used for pre-publication checks; it is not a vertical-drama structure or audience-performance standard.

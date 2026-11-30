@@ -43,6 +43,11 @@ verified: 2026-11-28
   <img src="/images/diagrams/en/documentary.svg" width="1280" height="720" alt="Documentary evidence chain from person and deadline through consent, observation, coverage, interview, edit and review; missing proof returns to the location.">
   <figcaption>Follow the arrows to test whether person, deadline, obstacle and before-and-after actions form an evidence chain; the final branch decides pickup, new subject or stop, never narration that invents change. Original TVCN process diagram, not location footage.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="documentary-ethics-core">
+  <img src="/images/diagrams/en/documentary-ethics.svg" width="1280" height="720" alt="Comparison diagram of a documentary short and documentary-ethics consent gates.">
+  <figcaption>Compare the consent and privacy gates in <a href="https://context.tvcn.org/en/article/documentary-ethics/">Documentary Ethics</a>: check whether every selected clip can be traced back to the question chain and consent record, then verify here that the change is assembled from evidence rather than announced by narration; real people are not permission.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 <h2>Task and answer</h2>
@@ -149,6 +154,8 @@ verified: 2026-11-28
 <p>This heading preserves the legacy navigation label. The paragraph provides method only: it does not present the fictional vendor as an anonymous client review or reuse budget, client outcomes or platform performance. Waiting for a real decision and checking each claim are reusable; the person, runtime and consent conditions are not.</p>
 
 <!-- SOURCES_START -->
+Read [Interview Questions](https://story.tvcn.org/en/article/interview-questions/) upstream, [Dialogue Editing](https://post.tvcn.org/en/article/deep-dialogue-edit/) downstream and [Interview Structure](https://formats.tvcn.org/en/article/interview-structure/) sideways.
+
 <h2>References and further reading</h2>
 <ul>
 <li>[S43] <a href="https://www.bfi.org.uk/bfi-national-archive">BFI: National Archive</a> — Accessed 2026-11-28. Used for archive, provenance and work-context terminology; not used to prove the change structure, timecodes or audience response in this article.</li>

@@ -43,6 +43,11 @@ verified: 2026-11-28
   <img src="/images/diagrams/zh/vertical-drama.svg" width="1280" height="720" alt="30秒竖屏双人戏的时间分配、人物信息差和脸在上手在下的构图，以及翻转后必须改变权力关系的决策。">
   <figcaption>先按右侧30秒预算安排目标、假答案、伏笔和翻转，再对照左侧竖屏构图；翻转若没有改变谁控制谁，就改动作，不加第二次反转。图中为 TVCN 原创示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="case-short-drama-composite-core">
+  <img src="/images/diagrams/zh/case-short-drama-composite.svg" width="1280" height="720" alt="竖屏短剧与短剧复合案例的钩子、安全框和状态对照示意图。">
+  <figcaption>对照<a href="https://tvcn.org/article/case-short-drama-composite/">短剧复合案例</a>的钩子、安全框与跨集状态：看 30 秒关系翻转是否改变控制关系并避开平台控件遮挡，再回本页数前 3 秒的信息差；“竖屏”本身不是通过线。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论
@@ -154,6 +159,8 @@ verified: 2026-11-28
 - 最终以目标手机上的可读性、完整30秒素材和项目授权清单验收；平台规则只约束发布，不证明剧情有效。
 
 <!-- SOURCES_START -->
+上游读 [结构转折：中点、结尾、格式](https://story.tvcn.org/article/deep-structure-turn/)，下游读 [景别记录：让信息、画幅与观看距离一起成立](https://shoot.tvcn.org/article/shot-size/)，横向读 [短剧：模板、结构、剧本](https://formats.tvcn.org/article/deep-short-drama/)。
+
 ## 参考与延伸阅读 / 经验说明
 
 - [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973) — 2026-11-28 复核用途。用于发布前核对限制；不是竖屏短剧结构或观众效果标准。

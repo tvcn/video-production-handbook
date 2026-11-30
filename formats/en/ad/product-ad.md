@@ -44,6 +44,11 @@ verified: 2026-11-28
   <img src="/images/diagrams/en/product-ad.svg" width="1280" height="720" alt="A 15-second product-ad timeline from problem and demonstration to result and action, with a decision to pause or rewrite a claim that lacks visible proof.">
   <figcaption>Read the 15-second timeline above, then inspect the middle claim-action-proof chain; if proof is missing, pause or rewrite the claim instead of using adjectives, music or subtitles in place of demonstration. Original TVCN explanatory diagram, not footage.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="case-brand-product-composite-core">
+  <img src="/images/diagrams/en/case-brand-product-composite.svg" width="1280" height="720" alt="Comparison diagram of a product ad and a one-claim, six-shot product case.">
+  <figcaption>Compare <a href="https://tvcn.org/en/article/case-brand-product-composite/">the one-claim, six-shot product case</a>: check whether the problem, evidence and action each have a visible proof in 15 seconds, then return here and test whether an adjective can be replaced by one action; rewrite an unsupported claim instead of covering it with music or captions.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
@@ -152,6 +157,8 @@ Download the [15-second product-ad evidence and acceptance record](../../../asse
 - Final acceptance uses normal-speed footage, evidence sources, target-phone preview and approved copy. Platform rules do not replace advertising-compliance review.
 
 <!-- SOURCES_START -->
+Read [Object Storytelling](https://story.tvcn.org/en/article/deep-scene-object/) upstream, [Shot-Size Record](https://shoot.tvcn.org/en/article/shot-size/) downstream and [Brand Film](https://formats.tvcn.org/en/article/brand-film/) sideways.
+
 ## Sources / Experience note
 
 - [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Relevance reviewed 2026-11-28. Used for pre-publication checks; it is not an ad-effectiveness or product-evidence standard.

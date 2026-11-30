@@ -41,6 +41,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/tutorial-structure.svg" alt="教程结构：一个问题只教一件事的结构示意图。">
   <figcaption>看“只教一个动作：如何把素材导入并设代理”和“先给完成后的结果，再拆步骤”两处，判断前三秒给出的理由，能不能撑到结尾。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-course-video-core">
+  <img src="/images/diagrams/zh/deep-course-video.svg" width="1280" height="720" alt="教程结构与课程片四步的对照示意图。">
+  <figcaption>对照<a href="https://formats.tvcn.org/article/deep-course-video/">课程片四步</a>的目标—示范—练习—验收：看讲解结束后观众是否立刻做一个动作，再回本页核开头 10 秒的成品与片尾 3 项检查能否对上；讲完不等于学会。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 适用条件
@@ -89,6 +94,8 @@ source_kind: sourced
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+上游读 [道具叙事：让物件替角色说话](https://story.tvcn.org/article/deep-scene-object/)，下游读 [景别记录：让信息、画幅与观看距离一起成立](https://shoot.tvcn.org/article/shot-size/)，横向读 [口播：把60秒做成可验收的单观点视频](https://formats.tvcn.org/article/talking-head/)。
+
 ## 参考与延伸阅读
 
 - [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「先给成品，再给步骤」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

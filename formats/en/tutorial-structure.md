@@ -45,6 +45,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/tutorial-structure.svg" alt="Structure diagram for Tutorial Structure: One Problem, One Skill.">
   <figcaption>Watch "Teach one action: import footage and set proxies." and "Show the finished result before breaking down steps."; judge whether the reason given in the first three seconds still holds at the end.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-course-video-core">
+  <img src="/images/diagrams/en/deep-course-video.svg" width="1280" height="720" alt="Comparison diagram of tutorial structure and the course-video four steps.">
+  <figcaption>Compare the goal-demo-practice-check sequence in <a href="https://formats.tvcn.org/en/article/deep-course-video/">Course Video</a>: check whether the viewer performs one action immediately after the demonstration, then match the first ten seconds of result with the three-item end checklist here; explaining is not learning.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
@@ -88,7 +93,7 @@ Conclusion:One problem, one skill. Three tricks in one tutorial means none is le
 
 ## Worked example
 
-Reproduce once with this page's object: Teach one action: import footage and set proxies.
+Reproduce the recorded case: a tutorial of 5 minutes with 1 clip, cut from 8 minutes of menu walkthrough to 3 steps, with the final file shown in the first 10 seconds and 30 seconds of common failures at the end; the viewer must export 1 file alone and pass 3 checks.
 
 ## Decision table
 
@@ -132,6 +137,8 @@ Reproduce once with this page's object: Teach one action: import footage and set
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+Read [Object Storytelling](https://story.tvcn.org/en/article/deep-scene-object/) upstream, [Shot-Size Record](https://shoot.tvcn.org/en/article/shot-size/) downstream and [Talking Head](https://formats.tvcn.org/en/article/talking-head/) sideways.
+
 ## References and further reading
 
 - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Show the result before the steps" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

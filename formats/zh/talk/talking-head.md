@@ -42,6 +42,11 @@ known_failures: "已知风险：把纸面计时当真实语速、把字幕当口
   <img src="/images/diagrams/zh/talking-head.svg" width="1280" height="720" alt="60秒口播从锁观点、口语块、证据插入到小屏验收的流程，以及超时时先删第二例子的决策。">
   <figcaption>先看上方四个制作环节，再按中间60秒预算分配内容；超时先删第二例子，信息缺失先改句子或补证据，不靠字幕硬解释。图中为 TVCN 原创示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="dialogue-core">
+  <img src="/images/diagrams/zh/dialogue.svg" width="1280" height="720" alt="口播与对白写作第三件事策略的对照示意图。">
+  <figcaption>对照<a href="https://story.tvcn.org/article/dialogue/">对白写作</a>的“第三件事”策略：看单观点能否由一个可见动作而不是形容词承担，再回本页核删掉这句后信息是否还在；删句即失义就补证据，不靠口播硬说。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论
@@ -150,6 +155,8 @@ known_failures: "已知风险：把纸面计时当真实语速、把字幕当口
 - 平台上传与社区规则只约束发布行为，不证明本页的创意结构有效。
 
 <!-- SOURCES_START -->
+上游读 [排练：先走位，再给台词](https://story.tvcn.org/article/rehearsal/)，下游读 [对白剪辑：让停顿说话](https://post.tvcn.org/article/deep-dialogue-edit/)，横向读 [教程结构：一个问题只教一件事](https://formats.tvcn.org/article/tutorial-structure/)。
+
 ## 参考与延伸阅读 / 经验说明
 
 - [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973) — 2026-11-28 复核用途。用于提醒发布前核对平台规则；不是口播创作、试读或完播标准。

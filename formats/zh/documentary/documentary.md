@@ -42,6 +42,11 @@ verified: 2026-11-28
   <img src="/images/diagrams/zh/documentary.svg" width="1280" height="720" alt="纪录片变化证据链：从人物与时限出发，经过同意、观察、覆盖、采访、剪辑和回看；无法证明变化时回到现场补拍。">
   <figcaption>沿箭头核对人物、时限、阻碍和前后动作是否构成证据链；右下角决定补拍、换人物或停止，不用旁白制造变化。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="documentary-ethics-core">
+  <img src="/images/diagrams/zh/documentary-ethics.svg" width="1280" height="720" alt="纪录短片与纪录片伦理同意、隐私门的对照示意图。">
+  <figcaption>对照<a href="https://context.tvcn.org/article/documentary-ethics/">纪录片伦理</a>的同意与隐私门：看每个入选片段能否回到问题链和同意记录，再回本页核“看到变化”是否由证据组装而不是旁白宣称；“真实人物”不能代替授权。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 <h2>任务与结论</h2>
@@ -148,6 +153,8 @@ verified: 2026-11-28
 <p>此标题用于兼容旧内容导航。本段只提供方法，不把虚构摊贩例子描述成匿名客户复盘，也不沿用其中的预算、客户成果或平台表现。可复用的是等待真实决定和逐句核对证据，不可照搬的是具体人物、时长和授权条件。</p>
 
 <!-- SOURCES_START -->
+上游读 [采访问题：别问“你有什么感受”](https://story.tvcn.org/article/interview-questions/)，下游读 [对白剪辑：让停顿说话](https://post.tvcn.org/article/deep-dialogue-edit/)，横向读 [采访结构：问题比机器重要](https://formats.tvcn.org/article/interview-structure/)。
+
 <h2>参考与延伸阅读</h2>
 <ul>
 <li>[S43] <a href="https://www.bfi.org.uk/bfi-national-archive">BFI：国家档案馆</a> — 2026-11-28 访问。用于理解档案、来源和作品语境的术语；不用于证明本文的变化结构、时间码或观众反应。</li>

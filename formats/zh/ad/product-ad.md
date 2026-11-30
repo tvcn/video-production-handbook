@@ -43,6 +43,11 @@ verified: 2026-11-28
   <img src="/images/diagrams/zh/product-ad.svg" width="1280" height="720" alt="15秒产品广告从问题、演示、结果到行动的时间线，以及主张没有可见证据时暂停或改写主张的决策。">
   <figcaption>先看上方的15秒时间线，再检查中间的“主张—动作—证据”链；证据不足就暂停或改写主张，不要用形容词、音乐或字幕替代演示。图中为 TVCN 原创示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="case-brand-product-composite-core">
+  <img src="/images/diagrams/zh/case-brand-product-composite.svg" width="1280" height="720" alt="产品广告与品牌产品案例的一项主张六镜头对照示意图。">
+  <figcaption>对照<a href="https://tvcn.org/article/case-brand-product-composite/">品牌产品案例</a>的一项主张六镜头：看 15 秒里问题、证据、动作是否各有可见凭据，再回本页核“形容词能不能换成一个动作”；没有证据的主张先改写，不靠音乐和字幕补足。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论
@@ -151,6 +156,8 @@ verified: 2026-11-28
 - 最终以原速素材、证据来源、目标手机预览和已批准文案验收；平台规则不替代广告合规审查。
 
 <!-- SOURCES_START -->
+上游读 [道具叙事：让物件替角色说话](https://story.tvcn.org/article/deep-scene-object/)，下游读 [景别记录：让信息、画幅与观看距离一起成立](https://shoot.tvcn.org/article/shot-size/)，横向读 [品牌片：先让人相信一句话](https://formats.tvcn.org/article/brand-film/)。
+
 ## 参考与延伸阅读 / 经验说明
 
 - [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973) — 2026-11-28 复核用途。用于发布前核对平台限制；不是广告效果或产品证据标准。

@@ -43,6 +43,11 @@ known_failures: "Known risks: treating paper timing as real speech rate, using s
   <img src="/images/diagrams/en/talking-head.svg" width="1280" height="720" alt="A 60-second talking-head workflow from one claim and spoken blocks to proof inserts and phone review, with a decision to cut the second example when time runs out.">
   <figcaption>Read the four production stages above, then allocate the middle 60-second budget; when over time, cut the second example, and when meaning is missing, repair the sentence or proof instead of forcing subtitles to explain. Original TVCN explanatory diagram, not footage.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="dialogue-core">
+  <img src="/images/diagrams/en/dialogue.svg" width="1280" height="720" alt="Comparison diagram of talking head and the dialogue third-object strategy.">
+  <figcaption>Compare the third-object strategy in <a href="https://story.tvcn.org/en/article/dialogue/">Dialogue</a>: check whether the single viewpoint can be carried by one visible action rather than adjectives, then remove the sentence here and see whether the information survives; if meaning disappears, add evidence instead of forcing the line.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
@@ -151,6 +156,8 @@ Download the [60-second talking-head production and acceptance record](../../../
 - Platform upload and community rules constrain publication; they do not prove that this creative structure works.
 
 <!-- SOURCES_START -->
+Read [Rehearsal](https://story.tvcn.org/en/article/rehearsal/) upstream, [Dialogue Editing](https://post.tvcn.org/en/article/deep-dialogue-edit/) downstream and [Tutorial Structure](https://formats.tvcn.org/en/article/tutorial-structure/) sideways.
+
 ## Sources / Experience note
 
 - [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Relevance reviewed 2026-11-28. Used as a reminder to check publishing rules; it is not a talking-head writing, read-through or completion standard.

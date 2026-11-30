@@ -41,6 +41,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/interview-structure.svg" width="1280" height="720" alt="访谈先把空泛问题改成具体经历，再按动作是否可拍选择单机或双机；拍摄时记录问题、动作和上下文，剪辑据此决定保留、补问或披露。">
   <figcaption>左侧先改问题，中部按可拍动作选择单机或双机，右侧用现场记录约束剪辑；信息不足时先补问，不用 AI 画面冒充现场。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="interview-questions-core">
+  <img src="/images/diagrams/zh/interview-questions.svg" width="1280" height="720" alt="采访结构与采访问题改写的动作追问对照示意图。">
+  <figcaption>对照<a href="https://story.tvcn.org/article/interview-questions/">采访问题改写</a>的动作追问：看“上一次做错的决定”能否带回时间、人物与代价，再回本页核原问题、时间码与同意范围是否同时记录；“你有什么感受”不能进入候选。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 <h2 id="task">任务与结论</h2>
@@ -119,6 +124,7 @@ source_kind: sourced
 <tr><td>5. 补背景</td><td>公司信息移到片尾字幕，访谈只留一个决定和它的代价</td><td>结构更集中；未公开信息按同意范围删除</td></tr>
 <tr><td>6. 验收</td><td>让未参与录制的人复述人物、地点、动作和转折</td><td>能复述具体场景才算通过；只剩“他很努力”就补问</td></tr>
 </tbody></table></div>
+<p>把案例复做一遍：5 分钟访谈用 2 台机器，前 20 分钟的空泛提问改成一次失败追问，保留 4 秒停顿，音乐只在开头 5 秒出现，任一数字对不上就回到现场记录表。</p>
 <p>取舍：放弃“创始人故事加公司里程碑”的完整叙事，只围绕一次失败展开。音乐只在前 5 秒出现，后面依靠人声。若该决定不能播出，就换成另一个已获批的具体经历；若第二台相机故障，就明确使用单机加补拍，不伪造同步双机。</p>
 
 <h2 id="decisions">决策表</h2>
@@ -173,6 +179,8 @@ source_kind: sourced
 
 <!-- DEEP_DIVE_END -->
 <!-- SOURCES_START -->
+上游读 [对白：让人物用嘴争，不用嘴解释](https://story.tvcn.org/article/dialogue/)，下游读 [访谈布光：窗、单灯与混合光](https://shoot.tvcn.org/article/deep-interview-light/)，横向读 [纪录短片：拍到一个变化](https://formats.tvcn.org/article/documentary/)。
+
 <h2>参考与延伸阅读 / 方法依据</h2>
 <ul>
 <li>[S16] <a href="https://www.bbc.co.uk/editorialguidelines/">BBC 编辑准则</a>。来源入口沿用本站 2026-11-26 记录，2026-11-28 更新方法映射。用于核对公平、隐私、准确和同意相关原则，支撑同意范围、上下文保留、避免误导性剪辑与敏感内容处理；它不规定单双机配置、房间声秒数或问题数量。</li>

@@ -42,6 +42,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/interview-structure.svg" width="1280" height="720" alt="An interview rewrites a vague question into a specific experience, chooses one or two cameras from the action to be recorded, and uses a field log to decide whether to keep, follow up or disclose.">
   <figcaption>Rewrite the question on the left, choose one or two cameras in the middle from the visible action, and constrain the edit with the field log on the right. If evidence is missing, ask again rather than passing AI imagery off as location footage. Original TVCN process diagram, not location footage.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="interview-questions-core">
+  <img src="/images/diagrams/en/interview-questions.svg" width="1280" height="720" alt="Comparison diagram of interview structure and action-based question rewrites.">
+  <figcaption>Compare the action-based follow-up in <a href="https://story.tvcn.org/en/article/interview-questions/">Interview Questions</a>: check whether asking about a past mistake brings back time, people and cost, then verify here that the original question, timecode and consent scope were recorded together; how-do-you-feel cannot enter the cut.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 <h2 id="task">Task and answer</h2>
@@ -120,6 +125,7 @@ source_kind: sourced
 <tr><td>5. Move the background</td><td>Put company facts in end cards; keep one decision and its cost in the interview</td><td>The structure becomes focused; unpublished information is removed within the consent scope</td></tr>
 <tr><td>6. Accept</td><td>Ask someone outside the shoot to repeat the person, place, action and turning point</td><td>A concrete scene passes; "they worked hard" means another follow-up is needed</td></tr>
 </tbody></table></div>
+<p>Reproduce it with the same numbers: an interview of 5 minutes with 2 setups, the first 20 minutes of bio questions replaced by one failure question, 4 seconds of silence preserved, and music limited to the first 5 seconds; if any number is absent from the record, the case is not reproducible.</p>
 <p>The trade-off: drop the full founder-story-plus-milestones arc and build around one failure. Music appears only in the first five seconds; the rest relies on voice. If the decision cannot be published, use another approved experience. If camera B fails, state that the film uses one camera plus pickups rather than fabricating simultaneous coverage.</p>
 
 <h2 id="decisions">Decision table</h2>
@@ -174,6 +180,8 @@ source_kind: sourced
 
 <!-- DEEP_DIVE_END -->
 <!-- SOURCES_START -->
+Read [Dialogue](https://story.tvcn.org/en/article/dialogue/) upstream, [Interview Lighting](https://shoot.tvcn.org/en/article/deep-interview-light/) downstream and [Documentary Short](https://formats.tvcn.org/en/article/documentary/) sideways.
+
 <h2>Sources and method notes</h2>
 <ul>
 <li>[S16] <a href="https://www.bbc.co.uk/editorialguidelines/">BBC Editorial Guidelines</a>. The source entry carries forward the site's 2026-11-26 record; the method mapping was updated on 2026-11-28. Principles on fairness, privacy, accuracy and consent support consent scope, context retention, misleading-edit checks and sensitive material; they do not prescribe camera count, room-tone duration or question totals.</li>
