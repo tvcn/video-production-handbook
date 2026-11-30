@@ -77,6 +77,8 @@ Conditions: Three seconds of problem
 | 2 | Three proofs: change one condition each; three identical proofs are one proof | All three evidence beats are visible without voiceover filling gaps. |
 | 3 | Action: what should the viewer do? One thing only | The last five seconds carry one action and no second slogan |
 
+Recompute: split an 18-second ad into 3 segments (0-3, 3-13, 13-18 seconds) with 1 visible evidence in each, and allow only 1 action in the last 5 seconds; a 2nd slogan fails.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

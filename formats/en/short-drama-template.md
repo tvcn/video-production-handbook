@@ -76,6 +76,8 @@ Conditions: A hook every thirty seconds: new information
 | 2 | Price: what is lost at each escalation? Not just "more angry." | The information gap is set in the first five seconds. |
 | 3 | Final question: what will they ask? The answer must be in the previous minute | The final question is grounded in the previous minute. |
 
+Recompute: split 60 seconds into 3 segments (0-5, 5-35, 35-60 seconds), each delivering 1 new fact, obstacle or cost, and leave 1 closing question grounded in the first 1 minute.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

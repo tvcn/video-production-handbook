@@ -70,6 +70,8 @@ Conditions: a TVCN review protocol, not a laboratory test. Lock the real rig fir
 
 Final decision: purchase only when every item passes. Passing on price or one specification is not enough.
 
+Recompute: sustained write stays at 2 times the project bitrate for 30 minutes, capacity covers 2 copies of the worst shoot day, and both a 100GB timing and a 3 to 5 year warranty are logged before purchase.
+
 ## Failure and fix
 
 | Symptom | Real cause | Fix |

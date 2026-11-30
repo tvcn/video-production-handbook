@@ -73,6 +73,8 @@ Conditions: Rotoscoping is not one drag.
 | 2 | Check each edge and confirm the mask does not eat the subject | The mask neither eats the subject nor leaves background on the edge |
 | 3 | Only then cover the full shot; do not discover drift at frame 200 | After covering the shot, three random frames show no sudden warp or drift |
 
+Recompute: run a 5-frame test covering each of 3 types (hair, fingers, glass), then fill the shot and sample 3 frames; pass only at 0 frames with shape drift.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

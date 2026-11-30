@@ -79,6 +79,8 @@ Conditions: assume a 38-second repost titled "a collision happened on this stree
 
 The final decision is on hold, not fabricated. A verifiable site record could make the event portion usable with a source note; even a confirmed event would not permit publication while rights remain unknown.
 
+Recompute: a 38-second repost has only a 52-second longer cut and 0 original files; with 0 of 5 rights proven, record 1 hold decision and make no authenticity claim.
+
 ## Decision table
 
 | Situation | First action | Alternative | How to verify |

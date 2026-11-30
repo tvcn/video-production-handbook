@@ -106,6 +106,8 @@ This is a fictional teaching case. Conditions: an 18-second synthetic video reco
 
 Decision: repair the metadata gap through the transcode, or use a delivery route that preserves marks. Visible labels and platform disclosure do not replace technical inspection. An EU-only release does not automatically inherit China mainland clauses; adding news or advertising use triggers another rules and permissions review. Platform acceptance does not mean counsel has confirmed compliance.
 
+Recompute: a synthetic clip of 18 seconds must clear 2 regional rows, with 1 check each for the China labelling measure and the EU AI Act; if 0 identity fields survive transcoding, switch to a delivery that preserves them.
+
 ## Decision table
 
 | Situation | First action | Alternative | How to verify |

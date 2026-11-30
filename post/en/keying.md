@@ -76,6 +76,8 @@ Conditions: Keying checks edges before color.
 | 2 | Do a rough and then a fine pass, adding one to two pixels of feather | Edges track the subject in motion; no frame jumps or sticks |
 | 3 | Fix spill and review at delivery size, not at 400 percent | No green bounce on face and shoulders; a white collar stays white |
 
+Recompute: key in 2 passes and add 1 to 2 pixels of feather; all 3 edge types (hair, fingers, glass) must hold at delivery size, and 400% zoom is not the acceptance view.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

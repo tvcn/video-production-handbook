@@ -69,6 +69,8 @@ Conditions: a TVCN review protocol, not a laboratory test. Lock the real rig fir
 
 Final decision: purchase only when every item passes. Passing on price or one specification is not enough.
 
+Recompute: camera and recorder hold timecode for 30 seconds with 0 drift, batteries last an 8-hour day, and all 5 checks including 2 independent gain channels pass before purchase.
+
 ## Failure and fix
 
 | Symptom | Real cause | Fix |

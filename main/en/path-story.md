@@ -82,6 +82,8 @@ Conditions: Turn an idea into a repeatable line
 | 3 | Three scenes: one change each : Scene one sets the want, scene two raises the same obstacle, scene three changes the approach. Each scene must end different from it began: relationship, information, or decision. Cut scenes that only explain backstory. Output: Three scenes, one page each maximum | One main action per shot. |
 | 4 | Eight to twelve shots: break the scene : Write what the audience must see, then choose framing. One main action per shot; every scene needs a wide, a close, and an insert. The sheet lists shot number, framing, action, line, and duration. Output: An eight-to-twelve-shot sheet and one camera plan per scene | The table read found at least three places needing explanation. |
 
+Recompute: keep the logline under 40 characters with 3 filmable images, hold 3 scenes to 1 page each, break them into 8 to 12 shots, and find 3 spots needing explanation in the read-through.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

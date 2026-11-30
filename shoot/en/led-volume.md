@@ -84,6 +84,8 @@ Conditions: In LED volume work
 | 2 | Match the on-set light direction to the background source before brightness | Actor at 1.5m from the wall: no visible green/blue spill on the face |
 | 3 | Grade last and confirm no scan lines, drift, or color shift in the background | No scan lines or moiré at delivery size; artefacts visible only at 100% are not a failure |
 
+Recompute: shoot a 10-second pan and a 10-second push with 0 frames of background lag, check the face at 1.5 metres from the wall for colour spill, then review once at delivery size for scan lines.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

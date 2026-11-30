@@ -70,6 +70,8 @@ Conditions: a TVCN review protocol, not a laboratory test. Lock the real rig fir
 
 Final decision: purchase only when every item passes. Passing on price or one specification is not enough.
 
+Recompute: shutter use stays under 50% of rated life, price sits under 75% of new, a 30-second white-wall exposure shows no dead pixels, and all 5 checks pass before purchase.
+
 ## Failure and fix
 
 | Symptom | Real cause | Fix |

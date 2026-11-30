@@ -86,6 +86,8 @@ This is a **worked comparison, not a real shoot result**. Fictional character Li
 
 This example does not freeze the performer in place. It requires a reason for every change. If ten minutes of story time pass, record a time jump instead of forcing an exact match. If the reference shot is missing, use the sound log, other coverage and director confirmation to create a low-confidence inferred reference.
 
+Recompute: shots 03 and 04 sit 0.5 seconds apart, far less than a hand swap needs; after logging 3 states (prop, wardrobe, gaze), reshoot 1 take of 4 seconds to resolve the conflict.
+
 ## Decision table
 
 | Situation | First action | Alternative | How to verify |

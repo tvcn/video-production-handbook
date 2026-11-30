@@ -82,6 +82,8 @@ Conditions: Take a 3–8 minute live-action short from scope to delivery in four
 | 3 | Days 5–6: Crew, location, permits : Confirm cast to the hour, not just the day. Confirm load-in, noise limits, load-out, and the nearest hospital. Ask for permits before shooting in public spaces, shops, transit, or parks. Every critical resource gets a backup and a contact. Output: Cast and location confirmations, permit list, backup contacts | Dialogue is audible without subtitles and ambience is continuous. |
 | 4 | Days 7–8: Budget and call sheet : Split the budget into people, gear, location, post, and contingency; contingency at least ten percent. Build the schedule backward from the shoot days: fittings, tech scout, and recce. The call sheet lists time, address, contact, parking, meals, nearest hospital, and load-out; send it a day early. Output: A five-block budget, a reverse schedule, a call sheet | Media has two copies and the project opens offline. |
 
+Recompute: an 8-day small-crew shoot targets 3 to 8 minutes, logs 12 to 20 shots and keeps at least 10% contingency; wrap only with 2 copies of footage and an offline-openable project.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

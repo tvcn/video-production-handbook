@@ -93,6 +93,8 @@ Conditions: all values are teaching assumptions. A subtitle contains 24 counted 
 
 Final decision: try Option A or B while preserving meaning and sync. If splitting is necessary, use Option C only after confirming four seconds of timeline space. Regional/platform delivery remains &quot;pending&quot;; passing the project workline must not be relabelled as compliance.
 
+Recompute: 24 characters over 2.0 seconds give 12 CPS, right on the 12 project line; cut 4 characters for 10 CPS or extend to 3.0 seconds for 8 CPS, both keeping the meaning.
+
 ## Decision table
 
 | Situation | First action | Alternative | How to verify |
