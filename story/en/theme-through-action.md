@@ -65,19 +65,25 @@ Conclusion:Do not let a character speak the theme; make them choose under pressu
 
 ## Do this
 
-<p>Write one theme sentence no character will say, then design a choice: they give up B for A. The camera only shows the hand reaching and stopping.</p>
+<p>Never let a character speak the theme. Write 1 sentence they would never say, design a choice of A over B, shoot only the reach and the stop, and let 3 viewers read it in 1 pass.</p>
 
-<p>Do not let the character state the theme; make them choose under pressure and expose their values.</p><ol><li>Write one theme sentence the character will never say.</li><li>Design a choice: they give up B for A.</li><li>Shoot the reach and the stop; let the audience read the theme.</li></ol>
+<ol><li>Write 1 theme sentence the character will never say</li><li>Design a choice: give up B for A</li><li>Shoot only the reach and the stop, 2 actions</li><li>Repeat the same action twice to build a thread</li><li>Ask 3 viewers to name the theme after 1 pass</li><li>Delete every theme line and play once more</li></ol>
 
 ## Worked example
 
-Conditions: Do not let a character speak the theme;
+Conditions: a composite drill of 1 unspoken theme, 1 A-over-B choice, 2 actions (reach and stop) each repeated twice and 3 viewers watching once, not a client case.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Write one theme sentence the character will never say | Nobody speaks the theme sentence; the choice carries it. |
-| 2 | Design a choice: they give up B for A | The choice has a clear A and B so the audience knows what was given up |
-| 3 | Shoot the reach and the stop; let the audience read the theme | The last action is a reach or a stop, not an explanatory line |
+| 1 | Write 1 theme sentence the character will never say | 1 theme sentence spoken by 0 characters in the film |
+| 2 | Design a choice: give up B for A | A and B each named so viewers know what was lost |
+| 3 | Shoot only the reach and the stop, 2 actions | 2 actions with 0 explanatory lines |
+| 4 | Repeat the same action twice to build a thread | 2 repeats with 0 voice-over pointing at the theme |
+| 5 | Ask 3 viewers to name the theme after 1 pass | 3 viewers name the same theme with 0 captions needed |
+| 6 | Delete every theme line and play once more | 0 theme lines with the theme still holding |
+
+Failure contrast: if step 3 lets the character say the theme, viewers hear a conclusion instead of reading a choice. Delete the line, keep the reach and the stop, then ask 3 viewers again.
+Final decision: 1 theme spoken by 0 characters, a clear A over B, 2 actions repeated twice and 3 viewers reading it; the theme is proved by structure, not summary.
 
 ## Decision table
 
@@ -89,9 +95,7 @@ Conditions: Do not let a character speak the theme;
 
 ## Failure and fix
 
-<p>Do not summarize the theme in dialogue; let the choice expose the stance.</p>
-
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Nobody speaks the theme sentence; the choice carries it"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The choice has a clear A and B so the audience knows what was given up"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not summarize the theme in dialogue; let the choice expose the stance.</li></ul>
+<ul><li><strong>Character says the theme:</strong>viewers hear a conclusion; delete the line and keep the reach and the stop.</li><li><strong>A or B unclear:</strong>viewers cannot name what was given up; write both options explicitly.</li><li><strong>Single action:</strong>the thread is too weak; repeat the same action twice with 0 voice-over.</li></ul>
 
 ## Reusable output
 

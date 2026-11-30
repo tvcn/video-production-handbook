@@ -62,19 +62,25 @@ Conclusion:One scene delivers one change; three scenes together move a sequence.
 
 ## Do this
 
-<p>Split the sequence into three scenes: the first names the goal, the second blocks it, the third forces a choice. Each ending must change the conditions of the next scene.</p>
+<p>One scene delivers one change. Three scenes in a row: state the goal, block it, force a choice. Join them with actions, not captions; remove any scene and the sequence should break.</p>
 
-<p>One scene carries one change; three scenes move a sequence.</p><ol><li>Scene one states the goal so the audience knows what is wanted.</li><li>Scene two blocks it and makes conditions worse.</li><li>Scene three forces a choice and changes what the next scene can be.</li></ol>
+<ol><li>Split the sequence into 3 scenes and write 1 from-to sentence each</li><li>Scene 1 states the goal: she wants the key back</li><li>Scene 2 blocks it: the key is locked in a drawer</li><li>Scene 3 forces a choice: stay or leave</li><li>Join scenes by action: door closes then starts outside, cup set down then in another hand</li><li>Test 3 deletions by removing each scene in turn</li></ol>
 
 ## Worked example
 
-Conditions: One scene delivers one change;
+Conditions: a composite drill of 1 sequence split into 3 scenes, 1 from-to sentence per scene, 2 action joins and 3 deletion tests, not a client case.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Scene one states the goal so the audience knows what is wanted | Each of the three scenes has one change stated as "from what to what |
-| 2 | Scene two blocks it and makes conditions worse | Every scene ending changes the conditions of the next. |
-| 3 | Scene three forces a choice and changes what the next scene can be | Remove any scene and the sequence breaks, not just loses color |
+| 1 | Split the sequence into 3 scenes and write 1 from-to sentence each | 3 changes stated with 0 atmosphere-only scenes |
+| 2 | Scene 1 states the goal: she wants the key back | 1 goal that 1 viewer names after one pass |
+| 3 | Scene 2 blocks it: the key is locked in a drawer | 1 worsening condition with actions joining scenes 1 and 2 |
+| 4 | Scene 3 forces a choice: stay or leave | 1 choice that genuinely changes the next scene |
+| 5 | Join scenes by action: door closes then starts outside, cup set down then in another hand | 2 action joins with 0 caption joins |
+| 6 | Test 3 deletions by removing each scene in turn | 3 deletions break the sequence with 0 atmosphere-only scenes |
+
+Failure contrast: if scene 3 only repeats scene 1, removing it leaves the story intact. Add 1 choice that truly changes the next scene and repeat the deletion test.
+Final decision: 3 scenes with 1 change each, 2 action joins, 3 breaks in 3 deletion tests and 0 caption joins; delete atmosphere-only scenes first.
 
 ## Decision table
 
@@ -86,9 +92,7 @@ Conditions: One scene delivers one change;
 
 ## Failure and fix
 
-<p>Do not let three scenes repeat one piece of information; without changing conditions, the sequence stalls.</p>
-
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Each of the three scenes has one change stated as "from what to what"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Every scene ending changes the conditions of the next"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not let three scenes repeat one piece of information; without changing conditions, the sequence stalls.</li></ul>
+<ul><li><strong>Three scenes repeat one fact:</strong>removing a scene leaves the story intact; add 1 choice that changes the condition.</li><li><strong>Caption joins:</strong>three days later replaces action and cause is lost; join on a door closing into an outside start.</li><li><strong>Atmosphere only:</strong>a scene looks good but changes nothing; write 1 from-to sentence before keeping it.</li></ul>
 
 ## Reusable output
 

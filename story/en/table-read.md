@@ -65,19 +65,25 @@ Conclusion:A table read tracks three problems only: unclear, boring, out of char
 
 ## Do this
 
-<p>Hand out three colors: blue for confusing, red for boring, yellow for false character. Discuss at most three notes per act; do not rewrite line by line.</p>
+<p>A table read tracks 3 problems only: blue for confusing, red for boring, yellow for out of character. Discuss at most 3 notes per act and fix only the repeat note; log the rest for the next round.</p>
 
-<p>A table read logs three problems: confusing, boring, out of character. It is not a script seminar.</p><ol><li>Use three sticky notes: blue for confusing, red for boring, yellow for out of character.</li><li>Discuss at most three notes per act; do not rewrite every line.</li><li>After the read, fix only the repeat note and log the rest for the next round.</li></ol>
+<ol><li>Use 3 sticky notes: blue for confusing, red for boring, yellow for out of character</li><li>Ask what the character wants, then which line feels fake</li><li>Discuss at most 3 notes per act and do not rewrite every line</li><li>Count the 1 issue raised more than once</li><li>Fix only that 1 issue and log the rest for the next round</li><li>Ask 1 reader who was absent to read the revised page</li></ol>
 
 ## Worked example
 
-Conditions: A table read tracks three problems only: unclear
+Conditions: a composite drill of 3-colour notes, 3 acts with at most 3 notes each, 6 readers, 2 questions, 1 repeated issue fixed, 8 notes logged and 1 fresh reader, not a client case.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Use three sticky notes: blue for confusing, red for boring, yellow for out of character | Three problem types are separated by color and not mixed in discussion |
-| 2 | Discuss at most three notes per act; do not rewrite every line | No act discusses more than three notes and no line-by-line rewrite happens |
-| 3 | After the read, fix only the repeat note and log the rest for the next round | Only one repeated problem is changed after the read; the rest are logged |
+| 1 | Use 3 sticky notes: blue for confusing, red for boring, yellow for out of character | 3 types in 3 colours with 0 mixed discussions |
+| 2 | Ask what the character wants, then which line feels fake | 2 questions answered by 6 readers with 0 missed points |
+| 3 | Discuss at most 3 notes per act and do not rewrite every line | 3 acts capped at 3 points each with 0 line rewrites |
+| 4 | Count the 1 issue raised more than once | 1 repeated error found in 2 checks |
+| 5 | Fix only that 1 issue and log the rest for the next round | 1 change made with 8 points logged |
+| 6 | Ask 1 reader who was absent to read the revised page | 1 fresh test with 0 repeated errors |
+
+Failure contrast: if step 3 rewrites 10 pages line by line in one night, everything is thrown out the next day. Return to 3 notes per act, fix 1 repeated issue and log the other 8.
+Final decision: 3 colour categories, at most 3 notes per act, 1 change and 0 repeat problems in a fresh read; a flat reading is not automatically a line problem.
 
 ## Decision table
 
@@ -89,9 +95,7 @@ Conditions: A table read tracks three problems only: unclear
 
 ## Failure and fix
 
-<p>Do not turn the read into a line-by-line rewrite; ten pages changed overnight collapse the next day.</p>
-
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Three problem types are separated by color and not mixed in discussion"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("No act discusses more than three notes and no line-by-line rewrite happens"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not turn the read into a line-by-line rewrite; ten pages changed overnight collapse the next day.</li></ul>
+<ul><li><strong>Line-by-line rewrite:</strong>10 pages rewritten in 1 night are discarded the next day; cap discussion at 3 notes per act.</li><li><strong>Mixed categories:</strong>blue and red notes are discussed together and 0 problems get classified; keep 3 colours separate.</li><li><strong>Acting critique:</strong>a flat reading triggers a line rewrite for the wrong reason; separate script issue from reading issue.</li></ul>
 
 ## Reusable output
 

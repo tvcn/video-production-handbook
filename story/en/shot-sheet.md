@@ -61,21 +61,25 @@ Conclusion:Four columns are enough: number, framing, action, duration. If these 
 
 ## Do this
 
-<p>Order by shoot sequence, not edit sequence, grouping the same camera and light to reduce moves.</p>
+<p>A shot sheet needs 4 columns: number, size, action, seconds. Fill shots 1, 3 and 5 first with 1 verb and 1 duration each; cut or split anything over 8 seconds and keep 1 version shared by 3 departments.</p>
 
-<p>Fill shots 1, 3, and 5 first: one verb and one duration each. Read the sheet before rolling; if a shot runs past 8 seconds or has no action, cut it or split it.</p>
-
-<p>A shot sheet needs four columns: number, size, action, duration. If these are unclear, the set will be chaos.</p><ol><li>Fill shots 1, 3, and 5 first, each with one verb and one duration.</li><li>Cut or split any shot over eight seconds or without an action.</li><li>Read it aloud before rolling so camera and edit can repeat the order.</li></ol>
+<ol><li>Fill shots 1, 3 and 5 first with 1 verb and 1 duration each</li><li>Complete all 4 columns across 5 shots: number, size, action, seconds</li><li>Cut or split any shot over 8 seconds or without a verb</li><li>Order by shooting sequence and group the same setup and light</li><li>Sync changes to camera, sound and script and keep 1 version</li><li>Ask a third person to recite the order before roll</li></ol>
 
 ## Worked example
 
-Conditions: Four columns are enough: number
+Conditions: a composite drill of 5 shots with 4 columns, shots 1/3/5 filled first, an 8-second ceiling, 1 shared version for camera, sound and script, and a third person reciting the order, not a client case.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Fill shots 1, 3, and 5 first, each with one verb and one duration | Every shot has number, size, action, and seconds; no column is missing |
-| 2 | Cut or split any shot over eight seconds or without an action | No shot runs over eight seconds without an action. |
-| 3 | Read it aloud before rolling so camera and edit can repeat the order | A third person can repeat the shooting order from the sheet |
+| 1 | Fill shots 1, 3 and 5 first with 1 verb and 1 duration each | 3 shots with 1 verb and 1 duration each and 0 empty columns |
+| 2 | Complete all 4 columns across 5 shots: number, size, action, seconds | 5 shots times 4 columns = 20 cells with 0 empty |
+| 3 | Cut or split any shot over 8 seconds or without a verb | 0 shots over 8 seconds with 1 split recorded on the sheet |
+| 4 | Order by shooting sequence and group the same setup and light | 2 setup groups merged with 0 repeated relights |
+| 5 | Sync changes to camera, sound and script and keep 1 version | 3 departments on 1 version with 0 old copies in hand |
+| 6 | Ask a third person to recite the order before roll | 1 person recites all 5 shots correctly with 0 order disputes |
+
+Failure contrast: if step 3 leaves 3 departments holding 3 versions, the set is worse off than with no sheet. Delete old copies, keep 1 shared version and recite it once before roll.
+Final decision: 5 shots with 4 columns each, 0 shots over 8 seconds, 3 departments on 1 version and a third person reciting all 5 shots correctly.
 
 ## Decision table
 
@@ -87,9 +91,7 @@ Conditions: Four columns are enough: number
 
 ## Failure and fix
 
-<p>Do not draw what the camera cannot shoot; a board is not an illustration.</p>
-
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Every shot has number, size, action, and seconds"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("No shot runs over eight seconds without an action"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not draw what the camera cannot shoot; a board is not an illustration.</li></ul>
+<ul><li><strong>Three versions:</strong>camera, sound and script each hold a different sheet; delete old copies and recite 1 shared version.</li><li><strong>Over eight seconds:</strong>a shot with no verb runs past 8 seconds; cut it or split it into 2 shots.</li><li><strong>Drawing what cannot be shot:</strong>a storyboard becomes illustration the set cannot execute; write 1 verb and 1 size per shot.</li></ul>
 
 ## Reusable output
 

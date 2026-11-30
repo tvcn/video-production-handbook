@@ -65,19 +65,25 @@ Conclusion:Script format is not for a literary prize; it helps camera, sound, an
 
 ## Do this
 
-<p>Start each scene with interior or exterior, location, and time. Keep action blocks under four lines and capitalize a character name on first appearance. The sound team needs to know when the door opens.</p>
+<p>A script is a working document. Open each scene with interior or exterior, location and time; keep action blocks under 4 lines; capitalise names on first appearance; replace she is hesitant with picking up the keys and putting them back.</p>
 
-<ol><li>Open every scene with interior or exterior, location, and time.</li><li>Keep action blocks under four lines; capitalize a character name on first appearance.</li><li>Put door, phone, and footstep cues into the action so sound knows what to capture.</li></ol>
+<ol><li>Open every scene with interior or exterior, location and time in continuous numbering</li><li>Keep action blocks under 4 lines and capitalise first appearances</li><li>Replace she is hesitant with picking up the keys and putting them back</li><li>Write 3 sound cues into the action: door, phone and footsteps</li><li>Give each scene 1 goal, 1 obstacle and 1 turn</li><li>Let camera, sound and edit each read once for scene numbers and sounds</li></ol>
 
 ## Worked example
 
-Conditions: Script format is not for a literary prize;
+Conditions: a composite drill of 3 scenes with 3 header fields each, action blocks under 4 lines, 3 capitalised first names, 3 sound cues and 1 read by each of camera, sound and edit, not a client case.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Open every scene with interior or exterior, location, and time | Every scene has interior or exterior, location, and time with continuous numbering |
-| 2 | Keep action blocks under four lines; capitalize a character name on first appearance | Action blocks stay under four lines and first character names are capitalized |
-| 3 | Put door, phone, and footstep cues into the action so sound knows what to capture | Sound can mark at least three cues to record from the script |
+| 1 | Open every scene with interior or exterior, location and time in continuous numbering | 3 scenes with 3 fields each and 0 missing items |
+| 2 | Keep action blocks under 4 lines and capitalise first appearances | 3 action blocks under 4 lines with 3 names capitalised |
+| 3 | Replace she is hesitant with picking up the keys and putting them back | 1 interior state becomes 1 action with 0 unfilmable words |
+| 4 | Write 3 sound cues into the action: door, phone and footsteps | 3 cues marked with sound finding all 3 in 1 read |
+| 5 | Give each scene 1 goal, 1 obstacle and 1 turn | 3 scenes times 3 items = 9 with 0 atmosphere-only scenes |
+| 6 | Let camera, sound and edit each read once for scene numbers and sounds | 3 departments reading 1 pass each with 0 missing items |
+
+Failure contrast: if step 3 leaves hesitation in dialogue, the actor has 0 filmable actions. Replace it with picking up the keys and putting them back, then read once more for 0 interior states.
+Final decision: 3 complete scene headers, action blocks under 4 lines, 3 markable sound cues and 0 missing items in 3 department reads.
 
 ## Decision table
 
@@ -89,9 +95,7 @@ Conditions: Script format is not for a literary prize;
 
 ## Failure and fix
 
-<p>Do not write a novel; if the crew cannot find scene numbers and sound cues, the set will miss them.</p><aside class="regional-note"><p><strong>Regional note for US / UK / EU readers</strong></p><p>This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Contracts, tax, insurance and consent rules differ by market; use the local currency and local counsel before signing or invoicing.</p></aside>
-
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Every scene has interior or exterior, location, and time with continuous numbering"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Action blocks stay under four lines and first character names are capitalized"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not write a novel; if the crew cannot find scene numbers and sound cues, the set will miss them.</li></ul>
+<ul><li><strong>Interior state in dialogue:</strong>the actor has 0 filmable actions; replace it with picking up the keys and putting them back.</li><li><strong>Action over four lines:</strong>camera cannot find what to shoot in that block; cut it under 4 lines.</li><li><strong>Sound cues missing:</strong>sound does not know whether to record a door or a phone; write 3 cues into the action.</li></ul>
 
 ## Reusable output
 

@@ -64,19 +64,25 @@ Conclusion:What a character wants matters less than what losing it costs.
 
 ## Do this
 
-<p>Before writing a scene, fill two boxes: the concrete thing they want, a key or a signature, and the concrete cost of losing it, no bed tonight or a lost job. Both must be nouns and actions, not dignity or security.</p>
+<p>What a character wants matters less than what losing it costs. Write 3 columns: the object wanted, the visible cost of failure and the price they will pay. Keep every cell a noun plus an action, never dignity or security.</p>
 
-<p>What the character wants matters less than what losing it costs. Write a concrete object, then a concrete cost.</p><ol><li>Write the specific thing they want in this scene: a key, a signature, one sentence.</li><li>Write the specific cost of losing it: no bed tonight, a lost job, a missed person.</li><li>Keep both boxes to nouns and actions, not dignity or security.</li></ol>
+<ol><li>Write 3 columns: want, cost of failure, price willing to pay</li><li>Fill each cell with noun plus action: a key, no way in tonight</li><li>Replace dignity and security with concrete actions</li><li>Let the want and the cost happen in the same scene</li><li>Ask 1 fresh reader to name exactly what the character fears losing</li><li>Match the stake to the character: a job lost, not a planet saved</li></ol>
 
 ## Worked example
 
-Conditions: What a character wants matters less than what losing it costs
+Conditions: a composite drill of 3 columns, 1 noun plus 1 action per cell, both want and cost visible in 1 scene, 2 abstract words replaced and 1 fresh reader, not a client case.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Write the specific thing they want in this scene: a key, a signature, one sentence | Both boxes hold filmable nouns and actions, not abstractions like dignity or security |
-| 2 | Write the specific cost of losing it: no bed tonight, a lost job, a missed person | The want and the cost happen in the same scene without voice-over |
-| 3 | Keep both boxes to nouns and actions, not dignity or security | Another reader can name exactly what the character fears losing. |
+| 1 | Write 3 columns: want, cost of failure, price willing to pay | 3 columns with 1 item each and 0 empty |
+| 2 | Fill each cell with noun plus action: a key, no way in tonight | 3 filmable cells with 0 abstract words |
+| 3 | Replace dignity and security with concrete actions | 2 abstract words replaced with 0 remaining |
+| 4 | Let the want and the cost happen in the same scene | 2 things visible in 1 scene with 0 voice-over explanation |
+| 5 | Ask 1 fresh reader to name exactly what the character fears losing | 1 reader names it with 0 prompting |
+| 6 | Match the stake to the character: a job lost, not a planet saved | 1 matched scale with 0 exaggeration |
+
+Failure contrast: if step 2 says he wants his dignity back, the actor has 0 actions to play. Replace it with a key and no way in tonight, then ask 1 reader to repeat it.
+Final decision: 3 concrete columns, 0 abstract words, want and cost visible in 1 scene and 1 reader naming the fear; scale must match the character.
 
 ## Decision table
 
@@ -88,9 +94,7 @@ Conditions: What a character wants matters less than what losing it costs
 
 ## Failure and fix
 
-<p>Do not replace the scene with a character biography; the audience sees only now.</p>
-
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Both boxes hold filmable nouns and actions, not abstractions like dignity or security"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The want and the cost happen in the same scene without voice-over"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not replace the scene with a character biography; the audience sees only now.</li></ul>
+<ul><li><strong>Dignity and security:</strong>the actor has 0 actions to play; replace them with a key and no way in tonight.</li><li><strong>Backstory instead of scene:</strong>viewers cannot see the past; put the cost into this scene.</li><li><strong>Stake too large:</strong>an ordinary person saving the planet is not believable; use a lost job or a missed person.</li></ul>
 
 ## Reusable output
 
