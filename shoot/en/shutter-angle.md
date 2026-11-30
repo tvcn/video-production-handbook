@@ -64,19 +64,25 @@ Conclusion:Shutter angle controls motion blur. 180 degrees is a default, not a r
 
 ## Do this
 
-<p>At 25p use a 180-degree shutter, which is 1/50. Use 90 degrees for crisper action or 360 for more blur, but never fight the mains frequency.</p>
+<p>At 25p, 180 degrees is 1/50, 90 degrees is 1/100 and 360 degrees is 1/25. Shoot one take at each angle, review 3 times under 50Hz lights and go back to 1/50 if rolling bars appear.</p>
 
-<p>Shutter angle controls motion blur. 180 degrees is a default, not the only answer. Calculate shutter from frame rate, then choose crisp or smeared.</p><ol><li>At 25p, use 180 degrees, which is 1/50.</li><li>Use 90 degrees for crisper action or 360 degrees for more smear.</li><li>Test under 50Hz lights and confirm there is no flicker or banding.</li></ol>
+<ol><li>Compute 1/50 from 25p times 180 degrees and slate it</li><li>Shoot 1 baseline take at 180 degrees / 1/50</li><li>Shoot 1 take at 90 degrees / 1/100 for crisper action</li><li>Shoot 1 take at 360 degrees / 1/25 for heavier smear</li><li>Review all 3 takes under 50Hz lights for flicker and rolling bars</li><li>Fix underexposure with light or aperture, never by slowing the shutter</li></ol>
 
 ## Worked example
 
-Conditions: Shutter angle controls motion blur.
+Conditions: a composite drill of a 25p project with 3 angles (180 degrees at 1/50, 90 degrees at 1/100, 360 degrees at 1/25) and 3 test takes reviewed under 50Hz lights, not a client case.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | At 25p, use 180 degrees, which is 1/50 | Shutter is calculated from frame rate and angle, not guessed. |
-| 2 | Use 90 degrees for crisper action or 360 degrees for more smear | Motion blur matches the choice: crisp action or softer smear. |
-| 3 | Test under 50Hz lights and confirm there is no flicker or banding | Playback under location lights shows no flicker, banding, or rolling bars |
+| 1 | Compute 1/50 from 25p times 180 degrees and slate it | 1 calculation holds with 0 shutter values guessed |
+| 2 | Shoot 1 baseline take at 180 degrees / 1/50 | 1 baseline take has natural motion blur |
+| 3 | Shoot 1 take at 90 degrees / 1/100 for crisper action | 2 takes compare with 1 crisper take and 0 flicker |
+| 4 | Shoot 1 take at 360 degrees / 1/25 for heavier smear | 3 takes show 3 blur levels with 0 unreadable action |
+| 5 | Review all 3 takes under 50Hz lights for flicker and rolling bars | 3 reviews show 0 banding with 1/60 replaced by 1/50 |
+| 6 | Fix underexposure with light or aperture, never by slowing the shutter | 0 shutter changes for exposure with 0 smeared frames |
+
+Failure contrast: if step 5 shoots at 1/60 under 50Hz lights, rolling bars appear on playback. Change to 1/50, shoot 1 more take and review twice for 0 banding.
+Final decision: 1 traceable shutter value, 3 takes at 3 angles, 0 rolling bars in 3 reviews and 0 shutter changes to rescue exposure.
 
 ## Decision table
 
@@ -88,9 +94,7 @@ Conditions: Shutter angle controls motion blur.
 
 ## Failure and fix
 
-<p>Do not use 180 degrees for every action, and do not let shutter fight 50Hz lighting.</p>
-
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Shutter is calculated from frame rate and angle, not guessed"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Motion blur matches the choice: crisp action or softer smear"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use 180 degrees for every action, and do not let shutter fight 50Hz lighting.</li></ul>
+<ul><li><strong>1/60 against 50Hz:</strong>playback shows rolling bars; switch to 1/50, shoot 1 take and review twice.</li><li><strong>Shutter as exposure fix:</strong>the action smears and detail is lost; add light or open the aperture and hold the shutter.</li><li><strong>180 degrees everywhere:</strong>3 takes share 1 blur level and the action has no choice; add 1 take at 90 and 1 at 360 degrees.</li></ul>
 
 ## Reusable output
 

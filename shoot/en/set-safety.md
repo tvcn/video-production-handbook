@@ -68,19 +68,25 @@ Conclusion:Cables, heights, traffic: check those three before anything else on s
 
 ## Do this
 
-<p>Walk the set before rolling: tape cables flat across walkways, sandbag every stand, put a hand on high rigs, and wear a reflective vest near roads.</p>
+<p>Put the safety list on the same call sheet as the must-shoot list. Walk the site once, tape cables, sandbag every stand and put a spotter on high stands; if any item fails, stop the camera.</p>
 
-<p>Check three things before rolling: cables that trip, heights that fall, and roads with traffic. Walk the set and fix the risk, not just write it down.</p><ol><li>Tape cables flat across walkways and sandbag every light stand.</li><li>Put a person on high stands and wear hi-vis near roads.</li><li>Put the nearest hospital, assembly point, and contact in the call sheet and read them to the crew.</li></ol>
+<ol><li>Walk the site once before roll and mark 3 hazard types: cables, stands and road</li><li>Tape every walkway cable flat and give each of 4 stands 2 sandbags</li><li>Put 1 spotter on each of 2 high stands and give all 6 road-side crew hi-vis</li><li>Write 3 call-sheet points: nearest hospital, assembly point, on-set contact, and read them once</li><li>Stop and hire qualified people for electrical work, road closure or heights</li><li>Recheck the 3 hazard types once before wrap and log the result</li></ol>
 
 ## Worked example
 
-Conditions: Windows 11 workstation; Sony FX3 / Canon R5 public menus and samples; lens claims follow page labels, not every lens tested.
+Conditions: a composite drill of 1 shoot day, 3 hazard types (cables, stands, road), 4 stands with 2 sandbags each, 2 spotters, 6 hi-vis vests and 6 crew members recalling 3 call-sheet points, not a client case.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Tape cables flat across walkways and sandbag every light stand | No cable crosses a walkway untaped and every stand is sandbagged |
-| 2 | Put a person on high stands and wear hi-vis near roads | High stands have a spotter and everyone near the road wears hi-vis |
-| 3 | Put the nearest hospital, assembly point, and contact in the call sheet and read them to the crew | Any crew member can name the nearest hospital, assembly point, and on-set contact |
+| 1 | Walk the site once before roll and mark 3 hazard types: cables, stands and road | 3 hazard types marked with 0 missed categories |
+| 2 | Tape every walkway cable flat and give each of 4 stands 2 sandbags | 0 untaped cables with 8 sandbag points across 4 stands |
+| 3 | Put 1 spotter on each of 2 high stands and give all 6 road-side crew hi-vis | 2 spotters and 6 vests with 0 crew entering unmarked |
+| 4 | Write 3 call-sheet points: nearest hospital, assembly point, on-set contact, and read them once | 3 points on 1 page with 0 errors in 6 crew recitals |
+| 5 | Stop and hire qualified people for electrical work, road closure or heights | 3 task types with 0 performed by unqualified crew |
+| 6 | Recheck the 3 hazard types once before wrap and log the result | 3 checks closed with 0 outstanding items |
+
+Failure contrast: if step 2 lets 1 person move a stand alone, 0 people can catch it if it falls. Use 2 people per stand, put 2 sandbags on each of 4 stands and walk the site once more.
+Final decision: 3 hazard marks, 8 sandbag points, 2 spotters plus 6 vests and 0 errors in 6 recitals of 3 points; stop the shoot if any item fails.
 
 ## Decision table
 
@@ -92,9 +98,7 @@ Conditions: Windows 11 workstation; Sony FX3 / Canon R5 public menus and samples
 
 ## Failure and fix
 
-<p>Do not let one person carry a light stand; if it falls, nobody catches it.</p>
-
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("No cable crosses a walkway untaped and every stand is sandbagged"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("High stands have a spotter and everyone near the road wears hi-vis"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not let one person carry a light stand; if it falls, nobody catches it.</li></ul>
+<ul><li><strong>One person moves a stand:</strong>0 people can catch it if it falls; use 2 people per stand and 2 sandbags on each of 4 stands.</li><li><strong>Safety on another page:</strong>some of the 6 crew cannot name the assembly point; put 3 points on 1 call sheet and read them once.</li><li><strong>Unqualified work:</strong>electrical or road closure is excused by habit; stop and hire qualified people with 0 risks taken.</li></ul>
 
 ## Reusable output
 

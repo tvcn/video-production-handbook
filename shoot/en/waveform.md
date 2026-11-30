@@ -65,19 +65,25 @@ Conclusion:The waveform measures brightness, not beauty. Protect highlights firs
 
 ## Do this
 
-<p>Put the face at 55 to 65 IRE and keep the sky under 95. If the trace hits the top, cut a stop of light or add ND instead of fixing it in post.</p>
+<p>Waveform reads brightness, vectorscope reads colour and zebras mark a highlight range. Place the face at 55-65 IRE, keep the sky below 95 IRE and cut a stop or add ND if the trace hits the ceiling.</p>
 
-<p>A waveform shows luminance distribution. Protect highlights first, then decide how much shadow to keep. Put skin at 55 to 65 IRE and sky below 95; if the trace hits the ceiling, cut light or add ND.</p><ol><li>Place the face between 55 and 65 IRE.</li><li>Bring the sky or window below 95 IRE so detail survives.</li><li>If the trace still clips, cut a stop of light or add ND; do not plan to recover it in post.</li></ol>
+<ol><li>Place the face at 55-65 IRE on the waveform</li><li>Bring the sky or window below 95 IRE</li><li>Set zebras to 95 percent and check where highlights sit</li><li>Check the skin-tone line on the vectorscope</li><li>If the trace still clips, cut 1 stop or add ND and review twice</li><li>Judge backlit silhouettes and night scenes by playback in the end</li></ol>
 
 ## Worked example
 
-Conditions: The waveform measures brightness
+Conditions: a composite drill of a face at 55-65 IRE, sky or window below 95 IRE, zebras at 95 percent, 1 skin-tone vector line and 2 review passes after cutting light or adding ND, not a client case.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Place the face between 55 and 65 IRE | Skin sits between 55 and 65 IRE with no flat white patch |
-| 2 | Bring the sky or window below 95 IRE so detail survives | Sky or window still holds detail and the trace does not sit on the ceiling |
-| 3 | If the trace still clips, cut a stop of light or add ND; do not plan to recover it in post | When exposure clips, light or ND changes first; ISO is not pushed to compensate |
+| 1 | Place the face at 55-65 IRE on the waveform | 1 face reading lands at 55-65 IRE with 0 flat white patches |
+| 2 | Bring the sky or window below 95 IRE | 1 layer of highlight detail remains with 0 trace-on-ceiling frames |
+| 3 | Set zebras to 95 percent and check where highlights sit | 1 highlight range is locatable with 0 guesses |
+| 4 | Check the skin-tone line on the vectorscope | 1 skin line holds with 0 casts hidden by brightness |
+| 5 | If the trace still clips, cut 1 stop or add ND and review twice | 2 reviews show 0 clips with 0 high-ISO pushes |
+| 6 | Judge backlit silhouettes and night scenes by playback in the end | 2 exception types hold with 0 performance sacrificed for the scope |
+
+Failure contrast: if step 5 leaves the trace on the ceiling and plans to fix it later, 0 highlight detail can be recovered. Cut 1 stop or add ND, then review twice for 0 clips before shooting.
+Final decision: face at 55-65 IRE, sky below 95 IRE, 3 tools cross-checked and 0 clips in 2 reviews; backlit silhouettes are judged by playback.
 
 ## Decision table
 
@@ -89,9 +95,7 @@ Conditions: The waveform measures brightness
 
 ## Failure and fix
 
-<p>Do not let the waveform clip and plan to recover it later; clipped highlights are gone.</p>
-
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Skin sits between 55 and 65 IRE with no flat white patch"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Sky or window still holds detail and the trace does not sit on the ceiling"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not let the waveform clip and plan to recover it later; clipped highlights are gone.</li></ul>
+<ul><li><strong>Trace on the ceiling:</strong>0 highlight detail can be recovered; cut 1 stop or add ND and review twice.</li><li><strong>Waveform only:</strong>a colour cast hides behind a good brightness trace; check 1 skin line on the vectorscope.</li><li><strong>Scope over picture:</strong>a backlit silhouette is lifted until the performance dies; let playback judge 2 exception types.</li></ul>
 
 ## Reusable output
 

@@ -65,19 +65,25 @@ Conclusion:Hide the lav, secure it, and record a backup track before worrying ab
 
 ## Do this
 
-<p>Hide the capsule ten centimeters below the collar and tape it with medical tape. Put the transmitter at the back waist, record a backup track, and listen for thirty seconds before rolling.</p>
+<p>Scan for a clean channel before thinking about range. Hide the capsule 10 centimetres below the collar with tape, keep the transmitter at the lower back, record 2 tracks and listen for 30 seconds after a full walk of the set.</p>
 
-<p>A lav is first about hiding and backup: under the collar, in the hair, taped down, plus a second track. A clean hide still fails if cloth rubs the capsule.</p><ol><li>Hide the capsule ten centimeters below the collar and secure it with medical tape.</li><li>Put the transmitter at the lower back and record a backup track.</li><li>Listen for thirty seconds before rolling and check rub, AC, and plosives.</li></ol>
+<ol><li>Scan frequencies before roll and pick 1 clean channel</li><li>Hide the capsule 10 centimetres below the collar and tape it</li><li>Keep the transmitter at the lower back, not in a pocket, with 1 slack loop</li><li>Record a main track and a backup track together</li><li>Walk the actor through the whole set once, then listen for 30 seconds</li><li>Check batteries and blocking; no key line runs on 1 track</li></ol>
 
 ## Worked example
 
-Conditions: Hide the lav
+Conditions: a composite drill of 1 clean channel, a capsule 10 centimetres below the collar, a transmitter at the lower back, 2 audio tracks, 1 full walk of the set plus 30 seconds of listening and 2 spare batteries, not a client case.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Hide the capsule ten centimeters below the collar and secure it with medical tape | The thirty-second test has no cloth rub, AC hum, or plosive |
-| 2 | Put the transmitter at the lower back and record a backup track | The transmitter is not in a pocket, the cable has slack, and the mic does not swing when the actor walks |
-| 3 | Listen for thirty seconds before rolling and check rub, AC, and plosives | The backup track recorded alongside the main and can be switched in playback |
+| 1 | Scan frequencies before roll and pick 1 clean channel | 1 channel selected with 0 collisions with other wireless gear |
+| 2 | Hide the capsule 10 centimetres below the collar and tape it | 1 tape point with 0 cloth rub in a 30-second test |
+| 3 | Keep the transmitter at the lower back, not in a pocket, with 1 slack loop | 2 checks pass on position and slack with 0 cable tugs while walking |
+| 4 | Record a main track and a backup track together | 2 tracks record at once with 1 backup switchable in playback |
+| 5 | Walk the actor through the whole set once, then listen for 30 seconds | 1 full lap with 0 dropouts or static |
+| 6 | Check batteries and blocking; no key line runs on 1 track | 2 spare batteries present with 0 key lines left on a single track |
+
+Failure contrast: if step 5 listens only at the mark for 30 seconds, the signal drops near the window. Walk the actor through a full lap, listen for 30 seconds again and confirm both tracks.
+Final decision: 10-centimetre hide, 2 tracks, 0 dropouts over 1 full lap and 0 rub or static in 30 seconds; the transmitter never goes in a pocket.
 
 ## Decision table
 
@@ -89,9 +95,7 @@ Conditions: Hide the lav
 
 ## Failure and fix
 
-<p>Do not drop the transmitter in a pocket or record one track; rub and loss have no second chance.</p>
-
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The thirty-second test has no cloth rub, AC hum, or plosive"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The transmitter is not in a pocket, the cable has slack, and the mic does not swing when the actor walks"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not drop the transmitter in a pocket or record one track; rub and loss have no second chance.</li></ul>
+<ul><li><strong>Tested only at the mark:</strong>the signal drops near the window; walk a full lap and listen for 30 seconds again.</li><li><strong>Transmitter in a pocket:</strong>body blocking kills the signal and the cable pulls tight; move it to the lower back with 1 slack loop.</li><li><strong>Only 1 track:</strong>rub or a lost track has no second chance; record 1 backup alongside the main.</li></ul>
 
 ## Reusable output
 

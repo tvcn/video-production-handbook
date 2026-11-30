@@ -61,19 +61,25 @@ Conclusion:Gimbals hate tiny steps. Soft knees, heel-first, even speed.
 
 ## Do this
 
-<p>Bend the knees slightly, land on the heels, and walk a straight line. Practice twenty meters empty before mounting the camera. Slow down for turns; do not twist at the waist.</p>
+<p>Stabilise in order: calibrate, stabilise, then trim the frame. Walk 20 metres empty to find an even pace, then walk the same 20 metres with the rig and turn with the feet rather than the waist.</p>
 
-<p>A gimbal hates small choppy steps. Bend the knees, land on the heel, and keep an even speed.</p><ol><li>Bend the knees, land heel first, and walk a straight line.</li><li>Walk twenty meters without the rig to find an even pace.</li><li>Turn slowly with the feet, not by twisting the waist.</li></ol>
+<ol><li>Calibrate the camera, stabilise, then trim the frame last</li><li>Walk 20 metres empty with bent knees and heel-first steps</li><li>Walk the same 20 metres with the rig and review for bounce</li><li>Turn once at the end of 20 metres using the feet, not the waist</li><li>Review 3 segments: straight, turn and finish</li><li>Check shutter and rolling shutter; fix blur at capture</li></ol>
 
 ## Worked example
 
-Conditions: Gimbals hate tiny steps.
+Conditions: a composite drill of a 20-metre empty walk plus a 20-metre rig walk, 2 pace comparisons, 1 foot-driven turn and 3 review segments (straight, turn, finish), not a client case.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Bend the knees, land heel first, and walk a straight line | The frame does not bounce with each footstep on a straight walk |
-| 2 | Walk twenty meters without the rig to find an even pace | Turns stay even with no sudden whip or lateral snap. |
-| 3 | Turn slowly with the feet, not by twisting the waist | The twenty-meter empty walk and the rig walk share the same rhythm |
+| 1 | Calibrate the camera, stabilise, then trim the frame last | 3 steps logged in order with 0 cropping before stabilisation |
+| 2 | Walk 20 metres empty with bent knees and heel-first steps | 1 twenty-metre empty walk with 0 changes in stride |
+| 3 | Walk the same 20 metres with the rig and review for bounce | 2 walks share 1 rhythm with 0 vertical bounce |
+| 4 | Turn once at the end of 20 metres using the feet, not the waist | 1 turn with 0 head whip or lateral snap |
+| 5 | Review 3 segments: straight, turn and finish | 3 segments hold steady with 1 shake re-shot |
+| 6 | Check shutter and rolling shutter; fix blur at capture | 0 post-stabilisation fixes for motion blur or jelly |
+
+Failure contrast: if step 3 uses tiny steps across 20 metres, the frame bounces with every footfall. Return to heel-first even steps, walk 20 metres again and review twice.
+Final decision: a 20-metre empty walk plus a 20-metre rig walk, 1 foot-driven turn and 0 bounce in 3 segments; motion blur and jelly are never left to post.
 
 ## Decision table
 
@@ -85,9 +91,7 @@ Conditions: Gimbals hate tiny steps.
 
 ## Failure and fix
 
-<p>Do not take tiny steps or twist the waist; a gimbal smooths micro-jitter, not footstep bounce.</p>
-
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The frame does not bounce with each footstep on a straight walk"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Turns stay even with no sudden whip or lateral snap"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not take tiny steps or twist the waist; a gimbal smooths micro-jitter, not footstep bounce.</li></ul>
+<ul><li><strong>Tiny steps:</strong>the frame bounces with every footfall over 20 metres; return to heel-first even steps and review twice.</li><li><strong>Waist-driven turn:</strong>the turn whips and snaps sideways; turn once with the feet at an even pace.</li><li><strong>Crop before stabilise:</strong>0 frame margin remains for stabilisation; redo calibrate, stabilise and trim in 3 steps.</li></ul>
 
 ## Reusable output
 
