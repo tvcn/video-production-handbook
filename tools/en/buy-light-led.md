@@ -50,10 +50,9 @@ Conclusion: LED specs are not just wattage. Flicker, color shift, battery runtim
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Use case | Fits list on this page: see the original list | Do not apply when the scene does not match |
-| Field conditions | Test protocol and check table | Conclusions may fail when conditions change |
-| Budget and supply | Price bands, invoice and warranty | Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire. |
-
+| Flicker and CCT | Start with the answer: flicker, tint shift, power | Enough watts but banding at 1/50s |
+| Battery and control | Check table: runtime, DMX/wireless, dimming curve | Battery drain shifts colour or loses wireless control |
+| Supply and support | Firmware, invoice, warranty, spares | Grey-channel firmware/warranty vary; sample is not retail |
 Review setup: Windows 11 workstation + iPhone 13, Chrome 131; bodies/lenses checked against public specs and short samples, not lab instruments.
 
 ## Worked example

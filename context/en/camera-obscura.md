@@ -45,9 +45,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each step
+Task:Follow the order and keep a checkable record at each step
 
-Conclusion：The camera obscura already knew light could form an image; what changed was turning sight into reproducible evidence.
+Conclusion:The camera obscura already knew light could form an image; what changed was turning sight into reproducible evidence.
 
 <p><strong>Steps to run</strong></p>
 1. Build one from a shoebox: 0.5 mm pinhole, screen 15 cm from the hole

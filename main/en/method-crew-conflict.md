@@ -40,9 +40,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：Before rolling, each lead states the most important shot, the most likely failure and who they need
+Task:Before rolling, each lead states the most important shot, the most likely failure and who they need
 
-Conclusion：Stop for ten minutes and write who is waiting on whom; do not assign blame in public.
+Conclusion:Stop for ten minutes and write who is waiting on whom; do not assign blame in public.
 
 <p><strong>Name the conflict type</strong></p>
 <ul><li><strong>Unclear ownership:</strong> two people direct the camera. Write final authority for each department into the call sheet; keep one decision-maker on set.</li><li><strong>Schedule pressure:</strong> falling behind turns into blame. Cut shots or change the plan; do not fix a schedule with overtime and temper.</li><li><strong>Safety:</strong> someone sees a hazard but stays quiet. Safety veto outranks director and producer; anyone can call stop.</li></ul>

@@ -42,9 +42,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each step
+Task:Follow the order and keep a checkable record at each step
 
-Conclusion：The Kinetoscope put moving images in a box for one viewer; cinema had not become a public space yet.
+Conclusion:The Kinetoscope put moving images in a box for one viewer; cinema had not become a public space yet.
 
 <p><strong>Steps to run</strong></p>
 1. Build a box model with a peephole

@@ -42,9 +42,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each step
+Task:Follow the order and keep a checkable record at each step
 
-Conclusion：DSLR video put big sensors and interchangeable lenses in ordinary hands; the cinematic look went downmarket.
+Conclusion:DSLR video put big sensors and interchangeable lenses in ordinary hands; the cinematic look went downmarket.
 
 <p><strong>Steps to run</strong></p>
 1. Shoot shallow depth and low light on a 5D Mark II

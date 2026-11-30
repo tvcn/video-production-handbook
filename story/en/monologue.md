@@ -40,9 +40,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：Save the most important line for after an action.
+Task:Save the most important line for after an action.
 
-Conclusion：A monologue needs a listener who cannot easily leave and does not quite want to hear it.
+Conclusion:A monologue needs a listener who cannot easily leave and does not quite want to hear it.
 
 <p><strong>A monologue needs a listener and an action</strong></p>
 <p>Save the most important line for after an action. Start with the ordinary, then leak the truth; it is more believable than starting at full emotion.</p>

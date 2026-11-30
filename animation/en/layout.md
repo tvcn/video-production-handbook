@@ -44,9 +44,9 @@ sources:
 
 ## Start with the answer
 
-Task：Block a playblast with simple boxes, check occlusion and silhouette; do not add detail
+Task:Block a playblast with simple boxes, check occlusion and silhouette; do not add detail
 
-Conclusion：Layout locks camera, scale, and asset versions before animation. A vague handoff makes animators guess.
+Conclusion:Layout locks camera, scale, and asset versions before animation. A vague handoff makes animators guess.
 
 <p><strong>Layout starts with camera and ground</strong></p>
 <p>Block a playblast with simple boxes, check occlusion and silhouette; do not add detail.</p>

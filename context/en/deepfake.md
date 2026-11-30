@@ -50,9 +50,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Put the history back into a job: archive, restoration, teaching or a short film
+Task:Put the history back into a job: archive, restoration, teaching or a short film
 
-Conclusion：Look beyond the face: teeth, ears, blinks, background text, and light direction.
+Conclusion:Look beyond the face: teeth, ears, blinks, background text, and light direction.
 
 <p><strong>Use it today</strong></p>
 <p>Put the history back into a job: archive, restoration, teaching or a short film. Ask what it solved, then what it still cannot do.</p><ul><li>Find one contemporary work and mark one old limit it inherited.</li><li>Find one condition it no longer needs and say why.</li><li>Write one thing it still cannot do today.</li></ul>

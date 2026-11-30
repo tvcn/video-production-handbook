@@ -42,9 +42,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each step
+Task:Follow the order and keep a checkable record at each step
 
-Conclusion：Streaming turned viewing from a schedule into a list, and redesigned length and openings.
+Conclusion:Streaming turned viewing from a schedule into a list, and redesigned length and openings.
 
 <p><strong>Steps to run</strong></p>
 1. Compare runtimes for the same genre on streaming and TV

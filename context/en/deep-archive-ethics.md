@@ -43,9 +43,9 @@ sources:
 
 ## Start with the answer
 
-Task：A 16mm home movie from 1968: scratched, red cast, no sound
+Task:A 16mm home movie from 1968: scratched, red cast, no sound
 
-Conclusion：Archives are not neutral material. Restoration, alteration and credit all rewrite history; keep the original, the scope and the permission record.
+Conclusion:Archives are not neutral material. Restoration, alteration and credit all rewrite history; keep the original, the scope and the permission record.
 
 <p><strong>On location</strong></p>
 <p>A 16mm home movie from 1968: scratched, red cast, no sound. A new film wants it for a story about a family moving. The family agrees but asks to remove an argument. The producers restore the image, add music and use subtitles for narration, but do not label restoration or removal. The audience believes they saw the complete original.</p>

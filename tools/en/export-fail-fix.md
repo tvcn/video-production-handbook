@@ -45,9 +45,9 @@ sources:
 
 ## Start with the answer
 
-Task：Copy the project, export to a local disk with a short filename
+Task:Copy the project, export to a local disk with a short filename
 
-Conclusion：Check codec, disk space, and permissions; only then rebuild the project.
+Conclusion:Check codec, disk space, and permissions; only then rebuild the project.
 
 <p><strong>Find the failing step before reinstalling</strong></p>
 <p>Copy the project, export to a local disk with a short filename. If it passes, the issue is path or permission, not the project.</p>

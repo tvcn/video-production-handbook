@@ -43,9 +43,9 @@ sources:
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each step
+Task:Follow the order and keep a checkable record at each step
 
-Conclusion：First shoots fall apart around time, place, ownership, shot order, backups, and when to stop. Put all six on one page.
+Conclusion:First shoots fall apart around time, place, ownership, shot order, backups, and when to stop. Put all six on one page.
 
 <p><strong>Steps to run</strong></p>
 1. 1. Batteries and cards are not labelled. You discover both batteries are flat and the card still holds last week's footage; label one battery and one card per body

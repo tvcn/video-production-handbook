@@ -41,9 +41,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：If removing it breaks the character's motivation, the problem is structure, not length
+Task:If removing it breaks the character's motivation, the problem is structure, not length
 
-Conclusion：Find repetition: if one idea appears twice, cut the weaker instance.
+Conclusion:Find repetition: if one idea appears twice, cut the weaker instance.
 
 <p><strong>Is the story long or the edit long?</strong></p>
 <ul><li><strong>Story:</strong> the goal arrives late or there are too many subplots. Remove a subplot before speeding anything up.</li><li><strong>Edit:</strong> every shot holds two seconds too long, or transitions repeat. Trim six frames from both ends of each shot and watch again.</li><li><strong>Structure:</strong> the same information appears twice. Merge the scenes and keep the more specific one.</li></ul>

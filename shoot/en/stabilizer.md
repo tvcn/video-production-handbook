@@ -45,9 +45,9 @@ sources:
 
 ## Start with the answer
 
-Task：Stabilization cannot fix motion blur or rolling shutter.
+Task:Stabilization cannot fix motion blur or rolling shutter.
 
-Conclusion：Gimbals hate tiny steps. Soft knees, heel-first, even speed.
+Conclusion:Gimbals hate tiny steps. Soft knees, heel-first, even speed.
 
 ## Conditions
 

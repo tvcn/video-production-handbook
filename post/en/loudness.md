@@ -50,9 +50,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Targets differ by platform; check the current spec before delivery. If one master goes to several platforms, export separate versions rather than one universal file
+Task:Targets differ by platform; check the current spec before delivery. If one master goes to several platforms, export separate versions rather than one universal file
 
-Conclusion：Deliver to the platform's loudness target and leave true-peak headroom. Loud is not good.
+Conclusion:Deliver to the platform's loudness target and leave true-peak headroom. Loud is not good.
 
 <p><strong>Dialogue first, platform target, true-peak headroom</strong></p>
 <p>Targets differ by platform; check the current spec before delivery. If one master goes to several platforms, export separate versions rather than one universal file.</p>

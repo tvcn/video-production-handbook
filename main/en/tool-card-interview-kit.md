@@ -41,7 +41,7 @@ source_kind: experience
 
 Task: in one 20-minute check, turn Interview Two-Camera Kit from advice into a three-tier tickable sheet. Deliver a fallback configuration, a candidate configuration and a failure record.
 
-Conclusion: make Minimum pass first, add Working according to on-site risk, and enter Insured only for high-risk or external delivery. Stacking tiers out of order is how the decisive item gets missed.
+Conclusion: give the two cameras different framings and a shared timecode, or the edit has no choices; add dual audio and sync records for working jobs; a third camera or backup recorder is only for critical interviews.
 
 ## Conditions
 

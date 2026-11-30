@@ -39,9 +39,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：This page only covers “Interview Template: Person, Question, Scene”; it does not replace Live & Podcast Breakdown: Six Beats in Practice, Live & Podcast Structure: Six Beats, Stop Asking “How Did You Feel”: Ask for an Action
+Task:This page only covers “Interview Template: Person, Question, Scene”; it does not replace Live & Podcast Breakdown: Six Beats in Practice, Live & Podcast Structure: Six Beats, Stop Asking “How Did You Feel”: Ask for an Action
 
-Conclusion：Person, question, scene. Shoot where they act before sitting them down.
+Conclusion:Person, question, scene. Shoot where they act before sitting them down.
 
 <p><strong>A usable 60-second segment table</strong></p>
 <div class="table-wrap"><table class="template-table"><thead><tr><th>Segment</th><th>Time</th><th>Picture</th><th>Sound / pass line</th></tr></thead><tbody><tr><td>Scene action</td><td>0–10s</td><td>The person in the place where they actually work, hands busy</td><td>Ambience; no résumé question first</td></tr><tr><td>Work</td><td>10–25s</td><td>One complete work action shows difficulty</td><td>Sync sound; interview does not cover the action</td></tr><tr><td>Question 1</td><td>25–40s</td><td>Sit-down interview, work traces still in the background</td><td>Question about the action just seen</td></tr><tr><td>Question 2</td><td>40–50s</td><td>Reaction shot and hand detail</td><td>Ask about cost, not birthplace</td></tr><tr><td>Close</td><td>50–60s</td><td>The person returns to work or looks at the space</td><td>One concrete line; no life summary</td></tr></tbody></table></div>

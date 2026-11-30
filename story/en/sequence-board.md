@@ -44,9 +44,9 @@ sources:
 
 ## Start with the answer
 
-Task：Use a landscape sheet: shot number on the left, cut logic on the right
+Task:Use a landscape sheet: shot number on the left, cut logic on the right
 
-Conclusion：A sequence board does not illustrate every line; it decides what the audience sees first.
+Conclusion:A sequence board does not illustrate every line; it decides what the audience sees first.
 
 <p><strong>Lay out the cuts before drawing panels</strong></p>
 <p>Use a landscape sheet: shot number on the left, cut logic on the right. If two panels do not connect, fix the cut before the drawing.</p>

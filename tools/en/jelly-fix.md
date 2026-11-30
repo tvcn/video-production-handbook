@@ -44,9 +44,9 @@ sources:
 
 ## Start with the answer
 
-Task：For fast action, use a global-shutter camera or slow the action
+Task:For fast action, use a global-shutter camera or slow the action
 
-Conclusion：Rolling shutter comes from slow readout and fast motion; change body or shutter before blaming the lens.
+Conclusion:Rolling shutter comes from slow readout and fast motion; change body or shutter before blaming the lens.
 
 <p><strong>Read the direction of motion for rolling shutter</strong></p>
 <p>For fast action, use a global-shutter camera or slow the action; do not “fix” heavy skew in post.</p>

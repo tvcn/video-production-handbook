@@ -43,9 +43,9 @@ sources:
 
 ## Start with the answer
 
-Task：Hard light suits power, conflict and texture.
+Task:Hard light suits power, conflict and texture.
 
-Conclusion：Hard light is not ugly; shadows shape the space. The problem is usually that the shadow lands in the wrong place.
+Conclusion:Hard light is not ugly; shadows shape the space. The problem is usually that the shadow lands in the wrong place.
 
 <p><strong>Hard light is read at the shadow edge</strong></p>
 <p>Hard light suits power, conflict and texture. On faces, watch nose and eye-socket shadows; use a small bounce if needed.</p>

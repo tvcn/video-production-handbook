@@ -42,9 +42,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each step
+Task:Follow the order and keep a checkable record at each step
 
-Conclusion：A budget is not a cost list; it protects the line that would stop the shoot. A quote is not cost plus 20%; it prices scope, revisions, rights, and risk separately.
+Conclusion:A budget is not a cost list; it protects the line that would stop the shoot. A quote is not cost plus 20%; it prices scope, revisions, rights, and risk separately.
 
 <p><strong>Steps to run</strong></p>
 1. Four stop-shoot lines are written

@@ -41,7 +41,7 @@ source_kind: experience
 
 Task: in one 20-minute check, turn Accessibility Check Kit from advice into a three-tier tickable sheet. Deliver a fallback configuration, a candidate configuration and a failure record.
 
-Conclusion: make Minimum pass first, add Working according to on-site risk, and enter Insured only for high-risk or external delivery. Stacking tiers out of order is how the decisive item gets missed.
+Conclusion: pass captions, contrast and flashing checks first; add audio description and item-by-item ticks for the platform; bring in real-user testing only for high-risk or external delivery and record every failure.
 
 ## Conditions
 

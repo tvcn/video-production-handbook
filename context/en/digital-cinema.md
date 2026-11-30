@@ -40,9 +40,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each step
+Task:Follow the order and keep a checkable record at each step
 
-Conclusion：Digital cinema removed film from projection; theaters began running from drives and servers.
+Conclusion:Digital cinema removed film from projection; theaters began running from drives and servers.
 
 <p><strong>Steps to run</strong></p>
 1. Check whether the projector is DCI 2K or 4K

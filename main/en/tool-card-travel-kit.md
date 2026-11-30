@@ -41,7 +41,7 @@ source_kind: experience
 
 Task: in one 20-minute check, turn Travel Kit from advice into a three-tier tickable sheet. Deliver a fallback configuration, a candidate configuration and a failure record.
 
-Conclusion: make Light pass first, add Full according to on-site risk, and enter Leave behind only for high-risk or external delivery. Stacking tiers out of order is how the decisive item gets missed.
+Conclusion: light means one lens, one card and one battery for the whole walk; the full tier adds mic and light only to project spec; the leave-behind list removes kit you will not use before you carry it all day.
 
 ## Conditions
 

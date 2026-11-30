@@ -42,9 +42,9 @@ sources:
 
 ## Start with the answer
 
-Task：Match frame rate, shutter and audio sample rate before rolling. Mixed frame rates force speed changes that break sound sync
+Task:Match frame rate, shutter and audio sample rate before rolling. Mixed frame rates force speed changes that break sound sync
 
-Conclusion：Sync timecode first, clap as backup; with both, the edit can cut confidently.
+Conclusion:Sync timecode first, clap as backup; with both, the edit can cut confidently.
 
 <p><strong>Give multicam one shared event</strong></p>
 <p>Match frame rate, shutter and audio sample rate before rolling. Mixed frame rates force speed changes that break sound sync.</p>

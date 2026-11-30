@@ -42,9 +42,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each step
+Task:Follow the order and keep a checkable record at each step
 
-Conclusion：VFX moved from glass paintings and miniatures to CG; tools changed, the problem stayed: make the fake believable.
+Conclusion:VFX moved from glass paintings and miniatures to CG; tools changed, the problem stayed: make the fake believable.
 
 <p><strong>Steps to run</strong></p>
 1. Build a timeline across glass painting, miniatures, optical compositing, CG

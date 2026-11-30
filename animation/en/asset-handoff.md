@@ -45,9 +45,9 @@ sources:
 
 ## Start with the answer
 
-Task：A handoff must open on someone else's machine without you: relative texture paths, versioned caches, filenames with scene and date
+Task:A handoff must open on someone else's machine without you: relative texture paths, versioned caches, filenames with scene and date
 
-Conclusion：Handoff states names, versions, cache, and dependencies. Miss one and the next person rebuilds.
+Conclusion:Handoff states names, versions, cache, and dependencies. Miss one and the next person rebuilds.
 
 <p><strong>Names, versions and paths must open on their own</strong></p>
 <p>A handoff must open on someone else's machine without you: relative texture paths, versioned caches, filenames with scene and date. Never use “final final” as a version.</p><p>Give each asset one line: who made it, what it is for, what it depends on, which version is current. The receiver should rebuild from the note without asking you.</p>

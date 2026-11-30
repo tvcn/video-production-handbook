@@ -45,9 +45,9 @@ sources:
 
 ## Start with the answer
 
-Task：The sheet can change, but every change goes to camera, sound and script supervisor
+Task:The sheet can change, but every change goes to camera, sound and script supervisor
 
-Conclusion：Four columns are enough: number, framing, action, duration. If these are vague, the set will be chaos.
+Conclusion:Four columns are enough: number, framing, action, duration. If these are vague, the set will be chaos.
 
 ## Conditions
 

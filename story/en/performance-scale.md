@@ -44,9 +44,9 @@ sources:
 
 ## Start with the answer
 
-Task：When a scene has both, let the actor play two scales
+Task:When a scene has both, let the actor play two scales
 
-Conclusion：The closer the camera, the smaller the action; a gesture that works wide looks acted in a close-up.
+Conclusion:The closer the camera, the smaller the action; a gesture that works wide looks acted in a close-up.
 
 <p><strong>Framing sets the size of performance</strong></p>
 <p>When a scene has both, let the actor play two scales. Do not use one scale for every shot size.</p>

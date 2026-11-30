@@ -42,9 +42,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Corporate video is not a company profile.
+Task:Corporate video is not a company profile.
 
-Conclusion：Corporate video is not a company profile. Write a question the viewer wants answered, then prove with one person and one action that the company solves it.
+Conclusion:Corporate video is not a company profile. Write a question the viewer wants answered, then prove with one person and one action that the company solves it.
 
 <p><strong>First decision: when to use it</strong></p>
 <p>Corporate video is not a company profile. Write a question the viewer wants answered, then prove with one person and one action that the company solves it.</p><p>Use it when there is one clear subject, one action, and a visible change in the final film. Do not use it when there is only a slogan, no person, and no process to shoot; go back to the brief before rolling.</p>
@@ -84,7 +84,7 @@ Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iP
 
 ## Failure and fix
 
-<p><strong>1. Logo/drone first</strong>: the viewer does not know whose story this is. Replace beat one with a problem or action. <strong>2. Narration in every beat</strong>: the images carry no information. Let one action speak. <strong>3. Unverifiable result</strong>: “more efficient” with no before/after or third party. Shoot something checkable.</p>
+<p><strong>1. Logo/drone first</strong>: beat one has no person and no problem. Replace it with a hand or desk action. <strong>2. Narration in every beat</strong>: the voiceover says the person and the failure, leaving the image as decoration. Let the person fail once on camera and keep one line of voiceover. <strong>3. Unverifiable result</strong>: “more efficient” is not proof. Shoot a before/after or one third-party record that can be checked.</p>
 
 ## Reusable output
 
@@ -94,7 +94,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Check
 
-<p>Typically one shoot day plus two to three post days: half a day for primary shots, half for pickups; cut structure first, then sound. Check only three things: six beats complete, one primary shot per beat, result checkable. Do not accept “it feels premium.”</p>
+<p>Plan one shoot day plus two to three post days: capture the person and the failed old way first, pickups second; cut the six beats before sound. Check only three things: each beat is one sentence, beat one is a problem rather than a logo, and the result has a checkable before/after. Do not accept “it feels premium.”</p>
 
 <ul><li>Each of six beats is one clear sentence.</li><li>Beat one is a problem/action, not a logo.</li><li>At least one primary shot per beat.</li><li>Result has before/after or third party.</li><li>At least one irreplaceable action captured.</li><li>Six beats survive the rough cut.</li></ul>
 

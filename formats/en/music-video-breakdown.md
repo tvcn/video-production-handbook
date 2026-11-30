@@ -40,9 +40,9 @@ sources:
 
 ## Start with the answer
 
-Task：Fix three variables: three and a half minutes, music platform/Channels, and the goal is image escalating with the song
+Task:Fix three variables: three and a half minutes, music platform/Channels, and the goal is image escalating with the song
 
-Conclusion：A nine-beat breakdown of a three-and-a-half-minute music video: intro motif, verse, pre-chorus, chorus, verse two, bridge, final chorus, outro, hold.
+Conclusion:A nine-beat breakdown of a three-and-a-half-minute music video: intro motif, verse, pre-chorus, chorus, verse two, bridge, final chorus, outro, hold.
 
 <p><strong>Fix Three Variables First</strong></p>
 <p>Fix three variables: three and a half minutes, music platform/Channels, and the goal is image escalating with the song. An MV is not a narrative short; mark song sections, motifs, then check whether the chorus escalates.</p><blockquote><p><strong>Sample note:</strong> the timecodes below are a teaching sample for this format's usual length. They do not correspond to one specific film and are not frame-accurate analysis. Use the same positions on your own film; do not treat these beats as the only answer.</p></blockquote>

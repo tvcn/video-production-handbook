@@ -42,9 +42,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Real-estate video is not a wide-angle building tour.
+Task:Real-estate video is not a wide-angle building tour.
 
-Conclusion：Real-estate video is not a wide-angle building tour. Start with the life problem of who lives here, then prove it with space; every shot answers one living question.
+Conclusion:Real-estate video is not a wide-angle building tour. Start with the life problem of who lives here, then prove it with space; every shot answers one living question.
 
 <p><strong>First decision: when to use it</strong></p>
 <p>Real-estate video is not a wide-angle building tour. Start with the life problem of who lives here, then prove it with space; every shot answers one living question.</p><p>Use it when there is one clear subject, one action, and a visible change in the final film. Do not use it when there is only a slogan, no person, and no process to shoot; go back to the brief before rolling.</p>
@@ -84,7 +84,7 @@ Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iP
 
 ## Failure and fix
 
-<p><strong>1. Logo/drone first</strong>: the viewer does not know whose story this is. Replace beat one with a problem or action. <strong>2. Narration in every beat</strong>: the images carry no information. Let one action speak. <strong>3. Unverifiable result</strong>: “more efficient” with no before/after or third party. Shoot something checkable.</p>
+<p><strong>1. Wide drone shot first</strong>: the viewer sees a building, not a resident. Replace beat one with a life problem at the door. <strong>2. Voiceover quotes floor area</strong>: circulation has no evidence and the number cannot be checked. Shoot one continuous walk through the space. <strong>3. Detail is just styling</strong>: the functional detail has nothing to do with living there. Film a place actually used, such as the key drop by the entry.</p>
 
 ## Reusable output
 
@@ -94,7 +94,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Check
 
-<p>Typically one shoot day plus two to three post days: half a day for primary shots, half for pickups; cut structure first, then sound. Check only three things: six beats complete, one primary shot per beat, result checkable. Do not accept “it feels premium.”</p>
+<p>Plan one shoot day plus one to two post days: capture light/time and circulation first, because both depend on the hour and an empty set; cut the six living questions before music. Check three things: each shot answers a living question, the circulation really walks through, and the functional detail matches who lives there. Do not accept “it looks premium.”</p>
 
 <ul><li>Each of six beats is one clear sentence.</li><li>Beat one is a problem/action, not a logo.</li><li>At least one primary shot per beat.</li><li>Result has before/after or third party.</li><li>At least one irreplaceable action captured.</li><li>Six beats survive the rough cut.</li></ul>
 

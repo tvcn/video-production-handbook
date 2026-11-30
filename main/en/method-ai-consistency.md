@@ -16,7 +16,7 @@ canonical_path: /en/article/method-ai-consistency/
 status: published
 diagram: /images/diagrams/en/method-ai-consistency.svg
 diagram_alt: "Lock five layers, then change one: Character, scene, prop, light and camera need references before outputs can be compared; Send each failure back to its reference layer and repair only that layer."
-diagram_caption: "Read the three cards as one path, then check the gates and the closing acceptance line. If any gate fails, repair that stage before moving on. This is an original TVCN teaching diagram, not footage or product testing."
+diagram_caption: "Lock the five reference layers, then confirm that only one changed in this pass. A failed comparison goes back to its own reference layer, not to a simultaneous change of character, scene and light. This is an original TVCN teaching diagram, not footage or product testing."
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -37,7 +37,7 @@ known_failures: "Tools differ in support for image, character and video referenc
 
 <figure class="article-diagram" data-media-id="method-ai-consistency-core">
   <img src="/images/diagrams/en/method-ai-consistency.svg" width="1280" height="720" alt="Lock five layers, then change one: Character, scene, prop, light and camera need references before outputs can be compared; Send each failure back to its reference layer and repair only that layer.">
-  <figcaption>Read the three cards as one path, then check the gates and the closing acceptance line. If any gate fails, repair that stage before moving on. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
+  <figcaption>Lock the five reference layers, then confirm that only one changed in this pass. A failed comparison goes back to its own reference layer, not to a simultaneous change of character, scene and light. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

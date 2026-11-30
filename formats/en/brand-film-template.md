@@ -41,9 +41,9 @@ sources:
 
 ## Start with the answer
 
-Task：This page only covers “Brand Film Template: Stance, Evidence, Landing”; use the matching page when the problem belongs elsewhere
+Task:This page only covers “Brand Film Template: Stance, Evidence, Landing”; use the matching page when the problem belongs elsewhere
 
-Conclusion：Stance, evidence, landing. The stance must be arguable and the evidence concrete.
+Conclusion:Stance, evidence, landing. The stance must be arguable and the evidence concrete.
 
 <p><strong>A usable 45-second segment table</strong></p>
 <div class="table-wrap"><table class="template-table"><thead><tr><th>Segment</th><th>Time</th><th>Picture</th><th>Sound / pass line</th></tr></thead><tbody><tr><td>Claim</td><td>0–5s</td><td>A concrete scene, no logo yet</td><td>One arguable sentence under 15 words</td></tr><tr><td>Proof 1</td><td>5–15s</td><td>One person doing one specific thing</td><td>Action sound; no “craftsmanship” voiceover</td></tr><tr><td>Proof 2</td><td>15–25s</td><td>A difficulty appears, the person does not retreat</td><td>One cost line; no slogan</td></tr><tr><td>Counter-example</td><td>25–35s</td><td>Another way fails or is rejected</td><td>Do not mock competitors; show the difference</td></tr><tr><td>Landing</td><td>35–45s</td><td>The person acts; brand appears last</td><td>End on action, not a slogan</td></tr></tbody></table></div>

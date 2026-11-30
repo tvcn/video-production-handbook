@@ -15,7 +15,7 @@ canonical_path: /article/bitrate-calculator/
 status: published
 diagram: /images/diagrams/zh/bitrate-calculator.svg
 diagram_alt: "先算平均，再查峰值与副本：53.3 Mbps 只回答十分钟内装四 GB 所需的纯视频平均码率；平均进入规划，峰值进入编码与传输，副本进入存储；三条出口不能互替。"
-diagram_caption: "先看上方三张卡片如何沿路径推进，再看下方检查门与最后一行验收；任一门未过，先修对应环节。图中为 TVCN 原创教学示意，不是实拍或产品实测。"
+diagram_caption: "53.3 Mbps 只回答平均码率：平均值进容量规划，峰值进编码与传输，副本数进存储；三条出口不能互相替代。图中为 TVCN 原创教学示意，不是实拍或产品实测。"
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -34,7 +34,7 @@ known_failures: "已知失败：计算器只按十进制 GB 和总秒数求平�
 
 <figure class="article-diagram" data-media-id="bitrate-calculator-core">
   <img src="/images/diagrams/zh/bitrate-calculator.svg" width="1280" height="720" alt="先算平均，再查峰值与副本：53.3 Mbps 只回答十分钟内装四 GB 所需的纯视频平均码率；平均进入规划，峰值进入编码与传输，副本进入存储；三条出口不能互替。">
-  <figcaption>先看上方三张卡片如何沿路径推进，再看下方检查门与最后一行验收；任一门未过，先修对应环节。图中为 TVCN 原创教学示意，不是实拍或产品实测。</figcaption>
+  <figcaption>53.3 Mbps 只回答平均码率：平均值进容量规划，峰值进编码与传输，副本数进存储；三条出口不能互相替代。图中为 TVCN 原创教学示意，不是实拍或产品实测。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

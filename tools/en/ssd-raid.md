@@ -40,9 +40,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：For “SSD RAID: Edit Array, Not Archive”, check three directions first
+Task:For “SSD RAID: Edit Array, Not Archive”, check three directions first
 
-Conclusion：SSD RAID is an edit workspace, not an archive; rebuilding costs more than backup.
+Conclusion:SSD RAID is an edit workspace, not an archive; rebuilding costs more than backup.
 
 <p><strong>Separate RAID from backup</strong></p>
 <ul><li><strong>RAID 0:</strong> speed stacks, risk stacks; one drive failure can make the whole set unreadable. Use it only for regenerable cache.</li><li><strong>RAID 1/5/6:</strong> redundancy is still not backup; a controller failure, deletion or ransomware hits the whole array.</li><li><strong>Interface and cooling:</strong> confirm Thunderbolt/USB version, sustained write and cooling; a hot editing array throttles.</li></ul>

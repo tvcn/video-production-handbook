@@ -44,9 +44,9 @@ sources:
 
 ## Start with the answer
 
-Task：Keep it short, usually two to four frames; too long reads as hesitation, too short is invisible
+Task:Keep it short, usually two to four frames; too long reads as hesitation, too short is invisible
 
-Conclusion：Anticipation tells the audience what is coming; without it, action feels pasted in.
+Conclusion:Anticipation tells the audience what is coming; without it, action feels pasted in.
 
 <p><strong>Go opposite before going forward</strong></p>
 <p>Keep it short, usually two to four frames; too long reads as hesitation, too short is invisible.</p>

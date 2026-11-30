@@ -44,9 +44,9 @@ sources:
 
 ## Start with the answer
 
-Task：Reason: why this place, this time? One line.
+Task:Reason: why this place, this time? One line.
 
-Conclusion：Go, meet, change. The change can be small, but it must happen.
+Conclusion:Go, meet, change. The change can be small, but it must happen.
 
 <p><strong>A usable 60-second segment table</strong></p>
 <div class="table-wrap"><table class="template-table"><thead><tr><th>Segment</th><th>Time</th><th>Picture</th><th>Sound / pass line</th></tr></thead><tbody><tr><td>Reason</td><td>0–5s</td><td>The person is already moving, not an aerial landscape</td><td>One “why I came” line; no epic music</td></tr><tr><td>Departure</td><td>5–20s</td><td>First action: buy a ticket, board, open a door</td><td>Ambience; establish the space</td></tr><tr><td>Encounter</td><td>20–40s</td><td>An unplanned person or event enters</td><td>Keep the unexpected sync sound; no all-narration</td></tr><tr><td>Change</td><td>40–55s</td><td>A small decision produces a visible action</td><td>The change happens on screen, not in explanation</td></tr><tr><td>Look back</td><td>55–60s</td><td>The person pauses and looks at the space left behind</td><td>One true line; no life summary</td></tr></tbody></table></div>

@@ -43,9 +43,9 @@ sources:
 
 ## Start with the answer
 
-Task：Compress the must-get list to one page and delete every “nice to have” shot before rolling
+Task:Compress the must-get list to one page and delete every “nice to have” shot before rolling
 
-Conclusion：On a first directing job, protect the performance and the scene before chasing more coverage.
+Conclusion:On a first directing job, protect the performance and the scene before chasing more coverage.
 
 <p><strong>Your first feature should be the one you can finish</strong></p>
 <p>Compress the must-get list to one page and delete every “nice to have” shot before rolling.</p>

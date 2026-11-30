@@ -51,10 +51,9 @@ Conclusion: On a limited budget, the body is not first. Find whether you lack lo
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Use case | Fits list on this page: see the original list | Do not apply when the scene does not match |
-| Field conditions | Test protocol and check table | Conclusions may fail when conditions change |
-| Budget and supply | Price bands, invoice and warranty | Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire. |
-
+| Actual gap | Start with the answer: low light, autofocus, 10-bit or audio | Buying a body first forces every accessory to change |
+| Shooting style and mount | Check table: body against existing lenses and cards | New body makes current lenses and cards unusable |
+| Used and supply | Price bands, invoice, warranty, firmware support | Grey-channel firmware/warranty vary; prices and stock expire |
 Review setup: Windows 11 workstation + iPhone 13, Chrome 131; bodies/lenses checked against public specs and short samples, not lab instruments.
 
 ## Worked example

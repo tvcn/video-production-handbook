@@ -46,9 +46,9 @@ sources:
 
 ## Start with the answer
 
-Task：After the read ask what they think the character wants, then which line felt most false
+Task:After the read ask what they think the character wants, then which line felt most false
 
-Conclusion：A table read tracks three problems only: unclear, boring, out of character. Do not turn it into a seminar.
+Conclusion:A table read tracks three problems only: unclear, boring, out of character. Do not turn it into a seminar.
 
 <p><strong>A table read logs three kinds of problem</strong></p>
 <p>After the read ask what they think the character wants, then which line felt most false. Those answers beat praise.</p>

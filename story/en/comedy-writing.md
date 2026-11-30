@@ -45,9 +45,9 @@ sources:
 
 ## Start with the answer
 
-Task：For “Comedy: Build the Expectation, Then Break It”, check three directions first
+Task:For “Comedy: Build the Expectation, Then Break It”, check three directions first
 
-Conclusion：Comedy lets the audience predict the next beat, then removes one crucial condition.
+Conclusion:Comedy lets the audience predict the next beat, then removes one crucial condition.
 
 <p><strong>Three causes</strong></p>
 <p>For “Comedy: Build the Expectation, Then Break It”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Cause</th><th>Signal on set</th><th>Five-minute test</th></tr></thead><tbody><tr><td>No expectation</td><td>The audience does not know what the character believes, so the joke has no target</td><td>Write one false belief the character trusts</td></tr><tr><td>Character is too clever</td><td>If the character knows it is funny, the audience does not laugh</td><td>Let them take a small thing seriously</td></tr><tr><td>Too slow</td><td>The setup runs long and attention leaves before the payoff</td><td>Compress the setup to three beats</td></tr></tbody></table></div>

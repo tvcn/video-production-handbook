@@ -40,9 +40,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：Do not improvise without an ending.
+Task:Do not improvise without an ending.
 
-Conclusion：If you cannot write a script, board eight shots with one action each; action will force the lines.
+Conclusion:If you cannot write a script, board eight shots with one action each; action will force the lines.
 
 <p><strong>Write three lines, not ten pages</strong></p>
 <ul><li><strong>Who:</strong> a specific person with a job, an age or an action already in progress.</li><li><strong>Want:</strong> a goal that can be completed today and seen on screen.</li><li><strong>Blocked by:</strong> a specific person, rule, deadline or their own fear.</li></ul>

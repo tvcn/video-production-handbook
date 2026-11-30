@@ -44,9 +44,9 @@ sources:
 
 ## Start with the answer
 
-Task：Test at two, four and six seconds; if everything enters on one beat, it looks like an explosion
+Task:Test at two, four and six seconds; if everything enters on one beat, it looks like an explosion
 
-Conclusion：Land music hits on frames before easing. Miss the hit and smoothness is still chaos.
+Conclusion:Land music hits on frames before easing. Miss the hit and smoothness is still chaos.
 
 <p><strong>Rhythm comes from grouping, not constant motion</strong></p>
 <p>Test at two, four and six seconds; if everything enters on one beat, it looks like an explosion.</p>

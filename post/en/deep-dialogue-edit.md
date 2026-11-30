@@ -43,9 +43,9 @@ sources:
 
 ## Start with the answer
 
-Task：A kitchen argument, two angles, one overlap: the wife says “you never listen” while the husband says “I did”
+Task:A kitchen argument, two angles, one overlap: the wife says “you never listen” while the husband says “I did”
 
-Conclusion：Dialogue editing is not smoothing audio. It is choosing when the audience hears a reaction and when it hears silence.
+Conclusion:Dialogue editing is not smoothing audio. It is choosing when the audience hears a reaction and when it hears silence.
 
 <p><strong>On location</strong></p>
 <p>A kitchen argument, two angles, one overlap: the wife says “you never listen” while the husband says “I did”. The rough cut cleans both lines, so the audience hears the wife finish, then the husband start. The argument becomes two people taking turns. The director says it is not real but does not know the cut caused it.</p>

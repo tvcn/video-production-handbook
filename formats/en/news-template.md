@@ -42,9 +42,9 @@ sources:
 
 ## Start with the answer
 
-Task：This page only covers “News Template: Scene, Context, Impact”; it does not replace Product Ad: Hook in Three Seconds, Explain in Ten, Product Ad Breakdown: Problem Becomes Proof, The One-Line Story: Who Wants What, and What Stands in the Way
+Task:This page only covers “News Template: Scene, Context, Impact”; it does not replace Product Ad: Hook in Three Seconds, Explain in Ten, Product Ad Breakdown: Problem Becomes Proof, The One-Line Story: Who Wants What, and What Stands in the Way
 
-Conclusion：Scene, context, impact; each section answers one viewer question.
+Conclusion:Scene, context, impact; each section answers one viewer question.
 
 <p><strong>A usable 60-second segment table</strong></p>
 <div class="table-wrap"><table class="template-table"><thead><tr><th>Segment</th><th>Time</th><th>Picture</th><th>Sound / pass line</th></tr></thead><tbody><tr><td>Scene</td><td>0–10s</td><td>What is happening now, or the latest scene footage</td><td>One “what happened” line; time and place clear</td></tr><tr><td>Verification</td><td>10–25s</td><td>Who confirmed, which document, which office</td><td>Source on screen; unknowns named as unknown</td></tr><tr><td>Context</td><td>25–40s</td><td>Only one or two images needed to explain this event</td><td>No history lecture; one cause line</td></tr><tr><td>Impact</td><td>40–55s</td><td>Who is affected and how</td><td>Separate what happened from what may happen</td></tr><tr><td>Next</td><td>55–60s</td><td>One actionable step or a clear uncertainty</td><td>Do not conclude for the audience</td></tr></tbody></table></div>

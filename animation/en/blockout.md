@@ -46,9 +46,9 @@ sources:
 
 ## Start with the answer
 
-Task：Make a playblast with no materials or lights and check silhouette and composition
+Task:Make a playblast with no materials or lights and check silhouette and composition
 
-Conclusion：Blockout sets scale, camera, and timing before detail. Get it wrong and everything is redone.
+Conclusion:Blockout sets scale, camera, and timing before detail. Get it wrong and everything is redone.
 
 <p><strong>Lock scale, camera and timing first</strong></p>
 <p>Make a playblast with no materials or lights and check silhouette and composition. If it does not read now, detail will not make it read later.</p>

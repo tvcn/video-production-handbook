@@ -45,9 +45,9 @@ sources:
 
 ## Start with the answer
 
-Task：One node, one purpose, named clearly.
+Task:One node, one purpose, named clearly.
 
-Conclusion：Secondary correction changes one area: skin, sky, wardrobe. More areas, more fake.
+Conclusion:Secondary correction changes one area: skin, sky, wardrobe. More areas, more fake.
 
 <p><strong>Secondary only changes the selected area</strong></p>
 <p>One node, one purpose, named clearly. With too many nodes, disable all and re-enable one by one to find what actually works.</p>

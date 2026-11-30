@@ -44,9 +44,9 @@ sources:
 
 ## Start with the answer
 
-Task：Fit description into dialogue gaps and never cover a line. Time it first
+Task:Fit description into dialogue gaps and never cover a line. Time it first
 
-Conclusion：Audio description says what is invisible but necessary: who moves, where, and what they hold.
+Conclusion:Audio description says what is invisible but necessary: who moves, where, and what they hold.
 
 <p><strong>Describe what is unseen but necessary</strong></p>
 <p>Fit description into dialogue gaps and never cover a line. Time it first; if too long, cut adjectives, keep action and direction.</p>

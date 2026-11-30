@@ -50,10 +50,9 @@ Conclusion: A monitor is not a bigger screen. It must be bright enough outdoors,
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Use case | Fits list on this page: see the original list | Do not apply when the scene does not match |
-| Field conditions | Test protocol and check table | Conclusions may fail when conditions change |
-| Budget and supply | Price bands, invoice and warranty | Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire. |
-
+| Outdoor brightness | Start with the answer: visible on location | Fine indoors, unreadable in sunlight |
+| Colour and calibration | Check table: gamut, calibration, LUT | Grading to an uncalibrated screen shifts everything later |
+| Latency and power | Focus assist lag, HDMI lock, battery and warranty | Lag or wrong focus peaking slows the follow focus |
 Review setup: Windows 11 workstation + iPhone 13, Chrome 131; bodies/lenses checked against public specs and short samples, not lab instruments.
 
 ## Worked example

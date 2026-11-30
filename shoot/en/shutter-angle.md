@@ -45,9 +45,9 @@ sources:
 
 ## Start with the answer
 
-Task：Match mains: in 50Hz regions use 1/50 or 1/100, not 1/60, to avoid rolling bands
+Task:Match mains: in 50Hz regions use 1/50 or 1/100, not 1/60, to avoid rolling bands
 
-Conclusion：Shutter angle controls motion blur. 180 degrees is a default, not a rule.
+Conclusion:Shutter angle controls motion blur. 180 degrees is a default, not a rule.
 
 <p><strong>180 degrees is a start, not a law</strong></p>
 <p>Match mains: in 50Hz regions use 1/50 or 1/100, not 1/60, to avoid rolling bands.</p>

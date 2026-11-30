@@ -45,9 +45,9 @@ sources:
 
 ## Start with the answer
 
-Task：QC is a full pass, not a spot check.
+Task:QC is a full pass, not a spot check.
 
-Conclusion：QC follows a list: black frames, freezes, audio drops, subtitle overflow, channel swaps.
+Conclusion:QC follows a list: black frames, freezes, audio drops, subtitle overflow, channel swaps.
 
 <p><strong>Pass order</strong></p>
 <ol><li>Conform first and confirm the timeline matches the master. Do not QC a platform-compressed version.</li><li>Play the whole film at 1x and log timecode and frame number at the moment you see a problem.</li><li>Recheck with scopes, a calibrated monitor and headphones; laptop speakers are reference only.</li></ol><p>QC is a full pass, not a spot check. Watch 10 minutes, rest, then continue; attention fatigue hides errors.</p>

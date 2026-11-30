@@ -49,9 +49,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Put the must-get list and the safety list on the same call sheet
+Task:Put the must-get list and the safety list on the same call sheet
 
-Conclusion：Cables, heights, traffic: check those three before anything else on set.
+Conclusion:Cables, heights, traffic: check those three before anything else on set.
 
 <p><strong>People before the shot</strong></p>
 <p>Put the must-get list and the safety list on the same call sheet. If any safety condition fails, stop first; do not “finish the shot and deal with it later.”</p>

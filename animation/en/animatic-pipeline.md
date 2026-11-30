@@ -47,9 +47,9 @@ sources:
 
 ## Start with the answer
 
-Task：Treat the animatic as a version allowed to fail.
+Task:Treat the animatic as a version allowed to fail.
 
-Conclusion：Lay temp voice, set duration, then revise the board. Without sound, timing is fiction.
+Conclusion:Lay temp voice, set duration, then revise the board. Without sound, timing is fiction.
 
 <p><strong>Timing before detail</strong></p>
 <p>Treat the animatic as a version allowed to fail. If the story is unclear here, more drawings and effects will not rescue it.</p>

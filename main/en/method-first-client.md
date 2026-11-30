@@ -17,7 +17,7 @@ canonical_path: "/en/article/method-first-client/"
 status: "published"
 diagram: "/images/diagrams/en/method-first-client.svg"
 diagram_alt: "Five gates turn an idea into a project: Move on only when the current gate has inspectable evidence; Evidence at each gate protects the relationship; a stop condition pauses work."
-diagram_caption: "Read the three cards as one path, then check the gates and the closing acceptance line. If any gate fails, repair that stage before moving on. This is an original TVCN teaching diagram, not footage or product testing."
+diagram_caption: "Read evidence at each of five gates: brief, scope, payment, production and acceptance. When a stop condition fires, pause; never let the next gate paper over the previous gap. This is an original TVCN teaching diagram, not footage or product testing."
 difficulty: "beginner"
 stage: "field-note"
 format: "handbook"
@@ -38,7 +38,7 @@ known_failures: "Verbal needs can expand; contract, deposit, tax and rights rule
 
 <figure class="article-diagram" data-media-id="method-first-client-core">
   <img src="/images/diagrams/en/method-first-client.svg" width="1280" height="720" alt="Five gates turn an idea into a project: Move on only when the current gate has inspectable evidence; Evidence at each gate protects the relationship; a stop condition pauses work.">
-  <figcaption>Read the three cards as one path, then check the gates and the closing acceptance line. If any gate fails, repair that stage before moving on. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
+  <figcaption>Read evidence at each of five gates: brief, scope, payment, production and acceptance. When a stop condition fires, pause; never let the next gate paper over the previous gap. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

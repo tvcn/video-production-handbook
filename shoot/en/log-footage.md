@@ -45,9 +45,9 @@ sources:
 
 ## Start with the answer
 
-Task：Apply the conversion LUT first, then primary and look.
+Task:Apply the conversion LUT first, then primary and look.
 
-Conclusion：Log is not 'flat looks pro'; it preserves highlights and shadows for post, if exposure and color are handled.
+Conclusion:Log is not 'flat looks pro'; it preserves highlights and shadows for post, if exposure and color are handled.
 
 <p><strong>Log protects highlights, then midtones</strong></p>
 <p>Apply the conversion LUT first, then primary and look. Do not use one LUT across different cameras and ISOs.</p>

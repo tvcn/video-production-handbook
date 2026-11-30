@@ -16,7 +16,7 @@ canonical_path: /en/article/method-ai-rights/
 status: published
 diagram: /images/diagrams/en/method-ai-rights.svg
 diagram_alt: "Six evidence gates before commercial use: This is a process check, not legal advice; Any missing gate stops delivery; confirm with the rights holder rather than guess."
-diagram_caption: "Read the three cards as one path, then check the gates and the closing acceptance line. If any gate fails, repair that stage before moving on. This is an original TVCN teaching diagram, not footage or product testing."
+diagram_caption: "Check the six evidence gates one by one; any missing gate pauses delivery and goes back to the rights holder. This is a process check, not legal advice and not footage or product testing."
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -37,7 +37,7 @@ known_failures: "Terms, account plans, regions, platform rules and permission sc
 
 <figure class="article-diagram" data-media-id="method-ai-rights-core">
   <img src="/images/diagrams/en/method-ai-rights.svg" width="1280" height="720" alt="Six evidence gates before commercial use: This is a process check, not legal advice; Any missing gate stops delivery; confirm with the rights holder rather than guess.">
-  <figcaption>Read the three cards as one path, then check the gates and the closing acceptance line. If any gate fails, repair that stage before moving on. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
+  <figcaption>Check the six evidence gates one by one; any missing gate pauses delivery and goes back to the rights holder. This is a process check, not legal advice and not footage or product testing.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

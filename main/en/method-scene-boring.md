@@ -39,9 +39,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：If the scene changes neither character nor information, deleting it is stronger than adding action
+Task:If the scene changes neither character nor information, deleting it is stronger than adding action
 
-Conclusion：If a scene changes nothing, cut it or let someone gain or lose something.
+Conclusion:If a scene changes nothing, cut it or let someone gain or lose something.
 
 <p><strong>Does the scene change anything?</strong></p>
 <ul><li><strong>Goal:</strong> what does the character want in this scene? If you cannot say it, the scene is a transition.</li><li><strong>Obstacle:</strong> who or what blocks them? The obstacle must be present, not only in dialogue.</li><li><strong>Turn:</strong> by the end, what the character knows, where they are or who they are to someone must change. If nothing changes, cut or merge it.</li></ul>

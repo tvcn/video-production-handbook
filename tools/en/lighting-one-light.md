@@ -39,9 +39,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：Shoot a test and read the nose and jaw shadow; the shape tells the audience the mood
+Task:Shoot a test and read the nose and jaw shadow; the shape tells the audience the mood
 
-Conclusion：Set direction first: 45 degrees, side, or backlight; then softness and intensity.
+Conclusion:Set direction first: 45 degrees, side, or backlight; then softness and intensity.
 
 <p><strong>One lamp sets direction; bounce fills</strong></p>
 <p>Shoot a test and read the nose and jaw shadow; the shape tells the audience the mood.</p>

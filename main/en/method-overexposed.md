@@ -41,9 +41,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：For “The Highlights Are Gone”, check three directions first.
+Task:For “The Highlights Are Gone”, check three directions first.
 
-Conclusion：Stop down, add ND, kill unnecessary practicals; clipped pixels do not come back.
+Conclusion:Stop down, add ND, kill unnecessary practicals; clipped pixels do not come back.
 
 <p><strong>Three causes</strong></p>
 <p>For “The Highlights Are Gone”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Cause</th><th>Signal on set</th><th>Five-minute test</th></tr></thead><tbody><tr><td>No ND</td><td>At a wide aperture in daylight the shutter is maxed and highlights clip</td><td>Add 2–4 stops of ND</td></tr><tr><td>Specular highlights</td><td>Lamps, windows and metal reflect straight into the lens</td><td>Change the angle or diffuse/polarize</td></tr><tr><td>Overexposed Log</td><td>“Expose right” without a ceiling leaves no highlight detail</td><td>Keep highlights below 95%</td></tr></tbody></table></div>

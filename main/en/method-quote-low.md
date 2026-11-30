@@ -46,9 +46,9 @@ sources:
 
 ## Start with the answer
 
-Task：Calculate the break-even line before profit.
+Task:Calculate the break-even line before profit.
 
-Conclusion：Price days, gear, post, and revisions; low quotes repel good clients.
+Conclusion:Price days, gear, post, and revisions; low quotes repel good clients.
 
 <p><strong>Low quotes usually miss three costs</strong></p>
 <p>Calculate the break-even line before profit. A job below break-even costs more to take than refuse.</p>
@@ -64,7 +64,7 @@ Conclusion：Price days, gear, post, and revisions; low quotes repel good client
 <p>Add shoot days, post days, gear rental, travel, tax and a 10% contingency, then divide by deliverable days. That is the minimum you must recover per day. Below it, a discount is not generosity; it is borrowing from a future job. A discount can come out of profit, never out of cost.</p>
 <h3>Put payment milestones in the quote</h3>
 <ol><li>50% after script or storyboard approval, before the shoot. No money, no camera.</li><li>30% after rough-cut approval, 20% before final delivery. Final files leave only after the watermarked cut is approved.</li><li>Client-caused delays bill as extra shoot days; weather and force majeure are separate, not hidden inside “revisions.”</li></ol>
-<p>End the quote with one line: <strong>“Based on one script, two locations and two revisions; additional work is quoted separately.”</strong> That sentence does more than any verbal promise.</p></ol>
+<p>End the quote with one line: <strong>“Based on one script, two locations and two revisions; additional work is quoted separately.”</strong> That sentence does more than any verbal promise.</p>
 
 <p><strong>Alternative</strong></p>
 <p>If “Calculate break-even: days times day rate plus gear, location, post, and tax” is not the main problem, start with “Add ten to twenty percent risk, and state revision rounds and overtime”; only upgrade after both hold.</p>

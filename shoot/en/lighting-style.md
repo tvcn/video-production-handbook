@@ -50,9 +50,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Read references for direction, shadow hardness and face brightness, not only tone
+Task:Read references for direction, shadow hardness and face brightness, not only tone
 
-Conclusion：Pick one direction first: soft, hard, or natural. All three at once means no attitude.
+Conclusion:Pick one direction first: soft, hard, or natural. All three at once means no attitude.
 
 <p><strong>Style starts with ratio, then color</strong></p>
 <p>Read references for direction, shadow hardness and face brightness, not only tone. Tone can be graded; position cannot.</p>

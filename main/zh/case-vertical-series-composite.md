@@ -15,7 +15,7 @@ canonical_path: /article/case-vertical-series-composite/
 status: published
 diagram: /images/diagrams/zh/case-vertical-series-composite.svg
 diagram_alt: "十二集，先改关系再批拍：单集在一个可见动作后改变控制关系，四天按视觉阶段批拍；每集都有开场和结尾控制差；摘要只能删冗余，不能剪出未发生的变化。"
-diagram_caption: "先看上方三张卡片如何沿路径推进，再看下方检查门与最后一行验收；任一门未过，先修对应环节。图中为 TVCN 原创教学示意，不是实拍或产品实测。"
+diagram_caption: "先看单集那个可见动作是否改变了控制关系，再看四天批拍的阶段划分与每集开场/结尾控制差；摘要只能删冗余，不能剪出未发生的变化。图中为 TVCN 原创教学示意，不是实拍或产品实测。"
 difficulty: intermediate
 stage: field-note
 format: case-study
@@ -36,7 +36,7 @@ known_failures: "单集时长、人物状态和跨集道具容易各自正确而
 
 <figure class="article-diagram" data-media-id="case-vertical-series-composite-core">
   <img src="/images/diagrams/zh/case-vertical-series-composite.svg" width="1280" height="720" alt="十二集，先改关系再批拍：单集在一个可见动作后改变控制关系，四天按视觉阶段批拍；每集都有开场和结尾控制差；摘要只能删冗余，不能剪出未发生的变化。">
-  <figcaption>先看上方三张卡片如何沿路径推进，再看下方检查门与最后一行验收；任一门未过，先修对应环节。图中为 TVCN 原创教学示意，不是实拍或产品实测。</figcaption>
+  <figcaption>先看单集那个可见动作是否改变了控制关系，再看四天批拍的阶段划分与每集开场/结尾控制差；摘要只能删冗余，不能剪出未发生的变化。图中为 TVCN 原创教学示意，不是实拍或产品实测。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

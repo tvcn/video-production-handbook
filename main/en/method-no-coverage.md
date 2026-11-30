@@ -42,9 +42,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：For “You Have No Coverage”, check three directions first.
+Task:For “You Have No Coverage”, check three directions first.
 
-Conclusion：Coverage fails when every shot is one size; add wide, close, and insert.
+Conclusion:Coverage fails when every shot is one size; add wide, close, and insert.
 
 <p><strong>Three causes</strong></p>
 <p>For “You Have No Coverage”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Cause</th><th>Signal on set</th><th>Five-minute test</th></tr></thead><tbody><tr><td>Master only</td><td>One wide runs from start to finish; by the second line there is nothing to cut to</td><td>Split every dialogue beat into two angles</td></tr><tr><td>No inserts</td><td>Action detail lives only in performance and cannot be cut</td><td>Shoot hands, doors, cups, phone screens</td></tr><tr><td>No reactions</td><td>The cut only shows the speaker, never the listener</td><td>Add one reaction per exchange</td></tr></tbody></table></div>

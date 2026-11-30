@@ -16,7 +16,7 @@ canonical_path: /en/article/method-color-cast/
 status: published
 diagram: /images/diagrams/en/method-color-cast.svg
 diagram_alt: "Find the source before grading: Check white balance, light, grey card, monitoring and adjacent shots in order; Return to the layer that caused the cast; match only after fixing the fault."
-diagram_caption: "Read the three cards as one path, then check the gates and the closing acceptance line. If any gate fails, repair that stage before moving on. This is an original TVCN teaching diagram, not footage or product testing."
+diagram_caption: "Trace a colour cast through white balance, light source, grey card, monitoring and adjacent shots in that order. Repair the layer that caused it and leave shot-to-shot matching until last. This is an original TVCN teaching diagram, not footage or product testing."
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -37,7 +37,7 @@ known_failures: "Different Logs, gamuts, LUTs and displays cannot be compared in
 
 <figure class="article-diagram" data-media-id="method-color-cast-core">
   <img src="/images/diagrams/en/method-color-cast.svg" width="1280" height="720" alt="Find the source before grading: Check white balance, light, grey card, monitoring and adjacent shots in order; Return to the layer that caused the cast; match only after fixing the fault.">
-  <figcaption>Read the three cards as one path, then check the gates and the closing acceptance line. If any gate fails, repair that stage before moving on. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
+  <figcaption>Trace a colour cast through white balance, light source, grey card, monitoring and adjacent shots in that order. Repair the layer that caused it and leave shot-to-shot matching until last. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

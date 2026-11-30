@@ -45,9 +45,9 @@ sources:
 
 ## Start with the answer
 
-Task：Test card slots, sensor, audio and battery at pickup; do not discover it on set
+Task:Test card slots, sensor, audio and battery at pickup; do not discover it on set
 
-Conclusion：Insurance, deposit, and a hands-on check; film scratches and dead pixels as evidence.
+Conclusion:Insurance, deposit, and a hands-on check; film scratches and dead pixels as evidence.
 
 <p><strong>Rent by downtime cost, not day rate</strong></p>
 <p>Test card slots, sensor, audio and battery at pickup; do not discover it on set.</p>

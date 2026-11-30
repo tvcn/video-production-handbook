@@ -40,9 +40,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：Compare a gray ball and chart before comp; match CG reflection, shadow and grain to the plate
+Task:Compare a gray ball and chart before comp; match CG reflection, shadow and grain to the plate
 
-Conclusion：CG integration matches light direction, shadow softness, and atmosphere before detail.
+Conclusion:CG integration matches light direction, shadow softness, and atmosphere before detail.
 
 <p><strong>Share light and lens before color</strong></p>
 <p>Compare a gray ball and chart before comp; match CG reflection, shadow and grain to the plate.</p>

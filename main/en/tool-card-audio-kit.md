@@ -40,7 +40,7 @@ source_kind: experience
 
 Task: in one 20-minute check, turn Audio Starter Kit from advice into a three-tier tickable sheet. Deliver a fallback configuration, a candidate configuration and a failure record.
 
-Conclusion: make Minimum pass first, add Working according to on-site risk, and enter Insured only for high-risk or external delivery. Stacking tiers out of order is how the decisive item gets missed.
+Conclusion: secure a lav backup for indoor dialogue before choosing a shotgun; add gain and noise-floor records for working jobs; add wind protection and a backup recorder only for windy locations or critical interviews.
 
 ## Conditions
 

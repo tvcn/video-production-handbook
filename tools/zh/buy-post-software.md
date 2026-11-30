@@ -33,7 +33,7 @@ verified: 2026-11-23
 related: [tools.guide.buy-storage, tools.guide.buy-storage-cards, shoot.camera.axis-line]
 source_kind: sourced
 ---
-<p>先别记结论：后期软件与交付：先定流程，再买工具 这一页只回答一个现场问题——条件成立时怎么做，条件不成立时在哪一步停下。读完后拿自己的素材复述一次，能复述才算读懂。</p>
+<p>先别记结论：后期软件与交付：先定流程，再买工具 这一页只回答一个现场问题——交付格式、素材组织与软件版本先定，再决定买哪套后期工具；倒过来买，导出时才发现流程对不上。</p>
 <!-- DIAGRAM_START -->
 <h2>图解</h2>
 <figure data-media-id="buy-post-software-core">

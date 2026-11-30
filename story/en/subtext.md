@@ -43,9 +43,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：For “Subtext: The Thing Under the Line”, check three directions first
+Task:For “Subtext: The Thing Under the Line”, check three directions first
 
-Conclusion：Subtext is saying A while needing B; the director's job is to let the audience see the B.
+Conclusion:Subtext is saying A while needing B; the director's job is to let the audience see the B.
 
 <p><strong>Three causes</strong></p>
 <p>For “Subtext: The Thing Under the Line”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Cause</th><th>Signal on set</th><th>Five-minute test</th></tr></thead><tbody><tr><td>Lines state it</td><td>A character says “I want you to stay” and the scene is over</td><td>Hide the want in action and other words</td></tr><tr><td>No hidden goal</td><td>The character only completes the surface task and wants nothing from the other person</td><td>Give every character an unspeakable aim</td></tr><tr><td>No pressure</td><td>The other person agrees too easily, so subtext has nothing to push</td><td>Let them refuse or misunderstand</td></tr></tbody></table></div>

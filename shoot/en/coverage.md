@@ -51,9 +51,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Before the shoot, list coverage as master–reverse–insert, and write what must be captured to pass
+Task:Before the shoot, list coverage as master–reverse–insert, and write what must be captured to pass
 
-Conclusion：Coverage is not more takes; it gives the edit different information: wide, close, insert, reverse.
+Conclusion:Coverage is not more takes; it gives the edit different information: wide, close, insert, reverse.
 
 <p><strong>Coverage gives the edit choices</strong></p>
 <p>Before the shoot, list coverage as master–reverse–insert, and write what must be captured to pass. Do not shoot whatever looks interesting on the day.</p>

@@ -42,9 +42,9 @@ sources:
 
 ## Start with the answer
 
-Task：Check with a comparison frame: foreground and background blacks and whites must match
+Task:Check with a comparison frame: foreground and background blacks and whites must match
 
-Conclusion：Separate background, character, and light. Flattened layers force a full redraw for one change.
+Conclusion:Separate background, character, and light. Flattened layers force a full redraw for one change.
 
 <p><strong>2D compositing aligns line and color first</strong></p>
 <p>Check with a comparison frame: foreground and background blacks and whites must match; if not, it looks pasted on.</p>

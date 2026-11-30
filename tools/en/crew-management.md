@@ -42,9 +42,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each step
+Task:Follow the order and keep a checkable record at each step
 
-Conclusion：Crew management is not sending a call sheet. It makes everyone know the day, the owner of each risk, and when they can leave. Call sheet, sign-in, and wrap report make a project controllable.
+Conclusion:Crew management is not sending a call sheet. It makes everyone know the day, the owner of each risk, and when they can leave. Call sheet, sign-in, and wrap report make a project controllable.
 
 <p><strong>Steps to run</strong></p>
 1. Call sheet 24 hours ahead with address, contact, hospital, weather backup

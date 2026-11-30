@@ -40,9 +40,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：For “The Ending Has No Force”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows
+Task:For “The Ending Has No Force”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows
 
-Conclusion：Weak endings usually mean no cost; make the character choose, then stop.
+Conclusion:Weak endings usually mean no cost; make the character choose, then stop.
 
 <p><strong>Three causes</strong></p>
 <p>For “The Ending Has No Force”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Cause</th><th>Signal on set</th><th>Five-minute test</th></tr></thead><tbody><tr><td>Too much explanation</td><td>Voice-over summarises the theme and leaves nothing for the audience</td><td>Remove the summary and end on action</td></tr><tr><td>Ending on the answer</td><td>The character already has the result and the film explains it</td><td>End at the moment of choice</td></tr><tr><td>No cost</td><td>Nothing is lost, so the emotion has nowhere to land</td><td>Make the choice carry a visible cost</td></tr></tbody></table></div>

@@ -45,9 +45,9 @@ sources:
 
 ## Start with the answer
 
-Task：Three copies: card/in-camera, on-set SSD and backup drive.
+Task:Three copies: card/in-camera, on-set SSD and backup drive.
 
-Conclusion：Backup is not finished when the copy ends; restore one random file to prove it.
+Conclusion:Backup is not finished when the copy ends; restore one random file to prove it.
 
 <p><strong>Put 3-2-1 on the desk</strong></p>
 <p>Three copies: card/in-camera, on-set SSD and backup drive. Two media types: SSD/HDD or LTO. One offsite: cloud or another building. RAID is not backup; it survives a dead drive, not deletion, ransomware or fire.</p><ol><li>Checksum the card copy before formatting. Do not wipe the card until two readable copies exist.</li><li>Power and carry the on-set SSD and backup drive separately; never in the same bag.</li><li>Check the backup log at wrap. Rerun a failed job immediately; do not wait until the studio.</li></ol>

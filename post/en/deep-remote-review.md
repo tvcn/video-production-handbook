@@ -43,9 +43,9 @@ sources:
 
 ## Start with the answer
 
-Task：A six-minute brand film has three client decision-makers: brand manager, founder and platform operator
+Task:A six-minute brand film has three client decision-makers: brand manager, founder and platform operator
 
-Conclusion：Remote review is not sending a link. It makes versions, timecode, notes and turnaround traceable; otherwise every voice message becomes a rework.
+Conclusion:Remote review is not sending a link. It makes versions, timecode, notes and turnaround traceable; otherwise every voice message becomes a rework.
 
 <p><strong>On location</strong></p>
 <p>A six-minute brand film has three client decision-makers: brand manager, founder and platform operator. The editor sends a cloud link named `final.mp4`. Two days later come twenty-seven voice messages, nine screenshots and four emails; three notes contradict each other. By version four the founder says he has never seen this cut.</p>

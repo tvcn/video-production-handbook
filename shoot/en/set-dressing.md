@@ -44,9 +44,9 @@ sources:
 
 ## Start with the answer
 
-Task：Keep one foreground object for blocking and one empty background area to breathe
+Task:Keep one foreground object for blocking and one empty background area to breathe
 
-Conclusion：Set dressing is not shopping for pretty objects; each prop answers why this person kept it.
+Conclusion:Set dressing is not shopping for pretty objects; each prop answers why this person kept it.
 
 <p><strong>Dressing answers who lives here</strong></p>
 <p>Keep one foreground object for blocking and one empty background area to breathe; the person belongs in between.</p>

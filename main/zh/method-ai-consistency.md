@@ -15,7 +15,7 @@ canonical_path: /article/method-ai-consistency/
 status: published
 diagram: /images/diagrams/zh/method-ai-consistency.svg
 diagram_alt: "五层参考锁定后一次只改一层：角色、场景、道具、光线和镜头都有基准，输出才可比；对照失败先退回对应参考层；通过项保留，一次只修一层。"
-diagram_caption: "先看上方三张卡片如何沿路径推进，再看下方检查门与最后一行验收；任一门未过，先修对应环节。图中为 TVCN 原创教学示意，不是实拍或产品实测。"
+diagram_caption: "五层参考先锁定，再确认这次只改了一层；对照失败就退回对应参考层，不要同时改角色、场景和光。图中为 TVCN 原创教学示意，不是实拍或产品实测。"
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -36,7 +36,7 @@ known_failures: "不同工具对参考图、角色参考和镜头参数的支持
 
 <figure class="article-diagram" data-media-id="method-ai-consistency-core">
   <img src="/images/diagrams/zh/method-ai-consistency.svg" width="1280" height="720" alt="五层参考锁定后一次只改一层：角色、场景、道具、光线和镜头都有基准，输出才可比；对照失败先退回对应参考层；通过项保留，一次只修一层。">
-  <figcaption>先看上方三张卡片如何沿路径推进，再看下方检查门与最后一行验收；任一门未过，先修对应环节。图中为 TVCN 原创教学示意，不是实拍或产品实测。</figcaption>
+  <figcaption>五层参考先锁定，再确认这次只改了一层；对照失败就退回对应参考层，不要同时改角色、场景和光。图中为 TVCN 原创教学示意，不是实拍或产品实测。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

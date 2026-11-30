@@ -50,9 +50,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Test extreme poses: arms overhead, deep squat, turn.
+Task:Test extreme poses: arms overhead, deep squat, turn.
 
-Conclusion：Rigging makes joints turn correctly before skin looks good; if the joint fails, weights cannot save it.
+Conclusion:Rigging makes joints turn correctly before skin looks good; if the joint fails, weights cannot save it.
 
 <p><strong>The joint turns, the weights do not tear</strong></p>
 <p>Test extreme poses: arms overhead, deep squat, turn. Check armpits, knees and hips for tearing. Fix weights first, not with corrective shapes.</p>

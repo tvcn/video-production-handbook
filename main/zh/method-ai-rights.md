@@ -15,7 +15,7 @@ canonical_path: /article/method-ai-rights/
 status: published
 diagram: /images/diagrams/zh/method-ai-rights.svg
 diagram_alt: "六项证据齐了才商用：本页是流程核对，不提供法律意见；任一关口缺证据就暂停交付，让权利方重新确认，不以猜测代替。"
-diagram_caption: "先看上方三张卡片如何沿路径推进，再看下方检查门与最后一行验收；任一门未过，先修对应环节。图中为 TVCN 原创教学示意，不是实拍或产品实测。"
+diagram_caption: "六项证据逐门核对，缺一项就暂停交付并让权利方确认；这张图是流程核对，不提供法律意见。图中为 TVCN 原创教学示意，不是实拍或产品实测。"
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -36,7 +36,7 @@ known_failures: "服务条款、账号方案、地区、平台规则和授权范
 
 <figure class="article-diagram" data-media-id="method-ai-rights-core">
   <img src="/images/diagrams/zh/method-ai-rights.svg" width="1280" height="720" alt="六项证据齐了才商用：本页是流程核对，不提供法律意见；任一关口缺证据就暂停交付，让权利方重新确认，不以猜测代替。">
-  <figcaption>先看上方三张卡片如何沿路径推进，再看下方检查门与最后一行验收；任一门未过，先修对应环节。图中为 TVCN 原创教学示意，不是实拍或产品实测。</figcaption>
+  <figcaption>六项证据逐门核对，缺一项就暂停交付并让权利方确认；这张图是流程核对，不提供法律意见。图中为 TVCN 原创教学示意，不是实拍或产品实测。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

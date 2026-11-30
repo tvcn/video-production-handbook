@@ -40,9 +40,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：For “Notes to Actors: One Executable Sentence”, check three directions first
+Task:For “Notes to Actors: One Executable Sentence”, check three directions first
 
-Conclusion：One executable sentence is enough for an actor; three suggestions add up to none.
+Conclusion:One executable sentence is enough for an actor; three suggestions add up to none.
 
 <p><strong>Three causes</strong></p>
 <p>For “Notes to Actors: One Executable Sentence”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Cause</th><th>Signal on set</th><th>Five-minute test</th></tr></thead><tbody><tr><td>Too many adjectives</td><td>“More natural” or “more pain” leaves the actor guessing</td><td>Replace with one verb and one object</td></tr><tr><td>Three notes at once</td><td>The actor fixes one and loses the others</td><td>Give one note, shoot, then give the next</td></tr><tr><td>Negative notes</td><td>“Don’t do that” does not say what to do</td><td>Say what to do instead</td></tr></tbody></table></div>

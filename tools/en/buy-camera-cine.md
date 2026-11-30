@@ -51,10 +51,9 @@ Conclusion: A cinema camera’s price is not the body: cards, batteries, monitor
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Use case | Fits list on this page: see the original list | Do not apply when the scene does not match |
-| Field conditions | Test protocol and check table | Conclusions may fail when conditions change |
-| Budget and supply | Price bands, invoice and warranty | Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire. |
-
+| Delivery format | Start with the answer: RAW, timecode, SDI, dual card | “Cinematic look” with no way to deliver the requested format |
+| Full-system cost | Check table: cards, batteries, monitoring, rig, cables, grading | Body-only budget with missing critical accessories |
+| Learning and support | Service, firmware, warranty, resale value | High-end body arrives with no grading workflow or service |
 Review setup: Windows 11 workstation + iPhone 13, Chrome 131; bodies/lenses checked against public specs and short samples, not lab instruments.
 
 ## Worked example

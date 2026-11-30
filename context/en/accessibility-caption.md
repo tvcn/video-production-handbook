@@ -46,9 +46,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each step
+Task:Follow the order and keep a checkable record at each step
 
-Conclusion：Accessible captions tell Deaf viewers who speaks, what happens, and how it sounds, not just the words.
+Conclusion:Accessible captions tell Deaf viewers who speaks, what happens, and how it sounds, not just the words.
 
 <p><strong>Steps to run</strong></p>
 1. Label speakers and name them when voices change

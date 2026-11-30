@@ -40,9 +40,9 @@ sources:
 
 ## Start with the answer
 
-Task：Fix three variables: ninety seconds, Channels/institutional, and the goal is “let people who were absent know what happened
+Task:Fix three variables: ninety seconds, Channels/institutional, and the goal is “let people who were absent know what happened
 
-Conclusion：An eight-beat breakdown of a ninety-second event film: arrival, scale, key moment, detail, people, climax, aftermath, end card.
+Conclusion:An eight-beat breakdown of a ninety-second event film: arrival, scale, key moment, detail, people, climax, aftermath, end card.
 
 <p><strong>Fix Three Variables First</strong></p>
 <p>Fix three variables: ninety seconds, Channels/institutional, and the goal is “let people who were absent know what happened.” The trap is a schedule record; find the key moment, then reactions.</p><blockquote><p><strong>Sample note:</strong> the timecodes below are a teaching sample for this format's usual length. They do not correspond to one specific film and are not frame-accurate analysis. Use the same positions on your own film; do not treat these beats as the only answer.</p></blockquote>

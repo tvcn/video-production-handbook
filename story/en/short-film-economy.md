@@ -43,9 +43,9 @@ sources:
 
 ## Start with the answer
 
-Task：Use staging instead of coverage: play a scene in one space with blocking and framing changes
+Task:Use staging instead of coverage: play a scene in one space with blocking and framing changes
 
-Conclusion：Cut what you cannot shoot, then make what remains more specific.
+Conclusion:Cut what you cannot shoot, then make what remains more specific.
 
 <p><strong>Short-film savings come from fewer variables</strong></p>
 <p>Use staging instead of coverage: play a scene in one space with blocking and framing changes. It is cheaper than ten locations and more coherent.</p>

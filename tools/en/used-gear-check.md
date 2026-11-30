@@ -39,9 +39,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：Too far below market usually has a reason.
+Task:Too far below market usually has a reason.
 
-Conclusion：Check shutter count, mount play, and sensor dead pixels before paying.
+Conclusion:Check shutter count, mount play, and sensor dead pixels before paying.
 
 ## Conditions
 

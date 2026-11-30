@@ -44,9 +44,9 @@ sources:
 
 ## Start with the answer
 
-Task：Write two lines: what extra loss it creates, and whether it makes the ending harder or easier
+Task:Write two lines: what extra loss it creates, and whether it makes the ending harder or easier
 
-Conclusion：A subplot is not extra noise; it must squeeze the main line at one specific point.
+Conclusion:A subplot is not extra noise; it must squeeze the main line at one specific point.
 
 <p><strong>A subplot must change one choice in the main line</strong></p>
 <p>Write two lines: what extra loss it creates, and whether it makes the ending harder or easier. If neither can be answered, cut it.</p>

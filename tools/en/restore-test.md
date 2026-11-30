@@ -39,9 +39,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：Record restore time and missing files; if every restore needs manual hunting, the structure or checksum is broken
+Task:Record restore time and missing files; if every restore needs manual hunting, the structure or checksum is broken
 
-Conclusion：Restore one random file from backup; a backup that will not open does not exist.
+Conclusion:Restore one random file from backup; a backup that will not open does not exist.
 
 <p><strong>A backup passes when it restores, not when it exists</strong></p>
 <p>Record restore time and missing files; if every restore needs manual hunting, the structure or checksum is broken.</p>

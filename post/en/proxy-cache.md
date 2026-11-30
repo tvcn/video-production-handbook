@@ -44,9 +44,9 @@ sources:
 
 ## Start with the answer
 
-Task：Put proxies in a Proxy folder and cache in the software's cache directory
+Task:Put proxies in a Proxy folder and cache in the software's cache directory
 
-Conclusion：Keep proxies and cache on a separate drive; a full edit drive drops frames.
+Conclusion:Keep proxies and cache on a separate drive; a full edit drive drops frames.
 
 <p><strong>Proxies and cache are different things</strong></p>
 <p>Put proxies in a Proxy folder and cache in the software's cache directory; clean cache only.</p>

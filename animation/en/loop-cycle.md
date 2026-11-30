@@ -43,9 +43,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：A loop is not identical repetition.
+Task:A loop is not identical repetition.
 
-Conclusion：The first and last frames must match, or the loop twitches every cycle.
+Conclusion:The first and last frames must match, or the loop twitches every cycle.
 
 <p><strong>Loops live or die at the seam</strong></p>
 <p>A loop is not identical repetition. Add one small variation per cycle—a hand higher, a step slower. Perfect sameness bores in three seconds.</p>

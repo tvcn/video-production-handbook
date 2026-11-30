@@ -36,9 +36,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：Fix three variables: thirty seconds, Douyin/Kuaishou, and the goal is believe A for twenty-five seconds, accept B in five
+Task:Fix three variables: thirty seconds, Douyin/Kuaishou, and the goal is believe A for twenty-five seconds, accept B in five
 
-Conclusion：An eight-beat breakdown of a thirty-second short drama: image hook, claim, setup, escalation, false answer, clue, turn, reaction.
+Conclusion:An eight-beat breakdown of a thirty-second short drama: image hook, claim, setup, escalation, false answer, clue, turn, reaction.
 
 <p><strong>Fix Three Variables First</strong></p>
 <p>Fix three variables: thirty seconds, Douyin/Kuaishou, and the goal is believe A for twenty-five seconds, accept B in five. Short drama is not a slice of a longer show; find the false answer, then the clue.</p><blockquote><p><strong>Sample note:</strong> the timecodes below are a teaching sample for this format's usual length. They do not correspond to one specific film and are not frame-accurate analysis. Use the same positions on your own film; do not treat these beats as the only answer.</p></blockquote>

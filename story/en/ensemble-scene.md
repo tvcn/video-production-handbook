@@ -44,9 +44,9 @@ sources:
 
 ## Start with the answer
 
-Task：Give each person a continuous action—pour water, collect cups, flick a lighter
+Task:Give each person a continuous action—pour water, collect cups, flick a lighter
 
-Conclusion：In an ensemble scene everyone has a task; only then does the space feel real instead of a row of waiting actors.
+Conclusion:In an ensemble scene everyone has a task; only then does the space feel real instead of a row of waiting actors.
 
 <p><strong>Ensemble scenes start with who watches whom</strong></p>
 <p>Give each person a continuous action—pour water, collect cups, flick a lighter. Actions layer the scene without everyone speaking.</p>

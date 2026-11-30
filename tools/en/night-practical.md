@@ -45,9 +45,9 @@ sources:
 
 ## Start with the answer
 
-Task：Play back a take and check shadows for blocks and flicker
+Task:Play back a take and check shadows for blocks and flicker
 
-Conclusion：Make the lamp in frame believable, then add a small face light; a big ratio looks fake.
+Conclusion:Make the lamp in frame believable, then add a small face light; a big ratio looks fake.
 
 <p><strong>Protect highlights, then lift the shadows</strong></p>
 <p>Play back a take and check shadows for blocks and flicker. If present, add ambient light or a higher-latitude mode; do not rely on lifting in post.</p>

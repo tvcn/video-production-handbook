@@ -43,9 +43,9 @@ sources:
 
 ## Start with the answer
 
-Task：Test with a gray ball and a grid: check reflection, roughness and normal
+Task:Test with a gray ball and a grid: check reflection, roughness and normal
 
-Conclusion：Roughness and specular decide plastic, wood, or metal before texture maps.
+Conclusion:Roughness and specular decide plastic, wood, or metal before texture maps.
 
 <p><strong>Ask what the surface does before naming it</strong></p>
 <p>Test with a gray ball and a grid: check reflection, roughness and normal; set those three before color.</p>

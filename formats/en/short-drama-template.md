@@ -39,9 +39,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：This page only covers “Short Drama Template: A Hook Every Thirty Seconds”
+Task:This page only covers “Short Drama Template: A Hook Every Thirty Seconds”
 
-Conclusion：A hook every thirty seconds: new information, new obstacle, new cost.
+Conclusion:A hook every thirty seconds: new information, new obstacle, new cost.
 
 <p><strong>A usable 60-second segment table</strong></p>
 <div class="table-wrap"><table class="template-table"><thead><tr><th>Segment</th><th>Time</th><th>Picture</th><th>Sound / pass line</th></tr></thead><tbody><tr><td>Information gap</td><td>0–5s</td><td>The audience knows something a character does not</td><td>One piece of information; no full backstory</td></tr><tr><td>New obstacle</td><td>5–20s</td><td>The character acts on the wrong information and meets the first consequence</td><td>Action and reaction; no new character rescue</td></tr><tr><td>Escalation</td><td>20–35s</td><td>The same misunderstanding costs more</td><td>One cost line; the character must choose</td></tr><tr><td>New price</td><td>35–50s</td><td>The choice lands; relationship or position changes</td><td>Do not explain right or wrong; let the result speak</td></tr><tr><td>Open question</td><td>50–60s</td><td>Stop on an action or an unfinished line</td><td>The question has evidence in the previous minute</td></tr></tbody></table></div>

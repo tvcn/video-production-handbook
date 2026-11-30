@@ -42,9 +42,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each step
+Task:Follow the order and keep a checkable record at each step
 
-Conclusion：Composite sample: break corporate video into six beats and read picture, sound, and the pass line beat by beat; illustrative numbers are not client data.
+Conclusion:Composite sample: break corporate video into six beats and read picture, sound, and the pass line beat by beat; illustrative numbers are not client data.
 
 <p><strong>Steps to run</strong></p>
 1. Labeled composite, not a real client
@@ -85,14 +85,14 @@ Labeled composite, not a real client
 
 ## Worked example
 
-Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iPhone 13; not one real client project.
+Conditions: composite sample of a cold-chain warehouse told in six beats; previewed on MacBook Pro M1 / iPhone 13; not one real client project.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Labeled composite, not a real client | Labeled composite, not a real client. |
-| 2 | Picture and sound serve the same job per beat | Picture and sound serve the same job per beat. |
-| 3 | At least one before/after is checkable | At least one before/after is checkable. |
-| 4 | Music does not cover key location sound | Music does not cover key location sound. |
+| 1 | Problem not logo | Beat one is a hand or desk action with no company name. |
+| 2 | Person and old way | One person completes a failed action on camera. |
+| 3 | Intervention and result | At least one checkable before/after or third-party record. |
+| 4 | Key location sound | Cold-store ambience recorded separately, not buried by music. |
 
 ## Decision table
 
@@ -108,7 +108,7 @@ This page only covers “Corporate Video Breakdown: Six Beats in Practice”
 
 ## Check
 
-<p>The common failure is “the shots look similar, but the proof is fake.” Ask three questions: what happens if this beat is removed? Does the sound stand alone? Is the result checkable? If two answers fail, re-shoot or re-cut.</p>
+<p>The easiest beat to fake in this sample is the result: a temperature log shot as a pickup is not proof. Ask three questions: is beat one a problem rather than a company name, is the cold-store sound recorded separately, and does the result still stand if the intervention beat is removed? Two failures mean re-shoot or re-cut.</p>
 
 <ul><li>Labeled composite, not a real client.</li><li>Picture and sound serve the same job per beat.</li><li>At least one before/after is checkable.</li><li>Music does not cover key location sound.</li><li>Ending leaves an action/question, no summary.</li><li>Structure survives removing any one beat.</li></ul>
 

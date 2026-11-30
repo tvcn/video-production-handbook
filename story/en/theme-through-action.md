@@ -46,9 +46,9 @@ sources:
 
 ## Start with the answer
 
-Task：After writing the theme sentence, ask which action proves it. If no action exists, it is still a concept
+Task:After writing the theme sentence, ask which action proves it. If no action exists, it is still a concept
 
-Conclusion：Do not let a character speak the theme; make them choose under pressure and reveal it.
+Conclusion:Do not let a character speak the theme; make them choose under pressure and reveal it.
 
 <p><strong>Theme lands on a repeated action</strong></p>
 <p>After writing the theme sentence, ask which action proves it. If no action exists, it is still a concept.</p>

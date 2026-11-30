@@ -39,9 +39,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：Use it to calibrate white balance and skin, then use scopes to match shots
+Task:Use it to calibrate white balance and skin, then use scopes to match shots
 
-Conclusion：Shoot the chart under scene light before the take; after the first setup, the light has changed.
+Conclusion:Shoot the chart under scene light before the take; after the first setup, the light has changed.
 
 <p><strong>Shoot a color chart every time the light changes</strong></p>
 <p>Use it to calibrate white balance and skin, then use scopes to match shots. The chart does not replace creative judgment.</p>

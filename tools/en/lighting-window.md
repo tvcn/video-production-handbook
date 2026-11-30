@@ -39,9 +39,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：The closer the subject, the higher the contrast; to soften, move them back or add diffusion
+Task:The closer the subject, the higher the contrast; to soften, move them back or add diffusion
 
-Conclusion：Place the reflector on the shadow side, not by the window; it fills shadow, not adds light.
+Conclusion:Place the reflector on the shadow side, not by the window; it fills shadow, not adds light.
 
 <p><strong>Window light changes with time and direction</strong></p>
 <p>The closer the subject, the higher the contrast; to soften, move them back or add diffusion.</p>

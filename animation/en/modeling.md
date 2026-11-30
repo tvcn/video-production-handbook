@@ -44,9 +44,9 @@ sources:
 
 ## Start with the answer
 
-Task：Start with big planes, add edges gradually; do not begin with pores
+Task:Start with big planes, add edges gradually; do not begin with pores
 
-Conclusion：Read the silhouette before polygon count. A wrong outline stays wrong at any density.
+Conclusion:Read the silhouette before polygon count. A wrong outline stays wrong at any density.
 
 <p><strong>Modeling protects silhouette and thickness</strong></p>
 <p>Start with big planes, add edges gradually; do not begin with pores. Every detail pass returns to the silhouette check.</p>

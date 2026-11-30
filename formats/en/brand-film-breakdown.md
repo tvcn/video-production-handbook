@@ -40,9 +40,9 @@ sources:
 
 ## Start with the answer
 
-Task：Fix three variables: ninety seconds, brand film rather than product ad, and one value made visible through action
+Task:Fix three variables: ninety seconds, brand film rather than product ad, and one value made visible through action
 
-Conclusion：A nine-beat breakdown of a ninety-second brand film: world, character, want, obstacle, turn, action, resolve, line, hold.
+Conclusion:A nine-beat breakdown of a ninety-second brand film: world, character, want, obstacle, turn, action, resolve, line, hold.
 
 <p><strong>Fix Three Variables First</strong></p>
 <p>Fix three variables: ninety seconds, brand film rather than product ad, and one value made visible through action. The trap is “pretty empties plus a slogan”; watch the character and the cost.</p><blockquote><p><strong>Sample note:</strong> the timecodes below are a teaching sample for this format's usual length. They do not correspond to one specific film and are not frame-accurate analysis. Use the same positions on your own film; do not treat these beats as the only answer.</p></blockquote>

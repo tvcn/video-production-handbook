@@ -15,7 +15,7 @@ canonical_path: /article/method-color-cast/
 status: published
 diagram: /images/diagrams/zh/method-color-cast.svg
 diagram_alt: "先找偏色来源，再修画面：白平衡、光源、灰卡、监看和相邻镜头逐层排查；问题在哪层产生，就回到哪层修；匹配只在故障处理后进行。"
-diagram_caption: "先看上方三张卡片如何沿路径推进，再看下方检查门与最后一行验收；任一门未过，先修对应环节。图中为 TVCN 原创教学示意，不是实拍或产品实测。"
+diagram_caption: "按白平衡、光源、灰卡、监看、相邻镜头的顺序找偏色来源；问题在哪一层产生就回哪一层修，镜头匹配放到最后。图中为 TVCN 原创教学示意，不是实拍或产品实测。"
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -36,7 +36,7 @@ known_failures: "不同 Log、Gamut、LUT 和显示器不能直接互换比较�
 
 <figure class="article-diagram" data-media-id="method-color-cast-core">
   <img src="/images/diagrams/zh/method-color-cast.svg" width="1280" height="720" alt="先找偏色来源，再修画面：白平衡、光源、灰卡、监看和相邻镜头逐层排查；问题在哪层产生，就回到哪层修；匹配只在故障处理后进行。">
-  <figcaption>先看上方三张卡片如何沿路径推进，再看下方检查门与最后一行验收；任一门未过，先修对应环节。图中为 TVCN 原创教学示意，不是实拍或产品实测。</figcaption>
+  <figcaption>按白平衡、光源、灰卡、监看、相邻镜头的顺序找偏色来源；问题在哪一层产生就回哪一层修，镜头匹配放到最后。图中为 TVCN 原创教学示意，不是实拍或产品实测。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

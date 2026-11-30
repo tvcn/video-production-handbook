@@ -46,9 +46,9 @@ sources:
 
 ## Start with the answer
 
-Task：Use waveform with zebras and vectorscope: waveform for luma, vector for color, zebra for a specific highlight range
+Task:Use waveform with zebras and vectorscope: waveform for luma, vector for color, zebra for a specific highlight range
 
-Conclusion：The waveform measures brightness, not beauty. Protect highlights first, then decide how much shadow to keep.
+Conclusion:The waveform measures brightness, not beauty. Protect highlights first, then decide how much shadow to keep.
 
 <p><strong>Read the distribution, not one peak</strong></p>
 <p>Use waveform with zebras and vectorscope: waveform for luma, vector for color, zebra for a specific highlight range.</p>

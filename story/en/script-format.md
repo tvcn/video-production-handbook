@@ -46,9 +46,9 @@ sources:
 
 ## Start with the answer
 
-Task：Do not put unfilmable psychology in dialogue.
+Task:Do not put unfilmable psychology in dialogue.
 
-Conclusion：Script format is not for a literary prize; it helps camera, sound, and edit find information at a glance.
+Conclusion:Script format is not for a literary prize; it helps camera, sound, and edit find information at a glance.
 
 <p><strong>A script is a working document</strong></p>
 <p>Do not put unfilmable psychology in dialogue. Change “she is hesitant” into “she picks up the keys, then puts them back.”</p>

@@ -16,7 +16,7 @@ canonical_path: "/en/article/method-flat-image/"
 status: "published"
 diagram: "/images/diagrams/en/method-flat-image.svg"
 diagram_alt: "Change one depth variable at a time: Perspective, light, layering, distance and grading create dimension differently; The first variable that changes the look owns the repair; keep the others fixed."
-diagram_caption: "Read the three cards as one path, then check the gates and the closing acceptance line. If any gate fails, repair that stage before moving on. This is an original TVCN teaching diagram, not footage or product testing."
+diagram_caption: "Change one depth variable at a time across perspective, light, layering, distance and grading. The first column where the image differs owns the current problem; leave the others alone. This is an original TVCN teaching diagram, not footage or product testing."
 difficulty: "beginner"
 stage: "field-note"
 format: "handbook"
@@ -34,7 +34,7 @@ known_failures: "Perspective, light and layers can affect perceived depth togeth
 
 <figure class="article-diagram" data-media-id="method-flat-image-core">
   <img src="/images/diagrams/en/method-flat-image.svg" width="1280" height="720" alt="Change one depth variable at a time: Perspective, light, layering, distance and grading create dimension differently; The first variable that changes the look owns the repair; keep the others fixed.">
-  <figcaption>Read the three cards as one path, then check the gates and the closing acceptance line. If any gate fails, repair that stage before moving on. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
+  <figcaption>Change one depth variable at a time across perspective, light, layering, distance and grading. The first column where the image differs owns the current problem; leave the others alone. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

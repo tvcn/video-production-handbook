@@ -48,9 +48,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Each section answers one audience question.
+Task:Each section answers one audience question.
 
-Conclusion：Scene first, verification second. Background first loses the viewer.
+Conclusion:Scene first, verification second. Background first loses the viewer.
 
 <p><strong>Scene, verification, impact: one question per section</strong></p>
 <p>Each section answers one audience question. Separate “why it happened” from “what happens next” so the middle does not lose them.</p>

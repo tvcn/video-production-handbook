@@ -51,10 +51,9 @@ Conclusion: The lens decides half the image and holds value better than a body. 
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Use case | Fits list on this page: see the original list | Do not apply when the scene does not match |
-| Field conditions | Test protocol and check table | Conclusions may fail when conditions change |
-| Budget and supply | Price bands, invoice and warranty | Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire. |
-
+| Scene coverage | Start with the answer: one lens covering 70% of shots | Three cheap zooms bought at once, none gets used |
+| Focal length and aperture | Check table: equivalent focal length, aperture, close focus | Focal number only; close focus and low light fail |
+| Mount and resale | Mount compatibility, used market, warranty record | Incompatible mount or a lens that cannot be resold |
 Review setup: Windows 11 workstation + iPhone 13, Chrome 131; bodies/lenses checked against public specs and short samples, not lab instruments.
 
 ## Worked example

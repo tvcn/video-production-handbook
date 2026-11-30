@@ -43,9 +43,9 @@ sources:
 
 ## Start with the answer
 
-Task：Make a static version and ask a colleague to state the conclusion in five seconds
+Task:Make a static version and ask a colleague to state the conclusion in five seconds
 
-Conclusion：One line carries one claim. More lines mean less memory.
+Conclusion:One line carries one claim. More lines mean less memory.
 
 <p><strong>Draw the relationship before decoration</strong></p>
 <p>Make a static version and ask a colleague to state the conclusion in five seconds; if not, change the chart, not the motion.</p>

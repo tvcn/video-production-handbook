@@ -44,9 +44,9 @@ sources:
 
 ## Start with the answer
 
-Task：For “ND Calculation: Wide Open in Daylight”, check three directions first
+Task:For “ND Calculation: Wide Open in Daylight”, check three directions first
 
-Conclusion：Set shutter and aperture, then calculate stops; guessing the filter leaves you dark nine times out of ten.
+Conclusion:Set shutter and aperture, then calculate stops; guessing the filter leaves you dark nine times out of ten.
 
 <p><strong>Three causes</strong></p>
 <p>For “ND Calculation: Wide Open in Daylight”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Cause</th><th>Signal on set</th><th>Five-minute test</th></tr></thead><tbody><tr><td>ND labelling is inaccurate</td><td>The real stop differs by half a stop and exposure misses</td><td>Measure against a shutter baseline</td></tr><tr><td>Stacked filters</td><td>Two NDs stack into vignetting and colour shift</td><td>Use one filter; if stacking, test the edges</td></tr><tr><td>Wide-angle vignetting</td><td>A thick filter blocks light at the corners</td><td>Use a thin frame or larger diameter</td></tr></tbody></table></div>

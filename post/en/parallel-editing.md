@@ -45,9 +45,9 @@ sources:
 
 ## Start with the answer
 
-Task：Give the lines different rhythms—one slow, one fast—and connect on action, sound or graphic match so the viewer does not get lost
+Task:Give the lines different rhythms—one slow, one fast—and connect on action, sound or graphic match so the viewer does not get lost
 
-Conclusion：Parallel editing is not back-and-forth; it makes the audience ask when the two lines will collide.
+Conclusion:Parallel editing is not back-and-forth; it makes the audience ask when the two lines will collide.
 
 <p><strong>Parallel editing needs a shared problem, not constant switching</strong></p>
 <p>Give the lines different rhythms—one slow, one fast—and connect on action, sound or graphic match so the viewer does not get lost.</p>

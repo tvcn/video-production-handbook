@@ -43,9 +43,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each step
+Task:Follow the order and keep a checkable record at each step
 
-Conclusion：The most common film contract dispute is not payment; it is scope. Unclear deliverables, revisions, rights, acceptance, and termination become unpaid overtime.
+Conclusion:The most common film contract dispute is not payment; it is scope. Unclear deliverables, revisions, rights, acceptance, and termination become unpaid overtime.
 
 <p><strong>Steps to run</strong></p>
 1. Deliverables have count, duration, ratio, language

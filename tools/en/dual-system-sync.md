@@ -44,9 +44,9 @@ sources:
 
 ## Start with the answer
 
-Task：For “Dual-System Sync: Clap and Timecode”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows
+Task:For “Dual-System Sync: Clap and Timecode”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows
 
-Conclusion：Clap first, then timecode; when both match, post does not have to listen to every take.
+Conclusion:Clap first, then timecode; when both match, post does not have to listen to every take.
 
 <p><strong>Three causes</strong></p>
 <p>For “Dual-System Sync: Clap and Timecode”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Cause</th><th>Signal on set</th><th>Five-minute test</th></tr></thead><tbody><tr><td>No clap</td><td>Camera and recorder share no marker, so sync is a guess</td><td>Clap before rolling; capture it in picture and sound</td></tr><tr><td>Timecode not synced</td><td>Wrong jam or frame rate makes drift grow</td><td>Jam once before the shoot</td></tr><tr><td>Wrong sample rate</td><td>48kHz and 44.1kHz mixed together change pitch</td><td>Use 48kHz throughout</td></tr></tbody></table></div>

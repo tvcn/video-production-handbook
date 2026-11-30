@@ -44,9 +44,9 @@ sources:
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each step
+Task:Follow the order and keep a checkable record at each step
 
-Conclusion：A shot list says what comes first, how long it takes, and what happens if it fails. A wish list says everything at once.
+Conclusion:A shot list says what comes first, how long it takes, and what happens if it fails. A wish list says everything at once.
 
 <p><strong>Steps to run</strong></p>
 1. Write a Shot List Someone Else Can Run

@@ -43,9 +43,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each step
+Task:Follow the order and keep a checkable record at each step
 
-Conclusion：Consent to be filmed is not consent to be used commercially. Likeness, property, guardian consent for minors, and AI face/voice synthesis are four different clearances; a “consent to shoot” note will not save a paid ad.
+Conclusion:Consent to be filmed is not consent to be used commercially. Likeness, property, guardian consent for minors, and AI face/voice synthesis are four different clearances; a “consent to shoot” note will not save a paid ad.
 
 <p><strong>Steps to run</strong></p>
 1. Likeness media/territory/term are written

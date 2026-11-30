@@ -39,9 +39,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：Keep a three-column sheet: the goal, what blocks it this time, and what is lost if it fails
+Task:Keep a three-column sheet: the goal, what blocks it this time, and what is lost if it fails
 
-Conclusion：Hit the same obstacle three times and raise the cost each time; only then does the character look cornered.
+Conclusion:Hit the same obstacle three times and raise the cost each time; only then does the character look cornered.
 
 <p><strong>Escalate the cost, not the bad luck</strong></p>
 <p>Keep a three-column sheet: the goal, what blocks it this time, and what is lost if it fails. If any column does not change, the scene is still standing in place.</p>

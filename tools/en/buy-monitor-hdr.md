@@ -16,7 +16,7 @@ canonical_path: "/en/article/buy-monitor-hdr/"
 status: "published"
 diagram: "/images/diagrams/en/buy-monitor-hdr.svg"
 diagram_alt: "Pass five gates before buying: Peak brightness cannot replace purpose, signal, metadata, calibration and budget; If a gate fails, log the gap and retest; do not buy from one headline number."
-diagram_caption: "Read the three cards as one path, then check the gates and the closing acceptance line. If any gate fails, repair that stage before moving on. This is an original TVCN teaching diagram, not footage or product testing."
+diagram_caption: "Pass purpose, signal, metadata, calibration and budget one gate at a time. A high peak-brightness number replaces none of them; log the missing gate and retest. This is an original TVCN teaching diagram, not footage or product testing."
 difficulty: "intermediate"
 stage: "handbook"
 format: "guide"
@@ -37,7 +37,7 @@ known_failures: "Known failures: visual samples reveal functional problems but c
 
 <figure class="article-diagram" data-media-id="buy-monitor-hdr-core">
   <img src="/images/diagrams/en/buy-monitor-hdr.svg" width="1280" height="720" alt="Pass five gates before buying: Peak brightness cannot replace purpose, signal, metadata, calibration and budget; If a gate fails, log the gap and retest; do not buy from one headline number.">
-  <figcaption>Read the three cards as one path, then check the gates and the closing acceptance line. If any gate fails, repair that stage before moving on. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
+  <figcaption>Pass purpose, signal, metadata, calibration and budget one gate at a time. A high peak-brightness number replaces none of them; log the missing gate and retest. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

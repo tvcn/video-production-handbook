@@ -45,9 +45,9 @@ sources:
 
 ## Start with the answer
 
-Task：End each scene on an unfinished action and catch it at the next opening
+Task:End each scene on an unfinished action and catch it at the next opening
 
-Conclusion：Carry an action, a sound, or an object across the cut instead of using a title card to explain time.
+Conclusion:Carry an action, a sound, or an object across the cut instead of using a title card to explain time.
 
 <p><strong>Write the consequence of an action, not “then”</strong></p>
 <p>End each scene on an unfinished action and catch it at the next opening; the audience fills in time.</p>

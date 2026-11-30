@@ -47,9 +47,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Do not cover unintelligible dialogue with music.
+Task:Do not cover unintelligible dialogue with music.
 
-Conclusion：Sound turned cinema from watching action to hearing people, and forced studios to change how they shot.
+Conclusion:Sound turned cinema from watching action to hearing people, and forced studios to change how they shot.
 
 <p><strong>How to use it now</strong></p>
 <ul><li>Read dialogue aloud and break lines by breath and pause; do not trust how it looks on paper.</li><li>On set, solve mic distance, direction and noise floor before thinking about music.</li><li>When studying early sound, note how technical limits shaped camera language, not only “the first time we heard it.”</li></ul>

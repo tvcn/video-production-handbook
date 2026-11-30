@@ -45,9 +45,9 @@ sources:
 
 ## Start with the answer
 
-Task：Name it with date, version and project; keep two copies, one offline
+Task:Name it with date, version and project; keep two copies, one offline
 
-Conclusion：The master is the single trusted source; platform, vertical, and subtitled versions derive from it.
+Conclusion:The master is the single trusted source; platform, vertical, and subtitled versions derive from it.
 
 <p><strong>Master once; platform cuts derive from it</strong></p>
 <p>Name it with date, version and project; keep two copies, one offline. Re-releases, caption changes and compilations all start here.</p>

@@ -43,9 +43,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each step
+Task:Follow the order and keep a checkable record at each step
 
-Conclusion：DIT is not card copying. It guarantees checksums, three copies, filenames that trace to the log, and proxies that match source.
+Conclusion:DIT is not card copying. It guarantees checksums, three copies, filenames that trace to the log, and proxies that match source.
 
 <p><strong>Steps to run</strong></p>
 1. Every card copy has a checksum manifest

@@ -40,9 +40,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：Split the budget into prep, shoot, post and contingency.
+Task:Split the budget into prep, shoot, post and contingency.
 
-Conclusion：Stop nonessential gear first; overruns usually come from scope, not unit price.
+Conclusion:Stop nonessential gear first; overruns usually come from scope, not unit price.
 
 <p><strong>Find which bucket is over</strong></p>
 <ul><li><strong>Prep:</strong> gear, location or crew days grew. Cut scope, never insurance or safety.</li><li><strong>Shoot:</strong> losing one shot a day for three days sinks post. Re-rank the remaining shots by “can we deliver without it?”</li><li><strong>Post:</strong> unlimited revisions or more footage than budgeted. Put revision rounds in the contract and price them.</li></ul>

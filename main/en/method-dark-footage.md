@@ -41,9 +41,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：For “The Shadows Are Dirty”, check three directions first.
+Task:For “The Shadows Are Dirty”, check three directions first.
 
-Conclusion：Lower ISO, add ambient light, and do not lift shadows hard; lifted black is noise.
+Conclusion:Lower ISO, add ambient light, and do not lift shadows hard; lifted black is noise.
 
 <p><strong>Three causes</strong></p>
 <p>For “The Shadows Are Dirty”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Cause</th><th>Signal on set</th><th>Five-minute test</th></tr></thead><tbody><tr><td>Underexposure + high ISO</td><td>Lifting shadows reveals noise and grey colour</td><td>Drop ISO one stop and add face light</td></tr><tr><td>Log not transformed</td><td>The image is flat and black is not black</td><td>Apply the correct colour transform first</td></tr><tr><td>Heavy compression</td><td>Shadow blocking and smearing appear</td><td>Use a higher bitrate or a ProRes intermediate</td></tr></tbody></table></div>

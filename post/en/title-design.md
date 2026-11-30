@@ -45,9 +45,9 @@ sources:
 
 ## Start with the answer
 
-Task：Every promise in the title must be paid in the film
+Task:Every promise in the title must be paid in the film
 
-Conclusion：Title design must be readable before it is cool; if the name is missed, the style is wasted.
+Conclusion:Title design must be readable before it is cool; if the name is missed, the style is wasted.
 
 <p><strong>A title explains first, then attracts</strong></p>
 <p>Every promise in the title must be paid in the film. A mismatch costs not only this view but the next trust.</p>

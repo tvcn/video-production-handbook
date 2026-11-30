@@ -45,9 +45,9 @@ verified: 2026-11-22
 
 ## Start with the answer
 
-Task：A logline is not marketing copy.
+Task:A logline is not marketing copy.
 
-Conclusion：Compress a vague idea into a shootable sentence: a specific person, a specific want, and a specific obstacle.
+Conclusion:Compress a vague idea into a shootable sentence: a specific person, a specific want, and a specific obstacle.
 
 <p><strong>Why this sentence comes first</strong></p>
 A logline is not marketing copy. It is a decision tool on set. Should you add a light? Keep this shot? Ask for another take? Every decision goes back to one sentence: who wants what, and what blocks them.

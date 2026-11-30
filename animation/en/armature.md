@@ -45,9 +45,9 @@ sources:
 
 ## Start with the answer
 
-Task：Before touching the puppet each frame, ask whether it will fall
+Task:Before touching the puppet each frame, ask whether it will fall
 
-Conclusion：A stop-motion puppet must stand, walk, and repeat before acting. A soft armature collapses in ten frames.
+Conclusion:A stop-motion puppet must stand, walk, and repeat before acting. A soft armature collapses in ten frames.
 
 <p><strong>The armature must stand before it performs</strong></p>
 <p>Before touching the puppet each frame, ask whether it will fall; shoot a test and check the pivot frame by frame.</p>

@@ -43,9 +43,9 @@ sources:
 
 ## Start with the answer
 
-Task：Ten at night, two people talk on a street corner. The only sources are a sodium lamp and a closed shop's light box
+Task:Ten at night, two people talk on a street corner. The only sources are a sodium lamp and a closed shop's light box
 
-Conclusion：Low light is not about raising ISO. Decide which blacks can stay black, then use practicals and shutter to buy back detail.
+Conclusion:Low light is not about raising ISO. Decide which blacks can stay black, then use practicals and shutter to buy back detail.
 
 <p><strong>On location</strong></p>
 <p>Ten at night, two people talk on a street corner. The only sources are a sodium lamp and a closed shop's light box. The director does not want a big lamp and asks for “real”. The camera is at ISO 3200, shutter 1/50; highlights hold, but faces are noisy and the shop sign clips.</p>

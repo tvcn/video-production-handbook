@@ -43,9 +43,9 @@ sources:
 
 ## Start with the answer
 
-Task：A two-minute short follows a mover who does not speak the local language
+Task:A two-minute short follows a mover who does not speak the local language
 
-Conclusion：Removing lines is not a silent scene. Silence needs want, action, obstacle and cost so information becomes a visible change.
+Conclusion:Removing lines is not a silent scene. Silence needs want, action, obstacle and cost so information becomes a visible change.
 
 <p><strong>On location</strong></p>
 <p>A two-minute short follows a mover who does not speak the local language. The draft has eight voice-over lines explaining that he is lonely, wants to belong and misses his family. The director removes all of them and keeps three actions: he puts a coworker's lunchbox in the fridge, waits by the door for a call that will not come, writes his name on a box and rubs it out.</p>

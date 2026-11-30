@@ -43,9 +43,9 @@ sources:
 
 ## Start with the answer
 
-Task：A director puts the same three-minute short in three places: a late-night TV slot, a video-site front page and a short-video feed
+Task:A director puts the same three-minute short in three places: a late-night TV slot, a video-site front page and a short-video feed
 
-Conclusion：Platforms are not neutral containers. From channels to feeds, the entry, attention and duration changed, and so did the grammar of images.
+Conclusion:Platforms are not neutral containers. From channels to feeds, the entry, attention and duration changed, and so did the grammar of images.
 
 <p><strong>On location</strong></p>
 <p>A director puts the same three-minute short in three places: a late-night TV slot, a video-site front page and a short-video feed. The TV cut opens with twenty seconds of black and titles; the site cut opens with ten seconds of logo; the feed cut has no person in the first three seconds and completion is very low. The director says the film did not change; the platform says the audience did not wait.</p>

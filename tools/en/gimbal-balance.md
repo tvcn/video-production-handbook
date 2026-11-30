@@ -47,9 +47,9 @@ sources:
 
 ## Start with the answer
 
-Task：Walk a slow circle and listen for motor noise before fast follow
+Task:Walk a slow circle and listen for motor noise before fast follow
 
-Conclusion：Balance each axis with the others locked; five minutes before power saves half an hour on set.
+Conclusion:Balance each axis with the others locked; five minutes before power saves half an hour on set.
 
 <p><strong>Power off, balance, then mount the lens</strong></p>
 <p>Walk a slow circle and listen for motor noise before fast follow.</p>

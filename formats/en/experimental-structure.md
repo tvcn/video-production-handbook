@@ -50,9 +50,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Put the rule on paper and check after the shoot: which shot broke it, and was that intentional or loss of control
+Task:Put the rule on paper and check after the shoot: which shot broke it, and was that intentional or loss of control
 
-Conclusion：Set rules first: locked camera, repeated action, one color. Clear rules make stronger effects.
+Conclusion:Set rules first: locked camera, repeated action, one color. Clear rules make stronger effects.
 
 <p><strong>Experimental can be strange, but it needs a traceable rule</strong></p>
 <p>Put the rule on paper and check after the shoot: which shot broke it, and was that intentional or loss of control? Those answers decide whether it stays.</p>

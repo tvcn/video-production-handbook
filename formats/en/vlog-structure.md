@@ -51,9 +51,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：The middle needs at least one unplanned person or event; the end needs a visible small change
+Task:The middle needs at least one unplanned person or event; the end needs a visible small change
 
-Conclusion：Give the place a reason before making it pretty; without reason, scenery is a screensaver.
+Conclusion:Give the place a reason before making it pretty; without reason, scenery is a screensaver.
 
 <p><strong>Give the place a reason before the scenery</strong></p>
 <p>The middle needs at least one unplanned person or event; the end needs a visible small change, even deciding to stay for one meal. A change that only happens in narration is not believed.</p>

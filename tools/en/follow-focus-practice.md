@@ -42,9 +42,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Then add curves and occlusion, changing one variable at a time
+Task:Then add curves and occlusion, changing one variable at a time
 
-Conclusion：Three steps: mark the barrel, watch the chest, and keep breathing steady.
+Conclusion:Three steps: mark the barrel, watch the chest, and keep breathing steady.
 
 <p><strong>Practice not losing focus before making it pretty</strong></p>
 <p>Then add curves and occlusion, changing one variable at a time. Three consecutive passes on the eye means the position is cleared.</p>

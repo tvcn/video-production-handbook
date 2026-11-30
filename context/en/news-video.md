@@ -42,9 +42,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each step
+Task:Follow the order and keep a checkable record at each step
 
-Conclusion：Separate scene, secondhand source, and verification; an unverified scene is just footage.
+Conclusion:Separate scene, secondhand source, and verification; an unverified scene is just footage.
 
 <p><strong>Steps to run</strong></p>
 1. Label which part is the reporter on scene and which is a user repost

@@ -48,9 +48,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：One move per line: fade, rise or mask, not three at once
+Task:One move per line: fade, rise or mask, not three at once
 
-Conclusion：Type must read at rest before it moves; reading while moving cuts comprehension in half.
+Conclusion:Type must read at rest before it moves; reading while moving cuts comprehension in half.
 
 <p><strong>Type animation is readable before beautiful</strong></p>
 <p>One move per line: fade, rise or mask, not three at once.</p>

@@ -40,9 +40,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：Use false color or zebra for highlights and waveform for skin
+Task:Use false color or zebra for highlights and waveform for skin
 
-Conclusion：Check exposure in order: waveform for distribution, zebra for highlights, false color for skin; roll only after all three.
+Conclusion:Check exposure in order: waveform for distribution, zebra for highlights, false color for skin; roll only after all three.
 
 <p><strong>Face, highlights, then the whole frame</strong></p>
 <p>Use false color or zebra for highlights and waveform for skin. Do not trust monitor brightness alone; the screen lies.</p>

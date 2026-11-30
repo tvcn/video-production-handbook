@@ -40,9 +40,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：For “The Title Says Nothing”, check three directions first.
+Task:For “The Title Says Nothing”, check three directions first.
 
-Conclusion：Write who meets what result; more adjectives, fewer clicks.
+Conclusion:Write who meets what result; more adjectives, fewer clicks.
 
 <p><strong>Three causes</strong></p>
 <p>For “The Title Says Nothing”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Cause</th><th>Signal on set</th><th>Five-minute test</th></tr></thead><tbody><tr><td>Abstract nouns only</td><td>“Growth”, “choice” and “goodbye” have no object, so nothing seems to happen</td><td>Replace the noun with a person and an action</td></tr><tr><td>No conflict</td><td>The title gives the conclusion and the piece has no question</td><td>Add a concrete obstacle or cost</td></tr><tr><td>Keyword stuffing</td><td>The title reads like a search box and never says whose story it is</td><td>Remove two keywords and keep one action</td></tr></tbody></table></div>

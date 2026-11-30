@@ -42,9 +42,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each step
+Task:Follow the order and keep a checkable record at each step
 
-Conclusion：Disclose sponsorship before the recommendation, not in the last line of the description.
+Conclusion:Disclose sponsorship before the recommendation, not in the last line of the description.
 
 <p><strong>Steps to run</strong></p>
 1. Say “this video is sponsored by X” in the first three seconds or the first line of voice-over

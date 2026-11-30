@@ -46,9 +46,9 @@ sources:
 
 ## Start with the answer
 
-Task：Walk camera and sound through too, checking positions, mic and light
+Task:Walk camera and sound through too, checking positions, mic and light
 
-Conclusion：Block first, scripts in hand. Once the body is in the right place, the lines have somewhere to land.
+Conclusion:Block first, scripts in hand. Once the body is in the right place, the lines have somewhere to land.
 
 <p><strong>Rehearse blocking, not the whole performance</strong></p>
 <p>Walk camera and sound through too, checking positions, mic and light. Space problems found in rehearsal are worth more than performance notes.</p>

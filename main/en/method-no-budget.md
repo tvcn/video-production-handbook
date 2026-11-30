@@ -46,9 +46,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Spend on what the audience feels most: sound, actors, one key prop
+Task:Spend on what the audience feels most: sound, actors, one key prop
 
-Conclusion：Cut scale, not structure; a simple film you can finish beats a better one you cannot.
+Conclusion:Cut scale, not structure; a simple film you can finish beats a better one you cannot.
 
 <p><strong>With no budget, change scale, not standards</strong></p>
 <p>Spend on what the audience feels most: sound, actors, one key prop. Do not spread it evenly across gear.</p>

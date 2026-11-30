@@ -43,9 +43,9 @@ sources:
 
 ## Start with the answer
 
-Task：Explain any content the child should not see in advance. Direct through games and concrete actions, not emotional manipulation like “imagine your mother died
+Task:Explain any content the child should not see in advance. Direct through games and concrete actions, not emotional manipulation like “imagine your mother died
 
-Conclusion：With children, give a task, not an instruction: hand me the cup beats 'look sad.'
+Conclusion:With children, give a task, not an instruction: hand me the cup beats 'look sad.'
 
 <p><strong>Protect rest and guardianship before performance</strong></p>
 <p>Explain any content the child should not see in advance. Direct through games and concrete actions, not emotional manipulation like “imagine your mother died.”</p>

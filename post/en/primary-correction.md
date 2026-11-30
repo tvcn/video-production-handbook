@@ -51,9 +51,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Order: normalize exposure, normalize white balance, normalize contrast, then check shot-to-shot jumps
+Task:Order: normalize exposure, normalize white balance, normalize contrast, then check shot-to-shot jumps
 
-Conclusion：Primary correction fixes exposure and white balance first. Do not hide technical problems under a look.
+Conclusion:Primary correction fixes exposure and white balance first. Do not hide technical problems under a look.
 
 <p><strong>Bring every shot to the same start line</strong></p>
 <p>Order: normalize exposure, normalize white balance, normalize contrast, then check shot-to-shot jumps. If one step is skipped, the secondary grade locks the cast in.</p>

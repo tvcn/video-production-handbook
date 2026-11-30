@@ -42,9 +42,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each step
+Task:Follow the order and keep a checkable record at each step
 
-Conclusion：Technicolor was not natural color; it made color a spectacle worth buying a ticket for.
+Conclusion:Technicolor was not natural color; it made color a spectacle worth buying a ticket for.
 
 <p><strong>Steps to run</strong></p>
 1. See how a beam splitter records three colors at once

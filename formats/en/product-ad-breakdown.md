@@ -43,9 +43,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Fix three variables first: sixty seconds, feed/commerce platform, and one goal (finish, remember, or buy)
+Task:Fix three variables first: sixty seconds, feed/commerce platform, and one goal (finish, remember, or buy)
 
-Conclusion：A nine-beat breakdown of a sixty-second product ad: problem, failed fix, product, demo, proof, objection, second proof, result, action.
+Conclusion:A nine-beat breakdown of a sixty-second product ad: problem, failed fix, product, demo, proof, objection, second proof, result, action.
 
 <p><strong>Fix Three Variables First</strong></p>
 <p>Fix three variables first: sixty seconds, feed/commerce platform, and one goal (finish, remember, or buy). Without them, every timecode looks right and none works.</p><blockquote><p><strong>Sample note:</strong> the timecodes below are a teaching sample for this format's usual length. They do not correspond to one specific film and are not frame-accurate analysis. Use the same positions on your own film; do not treat these beats as the only answer.</p></blockquote>

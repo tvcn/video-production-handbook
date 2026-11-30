@@ -45,9 +45,9 @@ sources:
 
 ## Start with the answer
 
-Task：Do not blow a fan directly at the sensor; it adds vibration and dust
+Task:Do not blow a fan directly at the sensor; it adds vibration and dust
 
-Conclusion：Cool it, shoot in segments, lower bitrate; do not put a wet towel on the body.
+Conclusion:Cool it, shoot in segments, lower bitrate; do not put a wet towel on the body.
 
 <p><strong>Drop specs before the camera dies</strong></p>
 <p>Do not blow a fan directly at the sensor; it adds vibration and dust. Use vents and shade.</p>

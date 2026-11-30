@@ -45,9 +45,9 @@ sources:
 
 ## Start with the answer
 
-Task：Generate a checksum manifest, keep two copies, one offline; restore-test one package a year
+Task:Generate a checksum manifest, keep two copies, one offline; restore-test one package a year
 
-Conclusion：Archiving is not dragging files to a drive; it means findable, openable, and editable in three years.
+Conclusion:Archiving is not dragging files to a drive; it means findable, openable, and editable in three years.
 
 <p><strong>Archiving is not zipping; it is opening next time</strong></p>
 <p>Generate a checksum manifest, keep two copies, one offline; restore-test one package a year.</p>

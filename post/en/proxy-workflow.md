@@ -51,9 +51,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Choose proxy resolution from timeline needs, not always the smallest. On multicam, test how many streams one machine can play before choosing a bitrate
+Task:Choose proxy resolution from timeline needs, not always the smallest. On multicam, test how many streams one machine can play before choosing a bitrate
 
-Conclusion：Proxies do not lower the final quality; they let the edit move. Keep the originals untouched.
+Conclusion:Proxies do not lower the final quality; they let the edit move. Keep the originals untouched.
 
 <p><strong>A proxy is an editing copy, not a delivery file</strong></p>
 <p>Choose proxy resolution from timeline needs, not always the smallest. On multicam, test how many streams one machine can play before choosing a bitrate.</p>

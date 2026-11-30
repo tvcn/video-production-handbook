@@ -42,9 +42,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each step
+Task:Follow the order and keep a checkable record at each step
 
-Conclusion：Composite sample: break sports film into six beats and read picture, sound, and the pass line beat by beat; illustrative numbers are not client data.
+Conclusion:Composite sample: break sports film into six beats and read picture, sound, and the pass line beat by beat; illustrative numbers are not client data.
 
 <p><strong>Steps to run</strong></p>
 1. Labeled composite, not a real client
@@ -85,14 +85,14 @@ Labeled composite, not a real client
 
 ## Worked example
 
-Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iPhone 13; not one real client project.
+Conditions: composite sample of an amateur runner preparing for a city half marathon; previewed on MacBook Pro M1 / iPhone 13; not one real athlete's result.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Labeled composite, not a real client | Labeled composite, not a real client. |
-| 2 | Picture and sound serve the same job per beat | Picture and sound serve the same job per beat. |
-| 3 | At least one before/after is checkable | At least one before/after is checkable. |
-| 4 | Music does not cover key location sound | Music does not cover key location sound. |
+| 1 | Before the start | One concrete goal action, not an empty training-ground shot. |
+| 2 | First failure | A real bonk or drop-out was captured. |
+| 3 | Tipping point | Breathing and footfall are visible and audible in one shot. |
+| 4 | Aftermath | A physical reaction follows the score. |
 
 ## Decision table
 
@@ -108,7 +108,7 @@ This page only covers “Sports Film Breakdown: Six Beats in Practice”
 
 ## Check
 
-<p>The common failure is “the shots look similar, but the proof is fake.” Ask three questions: what happens if this beat is removed? Does the sound stand alone? Is the result checkable? If two answers fail, re-shoot or re-cut.</p>
+<p>In the half-marathon sample the first failure is easiest to lose: a finish line alone breaks the physical story. Ask three questions: is the goal in the action rather than the narration, was the bonk really shot, and do breathing and footfall stand alone without music? Two failures mean re-shoot or re-cut.</p>
 
 <ul><li>Labeled composite, not a real client.</li><li>Picture and sound serve the same job per beat.</li><li>At least one before/after is checkable.</li><li>Music does not cover key location sound.</li><li>Ending leaves an action/question, no summary.</li><li>Structure survives removing any one beat.</li></ul>
 

@@ -41,9 +41,9 @@ sources:
 
 ## Start with the answer
 
-Task：Fix three variables: ninety seconds, RED/Douyin, and the goal is one discovery
+Task:Fix three variables: ninety seconds, RED/Douyin, and the goal is one discovery
 
-Conclusion：An eight-beat breakdown of a ninety-second travel vlog: action, place, task, obstacle, failure, discovery, quiet, exit.
+Conclusion:An eight-beat breakdown of a ninety-second travel vlog: action, place, task, obstacle, failure, discovery, quiet, exit.
 
 <p><strong>Fix Three Variables First</strong></p>
 <p>Fix three variables: ninety seconds, RED/Douyin, and the goal is one discovery. A vlog is not an itinerary; find the task, the failure, then the discovery.</p><blockquote><p><strong>Sample note:</strong> the timecodes below are a teaching sample for this format's usual length. They do not correspond to one specific film and are not frame-accurate analysis. Use the same positions on your own film; do not treat these beats as the only answer.</p></blockquote>

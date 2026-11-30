@@ -44,9 +44,9 @@ sources:
 
 ## Start with the answer
 
-Task：False colour is not a universal standard: brands map 70–90% luminance to different colours
+Task:False colour is not a universal standard: brands map 70–90% luminance to different colours
 
-Conclusion：False color turns brightness into bands, so clipped skin or a dead sky is obvious at a glance.
+Conclusion:False color turns brightness into bands, so clipped skin or a dead sky is obvious at a glance.
 
 <p><strong>Calibrate the monitor first</strong></p>
 <p>False colour is not a universal standard: brands map 70–90% luminance to different colours. Confirm the skin-tone band, highlight warning and overexposure red on your monitor. Never judge from the camera LCD.</p><p>Set zebra to 95%: false colour shows distribution, the waveform shows values. When they disagree, trust the waveform and the Log/Raw headroom. False colour is a locator, not a meter.</p>

@@ -44,9 +44,9 @@ sources:
 
 ## Start with the answer
 
-Task：Put the latest decision moment on the call sheet: if it is not solved by then, switch to Plan B without an on-set debate
+Task:Put the latest decision moment on the call sheet: if it is not solved by then, switch to Plan B without an on-set debate
 
-Conclusion：One page before rolling: who can get hurt, what can fall, who is in charge, and where the nearest hospital is.
+Conclusion:One page before rolling: who can get hurt, what can fall, who is in charge, and where the nearest hospital is.
 
 <p><strong>Name the item that would stop the shoot</strong></p>
 <p>Put the latest decision moment on the call sheet: if it is not solved by then, switch to Plan B without an on-set debate.</p>

@@ -41,9 +41,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each step
+Task:Follow the order and keep a checkable record at each step
 
-Conclusion：A location release states hours, areas, disruption, damage, and footage rights.
+Conclusion:A location release states hours, areas, disruption, damage, and footage rights.
 
 <p><strong>Steps to run</strong></p>
 1. State dates, hours, and exact areas

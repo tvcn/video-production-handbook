@@ -40,9 +40,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：Wide is steadier than long.
+Task:Wide is steadier than long.
 
-Conclusion：Find three contact points: chest, shoulder, elbow; three points stabilize the frame.
+Conclusion:Find three contact points: chest, shoulder, elbow; three points stabilize the frame.
 
 <p><strong>Lock the elbows before discussing breath</strong></p>
 <p>Wide is steadier than long. With a long lens, brace on a wall, table or knee rather than muscle.</p>

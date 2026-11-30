@@ -43,9 +43,9 @@ sources:
 
 ## Start with the answer
 
-Task：A ninety-square-metre three-bedroom with good light and a long corridor. The client asks for “high-end”
+Task:A ninety-square-metre three-bedroom with good light and a long corridor. The client asks for “high-end”
 
-Conclusion：A real estate video is not a room sweep. It shows a route through daily life: from the entry to the chair, how the space is used.
+Conclusion:A real estate video is not a room sweep. It shows a route through daily life: from the entry to the chair, how the space is used.
 
 <p><strong>On location</strong></p>
 <p>A ninety-square-metre three-bedroom with good light and a long corridor. The client asks for “high-end”; the previous video sweeps from the entry to the main bedroom with a wide lens and piano music. The owner says it looks like a hotel, not a home. The agent says buyers cannot remember which room faces south.</p>

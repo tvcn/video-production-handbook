@@ -15,7 +15,7 @@ canonical_path: /en/article/case-music-performance-composite/
 status: published
 diagram: /images/diagrams/en/case-music-performance-composite.svg
 diagram_alt: "Clear rights, then lock one timebase: Song, recording and venue permissions must precede three-camera coverage and independent audio; If a right or timebase gap remains, pause or pick it up before the edit."
-diagram_caption: "Read the three cards as one path, then check the gates and the closing acceptance line. If any gate fails, repair that stage before moving on. This is an original TVCN teaching diagram, not footage or product testing."
+diagram_caption: "Clear the song, recording and venue rights first, then check that three cameras and independent audio share one playback timebase. Any rights or timebase gap stops the shoot for a pickup. This is an original TVCN teaching diagram, not footage or product testing."
 difficulty: intermediate
 stage: field-note
 format: case-study
@@ -36,7 +36,7 @@ known_failures: "Composition, recording, playback, synchronisation and venue per
 
 <figure class="article-diagram" data-media-id="case-music-performance-composite-core">
   <img src="/images/diagrams/en/case-music-performance-composite.svg" width="1280" height="720" alt="Clear rights, then lock one timebase: Song, recording and venue permissions must precede three-camera coverage and independent audio; If a right or timebase gap remains, pause or pick it up before the edit.">
-  <figcaption>Read the three cards as one path, then check the gates and the closing acceptance line. If any gate fails, repair that stage before moving on. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
+  <figcaption>Clear the song, recording and venue rights first, then check that three cameras and independent audio share one playback timebase. Any rights or timebase gap stops the shoot for a pickup. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

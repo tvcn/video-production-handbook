@@ -41,9 +41,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：For “Short Drama: A Hook Every Thirty Seconds”, check three directions first
+Task:For “Short Drama: A Hook Every Thirty Seconds”, check three directions first
 
-Conclusion：Short drama runs on hook, turn, cliff: every thirty seconds something must change the board.
+Conclusion:Short drama runs on hook, turn, cliff: every thirty seconds something must change the board.
 
 <p><strong>Three causes</strong></p>
 <p>For “Short Drama: A Hook Every Thirty Seconds”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Cause</th><th>Signal on set</th><th>Five-minute test</th></tr></thead><tbody><tr><td>No conflict in the first three seconds</td><td>The opening is scenery or narration and the viewer swipes away</td><td>Put goal and obstacle in the first line</td></tr><tr><td>Hook arrives late</td><td>The first turn lands after forty seconds; the first thirty have no change</td><td>Move the turn inside ten seconds</td></tr><tr><td>No question at the end</td><td>Each episode ends on an answer, so there is no reason to open the next</td><td>End on an unresolved problem</td></tr></tbody></table></div>

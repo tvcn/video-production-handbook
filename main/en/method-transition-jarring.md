@@ -40,9 +40,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：For “The Transition Is Jarring”, check three directions first.
+Task:For “The Transition Is Jarring”, check three directions first.
 
-Conclusion：Find an action, sound, or shape match; white flashes and pushes work once.
+Conclusion:Find an action, sound, or shape match; white flashes and pushes work once.
 
 <p><strong>Three causes</strong></p>
 <p>For “The Transition Is Jarring”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Cause</th><th>Signal on set</th><th>Five-minute test</th></tr></thead><tbody><tr><td>Hard cuts only</td><td>Every transition is a cut with no time or space bridge</td><td>Add an action or sound bridge</td></tr><tr><td>No shared information</td><td>Scene A ends on one idea and scene B starts somewhere unrelated</td><td>Give the end and start a shared object</td></tr><tr><td>Music cuts hard</td><td>The picture changes but the score stays in the old section</td><td>Resolve or carry the music</td></tr></tbody></table></div>

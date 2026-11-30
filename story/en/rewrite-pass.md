@@ -45,9 +45,9 @@ sources:
 
 ## Start with the answer
 
-Task：For “Rewrite: Delete the Explanation, Add the Action”, check three directions first
+Task:For “Rewrite: Delete the Explanation, Add the Action”, check three directions first
 
-Conclusion：In a rewrite, delete the explanation and add a visible action; often they are the same fix.
+Conclusion:In a rewrite, delete the explanation and add a visible action; often they are the same fix.
 
 <p><strong>Three causes</strong></p>
 <p>For “Rewrite: Delete the Explanation, Add the Action”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Cause</th><th>Signal on set</th><th>Five-minute test</th></tr></thead><tbody><tr><td>Explaining theme</td><td>A character says “I learned to let go” and the scene dies</td><td>Turn theme into action and cost</td></tr><tr><td>Repeated information</td><td>The same fact arrives three times and the audience leaves early</td><td>One new fact per scene</td></tr><tr><td>No action</td><td>The page talks and nobody does anything</td><td>At least one action changes the relationship</td></tr></tbody></table></div>

@@ -51,10 +51,9 @@ Conclusion: A gimbal is not magic for walking. Payload headroom, three-axis bala
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Use case | Fits list on this page: see the original list | Do not apply when the scene does not match |
-| Field conditions | Test protocol and check table | Conclusions may fail when conditions change |
-| Budget and supply | Price bands, invoice and warranty | Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire. |
-
+| Actual payload | Start with the answer: headroom and three-axis balance | Rig over payload; balancing cannot compensate |
+| Feel and follow | Check table: follow speed, axis locks, battery | Shakes on each step or lags behind, so the take fails |
+| Transport and supply | Invoice, warranty, axis-lock travel protection | Grey-channel warranty varies; demo unit feel is not retail |
 Review setup: Windows 11 workstation + iPhone 13, Chrome 131; bodies/lenses checked against public specs and short samples, not lab instruments.
 
 ## Worked example

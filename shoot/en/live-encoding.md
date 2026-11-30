@@ -44,9 +44,9 @@ sources:
 
 ## Start with the answer
 
-Task：Test ten minutes before: dropped frames, latency, audio sync, backup network
+Task:Test ten minutes before: dropped frames, latency, audio sync, backup network
 
-Conclusion：Calculate uplink before bitrate, and always keep a local recording as backup.
+Conclusion:Calculate uplink before bitrate, and always keep a local recording as backup.
 
 <p><strong>Live starts with staying up, then looking good</strong></p>
 <p>Test ten minutes before: dropped frames, latency, audio sync, backup network. Do not discover upload limits after going live.</p>

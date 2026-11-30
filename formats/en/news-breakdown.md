@@ -40,9 +40,9 @@ sources:
 
 ## Start with the answer
 
-Task：Fix three variables: ninety seconds, institutional/news platform, and the goal is separating known, unknown, and inferred
+Task:Fix three variables: ninety seconds, institutional/news platform, and the goal is separating known, unknown, and inferred
 
-Conclusion：An eight-beat breakdown of a ninety-second news feature: verified fact, scene, witness, archive, context, known/unknown, unresolved, next.
+Conclusion:An eight-beat breakdown of a ninety-second news feature: verified fact, scene, witness, archive, context, known/unknown, unresolved, next.
 
 <p><strong>Fix Three Variables First</strong></p>
 <p>Fix three variables: ninety seconds, institutional/news platform, and the goal is separating known, unknown, and inferred. Do not watch for dramatic shots; watch for a source behind every fact.</p><blockquote><p><strong>Sample note:</strong> the timecodes below are a teaching sample for this format's usual length. They do not correspond to one specific film and are not frame-accurate analysis. Use the same positions on your own film; do not treat these beats as the only answer.</p></blockquote>

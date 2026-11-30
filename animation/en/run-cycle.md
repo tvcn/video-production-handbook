@@ -45,9 +45,9 @@ sources:
 
 ## Start with the answer
 
-Task：Check in side view: head bounce, hip sway, arms opposing legs
+Task:Check in side view: head bounce, hip sway, arms opposing legs
 
-Conclusion：Set the center of gravity and footfall order before arms; wrong feet make the whole body float.
+Conclusion:Set the center of gravity and footfall order before arms; wrong feet make the whole body float.
 
 <p><strong>Run cycles start at the contact frame</strong></p>
 <p>Check in side view: head bounce, hip sway, arms opposing legs. If one is wrong, the cycle is unstable.</p>

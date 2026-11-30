@@ -44,9 +44,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Record 48 kHz/24-bit, keep raw WAV; no denoise or compression on set
+Task:Record 48 kHz/24-bit, keep raw WAV; no denoise or compression on set
 
-Conclusion：Sync dual-system sound with a clap or timecode. With neither, post is guessing.
+Conclusion:Sync dual-system sound with a clap or timecode. With neither, post is guessing.
 
 <p><strong>Dual system records scratch and clean sound</strong></p>
 <p>Record 48 kHz/24-bit, keep raw WAV; no denoise or compression on set.</p>

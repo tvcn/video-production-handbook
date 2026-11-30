@@ -43,9 +43,9 @@ sources:
 
 ## Start with the answer
 
-Task：A 3D short shot: the character walks to a door, stops, opens it and enters the dark
+Task:A 3D short shot: the character walks to a door, stops, opens it and enters the dark
 
-Conclusion：A character that moves is not necessarily acting. Give it an intention, then anticipation, action and reaction, and the audience will believe it thinks.
+Conclusion:A character that moves is not necessarily acting. Give it an intention, then anticipation, action and reaction, and the audience will believe it thinks.
 
 <p><strong>On location</strong></p>
 <p>A 3D short shot: the character walks to a door, stops, opens it and enters the dark. The animator keys four poses: stand, reach, pull, step. The motion is smooth; the director says it looks like a robot. The character does not hesitate, listen or decide anything before opening.</p>

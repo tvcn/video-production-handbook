@@ -38,9 +38,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each step
+Task:Follow the order and keep a checkable record at each step
 
-Conclusion：AI workflow: script, reference, generator, upscale, comp, disclosure; every step reversible.
+Conclusion:AI workflow: script, reference, generator, upscale, comp, disclosure; every step reversible.
 
 <p><strong>Steps to run</strong></p>
 1. Minimum: one usable generator, a set of character references, an upscale/repair tool, an editor and a rights log

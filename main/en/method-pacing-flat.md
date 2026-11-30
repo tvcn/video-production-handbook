@@ -40,9 +40,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：For “The Pacing Is Flat”, check three directions first.
+Task:For “The Pacing Is Flat”, check three directions first.
 
-Conclusion：Vary shot length; three same-length shots in a row lose attention.
+Conclusion:Vary shot length; three same-length shots in a row lose attention.
 
 <p><strong>Three causes</strong></p>
 <p>For “The Pacing Is Flat”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Cause</th><th>Signal on set</th><th>Five-minute test</th></tr></thead><tbody><tr><td>Equal shot lengths</td><td>The scene feels like a slideshow</td><td>Mark the information change every ten seconds</td></tr><tr><td>No reactions</td><td>Action happens without anyone’s attitude toward it</td><td>Add a reaction after each action</td></tr><tr><td>Constant music</td><td>The score stays at one level and the cut never breathes</td><td>Let music enter and leave at turns</td></tr></tbody></table></div>

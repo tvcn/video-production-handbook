@@ -39,9 +39,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：Ask what relationship the move reveals: foreground blocking giving way to a face, one person's back to another's face, an empty chair to a doorway
+Task:Ask what relationship the move reveals: foreground blocking giving way to a face, one person's back to another's face, an empty chair to a doorway
 
-Conclusion：A slider shot needs a head, body, and tail: hold the start, move evenly, hold the end.
+Conclusion:A slider shot needs a head, body, and tail: hold the start, move evenly, hold the end.
 
 <p><strong>A slider is a relationship shot, not a flourish</strong></p>
 <p>Ask what relationship the move reveals: foreground blocking giving way to a face, one person's back to another's face, an empty chair to a doorway. Without a change in relationship, the move is decoration.</p><p>Keep the travel 20–40 cm and slow enough to read the background; both start and end must compose on their own.</p>

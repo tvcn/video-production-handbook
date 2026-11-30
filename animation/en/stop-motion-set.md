@@ -45,9 +45,9 @@ sources:
 
 ## Start with the answer
 
-Task：More set is not better.
+Task:More set is not better.
 
-Conclusion：Set puppet scale first, then build to camera perspective. Wrong scale looks fake in any light.
+Conclusion:Set puppet scale first, then build to camera perspective. Wrong scale looks fake in any light.
 
 ## Conditions
 

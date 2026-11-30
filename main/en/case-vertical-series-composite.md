@@ -15,7 +15,7 @@ canonical_path: /en/article/case-vertical-series-composite/
 status: published
 diagram: /images/diagrams/en/case-vertical-series-composite.svg
 diagram_alt: "Twelve episodes: change the relationship first: Each episode must alter control through a visible action before batches and versions are planned; Keep proof and handoff in every master; summaries remove redundancy, not invent change."
-diagram_caption: "Read the three cards as one path, then check the gates and the closing acceptance line. If any gate fails, repair that stage before moving on. This is an original TVCN teaching diagram, not footage or product testing."
+diagram_caption: "Check whether one visible action changes the control relationship in each episode, then read the four-day batching and the opening/ending control gap. A recap may remove redundancy but cannot cut a change that never happened. This is an original TVCN teaching diagram, not footage or product testing."
 difficulty: intermediate
 stage: field-note
 format: case-study
@@ -36,7 +36,7 @@ known_failures: 'Episode runtime, character state and cross-episode props can ea
 
 <figure class="article-diagram" data-media-id="case-vertical-series-composite-core">
   <img src="/images/diagrams/en/case-vertical-series-composite.svg" width="1280" height="720" alt="Twelve episodes: change the relationship first: Each episode must alter control through a visible action before batches and versions are planned; Keep proof and handoff in every master; summaries remove redundancy, not invent change.">
-  <figcaption>Read the three cards as one path, then check the gates and the closing acceptance line. If any gate fails, repair that stage before moving on. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
+  <figcaption>Check whether one visible action changes the control relationship in each episode, then read the four-day batching and the opening/ending control gap. A recap may remove redundancy but cannot cut a change that never happened. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

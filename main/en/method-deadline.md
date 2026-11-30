@@ -46,9 +46,9 @@ sources:
 
 ## Start with the answer
 
-Task：Write latest decision dates: if the location is not locked by then, switch
+Task:Write latest decision dates: if the location is not locked by then, switch
 
-Conclusion：Cut shots and locations, not sound or backup; post can be lean, media cannot.
+Conclusion:Cut shots and locations, not sound or backup; post can be lean, media cannot.
 
 <p><strong>Schedule backward from delivery, not forward from the shoot</strong></p>
 <p>Write latest decision dates: if the location is not locked by then, switch; if cast is not confirmed, rewrite.</p>

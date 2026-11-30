@@ -43,9 +43,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Live/podcast is not uploading a long video.
+Task:Live/podcast is not uploading a long video.
 
-Conclusion：Live/podcast is not uploading a long video. Design cuttable units: one complete question every 3–5 minutes so a viewer entering late still understands.
+Conclusion:Live/podcast is not uploading a long video. Design cuttable units: one complete question every 3–5 minutes so a viewer entering late still understands.
 
 <p><strong>First decision: when to use it</strong></p>
 <p>Live/podcast is not uploading a long video. Design cuttable units: one complete question every 3–5 minutes so a viewer entering late still understands.</p><p>Use it when there is one clear subject, one action, and a visible change in the final film. Do not use it when there is only a slogan, no person, and no process to shoot; go back to the brief before rolling.</p>
@@ -85,7 +85,7 @@ Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iP
 
 ## Failure and fix
 
-<p><strong>1. Logo/drone first</strong>: the viewer does not know whose story this is. Replace beat one with a problem or action. <strong>2. Narration in every beat</strong>: the images carry no information. Let one action speak. <strong>3. Unverifiable result</strong>: “more efficient” with no before/after or third party. Shoot something checkable.</p>
+<p><strong>1. Upload the whole stream</strong>: late viewers cannot follow and no cuttable unit exists. Split the topic into one question every 3–5 minutes. <strong>2. Story without counter-example</strong>: the conclusion becomes a one-sided claim. Write a real objection and answer it. <strong>3. No next hook</strong>: the unit is complete but ends nowhere. Add one question the next episode will answer.</p>
 
 ## Reusable output
 
@@ -95,7 +95,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Check
 
-<p>Typically one shoot day plus two to three post days: half a day for primary shots, half for pickups; cut structure first, then sound. Check only three things: six beats complete, one primary shot per beat, result checkable. Do not accept “it feels premium.”</p>
+<p>Plan one recording day plus one to two post days: record the question and the counter-example first, because they decide whether a unit can be cut; assemble by unit, not by timeline. Check three things: each 3–5 minute unit is complete, the counter-example is actually explained, and the conclusion leaves a next hook. Do not accept “the content is informative.”</p>
 
 <ul><li>Each of six beats is one clear sentence.</li><li>Beat one is a problem/action, not a logo.</li><li>At least one primary shot per beat.</li><li>Result has before/after or third party.</li><li>At least one irreplaceable action captured.</li><li>Six beats survive the rough cut.</li></ul>
 

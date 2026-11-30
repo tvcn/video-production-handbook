@@ -42,9 +42,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each step
+Task:Follow the order and keep a checkable record at each step
 
-Conclusion：Check where the axis starts, what the total is, and whether the same group is compared.
+Conclusion:Check where the axis starts, what the total is, and whether the same group is compared.
 
 <p><strong>Steps to run</strong></p>
 1. See whether the vertical axis starts at zero; truncation exaggerates difference

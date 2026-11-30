@@ -44,9 +44,9 @@ sources:
 
 ## Start with the answer
 
-Task：Keep doubles of consumables: food, drinks, cigarettes, breakables.
+Task:Keep doubles of consumables: food, drinks, cigarettes, breakables.
 
-Conclusion：Continuity lives in photos: shoot the table, hands, and wardrobe before and after the take.
+Conclusion:Continuity lives in photos: shoot the table, hands, and wardrobe before and after the take.
 
 <p><strong>Prop continuity uses photos and a sheet, not memory</strong></p>
 <p>Keep doubles of consumables: food, drinks, cigarettes, breakables. Every take starts from the same state.</p>

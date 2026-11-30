@@ -41,9 +41,9 @@ sources:
 
 ## Start with the answer
 
-Task：This page only covers “Documentary Template: One Person, One Thing, One Change”
+Task:This page only covers “Documentary Template: One Person, One Thing, One Change”
 
-Conclusion：One person, one concrete task, one visible change. Do not start with an era.
+Conclusion:One person, one concrete task, one visible change. Do not start with an era.
 
 <p><strong>A usable 60-second segment table</strong></p>
 <div class="table-wrap"><table class="template-table"><thead><tr><th>Segment</th><th>Time</th><th>Picture</th><th>Sound / pass line</th></tr></thead><tbody><tr><td>Person and task</td><td>0–10s</td><td>The person is already working, not standing for an interview</td><td>Ambience first; no explanatory music</td></tr><tr><td>Process</td><td>10–30s</td><td>Continuous action shows steps and difficulty</td><td>Keep sync sound; interview only supports</td></tr><tr><td>Change</td><td>30–45s</td><td>A visible result: finished, failed, changed decision</td><td>Do not let the subject say “I changed”</td></tr><tr><td>Aftermath</td><td>45–60s</td><td>The first action or space after the change</td><td>One true line; no era summary</td></tr></tbody></table></div>

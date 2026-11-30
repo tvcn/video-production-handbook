@@ -44,9 +44,9 @@ sources:
 
 ## Start with the answer
 
-Task：Play three points after render: opening, mid action, end credits. Check black frames, freezes, audio dropouts and caption overflow
+Task:Play three points after render: opening, mid action, end credits. Check black frames, freezes, audio dropouts and caption overflow
 
-Conclusion：Samples and noise come before resolution; unresolved noise at 4K is just bigger dirt.
+Conclusion:Samples and noise come before resolution; unresolved noise at 4K is just bigger dirt.
 
 <p><strong>Lock the timeline, then the settings</strong></p>
 <p>Play three points after render: opening, mid action, end credits. Check black frames, freezes, audio dropouts and caption overflow. Verify size and duration.</p>

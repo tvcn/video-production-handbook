@@ -46,9 +46,9 @@ sources:
 
 ## Start with the answer
 
-Task：Layer contact, movement and ambience separately and mix them independently; do not put everything on one track
+Task:Layer contact, movement and ambience separately and mix them independently; do not put everything on one track
 
-Conclusion：Foley does not add ambience; it rebuilds the sound of visible action: steps, cloth, handles.
+Conclusion:Foley does not add ambience; it rebuilds the sound of visible action: steps, cloth, handles.
 
 <p><strong>Sync to action before getting creative</strong></p>
 <p>Layer contact, movement and ambience separately and mix them independently; do not put everything on one track.</p>

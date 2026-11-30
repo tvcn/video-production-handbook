@@ -44,9 +44,9 @@ sources:
 
 ## Start with the answer
 
-Task：After every cut ask what the audience knows less.
+Task:After every cut ask what the audience knows less.
 
-Conclusion：Fine cutting is not adding effects; it smooths every cut, breath, and extra half-second.
+Conclusion:Fine cutting is not adding effects; it smooths every cut, breath, and extra half-second.
 
 <p><strong>Fine cut trims edges, not structure</strong></p>
 <p>After every cut ask what the audience knows less. If cause and effect survive, the cut works. If a caption must explain it, go back to the rough cut.</p>

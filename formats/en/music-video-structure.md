@@ -50,9 +50,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Import the track, mark section boundaries, then place shots.
+Task:Import the track, mark section boundaries, then place shots.
 
-Conclusion：Follow the song: verses give space, chorus gives a memory image, bridge gives the turn.
+Conclusion:Follow the song: verses give space, chorus gives a memory image, bridge gives the turn.
 
 <p><strong>Cut action to the beat, not cuts to the beat</strong></p>
 <p>Import the track, mark section boundaries, then place shots. Shot length comes from the action, not “cut every two seconds.”</p>

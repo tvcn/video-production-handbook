@@ -43,9 +43,9 @@ sources:
 
 ## Start with the answer
 
-Task：A thirty-second data explainer needs three numbers: 40% growth, 18% lower cost and a two-minute dwell time
+Task:A thirty-second data explainer needs three numbers: 40% growth, 18% lower cost and a two-minute dwell time
 
-Conclusion：Motion graphics is not making every line move. It is a grammar of hierarchy, path, timing and pause, where one line carries one idea.
+Conclusion:Motion graphics is not making every line move. It is a grammar of hierarchy, path, timing and pause, where one line carries one idea.
 
 <p><strong>On location</strong></p>
 <p>A thirty-second data explainer needs three numbers: 40% growth, 18% lower cost and a two-minute dwell time. The designer gives all three bounce, rotation and particles; the client calls it “techy”. In a rough screening with five people, three remember only 40%, and nobody remembers the other two numbers.</p>

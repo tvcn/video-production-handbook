@@ -42,9 +42,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each step
+Task:Follow the order and keep a checkable record at each step
 
-Conclusion：Editing manipulation often removes one sentence; cut the premise and the conclusion changes.
+Conclusion:Editing manipulation often removes one sentence; cut the premise and the conclusion changes.
 
 <p><strong>Steps to run</strong></p>
 1. Find the unedited footage or full interview and watch ten seconds on each side

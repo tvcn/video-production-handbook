@@ -38,9 +38,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each step
+Task:Follow the order and keep a checkable record at each step
 
-Conclusion：Live kit: camera, capture card, wired network, hotspot backup, local recording; uptime first.
+Conclusion:Live kit: camera, capture card, wired network, hotspot backup, local recording; uptime first.
 
 <p><strong>Steps to run</strong></p>
 1. Minimum: one camera, one capture card, one laptop, wired network, one lav or console feed; run a 15-minute private test first

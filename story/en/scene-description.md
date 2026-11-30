@@ -46,9 +46,9 @@ sources:
 
 ## Start with the answer
 
-Task：Keep each paragraph to one or two actions and leave room for the director and art department
+Task:Keep each paragraph to one or two actions and leave room for the director and art department
 
-Conclusion：Describe only what the camera can see: light, action, objects, sound. Leave inner life to the actor.
+Conclusion:Describe only what the camera can see: light, action, objects, sound. Leave inner life to the actor.
 
 <p><strong>Write only what the camera can see and hear</strong></p>
 <p>Keep each paragraph to one or two actions and leave room for the director and art department; do not decide wallpaper or focal length for them.</p>

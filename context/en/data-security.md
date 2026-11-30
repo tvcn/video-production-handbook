@@ -42,9 +42,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each step
+Task:Follow the order and keep a checkable record at each step
 
-Conclusion：Data security covers drives, cloud, chat, and forwarding; client privacy is not only the final cut.
+Conclusion:Data security covers drives, cloud, chat, and forwarding; client privacy is not only the final cut.
 
 <p><strong>Steps to run</strong></p>
 1. Encrypt portable drives and set per-project cloud permissions

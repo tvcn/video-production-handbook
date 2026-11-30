@@ -40,9 +40,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：For “You Crossed the Axis”, check three directions first.
+Task:For “You Crossed the Axis”, check three directions first.
 
-Conclusion：Return to a wide or add a neutral shot; do not hard-cut reversed faces.
+Conclusion:Return to a wide or add a neutral shot; do not hard-cut reversed faces.
 
 <p><strong>Three causes</strong></p>
 <p>For “You Crossed the Axis”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Cause</th><th>Signal on set</th><th>Five-minute test</th></tr></thead><tbody><tr><td>Camera crosses the line</td><td>Two cameras sit on opposite sides of the actor axis</td><td>Draw the axis and keep all cameras on one side</td></tr><tr><td>Opposite screen direction</td><td>The actor exits left and enters right in the next shot</td><td>Keep direction or add a neutral shot</td></tr><tr><td>No master</td><td>The audience cannot tell who shares the space</td><td>Shoot a wide to establish relations first</td></tr></tbody></table></div>

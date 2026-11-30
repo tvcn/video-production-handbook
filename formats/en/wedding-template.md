@@ -39,9 +39,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：This page only covers “Wedding Template: Opening, Ceremony, Blessing”; it does not replace Brand Film: Make Them Believe One Sentence, Brand Film Breakdown: Build a World in Ninety Seconds, The One-Line Story: Who Wants What, and What Stands in the Way
+Task:This page only covers “Wedding Template: Opening, Ceremony, Blessing”; it does not replace Brand Film: Make Them Believe One Sentence, Brand Film Breakdown: Build a World in Ninety Seconds, The One-Line Story: Who Wants What, and What Stands in the Way
 
-Conclusion：Opening, ceremony, blessing. The opening gives the day, not a dress close-up.
+Conclusion:Opening, ceremony, blessing. The opening gives the day, not a dress close-up.
 
 <p><strong>A usable 60-second segment table</strong></p>
 <div class="table-wrap"><table class="template-table"><thead><tr><th>Segment</th><th>Time</th><th>Picture</th><th>Sound / pass line</th></tr></thead><tbody><tr><td>Opening action</td><td>0–10s</td><td>A morning action: tie, shoes, closing a window</td><td>Ambience; not a dress still life</td></tr><tr><td>Preparation</td><td>10–25s</td><td>The two people prepare in separate spaces</td><td>Little dialogue; no sentimental score</td></tr><tr><td>Ceremony</td><td>25–45s</td><td>The ceremony happens whole, not in fragments</td><td>Keep vows sync; pull music back</td></tr><tr><td>Vow</td><td>45–55s</td><td>One face and the other person's reaction</td><td>One complete true line; do not cut it into quotes</td></tr><tr><td>Blessing</td><td>55–60s</td><td>The first embrace or exit after the ceremony</td><td>No “happy forever”; leave one concrete action</td></tr></tbody></table></div>

@@ -45,9 +45,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Every copy must read: randomly play one file and check name and duration
+Task:Every copy must read: randomly play one file and check name and duration
 
-Conclusion：Do 3-2-1 today: three copies, two media, one offsite; tomorrow the card may be gone.
+Conclusion:Do 3-2-1 today: three copies, two media, one offsite; tomorrow the card may be gone.
 
 <p><strong>Three copies, two media, one off-site, same day</strong></p>
 <p>Every copy must read: randomly play one file and check name and duration. “Copy completed” is not a backup.</p>

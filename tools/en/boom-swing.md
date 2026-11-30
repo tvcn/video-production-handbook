@@ -42,9 +42,9 @@ sources:
 
 ## Start with the answer
 
-Task：Record a boom test before each setup to confirm it clears lamps and bounce boards
+Task:Record a boom test before each setup to confirm it clears lamps and bounce boards
 
-Conclusion：Follow the chest, not the mouth; the mouth turns, the chest stays in range.
+Conclusion:Follow the chest, not the mouth; the mouth turns, the chest stays in range.
 
 <p><strong>The boom follows action without crossing frame</strong></p>
 <p>Record a boom test before each setup to confirm it clears lamps and bounce boards.</p>

@@ -15,7 +15,7 @@ canonical_path: /en/article/case-short-drama-composite/
 status: published
 diagram: /images/diagrams/en/case-short-drama-composite.svg
 diagram_alt: "Goal in three seconds, cost in thirty: One visible action must prove the conflict before vertical framing and continuity are shot; Deliver only after hook, safe frame and continuity pass; repair the broken gate."
-diagram_caption: "Read the three cards as one path, then check the gates and the closing acceptance line. If any gate fails, repair that stage before moving on. This is an original TVCN teaching diagram, not footage or product testing."
+diagram_caption: "First prove the three-second goal and thirty-second cost with one visible action, then check the vertical safe frame and cross-episode state. Whichever of hook, frame or state breaks is the layer to repair. This is an original TVCN teaching diagram, not footage or product testing."
 difficulty: intermediate
 stage: field-note
 format: case-study
@@ -36,7 +36,7 @@ known_failures: "Platform controls change and horizontal cropping loses people; 
 
 <figure class="article-diagram" data-media-id="case-short-drama-composite-core">
   <img src="/images/diagrams/en/case-short-drama-composite.svg" width="1280" height="720" alt="Goal in three seconds, cost in thirty: One visible action must prove the conflict before vertical framing and continuity are shot; Deliver only after hook, safe frame and continuity pass; repair the broken gate.">
-  <figcaption>Read the three cards as one path, then check the gates and the closing acceptance line. If any gate fails, repair that stage before moving on. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
+  <figcaption>First prove the three-second goal and thirty-second cost with one visible action, then check the vertical safe frame and cross-episode state. Whichever of hook, frame or state breaks is the layer to repair. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

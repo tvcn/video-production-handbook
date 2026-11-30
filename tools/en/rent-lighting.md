@@ -44,9 +44,9 @@ sources:
 
 ## Start with the answer
 
-Task：Test each lamp at pickup for color, output, flicker and accessories
+Task:Test each lamp at pickup for color, output, flicker and accessories
 
-Conclusion：List, test, and photograph the gear; one missing soft box costs an hour on set.
+Conclusion:List, test, and photograph the gear; one missing soft box costs an hour on set.
 
 <p><strong>Rent by lighting roles, not lamp count</strong></p>
 <p>Test each lamp at pickup for color, output, flicker and accessories; shoot a phone clip for banding.</p>

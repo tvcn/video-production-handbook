@@ -49,9 +49,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Shoot a wide and play it back: if the bodies alone tell you who holds power, the blocking works
+Task:Shoot a wide and play it back: if the bodies alone tell you who holds power, the blocking works
 
-Conclusion：Blocking is not pretty placement; it makes relationships visible in space: who approaches, who retreats, who blocks whom.
+Conclusion:Blocking is not pretty placement; it makes relationships visible in space: who approaches, who retreats, who blocks whom.
 
 <p><strong>Make the relationship spatial</strong></p>
 <p>Shoot a wide and play it back: if the bodies alone tell you who holds power, the blocking works. If a line has to explain it, re-block.</p>

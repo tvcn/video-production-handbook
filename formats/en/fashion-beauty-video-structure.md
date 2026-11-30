@@ -42,9 +42,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Fashion and beauty is not a runway clip.
+Task:Fashion and beauty is not a runway clip.
 
-Conclusion：Fashion and beauty is not a runway clip. Define texture first—fabric, skin, light—and prove it with close-ups and action, not a beauty filter.
+Conclusion:Fashion and beauty is not a runway clip. Define texture first—fabric, skin, light—and prove it with close-ups and action, not a beauty filter.
 
 <p><strong>First decision: when to use it</strong></p>
 <p>Fashion and beauty is not a runway clip. Define texture first—fabric, skin, light—and prove it with close-ups and action, not a beauty filter.</p><p>Use it when there is one clear subject, one action, and a visible change in the final film. Do not use it when there is only a slogan, no person, and no process to shoot; go back to the brief before rolling.</p>
@@ -84,7 +84,7 @@ Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iP
 
 ## Failure and fix
 
-<p><strong>1. Logo/drone first</strong>: the viewer does not know whose story this is. Replace beat one with a problem or action. <strong>2. Narration in every beat</strong>: the images carry no information. Let one action speak. <strong>3. Unverifiable result</strong>: “more efficient” with no before/after or third party. Shoot something checkable.</p>
+<p><strong>1. Runway walk first</strong>: the six beats collapse into posing and the material close-up carries no evidence. Shoot fabric or skin texture first. <strong>2. Beauty filter</strong>: the detail beat is smoothed away and the light change becomes meaningless. Keep the original texture and grade uniformly later. <strong>3. Attitude as caption</strong>: the last beat is only a subtitle. End on a hand or turn that carries the attitude in the frame.</p>
 
 ## Reusable output
 
@@ -94,7 +94,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Check
 
-<p>Typically one shoot day plus two to three post days: half a day for primary shots, half for pickups; cut structure first, then sound. Check only three things: six beats complete, one primary shot per beat, result checkable. Do not accept “it feels premium.”</p>
+<p>Plan one shoot day plus two to three post days: capture the material close-up and the light change first, because neither can be rebuilt later; cut the six beats before grading. Check three things: the close-up really shows skin or fabric texture, the light change was shot on set, and the product enters through action rather than a filter. Do not accept “it feels premium.”</p>
 
 <ul><li>Each of six beats is one clear sentence.</li><li>Beat one is a problem/action, not a logo.</li><li>At least one primary shot per beat.</li><li>Result has before/after or third party.</li><li>At least one irreplaceable action captured.</li><li>Six beats survive the rough cut.</li></ul>
 

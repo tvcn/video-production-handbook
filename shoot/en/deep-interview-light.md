@@ -43,9 +43,9 @@ sources:
 
 ## Start with the answer
 
-Task：A small room at three in the afternoon, one west-facing window, one subject, two cameras
+Task:A small room at three in the afternoon, one west-facing window, one subject, two cameras
 
-Conclusion：Interview lighting is not about brightening a face. It makes the subject willing to talk and gives the edit reactions; set direction first, then ratio, then add lamps.
+Conclusion:Interview lighting is not about brightening a face. It makes the subject willing to talk and gives the edit reactions; set direction first, then ratio, then add lamps.
 
 <p><strong>On location</strong></p>
 <p>A small room at three in the afternoon, one west-facing window, one subject, two cameras. The window light moves from side-front to side-back, the background is a white wall. The director wants “natural, as if no light was used”, but the interview will run ninety minutes and cannot stop.</p>

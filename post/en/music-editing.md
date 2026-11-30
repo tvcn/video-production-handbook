@@ -46,9 +46,9 @@ sources:
 
 ## Start with the answer
 
-Task：Do not cut picture to the beat from the start. Make the story work, then lay the music
+Task:Do not cut picture to the beat from the start. Make the story work, then lay the music
 
-Conclusion：Music does not run wall to wall; it enters, exits, and leaves space at the turn.
+Conclusion:Music does not run wall to wall; it enters, exits, and leaves space at the turn.
 
 <p><strong>Cut the story first, then the music</strong></p>
 <p>Do not cut picture to the beat from the start. Make the story work, then lay the music; move the track's sections when needed instead of chopping picture to fit.</p><p>Use phrases and rests as transitions: half a beat before the chorus, pull music before the bridge. Do not cut on every beat.</p>

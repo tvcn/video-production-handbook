@@ -41,9 +41,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each step
+Task:Follow the order and keep a checkable record at each step
 
-Conclusion：The Lumière brothers projected a train arriving, and the audience flinched at something not there.
+Conclusion:The Lumière brothers projected a train arriving, and the audience flinched at something not there.
 
 <p><strong>Steps to run</strong></p>
 1. Lock the camera and let the train approach on a diagonal into depth

@@ -40,9 +40,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：Keep an untouched track; after processing, listen for muffled or metallic dialogue
+Task:Keep an untouched track; after processing, listen for muffled or metallic dialogue
 
-Conclusion：Start with the room: air conditioning, lights, outlet, cable; blame the mic last.
+Conclusion:Start with the room: air conditioning, lights, outlet, cable; blame the mic last.
 
 <p><strong>Classify noise before choosing a tool</strong></p>
 <p>Keep an untouched track; after processing, listen for muffled or metallic dialogue. A little floor is better than a robot voice.</p>

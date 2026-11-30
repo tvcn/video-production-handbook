@@ -45,9 +45,9 @@ sources:
 
 ## Start with the answer
 
-Task：“Wants recognition” is abstract; “needs that signature by Friday” is playable
+Task:“Wants recognition” is abstract; “needs that signature by Friday” is playable
 
-Conclusion：What a character wants matters less than what losing it costs.
+Conclusion:What a character wants matters less than what losing it costs.
 
 <p><strong>Make the want concrete and the loss visible</strong></p>
 <p>“Wants recognition” is abstract; “needs that signature by Friday” is playable. Loss must also be concrete: the job, the apartment, someone's trust. Abstract desire cannot drive action; specific loss can.</p><p>Write three columns: what they want, what they lose if they fail, what they will pay. All three must be playable in the same scene.</p>

@@ -47,9 +47,9 @@ sources:
 
 ## Start with the answer
 
-Task：Choose capture rate by the slowdown: 2x needs 48/50/60; 4x needs 96/100/120
+Task:Choose capture rate by the slowdown: 2x needs 48/50/60; 4x needs 96/100/120
 
-Conclusion：Frame rate sets how motion feels; high speed does not slow time, it lets the eye study a moment.
+Conclusion:Frame rate sets how motion feels; high speed does not slow time, it lets the eye study a moment.
 
 <p><strong>Set the project rate before slow motion</strong></p>
 <p>Choose capture rate by the slowdown: 2x needs 48/50/60; 4x needs 96/100/120.</p>

@@ -46,9 +46,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each step
+Task:Follow the order and keep a checkable record at each step
 
-Conclusion：Montage cut unrelated shots together and let the audience build the cause.
+Conclusion:Montage cut unrelated shots together and let the audience build the cause.
 
 <p><strong>Steps to run</strong></p>
 1. Take the Odessa Steps sequence and log each shot's duration and direction

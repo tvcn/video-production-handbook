@@ -16,7 +16,7 @@ canonical_path: /en/article/method-ai-uncanny/
 status: published
 diagram: /images/diagrams/en/method-ai-uncanny.svg
 diagram_alt: "Replace fake with timecode and symptom: Localise face, hands, motion, sound and rhythm before choosing repair or reframing; Without time and observable symptom, the repair choice is only a guess."
-diagram_caption: "Read the three cards as one path, then check the gates and the closing acceptance line. If any gate fails, repair that stage before moving on. This is an original TVCN teaching diagram, not footage or product testing."
+diagram_caption: "Localise each uncanny moment by timecode and symptom across face, hands, motion, sound and rhythm. Without time and an observable symptom, do not yet choose between regeneration, repair and reframing. This is an original TVCN teaching diagram, not footage or product testing."
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -37,7 +37,7 @@ known_failures: "Naturalness depends on shot context, playback size and viewer; 
 
 <figure class="article-diagram" data-media-id="method-ai-uncanny-core">
   <img src="/images/diagrams/en/method-ai-uncanny.svg" width="1280" height="720" alt="Replace fake with timecode and symptom: Localise face, hands, motion, sound and rhythm before choosing repair or reframing; Without time and observable symptom, the repair choice is only a guess.">
-  <figcaption>Read the three cards as one path, then check the gates and the closing acceptance line. If any gate fails, repair that stage before moving on. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
+  <figcaption>Localise each uncanny moment by timecode and symptom across face, hands, motion, sound and rhythm. Without time and an observable symptom, do not yet choose between regeneration, repair and reframing. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

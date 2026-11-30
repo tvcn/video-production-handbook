@@ -42,9 +42,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each step
+Task:Follow the order and keep a checkable record at each step
 
-Conclusion：Ask three things: does he know the consequence, can he withdraw, and can the film hurt him.
+Conclusion:Ask three things: does he know the consequence, can he withdraw, and can the film hurt him.
 
 <p><strong>Steps to run</strong></p>
 1. Explain in plain language who will see the film after release

@@ -15,7 +15,7 @@ canonical_path: /article/case-short-drama-composite/
 status: published
 diagram: /images/diagrams/zh/case-short-drama-composite.svg
 diagram_alt: "三秒目标，三十秒代价：用同一可见动作证明冲突，再按竖屏安全区和跨集状态拍摄；钩子、安全框和状态三层都通过才交付；哪层断裂就补哪层。"
-diagram_caption: "先看上方三张卡片如何沿路径推进，再看下方检查门与最后一行验收；任一门未过，先修对应环节。图中为 TVCN 原创教学示意，不是实拍或产品实测。"
+diagram_caption: "先用同一个可见动作确认三秒目标和三十秒代价，再检查竖屏安全框与跨集状态；钩子、安全框、状态哪层断裂就补哪层。图中为 TVCN 原创教学示意，不是实拍或产品实测。"
 difficulty: intermediate
 stage: field-note
 format: case-study
@@ -36,7 +36,7 @@ known_failures: "平台控件会变化，横屏素材裁切会损失人物；戏
 
 <figure class="article-diagram" data-media-id="case-short-drama-composite-core">
   <img src="/images/diagrams/zh/case-short-drama-composite.svg" width="1280" height="720" alt="三秒目标，三十秒代价：用同一可见动作证明冲突，再按竖屏安全区和跨集状态拍摄；钩子、安全框和状态三层都通过才交付；哪层断裂就补哪层。">
-  <figcaption>先看上方三张卡片如何沿路径推进，再看下方检查门与最后一行验收；任一门未过，先修对应环节。图中为 TVCN 原创教学示意，不是实拍或产品实测。</figcaption>
+  <figcaption>先用同一个可见动作确认三秒目标和三十秒代价，再检查竖屏安全框与跨集状态；钩子、安全框、状态哪层断裂就补哪层。图中为 TVCN 原创教学示意，不是实拍或产品实测。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

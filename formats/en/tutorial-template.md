@@ -43,9 +43,9 @@ sources:
 
 ## Start with the answer
 
-Task：This page only covers “Tutorial Template: Goal, Steps, Check”; it does not replace Vertical Drama: A Want in the First Three Seconds, Vlog Breakdown: One Discovery in Ninety Seconds, The One-Line Story: Who Wants What, and What Stands in the Way
+Task:This page only covers “Tutorial Template: Goal, Steps, Check”; it does not replace Vertical Drama: A Want in the First Three Seconds, Vlog Breakdown: One Discovery in Ninety Seconds, The One-Line Story: Who Wants What, and What Stands in the Way
 
-Conclusion：Goal, steps, check; every step needs an observable result.
+Conclusion:Goal, steps, check; every step needs an observable result.
 
 <p><strong>A usable 60-second segment table</strong></p>
 <div class="table-wrap"><table class="template-table"><thead><tr><th>Segment</th><th>Time</th><th>Picture</th><th>Sound / pass line</th></tr></thead><tbody><tr><td>Result</td><td>0–5s</td><td>Show the finished result first</td><td>One “what you will get” line</td></tr><tr><td>Goal</td><td>5–15s</td><td>Compare result and starting point</td><td>State prerequisites and materials</td></tr><tr><td>Step 1</td><td>15–25s</td><td>Hands operate; key control enlarged</td><td>One action per step; an on-screen cue</td></tr><tr><td>Step 2</td><td>25–40s</td><td>Change one condition, still completes</td><td>Name the common error; do not skip it</td></tr><tr><td>Step 3</td><td>40–55s</td><td>Finish and replay the result</td><td>The viewer can judge success alone</td></tr><tr><td>Check</td><td>55–60s</td><td>Freeze result, list checks on screen</td><td>Three self-checks; never “done is enough”</td></tr></tbody></table></div>

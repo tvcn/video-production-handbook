@@ -15,7 +15,7 @@ canonical_path: /article/method-flat-image/
 status: published
 diagram: /images/diagrams/zh/method-flat-image.svg
 diagram_alt: "一次只改一类变量：透视、光线、层次、距离和后期分别产生立体感；最早出现差异的那一栏才是当前问题的主因，其他栏先保持不动。"
-diagram_caption: "先看上方三张卡片如何沿路径推进，再看下方检查门与最后一行验收；任一门未过，先修对应环节。图中为 TVCN 原创教学示意，不是实拍或产品实测。"
+diagram_caption: "透视、光线、层次、距离、后期一次只改一类；先看最早出现差异的那一栏，它才是当前问题的主因。图中为 TVCN 原创教学示意，不是实拍或产品实测。"
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -33,7 +33,7 @@ known_failures: "透视、光线和层次常同时影响空间感，单变量对
 
 <figure class="article-diagram" data-media-id="method-flat-image-core">
   <img src="/images/diagrams/zh/method-flat-image.svg" width="1280" height="720" alt="一次只改一类变量：透视、光线、层次、距离和后期分别产生立体感；最早出现差异的那一栏才是当前问题的主因，其他栏先保持不动。">
-  <figcaption>先看上方三张卡片如何沿路径推进，再看下方检查门与最后一行验收；任一门未过，先修对应环节。图中为 TVCN 原创教学示意，不是实拍或产品实测。</figcaption>
+  <figcaption>透视、光线、层次、距离、后期一次只改一类；先看最早出现差异的那一栏，它才是当前问题的主因。图中为 TVCN 原创教学示意，不是实拍或产品实测。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

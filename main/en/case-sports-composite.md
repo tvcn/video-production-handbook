@@ -15,7 +15,7 @@ canonical_path: /en/article/case-sports-composite/
 status: published
 diagram: /images/diagrams/en/case-sports-composite.svg
 diagram_alt: "It cannot be reshot; fix the positions: Start, ridge and turn each carry a job; the long lens only captures identifiable detail; Each clip traces to position, time, name and rights; if safety triggers, withdraw first."
-diagram_caption: "Read the three cards as one path, then check the gates and the closing acceptance line. If any gate fails, repair that stage before moving on. This is an original TVCN teaching diagram, not footage or product testing."
+diagram_caption: "Read start, ridge and turn as three fixed positions with separate jobs; the long lens only adds identifiable detail. If a clip cannot be traced to position, time, name and rights, or the safety line triggers, withdraw first. This is an original TVCN teaching diagram, not footage or product testing."
 difficulty: intermediate
 stage: field-note
 format: case-study
@@ -36,7 +36,7 @@ known_failures: "Event moments cannot be replayed and weather, spectators and at
 
 <figure class="article-diagram" data-media-id="case-sports-composite-core">
   <img src="/images/diagrams/en/case-sports-composite.svg" width="1280" height="720" alt="It cannot be reshot; fix the positions: Start, ridge and turn each carry a job; the long lens only captures identifiable detail; Each clip traces to position, time, name and rights; if safety triggers, withdraw first.">
-  <figcaption>Read the three cards as one path, then check the gates and the closing acceptance line. If any gate fails, repair that stage before moving on. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
+  <figcaption>Read start, ridge and turn as three fixed positions with separate jobs; the long lens only adds identifiable detail. If a clip cannot be traced to position, time, name and rights, or the safety line triggers, withdraw first. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

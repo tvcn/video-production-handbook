@@ -44,9 +44,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each step
+Task:Follow the order and keep a checkable record at each step
 
-Conclusion：Composite sample: break fashion & beauty into six beats and read picture, sound, and the pass line beat by beat; illustrative numbers are not client data.
+Conclusion:Composite sample: break fashion & beauty into six beats and read picture, sound, and the pass line beat by beat; illustrative numbers are not client data.
 
 <p><strong>Steps to run</strong></p>
 1. Labeled composite, not a real client
@@ -87,14 +87,14 @@ Labeled composite, not a real client
 
 ## Worked example
 
-Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iPhone 13; not one real client project.
+Conditions: composite sample of a 30-second matte lipstick film; previewed on MacBook Pro M1 / iPhone 13; not one real client project.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Labeled composite, not a real client | Labeled composite, not a real client. |
-| 2 | Picture and sound serve the same job per beat | Picture and sound serve the same job per beat. |
-| 3 | At least one before/after is checkable | At least one before/after is checkable. |
-| 4 | Music does not cover key location sound | Music does not cover key location sound. |
+| 1 | Material close-up | Lip texture and matte surface are visible in close-up. |
+| 2 | Product enters | The application action carries the beat without narration. |
+| 3 | Light change | Light direction visibly changes once in frame. |
+| 4 | Key sound | Application sound and ambience recorded separately, not buried by music. |
 
 ## Decision table
 
@@ -110,7 +110,7 @@ This page only covers “Fashion & Beauty Breakdown: Six Beats in Practice”
 
 ## Check
 
-<p>The common failure is “the shots look similar, but the proof is fake.” Ask three questions: what happens if this beat is removed? Does the sound stand alone? Is the result checkable? If two answers fail, re-shoot or re-cut.</p>
+<p>In the matte lipstick sample the detail beat is the easiest to fake: matte becomes an adjective with no visible lip texture. Ask three questions: are before and after under comparable light, was the light change captured on set, and does the application sound stand alone without music? Two failures mean re-shoot or re-cut.</p>
 
 <ul><li>Labeled composite, not a real client.</li><li>Picture and sound serve the same job per beat.</li><li>At least one before/after is checkable.</li><li>Music does not cover key location sound.</li><li>Ending leaves an action/question, no summary.</li><li>Structure survives removing any one beat.</li></ul>
 

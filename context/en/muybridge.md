@@ -42,9 +42,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each step
+Task:Follow the order and keep a checkable record at each step
 
-Conclusion：Muybridge lined up cameras to split a horse's gait and showed a moment the eye could not catch.
+Conclusion:Muybridge lined up cameras to split a horse's gait and showed a moment the eye could not catch.
 
 <p><strong>Steps to run</strong></p>
 1. Place 24 cameras along the track, each firing once

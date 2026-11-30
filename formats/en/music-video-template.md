@@ -43,9 +43,9 @@ sources:
 
 ## Start with the answer
 
-Task：This page only covers “Music Video Template: Verse, Chorus, Memory”; use the matching page when the problem belongs elsewhere
+Task:This page only covers “Music Video Template: Verse, Chorus, Memory”; use the matching page when the problem belongs elsewhere
 
-Conclusion：Verse, chorus, memory. The memory can be one action or one image.
+Conclusion:Verse, chorus, memory. The memory can be one action or one image.
 
 <p><strong>A usable 60-second segment table</strong></p>
 <div class="table-wrap"><table class="template-table"><thead><tr><th>Segment</th><th>Time</th><th>Picture</th><th>Sound / pass line</th></tr></thead><tbody><tr><td>Verse space</td><td>0–10s</td><td>A recognizable space with the person inside</td><td>Ambience or low music; do not bury the vocal</td></tr><tr><td>Verse person</td><td>10–25s</td><td>One repeated action establishes the state</td><td>Lyrics audible; image does not explain them</td></tr><tr><td>Chorus motif</td><td>25–45s</td><td>One repeatable action or visual motif</td><td>Music lifts; action lands on the beat</td></tr><tr><td>Bridge turn</td><td>45–55s</td><td>Change space or relationship</td><td>Softer music is not a turn; the picture must change</td></tr><tr><td>Return</td><td>55–60s</td><td>The motif appears again in a new position</td><td>Return to the chorus motif; no caption summary</td></tr></tbody></table></div>

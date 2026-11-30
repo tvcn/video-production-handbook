@@ -45,9 +45,9 @@ sources:
 
 ## Start with the answer
 
-Task：Post blur follows motion direction and length; a uniform blur over everything looks like fog
+Task:Post blur follows motion direction and length; a uniform blur over everything looks like fog
 
-Conclusion：Stop-motion blur comes from double exposure or post compositing, not a lower frame rate.
+Conclusion:Stop-motion blur comes from double exposure or post compositing, not a lower frame rate.
 
 <p><strong>Stop-motion blur is decided per frame</strong></p>
 <p>Post blur follows motion direction and length; a uniform blur over everything looks like fog.</p>

@@ -43,9 +43,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each step
+Task:Follow the order and keep a checkable record at each step
 
-Conclusion：“I bought the song” does not mean “I can use it commercially.” Film projects must separate sync (recording into the film), performance (public playback), mechanical (copying audio), and master rights.
+Conclusion:“I bought the song” does not mean “I can use it commercially.” Film projects must separate sync (recording into the film), performance (public playback), mechanical (copying audio), and master rights.
 
 <p><strong>Steps to run</strong></p>
 1. Use, media, territory, term are written

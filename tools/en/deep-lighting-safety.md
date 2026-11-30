@@ -43,9 +43,9 @@ sources:
 
 ## Start with the answer
 
-Task：A small room, three 300W LEDs on one power strip, stands by the door, a carpet on the floor
+Task:A small room, three 300W LEDs on one power strip, stands by the door, a carpet on the floor
 
-Conclusion：Lighting safety is not “be careful”. It is calculating power, heat, falls and load. If any one exceeds the limit, the lamp should not go on.
+Conclusion:Lighting safety is not “be careful”. It is calculating power, heat, falls and load. If any one exceeds the limit, the lamp should not go on.
 
 <p><strong>On location</strong></p>
 <p>A small room, three 300W LEDs on one power strip, stands by the door, a carpet on the floor. No sandbags, an arm extended 1.2 metres, cables running from the door to the window. Mid-shoot someone trips on a cable; the stand wobbles and does not fall. The team laughs and keeps shooting.</p>

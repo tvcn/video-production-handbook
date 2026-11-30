@@ -43,9 +43,9 @@ sources:
 
 ## Start with the answer
 
-Task：A break-up scene in a kitchen runs three pages: why don't you look at me, what have I done for us, can we try again
+Task:A break-up scene in a kitchen runs three pages: why don't you look at me, what have I done for us, can we try again
 
-Conclusion：A prop is not background. When a character uses it, it changes, and it remains in the frame, it can carry a line that would otherwise be explained.
+Conclusion:A prop is not background. When a character uses it, it changes, and it remains in the frame, it can carry a line that would otherwise be explained.
 
 <p><strong>On location</strong></p>
 <p>A break-up scene in a kitchen runs three pages: why don't you look at me, what have I done for us, can we try again. After two rehearsals the actors sound like a debate. On the third pass the director puts an unwashed cup between them and gives one action: one wipes it, the other takes it away.</p>

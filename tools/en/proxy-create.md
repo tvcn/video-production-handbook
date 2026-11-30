@@ -43,9 +43,9 @@ sources:
 
 ## Start with the answer
 
-Task：Pick proxy resolution from timeline needs: multicam 4K can go to 1080p or 720p, but frame rate and color space must match the original
+Task:Pick proxy resolution from timeline needs: multicam 4K can go to 1080p or 720p, but frame rate and color space must match the original
 
-Conclusion：Generate proxies to match timeline and delivery; full-res editing makes subtitles and framing wrong.
+Conclusion:Generate proxies to match timeline and delivery; full-res editing makes subtitles and framing wrong.
 
 <p><strong>Proxies keep names, timecode and reel</strong></p>
 <p>Pick proxy resolution from timeline needs: multicam 4K can go to 1080p or 720p, but frame rate and color space must match the original.</p>

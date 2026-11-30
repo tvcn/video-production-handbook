@@ -43,9 +43,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：These ten protocols are for people with gear, not a lab score sheet
+Task:These ten protocols are for people with gear, not a lab score sheet
 
-Conclusion：Reproducible steps, raw-data fields and pass lines for ten tests. Without gear, write “not measured”; do not invent numbers.
+Conclusion:Reproducible steps, raw-data fields and pass lines for ten tests. Without gear, write “not measured”; do not invent numbers.
 
 <p><strong>How to use: say “not measured” when it is not measured</strong></p>
 <p>These ten protocols are for people with gear, not a lab score sheet. Each record includes machine, firmware, lens, software version, environment, method, raw data, failure condition and cost. Without gear, write public specs and steps, not numbers. “Not measured” is a boundary, not a flaw.</p><ol><li>Change one variable at a time; lock everything else.</li><li>Shoot a baseline first, then the variable; at least two takes per condition.</li><li>Record failures, not only successes.</li><li>Never overwrite originals; name by date and condition.</li></ol>

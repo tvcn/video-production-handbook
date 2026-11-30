@@ -43,9 +43,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each step
+Task:Follow the order and keep a checkable record at each step
 
-Conclusion：Blurring is not politeness; addresses, plates, medical records, and minors need protection when identifiable.
+Conclusion:Blurring is not politeness; addresses, plates, medical records, and minors need protection when identifiable.
 
 <p><strong>Steps to run</strong></p>
 1. Find house numbers, plates, medical records, and minors frame by frame

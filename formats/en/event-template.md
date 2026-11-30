@@ -39,9 +39,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：This page only covers “Event Template: Open, Live, Close”; it does not replace Experimental Breakdown: Rule, Repetition, Break, Experimental Structure: Rules Before Effects, The One-Line Story: Who Wants What, and What Stands in the Way
+Task:This page only covers “Event Template: Open, Live, Close”; it does not replace Experimental Breakdown: Rule, Repetition, Break, Experimental Structure: Rules Before Effects, The One-Line Story: Who Wants What, and What Stands in the Way
 
-Conclusion：Open, live, close. The live section needs ambience, not wall-to-wall music.
+Conclusion:Open, live, close. The live section needs ambience, not wall-to-wall music.
 
 <p><strong>A usable 60-second segment table</strong></p>
 <div class="table-wrap"><table class="template-table"><thead><tr><th>Segment</th><th>Time</th><th>Picture</th><th>Sound / pass line</th></tr></thead><tbody><tr><td>Result</td><td>0–10s</td><td>The hottest second of the event, or the finished room</td><td>One “what happened” line; not the host opening</td></tr><tr><td>Opening</td><td>10–20s</td><td>People enter, sign in, space established</td><td>Ambience; time and place clear</td></tr><tr><td>Three highlights</td><td>20–40s</td><td>Three different highlights, one shot each</td><td>Keep event sound; no wall-to-wall music</td></tr><tr><td>Close</td><td>40–50s</td><td>The crowd leaves or one final action</td><td>One result line; no VIP list</td></tr><tr><td>Action</td><td>50–60s</td><td>Time, place or registration entry</td><td>One next step only</td></tr></tbody></table></div>

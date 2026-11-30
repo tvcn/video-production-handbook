@@ -15,7 +15,7 @@ canonical_path: /en/article/case-documentary-composite/
 status: published
 diagram: /images/diagrams/en/case-documentary-composite.svg
 diagram_alt: "Ask what to film, then what may be shown: Anonymised composite review: questions, consent, privacy and rights govern the edit; Every accepted clip traces to a question, consent record, privacy check and rights list."
-diagram_caption: "Read the three cards as one path, then check the gates and the closing acceptance line. If any gate fails, repair that stage before moving on. This is an original TVCN teaching diagram, not footage or product testing."
+diagram_caption: "Follow the question chain to see which clips qualify, then check consent, privacy and rights records one by one. A missing gate sends you back to the record; editing technique cannot replace it. This is an original TVCN teaching diagram, not footage or product testing."
 difficulty: intermediate
 stage: field-note
 format: case-study
@@ -36,7 +36,7 @@ known_failures: "Consent can be withdrawn or unclear; masking and blurring do no
 
 <figure class="article-diagram" data-media-id="case-documentary-composite-core">
   <img src="/images/diagrams/en/case-documentary-composite.svg" width="1280" height="720" alt="Ask what to film, then what may be shown: Anonymised composite review: questions, consent, privacy and rights govern the edit; Every accepted clip traces to a question, consent record, privacy check and rights list.">
-  <figcaption>Read the three cards as one path, then check the gates and the closing acceptance line. If any gate fails, repair that stage before moving on. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
+  <figcaption>Follow the question chain to see which clips qualify, then check consent, privacy and rights records one by one. A missing gate sends you back to the record; editing technique cannot replace it. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

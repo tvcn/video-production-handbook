@@ -50,10 +50,9 @@ Conclusion: Timecode is not automatic for multicam, but when needed, drift and s
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Use case | Fits list on this page: see the original list | Do not apply when the scene does not match |
-| Field conditions | Test protocol and check table | Conclusions may fail when conditions change |
-| Budget and supply | Price bands, invoice and warranty | Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire. |
-
+| Eight-hour drift | Start with the answer: test drift before choosing count | Bought on looks and price; multi-cam still won't align |
+| Sync method | Check table: jam, continuous sync, battery life | Sync lost mid-day and post must align by hand |
+| Device compatibility | Camera/recorder ports, firmware, warranty | Right clock, wrong connector: it never enters the workflow |
 Review setup: Windows 11 workstation + iPhone 13, Chrome 131; bodies/lenses checked against public specs and short samples, not lab instruments.
 
 ## Worked example

@@ -39,9 +39,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：If the bottleneck is script, blocking or editing, a fourth lens will not help
+Task:If the bottleneck is script, blocking or editing, a fourth lens will not help
 
-Conclusion：Minimum kit: a camera, one standard zoom, a tripod, and a mic that works.
+Conclusion:Minimum kit: a camera, one standard zoom, a tripod, and a mic that works.
 
 <p><strong>Build backwards from the job</strong></p>
 <ul><li><strong>Minimum:</strong> one camera with manual exposure, one 24–70mm-equivalent lens, one lav or on-camera mic, one dimmable light, two cards, one portable drive. Finish a 30-second dialogue scene and ten shots first.</li><li><strong>Working:</strong> add a prime, a shotgun mic and recorder, ND filters, and a monitor. Independent sound and exposure are the entry ticket to style.</li><li><strong>Backup:</strong> a second body, a second audio chain, spare batteries, and a separate backup drive. A paid shoot should survive one failed link.</li></ul>

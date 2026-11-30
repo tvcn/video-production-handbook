@@ -37,9 +37,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each step
+Task:Follow the order and keep a checkable record at each step
 
-Conclusion：Weak thumbnails usually lack an action; show a face doing something.
+Conclusion:Weak thumbnails usually lack an action; show a face doing something.
 
 <p><strong>Steps to run</strong></p>
 1. Distribution: the platform did not show it to the right audience. Check publish time, title terms and first frame before redesigning the image

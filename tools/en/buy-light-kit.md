@@ -50,10 +50,9 @@ Conclusion: The first light kit is not the brightest; it is the easiest to contr
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Use case | Fits list on this page: see the original list | Do not apply when the scene does not match |
-| Field conditions | Test protocol and check table | Conclusions may fail when conditions change |
-| Budget and supply | Price bands, invoice and warranty | Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire. |
-
+| Soft source size | Start with the answer: soft before bright | Chasing peak output while skin tones and shadows break |
+| Colour consistency | Check table: CCT, CRI, dimming range | Two lights at different temperatures mean per-shot correction |
+| Power and supply | Batteries, warranty, stand and diffusion | Grey-channel warranty varies; kit missing stands cannot be used |
 Review setup: Windows 11 workstation + iPhone 13, Chrome 131; bodies/lenses checked against public specs and short samples, not lab instruments.
 
 ## Worked example

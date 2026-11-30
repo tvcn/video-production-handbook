@@ -43,9 +43,9 @@ sources:
 
 ## Start with the answer
 
-Task：Shoot five seconds of head and tail around the action; one second at the center leaves no room
+Task:Shoot five seconds of head and tail around the action; one second at the center leaves no room
 
-Conclusion：An insert can replace a line: a shaking hand, a cup rim, an open door.
+Conclusion:An insert can replace a line: a shaking hand, a cup rim, an open door.
 
 <p><strong>Inserts are the edit's breath, not random scenery</strong></p>
 <p>Shoot five seconds of head and tail around the action; one second at the center leaves no room.</p>

@@ -43,9 +43,9 @@ sources:
 
 ## Start with the answer
 
-Task：Match grain, noise and motion blur.
+Task:Match grain, noise and motion blur.
 
-Conclusion：Cleanup removes the mistake, not the information the audience needs.
+Conclusion:Cleanup removes the mistake, not the information the audience needs.
 
 <p><strong>Ask what the background contains before erasing</strong></p>
 <p>Match grain, noise and motion blur. A clean still that falls apart in motion is the usual failure.</p>

@@ -44,9 +44,9 @@ sources:
 
 ## Start with the answer
 
-Task：Describe music in brackets by style and feeling, not just “music
+Task:Describe music in brackets by style and feeling, not just “music
 
-Conclusion：SDH names speakers, ambience, and important effects; it does not just transcribe dialogue.
+Conclusion:SDH names speakers, ambience, and important effects; it does not just transcribe dialogue.
 
 <p><strong>SDH writes what is heard</strong></p>
 <p>Describe music in brackets by style and feeling, not just “music.” Key plot sounds include direction: approaching from back left.</p>

@@ -39,9 +39,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：Redo after sensor temperature changes; on long shoots, warm up ten minutes first
+Task:Redo after sensor temperature changes; on long shoots, warm up ten minutes first
 
-Conclusion：Black balance as the camera requires; do not bake noise into the look. Clean shadows give post room.
+Conclusion:Black balance as the camera requires; do not bake noise into the look. Clean shadows give post room.
 
 <p><strong>Black balance in full dark, same settings</strong></p>
 <p>Redo after sensor temperature changes; on long shoots, warm up ten minutes first.</p>

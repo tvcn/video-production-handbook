@@ -41,9 +41,9 @@ sources:
 
 ## Start with the answer
 
-Task：Fix three variables: sixty seconds, Douyin/Channels, and the goal is the viewer can repeat one conclusion
+Task:Fix three variables: sixty seconds, Douyin/Channels, and the goal is the viewer can repeat one conclusion
 
-Conclusion：An eight-beat breakdown of a sixty-second talking head: claim, reason, example one, example two, counter, proof, application, question.
+Conclusion:An eight-beat breakdown of a sixty-second talking head: claim, reason, example one, example two, counter, proof, application, question.
 
 <p><strong>Fix Three Variables First</strong></p>
 <p>Fix three variables: sixty seconds, Douyin/Channels, and the goal is the viewer can repeat one conclusion. Talking head is not reading a script; check whether the first line is the claim, then whether every ten seconds adds information.</p><blockquote><p><strong>Sample note:</strong> the timecodes below are a teaching sample for this format's usual length. They do not correspond to one specific film and are not frame-accurate analysis. Use the same positions on your own film; do not treat these beats as the only answer.</p></blockquote>

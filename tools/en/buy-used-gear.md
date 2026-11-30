@@ -51,10 +51,9 @@ Conclusion: Used is not “cheap”; it is risk priced in. Check shutter, sensor
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Use case | Fits list on this page: see the original list | Do not apply when the scene does not match |
-| Field conditions | Test protocol and check table | Conclusions may fail when conditions change |
-| Budget and supply | Price bands, invoice and warranty | Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire. |
-
+| Verifiable history | Start with the answer: shutter, sensor, ports, repair record | “Nine-tenths new” with nothing to check |
+| Test conditions | Check table: test shoot, dead pixels, focus, stabilisation | No on-site test; dead pixels found at home |
+| Return terms | Written return window, invoice, warranty transfer | Verbal promise with no return clause: too risky at any price |
 Review setup: Windows 11 workstation + iPhone 13, Chrome 131; bodies/lenses checked against public specs and short samples, not lab instruments.
 
 ## Worked example

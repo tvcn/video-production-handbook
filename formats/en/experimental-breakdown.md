@@ -40,9 +40,9 @@ sources:
 
 ## Start with the answer
 
-Task：Fix three variables: four minutes, festival/art platform, and the goal is “the viewer can name the rule and the break
+Task:Fix three variables: four minutes, festival/art platform, and the goal is “the viewer can name the rule and the break
 
-Conclusion：An eight-beat breakdown of a four-minute experimental film: pre-rule, rule, three repetitions, break, consequence, stop.
+Conclusion:An eight-beat breakdown of a four-minute experimental film: pre-rule, rule, three repetitions, break, consequence, stop.
 
 <p><strong>Fix Three Variables First</strong></p>
 <p>Fix three variables: four minutes, festival/art platform, and the goal is “the viewer can name the rule and the break.” Experimental is not random; it needs a rule more than narrative. Find the rule, then the variable in repetition.</p><blockquote><p><strong>Sample note:</strong> the timecodes below are a teaching sample for this format's usual length. They do not correspond to one specific film and are not frame-accurate analysis. Use the same positions on your own film; do not treat these beats as the only answer.</p></blockquote>

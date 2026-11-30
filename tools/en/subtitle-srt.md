@@ -44,9 +44,9 @@ sources:
 
 ## Start with the answer
 
-Task：For “SRT Subtitles: Encoding, Timing, Punctuation”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows
+Task:For “SRT Subtitles: Encoding, Timing, Punctuation”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows
 
-Conclusion：SRT needs UTF-8, timing, and punctuation; wrong encoding shows garbage on platform.
+Conclusion:SRT needs UTF-8, timing, and punctuation; wrong encoding shows garbage on platform.
 
 <p><strong>Three causes</strong></p>
 <p>For “SRT Subtitles: Encoding, Timing, Punctuation”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Cause</th><th>Signal on set</th><th>Five-minute test</th></tr></thead><tbody><tr><td>Wrong encoding</td><td>UTF-8 saved as GBK shows garbage on the platform</td><td>Export UTF-8 without BOM</td></tr><tr><td>Timeline drift</td><td>Wrong frame rate or start time makes later lines drift</td><td>Convert by frame rate and check in a player</td></tr><tr><td>Line length/punctuation</td><td>Long lines and mixed punctuation exhaust the reader</td><td>12–16 characters per line, two lines max</td></tr></tbody></table></div>

@@ -44,9 +44,9 @@ sources:
 
 ## Start with the answer
 
-Task：For every added light, name the real source it replaces; if none, delete it
+Task:For every added light, name the real source it replaces; if none, delete it
 
-Conclusion：Use key, fill, and rim to build structure, then HDRI for environment. Reverse the order and space flattens.
+Conclusion:Use key, fill, and rim to build structure, then HDRI for environment. Reverse the order and space flattens.
 
 <p><strong>3D lighting starts with key direction, then materials</strong></p>
 <p>For every added light, name the real source it replaces; if none, delete it. Keep light layers separable for comparison.</p>

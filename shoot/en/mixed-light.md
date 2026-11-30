@@ -44,9 +44,9 @@ sources:
 
 ## Start with the answer
 
-Task：Shoot a chart and balance to the dominant source; keep secondary color as layering
+Task:Shoot a chart and balance to the dominant source; keep secondary color as layering
 
-Conclusion：Do not white-balance mixed light into one color; keep the cool window and warm bulb for depth.
+Conclusion:Do not white-balance mixed light into one color; keep the cool window and warm bulb for depth.
 
 <p><strong>Choose one dominant temperature in mixed light</strong></p>
 <p>Shoot a chart and balance to the dominant source; keep secondary color as layering.</p>

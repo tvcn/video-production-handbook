@@ -43,9 +43,9 @@ sources:
 
 ## Start with the answer
 
-Task：A five-lesson photography course, twelve minutes each, covers exposure triangle, white balance, composition, sound and editing
+Task:A five-lesson photography course, twelve minutes each, covers exposure triangle, white balance, composition, sound and editing
 
-Conclusion：A course video is not a spoken textbook. It designs a change in ability: a doable goal, a doable exercise and a doable check.
+Conclusion:A course video is not a spoken textbook. It designs a change in ability: a doable goal, a doable exercise and a doable check.
 
 <p><strong>On location</strong></p>
 <p>A five-lesson photography course, twelve minutes each, covers exposure triangle, white balance, composition, sound and editing. The teacher is thorough and the slides are handsome. Learners finish and submit overexposed frames. Follow-up finds they know “protect the highlights” but do not know which button on their camera shows the waveform.</p>

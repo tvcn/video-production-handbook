@@ -15,7 +15,7 @@ canonical_path: /article/method-first-client/
 status: published
 diagram: /images/diagrams/zh/method-first-client.svg
 diagram_alt: "五道门把一个想法做成项目：每道门都需要可检查证据，才进入下一道；需求、范围、付款、制作和验收依次留痕；停止条件触发就暂停。"
-diagram_caption: "先看上方三张卡片如何沿路径推进，再看下方检查门与最后一行验收；任一门未过，先修对应环节。图中为 TVCN 原创教学示意，不是实拍或产品实测。"
+diagram_caption: "需求、范围、付款、制作、验收五道门逐道看证据；停止条件触发时先暂停，不要用下一道门掩盖上一道门的缺口。图中为 TVCN 原创教学示意，不是实拍或产品实测。"
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -36,7 +36,7 @@ known_failures: "客户口头需求可能不断变化；不同地区对合同、
 
 <figure class="article-diagram" data-media-id="method-first-client-core">
   <img src="/images/diagrams/zh/method-first-client.svg" width="1280" height="720" alt="五道门把一个想法做成项目：每道门都需要可检查证据，才进入下一道；需求、范围、付款、制作和验收依次留痕；停止条件触发就暂停。">
-  <figcaption>先看上方三张卡片如何沿路径推进，再看下方检查门与最后一行验收；任一门未过，先修对应环节。图中为 TVCN 原创教学示意，不是实拍或产品实测。</figcaption>
+  <figcaption>需求、范围、付款、制作、验收五道门逐道看证据；停止条件触发时先暂停，不要用下一道门掩盖上一道门的缺口。图中为 TVCN 原创教学示意，不是实拍或产品实测。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

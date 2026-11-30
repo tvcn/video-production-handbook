@@ -15,7 +15,7 @@ canonical_path: /article/case-documentary-composite/
 status: published
 diagram: /images/diagrams/zh/case-documentary-composite.svg
 diagram_alt: "先问拍什么，再问能拍什么：匿名复合教学复盘：问题链、同意、隐私与授权决定成片；每个入选片段都能回到问题链、同意记录、隐私检查与权利清单。"
-diagram_caption: "先看上方三张卡片如何沿路径推进，再看下方检查门与最后一行验收；任一门未过，先修对应环节。图中为 TVCN 原创教学示意，不是实拍或产品实测。"
+diagram_caption: "先看问题链决定哪些片段入选，再逐条核对同意、隐私与授权记录；任一门缺失就回到对应记录，不要用剪辑技巧替它过关。图中为 TVCN 原创教学示意，不是实拍或产品实测。"
 difficulty: intermediate
 stage: field-note
 format: case-study
@@ -36,7 +36,7 @@ known_failures: "同意可能被撤回或范围不清；遮挡和模糊不能消
 
 <figure class="article-diagram" data-media-id="case-documentary-composite-core">
   <img src="/images/diagrams/zh/case-documentary-composite.svg" width="1280" height="720" alt="先问拍什么，再问能拍什么：匿名复合教学复盘：问题链、同意、隐私与授权决定成片；每个入选片段都能回到问题链、同意记录、隐私检查与权利清单。">
-  <figcaption>先看上方三张卡片如何沿路径推进，再看下方检查门与最后一行验收；任一门未过，先修对应环节。图中为 TVCN 原创教学示意，不是实拍或产品实测。</figcaption>
+  <figcaption>先看问题链决定哪些片段入选，再逐条核对同意、隐私与授权记录；任一门缺失就回到对应记录，不要用剪辑技巧替它过关。图中为 TVCN 原创教学示意，不是实拍或产品实测。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

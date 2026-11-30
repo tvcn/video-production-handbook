@@ -44,9 +44,9 @@ sources:
 
 ## Start with the answer
 
-Task：Check parade black and white balance, then vector skin line, then waveform highlights
+Task:Check parade black and white balance, then vector skin line, then waveform highlights
 
-Conclusion：Scopes answer three things: dead blacks, clipped whites, and skin line drift.
+Conclusion:Scopes answer three things: dead blacks, clipped whites, and skin line drift.
 
 <p><strong>Waveform for luma, vector for color, parade for separation</strong></p>
 <p>Check parade black and white balance, then vector skin line, then waveform highlights; do not conclude from one scope.</p>

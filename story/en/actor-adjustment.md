@@ -43,9 +43,9 @@ sources:
 
 ## Start with the answer
 
-Task：Adjust one action at a time.
+Task:Adjust one action at a time.
 
-Conclusion：Give actors verbs: slower, hold the anger, do not touch her. Never 'be more natural.'
+Conclusion:Give actors verbs: slower, hold the anger, do not touch her. Never 'be more natural.'
 
 <p><strong>Give an action, not an emotion adjective</strong></p>
 <p>Adjust one action at a time. Three notes at once split attention and leave only “acting.”</p>

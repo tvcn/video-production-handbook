@@ -47,9 +47,9 @@ sources:
 
 ## Start with the answer
 
-Task：Crop modes change the real angle: the same lens becomes longer and depth changes with it
+Task:Crop modes change the real angle: the same lens becomes longer and depth changes with it
 
-Conclusion：Sensor size changes angle, depth, and low light, not 'cinematic feel' by itself.
+Conclusion:Sensor size changes angle, depth, and low light, not 'cinematic feel' by itself.
 
 <p><strong>It sets angle, depth and low light, not “image quality”</strong></p>
 <p>Crop modes change the real angle: the same lens becomes longer and depth changes with it. Calculate with the actual readout width, not the full-frame claim.</p>

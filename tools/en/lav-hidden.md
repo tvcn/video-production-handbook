@@ -43,9 +43,9 @@ sources:
 
 ## Start with the answer
 
-Task：Record the actor turning, raising an arm and sitting; play back for rustle
+Task:Record the actor turning, raising an arm and sitting; play back for rustle
 
-Conclusion：Try collar, then hair, then medical tape; every wardrobe change needs a new hide.
+Conclusion:Try collar, then hair, then medical tape; every wardrobe change needs a new hide.
 
 <p><strong>Hide the lav without rubbing</strong></p>
 <p>Record the actor turning, raising an arm and sitting; play back for rustle. If present, reposition rather than denoise later.</p>

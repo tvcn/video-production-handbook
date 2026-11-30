@@ -40,9 +40,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：For “The Audio Has Hiss”, check three directions first.
+Task:For “The Audio Has Hiss”, check three directions first.
 
-Conclusion：Check room, air conditioning, cables, and gain; replace the mic last.
+Conclusion:Check room, air conditioning, cables, and gain; replace the mic last.
 
 <p><strong>Three causes</strong></p>
 <p>For “The Audio Has Hiss”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Cause</th><th>Signal on set</th><th>Five-minute test</th></tr></thead><tbody><tr><td>Gain structure</td><td>The mic gain is high and the noise floor rises with it</td><td>Lower gain until peaks sit near -12dBFS and listen again</td></tr><tr><td>Room reflections</td><td>A persistent hum or ring stays when the mic moves</td><td>Record 30 seconds of room tone and move the mic</td></tr><tr><td>Cable or input</td><td>Noise changes with a cable swap; a loose connector clicks</td><td>Swap cable, input and battery one at a time</td></tr></tbody></table></div>

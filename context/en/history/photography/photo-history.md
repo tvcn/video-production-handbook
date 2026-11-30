@@ -48,9 +48,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each step
+Task:Follow the order and keep a checkable record at each step
 
-Conclusion：In 1839 you sat still for dozens of seconds. In 1888 Kodak handed the camera to ordinary people. In 1975 a sensor turned light into a file. In 2007 the phone made photographing the default.
+Conclusion:In 1839 you sat still for dozens of seconds. In 1888 Kodak handed the camera to ordinary people. In 1975 a sensor turned light into a file. In 2007 the phone made photographing the default.
 
 <p><strong>Steps to run</strong></p>
 1. 1. Giving the invention to one person. The 1839 announcement sits on different lines of work by Daguerre, Niépce and Talbot; one name turns technical competition into a hero story

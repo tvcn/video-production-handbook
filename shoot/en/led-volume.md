@@ -44,9 +44,9 @@ sources:
 
 ## Start with the answer
 
-Task：Match the LED wall refresh to the camera shutter before judging the image
+Task:Match the LED wall refresh to the camera shutter before judging the image
 
-Conclusion：In LED volume work, lock tracking before lighting. If tracking drifts, no background will stick.
+Conclusion:In LED volume work, lock tracking before lighting. If tracking drifts, no background will stick.
 
 <p><strong>Boot order and tracking</strong></p>
 <p>Match the LED wall refresh to the camera shutter before judging the image. At 24p/25p, 1/50 or 1/60 is common. If scan lines appear, change shutter or wall refresh first, not the grade.</p><ol><li>Run a pan, a push-in and a half-circle around the subject with a tracking chart; watch the background edge for lag.</li><li>Put tracking latency, genlock and lens-distortion calibration on the boot checklist. Recalibrate after a lens change.</li><li>Shoot a test with no subject, only wall and floor, to confirm perspective and horizon.</li></ol>

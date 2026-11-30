@@ -44,9 +44,9 @@ sources:
 
 ## Start with the answer
 
-Task：Ask camera and edit each for one “how I would shoot/cut this” question
+Task:Ask camera and edit each for one “how I would shoot/cut this” question
 
-Conclusion：In a board review, camera finds positions, edit finds gaps, and the director chooses three panels to fix.
+Conclusion:In a board review, camera finds positions, edit finds gaps, and the director chooses three panels to fix.
 
 <p><strong>Review the board for shootability, not drawing quality</strong></p>
 <p>Ask camera and edit each for one “how I would shoot/cut this” question. Specific questions expose gaps early.</p>

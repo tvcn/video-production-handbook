@@ -46,9 +46,9 @@ sources:
 
 ## Start with the answer
 
-Task：A portfolio is not a pile of films; it is three lines: problem, action, result
+Task:A portfolio is not a pile of films; it is three lines: problem, action, result
 
-Conclusion：Make three 30-second proof films: a person, an object, a story.
+Conclusion:Make three 30-second proof films: a person, an object, a story.
 
 <p><strong>With no portfolio, make three small signed deliverables</strong></p>
 <p>A portfolio is not a pile of films; it is three lines: problem, action, result. Clients want to see whether you solve their problem.</p>

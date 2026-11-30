@@ -45,9 +45,9 @@ sources:
 
 ## Start with the answer
 
-Task：Check on the target display before delivery: an HDR master can look gray on a normal screen
+Task:Check on the target display before delivery: an HDR master can look gray on a normal screen
 
-Conclusion：HDR is not a brighter SDR; capture, monitoring, and delivery must all support it.
+Conclusion:HDR is not a brighter SDR; capture, monitoring, and delivery must all support it.
 
 <p><strong>HDR protects highlights before brightness</strong></p>
 <p>Check on the target display before delivery: an HDR master can look gray on a normal screen. Make a separate SDR version; do not post one master everywhere.</p>

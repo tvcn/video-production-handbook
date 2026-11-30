@@ -43,9 +43,9 @@ sources:
 
 ## Start with the answer
 
-Task：Put permit number, contact, valid window and restrictions on the call sheet so everyone knows what not to touch
+Task:Put permit number, contact, valid window and restrictions on the call sheet so everyone knows what not to touch
 
-Conclusion：A permit is not paper; it decides whether you can stand a light, block a walkway, or frame a sign.
+Conclusion:A permit is not paper; it decides whether you can stand a light, block a walkway, or frame a sign.
 
 <p><strong>Ask whose ground, road and air first</strong></p>
 <p>Put permit number, contact, valid window and restrictions on the call sheet so everyone knows what not to touch.</p>

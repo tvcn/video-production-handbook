@@ -42,9 +42,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each step
+Task:Follow the order and keep a checkable record at each step
 
-Conclusion：Feeds amplify what holds attention; the longer you stay, the more it assumes you like it.
+Conclusion:Feeds amplify what holds attention; the longer you stay, the more it assumes you like it.
 
 <p><strong>Steps to run</strong></p>
 1. Use two accounts on the same topic for ten minutes each and log the first twenty posts

@@ -47,9 +47,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each step
+Task:Follow the order and keep a checkable record at each step
 
-Conclusion：Platform limits are not magic: reposts, exaggerated promises, engagement bait, and sensitive images get throttled.
+Conclusion:Platform limits are not magic: reposts, exaggerated promises, engagement bait, and sensitive images get throttled.
 
 <p><strong>Steps to run</strong></p>
 1. Check for reposted or re-edited material; add your own narration, footage, or verifiable material

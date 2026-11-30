@@ -50,10 +50,9 @@ Conclusion: A battery is not “it powers on.” Third-party packs may hide perc
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Use case | Fits list on this page: see the original list | Do not apply when the scene does not match |
-| Field conditions | Test protocol and check table | Conclusions may fail when conditions change |
-| Budget and supply | Price bands, invoice and warranty | Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire. |
-
+| One-day power draw | Fits list: real draw of body, monitor and lights | Nameplate capacity with no count of swaps per day |
+| Third-party communication | Check table: percentage, remaining time, cutoff curve | Packs hide percentage or cut out mid-take |
+| Safety and supply | Invoice, warranty, swelling return record | Grey-channel packs have no warranty; samples do not prove retail units |
 Review setup: Windows 11 workstation + iPhone 13, Chrome 131; bodies/lenses checked against public specs and short samples, not lab instruments.
 
 ## Worked example

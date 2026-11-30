@@ -43,9 +43,9 @@ sources:
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each step
+Task:Follow the order and keep a checkable record at each step
 
-Conclusion：A budget is not a column of numbers. It is four buckets: what must be paid, what will be seen, what can be swapped, and what will blow up. Keep the film shootable before you make it pretty.
+Conclusion:A budget is not a column of numbers. It is four buckets: what must be paid, what will be seen, what can be swapped, and what will blow up. Keep the film shootable before you make it pretty.
 
 <p><strong>Steps to run</strong></p>
 1. Budget: Four Buckets, One Decision

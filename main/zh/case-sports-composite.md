@@ -15,7 +15,7 @@ canonical_path: /article/case-sports-composite/
 status: published
 diagram: /images/diagrams/zh/case-sports-composite.svg
 diagram_alt: "不可重拍，先固定点位：起点、山脊和转弯分别承担叙事，长焦只负责可识别细节；素材必须能回到点位、时间、姓名与权利记录；安全线触发就先撤。"
-diagram_caption: "先看上方三张卡片如何沿路径推进，再看下方检查门与最后一行验收；任一门未过，先修对应环节。图中为 TVCN 原创教学示意，不是实拍或产品实测。"
+diagram_caption: "沿起点、山脊、转弯三个固定点位看叙事分工，长焦只补可识别细节；素材对不上点位、时间、姓名或权利记录，或触发安全线，先撤再改。图中为 TVCN 原创教学示意，不是实拍或产品实测。"
 difficulty: intermediate
 stage: field-note
 format: case-study
@@ -36,7 +36,7 @@ known_failures: "赛事时刻不能重演，天气、观众和选手状态也不
 
 <figure class="article-diagram" data-media-id="case-sports-composite-core">
   <img src="/images/diagrams/zh/case-sports-composite.svg" width="1280" height="720" alt="不可重拍，先固定点位：起点、山脊和转弯分别承担叙事，长焦只负责可识别细节；素材必须能回到点位、时间、姓名与权利记录；安全线触发就先撤。">
-  <figcaption>先看上方三张卡片如何沿路径推进，再看下方检查门与最后一行验收；任一门未过，先修对应环节。图中为 TVCN 原创教学示意，不是实拍或产品实测。</figcaption>
+  <figcaption>沿起点、山脊、转弯三个固定点位看叙事分工，长焦只补可识别细节；素材对不上点位、时间、姓名或权利记录，或触发安全线，先撤再改。图中为 TVCN 原创教学示意，不是实拍或产品实测。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

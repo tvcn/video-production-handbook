@@ -40,9 +40,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：This page only covers “Product Ad Template: Three Seconds of Problem, Ten of Proof”
+Task:This page only covers “Product Ad Template: Three Seconds of Problem, Ten of Proof”
 
-Conclusion：Three seconds of problem, ten of proof, five of action.
+Conclusion:Three seconds of problem, ten of proof, five of action.
 
 <p><strong>A usable 18-second segment table</strong></p>
 <div class="table-wrap"><table class="template-table"><thead><tr><th>Segment</th><th>Time</th><th>Picture</th><th>Sound / pass line</th></tr></thead><tbody><tr><td>Problem</td><td>0–3s</td><td>A real loss in use: spill, jam, wasted time</td><td>One concrete problem; no brand name</td></tr><tr><td>Proof 1</td><td>3–7s</td><td>Product enters, problem stops; hand close-up</td><td>Action sound; the use is visible</td></tr><tr><td>Proof 2</td><td>7–11s</td><td>Another condition proves it is not a fluke</td><td>One condition line; no exaggeration</td></tr><tr><td>Proof 3</td><td>11–13s</td><td>Measurable result: time, quantity, before/after</td><td>A number or comparison; no adjectives</td></tr><tr><td>Action</td><td>13–18s</td><td>Product returns to life, person leaves</td><td>One next step; no second slogan</td></tr></tbody></table></div>

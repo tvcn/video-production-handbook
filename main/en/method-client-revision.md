@@ -46,9 +46,9 @@ sources:
 
 ## Start with the answer
 
-Task：The contract states revision rounds and scope per round; new requests outside scope get a separate quote
+Task:The contract states revision rounds and scope per round; new requests outside scope get a separate quote
 
-Conclusion：Write the objective in one sentence and test every revision against it.
+Conclusion:Write the objective in one sentence and test every revision against it.
 
 <p><strong>Turn revisions into options, not infinity</strong></p>
 <p>The contract states revision rounds and scope per round; new requests outside scope get a separate quote.</p>

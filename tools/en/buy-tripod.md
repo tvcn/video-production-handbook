@@ -51,10 +51,9 @@ Conclusion: A tripod’s payload rating is not a safety line. Leg stiffness, hea
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Use case | Fits list on this page: see the original list | Do not apply when the scene does not match |
-| Field conditions | Test protocol and check table | Conclusions may fail when conditions change |
-| Budget and supply | Price bands, invoice and warranty | Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire. |
-
+| Leg stiffness | Start with the answer: stiffness, torsion and centre of gravity beat payload numbers | 20 kg on paper, yet the frame drifts in wind |
+| Head locks | Check table: slip after locking, minimum working height | Locks slip or low angles are impossible |
+| Working surface | Ground, feet, invoice and warranty | Feet wear out on gravel; grey channel has no warranty |
 Review setup: Windows 11 workstation + iPhone 13, Chrome 131; bodies/lenses checked against public specs and short samples, not lab instruments.
 
 ## Worked example

@@ -16,7 +16,7 @@ canonical_path: "/en/article/bitrate-calculator/"
 status: "published"
 diagram: "/images/diagrams/en/bitrate-calculator.svg"
 diagram_alt: "Average first, then peak and copies: 53.3 Mbps answers only what average video bitrate fills 4 GB in 10 minutes; Average informs planning, peak informs transfer, copies inform storage."
-diagram_caption: "Read the three cards as one path, then check the gates and the closing acceptance line. If any gate fails, repair that stage before moving on. This is an original TVCN teaching diagram, not footage or product testing."
+diagram_caption: "53.3 Mbps answers the average only: the average sizes capacity, the peak drives encoding and transfer, and the copy count drives storage. The three outputs cannot substitute for one another. This is an original TVCN teaching diagram, not footage or product testing."
 difficulty: "beginner"
 stage: "field-note"
 format: "handbook"
@@ -35,7 +35,7 @@ known_failures: "Known failures: the calculator derives only average bitrate fro
 
 <figure class="article-diagram" data-media-id="bitrate-calculator-core">
   <img src="/images/diagrams/en/bitrate-calculator.svg" width="1280" height="720" alt="Average first, then peak and copies: 53.3 Mbps answers only what average video bitrate fills 4 GB in 10 minutes; Average informs planning, peak informs transfer, copies inform storage.">
-  <figcaption>Read the three cards as one path, then check the gates and the closing acceptance line. If any gate fails, repair that stage before moving on. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
+  <figcaption>53.3 Mbps answers the average only: the average sizes capacity, the peak drives encoding and transfer, and the copy count drives storage. The three outputs cannot substitute for one another. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

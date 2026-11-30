@@ -39,9 +39,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：This is an anonymized composite review.
+Task:This is an anonymized composite review.
 
-Conclusion：A six-minute wedding film with two cameras, twelve hours, and low light: cover three ritual beats before emotion or slow motion.
+Conclusion:A six-minute wedding film with two cameras, twelve hours, and low light: cover three ritual beats before emotion or slow motion.
 
 <p><strong>How to read this review</strong></p>
 <p><strong>This is an anonymized composite review.</strong> It merges constraints, decisions, and consequences that recurred across three similar projects into one checkable timeline. Budgets and schedules are ranges, not one client's ledger, and no client is named. Use it to test your own project, not as a single job's diary.</p>

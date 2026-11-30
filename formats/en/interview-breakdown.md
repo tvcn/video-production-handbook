@@ -36,9 +36,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：Fix three variables: three minutes, Bilibili/Channels, and the goal is the person stands on their own, not the host finishing questions
+Task:Fix three variables: three minutes, Bilibili/Channels, and the goal is the person stands on their own, not the host finishing questions
 
-Conclusion：A nine-beat breakdown of a three-minute interview: answer hook, person at work, question one, evidence, question two, turn, context, close, hold.
+Conclusion:A nine-beat breakdown of a three-minute interview: answer hook, person at work, question one, evidence, question two, turn, context, close, hold.
 
 <p><strong>Fix Three Variables First</strong></p>
 <p>Fix three variables: three minutes, Bilibili/Channels, and the goal is the person stands on their own, not the host finishing questions. The trap is talking heads; count shots of the person working, not questions.</p><blockquote><p><strong>Sample note:</strong> the timecodes below are a teaching sample for this format's usual length. They do not correspond to one specific film and are not frame-accurate analysis. Use the same positions on your own film; do not treat these beats as the only answer.</p></blockquote>

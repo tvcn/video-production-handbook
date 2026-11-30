@@ -40,9 +40,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：For “Music Covers the Dialogue”, check three directions first.
+Task:For “Music Covers the Dialogue”, check three directions first.
 
-Conclusion：Drop music six dB, then ask whether the scene needs it at all.
+Conclusion:Drop music six dB, then ask whether the scene needs it at all.
 
 <p><strong>Three causes</strong></p>
 <p>For “Music Covers the Dialogue”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Cause</th><th>Signal on set</th><th>Five-minute test</th></tr></thead><tbody><tr><td>Music too full</td><td>The score stays at one level and dialogue has no space</td><td>Drop music 6dB between lines</td></tr><tr><td>Frequency collision</td><td>Music midrange overlaps speech and blurs words</td><td>Clear 1–4kHz for dialogue</td></tr><tr><td>No automation</td><td>The whole cue sits at one level, so climax and quiet hit the same</td><td>Draw a level curve per scene</td></tr></tbody></table></div>

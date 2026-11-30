@@ -40,7 +40,7 @@ source_kind: experience
 
 Task: in one 20-minute check, turn One-Light Kit from advice into a three-tier tickable sheet. Deliver a fallback configuration, a candidate configuration and a failure record.
 
-Conclusion: make Minimum pass first, add Working according to on-site risk, and enter Insured only for high-risk or external delivery. Stacking tiers out of order is how the decisive item gets missed.
+Conclusion: set the direction of the first light before buying a second; add soft-source size and colour-temperature records for working jobs; add backup lights and shadow control only for high-risk or location work.
 
 ## Conditions
 

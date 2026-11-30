@@ -39,9 +39,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：Fix aperture and ISO, then slow the shutter to the target
+Task:Fix aperture and ISO, then slow the shutter to the target
 
-Conclusion：The ND calculator puts shutter, aperture, ISO, and target exposure in one formula; calculate before swapping.
+Conclusion:The ND calculator puts shutter, aperture, ISO, and target exposure in one formula; calculate before swapping.
 
 <p><strong>Formula and stops</strong></p>
 <p>Fix aperture and ISO, then slow the shutter to the target; the needed reduction is <strong>ND stops = log2(current shutter ÷ target shutter)</strong>. From 1/50 to 1/200 is four times less light, so two stops.</p><ul><li>1 stop = 1/2 light, 2 stops = 1/4, 3 stops = 1/8, 10 stops = 1/1024.</li><li>Common markings: ND0.3≈1 stop, ND0.6≈2, ND0.9≈3, ND1.8≈6, ND3.0≈10.</li><li>Stacked filters add stops, not factors; two 3-stop filters equal 6 stops.</li></ul>

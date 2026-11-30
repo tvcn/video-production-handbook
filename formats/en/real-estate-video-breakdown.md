@@ -42,9 +42,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each step
+Task:Follow the order and keep a checkable record at each step
 
-Conclusion：Composite sample: break real estate & space into six beats and read picture, sound, and the pass line beat by beat; illustrative numbers are not client data.
+Conclusion:Composite sample: break real estate & space into six beats and read picture, sound, and the pass line beat by beat; illustrative numbers are not client data.
 
 <p><strong>Steps to run</strong></p>
 1. Labeled composite, not a real client
@@ -85,14 +85,14 @@ Labeled composite, not a real client
 
 ## Worked example
 
-Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iPhone 13; not one real client project.
+Conditions: composite sample of a 90 m² renovation; previewed on MacBook Pro M1 / iPhone 13; not a single real listing or sale.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Labeled composite, not a real client | Labeled composite, not a real client. |
-| 2 | Picture and sound serve the same job per beat | Picture and sound serve the same job per beat. |
-| 3 | At least one before/after is checkable | At least one before/after is checkable. |
-| 4 | Music does not cover key location sound | Music does not cover key location sound. |
+| 1 | Door problem | Beat one asks who lives here and where things go. |
+| 2 | Circulation | One continuous walk from entry to kitchen. |
+| 3 | One function | A counter detail matches a real action. |
+| 4 | Light/time | The natural-light hour matches the room orientation. |
 
 ## Decision table
 
@@ -108,7 +108,7 @@ This page only covers “Real Estate & Space Breakdown: Six Beats in Practice”
 
 ## Check
 
-<p>The common failure is “the shots look similar, but the proof is fake.” Ask three questions: what happens if this beat is removed? Does the sound stand alone? Is the result checkable? If two answers fail, re-shoot or re-cut.</p>
+<p>In the renovation sample the circulation beat is easiest to fake: cutting between rooms is not a walk-through. Ask three questions: is the door beat a life problem rather than floor area, is there one continuous walk, and is the counter detail actually used? Two failures mean re-shoot or re-cut.</p>
 
 <ul><li>Labeled composite, not a real client.</li><li>Picture and sound serve the same job per beat.</li><li>At least one before/after is checkable.</li><li>Music does not cover key location sound.</li><li>Ending leaves an action/question, no summary.</li><li>Structure survives removing any one beat.</li></ul>
 

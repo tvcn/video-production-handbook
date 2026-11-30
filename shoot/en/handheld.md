@@ -44,9 +44,9 @@ sources:
 
 ## Start with the answer
 
-Task：Handheld works for walking with a subject, tight spaces and reactive coverage
+Task:Handheld works for walking with a subject, tight spaces and reactive coverage
 
-Conclusion：Handheld is not random shake; it turns the operator's breath into rhythm. Steady the feet first.
+Conclusion:Handheld is not random shake; it turns the operator's breath into rhythm. Steady the feet first.
 
 <p><strong>When not to handhold</strong></p>
 <p>Handheld works for walking with a subject, tight spaces and reactive coverage. It does not work for long lenses, low light, repeatable track moves, or product close-ups where the viewer must read small text.</p><p>Three hard limits: focal length over 85mm, shutter slower than 1/50, or a shot that must hold readable text. If any applies, use a tripod, slider or gimbal. “Breathing” is not an excuse for shake.</p>

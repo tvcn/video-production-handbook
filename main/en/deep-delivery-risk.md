@@ -43,9 +43,9 @@ sources:
 
 ## Start with the answer
 
-Task：An eight-minute film needs four versions: landscape master, vertical 60-second cut, platform 4K and a 1080p internal copy
+Task:An eight-minute film needs four versions: landscape master, vertical 60-second cut, platform 4K and a 1080p internal copy
 
-Conclusion：Delivery is not pressing export. It is a traceable chain from one master through platform specs and derived versions to a client receipt.
+Conclusion:Delivery is not pressing export. It is a traceable chain from one master through platform specs and derived versions to a client receipt.
 
 <p><strong>On location</strong></p>
 <p>An eight-minute film needs four versions: landscape master, vertical 60-second cut, platform 4K and a 1080p internal copy. The editor names the file `final_v3_ok.mp4` and sends it by chat; the client replies “received”. Two weeks later the platform rejects the vertical safe area, and the client says they approved content, not dimensions. The team re-exports and discovers the colourist has already changed the master.</p>

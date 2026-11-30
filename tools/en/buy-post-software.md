@@ -44,9 +44,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Post is not a pile of software.
+Task:Post is not a pile of software.
 
-Conclusion：Editing, grading, audio, encoding and review are five stages. Set the workflow before choosing subscriptions. Do not buy all at once.
+Conclusion:Editing, grading, audio, encoding and review are five stages. Set the workflow before choosing subscriptions. Do not buy all at once.
 
 <p><strong>Workflow first: six stages, not six apps</strong></p>
 <p>Post is not a pile of software. A film moves through six fixed stages: backup/transcode, proxy edit, fine cut, grade, sound, encode/deliver. Each stage needs one primary tool; the rest fill gaps. Write the workflow before buying subscriptions.</p><ol><li>Media: camera card → two backups → checksum.</li><li>Proxy: same frame rate and timecode; originals untouched.</li><li>Edit: timeline uses proxies; all story decisions in week one.</li><li>Grade: return to originals, transform first, style second.</li><li>Sound: dialogue, music and ambience on separate tracks; dialogue first.</li><li>Delivery: H.264 for platforms; ProRes/originals for archive.</li></ol>

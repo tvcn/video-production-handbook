@@ -46,9 +46,9 @@ sources:
 
 ## Start with the answer
 
-Task：Walk the actor through the whole space and listen for dropouts, static and cloth noise
+Task:Walk the actor through the whole space and listen for dropouts, static and cloth noise
 
-Conclusion：Hide the lav, secure it, and record a backup track before worrying about brand.
+Conclusion:Hide the lav, secure it, and record a backup track before worrying about brand.
 
 <p><strong>Scan frequencies before discussing range</strong></p>
 <p>Walk the actor through the whole space and listen for dropouts, static and cloth noise; do not test only at the mark.</p>

@@ -15,7 +15,7 @@ canonical_path: /article/method-ai-uncanny/
 status: published
 diagram: /images/diagrams/zh/method-ai-uncanny.svg
 diagram_alt: "把“假”写成时间码和现象：脸、手、动作、声音、节奏分别定位，再选择重生成、修补或改镜头；没有时间和现象记录，就无法判断该重生成、修补还是改镜头。"
-diagram_caption: "先看上方三张卡片如何沿路径推进，再看下方检查门与最后一行验收；任一门未过，先修对应环节。图中为 TVCN 原创教学示意，不是实拍或产品实测。"
+diagram_caption: "把“假”逐条定位到时间码和现象：脸、手、动作、声音、节奏各有记录；没有时间和现象，先别决定重生成还是改镜头。图中为 TVCN 原创教学示意，不是实拍或产品实测。"
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -36,7 +36,7 @@ known_failures: "“不自然”依赖镜头语境、播放尺寸和观看者，
 
 <figure class="article-diagram" data-media-id="method-ai-uncanny-core">
   <img src="/images/diagrams/zh/method-ai-uncanny.svg" width="1280" height="720" alt="把“假”写成时间码和现象：脸、手、动作、声音、节奏分别定位，再选择重生成、修补或改镜头；没有时间和现象记录，就无法判断该重生成、修补还是改镜头。">
-  <figcaption>先看上方三张卡片如何沿路径推进，再看下方检查门与最后一行验收；任一门未过，先修对应环节。图中为 TVCN 原创教学示意，不是实拍或产品实测。</figcaption>
+  <figcaption>把“假”逐条定位到时间码和现象：脸、手、动作、声音、节奏各有记录；没有时间和现象，先别决定重生成还是改镜头。图中为 TVCN 原创教学示意，不是实拍或产品实测。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

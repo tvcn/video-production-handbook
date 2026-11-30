@@ -43,9 +43,9 @@ sources:
 
 ## Start with the answer
 
-Task：A small team takes a three-minute brand film: four delivery versions, two shoot days, one actor and one location
+Task:A small team takes a three-minute brand film: four delivery versions, two shoot days, one actor and one location
 
-Conclusion：A budget is not one total. Separate the quote, the reserve and the change order so overruns have a place to show up.
+Conclusion:A budget is not one total. Separate the quote, the reserve and the change order so overruns have a place to show up.
 
 <p><strong>On location</strong></p>
 <p>A small team takes a three-minute brand film: four delivery versions, two shoot days, one actor and one location. The producer quotes a flat 80,000 and writes zero reserve. On day three the client adds a night scene; 12,000 comes out of post. The film ships, one grade is skipped, and everyone still says they did not lose money.</p>

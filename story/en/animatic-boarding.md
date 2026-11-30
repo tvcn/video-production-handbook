@@ -44,9 +44,9 @@ sources:
 
 ## Start with the answer
 
-Task：Use simple lines and temp sound to test whether actions connect
+Task:Use simple lines and temp sound to test whether actions connect
 
-Conclusion：An animatic fixes shot length and cut points first; rough drawings are fine, wrong rhythm is not.
+Conclusion:An animatic fixes shot length and cut points first; rough drawings are fine, wrong rhythm is not.
 
 <p><strong>Animatic sets shot length first</strong></p>
 <p>Use simple lines and temp sound to test whether actions connect; if not, return to the board, not effects.</p>

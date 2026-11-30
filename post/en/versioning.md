@@ -47,9 +47,9 @@ sources:
 
 ## Start with the answer
 
-Task：Keep current and previous in the working folder, archive older ones
+Task:Keep current and previous in the working folder, archive older ones
 
-Conclusion：Name versions by date, platform, duration, and change reason. Never 'final final.'
+Conclusion:Name versions by date, platform, duration, and change reason. Never 'final final.'
 
 <p><strong>Version numbers only go up, with a change note</strong></p>
 <p>Keep current and previous in the working folder, archive older ones. State which version is the master at delivery so the client opens the right file.</p>

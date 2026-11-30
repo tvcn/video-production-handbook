@@ -43,9 +43,9 @@ sources:
 
 ## Start with the answer
 
-Task：Check flicker with phone slow motion; rolling bands mean change the lamp or shutter
+Task:Check flicker with phone slow motion; rolling bands mean change the lamp or shutter
 
-Conclusion：A lamp in frame must actually turn on, off, or flicker, but it motivates light rather than lighting the face.
+Conclusion:A lamp in frame must actually turn on, off, or flicker, but it motivates light rather than lighting the face.
 
 <p><strong>Practicals must be believable and controllable</strong></p>
 <p>Check flicker with phone slow motion; rolling bands mean change the lamp or shutter.</p>

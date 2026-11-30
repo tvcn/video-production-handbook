@@ -40,9 +40,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：Edge hardness follows the plate: live action has motion blur, so keep some
+Task:Edge hardness follows the plate: live action has motion blur, so keep some
 
-Conclusion：Rotoscoping is not one drag. Hair, fingers, and transparency need frame-by-frame work.
+Conclusion:Rotoscoping is not one drag. Hair, fingers, and transparency need frame-by-frame work.
 
 <p><strong>Mark joints before outlines</strong></p>
 <p>Edge hardness follows the plate: live action has motion blur, so keep some; hard edges look like cut paper.</p>

@@ -50,9 +50,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Fix the key pose before discussing follow-through and overlap.
+Task:Fix the key pose before discussing follow-through and overlap.
 
-Conclusion：The twelve principles are not filters. Use one to explain one action; otherwise the audience sees noise.
+Conclusion:The twelve principles are not filters. Use one to explain one action; otherwise the audience sees noise.
 
 <p><strong>Use two or three principles at a time</strong></p>
 <p>Fix the key pose before discussing follow-through and overlap. If the pose is wrong, more principles only animate the error more smoothly.</p>

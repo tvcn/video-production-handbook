@@ -44,9 +44,9 @@ sources:
 
 ## Start with the answer
 
-Task：Check line breaks per track: about 16–18 Chinese characters or 42 Latin characters per line
+Task:Check line breaks per track: about 16–18 Chinese characters or 42 Latin characters per line
 
-Conclusion：Do not stack two languages in one line; switch tracks or deliver separate versions.
+Conclusion:Do not stack two languages in one line; switch tracks or deliver separate versions.
 
 <p><strong>One track per language, never mixed</strong></p>
 <p>Check line breaks per track: about 16–18 Chinese characters or 42 Latin characters per line. The languages need different breaks, not shared ones.</p>

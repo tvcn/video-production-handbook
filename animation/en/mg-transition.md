@@ -44,9 +44,9 @@ sources:
 
 ## Start with the answer
 
-Task：Write “from what to what” before animating; do not let a preset decide the content
+Task:Write “from what to what” before animating; do not let a preset decide the content
 
-Conclusion：A graphic transition morphs one shape into another, not a white flash or random push.
+Conclusion:A graphic transition morphs one shape into another, not a white flash or random push.
 
 <p><strong>A transition must carry information, not hide a cut</strong></p>
 <p>Write “from what to what” before animating; do not let a preset decide the content.</p>

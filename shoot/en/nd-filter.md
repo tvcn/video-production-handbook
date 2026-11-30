@@ -46,9 +46,9 @@ sources:
 
 ## Start with the answer
 
-Task：ND is not a substitute for stopping down.
+Task:ND is not a substitute for stopping down.
 
-Conclusion：An ND filter does not darken a picture; it lets you stay wide open in daylight and keep your depth.
+Conclusion:An ND filter does not darken a picture; it lets you stay wide open in daylight and keep your depth.
 
 ## Conditions
 

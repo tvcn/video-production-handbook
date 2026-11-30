@@ -45,9 +45,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Test with a box: empty versus full changes lean, breath and step rate
+Task:Test with a box: empty versus full changes lean, breath and step rate
 
-Conclusion：Weight is not a pose; it is acceleration in the landing frames. Without it, everything floats.
+Conclusion:Weight is not a pose; it is acceleration in the landing frames. Without it, everything floats.
 
 <p><strong>Weight is support and delay</strong></p>
 <p>Test with a box: empty versus full changes lean, breath and step rate. Changing only box color does not convince.</p>

@@ -40,9 +40,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：Do not force one keyer on glass, gauze and smoke. Split layers
+Task:Do not force one keyer on glass, gauze and smoke. Split layers
 
-Conclusion：Keying checks edges before color. If the edge is mush, grading cannot save it.
+Conclusion:Keying checks edges before color. If the edge is mush, grading cannot save it.
 
 <p><strong>Keying node order</strong></p>
 <ol><li>Do a primary grade first and even out the screen’s brightness and colour cast. Do not key a badly underexposed plate.</li><li>Key coarse to fine: get the large matte, then fix edges, hair and transparent objects.</li><li>Add 1–2px edge blur, then spill suppression; finish with light wrap so background light returns to the edge.</li></ol><p>Do not force one keyer on glass, gauze and smoke. Split layers; keep the practical element when you can.</p>

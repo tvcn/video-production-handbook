@@ -15,7 +15,7 @@ canonical_path: /article/buy-monitor-hdr/
 status: published
 diagram: /images/diagrams/zh/buy-monitor-hdr.svg
 diagram_alt: "五道门通过，再谈购买：峰值亮度高不能代替用途、信号、元数据、校准和预算；五门任一缺失，只记录缺口与复测时间，不按单一大数字下单。"
-diagram_caption: "先看上方三张卡片如何沿路径推进，再看下方检查门与最后一行验收；任一门未过，先修对应环节。图中为 TVCN 原创教学示意，不是实拍或产品实测。"
+diagram_caption: "用途、信号、元数据、校准、预算五道门逐一过；峰值亮度高不能代替其中任何一门，缺一门就记录缺口并复测。图中为 TVCN 原创教学示意，不是实拍或产品实测。"
 difficulty: intermediate
 stage: handbook
 format: guide
@@ -36,7 +36,7 @@ known_failures: "已知失败：肉眼样片只能发现功能问题，不能认
 
 <figure class="article-diagram" data-media-id="buy-monitor-hdr-core">
   <img src="/images/diagrams/zh/buy-monitor-hdr.svg" width="1280" height="720" alt="五道门通过，再谈购买：峰值亮度高不能代替用途、信号、元数据、校准和预算；五门任一缺失，只记录缺口与复测时间，不按单一大数字下单。">
-  <figcaption>先看上方三张卡片如何沿路径推进，再看下方检查门与最后一行验收；任一门未过，先修对应环节。图中为 TVCN 原创教学示意，不是实拍或产品实测。</figcaption>
+  <figcaption>用途、信号、元数据、校准、预算五道门逐一过；峰值亮度高不能代替其中任何一门，缺一门就记录缺口并复测。图中为 TVCN 原创教学示意，不是实拍或产品实测。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

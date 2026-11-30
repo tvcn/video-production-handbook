@@ -42,9 +42,9 @@ sources:
 
 ## Start with the answer
 
-Task：The media station is not an edit bay.
+Task:The media station is not an edit bay.
 
-Conclusion：Offload, verify, name, and back up on set; organizing later doubles the time.
+Conclusion:Offload, verify, name, and back up on set; organizing later doubles the time.
 
 ## Conditions
 

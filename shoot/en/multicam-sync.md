@@ -44,9 +44,9 @@ sources:
 
 ## Start with the answer
 
-Task：Match frame rate, shutter, white balance and audio sample rate. Color can be matched later
+Task:Match frame rate, shutter, white balance and audio sample rate. Color can be matched later
 
-Conclusion：Draw the camera map, then sync timecode. The edit must know which camera stood where.
+Conclusion:Draw the camera map, then sync timecode. The edit must know which camera stood where.
 
 <p><strong>Unify the time base before multicam</strong></p>
 <p>Match frame rate, shutter, white balance and audio sample rate. Color can be matched later; mixed frame rates cannot sync losslessly.</p>

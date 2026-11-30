@@ -50,9 +50,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Keep vows sync and pull the music back.
+Task:Keep vows sync and pull the music back.
 
-Conclusion：Protect ceremony and vows before slow motion and grading; style cannot save a missed ritual.
+Conclusion:Protect ceremony and vows before slow motion and grading; style cannot save a missed ritual.
 
 <p><strong>Use the actions of the day, not dress still lifes</strong></p>
 <p>Keep vows sync and pull the music back. The audience needs to hear what they said, not a song.</p>

@@ -39,9 +39,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：Room tone is not silence; it is the space's floor. At each main setup, record thirty seconds with everyone still and quiet, same mic, same gain
+Task:Room tone is not silence; it is the space's floor. At each main setup, record thirty seconds with everyone still and quiet, same mic, same gain
 
-Conclusion：Record thirty seconds of room tone per location with everyone quiet; without it, dialogue cuts sound like a vacuum.
+Conclusion:Record thirty seconds of room tone per location with everyone quiet; without it, dialogue cuts sound like a vacuum.
 
 <p><strong>Record thirty seconds of empty room per space</strong></p>
 <p>Room tone is not silence; it is the space's floor. At each main setup, record thirty seconds with everyone still and quiet, same mic, same gain. Use it to fill gaps between lines so the sound does not die.</p><p>Re-record after changing room, mic position or gain; tones from different conditions cannot be mixed.</p>

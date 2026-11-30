@@ -40,9 +40,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：Complex crying, long speeches, precise blocking or intimacy carry high risk with an untrained performer
+Task:Complex crying, long speeches, precise blocking or intimacy carry high risk with an untrained performer
 
-Conclusion：No actors? Shoot hands, backs, objects, and sound; a person can be complete without a face.
+Conclusion:No actors? Shoot hands, backs, objects, and sound; a person can be complete without a face.
 
 <p><strong>Do you need “real” or “trained”?</strong></p>
 <ul><li><strong>Real:</strong> job, age, physicality. Casting an actual worker often reads truer than casting an actor.</li><li><strong>Trained:</strong> sustained emotion and dialogue. Untrained performers do better with actions and short lines; do not hand them a long monologue.</li><li><strong>Controllable:</strong> time, consent, availability. A friend is easier to talk to, but familiarity does not replace a release form.</li></ul>

@@ -16,7 +16,7 @@ canonical_path: "/en/article/method-one-location/"
 status: "published"
 diagram: "/images/diagrams/en/method-one-location.svg"
 diagram_alt: "One room advances through changed states: Change people, objects, sound and camera relationships before adding locations; Every stage must change at least one observable state; moving the camera alone is not progress."
-diagram_caption: "Read the three cards as one path, then check the gates and the closing acceptance line. If any gate fails, repair that stage before moving on. This is an original TVCN teaching diagram, not footage or product testing."
+diagram_caption: "Check what changes in the room across people, objects, sound and camera relationships. Moving the camera alone is not progress; every stage needs at least one observable state change. This is an original TVCN teaching diagram, not footage or product testing."
 difficulty: "beginner"
 stage: "field-note"
 format: "handbook"
@@ -34,7 +34,7 @@ known_failures: "Coordinates do not create drama by themselves, and time changes
 
 <figure class="article-diagram" data-media-id="method-one-location-core">
   <img src="/images/diagrams/en/method-one-location.svg" width="1280" height="720" alt="One room advances through changed states: Change people, objects, sound and camera relationships before adding locations; Every stage must change at least one observable state; moving the camera alone is not progress.">
-  <figcaption>Read the three cards as one path, then check the gates and the closing acceptance line. If any gate fails, repair that stage before moving on. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
+  <figcaption>Check what changes in the room across people, objects, sound and camera relationships. Moving the camera alone is not progress; every stage needs at least one observable state change. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

@@ -49,9 +49,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Enlarge the step that most often fails and show the wrong result
+Task:Enlarge the step that most often fails and show the wrong result
 
-Conclusion：One problem, one skill. Three tricks in one tutorial means none is learned.
+Conclusion:One problem, one skill. Three tricks in one tutorial means none is learned.
 
 <p><strong>Show the result before the steps</strong></p>
 <p>Enlarge the step that most often fails and show the wrong result. Viewers do not forget the correct step; they do not know what wrong looks like.</p>

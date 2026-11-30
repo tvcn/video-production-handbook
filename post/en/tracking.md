@@ -44,9 +44,9 @@ sources:
 
 ## Start with the answer
 
-Task：Choose textured, high-contrast, non-repeating features: a wall corner, label, screw or floor pattern
+Task:Choose textured, high-contrast, non-repeating features: a wall corner, label, screw or floor pattern
 
-Conclusion：Put tracking points on real, textured, unoccluded surfaces; a flat wall will drift.
+Conclusion:Put tracking points on real, textured, unoccluded surfaces; a flat wall will drift.
 
 <p><strong>How to choose points</strong></p>
 <p>Choose textured, high-contrast, non-repeating features: a wall corner, label, screw or floor pattern. Do not put points on a flat wall, a mirror, a fast-moving hand or an ear that hair will cover.</p><p>Use at least three points for planar tracking and six at different depths for 3D. More is not better; a point that survives occlusion is.</p>

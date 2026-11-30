@@ -42,9 +42,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Food video is not a rotating platter.
+Task:Food video is not a rotating platter.
 
-Conclusion：Food video is not a rotating platter. Shoot change: raw to cooked, cold to hot, whole to cut. Sound is the second dish; hands persuade more than words.
+Conclusion:Food video is not a rotating platter. Shoot change: raw to cooked, cold to hot, whole to cut. Sound is the second dish; hands persuade more than words.
 
 <p><strong>First decision: when to use it</strong></p>
 <p>Food video is not a rotating platter. Shoot change: raw to cooked, cold to hot, whole to cut. Sound is the second dish; hands persuade more than words.</p><p>Use it when there is one clear subject, one action, and a visible change in the final film. Do not use it when there is only a slogan, no person, and no process to shoot; go back to the brief before rolling.</p>
@@ -84,7 +84,7 @@ Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iP
 
 ## Failure and fix
 
-<p><strong>1. Logo/drone first</strong>: the viewer does not know whose story this is. Replace beat one with a problem or action. <strong>2. Narration in every beat</strong>: the images carry no information. Let one action speak. <strong>3. Unverifiable result</strong>: “more efficient” with no before/after or third party. Shoot something checkable.</p>
+<p><strong>1. Rotating platter first</strong>: the six beats become a display and the first change never happens. Move the camera to the pot or bowl and wait for one real change. <strong>2. Voiceover describes taste</strong>: the bite beat fills with adjectives while the sound evidence is lost. Keep one slurp or chew and do not bury it under music. <strong>3. Change made by jumping cuts</strong>: two frames do not prove a process. Keep one continuous shot that carries heat/time through.</p>
 
 ## Reusable output
 
@@ -94,7 +94,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Check
 
-<p>Typically one shoot day plus two to three post days: half a day for primary shots, half for pickups; cut structure first, then sound. Check only three things: six beats complete, one primary shot per beat, result checkable. Do not accept “it feels premium.”</p>
+<p>Plan one shoot day plus two to three post days: capture heat/time and the first change first, because steam and the broken surface cannot be recreated; cut the six beats before mixing. Check three things: the change is visible in frame, a hand really intervenes, and the slurp or sizzle survives separately from music. Do not accept “it looks delicious.”</p>
 
 <ul><li>Each of six beats is one clear sentence.</li><li>Beat one is a problem/action, not a logo.</li><li>At least one primary shot per beat.</li><li>Result has before/after or third party.</li><li>At least one irreplaceable action captured.</li><li>Six beats survive the rough cut.</li></ul>
 

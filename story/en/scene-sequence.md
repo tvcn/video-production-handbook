@@ -43,9 +43,9 @@ sources:
 
 ## Start with the answer
 
-Task：Connect scenes with action, not captions: he closes a door and the next scene starts outside it
+Task:Connect scenes with action, not captions: he closes a door and the next scene starts outside it
 
-Conclusion：One scene delivers one change; three scenes together move a sequence.
+Conclusion:One scene delivers one change; three scenes together move a sequence.
 
 <p><strong>One change per scene</strong></p>
 <p>Connect scenes with action, not captions: he closes a door and the next scene starts outside it; she sets down a cup and the next scene has someone else holding it.</p>

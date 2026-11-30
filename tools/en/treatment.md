@@ -43,9 +43,9 @@ sources:
 
 ## Start with the answer
 
-Task：One page: who the audience follows, what blocks them, and what change is visible at the end
+Task:One page: who the audience follows, what blocks them, and what change is visible at the end
 
-Conclusion：A treatment does not decorate a script; it lets the client see the film's shape, tone, and limits before the shoot.
+Conclusion:A treatment does not decorate a script; it lets the client see the film's shape, tone, and limits before the shoot.
 
 <p><strong>A one-page treatment answers three questions</strong></p>
 <p>One page: who the audience follows, what blocks them, and what change is visible at the end. No shot list, no director's statement; those belong to later steps.</p><p>Write in the present tense, one action per paragraph. The treatment passes when the client can retell the story after one page.</p>

@@ -51,10 +51,9 @@ Conclusion: Storage is not “bigger is better.” It is “the shoot does not s
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Use case | Fits list on this page: see the original list | Do not apply when the scene does not match |
-| Field conditions | Test protocol and check table | Conclusions may fail when conditions change |
-| Budget and supply | Price bands, invoice and warranty | Known failures: grey-channel firmware/warranty vary; samples do not prove retail units; prices and stock expire. |
-
+| Daily data volume | Start with the answer: count a real shoot day first | Bought a large drive without knowing daily copy count |
+| Copy and backup | Check table: two copies, checksum, second location | One project drive; loss is total |
+| Findable archive | Naming, folders, invoice and warranty | Footage disappears into CAM0001 folders after delivery |
 Review setup: Windows 11 workstation + iPhone 13, Chrome 131; bodies/lenses checked against public specs and short samples, not lab instruments.
 
 ## Worked example

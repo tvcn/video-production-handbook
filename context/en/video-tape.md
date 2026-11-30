@@ -42,9 +42,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each step
+Task:Follow the order and keep a checkable record at each step
 
-Conclusion：Video tape freed television from live-only and made recording, editing, and replay possible.
+Conclusion:Video tape freed television from live-only and made recording, editing, and replay possible.
 
 <p><strong>Steps to run</strong></p>
 1. Edit linearly, without jumping back

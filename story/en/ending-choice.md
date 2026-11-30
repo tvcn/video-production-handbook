@@ -45,9 +45,9 @@ sources:
 
 ## Start with the answer
 
-Task：In the last fifteen seconds, keep one action and one reaction shot
+Task:In the last fifteen seconds, keep one action and one reaction shot
 
-Conclusion：End after the choice. The sentence the audience supplies is stronger than a closing explanation.
+Conclusion:End after the choice. The sentence the audience supplies is stronger than a closing explanation.
 
 <p><strong>Stop after the choice</strong></p>
 <p>In the last fifteen seconds, keep one action and one reaction shot. No narration summary, no second twist.</p>

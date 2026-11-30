@@ -40,9 +40,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：Shoot one per light position or color temperature; calibrate in post, then fine-tune skin
+Task:Shoot one per light position or color temperature; calibrate in post, then fine-tune skin
 
-Conclusion：A gray card neutralizes mixed light; place it where the subject stands before reading.
+Conclusion:A gray card neutralizes mixed light; place it where the subject stands before reading.
 
 <p><strong>Put the gray card where the subject is lit</strong></p>
 <p>Shoot one per light position or color temperature; calibrate in post, then fine-tune skin.</p>

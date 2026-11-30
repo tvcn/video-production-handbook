@@ -46,9 +46,9 @@ sources:
 
 ## Start with the answer
 
-Task：Test it by writing “what he plans to do” before and after
+Task:Test it by writing “what he plans to do” before and after
 
-Conclusion：The midpoint is not a plot twist; it is the character changing methods to pursue the same want.
+Conclusion:The midpoint is not a plot twist; it is the character changing methods to pursue the same want.
 
 <p><strong>Change the method, not the goal</strong></p>
 <p>Test it by writing “what he plans to do” before and after. If both lines say “try harder,” there is no turn. If the second line is a new action, the turn exists.</p>

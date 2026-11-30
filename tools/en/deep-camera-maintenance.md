@@ -43,9 +43,9 @@ sources:
 
 ## Start with the answer
 
-Task：A three-year-old body: before the shoot the mount has a slight wobble, there is a fixed dust spot in the upper right of the sensor, and the battery reads 100% but drops to 40% at start
+Task:A three-year-old body: before the shoot the mount has a slight wobble, there is a fixed dust spot in the upper right of the sensor, and the battery reads 100% but drops to 40% at start
 
-Conclusion：Most gear failures are not sudden. They come from long neglect. Make inspection, cleaning, storage and records fixed habits instead of luck.
+Conclusion:Most gear failures are not sudden. They come from long neglect. Make inspection, cleaning, storage and records fixed habits instead of luck.
 
 <p><strong>On location</strong></p>
 <p>A three-year-old body: before the shoot the mount has a slight wobble, there is a fixed dust spot in the upper right of the sensor, and the battery reads 100% but drops to 40% at start. The team wipes the lens with a shirttail, swaps a battery and keeps shooting. Three months later the mount fails completely; the repair quote is close to half the used price.</p>

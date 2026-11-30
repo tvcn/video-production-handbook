@@ -45,9 +45,9 @@ sources:
 
 ## Start with the answer
 
-Task：This page only covers “Talking Head Template: One Claim, Three Proofs, One Action”
+Task:This page only covers “Talking Head Template: One Claim, Three Proofs, One Action”
 
-Conclusion：One claim, three proofs, one action; every proof must be visible on camera.
+Conclusion:One claim, three proofs, one action; every proof must be visible on camera.
 
 <p><strong>A usable 60-second segment table</strong></p>
 <div class="table-wrap"><table class="template-table"><thead><tr><th>Segment</th><th>Time</th><th>Picture</th><th>Sound / pass line</th></tr></thead><tbody><tr><td>Claim</td><td>0–3s</td><td>Medium frontal, subject to camera, one object on the desk</td><td>One claim under 15 words; no reading; repeatable</td></tr><tr><td>Example 1</td><td>3–13s</td><td>Hand or object close-up, one complete action</td><td>Sync action sound; the image proves it without narration</td></tr><tr><td>Example 2</td><td>13–23s</td><td>New space or angle, same claim</td><td>One explanation, max 20 words; no second center</td></tr><tr><td>Example 3</td><td>23–33s</td><td>Counter-example or before/after</td><td>Do not mock the counter-example; name the difference</td></tr><tr><td>Action</td><td>33–45s</td><td>One imitable action or a single entry point</td><td>One next step only; no slogan</td></tr></tbody></table></div>

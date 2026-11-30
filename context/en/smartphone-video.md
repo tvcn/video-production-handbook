@@ -41,9 +41,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each step
+Task:Follow the order and keep a checkable record at each step
 
-Conclusion：Smartphone video made the camera wearable; shooting moved from event to everyday.
+Conclusion:Smartphone video made the camera wearable; shooting moved from event to everyday.
 
 <p><strong>Steps to run</strong></p>
 1. Shoot the same scene on a phone and a large-format camera

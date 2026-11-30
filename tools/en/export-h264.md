@@ -44,9 +44,9 @@ sources:
 
 ## Start with the answer
 
-Task：For “H.264 Export: Bitrate and Compatibility”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows
+Task:For “H.264 Export: Bitrate and Compatibility”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows
 
-Conclusion：Set platform and bitrate before two-pass encoding; low bitrate destroys motion first.
+Conclusion:Set platform and bitrate before two-pass encoding; low bitrate destroys motion first.
 
 <p><strong>Three causes</strong></p>
 <p>For “H.264 Export: Bitrate and Compatibility”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Cause</th><th>Signal on set</th><th>Five-minute test</th></tr></thead><tbody><tr><td>Bitrate too low</td><td>Motion and large detail block up, and platform recompression makes it worse</td><td>Test 12/20/35Mbps on a two-second high-motion clip</td></tr><tr><td>Incompatible parameters</td><td>Colour, frame rate, pixel aspect and platform spec disagree</td><td>Check MediaInfo against the delivery spec</td></tr><tr><td>Audio out of spec</td><td>Wrong sample rate, channels or bitrate causes silence or distortion</td><td>Inspect the audio track separately</td></tr></tbody></table></div>

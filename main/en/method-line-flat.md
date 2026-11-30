@@ -41,9 +41,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：For “The Lines Sound Read”, check three directions first.
+Task:For “The Lines Sound Read”, check three directions first.
 
-Conclusion：Cut explanation, add action, and give them a listener; more adjectives make it worse.
+Conclusion:Cut explanation, add action, and give them a listener; more adjectives make it worse.
 
 <p><strong>Three causes</strong></p>
 <p>For “The Lines Sound Read”, check three directions first. Change one variable, record a 30-second comparison, and see which link the change follows.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Cause</th><th>Signal on set</th><th>Five-minute test</th></tr></thead><tbody><tr><td>Written language</td><td>Complete sentences carry too much information and sound like an essay</td><td>Break into short spoken lines; allow half-sentences</td></tr><tr><td>No intention</td><td>Every word is correct but the actor does not know what the line should change in the other person</td><td>Give one subtext: stay, leave, admit</td></tr><tr><td>No obstacle</td><td>The other character agrees immediately, so the line has nothing to push against</td><td>Let them refuse, stay silent or challenge</td></tr></tbody></table></div>

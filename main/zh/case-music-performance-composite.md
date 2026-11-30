@@ -15,7 +15,7 @@ canonical_path: /article/case-music-performance-composite/
 status: published
 diagram: /images/diagrams/zh/case-music-performance-composite.svg
 diagram_alt: "先过授权门，再建立统一时基：歌曲、录音和场地允许后，三机位与独立声音共用同一播放时基；先确认公开播放，再拍；任一授权或时基缺口先停拍或补录。"
-diagram_caption: "先看上方三张卡片如何沿路径推进，再看下方检查门与最后一行验收；任一门未过，先修对应环节。图中为 TVCN 原创教学示意，不是实拍或产品实测。"
+diagram_caption: "先确认歌曲、录音与场地许可，再看三机位和独立声音是否锁在同一播放时基；授权或时基任一缺口，先停拍补录。图中为 TVCN 原创教学示意，不是实拍或产品实测。"
 difficulty: intermediate
 stage: field-note
 format: case-study
@@ -36,7 +36,7 @@ known_failures: "歌曲词曲、录音母带、播放、同步和场地许可可
 
 <figure class="article-diagram" data-media-id="case-music-performance-composite-core">
   <img src="/images/diagrams/zh/case-music-performance-composite.svg" width="1280" height="720" alt="先过授权门，再建立统一时基：歌曲、录音和场地允许后，三机位与独立声音共用同一播放时基；先确认公开播放，再拍；任一授权或时基缺口先停拍或补录。">
-  <figcaption>先看上方三张卡片如何沿路径推进，再看下方检查门与最后一行验收；任一门未过，先修对应环节。图中为 TVCN 原创教学示意，不是实拍或产品实测。</figcaption>
+  <figcaption>先确认歌曲、录音与场地许可，再看三机位和独立声音是否锁在同一播放时基；授权或时基任一缺口，先停拍补录。图中为 TVCN 原创教学示意，不是实拍或产品实测。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

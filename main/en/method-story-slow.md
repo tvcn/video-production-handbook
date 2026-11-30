@@ -40,9 +40,9 @@ source_kind: experience
 
 ## Start with the answer
 
-Task：If the character is not established, speeding up only makes it less clear
+Task:If the character is not established, speeding up only makes it less clear
 
-Conclusion：Cut the first thirty seconds and start where someone is already acting; context can wait.
+Conclusion:Cut the first thirty seconds and start where someone is already acting; context can wait.
 
 <p><strong>What happens in the first eight seconds?</strong></p>
 <ul><li><strong>Only atmosphere:</strong> the opening is a wide shot, titles and music, and nobody wants anything yet. Move the first person with a goal earlier.</li><li><strong>Only explanation:</strong> narration explains backstory while nothing happens. Delete it and replace it with a visible action.</li><li><strong>Late conflict:</strong> the character meets the obstacle after 30 seconds. Put the obstacle in the first shot.</li></ul>

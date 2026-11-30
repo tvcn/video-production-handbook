@@ -44,9 +44,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：For a push-in, decide whether to move the camera or scale the layer
+Task:For a push-in, decide whether to move the camera or scale the layer
 
-Conclusion：A 2D camera is not one big pan; multiple layers at different speeds create space.
+Conclusion:A 2D camera is not one big pan; multiple layers at different speeds create space.
 
 <p><strong>A 2D camera is a stage, not a 3D scene</strong></p>
 <p>For a push-in, decide whether to move the camera or scale the layer; scaling softens, camera movement stays sharp.</p>

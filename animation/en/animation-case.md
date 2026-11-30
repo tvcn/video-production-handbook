@@ -45,9 +45,9 @@ sources:
 
 ## Start with the answer
 
-Task：Then trace one action: how many frames, key poses, reused assets
+Task:Then trace one action: how many frames, key poses, reused assets
 
-Conclusion：Review the case through board, animatic, layout, animation, lighting, and comp, not just the final.
+Conclusion:Review the case through board, animatic, layout, animation, lighting, and comp, not just the final.
 
 <p><strong>Read constraints before style in a case study</strong></p>
 <p>Then trace one action: how many frames, key poses, reused assets. If you can retell the production path, you understood the case.</p>

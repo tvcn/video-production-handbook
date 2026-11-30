@@ -15,7 +15,7 @@ canonical_path: /article/method-one-location/
 status: published
 diagram: /images/diagrams/zh/method-one-location.svg
 diagram_alt: "一个房间靠状态变化推进：先改变人物、物件、声音和镜头可观察状态，再考虑新增场景；每阶段至少改变一个可观察状态；只是挪机位不算推进。"
-diagram_caption: "先看上方三张卡片如何沿路径推进，再看下方检查门与最后一行验收；任一门未过，先修对应环节。图中为 TVCN 原创教学示意，不是实拍或产品实测。"
+diagram_caption: "看人物、物件、声音和镜头关系在房间里各改变了什么；只挪机位不算推进，每阶段至少要有一个可观察状态变化。图中为 TVCN 原创教学示意，不是实拍或产品实测。"
 difficulty: beginner
 stage: field-note
 format: handbook
@@ -33,7 +33,7 @@ known_failures: "坐标不能自动产生戏剧张力，时间变化必须与人
 
 <figure class="article-diagram" data-media-id="method-one-location-core">
   <img src="/images/diagrams/zh/method-one-location.svg" width="1280" height="720" alt="一个房间靠状态变化推进：先改变人物、物件、声音和镜头可观察状态，再考虑新增场景；每阶段至少改变一个可观察状态；只是挪机位不算推进。">
-  <figcaption>先看上方三张卡片如何沿路径推进，再看下方检查门与最后一行验收；任一门未过，先修对应环节。图中为 TVCN 原创教学示意，不是实拍或产品实测。</figcaption>
+  <figcaption>看人物、物件、声音和镜头关系在房间里各改变了什么；只挪机位不算推进，每阶段至少要有一个可观察状态变化。图中为 TVCN 原创教学示意，不是实拍或产品实测。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

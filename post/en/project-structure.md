@@ -47,9 +47,9 @@ sources:
 
 ## Start with the answer
 
-Task：Name files date_scene_shot_version, never “final” or “revised.” Version numbers only go up, so even the trash shows order
+Task:Name files date_scene_shot_version, never “final” or “revised.” Version numbers only go up, so even the trash shows order
 
-Conclusion：Set folders and naming before software; if the app changes, the media still makes sense.
+Conclusion:Set folders and naming before software; if the app changes, the media still makes sense.
 
 <p><strong>Three folders before any naming debate</strong></p>
 <p>Name files date_scene_shot_version, never “final” or “revised.” Version numbers only go up, so even the trash shows order.</p>

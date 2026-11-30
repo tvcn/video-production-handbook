@@ -45,9 +45,9 @@ sources:
 
 ## Start with the answer
 
-Task：Turn off all off-screen sources to avoid mixed color and flicker
+Task:Turn off all off-screen sources to avoid mixed color and flicker
 
-Conclusion：Find a practical light the room can believe, then add one small face light. Do not flatten the whole room.
+Conclusion:Find a practical light the room can believe, then add one small face light. Do not flatten the whole room.
 
 <p><strong>Interior night needs one believable source</strong></p>
 <p>Turn off all off-screen sources to avoid mixed color and flicker; darken windows with curtains if needed.</p>

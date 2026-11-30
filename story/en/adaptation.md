@@ -44,9 +44,9 @@ sources:
 
 ## Start with the answer
 
-Task：Choose one action that carries the theme and rebuild events around it
+Task:Choose one action that carries the theme and rebuild events around it
 
-Conclusion：Adaptation is not retelling an event; it is finding a conflict that can be shot within two hours.
+Conclusion:Adaptation is not retelling an event; it is finding a conflict that can be shot within two hours.
 
 <p><strong>Adaptation changes the medium, not reads the novel aloud</strong></p>
 <p>Choose one action that carries the theme and rebuild events around it. Do not distribute every chapter evenly across every character.</p>

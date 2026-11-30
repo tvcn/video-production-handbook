@@ -43,9 +43,9 @@ sources:
 
 ## Start with the answer
 
-Task：Record ten seconds of room tone and a boom test each scene
+Task:Record ten seconds of room tone and a boom test each scene
 
-Conclusion：The boom follows action, not lines. Lines stop; bodies keep moving.
+Conclusion:The boom follows action, not lines. Lines stop; bodies keep moving.
 
 <p><strong>Boom operating is listening before lifting</strong></p>
 <p>Record ten seconds of room tone and a boom test each scene; confirm no lamp hit, shadow or cloth rub.</p>

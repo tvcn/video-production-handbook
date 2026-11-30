@@ -49,9 +49,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Pick three different highlights in the middle, one shot each. Do not give every guest speech equal time
+Task:Pick three different highlights in the middle, one shot each. Do not give every guest speech equal time
 
-Conclusion：Result first, process second; the viewer needs to know what the event became.
+Conclusion:Result first, process second; the viewer needs to know what the event became.
 
 <p><strong>Result first, process second</strong></p>
 <p>Pick three different highlights in the middle, one shot each. Do not give every guest speech equal time.</p>

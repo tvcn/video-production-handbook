@@ -42,9 +42,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task：Follow the order and keep a checkable record at each step
+Task:Follow the order and keep a checkable record at each step
 
-Conclusion：Clickbait promises a strong result and delivers a weak example; summarize title and body separately.
+Conclusion:Clickbait promises a strong result and delivers a weak example; summarize title and body separately.
 
 <p><strong>Steps to run</strong></p>
 1. Rewrite the title as a promise and the body as evidence
