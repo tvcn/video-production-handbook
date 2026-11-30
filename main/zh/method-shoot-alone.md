@@ -39,6 +39,11 @@ sources:
   <img src="/images/diagrams/zh/method-shoot-alone.svg" width="1280" height="720" alt="单人拍摄机位图：相机与监视器固定，人物沿地面标记完成一个连续动作，录音设备独立放置；右侧决策门判断应锁定机位、简化动作还是增加人员。">
   <figcaption>先看左侧机位与动作标记，确认表演者不必同时操作相机；再看右侧决策门，只有焦点、构图和声音都能由一人控制时才继续，否则简化动作或增加协助。图中为 TVCN 原创机位示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="call-sheet-core">
+  <img src="/images/diagrams/zh/call-sheet.svg" width="1280" height="720" alt="单人拍摄顺序与通告单时间栏的对照示意图。">
+  <figcaption>对照<a href="https://tools.tvcn.org/article/call-sheet/">通告单</a>的时间栏：看“一个人到场先做哪件事”，再回本页核自己的拍摄顺序；把通告当形式会让单人拍摄漏掉安全与备份。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论
@@ -139,6 +144,8 @@ sources:
 - 最终以项目用途、目标播放设备、动作完整性、可懂声音和交付方文件规范验收；涉及安全时，现场安全负责人和适用规则优先于本页步骤。
 
 <!-- SOURCES_START -->
+单人拍摄也要先排练动作，读 [排练：先走位，再给台词](https://story.tvcn.org/article/rehearsal/)。
+
 ## 参考与延伸阅读 / 经验说明
 
 - [S31] [ARRI Cine Systems](https://www.arri.com/en/cine-systems) — 2026-11-28 访问。作为摄影机、镜头与灯光技术文档入口，用于核对具体设备的录制、对焦与曝光操作；它不是单人拍摄流程的规范，也不证明本文步骤在某一机型上的表现。

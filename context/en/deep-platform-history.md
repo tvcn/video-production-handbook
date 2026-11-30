@@ -39,6 +39,11 @@ sources:
   <img src="/images/diagrams/en/deep-platform-history.svg" alt="Check the entry shift across channel, site and feed. When the entry changes, the opening, duration and ending must be rewritten.">
   <figcaption>Check the entry shift across channel, site and feed. When the entry changes, the opening, duration and ending must be rewritten.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-media-literacy-core">
+  <img src="/images/diagrams/en/deep-media-literacy.svg" width="1280" height="720" alt="Comparison diagram of platform history and media-literacy cross-checks.">
+  <figcaption>Compare the four cross-checks in <a href="https://context.tvcn.org/en/article/deep-media-literacy/">Media Literacy</a>: check whether the same claim appears in a second source, then return to the channel-to-feed shift here; treating the platform as the only source mistakes distribution for fact.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
@@ -116,6 +121,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>Entry → attention → duration → feedback.</strong> Entry decides how the viewer arrives; attention decides what the first seconds give; duration decides how the story closes; feedback decides whether the ending loops. The four change by platform stage, not by director preference.</p><p>Make a platform version sheet: one row each for channel, site and feed, with entry, first three seconds, duration, ending and subtitle position. One film can have three versions but only one core change. Versions change the entry, not the theme.</p>
 <!-- DEEP_DIVE_END -->
 <!-- SOURCES_START -->
+To see how distribution changes structure, read [Structural Turns](https://story.tvcn.org/en/article/deep-structure-turn/) first.
+
 ## Further reading
 
 - [S10] [Film history and moving-image research: Film history and moving-image research](https://www.bfi.org.uk/) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.

@@ -39,6 +39,11 @@ sources:
   <img src="/images/diagrams/zh/deep-budget-control.svg" alt="看“报价、预留、回款”三道闸是否分开；只要其中一道被总价吞掉，超支就会跑到看不见的地方。">
   <figcaption>看“报价、预留、回款”三道闸是否分开；只要其中一道被总价吞掉，超支就会跑到看不见的地方。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="method-budget-overrun-core">
+  <img src="/images/diagrams/zh/method-budget-overrun.svg" width="1280" height="720" alt="预算控制与超支处置表的对照示意图。">
+  <figcaption>对照<a href="https://tvcn.org/article/method-budget-overrun/">预算超了</a>的处置表：看“超支先动哪一项”，再回本页核报价、预留与超支三格；只写“控制成本”无法执行。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论
@@ -111,6 +116,8 @@ sources:
 <p><strong>报价 = 可控成本 + 变量单价 × 预估次数 + 风险预留 + 管理费。</strong> 可控成本是拍不拍都要花的钱；变量单价是客户一改就增加的钱；风险预留是给未知的；管理费是协调、排期、沟通和收尾。四块分开放，客户砍价时知道砍的是哪一块，团队也知道哪一块不能动。</p><p>每月复盘一次：实际变更次数、平均变更金额、预留使用率。连续两个项目预留使用率超过 80%，说明报价结构需要改，不是团队不够努力。</p>
 <!-- DEEP_DIVE_END -->
 <!-- SOURCES_START -->
+预算边界还要看权利成本，读 [版权链：版权、合同、音乐](https://context.tvcn.org/article/deep-copyright-chain/)。
+
 ## 参考与延伸阅读
 
 - [S38] [国家税务总局：官方网站](https://www.chinatax.gov.cn/) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。

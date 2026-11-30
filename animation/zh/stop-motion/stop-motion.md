@@ -47,7 +47,7 @@ verified: 2026-11-22
 
 <figure class="article-diagram" data-media-id="stop-motion-set-core">
   <img src="/images/diagrams/zh/stop-motion-set.svg" width="1280" height="720" alt="定格动画曝光位移与布景透视线的对照示意图。">
-  <figcaption>对照[定格布景](https://animation.tvcn.org/article/stop-motion-set/)的透视线：看“相机、灯光、曝光锁定后，标尺是否还在原位”，再回本页数曝光张数与位移；布景漂移会让逐帧移动前功尽弃。</figcaption>
+  <figcaption>对照<a href="https://animation.tvcn.org/article/stop-motion-set/">定格布景</a>的透视线：看“相机、灯光、曝光锁定后，标尺是否还在原位”，再回本页数曝光张数与位移；布景漂移会让逐帧移动前功尽弃。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

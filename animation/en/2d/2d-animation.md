@@ -48,7 +48,7 @@ verified: 2026-11-22
 
 <figure class="article-diagram" data-media-id="animation-walk-core">
   <img src="/images/diagrams/en/animation-walk.svg" width="1280" height="720" alt="Comparison diagram of 2D key poses and walk-cycle contact frames.">
-  <figcaption>compare the contact frames in Walk Cycle: look at whether key poses read without sound, then check the seam speed from last frame to first; similar stills do not pass.</figcaption>
+  <figcaption>Compare the contact frames in <a href="https://animation.tvcn.org/en/article/animation-walk/">Walk Cycle</a>: look at whether key poses read without sound, then check the seam speed from last frame to first; similar stills do not pass.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

@@ -42,7 +42,7 @@ source_kind: sourced
 
 <figure class="article-diagram" data-media-id="deep-blockout-to-animatic-core">
   <img src="/images/diagrams/zh/deep-blockout-to-animatic.svg" width="1280" height="720" alt="动画 QC 与 Blockout 到 Animatic 的关卡对照示意图。">
-  <figcaption>对照[从 Blockout 到 Animatic](https://animation.tvcn.org/article/deep-blockout-to-animatic/)的关卡图：看“每道门是否留下可交接物”，再回到本页 QC 表核对版本、帧规格、色彩和依赖四项；只写“检查过”不算通过。</figcaption>
+  <figcaption>对照<a href="https://animation.tvcn.org/article/deep-blockout-to-animatic/">从 Blockout 到 Animatic</a>的关卡图：看“每道门是否留下可交接物”，再回到本页 QC 表核对版本、帧规格、色彩和依赖四项；只写“检查过”不算通过。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

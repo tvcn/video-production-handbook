@@ -39,6 +39,11 @@ sources:
   <img src="/images/diagrams/en/deep-budget-control.svg" alt="Check whether quote, reserve and collection are separate gates. If one is swallowed by a single total, the overrun moves somewhere you cannot see.">
   <figcaption>Check whether quote, reserve and collection are separate gates. If one is swallowed by a single total, the overrun moves somewhere you cannot see.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="method-budget-overrun-core">
+  <img src="/images/diagrams/en/method-budget-overrun.svg" width="1280" height="720" alt="Comparison diagram of budget control and overrun actions.">
+  <figcaption>Compare the overrun actions in <a href="https://tvcn.org/en/article/method-budget-overrun/">Budget Overrun</a>: check which line is cut first, then match the quote, reserve and overrun cells here; saying control costs is not executable.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
@@ -115,6 +120,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>Quote = controlled cost + variable unit price × expected count + risk reserve + management fee.</strong> Controlled cost is spent whether or not the shoot happens; variable unit price rises when the client changes something; reserve covers the unknown; management fee covers coordination, scheduling, communication and wrap. Keep the four visible so the client knows what they are cutting and the team knows what cannot move.</p><p>Review monthly: number of changes, average change value, reserve usage. If reserve usage exceeds 80% on two projects in a row, the quote structure needs fixing, not more effort from the team.</p>
 <!-- DEEP_DIVE_END -->
 <!-- SOURCES_START -->
+For the rights side of the budget, read [Copyright Chain](https://context.tvcn.org/en/article/deep-copyright-chain/) first.
+
 ## Further reading
 
 - [S38] [State Taxation Administration: Official site](https://www.chinatax.gov.cn/) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.

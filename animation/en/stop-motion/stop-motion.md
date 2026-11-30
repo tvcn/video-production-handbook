@@ -48,7 +48,7 @@ verified: 2026-11-22
 
 <figure class="article-diagram" data-media-id="stop-motion-set-core">
   <img src="/images/diagrams/en/stop-motion-set.svg" width="1280" height="720" alt="Comparison diagram of stop-motion exposure travel and set perspective lines.">
-  <figcaption>compare the perspective lines in Stop-motion Set: check whether the scale stays in place after camera, light and exposure are locked, then recount exposures and travel here; a drifting set wastes the move.</figcaption>
+  <figcaption>Compare the perspective lines in <a href="https://animation.tvcn.org/en/article/stop-motion-set/">Stop-motion Set</a>: check whether the scale stays in place after camera, light and exposure are locked, then recount exposures and travel here; a drifting set wastes the move.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

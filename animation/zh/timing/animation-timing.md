@@ -46,7 +46,7 @@ verified: 2026-11-22
 
 <figure class="article-diagram" data-media-id="animation-walk-core">
   <img src="/images/diagrams/zh/animation-walk.svg" width="1280" height="720" alt="动画时间轨与走路循环接触帧的对照示意图。">
-  <figcaption>对照[走路循环](https://animation.tvcn.org/article/animation-walk/)的接触帧：看“加速版是否在落地前留出稀疏采样”，再比本页两张原画之间的位置差；接触帧不落在预期格子就是时间感失败。</figcaption>
+  <figcaption>对照<a href="https://animation.tvcn.org/article/animation-walk/">走路循环</a>的接触帧：看“加速版是否在落地前留出稀疏采样”，再比本页两张原画之间的位置差；接触帧不落在预期格子就是时间感失败。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

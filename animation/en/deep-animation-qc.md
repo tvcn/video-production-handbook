@@ -43,7 +43,7 @@ source_kind: sourced
 
 <figure class="article-diagram" data-media-id="deep-blockout-to-animatic-core">
   <img src="/images/diagrams/en/deep-blockout-to-animatic.svg" width="1280" height="720" alt="Comparison diagram of animation QC gates and the blockout-to-animatic gates.">
-  <figcaption>compare the gate diagram on From Blockout to Animatic: check whether every gate leaves a handoff, then match the QC sheet against version, frame spec, colour and dependencies; a note saying checked is not enough.</figcaption>
+  <figcaption>Compare the gate diagram on <a href="https://animation.tvcn.org/en/article/deep-blockout-to-animatic/">From Blockout to Animatic</a>: check whether every gate leaves a handoff, then match the QC sheet against version, frame spec, colour and dependencies; a note saying checked is not enough.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

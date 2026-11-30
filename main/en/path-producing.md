@@ -38,6 +38,11 @@ known_failures: "Contract, labour, tax, insurance, permit, privacy and safety re
   <img src="/images/diagrams/en/path-producing.svg" width="1280" height="720" alt="Scope, budget, schedule, people, permissions and risk form the shoot stop line; an unpassed stop line pauses or reschedules work before shooting, delivery and review.">
   <figcaption>Check that all six plans have owners and confirmation dates, then test the shoot stop line; missing permission, an exceeded budget or an unfilled key role must be corrected in the plan rather than forced through on set. Original TVCN explanatory diagram, not a location photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="budget-map-core">
+  <img src="/images/diagrams/en/budget-map.svg" width="1280" height="720" alt="Comparison diagram of the producing path and four budget blocks.">
+  <figcaption>Compare the four budget blocks in <a href="https://tools.tvcn.org/en/article/budget-map/">Budget Map</a>: check which buffer cannot be touched, then verify the schedule and risk line in the producing path here; a process without a budget boundary is not usable.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Task and answer
@@ -154,6 +159,8 @@ After the plan passes, enter shoot execution and the seven post-production gates
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [Story, Script and Boards](https://tvcn.org/en/article/path-story/) upstream, [Set Safety](https://shoot.tvcn.org/en/article/set-safety/) downstream and [Budget Overrun](https://tvcn.org/en/article/method-budget-overrun/) sideways.
+
 ## Experience note
 
 This page provides a production-planning order, stop line and review method. It claims no specific number of client projects or field tests as its basis. The budget, crew, dates and risk triggers demonstrate record format only; rebuild the actual plan from contracts, quotes, venues and people. If a project uses generative AI services, music, fonts, performers or location material, check the applicable regional rules, contracts and platform terms separately; this workflow is not proof of permission.

@@ -40,6 +40,11 @@ sources:
   <img src="/images/diagrams/en/method-shoot-alone.svg" width="1280" height="720" alt="Solo-shoot plan: the camera and monitor stay fixed while a performer follows floor marks through one continuous action and sound is recorded separately; a decision gate chooses locking, simplification or another person.">
   <figcaption>Read the camera and action marks on the left to confirm the performer never has to operate the camera. The decision gate on the right continues only when one person can control focus, framing and sound; otherwise simplify or add help. Original TVCN explanatory diagram, not a location photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="call-sheet-core">
+  <img src="/images/diagrams/en/call-sheet.svg" width="1280" height="720" alt="Comparison diagram of solo shooting order and a call-sheet time column.">
+  <figcaption>Compare the time column in <a href="https://tools.tvcn.org/en/article/call-sheet/">Call Sheet</a>: check what one person does first on arrival, then match the solo shooting order here; treating the sheet as formality misses safety and backup.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
@@ -140,6 +145,8 @@ Download the [solo-shoot and backup record (Markdown)](../../../assets/templates
 - Final acceptance uses the intended purpose, target player, complete action, intelligible sound and delivery specification. Site safety personnel and applicable rules override this workflow where safety is involved.
 
 <!-- SOURCES_START -->
+Solo shooting still needs a blocking pass: read [Rehearsal](https://story.tvcn.org/en/article/rehearsal/) first.
+
 ## Sources / Experience note
 
 - [S31] [ARRI Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-28. Used as a technical-documentation entry point for cameras, lenses and lighting, reminding readers to confirm recording, focus and exposure operation in the specific device manual. It is not a solo-shooting standard and does not prove performance on any model.

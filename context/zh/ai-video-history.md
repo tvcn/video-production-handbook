@@ -38,6 +38,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/ai-video-history.svg" width="1280" height="720" alt="自动处理、合成与生成的分支时间线，以及三类方法各自的输入、控制点和记录要求。">
   <figcaption>先看上方分支，不要把滤镜、抠像和扩散模型硬排成单一直线；再看下方三列，按输入素材、人工控制点和证据记录选择处理、合成或生成。图中为TVCN原创示意，不是产品实测。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deepfake-core">
+  <img src="/images/diagrams/zh/deepfake.svg" width="1280" height="720" alt="AI 影像前史与深伪识别观察点的对照示意图。">
+  <figcaption>对照<a href="https://context.tvcn.org/article/deepfake/">深伪识别</a>的观察点：看“生成痕迹是否落在具体部位”，再回本页年表核 2014 GAN 与 2020 DDPM 两步各自解决了什么；只说“更真”无法追溯。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论
@@ -170,6 +175,8 @@ source_kind: sourced
 - 最终验收以项目原始素材、可追溯项目文件、目标屏幕回放和适用交付标准为准，不以一张精选输出代替全片。
 
 <!-- SOURCES_START -->
+把这条谱系接到可拍的判断上，读 [场景描述：只写镜头拍得到的](https://story.tvcn.org/article/scene-description/)。
+
 ## 参考与延伸阅读 / 经验说明
 
 - [S19] [GAN 原始论文（2014）](https://arxiv.org/abs/1406.2661) — 2026-11-28 访问。用于核对时间线中的2014年节点、生成器与判别器关系；它是原始研究论文，不是具体视频产品评测。

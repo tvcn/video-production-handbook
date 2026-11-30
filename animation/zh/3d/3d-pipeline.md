@@ -46,7 +46,7 @@ verified: 2026-11-22
 
 <figure class="article-diagram" data-media-id="deep-animation-qc-core">
   <img src="/images/diagrams/zh/deep-animation-qc.svg" width="1280" height="720" alt="3D 动画管线与动画 QC 四道关口的对照示意图。">
-  <figcaption>对照[动画 QC](https://animation.tvcn.org/article/deep-animation-qc/)的四道关口：看“每道门失败后是否只改一个变量”，再核本页 blockout、layout、资产、动画、渲染五道门的交接物；跳过交接物会让返工扩大。</figcaption>
+  <figcaption>对照<a href="https://animation.tvcn.org/article/deep-animation-qc/">动画 QC</a>的四道关口：看“每道门失败后是否只改一个变量”，再核本页 blockout、layout、资产、动画、渲染五道门的交接物；跳过交接物会让返工扩大。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

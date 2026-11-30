@@ -45,6 +45,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/animation-history.svg" width="1280" height="720" alt="Animation timeline from 1830s optical toys and 1908 paper animation through 1910s cels, synchronized sound in 1928, the 1995 computer-animated feature and today's real-time hybrid workflows; timing, layers and scene remain active questions beside source limits.">
   <figcaption>Read the upper timeline as accumulation and coexistence rather than overnight replacement. The lower lanes show how timing, layers and scene enter a contemporary blockout, while the evidence gate decides whether to cite, qualify or remove a claim. Original TVCN explanatory diagram, not historical footage.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="1895-core">
+  <img src="/images/diagrams/en/1895.svg" width="1280" height="720" alt="Comparison diagram of animation history and the 1895 public screening node.">
+  <figcaption>Compare the <a href="https://context.tvcn.org/en/article/1895/">1895</a> public screening node: check which technical condition becomes an executable test, then return to the cel-to-3D shifts here; dates alone do not explain production changes.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
@@ -198,6 +203,8 @@ Download the [animation timeline and source-limits record (Markdown)](../../../a
 - Final acceptance uses normal-speed playback on the target device, the delivery specification and locatable evidence. Judge visual style and historical claims separately.
 
 <!-- SOURCES_START -->
+To connect historical conditions to scene organisation, read [Scene Sequence](https://story.tvcn.org/en/article/scene-sequence/) first.
+
 ## Sources / Experience note
 
 - [S12] [Britannica: Animation](https://www.britannica.com/art/animation) — Registered as a source entry on 2026-11-26; direct access returned HTTP 403 on 2026-11-28, so no same-day item-by-item review is claimed. Used as an entry point for principles, techniques and industry history, not as sole proof of a particular "first."

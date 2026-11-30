@@ -47,7 +47,7 @@ verified: 2026-11-22
 
 <figure class="article-diagram" data-media-id="animation-walk-core">
   <img src="/images/diagrams/en/animation-walk.svg" width="1280" height="720" alt="Comparison diagram of animation timing tracks and walk-cycle contact frames.">
-  <figcaption>compare the contact frames in Walk Cycle: check whether the accelerated version leaves sparse samples before landing, then measure the position gap between the two keys here; a contact frame off its marked cell fails the timing test.</figcaption>
+  <figcaption>Compare the contact frames in <a href="https://animation.tvcn.org/en/article/animation-walk/">Walk Cycle</a>: check whether the accelerated version leaves sparse samples before landing, then measure the position gap between the two keys here; a contact frame off its marked cell fails the timing test.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

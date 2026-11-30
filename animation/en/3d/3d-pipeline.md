@@ -47,7 +47,7 @@ verified: 2026-11-22
 
 <figure class="article-diagram" data-media-id="deep-animation-qc-core">
   <img src="/images/diagrams/en/deep-animation-qc.svg" width="1280" height="720" alt="Comparison diagram of the 3D pipeline and the four animation QC gates.">
-  <figcaption>compare the four gates in Animation QC: check whether a failed gate changes only one variable, then match the handoffs across blockout, layout, assets, animation and render; skipped handoffs widen rework.</figcaption>
+  <figcaption>Compare the four gates in <a href="https://animation.tvcn.org/en/article/deep-animation-qc/">Animation QC</a>: check whether a failed gate changes only one variable, then match the handoffs across blockout, layout, assets, animation and render; skipped handoffs widen rework.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

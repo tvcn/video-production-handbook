@@ -37,6 +37,11 @@ known_failures: "合同、劳动、税务、保险、许可、隐私与安全要
   <img src="/images/diagrams/zh/path-producing.svg" width="1280" height="720" alt="范围、预算、排期、人员、许可和风险共同形成开拍红线；红线未通过就停拍或重排，通过后才进入拍摄、交付和复盘。">
   <figcaption>先看六项计划是否都有负责人和确认日期，再看开拍红线是否允许执行；许可缺失、预算越界或关键岗位空缺时先修正计划，不靠现场临时加人加钱硬撑。图中为 TVCN 原创示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="budget-map-core">
+  <img src="/images/diagrams/zh/budget-map.svg" width="1280" height="720" alt="制片路径与预算分配图四块比例的对照示意图。">
+  <figcaption>对照<a href="https://tools.tvcn.org/article/budget-map/">预算分配图</a>的四块比例：看“哪一块缓冲不能动”，再回本页核制片路径的排期与风险；只写制片流程没有预算边界。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 任务与结论
@@ -153,6 +158,8 @@ known_failures: "合同、劳动、税务、保险、许可、隐私与安全要
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [故事、编剧与分镜](https://tvcn.org/article/path-story/)，下游读 [现场安全](https://shoot.tvcn.org/article/set-safety/)，横向读 [预算超了](https://tvcn.org/article/method-budget-overrun/)。
+
 ## 经验说明
 
 本页提供制片计划的填写顺序、红线与复盘方法，不声称基于特定数量的客户项目或现场实测。例子的预算、人数、日期与风险触发只演示记录方式，实际计划必须从合同、报价、场地和人员重新确认。若项目实际使用生成式人工智能服务、音乐、字体、演员或场地素材，应另按适用地区法规、合同和平台规则核查，不把本流程当作授权证明。

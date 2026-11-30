@@ -39,6 +39,11 @@ sources:
   <img src="/images/diagrams/zh/deep-platform-history.svg" alt="看“频道、网站、推荐流”三阶段的入口变化；入口一变，开头、时长和结尾都要重写。">
   <figcaption>看“频道、网站、推荐流”三阶段的入口变化；入口一变，开头、时长和结尾都要重写。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-media-literacy-core">
+  <img src="/images/diagrams/zh/deep-media-literacy.svg" width="1280" height="720" alt="平台史与媒介素养交叉核对的对照示意图。">
+  <figcaption>对照<a href="https://context.tvcn.org/article/deep-media-literacy/">媒介素养</a>的四项交叉核对：看“同一条内容能否在第二个来源上复现”，再回本页从频道到推荐流的三段变化；把平台当唯一来源就会把分发当事实。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论
@@ -111,6 +116,8 @@ sources:
 <p><strong>入口 → 注意力 → 时长 → 反馈。</strong> 入口决定观众怎么来；注意力决定前几秒给什么；时长决定故事怎么收；反馈决定结尾是否可循环。四件事按平台阶段变，不按导演偏好变。</p><p>做一张“平台版本表”：频道、网站、推荐流各一行，列入口、前 3 秒、时长、结尾、字幕位置。同一支片子可以有三种版本，但只能有一个核心变化。版本变的是入口，不是主题。</p>
 <!-- DEEP_DIVE_END -->
 <!-- SOURCES_START -->
+要知道分发变化怎样改写结构，读 [结构转折：中点、结尾、格式](https://story.tvcn.org/article/deep-structure-turn/)。
+
 ## 参考与延伸阅读
 
 - [S10] [BFI：BFI](https://www.bfi.org.uk/) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。

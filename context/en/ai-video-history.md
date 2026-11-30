@@ -39,6 +39,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/ai-video-history.svg" width="1280" height="720" alt="Branching timeline for automatic processing, compositing and generation, showing the inputs, control points and records required by each method.">
   <figcaption>Read the upper branches rather than forcing filters, keying and diffusion into one line; then read the three lower lanes to choose processing, compositing or generation by input, human control and evidence. Original TVCN explanatory diagram, not a product test.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deepfake-core">
+  <img src="/images/diagrams/en/deepfake.svg" width="1280" height="720" alt="Comparison diagram of AI image history and deepfake observation points.">
+  <figcaption>Compare the observation points in <a href="https://context.tvcn.org/en/article/deepfake/">Deepfake Detection</a>: check whether generated traces land on a specific part, then match the 2014 GAN and 2020 DDPM steps here; calling it more realistic is not traceable.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
@@ -171,6 +176,8 @@ Download the [AI video lineage and generation record](../../../assets/templates/
 - Final acceptance uses original material, traceable project files, target-screen playback and applicable delivery standards, not one selected output in place of the whole film.
 
 <!-- SOURCES_START -->
+To connect this lineage to filmable judgements, read [Scene Description](https://story.tvcn.org/en/article/scene-description/) first.
+
 ## Sources / Experience note
 
 - [S19] [Generative Adversarial Nets (2014)](https://arxiv.org/abs/1406.2661) — Accessed 2026-11-28. Used for the 2014 timeline node and the generator-discriminator relationship. It is original research, not an evaluation of a particular video product.

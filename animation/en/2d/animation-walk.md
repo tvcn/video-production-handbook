@@ -48,7 +48,7 @@ verified: 2026-11-22
 
 <figure class="article-diagram" data-media-id="animation-timing-core">
   <img src="/images/diagrams/en/animation-timing.svg" width="1280" height="720" alt="Comparison diagram of walk contact frames and two timing tracks.">
-  <figcaption>compare the two timing tracks in Animation Timing: check whether samples cluster around contact, then return to the footfall frame here; even spacing across the step removes weight.</figcaption>
+  <figcaption>Compare the two timing tracks in <a href="https://animation.tvcn.org/en/article/animation-timing/">Animation Timing</a>: check whether samples cluster around contact, then return to the footfall frame here; even spacing across the step removes weight.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

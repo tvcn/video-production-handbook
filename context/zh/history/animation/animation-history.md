@@ -44,6 +44,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/animation-history.svg" width="1280" height="720" alt="动画史时间线从1830年代光学玩具、1908年纸上动画、1910年代赛璐珞、1928年同步声到1995年全CG长片与今天的实时混合流程；下方列出时间、分层、场景三类不变问题及史料证据边界。">
   <figcaption>先沿上方时间线确认工艺是累积与并存，而不是一夜替换；再看下方时间、分层、场景如何进入当代 blockout，并据右侧史料门槛决定引用、限定或删除。图中为 TVCN 原创示意，不是历史影像。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="1895-core">
+  <img src="/images/diagrams/zh/1895.svg" width="1280" height="720" alt="动画史与 1895 公共放映节点的对照示意图。">
+  <figcaption>对照<a href="https://context.tvcn.org/article/1895/">1895</a>的公共放映节点：看“技术条件变成哪一条可执行检查”，再回本页赛璐珞到 3D 的三段迁移；只记年份不能解释制作变化。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论
@@ -197,6 +202,8 @@ source_kind: sourced
 - 最终以目标设备的正常速度回放、项目交付规格和可定位的史料验收；视觉风格与学术结论分别判断。
 
 <!-- SOURCES_START -->
+把历史条件接到段落组织上，读 [场景序列：三场戏推一个变化](https://story.tvcn.org/article/scene-sequence/)。
+
 ## 参考与延伸阅读 / 经验说明
 
 - [S12] [Britannica：Animation](https://www.britannica.com/art/animation) — 资料入口登记于 2026-11-26；2026-11-28 直接访问返回 403，本文不声称当天完成逐条复核。用于动画原理、技术与产业史的查阅入口，不把百科概述当作某一“首次”命题的唯一证据。

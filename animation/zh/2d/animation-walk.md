@@ -47,7 +47,7 @@ verified: 2026-11-22
 
 <figure class="article-diagram" data-media-id="animation-timing-core">
   <img src="/images/diagrams/zh/animation-timing.svg" width="1280" height="720" alt="走路循环接触帧与两条时间轨的对照示意图。">
-  <figcaption>对照[动画时间感](https://animation.tvcn.org/article/animation-timing/)的两条时间轨：看“接触帧前后采样是否变密”，再回到本页脚掌落地那一帧；匀速铺满整步会让重量消失。</figcaption>
+  <figcaption>对照<a href="https://animation.tvcn.org/article/animation-timing/">动画时间感</a>的两条时间轨：看“接触帧前后采样是否变密”，再回到本页脚掌落地那一帧；匀速铺满整步会让重量消失。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

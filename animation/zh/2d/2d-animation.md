@@ -47,7 +47,7 @@ verified: 2026-11-22
 
 <figure class="article-diagram" data-media-id="animation-walk-core">
   <img src="/images/diagrams/zh/animation-walk.svg" width="1280" height="720" alt="2D 动画关键姿势与走路循环接触帧的对照示意图。">
-  <figcaption>对照[走路循环](https://animation.tvcn.org/article/animation-walk/)的接触帧：看“关键姿势能否静音讲清动作”之外，还要比末帧到首帧的接缝速度是否连续；相邻静帧相像不算通过。</figcaption>
+  <figcaption>对照<a href="https://animation.tvcn.org/article/animation-walk/">走路循环</a>的接触帧：看“关键姿势能否静音讲清动作”之外，还要比末帧到首帧的接缝速度是否连续；相邻静帧相像不算通过。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
