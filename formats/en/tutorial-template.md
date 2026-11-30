@@ -80,6 +80,8 @@ Conditions: steps
 | 2 | Three steps: for each, write what proves it worked, not "click here." | Each of three steps has an observable result, such as an on-screen prompt |
 | 3 | Failure: which step goes wrong most? Demonstrate it early | Acceptance can be self-checked, not felt. |
 
+Recompute: a 60-second tutorial states its goal in the first 5 seconds, breaks into 3 steps with 1 observable result each, and gives a checkable acceptance before 30 seconds.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

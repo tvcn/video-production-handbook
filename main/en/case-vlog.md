@@ -65,6 +65,8 @@ Conditions: a TVCN anonymized composite teaching review, not a client case or a 
 | 2 | Follow the timeline and keep the failure | The failure can be attributed to one variable |
 | 3 | Decide whether to reuse with acceptance criteria | The output is visible without explanation |
 
+Recompute: this vlog is cut to 07:30 with 3 change points and 5 review passes; only after the 3rd pass traces a failure to 1 variable is the segment reused.
+
 ## Reusable output
 
 <a href="../../../assets/templates/case-vlog-record.en.md" download>Download the Travel Vlog Case: One Discovery Only review template (Markdown)</a>

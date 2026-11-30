@@ -75,6 +75,8 @@ Conclusion:Set platform and bitrate before two-pass encoding; low bitrate destro
 
 Reproduce once with this page's object: 1080p at 10 to 16 Mbps, 4K at 35 to 45 Mbps
 
+Recompute: encode 1080p at 10 to 16 Mbps, export a sample of 20 seconds and a check of 30 seconds; bulk-export only when a clip of 60 seconds stays in range and plays without artifacts.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

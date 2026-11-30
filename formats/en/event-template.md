@@ -76,6 +76,8 @@ Conditions: close.
 | 2 | Three highlights: write what the camera sees, not "good atmosphere." | The site section has three highlights and audible ambience. |
 | 3 | Action: how does the viewer join next time? Time, place, entry | The close states time, place, and how to join. |
 
+Recompute: split a 60-second event film into 3 parts with the result in the first 10 seconds; keep 3 highlights with room tone and state time and how to join within the final 30 seconds.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

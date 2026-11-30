@@ -80,6 +80,8 @@ Conclusion:Check room, air conditioning, cables, and gain; replace the mic last.
 
 Reproduce once with this page's object: Turn off AC, fridge, and lights; record thirty seconds of silence and listen for the source" is not the main problem, start with "Change outlets and cables
 
+Recompute: switch off air conditioning, fridge and lights, record 30 seconds of silence to locate the hiss, then record 60 seconds to confirm the noise floor stays flat; keep 1 clean room-tone file separately.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

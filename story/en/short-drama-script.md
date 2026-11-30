@@ -75,6 +75,8 @@ Conclusion:Short drama runs on hook, turn, cliff: every thirty seconds something
 
 Reproduce once with this page's object: List one situation change every thirty seconds: identity exposed, money taken, door locked
 
+Recompute: list 1 state change every 30 seconds, giving a 60-second drama 2 change points, with a hook in the first 3 seconds; choose 1 of identity, money or a locked door as the first change.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

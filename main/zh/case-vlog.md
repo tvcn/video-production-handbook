@@ -64,6 +64,8 @@ source_kind: experience
 | 2 | 按时间线执行并保留失败 | 失败原因可归因到一个变量 |
 | 3 | 用验收判据决定是否复用 | 不看说明也能指出产出 |
 
+复算：这条 Vlog 按 07:30 成片拆 3 个变化点、5 次复核；第 3 次复核把失败归因到 1 个变量后，才决定这一段是否复用。
+
 ## 可复用产出
 
 <a href="../../assets/templates/case-vlog-record.zh.md" download>下载旅拍 Vlog 案例：只拍一个发现复盘模板（Markdown）</a>

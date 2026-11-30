@@ -81,6 +81,8 @@ Conclusion:Lower ISO, add ambient light, and do not lift shadows hard; lifted bl
 
 Reproduce once with this page's object: Set ISO to its native base; accept a slightly darker image" is not the main problem, start with "Add a quarter stop to the shadow with a small lamp or reflector
 
+Recompute: drop ISO to native, shoot 30 seconds across 3 stops to compare noise; accept 1 stop darker rather than raising ISO into colour noise, and pick 1 usable take before the real shoot.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

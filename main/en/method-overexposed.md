@@ -81,6 +81,8 @@ Conclusion:Stop down, add ND, kill unnecessary practicals; clipped pixels do not
 
 Reproduce once with this page's object: Use ND or close the iris until highlights sit inside the waveform" is not the main problem, start with "Turn off unneeded bulbs or windows in frame to reduce the ratio"
 
+Recompute: use ND or stop down to bring highlights back into scope, shoot 30 seconds at each of 4 stops; pick 1 stop only when highlights fall below 75% and skin stays clean.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

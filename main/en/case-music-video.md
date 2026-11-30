@@ -65,6 +65,8 @@ Conditions: a TVCN anonymized composite teaching review, not a client case or a 
 | 2 | Follow the timeline and keep the failure | The failure can be attributed to one variable |
 | 3 | Decide whether to reuse with acceptance criteria | The output is visible without explanation |
 
+Recompute: this MV ran in 5 passes with 3 variables locked, compared at 11:00 and 13:00 on the timeline; reuse footage only when a third person restates the task and 1 failure traces to 1 variable.
+
 ## Reusable output
 
 <a href="../../../assets/templates/case-music-video-record.en.md" download>Download the Music Video Case: Three Motifs Hold the Song review template (Markdown)</a>

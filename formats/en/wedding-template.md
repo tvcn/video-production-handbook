@@ -76,6 +76,8 @@ Conditions: Opening
 | 2 | Vow: which sentence must stay whole? Confirm audio early | The ceremony stays whole and vows are not chopped. |
 | 3 | True line: who will say one specific blessing? No stock phrase | The ending holds one specific true sentence, not "happily ever after |
 
+Recompute: a 60-second wedding film opens with 1 action in the first 10 seconds, keeps the vow intact, and closes in 15 seconds with 1 specific honest line; all 3 parts stand alone.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

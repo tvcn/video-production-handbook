@@ -78,6 +78,8 @@ Conditions: Stance
 | 2 | Proof: one person and one action, not "team spirit." | Evidence is specific to one person and one action. |
 | 3 | Landing: what action should remain after the film? | The ending lands on an action, not a slogan. |
 
+Recompute: a brand film of 30 seconds states 1 arguable position and proves it with 1 person and 1 action; a cut of 45 seconds adds 1 counter-example but still lands on an action, not a slogan.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

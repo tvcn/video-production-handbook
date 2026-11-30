@@ -94,6 +94,8 @@ Conditions: Windows 11; public Blender 4.x / After Effects 2025 workflows; not e
 | 3 | In mixed Chinese/English, set English at 80–90% of the Chinese size on the same baseline | Muted playback still communicates the order of information. |
 | 4 | Review at phone size; minimum type is 24px at 1080 width | The static version reads at phone width and the longest line stays in frame |
 
+Recompute: make a still version readable at phone width, then add 6 frames of entrance moving only position and opacity; at 24 fps, review once muted and confirm the reading order and that no line overflows.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

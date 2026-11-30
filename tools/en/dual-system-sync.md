@@ -81,6 +81,8 @@ Conclusion:Clap first, then timecode; when both match, post does not have to lis
 
 Reproduce once with this page's object: Clap three times while the recorder runs.
 
+Recompute: clap 3 times with the recorder also running, align within a 30-second window, and accept sync only when all 3 claps land within 1 frame in 30 seconds.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

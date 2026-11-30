@@ -64,6 +64,8 @@ source_kind: experience
 | 2 | 按时间线执行并保留失败 | 失败原因可归因到一个变量 |
 | 3 | 用验收判据决定是否复用 | 不看说明也能指出产出 |
 
+复算：这条 MV 分 5 次执行、锁定 3 个变量，时间线在 11:00 与 13:00 两处对照；能复述任务且失败归因到 1 个变量，素材才复用。
+
 ## 可复用产出
 
 <a href="../../assets/templates/case-music-video-record.zh.md" download>下载MV 案例：三个母题撑一首歌复盘模板（Markdown）</a>

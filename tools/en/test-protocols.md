@@ -106,6 +106,8 @@ Conditions: Reproducible steps
 | 3 | Record failures, not only successes | [ ] Test Protocol Library: Ten Reproducible On-Set Tests |
 | 4 | Never overwrite originals; name by date and condition | [ ] Test Protocol Library: Ten Reproducible On-Set Tests |
 
+Recompute: for each of 10 protocols change only 1 variable at a time and keep at least 2 takes per condition; log a baseline of 30 seconds and a variable clip of 10 seconds, recording failures and successes in one sheet.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

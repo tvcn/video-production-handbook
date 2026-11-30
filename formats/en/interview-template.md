@@ -76,6 +76,8 @@ Conditions: Person
 | 2 | Action: what will you shoot first? It must be complete | One action is captured before the sit-down interview. |
 | 3 | Questions: all three circle that action; delete résumé questions | Questions center on the action, not birthplace or résumé. |
 
+Recompute: in a 60-second interview shoot 30 seconds of the person working before 30 seconds seated; ask 3 questions around 1 concrete action and none about birthplace or résumé.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
