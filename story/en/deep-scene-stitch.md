@@ -52,9 +52,9 @@ Conclusion: set the input with Adjacent scenes share at least one action, object
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Input for Scene Transitions: Carry an Action Across the Cut | Single page, material list and on-site record | Do not use a title card for time; if an action can bridge it, do … |
-| Intermediate result of Insert Shot: One Detail Beats One Line | Single page, sample or project file | Do not use an insert as decoration; if it carries no information… |
-| Hand-off gate of Board Review: Let Camera and Edit Find the Gaps | Single page and a third review | Do not redraw the whole board in review; three panels per round i… |
+| Input for Scene Transitions: Carry an Action Across the Cut | Single page, material list and on-site record | Do not use a title card for time; if an action can bridge it, do not write it. |
+| Intermediate result of Insert Shot: One Detail Beats One Line | Single page, sample or project file | Do not use an insert as decoration; if it carries no information, cut it. |
+| Hand-off gate of Board Review: Let Camera and Edit Find the Gaps | Single page and a third review | Do not redraw the whole board in review; three panels per round is enough. |
 | Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
 | Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
 
@@ -88,19 +88,19 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not use a title card for time; if an action can bridge it, do … | Rewrite row one of the condition sheet as a tickable version of Adjacent scenes share at least one action, object, or sound | Return to the single page Scene Transitions: Carry an Action Across the Cut | A third person can restate the input |
-| Do not use an insert as decoration; if it carries no information… | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
-| Do not redraw the whole board in review; three panels per round i… | Rewrite Remove the card and the audience can still say how much time passed or where they are as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
-| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+| Time is explained by a title card and the cut breaks without it | Find one shared action, object or sound across the two scenes and carry it across | Match one object leaving frame and entering the next instead of a card | Without the card the audience can still say how much time passed or where they are |
+| An insert shot is decoration and carries no information | Write the line of dialogue that this insert replaces | Remove the insert and test the cut | Keep the insert only if viewers lose a piece of information without it |
+| A review turns into a full redraw | Change three panels per round, one picked by camera and one by editing | Fix feasibility errors first, then aesthetics | Three changes are enough to judge whether the seam works |
+| A colleague cuts a different sense of time | Attach the shared-action list and the insert information sheet | Ask them to recut using the object match alone | They can explain the time jump without a card |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not use a title card for time; if an action can bridge it, do … | Input conditions were never written in a checkable form | Rewrite row one with Adjacent scenes share at least one action, object, or sound |
-| Do not use an insert as decoration; if it carries no information… | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
-| Do not redraw the whole board in review; three panels per round i… | The acceptance line states a conclusion, not an observable signal | Rewrite Remove the card and the audience can still say how much time passed or where they are as a concrete action or state |
-| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+| Viewers are lost once the card is removed | The two scenes share no action or object | Recut using a shared object |
+| An insert shot is only decoration | No line of dialogue was assigned to it | Add the information line and delete inserts with none |
+| The review becomes a full redraw | Too many panels were changed at once | Change only three panels per round |
+| A colleague cuts a different sense of time | The shared-action list was never recorded | Add the list and insert information sheet |
 
 ## Acceptance checklist
 

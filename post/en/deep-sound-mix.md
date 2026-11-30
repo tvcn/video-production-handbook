@@ -52,7 +52,7 @@ Conclusion: set the input with Dialogue is clear without captions, run one minim
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Input for Sound Post: The Order from Dialogue to Final Mix | Single page, material list and on-site record | Do not treat loudness as competition; a flattened limiter makes d… |
+| Input for Sound Post: The Order from Dialogue to Final Mix | Single page, material list and on-site record | Do not treat loudness as competition; a flattened limiter makes dialogue tiring. |
 | Intermediate result of Loudness: Platform Target and True Peak | Single page, sample or project file | Do not fill every quiet beat with Foley; silence has weight too. |
 | Hand-off gate of Foley: Steps, Cloth, Doors | Single page and a third review | Only the result is kept, not the condition |
 | Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
@@ -88,19 +88,19 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not treat loudness as competition; a flattened limiter makes d… | Rewrite row one of the condition sheet as a tickable version of Dialogue is clear without captions | Return to the single page Sound Post: The Order from Dialogue to Final Mix | A third person can restate the input |
-| Do not fill every quiet beat with Foley; silence has weight too. | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
-| Only the result is kept, not the condition | Rewrite Effects match screen direction as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
-| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+| Music was laid in at rough cut and now dialogue is buried | Fix dialogue clarity first and add music last | Pull the music down in one pass as a control | Dialogue is clear without captions |
+| Ambience drops out at a cut | Lay continuous room tone across the cut | Listen to ambience alone | Room tone does not break at the cut |
+| Loudness is guessed by ear and true peaks keep clipping | Meter integrated loudness and true peak | Change one gain stage and re-meter | Loudness nears the platform target and true peak stays below -1 dB |
+| An effect comes from the wrong side of the screen | Pan it to match the on-screen movement | Fix one footstep only | Viewers can say which side the sound came from |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not treat loudness as competition; a flattened limiter makes d… | Input conditions were never written in a checkable form | Rewrite row one with Dialogue is clear without captions |
-| Do not fill every quiet beat with Foley; silence has weight too. | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
-| Only the result is kept, not the condition | The acceptance line states a conclusion, not an observable signal | Rewrite Effects match screen direction as a concrete action or state |
-| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+| Music covers dialogue | Music was set before dialogue | Fix dialogue first, then add music |
+| Ambience disappears at the cut | Room tone was not carried across | Lay continuous room tone |
+| Loudness clips or the mix sounds flat | Ears replaced metering | Meter integrated loudness and true peak against the platform target |
+| Sound direction contradicts the picture | Effects were not panned to match screen movement | Re-pan the effect |
 
 ## Acceptance checklist
 

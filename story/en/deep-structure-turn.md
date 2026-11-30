@@ -53,8 +53,8 @@ Conclusion: set the input with The goal line is identical before and after midpo
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Input for Midpoint Turn: Change the Method, Not the Goal | Single page, material list and on-site record | Do not make midpoint a twist; same goal, new method is the turn. |
-| Intermediate result of Ending: Stop After the Choice | Single page, sample or project file | Do not explain the ending; too much explanation kills the afterta… |
-| Hand-off gate of Script Format: Make the Whole Crew Read It the Same Way | Single page and a third review | Do not write a novel; if the crew cannot find scene numbers and s… |
+| Intermediate result of Ending: Stop After the Choice | Single page, sample or project file | Do not explain the ending; too much explanation kills the aftertaste. |
+| Hand-off gate of Script Format: Make the Whole Crew Read It the Same Way | Single page and a third review | Do not write a novel; if the crew cannot find scene numbers and sound cues, the shoot misses things. |
 | Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
 | Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
 
@@ -88,19 +88,19 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not make midpoint a twist; same goal, new method is the turn. | Rewrite row one of the condition sheet as a tickable version of The goal line is identical before and after midpoint; it is not swapped | Return to the single page Midpoint Turn: Change the Method, Not the Goal | A third person can restate the input |
-| Do not explain the ending; too much explanation kills the afterta… | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
-| Do not write a novel; if the crew cannot find scene numbers and s… | Rewrite Without dialogue, the audience can name what method changed as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
-| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+| The midpoint became a twist and the goal changed with it | Put the goal line before and after midpoint side by side, unchanged | Change only the method column and leave the goal column alone | The goal reads the same word for word while the method column shows new actions |
+| The turn is only a line of dialogue and cannot be filmed | Write three filmable actions in each of the two columns | Write actions first and justifications afterwards | Without dialogue the audience can name what method changed |
+| The ending keeps explaining the choice | Stop on the first action or silence after the choice | Remove the explanation line and watch again | The last shot is the result of the choice, not a summary line |
+| The crew cannot find scene numbers or sound cues in the script | Use consistent scene number, time, interior/exterior and sound cues | Ask the stage manager to locate a set from the scene number | Numbers and sound cues are complete and nobody asks on set |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not make midpoint a twist; same goal, new method is the turn. | Input conditions were never written in a checkable form | Rewrite row one with The goal line is identical before and after midpoint; it is not swapped |
-| Do not explain the ending; too much explanation kills the afterta… | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
-| Do not write a novel; if the crew cannot find scene numbers and s… | The acceptance line states a conclusion, not an observable signal | Rewrite Without dialogue, the audience can name what method changed as a concrete action or state |
-| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+| The midpoint changes the goal | The turn was written as a twist | Restore the goal line and change only the method |
+| The method difference cannot be filmed | The two columns hold no concrete actions | Write three filmable actions in each column |
+| The ending over-explains | A summary line follows the choice | Stop on the action or silence after the choice |
+| Nobody can find scene numbers or sound cues | The script was written like a novel | Reformat with consistent scene headings and cues |
 
 ## Acceptance checklist
 

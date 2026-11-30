@@ -54,8 +54,8 @@ Conclusion: set the input with The four root folders exist and media, project, e
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Input for Project Structure: Folders Beat Software | Single page, material list and on-site record | Do not leave media on the desktop; a system reinstall erases it. |
-| Intermediate result of Proxy and Cache: Do Not Fill the Drive First | Single page, sample or project file | Do not delete originals for space; cache can be rebuilt, media ca… |
-| Hand-off gate of Versioning: Never Name It Final | Single page and a third review | Do not use “latest” as a filename; in three months nobody knows w… |
+| Intermediate result of Proxy and Cache: Do Not Fill the Drive First | Single page, sample or project file | Do not delete originals for space; cache can be rebuilt, media cannot. |
+| Hand-off gate of Versioning: Never Name It Final | Single page and a third review | Do not use “latest” as a filename; in three months nobody knows which one is current. |
 | Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
 | Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
 
@@ -89,19 +89,19 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not leave media on the desktop; a system reinstall erases it. | Rewrite row one of the condition sheet as a tickable version of The four root folders exist and media, project, exports, and docs each live in place | Return to the single page Project Structure: Folders Beat Software | A third person can restate the input |
-| Do not delete originals for space; cache can be rebuilt, media ca… | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
-| Do not use “latest” as a filename; in three months nobody knows w… | Rewrite On another machine or app, the path still leads to the original media as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
-| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+| Media is scattered on the desktop and a reinstall would erase it | Create four root folders and move media into the media folder | Start with only media and project folders for one day | Four roots exist and filenames sort by date, scene and camera |
+| Originals were deleted for space and only cache remains | Delete rebuildable proxies and cache first; keep original media | Rebuild a cache from a short sample to check | Original media sits at the same path and the cache can be regenerated |
+| A file is named “latest” and nobody knows which version that is | Name files with date plus version number and archive older ones | Keep two versions side by side for one pass | Sorting filenames reveals the order |
+| Another machine cannot resolve the media path | Write relative paths and a media manifest into the hand-off | Ask a colleague to locate one shot from the manifest | Their project opens without an offline-media warning |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not leave media on the desktop; a system reinstall erases it. | Input conditions were never written in a checkable form | Rewrite row one with The four root folders exist and media, project, exports, and docs each live in place |
-| Do not delete originals for space; cache can be rebuilt, media ca… | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
-| Do not use “latest” as a filename; in three months nobody knows w… | The acceptance line states a conclusion, not an observable signal | Rewrite On another machine or app, the path still leads to the original media as a concrete action or state |
-| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+| A reinstall erased the media | Media was left on the desktop or system drive | Move it into the project media root |
+| Cache was deleted and the originals were gone too | Rebuildable cache was mistaken for the only copy | Restore originals from backup and regenerate cache |
+| Nobody knows which version is newest | “Latest” was used as a filename | Switch to date plus version number |
+| Another machine goes offline | Paths and manifest were never handed off | Add the media manifest and relative paths |
 
 ## Acceptance checklist
 

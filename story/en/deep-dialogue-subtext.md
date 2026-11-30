@@ -52,9 +52,9 @@ Conclusion: set the input with Every key line has a contradicting or offsetting 
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Input for Subtext: The Thing Under the Line | Single page, material list and on-site record | Do not let the line speak the subtext; once said, it is no longer… |
-| Intermediate result of Monologue: Give It a Listener and a Block | Single page, sample or project file | Do not play the monologue to a mirror or empty air; without a lis… |
-| Hand-off gate of Ensemble Scene: Give Everyone a Task | Single page and a third review | Do not line up extras waiting for lines; an empty background make… |
+| Input for Subtext: The Thing Under the Line | Single page, material list and on-site record | Do not let the line speak the subtext; once said, it is no longer subtext. |
+| Intermediate result of Monologue: Give It a Listener and a Block | Single page, sample or project file | Do not play the monologue to a mirror or empty air; without a listener it becomes a speech. |
+| Hand-off gate of Ensemble Scene: Give Everyone a Task | Single page and a third review | Do not line up extras waiting for lines; an empty background makes the space false. |
 | Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
 | Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
 
@@ -88,19 +88,19 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not let the line speak the subtext; once said, it is no longer… | Rewrite row one of the condition sheet as a tickable version of Every key line has a contradicting or offsetting action | Return to the single page Subtext: The Thing Under the Line | A third person can restate the input |
-| Do not play the monologue to a mirror or empty air; without a lis… | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
-| Do not line up extras waiting for lines; an empty background make… | Rewrite The audience can name what is said and what is actually wanted as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
-| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+| A line states the subtext outright, so no performance is needed | Turn the hidden meaning into an action or pause and keep only the surface line | Play it muted and check whether hands and body still carry the meaning | The audience can name what is said and what is actually wanted |
+| The monologue is delivered to a mirror or empty air | Give it a listener who cannot walk away and a visible reaction | Let the listener keep doing their own task while hearing it | Removing the listener makes the monologue clearly weaker |
+| Extras stand in a row waiting for lines and the background is empty | Give every background person a task tied to the scene | Keep two people with tasks and remove the rest for one pass | Each person has at least one visible action |
+| A colleague rebuilds the scene without the relationship | Attach listener position, reaction action and a task sheet | Ask them to block the scene from the task sheet alone | They can point to who listens and what everyone does |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not let the line speak the subtext; once said, it is no longer… | Input conditions were never written in a checkable form | Rewrite row one with Every key line has a contradicting or offsetting action |
-| Do not play the monologue to a mirror or empty air; without a lis… | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
-| Do not line up extras waiting for lines; an empty background make… | The acceptance line states a conclusion, not an observable signal | Rewrite The audience can name what is said and what is actually wanted as a concrete action or state |
-| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+| The line says the subtext and the performance has no room | The hidden meaning was written into the dialogue | Replace it with a surface line plus a conflicting action |
+| The monologue reads as a speech | There is no specific listener | Add a listener who cannot leave and a visible reaction |
+| Background figures wait in a line | No tasks were given to the extras | Give each person something related to the scene to do |
+| A colleague rebuilds without the relationship | The record kept dialogue but no blocking or tasks | Add listener position, reaction and task sheet |
 
 ## Acceptance checklist
 

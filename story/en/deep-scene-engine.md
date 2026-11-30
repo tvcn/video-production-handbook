@@ -52,9 +52,9 @@ Conclusion: set the input with Each of the three scenes has one change stated as
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Input for A Sequence: Three Scenes, One Change | Single page, material list and on-site record | Do not let three scenes repeat one piece of information; without … |
-| Intermediate result of Want and Stakes: What Does Losing Cost? | Single page, sample or project file | Do not replace the scene with a character biography; the audience… |
-| Hand-off gate of Escalation: Same Wall, Higher Cost | Single page and a third review | Do not swap in a new obstacle each time; without escalation, pres… |
+| Input for A Sequence: Three Scenes, One Change | Single page, material list and on-site record | Do not let three scenes repeat one piece of information; without a condition change the sequence cannot move. |
+| Intermediate result of Want and Stakes: What Does Losing Cost? | Single page, sample or project file | Do not replace the scene with a character biography; the audience cannot see the past, only the present. |
+| Hand-off gate of Escalation: Same Wall, Higher Cost | Single page and a third review | Do not swap in a new obstacle each time; without escalation, pressure does not build. |
 | Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
 | Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
 
@@ -88,19 +88,19 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not let three scenes repeat one piece of information; without … | Rewrite row one of the condition sheet as a tickable version of Each of the three scenes has one change stated as “from what to what.” | Return to the single page A Sequence: Three Scenes, One Change | A third person can restate the input |
-| Do not replace the scene with a character biography; the audience… | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
-| Do not swap in a new obstacle each time; without escalation, pres… | Rewrite Remove any scene and the sequence breaks, not just loses color as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
-| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+| Three scenes repeat one piece of information and the sequence stalls | Give each scene a single “from what to what” line | Remove the middle scene and see whether the sequence still works | Each change can be stated in one sentence |
+| A character biography replaced the scene and nobody knows what is wanted now | Write the stake for each scene: what is lost specifically if it fails | Write one line: if this scene fails, X is gone | The audience can name what the character wants here without a backstory |
+| A new obstacle appears in every scene, so pressure never builds | Keep the same wall and raise the cost or shorten the time | Write two versions with the same obstacle, changing only the cost | The later scene is harder to step back from |
+| A colleague removes a scene and the sequence still works | Note which next-scene condition each scene changes | Ask them to re-order the three scenes from the condition sheet | Removing any scene requires a new transition to be written |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not let three scenes repeat one piece of information; without … | Input conditions were never written in a checkable form | Rewrite row one with Each of the three scenes has one change stated as “from what to what.” |
-| Do not replace the scene with a character biography; the audience… | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
-| Do not swap in a new obstacle each time; without escalation, pres… | The acceptance line states a conclusion, not an observable signal | Rewrite Remove any scene and the sequence breaks, not just loses color as a concrete action or state |
-| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+| Three scenes say the same thing three times | No change was written as “from what to what” | Rewrite the change line for each scene |
+| The audience does not know what the character wants now | Backstory replaced the immediate stake | State what would be lost right here |
+| Pressure never builds | Each scene swapped in a fresh obstacle | Escalate the cost of the same obstacle |
+| Removing a scene changes nothing | No scene changes the condition of the next | Add the condition-change line |
 
 ## Acceptance checklist
 

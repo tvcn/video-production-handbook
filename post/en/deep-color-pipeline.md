@@ -53,8 +53,8 @@ Conclusion: set the input with Every source has a named input transform, run one
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Input for Color Management: Put the LUT in the Right Place | Single page, material list and on-site record | Do not use a LUT to hide technical problems; it makes them look p… |
-| Intermediate result of Primary Correction: Exposure and White Balance | Single page, sample or project file | Do not use a LUT as a repair; it only tints the problem one color… |
+| Input for Color Management: Put the LUT in the Right Place | Single page, material list and on-site record | Do not use a LUT to hide technical problems; it makes them look pretty but wrong. |
+| Intermediate result of Primary Correction: Exposure and White Balance | Single page, sample or project file | Do not use a LUT as a repair; it only tints the problem one color. |
 | Hand-off gate of LUT: A Starting Point, Not a Finish | Single page and a third review | Only the result is kept, not the condition |
 | Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
 | Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
@@ -89,19 +89,19 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not use a LUT to hide technical problems; it makes them look p… | Rewrite row one of the condition sheet as a tickable version of Every source has a named input transform | Return to the single page Color Management: Put the LUT in the Right Place | A third person can restate the input |
-| Do not use a LUT as a repair; it only tints the problem one color… | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
-| Only the result is kept, not the condition | Rewrite One creative LUT sits on the correct node as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
-| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+| One film LUT was put on three cameras and skin tones disagree | Give each source a named input transform, then unify the working space | Compare camera A alone as a control | Cuts in the same scene match in black and white, and skin lines land together |
+| A LUT is being used to repair exposure and only tints the fault | Fix exposure and white balance first, then add the creative LUT | Bypass the LUT and check the technical image | The image passes technical checks with the LUT off |
+| The creative LUT sits on the wrong node and tints every later grade | Put it on its own node after the unified space | Render the same frame with and without the LUT | The style node can be bypassed in one click with no technical change |
+| A colleague opens the project and sees different colors | Record input transforms, working space and LUT node in the hand-off | Ask them to render one frame with the LUT off | They can find the single creative LUT by node name |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not use a LUT to hide technical problems; it makes them look p… | Input conditions were never written in a checkable form | Rewrite row one with Every source has a named input transform |
-| Do not use a LUT as a repair; it only tints the problem one color… | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
-| Only the result is kept, not the condition | The acceptance line states a conclusion, not an observable signal | Rewrite One creative LUT sits on the correct node as a concrete action or state |
-| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+| One LUT gives different skin tones across cameras | No per-source input transform was set | Set each input transform, then unify the space |
+| Exposure breaks when the LUT is off | LUT replaced primary correction | Fix exposure and white balance first |
+| Later grading is tinted | The LUT node is in the wrong place | Move it to a dedicated node after the unified space |
+| A colleague sees different colors | Color settings never entered the hand-off | Add input transforms, working space and node name |
 
 ## Acceptance checklist
 

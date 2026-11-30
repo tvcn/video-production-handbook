@@ -52,9 +52,9 @@ Conclusion: set the input with Every shot has number, size, action, and seconds;
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Input for Shot Sheet: Number, Framing, Action, Duration | Single page, material list and on-site record | Do not draw what the camera cannot shoot; a board is not an illus… |
-| Intermediate result of Sequence Board: Shoot the Scene, Not the Script | Single page, sample or project file | Do not draw one panel per line; a board is information order, not… |
-| Hand-off gate of Animatic: Time the Scene Before You Draw It | Single page and a third review | Do not draw pretty frames before timing; wrong rhythm forces a re… |
+| Input for Shot Sheet: Number, Framing, Action, Duration | Single page, material list and on-site record | Do not draw what the camera cannot shoot; a board is not an illustration. |
+| Intermediate result of Sequence Board: Shoot the Scene, Not the Script | Single page, sample or project file | Do not draw one panel per line; a board is information order, not illustration. |
+| Hand-off gate of Animatic: Time the Scene Before You Draw It | Single page and a third review | Do not draw pretty frames before timing; wrong rhythm forces a redraw. |
 | Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
 | Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
 
@@ -88,19 +88,19 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not draw what the camera cannot shoot; a board is not an illus… | Rewrite row one of the condition sheet as a tickable version of Every shot has number, size, action, and seconds; no column is missing | Return to the single page Shot Sheet: Number, Framing, Action, Duration | A third person can restate the input |
-| Do not draw one panel per line; a board is information order, not… | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
-| Do not draw pretty frames before timing; wrong rhythm forces a re… | Rewrite A third person can repeat the shooting order from the sheet as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
-| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+| A board shows a viewpoint the camera cannot reach | Give each panel only reachable camera positions and framings; drop the impossible angle | Walk the location once before drawing | All four columns are filled and every position can be found on the floor plan |
+| The shot sheet has one panel per dialogue line and the information order is lost | Cut the scene into shots by action first, then assign lines | Merge adjacent lines into one action shot | Every panel has an action; there is no talking-only panel |
+| Pretty frames came before timing and a shot runs over eight seconds without action | Fill seconds first, then draw; split any panel over eight seconds | Keep only action and seconds columns for one pass | No panel runs over eight seconds without an action |
+| A colleague cannot read the shooting order | Complete all four columns: number, framing, action, seconds | Ask them to re-order the shots by number | They can read the shot numbers and each action aloud |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not draw what the camera cannot shoot; a board is not an illus… | Input conditions were never written in a checkable form | Rewrite row one with Every shot has number, size, action, and seconds; no column is missing |
-| Do not draw one panel per line; a board is information order, not… | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
-| Do not draw pretty frames before timing; wrong rhythm forces a re… | The acceptance line states a conclusion, not an observable signal | Rewrite A third person can repeat the shooting order from the sheet as a concrete action or state |
-| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+| The frame looks good but the camera cannot reach it | An illustrated viewpoint replaced a reachable position | Redraw that panel from a reachable camera |
+| One line per panel scatters the rhythm | Lines, not actions, were used to cut shots | Merge by action and re-order the information |
+| A shot runs over eight seconds without action | Timing was added after drawing | Set seconds first and split long panels |
+| A colleague reads a different order | Number, seconds or action column is missing | Fill all four columns and re-order by number |
 
 ## Acceptance checklist
 

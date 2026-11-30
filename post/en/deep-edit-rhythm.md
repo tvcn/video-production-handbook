@@ -53,9 +53,9 @@ Conclusion: set the input with Each scene loses at least three specific burrs an
 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
-| Input for Fine Cut: Remove the Rough Edges | Single page, material list and on-site record | Do not hide structure problems with fancy transitions; a wipe can… |
-| Intermediate result of Parallel Editing: When Do Two Lines Meet? | Single page, sample or project file | Do not cut back and forth for technique; without a countdown, the… |
-| Hand-off gate of Music Editing: Let the Music Follow the Action | Single page and a third review | Do not fill every gap with music; without an exit, the entrance h… |
+| Input for Fine Cut: Remove the Rough Edges | Single page, material list and on-site record | Do not hide structure problems with fancy transitions; a wipe cannot fix a drag. |
+| Intermediate result of Parallel Editing: When Do Two Lines Meet? | Single page, sample or project file | Do not cut back and forth for technique; without a countdown, the cross has no pressure. |
+| Hand-off gate of Music Editing: Let the Music Follow the Action | Single page and a third review | Do not fill every gap with music; without an exit, the entrance has no force. |
 | Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
 | Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
 
@@ -89,19 +89,19 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not hide structure problems with fancy transitions; a wipe can… | Rewrite row one of the condition sheet as a tickable version of Each scene loses at least three specific burrs and cuts no longer bite | Return to the single page Fine Cut: Remove the Rough Edges | A third person can restate the input |
-| Do not cut back and forth for technique; without a countdown, the… | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
-| Do not fill every gap with music; without an exit, the entrance h… | Rewrite The stranger checks the phone less, or you can name why the drag remains as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
-| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+| Cuts still bite and a wipe cannot hide the drag | Name three rough edges per scene and remove them | Try a hard-cut version instead of a transition | Each scene loses three cuts that can be named |
+| Two lines cut back and forth without pressure | Give both lines a shared countdown | Cut once and see whether tension remains | Viewers can say the two lines are racing the same clock |
+| Music fills every gap and its entrance has no force | Leave one quiet beat before the music enters | Keep a single silent passage for one test | Viewers can point to the action when music comes in |
+| A stranger keeps checking the phone at the same place | Mark phone-check points and locate the drag | Remove one drag point and watch again | The same spot no longer triggers a phone check, or the drag can be named |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not hide structure problems with fancy transitions; a wipe can… | Input conditions were never written in a checkable form | Rewrite row one with Each scene loses at least three specific burrs and cuts no longer bite |
-| Do not cut back and forth for technique; without a countdown, the… | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
-| Do not fill every gap with music; without an exit, the entrance h… | The acceptance line states a conclusion, not an observable signal | Rewrite The stranger checks the phone less, or you can name why the drag remains as a concrete action or state |
-| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+| Cuts keep biting | Rough edges were never named scene by scene | List three specific cuts and fix them |
+| Parallel cutting is only technique | The two lines share no countdown | Set a common time before crossing |
+| The music entrance has no force | There was no silence before it | Leave a quiet beat first |
+| Viewers check the phone at a fixed point | The drag was never located | Remove that point and re-watch |
 
 ## Acceptance checklist
 

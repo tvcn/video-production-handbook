@@ -54,7 +54,7 @@ Conclusion: set the input with The master is the highest-quality format and its 
 | Input or condition | Where to confirm | Not applicable / common error |
 |---|---|---|
 | Input for Mastering: One File to Rule the Delivery | Single page, material list and on-site record | Do not use “latest” as the filename; delivery must be traceable. |
-| Intermediate result of QC: Black Frames, Frozen Frames, Dead Audio | Single page, sample or project file | Do not judge sound on laptop speakers; you will miss low end and … |
+| Intermediate result of QC: Black Frames, Frozen Frames, Dead Audio | Single page, sample or project file | Do not judge sound on laptop speakers; you will miss low end and dead audio. |
 | Hand-off gate of Platform Deliverables: One Master, Many Safe Areas | Single page and a third review | Only the result is kept, not the condition |
 | Record and playback | Same record sheet, same conditions | Recording only conclusions makes the result irreproducible |
 | Time and equipment | Call sheet, equipment list or project version | Changing two things at once prevents attribution |
@@ -89,19 +89,19 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|
-| Do not use “latest” as the filename; delivery must be traceable. | Rewrite row one of the condition sheet as a tickable version of The master is the highest-quality format and its filename says master | Return to the single page Mastering: One File to Rule the Delivery | A third person can restate the input |
-| Do not judge sound on laptop speakers; you will miss low end and … | Revert to fallback and keep one change | Isolate the point in a 10-minute test | Playbacks differ in one variable only |
-| Only the result is kept, not the condition | Rewrite The master opens, plays, and relinks on a clean machine as a visible or audible action | Move to a closer observation point | The change is visible without explanation |
-| The next person cannot repeat the result | Complete the variable log and keep the failed version | Agree a same-condition review time | They finish one independent run from the record |
+| A file is named “latest” and the delivery cannot be traced | Name it master plus date and version; keep only one in the root | Move older versions into an archive folder | The filename identifies one master |
+| A centre crop from 16:9 to 9:16 cuts the product and covers it with captions | Re-frame from the master instead of cropping the centre | Re-cut from a vertical medium shot | The product stays in the safe area and captions do not cover it |
+| A platform version overwrites the master | Export every platform version from the master and log it | Only edit copies | Each platform version points back to one master |
+| The master will not open on a clean machine | Open, play and relink it on a clean machine | Check one platform version as a control | No offline media, black frames, freezes or dead audio |
 
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
 |---|---|---|
-| Do not use “latest” as the filename; delivery must be traceable. | Input conditions were never written in a checkable form | Rewrite row one with The master is the highest-quality format and its filename says master |
-| Do not judge sound on laptop speakers; you will miss low end and … | Both versions changed several factors, so nothing can be attributed | Revert and keep a single change |
-| Only the result is kept, not the condition | The acceptance line states a conclusion, not an observable signal | Rewrite The master opens, plays, and relinks on a clean machine as a concrete action or state |
-| Another person cannot repeat the result | Failed versions and the variable log were not kept | Archive the failure and complete the log |
+| Nobody knows which file is the delivery master | “Latest” was used as a name | Rename with master plus date and version |
+| Only half the product survives the vertical crop | Centre crop replaced re-framing | Re-frame from the master inside the safe area |
+| The master was overwritten | Edits were made to the master itself | Export platform versions from copies |
+| The master fails on another machine | No clean-machine check was done | Re-run open, play and relink |
 
 ## Acceptance checklist
 
