@@ -45,9 +45,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: in one working session, join Mastering: One File to Rule the Delivery, QC: Black Frames, Frozen Frames, Dead Audio and Platform Deliverables: One Master, Many Safe Areas into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
+Task: connect master, technical checks and platform versions in one session, and deliver a sheet with a master filename, a trace table and 3 clean-machine tests.
 
-Conclusion: set the input with The master is the highest-quality format and its filename says master, run one minimal action with Every platform version traces back to the same master with no backward overwrite, and judge hand-off with The master opens, plays, and relinks on a clean machine. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+Conclusion: the root holds 1 master file named with date and version; every platform version traces back to it and edits happen only on copies; the master opens, plays and relinks on a clean machine.
 
 ## Conditions
 
@@ -63,27 +63,27 @@ This page is for creators who know the three single pages and need to join them 
 
 ## How to do it
 
-1. Write material, environment and acceptance in three rows; copy The master is the highest-quality format and its filename says master into the first row.
-2. Run only Mastering: One File to Rule the Delivery for 20 minutes. Do not add the method from QC: Black Frames, Frozen Frames, Dead Audio.
-3. Attach QC: Black Frames, Frozen Frames, Dead Audio: treat Every platform version traces back to the same master with no backward overwrite as a mid-point gate and stop there if it fails.
-4. Use Platform Deliverables: One Master, Many Safe Areas as a control and judge the visible change with The master opens, plays, and relinks on a clean machine.
-5. Change one variable per round; archive the failed and successful versions together.
-6. Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.
-
-This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.
+1. Name the file master plus date and version; keep only 1 in the root.
+2. Mark 1 timecode each for black frames, frozen frames and audio dropouts on a calibrated monitor and headphones.
+3. Reframe 9:16 from the master inside the safe area, never by centre crop.
+4. Export 2 platform versions from the master and fill 1 trace table.
+5. Check 2 items: subtitles inside frame and correct left/right channels.
+6. Run 3 tests on a clean machine: open, play and relink.
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.
+Conditions: TVCN-written drill, not a client case or a field test. The root holds 1 master, 2 platform versions get 1 reframe from the master, and a clean machine runs 3 tests.
 
-| Step | Operation | Result and check |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Write the condition sheet with The master is the highest-quality format and its filename says master and lock material and equipment | Three rows complete; another person can restate the input |
-| 2 | Make version A using only Mastering: One File to Rule the Delivery | Continue only when The master is the highest-quality format and its filename says master holds |
-| 3 | Make version B by adding QC: Black Frames, Frozen Frames, Dead Audio and checking Every platform version traces back to the same master with no backward overwrite | The two versions differ in one variable |
-| 4 | Review with Platform Deliverables: One Master, Many Safe Areas against The master opens, plays, and relinks on a clean machine | Keep the change if a difference is observable; otherwise revert |
+| 1 | Name file master plus date and version; keep 1 in root | Only 1 master is findable; 2 older versions are archived |
+| 2 | Mark 1 timecode each for black, frozen and dropped audio | 3 issue types each have a timecode and are fixed; 0 laptop-speaker verdicts |
+| 3 | Reframe 9:16 from the master in the safe area, 1 pass | Product stays in frame; 0 subtitles sit on hands |
+| 4 | Export 2 platform versions from master; fill 1 trace table | Each version points to the same 1 master; 0 overwrites |
+| 5 | Check 2 items: subtitles in frame and channel order | Both pass 2 checks on calibrated monitor and headphones |
+| 6 | Clean machine runs 3 tests: open, play and relink | 0 offline files and 0 black frames, freezes or dropouts |
 
-Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.
+Failure contrast: if centre cropping leaves only half the product in step 3, return to the master and reframe once inside the safe area, then check 1 vertical mid-shot. Do not let a platform version overwrite the master; then 2 versions cannot point to the same source.
 
 ## Decision table
 
@@ -105,20 +105,16 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 ## Acceptance checklist
 
-- [ ] The master is the highest-quality format and its filename says master
-- [ ] Every platform version traces back to the same master with no backward overwrite
-- [ ] The master opens, plays, and relinks on a clean machine
-- [ ] Black frames and freezes: watch from head to tail at 1x and log timecode
-- [ ] Dropouts and peaks: listen with headphones, not just the waveform; check left/right and phase
-- [ ] Subtitles: check safe area, typos, line breaks, timing and forced subtitles
-- [ ] All three gates (The master is the highest-quality format and its filename says master; Every platform version traces back to the same master with no backward overwrite; The master opens, plays, and relinks on a clean machine) were checked and ticked in the record.
-- [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
+- [ ] Filename contains master, date and version; root holds 1 file
+- [ ] Black frames, freezes and dropouts each have 1 marked timecode and are fixed
+- [ ] 9:16 is reframed from the master; product stays in the safe area with 0 subtitle overlaps
+- [ ] 2 platform versions trace to the same master with 0 overwrites
+- [ ] Subtitles and channel order pass 2 checks on calibrated devices
+- [ ] Clean machine passes 3 tests: open, play and relink; failures are archived.
 
 ## Reusable output
 
-<a href="../../../assets/templates/deep-master-delivery-record.en.md" download>Download the Master delivery: master, QC, platform record template (Markdown)</a>
-
-The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.
+<a href="../../assets/templates/deep-master-delivery-record.en.md" download>Download the master-delivery record template (Markdown)</a> Page-specific fields: master plus date/version filename, 1 timecode each for black/frozen/dropped audio, 1 safe-area reframe for 9:16, a trace table for 2 platform versions, 2 subtitle/channel checks, and 3 clean-machine tests. Record only observable facts, not "latest cut".
 
 ## Boundaries
 

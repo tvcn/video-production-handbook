@@ -45,9 +45,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: in one working session, join Color Management: Put the LUT in the Right Place, Primary Correction: Exposure and White Balance and LUT: A Starting Point, Not a Finish into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
+Task: connect input transforms, primary correction and a style LUT in one session, and deliver a sheet with node names, working space and a reference shot.
 
-Conclusion: set the input with Every source has a named input transform, run one minimal action with Working, display, and delivery spaces are written separately, and judge hand-off with One creative LUT sits on the correct node. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+Conclusion: black and white points align within a scene with no cut jump; per-camera input transforms put skin tones in 1 region; the style LUT sits on its own node and the image still passes technical checks with it off. Stop at the step that fails.
 
 ## Conditions
 
@@ -63,27 +63,27 @@ This page is for creators who know the three single pages and need to join them 
 
 ## How to do it
 
-1. Write material, environment and acceptance in three rows; copy Every source has a named input transform into the first row.
-2. Run only Color Management: Put the LUT in the Right Place for 20 minutes. Do not add the method from Primary Correction: Exposure and White Balance.
-3. Attach Primary Correction: Exposure and White Balance: treat Working, display, and delivery spaces are written separately as a mid-point gate and stop there if it fails.
-4. Use LUT: A Starting Point, Not a Finish as a control and judge the visible change with One creative LUT sits on the correct node.
-5. Change one variable per round; archive the failed and successful versions together.
-6. Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.
-
-This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.
+1. Pick 1 reference shot per scene and align 2 points: black and white.
+2. Set input transforms per camera and converge on 1 working space.
+3. Correct exposure first and white balance second, once each.
+4. Put the style LUT on 1 separate node after the working space.
+5. Make 2 versions, with and without the LUT, and check the image with it off.
+6. Write input transforms, working space and node name into hand-off; ask for 1 frame without the LUT.
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.
+Conditions: TVCN-written drill, not a client case or a field test. Each scene has 1 reference shot, 2 alignment points, 2 camera versions, and 1 separate style-LUT node.
 
-| Step | Operation | Result and check |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Write the condition sheet with Every source has a named input transform and lock material and equipment | Three rows complete; another person can restate the input |
-| 2 | Make version A using only Color Management: Put the LUT in the Right Place | Continue only when Every source has a named input transform holds |
-| 3 | Make version B by adding Primary Correction: Exposure and White Balance and checking Working, display, and delivery spaces are written separately | The two versions differ in one variable |
-| 4 | Review with LUT: A Starting Point, Not a Finish against One creative LUT sits on the correct node | Keep the change if a difference is observable; otherwise revert |
+| 1 | Pick 1 reference shot per scene; align 2 points, black and white | 2 cameras cut without a jump; both points sit in 1 range |
+| 2 | Set input transforms per camera; converge on 1 working space | A/B skin lines sit in 1 region, neither green nor red |
+| 3 | Exposure first, white balance second, 2 adjustments, 1 each | Both ends of the waveform no longer clip |
+| 4 | Put the style LUT on 1 separate node after the working space | Node bypasses in 1 click; technical values stay identical |
+| 5 | Make 2 versions with and without LUT; check once with it off | Image still passes 2 checks with the LUT off |
+| 6 | Log input transforms, working space and node name; ask for 1 frame without LUT | The next person finds 1 style node by name; colour matches |
 
-Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.
+Failure contrast: if exposure breaks when the LUT is off in step 5, the LUT replaced primary correction; fix exposure and white balance before restyling. Placing the style node before primary correction tints the next 2 grading passes.
 
 ## Decision table
 
@@ -105,20 +105,16 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 ## Acceptance checklist
 
-- [ ] Every source has a named input transform
-- [ ] Working, display, and delivery spaces are written separately
-- [ ] One creative LUT sits on the correct node
-- [ ] Monitor is calibrated; grey ramp and color chart pass
-- [ ] References are marked light or color
-- [ ] Handoff includes LUTs, node tree, and limits
-- [ ] All three gates (Every source has a named input transform; Working, display, and delivery spaces are written separately; One creative LUT sits on the correct node) were checked and ticked in the record.
-- [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
+- [ ] Black and white points align at 2 points with no cut jump
+- [ ] Per-camera input transforms put skin tones in 1 region
+- [ ] Exposure and white balance each adjusted once; waveform ends do not clip
+- [ ] Style LUT sits on 1 separate node and bypasses in 1 click
+- [ ] 2 versions exist and the image passes 2 checks with LUT off
+- [ ] Input transforms, working space and node names are logged; failures are archived.
 
 ## Reusable output
 
-<a href="../../../assets/templates/deep-color-pipeline-record.en.md" download>Download the Colour pipeline: management, primary, LUT record template (Markdown)</a>
-
-The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.
+<a href="../../assets/templates/deep-color-pipeline-record.en.md" download>Download the colour-pipeline record template (Markdown)</a> Page-specific fields: 1 reference shot per scene, 2 alignment points, input transforms per camera, 1 working space, 1 exposure and 1 white-balance pass, a separate style-LUT node and 2 comparison versions. Record only observable facts, not "filmic".
 
 ## Boundaries
 

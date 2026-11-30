@@ -45,9 +45,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: in one working session, join Project Structure: Folders Beat Software, Proxy and Cache: Do Not Fill the Drive First and Versioning: Never Name It Final into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
+Task: connect project structure, proxy cache and version naming in one session, and deliver a sheet with 4 root folders, a naming rule and relative paths.
 
-Conclusion: set the input with The four root folders exist and media, project, exports, and docs each live in place, run one minimal action with Filenames carry date, scene, and camera and sort cleanly, and judge hand-off with On another machine or app, the path still leads to the original media. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+Conclusion: media, project, exports and docs sit in 4 root folders; filenames carry date, scene and camera so they sort; the original media is found by path on another machine. Proxies and cache live on a second drive with at least 20% free on the system drive.
 
 ## Conditions
 
@@ -63,27 +63,26 @@ This page is for creators who know the three single pages and need to join them 
 
 ## How to do it
 
-1. Write material, environment and acceptance in three rows; copy The four root folders exist and media, project, exports, and docs each live in place into the first row.
-2. Run only Project Structure: Folders Beat Software for 20 minutes. Do not add the method from Proxy and Cache: Do Not Fill the Drive First.
-3. Attach Proxy and Cache: Do Not Fill the Drive First: treat Filenames carry date, scene, and camera and sort cleanly as a mid-point gate and stop there if it fails.
-4. Use Versioning: Never Name It Final as a control and judge the visible change with On another machine or app, the path still leads to the original media.
-5. Change one variable per round; archive the failed and successful versions together.
-6. Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.
-
-This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.
+1. Create 4 root folders and put 1 sample file in each.
+2. Move desktop media into the media folder and check 20% free space on the system drive.
+3. Move proxies and cache to the second drive, then delete cache once and rebuild it.
+4. Rename files with date plus version and move 2 older versions to archive.
+5. Write relative paths and a media list, then open the project on 1 other machine.
+6. Ask the next person to find 1 shot from the list; success means no offline warning.
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.
+Conditions: TVCN-written drill, not a client case or a field test. Each of 4 roots holds 1 sample, the system drive keeps 20% free, and 1 other machine is used for the media-list check.
 
-| Step | Operation | Result and check |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Write the condition sheet with The four root folders exist and media, project, exports, and docs each live in place and lock material and equipment | Three rows complete; another person can restate the input |
-| 2 | Make version A using only Project Structure: Folders Beat Software | Continue only when The four root folders exist and media, project, exports, and docs each live in place holds |
-| 3 | Make version B by adding Proxy and Cache: Do Not Fill the Drive First and checking Filenames carry date, scene, and camera and sort cleanly | The two versions differ in one variable |
-| 4 | Review with Versioning: Never Name It Final against On another machine or app, the path still leads to the original media | Keep the change if a difference is observable; otherwise revert |
+| 1 | Create 4 roots and place 1 sample in each | 4 folders exist; names sort by date, scene and camera |
+| 2 | Move desktop media in; check 1 system-drive reading | 20% or more is free; no red warning |
+| 3 | Proxies and cache go to drive 2; delete cache once and rebuild | 0 originals lost; the same 1 path opens again |
+| 4 | Rename with date and version; archive 2 older versions | Sorting names 1 latest and 1 previous version |
+| 5 | Write relative paths and a media list; open on 1 other machine | 0 offline warnings; the next person finds 1 shot from the list |
 
-Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.
+Failure contrast: if 1 original disappears after cache deletion in step 3, a rebuildable cache was treated as the only copy; restore from backup and rebuild. Media left on the desktop cannot be found inside the 4 root folders after a system reinstall.
 
 ## Decision table
 
@@ -105,20 +104,16 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 ## Acceptance checklist
 
-- [ ] The four root folders exist and media, project, exports, and docs each live in place
-- [ ] Filenames carry date, scene, and camera and sort cleanly
-- [ ] On another machine or app, the path still leads to the original media
-- [ ] Proxies and cache sit on the second drive and the edit drive still has free space
-- [ ] The system drive keeps at least twenty percent free with no red warning
-- [ ] After clearing cache, the project rebuilds and every original remains
-- [ ] All three gates (The four root folders exist and media, project, exports, and docs each live in place; Filenames carry date, scene, and camera and sort cleanly; On another machine or app, the path still leads to the original media) were checked and ticked in the record.
-- [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
+- [ ] Media, project, exports and docs sit in 4 root folders
+- [ ] Filenames carry 3 items: date, scene and camera, and sort directly
+- [ ] Proxies and cache sit on drive 2 with at least 20% free on the system drive
+- [ ] 1 cache deletion is followed by a rebuild with 0 originals lost
+- [ ] Relative paths and media list produce 0 offline warnings on 1 other machine
+- [ ] The next person finds 1 shot from the list; failures are archived with reasons.
 
 ## Reusable output
 
-<a href="../../../assets/templates/deep-asset-management-record.en.md" download>Download the Asset management: structure, proxies, versions record template (Markdown)</a>
-
-The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.
+<a href="../../assets/templates/deep-asset-management-record.en.md" download>Download the asset-management record template (Markdown)</a> Page-specific fields: 4 root folders, 3 naming items of date/scene/camera, 20% system-drive reading, cache on drive 2 with 1 rebuild, relative paths and media list, and 0 offline warnings on 1 other machine. Record only observable facts, not "latest version".
 
 ## Boundaries
 

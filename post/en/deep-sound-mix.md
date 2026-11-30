@@ -44,9 +44,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: in one working session, join Sound Post: The Order from Dialogue to Final Mix, Loudness: Platform Target and True Peak and Foley: Steps, Cloth, Doors into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
+Task: connect dialogue, loudness measurement and Foley in one session, and deliver a sheet with the platform target, true peak and dialogue intelligibility.
 
-Conclusion: set the input with Dialogue is clear without captions, run one minimal action with Ambience is continuous across every cut, and judge hand-off with Effects match screen direction. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+Conclusion: measure integrated loudness against the platform target, not by ear; keep true peak at or below -1 dB with no sustained red; dialogue stays clear and music and ambience do not flatten the dynamics.
 
 ## Conditions
 
@@ -62,27 +62,27 @@ This page is for creators who know the three single pages and need to join them 
 
 ## How to do it
 
-1. Write material, environment and acceptance in three rows; copy Dialogue is clear without captions into the first row.
-2. Run only Sound Post: The Order from Dialogue to Final Mix for 20 minutes. Do not add the method from Loudness: Platform Target and True Peak.
-3. Attach Loudness: Platform Target and True Peak: treat Ambience is continuous across every cut as a mid-point gate and stop there if it fails.
-4. Use Foley: Steps, Cloth, Doors as a control and judge the visible change with Effects match screen direction.
-5. Change one variable per round; archive the failed and successful versions together.
-6. Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.
-
-This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.
+1. Solo dialogue once and mark 2 unclear lines, then fix them.
+2. Lay continuous room tone across 1 cut and listen to ambience alone once.
+3. Measure integrated loudness and true peak once each; change 1 gain and measure again.
+4. Leave 1 quiet beat before music and listen once more.
+5. Add 3 Foley types - feet, cloth, door handle - and pan once to match picture.
+6. Add ambience, listen once more and note 2 places where dynamics remain.
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.
+Conditions: TVCN-written drill, not a client case or a field test. Dialogue is soloed once, 1 cut gets room tone, loudness and true peak are measured once each, and 3 Foley types are panned to picture.
 
-| Step | Operation | Result and check |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Write the condition sheet with Dialogue is clear without captions and lock material and equipment | Three rows complete; another person can restate the input |
-| 2 | Make version A using only Sound Post: The Order from Dialogue to Final Mix | Continue only when Dialogue is clear without captions holds |
-| 3 | Make version B by adding Loudness: Platform Target and True Peak and checking Ambience is continuous across every cut | The two versions differ in one variable |
-| 4 | Review with Foley: Steps, Cloth, Doors against Effects match screen direction | Keep the change if a difference is observable; otherwise revert |
+| 1 | Solo dialogue once; mark 2 unclear lines and fix them | 2 fixes are understood without subtitles |
+| 2 | Room tone crosses 1 cut; listen to ambience alone once | 0 gaps in tone across the cut |
+| 3 | Meter integrated loudness and true peak once each; change 1 gain | Loudness nears the platform target; true peak stays at or below -1 dB |
+| 4 | Leave 1 quiet beat before music; listen again | Viewers name the 1 action change at music entry |
+| 5 | Add 3 Foley types, feet, cloth and door handle; pan once to picture | Viewers name which 1 side the sound comes from |
+| 6 | Add ambience in 1 pass, note 2 dynamic passages | 2 passages stay clear; music and ambience do not flatten dynamics |
 
-Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.
+Failure contrast: if true peak holds in the red at step 3, return to the platform target, meter loudness and true peak again, change 1 gain and remeasure. Do not fill the rough cut with music: once dialogue is buried and music is lowered later, the dynamics are already flat.
 
 ## Decision table
 
@@ -104,20 +104,16 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 ## Acceptance checklist
 
-- [ ] Dialogue is clear without captions
-- [ ] Ambience is continuous across every cut
-- [ ] Effects match screen direction
-- [ ] Music never buries a key line
-- [ ] Loudness matches platform; three devices checked
-- [ ] DX/AMB/SFX/MX delivered as stems
-- [ ] All three gates (Dialogue is clear without captions; Ambience is continuous across every cut; Effects match screen direction) were checked and ticked in the record.
-- [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
+- [ ] Dialogue is soloed once and 2 unclear lines are fixed without subtitles
+- [ ] 1 cut has 0 gaps in room tone
+- [ ] Integrated loudness nears the platform target and true peak stays at or below -1 dB
+- [ ] 1 quiet beat precedes music and viewers name the matching action
+- [ ] 3 Foley types are panned to picture with a nameable direction
+- [ ] 2 dynamic passages remain after ambience; failures are archived with reasons.
 
 ## Reusable output
 
-<a href="../../../assets/templates/deep-sound-mix-record.en.md" download>Download the Sound mix: dialogue, loudness, foley record template (Markdown)</a>
-
-The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.
+<a href="../../assets/templates/deep-sound-mix-record.en.md" download>Download the sound-mix record template (Markdown)</a> Page-specific fields: 2 dialogue fixes from 1 solo pass, room tone across 1 cut, platform target and -1 dB true peak readings, 1 quiet beat before music, 3 Foley types of feet/cloth/door handle, and 2 dynamic passages after ambience. Record only measured facts, not "close enough".
 
 ## Boundaries
 
