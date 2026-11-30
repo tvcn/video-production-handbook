@@ -64,19 +64,25 @@ Conclusion:Find a practical light the room can believe, then add one small face 
 
 ## Do this
 
-<p>Let one practical lamp or wall light sit in frame as the motive. Add a small light at 45 degrees for the face and leave the background dark; do not turn on the ceiling.</p>
+<p>For a night interior, switch off every light the camera cannot see and leave 1 practical lamp actually burning. Add 1 small light at 45 degrees and keep the background at least 1 stop darker; a ceiling lamp turns night into dim daylight.</p>
 
-<p>A night interior needs a practical light the audience believes, then one small lamp on the face. Do not flatten the room.</p><ol><li>Let a practical lamp or wall sconce motivate the scene and actually stay on.</li><li>Add a small light at 45 degrees to the face for an eye light and nose shape.</li><li>Keep the background dark and leave the ceiling light off so bright and dark zones separate.</li></ol>
+<ol><li>Switch off every off-camera source and leave 1 visible table lamp on</li><li>Use 1 dark curtain to hold back light from the window</li><li>Add 1 small light at 45 degrees for catchlight and nose shape</li><li>Meter the background against the face</li><li>Review 10 seconds for the warm lamp and cool window</li><li>Shoot 1 more take from a second camera</li></ol>
 
 ## Worked example
 
-Conditions: Find a practical light the room can believe
+Conditions: a composite drill of 1 night room, 1 visible table lamp as motivation, 1 small light at 45 degrees, a background at least 1 stop below the face, 1 curtain and 1 re-shoot from another camera, not a client case.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Let a practical lamp or wall sconce motivate the scene and actually stay on | The practical is visibly on and motivates why the face is lit |
-| 2 | Add a small light at 45 degrees to the face for an eye light and nose shape | The face has a nose shadow and an eye light, not a flat frontal wash |
-| 3 | Keep the background dark and leave the ceiling light off so bright and dark zones separate | The background sits at least a stop darker than the face and keeps shadow detail |
+| 1 | Switch off every off-camera source and leave 1 visible table lamp on | 0 ceiling lamps with 1 practical explaining the face light |
+| 2 | Use 1 dark curtain to hold back light from the window | 1 curtain with 0 window spill pulling focus |
+| 3 | Add 1 small light at 45 degrees for catchlight and nose shape | 1 nose shadow and 1 catchlight with 0 flat frontal wash |
+| 4 | Meter the background against the face | background sits at least 1 stop below the face with shadow detail intact |
+| 5 | Review 10 seconds for the warm lamp and cool window | 2 colour temperatures each read as motivated with 0 fake blue wash |
+| 6 | Shoot 1 more take from a second camera | 2 cameras explain the light source with 0 continuity breaks |
+
+Failure contrast: if step 3 switches on the ceiling lamp, background and face differ by 0 stops and night looks like dim day. Turn it off, return to 1 practical plus 1 small light at 45 degrees and measure the 1-stop gap again.
+Final decision: 1 motivated practical, background at least 1 stop down, 1 nose shadow and the same light direction from 2 cameras; 0 ceiling lamps are on.
 
 ## Decision table
 
@@ -88,9 +94,7 @@ Conditions: Find a practical light the room can believe
 
 ## Failure and fix
 
-<p>Do not turn on the ceiling light and flatten the room; night is not daylight dimmed down.</p>
-
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The practical is visibly on and motivates why the face is lit"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The face has a nose shadow and an eye light, not a flat frontal wash"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not turn on the ceiling light and flatten the room; night is not daylight dimmed down.</li></ul>
+<ul><li><strong>Ceiling lamp on:</strong>background and face differ by 0 stops; switch it off and use 1 practical plus 1 small light.</li><li><strong>Everything forced blue:</strong>warm and cool sources lose their reasons; let 2 colour temperatures stay motivated.</li><li><strong>No motivated source:</strong>the face is lit but no lamp in frame explains it; keep 1 table lamp actually burning.</li></ul>
 
 ## Reusable output
 

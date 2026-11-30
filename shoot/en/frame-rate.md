@@ -66,19 +66,25 @@ Conclusion:Frame rate sets how motion feels; high speed does not slow time, it l
 
 ## Do this
 
-<p>Shoot 25p for a 25p project. For a two-times slow motion, shoot 50p at 1/100 shutter and play back to check for flicker.</p>
+<p>For two-times slow motion in a 25p project, shoot 50p at 1/100 on location. The arithmetic 50 / 25 = 2 goes into the slate; review twice for flicker and use only that one beat in the cut.</p>
 
-<p>Frame rate decides how action feels in time. High-speed is not "slow"; it lets the audience see one instant. Decide the timeline and slow-motion factor before rolling.</p><ol><li>Shoot 25p for a 25p project; keep footage and timeline matched.</li><li>For two-times slow motion, shoot 50p at 1/100 shutter.</li><li>Review for flicker and decide which second the slow-motion beat belongs to.</li></ol>
+<ol><li>Set the project timeline to 25p and label footage at the same rate</li><li>Compute 50 / 25 = 2, set the shutter to 1/100 and slate the multiplier</li><li>Shoot 1 normal 25p take and 1 slow-motion 50p take in the same scene</li><li>Review the 50p take twice for flicker and motion weight</li><li>Use 1 two-second slow beat with 3 seconds of normal speed on each side</li><li>For four-times slow motion, shoot 100p at 1/200</li></ol>
 
 ## Worked example
 
-Conditions: Frame rate sets how motion feels;
+Conditions: a composite drill of a 25p project, 1 two-times slow beat (50p / 25p), a 1/100 shutter, 1 normal take plus 1 high-frame-rate take and 2 review passes, not a client case.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Shoot 25p for a 25p project; keep footage and timeline matched | Timeline and footage frame rates match; 50p is not dropped onto a 25p timeline as normal speed |
-| 2 | For two-times slow motion, shoot 50p at 1/100 shutter | The slow-motion shot uses 50p at 1/100 and shows no flicker |
-| 3 | Review for flicker and decide which second the slow-motion beat belongs to | Slow motion is used only where the instant matters, not as decoration |
+| 1 | Set the project timeline to 25p and label footage at the same rate | 2 frame rates match with 0 mismatches in the timeline |
+| 2 | Compute 50 / 25 = 2, set the shutter to 1/100 and slate the multiplier | 1 multiplier is recorded with 0 guesswork at the shutter |
+| 3 | Shoot 1 normal 25p take and 1 slow-motion 50p take in the same scene | 2 takes carry 2 distinct frame rates with 0 takes laid down at the wrong speed |
+| 4 | Review the 50p take twice for flicker and motion weight | 2 review passes show 0 flicker with 1 lamp corrected and re-shot |
+| 5 | Use 1 two-second slow beat with 3 seconds of normal speed on each side | 1 slow beat and 2 normal segments with 0 decorative slow motion |
+| 6 | For four-times slow motion, shoot 100p at 1/200 | 100 / 25 = 4 with 0 post-retime tricks used |
+
+Failure contrast: if step 3 lays the 50p take onto a 25p timeline as normal speed, the two-times beat plays at real speed and drops frames. Reset the 50 / 25 = 2 interpretation and shoot 1 more take at 50p / 1/100.
+Final decision: 25p timeline, 50p / 1/100 for two-times slow motion, 0 flicker in 2 reviews and 1 two-second beat; no post retiming is allowed.
 
 ## Decision table
 
@@ -90,9 +96,7 @@ Conditions: Frame rate sets how motion feels;
 
 ## Failure and fix
 
-<p>Do not treat high-speed as a post slap-on; decide at the shoot, because stretching later stutters.</p>
-
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Timeline and footage frame rates match; 50p is not dropped onto a 25p timeline as normal speed"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The slow-motion shot uses 50p at 1/100 and shows no flicker"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not treat high-speed as a post slap-on; decide at the shoot, because stretching later stutters.</li></ul>
+<ul><li><strong>High frame rate as slow motion:</strong>a 50p take on a 25p timeline plays at real speed and drops frames; reset 50 / 25 = 2 and shoot 1 take.</li><li><strong>Shutter mismatch:</strong>50p with a 1/50 shutter smears motion; change to 1/100 and shoot 1 more take.</li><li><strong>Everything in slow motion:</strong>slow motion everywhere drains weight from the action; keep 1 two-second beat with 3 seconds either side.</li></ul>
 
 ## Reusable output
 

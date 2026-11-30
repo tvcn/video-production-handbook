@@ -66,19 +66,25 @@ Conclusion:Sensor size changes angle, depth, and low light, not 'cinematic feel'
 
 ## Do this
 
-<p>Put the same lens on M4/3, S35, and full-frame bodies and shoot the same half-body frame. Keep the framing equal, compare background compression and shadow noise, then choose the body for the project.</p>
+<p>Mount the same 50mm lens on M4/3, S35 and full frame, but compare equivalent angles: x2 gives 100mm, x1.5 gives 75mm and full frame 50mm. Write all 3 down before stepping back to match the framing.</p>
 
-<p>Sensor size changes angle of view, depth of field, and low-light response, not "cinematic look" by itself. Compare the same lens and framing across formats before paying for the difference.</p><ol><li>Mount the same lens on M4/3, S35, and full-frame bodies and keep the same half-body framing.</li><li>Compare background compression, depth of field, and shadow noise, not resolution alone.</li><li>Choose the body for the project, then check mount, recording format, and heat.</li></ol>
+<ol><li>Mount the same 50mm lens on M4/3, S35 and full-frame bodies</li><li>Compute equivalent angles at 100mm / 75mm / 50mm using crop factors</li><li>Step back to the same distance and shoot 3 half-body frames</li><li>Compare compression and depth of field at the same aperture</li><li>Shoot 1 frame per body in the same low light and compare shadow noise</li><li>Choose the body covering 80 percent of project shots, then check mount, format and heat</li></ol>
 
 ## Worked example
 
-Conditions: Sensor size changes angle
+Conditions: a composite drill of 1 50mm lens, 3 bodies (M4/3 x2, S35 x1.5, full frame x1), 3 matched half-body frames, 3 comparison points and 1 body covering 80 percent of the project, not a client case.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Mount the same lens on M4/3, S35, and full-frame bodies and keep the same half-body framing | The three half-body frames match closely enough to compare side by side |
-| 2 | Compare background compression, depth of field, and shadow noise, not resolution alone | You can name the difference in compression, depth of field, and shadow noise instead of saying "more cinematic |
-| 3 | Choose the body for the project, then check mount, recording format, and heat | The chosen body covers eighty percent of the project without adapter workarounds |
+| 1 | Mount the same 50mm lens on M4/3, S35 and full-frame bodies | 1 lens on 3 bodies with 0 adapter effects counted in the test |
+| 2 | Compute equivalent angles at 100mm / 75mm / 50mm using crop factors | 3 equivalent focal lengths logged with 0 comparisons by nominal focal length |
+| 3 | Step back to the same distance and shoot 3 half-body frames | 3 frames match closely enough to compare background range side by side |
+| 4 | Compare compression and depth of field at the same aperture | 3 frames each have 1 specific note with 0 answers calling it more cinematic |
+| 5 | Shoot 1 frame per body in the same low light and compare shadow noise | 3 frames show locatable noise with 0 reliance on resolution alone |
+| 6 | Choose the body covering 80 percent of project shots, then check mount, format and heat | 1 body covers 8 in 10 shots with 2 limits written into the record |
+
+Failure contrast: if step 2 compares all 3 bodies at the nominal 50mm, 3 frames differ by more than 2 stops of framing and nothing can be attributed. Recompute at x2 / x1.5 and shoot 3 matched frames again.
+Final decision: 1 lens, 3 equivalent focal lengths, 3 matched frames and 1 body covering 80 percent of shots; the cinematic look comes from light, lens and blocking, not a sensor label.
 
 ## Decision table
 
@@ -90,9 +96,7 @@ Conditions: Sensor size changes angle
 
 ## Failure and fix
 
-<p>Do not sell sensor size as a "cinematic" parameter; the look comes from light, lens, and blocking.</p>
-
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("The three half-body frames match closely enough to compare side by side"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("You can name the difference in compression, depth of field, and shadow noise instead of saying "more cinematic"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not sell sensor size as a "cinematic" parameter; the look comes from light, lens, and blocking.</li></ul>
+<ul><li><strong>Nominal focal length only:</strong>3 frames differ by more than 2 stops of framing; recompute x2 / x1.5 and shoot 3 again.</li><li><strong>Only the word cinematic:</strong>3 frames have no note on compression, depth or noise; add 1 observable point for each.</li><li><strong>Resolution only:</strong>a high-pixel body hides worse shadow noise; add 3 low-light frames to compare.</li></ul>
 
 ## Reusable output
 

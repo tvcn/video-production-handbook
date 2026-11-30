@@ -62,19 +62,25 @@ Conclusion:An ND filter does not darken a picture; it lets you stay wide open in
 
 ## Do this
 
-<p>At noon, f/2.8, ISO 100, start with a 6-stop ND. If the shutter is still above 1/50, add 3 stops. On a variable ND, twist to the lightest setting first to avoid the cross pattern.</p>
+<p>To keep f/2.8 at noon, count the stops: start with a 6-stop ND and add 3 more if needed. Turn a variable ND from its lightest setting and review once per stop; swap to an IR-cut ND if black cloth turns magenta.</p>
 
-<p>ND is not about darkening the image; it lets you hold a wide aperture and shallow depth in daylight. Set shutter and aperture first, then calculate the stops.</p><ol><li>At noon, f/2.8, ISO 100, start with a 6-stop ND.</li><li>If shutter is still above 1/50, add 3 stops until it returns to target.</li><li>With a variable ND, start at the lightest setting and increase gradually to avoid cross patterns.</li></ol>
+<ol><li>At noon, set f/2.8 and ISO 100 and meter once without ND</li><li>Add a 6-stop ND and meter again without touching the aperture</li><li>If shutter is still faster than 1/50, add 3 more stops for 9 total</li><li>Turn the variable ND from lightest and review once per stop</li><li>Shoot 1 colour chart and inspect black cloth</li><li>Review highlights and overall exposure</li></ol>
 
 ## Worked example
 
-Conditions: An ND filter does not darken a picture;
+Conditions: a composite drill of noon light at f/2.8 and ISO 100, a 6-stop ND with 3 extra stops if needed, 1 review per variable-ND step and 1 colour-chart frame, not a client case.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | At noon, f/2.8, ISO 100, start with a 6-stop ND | At wide aperture in daylight, shutter stays near 1/50 and depth of field is not sacrificed |
-| 2 | If shutter is still above 1/50, add 3 stops until it returns to target | The variable ND shows no cross pattern or color shift. |
-| 3 | With a variable ND, start at the lightest setting and increase gradually to avoid cross patterns | Highlights are protected without underexposing the whole frame. |
+| 1 | At noon, set f/2.8 and ISO 100 and meter once without ND | 1 exposure pair recorded with the shutter value written down |
+| 2 | Add a 6-stop ND and meter again without touching the aperture | shutter returns near 1/50 while aperture stays at f/2.8 |
+| 3 | If shutter is still faster than 1/50, add 3 more stops for 9 total | 2 meter readings bring the shutter to 1/50 with 6 + 3 = 9 stops traceable |
+| 4 | Turn the variable ND from lightest and review once per stop | 3 reviews show 0 cross-pattern frames |
+| 5 | Shoot 1 colour chart and inspect black cloth | black cloth shows 0 magenta cast, or 1 new frame with an IR-cut ND |
+| 6 | Review highlights and overall exposure | highlights show 0 clipped areas with 0 underexposed frames |
+
+Failure contrast: if step 4 turns the variable ND straight to maximum, a cross pattern appears and post cannot remove it. Return to the lightest setting and review once per stop before shooting.
+Final decision: f/2.8 preserved, shutter at 1/50, 6 + 3 = 9 stops traceable, 0 cross patterns in 3 reviews and 0 colour cast on the chart; stop down first if f/8 is needed.
 
 ## Decision table
 
@@ -86,9 +92,7 @@ Conditions: An ND filter does not darken a picture;
 
 ## Failure and fix
 
-<p>Do not add ND and leave aperture or shutter uncorrected; do not crank a variable ND to its darkest setting.</p>
-
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("At wide aperture in daylight, shutter stays near 1/50 and depth of field is not sacrificed"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The variable ND shows no cross pattern or color shift"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not add ND and leave aperture or shutter uncorrected; do not crank a variable ND to its darkest setting.</li></ul>
+<ul><li><strong>Turned to maximum:</strong>a variable ND at full dark shows a cross pattern; return to lightest and review once per stop.</li><li><strong>ND instead of aperture:</strong>relying on ND when f/8 is needed loses depth of field; stop down before counting stops.</li><li><strong>Infrared cast:</strong>black cloth turns magenta; switch to an IR-cut ND and shoot 1 colour-chart frame.</li></ul>
 
 ## Reusable output
 

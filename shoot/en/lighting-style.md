@@ -69,19 +69,25 @@ Conclusion:Pick one direction first: soft, hard, or natural. All three at once m
 
 ## Do this
 
-<p>Pick one reference: soft, hard, or window light. Use one direction and shoot three versions at different strengths; choose the take where the face has the most shape.</p>
+<p>Pick one of three references by direction, shadow hardness and face-to-background level, not by colour. Shoot 3 intensities one stop apart from that single direction and keep the one that shows facial structure best.</p>
 
-<p>Pick one lighting direction first: soft, hard, or natural. Then adjust brightness. Wanting all three leaves the face without an attitude.</p><ol><li>Choose one reference: soft source, hard source, or window light, and use one direction only.</li><li>Shoot three intensities from that direction and compare facial structure.</li><li>Pick the take with the clearest structure, then decide whether the shadow needs fill.</li></ol>
+<ol><li>Choose 1 of 3 references and mark light direction, shadow hardness and face level</li><li>Place 1 key light in that direction and leave the second lamp off</li><li>Shoot 3 intensities from that direction, 1 stop apart</li><li>Review the 3 stills and name the clearest structure with 1 reason</li><li>Add 1 bounce board to the chosen intensity to keep shadow detail</li><li>Shoot 1 more frame from a second camera with the same ratio</li></ol>
 
 ## Worked example
 
-Conditions: Windows 11 workstation; Sony FX3 / Canon R5 public menus and samples; lens claims follow page labels, not every lens tested.
+Conditions: a composite drill of 3 references reduced to 1, 1 key direction, 3 intensities 1 stop apart, 1 bounce board and 1 re-shoot from a second camera, not a client case.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Choose one reference: soft source, hard source, or window light, and use one direction only | All three stills share one key direction; three styles are not mixed on one face |
-| 2 | Shoot three intensities from that direction and compare facial structure | You can name the intensity with the clearest facial structure and say why |
-| 3 | Pick the take with the clearest structure, then decide whether the shadow needs fill | Shadows keep detail without being flattened by fill. |
+| 1 | Choose 1 of 3 references and mark light direction, shadow hardness and face level | 1 reference and 3 marks with 0 choices made by colour |
+| 2 | Place 1 key light in that direction and leave the second lamp off | 1 key direction with 0 two-sided flattening on the face |
+| 3 | Shoot 3 intensities from that direction, 1 stop apart | 3 stills differ by 1 stop each and sit side by side for comparison |
+| 4 | Review the 3 stills and name the clearest structure with 1 reason | 1 still chosen with 1 written reason and 0 gut-feeling picks |
+| 5 | Add 1 bounce board to the chosen intensity to keep shadow detail | 1 bounce board with 0 shadows flattened out |
+| 6 | Shoot 1 more frame from a second camera with the same ratio | 2 frames share 1 style with 0 ratio changes between scenes |
+
+Failure contrast: if step 3 turns on 3 lamps at once, the 3 stills lose a shared direction and no facial structure can be compared. Switch off 2 lamps and shoot 3 intensities from 1 key.
+Final decision: 1 reference, 1 key direction, 3 intensities 1 stop apart and 0 ratio changes from a second camera; colour can wait for post but light direction cannot.
 
 ## Decision table
 
@@ -93,9 +99,7 @@ Conditions: Windows 11 workstation; Sony FX3 / Canon R5 public menus and samples
 
 ## Failure and fix
 
-<p>Do not open three lamps at once; without direction, three lamps only make it brighter.</p>
-
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("All three stills share one key direction; three styles are not mixed on one face"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("You can name the intensity with the clearest facial structure and say why"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not open three lamps at once; without direction, three lamps only make it brighter.</li></ul>
+<ul><li><strong>Three lamps at once:</strong>3 stills have no shared key direction and 0 structures to compare; switch off 2 lamps and shoot 3 intensities.</li><li><strong>Chosen by colour:</strong>direction and shadow hardness were never marked; go back to 3 marks before choosing 1 reference.</li><li><strong>Style changes per scene:</strong>2 cameras show different ratios and the film feels messy; fix 1 direction and shoot 1 more frame.</li></ul>
 
 ## Reusable output
 
