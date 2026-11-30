@@ -68,17 +68,20 @@ Three separate confirmations; do not conclude from flare alone.
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a lab test; one anamorphic lens, night neon plus a face sample, once indoors and once outdoors.
+Conditions: a TVCN-authored composite drill, not a client case or lab test. Use 1 anamorphic lens; match 1 squeeze ratio from 3 types (1.33x, 1.5x, 2x) with the desqueeze setting, then shoot 1 circular object, 1 night-neon clip and 1 face still.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Align squeeze ratio with desqueeze and shoot a round object | The round object is round again after desqueeze, with no horizontal stretch |
-| 2 | Shoot night neon | Oval bokeh or a horizontal blue line appears — or is confirmed absent |
-| 3 | Shoot a face and desqueeze | Horizontal stretch and edge distortion have a sample to judge |
-| 4 | Rebalance on a gimbal | It balances and holds focus without the front dipping |
-| 5 | Compare anamorphic and cropped footage | The two can be told apart, not confused |
+| 1 | Pick 1 squeeze ratio to match the sensor and desqueeze; shoot 1 circular object in 2 images | After desqueeze the circle is round in 2 images with 0 horizontal stretch |
+| 2 | Shoot 1 clip of night neon and look for 2 features, oval bokeh and a horizontal blue line | Both features appear in 1 clip, or 0 appear and it is only a crop |
+| 3 | Shoot 1 face still and desqueeze; check 2 items in 2 images, stretch and edge distortion | 2 items each have a verdict in 2 images, not a "cinematic look" claim |
+| 4 | Rebalance the gimbal in 2 steps and follow 1 lateral move for 10 seconds | 0 droop in 10 seconds and focus keeps up in 2 checks |
+| 5 | Compare 2 versions, anamorphic and cropped; list 2 checkable differences in 2 columns | 2 differences between horizontal squeeze and top-bottom crop are named |
+| 6 | Log 3 items on ratio, flare and distortion; ask 1 person to re-view 6 images | They reach the same verdict with 0 disagreements in 2 rounds |
 
-Final decision: use the anamorphic rig only when all three hold — ratio aligned, look acceptable, distortion acceptable; otherwise fall back to a normal lens with cropping.
+Failure contrast: if after desqueeze the circle turns oval in 1 of 2 images, stop there; do not call it style. Pick 1 matching ratio and reshoot the object in 2 images to confirm.
+
+Final decision: use the anamorphic setup only when ratio, flare and distortion pass 3 checks; if 1 fails, fall back to a normal lens with a crop.
 
 ## Decision table
 

@@ -68,17 +68,20 @@ Test quality first, then check rights; each gate must pass on its own.
 
 ## Worked example
 
-Conditions: a TVCN-authored composite drill, not a client case or lab measurement; a self-written script tested on a generation tool, cross-checked with written license terms.
+Conditions: a TVCN-authored composite drill, not a client case or lab test. Use 1 script of 30 seconds with 2 languages, 1 number, 1 name and 1 emotional line; check 3 listening items (sibilance, phrasing, tails) and read 2 license layers (clone scope, output ownership).
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Your own 30-second line with numbers, names and emotion | Generation exposes pronunciation problems the demo hid |
-| 2 | Listen item by item: sibilance, phrasing, tails | Each item has a concrete verdict, not "sounds fine" |
-| 3 | Try importing a recording and adjusting pause and stress | Controllable or not is stated clearly |
-| 4 | Read terms down to clone scope and output ownership | Written terms exist, or "commercial use" is found not to cover cloning |
-| 5 | Cross-check voice source and use | Factual content is excluded, or authorization is confirmed |
+| 1 | Write 1 script of 30 seconds with 2 languages, 1 number, 1 name and 1 emotional line | 5 content types have 1 checkable object each |
+| 2 | Listen in 2 passes to 3 items: sibilance, phrasing and tails; give 1 verdict each | 3 items get concrete verdicts, not "sounds fine" |
+| 3 | Test 2 items: import a recording and set pause and stress; export 1 version per item | 2 items have a clear yes-or-no answer |
+| 4 | Read the terms to 2 layers, clone scope and output ownership; keep 1 record in writing | 2 layers cover this 1 project |
+| 5 | Check 2 use types, factual and non-factual; exclude 1 | 0 synthetic sources appear in factual content |
+| 6 | Archive the script of 30 seconds, 3 listening items and 2 license layers; ask for 1 reproduction in 10 minutes | The next person reproduces the verdict with 0 follow-up questions |
 
-Final decision: only bring the tool into the pipeline if audio quality passes all four checks, rights are covered in writing for this use, and the voice source is compliant. If any fails, change tool or use a real voice actor.
+Failure contrast: if the 1 written record in step 4 says only "commercial use" with no clone scope, do not adopt the tool even when 3 listening items pass; switch to a tool whose terms cover 2 layers and rerun the same 30-second script.
+
+Final decision: adopt only when 3 listening items, 2 license layers and 1 compliant source all pass; if 1 fails, use a different tool or a human voice.
 
 ## Decision table
 

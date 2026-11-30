@@ -65,16 +65,20 @@ Run the three tests in order and change only one thing at a time:
 
 ## Worked example
 
-Conditions: a TVCN composite drill, not a client case or lab test; one prime lens and one card, recorded continuously indoors once.
+Conditions: a TVCN composite drill, not a client case or lab test. Fit 1 of your own lenses and 1 card, record 5 minutes of 4K 60p in the project format; prove continuous recording, a safe mount and usable footage before talking rental price.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Fit your own lens and card, record five minutes of 4K 60p | The file lands complete, with no stop or dropped frames midway |
-| 2 | Feel the mount after recording and try changing the lens | Temperature is logged; it is not too hot to grip and change |
-| 3 | Play back a fast pan across straight lines | No obvious rolling-shutter wobble, or within the project's tolerance |
-| 4 | Lift shadows two stops in playback | Noise is usable rather than judged from a demo reel |
+| 1 | Fit your own prime lens and 1 card; record 5 minutes of 4K 60p | The file lands complete with 0 stops and 0 dropped frames in 5 minutes |
+| 2 | Feel the mount after 5 minutes, log 1 temperature reading and try 1 lens change | Temperature is logged; it is not too hot to grip |
+| 3 | In 2 playbacks, watch a fast pan across 2 straight lines | 2 lines show no obvious wobble, or the wobble is within tolerance |
+| 4 | Lift shadows 2 stops in playback and check 1 noisy region | Noise is usable rather than judged from a demo reel |
+| 5 | Pass 3 checks before shortlisting; stop at 1 failed check | 3 checks each have 1 tick or 1 stop record |
+| 6 | Ask 1 colleague to repeat the 5-minute test with the same lens | They reach the same verdict with 0 questions |
 
-Final decision: pass all three and the camera enters the rental shortlist; an overheating mount or unacceptable rolling shutter means change the model or use a mirrorless with an external recorder.
+Failure contrast: if the mount is too hot to grip after 5 minutes, drop 1 format step and record 5 minutes again, or use a mirrorless with an external recorder; retest for 5 minutes and log 1 temperature reading instead of hiding behind "pro grade".
+
+Final decision: pass 3 checks in 2 tests and the camera enters the rental shortlist; an overheating mount or unacceptable wobble means change the model or use a mirrorless with an external recorder.
 
 ## Decision table
 

@@ -74,17 +74,20 @@ Two independent tests with separate verdicts. Do not judge by input count or bit
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a lab test; one dynamic mic and one lav, recorded indoors in silence and with quiet dialogue.
+Conditions: a TVCN-authored composite drill, not a client case or lab test. Use 1 dynamic mic and 2 separate tests: record 30 seconds of silence at 70% gain for noise, then raise gain to capture quiet speech at 1 metre for usability.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Dynamic mic at 70% gain, record thirty seconds of silence | A silence sample exists for playback |
-| 2 | Play back on the same headphones and describe the noise | The noise floor is described specifically, not "fine" |
-| 3 | Raise gain until quiet dialogue one metre away is clear | Dialogue is intelligible and noise acceptable |
-| 4 | Watch input level for clipping | No clipping on left/right; levels recorded |
-| 5 | Try a high-draw condenser for power | No dropouts or periodic crackle |
+| 1 | Connect 1 dynamic mic, set gain to 70%, record 30 seconds of silence | The 30-second sample exists and replays in 2 passes |
+| 2 | Replay in 2 passes on the same headphones; describe 3 noise items, hiss, hum and acceptable | 3 items each get a concrete description, not "fine" |
+| 3 | Raise gain in 1 step until quiet speech at 1 metre is clear | Speech at 1 metre is clear with acceptable noise |
+| 4 | Watch 2 input channels for 0 clipping points | 2 channels show no clipping and 1 level record |
+| 5 | Swap in 1 high-draw condenser mic, record 5 minutes, check 2 items, dropouts and crackles | 0 dropouts and 0 crackles in 5 minutes |
+| 6 | With just 1 lavalier, go straight into the camera and remove 1 box | 1 less link and the recording still passes |
 
-Final decision: bring the interface when the noise floor is acceptable and gain is enough for quiet dialogue; for a single lav into camera, skip the interface link.
+Failure contrast: if quiet speech at 1 metre is still all hiss in step 3, do not patch it with a noise filter; switch to an interface with more gain and lower noise, then rerun the same 30 seconds of silence in 2 passes.
+
+Final decision: bring the interface only when acceptable noise and enough gain for quiet speech both pass; with just 1 lavalier into the camera, drop the box.
 
 ## Decision table
 

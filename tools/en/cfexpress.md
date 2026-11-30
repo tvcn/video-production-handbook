@@ -76,17 +76,20 @@ Three separate tests, each with a record. Do not change the card and the bitrate
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a lab test; one CFexpress-capable camera and two cards with different claimed speeds, recorded by an indoor window and copied to an SSD.
+Conditions: a TVCN-authored composite drill, not a client case or lab test. Use 1 CFexpress body and 2 cards with different advertised speeds; record 10 minutes at the highest bitrate and copy to 1 SSD; size the card count for 2 copies.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Check the camera's actual bitrate and accepted card type | The write ceiling is a clear number and the card type matches |
-| 2 | Record ten minutes at maximum bitrate; note stops and card temperature | Whether it stopped, and a temperature reading |
-| 3 | Copy to an SSD and watch the sustained-write curve | Whether the curve drops noticeably as the card warms |
-| 4 | Repeat at the same bitrate with the other card | Whether the stop/drop follows the card or the camera |
-| 5 | Size cards from a day's footage plus dual backup | The number of cards needed, not the advertised record time |
+| 1 | Look up 1 body write limit and 1 target bitrate; confirm 1 card type | The write limit has 1 clear number and the type matches |
+| 2 | Record 10 minutes at top bitrate; log 2 items, stops and card temperature | 0 stops in 10 minutes and 1 temperature reading |
+| 3 | Copy to 1 SSD and read 1 sustained-write curve | The curve shows 0 clear drops as the card warms |
+| 4 | Swap in 1 other card and record 10 minutes at the same bitrate | 1 verdict says the drop follows the card or the body |
+| 5 | Size cards from 8 hours of footage a day and 2 copies | 1 card count emerges, not an advertised recording time |
+| 6 | Log 1 usable boundary (bitrate x duration) and ask 1 person to retest 10 minutes | They reproduce the boundary with 0 questions |
 
-Final decision: keep the cheapest card that "records ten minutes without stopping + copies without dropping + covers dual backup." Pay for a higher spec only if it actually records longer or copies faster.
+Failure contrast: if recording stops during the 10 minutes in step 2, switch to 1 card with enough sustained write and record 10 minutes again at the same bitrate; do not choose by advertised duration.
+
+Final decision: keep the cheapest card that records 10 minutes without a stop, shows 0 copy drops and holds 2 copies; buy a faster grade only if it truly records longer.
 
 ## Decision table
 

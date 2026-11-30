@@ -67,17 +67,20 @@ Start from the baseline setup and change one variable at a time.
 
 ## Worked example
 
-Conditions: a TVCN-authored composite drill, not a client case or lab measurement; one COB with a 90 cm softbox, lighting a subject indoors.
+Conditions: a TVCN-authored composite drill, not a client case or lab test. Use 1 COB light with 1 softbox of 90 cm, lamp at 1 metre from the face and power from 50%; judge by the shadow edge and change 1 variable at a time.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | 90 cm box, one meter from the face, 50% power | Light passes through the box, no bare lamp on the face |
-| 2 | Look at the shadow edge | A sample at one meter and 50% shows whether the edge is soft |
-| 3 | Add a layer of diffusion and shoot | Softer edge, with a before/after comparison |
-| 4 | Move the lamp closer and shoot | The edge softens further with distance, visibly |
-| 5 | Listen to the fan in a quiet room | Fan audible or not, deciding whether to change lamps |
+| 1 | Fit 1 softbox of 90 cm, place the lamp 1 metre from the face, set power to 50% | Light passes through the box with 0 bare-light hits |
+| 2 | Shoot 1 still of the shadow edge and log 1 soft-or-hard verdict | At 1 metre and 50% there is 1 still and a clear verdict |
+| 3 | Add 1 diffusion layer, shoot 1 more still and compare 2 images | The edge is softer in 2 before-and-after images |
+| 4 | Move the lamp 0.3 metres closer and shoot 1 more still; compare 2 images | The edge softens further with 2 checkable images |
+| 5 | Listen to the fan once in a quiet room and record 10 seconds | Fan noise is audible or not, with 1 verdict |
+| 6 | If 90 cm will not fit, use 1 panel light or reflector | The shadow edge still meets 1 delivery check |
 
-Final decision: adopt the setup whose shadow edge meets delivery, whose fan is acceptable and which fits the room; if any fails, change the plan rather than forcing a bare lamp with more power.
+Failure contrast: if the edge is still hard after 1 diffusion layer in step 3, do not raise power; use 1 larger box or move the lamp 0.3 metres closer and confirm a softer edge in 2 images.
+
+Final decision: adopt the setup only when edge, fan noise and space all pass 3 checks; if 1 fails, change the plan instead of pushing a bare light harder.
 
 ## Decision table
 

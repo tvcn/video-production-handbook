@@ -70,13 +70,20 @@ Conclusion:Do 3-2-1 today: three copies, two media, one offsite; tomorrow the ca
 
 ## Worked example
 
-Conditions: Do 3-2-1 today: three copies
+Conditions: do 3-2-1 today: 3 copies, 2 media types and 1 offsite copy. Every copy must read back: take 1 random file from each of 3 copies, replay it and check 2 items, filename and duration. "Copy complete" is 0 backup.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Copy the card to SSD the same day | Three copies complete the same day with matching file counts. |
-| 2 | Copy to a second drive | Two media types are used, one offsite or cloud. |
-| 3 | Upload to NAS or cloud, and format the card only after three copies | The card is formatted only after all three are confirmed. |
+| 1 | Copy the card to 1 SSD the same day and check 1 file count | 3 copies finish the same day with matching counts |
+| 2 | Copy to a second drive and confirm 2 media types are readable | 2 types hold 1 copy each, with 1 drive offsite or in cloud |
+| 3 | Upload to NAS or cloud in 1 session; format the card only after 3 copies | The card is formatted only after 3 copies pass 2 checks |
+| 4 | Pick 1 random file from each of 3 copies and replay it; check 2 items | 3 copies each produce 1 readback with 2 items verified |
+| 5 | Confirm 3 copies all read before formatting 1 card | 0 cards are formatted before verification |
+| 6 | Ask 1 colleague to redo 3-2-1 in 10 minutes | They finish with 0 questions and 3 copies verified |
+
+Failure contrast: if 1 replayed file fails in step 4, do not count "copy complete" as a backup; recopy that 1 file, replay 1 file from each of 3 copies again, and delay formatting 1 card until 3 copies all read.
+
+Final decision: a backup exists only when 3 copies, 2 media types and 1 offsite copy each read 1 file; RAID and sync folders count as 0 copies.
 
 ## Decision table
 

@@ -68,17 +68,20 @@ One same-sample test, compared by pipeline.
 
 ## Worked example
 
-Conditions: a TVCN-authored composite drill, not a client case or lab measurement; the same five-second bounce taken through all three pipelines.
+Conditions: a TVCN-authored composite drill, not a client case or lab test. Use the same 5-second bounce action as 1 sample and make 1 version in each of 3 workflows: 2D, 3D and stop motion; choose by the weak step, not the feature count.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | One five-second bounce as the shared sample | All three pipelines use the same action, so results are comparable |
-| 2 | 2D version, checking layers and compositing | Time and sticking points of the 2D version are named |
-| 3 | 3D version, checking rigging and render handoff | Whether the 3D version stalls at asset handoff is named |
-| 4 | Stop-motion version, checking onion skin and alignment | Whether capture control is smooth is named |
-| 5 | Record which reached a watchable result fastest | A concrete comparison, not "they all seem fine" |
+| 1 | Pick 1 bounce action of 5 seconds as the sample; all 3 workflows use it | 3 versions use the same 1 action and are comparable |
+| 2 | Make 1 version in 2D; check 3 items, layers, camera and compositing; log 1 duration | The 2D version has 1 duration and 1 blocked item |
+| 3 | Make 1 version in 3D; check 3 items, rig, render and asset handoff; log 1 duration | You can say if assets enter the renderer with 0 lost precision |
+| 4 | Make 1 version in stop motion; check 3 items, frame import, onion skin and alignment; log 1 duration | You can say if capture is smooth and 1 beat is or is not aligned |
+| 5 | Record 3 durations and 1 handoff weakness | 3 durations are comparable, not "all feel fine" |
+| 6 | Choose a tool by 1 weakness; ask 1 person to redo the same action in 10 minutes | They reach the same choice with 0 questions |
 
-Final decision: choose by pipeline bottleneck; if the team is fluent and the project small, stay in the current pipeline and patch the shortfall instead of migrating tools wholesale.
+Failure contrast: if in step 3 the 3D asset will not enter the target renderer, stop there; do not cover it with "more modelling tools". Switch to a tool that supports the renderer and redo the handoff once with the same 5-second action.
+
+Final decision: choose software by the weak step; when the team is fluent and the project is small, keep the pipeline and fix 1 weakness instead of replacing all 3 workflows.
 
 ## Decision table
 
