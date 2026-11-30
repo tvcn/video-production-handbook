@@ -43,6 +43,11 @@ known_failures: "Platform requirements change. Encoders, source material, colour
   <img src="/images/diagrams/en/delivery-specs.svg" width="1280" height="720" alt="Destination requirements feed a specification sheet, which controls the master and derived versions; actual files pass playback and receipt checks, and export stops when a required field is missing.">
   <figcaption>Check the source for each destination, then whether the master and derivatives share one specification sheet, and finally the actual files and recipient receipt; return to confirmation when any required field is missing. Original TVCN explanatory diagram, not a location photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-master-delivery-core">
+  <img src="/images/diagrams/en/deep-master-delivery.svg" width="1280" height="720" alt="Comparison diagram of delivery specs and a master-QC-platform chain.">
+  <figcaption>Compare the master-QC-platform chain in <a href="https://post.tvcn.org/en/article/deep-master-delivery/">Master Delivery</a>: check whether destination, specs, derivative files and receipts line up, then verify here that a missing spec stops the send; a transferable file is not an accepted delivery.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Task and answer
@@ -157,6 +162,8 @@ Write the intended destinations and required specifications into the next shooti
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [Streaming](https://context.tvcn.org/en/article/streaming/) upstream, [Master Delivery](https://post.tvcn.org/en/article/deep-master-delivery/) downstream and [Publish Checklist](https://tools.tvcn.org/en/article/publish-checklist/) sideways.
+
 ## Sources / Experience note
 
 - [S29] [YouTube: Upload Encoding Recommendations](https://support.google.com/youtube/answer/1722171) — Existing source record dated 2026-11-26; not revisited during this rewrite. Used to locate upload encoding, container and audio/video fields. It is not a universal platform standard; current documentation and project specifications govern.

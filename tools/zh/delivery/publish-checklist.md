@@ -45,6 +45,11 @@ sources:
   <img src="/images/diagrams/zh/publish-checklist.svg" width="1280" height="720" alt="授权、技术、发布各四项检查汇入放行门；任一阻断项未关闭就暂停，全部关闭后才公开">
   <figcaption>看三组检查右侧的放行门：授权缺口、成片故障或发布信息错误都会转为暂停；只有 12 项都有证据才公开。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-copyright-chain-core">
+  <img src="/images/diagrams/zh/deep-copyright-chain.svg" width="1280" height="720" alt="发布前检查与版权链使用期限、地域、修改轮次的对照示意图。">
+  <figcaption>对照<a href="https://context.tvcn.org/article/deep-copyright-chain/">版权链</a>的使用期限、地域与修改轮次：看授权证据能否覆盖发布清单的阻断项，再回本页核十二项是否都有证据后再私密上传；勾满格子不等于权利清楚。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论
@@ -170,6 +175,8 @@ sources:
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+上游读 [版权链：版权、合同、音乐](https://context.tvcn.org/article/deep-copyright-chain/)，下游读 [母版交付：Master、QC、平台](https://post.tvcn.org/article/deep-master-delivery/)，横向读 [交付规格：把平台要求变成可验收的文件](https://tools.tvcn.org/article/delivery-specs/)。
+
 ## 参考与延伸阅读
 
 - [S02] [WIPO：版权常见问题](https://www.wipo.int/en/web/copyright/faq-copyright) — 来源库访问日期 2026-11-26。用于核对“先查授权”中版权保护与权利范围的背景；具体许可仍以合同和适用法律为准。

@@ -42,6 +42,11 @@ verified: 2026-11-28
   <img src="/images/diagrams/zh/call-sheet.svg" width="1280" height="720" alt="通告单由到访信息、时间块和版本变更三块组成；变更必须写回当前版本并通知受影响的人。">
   <figcaption>先看左侧到访信息是否能让第一次来的人到达，再看中间每个时间块是否有负责人和条件，最后看右侧版本与变更是否让所有人使用同一份计划；缺哪一块就补哪一块。图中为 TVCN 原创示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="path-producing-core">
+  <img src="/images/diagrams/zh/path-producing.svg" width="1280" height="720" alt="通告单与制片路径六项计划、开拍红线的对照示意图。">
+  <figcaption>对照<a href="https://tvcn.org/article/path-producing/">制片路径</a>的六项计划与开拍红线：看集合、地址、入口、联系人和时间栏是否都指向同一版本，再回本页核变更回执；通告单只有时间没有负责人时，现场仍会用错计划。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 任务与结论
@@ -151,6 +156,8 @@ verified: 2026-11-28
 - 天气、日落、交通和人员时间会变化。页面中的时间与地点均为教学设定，没有客户或真实项目数据；最终以现场确认和当前版本为准。
 
 <!-- SOURCES_START -->
+上游读 [镜头表：镜号、景别、动作、时长](https://story.tvcn.org/article/shot-sheet/)，下游读 [现场安全：风险、沙袋与复核](https://shoot.tvcn.org/article/set-safety/)，横向读 [预算分配图：四块比例与每天对账](https://tools.tvcn.org/article/budget-map/)。
+
 ## 参考与延伸阅读 / 经验说明
 
 - [S41] [美国编剧工会：合同与署名资源](https://www.wga.org/) — 2026-11-28 访问。用于提醒项目排期和人员安排须核对适用合同与署名要求；该资源不是通告单格式标准，也不适用于所有地区。

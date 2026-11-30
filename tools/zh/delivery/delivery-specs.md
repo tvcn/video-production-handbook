@@ -42,6 +42,11 @@ known_failures: "平台要求会变化；编码器、素材、色彩流程、播
   <img src="/images/diagrams/zh/delivery-specs.svg" width="1280" height="720" alt="去处要求进入规格表，规格表控制母版和派生版本，实际文件经过播放与回执验收；必要字段缺失时停止导出。">
   <figcaption>先看每个去处是否有确认来源，再看母版与派生版本是否共用同一规格表，最后看实际文件和接收回执；任一必要字段缺失就回到规格确认，不用记忆补空。图中为 TVCN 原创示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-master-delivery-core">
+  <img src="/images/diagrams/zh/deep-master-delivery.svg" width="1280" height="720" alt="交付规格与母版、QC、平台链条的对照示意图。">
+  <figcaption>对照<a href="https://post.tvcn.org/article/deep-master-delivery/">母版交付</a>的母版—QC—平台链：看去处、规格、派生文件与回执是否逐项对应，再回本页核规格表缺项时是否停止发送；文件能传不代表规格已验收。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 任务与结论
@@ -156,6 +161,8 @@ known_failures: "平台要求会变化；编码器、素材、色彩流程、播
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [流媒体：分发如何改写交付](https://context.tvcn.org/article/streaming/)，下游读 [母版交付：Master、QC、平台](https://post.tvcn.org/article/deep-master-delivery/)，横向读 [发布前 12 项检查：别在最后一小时翻车](https://tools.tvcn.org/article/publish-checklist/)。
+
 ## 参考与延伸阅读 / 经验说明
 
 - [S29] [YouTube：上传编码建议](https://support.google.com/youtube/answer/1722171) — 既有来源记录为 2026-11-26 访问，本次改写未重新访问。用于核对上传编码、容器和音视频字段；不是所有平台的统一标准，具体限制以当前页面和项目规范为准。

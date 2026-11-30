@@ -43,6 +43,11 @@ verified: 2026-11-28
   <img src="/images/diagrams/en/call-sheet.svg" width="1280" height="720" alt="A call sheet combines arrival information, time blocks and version changes; every change returns to the current version and reaches affected people.">
   <figcaption>Check whether the left-hand arrival block gets a first-timer to the correct entrance, whether each middle time block has an owner and requirements, and whether the right-hand version record keeps everyone on one plan; repair the missing block. Original TVCN explanatory diagram, not a location photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="path-producing-core">
+  <img src="/images/diagrams/en/path-producing.svg" width="1280" height="720" alt="Comparison diagram of a call sheet and the producing path stop line.">
+  <figcaption>Compare the six plans and shoot stop line in <a href="https://tvcn.org/en/article/path-producing/">the Producing Path</a>: check whether call time, address, entrance, contact and time blocks point to one version, then verify the change receipt here; a sheet with times but no owners still uses the wrong plan.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Task and answer
@@ -152,6 +157,8 @@ Download and duplicate the [call sheet and change record template](../../../asse
 - Weather, sunset, traffic and availability change. All times and places here are teaching assumptions, with no client or real-project data. On-site confirmation and the current version govern.
 
 <!-- SOURCES_START -->
+Read [Shot Sheet](https://story.tvcn.org/en/article/shot-sheet/) upstream, [Set Safety](https://shoot.tvcn.org/en/article/set-safety/) downstream and [Budget Map](https://tools.tvcn.org/en/article/budget-map/) sideways.
+
 ## Sources / Experience note
 
 - [S41] [Writers Guild of America: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-28. Used to remind producers to check applicable contract and credit requirements when scheduling people. It is not a call-sheet format standard and does not apply everywhere.

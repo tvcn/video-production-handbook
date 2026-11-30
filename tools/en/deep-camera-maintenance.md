@@ -39,6 +39,11 @@ sources:
   <img src="/images/diagrams/en/deep-camera-maintenance.svg" alt="Check before call, after wrap and in storage. If you only act when it breaks, maintenance has become repair.">
   <figcaption>Check before call, after wrap and in storage. If you only act when it breaks, maintenance has become repair.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="dit-data-handoff-core">
+  <img src="/images/diagrams/en/dit-data-handoff.svg" width="1280" height="720" alt="Comparison diagram of three maintenance checkpoints and five DIT handoff steps.">
+  <figcaption>Compare the five DIT handoff steps in <a href="https://post.tvcn.org/en/article/dit-data-handoff/">DIT Data Handoff</a>: check whether before-call, after-wrap and storage each leave an inspectable handoff, then verify cleaning, cooling and logs here; cleaned gear is not a maintenance record.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
@@ -116,6 +121,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>Inspect → clean → store → log.</strong> Inspection makes faults appear early; cleaning stops accumulation; storage keeps gear from failing while idle; the log gives the next inspection a baseline. None of the four needs deep expertise; all four need repetition.</p><p>Put maintenance on a five-minute card inside the case; follow it before every call instead of trusting memory. The card is more reliable than experience, especially when you are in a hurry.</p>
 <!-- DEEP_DIVE_END -->
 <!-- SOURCES_START -->
+Read [Archive Ethics](https://context.tvcn.org/en/article/deep-archive-ethics/) upstream, [DIT Data Handoff](https://post.tvcn.org/en/article/dit-data-handoff/) downstream and [Storage Chain](https://tools.tvcn.org/en/article/deep-storage-chain/) sideways.
+
 ## Further reading
 
 - [S32] [Sony Pro Support: Sony Pro Support](https://pro.sony/ue_US/support) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.

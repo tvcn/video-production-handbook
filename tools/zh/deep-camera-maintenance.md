@@ -39,6 +39,11 @@ sources:
   <img src="/images/diagrams/zh/deep-camera-maintenance.svg" alt="看“开机前、收工后、存放”三个时间点；只在坏了才处理，维护就变成了维修。">
   <figcaption>看“开机前、收工后、存放”三个时间点；只在坏了才处理，维护就变成了维修。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="dit-data-handoff-core">
+  <img src="/images/diagrams/zh/dit-data-handoff.svg" width="1280" height="720" alt="设备维护三个时间点与 DIT 交接五步的对照示意图。">
+  <figcaption>对照<a href="https://post.tvcn.org/article/dit-data-handoff/">DIT 交接五步</a>的拷卡—校验—备份—代理—报告：看开机前、收工后、存放三个时间点是否都有交接物，再回本页核清洁、散热与记录能否被下一班复做；“擦干净”不是维护记录。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论
@@ -111,6 +116,8 @@ sources:
 <p><strong>检查 → 清洁 → 存放 → 记录。</strong> 检查让故障提前出现；清洁让故障不累积；存放让器材不在等待中坏；记录让下一次检查有依据。四步都不需要高深技术，需要的是每次都做。</p><p>把维护写成一张 5 分钟的卡片，贴在器材箱内侧；每次开机前照着做，不靠记忆。卡片比经验可靠，尤其在你赶时间的时候。</p>
 <!-- DEEP_DIVE_END -->
 <!-- SOURCES_START -->
+上游读 [档案伦理：修复、删改与署名](https://context.tvcn.org/article/deep-archive-ethics/)，下游读 [DIT 交接五步：拷卡—校验—备份—代理—报告](https://post.tvcn.org/article/dit-data-handoff/)，横向读 [存储链：卡、SSD、NAS 与 LTO](https://tools.tvcn.org/article/deep-storage-chain/)。
+
 ## 参考与延伸阅读
 
 - [S32] [Sony 专业影像支持：Sony 专业影像支持](https://pro.sony/ue_US/support) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。

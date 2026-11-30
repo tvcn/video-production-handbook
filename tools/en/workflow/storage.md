@@ -42,6 +42,11 @@ sources:
   <img src="/images/diagrams/en/storage.svg" width="1280" height="720" alt="A card is copied to a work drive, offline drive and off-site copy before verification and restore tests authorise card formatting">
   <figcaption>Read the release gate on the right: format the card only after verification and restore both pass; otherwise keep the card and rebuild the copies. Original TVCN process diagram, not a photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-backup-321-core">
+  <img src="/images/diagrams/en/deep-backup-321.svg" width="1280" height="720" alt="Comparison diagram of media storage and three independent 3-2-1 copies.">
+  <figcaption>Compare the three independent copies in <a href="https://tools.tvcn.org/en/article/deep-backup-321/">3-2-1 Backup</a>: check whether the working disk, offline disk and off-site copy can each be restored, then verify here that all three pass before the card is formatted; copied is not recoverable.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
@@ -169,6 +174,8 @@ The template covers copy locations, capacity arithmetic, checksum samples, resto
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+Read [Archive Ethics](https://context.tvcn.org/en/article/deep-archive-ethics/) upstream, [DIT Data Handoff](https://post.tvcn.org/en/article/dit-data-handoff/) downstream and [3-2-1 Backup](https://tools.tvcn.org/en/article/deep-backup-321/) sideways.
+
 ## Sources and further reading
 
 - [S70] [FFmpeg: Documentation](https://ffmpeg.org/documentation.html) — Source-registry access date 2026-11-26. Used to check container, codec and frame-checksum terminology in "Capacity arithmetic" and "verification and restore"; it is not a backup specification and proves no drive or copy speed on this page.

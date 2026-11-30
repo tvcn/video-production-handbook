@@ -41,6 +41,11 @@ sources:
   <img src="/images/diagrams/zh/storage.svg" width="1280" height="720" alt="素材卡复制到工作盘、离线盘和异地副本后，先通过校验与恢复测试，才允许格式化素材卡">
   <figcaption>看右侧放行条件：校验和恢复都通过才格式化素材卡；任一失败就保留原卡并重做副本。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-backup-321-core">
+  <img src="/images/diagrams/zh/deep-backup-321.svg" width="1280" height="720" alt="素材存储与 3-2-1 备份三份独立副本的对照示意图。">
+  <figcaption>对照<a href="https://tools.tvcn.org/article/deep-backup-321/">3-2-1 备份</a>的三份独立副本：看工作盘、离线盘与异地副本是否都能恢复，再回本页核三份校验通过后才格式化素材卡；“复制完成”不是可恢复。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论
@@ -168,6 +173,8 @@ sources:
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+上游读 [档案伦理：修复、删改与署名](https://context.tvcn.org/article/deep-archive-ethics/)，下游读 [DIT 交接五步：拷卡—校验—备份—代理—报告](https://post.tvcn.org/article/dit-data-handoff/)，横向读 [3-2-1 备份：从卡到异地](https://tools.tvcn.org/article/deep-backup-321/)。
+
 ## 参考与延伸阅读
 
 - [S70] [FFmpeg：文档](https://ffmpeg.org/documentation.html) — 来源库访问日期 2026-11-26。用于核对“容量算法”和“校验与恢复”中封装、编解码及帧校验术语；不构成备份规范，也不证明本页任何硬盘或复制速度。

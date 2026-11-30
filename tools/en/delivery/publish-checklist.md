@@ -46,6 +46,11 @@ sources:
   <img src="/images/diagrams/en/publish-checklist.svg" width="1280" height="720" alt="Four checks in each rights, technical and publishing group feed a release gate; open blockers pause release and all 12 must have evidence">
   <figcaption>Read the release gate on the right: a rights gap, film fault or publishing error causes a hold; publish only when all 12 items have evidence. Original TVCN process diagram, not a photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-copyright-chain-core">
+  <img src="/images/diagrams/en/deep-copyright-chain.svg" width="1280" height="720" alt="Comparison diagram of a publish checklist and copyright-chain evidence.">
+  <figcaption>Compare the duration, territory and revision rounds in <a href="https://context.tvcn.org/en/article/deep-copyright-chain/">the Copyright Chain</a>: check whether rights evidence closes the publish gate, then verify that all twelve items have evidence before a private upload; ticking boxes is not clear permission.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
@@ -171,6 +176,8 @@ The template includes evidence fields for all 12 items, blockers, fixes and rete
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+Read [Copyright Chain](https://context.tvcn.org/en/article/deep-copyright-chain/) upstream, [Master Delivery](https://post.tvcn.org/en/article/deep-master-delivery/) downstream and [Delivery Specs](https://tools.tvcn.org/en/article/delivery-specs/) sideways.
+
 ## Sources and further reading
 
 - [S02] [WIPO: Copyright FAQ](https://www.wipo.int/en/web/copyright/faq-copyright) — Source-registry access date 2026-11-26. Used to check the background on copyright protection and rights scope in "Check rights first"; specific permission still depends on the contract and applicable law.
