@@ -72,14 +72,18 @@ Does the pause carry information: after the pause, the listener changes
 
 ## Worked example
 
-Conditions: Dialogue editing is not smoothing audio.
+Conditions: a composite drill of a kitchen argument with 2 cameras, not a client case. One overlap: the wife says "you never listen" as the husband says "I did"; each exchange keeps 0.3-0.5 seconds of breath, pauses sit before or after actions, and levels are unified last.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Does the pause carry information: after the pause, the listener changes; a pause with no change is only empty time | At least one overlap remains, and the audience can hear who interrupts whom |
-| 2 | Enough reaction shots: the speaker can be off-screen, but the listener must be on; the audience needs to see where the line lands | Each exchange has a reaction shot, not only the speaker. |
-| 3 | Breath removed: every line butts against the next and the characters have no lungs; one breath gives the audience time to judge | The pause changes the character, not just the timing. |
-| 4 | Overlap flattened: real arguments interrupt; turning everything into turns lowers the conflict | With music off, the dialogue still works. |
+| 1 | Rough cut to "who wants what, who blocks whom" without audio fixes | 1 piece of information per line with 0 repeated explanations |
+| 2 | Keep 1 overlap with both speaking at once | 1 interruption is audible instead of turn-taking |
+| 3 | Cut on reactions: mid-line to the listener's face | 1 reaction shot per exchange with the listener on screen |
+| 4 | Keep 0.3-0.5 seconds of breath per exchange, pause before or after actions | 2 breath positions each appear once with 0 mid-sentence pauses |
+| 5 | Check once with music off, then unify dialogue levels | Conflict holds with no music and levels have 0 jumps |
+
+Failure contrast: if step 4 cleans every line and removes all breaths, the characters sound like machines. Restore 0.3-0.5 seconds per exchange with pauses around actions; do not fill pauses with music.
+Final decision: 1 overlap, 1 reaction per exchange, 0.3-0.5 seconds of breath and the scene holding with music off; if no one is shown listening, reshoot before cutting.
 
 ## Decision table
 

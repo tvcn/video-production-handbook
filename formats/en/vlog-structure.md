@@ -76,13 +76,18 @@ Conclusion:Give the place a reason before making it pretty; without reason, scen
 
 ## Worked example
 
-Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iPhone 13; not one real client project.
+Conditions: composite samples and public cases, not one real client project. A 60-second travel vlog: a concrete reason for the shop in the first 10 seconds, 1 unplanned person or event in the middle, 1 score-free ambient stretch and 1 visible small change at the end; previewed on MacBook Pro M1 / iPhone 13.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Give a concrete reason in the first ten seconds, such as a friend waiting at this shop | The first ten seconds name a concrete reason for visiting. |
-| 2 | Let one person do one specific thing instead of only flying drone shots | At least one person does a visible thing, not just scenery |
-| 3 | Keep one quiet moment and let ambient sound speak | One stretch runs without score and lets location sound through. |
+| 1 | Give a concrete reason in the first 10 seconds: a friend waits at this shop | The reason is named within 10 seconds in 2 checks with 0 drone opening |
+| 2 | Let 1 person do 1 specific thing | 1 visible action appears, not only scenery |
+| 3 | Place 1 unplanned person or event in the middle | 1 interruption to the plan can be pointed out |
+| 4 | Keep 1 five-second stretch with no score, only ambient sound | 5 seconds carry 0 music in 2 checks with identifiable location sound |
+| 5 | End on 1 visible small change, such as deciding to stay for a meal | The change happens on screen within 10 seconds in 1 action with 0 narration-only claims |
+
+Failure contrast: if step 5 states the change only in narration with no on-screen action, viewers will not believe it. Show 1 visible decision such as sitting down or picking up a menu and support it with a 5-second ambient stretch; do not summarise with music.
+Final decision: a reason named within 10 seconds, 1 unplanned beat and 1 visible change; cut any segment that cannot answer why it is shot now.
 
 ## Decision table
 

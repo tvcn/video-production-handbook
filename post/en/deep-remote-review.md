@@ -72,14 +72,18 @@ Version is not unique: the link overwrites, the filename has no version, and the
 
 ## Worked example
 
-Conditions: Remote review is not sending a link.
+Conditions: a composite drill of a 6-minute brand film with 3 decision makers (brand manager, founder, platform lead), not a client case. Each review gets 1 read-only link with version, date and duration in the filename, such as `brand_v3_20261126_6m.mp4`; TC is on and notes go into 1 four-column sheet.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Version is not unique: the link overwrites, the filename has no version, and the client is not watching what the editor is changing | Each review has one read-only link with version and date in the filename |
-| 2 | Notes have no timecode: "too slow here" has no minute and second, so the editor guesses across the whole film | Every note maps to a timecode and a version. |
-| 3 | No decision owner: three people can comment and nobody can say "this does not change" | There is one consolidated table signed off by a decision owner |
-| 4 | No turnaround record: after the fix the editor only sends "done"; the client does not know which notes were addressed and raises them again | The turnaround table marks each note fixed, not fixed or why, with the next review time |
+| 1 | Create 1 read-only link per review with v3, date and 6m in the filename | 3 versions are distinguishable with 0 link overwrites |
+| 2 | Turn TC on in the review copy and require TC on every screenshot | Each note maps to 1 minute:second with 0 "too slow here" entries |
+| 3 | Accept only 1 sheet: timecode, problem, wanted result, priority | 4 columns are filled with 0 voice notes entering the cut |
+| 4 | Have the client name 1 decision owner to merge 3 sets of notes | 3 parties merge into 1 sheet with 1 ruling on conflicts |
+| 5 | Send a turnaround sheet marking each note fixed, not fixed, or why | Each note has 1 status line and 1 confirmation for unfixed items |
+
+Failure contrast: if step 2 screenshots lack TC and the editor cannot tell 2:10 from 2:14, the wrong place is cut. Turn TC on, require 1 timecode on every screenshot and return uncoded notes for resubmission.
+Final decision: unique versions, 1 TC per note, 1 consolidated sheet and 1 turnaround sheet; stop at any missing item before the next version.
 
 ## Decision table
 

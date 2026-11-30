@@ -79,17 +79,18 @@ Hard cut first, then locate, then bridge, prevents a default effect. Every bridg
 
 ## Worked example: two bridges in one scene
 
-Conditions: a fictional interior dialogue scene at 24 fps non-drop-frame, starting at 00:00:00:00. Maya takes a call in a corridor, then picture cuts to her listening inside. Picture cuts are fixed at 00:00:12:00 and 00:00:28:00. Source timecodes below start at each clip's own origin.
+Conditions: a fictional interior dialogue at 24 fps non-drop-frame starting at 00:00:00:00; picture cuts fixed at 12:00 and 28:00, with source timecodes from each clip's own origin. Arithmetic: J lead 12:00−11:00=1 second=24 frames; L tail 29:00−28:00=1 second=24 frames.
 
-| Step | Calculation or action | Result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | First hard cut: A picture ends at 12:00 and B begins at 12:00; A's last line ends at 10:18 | Picture works, but B's space and caller arrive 24 frames late |
-| 2 | J-cut: B line source 02:10:00–02:11:12, lasting 36 frames; place at timeline 11:00–12:12 | Sound enters 24 frames before picture and continues 12 frames into it; A and B retain a 12-frame gap |
-| 3 | Second hard cut: A speaker picture ends at 28:00 and B listener picture begins at 28:00; B replies at 29:00 | Cutting A audio at 28:00 would truncate the final word |
-| 4 | L-cut: A line source 01:20:00–01:22:00, lasting 48 frames; place at timeline 27:00–29:00 | Picture leaves at 28:00 while A sound remains for 24 frames; B answers at 29:00 with no speech overlap |
-| 5 | Crossfade six frames of shared ambience on each side of both picture cuts | The join stays continuous without fading the tail, breath or first consonant |
+| 1 | First hard cut A to B at 12:00 with A's last line ending at 10:18 | Picture works but B's space arrives 24 frames late |
+| 2 | J-cut: B source 02:10:00-02:11:12 of 36 frames placed at 11:00-12:12 | Sound enters 24 frames early and runs 12 into the new picture with a 12-frame A/B gap |
+| 3 | Second hard cut at 28:00 with B replying from 29:00 | Cutting A audio at 28:00 would truncate the final word |
+| 4 | L-cut: A source 01:20:00-01:22:00 of 48 frames placed at 27:00-29:00 | Picture leaves at 28:00 while A holds 24 frames with 0 speech overlap |
+| 5 | Crossfade 6 frames of shared ambience on each side of both cuts | Joins stay continuous with 0 truncation of tails, breaths or first consonants |
 
-Overlap arithmetic: the J lead is 12:00−11:00=1 second, or 24 frames; the L tail is 29:00−28:00=1 second, or 24 frames. Neither move shifts an entire scene; only audio placement changes. If A has no speech before the second cut, replace the L-cut with ambience or a hard cut. If B's line reveals the answer, shorten the lead to six to twelve frames or use a picture reaction instead.
+Failure contrast: if step 5 clips a consonant, the audio cut landed mid-syllable or the fade covered the attack. Restore the full source range and move the 6-frame fade to stable ambience; do not apply one bridge length everywhere.
+Final decision: 24-frame lead and tail, 0 clipped consonants and 0 dialogue overlap; if B's line reveals the answer, shorten the lead to 6-12 frames and use a picture reaction instead.
 
 ## Decision table
 

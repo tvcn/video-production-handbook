@@ -82,17 +82,20 @@ verified: 2026-11-28
 <p>Word count is a starting point, not a universal rule. First ask whether the words add information absent from the film. Rewrite long or multi-line copy for the small proof and accept type size, weight and background contrast together.</p>
 
 <h2>Worked example: a 1280×720 master becomes a 200-pixel proof</h2>
-<p>Conditions: a fictional chair-restoration short showing hands repairing a chair. The master is 1280×720. The subject bounds are x=470–810 and y=140–580, or 340×440 pixels. The words "A Chair Reborn" use a 64-pixel type size below the subject without covering the hands. All coordinates are teaching settings.</p>
-<div class="table-scroll"><table class="data-table"><caption>Dimension and crop calculations</caption><thead><tr><th>Step</th><th>Calculation or action</th><th>Result</th></tr></thead><tbody>
-<tr><td>Scale the master</td><td>Scale＝200÷1280＝0.15625</td><td>The proof is 200×112.5 pixels; record how the tool rounds export dimensions</td></tr>
-<tr><td>Scale the subject</td><td>340×0.15625＝53.125; 440×0.15625＝68.75</td><td>Approximately 53×69 pixels; confirm the silhouette in the actual list</td></tr>
-<tr><td>Scale the type</td><td>64×0.15625＝10</td><td>The mathematical size is 10 pixels; this is not a passed legibility or compression test</td></tr>
-<tr><td>8% reference margin</td><td>1280×8%＝102.4; 720×8%＝57.6</td><td>Approximately 102×58 pixels on the master, not a platform safe-area rule</td></tr>
-<tr><td>Centered 1:1 crop</td><td>Crop x=280–1000, y=0–720</td><td>The subject survives with 190 pixels to either crop edge</td></tr>
-<tr><td>Centered 9:16 crop</td><td>Width＝720×9÷16＝405; x=(1280−405)÷2=437.5</td><td>Crop x≈437.5–842.5; about 32.5 pixels remain on either side of the subject</td></tr>
-<tr><td>Monochrome and recognition</td><td>Hide type once, then show it</td><td>Record subject and promise separately; the example leaves results blank</td></tr>
-</tbody></table></div>
-<p>The current publication specification governs delivery. If 9:16 is not required for the placement, this vertical crop only exposes risks from an overly centered or wide subject. If the real vertical placement needs additional interface clearance, recalculate from a current screenshot rather than reusing the 8% reference margin.</p>
+
+Conditions: a fictional chair-restoration short with hands repairing a chair. The master is 1280×720, subject bounds x=470-810 and y=140-580, or 340×440 pixels. The words "A Chair Reborn" use 64-pixel type below the subject without covering the hands. All coordinates are teaching settings.
+
+| Step | Input and action | Observable result |
+|---|---|---|
+| 1 | Scale the master to 200 wide: 200÷1280=0.15625 | Proof is 200×112.5 pixels with 1 line recording the rounding rule |
+| 2 | Scale the subject: 340×0.15625=53.125 and 440×0.15625=68.75 | About 53×69 pixels with 1 silhouette legible in the real list |
+| 3 | Scale the type: 64×0.15625=10 | Mathematical size is 10 pixels; legibility is tested in 1 separate check |
+| 4 | 8% reference margin: 1280×8%=102.4 and 720×8%=57.6 | About 102×58 pixels marked as reference, not a platform rule |
+| 5 | 1:1 crop x=280-1000 and 9:16 crop width=720×9÷16=405 | Subject sits 190 and about 32.5 pixels from crop edges; 1:1 is whole, 9:16 needs review |
+| 6 | Hide type once and show it once in the proof; ask 1 person to recall after 2 seconds | Subject and promise are each named, or the composition is changed |
+
+Failure contrast: if step 5 loses the subject in one of the crops, the design only considered 16:9. Compute the intersection of the 1:1 and 9:16 crop boxes and place the subject inside it or design separately; do not treat the 8% reference margin as a safe area.
+Final decision: deliver only when the subject survives both crops and a 2-second recall names the subject and promise; fix the composition first if either fails.
 
 <h2>Decision table</h2>
 <div class="table-scroll"><table class="data-table"><caption>Choose the next action from observed signals</caption><thead><tr><th>Situation</th><th>First action</th><th>Alternative</th><th>How to verify</th></tr></thead><tbody>

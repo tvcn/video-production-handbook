@@ -75,13 +75,18 @@ Conclusion:Protect ceremony and vows before slow motion and grading; style canno
 
 ## Worked example
 
-Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iPhone 13; not one real client project.
+Conditions: composite samples and public cases, not one real client project. A 90-second wedding segment: two cameras on the ceremony (1 wide master for flow, 1 close-up for hands and rings), 40 seconds of vows in full original sound with no slow motion and 1 quiet reaction shot; previewed on MacBook Pro M1 / iPhone 13.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Use two cameras: a wide master for the flow, a close-up for hands and rings | A wide master covers the ceremony without gaps. |
-| 2 | Keep vows complete without slow motion | Vows run complete without slow motion or music cuts. |
-| 3 | Then add one quiet reaction shot | At least one quiet reaction shot exists, not a posed smile |
+| 1 | Use 2 cameras: wide master for flow and close-up for hands and rings | 90-second ceremony has 0 flow gaps and 2 usable camera sources |
+| 2 | Keep 40 seconds of vows in original sound with no slow motion | 40 seconds hold 1 complete audible vow with 0 slow-motion cuts |
+| 3 | Duck music 1 stop below the vows | Vows are clear with 0 music masking of words |
+| 4 | Add 1 three-second quiet reaction shot | 3 seconds hold 1 real reaction, not a posed smile |
+| 5 | Keep 1 line in their own words, not "forever happy" | 0 narration lines summarising the couple and 1 sync-sound line kept |
+
+Failure contrast: if step 2 puts vows into slow motion with music over them, viewers cannot hear what was said. Restore the 40 seconds at normal speed with original sound and duck the music 1 stop; do not use slow motion as a substitute for emotion.
+Final decision: two-camera coverage with 0 gaps, 40 seconds of audible vows and 1 real reaction shot; reshoot missed ceremony coverage before styling it.
 
 ## Decision table
 

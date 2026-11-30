@@ -80,18 +80,19 @@ Information precedes cut points, and cut points precede music, because sound cha
 
 ## Worked example: a 40-second rainy-night key search becomes 31 seconds
 
-Conditions: a fictional scene at 25 fps non-drop-frame, starting at 00:00:00:00. Maya cannot find her keys; her phone suggests they may be in the kitchen. She must read the wet footprints before deciding whether to leave. Six shots are available. Each shot has its own source timecode. V0 is a sequential assembly, and S04 has three unused seconds of source handle.
+Conditions: a fictional scene at 25 fps non-drop-frame starting at 00:00:00:00 with 6 shots; V0 is a sequential assembly and S04 has 3 unused seconds of handle. Arithmetic: 40−2−3−6+3−1=31 seconds.
 
-| Shot | V0 source in–out | V0 duration | Judgement and action | V1 retained source range | V1 timeline in–out | V1 duration |
-|---|---|---:|---|---|---|---:|
-| S01 corridor establishment | 00:00:00:00–00:00:06:00 | 6 sec | Space is established; trim the waiting tail | 00:00:00:00–00:00:04:00 | 00:00:00:00–00:00:04:00 | 4 sec |
-| S02 empty-pocket search | 00:00:06:00–00:00:14:00 | 8 sec | The answer arrives when the hand leaves; trim repeated searching | 00:00:06:00–00:00:11:00 | 00:00:04:00–00:00:09:00 | 5 sec |
-| S03 another empty-pocket look | 00:00:14:00–00:00:20:00 | 6 sec | Repeats information without changing action; delete | None | None | 0 sec |
-| S04 phone cue and look-up | 00:00:20:00–00:00:27:00 | 7 sec | Use three seconds of handle for recognition | 00:00:20:00–00:00:30:00 | 00:00:09:00–00:00:19:00 | 10 sec |
-| S05 wet footprints | 00:00:27:00–00:00:34:00 | 7 sec | Direction creates a new question; keep the eyeline | 00:00:27:00–00:00:34:00 | 00:00:19:00–00:00:26:00 | 7 sec |
-| S06 turn toward the door | 00:00:34:00–00:00:40:00 | 6 sec | Cut when the hand contacts the handle; trim the repeated exit | 00:00:34:00–00:00:39:00 | 00:00:26:00–00:00:31:00 | 5 sec |
+| Step | Input and action | Observable result |
+|---|---|---|
+| 1 | S01 corridor: trim the waiting tail from 6 to 4 seconds | Space is established with 1 wait removed |
+| 2 | S02 empty pocket: trim 8 to 5 seconds as the hand leaves | 1 answer completes with 0 repeated searching |
+| 3 | S03 another empty pocket at 6 seconds: delete the repeated shot | 0 seconds kept and 0 new information lost |
+| 4 | S04: use 3 seconds of handle to extend 7 to 10 seconds | 1 recognition space restored instead of cutting S04 further |
+| 5 | S05 footprints 7 seconds and S06 door handle trimmed from 6 to 5 | 4+5+10+7+5=31 seconds matching the arithmetic |
+| 6 | Make A/B versions changing only cut points with the sound version locked | 1 record states which version reveals the next question sooner |
 
-Arithmetic: 40−2−3−6+3−1=31 seconds; V1 also totals 4+5+10+7+5=31 seconds. The point is not that the sequence is nine seconds faster. One repeated answer was removed and its understanding time was reassigned to S04. If viewers understand the cue within four seconds, return the reaction to six seconds; if the relationship between the look and footprints remains unclear, keep ten seconds and trim S01 instead of cutting further into S04.
+Failure contrast: if step 4 also shortens S04 to chase an average duration, viewers cannot read the cue. Restore 10 seconds of recognition space and trim S01 instead; do not cut by a fixed number of seconds.
+Final decision: 31 seconds total, S03 removed, 1 recognition space in S04 and identical sound in A/B; after locking, check 0 subtitle or dialogue drift.
 
 ## Decision table
 

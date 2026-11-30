@@ -91,22 +91,20 @@ source_kind: sourced
 <p>These are engineering choices, not platform promises. Upload support, forced narratives, default language and audio-track count must come from the current official specification for the destination region.</p>
 
 <h2>Worked example: 75 seconds with two SDH tracks and English description</h2>
-<p>Conditions: a fictional 1920×1080, 25 fps exercise starting at 00:00:00:00 and lasting 75 seconds. Lin searches a kitchen table for keys; a door slams off-screen; Lin then runs toward the exit. The brief requires English SDH, Spanish SDH, an English description script and a full-length description mix. The example uses WebVTT for a self-hosted player and SRT for exchange. No platform is claimed to have accepted these files.</p>
-<div class="table-scroll"><table class="data-table"><caption>Delivery package</caption><thead><tr><th>File</th><th>Purpose</th><th>Key parameters</th></tr></thead><tbody>
-<tr><td>keys-locked-v03-reference.mp4</td><td>Timing reference, excluded from the commercial package</td><td>75.000 seconds, 25 fps, starts at 00:00:00:00</td></tr>
-<tr><td>keys-en-SDH.vtt</td><td>English SDH master</td><td>Language en, complete speakers and sound labels</td></tr>
-<tr><td>keys-es-SDH.vtt</td><td>Spanish SDH master</td><td>Language es, complete and independent</td></tr>
-<tr><td>keys-en-SDH.srt, keys-es-SDH.srt</td><td>Exchange copies</td><td>Text and timing map one-to-one to WebVTT</td></tr>
-<tr><td>keys-en-AD.wav, keys-en-AD-script.md</td><td>English description mix and script</td><td>WAV lasts 75 seconds; silence where there is no description</td></tr>
-<tr><td>keys-delivery-manifest.md</td><td>Version, region, format, files and acceptance record</td><td>Open issues and review dates included</td></tr>
-</tbody></table></div>
-<p>Both subtitle tracks use the same time axis. The first English cue has 28 visible characters when spaces are excluded and lasts 2.8 seconds, giving 10.00 characters per second. The Spanish cue has 29 visible characters over the same duration, giving 10.36. The sound label lasts 2.4 seconds. This calculation counts punctuation but not spaces and is only an internal comparison.</p>
-<div class="table-scroll"><table class="data-table"><caption>Cue timing and reading-rate calculation</caption><thead><tr><th>Timecode</th><th>English SDH</th><th>Spanish SDH</th><th>Calculation and decision</th></tr></thead><tbody>
-<tr><td>00:00:02,000–00:00:04,800</td><td>LIN: The keys aren't on the table.</td><td>LIN: Las llaves no están en la mesa.</td><td>28÷2.8=10.00; 29÷2.8=10.36. Keep both as complete sentences.</td></tr>
-<tr><td>00:00:07,200–00:00:09,600</td><td>[Door slams]</td><td>[Puerta se cierra de golpe]</td><td>11÷2.4=4.58 for English; synchronize both with the off-screen sound.</td></tr>
-</tbody></table></div>
-<p>Description runs from 00:00:18,000 to 00:00:22,000, where the exercise has no dialogue. The script reads "Lin sweeps both hands across the empty table, then turns toward the door." The mix enters only in that window and stays silent elsewhere. If real dialogue fills the gap, shorten the description, move it or supply a separate described version; never cover a key line to fit.</p>
-<p>The final decision is separate tracks, not burned-in bilingual text. If the target player cannot expose subtitles and description together, ship a main version and a described version and document how viewers reach each one.</p>
+
+Conditions: a fictional 1920×1080, 25 fps exercise starting at 00:00:00:00 and lasting 75 seconds. Lin searches a kitchen table for keys, a door slams off-screen, then Lin runs to the exit; the brief requires English SDH, Spanish SDH, an English description script and 1 full-length description mix.
+
+| Step | Input and action | Observable result |
+|---|---|---|
+| 1 | Check the reference: 75.000 seconds, 25 fps, starting at 00:00:00:00 | 1 frame-rate and start record with 0 unlocked proxies used for final timing |
+| 2 | First cue 10 characters over 2.8 seconds: 10÷2.8=3.57 characters per second | 1 reading-rate figure with the whole sentence kept |
+| 3 | English 28 characters without spaces over 2.8 seconds: 28÷2.8=10.00 | 1 comparison figure with 0 overlapping lines |
+| 4 | Sound label 7 characters over 2.4 seconds: 7÷2.4=2.92 | 1 label synced to the on-screen sound source |
+| 5 | Place description at 00:00:18-00:00:22 in a 4-second gap | 1 dialogue-free window with 0 description over speech |
+| 6 | Deliver WebVTT masters, SRT copies and a 75-second WAV | 1 manifest records version, region, format and review date |
+
+Failure contrast: if step 5 description covers key dialogue, it was written before the mix with no reserved window. Mark no-go zones in the final mix, fit the description into the 4-second gap or deliver a separate described version and listen through once in full.
+Final decision: matching frame rate and start, 1 rate figure per SDH track and 0 description over dialogue in the 4-second gap; deliver as separate tracks, never burned-in bilingual.
 
 <h2>Failures and fixes</h2>
 <div class="table-scroll"><table class="data-table"><caption>Different symptoms require different repairs</caption><thead><tr><th>Symptom</th><th>Actual cause</th><th>Fix</th></tr></thead><tbody>
