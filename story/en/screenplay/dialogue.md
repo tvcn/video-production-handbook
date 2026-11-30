@@ -39,6 +39,11 @@ related: [story.directing.directing-debut, story.directing.directing-nonactors, 
   <img src="/images/diagrams/en/dialogue.svg" width="1280" height="720" alt="Dialogue decision flow: competing wants meet through a third subject, listener response creates the turn, and cost tests whether the line works.">
   <figcaption>Read each character's want on the left, then the surface subject, the line that changes the listener, and the action that follows; rewrite lines with no response or cost. Original TVCN process diagram, not a set photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-dialogue-subtext-core">
+  <img src="/images/diagrams/en/deep-dialogue-subtext.svg" width="1280" height="720" alt="Comparison diagram of dialogue writing and one-person dialogue subtext.">
+  <figcaption>Compare the one-person version in <a href="https://story.tvcn.org/en/article/deep-dialogue-subtext/">Dialogue Subtext</a>: check whether the line talks about a third thing and whether the listener changes, then remove the best line here and see whether the conflict survives; if the scene collapses, the line explains instead of fights.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
@@ -200,6 +205,8 @@ The method applies to conflict dialogue. Information, ritual, play and intimate 
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [Image History](https://context.tvcn.org/en/article/deep-image-history/) upstream, [Dialogue Subtext](https://story.tvcn.org/en/article/deep-dialogue-subtext/) sideways and [Dialogue Editing](https://post.tvcn.org/en/article/deep-dialogue-edit/) downstream.
+
 ## Sources / Experience note
 
 - [S84] [Manhattan Theatre Club: TheatreLink 2025](https://www.manhattantheatreclub.com/learning/theatrelink-2025/) — Accessed 2026-11-28. Supports the relationship between motivation, objectives and visible action, and the boundary that rehearsal methods are not universal; it does not validate this page's dialogue formulas, 45-second budget or scene results.

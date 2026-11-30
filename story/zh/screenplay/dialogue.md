@@ -38,6 +38,11 @@ related: [story.directing.directing-debut, story.directing.directing-nonactors, 
   <img src="/images/diagrams/zh/dialogue.svg" width="1280" height="720" alt="对白决策图：双方欲望通过第三件事交锋，听者反应引出转折，最后以代价判断台词是否成立。">
   <figcaption>从左看双方想要什么，再看台词表面在谈什么、听者因哪一句改变动作；没有反应或代价的句子应重写。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-dialogue-subtext-core">
+  <img src="/images/diagrams/zh/deep-dialogue-subtext.svg" width="1280" height="720" alt="对白写作第三件事策略与对白潜台词的对照示意图。">
+  <figcaption>对照<a href="https://story.tvcn.org/article/deep-dialogue-subtext/">对白潜台词</a>的单人也能演：看台词是否在谈第三件事、听者是否改变，再回本页核金句删掉后冲突是否还在；删句即塌说明台词在解释而不是争。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论
@@ -195,6 +200,8 @@ related: [story.directing.directing-debut, story.directing.directing-nonactors, 
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [影像前史：条件变成可执行检查](https://context.tvcn.org/article/deep-image-history/)，横向读 [对白潜台词：一个人也能演](https://story.tvcn.org/article/deep-dialogue-subtext/)，下游读 [对白剪辑：让停顿说话](https://post.tvcn.org/article/deep-dialogue-edit/)。
+
 ## 参考与延伸阅读 / 经验说明
 
 - [S84] [Manhattan Theatre Club：TheatreLink 2025](https://www.manhattantheatreclub.com/learning/theatrelink-2025/) — 2026-11-28 访问。用于核对人物动机、目标与可见行动的关系，以及排练程序不唯一的边界；不证明本页对白句式、45 秒预算或具体场景效果。

@@ -48,6 +48,11 @@ known_failures: 'Known failures: actions cannot be repeated; focus or obstructio
   <img src="/images/diagrams/en/b-roll.svg" width="1280" height="720" alt="An example line about setting up at five maps to an alarm, cart, steamer and old scale; the side panel lists whole, detail, action and sound checks">
   <figcaption>Read down from the line: time, action, process and detail each have a visible object. Then check the side panel: complete whole, detail and action frames for every noun, ten-second handles around actions and thirty seconds of room tone per location; use this list before leaving. Original TVCN explanatory diagram, not a location photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="shot-list-core">
+  <img src="/images/diagrams/en/shot-list.svg" width="1280" height="720" alt="Comparison diagram of four visible B-roll actions and an executable shot list.">
+  <figcaption>Compare the executable columns in <a href="https://shoot.tvcn.org/en/article/shot-list/">Shot List</a>: check whether the line about setting up at five can be split into four visible actions: alarm, cart, steamer and old scale, then count the ten seconds before and after each action here; mood footage alone does not prove the line.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
@@ -196,6 +201,8 @@ List only three lines per main location: space, action and environmental change.
 - Final acceptance uses main-camera specifications, target frame, action readability, sound quality and permission scope. This page does not replace legal, safety or specialist sound judgement.
 
 <!-- SOURCES_START -->
+Read [Shot Sheet](https://story.tvcn.org/en/article/shot-sheet/) upstream, [Edit Rhythm](https://post.tvcn.org/en/article/deep-edit-rhythm/) downstream and [Shot List](https://shoot.tvcn.org/en/article/shot-list/) sideways.
+
 ## Sources / Experience note
 
 No client-project count, number of shoots or amount of tested footage is claimed. Shot counts and timing are calculation examples. Sources support equipment and recording-specification context only; equipment specifications are not evidence of B-roll effectiveness.

@@ -42,6 +42,11 @@ known_failures: "已知失败：动作不可重演；焦点或遮挡使细节不
   <img src="/images/diagrams/zh/b-roll.svg" width="1280" height="720" alt="一句五点出摊的示例原话对应闹钟、推车、蒸笼和旧秤四个镜头，右侧列出整体、局部、动作与声音验收">
   <figcaption>沿上方原话向下看：时间、动作、过程和细节分别有可见对象。再看右侧：每个名词补齐整体、局部、动作，动作留前后十秒，每处录三十秒环境声；离场前按此补拍。图中为 TVCN 原创示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="shot-list-core">
+  <img src="/images/diagrams/zh/shot-list.svg" width="1280" height="720" alt="B-roll 四个可见动作与拍摄清单可执行列的对照示意图。">
+  <figcaption>对照<a href="https://shoot.tvcn.org/article/shot-list/">拍摄清单</a>的可执行列：看“每天五点出摊”能否拆成闹钟、推车、蒸笼、旧秤四个可见动作，再回本页数动作前后十秒是否都覆盖；只拍氛围镜头无法证明这句话。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论
@@ -190,6 +195,8 @@ B-roll 不是填空，它给主叙事提供可切出的证据与节奏。完整�
 - 最终以主镜头规格、目标画幅、动作可读性、声音质量和许可范围验收；本页不替代法律、安全和录音专业判断。
 
 <!-- SOURCES_START -->
+上游读 [镜头表：镜号、景别、动作、时长](https://story.tvcn.org/article/shot-sheet/)，下游读 [剪辑节奏：毛边与共同倒计时](https://post.tvcn.org/article/deep-edit-rhythm/)，横向读 [拍摄清单：写到别人能替你执行](https://shoot.tvcn.org/article/shot-list/)。
+
 ## 参考与延伸阅读 / 经验说明
 
 本文不声称客户项目数、拍摄次数或素材测试量；镜头数量与时间均为演算示例。来源用于设备和录制规格语境，不把设备规格当作 B-roll 有效性证据。

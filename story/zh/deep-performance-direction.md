@@ -39,6 +39,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/deep-performance-direction.svg" width="1280" height="720" alt="从目标与阻碍经无声走位、单条笔记到同条件回放的表演指导决策图。">
   <figcaption>从左侧的目标与阻碍向右看：动作不成立就重排走位，笔记听不懂就改写，回放看不出差别就改尺度或撤销。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="rehearsal-core">
+  <img src="/images/diagrams/zh/rehearsal.svg" width="1280" height="720" alt="表演指导的无词走位与排练检查的对照示意图。">
+  <figcaption>对照<a href="https://story.tvcn.org/article/rehearsal/">排练</a>的无词走位：看目标与阻碍能否在不说台词时被看见，再回本页核每次只给一条可执行笔记后，同机位回放是否保留或撤销；只说“再真一点”无法验收。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论
@@ -145,6 +150,8 @@ source_kind: sourced
 - 最终以目标设备上的回放和完整场景连续性验收，不以监视器前的一句“感觉对了”验收。
 
 <!-- SOURCES_START -->
+上游读 [影像前史：条件变成可执行检查](https://context.tvcn.org/article/deep-image-history/)，下游读 [构图：先让观众知道看哪里](https://shoot.tvcn.org/article/composition/)，横向读 [对白潜台词：一个人也能演](https://story.tvcn.org/article/deep-dialogue-subtext/)。
+
 ## 参考与延伸阅读 / 经验说明
 
 - [S84] [Manhattan Theatre Club：TheatreLink 2025](https://www.manhattantheatreclub.com/learning/theatrelink-2025/) — 2026-11-28 访问。用于核对“动机与目标转化为可见行为”“排练程序不唯一”“分段排练与走位”的说明；不把该教学项目当作电影片场规范，也不用于验证本页复合场景、笔记格式或验收门槛。

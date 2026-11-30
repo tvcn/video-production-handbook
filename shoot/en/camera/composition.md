@@ -44,6 +44,11 @@ verified: 2026-11-22
   <img src="/images/diagrams/en/composition.svg" width="1280" height="720" alt="A person stands left of centre and looks right; foreground, middle and background are separated, with three subject, direction and frame decisions">
   <figcaption>Look at the left frame: the subject sits left, the eyeline runs right, and lead room is not empty waste. Then follow the three decisions: remove subject competition, check blocked direction, and verify vertical, subtitle and frame limits. Original TVCN explanatory diagram, not a location photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="shot-size-core">
+  <img src="/images/diagrams/en/shot-size.svg" width="1280" height="720" alt="Comparison diagram of the composition three-second test and five shot sizes.">
+  <figcaption>Compare the five frame sizes in <a href="https://shoot.tvcn.org/en/article/shot-size/">Shot-Size Record</a>: check whether the subject, action boundary and captions all survive one composition, then return here to see whether the three-second test leaves a single first look; empty space is not a direction.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
@@ -185,6 +190,8 @@ Ask who drives the moment, where they are going, how many layers remain and what
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [Scene Description](https://story.tvcn.org/en/article/scene-description/) upstream, [Brand Film](https://formats.tvcn.org/en/article/brand-film/) downstream and [Shot-Size Record](https://shoot.tvcn.org/en/article/shot-size/) sideways.
+
 ## Sources / Experience note
 
 No project count or number of field sessions is claimed. The method is a reusable shooting workflow and every example is explicitly labelled as a calculation example. These sources support equipment and production context only, not composition-effect claims.

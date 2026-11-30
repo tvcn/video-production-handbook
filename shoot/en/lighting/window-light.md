@@ -43,6 +43,11 @@ known_failures: "Known failures: window light changes over time; reflectors can 
   <img src="/images/diagrams/en/window-light.svg" width="1280" height="720" alt="Window-light top view: a person receives side-front light, the camera is right and a low reflector fills the shadow side; four decisions cover direction, ratio, colour and background">
   <figcaption>Follow the arrows on the left: window light establishes the lit side and the reflector fills only the shadow side. Then read the four checks on the right: nose-shadow direction, same-point ratio, one key source and background separation. Repeat all four after a camera move. Original TVCN explanatory diagram, not a location photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-interview-light-core">
+  <img src="/images/diagrams/en/deep-interview-light.svg" width="1280" height="720" alt="Comparison diagram of window-light checks and four interview-lighting steps.">
+  <figcaption>Compare the four steps in <a href="https://shoot.tvcn.org/en/article/deep-interview-light/">Interview Lighting</a>: check whether the face and background differ by 2 stops and fill only lifts shadows, then test whether the 4:1 lighting ratio can be reproduced here; treating a window as a lamp without direction control only flattens the face.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
@@ -170,6 +175,8 @@ Download the [Window-Light Field Record Template](../../../assets/templates/wind
 - BT.709 documentation provides HD SDR colour and viewing-condition background. It does not prove 4:1 or a particular skin result and does not replace HDR or display-specific validation.
 
 <!-- SOURCES_START -->
+Read [Object Storytelling](https://story.tvcn.org/en/article/deep-scene-object/) upstream, [Primary Correction](https://post.tvcn.org/en/article/primary-correction/) downstream and [Interview Lighting](https://shoot.tvcn.org/en/article/deep-interview-light/) sideways.
+
 ## Sources / Experience note
 
 No project count, window count or number of test sessions is claimed. Every numerical example is labelled as a calculation. Sources support equipment, standards and viewing context rather than replacing on-set metering.

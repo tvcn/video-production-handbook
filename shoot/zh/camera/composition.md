@@ -43,6 +43,11 @@ verified: 2026-11-22
   <img src="/images/diagrams/zh/composition.svg" width="1280" height="720" alt="人物偏左并向右看，前景、中景、背景分层；右侧给出主体、方向和画幅三项决策">
   <figcaption>看左侧画框：主体在左，视线向右，留白不是空白。再看右侧三步：先排除主体竞争，再检查方向是否被堵，最后核对竖屏、字幕和画幅边界。图中为 TVCN 原创示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="shot-size-core">
+  <img src="/images/diagrams/zh/shot-size.svg" width="1280" height="720" alt="构图三秒测试与景别记录五种画幅的对照示意图。">
+  <figcaption>对照<a href="https://shoot.tvcn.org/article/shot-size/">景别记录</a>的五种画幅：看主体、动作边界和字幕在同一构图里是否都留得住，再回本页核三秒测试里“先看哪里”是否唯一；留白只是空白时，构图没有完成任务。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论
@@ -184,6 +189,8 @@ verified: 2026-11-22
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [场景描述：只写镜头拍得到的](https://story.tvcn.org/article/scene-description/)，下游读 [品牌片：先让人相信一句话](https://formats.tvcn.org/article/brand-film/)，横向读 [景别记录：让信息、画幅与观看距离一起成立](https://shoot.tvcn.org/article/shot-size/)。
+
 ## 参考与延伸阅读 / 经验说明
 
 本文没有声称项目数量或现场次数；方法是可复用的拍摄流程，例子均为明确标注的演算示例。以下来源只支撑设备与制作语境，不把设备规格当作构图效果证据。

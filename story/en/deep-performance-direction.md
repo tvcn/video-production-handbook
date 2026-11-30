@@ -40,6 +40,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/deep-performance-direction.svg" width="1280" height="720" alt="Decision flow from objective and obstacle through silent blocking, one note and matched playback.">
   <figcaption>Read from objective and obstacle on the left: reblock ineffective action, rewrite an unclear note, or change the scale or reject the note when playback shows no difference. Original TVCN process diagram, not a set photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="rehearsal-core">
+  <img src="/images/diagrams/en/rehearsal.svg" width="1280" height="720" alt="Comparison diagram of wordless performance direction and rehearsal checks.">
+  <figcaption>Compare the wordless blocking in <a href="https://story.tvcn.org/en/article/rehearsal/">Rehearsal</a>: check whether the want and obstacle read without dialogue, then see whether one executable note per pass survives a same-camera playback here; asking for more truth is not an acceptance test.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
@@ -146,6 +151,8 @@ The template contains an objective table, silent blocking marks, a one-note log,
 - Final acceptance uses playback on the target device and full-scene continuity, not "it felt right" at the monitor.
 
 <!-- SOURCES_START -->
+Read [Image History](https://context.tvcn.org/en/article/deep-image-history/) upstream, [Composition](https://shoot.tvcn.org/en/article/composition/) downstream and [Dialogue Subtext](https://story.tvcn.org/en/article/deep-dialogue-subtext/) sideways.
+
 ## Sources / Experience note
 
 - [S84] [Manhattan Theatre Club: TheatreLink 2025](https://www.manhattantheatreclub.com/learning/theatrelink-2025/) — Accessed 2026-11-28. Used to check the links between motivation, objective and visible behavior, the absence of one correct rehearsal procedure, and sectional rehearsal and staging. It is not treated as a film-set standard and does not verify the composite scenes, note formula or acceptance thresholds on this page.

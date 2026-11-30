@@ -42,6 +42,11 @@ known_failures: "已知失败：窗光随时间变化；反光板会产生第二
   <img src="/images/diagrams/zh/window-light.svg" width="1280" height="720" alt="窗光俯视图：人物侧前受光，摄影机在右，反光板低置补暗侧；右侧是方向、比例、色温、背景四项决策">
   <figcaption>看左侧光线箭头：窗光先决定人物受光面，反光板只从暗侧补光。再看右侧四步：鼻影方向、同点明暗比、唯一主光、背景分离。机位一变，四步都要重做。图中为 TVCN 原创示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-interview-light-core">
+  <img src="/images/diagrams/zh/deep-interview-light.svg" width="1280" height="720" alt="窗光主光检查与访谈布光四步的对照示意图。">
+  <figcaption>对照<a href="https://shoot.tvcn.org/article/deep-interview-light/">访谈布光</a>的四步：看脸与背景是否差 2 档、补光是否只补暗部，再回本页核 4:1 照明比的演算能否在现场复现；把窗当灯不加方向控制，只会得到平光。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论
@@ -169,6 +174,8 @@ known_failures: "已知失败：窗光随时间变化；反光板会产生第二
 - BT.709 资料用于 HD SDR 色彩与观看条件背景，不证明某一窗光比例，也不替代 HDR 或特定显示器的验证。
 
 <!-- SOURCES_START -->
+上游读 [道具叙事：让物件替角色说话](https://story.tvcn.org/article/deep-scene-object/)，下游读 [一级校正：先对齐再谈风格](https://post.tvcn.org/article/primary-correction/)，横向读 [访谈布光：窗、单灯与混合光](https://shoot.tvcn.org/article/deep-interview-light/)。
+
 ## 参考与延伸阅读 / 经验说明
 
 本文不声称项目数量、窗数或测试次数；所有数值例子均标明为演算。来源用于设备、标准和观看条件背景，不用来替代现场测光。
