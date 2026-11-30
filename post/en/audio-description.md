@@ -82,6 +82,8 @@ Conditions: Audio description says what is invisible but necessary: who moves
 | 2 | Avoid dialogue and important sound. Speak 10% slower and leave a one-second margin | Each passage names who moves, where, and what is held. |
 | 3 | Do not judge or spoil. Not "he looks sad"; write "he lowers his head, hand stops on the door handle." | No emotion is interpreted; the listener can judge from action and sound |
 
+Recompute: leave 1 gap in 30 seconds of dialogue, cover who moves, where and what they hold in 3 lines, and add 0 emotion labels.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

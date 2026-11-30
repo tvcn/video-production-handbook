@@ -68,6 +68,8 @@ Conditions: a TVCN review protocol, not a laboratory test. Lock the real rig fir
 | Interface | 75/100mm Matches the tripod | Installation |
 | Weight | Whole kit can be carried by one person | Weighing |
 
+Recompute: release the head and check it settles within 3 seconds, confirm the -70 to +90 degree tilt, fit both 75mm and 100mm plates, and clear all 5 checks.
+
 Final decision: purchase only when every item passes. Passing on price or one specification is not enough.
 
 ## Failure and fix

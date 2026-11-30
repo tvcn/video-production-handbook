@@ -68,6 +68,8 @@ Conditions: a TVCN review protocol, not a laboratory test. Lock the real rig fir
 | Battery | More than 90 minutes of actual recording | Genuine battery with power saving off |
 | Audio | Headphone monitoring, manual gain and controllable noise floor | Test record with one dynamic or lav mic |
 
+Recompute: shoot 2 seconds of pan, run 30 minutes at 4K 30p without a heat warning, record 90 minutes on the stock battery, and clear all 5 checks before buying.
+
 Final decision: purchase only when every item passes. Passing on price or one specification is not enough.
 
 ## Failure and fix

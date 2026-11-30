@@ -78,6 +78,8 @@ Conditions: Title design must be readable before it is cool;
 | 2 | Start with white type on black; add font, texture, and motion only after it reads | The white-on-black version works first and the styled version does not shrink the type |
 | 3 | Watch it on a phone without zooming and confirm it stays inside the safe area | Three screenshots and a type-size sheet show the minimum size and safe area |
 
+Recompute: keep two or three characters per line, make 1 pass in white on black readable first, then compare 3 screenshots and 1 phone pass for the safe area.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

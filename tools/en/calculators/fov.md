@@ -74,7 +74,7 @@ Minimum camera distance for the target width:
 
 Here w is sensor width and f is actual focal length, in the same unit; θ is horizontal field of view; d is camera distance; C is coverage width; and W is target width. Distance and width use the same unit. The formulas do not include distortion, focus breathing or camera crop.
 
-## Conversion example: how far back for a 6m scene
+## Worked example: how far back for a 6m scene
 
 Conditions: 36mm full-frame sensor width, 35mm lens, 6m-wide target doorway and a current camera distance of 3m.
 
@@ -85,6 +85,8 @@ Conditions: 36mm full-frame sensor width, 35mm lens, 6m-wide target doorway and 
 | 3. Find the half-angle tangent | tan(54.4° ÷ 2) | 0.5143 |
 | 4. Find coverage at 3m | 2 × 3 × 0.5143 | 3.09m |
 | 5. Find the minimum distance for 6m | 6 ÷ (2 × 0.5143) | 5.83m |
+
+Recompute: a 35mm lens on a 36mm full frame covers 3.09m at 3m, so a 6m door needs 5.83m of distance plus 5% margin; shoot once to check the frame.
 
 At 3m, coverage is about 2.91m short of the target. Move back to about 5.83m and add 5%–10% headroom. If moving back would hit a wall or change the blocking, consider a 24mm lens, a vertical frame or a composition that does not require the whole doorway.
 

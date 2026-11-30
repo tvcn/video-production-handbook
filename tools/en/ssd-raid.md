@@ -77,6 +77,8 @@ Conclusion:SSD RAID is an edit workspace, not an archive; rebuilding costs more 
 
 Reproduce once with this page's object: Build RAID 0 for working media only.
 
+Recompute: build RAID 0 for working media only, move 30 seconds of footage, run 5 read checks, and relink the project within 30 minutes.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

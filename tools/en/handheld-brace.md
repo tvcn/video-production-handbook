@@ -78,6 +78,8 @@ Conditions: Find three contact points: chest
 | 2 | Hold your breath for the first 3–5 seconds, not the whole take; breathe between actions on a long shot | Ten static seconds show only slight breathing, no big sway. |
 | 3 | Wide is steadier than long. Without stabilization, stay under 35mm and at 1/50 or faster | Arms are not extended and the center of gravity stays close |
 
+Recompute: build 3 points at chest, elbow and left hand, hold breath for 5 seconds, review 10 static seconds, and stay under 35mm for a steady wide.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

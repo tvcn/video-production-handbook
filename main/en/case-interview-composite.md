@@ -85,7 +85,7 @@ Deliver one eight-minute interview film, the complete 45-minute recording, confi
 
 The order puts permission before capture and privacy before rhythm. If purpose remains unresolved in step 2, postpone. If the subject withdraws an answer in step 5, stop or skip it and update the record rather than guessing during the rough cut.
 
-## Complete question table: 45 minutes to eight
+## Worked example: 45 minutes to eight
 
 All conditions are teaching assumptions: 25 fps, 100 Mb/s on each of A/B and 2,700 seconds of formal recording; the subject is a fictional independent designer in a studio with controllable window light and three lamps.
 
@@ -99,6 +99,8 @@ All conditions are teaching assumptions: 25 fps, 100 Mb/s on each of A/B and 2,7
 | Q6 Reflection | 35—42 minutes: which old habit would you reject now? Request a specific judgement | Self-assessment and future plans require subject confirmation | 70 seconds |
 | Q7 Close | 42—45 minutes: what needs correcting or marking non-public? | Final withdrawal, correction and additions | 40 seconds |
 | Total | 45 minutes of complete recording | Every sensitive item has a timecode and status | 480 seconds = eight minutes |
+
+Recompute: 2 cameras at 100 Mb/s for 2700 seconds give 67.5 GB before sound, 0.78 GB of audio and 20% headroom, so use 256 GB media for 45 minutes down to 480 seconds.
 
 Capacity: 2 cameras × 100 Mb/s × 2,700 seconds ÷ 8 = 67.5 GB of picture; two-channel 48 kHz / 24-bit sound is about 0.78 GB; with 20% headroom this is about 81.94 GB per copy on 256 GB media. Budget: two crew ¥3,200; equipment ¥1,600; location ¥600; transcription ¥400; post ¥1,400; reserve ¥800; total ¥8,000. The final cut uses only authorised answers that pass the privacy gate. If Q4 cannot be public, choose a new hook from Q3 or Q5 rather than inventing a more dramatic statement.
 

@@ -83,6 +83,8 @@ Conclusion:The ND calculator puts shutter, aperture, ISO, and target exposure in
 
 Shutter, aperture, and ISO match the on-set settings.
 
+Recompute: start at 1/50, f/2.8 and ISO 100, fit 2 stops of ND, record 30 seconds for each 1-stop change, and log up to 10 stops before opening the shoot.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

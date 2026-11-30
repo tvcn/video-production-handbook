@@ -68,6 +68,8 @@ Conditions: a TVCN review protocol, not a laboratory test. Lock the real rig fir
 | Minimum focus | Can shoot hands or products without hitting the lens | Ruler/product |
 | Filter | Compatible with existing 77/82mm | Aperture and adapters |
 
+Recompute: log 1 day of shooting, keep ISO at or below 3200 in low light, match 77mm and 82mm filters, and pass all 5 checks before purchase.
+
 Final decision: purchase only when every item passes. Passing on price or one specification is not enough.
 
 ## Failure and fix

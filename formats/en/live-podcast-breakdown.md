@@ -95,6 +95,8 @@ Conditions: composite sample of a two-host podcast on whether creators must publ
 | 3 | One counter-example | The dissenting host finishes the objection and gets a reply. |
 | 4 | Key sound | Both hosts are balanced; laughs and pauses survive without music. |
 
+Recompute: ask the question in the first 15 seconds, close 1 topic by 03:00, give the counter-view and reply by 06:00, and wrap by 09:00 with both voices balanced.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

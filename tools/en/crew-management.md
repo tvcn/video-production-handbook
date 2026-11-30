@@ -87,6 +87,8 @@ Call sheet 24 hours ahead with address, contact, hospital, weather backup
 
 Reproduce once with this page's object: Call sheet 24 hours ahead with address, contact, hospital, weather backup
 
+Recompute: send the call sheet 24 hours ahead, log 7:30 call, 8:30 roll and 10:40 move, and keep 1 copy of the weather backup for the day.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
