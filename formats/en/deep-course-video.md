@@ -72,14 +72,18 @@ Doable goal: "understand exposure" cannot be checked; "open the waveform on your
 
 ## Worked example
 
-Conditions: A course video is not a spoken textbook.
+Conditions: a composite drill of a 5-lesson photography course at 12 minutes each, not a client case. Lesson 1 is exposure: the learner opens the waveform on their own camera and adjusts 1 stop within 10 minutes; a 30-second opening demo, 3 checkpoints and a 3-row acceptance sheet.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Doable goal: "understand exposure" cannot be checked; "open the waveform on your camera and adjust one stop" can | Every learner can state the doable goal of the lesson. |
-| 2 | Practice inside the video: does the video ask the learner to pause and do it once? Without practice, information only passes through the eyes | The video contains at least one pause-and-practice moment, and the learner actually does it |
-| 3 | Specific error demo: not "do not overexpose" but "when the highlight hits the top, which part of the waveform turns red" | The learner can judge pass or fail without asking the teacher |
-| 4 | Checkable result: the learner can say pass or fail without waiting for the teacher | The next lesson starts from where they got stuck, not from page one |
+| 1 | Write a doable goal: open the waveform and adjust 1 stop in 10 minutes | 1 line uses a verb and can be observed, not "understand exposure" |
+| 2 | Show the correct result once in 30 seconds, then explain why | 1 result is visible in 30 seconds before the explanation |
+| 3 | Teach 1 action per lesson; exposure, sound and framing are separate | 12 minutes carry 1 new concept with 0 three-concept stuffing |
+| 4 | Add a "pause and do it once" prompt with 3 checkpoints | 3 checkpoints each hold 1 judgeable action and the learner does 1 |
+| 5 | Learner fills 3 rows: done / not done / where stuck | 3 rows are filled the same day and the next lesson starts where they stuck |
+
+Failure contrast: if step 1 says "understand exposure," the learner still cannot name the button after watching. Rewrite it as the 1 action of opening the waveform and adjusting 1 stop, then verify with 3 rows; do not prove teaching with slide counts.
+Final decision: a doable goal, in-video practice and judgeable acceptance in 3 checks; if any fails, stop and redo that item instead of lecturing all 5 lessons and assigning homework.
 
 ## Decision table
 

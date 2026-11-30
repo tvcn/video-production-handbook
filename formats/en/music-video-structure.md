@@ -75,13 +75,18 @@ Conclusion:Follow the song: verses give space, chorus gives a memory image, brid
 
 ## Worked example
 
-Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iPhone 13; not one real client project.
+Conditions: composite samples and public cases, not one real client project. A 3-minute song with 3 marked boundaries: verse 0:30-1:00, chorus 1:00-1:30, bridge 2:00-2:15; long takes for the verse, 1 memory action every 4 beats in the chorus, timed at 120 BPM.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Mark verse, chorus, and bridge times | Verse, chorus, and bridge times are marked on the timeline. |
-| 2 | Use long takes in the verse to establish space | Verse shots run longer and chorus cuts denser. |
-| 3 | Cut to a memory action every four beats in the chorus | The chorus has a repeatable memory action, not lyric subtitles. |
+| 1 | Import the song and mark 3 section boundaries on the timeline | 3 time points for verse, chorus and bridge are visible before shots |
+| 2 | Verse 0:30-1:00 uses long takes to establish space | 30 seconds of verse hold 1 continuous shot with denser chorus cuts |
+| 3 | Chorus 1:00-1:30 cuts 1 memory action every 4 beats | At 120 BPM, 4 beats equal 2 seconds, giving about 15 cuts in 30 seconds |
+| 4 | Check 1 repeatable memory action without lyric subtitles | The chorus has 1 repeated action and 0 song-title subtitles |
+| 5 | Bridge 2:00-2:15 makes 1 turn without explaining the lyrics | 15 seconds hold 1 visual turn, not a lyric illustration |
+
+Failure contrast: if step 3 turns every lyric into an illustration and cuts every 2 seconds regardless of the beat, actions stop following the music. Return to the single rule of 1 action per 4 beats and count cuts at 120 BPM; do not use lyric subtitles as the memory point.
+Final decision: 3 marked boundaries, 1 long take in the verse and 1 repeatable action in the chorus; if any section relies on subtitles, recut it.
 
 ## Decision table
 

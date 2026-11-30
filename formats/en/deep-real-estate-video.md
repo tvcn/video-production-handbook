@@ -72,14 +72,18 @@ Clear route: the viewer can repeat entry, shoes, living room, kitchen, bedroom i
 
 ## Worked example
 
-Conditions: A real estate video is not a room sweep.
+Conditions: a composite drill of a 90-square-metre three-bedroom home, not a client case. Draw 1 route: entry, shoes, living room, kitchen, bedroom. Shoot the first frame at 24-28mm, give each space 1 use action and end at the dining table; area, orientation, title and price come from text.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Clear route: the viewer can repeat entry, shoes, living room, kitchen, bedroom in order | After one viewing the viewer can sketch the route without rewinding |
-| 2 | Credible scale: a person or a piece of furniture gives reference; wide angle alone makes rooms look falsely large | Each space has one use action, not an empty shot. |
-| 3 | Visible function: each space has at least one use action: sit, boil water, open a cabinet, look out | A person or furniture gives scale reference. |
-| 4 | Directional light: the viewer knows where light comes from; not every room is equally bright | The ending lands on a specific life scene, not a logo |
+| 1 | Draw 1 route and walk it once in real living order | After 1 viewing the viewer repeats 5 spaces in order, not by room number |
+| 2 | First frame is the entry view at 24-28mm, not ultra-wide | 1 person or 1 piece of furniture gives a credible scale reference |
+| 3 | Follow the walker with a stabilizer at walking speed, 1 pass per space | 5 spaces each hold 1 use action: sit, switch on a light, set a bag down, boil water |
+| 4 | Mark where the light comes from; do not light every room equally | The viewer can name 1 main light direction instead of uniform brightness |
+| 5 | End on 1 decision scene at the dining table | The ending lands on 1 life scene, not a logo or an empty room |
+
+Failure contrast: if step 3 sweeps every room in 3 seconds with no people, the viewer only remembers "big." Give each space 1 real use action and 1 pass, and add 1 person or furniture piece for scale; do not use ultra-wide to fake area.
+Final decision: a repeatable route, 1 action in each of 5 spaces and 1 life scene at the end; area, orientation, title and price come only from text and the agent.
 
 ## Decision table
 

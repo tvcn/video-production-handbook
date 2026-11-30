@@ -82,16 +82,20 @@ verified: 2026-11-28
 <p>The ending can show continued repair, handover, a closed door or departure. Viewers should see the consequence of a choice, not a subtitle saying who the brand is.</p>
 
 <h2>Worked example: a 90-second repair-brand film</h2>
-<p>Conditions: a fictional brand, Renew Wood, with the stance "repair what can be repaired; be clear when it cannot." A repairer works at one bench for two shoot days. The target is 90 seconds with no narration. A wooden chair is the object; results show restored structure and continued use, not longer lifespan, environmental benefit or customer satisfaction.</p>
-<div class="table-scroll"><table class="data-table"><caption>Beat-by-beat evidence and timecodes</caption><thead><tr><th>Beat</th><th>Final-cut timecode</th><th>Action and evidence</th><th>Stance supported</th></tr></thead><tbody>
-<tr><td>Establish action</td><td>00:00–00:12</td><td>The repairer lifts the loose back, inspects it and chooses an approach</td><td>Check repairability first</td></tr>
-<tr><td>Show resistance</td><td>00:12–00:28</td><td>Old adhesive blocks disassembly; retain the pause and tool choice</td><td>Repair is not easy or instant</td></tr>
-<tr><td>Choice and cost</td><td>00:28–00:48</td><td>The repairer rejects a quick cover-up for slower removal</td><td>Repair comes before cosmetic concealment</td></tr>
-<tr><td>Product as tool</td><td>00:48–01:10</td><td>Tools and hands carry the process; branding never covers the action</td><td>The product serves the task</td></tr>
-<tr><td>Verify result</td><td>01:10–01:24</td><td>The joint is inspected and the chair tested by sitting; only visible states appear</td><td>The result enters a checkable process</td></tr>
-<tr><td>Return to the person</td><td>01:24–01:30</td><td>The repairer returns the chair and continues with the next piece</td><td>The choice persists beyond the slogan</td></tr>
-</tbody></table></div>
-<p>Runtime arithmetic: 12＋16＋20＋22＋14＋6＝90 seconds. Keep the complete evidence of inspection, resistance, rejected shortcut, repair and review. Place the brand end card in the final two seconds without another summary subtitle. If the brand requests flawless or permanent results, require substantiation and review; remove unsupported wording rather than implying it visually.</p>
+
+Conditions: a fictional brand, Renew Wood, with the stance "repair what can be repaired; be clear when it cannot." 1 repairer, 1 bench and 2 shoot days, targeting 90 seconds with no narration. The object is 1 wooden chair; results show restored structure and continued use, not lifespan, environmental or satisfaction claims.
+
+| Step | Input and action | Observable result |
+|---|---|---|
+| 1 | Establish action 00:00-00:12: lift the loose back, inspect, then choose | 1 inspection is visible within 12 seconds, not a staged pose |
+| 2 | Show resistance 00:12-00:28: old adhesive blocks disassembly, keep the pause and tool change | 16 seconds hold 1 pause and 1 tool change that can be named |
+| 3 | Choice and cost 00:28-00:48: reject a quick cover-up for slower removal | 20 seconds show 1 action abandoning the shortcut |
+| 4 | Product as tool 00:48-01:10: tools and hands carry the process, branding never covers the action | 22 seconds have 0 logo obstructions over key actions |
+| 5 | Verify result 01:10-01:24: recheck the joint and sit on the chair | 14 seconds hold 1 sit test with only visible states |
+| 6 | Return to the person 01:24-01:30: put the chair back, continue work, then 2-second end card | 6 seconds plus a 2-second card; 12+16+20+22+14+6=90 seconds |
+
+Failure contrast: if step 4 keeps the product centred with close-ups cutting the action, the product became the protagonist. Delete staged shots and let the product enter 1 real use during repair or handover; do not prove the stance with logo duration.
+Final decision: keep the chain only when 6 beats sum to exactly 90 seconds, each has 1 nameable piece of evidence and no quantified claim; reshoot any beat that carries only a subtitle statement.
 
 <h2>Decision table</h2>
 <div class="table-scroll"><table class="data-table"><caption>Choices when evidence or conditions are missing</caption><thead><tr><th>Situation</th><th>First action</th><th>Alternative</th><th>How to verify</th></tr></thead><tbody>

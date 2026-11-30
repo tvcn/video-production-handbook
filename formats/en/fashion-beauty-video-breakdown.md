@@ -87,14 +87,19 @@ Labeled composite, not a real client
 
 ## Worked example
 
-Conditions: composite sample of a 30-second matte lipstick film; previewed on MacBook Pro M1 / iPhone 13; not one real client project.
+Conditions: a composite sample, not one real client project. A 40-second matte lipstick film in six beats: 00:00-00:06 material, 00:06-00:14 action, 00:14-00:22 product, 00:22-00:28 light, 00:28-00:34 evidence, 00:34-00:40 close; previewed on MacBook Pro M1 / iPhone 13.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Material close-up | Lip texture and matte surface are visible in close-up. |
-| 2 | Product enters | The application action carries the beat without narration. |
-| 3 | Light change | Light direction visibly changes once in frame. |
-| 4 | Key sound | Application sound and ambience recorded separately, not buried by music. |
+| 1 | 00:00-00:06 material close-up: lip texture and matte surface in one frame | 1 visible lip texture in 6 seconds, not a "matte" subtitle |
+| 2 | 00:06-00:14 action: turn the head and raise a hand, body before product | 1 action completes in 8 seconds before the product leads |
+| 3 | 00:14-00:22 product: hand opens and applies, no packaging spin | 1 application in 8 seconds explains use on its own |
+| 4 | 00:22-00:28 light: soft to hard in the same shot | 1 light direction change in 6 seconds makes texture visible |
+| 5 | 00:28-00:34 evidence: lip edge and adherence, no skin smoothing | 1 checkable edge in 6 seconds with 0 skin smoothing |
+| 6 | 00:34-00:40 close: the gaze leaves, an action instead of a slogan | 6-second close with 0 summary subtitles; beats sum to 40 seconds |
+
+Failure contrast: if step 5 smooths away lip texture, both the detail evidence and the light change fail. Go back to the original material, grade once at the end and add 1 close-up under the same light; do not add a "matte" subtitle.
+Final decision: 6 beats summing to 40 seconds, 1 checkable piece of evidence per beat and 0 key sounds buried by music; reshoot any beat that only carries a subtitle claim.
 
 ## Decision table
 

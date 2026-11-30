@@ -73,13 +73,18 @@ Conclusion:Scene first, verification second. Background first loses the viewer.
 
 ## Worked example
 
-Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iPhone 13; not one real client project.
+Conditions: composite samples and public cases, not one real client project. A 30-second news item in 3 beats: 0-5 seconds the scene, 5-15 seconds verification, 15-30 seconds context and impact. Each beat answers 1 viewer question; unverified claims are marked "reportedly / being verified" and secondhand footage is corner-labelled.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | 0–5 seconds: the scene | The first five seconds are scene footage or sound, not an anchor talking |
-| 2 | 5–15 seconds: verification | Verification names a source, time, and checkable record. |
-| 3 | 15–30 seconds: context and impact with source captions | Secondhand footage is corner-labeled so viewers can tell. |
+| 1 | 0-5 seconds: scene footage or sound, not an anchor intro | 1 piece of scene sound and picture in 5 seconds with 0 anchor lines |
+| 2 | 5-15 seconds: verification with a named source, time and checkable record | 10 seconds show 1 source and 1 time point |
+| 3 | 15-30 seconds: context and impact with source captions | 15 seconds carry 1 corner label on secondhand footage |
+| 4 | Mark unverified information as "reportedly / being verified" | 1 uncertainty label where needed and 0 certain wording |
+| 5 | Separate "why" and "what next" into 2 beats | 2 questions each have 1 beat so viewers do not get lost |
+
+Failure contrast: if step 2 edits "reportedly" into a stated fact or uses secondhand footage as the scene, credibility is destroyed. Restore 1 uncertainty label and 1 source corner label and recheck that source's time record; do not turn uncertainty into certainty with editing.
+Final decision: 3 beats each answering 1 question, 1 checkable source in verification and 1 uncertainty label where needed; stop at any unverified beat.
 
 ## Decision table
 

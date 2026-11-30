@@ -87,14 +87,19 @@ Labeled composite, not a real client
 
 ## Worked example
 
-Conditions: composite sample of a beef noodle bowl from a small noodle shop; previewed on MacBook Pro M1 / iPhone 13; not one real client project.
+Conditions: a composite sample, not one real client project. A 75-second beef noodle film in six beats: 00:00-00:08 ingredient, 00:08-00:20 hand, 00:20-00:35 heat, 00:35-00:50 change, 00:50-01:05 eating, 01:05-01:15 aftertaste; previewed on MacBook Pro M1 / iPhone 13.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Ingredient close-up | Noodle cross-section and steam are visible in one shot. |
-| 2 | Hand intervenes | One hand lifts noodles or seasons the bowl. |
-| 3 | First change | One continuous change from dough to bowl. |
-| 4 | Key sound | Slurp and kitchen sound recorded separately, not buried by music. |
+| 1 | 00:00-00:08 ingredient close-up: noodle cross-section and steam | 1 cross-section and 1 steam detail visible in 8 seconds |
+| 2 | 00:08-00:20 hand: salt and noodles into the pot | 1 real hand action in 12 seconds, not a plated jump cut |
+| 3 | 00:20-00:35 heat: pot-edge steam and oil sound | 1 visible heat cue in 15 seconds with oil sound heard separately |
+| 4 | 00:35-00:50 change: raw to cooked at the same angle | 1 continuous change in 15 seconds that viewers can point to |
+| 5 | 00:50-01:05 eating: lift noodles, sip soup, react | 1 eating action in 15 seconds with an unrestrained reaction |
+| 6 | 01:05-01:15 aftertaste: empty bowl and hand set down | 10-second close with 0 "delicious" subtitles; beats sum to 75 seconds |
+
+Failure contrast: if step 4 only shows steam from the finished bowl with no raw-to-cooked process, viewers see no change. Add 1 continuous shot from pot to bowl with 1 same-angle before/after; do not replace the process with a "tasty" subtitle.
+Final decision: 6 beats summing to 75 seconds, 1 visible piece of evidence per beat and 0 key sounds such as slurping buried by music; reshoot any subtitle-only beat.
 
 ## Decision table
 

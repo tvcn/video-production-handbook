@@ -90,14 +90,18 @@ Conclusion:Set rules first: locked camera, repeated action, one color. Clear rul
 
 ## Worked example
 
-Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iPhone 13; not one real client project.
+Conditions: composite samples and public cases, not one real client project. Set 1 rule: a locked camera for 10 minutes, 1 room only, 1 colour only. Follow the 0-15s rule, 15-30s repeat one, 30-45s repeat two, 45-55s break, 55-60s aftermath and a 2s end card, then ask 1 person who has not read the script to verify.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | The rule must be one sentence: who, in what space, repeating what action. If it cannot be written, do not shoot | The whole film&#x27;s rule fits one sentence. |
-| 2 | Repeat at least three times, changing one variable only: duration, sound, framing or action size | The rule breaks once at an identifiable point. |
-| 3 | Break once. A second break exhausts the viewer | The ending lands on sound or black, not an arbitrary stop |
-| 4 | Aftermath returns to the rule without explanation. Explanation turns the experiment into a lecture | The whole film's rule fits one sentence. |
+| 1 | Write the rule in 1 sentence: who, in what space, repeating what action | 1 sentence states the rule; if it cannot be written, do not shoot |
+| 2 | Repeat at least 3 times, changing only 1 variable: time, sound, framing or size | 3 repeats each hold 1 nameable single-variable change |
+| 3 | Break only once, at second 45 | The break point can be named and 0 second breaks occur |
+| 4 | Return to the rule at second 55 without explanation and close on sound or black | 1 aftermath returns to the rule with 0 explanatory subtitles |
+| 5 | Ask 1 newcomer to restate the rule and the break point | Both of 2 questions are answered within 60 seconds; otherwise cut segments |
+
+Failure contrast: if step 3 has a second break, the viewer just gets tired. Keep the single break at second 45, turn the other back into a repeat and ask 1 newcomer to restate it; do not hide behind "hard to understand means deep."
+Final decision: 6 segments totalling 60 seconds, 3 single-variable repeats, 1 nameable break and 2 correct answers from a newcomer; if any fails, cut segments first.
 
 ## Decision table
 
