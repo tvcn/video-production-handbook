@@ -63,19 +63,25 @@ Conclusion:Sync dual-system sound with a clap or timecode. With neither, post is
 
 ## Do this
 
-<p>Clap three times at the head, or sync the recorder to timecode. Announce the scene number at the end of every take so post never has to guess.</p>
+<p>Two audio files are not automatically in sync. Set the recorder to 48 kHz / 24 bit, jam timecode once, clap 3 times, announce the scene and take, then check 3 lip-sync points across a 30-minute take.</p>
 
-<p>Dual-system sound needs a clap or timecode; without either, post is guessing. Leave a sync mark at the head and tail.</p><ol><li>Clap three times at the head so camera and recorder both capture it.</li><li>Jam timecode or announce the scene and take at the end of each run.</li><li>Sync on the clap frame or timecode in post, then check each take for drift.</li></ol>
+<ol><li>Set the recorder to 48 kHz / 24 bit and keep the original WAV</li><li>Jam timecode once before roll so camera and recorder show the same frame</li><li>Clap 3 times at the head of every take for both camera and recorder</li><li>Announce the scene and take once at the end of every run</li><li>Sync on the clap frame first and verify against timecode</li><li>Play the full 30 minutes and check lip-sync at 3 points</li></ol>
 
 ## Worked example
 
-Conditions: Sync dual-system sound with a clap or timecode.
+Conditions: a composite drill of 2 cameras and 1 recorder at 48 kHz / 24 bit WAV, 3 claps, 0 frames of timecode difference and 3 lip-sync checks across a 30-minute take, not a client case.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Clap three times at the head so camera and recorder both capture it | Every take starts with three claps visible and audible. |
-| 2 | Jam timecode or announce the scene and take at the end of each run | Timecode or slate notes are complete enough for post to match audio by scene |
-| 3 | Sync on the clap frame or timecode in post, then check each take for drift | After sync, playback stays in lip-sync from head to tail. |
+| 1 | Set the recorder to 48 kHz / 24 bit and keep the original WAV | 2 settings correct with 0 noise reduction or compression on location |
+| 2 | Jam timecode once before roll so camera and recorder show the same frame | 2 devices differ by 0 frames |
+| 3 | Clap 3 times at the head of every take for both camera and recorder | 3 claps visible and audible with 0 takes missing a mark |
+| 4 | Announce the scene and take once at the end of every run | 2 identifiers land on the audio tail with 0 guessing |
+| 5 | Sync on the clap frame first and verify against timecode | 2 alignment methods differ by at most 1 frame |
+| 6 | Play the full 30 minutes and check lip-sync at 3 points | 3 points show 0 drift with no growing offset |
+
+Failure contrast: if step 3 skips the clap and there is no timecode, waveform alignment drifts further over 30 minutes. Add 3 claps and jam timecode once, then realign and check 3 points again.
+Final decision: 48 kHz / 24 bit, 3 claps, 0 frames of timecode difference and 0 drift at 3 points over 30 minutes; monitor the lav mic on location before relying on post.
 
 ## Decision table
 
@@ -87,9 +93,7 @@ Conditions: Sync dual-system sound with a clap or timecode.
 
 ## Failure and fix
 
-<p>Do not rely on waveform auto-align; without a clap or timecode, drift grows as you fix it.</p>
-
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Every take starts with three claps visible and audible"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Timecode or slate notes are complete enough for post to match audio by scene"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not rely on waveform auto-align; without a clap or timecode, drift grows as you fix it.</li></ul>
+<ul><li><strong>No sync mark:</strong>waveform alignment drifts further after 30 minutes; add 3 claps and jam timecode once.</li><li><strong>Noise reduction on location:</strong>the original WAV is altered and the clean track is ruined; keep 48 kHz / 24 bit untouched.</li><li><strong>Recorder only:</strong>a loose lav or bad gain goes unnoticed; fit the mic and monitor 1 pass before roll.</li></ul>
 
 ## Reusable output
 

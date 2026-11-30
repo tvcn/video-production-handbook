@@ -68,18 +68,25 @@ Conclusion:Low light is not about raising ISO. Decide which blacks can stay blac
 
 ## Do this
 
-Highlights: signs, car windows and street lamps should not clip; once they do, post cannot bring them back
+<p>At 10 pm the street has sodium light and one closed shop window. Low light is not ISO 12800: allow shadows at 10-20 IRE, turn a practical toward the subjects, add half a stop of face light and get motion back with the shutter.</p>
+
+<ol><li>Set the base on a waveform: keep highlight detail and allow shadows at 10-20 IRE</li><li>Turn 1 shop light-box toward the subjects and change 1 bulb</li><li>Lock ISO at 3200 and stop raising it</li><li>Add 1 small LED to the eyes and nose bridge for half a stop</li><li>Keep 1/50 for walking and allow 1/40 for static talk, never below 1/30</li><li>Shoot a 10-second test and review face, shadows, highlights and motion</li></ol>
 
 ## Worked example
 
-Conditions: Low light is not about raising ISO.
+Conditions: a composite drill of a 10 pm street with 2 people talking, 1 sodium lamp and 1 shop light-box, ISO 3200, 1/50 shutter, shadows at 10-20 IRE and a 10-second test reviewed on 4 points, not a client case.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Highlights: signs, car windows and street lamps should not clip; once they do, post cannot bring them back | Highlights have detail; signs and car windows are not clipped. |
-| 2 | Where noise sits: noise in the deep shadows is tolerable; noise on faces and clothing makes people look dirty | Face noise is acceptable and shadow noise does not pull attention |
-| 3 | Shutter smear: hands and feet blur when people walk, which means the shutter is too slow, not the ISO too high | Hands and feet do not smear when people walk. |
-| 4 | Colour temperature: sodium orange, light-box green and phone blue split the face into three colours | At least one practical carries direction; the scene does not depend entirely on an added lamp |
+| 1 | Set the base on a waveform: keep highlight detail and allow shadows at 10-20 IRE | 2 readings at 10-20 IRE with 0 clipped-highlight errors |
+| 2 | Turn 1 shop light-box toward the subjects and change 1 bulb | 2 practicals inside 1 frame with 0 added-lamp errors |
+| 3 | Lock ISO at 3200 and stop raising it | ISO 3200 holds in 2 checks with 0 noise errors |
+| 4 | Add 1 small LED to the eyes and nose bridge for half a stop | 1 face light with 0 spill errors in 2 frames |
+| 5 | Keep 1/50 for walking and allow 1/40 for static talk, never below 1/30 | 3 shutter checks with 0 smear in 2 takes |
+| 6 | Shoot a 10-second test and review face, shadows, highlights and motion | 4 points pass with 0 repairs in 1 test |
+
+Failure contrast: if step 3 pushes ISO to 12800, the face brightens but colour and detail break apart. Return to ISO 3200 and use 1 light-box plus 1 small LED to recover half a stop.
+Final decision: shadows at 10-20 IRE, ISO 3200, shutter no slower than 1/40 and all 4 test points passing; if action is unreadable, move the camera or add a practical first.
 
 ## Decision table
 
@@ -91,7 +98,7 @@ Conditions: Low light is not about raising ISO.
 
 ## Failure and fix
 
-<ul><li><strong>Max ISO:</strong> pushing to 12800 brightens the face but breaks colour and detail; denoise turns skin into plastic.</li><li><strong>Slow shutter:</strong> dropping to 1/25 for brightness smears hands and feet as soon as anyone moves.</li><li><strong>Street lamp as key:</strong> the lamp is overhead and the eye sockets go black; the audience cannot see who the character is looking at.</li></ul>
+<ul><li><strong>ISO wide open:</strong>12800 brightens the face but breaks colour; go back to 3200 and recover half a stop with a light-box and a small LED.</li><li><strong>Shutter too slow:</strong>1/25 smears hands and feet into shadows; keep 1/50 for walking and 1/40 or faster when static.</li><li><strong>Street lamp as key:</strong>an overhead lamp leaves eye sockets black; turn the light-box toward the face and add 1 small LED.</li></ul>
 
 ## Reusable output
 

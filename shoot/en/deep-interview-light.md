@@ -68,17 +68,25 @@ Conclusion:Interview lighting is not about brightening a face. It makes the subj
 
 ## Do this
 
-Catchlight: there is a stable point of light in the eyes
+<p>A west window moves from side-front to side-back during a 90-minute interview. Set the 30-45 degree direction and a 1.5-2 stop face-to-background ratio first, then hold it with 1 bounce board and 1 soft key, with 1 practical a stop darker behind.</p>
+
+<ol><li>Set the key at 30-45 degrees side-front and turn the subject slightly toward the light</li><li>Shoot 10 seconds with window light only and measure face against background</li><li>Add 1 bounce board for shadows and no second lamp</li><li>Add 1 soft key from the window direction at 5600K</li><li>Leave 1 practical in the background, 1 stop below the face</li><li>Hold 5 minutes of sitting time before roll and check catchlight 3 times at 30-minute marks</li></ol>
 
 ## Worked example
 
-Conditions: Interview lighting is not about brightening a face.
+Conditions: a composite drill of 1 small room, a west window at 3 pm, 1 subject, 2 cameras, a 90-minute uninterrupted interview, a face 1.5-2 stops above background and catchlight checks every 30 minutes, not a client case.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Catchlight: there is a stable point of light in the eyes; without it, the subject looks lifeless | There is a stable catchlight in the eyes that does not disappear over ninety minutes |
-| 2 | Face-to-background ratio: the face is 1.5–2 stops brighter than the background; equal brightness flattens the person against the wall | The face is 1.5–2 stops above the background, and the background still has detail |
-| 3 | Mixed colour temperature: daylight at 5600K and room lamps at 3200K; if half the face is cool and half warm, post cannot fully fix it | Skin highlights are not clipped; forehead and nose are not pure white |
+| 1 | Set the key at 30-45 degrees side-front and turn the subject slightly toward the light | 2 cameras each show 1 stable catchlight |
+| 2 | Shoot 10 seconds with window light only and measure face against background | face 1.5-2 stops above background with detail still in the wall |
+| 3 | Add 1 bounce board for shadows and no second lamp | 1 bounce board with 0 dead-black patches on the face |
+| 4 | Add 1 soft key from the window direction at 5600K | 2 sources differ by 0 stops with 0 half-blue half-yellow faces |
+| 5 | Leave 1 practical in the background, 1 stop below the face | 1 layer in the background with 0 competition for the eyes |
+| 6 | Hold 5 minutes of sitting time before roll and check catchlight 3 times at 30-minute marks | 3 checks keep the catchlight with 0 clipped highlights |
+
+Failure contrast: if step 4 uses a 3200K table lamp as fill, half the face turns blue and half yellow. Switch it off, use 1 bounce board, or match both sources to 5600K and shoot 10 more seconds.
+Final decision: 1 stable catchlight, a face 1.5-2 stops above background, 0 stop difference between sources and catchlight present in 3 checks; otherwise relight before rolling.
 
 ## Decision table
 
@@ -90,7 +98,7 @@ Conditions: Interview lighting is not about brightening a face.
 
 ## Failure and fix
 
-<ul><li><strong>Two lamps flat:</strong> one on each side removes shadows; nose and cheeks merge, and the face looks unreal.</li><li><strong>Mixed colour:</strong> cool window and warm table lamp split the face blue and yellow; fixing one side breaks the other.</li><li><strong>Background brighter than the face:</strong> a white wall or window pulls the eye away; the audience watches the wall while the subject talks.</li></ul>
+<ul><li><strong>Two flat lights:</strong>left and right lamps erase the nose shadow; move to 1 side-front key at 30-45 degrees plus 1 bounce board.</li><li><strong>Mixed colour:</strong>a 5600K window and a 3200K lamp split the face; match both to 5600K and shoot 10 seconds again.</li><li><strong>Background brighter:</strong>a white wall pulls the eye away; drop the practical 1 stop below the face and keep 1 layer.</li></ul>
 
 ## Reusable output
 

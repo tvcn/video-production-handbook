@@ -70,19 +70,25 @@ Conclusion:Coverage is not more takes; it gives the edit different information: 
 
 ## Do this
 
-<p>Shoot four pieces of one scene: a wide for space, a medium for relationships, a close for reaction, and a hand insert for information. Get at least two takes of each and play them in order on the monitor.</p>
+<p>Eight takes of the same size are not coverage. Write an 8-row sheet (4 sizes x 2 takes), give 4 information beats 2 sizes each, and keep every take on the same action line so post has a way out.</p>
 
-<p>Coverage is not shooting one angle ten times; it gives the edit different information: a wide for space, a medium for relationship, a close-up for reaction, an insert for detail.</p><ol><li>Shoot a wide that explains the whole scene, at least two takes.</li><li>Add medium, close-up, and hand inserts, at least two takes per size.</li><li>Shoot reverse angles and transitions, then review in order to confirm every beat has an alternative.</li></ol>
+<ol><li>Write 1 coverage sheet before camera: 4 sizes x 2 takes = 8, each with 1 information beat</li><li>Shoot 2 wides that establish the space on 1 action line</li><li>Add 2 mediums and 2 close-ups repeating the same action</li><li>Shoot 2 hand inserts carrying 1 information beat each</li><li>Review all 8 takes in order and give each of 4 beats 2 sizes</li><li>Pick up any missing take the same day instead of hunting in post</li></ol>
 
 ## Worked example
 
-Conditions: Windows 11 workstation; Sony FX3 / Canon R5 public menus and samples; lens claims follow page labels, not every lens tested.
+Conditions: a composite drill of 1 scene, 4 shot sizes (wide, medium, close-up, hand insert), 2 takes per size, 1 action line and 4 beats with 2 sizes each, not a client case.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Shoot a wide that explains the whole scene, at least two takes | Wide, medium, close-up, and insert all have at least one usable take |
-| 2 | Add medium, close-up, and hand inserts, at least two takes per size | The hand or prop insert carries a story beat without voice-over |
-| 3 | Shoot reverse angles and transitions, then review in order to confirm every beat has an alternative | Every information beat has two usable sizes on the timeline; a missing one triggers a pickup. |
+| 1 | Write 1 coverage sheet before camera: 4 sizes x 2 takes = 8, each with 1 information beat | 8 rows filled with 0 rows saying anything goes |
+| 2 | Shoot 2 wides that establish the space on 1 action line | 2 wides show the door and chair with 0 axis crossings |
+| 3 | Add 2 mediums and 2 close-ups repeating the same action | 4 takes keep the action order unchanged at 0 points |
+| 4 | Shoot 2 hand inserts carrying 1 information beat each | 2 inserts carry 1 beat each with 0 voice-over dependence |
+| 5 | Review all 8 takes in order and give each of 4 beats 2 sizes | 4 beats x 2 sizes = 8 choices with 0 beats left with 1 take |
+| 6 | Pick up any missing take the same day instead of hunting in post | 8 takes complete with 0 delayed pickups |
+
+Failure contrast: if step 3 lets the actors change the action for medium and close-up takes, 4 takes cut worse. Return to 1 action line and shoot 2 takes with 0 changes to the order.
+Final decision: 8 takes, 2 sizes for each of 4 beats, 1 action line and 0 axis crossings; 8 takes of the same size do not count as coverage.
 
 ## Decision table
 
@@ -94,9 +100,7 @@ Conditions: Windows 11 workstation; Sony FX3 / Canon R5 public menus and samples
 
 ## Failure and fix
 
-<p>Do not shoot the whole scene in one size; that is repetition, not coverage.</p>
-
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("Wide, medium, close-up, and insert all have at least one usable take"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The hand or prop insert carries a story beat without voice-over"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not shoot the whole scene in one size; that is repetition, not coverage.</li></ul>
+<ul><li><strong>8 takes of one size:</strong>each beat still has 1 choice and post cannot rescue the scene; add 1 take from each of 4 sizes.</li><li><strong>Action changes per take:</strong>4 takes no longer match and cuts get worse; return to 1 action line and shoot 2 takes.</li><li><strong>Insert needs voice-over:</strong>2 inserts carry no independent beat; reshoot so the hands perform 1 action.</li></ul>
 
 ## Reusable output
 

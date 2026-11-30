@@ -68,19 +68,25 @@ Conclusion:Blocking is not pretty placement; it makes relationships visible in s
 
 ## Do this
 
-<p>Tape the door, the chair, and the camera on the floor. Walk the actor from the door to the chair, stopping two seconds in front of the camera. Shoot one wide and check who blocks whom.</p>
+<p>The same scene reads differently from a second camera. Blocking is not posing: tape the door, chair and camera, then use a 0.5-metre stop and a 2-second hold so the bodies state the relationship.</p>
 
-<p> Mark the positions, move the actor through the space with one action, then check the relationship in a wide.</p><ol><li>Tape the door, chair, and camera positions on the floor.</li><li>Walk the actor from the door to the chair, stopping two seconds in frame, without lines.</li><li>Shoot a wide first and review who blocks whom and whether the distance reads.</li></ol>
+<ol><li>Tape 1 door mark, 1 chair and 1 camera mark at 2 metres</li><li>Walk actor A from the door to 0.5 metres from the chair; B stays seated and does not look up</li><li>Hold in frame for 2 seconds with no dialogue</li><li>Shoot 1 wide take and review it once for bodies only</li><li>Ask a second person to walk the same marks once</li><li>Shoot a second wide from another camera position</li></ol>
 
 ## Worked example
 
-Conditions: Windows 11 workstation; Sony FX3 / Canon R5 public menus and samples; lens claims follow page labels, not every lens tested.
+Conditions: a composite drill of 1 door mark, 1 chair, 1 camera at 2 metres, 2 actors and 1 wide take from each of 2 camera positions, not a client case.
 
 | Step | Operation | Observable result |
 |---|---|---|
-| 1 | Tape the door, chair, and camera positions on the floor | In the wide, you can see who approaches, who retreats, and who blocks whom without dialogue |
-| 2 | Walk the actor from the door to the chair, stopping two seconds in frame, without lines | The actor takes an action path, not a pose; start, turn, and end are visible in frame |
-| 3 | Shoot a wide first and review who blocks whom and whether the distance reads | A blocking diagram or phone video lets another person walk the same path |
+| 1 | Tape 1 door mark, 1 chair and 1 camera mark at 2 metres | 3 positions marked with 0 reliance on memory |
+| 2 | Walk actor A from the door to 0.5 metres from the chair; B stays seated and does not look up | 2 actors stop 0.5 metres apart with 0 changes to the action order |
+| 3 | Hold in frame for 2 seconds with no dialogue | 2 seconds countable with 0 explanatory lines |
+| 4 | Shoot 1 wide take and review it once for bodies only | 1 review tells viewers who blocks whom with 0 captions needed |
+| 5 | Ask a second person to walk the same marks once | start, turn and end match at 3 points with 0 deviations |
+| 6 | Shoot a second wide from another camera position | 2 cameras read the same relationship with 0 framing rescue |
+
+Failure contrast: if step 4 poses the actors like a poster for the frame, the 2-second hold looks neat but 0 relationship changes. Return to the 0.5-metre stop and action path and confirm with 1 wide review.
+Final decision: 3 floor marks, a 0.5-metre stop, a 2-second hold and the same relationship from 2 cameras; if dialogue has to explain it, restage the blocking.
 
 ## Decision table
 
@@ -92,9 +98,7 @@ Conditions: Windows 11 workstation; Sony FX3 / Canon R5 public menus and samples
 
 ## Failure and fix
 
-<p>Do not pose people like a poster; a false body makes a false relationship.</p>
-
-<p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged ("In the wide, you can see who approaches, who retreats, and who blocks whom without dialogue"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The actor takes an action path, not a pose; start, turn, and end are visible in frame"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not pose people like a poster; a false body makes a false relationship.</li></ul>
+<ul><li><strong>Posed like a poster:</strong>the 2-second hold looks neat but 0 relationship changes; return to the action path and the 0.5-metre stop.</li><li><strong>No floor marks:</strong>the second person matches 0 of the marks; tape 3 positions and shoot 1 more wide.</li><li><strong>Dialogue explains it:</strong>with sound off nobody knows who holds power; restage the stop and blocking with 0 lines.</li></ul>
 
 ## Reusable output
 
