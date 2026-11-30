@@ -72,14 +72,17 @@ One line, one idea: the main motion has one direction; a second motion of equal 
 
 ## Worked example
 
-Conditions: Motion graphics is not making every line move.
+Conditions: TVCN-authored walkthrough, not a client case or measurement. A 30-second data film explains 3 numbers (growth 40 percent, cost down 18 percent, dwell 2 minutes), at most 3 easings, a 0.5-second hold, and 5 viewers watching 1 muted pass.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | One line, one idea: the main motion has one direction; a second motion of equal strength splits attention | With sound off, a viewer can name the first, second and third thing they see |
-| 2 | Consistent direction: everything moves left-to-right or bottom-to-top; opposite directions read as conflict | The film uses no more than three easings and one direction |
-| 3 | Enough pause: after a number lands, hold at least half a second; without a pause, the audience cannot finish reading | Each number holds at least half a second after landing. |
-| 4 | One easing family: the same easing set across the film; a different curve on every line makes the frame feel scattered | The final frame, frozen as a still, still communicates the information |
+| 1 | Write 3 levels: 40 percent first, 18 percent second, 2 minutes third | 3 levels each take 1 line and read in order in 1 muted pass |
+| 2 | Give 3 numbers 1 main motion each, all in 1 direction | 3 motions share 1 direction with 0 rotations or zooms |
+| 3 | Use only 3 easings: enter, move, settle with a small rebound | The 30-second film holds 3 easings and 0 direction reversals |
+| 4 | Hold 0.5 seconds after each number lands | All 3 numbers get 0.5 seconds and are readable |
+| 5 | Ask 5 viewers to watch 1 muted pass and name 3 numbers | At least 4 of 5 viewers name all 3 numbers |
+
+Failure contrast: If step 3 gives 3 numbers 3 different easings, 3 of 5 viewers remember only 40 percent. Return to 3 easings in 1 direction and retest 5 viewers.
 
 ## Decision table
 

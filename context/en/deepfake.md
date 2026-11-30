@@ -72,13 +72,16 @@ Conclusion:Look beyond the face: teeth, ears, blinks, background text, and light
 
 ## Worked example
 
-Conditions: Windows 11 + Chrome; checked against public films, scripts and platform pages; not frame-by-frame testing.
+Conditions: TVCN-authored walkthrough, not a client case or measurement. Step through 5 seconds for 3 physical cues (teeth, ears, blinks) and 3 continuity cues (background text, signs, glasses reflections), then check 3 evidence sources (original, response, second angle).
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Step through five seconds: are teeth a single row, ears symmetric, blinks natural? | Five seconds were stepped through for teeth, ears, and blinking. |
-| 2 | Check background text, signs, and reflections in glasses for continuity | Background text, signs, and glasses reflections were checked for continuity. |
-| 3 | Find the original source, a response from the person, or a second angle; if all three fail, treat it as high risk | Original source, a response from the person, and a second angle all fail |
+| 1 | Step through 5 seconds for teeth, ears and blinks — 3 cues | 5 seconds yield 3 noted cues, each with 1 timecode |
+| 2 | Check 3 continuity cues: background text, signs and glasses reflections | 3 cues each get 1 continuity finding and 0 "looks fake" claims |
+| 3 | Look for 3 sources: original upload, the person's response and a second angle | Each of 3 sources is marked present or absent with 0 guesses |
+| 4 | Write 3 mismatches as a timecode plus a body part | Each piece of evidence has 1 timecode and 1 location, at least 2 entries |
+
+Failure contrast: If step 3 calls the clip high risk with all 3 sources missing, the verdict is 1 subjective sentence. Add 1 timecode and 1 located cue, then grade the 3 evidence sources before judging.
 
 ## Decision table
 

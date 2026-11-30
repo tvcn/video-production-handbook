@@ -82,13 +82,16 @@ Conditions: Do not cover unintelligible dialogue with music.
 
 ## Worked example
 
-Conditions: Sound turned cinema from watching action to hearing people
+Conditions: TVCN-authored walkthrough, not a client case or measurement. Watch The Jazz Singer once, log 2 kinds of synchronized passage and 2 title-card passages, find 1 shot where a microphone limits the camera, and write 2 lines comparing practice before and after 1927.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Read dialogue aloud and break lines by breath and pause; do not trust how it looks on paper | The Jazz Singer has only limited synchronized dialogue and song. |
-| 2 | On set, solve mic distance, direction and noise floor before thinking about music | Remaining title-card passages are counted. |
-| 3 | When studying early sound, note how technical limits shaped camera language, not only "the first time we heard it." | A specific microphone constraint on camera or blocking is named. |
+| 1 | Watch The Jazz Singer once and log 2 synchronized types: dialogue and song | 2 types each get 1 timecode and take visibly less time than title cards |
+| 2 | Count passages still using title cards and note 2 of them | 2 title-card passages each carry 1 timecode, so the film is not all speech |
+| 3 | Find 1 shot where a microphone limits camera position or blocking | 1 constraint names a specific change to camera or blocking |
+| 4 | Write 2 lines comparing shooting practice before and after 1927 | 2 practices each take 1 line and the technical limit enters the camera language |
+
+Failure contrast: If step 2 treats the word "sound" in the title as nonstop dialogue, 2 title-card passages go unrecorded. Return to 2 timecodes, recount the passages, then state the 1927 technical limit.
 
 ## Decision table
 

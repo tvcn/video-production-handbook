@@ -70,13 +70,17 @@ Conclusion:Weight is not a pose; it is acceleration in the landing frames. Witho
 
 ## Worked example
 
-Conditions: Weight is not a pose;
+Conditions: TVCN-authored walkthrough, not a client case or measurement. The same character lifts an empty and a full box in 2 versions: accelerate for 2 frames before contact, hold 2 frames after it, rebound for 3 frames, and give the full box 1 extra frame of delay.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Accelerate for two frames before contact | The fall accelerates, then holds and rebounds after contact. |
-| 2 | Hold two frames after contact, then rebound for three | Heavy objects lag one or two frames longer than light ones |
-| 3 | Add one or two frames of delay to heavy objects so weight lands after contact | Cover the pose and watch only the landing point; weight still reads |
+| 1 | Shoot 2 versions of 1 character lifting an empty and a full box | 2 versions sit side by side and differ in 1 weight condition |
+| 2 | Accelerate for 2 frames before contact, then hold 2 frames | 2 plus 2 gives 4 countable frames around the landing |
+| 3 | Rebound for 3 frames after the hold | 3 rebound frames are visible in 1 segment with 0 contact slip |
+| 4 | Give the full box 1 more frame of delay than the empty box | The 2 versions differ by 1 frame and weight lands after contact |
+| 5 | Cover the pose and watch only the landing point in 2 versions | The 4 landing frames differ across 2 versions and weight still reads |
+
+Failure contrast: If step 4 slows both versions by 2 times, weight turns into underwater drift. Return to 2 held frames plus 3 rebound frames and give only the full box 1 extra frame.
 
 ## Decision table
 

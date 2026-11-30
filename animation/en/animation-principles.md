@@ -75,13 +75,17 @@ Conclusion:The twelve principles are not filters. Use one to explain one action;
 
 ## Worked example
 
-Conditions: Windows 11; public Blender 4.x / After Effects 2025 workflows; not every version behaves the same.
+Conditions: TVCN-authored walkthrough, not a client case or measurement. 1 action (reach for a cup), 2 principles (anticipation and ease), and 12 frames = 5 of anticipation + 3 of action + 4 of settle.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Choose one action: a character reaches for a cup | One action uses one main principle and you can say what it solves |
-| 2 | Use only anticipation and ease in/out: five frames of anticipation, three of action, four of settle | Anticipation, action, and settle have written frame counts, not random drawing |
-| 3 | Do not add squash and stretch at the same time; test one principle per pass | Remove the principle and the action reads worse, proving it mattered |
+| 1 | Choose 1 action: a character reaches for 1 cup | 1 action carries 1 main principle and you can name what it solves |
+| 2 | Draw 5 anticipation frames, 3 action frames and 4 settle frames | 3 segments have written counts and all 12 frames are countable |
+| 3 | Add only 2 principles, no squash and stretch | 2 principles are each identifiable and 0 extra filters appear |
+| 4 | Remove anticipation (1 principle) and replay 12 frames | With 1 principle gone the action reads worse, proving it matters |
+| 5 | Replay the same 12 frames from 1 new camera | The 5/3/4 segments stay readable across 2 cameras |
+
+Failure contrast: If step 3 adds 4 principles at once, the 12 frames turn into a spasm. Cut back to 2 principles, keep anticipation and ease, then replay 12 frames.
 
 ## Decision table
 

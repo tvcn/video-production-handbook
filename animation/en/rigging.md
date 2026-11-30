@@ -75,13 +75,16 @@ Conclusion:Rigging makes joints turn correctly before skin looks good; if the jo
 
 ## Worked example
 
-Conditions: Windows 11; public Blender 4.x / After Effects 2025 workflows; not every version behaves the same.
+Conditions: TVCN-authored walkthrough, not a client case or measurement. Rotate shoulder, elbow and knee for 10 frames each (30 frames total), fix any collapse with 1 weight set and no new bones, and keep 1 rig version.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Rotate shoulder, elbow, and knee, ten frames each | Shoulder, elbow, and knee reach their limits without mesh collapse. |
-| 2 | If the mesh collapses, fix weights before adding bones | Collapse was fixed with weights, not covered by extra bones. |
-| 3 | Only animate after all three joints reach their limits | Ten-frame rotation playback shows no tearing or pinching. |
+| 1 | Rotate 3 joints — shoulder, elbow and knee — for 10 frames each | 3 joints give 30 frames and each reaches 1 limit |
+| 2 | Fix collapse with 1 weight set only, add 0 bones | 0 new bones appear and the collapse clears after 1 weight set |
+| 3 | Replay 30 frames and find 1 first pinching frame | 30 frames show 0 tears and the pinch is locatable to 1 frame |
+| 4 | Keep 1 rig version and hand it to 1 animator to open | They retrieve the same 3 joints from 1 version number |
+
+Failure contrast: If step 2 adds 2 bones to cover the collapse, 30 frames reveal a new pinch. Remove the 2 bones, change 1 weight set and replay 30 frames.
 
 ## Decision table
 
