@@ -44,6 +44,11 @@ verified: 2026-11-28
   <img src="/images/diagrams/en/camera-choice.svg" width="1280" height="720" alt="Delivery, duration, mobility, lenses, power, media and budget become acceptance gates; a candidate reaches comparison only after passing all of them.">
   <figcaption>Check the sources for the six constraints at the top, then pass delivery, shooting-day and system-cost gates in the middle; compare candidates at the bottom only after all gates pass, and change the plan when any hard condition fails. Original TVCN explanatory diagram, not a location photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-camera-lens-kit-core">
+  <img src="/images/diagrams/en/deep-camera-lens-kit.svg" width="1280" height="720" alt="Comparison diagram of camera choice and camera-lens kit constraints.">
+  <figcaption>Compare the six constraints in <a href="https://tools.tvcn.org/en/article/deep-camera-lens-kit/">the camera-lens kit</a>: check whether delivery, duration, mobility, lenses, power/storage and budget are settled before brands, then verify the three gates here; comparing brands first makes the choice unreviewable.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Task and answer
@@ -158,6 +163,8 @@ Download and duplicate the [camera selection and test template](../../../assets/
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [Shot Sheet](https://story.tvcn.org/en/article/shot-sheet/) upstream, [Focal Length and Viewing Distance](https://shoot.tvcn.org/en/article/lens-distance/) downstream and [Camera-Lens Kit](https://tools.tvcn.org/en/article/deep-camera-lens-kit/) sideways.
+
 ## Sources / Experience note
 
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-28. Used to show that camera choice belongs to a lens, format, recording and workflow system. It is not a universal brand ranking.

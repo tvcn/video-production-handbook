@@ -37,6 +37,11 @@ source_kind: experience
   <img src="/images/diagrams/en/zoom-lens.svg" alt="Structure diagram for Zoom Lens: Convenience Has a Cost.">
   <figcaption>Watch "Take the camera to a shop and shoot" and "Check edges, distortion, and breathing."; judge whether the spec maps to one concrete shooting problem.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="lens-distance-core">
+  <img src="/images/diagrams/en/lens-distance.svg" width="1280" height="720" alt="Comparison diagram of a zoom lens and two focal-length positions.">
+  <figcaption>Compare the two camera positions in <a href="https://shoot.tvcn.org/en/article/lens-distance/">Focal Length and Viewing Distance</a>: check how face size and background scale change at similar coverage, then verify edge, distortion, breathing and total weight here; the steps saved by a zoom must be written down.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
 
@@ -67,7 +72,7 @@ One on-set test, measuring each cost in turn.
 
 ## Worked example
 
-Conditions: a TVCN-authored composite drill, not a client case or lab measurement; a body and a standard zoom, shot wide open beside an indoor window.
+Conditions: a TVCN-authored composite drill, not a client case or lab measurement; a body and a standard zoom, shot wide open beside an indoor window. Record the saving as 2 fewer lenses and 3 changes, then check edge, distortion and breathing at 3 positions before deciding.
 
 | Step | Operation | Observable result |
 |---|---|---|
@@ -134,6 +139,8 @@ The template has a condition sheet, test-shoot logs, failure attribution and a c
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [Shot Sheet](https://story.tvcn.org/en/article/shot-sheet/) upstream, [Focal Length and Viewing Distance](https://shoot.tvcn.org/en/article/lens-distance/) downstream and [Prime Lens](https://tools.tvcn.org/en/article/prime-lens/) sideways.
+
 ## Experience note
 
 Experience note: this page draws on anonymously composited gear trials and on-set playbacks under the listed focal lengths and camera positions, once indoors and once outdoors; it covers the selection and use limits of "Zoom Lens: Convenience Has a Cost", not an external laboratory test, and does not apply to unlisted models, unit-level QC, warranty/rental contracts or safety certification. Focal lengths and weights are judgement examples, not measured results.

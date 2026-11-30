@@ -36,6 +36,11 @@ source_kind: experience
   <img src="/images/diagrams/en/cloud-render.svg" width="1280" height="700" alt="Work map for Cloud Render: Cost and Transfer: answer, steps and acceptance.">
   <figcaption>Read from the answer: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not a lab test or vendor claim.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-render-budget-core">
+  <img src="/images/diagrams/en/deep-render-budget.svg" width="1280" height="720" alt="Comparison diagram of cloud-render bills and a render budget.">
+  <figcaption>Compare the three bills in <a href="https://animation.tvcn.org/en/article/deep-render-budget/">Render Budget</a>: check whether upload, render, download and reruns are priced separately, then match the 10 GB sample and 10 second test shot here; a unit price alone hides queues and transfer.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
 
@@ -75,7 +80,7 @@ Work out three bills separately, each timed and priced on its own. Do not let on
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a lab test; one ten-second test shot and a 10 GB upload sample, priced by the platform's actual model.
+Conditions: a TVCN composite exercise, not a client case or a lab test; one ten-second test shot and a 10 GB upload sample, priced by the platform's actual model. Reproduce with a 10 GB upload sample and a 10 second test shot, then price 3 rounds including reruns; if the three bills do not beat local, keep the job local.
 
 | Step | Operation | Observable result |
 |---|---|---|
@@ -135,6 +140,8 @@ The template carries a condition sheet, logs for the three bills, failure attrib
 - Bandwidth, pricing models and iteration frequency shift the thresholds; accept against measured timings and budget on the target project.
 
 <!-- SOURCES_START -->
+Read [Streaming](https://context.tvcn.org/en/article/streaming/) upstream, [Master Delivery](https://post.tvcn.org/en/article/deep-master-delivery/) downstream and [Render Budget](https://animation.tvcn.org/en/article/deep-render-budget/) sideways.
+
 ## Experience note
 
 Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed samples and platform pricing model once indoors and once outdoors; it covers the selection and use limits of "Cloud Render: Cost and Transfer", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Capacities, durations and unit prices in the text are judgement examples, not measurements.

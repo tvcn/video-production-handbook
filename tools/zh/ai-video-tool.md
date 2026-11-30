@@ -35,6 +35,11 @@ source_kind: experience
   <img src="/images/diagrams/zh/ai-video-tool.svg" width="1280" height="700" alt="AI 视频工具：先看可控性 工作图：结论、步骤与验收">
   <figcaption>从结论向右看：先确认条件，再按步骤复现，最后用验收清单判断能否使用。图中为 TVCN 原创教学示意，不是实测数据或厂商宣称。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-ai-toolchain-core">
+  <img src="/images/diagrams/zh/deep-ai-toolchain.svg" width="1280" height="720" alt="AI 视频工具与生成、配音、渲染工具链的对照示意图。">
+  <figcaption>对照<a href="https://tools.tvcn.org/article/deep-ai-toolchain/">AI 工具链</a>的生成—配音—渲染链：看同提示的 3 个镜头是否只按可控参数变化，再回本页核角色、镜头与时长三项；靠重抽碰运气不算可控。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
 
@@ -66,7 +71,7 @@ source_kind: experience
 
 ## 完整例子
 
-条件：TVCN 编写的复合演练，不是客户案例或实测；同一条人物场景提示，固定参数连出三个镜头。
+条件：TVCN 编写的复合演练，不是客户案例或实测；同一条人物场景提示，固定参数连出三个镜头。复做时固定参数连出 3 个镜头，再核对 3 项（角色、镜头、时长），漂移要指出是哪一镜，不能靠重抽碰运气。
 
 | 步骤 | 操作 | 可观察结果 |
 |---|---|---|
@@ -132,6 +137,8 @@ source_kind: experience
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [AI 影像前史：从自动处理到可追溯生成](https://context.tvcn.org/article/ai-video-history/)，下游读 [一级校正：先对齐再谈风格](https://post.tvcn.org/article/primary-correction/)，横向读 [AI 工具链：生成、配音、渲染](https://tools.tvcn.org/article/deep-ai-toolchain/)。
+
 ## 经验说明
 
 经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列工具类型与提示方式、室内外各一次；只讨论「AI 视频工具：先看可控性」的选型与使用边界，不含外部实验室测试；不适用于未列工具、个体品控、保修/租赁合同与安全认证。文中镜头数与时长均为判据示例，不是测量结果。

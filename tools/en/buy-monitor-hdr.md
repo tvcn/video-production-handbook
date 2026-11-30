@@ -39,6 +39,11 @@ known_failures: "Known failures: visual samples reveal functional problems but c
   <img src="/images/diagrams/en/buy-monitor-hdr.svg" width="1280" height="720" alt="Pass five gates before buying: Peak brightness cannot replace purpose, signal, metadata, calibration and budget; If a gate fails, log the gap and retest; do not buy from one headline number.">
   <figcaption>Pass purpose, signal, metadata, calibration and budget one gate at a time. A high peak-brightness number replaces none of them; log the missing gate and retest. This is an original TVCN teaching diagram, not footage or product testing.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="scope-monitor-core">
+  <img src="/images/diagrams/en/scope-monitor.svg" width="1280" height="720" alt="Comparison diagram of HDR monitor buying and scope-monitor checks.">
+  <figcaption>Compare waveform and vectorscope checks in <a href="https://tools.tvcn.org/en/article/scope-monitor/">Scope Monitor</a>: check whether clipped highlights and colour shifts can be located in the signal, then verify that five purposes and the budget each have evidence here; peak brightness does not replace mastering and delivery checks.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Start with the answer
@@ -77,7 +82,7 @@ The order is delivery target→chain→display mode→picture→calibration→me
 
 ## Worked example
 
-Conditions: all values are teaching assumptions. The project will finish and sign a PQ, D65, Rec.2020-source-gamut HDR master with a 1000nit target peak. An external signal chain and calibratable monitor operate in a controlled room. The budget ceiling is 30000; calibration thresholds are project exercises, not industry or product standards.
+Conditions: all values are teaching assumptions. The project will finish and sign a PQ, D65, Rec.2020-source-gamut HDR master with a 1000nit target peak. An external signal chain and calibratable monitor operate in a controlled room. The budget ceiling is 30000; calibration thresholds are project exercises, not industry or product standards. Reproduce the check with 5 checks, a 30 minute warm-up and 100 nit, 400 nit and 1000 nit patterns; record measured values instead of writing pass by eye.
 
 ### Full substitution and check table
 
@@ -147,6 +152,8 @@ The template covers five purpose groups, delivery specs, stage-by-stage signal c
 - Final acceptance combines the recipient's written spec, actual files on one signal chain, target-mode calibration evidence and a controlled environment.
 
 <!-- SOURCES_START -->
+Read [Digital Cinema](https://context.tvcn.org/en/article/digital-cinema/) upstream, [Primary Correction](https://post.tvcn.org/en/article/primary-correction/) downstream and [Scope Monitor](https://tools.tvcn.org/en/article/scope-monitor/) sideways.
+
 ## Experience note
 
 This page is a purpose-separation and acceptance handbook. It uses no external product review, channel quote or instrument measurement as evidence, so sources that do not directly support these methods have been removed. The 1000nit target, 100/400/1000nit patterns, |Δx|/|Δy|≤0.005, 30-minute warm-up, two later calibrations and 29100 budget are teaching examples, not industry thresholds, market data or performance findings for any model. Use it to separate tasks, verify the chain and collect evidence before purchase or rental; it does not replace manufacturer specifications, recipient rules, calibration-service reports or legal and safety review.

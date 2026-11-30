@@ -35,6 +35,11 @@ source_kind: experience
   <img src="/images/diagrams/zh/zoom-lens.svg" alt="变焦镜头：方便与画质的结构示意图。">
   <figcaption>看“带机器去店里，全开光圈拍逆光窗和栏杆”和“看边缘、畸变和呼吸”两处，判断这个参数能不能对应到一个具体的拍摄问题。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="lens-distance-core">
+  <img src="/images/diagrams/zh/lens-distance.svg" width="1280" height="720" alt="变焦镜头与焦距、观看距离两组机位的对照示意图。">
+  <figcaption>对照<a href="https://shoot.tvcn.org/article/lens-distance/">焦距与观看距离</a>的两组机位：看覆盖宽度相近时脸部比例和背景尺度如何变化，再回本页核边缘、畸变、呼吸和总重；变焦省下的步骤必须写具体。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
 
@@ -65,7 +70,7 @@ source_kind: experience
 
 ## 完整例子
 
-条件：TVCN 编写的复合演练，不是客户案例或实测；带机身和一支标准变焦，在室内靠窗处全开光圈试拍。
+条件：TVCN 编写的复合演练，不是客户案例或实测；带机身和一支标准变焦，在室内靠窗处全开光圈试拍。写下省掉的具体步骤：少带 2 支定焦、少换 3 次镜头，再在 3 个机位检查边缘、畸变和呼吸；三项都过才选变焦。
 
 | 步骤 | 操作 | 可观察结果 |
 |---|---|---|
@@ -132,6 +137,8 @@ source_kind: experience
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [镜头表：镜号、景别、动作、时长](https://story.tvcn.org/article/shot-sheet/)，下游读 [焦距：先决定观众站多远](https://shoot.tvcn.org/article/lens-distance/)，横向读 [定焦镜头：先走动，再变焦](https://tools.tvcn.org/article/prime-lens/)。
+
 ## 经验说明
 
 经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列焦段与机位、室内外各一次；只讨论「变焦镜头：方便与画质」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。文中焦段、重量均为判据示例，不是测量结果。

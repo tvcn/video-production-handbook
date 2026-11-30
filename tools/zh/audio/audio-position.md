@@ -42,6 +42,11 @@ verified: 2026-11-28
   <img src="/images/diagrams/zh/audio-position.svg" width="1280" height="720" alt="领夹、枪麦和机顶麦与嘴部的距离不同；先按人物动作选主麦，再做运动测试、房间声录音和第二套备份。">
   <figcaption>先看左侧三种位置与嘴部的关系，再沿右侧顺序完成运动测试、房间声和第二套录音；主对白优先选靠近且避开摩擦的位置，机顶麦只作参考。图中为 TVCN 原创示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="mix-dialogue-core">
+  <img src="/images/diagrams/zh/mix-dialogue.svg" width="1280" height="720" alt="话筒位置与对白混音清晰、动态、掩蔽三关的对照示意图。">
+  <figcaption>对照<a href="https://post.tvcn.org/article/mix-dialogue/">对白混音</a>的清晰—动态—掩蔽三关：看话筒换位后袖口刮擦和冰箱声是否下降，再回本页核 30 秒房间声与三条录音能否交叉对时；位置变了却不记变量不算验收。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 任务与结论
@@ -85,7 +90,7 @@ verified: 2026-11-28
 
 ## 完整例子
 
-条件：教学设定为两人室内访谈，A 站定并偶尔转头，B 会抬手整理袖口；现场有持续冰箱声。A 用领夹，B 用枪麦，另开相机参考声；录音格式为 48 kHz、24-bit。以下结果用于演示判断过程，不是任何设备或场地的实测。
+条件：教学设定为两人室内访谈，A 站定并偶尔转头，B 会抬手整理袖口；现场有持续冰箱声。A 用领夹，B 用枪麦，另开相机参考声；录音格式为 48 kHz、24-bit。复做时先录 30 秒房间声，再按 3 个位置（衣领外、胸口中线、再靠近 3 cm）各录 3 句，回放时一次只改 1 个变量。以下结果用于演示判断过程，不是任何设备或场地的实测。
 
 | 步骤 | 操作 | 结果 |
 |---|---|---|
@@ -151,6 +156,8 @@ verified: 2026-11-28
 - 本页没有进行具体设备或场地实测；例子是教学设定。最终以实际话筒和录音机说明书、录制文件、项目规范与目标设备回放为准。
 
 <!-- SOURCES_START -->
+上游读 [采访问题：别问“你有什么感受”](https://story.tvcn.org/article/interview-questions/)，下游读 [对白混音：先清晰，再控制动态与掩蔽](https://post.tvcn.org/article/mix-dialogue/)，横向读 [先买录音：麦克风、底噪与增益](https://tools.tvcn.org/article/buy-audio-first/)。
+
 ## 参考与延伸阅读 / 经验说明
 
 - [S27] [ITU-R BS.1770：响度与真峰值测量](https://www.itu.int/rec/R-REC-BS.1770/en) — 2026-11-28 访问。用于区分响度、真峰值与现场电平术语；不提供话筒摆位标准，也不验证本页示例。

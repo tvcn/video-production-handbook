@@ -38,6 +38,11 @@ known_failures: "已知失败：肉眼样片只能发现功能问题，不能认
   <img src="/images/diagrams/zh/buy-monitor-hdr.svg" width="1280" height="720" alt="五道门通过，再谈购买：峰值亮度高不能代替用途、信号、元数据、校准和预算；五门任一缺失，只记录缺口与复测时间，不按单一大数字下单。">
   <figcaption>用途、信号、元数据、校准、预算五道门逐一过；峰值亮度高不能代替其中任何一门，缺一门就记录缺口并复测。图中为 TVCN 原创教学示意，不是实拍或产品实测。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="scope-monitor-core">
+  <img src="/images/diagrams/zh/scope-monitor.svg" width="1280" height="720" alt="HDR 监视器采购与示波监视器波形、矢量的对照示意图。">
+  <figcaption>对照<a href="https://tools.tvcn.org/article/scope-monitor/">示波监视器</a>的波形与矢量：看高光平顶和颜色偏移能否在信号上定位，再回本页核五项用途与预算是否各自有证据；峰值亮度高不能替代母版与交付检查。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 先看结论
@@ -146,6 +151,8 @@ known_failures: "已知失败：肉眼样片只能发现功能问题，不能认
 - 最终以接收方书面规格、同一信号链上的实际文件、目标模式校准报告和可控环境联合验收。
 
 <!-- SOURCES_START -->
+上游读 [数字电影：从拍摄到发行的条件](https://context.tvcn.org/article/digital-cinema/)，下游读 [一级校正：先对齐再谈风格](https://post.tvcn.org/article/primary-correction/)，横向读 [示波监视器：曝光与色彩一起看](https://tools.tvcn.org/article/scope-monitor/)。
+
 ## 经验说明
 
 本页是用途划分与验收工作手册，没有使用外部产品评测、渠道报价或仪器实测作为证据，因此不保留不能直接支撑这些方法的来源。1000nit、100/400/1000nit 测试图、Δx/Δy≤0.005、30 分钟预热、两次校准和 29100 元预算均为教学示例，不是行业门槛、市场数据或任何型号的性能结论。适用于采购与租用前的任务拆解、链路核对和证据收集，不替代制造商规格、接收方规范、校准服务报告或法律与安全审查。

@@ -43,6 +43,11 @@ verified: 2026-11-28
   <img src="/images/diagrams/en/audio-position.svg" width="1280" height="720" alt="Lavalier, boom and camera-top microphones sit at different distances from the mouth; choose around movement, test motion, record room tone and keep a second recording.">
   <figcaption>Read the three positions on the left, then follow motion testing, room tone and a second recording on the right; favour a close, friction-free position for dialogue and use the camera-top mic only as reference. Original TVCN explanatory diagram, not a location photograph.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="mix-dialogue-core">
+  <img src="/images/diagrams/en/mix-dialogue.svg" width="1280" height="720" alt="Comparison diagram of microphone position and dialogue-mixing gates.">
+  <figcaption>Compare the clarity-dynamics-masking gates in <a href="https://post.tvcn.org/en/article/mix-dialogue/">Dialogue Mixing</a>: check whether sleeve scrape and fridge noise fall after a mic move, then verify 30 seconds of room tone and three recordings can be cross-timed here; a position change without a logged variable is not acceptance.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Task and answer
@@ -86,7 +91,7 @@ This order captures the sound correctly before setting levels or processing it. 
 
 ## Worked example
 
-Conditions: this teaching setup is a two-person indoor interview. A stays mostly still but turns occasionally; B adjusts a sleeve. A uses a lavalier and B uses a boom, with camera reference audio also running. The recording format is 48 kHz, 24-bit, and a fridge runs continuously. The results below demonstrate judgement; they are not measurements from any device or location.
+Conditions: this teaching setup is a two-person indoor interview. A stays mostly still but turns occasionally; B adjusts a sleeve. A uses a lavalier and B uses a boom, with camera reference audio also running. The recording format is 48 kHz, 24-bit, and a fridge runs continuously. Reproduce it with 30 seconds of room tone, 3 lavalier positions and 3 lines per position; change only 1 setup at a time. The results below demonstrate judgement; they are not measurements from any device or location.
 
 | Step | Action | Result |
 |---|---|---|
@@ -152,6 +157,8 @@ Download and duplicate the [microphone position and recording template](../../..
 - No device or location was physically tested for this page. Examples are teaching assumptions. Actual manuals, recorded files, project specifications and target-device playback govern acceptance.
 
 <!-- SOURCES_START -->
+Read [Interview Questions](https://story.tvcn.org/en/article/interview-questions/) upstream, [Dialogue Mixing](https://post.tvcn.org/en/article/mix-dialogue/) downstream and [Buy Audio First](https://tools.tvcn.org/en/article/buy-audio-first/) sideways.
+
 ## Sources / Experience note
 
 - [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-28. Used to distinguish loudness, true-peak and on-set level terminology; it does not provide microphone placement rules or verify the examples.

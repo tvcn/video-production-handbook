@@ -43,6 +43,11 @@ verified: 2026-11-28
   <img src="/images/diagrams/zh/camera-choice.svg" width="1280" height="720" alt="交付、时长、机动性、镜头、供电存储和预算先进入验收门槛，候选机只有全部通过才进入比较。">
   <figcaption>先看上方六项约束是否都有来源，再沿中间三道门槛检查交付、拍摄日和系统成本；全部通过后才比较下方候选机，任一硬条件失败就换方案，而不是用品牌偏好抵消。图中为 TVCN 原创示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-camera-lens-kit-core">
+  <img src="/images/diagrams/zh/deep-camera-lens-kit.svg" width="1280" height="720" alt="相机选择与机身镜头组合六项约束的对照示意图。">
+  <figcaption>对照<a href="https://tools.tvcn.org/article/deep-camera-lens-kit/">机身与镜头组合</a>的六项约束：看交付、时长、机动性、镜头、供电存储和预算是否先于品牌被确认，再回本页核三道门槛；先比品牌会让选择无法复盘。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 任务与结论
@@ -157,6 +162,8 @@ verified: 2026-11-28
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [镜头表：镜号、景别、动作、时长](https://story.tvcn.org/article/shot-sheet/)，下游读 [焦距：先决定观众站多远](https://shoot.tvcn.org/article/lens-distance/)，横向读 [机身与镜头：一机三镜的现实组合](https://tools.tvcn.org/article/deep-camera-lens-kit/)。
+
 ## 参考与延伸阅读 / 经验说明
 
 - [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-28 访问。用于说明摄影机选择应结合镜头、格式、记录与工作流；不是通用品牌排名。

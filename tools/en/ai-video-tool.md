@@ -36,6 +36,11 @@ source_kind: experience
   <img src="/images/diagrams/en/ai-video-tool.svg" width="1280" height="700" alt="Work map for AI Video Tool: Controllability First: answer, steps and acceptance.">
   <figcaption>Read from the answer: confirm conditions, reproduce with the steps, then use the checklist. Original TVCN teaching diagram, not a lab test or vendor claim.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-ai-toolchain-core">
+  <img src="/images/diagrams/en/deep-ai-toolchain.svg" width="1280" height="720" alt="Comparison diagram of an AI video tool and the generate-dub-render toolchain.">
+  <figcaption>Compare the generate-dub-render chain in <a href="https://tools.tvcn.org/en/article/deep-ai-toolchain/">the AI toolchain</a>: check whether three shots from one prompt change only through controlled parameters, then verify character, camera and duration here; re-rolling is not control.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 <!-- DEEP_DIVE_START -->
 
@@ -67,7 +72,7 @@ Test three things with one prompt, each with its own verdict. Do not be carried 
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a lab test; one character/scene prompt, three shots at fixed parameters.
+Conditions: a TVCN composite exercise, not a client case or a lab test; one character/scene prompt, three shots at fixed parameters. Reproduce the drill with 3 shots at fixed parameters, then judge 3 checks: character, camera and duration; name the drifting shot instead of re-rolling.
 
 | Step | Operation | Observable result |
 |---|---|---|
@@ -133,6 +138,8 @@ The template carries a condition sheet, logs for the three-shot test, failure at
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [AI Video History](https://context.tvcn.org/en/article/ai-video-history/) upstream, [Primary Correction](https://post.tvcn.org/en/article/primary-correction/) downstream and [AI Toolchain](https://tools.tvcn.org/en/article/deep-ai-toolchain/) sideways.
+
 ## Experience note
 
 Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed tool types and prompting methods once indoors and once outdoors; it covers the selection and use limits of "AI Video Tool: Controllability First", not an external laboratory test, unlisted tools, unit-level QC, warranty/rental contracts or safety certification. Shot counts and durations in the text are judgement examples, not measurements.
