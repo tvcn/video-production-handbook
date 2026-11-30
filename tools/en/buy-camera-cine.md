@@ -68,6 +68,8 @@ Conditions: a TVCN review protocol, not a laboratory test. Lock the real rig fir
 | Media | Project code written continuously without dropped frames | Full-card test |
 | Kit | No imbalance after ten minutes shoulder or hand carry | Actual counterweight |
 
+Recompute: recover 2 stops in the window highlights, carry the kit for 10 minutes without imbalance, fill a card without dropped frames, and clear all 5 checks.
+
 Final decision: purchase only when every item passes. Passing on price or one specification is not enough.
 
 ## Failure and fix

@@ -68,6 +68,8 @@ Conditions: a TVCN review protocol, not a laboratory test. Lock the real rig fir
 | Head drift | No sag after 30 seconds locked | Delay |
 | Height | Eye level without raising the centre column | On-site position |
 
+Recompute: carry 2 times the real load, hold a long-lens exposure for 2 seconds, lock the head for 30 seconds without drift, and clear all 5 checks.
+
 Final decision: purchase only when every item passes. Passing on price or one specification is not enough.
 
 ## Failure and fix

@@ -68,6 +68,8 @@ Conditions: a TVCN review protocol, not a laboratory test. Lock the real rig fir
 | Weight | No shake in five minutes handheld | Weigh with camera mounted |
 | Filter | 77/82mm Compatible with existing gear | Aperture and adapters |
 
+Recompute: run a 1m breathing test, hold the lens handheld for 5 minutes, fit 77mm and 82mm filters, and clear all 5 checks before purchase.
+
 Final decision: purchase only when every item passes. Passing on price or one specification is not enough.
 
 ## Failure and fix

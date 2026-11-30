@@ -84,6 +84,8 @@ Conditions: Put tracking points on real
 | 2 | Switch to manual keys when a point is occluded | Play the full shot: no scale drift, foot slide or sudden point jump |
 | 3 | Play the whole shot and check for drift or sliding | Occlusion sections have manual keys and no hard transition. |
 
+Recompute: place 3 points on a textured corner, a high-contrast mark and a spare, keep reprojection under 2 pixels, and review the whole shot for drift.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

@@ -112,7 +112,7 @@ Duplicate the sheet below or download the full template. Write unconfirmed where
 
 This order prevents popularity from becoming evidence and keeps a complete story from hiding a critical contradiction.
 
-## Worked positive example: source chain and event both check out
+## Worked example: source chain and event both check out
 
 This is a fictional teaching case. It does not describe a real person, institution or event.
 
@@ -126,6 +126,8 @@ Conditions: a 47-second video claims that the Qinghe Community Activity Center o
 | 4 | Look for independent corroboration | The municipal culture department published an event calendar on 18 November with the same address and time; it does not cite the uploader |
 | 5 | Check visual details | Entrance sign, street number and sign date and time agree with the records, with no critical conflict |
 | 6 | Limit the conclusion | Confirm the opening event and place; do not infer identities or accurate attendance figures |
+
+Recompute: a clip of 47 seconds gives 10:00 and 10:07 as two time points, the original file is 1920×1080, and an authority calendar supplies 1 source independent of the uploader.
 
 Final decision: use the video with the original file, center account and municipal calendar. Narration says the event occurred at that place and time, without adding unverified attendance or personal judgments. If the calendar later proves to be copied from the uploader's draft, reassess the second source's independence.
 

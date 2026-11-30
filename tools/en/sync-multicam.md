@@ -80,6 +80,8 @@ Conditions: Sync timecode first
 | 2 | Clap three times, one second apart, on every camera. Align on the first clap in post | A multicam clip exists with the correct camera count. |
 | 3 | After sync, pick a random action and check each camera. One frame is acceptable; two or more means drift | Switching follows the camera map and every shot&#x27;s source is nameable |
 
+Recompute: sync timecode to 1 frame, clap a backup take, build 1 clip, and switch 3 shots from the chart so each shot can be traced back.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

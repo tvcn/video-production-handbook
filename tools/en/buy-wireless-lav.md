@@ -67,6 +67,8 @@ Conditions: a TVCN review protocol, not a laboratory test. Lock the real rig fir
 | Battery | Covers an eight-hour shoot day | Runtime record |
 | Interference | Two kits at the same site without interference | Two-kit test |
 
+Recompute: walk the full set without a dropout, survive a turn and occlusion, cover 8 hours on one battery, run 2 kits together, and clear all 5 checks.
+
 Final decision: purchase only when every item passes. Passing on price or one specification is not enough.
 
 ## Failure and fix

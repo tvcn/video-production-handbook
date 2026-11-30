@@ -74,6 +74,8 @@ Conclusion:One executable sentence is enough for an actor; three suggestions add
 
 Reproduce once with this page's object: Write the next take as one change: walk half a beat slower
 
+Recompute: give 1 note for the next take, walk half a beat slower, run 30 seconds, and spend 5 minutes reviewing only that change.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

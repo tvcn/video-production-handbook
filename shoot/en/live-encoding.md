@@ -77,6 +77,8 @@ Conditions: Calculate uplink before bitrate
 | 2 | Set a primary stream, a hotspot backup, and a high-bitrate local recording | When the primary drops, the hotspot backup and local recording still run |
 | 3 | Rehearse a disconnection and record the dropout time and recovery steps | The rehearsal log shows the dropout time, cause, and recovery duration |
 
+Recompute: measure uplink at 1.5 times the target bitrate, keep 1 backup and 1 local file, check the bitrate every 10 minutes, and rehearse 1 network switch.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

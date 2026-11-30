@@ -78,6 +78,8 @@ Conclusion:SRT needs UTF-8, timing, and punctuation; wrong encoding shows garbag
 
 Reproduce once with this page's object: Save as UTF-8.
 
+Recompute: save as UTF-8, align captions to 1 frame, check timecodes on 3 lines, and review 30 seconds of footage within 5 minutes.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

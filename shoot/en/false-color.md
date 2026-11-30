@@ -84,6 +84,8 @@ Conditions: False color turns brightness into bands
 | 2 | Keep the sky out of red so highlight detail survives | Windows, bulbs and white walls retain layers; highlights are not a flat white block |
 | 3 | Change light or add ND first; do not raise ISO to compensate | Black clothing still shows folds; shadows are not a single black mass |
 
+Recompute: put the face in the skin zone, keep highlights out of the red warning, change light or add ND before raising ISO, and review 30 seconds twice over 10 minutes.
+
 ## Decision table
 | Situation | Preferred action | Alternative | Verification |
 |---|---|---|---|

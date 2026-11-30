@@ -96,6 +96,8 @@ Media: camera card → two backups → checksum.
 
 Reproduce once with this page's object: Media: camera card → two backups → checksum.
 
+Recompute: move media from card to backup, run an export test of 5 minutes, verify 3 files by checksum, and switch tools if the step takes over 50% of the day.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |
