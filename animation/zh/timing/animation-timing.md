@@ -43,6 +43,11 @@ verified: 2026-11-22
   <img src="/images/diagrams/zh/animation-timing.svg" width="1280" height="720" alt="同样的下落距离分成匀速与加速两种时间表：加速版的中间姿势在起点附近更密、在落地前更疏。先比较间距，再用接触帧和停顿决定动作是否成立。">
   <figcaption>看同一时刻两种间距的位置差，就能判断哪一版表达了加速。若静音读不出重量，先改关键姿势与接触帧，不要直接叠运动模糊或音效。图中为 TVCN 原创时间示意，不是物理仿真。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="animation-walk-core">
+  <img src="/images/diagrams/zh/animation-walk.svg" width="1280" height="720" alt="动画时间轨与走路循环接触帧的对照示意图。">
+  <figcaption>对照[走路循环](https://animation.tvcn.org/article/animation-walk/)的接触帧：看“加速版是否在落地前留出稀疏采样”，再比本页两张原画之间的位置差；接触帧不落在预期格子就是时间感失败。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 任务与结论
@@ -176,6 +181,8 @@ verified: 2026-11-22
 ## 继续往下：给已经在拍的人
 
 把时间表与脚步接触一起使用时，读 [走路循环：脚落地那一下](https://animation.tvcn.org/article/animation-walk/)；需要让观众预知方向时，读 [预备动作：让观众先知道](https://animation.tvcn.org/article/anticipation/)；需要把时间服务于人物变化时，读 [纪录模板：一个人、一件事、一个变化](https://formats.tvcn.org/article/documentary-template/)。
+
+要理解时间分配如何变成可见重量，先读 [动画史：从赛璐珞到 3D](https://context.tvcn.org/article/animation-history/)。
 
 ## 参考与延伸阅读
 

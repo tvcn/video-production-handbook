@@ -45,6 +45,11 @@ verified: 2026-11-22
   <img src="/images/diagrams/en/stop-motion.svg" width="1280" height="720" alt="Stop motion locks camera, lights, exposure and set before dividing the exposure count into measurable per-frame travel. Flicker or support drift in a test returns to the relevant lock; only a stable test proceeds to production.">
   <figcaption>Check whether the four locks on the left share one settings record, then reproduce each travel segment on the right with a ruler. After a failed test, change one variable and reshoot; do not replace on-set diagnosis with post stabilisation. Original TVCN process diagram, not location footage.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="stop-motion-set-core">
+  <img src="/images/diagrams/en/stop-motion-set.svg" width="1280" height="720" alt="Comparison diagram of stop-motion exposure travel and set perspective lines.">
+  <figcaption>compare the perspective lines in Stop-motion Set: check whether the scale stays in place after camera, light and exposure are locked, then recount exposures and travel here; a drifting set wastes the move.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Task and answer
@@ -178,6 +183,8 @@ Final decision: hand the section to edit or sound only after the stability test,
 ## Go deeper: for people already shooting
 
 Read [Stop-Motion Motion Blur: Shoot It Twice](https://animation.tvcn.org/article/stop-motion-motion-blur/) for two-pass motion blur, [Stop-Motion Set: Scale and Perspective](https://animation.tvcn.org/article/stop-motion-set/) for set scale and perspective lines, and [Brand Film: Make Them Believe One Sentence](https://formats.tvcn.org/article/brand-film/) when production choices must serve one message.
+
+To see why stop-motion locks physical conditions first, read [Animation History: from cel to 3D](https://context.tvcn.org/en/article/animation-history/) first.
 
 ## References and further reading
 

@@ -44,6 +44,11 @@ verified: 2026-11-22
   <img src="/images/diagrams/zh/animation-walk.svg" width="1280" height="720" alt="走路循环由接触、下沉、经过、上升四组姿势组成半步，左右各重复一次；支撑脚在接触后保持世界坐标不动，重心先下降再上升，末帧到首帧还要单独检查速度与接缝。">
   <figcaption>先看支撑脚标记是否始终钉在同一世界坐标，再看重心轨迹是否有低点与高点。四组关键姿势不过关时不要补中间画；接缝必须连续播放，不能只比较首尾静帧。图中为 TVCN 原创动作示意，不是动作捕捉数据。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="animation-timing-core">
+  <img src="/images/diagrams/zh/animation-timing.svg" width="1280" height="720" alt="走路循环接触帧与两条时间轨的对照示意图。">
+  <figcaption>对照[动画时间感](https://animation.tvcn.org/article/animation-timing/)的两条时间轨：看“接触帧前后采样是否变密”，再回到本页脚掌落地那一帧；匀速铺满整步会让重量消失。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 任务与结论
@@ -191,6 +196,8 @@ verified: 2026-11-22
 
 <!-- DEEP_DIVE_END -->
 <!-- SOURCES_START -->
+要理解循环为何要按时间分配而不是按张数分配，先读 [动画史：从赛璐珞到 3D](https://context.tvcn.org/article/animation-history/)。
+
 ## 参考与延伸阅读
 
 - [S63] [Toon Boom：官方文档](https://docs.toonboom.com/)。来源入口沿用本站 2026-11-26 访问记录，2026-11-28 更新用途映射。用于核对二维时间线、关键帧、绘制和图层术语；不规定走路必须使用多少张画，也不证明本文循环的表演结果。

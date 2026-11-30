@@ -44,6 +44,11 @@ verified: 2026-11-22
   <img src="/images/diagrams/zh/2d-animation.svg" width="1280" height="720" alt="2D 动画先由五个关键姿势确定起点、转折和终点，再加入 breakdown 控制加速与减速，随后补中间画；循环还要单独检查末帧到首帧的接缝。">
   <figcaption>先看上方关键姿势能否静音讲清动作；能讲清才进入 breakdown 和中间画。右侧循环接缝必须单独播放验证，不能靠相邻静帧看起来相似就判定通过。图中为 TVCN 原创流程示意，不是软件截图。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="animation-walk-core">
+  <img src="/images/diagrams/zh/animation-walk.svg" width="1280" height="720" alt="2D 动画关键姿势与走路循环接触帧的对照示意图。">
+  <figcaption>对照[走路循环](https://animation.tvcn.org/article/animation-walk/)的接触帧：看“关键姿势能否静音讲清动作”之外，还要比末帧到首帧的接缝速度是否连续；相邻静帧相像不算通过。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 任务与结论
@@ -168,6 +173,8 @@ breakdown 是“决定怎样经过”的姿势，不是“填满距离”的姿�
 ## 继续往下：给已经在拍的人
 
 进入制作后，把动作记录与镜头条件一起交接。需要摄影机和 multiplane 时读 [2D 运镜：pan 与 multiplane](https://animation.tvcn.org/article/2d-camera/)；需要把角色、背景与光合成时读 [2D 合成：背景、前景、光](https://animation.tvcn.org/article/2d-compositing/)；需要把动作服务于一句话时读 [品牌片：先让人相信一句话](https://formats.tvcn.org/article/brand-film/)。
+
+要判断这套动作在动画史里解决什么问题，先读 [动画史：从赛璐珞到 3D](https://context.tvcn.org/article/animation-history/)。
 
 ## 参考与延伸阅读
 

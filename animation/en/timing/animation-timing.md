@@ -44,6 +44,11 @@ verified: 2026-11-22
   <img src="/images/diagrams/en/animation-timing.svg" width="1280" height="720" alt="The same falling distance has constant-speed and accelerating timing charts. The accelerating version packs poses near the start and spreads them before landing; compare spacing, then judge contact and holds.">
   <figcaption>Compare the position gap between the two versions at the same moment to see which expresses acceleration. If weight still does not read without sound, fix key poses and contact before adding motion blur or effects. Original TVCN timing diagram, not a physical simulation.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="animation-walk-core">
+  <img src="/images/diagrams/en/animation-walk.svg" width="1280" height="720" alt="Comparison diagram of animation timing tracks and walk-cycle contact frames.">
+  <figcaption>compare the contact frames in Walk Cycle: check whether the accelerated version leaves sparse samples before landing, then measure the position gap between the two keys here; a contact frame off its marked cell fails the timing test.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Task and answer
@@ -177,6 +182,8 @@ Keep at least three judgements: launch, travel and contact must have distinct ti
 ## Go deeper: for people already shooting
 
 Read [The Walk Cycle: The Foot Plant](https://animation.tvcn.org/article/animation-walk/) when combining the timing chart with foot contact, [Anticipation: Show the Next Move](https://animation.tvcn.org/article/anticipation/) when the audience must predict direction, and [Documentary Template: One Person, One Thing, One Change](https://formats.tvcn.org/article/documentary-template/) when timing must serve a human change.
+
+To see how timing becomes visible weight, read [Animation History: from cel to 3D](https://context.tvcn.org/en/article/animation-history/) first.
 
 ## References and further reading
 

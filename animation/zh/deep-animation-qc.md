@@ -39,6 +39,11 @@ source_kind: sourced
   <img src="/images/diagrams/zh/deep-animation-qc.svg" width="1280" height="720" alt="动画 QC 按版本与依赖、资产与绑定、镜头与运动、渲染与合成、交付记录五道关口顺序检查，失败后回到对应关口修复并复测。">
   <figcaption>从左侧条件进入五道关口，任何一道失败都回到该关口，只改一个变量并复测；全通过后才进入交付记录。图中为 TVCN 原创流程示意，不是软件截图。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-blockout-to-animatic-core">
+  <img src="/images/diagrams/zh/deep-blockout-to-animatic.svg" width="1280" height="720" alt="动画 QC 与 Blockout 到 Animatic 的关卡对照示意图。">
+  <figcaption>对照[从 Blockout 到 Animatic](https://animation.tvcn.org/article/deep-blockout-to-animatic/)的关卡图：看“每道门是否留下可交接物”，再回到本页 QC 表核对版本、帧规格、色彩和依赖四项；只写“检查过”不算通过。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 <h2 id="task">任务与结论</h2>
@@ -183,6 +188,8 @@ source_kind: sourced
 
 <!-- DEEP_DIVE_END -->
 <!-- SOURCES_START -->
+要回到这条 QC 链的上游，读 [动画史：从赛璐珞到 3D](https://context.tvcn.org/article/animation-history/)；横向对照 [从 Blockout 到 Animatic](https://animation.tvcn.org/article/deep-blockout-to-animatic/)；下游看 [品牌片：先让人相信一句话](https://formats.tvcn.org/article/brand-film/)。
+
 <h2>参考与延伸阅读 / 方法依据</h2>
 <ul>
 <li>[S62] <a href="https://docs.blender.org/manual/en/5.3/files/blend/open_save.html">Blender 5.3 官方手册：Opening &amp; Saving</a>，以及 <a href="https://docs.blender.org/manual/en/5.3/files/blend/compatibility.html">Compatibility</a>。2026-11-28 访问。支撑相对路径、外部依赖、文件移动和版本兼容段落；不支撑本页的验收阈值或渲染性能。</li>

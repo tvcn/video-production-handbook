@@ -40,6 +40,11 @@ source_kind: sourced
   <img src="/images/diagrams/en/deep-animation-qc.svg" width="1280" height="720" alt="Five ordered animation QC gates cover versions and dependencies, assets and rigs, camera and motion, render and compositing, and delivery records; a failure returns to its gate for a one-variable fix and retest.">
   <figcaption>Start with the conditions on the left and move through five gates. A failure returns to its gate for a one-variable fix and retest; only a full pass reaches the delivery record. Original TVCN process diagram, not a software screenshot.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-blockout-to-animatic-core">
+  <img src="/images/diagrams/en/deep-blockout-to-animatic.svg" width="1280" height="720" alt="Comparison diagram of animation QC gates and the blockout-to-animatic gates.">
+  <figcaption>compare the gate diagram on From Blockout to Animatic: check whether every gate leaves a handoff, then match the QC sheet against version, frame spec, colour and dependencies; a note saying checked is not enough.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 <h2 id="task">Task and answer</h2>
@@ -184,6 +189,8 @@ source_kind: sourced
 
 <!-- DEEP_DIVE_END -->
 <!-- SOURCES_START -->
+For the upstream view, read [Animation History: from cel to 3D](https://context.tvcn.org/en/article/animation-history/); compare [From Blockout to Animatic](https://animation.tvcn.org/en/article/deep-blockout-to-animatic/) sideways; then read [Brand Film](https://formats.tvcn.org/en/article/brand-film/) downstream.
+
 <h2>Sources and method notes</h2>
 <ul>
 <li>[S62] <a href="https://docs.blender.org/manual/en/5.3/files/blend/open_save.html">Blender 5.3 Manual: Opening &amp; Saving</a> and <a href="https://docs.blender.org/manual/en/5.3/files/blend/compatibility.html">Compatibility</a>. Accessed 2026-11-28. Supports relative paths, external dependencies, file moves and version compatibility; it does not support this page's acceptance thresholds or render performance.</li>

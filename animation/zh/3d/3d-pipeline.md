@@ -43,6 +43,11 @@ verified: 2026-11-22
   <img src="/images/diagrams/zh/3d-pipeline.svg" width="1280" height="720" alt="3D 镜头按 blockout、layout、资产与绑定、animation、灯光与渲染五道门推进；每道门都有交接物，失败后回到对应门只改一个变量并复测，最后才进入交付。">
   <figcaption>先看每道门是否留下可检查的交接物，再看失败箭头是否回到最早出错的门。构图或时间没过关时，不要靠提高渲染采样掩盖；全部门通过后才冻结交付。图中为 TVCN 原创流程示意，不是软件截图。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-animation-qc-core">
+  <img src="/images/diagrams/zh/deep-animation-qc.svg" width="1280" height="720" alt="3D 动画管线与动画 QC 四道关口的对照示意图。">
+  <figcaption>对照[动画 QC](https://animation.tvcn.org/article/deep-animation-qc/)的四道关口：看“每道门失败后是否只改一个变量”，再核本页 blockout、layout、资产、动画、渲染五道门的交接物；跳过交接物会让返工扩大。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 任务与结论
@@ -212,6 +217,8 @@ After Effects 官方指南可用于核对输出模块、渲染队列和导出术
 
 <!-- DEEP_DIVE_END -->
 <!-- SOURCES_START -->
+要知道管线为什么按这几道门拆，先读 [动画史：从赛璐珞到 3D](https://context.tvcn.org/article/animation-history/)。
+
 ## 参考与延伸阅读
 
 - [S62] [Blender：官方手册](https://docs.blender.org/manual/en/latest/)。来源入口沿用本站 2026-11-26 访问记录，2026-11-28 更新用途映射。用于核对场景文件、链接资源、相对路径、代理显示和渲染相关术语；不把手册当作五道门的行业标准，也不支撑本文构造镜头的性能或审美结果。

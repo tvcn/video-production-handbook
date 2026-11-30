@@ -45,6 +45,11 @@ verified: 2026-11-22
   <img src="/images/diagrams/en/animation-walk.svg" width="1280" height="720" alt="A walk cycle uses contact, down, passing and up poses for each half-step, repeated left and right. A support foot keeps its world position after contact while the centre of gravity falls and rises; the last-to-first-frame seam needs a separate motion check.">
   <figcaption>Check whether the support-foot marker stays at one world position, then inspect the centre-of-gravity path for a low and high point. Do not add inbetweens before the four poses pass; play the seam rather than approving it from matching stills. Original TVCN action diagram, not motion-capture data.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="animation-timing-core">
+  <img src="/images/diagrams/en/animation-timing.svg" width="1280" height="720" alt="Comparison diagram of walk contact frames and two timing tracks.">
+  <figcaption>compare the two timing tracks in Animation Timing: check whether samples cluster around contact, then return to the footfall frame here; even spacing across the step removes weight.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Task and answer
@@ -192,6 +197,8 @@ Carry the loop record into production with anticipation and character-support ch
 
 <!-- DEEP_DIVE_END -->
 <!-- SOURCES_START -->
+To see why a cycle is timed rather than counted in drawings, read [Animation History: from cel to 3D](https://context.tvcn.org/en/article/animation-history/) first.
+
 ## References and further reading
 
 - [S63] [Toon Boom official documentation](https://docs.toonboom.com/). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Checks 2D timeline, keyframe, drawing and layer terminology. It does not prescribe drawing counts or prove this loop's performance.

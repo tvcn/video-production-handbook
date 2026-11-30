@@ -44,6 +44,11 @@ verified: 2026-11-22
   <img src="/images/diagrams/en/3d-pipeline.svg" width="1280" height="720" alt="A 3D shot passes five gates covering blockout, layout, assets and rigging, animation, and lighting and render. Each gate produces a handoff; a failure returns to the earliest affected gate for a one-variable fix and retest before delivery.">
   <figcaption>Check that every gate leaves an inspectable handoff, then follow the failure arrow to the earliest affected gate. Do not hide failed timing or composition with more render samples; freeze delivery only after every gate passes. Original TVCN process diagram, not a software screenshot.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-animation-qc-core">
+  <img src="/images/diagrams/en/deep-animation-qc.svg" width="1280" height="720" alt="Comparison diagram of the 3D pipeline and the four animation QC gates.">
+  <figcaption>compare the four gates in Animation QC: check whether a failed gate changes only one variable, then match the handoffs across blockout, layout, assets, animation and render; skipped handoffs widen rework.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Task and answer
@@ -213,6 +218,8 @@ Carry the shot record into production with the animatic and retrospective. Read 
 
 <!-- DEEP_DIVE_END -->
 <!-- SOURCES_START -->
+To see why the pipeline is split into these gates, read [Animation History: from cel to 3D](https://context.tvcn.org/en/article/animation-history/) first.
+
 ## References and further reading
 
 - [S62] [Blender Official Manual](https://docs.blender.org/manual/en/latest/). The source entry carries forward the site's 2026-11-26 access record; the use mapping was updated on 2026-11-28. Checks scene files, linked resources, relative paths, proxy display and rendering terminology. It is not an industry standard for the five gates and does not support this constructed shot's performance or aesthetic result.

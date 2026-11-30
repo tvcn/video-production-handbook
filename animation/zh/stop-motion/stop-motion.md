@@ -44,6 +44,11 @@ verified: 2026-11-22
   <img src="/images/diagrams/zh/stop-motion.svg" width="1280" height="720" alt="定格拍摄先锁定相机、灯光、曝光与场景，再把总帧数拆成可测量的逐帧位移；测试片出现闪烁或支架漂移时回到对应锁定项，稳定后才进入正式拍摄。">
   <figcaption>看左侧四个锁定项是否共用同一份设置记录，再看右侧每段位移能否用尺子复现。测试片失败时只改一个变量并重拍；不要用后期稳定代替现场排查。图中为 TVCN 原创流程示意，不是实拍。</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="stop-motion-set-core">
+  <img src="/images/diagrams/zh/stop-motion-set.svg" width="1280" height="720" alt="定格动画曝光位移与布景透视线的对照示意图。">
+  <figcaption>对照[定格布景](https://animation.tvcn.org/article/stop-motion-set/)的透视线：看“相机、灯光、曝光锁定后，标尺是否还在原位”，再回本页数曝光张数与位移；布景漂移会让逐帧移动前功尽弃。</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## 任务与结论
@@ -177,6 +182,8 @@ verified: 2026-11-22
 ## 继续往下：给已经在拍的人
 
 需要两遍曝光制作运动模糊时，读 [定格运动模糊：拍两遍](https://animation.tvcn.org/article/stop-motion-motion-blur/)；需要布景尺度与透视线时，读 [定格布景：尺度与透视线](https://animation.tvcn.org/article/stop-motion-set/)；需要让制作选择服务于一句话时，读 [品牌片：先让人相信一句话](https://formats.tvcn.org/article/brand-film/)。
+
+要知道定格为什么要先锁住画面里的物理条件，先读 [动画史：从赛璐珞到 3D](https://context.tvcn.org/article/animation-history/)。
 
 ## 参考与延伸阅读
 

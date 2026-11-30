@@ -45,6 +45,11 @@ verified: 2026-11-22
   <img src="/images/diagrams/en/2d-animation.svg" width="1280" height="720" alt="2D animation starts with five key poses for the beginning, turn and end, adds breakdowns to control acceleration and deceleration, then fills inbetweens; a loop needs a separate check from its last frame back to its first.">
   <figcaption>First decide whether the key poses explain the action without sound; only then add breakdowns and inbetweens. Play the loop seam on the right as moving images rather than approving it from similar stills. Original TVCN process diagram, not a software screenshot.</figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="animation-walk-core">
+  <img src="/images/diagrams/en/animation-walk.svg" width="1280" height="720" alt="Comparison diagram of 2D key poses and walk-cycle contact frames.">
+  <figcaption>compare the contact frames in Walk Cycle: look at whether key poses read without sound, then check the seam speed from last frame to first; similar stills do not pass.</figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 ## Task and answer
@@ -169,6 +174,8 @@ Final decision: do not begin inbetweening or paint until the five key poses pass
 ## Go deeper: for people already shooting
 
 Carry the action record into production with the shot conditions. Read [2D Camera: Pan and Multiplane](https://animation.tvcn.org/article/2d-camera/) for camera and multiplane work, [2D Compositing: Separate Background, Character, Light](https://animation.tvcn.org/article/2d-compositing/) when combining character, background and light, and [Brand Film: Make Them Believe One Sentence](https://formats.tvcn.org/article/brand-film/) when the action must serve one message.
+
+To see what problem this action solves in animation history, read [Animation History: from cel to 3D](https://context.tvcn.org/en/article/animation-history/) first.
 
 ## References and further reading
 
