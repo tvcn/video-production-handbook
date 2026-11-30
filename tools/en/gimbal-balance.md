@@ -71,13 +71,19 @@ Conclusion:Balance each axis with the others locked; five minutes before power s
 
 ## Worked example
 
-Conditions: Balance each axis with the others locked;
+Conditions: a TVCN-authored composite drill, not a client case or lab test. One gimbal, all 3 axis locks and the full 3-item build: lens, matte box and cables; level each axis once at 45 degrees for 2 seconds, then listen to the motor for 10 seconds after power-on.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Lock tilt, roll and pan. Adjust tilt front/back first, then roll left/right, then pan | Axes are locked and adjusted in pan, tilt, roll order. |
-| 2 | Tilt each axis 45° by hand; the camera should stay. If it falls, move the center of gravity | Each axis returns to center after a nudge without drifting. |
-| 3 | Power on and auto-calibrate. Rebalance after a lens or battery change | Balance completes before power-on and motors do not constantly correct. |
+| 1 | Cut power, lock all 3 axes and fit the full 3-item build; set tilt front/back first | Tilt holds its position when released; 0 axes swing on their own |
+| 2 | Lock tilt, set roll left/right, then tilt roll by 45 degrees for 2 seconds and release | Roll returns to the same spot in 2 checks with 0 drift |
+| 3 | Lock roll, set pan, then nudge each of the 3 axes once and log where it stops | All 3 axes return to center in 3 checks |
+| 4 | Power on, run 1 auto-calibration and listen to the motor for 10 seconds in 2 passes | 0 continuous hum in 10 seconds; only fine corrections are audible |
+| 5 | Change the lens or battery, re-level all 3 axes once, then walk 5 metres at low speed and replay in 2 passes | 0 tilt and 0 unusual motor noise in the 5-metre playback |
+
+Failure contrast: if the motor hums continuously in step 4, step 3 left 1 axis unbalanced. Switch off and re-level that axis in 1 pass; do not repeat auto-calibration 2 times — a motor that keeps fighting the load heats up and drains the battery.
+
+Final decision: all 3 axes hold at 45 degrees and the motor is silent for 10 seconds after power-on; only then is the gimbal ready to shoot.
 
 ## Decision table
 

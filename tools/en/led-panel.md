@@ -73,17 +73,20 @@ Two independent tests with separate verdicts. Do not let brightness hide a colou
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a lab test; one LED panel, white paper and a hand, shot indoors at fixed white balance.
+Conditions: a TVCN composite exercise, not a client case or lab test. 1 LED panel, 1 sheet of white paper, 1 hand, 1 piece of red cloth and 1 green plant; 3 samples at fixed white balance, dimming swept from 100% to 10% in 3 steps, and 1 illuminance reading at 1 metre.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Shoot white paper and a hand at 5600K, 100% | Samples exist at fixed white balance |
-| 2 | Look for green skin and dirty red/green | A green or magenta cast can be named explicitly |
-| 3 | Sweep dimming from high to low | Flicker, casts or steps at low output are recorded |
-| 4 | Measure one-metre illuminance | A number exists to judge key-light suitability |
-| 5 | Check diffusion evenness and grid fit | Whether edges spill when the panel is close to a face |
+| 1 | Set the panel to 5600K and 100% and shoot the paper and the hand at fixed white balance | 2 samples share the same white balance and can be compared side by side |
+| 2 | Add 1 frame of red cloth and 1 of the green plant; look for a green or magenta cast on the hand | 1 cast in 3 samples can be named explicitly |
+| 3 | Sweep dimming from 100% to 10% in 3 steps and shoot 1 frame at each step | 0 flicker and 0 steps in 3 frames, or the failing step is logged |
+| 4 | Take 1 illuminance reading at 1 metre and judge key-light suitability | 1 number can be checked against the key-light requirement |
+| 5 | Look for 1 edge spill when the panel is close to a face, fit a grid and shoot 1 more frame | 2 frames show whether the bright edge disappears or the light must be replaced |
+| 6 | Replace the light in 1 pass if colour fails; if only brightness is short, log it as fill in 1 line | Either of the 2 outcomes is recorded with a reason |
 
-Final decision: use it as a key only if colour passes and one-metre illuminance is sufficient; if colour fails, replace the light; if only brightness is short, keep it as fill.
+Failure contrast: if step 4 relies on the wattage printed on the box instead of 1 reading at 1 metre, the key may be 1 stop short. Select by the measured number; do not lift a green cast in post.
+
+Final decision: use the panel as key only when colour passes, the 1-metre reading is sufficient and 3 dimming steps stay clean; replace it if colour fails and keep it as fill if only brightness is short.
 
 ## Decision table
 

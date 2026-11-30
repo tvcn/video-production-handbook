@@ -66,17 +66,19 @@ One room-tone sample, three passes, in order.
 
 ## Worked example
 
-Conditions: a TVCN-authored composite drill, not a client case or lab measurement; 30 seconds of indoor room tone compared on consumer Bluetooth headphones and closed monitoring headphones.
+Conditions: a TVCN-authored composite drill, not a client case or lab test. 30 seconds of indoor room tone as reference, 2 pairs of headphones (consumer noise-canceling Bluetooth and closed monitoring cans), 1 listening pass on each, 2 posture changes and 1 meter cross-check.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Record 30 seconds of room tone as reference | A repeatable sample of on-set noise floor |
-| 2 | Listen on consumer noise-canceling Bluetooth cans | Noise is suppressed, sibilance softened, "sounds clean" but distorted |
-| 3 | Listen on closed monitoring headphones | True noise and sibilance are exposed, audibly different |
-| 4 | Hear your breathing, refit, listen again | Breathing disappears, proving the leak was the pads |
-| 5 | Change posture, listen, cross-check the meter | Noise judgement is stable and level matches the meter |
+| 1 | Record 30 seconds of on-set room tone before the shoot; keep playback at 1 fixed volume | The same room tone replays in 2 passes with no level change |
+| 2 | Listen once on consumer Bluetooth cans and mark where noise and sibilance are softened | 2 sibilances sound smooth, so the track seems clean but is not faithful |
+| 3 | Listen to the same 30 seconds on closed monitors and name 2 real noise and sibilance spots | 2 differences can be named; the 2 headphones lead to different judgments |
+| 4 | If you hear your breathing, refit once, then listen in 2 postures for 1 pass each | Breathing disappears and the noise-floor judgment is the same in 2 postures |
+| 5 | Cross-check the meter once; if the cans are high-impedance, add an amp and listen in 1 more pass | The listening call matches the meter reading in 1 check, with no guesswork on volume |
 
-Final decision: monitor on closed, sealed, direct-drive-matched, unflattering headphones, verified with a meter; treat consumer Bluetooth cans as reference only, never as the basis of judgement.
+Failure contrast: if both headphones sound clean in step 3, the reference was processed or the playback level was suppressed. Go back to the original 30 seconds and listen in 1 more pass; never pass dialogue on "it sounds clean."
+
+Final decision: use the headphones for on-set calls only when closed-back, sealed, direct-drive matched and unflattering all hold in 4 checks, and the meter agrees in 1 cross-check.
 
 ## Decision table
 

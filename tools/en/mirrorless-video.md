@@ -65,16 +65,19 @@ Three independent tests in order, each judged on its own:
 
 ## Worked example
 
-Conditions: a TVCN composite drill, not a client case or lab test; one mirrorless body, indoors once.
+Conditions: a TVCN composite drill, not a client case or lab test. 1 mirrorless body records 30 minutes of 4K 25p indoors, 1 pan across a railing, 1 angle comparison at 4K 60p, and 1 check each of HDMI output and external power.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Record 30 minutes of 4K 25p | It completes with no overheat stop, or the warning time is logged |
-| 2 | Pan across a railing and play back | Rolling-shutter skew is visible and described, within the project's tolerance |
-| 3 | Switch to 4K 60p and compare the angle | The crop has a before-and-after comparison and composition is redone for it |
-| 4 | Test HDMI output and external power | Output is clean and external power allows long recording |
+| 1 | Record 30 minutes at 4K 25p and note temperature and warning time | 30 minutes finish with 0 stops, or 1 warning time is logged |
+| 2 | Pan across a railing once and play back | Skew is read from 2 frames and described in 1 reviewable sentence against the project tolerance |
+| 3 | Switch to 4K 60p and compare the angle with 25p in 1 check | 25p and 60p frames are compared in 2 checks and composition is redone with 1 crop factor |
+| 4 | Test HDMI output and external power in 1 pass each | 0 output drops and external power supports recording beyond 30 minutes |
+| 5 | Log 1 line each for heat, skew and crop in 3 checks | All 3 lines cite a measurement and 0 use style words in place of a result |
 
-Final decision: a body that passes all three enters the shooting shortlist; an overheat stop or unacceptable rolling shutter means use an actively cooled camera or camcorder.
+Failure contrast: if a 3-minute test looks fine but recording stops at 20 minutes on a real shoot, the test never reproduced the heat. Record for the full 30 minutes and log the warning time; do not explain a stop with "cinematic look."
+
+Final decision: a body enters the shooting shortlist only when heat, skew and crop all pass in 3 lines; if any line fails, stop there and use an actively cooled camera or camcorder.
 
 ## Decision table
 

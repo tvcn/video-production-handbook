@@ -66,16 +66,19 @@ Complete these three in order, before rolling:
 
 ## Worked example
 
-Conditions: a TVCN composite drill, not a client case or lab test; one indoor walkthrough.
+Conditions: a TVCN composite drill, not a client case or lab test. 1 indoor walkthrough, 2 minutes of frequency scanning with 1 clean channel logged, 2 walking steps with the transmitter at the lower back, 1 main track plus 1 separate 32-bit backup, and 2 tracks played back after wrap.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Scan for two minutes and pick a clean frequency | A clean frequency is logged, not the factory setting |
-| 2 | Hide the transmitter at the lower back with the cable inside clothing | Walking two steps shows no exposed cable and no clothing rustle |
-| 3 | Record a 32-bit backup track | A backup track exists beside the main one and works independently |
-| 4 | Play back main and backup after wrap | Both are intelligible; the interfered passage can be patched from backup |
+| 1 | Scan for 2 minutes on arrival and log 1 clean channel | The log holds 1 channel instead of the factory setting |
+| 2 | Hide the transmitter at the lower back, run the cable inside clothing, walk 2 steps and make 2 checks | 0 exposed cable and 0 clothing rustle in 2 steps |
+| 3 | Check the battery and the locking connector once each, then start the main track in 2 passes | 2 checks pass with 0 loose connectors |
+| 4 | Record 1 separate 32-bit backup on the transmitter and play it back in 1 pass | The backup plays in 1 pass on its own with 0 empty files |
+| 5 | Play back main and backup tracks after wrap and mark 1 interfered passage | Both of the 2 tracks stay intelligible and 1 passage can be patched from backup |
 
-Final decision: take this kit onto the set on the logged clean band with a backup track; if no clean band can be found at a location, switch to wired or a shotgun.
+Failure contrast: if the interfered passage in step 5 is also broken on the backup, both paths shared 1 battery or 1 receiver. Use an independent battery and independent storage to make 1 new backup; "the transmitter is also recording" is not a backup.
+
+Final decision: a logged clean channel, 0 exposed cable in 2 steps and 2 intelligible tracks; only when all 3 checks pass do you start shooting. If no clean channel is found, switch to wired or a shotgun.
 
 ## Decision table
 

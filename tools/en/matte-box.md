@@ -74,17 +74,19 @@ Two independent tests with separate verdicts. Do not change both at once.
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a lab test; one ordinary zoom lens and a piece of black velvet, shot in backlight by an indoor window.
+Conditions: a TVCN composite exercise, not a client case or a lab test. 1 zoom lens and 1 piece of black velvet shot in backlight by an indoor window; 1 polarizer rotated once in 2 passes at the widest setting, then 2 NDs rotated once more in 2 passes.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Shoot black velvet in backlight at the shooting aperture | Whether a bright edge appears that does not belong in the frame |
-| 2 | Inspect box seams and flag latches from the side | The bright edge traces to one seam, not a general grey wash |
-| 3 | Seal the seam and reshoot at the same angle | The same bright edge is gone; the seal worked |
-| 4 | Load one polarizer, rotate at the widest setting | Whether corners show vignetting that changes with rotation |
-| 5 | Add two NDs and rotate again | Clipping starts earlier; note the critical filter count and focal length |
+| 1 | Shoot black velvet in backlight at the shooting aperture | 1 bright edge outside the frame is logged in 2 frames, or 0 edges |
+| 2 | Trace the edge to 1 flag seam from the side and make 2 checks of the latches | The edge maps to 1 seam and 2 checks find 1 loose latch in 2 frames |
+| 3 | Seal the seam and reshoot at the same angle in 1 pass | The same edge is gone in 2 frames, so the seal works in 1 pass |
+| 4 | Load 1 polarizer at the widest setting and rotate it once while watching 4 corners | 2 frames show 0 darkening at 4 corners in 2 checks, or the angle is logged |
+| 5 | Add 2 NDs and rotate once more, logging the filter count and focal length where clipping starts | Clipping starts earlier with 2 filters, with 1 record of the critical setting |
 
-Final decision: keep the rig that "does not leak after sealing + does not clip at the widest with the current filters." Otherwise remove a filter, switch to thinner filters, or use a lens hood instead.
+Failure contrast: if all 4 corners darken at one polarizer angle in step 4, the filter ring is too thick and clips the image circle at the widest setting. Drop back to 1 filter or use a thin ring and log the critical focal length; do not hide it by darkening in post.
+
+Final decision: 0 leaks after sealing and 0 clipped corners at the widest setting; only when both hold does the rig go on set. Otherwise remove a filter, switch to thin rings or use a lens hood.
 
 ## Decision table
 

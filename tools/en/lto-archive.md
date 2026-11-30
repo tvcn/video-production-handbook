@@ -67,17 +67,19 @@ Measure restore first, cost second, storage process last. Do not reverse the ord
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a lab test; one LTO tape and one drive, restored to disk and timed.
+Conditions: a TVCN composite exercise, not a client case or a lab test. 1 LTO tape and 1 drive, timed while restoring 1 TB to disk; a 12 TB archive with a 2-day cycle and 2 off-site copies.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Copy 1 TB from LTO to disk and time it | A measured 1 TB restore time |
-| 2 | Compare restore time with the project cycle | A clear answer: working disk or cold storage only |
-| 3 | Check generation compatibility and migration path | The drive reads the current tape and future migration is planned |
-| 4 | Check catalogue and checksums | A file can be located to a volume and partition from the catalogue |
-| 5 | Calculate cost per TB and storage conditions | A per-TB figure and two off-site copies arranged |
+| 1 | Copy 1 TB from LTO to disk with a timer and log 1 elapsed figure | The 1 TB restore has a measured time, not an estimate |
+| 2 | Compare that time with the 2-day project cycle | 1 line says cold storage only or working disk |
+| 3 | Check generation compatibility: the drive reads tapes from 1 generation back, and log 1 migration path | 1 path has an owner and a date |
+| 4 | Check the catalogue and checksums and locate 1 file down to volume and partition | 1 file is located without relying on memory |
+| 5 | Calculate cost per TB and confirm 2 off-site copies | 1 per-TB figure exists and 2 copies have storage records |
 
-Final decision: adopt LTO as cold storage only when restore time is within the cycle and there is a catalogue with checksums and two off-site copies; otherwise use drives plus cold cloud.
+Failure contrast: if step 4 cannot locate the file's volume, the write had no catalogue or checksums. Rebuild the index with catalogue software and redo the archive in 1 pass; do not find tapes by memory.
+
+Final decision: the 1 TB restore fits the cycle, the catalogue locates 1 file and 2 off-site copies exist; only when all 3 checks pass is LTO used for cold storage. Otherwise use drives plus cold cloud.
 
 ## Decision table
 

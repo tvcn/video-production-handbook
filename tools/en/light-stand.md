@@ -65,17 +65,19 @@ In this safety order, never reversed:
 
 ## Worked example
 
-Conditions: a TVCN composite drill, not a client case or lab test; one stand, one lamp and a softbox.
+Conditions: a TVCN composite drill, not a client case or lab test. 1 stand with 1 lamp and 1 softbox, 2 sandbags at the base of the tripod with total weight at least 2 times the lamp, 1 gentle push at full height and 1 cable loop kept clear of the walkway.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Hang two sandbags at the base tripod | Bag weight is logged and total is at least twice the fixture |
-| 2 | Lock the casters, raise to full height, lock the arm | Legs do not slip and the arm is locked |
-| 3 | Push the stand gently once | It springs back rather than continuing to fall |
-| 4 | Tie the cable along the stand with a trip loop | No cable crosses the walkway |
-| 5 | At wrap, lower the lamp before removing bags | The lamp is already down when weights come off |
+| 1 | Hang 2 sandbags at the tripod base and weigh them against the lamp in 2 checks | 2 bags are logged at the base, with 2 times the lamp weight or more |
+| 2 | Lock the casters, raise to full height, lock the arm and check 3 legs | 0 legs slip and the arm stays locked in 2 checks |
+| 3 | Push the stand gently once and watch which way it moves | It springs back and stops; if it keeps falling, lower it and add 1 sandbag |
+| 4 | Tie the cable along the stand and leave 1 slack loop | 0 cables cross the walkway and 1 loop is visible |
+| 5 | At wrap, lower the lamp before removing the 2 sandbags | The lamp is already down when weights come off, with 0 tip-over risk |
 
-Final decision: power on stands that spring back; lower and re-weight any that keep falling, never run a compromised stand.
+Failure contrast: if the stand keeps falling in step 3, the bags are on the arm end or weigh less than 2 times the lamp. Move them to the tripod base, add weight to 2 times the lamp and raise it again in 1 pass; do not shoot with someone holding the stand.
+
+Final decision: bags at 2 times the lamp weight, a stand that springs back and 0 cables across the walkway; only when all 3 checks pass do you power on.
 
 ## Decision table
 
