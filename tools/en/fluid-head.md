@@ -63,16 +63,19 @@ Conclusion: a fluid head lives or dies by its drag — starts and stops must be 
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a lab test; one fluid head, a full rig and one 3-5-3 pan.
+Conditions: a TVCN-authored composite drill, not a client case or lab test. 1 fluid head with the full camera build, run 3 seconds of start, 5 seconds of pan and 3 seconds of stop (3-5-3), then check the playback for a jerk.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Mount the full rig and set drag and counterbalance | With full weight, letting go holds and does not slam |
-| 2 | Do a three-second start, five-second pan, three-second stop | Start-pan-stop runs through with an even rhythm |
-| 3 | Play back for a jerk at the ends | No sudden jerk at start or stop on playback |
-| 4 | Log the drag settings | Settings are written down and reproducible at a new position |
+| 1 | Fit 3 items, lens, matte box and monitor; confirm load and balance point | Under full weight the head drops 0 times when released |
+| 2 | Release at a usual tilt and set dynamic balance to hold or drift back | 0 sudden drops in 2 releases and enough tilt range |
+| 3 | Set 2 damping controls, pan and tilt, never fully loose | Damping stays above 0 in 2 axes and a touch does not send it flying |
+| 4 | Run 3 seconds of start, 5 seconds of pan and 3 seconds of stop | The 3-5-3 move completes with a steady pace |
+| 5 | Play back once in 2 passes for starts and stops and log the damping settings | 0 jerks in playback and the setup is repeatable at another position |
 
-Final decision: set only when the ends are smooth, letting go does not slam, and the drag settings reproduce. Otherwise fix counterbalance first, then drag; do not steady the head by holding it.
+Failure contrast: if the head drops suddenly on release in step 2, fix dynamic balance in 2 passes before damping; do not hold the head down by hand, because the drop returns at a different tilt.
+
+Final decision: passes only when starts and stops are smooth, no drop on release and damping is repeatable across 3 checks; otherwise fix balance first, then the 2 damping controls.
 
 ## Decision table
 

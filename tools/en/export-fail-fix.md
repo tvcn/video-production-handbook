@@ -70,13 +70,19 @@ Conclusion:Check codec, disk space, and permissions; only then rebuild the proje
 
 ## Worked example
 
-Conditions: Check codec
+Conditions: a TVCN-authored composite drill, not a client case or lab test. Take 1 project whose export fails, check 5 categories, codec, disk, permission, media and font, changing 1 item at a time; log the failure time and percentage.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Read the exact error and note the time and percentage where it fails | The exact error and failure point are recorded. |
-| 2 | Failure at the start points to codec, path, or permissions; failure at a fixed point points to media or fonts | Codec, path, permissions, media, and fonts were checked as categories. |
-| 3 | Use a short English path, keep twice the space, and export in sections | A short English path, twice the space, and sectioned export were tested |
+| 1 | Read the raw error and log 2 items, the failure time and percentage | The error text and 2 locating records are recorded |
+| 2 | If it fails at the start check 3 items in 1 round, codec, path and permission; at a fixed point check 2 items, media and font | All 5 categories checked once with 1 verdict |
+| 3 | Switch to a short English path, leave 2 times the space, export in 2 segments | Path, space and segments are each tried once |
+| 4 | Change 1 item at a time and export 1 version each | Each item has 1 pass or 1 fail record across 2 checks |
+| 5 | Rebuild the project once only after all 5 checks are excluded | Export succeeds in 2 passes, or 1 cause is found in 2 tests |
+
+Failure contrast: if changing path and codec together in step 2 fixes it, you cannot tell which 1 worked; revert to the original, change 1 item at a time and export 1 version again until 1 cause is isolated across 2 checks, not "we tried everything".
+
+Final decision: a successful export is not a correct file; exclude the 5 types one at a time in 5 checks and isolate a single cause, then rebuild the project only after all 5 are ruled out.
 
 ## Decision table
 

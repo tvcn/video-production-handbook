@@ -64,16 +64,19 @@ Three independent tests in order:
 
 ## Worked example
 
-Conditions: a TVCN composite drill, not a client case or lab test; one lav and one recorder, indoors and outdoors once each.
+Conditions: a TVCN-authored composite drill, not a client case or lab test. Indoors and outdoors once each, 1 lavalier and 1 recorder; use 3 tests to see what 32-bit float saves and what it cannot.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Record a quiet line with peaks at −12 dB | Peaks near −12 dB, noise floor audible but not covering the line |
-| 2 | Clip once on purpose and pull down gain in playback | The clipped passage recovers intelligibility with no hard distortion |
-| 3 | Record wind without protection | Wind covers the dialogue and float cannot restore it — proof it is not insurance |
-| 4 | Record to two cards and swap one midway | The main card stops but the other keeps recording; no material is lost |
+| 1 | Record 1 quiet line with peaks near −12 dB | Peaks sit near −12 dB and noise is audible but under the line |
+| 2 | Deliberately clip once past 0 dBFS, then lower gain on playback | The clipped part is intelligible after 32-bit with 0 hard distortions |
+| 3 | Record 1 wind passage with no windscreen | Wind covers the line and float recovers 0 of it, proving it is no insurance |
+| 4 | Record to 2 cards and swap 1 mid-take | The other card keeps recording while 1 stops, with 0 lost clips |
+| 5 | Play back once and check 3 items, peaks, intelligibility and monitoring | All 3 are logged, not left to float as a safety net |
 
-Final decision: use float as headroom while keeping mic distance, wind protection and monitoring; missing any one means the recording is not dependable.
+Failure contrast: if you expect 32-bit float to rescue a line swallowed by wind in step 3, playback shows 0 recovery; add a windscreen or move the mic closer and record once more, not treat float as audio insurance that replaces mic distance.
+
+Final decision: use float as level headroom and keep 3 things, mic distance, wind protection and monitoring; missing 1 means no reliable recording.
 
 ## Decision table
 

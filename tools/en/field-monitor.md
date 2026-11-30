@@ -67,16 +67,19 @@ Outdoors, add one step: set 800 nits, load the LUT, shoot a grey card, and check
 
 ## Worked example
 
-Conditions: a TVCN composite drill, not a client case or lab test; one outdoor session, one grey card.
+Conditions: a TVCN-authored composite drill, not a client case or lab test. One outdoor session, 1 grey card; set the monitor to distinguish 5% from 10% black, check skin tone on the waveform, and trust the waveform when the three conflict.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Set 800 nits outdoors and fit the hood | The screen is readable and 5%/10% black remain distinct |
-| 2 | Load a monitoring LUT and shoot a grey card | The card has a matching waveform reading rather than an eyeballed guess |
-| 3 | Compare on-screen skin with the waveform judgment | They agree; exposure is not set from the screen alone |
-| 4 | Play the same clip on a computer | Brightness and skin do not differ by a stop |
+| 1 | Outdoors set brightness to 800 nits and fit 1 hood | The screen is readable and 5% vs 10% black stays distinct |
+| 2 | Load 1 LUT and shoot 1 grey card | The card has a waveform reading at 5%, not an eyeball guess |
+| 3 | Compare monitor skin tone with the waveform across 2 sources | The 2 agree in 2 checks, with no exposure set from the screen alone |
+| 4 | View the same clip twice on 2 machines | Brightness and skin tone differ by under 1 stop |
+| 5 | If waveform and screen keep conflicting, recalibrate brightness in 2 tests | The conflict clears after 1 test with 0 edits |
 
-Final decision: this monitor is trusted for exposure; if the screen and waveform keep disagreeing, recalibrate brightness rather than changing the footage.
+Failure contrast: if the monitor looks right in step 3 but the waveform shows skin 1 stop over, trust the waveform; recalibrate brightness in 2 tests and recheck in 2 tests, never override the waveform by changing source exposure.
+
+Final decision: use this monitor for exposure judgement; when waveform and screen conflict, recalibrate brightness first and accept only agreement within 1 stop in 2 checks, without touching the source.
 
 ## Decision table
 

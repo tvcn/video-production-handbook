@@ -68,17 +68,19 @@ Build the backbone, then verify it step by step.
 
 ## Worked example
 
-Conditions: a TVCN-authored composite drill, not a client case or lab measurement; an ordinary indoor clip with five nodes built and toggled.
+Conditions: a TVCN-authored composite drill, not a client case or lab test. Build 5 nodes (exposure, white balance, contrast, look, output) on one indoor clip and switch each one off to verify its job, locating whether the fault is in a node or the source.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Name five nodes: exposure, white balance, contrast, look, output | Five single-job nodes, order readable at a glance |
-| 2 | Exposure, then balance, then contrast, look last | The cast is removed at the balance node, not locked by the LUT |
-| 3 | Toggle each node off | Each node's toggle shows its own change, attributable |
-| 4 | Name the current version | Key versions are recoverable without undo |
-| 5 | White balance is dead in the source | Stop and return to the footage or redo the primary, not add nodes |
+| 1 | Create 5 nodes, exposure, white balance, contrast, look, output; name each | 5 nodes have clear jobs and a readable order |
+| 2 | Do 3 nodes first, exposure, white balance and contrast; keep style and LUT last of 5 nodes | The tint is removed at white balance and 0 tints stay locked by the LUT |
+| 3 | Switch off each of 5 nodes from output back, watching 1 change each | All 5 nodes produce a matching change and can be attributed |
+| 4 | Name 1 version and log 5 nodes | The version is findable with 0 undo steps |
+| 5 | If white balance is dead in the source, stop at 1 point and redo 1 primary | The fault is fixed at source with 0 nodes stacked on top |
 
-Final decision: keep the chain whose nodes can each be toggled and attributed; if any step is unclear, split and rebuild it rather than stacking.
+Failure contrast: if switching off 1 node in step 3 changes nothing, that node is misnamed or the fault is in the source; rebuild that 1 node in 2 passes instead of stacking a 6th node to hide it.
+
+Final decision: keep the chain of 5 nodes with 5 single jobs that can each be switched off; if 1 step of 5 steps cannot be attributed, rebuild it rather than stacking more nodes.
 
 ## Decision table
 

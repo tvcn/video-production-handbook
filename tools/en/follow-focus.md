@@ -65,16 +65,19 @@ Conclusion: mark one, 1.5 and two metres on the floor, have an assistant walk th
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a lab test; one lens, one follow focus and one assistant walking the marks.
+Conditions: a TVCN-authored composite drill, not a client case or lab test. 1 lens, 1 follow-focus unit and 1 walking assistant; mark 3 distances on the floor, 1 metre, 1.5 metres and 2 metres, run 10 pulls and require at least 8 within 5 cm.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Mark one, 1.5 and two metres on the floor | Three distances are clearly marked |
-| 2 | Fit the follow focus and check mesh and clearance | Gear meshes, clears the matte box, handle turns one-handed |
-| 3 | Assistant walks the marks; ten pulls | All ten landing points are recorded |
-| 4 | Count pulls within five centimetres | At least eight pass; autofocus failure conditions are named |
+| 1 | Mark 3 distances on the floor: 1 metre, 1.5 metres and 2 metres | 3 distances have clear, checkable marks |
+| 2 | Fit the follow focus and check 2 items, gear mesh and play, without blocking the matte box | Gears mesh with 0 obstruction and the knob turns one-handed |
+| 3 | Have the assistant walk between 3 marks; run 10 pulls and log each landing | All 10 landings are recorded |
+| 4 | Count pulls within 5 cm | At least 8 pass and autofocus failure conditions are named |
+| 5 | If under 8, adjust gear ratio or mark ring and run 1 more round | 1 item is fixed and retested over 10 pulls |
 
-Final decision: the follow focus is usable only when at least eight of ten pulls land within five centimetres. Otherwise fix the gear ratio, marking ring or mount clearance first; do not wave it through because "feel comes with practice".
+Failure contrast: if fewer than 8 of 10 pulls land within 5 cm in step 4, check gear travel and mounting play first, not "feel comes with practice"; fix 1 item and retest 10 pulls.
+
+Final decision: the unit is usable only when at least 8 of 10 pulls land within 5 cm; otherwise fix gear ratio, mark ring or mounting play instead of hiding an installation fault with practice.
 
 ## Decision table
 

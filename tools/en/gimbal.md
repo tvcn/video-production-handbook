@@ -64,16 +64,19 @@ Conclusion: balance all three axes before powering up. If the motors hum continu
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a lab test; one gimbal with a full rig and a ten-metre straight walk.
+Conditions: a TVCN-authored composite drill, not a client case or lab test. 1 gimbal with the full camera build; level 3 axes, walk 10 metres in a straight line and play back; fix balance and footwork as 2 separate things.
 
-| Step | Operation | Observable result |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Balance all three axes with the full rig | Released axes do not tip to one side |
-| 2 | Power on and listen to the motors | No continuous hum, only small corrections |
-| 3 | Walk ten metres in a straight line | Playback shows no vertical bounce |
-| 4 | Keep clips before and after balancing | Two clips exist and the difference is visible |
+| 1 | Count 3 items, lens, matte box and cables, into the load and level all 3 axes in 2 passes | 0 axes drift to a side when released |
+| 2 | Switch on and listen to the motor for 10 seconds once | 0 continuous hum in 10 seconds, only fine corrections |
+| 3 | Walk 10 metres in a straight line at even speed and play back once in 2 passes | 0 vertical bounce in the playback |
+| 4 | Keep 1 clip before and 1 after levelling for comparison | 2 clips can be compared with a visible difference |
+| 5 | If the motor hums, switch off and re-level 3 axes in 2 passes | After retuning the motor is quiet in 10 seconds and footage is steady again |
 
-Final decision: the gimbal is usable only when the motors stay quiet after balancing and the straight walk shows no bounce. Otherwise rebalance first, then work on the walk; do not wave it through because "post can stabilise it".
+Failure contrast: if the motor hums continuously after switch-on in step 2, it is still fighting an imbalance; switch off and re-level in 2 passes, do not mistake it for footwork and practise walking for 10 minutes, which makes shake worse and drains the battery.
+
+Final decision: passes only when the motor is quiet and 10 metres of straight walking shows 0 bounce across 2 passes; otherwise re-level first, then fix footwork, without leaning on post stabilisation.
 
 ## Decision table
 
