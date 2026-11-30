@@ -76,6 +76,8 @@ Conditions: Hard light is not ugly;
 | 2 | Watch whether the shadow cuts across an eye or the mouth | Eyes and mouth are not cut by shadow and features remain readable |
 | 3 | If it hits a feature, move the lamp or actor ten centimeters and shoot again | The fix moved the lamp or actor ten centimeters instead of swapping in a softbox |
 
+Recompute: move the lamp or actor by 10cm only, and pass only when 2 playback runs keep the shadow off the eyes and mouth; if step 3 fails, reset the light instead of hiding it behind a softbox.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

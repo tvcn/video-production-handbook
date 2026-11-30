@@ -91,6 +91,8 @@ Conditions: Digital cinema removed film from projection;
 | 2 | Confirm P3 gamut and the server key's validity window | [ ] P3 gamut and key validity are recorded |
 | 3 | Note the absence of film weave but the presence of compression and key limits | [ ] One new digital failure point is named, such as key or compression |
 
+Recompute: confirm 1 projector among 2 types (DCI 2K or 4K), log 1 line each for P3 gamut and key expiry, and pass only when 1 new digital-projection failure point can be named.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

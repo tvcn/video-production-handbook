@@ -78,6 +78,8 @@ Conditions: Set the center of gravity and footfall order before arms;
 | 2 | Roll the foot from heel to toe | The planted foot rolls heel to toe instead of sliding flat |
 | 3 | Keep vertical travel within one head height, then fix arms | Vertical travel stays within one head and the loop does not float |
 
+Recompute: draw 4 frames, keep the centre of gravity within 1 head height, and pass only after 2 checks stay anchored with the support foot rolling from heel to toe.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

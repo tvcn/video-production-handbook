@@ -76,6 +76,8 @@ Conditions: Give actors verbs: slower
 | 2 | If it is still wrong, change the verb, not the adjective | Two takes differ by one variable and the difference can be named |
 | 3 | If the actor asks why, say "do it first, we'll explain after." | The actor can repeat their next action. |
 
+Recompute: shoot 2 takes and keep 1 variable per take - 1 verb, 0 adjectives - and pass only when the actor restates 1 next action in 2 of 2 takes.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

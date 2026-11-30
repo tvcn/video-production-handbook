@@ -88,6 +88,8 @@ EDL/XML timecode, frame rate, and reel match
 
 Reproduce once with this page's object: EDL/XML timecode, frame rate, and reel match
 
+Recompute: match all 3 fields (timecode, frame rate, reel) of the EDL/XML item by item, pull back 2 sample clips, and pass only at 0 mismatches; any 1 mismatch goes back for retrieval.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

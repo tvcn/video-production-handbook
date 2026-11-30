@@ -83,6 +83,8 @@ Conditions: HDR is not a brighter SDR;
 | 2 | Grade highlights in PQ first, then make the SDR trim. Do not reverse-engineer HDR from SDR | The HDR pass is separate, not an SDR lift. |
 | 3 | Watch the SDR version on a normal TV before delivery; highlights should not glare and shadows should not crush | Watch both HDR and SDR versions; each holds its own highlights and shadows |
 
+Recompute: shoot 10-bit Log, build HDR10 and HLG as 2 separate versions, keep the SDR 1 version unboosted, and pass only after 1 review of each of the 2 versions shows highlights and shadows both holding.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

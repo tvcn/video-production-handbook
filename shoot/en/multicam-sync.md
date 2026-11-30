@@ -77,6 +77,8 @@ Conditions: Draw the camera map
 | 2 | Sync by timecode or clap and confirm all three angles align | All three angles align frame-accurately on the timeline. |
 | 3 | Check that each camera contributes different information, not the same size | Each angle offers different information, so cuts have a reason. |
 
+Recompute: give cameras A, B and C 3 distinct shot sizes, use 1 clap to align 3 feeds at 0-frame offset, and pass only when each feed adds different information.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

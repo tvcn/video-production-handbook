@@ -77,6 +77,8 @@ Conditions: In a board review
 | 2 | Change only three panels in the meeting; log the rest for next round | Only three panels change in the meeting and the rest are logged |
 | 3 | The director decides last; nobody redraws the whole board at once | After the three changes, setups and edit gaps improve concretely. |
 
+Recompute: change only 3 points in the meeting and log the rest for the next round; pass only when camera and edit gaps each show 1 improvement across 2 rounds.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

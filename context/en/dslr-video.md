@@ -86,6 +86,8 @@ Conditions: DSLR video put big sensors and interchangeable lenses in ordinary ha
 | 2 | Whip pan to expose rolling shutter | [ ] Rolling shutter appears in a whip pan and is recorded |
 | 3 | Shoot fine patterns for moiré and record audio separately | [ ] Fine patterns show moiré, and audio is recorded separately |
 
+Recompute: shoot 3 clips on a 5D Mark II - 1 clip with shallow depth of field, 1 clip with a fast pan for rolling shutter, 1 clip with fine texture for moire - and pass only with 1 recorded audio file.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

@@ -89,6 +89,8 @@ Conditions: A 2D camera is not one big pan;
 | 3 | Tune motion blur per layer and speed; foreground and background should not share one setting | One pan shows near-fast, far-slow parallax. |
 | 4 | Toggle each layer before output; check blank edges, seams and repeated texture | Far, mid, and near layers move at different speeds near 1:2:4 |
 
+Recompute: set 3 layers at far, mid and near with a 1:2:4 speed ratio, and pass after 1 pan shows fast foreground and slow background with 0 slides of the character layer.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

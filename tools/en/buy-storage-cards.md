@@ -70,6 +70,8 @@ Conditions: a TVCN review protocol, not a laboratory test. Lock the real rig fir
 
 Final decision: purchase only when every item passes. Passing on price or one specification is not enough.
 
+Recompute: capacity covers 1 to 2 hours for one camera and 30 minutes of continuous recording raises no warning; all 5 checks pass before purchase.
+
 ## Failure and fix
 
 | Symptom | Real cause | Fix |

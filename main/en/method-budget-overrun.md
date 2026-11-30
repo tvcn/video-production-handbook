@@ -99,6 +99,8 @@ Conditions: Stop nonessential gear first;
 | 2 | Shoot: losing one shot a day for three days sinks post. Re-rank the remaining shots by "can we deliver without it?" | The scope change is named: locations, days, or revision rounds. |
 | 3 | Post: unlimited revisions or more footage than budgeted. Put revision rounds in the contract and price them | The addition is quoted to the client, not absorbed. |
 
+Recompute: list 2 types of expense (incurred and pending), identify 3 changes in scope (scenes, days, revision rounds), and pass only after at least 2 rounds with the client about additions.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

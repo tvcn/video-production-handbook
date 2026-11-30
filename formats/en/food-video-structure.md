@@ -74,6 +74,8 @@ Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iP
 | 3 | Heat/time | At least one primary shot per beat. |
 | 4 | First change | Result has before/after or third party. |
 
+Recompute: split 60 seconds into 6 beats with 1 food close-up or hand action each; beat one carries 0 logos, and the result needs 1 visible change to pass.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

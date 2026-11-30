@@ -77,6 +77,8 @@ Conditions: Do not white-balance mixed light into one color;
 | 2 | Let the window stay cool and the bulb stay warm | Skin stays neutral without a green or yellow cast on one side |
 | 3 | Balance the face in between so skin does not follow the background | One white balance was not used to erase both sources into one color |
 
+Recompute: keep 2 colour temperatures with cool window light and warm bulbs, set face white balance to 1 middle stop, and pass only when 2 comparison frames show no half-cyan half-yellow skin.
+
 ## Decision table
 
 | Situation | Preferred action | Alternative | Verification |

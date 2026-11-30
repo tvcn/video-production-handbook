@@ -69,6 +69,8 @@ Conditions: a TVCN review protocol, not a laboratory test. Lock the real rig fir
 
 Final decision: purchase only when every item passes. Passing on price or one specification is not enough.
 
+Recompute: measured capacity reaches 80% of the rating, and all 5 checks pass before purchase; price alone or 1 specification does not count as complete.
+
 ## Failure and fix
 
 | Symptom | Real cause | Fix |
