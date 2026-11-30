@@ -44,9 +44,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: in one working session, join Subtext: The Thing Under the Line, Monologue: Give It a Listener and a Block and Ensemble Scene: Give Everyone a Task into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
+Task: connect subtext, monologue and group blocking in one session, and deliver a sheet with listener position, reaction action and a character-task table.
 
-Conclusion: set the input with Every key line has a contradicting or offsetting action, run one minimal action with The actor plays the hand and body, not the hidden line aloud, and judge hand-off with The audience can name what is said and what is actually wanted. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+Conclusion: 1 listener cannot leave and shows a visible reaction; the speaker does 1 thing that interrupts their own line; removing the listener visibly weakens the monologue. Relationships live in blocking and tasks, not only in dialogue.
 
 ## Conditions
 
@@ -62,27 +62,27 @@ This page is for creators who know the three single pages and need to join them 
 
 ## How to do it
 
-1. Write material, environment and acceptance in three rows; copy Every key line has a contradicting or offsetting action into the first row.
-2. Run only Subtext: The Thing Under the Line for 20 minutes. Do not add the method from Monologue: Give It a Listener and a Block.
-3. Attach Monologue: Give It a Listener and a Block: treat The actor plays the hand and body, not the hidden line aloud as a mid-point gate and stop there if it fails.
-4. Use Ensemble Scene: Give Everyone a Task as a control and judge the visible change with The audience can name what is said and what is actually wanted.
-5. Change one variable per round; archive the failed and successful versions together.
-6. Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.
-
-This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.
+1. Give 1 monologue 1 listener who cannot leave and write 1 visible reaction.
+2. Have the speaker do 1 interrupting action and watch 1 muted playback.
+3. Turn the hidden meaning into action or pause, leaving only surface dialogue.
+4. Design 2 sets of interfering actions with 1 character task each.
+5. Give 2 background characters 1 scene-related thing each.
+6. Replay once without the listener, then ask the next person to block 1 pass from the task table.
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.
+Conditions: TVCN-written drill, not a client case or a field test. 1 monologue has 1 listener, 2 action sets interfere, 2 background characters have tasks, and the listener is removed for 1 comparison pass.
 
-| Step | Operation | Result and check |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Write the condition sheet with Every key line has a contradicting or offsetting action and lock material and equipment | Three rows complete; another person can restate the input |
-| 2 | Make version A using only Subtext: The Thing Under the Line | Continue only when Every key line has a contradicting or offsetting action holds |
-| 3 | Make version B by adding Monologue: Give It a Listener and a Block and checking The actor plays the hand and body, not the hidden line aloud | The two versions differ in one variable |
-| 4 | Review with Ensemble Scene: Give Everyone a Task against The audience can name what is said and what is actually wanted | Keep the change if a difference is observable; otherwise revert |
+| 1 | Give 1 monologue 1 listener and 1 visible reaction | Listener and reaction are nameable; 0 air speeches |
+| 2 | Speaker performs 1 interrupting action; watch 1 muted playback | Viewers name the said line and the wanted thing |
+| 3 | Hidden meaning becomes action or pause; dialogue stays surface | 2 playbacks convey subtext without stating it |
+| 4 | Write 2 interfering action sets with 1 task each | Both interferences are visible on screen |
+| 5 | Give 2 background figures 1 scene-related thing each | Each has 1 visible action and 0 stand-waiting |
+| 6 | Remove listener for 1 replay; ask for 1 blocking pass | Monologue weakens; next person names who listens and who does what |
 
-Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.
+Failure contrast: if viewers know the hidden meaning in step 2 without watching the performance, the line gave it away; swap in 1 conflicting action and replay muted once. Background characters should never queue for lines; each needs 1 task that belongs to the scene.
 
 ## Decision table
 
@@ -104,20 +104,16 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 ## Acceptance checklist
 
-- [ ] Every key line has a contradicting or offsetting action
-- [ ] The actor plays the hand and body, not the hidden line aloud
-- [ ] The audience can name what is said and what is actually wanted
-- [ ] A listener is trapped in frame and their reaction is visible
-- [ ] The speaker does an action that interrupts the speech
-- [ ] Remove the listener and the monologue weakens, proving the relationship matters
-- [ ] All three gates (Every key line has a contradicting or offsetting action; The actor plays the hand and body, not the hidden line aloud; The audience can name what is said and what is actually wanted) were checked and ticked in the record.
-- [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
+- [ ] 1 listener who cannot leave has a visible reaction
+- [ ] Speaker performs 1 action that interrupts their own line
+- [ ] Monologue is visibly weaker without the listener
+- [ ] 2 interfering action sets make the relationship visible
+- [ ] 2 background figures each have 1 visible task and 0 stand-waiting
+- [ ] Listener position, reaction and task table allow 1 blocking pass; failures are archived.
 
 ## Reusable output
 
-<a href="../../../assets/templates/deep-dialogue-subtext-record.en.md" download>Download the Dialogue subtext: one person can play record template (Markdown)</a>
-
-The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.
+<a href="../../assets/templates/deep-dialogue-subtext-record.en.md" download>Download the subtext record template (Markdown)</a> Page-specific fields: 1 listener position and reaction, 1 interrupting action, 2 interfering action sets, tasks for 2 background figures, 1 listener-removal comparison, and 1 muted playback. Record only observable facts, not "tense".
 
 ## Boundaries
 

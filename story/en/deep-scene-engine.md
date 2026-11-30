@@ -44,9 +44,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: in one working session, join A Sequence: Three Scenes, One Change, Want and Stakes: What Does Losing Cost? and Escalation: Same Wall, Higher Cost into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
+Task: connect 3-scene change, scene stakes and obstacle escalation in one session, and deliver a sheet with change sentences, stakes and condition changes.
 
-Conclusion: set the input with Each of the three scenes has one change stated as "from what to what.", run one minimal action with Every scene ending changes the conditions of the next, and judge hand-off with Remove any scene and the sequence breaks, not just loses color. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+Conclusion: each of 3 scenes has 1 "from X to Y" sentence; each ending changes 1 condition of the next scene; the same wall tightens only by higher cost or less time. Remove any scene and the passage breaks rather than merely losing colour.
 
 ## Conditions
 
@@ -62,27 +62,27 @@ This page is for creators who know the three single pages and need to join them 
 
 ## How to do it
 
-1. Write material, environment and acceptance in three rows; copy Each of the three scenes has one change stated as "from what to what." into the first row.
-2. Run only A Sequence: Three Scenes, One Change for 20 minutes. Do not add the method from Want and Stakes: What Does Losing Cost?.
-3. Attach Want and Stakes: What Does Losing Cost?: treat Every scene ending changes the conditions of the next as a mid-point gate and stop there if it fails.
-4. Use Escalation: Same Wall, Higher Cost as a control and judge the visible change with Remove any scene and the sequence breaks, not just loses color.
-5. Change one variable per round; archive the failed and successful versions together.
-6. Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.
-
-This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.
+1. Write 1 "from X to Y" sentence for each of 3 scenes.
+2. Write 1 sentence per scene on what is specifically lost if it fails.
+3. Add 1 condition change at the end of each scene.
+4. Keep the same obstacle and raise the cost once in scenes 2 and 3.
+5. Delete 1 scene at a time and ask for 3 retellings.
+6. Hand over the condition table and ask for a 1-pass reorder of 3 scenes.
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.
+Conditions: TVCN-written drill, not a client case or a field test. 3 scenes each have 1 change sentence, 1 stake and 1 condition change; 1 obstacle escalates twice; 3 deletion retellings are run.
 
-| Step | Operation | Result and check |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Write the condition sheet with Each of the three scenes has one change stated as "from what to what." and lock material and equipment | Three rows complete; another person can restate the input |
-| 2 | Make version A using only A Sequence: Three Scenes, One Change | Continue only when Each of the three scenes has one change stated as "from what to what." holds |
-| 3 | Make version B by adding Want and Stakes: What Does Losing Cost? and checking Every scene ending changes the conditions of the next | The two versions differ in one variable |
-| 4 | Review with Escalation: Same Wall, Higher Cost against Remove any scene and the sequence breaks, not just loses color | Keep the change if a difference is observable; otherwise revert |
+| 1 | Write 1 from-X-to-Y sentence per scene | 3 changes are each retold in 1 sentence |
+| 2 | Write 1 specific loss per scene | 3 stakes are named without backstory |
+| 3 | Add 1 condition change at each ending | 3 conditions are marked; deleting 1 scene needs 1 transition |
+| 4 | Keep 1 obstacle; raise cost once in scene 2 and once in scene 3 | 2 escalations make the wall harder to yield |
+| 5 | Delete 1 scene at a time; ask for 3 retellings | All 3 passages break rather than thin out |
+| 6 | Attach the condition table; ask for 1 reorder of 3 scenes | Order and conditions match without verbal help |
 
-Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.
+Failure contrast: if the plot still runs after deleting a scene in step 3, that scene did not change a condition; add 1 condition line and re-run 1 deletion test. Backstory cannot replace a present stake: viewers need what the character wants now.
 
 ## Decision table
 
@@ -104,20 +104,16 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 ## Acceptance checklist
 
-- [ ] Each of the three scenes has one change stated as "from what to what."
-- [ ] Every scene ending changes the conditions of the next
-- [ ] Remove any scene and the sequence breaks, not just loses color
-- [ ] One main question per scene
-- [ ] Situation differs at the end
-- [ ] Scene one establishes the norm
-- [ ] All three gates (Each of the three scenes has one change stated as "from what to what."; Every scene ending changes the conditions of the next; Remove any scene and the sequence breaks, not just loses color) were checked and ticked in the record.
-- [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
+- [ ] 3 scenes each have 1 from-X-to-Y change sentence
+- [ ] 1 stake per scene names a specific loss
+- [ ] 3 condition changes are written at scene endings
+- [ ] 1 obstacle escalates twice with accumulated pressure
+- [ ] Removing any 1 scene breaks the passage in 3 retellings
+- [ ] Condition table lets the next person reorder 3 scenes once; failures are archived.
 
 ## Reusable output
 
-<a href="../../../assets/templates/deep-scene-engine-record.en.md" download>Download the Scene engine: want, obstacle, turn record template (Markdown)</a>
-
-The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.
+<a href="../../assets/templates/deep-scene-engine-record.en.md" download>Download the scene-engine record template (Markdown)</a> Page-specific fields: 3 change sentences, 3 stakes, 3 condition changes, 2 escalations of 1 obstacle, 3 deletion retellings, and the condition table. Record only observable facts, not "dramatic".
 
 ## Boundaries
 

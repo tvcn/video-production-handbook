@@ -44,9 +44,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: in one working session, join Midpoint Turn: Change the Method, Not the Goal, Ending: Stop After the Choice and Script Format: Make the Whole Crew Read It the Same Way into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
+Task: connect the midpoint turn, the ending and screenplay format in one session, and deliver a sheet with the unchanged goal line, 3 actions per column and a format check.
 
-Conclusion: set the input with The goal line is identical before and after midpoint; it is not swapped, run one minimal action with Each column has three filmable actions and the methods look different, and judge hand-off with Without dialogue, the audience can name what method changed. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+Conclusion: the goal line reads identically before and after the midpoint; each column holds 3 filmable actions; viewers name the new method without dialogue. The ending stops on the 1st action or silence after the choice, with no summary line.
 
 ## Conditions
 
@@ -62,27 +62,27 @@ This page is for creators who know the three single pages and need to join them 
 
 ## How to do it
 
-1. Write material, environment and acceptance in three rows; copy The goal line is identical before and after midpoint; it is not swapped into the first row.
-2. Run only Midpoint Turn: Change the Method, Not the Goal for 20 minutes. Do not add the method from Ending: Stop After the Choice.
-3. Attach Ending: Stop After the Choice: treat Each column has three filmable actions and the methods look different as a mid-point gate and stop there if it fails.
-4. Use Script Format: Make the Whole Crew Read It the Same Way as a control and judge the visible change with Without dialogue, the audience can name what method changed.
-5. Change one variable per round; archive the failed and successful versions together.
-6. Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.
-
-This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.
+1. Put the goal line before and after midpoint side by side and compare once character by character.
+2. Write 3 filmable actions in each of 2 columns.
+3. Record 1 proof the old method worked and 1 proof it failed at the midpoint.
+4. End on the 1st action or silence after the choice and delete 1 explanatory line.
+5. Lay out 1 page with scene number, time, interior/exterior and sound cues.
+6. Ask a stagehand to find 1 location by number and a viewer to retell the method change once.
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.
+Conditions: TVCN-written drill, not a client case or a field test. The goal line is compared once, 2 columns hold 3 actions each, 1 explanatory line is cut, and a stagehand finds 1 set by number.
 
-| Step | Operation | Result and check |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Write the condition sheet with The goal line is identical before and after midpoint; it is not swapped and lock material and equipment | Three rows complete; another person can restate the input |
-| 2 | Make version A using only Midpoint Turn: Change the Method, Not the Goal | Continue only when The goal line is identical before and after midpoint; it is not swapped holds |
-| 3 | Make version B by adding Ending: Stop After the Choice and checking Each column has three filmable actions and the methods look different | The two versions differ in one variable |
-| 4 | Review with Script Format: Make the Whole Crew Read It the Same Way against Without dialogue, the audience can name what method changed | Keep the change if a difference is observable; otherwise revert |
+| 1 | Goal lines side by side, 1 character-by-character comparison | 0 changes in the goal; only the method column moves |
+| 2 | Write 3 filmable actions in each of 2 columns | 6 actions are filmable and the methods differ visibly |
+| 3 | 1 proof of the old method working, 1 of it failing | Viewers name the new method without dialogue |
+| 4 | End on 1st action or silence; cut 1 explanatory line | Final shot shows a result, not a summary |
+| 5 | 1 page with scene number, time, interior/exterior and sound cues | 4 format items present and 0 novel-style passages |
+| 6 | Stagehand finds 1 set by number; viewer retells 1 method change | 0 follow-up questions on set and change retold |
 
-Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.
+Failure contrast: if 1 character changes in the goal column at step 1, restore the goal and change only the method, then compare once more. A midpoint turn swaps method, not goal; the old method must first work and then fail.
 
 ## Decision table
 
@@ -104,20 +104,16 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 ## Acceptance checklist
 
-- [ ] The goal line is identical before and after midpoint; it is not swapped
-- [ ] Each column has three filmable actions and the methods look different
-- [ ] Without dialogue, the audience can name what method changed
-- [ ] Method changes, not goal
-- [ ] The old method worked first
-- [ ] The midpoint proves it fails
-- [ ] All three gates (The goal line is identical before and after midpoint; it is not swapped; Each column has three filmable actions and the methods look different; Without dialogue, the audience can name what method changed) were checked and ticked in the record.
-- [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
+- [ ] Goal line is identical across midpoint with 0 changes
+- [ ] Each of 2 columns holds 3 filmable actions
+- [ ] Viewers name the method change without dialogue
+- [ ] 1 proof of old method working and 1 of it failing are present
+- [ ] Ending stops on the 1st action or silence with no summary line
+- [ ] Scene number, time, interior/exterior and sound cues are complete; 0 set questions.
 
 ## Reusable output
 
-<a href="../../../assets/templates/deep-structure-turn-record.en.md" download>Download the Structure turn: midpoint, ending, format record template (Markdown)</a>
-
-The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.
+<a href="../../assets/templates/deep-structure-turn-record.en.md" download>Download the midpoint-turn record template (Markdown)</a> Page-specific fields: side-by-side goal comparison, 3 filmable actions per column, 1 working and 1 failing proof, the 1st action or silence after the choice, 4 format items, and the stagehand set-finding result. Record only observable facts, not "big twist".
 
 ## Boundaries
 

@@ -44,9 +44,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: in one working session, join Shot Sheet: Number, Framing, Action, Duration, Sequence Board: Shoot the Scene, Not the Script and Animatic: Time the Scene Before You Draw It into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
+Task: connect the shot list, scene board and dynamic board in one session, and deliver a sheet with 4 complete columns, reachable camera positions and a third person who can retell the order.
 
-Conclusion: set the input with Every shot has number, size, action, and seconds; no column is missing, run one minimal action with No shot runs over eight seconds without an action, and judge hand-off with A third person can repeat the shooting order from the sheet. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+Conclusion: every shot carries shot number, size, action and seconds; no shot runs past 8 seconds without action; every camera position is reachable on the floor. Hand-off is complete when a third person reads back what is shot first and what follows.
 
 ## Conditions
 
@@ -62,27 +62,26 @@ This page is for creators who know the three single pages and need to join them 
 
 ## How to do it
 
-1. Write material, environment and acceptance in three rows; copy Every shot has number, size, action, and seconds; no column is missing into the first row.
-2. Run only Shot Sheet: Number, Framing, Action, Duration for 20 minutes. Do not add the method from Sequence Board: Shoot the Scene, Not the Script.
-3. Attach Sequence Board: Shoot the Scene, Not the Script: treat No shot runs over eight seconds without an action as a mid-point gate and stop there if it fails.
-4. Use Animatic: Time the Scene Before You Draw It as a control and judge the visible change with A third person can repeat the shooting order from the sheet.
-5. Change one variable per round; archive the failed and successful versions together.
-6. Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.
-
-This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.
+1. Fill 4 columns for each shot and place 1 sample in each.
+2. Mark 2 reachable camera positions on the floor plan and remove angles nobody can stand at.
+3. Split each of 2 shots longer than 8 seconds into 2 shots.
+4. Distribute dialogue by action and merge 2 speech-only cells.
+5. Complete 4 sizes in each group: wide, medium, close and insert.
+6. Ask a third person to retell once from shot numbers; success means order and action are named.
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.
+Conditions: TVCN-written drill, not a client case or a field test. The list has 4 columns, the floor plan marks 2 positions, 2 long shots are split, and 1 third person retells the order.
 
-| Step | Operation | Result and check |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Write the condition sheet with Every shot has number, size, action, and seconds; no column is missing and lock material and equipment | Three rows complete; another person can restate the input |
-| 2 | Make version A using only Shot Sheet: Number, Framing, Action, Duration | Continue only when Every shot has number, size, action, and seconds; no column is missing holds |
-| 3 | Make version B by adding Sequence Board: Shoot the Scene, Not the Script and checking No shot runs over eight seconds without an action | The two versions differ in one variable |
-| 4 | Review with Animatic: Time the Scene Before You Draw It against A third person can repeat the shooting order from the sheet | Keep the change if a difference is observable; otherwise revert |
+| 1 | Fill 4 columns and place 1 sample in each | No column is missing; numbers give 1 clear order |
+| 2 | Mark 2 reachable positions; remove impossible angles | Both positions can be stood at; board matches plan once |
+| 3 | Split 2 shots over 8 seconds into 2 shots each | 4 new shots all carry action; 0 cells run long without action |
+| 4 | Distribute dialogue by action; merge 2 speech-only cells | Each cell holds 1 main action and no empty cells remain |
+| 5 | Complete 4 sizes and ask 1 third-person retelling | All 4 sizes are present; order and action are read back |
 
-Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.
+Failure contrast: if 1 cell still runs 9 seconds without action at step 3, set seconds first and split it into 2 shots, then review once. Drawing a pretty board before timing leaves angles the crew cannot reach and an order nobody can retell.
 
 ## Decision table
 
@@ -104,20 +103,16 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 ## Acceptance checklist
 
-- [ ] Every shot has number, size, action, and seconds; no column is missing
-- [ ] No shot runs over eight seconds without an action
-- [ ] A third person can repeat the shooting order from the sheet
-- [ ] One main action per row
-- [ ] Five columns: number, size, action, position, duration
-- [ ] Every group has wide, medium, close, and insert
-- [ ] All three gates (Every shot has number, size, action, and seconds; no column is missing; No shot runs over eight seconds without an action; A third person can repeat the shooting order from the sheet) were checked and ticked in the record.
-- [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
+- [ ] Shot number, size, action and seconds make 4 complete columns
+- [ ] 0 shots run past 8 seconds without action
+- [ ] 2 camera positions are reachable and board matches plan
+- [ ] Wide, medium, close and insert make 4 present sizes per group
+- [ ] Each cell holds 1 main action and dialogue follows action
+- [ ] A third person retells the order once; failures are archived with reasons.
 
 ## Reusable output
 
-<a href="../../../assets/templates/deep-coverage-board-record.en.md" download>Download the Coverage board: shot sheet to animatic record template (Markdown)</a>
-
-The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.
+<a href="../../assets/templates/deep-coverage-board-record.en.md" download>Download the coverage-board record template (Markdown)</a> Page-specific fields: 4 columns of number, size, action and seconds, 2 reachable positions on the floor plan, 8-second split results, 2 dialogue merges, 4 shot sizes, and 1 third-person retelling. Record only observable facts, not "nice looking".
 
 ## Boundaries
 

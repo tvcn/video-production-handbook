@@ -44,9 +44,9 @@ source_kind: sourced
 
 ## Start with the answer
 
-Task: in one working session, join Scene Transitions: Carry an Action Across the Cut, Insert Shot: One Detail Beats One Line and Board Review: Let Camera and Edit Find the Gaps into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.
+Task: connect action-based cutting, insert shots and board review in one session, and deliver a sheet with a common-action list, an insert-information table and 3 review changes.
 
-Conclusion: set the input with Adjacent scenes share at least one action, object, or sound, run one minimal action with The time jump reads without a title card, and judge hand-off with Remove the card and the audience can still say how much time passed or where they are. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.
+Conclusion: 2 adjacent scenes share at least 1 action, object or sound; the time jump reads without a title card; an insert runs 1 to 2 seconds and replaces 1 line. With the card removed, viewers still say how much time passed or where they are.
 
 ## Conditions
 
@@ -62,27 +62,27 @@ This page is for creators who know the three single pages and need to join them 
 
 ## How to do it
 
-1. Write material, environment and acceptance in three rows; copy Adjacent scenes share at least one action, object, or sound into the first row.
-2. Run only Scene Transitions: Carry an Action Across the Cut for 20 minutes. Do not add the method from Insert Shot: One Detail Beats One Line.
-3. Attach Insert Shot: One Detail Beats One Line: treat The time jump reads without a title card as a mid-point gate and stop there if it fails.
-4. Use Board Review: Let Camera and Edit Find the Gaps as a control and judge the visible change with Remove the card and the audience can still say how much time passed or where they are.
-5. Change one variable per round; archive the failed and successful versions together.
-6. Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.
-
-This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.
+1. Find 1 shared action, object or sound across 2 adjacent scenes.
+2. Remove the title card and have 1 viewer watch 1 pass.
+3. Write 1 replaced line for each of 2 insert shots.
+4. Cut inserts to 1 to 2 seconds, placed before 1 key line.
+5. Change only 3 panels in 1 review round, with 1 picked by camera and 1 by editing.
+6. Attach the action list and information table; ask for 1 re-cut without title cards.
 
 ## Worked example
 
-Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.
+Conditions: TVCN-written drill, not a client case or a field test. 2 scenes share 1 object, 2 inserts each replace 1 line, review changes 3 panels, and 1 viewer watches the card-free cut.
 
-| Step | Operation | Result and check |
+| Step | Input and action | Observable result |
 |---|---|---|
-| 1 | Write the condition sheet with Adjacent scenes share at least one action, object, or sound and lock material and equipment | Three rows complete; another person can restate the input |
-| 2 | Make version A using only Scene Transitions: Carry an Action Across the Cut | Continue only when Adjacent scenes share at least one action, object, or sound holds |
-| 3 | Make version B by adding Insert Shot: One Detail Beats One Line and checking The time jump reads without a title card | The two versions differ in one variable |
-| 4 | Review with Board Review: Let Camera and Edit Find the Gaps against Remove the card and the audience can still say how much time passed or where they are | Keep the change if a difference is observable; otherwise revert |
+| 1 | Find 1 shared action, object or sound across 2 scenes | Both scenes share 1 object and the cut connects |
+| 2 | Remove title card; 1 viewer watches 1 pass | Viewer says how much time passed or where they are |
+| 3 | Write 1 replaced line for each of 2 inserts | Both inserts replace a line, not decoration |
+| 4 | Cut inserts to 1 to 2 seconds before 1 key line | Both inserts meet the length and land before the line |
+| 5 | Review changes 3 panels; camera and editing pick 1 each | Seams read smoothly with 0 full redraws |
+| 6 | Attach list and table; ask for 1 re-cut without cards | The next person also explains the time jump unaided |
 
-Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.
+Failure contrast: if viewers are lost once the card is removed in step 2, return to the 2 adjacent scenes and recut on 1 shared object, then watch 1 more pass. Do not keep an insert that only looks good; if no replaced line can be written, delete it.
 
 ## Decision table
 
@@ -104,20 +104,16 @@ Final decision: keep the fallback that passes all three gates. Replace it only w
 
 ## Acceptance checklist
 
-- [ ] Adjacent scenes share at least one action, object, or sound
-- [ ] The time jump reads without a title card
-- [ ] Remove the card and the audience can still say how much time passed or where they are
-- [ ] The insert carries a specific piece of information, not just beauty
-- [ ] It runs one to two seconds and cuts before the key line
-- [ ] Remove it and information goes missing, proving it replaced a line
-- [ ] All three gates (Adjacent scenes share at least one action, object, or sound; The time jump reads without a title card; Remove the card and the audience can still say how much time passed or where they are) were checked and ticked in the record.
-- [ ] Both the fallback and the candidate version have records and the failure reason is traceable.
+- [ ] 2 adjacent scenes share 1 action, object or sound
+- [ ] Viewers explain time or place after 1 card-free pass
+- [ ] 2 insert shots each replace 1 specific line
+- [ ] Inserts run 1 to 2 seconds before a key line
+- [ ] Review changes only 3 panels with 1 pick each from camera and editing
+- [ ] Action list and information table allow 1 re-cut; failures are archived.
 
 ## Reusable output
 
-<a href="../../../assets/templates/deep-scene-stitch-record.en.md" download>Download the Scene stitch: transition, insert, board record template (Markdown)</a>
-
-The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.
+<a href="../../assets/templates/deep-scene-stitch-record.en.md" download>Download the scene-stitch record template (Markdown)</a> Page-specific fields: 1 shared action across 2 scenes, 1 card-free viewer pass, 2 inserts with replaced lines, 1-to-2-second lengths, 3 review panels, and the shared-action list. Record only observable facts, not "smooth".
 
 ## Boundaries
 
