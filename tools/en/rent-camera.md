@@ -109,6 +109,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "At pickup, shoot 4K video of all six". Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- SOURCES_START -->
+Read [Accessibility Check Kit](https://tvcn.org/en/article/tool-card-accessibility/) upstream, [QC: Black Frames, Frozen Frames, Dead Audio](https://post.tvcn.org/en/article/qc/) downstream and [Used Gear Check: Shutter, Mount, Sensor](https://tools.tvcn.org/en/article/used-gear-check/) sideways.
+
 ## References and further reading
 
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Rent by downtime cost, not day rate" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

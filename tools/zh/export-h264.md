@@ -105,6 +105,8 @@ sources:
 <p><strong>10 分钟练习：</strong>用现有器材做 60 秒测试，只测“1080p 用 10 到 16 Mbps，4K 用 35 到 45 Mbps”；记下两个数字：一个是你需要的，一个是器材实际给出的。</p>
 
 <!-- SOURCES_START -->
+上游读 [交付风险：从母版到客户回执](https://tvcn.org/article/deep-delivery-risk/)，下游读 [直播编码：码率、推流、备份](https://shoot.tvcn.org/article/live-encoding/)，横向读 [ProRes 导出：归档与交付](https://tools.tvcn.org/article/export-prores/)。
+
 ## 参考与延伸阅读
 
 - [S65] [ITU-T H.264](https://www.itu.int/rec/T-REC-H.264/en) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（H.264 编码标准，不是平台上传规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

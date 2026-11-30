@@ -125,6 +125,8 @@ Failure contrast: if subtitles shift after relinking at step 5, return to proxie
 - Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
 
 <!-- SOURCES_START -->
+Read [AI Workflow Kit](https://tvcn.org/en/article/tool-card-ai-kit/) upstream, [Asset management: structure, proxies, versions](https://post.tvcn.org/en/article/deep-asset-management/) downstream and [Storage chain: card, SSD, NAS and LTO](https://tools.tvcn.org/en/article/deep-storage-chain/) sideways.
+
 ## References and further reading
 
 - [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

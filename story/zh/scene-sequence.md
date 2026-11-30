@@ -127,6 +127,8 @@ sources:
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+上游读 [一场戏没变化](https://tvcn.org/article/method-scene-boring/)，下游读 [纪录模板：一个人、一件事、一个变化](https://formats.tvcn.org/article/documentary-template/)，横向读 [中点转向：换方法，不换目标](https://story.tvcn.org/article/midpoint-turn/)。
+
 ## 参考与延伸阅读
 
 - [S41] [美国编剧工会：合同与署名资源](https://www.wga.org/) — 2026-11-26 访问。用于核对「一场只推一个变化」一节的术语/方法/规则（WGA 合同与署名资源，不是中国劳动法）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

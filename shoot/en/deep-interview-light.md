@@ -123,6 +123,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>Direction → ratio → fill → background.</strong> Direction gives the face dimension; ratio separates the person from the wall; fill keeps shadow detail; background keeps attention on the subject. Do them in order and do not start by buying a lamp.</p><p>Change one variable at a time and review ten seconds. Direction first, then ratio, then fill. Change three at once and the review cannot tell which one worked. The goal is not a beautiful frame; it is a subject who keeps talking.</p>
 <!-- DEEP_DIVE_END -->
 <!-- SOURCES_START -->
+Read [Dialogue subtext: one person can play](https://story.tvcn.org/en/article/deep-dialogue-subtext/) upstream, [Interview Template: Person, Question, Scene](https://formats.tvcn.org/en/article/interview-template/) downstream and [Hard Light: The Shadow Is the Shape](https://shoot.tvcn.org/en/article/hard-light/) sideways.
+
 ## Further reading
 
 - [S31] [ARRI Cine Systems: ARRI Cine Systems](https://www.arri.com/en/cine-systems) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.

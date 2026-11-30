@@ -137,6 +137,8 @@ Download the three-act function and causality record. Fill "start—trigger—pr
 <!-- INTENT_SCOPE -->
 <section><h2>Scope</h2><p>This page handles three-act functions, turns and whole-story causality. Its cluster owner is <a href="https://story.tvcn.org/article/midpoint-turn/">Midpoint Turn: Change the Method, Not the Goal</a>; first decide there whether the midpoint truly changes method, then return here to build the three-act frame. Character choices, voice-over and composition belong to their own pages; minute ratios do not replace function.</p></section>
 <!-- SOURCES_START -->
+Read [The Ending Has No Force](https://tvcn.org/en/article/method-ending-weak/) upstream, [Scene-Space Record: Measure People, Furniture, Entrances and Sightlines](https://shoot.tvcn.org/en/article/scene-space/) downstream and [Character Arc: Not Better, Different Choices](https://story.tvcn.org/en/article/character-arc/) sideways.
+
 ## Sources and method note
 
 - [S42] [Khan Academy / Pixar: Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — Used to check broad story-teaching ideas about organizing stories around goals, obstacles and consequences. Limit: it is not a three-act timing standard and does not validate the fictional case, audience response, minute ratios or production feasibility. Registry access date: 2026-11-26.

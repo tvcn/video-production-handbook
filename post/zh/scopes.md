@@ -106,6 +106,8 @@ sources:
 <p><strong>10 分钟练习：</strong>拿一段 30 秒素材做 A/B，只改“黑位不低于 0，白位不高于 100”；记下一个时间码和一处差异，再决定是否保留。</p>
 
 <!-- SOURCES_START -->
+上游读 [纪录片伦理：拍脆弱的人](https://context.tvcn.org/article/documentary-ethics/)，下游读 [现场安全：电线、高处、道路](https://shoot.tvcn.org/article/set-safety/)，横向读 [调色：先统一，再风格](https://post.tvcn.org/article/color/)。
+
 ## 参考与延伸阅读
 
 - [S24] [ACESCentral：ACES 色彩规范](https://acescentral.com/) — 2026-11-26 访问。用于核对「波形看亮度，矢量看颜色， parade 看分离」一节的术语/方法/规则（ACES 色彩规范，不是调色教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

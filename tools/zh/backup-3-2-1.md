@@ -134,6 +134,8 @@ source_kind: sourced
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [备份三件套](https://tvcn.org/article/tool-card-storage-kit/)，下游读 [备份恢复：演一次恢复](https://post.tvcn.org/article/backup-recovery/)，横向读 [3-2-1 备份：从卡到异地](https://tools.tvcn.org/article/deep-backup-321/)。
+
 ## 参考与延伸阅读
 
 - [S70] [FFmpeg：文档](https://ffmpeg.org/documentation.html) — 2026-11-26 访问。用于核对「三份、两种介质、一份异地，当天做完」一节的术语/方法/规则（FFmpeg 编解码/封装文档，不是交付规范）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

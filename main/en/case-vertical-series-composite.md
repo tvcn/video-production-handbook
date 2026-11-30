@@ -151,6 +151,8 @@ Download and duplicate the [vertical-series episode structure, character-continu
 - Final acceptance is based on actual masters, summaries, character-state records and the current preview of the target account. This page contains no client data, client quotations or performance statistics.
 
 <!-- SOURCES_START -->
+Read [Scene stitch: transition, insert, board](https://story.tvcn.org/en/article/deep-scene-stitch/) upstream, [The Twelve Principles: Use One at a Time](https://animation.tvcn.org/en/article/animation-principles/) downstream and [Short drama case: three days, one hook, one cost](https://tvcn.org/en/article/case-short-drama-composite/) sideways.
+
 ## Experience note
 
 This is an anonymised composite teaching review, merged and rewritten from several similar vertical-series projects. People, locations, clients and amounts do not correspond to one real project, and no client data, client quotations or performance statistics are presented. Equipment, budget, headcount, runtimes and deliverables are teaching settings. The page organises single-episode structure, character continuity, stage-based batching and platform-version derivation; it does not claim platform recommendation testing, audience research or equipment measurement. No external source supports those specific methods, so the page remains experience-based and source references were removed. Platform specifications, location permission and account previews must be confirmed again for each actual project.

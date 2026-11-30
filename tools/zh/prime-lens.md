@@ -129,6 +129,8 @@ source_kind: experience
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [镜头不够剪](https://tvcn.org/article/method-no-coverage/)，下游读 [Animatic：配音、定时、改镜头](https://animation.tvcn.org/article/animatic-pipeline/)，横向读 [变焦镜头：方便与画质](https://tools.tvcn.org/article/zoom-lens/)。
+
 ## 经验说明
 
 经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列定焦、一次室内走位与三个机位；只讨论「定焦镜头：先走动，再变焦」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。文中 2 米与 35mm 为判据示例，不是测量结果。

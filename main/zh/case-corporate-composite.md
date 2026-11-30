@@ -160,6 +160,8 @@ source_kind: experience
 - 最终验收同时看三件事：主线是否可懂、动作是否真实且获授权、交付文件是否合格；任何一项都不能用精美画面替代。
 
 <!-- SOURCES_START -->
+上游读 [读稿会：只记三个问题](https://story.tvcn.org/article/table-read/)，下游读 [品牌片：模板、拆解、企业结构](https://formats.tvcn.org/article/deep-brand-film/)，横向读 [美食案例：色彩、时效与三十秒](https://tvcn.org/article/case-food-composite/)。
+
 ## 经验说明
 
 本页沿用原页“匿名复合企业案例”的文体，但不把原先无法核验的客户、金额、停线时长、修改次数或成片结果当作事实。文中步骤、订单主线和 3 分钟结构是方法整理与假设演算，不对应 TVCN 已完成的某个客户项目，也不包含外部实验室测试、客户反馈或传播效果数据。用于新项目时，必须重新记录真实对象、授权、现场限制和验收结果。

@@ -134,6 +134,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+Read [Rewrite: Delete the Explanation, Add the Action](https://story.tvcn.org/en/article/rewrite-pass/) upstream, [Anticipation: Show the Next Move](https://animation.tvcn.org/en/article/anticipation/) downstream and [ND Filter: Wide Open in Daylight](https://shoot.tvcn.org/en/article/nd-filter/) sideways.
+
 ## References and further reading
 
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Set the project rate before slow motion" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

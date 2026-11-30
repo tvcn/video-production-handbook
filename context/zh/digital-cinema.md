@@ -123,6 +123,8 @@ source_kind: sourced
 <ul><li>放映分辨率明确是 DCI 2K 或 4K。</li><li>P3 色域和密钥有效期都有记录。</li><li>能说出一个数字放映的新失败点，如密钥或压缩。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [给演员调整：只给动词，不给形容词](https://story.tvcn.org/article/actor-adjustment/)，下游读 [企业宣传拉片：六个段落怎么落地](https://formats.tvcn.org/article/corporate-video-breakdown/)，横向读 [蒙太奇：镜头开始有因果](https://context.tvcn.org/article/montage/)。
+
 ## 参考与延伸阅读
 
 - [S13] [DCI：数字电影系统规范](https://www.dcimovies.com/dci-specification/) — 2026-11-26 访问。用于核对「数字电影不是“把胶片换成传感器”，是交付标准变了」一节的术语/方法/规则（DCI 数字电影规范，不是流媒体上传规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

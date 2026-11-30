@@ -137,6 +137,8 @@ The template carries a condition sheet, logs for the three confirmations, failur
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [Dialogue subtext: one person can play](https://story.tvcn.org/en/article/deep-dialogue-subtext/) upstream, [Primary Correction: Exposure and White Balance](https://post.tvcn.org/en/article/primary-correction/) downstream and [Scope Monitor: Exposure and Color Together](https://tools.tvcn.org/en/article/scope-monitor/) sideways.
+
 ## Experience note
 
 Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed lenses and ratios once indoors and once outdoors; it covers the selection and use limits of "Anamorphic: Wide Screen, Not a Crop", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Ratios, focal lengths and distortion descriptions in the text are judgement examples, not measurements.

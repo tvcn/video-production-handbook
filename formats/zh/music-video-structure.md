@@ -132,6 +132,8 @@ source_kind: sourced
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+上游读 [结构转折：中点、结尾、格式](https://story.tvcn.org/article/deep-structure-turn/)，下游读 [资产管理：结构、代理、版本](https://post.tvcn.org/article/deep-asset-management/)，横向读 [MV 模板：主歌、副歌、记忆点](https://formats.tvcn.org/article/music-video-template/)。
+
 ## 参考与延伸阅读
 
 - [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「用动作对节拍，不用剪辑对节拍」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

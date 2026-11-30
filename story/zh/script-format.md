@@ -127,6 +127,8 @@ sources:
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+上游读 [不会写剧本](https://tvcn.org/article/method-no-script/)，下游读 [短剧：模板、拆解、剧本](https://formats.tvcn.org/article/deep-short-drama/)，横向读 [短剧剧本：30 秒一个钩子](https://story.tvcn.org/article/short-drama-script/)。
+
 ## 参考与延伸阅读
 
 - [S41] [美国编剧工会：合同与署名资源](https://www.wga.org/) — 2026-11-26 访问。用于核对「剧本是工作文件，不是文学作品」一节的术语/方法/规则（WGA 合同与署名资源，不是中国劳动法）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

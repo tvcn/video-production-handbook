@@ -125,6 +125,8 @@ source_kind: sourced
 <ul><li>能说出三色分光同时记录的流程。</li><li>红色衣服和肤色被分别取样对比。</li><li>能判断该片把颜色当奇观还是当真实，并举一个镜头。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [产品案例：一句卖点与六个镜头](https://tvcn.org/article/case-brand-product-composite/)，下游读 [二级校正：只改一块颜色](https://post.tvcn.org/article/secondary-correction/)，横向读 [流媒体：观看从频道变成列表](https://context.tvcn.org/article/streaming/)。
+
 ## 参考与延伸阅读
 
 - [S10] [BFI：电影史与动态影像研究](https://www.bfi.org.uk/) — 2026-11-26 访问。用于核对「今天怎么用」一节的术语/方法/规则（BFI 电影史与档案资料，不是设备评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

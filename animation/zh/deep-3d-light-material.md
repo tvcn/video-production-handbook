@@ -122,6 +122,8 @@ source_kind: sourced
 - 设备版本、地区规则和团队习惯会改变动作选择；最终以目标项目上的回放和交付标准验收。
 
 <!-- SOURCES_START -->
+上游读 [场景序列：三场戏推一个变化](https://story.tvcn.org/article/scene-sequence/)，下游读 [二级校正：只改一块颜色](https://post.tvcn.org/article/secondary-correction/)，横向读 [2D/3D 合成：深度、边缘与运动](https://animation.tvcn.org/article/deep-compositing-2d3d/)。
+
 ## 参考与延伸阅读
 
 - [S62] [Blender：官方手册](https://docs.blender.org/manual/en/latest/) — 2026-11-26 访问。用于核对「问题」一节的术语/方法/规则（Blender 官方手册，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

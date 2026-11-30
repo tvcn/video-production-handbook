@@ -114,6 +114,8 @@ This page only covers "Brand Film Breakdown: Build a World in Ninety Seconds"
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
 <!-- SOURCES_START -->
+Read [Sequence Board: Shoot the Scene, Not the Script](https://story.tvcn.org/en/article/sequence-board/) upstream, [How to Use One Window as Your Key Light](https://shoot.tvcn.org/en/article/window-light/) downstream and [Brand Film: Make Them Believe One Sentence](https://formats.tvcn.org/en/article/brand-film/) sideways.
+
 ## References and further reading
 
 - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Fix Three Variables First" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

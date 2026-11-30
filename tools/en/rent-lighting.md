@@ -108,6 +108,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "List lights, softboxes, stands, sandbags, cables, and gels.". Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- SOURCES_START -->
+Read [Location Release: What the Paper Says](https://context.tvcn.org/en/article/location-release/) upstream, [Lighting Style: Soft, Hard, Natural](https://shoot.tvcn.org/en/article/lighting-style/) downstream and [Audio Noise Fix: Start With the Room](https://tools.tvcn.org/en/article/audio-noise-fix/) sideways.
+
 ## References and further reading
 
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Rent by lighting roles, not lamp count" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

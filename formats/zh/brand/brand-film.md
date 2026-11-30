@@ -151,6 +151,8 @@ verified: 2026-11-28
 <p>此标题用于兼容旧内容导航。本段不提供或复述匿名客户、城市、预算与成果；90 秒维修例子明确属于教学推演。可复用的是删去与人物证据无关的城市和场面，不可照搬的是具体场景、品牌承诺与授权条件。</p>
 
 <!-- SOURCES_START -->
+上游读 [分镜表：把一句话拆成 8 个能拍的镜头](https://story.tvcn.org/article/storyboard/)，下游读 [提案：先让人看见片子](https://tools.tvcn.org/article/treatment/)，横向读 [品牌片模板：主张、证据、落点](https://formats.tvcn.org/article/brand-film-template/)。
+
 <h2>参考与延伸阅读</h2>
 <ul>
 <li>[S16] <a href="https://www.bbc.co.uk/editorialguidelines/">BBC：编辑准则</a> — 2026-11-28 访问。用于核对准确性、利益冲突和伤害等编辑原则；不是广告合规意见，也不证明本文的品牌片结构或案例有效。</li>

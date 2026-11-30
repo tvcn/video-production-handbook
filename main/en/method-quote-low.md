@@ -149,6 +149,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+Read [Cross-border Production Invoices and Tax: Contract, Invoice, Withholding](https://context.tvcn.org/en/article/invoice-tax-cross-border/) upstream, [Budget and Quote: Put Risk into the Number](https://tools.tvcn.org/en/article/budget-quote/) downstream and [The Client Keeps Revising](https://tvcn.org/en/article/method-client-revision/) sideways.
+
 ## References and further reading
 
 - [S19] [Generative Adversarial Nets (2014)](https://arxiv.org/abs/1406.2661) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Low quotes usually miss three costs" section against the original GAN paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

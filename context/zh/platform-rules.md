@@ -123,6 +123,8 @@ source_kind: sourced
 <ul><li>搬运或二剪加了自述、实拍或可核查素材。</li><li>绝对化和承诺性用语删了，改成可验证说法。</li><li>诱导互动去掉，敏感画面做了遮挡或说明。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [欲望与赌注：输了会失去什么](https://story.tvcn.org/article/want-stakes/)，下游读 [母版交付：Master、QC、平台](https://post.tvcn.org/article/deep-master-delivery/)，横向读 [算法推荐：为什么你总看到同一种](https://context.tvcn.org/article/algorithm-feed/)。
+
 ## 参考与延伸阅读
 
 - [S01] [UNESCO：媒体与信息素养课程](https://www.unesco.org/mil4teachers/en/module1) — 2026-11-26 访问。用于核对「先读社区规范，再谈流量」一节的术语/方法/规则（媒体与信息素养框架，不是具体平台规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

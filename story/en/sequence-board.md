@@ -108,6 +108,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>10-minute exercise:</strong> Write one 30-second scene with only "Draw three panels: what to show first, what" and "Fill the middle shots so information releases in". Cut every explanation and ask one person to retell what the character wants.</p>
 
 <!-- SOURCES_START -->
+Read [A Scene Has No Change](https://tvcn.org/en/article/method-scene-boring/) upstream, [Corporate Video Breakdown: Six Beats in Practice](https://formats.tvcn.org/en/article/corporate-video-breakdown/) downstream and [Animatic: Time the Scene Before You Draw It](https://story.tvcn.org/en/article/animatic-boarding/) sideways.
+
 ## References and further reading
 
 - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Lay out the cuts before drawing panels" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

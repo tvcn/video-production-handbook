@@ -132,6 +132,8 @@ source_kind: sourced
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+上游读 [婚礼案例：誓言不能补拍](https://tvcn.org/article/case-wedding/)，下游读 [片头字：先读清，再谈酷](https://post.tvcn.org/article/title-design/)，横向读 [婚礼模板：开场、仪式、祝福](https://formats.tvcn.org/article/wedding-template/)。
+
 ## 参考与延伸阅读
 
 - [S43] [BFI：国家档案馆](https://www.bfi.org.uk/bfi-national-archive) — 2026-11-26 访问。用于核对「用一天的动作，不用婚纱静物」一节的术语/方法/规则（BFI 档案资料，不是发行规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

@@ -144,6 +144,8 @@ sources:
 - 最终以目标画幅、观看尺寸和连续播放验收；特种支撑与高处拍摄必须另行做安全评估。
 
 <!-- SOURCES_START -->
+上游读 [第一次当导演：先保表演，再保机位](https://story.tvcn.org/article/directing-debut/)，下游读 [多机位同步：时间码与手动](https://tools.tvcn.org/article/sync-multicam/)，横向读 [轴线记录表：先锁左右，再决定跨轴](https://shoot.tvcn.org/article/axis-line/)。
+
 ## 参考与延伸阅读
 
 - [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-28 访问。作为摄影机、镜头与支撑系统术语背景；不直接证明观众对高、低机位的情绪反应。

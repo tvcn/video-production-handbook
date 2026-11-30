@@ -130,6 +130,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Each side wrote "what I am waiting for, where I am stuck."</li><li>The problem became tasks and an order.</li><li>One decision maker is named and the review happens after wrap.</li></ul>
 
 <!-- SOURCES_START -->
+Read [News Video: Scene, Secondhand Source, Verification](https://context.tvcn.org/en/article/news-video/) upstream, [News Template: Scene, Context, Impact](https://formats.tvcn.org/en/article/news-template/) downstream and [Colour Cast and Adjacent-Shot Matching](https://tvcn.org/en/article/method-color-cast/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 6 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "The Crew Is Fighting", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.

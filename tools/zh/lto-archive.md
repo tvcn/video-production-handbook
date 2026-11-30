@@ -133,6 +133,8 @@ source_kind: experience
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [备份三件套](https://tvcn.org/article/tool-card-storage-kit/)，下游读 [归档：三年后还能打开](https://post.tvcn.org/article/archive/)，横向读 [云渲染：成本与传输](https://tools.tvcn.org/article/cloud-render/)。
+
 ## 经验说明
 
 经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列 LTO 代际与容量、室内外各一次；只讨论「LTO 归档：长期冷备」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。文中容量、时长与每 TB 成本均为判据示例，不是测量结果。

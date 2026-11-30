@@ -108,6 +108,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only "Write one origin line per prop: who bought". Compare highlights, skin and background; keep the one that is editable.</p>
 
 <!-- SOURCES_START -->
+Read [Object Storytelling: Let a Prop Carry the Line](https://story.tvcn.org/en/article/deep-scene-object/) upstream, [Interview Template: Person, Question, Scene](https://formats.tvcn.org/en/article/interview-template/) downstream and [Prop Continuity: Photograph the Table](https://shoot.tvcn.org/en/article/prop-continuity/) sideways.
+
 ## References and further reading
 
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Dressing answers who lives here" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

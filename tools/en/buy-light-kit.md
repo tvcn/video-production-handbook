@@ -111,6 +111,8 @@ The template has a condition sheet, item-by-item checks, a failure record and an
 <p>Too much output flattens the room and makes the subject squint. Give the face direction, then match power to aperture and distance; do not use power to solve a small-light problem.</p>
 
 <!-- SOURCES_START -->
+Read [Cross-border Production Invoices and Tax: Contract, Invoice, Withholding](https://context.tvcn.org/en/article/invoice-tax-cross-border/) upstream, [Lighting Style: Soft, Hard, Natural](https://shoot.tvcn.org/en/article/lighting-style/) downstream and [Buy the Lens First: Focal Length, Aperture, Breathing](https://tools.tvcn.org/en/article/buy-lens-first/) sideways.
+
 ## References and further reading
 
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Continue: lighting hub" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

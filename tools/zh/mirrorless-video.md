@@ -130,6 +130,8 @@ source_kind: experience
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [单反拍视频：电影感下沉](https://context.tvcn.org/article/dslr-video/)，下游读 [景别记录：让信息、画幅裁切和观看距离一起成立](https://shoot.tvcn.org/article/shot-size/)，横向读 [视频助理：现场回放](https://tools.tvcn.org/article/video-assist/)。
+
 ## 经验说明
 
 经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列微单、4K 25p/60p 与室内外各一次；只讨论「微单拍视频：过热、果冻、裁切」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。文中 30 分钟与第 20 分钟为判据示例，不是测量结果。

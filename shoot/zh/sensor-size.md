@@ -128,6 +128,8 @@ sources:
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+上游读 [欲望与赌注：输了会失去什么](https://story.tvcn.org/article/want-stakes/)，下游读 [电影机：传感器、卡口、录制](https://tools.tvcn.org/article/cine-camera/)，横向读 [帧率：动作与慢动作](https://shoot.tvcn.org/article/frame-rate/)。
+
 ## 参考与延伸阅读
 
 - [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「它决定视角、景深和低光，不决定“画质”」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

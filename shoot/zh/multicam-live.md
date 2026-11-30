@@ -105,6 +105,8 @@ source_kind: sourced
 <ul><li>每台机位都有一句职责，且至少一台保全景。</li><li>所有机位同一帧率、同一快门、同一白平衡。</li><li>时码或拍手同步方案已在彩排中验证。</li><li>Program 与 ISO 分开录制，且有两张卡/两台录机。</li><li>Tally、返送、通话至少彩排一次。</li><li>故障预案写到人名和替换线。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [第一次当导演：先保表演，再保机位](https://story.tvcn.org/article/directing-debut/)，下游读 [Blockout：先定比例和机位](https://animation.tvcn.org/article/blockout/)，横向读 [多机位：同步、覆盖、走位](https://shoot.tvcn.org/article/deep-multicam/)。
+
 ## 参考与延伸阅读
 
 - [S67] [IETF：RFC 8216（HLS）](https://datatracker.ietf.org/doc/html/rfc8216) — 2026-11-26 访问。用于核对「先判断：什么时候值得上多机位」一节的术语/方法/规则（HLS 协议规范，不是直播运营建议）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

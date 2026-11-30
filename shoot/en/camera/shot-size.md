@@ -148,6 +148,8 @@ Download the [shot-size and crop record](../../../assets/templates/shot-size-rec
 - Final acceptance uses readability, action completeness and adjacent-shot continuity in the delivery frame at its intended screen size and distance; a name does not guarantee audience response.
 
 <!-- SOURCES_START -->
+Read [Screen Size and Viewing Distance: Calculate Before Framing](https://context.tvcn.org/en/article/screen-size/) upstream, [Aspect Ratio Calculator: Maximum Crop Is Not Safe Composition](https://tools.tvcn.org/en/article/aspect-calculator/) downstream and [Scene-Space Record: Measure People, Furniture, Entrances and Sightlines](https://shoot.tvcn.org/en/article/scene-space/) sideways.
+
 ## Experience note
 
 This page turns information tasks, crop records and target-viewing checks into a field method, with no new equipment tests or auditable project sample. It applies to conventional work that permits rehearsal, a baseline and final-frame preview; it excludes specialised rig safety, platform encoding parameters and unverified automatic recrop promises.

@@ -54,6 +54,8 @@ source_kind: experience
 <h2>验收</h2><ul><li>独奏对白，每个字都听清。</li><li>对白段音乐降了六到十分贝。</li><li>降了还盖就删音乐，用环境声托底。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [版权链：版权、合同、音乐](https://context.tvcn.org/article/deep-copyright-chain/)，下游读 [声音：先对白，再音乐](https://post.tvcn.org/article/sound/)，横向读 [外景风噪](https://tvcn.org/article/method-wind-noise/)。
+
 ## 经验说明
 
 经验说明：本页来自 7 个单人或 2–3 人小组项目的现场复盘，预算与周期明确；只讨论「音乐盖对白」的判断顺序，不含外部实验室测试；不适用于多机位、工会剧组、特技或高风险场景。

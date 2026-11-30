@@ -121,6 +121,8 @@ Failure contrast: if only 2 of 4 items match in step 3, return to "at least thre
 - Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
 
 <!-- SOURCES_START -->
+Read [Media Literacy](https://tvcn.org/en/article/path-literacy/) upstream, [Hard light on location: hard, mixed, practical](https://shoot.tvcn.org/en/article/deep-hard-light/) downstream and [AI compliance: labelling, deepfakes, data](https://context.tvcn.org/en/article/deep-ai-regulation/) sideways.
+
 ## References and further reading
 
 - [S01] [UNESCO: Media and Information Literacy](https://www.unesco.org/mil4teachers/en/module1) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against media and information literacy framework, not platform-specific rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

@@ -135,6 +135,8 @@ known_failures: "已知限制：同意书和隐私要求随地区、平台与主
 <!-- INTENT_SCOPE -->
 <section><h2>意图边界</h2><p>本页负责非职业演员的同意、安全边界、动作任务、排练和剪辑核对；同集群先读 <a href="https://story.tvcn.org/article/rehearsal/">排练：先走位，再给台词</a> 建立排练总流程，再回到本页处理非职业主体的特殊边界。结尾选择、群戏调度和构图分别到对应页面；高风险动作不在本页范围。</p></section>
 <!-- SOURCES_START -->
+上游读 [纪录片伦理：拍脆弱的人](https://context.tvcn.org/article/documentary-ethics/)，下游读 [教程结构：一个问题只教一件事](https://formats.tvcn.org/article/tutorial-structure/)，横向读 [群戏：让每个人都有事做](https://story.tvcn.org/article/ensemble-scene/)。
+
 ## 经验说明
 
 本页为原创编辑方法说明，不引用外部项目、客户案例或观众数据。同意、停止、安全检查和剪辑核对清单用于组织工作，不构成法律、心理或特技安全意见；人物、对白、场地与结果均为虚构教学示例。本文没有现场复拍或观众测试，具体许可与风险须按地区和项目另行确认。

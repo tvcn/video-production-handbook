@@ -129,6 +129,8 @@ The template has a walking log, framing comparisons, failure attribution and an 
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [You Have No Coverage](https://tvcn.org/en/article/method-no-coverage/) upstream, [Animatic Pipeline: Voice, Timing, Board](https://animation.tvcn.org/en/article/animatic-pipeline/) downstream and [Zoom Lens: Convenience Has a Cost](https://tools.tvcn.org/en/article/zoom-lens/) sideways.
+
 ## Experience note
 
 Experience note: this page draws on anonymous composite gear trials and on-set playbacks under the listed prime, one indoor walking exercise and three positions; it covers the selection and use limits of "Prime Lens: Move Your Feet", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The two meters and 35mm figures are example criteria, not measurements.

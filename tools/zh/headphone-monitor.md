@@ -129,6 +129,8 @@ source_kind: experience
 - 最终以目标项目上的回放和交付标准验收。
 
 <!-- SOURCES_START -->
+上游读 [录音入门组合](https://tvcn.org/article/tool-card-audio-kit/)，下游读 [对白混音：先清晰，再控制动态与掩蔽](https://post.tvcn.org/article/mix-dialogue/)，横向读 [遮光斗：滤镜与漏光](https://tools.tvcn.org/article/matte-box/)。
+
 ## 经验说明
 
 经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列环境声与佩戴方式、室内外各一次；只讨论「监听耳机：闭耳与漏音」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。文中 30 秒等数值为判据示例，不是测量要求。

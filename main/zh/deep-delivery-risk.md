@@ -114,6 +114,8 @@ sources:
 <p><strong>母版 → 规格表 → 派生 → 清单 → 回执。</strong> 母版只一个；规格表按对象分行；派生从母版出发；清单让文件可验证；回执让确认有范围。五段任何一段缺失，交付都只是“发出”，不是“完成”。</p><p>项目结束后把清单、回执和母版 tag 放进归档包；下一次交付先打开归档包，不先打开聊天记录。归档包里最值钱的不是视频，是那张能复用的规格表和回执模板。</p>
 <!-- DEEP_DIVE_END -->
 <!-- SOURCES_START -->
+上游读 [素材安全：客户隐私与泄露](https://context.tvcn.org/article/data-security/)，下游读 [母版交付：Master、QC、平台](https://post.tvcn.org/article/deep-master-delivery/)，横向读 [预算控制：报价、预留与超支](https://tvcn.org/article/deep-budget-control/)。
+
 ## 参考与延伸阅读
 
 - [S28] [Netflix 制作与交付帮助：Netflix 制作与交付帮助](https://partnerhelp.netflixstudios.com/) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。

@@ -123,6 +123,8 @@ source_kind: sourced
 - 设备版本、地区规则和团队习惯会改变动作选择；最终以目标项目上的回放和交付标准验收。
 
 <!-- SOURCES_START -->
+上游读 [覆盖与分镜：从 Shot Sheet 到 Animatic](https://story.tvcn.org/article/deep-coverage-board/)，下游读 [3D 动画管线：从 blockout 到渲染](https://animation.tvcn.org/article/3d-pipeline/)，横向读 [色彩管理：把 LUT 放在正确的位置](https://post.tvcn.org/article/color-management/)。
+
 ## 参考与延伸阅读
 
 - [S24] [ACESCentral：ACES 色彩规范](https://acescentral.com/) — 2026-11-26 访问。用于核对「问题」一节的术语/方法/规则（ACES 色彩规范，不是调色教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

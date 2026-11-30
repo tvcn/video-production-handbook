@@ -108,6 +108,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Pan across a railing or window and review". Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- SOURCES_START -->
+Read [Performance Scale: Closer Camera, Smaller Action](https://story.tvcn.org/en/article/performance-scale/) upstream, [Shutter Angle: The Amount of Blur](https://shoot.tvcn.org/en/article/shutter-angle/) downstream and [Used Gear Check: Shutter, Mount, Sensor](https://tools.tvcn.org/en/article/used-gear-check/) sideways.
+
 ## References and further reading
 
 - [S53] [Sony: FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Read the direction of motion for rolling shutter" section against FX6 official specs, not independent testing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

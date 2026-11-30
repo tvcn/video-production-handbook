@@ -130,6 +130,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Likeness media/territory/term are written.</li><li>Location is signed by owner/manager.</li><li>Minor has written guardian consent.</li><li>AI synthesis is separately cleared.</li><li>Paid media/recut are separately ticked.</li><li>Release archived in project legal folder.</li></ul>
 
 <!-- SOURCES_START -->
+Read [Want and Stakes: What Does Losing Cost?](https://story.tvcn.org/en/article/want-stakes/) upstream, [AI Audio Tool: Rights and Quality](https://tools.tvcn.org/en/article/ai-audio-tool/) downstream and [Music Licensing: Sync, Performance, and Platform Libraries](https://context.tvcn.org/en/article/music-license/) sideways.
+
 ## References and further reading
 
 - [S02] [WIPO: Copyright FAQ](https://www.wipo.int/en/web/copyright/faq-copyright) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Scope" section against WIPO copyright FAQ, not Chinese statute; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

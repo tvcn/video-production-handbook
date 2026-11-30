@@ -112,6 +112,8 @@ source_kind: experience
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [无障碍检查](https://tvcn.org/article/tool-card-accessibility/)，下游读 [Log 与曝光：波形、假色、ND](https://shoot.tvcn.org/article/deep-log-exposure/)，横向读 [稳定器调平：开机前五分钟](https://tools.tvcn.org/article/gimbal-balance/)。
+
 ## 经验说明
 
 经验说明：本页来自 6 个制作项目的操作复盘，条件为页面所列软件/机型版本与交付平台；只讨论「开机曝光检查：波形、斑马、假色」的操作顺序，不含外部实验室测试；不适用于未列版本、影院母版、广播级安全认证或法律意见。

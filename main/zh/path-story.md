@@ -105,6 +105,8 @@ source_kind: experience
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
 
 <!-- SOURCES_START -->
+上游读 [覆盖与分镜：从 Shot Sheet 到 Animatic](https://story.tvcn.org/article/deep-coverage-board/)，下游读 [短片复盘：从分镜到成片](https://animation.tvcn.org/article/animation-case/)，横向读 [14 天真人短片](https://tvcn.org/article/path-live-film/)。
+
 ## 经验说明
 
 经验说明：本页是「故事、编剧与分镜」的编辑路径，参考 6 个同类项目与教学案例；只给顺序、产出和验收，不是认证课程，也不保证接单资格、报价或平台过审。

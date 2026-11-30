@@ -134,6 +134,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+Read [Data Security: Client Privacy and Leaks](https://context.tvcn.org/en/article/data-security/) upstream, [Live Encoding: Bitrate, Uplink, Backup](https://shoot.tvcn.org/en/article/live-encoding/) downstream and [Audio Noise Fix: Start With the Room](https://tools.tvcn.org/en/article/audio-noise-fix/) sideways.
+
 ## References and further reading
 
 - [S65] [ITU-T H.264](https://www.itu.int/rec/T-REC-H.264/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Find the failing step before reinstalling" section against H.264 codec standard, not platform upload rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

@@ -93,6 +93,8 @@ source_kind: sourced
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [16mm：电影从影院走到教室](https://context.tvcn.org/article/16mm/)，下游读 [绑定交接：把“能拉”做成“能交”](https://animation.tvcn.org/article/deep-rig-handoff/)，横向读 [购买电池：容量、通信与安全](https://tools.tvcn.org/article/buy-batteries/)。
+
 ## 参考与延伸阅读
 
 - [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「先判断：你缺的是哪一环」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

@@ -132,6 +132,8 @@ source_kind: sourced
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+上游读 [第一次当导演：先保表演，再保机位](https://story.tvcn.org/article/directing-debut/)，下游读 [备份恢复：演一次恢复](https://post.tvcn.org/article/backup-recovery/)，横向读 [预备动作：让观众先知道](https://animation.tvcn.org/article/anticipation/)。
+
 ## 参考与延伸阅读
 
 - [S12] [Britannica：动画](https://www.britannica.com/art/animation) — 2026-11-26 访问。用于核对「一次只用两三条原则」一节的术语/方法/规则（Britannica 动画史条目，不是软件手册）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

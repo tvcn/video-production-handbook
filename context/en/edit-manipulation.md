@@ -122,6 +122,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>The unedited footage or full interview was found and ten seconds on each side watched.</li><li>The removed premise, opposing view, and time gap are marked.</li><li>You can say whether the conclusion changes without that line.</li></ul>
 
 <!-- SOURCES_START -->
+Read [Short-Film Economy: Cut What You Cannot Shoot](https://story.tvcn.org/en/article/short-film-economy/) upstream, [SSD RAID: Edit Array, Not Archive](https://tools.tvcn.org/en/article/ssd-raid/) downstream and [Clickbait: What the Title Promises, What the Body Gives](https://context.tvcn.org/en/article/clickbait/) sideways.
+
 ## References and further reading
 
 - [S01] [UNESCO: Media and Information Literacy](https://www.unesco.org/mil4teachers/en/module1) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Find the cuts, then ask what was removed" section against media and information literacy framework, not platform-specific rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

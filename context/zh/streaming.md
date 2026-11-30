@@ -125,6 +125,8 @@ source_kind: sourced
 <ul><li>能说出同类型在流媒体与电视的片长差异。</li><li>片头 30 秒有明确钩子，不是演职员表。</li><li>能指出列表推荐对开头结构的一个具体影响。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [故事、编剧与分镜](https://tvcn.org/article/path-story/)，下游读 [MV 拉片：歌的结构怎么变成画面](https://formats.tvcn.org/article/music-video-breakdown/)，横向读 [特艺彩色：颜色变成卖点](https://context.tvcn.org/article/technicolor/)。
+
 ## 参考与延伸阅读
 
 - [S10] [BFI：电影史与动态影像研究](https://www.bfi.org.uk/) — 2026-11-26 访问。用于核对「今天怎么用」一节的术语/方法/规则（BFI 电影史与档案资料，不是设备评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

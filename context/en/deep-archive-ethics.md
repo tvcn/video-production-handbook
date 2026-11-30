@@ -119,6 +119,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>Original → restoration → alteration → credit.</strong> The original is evidence, restoration is editing, alteration is selection, credit is responsibility. Keep all four records and archive use is not "take and run".</p><p>For every archive use, write one A4 sheet: source, permission, restoration scope, alterations, credit and contact. The sheet travels with the film, not the project; if someone questions it three years later, you can produce the paper.</p>
 <!-- DEEP_DIVE_END -->
 <!-- SOURCES_START -->
+Read [You Are Shooting Alone](https://tvcn.org/en/article/method-shoot-alone/) upstream, [Documentary: template, breakdown, ethics](https://formats.tvcn.org/en/article/deep-documentary/) downstream and [Animation History: From Cels to 3D](https://context.tvcn.org/en/article/animation-history/) sideways.
+
 ## Further reading
 
 - [S43] [BFI: BFI National Archive](https://www.bfi.org.uk/bfi-national-archive) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.

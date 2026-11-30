@@ -134,6 +134,8 @@ Download the [three-stage single-location blocking sheet (Markdown)](../../../as
 - Final acceptance uses target framing, shot strip, audio playback and delivery requirements. High-risk action, ensemble work and special permissions need separate safety and production assessment.
 
 <!-- SOURCES_START -->
+Read [A Sequence: Three Scenes, One Change](https://story.tvcn.org/en/article/scene-sequence/) upstream, [Audio Noise Fix: Start With the Room](https://tools.tvcn.org/en/article/audio-noise-fix/) downstream and [You Only Have a Vague Idea](https://tvcn.org/en/article/method-first-idea/) sideways.
+
 ## Experience note
 
 This page uses an original fictional teaching setup to explain single-room blocking, with no real project, location permission, audience test, external experiment or source ID. The original project-count claim is not evidence for this revision; people, coordinates and outcomes are teaching assumptions. The method cannot guarantee tension and does not cover high-risk action or complex ensemble staging.

@@ -135,6 +135,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 </section>
 <!-- DEEP_DIVE_END -->
 <!-- SOURCES_START -->
+Read [Documentary case: ninety minutes that cannot be repeated](https://tvcn.org/en/article/case-documentary-composite/) upstream, [Stabilizer: Walk Like You Mean It](https://shoot.tvcn.org/en/article/stabilizer/) downstream and [Exposure Check: Waveform, Zebra, False Color](https://tools.tvcn.org/en/article/exposure-check/) sideways.
+
 ## References and further reading
 
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Power off, balance, then mount the lens" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

@@ -120,6 +120,8 @@ source_kind: sourced
 <ul><li>用对方能懂的话说明了发布范围和后果。</li><li>退出机制是书面的，且随时可用。</li><li>能写出至少一项潜在伤害及应对，答案不清就不拍。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [纪录案例：不可重来的九十分钟](https://tvcn.org/article/case-documentary-composite/)，下游读 [纪录片：模板、拆解、伦理](https://formats.tvcn.org/article/deep-documentary/)，横向读 [无障碍字幕：让听不见的人也跟上](https://context.tvcn.org/article/accessibility-caption/)。
+
 ## 参考与延伸阅读
 
 - [S18] [CMSI：危险纪录片手册](https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf) — 2026-11-26 访问。用于核对「先问“他能不能承担被看见的后果”」一节的术语/方法/规则（纪录片风险与伦理手册，不是法律意见）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

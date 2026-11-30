@@ -117,6 +117,8 @@ The template has a three-tier condition sheet, an A/B variable log, item-by-item
 - Equipment versions, platform rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
 
 <!-- SOURCES_START -->
+Read [Script Format: Make the Whole Crew Read It the Same Way](https://story.tvcn.org/en/article/script-format/) upstream, [Audio Basics: Mic Position Beats Price](https://tools.tvcn.org/en/article/audio-position/) downstream and [One-Light Kit](https://tvcn.org/en/article/tool-card-lighting-kit/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 6 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "Audio Starter Kit", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.

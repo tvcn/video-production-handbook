@@ -121,6 +121,8 @@ Failure contrast: if a failure in step 4 is written only as "looks wrong", retur
 - Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
 
 <!-- SOURCES_START -->
+Read [Image History](https://tvcn.org/en/article/path-history/) upstream, [Audio Description: Say What Matters](https://post.tvcn.org/en/article/audio-description/) downstream and [AI compliance: labelling, deepfakes, data](https://context.tvcn.org/en/article/deep-ai-regulation/) sideways.
+
 ## References and further reading
 
 - [S10] [BFI: Film History and Moving Image Research](https://www.bfi.org.uk/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

@@ -143,6 +143,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 - You know phones changed not only gear but publishing speed.
 
 <!-- SOURCES_START -->
+Read [You Only Have a Phone](https://tvcn.org/en/article/method-phone-only/) upstream, [Handheld: Let Breathing Into the Frame](https://shoot.tvcn.org/en/article/handheld/) downstream and [1839: Photography Becomes a Reproducible Image](https://context.tvcn.org/en/article/1839/) sideways.
+
 ## References and further reading
 
 - [S07] [Library of Congress: Daguerreotypes](https://www.loc.gov/pictures/collection/dag/background.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "1839: Make people believe the photograph" section against Library of Congress daguerreotype history, not a shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

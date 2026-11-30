@@ -114,6 +114,8 @@ Conditions: Person
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
 <!-- SOURCES_START -->
+Read [Interview case: question chain, privacy and two cameras](https://tvcn.org/en/article/case-interview-composite/) upstream, [Scene-Space Record: Measure People, Furniture, Entrances and Sightlines](https://shoot.tvcn.org/en/article/scene-space/) downstream and [Interview Breakdown: Make a Person Land in Three Minutes](https://formats.tvcn.org/en/article/interview-breakdown/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 7 format breakdowns of finished films, 30 seconds to five minutes, delivered to one platform; it covers the structure and decision order of "Interview Template: Person, Question, Scene", not an external laboratory test, multi-camera live, cinema delivery or a long-form custom narrative.

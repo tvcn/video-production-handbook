@@ -128,6 +128,8 @@ source_kind: sourced
 <ul><li>逐镜记录了时长和运动方向，不只看总镜头数。</li><li>能指出一对方向相反的镜头，并解释观众如何读出因果。</li><li>分析落在剪辑组织上，不只描述血腥场面。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [镜头表：镜号、景别、动作、时长](https://story.tvcn.org/article/shot-sheet/)，下游读 [动画 QC：从镜头到资产](https://animation.tvcn.org/article/deep-animation-qc/)，横向读 [数字影院：胶片退场](https://context.tvcn.org/article/digital-cinema/)。
+
 ## 参考与延伸阅读
 
 - [S10] [BFI：电影史与动态影像研究](https://www.bfi.org.uk/) — 2026-11-26 访问。用于核对「今天怎么用」一节的术语/方法/规则（BFI 电影史与档案资料，不是设备评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

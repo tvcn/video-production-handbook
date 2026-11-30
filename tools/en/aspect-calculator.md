@@ -146,6 +146,8 @@ The template covers effective source size, target ratio, retained pixels, crop p
 - Final acceptance uses the target delivery file, target-aspect playback and recipient preview; sufficient maximum pixels are only one condition.
 
 <!-- SOURCES_START -->
+Read [Data Security: Client Privacy and Leaks](https://context.tvcn.org/en/article/data-security/) upstream, [Shot-Size Record: Match Information, Frame Crop and Viewing Distance](https://shoot.tvcn.org/en/article/shot-size/) downstream and [ND Calculator: Change Filters Without Guessing](https://tools.tvcn.org/en/article/nd-calculator/) sideways.
+
 ## Experience note
 
 Experience note: This page provides transparent ratio comparison, pixel recalculation and composition-check methods. It does not use real footage, a platform preview or a sharpness test as evidence. 3840×2160, 9:16 and 1080×1920 are teaching assumptions; 1215×2160, 31.64% and side crop are recalculated from the stated geometry and are not platform safe-area guidance. Use it for landscape-master crop comparison and pre-delivery checks, not to establish universal safe areas, replace creative composition, certify platform compliance or prove enlarged image quality. Final acceptance uses the target file, full action and recipient preview.

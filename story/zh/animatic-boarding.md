@@ -105,6 +105,8 @@ sources:
 <p><strong>10 分钟练习：</strong>写一页 30 秒的场景，只保留“先用手机录一遍台词，按真实语速定时长”和“把每镜秒数写进分镜，再补画”，删掉所有解释；请一个人读一遍，问他能不能复述人物想要什么。</p>
 
 <!-- SOURCES_START -->
+上游读 [故事、编剧与分镜](https://tvcn.org/article/path-story/)，下游读 [Animatic：配音、定时、改镜头](https://animation.tvcn.org/article/animatic-pipeline/)，横向读 [镜头表：镜号、景别、动作、时长](https://story.tvcn.org/article/shot-sheet/)。
+
 ## 参考与延伸阅读
 
 - [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「Animatic 先定“镜头长度”」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

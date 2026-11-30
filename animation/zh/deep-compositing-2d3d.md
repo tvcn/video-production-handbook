@@ -123,6 +123,8 @@ source_kind: sourced
 - 设备版本、地区规则和团队习惯会改变动作选择；最终以目标项目上的回放和交付标准验收。
 
 <!-- SOURCES_START -->
+上游读 [动画史：从赛璐珞到 3D](https://context.tvcn.org/article/animation-history/)，下游读 [CG 合成：光、影、雾一起对](https://post.tvcn.org/article/cg-integration/)，横向读 [循环动作：走、跑、呼吸的一次设计](https://animation.tvcn.org/article/deep-loop-cycle-design/)。
+
 ## 参考与延伸阅读
 
 - [S63] [Toon Boom：官方文档](https://docs.toonboom.com/) — 2026-11-26 访问。用于核对「问题」一节的术语/方法/规则（Toon Boom 官方文档，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

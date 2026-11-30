@@ -119,6 +119,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>Intention → anticipation → action → reaction.</strong> Intention tells the audience why; anticipation tells them it is coming; action shows what; reaction shows where the result lands. The hardest beat is reaction; many animations stop at action.</p><p>Write one main intention per shot, at most two resistances. If you cannot write the main intention, the shot is not designed; it is only moving a character. Write intention before keying; do not key to find intention.</p>
 <!-- DEEP_DIVE_END -->
 <!-- SOURCES_START -->
+Read [Dialogue subtext: one person can play](https://story.tvcn.org/en/article/deep-dialogue-subtext/) upstream, [Short Drama Template: A Hook Every Thirty Seconds](https://formats.tvcn.org/en/article/short-drama-template/) downstream and [Infographic Animation: One Line, One Claim](https://animation.tvcn.org/en/article/mg-infographic/) sideways.
+
 ## Further reading
 
 - [S62] [Blender Foundation: Blender Manual](https://docs.blender.org/manual/en/latest/) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.

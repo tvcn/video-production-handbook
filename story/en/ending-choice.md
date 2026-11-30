@@ -135,6 +135,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [The Ending Has No Force](https://tvcn.org/en/article/method-ending-weak/) upstream, [Dialogue Editing: Let the Pause Speak](https://post.tvcn.org/en/article/deep-dialogue-edit/) downstream and [Theme Through Action, Not Speeches](https://story.tvcn.org/en/article/theme-through-action/) sideways.
+
 ## References and further reading
 
 - [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Stop after the choice" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

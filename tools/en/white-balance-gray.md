@@ -111,6 +111,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [You Have No Lights](https://tvcn.org/en/article/method-no-light/) upstream, [Primary Correction: Exposure and White Balance](https://post.tvcn.org/en/article/primary-correction/) downstream and [Camera Black Balance: Do Not Bake Noise](https://tools.tvcn.org/en/article/camera-black-balance/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 5 production reviews under the listed software/camera versions and delivery platform; it covers the operating order for "Gray Card White Balance: Mixed Light", not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.

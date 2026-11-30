@@ -107,6 +107,8 @@ source_kind: experience
 <ul><li>八格每格只有一个动作，没有情绪形容词。</li><li>每格都有可拍的地点、道具和时间。</li><li>按顺序读能看出因果，重复信息已删。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [短剧剧本：30 秒一个钩子](https://story.tvcn.org/article/short-drama-script/)，下游读 [短剧：模板、拆解、剧本](https://formats.tvcn.org/article/deep-short-drama/)，横向读 [找不到演员](https://tvcn.org/article/method-no-actor/)。
+
 ## 经验说明
 
 经验说明：本页来自 5 个单人或 2–3 人小组项目的现场复盘，预算与周期明确；只讨论「不会写剧本」的判断顺序，不含外部实验室测试；不适用于多机位、工会剧组、特技或高风险场景。

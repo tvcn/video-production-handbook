@@ -110,6 +110,8 @@ source_kind: experience
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [演员很僵](https://tvcn.org/article/method-actor-stiff/)，下游读 [口播模板：一句话、三个例子、一个动作](https://formats.tvcn.org/article/talking-head-template/)，横向读 [给演员调整：只给动词，不给形容词](https://story.tvcn.org/article/actor-adjustment/)。
+
 ## 经验说明
 
 经验说明：本页来自 7 次剧本围读、排练或现场拍摄复盘，条件为单人或 2–3 人小组、单一主视角；只讨论「给演员的笔记：一句能执行的话」的判断与动作，不含外部实验室测试；不适用于多机位、工会剧组、特技或高风险场景。

@@ -122,6 +122,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Two accounts watched the same topic for ten minutes each and logged twenty posts.</li><li>Repeated accounts, viewpoints, and emotions are marked.</li><li>The opposite view was searched, tags cleared, and feed changes observed.</li></ul>
 
 <!-- SOURCES_START -->
+Read [Callback: Compare the Same Action](https://story.tvcn.org/en/article/casting-callback/) upstream, [Camera Movement: Ask Why Before How](https://shoot.tvcn.org/en/article/camera-move/) downstream and [Platform Rules: What Gets Throttled](https://context.tvcn.org/en/article/platform-rules/) sideways.
+
 ## References and further reading
 
 - [S01] [UNESCO: Media and Information Literacy](https://www.unesco.org/mil4teachers/en/module1) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Watch completion before watching the algorithm" section against media and information literacy framework, not platform-specific rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

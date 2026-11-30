@@ -130,6 +130,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+Read [Location Release: What the Paper Says](https://context.tvcn.org/en/article/location-release/) upstream, [Parallel Editing: When Do Two Lines Meet?](https://post.tvcn.org/en/article/parallel-editing/) downstream and [Midpoint Turn: Change the Method, Not the Goal](https://story.tvcn.org/en/article/midpoint-turn/) sideways.
+
 ## References and further reading
 
 - [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Make the want concrete and the loss visible" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

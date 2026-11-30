@@ -128,6 +128,8 @@ sources:
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+上游读 [无对白场景：不靠台词讲完一段](https://story.tvcn.org/article/deep-silent-scene/)，下游读 [开机曝光检查：波形、斑马、假色](https://tools.tvcn.org/article/exposure-check/)，横向读 [曝光三角：先把高光保住](https://shoot.tvcn.org/article/exposure/)。
+
 ## 参考与延伸阅读
 
 - [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「看分布，不只看一个峰值」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

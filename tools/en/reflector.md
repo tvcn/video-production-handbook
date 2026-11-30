@@ -119,6 +119,8 @@ The template carries the surface order, a comparison shot for each change, mount
 - Size, distance and wind change the choice; accept against on-set samples and delivery standards.
 
 <!-- SOURCES_START -->
+Read [You Have No Lights](https://tvcn.org/en/article/method-no-light/) upstream, [Practical Light: Use the Lamp in the Frame](https://shoot.tvcn.org/en/article/practical-light/) downstream and [Fluid Head: Pan and Tilt Need Drag](https://tools.tvcn.org/en/article/fluid-head/) sideways.
+
 ## Experience note
 
 Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed five-in-one reflector once indoors and once outdoors; it covers the selection and use limits of "Reflector: Five Surfaces, One Job", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The 45-degree angle and lighting order in the text are judgement examples, not measurements.

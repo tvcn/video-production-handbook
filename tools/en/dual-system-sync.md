@@ -116,6 +116,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Clap three times while the recorder runs.". Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- SOURCES_START -->
+Read [There Is No Time](https://tvcn.org/en/article/method-deadline/) upstream, [Dual-System Sound: Slate and Timecode](https://shoot.tvcn.org/en/article/dual-system-sound/) downstream and [Multicam Sync: Timecode and Clap](https://tools.tvcn.org/en/article/sync-multicam/) sideways.
+
 ## References and further reading
 
 - [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

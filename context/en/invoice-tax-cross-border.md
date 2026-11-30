@@ -129,6 +129,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Entity and place of service are written.</li><li>Invoice type/rate confirmed.</li><li>Tax inclusive/exclusive and withholding are written.</li><li>Transfer fees are in the quote.</li><li>Exemption/zero-rating has evidence.</li><li>PE/visa/ATA assessed.</li></ul>
 
 <!-- SOURCES_START -->
+Read [Sequence Board: Shoot the Scene, Not the Script](https://story.tvcn.org/en/article/sequence-board/) upstream, [Permits: Parks, Transit, Shops](https://shoot.tvcn.org/en/article/permit/) downstream and [Equipment and Production Insurance: Check the Policy, Do Not Guess Payout](https://context.tvcn.org/en/article/insurance-equipment/) sideways.
+
 ## References and further reading
 
 - [S38] [State Taxation Administration: Official Site](https://www.chinatax.gov.cn/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Process: ask tax before quoting" section against tax authority site, not a quote; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

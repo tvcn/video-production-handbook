@@ -126,6 +126,8 @@ source_kind: sourced
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+上游读 [无对白场景：不靠台词讲完一段](https://story.tvcn.org/article/deep-silent-scene/)，下游读 [环境音：同条件录音、切点连续与场景转换](https://post.tvcn.org/article/room-tone/)，横向读 [无线领夹：藏麦与备份](https://shoot.tvcn.org/article/wireless-lav/)。
+
 ## 参考与延伸阅读
 
 - [S27] [ITU-R BS.1770：响度与真峰值测量](https://www.itu.int/rec/R-REC-BS.1770/en) — 2026-11-26 访问。用于核对「双系统先录“参考声”，再录“干净声”」一节的术语/方法/规则（BS.1770 响度测量方法，不是话筒选购）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

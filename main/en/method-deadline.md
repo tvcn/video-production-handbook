@@ -147,6 +147,8 @@ Failure contrast: If step 4 buys 1 day by cutting backup and meals, footage lose
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+Read [Scene stitch: transition, insert, board](https://story.tvcn.org/en/article/deep-scene-stitch/) upstream, [Timecode: Sync Without Guessing](https://tools.tvcn.org/en/article/timecode/) downstream and [You Have No Coverage](https://tvcn.org/en/article/method-no-coverage/) sideways.
+
 ## References and further reading
 
 - [S19] [Generative Adversarial Nets (2014)](https://arxiv.org/abs/1406.2661) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Schedule backward from delivery, not forward from the shoot" section against the original GAN paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

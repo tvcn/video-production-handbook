@@ -109,6 +109,8 @@ source_kind: experience
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
 
 <!-- SOURCES_START -->
+上游读 [读稿会：只记三个问题](https://story.tvcn.org/article/table-read/)，下游读 [十二原则：别一次全用](https://animation.tvcn.org/article/animation-principles/)，横向读 [产品广告：把15秒做成问题、证据和一个动作](https://formats.tvcn.org/article/product-ad/)。
+
 ## 经验说明
 
 经验说明：本页来自 6 个同类型成片项目的片型拆解，成片 30 秒–5 分钟、单平台交付；只讨论「产品广告模板：三秒问题、十秒证明」的结构与判断顺序，不含外部实验室测试，也不适用于多机位直播、影院交付或需要定制叙事的长片。

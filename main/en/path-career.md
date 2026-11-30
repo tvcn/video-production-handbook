@@ -109,6 +109,8 @@ Conditions: From portfolio
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
 <!-- SOURCES_START -->
+Read [Contract Scope: Price the "One More Revision" Before It Happens](https://context.tvcn.org/en/article/contract-scope/) upstream, [Sound Post: Final Mix, Masters and the Receiving Chain](https://post.tvcn.org/en/article/sound-post/) downstream and [14-Day Live-Action Short](https://tvcn.org/en/article/path-live-film/) sideways.
+
 ## Experience note
 
 Experience note:This is an editorial path for "Career & Clients", drawing on 5 comparable projects and teaching cases; it gives order, outputs and checks, not a certification, job guarantee, quote or platform approval.

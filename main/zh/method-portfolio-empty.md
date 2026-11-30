@@ -148,6 +148,8 @@ sources:
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+上游读 [数据视频：图表有没有骗人](https://context.tvcn.org/article/statistics-video/)，下游读 [示波器：黑位、白位、肤色](https://post.tvcn.org/article/scopes/)，横向读 [没有灯怎么拍](https://tvcn.org/article/method-no-light/)。
+
 ## 参考与延伸阅读
 
 - [S19] [GAN 原始论文（2014）](https://arxiv.org/abs/1406.2661) — 2026-11-26 访问。用于核对「没有作品，就先做“可署名的三个小交付”」一节的术语/方法/规则（GAN 原始论文，不是产品评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

@@ -144,6 +144,8 @@ Download the [slate and continuity record](../../../assets/templates/slate-conti
 - Final acceptance uses original media, boundary playback, department acknowledgement and a test edit; this page does not replace backup verification or formal role rules.
 
 <!-- SOURCES_START -->
+Read [Board Review: Let Camera and Edit Find the Gaps](https://story.tvcn.org/en/article/board-review/) upstream, [Edit rhythm: fine cut, parallel, music](https://post.tvcn.org/en/article/deep-edit-rhythm/) downstream and [Prop Continuity: Photograph the Table](https://shoot.tvcn.org/en/article/prop-continuity/) sideways.
+
 ## Experience note
 
 This page turns numbering, references, boundary checks and change write-back into a handoff process. No new camera, editing-software or live-set tests or auditable project sample count are claimed. It applies to conventional shoots with agreed numbering, timely playback and a handoff; it excludes data recovery, backup architecture, labour rules and high-risk action management.

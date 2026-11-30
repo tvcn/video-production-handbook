@@ -136,6 +136,8 @@ verified: 2026-11-22
 - 这句话能直接想出至少 3 个画面。
 
 <!-- SOURCES_START -->
+上游读 [故事、编剧与分镜](https://tvcn.org/article/path-story/)，下游读 [口播模板：一句话、三个例子、一个动作](https://formats.tvcn.org/article/talking-head-template/)，横向读 [分镜表：把一句话拆成 8 个能拍的镜头](https://story.tvcn.org/article/storyboard/)。
+
 ## 参考与延伸阅读
 
 - [S41] [美国编剧工会：合同与署名资源](https://www.wga.org/) — 2026-11-26 访问。用于核对「为什么先写这一句」一节的术语/方法/规则（WGA 合同与署名资源，不是中国劳动法）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

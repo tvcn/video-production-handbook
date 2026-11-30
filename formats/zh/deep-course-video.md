@@ -116,6 +116,8 @@ sources:
 <p><strong>目标 → 示范 → 练习 → 验收。</strong> 目标是“能做一个动作”；示范是“先看结果”；练习是“马上做一次”；验收是“自己判断过关”。四步都在片子里，课程才不是讲座。</p><p>每节课只保留一个动作，其他内容写成“下一节”或“附录”。删掉的内容不是浪费，是让学员这一次真的学会。学员学会一个动作，才有信心回来学第二个。</p>
 <!-- DEEP_DIVE_END -->
 <!-- SOURCES_START -->
+上游读 [数据视频：图表有没有骗人](https://context.tvcn.org/article/statistics-video/)，下游读 [字幕：让观众读完，不是逐字抄](https://post.tvcn.org/article/subtitles/)，横向读 [直播播客结构：六个拍点](https://formats.tvcn.org/article/live-podcast-structure/)。
+
 ## 参考与延伸阅读
 
 - [S42] [Khan Academy：Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。

@@ -119,6 +119,8 @@ source_kind: sourced
 - 设备版本、地区规则和团队习惯会改变动作选择；最终以目标项目上的回放和交付标准验收。
 
 <!-- SOURCES_START -->
+上游读 [结构转折：中点、结尾、格式](https://story.tvcn.org/article/deep-structure-turn/)，下游读 [资产管理：结构、代理、版本](https://post.tvcn.org/article/deep-asset-management/)，横向读 [MV：模板、结构、拆解](https://formats.tvcn.org/article/deep-music-video/)。
+
 ## 参考与延伸阅读
 
 - [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「问题」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

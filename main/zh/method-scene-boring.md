@@ -107,6 +107,8 @@ source_kind: experience
 <ul><li>写下了这场戏开始和结束的状态，两者不同。</li><li>有一个东西、一扇门或一句话改变了关系。</li><li>如果状态没变，整场已删或合并。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [场景序列：三场戏推一个变化](https://story.tvcn.org/article/scene-sequence/)，下游读 [纪录模板：一个人、一件事、一个变化](https://formats.tvcn.org/article/documentary-template/)，横向读 [片子太长](https://tvcn.org/article/method-too-long/)。
+
 ## 经验说明
 
 经验说明：本页来自 5 个单人或 2–3 人小组项目的现场复盘，预算与周期明确；只讨论「一场戏没变化」的判断顺序，不含外部实验室测试；不适用于多机位、工会剧组、特技或高风险场景。

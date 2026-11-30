@@ -133,6 +133,8 @@ source_kind: sourced
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+上游读 [爱迪生 Kinetoscope：一个人看的电影](https://context.tvcn.org/article/edison-kinetoscope/)，下游读 [资产管理：结构、代理、版本](https://post.tvcn.org/article/deep-asset-management/)，横向读 [Vlog 拉片：90 秒一个发现](https://formats.tvcn.org/article/vlog-breakdown/)。
+
 ## 参考与延伸阅读
 
 - [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973) — 2026-11-26 访问。用于核对「先给地方一个理由，再给风景」一节的术语/方法/规则（YouTube 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

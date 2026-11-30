@@ -146,6 +146,8 @@ It includes the input chain, light comparison, contact points, test timecodes, c
 
 <!-- INTENT_SCOPE -->
 <!-- SOURCES_START -->
+Read [AI Workflow Kit](https://tvcn.org/en/article/tool-card-ai-kit/) upstream, [2D Compositing: Separate Background, Character, Light](https://animation.tvcn.org/en/article/2d-compositing/) downstream and [CG Integration: Match Light, Shadow, Atmosphere](https://post.tvcn.org/en/article/cg-integration/) sideways.
+
 ## Sources / Experience note
 
 This page organises reusable compositing decisions and recording methods. It does not claim client projects, external laboratory tests or software benchmark results. No sample measurements are supplied; all values and scenes are calculation examples. Recheck them against the actual material, display chain and delivery specification.

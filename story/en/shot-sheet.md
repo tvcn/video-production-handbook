@@ -125,6 +125,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+Read [You Have No Coverage](https://tvcn.org/en/article/method-no-coverage/) upstream, [Animatic Pipeline: Voice, Timing, Board](https://animation.tvcn.org/en/article/animatic-pipeline/) downstream and [Animatic: Time the Scene Before You Draw It](https://story.tvcn.org/en/article/animatic-boarding/) sideways.
+
 ## References and further reading
 
 - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A shot sheet must be executable on set" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

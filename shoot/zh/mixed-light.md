@@ -105,6 +105,8 @@ sources:
 <p><strong>10 分钟练习：</strong>用同一扇窗拍三条 10 秒，只改“窗外 5600K 日光、室内 3200K 灯泡时，不要强行统一白平衡”；比较高光、肤色和背景，选一条能直接剪的。</p>
 
 <!-- SOURCES_START -->
+上游读 [排练：先走位，再给台词](https://story.tvcn.org/article/rehearsal/)，下游读 [多语言字幕：别一行塞两种语言](https://post.tvcn.org/article/multilingual-subtitles/)，横向读 [硬光：影子也是构图](https://shoot.tvcn.org/article/hard-light/)。
+
 ## 参考与延伸阅读
 
 - [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「混合光先选“一个主色温”」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

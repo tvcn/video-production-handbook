@@ -105,6 +105,8 @@ sources:
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
 
 <!-- SOURCES_START -->
+上游读 [现场吵架](https://tvcn.org/article/method-crew-conflict/)，下游读 [新闻模板：现场、背景、影响](https://formats.tvcn.org/article/news-template/)，横向读 [3-2-1 备份：当天做完](https://tools.tvcn.org/article/backup-3-2-1/)。
+
 ## 参考与延伸阅读
 
 - [S57] [Blackmagic：URSA Mini Pro 12K 规格](https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs) — 2026-11-26 访问。用于核对「素材站先做“校验和”，再做“三份”」一节的术语/方法/规则（URSA Mini Pro 12K 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

@@ -118,6 +118,8 @@ source_kind: experience
 <ul><li>封面有人、有动作、有反差，不是空景。</li><li>主体占画面三分之一以上，背景压暗。</li><li>手机尺寸看三秒能说出谁在做什么。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [无障碍字幕：让听不见的人也跟上](https://context.tvcn.org/article/accessibility-caption/)，下游读 [封面缩到 200 像素，还认得出吗](https://formats.tvcn.org/article/thumbnail/)，横向读 [预算超了](https://tvcn.org/article/method-budget-overrun/)。
+
 ## 经验说明
 
 经验说明：本页来自 6 个单人或 2–3 人小组项目的现场复盘，预算与周期明确；只讨论「封面没人点」的判断顺序，不含外部实验室测试；不适用于多机位、工会剧组、特技或高风险场景。

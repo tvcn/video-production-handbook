@@ -107,6 +107,8 @@ source_kind: sourced
 <ul><li>演员需要看见的背景，确实值得搭墙。</li><li>跟踪同时记录相机、焦距、畸变。</li><li>延迟已用移动物体和口型测试。</li><li>墙刷新与快门匹配，无扫描线。</li><li>墙的色温和亮度先服务人脸。</li><li>色彩管线每段有转换，并有灰卡/肤色参考。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [音乐授权：同步权、表演权与平台曲库](https://context.tvcn.org/article/music-license/)，下游读 [跟踪：点要贴在实处](https://post.tvcn.org/article/tracking/)，横向读 [拍摄许可：公园、地铁、商铺](https://shoot.tvcn.org/article/permit/)。
+
 ## 参考与延伸阅读
 
 - [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「先判断：什么时候用墙，什么时候用绿幕」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

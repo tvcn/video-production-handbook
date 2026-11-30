@@ -133,6 +133,8 @@ sources:
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+上游读 [动态分镜：先定时长，再补画](https://story.tvcn.org/article/animatic-boarding/)，下游读 [多机位：同步、覆盖、走位](https://shoot.tvcn.org/article/deep-multicam/)，横向读 [Layout：镜头与资产交接](https://animation.tvcn.org/article/layout/)。
+
 ## 参考与延伸阅读
 
 - [S62] [Blender：官方手册](https://docs.blender.org/manual/en/latest/) — 2026-11-26 访问。用于核对「先定比例、机位和时间」一节的术语/方法/规则（Blender 官方手册，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

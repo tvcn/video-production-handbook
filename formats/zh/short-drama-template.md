@@ -109,6 +109,8 @@ source_kind: experience
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
 
 <!-- SOURCES_START -->
+上游读 [短剧剧本：30 秒一个钩子](https://story.tvcn.org/article/short-drama-script/)，下游读 [恢复演练：随机抽一个文件](https://tools.tvcn.org/article/restore-test/)，横向读 [短剧拉片：30 秒一个反转](https://formats.tvcn.org/article/short-drama-breakdown/)。
+
 ## 经验说明
 
 经验说明：本页来自 3 个同类型成片项目的片型拆解，成片 30 秒–5 分钟、单平台交付；只讨论「短剧模板：30 秒一个钩子」的结构与判断顺序，不含外部实验室测试，也不适用于多机位直播、影院交付或需要定制叙事的长片。

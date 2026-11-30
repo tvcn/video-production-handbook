@@ -121,6 +121,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "Follow 3-2-1: three copies, two media types, one". Note one timecode and one difference before keeping it.</p>
 
 <!-- SOURCES_START -->
+Read [Directing Debut: Protect Performance Before Coverage](https://story.tvcn.org/en/article/directing-debut/) upstream, [Live Encoding: Bitrate, Uplink, Backup](https://shoot.tvcn.org/en/article/live-encoding/) downstream and [Proxy and Cache: Do Not Fill the Drive First](https://post.tvcn.org/en/article/proxy-cache/) sideways.
+
 ## References and further reading
 
 - [S70] [FFmpeg: Documentation](https://ffmpeg.org/documentation.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Fake backups" section against FFmpeg codec/muxing documentation, not a delivery spec; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

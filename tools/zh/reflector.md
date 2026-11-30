@@ -119,6 +119,8 @@ source_kind: experience
 - 尺寸、距离与风况会改变选择；最终以现场样张和交付标准验收。
 
 <!-- SOURCES_START -->
+上游读 [没有灯怎么拍](https://tvcn.org/article/method-no-light/)，下游读 [实用光：画面里的灯怎么用](https://shoot.tvcn.org/article/practical-light/)，横向读 [液压云台：三脚架怎么跟](https://tools.tvcn.org/article/fluid-head/)。
+
 ## 经验说明
 
 经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列五合一反光板、室内外各一次；只讨论「反光板：五合一怎么用」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。文中 45 度与试光顺序是判据示例，不是测量结果。

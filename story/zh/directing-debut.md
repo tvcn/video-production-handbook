@@ -105,6 +105,8 @@ sources:
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
 
 <!-- SOURCES_START -->
+上游读 [1839：摄影第一次变成可复制的图像](https://context.tvcn.org/article/1839/)，下游读 [第一次开机，先把这 6 件事写下来](https://tools.tvcn.org/article/first-shoot-day/)，横向读 [表演尺度：镜头越近，动作越小](https://story.tvcn.org/article/performance-scale/)。
+
 ## 参考与延伸阅读
 
 - [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「第一部长片先拍“能完成的”」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

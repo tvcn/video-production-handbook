@@ -117,6 +117,8 @@ source_kind: sourced
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
 
 <!-- SOURCES_START -->
+上游读 [美食案例：色彩、时效与三十秒](https://tvcn.org/article/case-food-composite/)，下游读 [风险评估：开机前填一张表](https://shoot.tvcn.org/article/risk-assessment/)，横向读 [企业宣传模板：一张表拍完](https://formats.tvcn.org/article/corporate-video-template/)。
+
 ## 参考与延伸阅读
 
 - [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「使用场景：什么时候填这张表」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

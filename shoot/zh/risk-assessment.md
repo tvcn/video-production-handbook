@@ -105,6 +105,8 @@ sources:
 <p><strong>10 分钟练习：</strong>用同一扇窗拍三条 10 秒，只改“一页纸填四格：谁可能受伤、什么会掉、谁负责、最近医院在哪”；比较高光、肤色和背景，选一条能直接剪的。</p>
 
 <!-- SOURCES_START -->
+上游读 [新闻现场案例：先核实，再开机](https://tvcn.org/article/case-news/)，下游读 [企业宣传模板：一张表拍完](https://formats.tvcn.org/article/corporate-video-template/)，横向读 [拍摄许可：公园、地铁、商铺](https://shoot.tvcn.org/article/permit/)。
+
 ## 参考与延伸阅读
 
 - [S18] [CMSI：危险纪录片手册](https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf) — 2026-11-26 访问。用于核对「先写“会停拍的那一项”」一节的术语/方法/规则（纪录片风险与伦理手册，不是法律意见）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

@@ -106,6 +106,8 @@ sources:
 <p><strong>10 分钟练习：</strong>拿一段 30 秒素材做 A/B，只改“片名每行 2 到 3 个字，按手机宽度测最长一行”；记下一个时间码和一处差异，再决定是否保留。</p>
 
 <!-- SOURCES_START -->
+上游读 [录音入门组合](https://tvcn.org/article/tool-card-audio-kit/)，下游读 [字效：先读清再动](https://animation.tvcn.org/article/mg-typography/)，横向读 [代理流程：先能剪，再谈画质](https://post.tvcn.org/article/proxy-workflow/)。
+
 ## 参考与延伸阅读
 
 - [S34] [Adobe：Premiere Pro 官方指南](https://helpx.adobe.com/premiere-pro/user-guide.html) — 2026-11-26 访问。用于核对「标题先说清内容，再谈吸引」一节的术语/方法/规则（Premiere Pro 官方指南，不是工作流优劣结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

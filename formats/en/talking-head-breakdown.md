@@ -115,6 +115,8 @@ This page only covers "Talking Head Breakdown: Hold Attention for Sixty Seconds"
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
 <!-- SOURCES_START -->
+Read [You Have No Lights](https://tvcn.org/en/article/method-no-light/) upstream, [Camera Movement: Ask Why Before How](https://shoot.tvcn.org/en/article/camera-move/) downstream and [Talking Head: Make One 60-Second Idea Verifiable](https://formats.tvcn.org/en/article/talking-head/) sideways.
+
 ## References and further reading
 
 - [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Fix Three Variables First" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

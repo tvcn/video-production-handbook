@@ -141,6 +141,8 @@ source_kind: sourced
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+上游读 [实验影像案例：一条规则，三次重复](https://tvcn.org/article/case-experimental/)，下游读 [资产管理：结构、代理、版本](https://post.tvcn.org/article/deep-asset-management/)，横向读 [实验影像拉片：规则、重复、打破](https://formats.tvcn.org/article/experimental-breakdown/)。
+
 ## 参考与延伸阅读
 
 - [S49] [MoMA：电影收藏与放映](https://www.moma.org/visit/film) — 2026-11-26 访问。用于核对「实验可以怪，但必须有一条可追踪的规则」一节的术语/方法/规则（MoMA 电影收藏资料，不是创作教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

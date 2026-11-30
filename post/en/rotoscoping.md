@@ -111,6 +111,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [Scene engine: want, obstacle, turn](https://story.tvcn.org/en/article/deep-scene-engine/) upstream, [Permits: Parks, Transit, Shops](https://shoot.tvcn.org/en/article/permit/) downstream and [Keying: Edge First, Color Second](https://post.tvcn.org/en/article/keying/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 6 post-production reviews under the listed software versions, source formats and delivery platform; it covers the operating order for "Rotoscoping: One Frame at a Time", not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.

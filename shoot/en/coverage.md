@@ -136,6 +136,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+Read [Travel Vlog Case: One Discovery Only](https://tvcn.org/en/article/case-vlog/) upstream, [Short Drama Template: A Hook Every Thirty Seconds](https://formats.tvcn.org/en/article/short-drama-template/) downstream and [Camera move: handheld, stabiliser, coverage](https://shoot.tvcn.org/en/article/deep-camera-move/) sideways.
+
 ## References and further reading
 
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Coverage gives the edit choices" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

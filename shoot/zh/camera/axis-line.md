@@ -146,6 +146,8 @@ sources:
 - 最终以连续播放的画面为准；现场俯视图用于预防，不替代成片验收。
 
 <!-- SOURCES_START -->
+上游读 [版权核查：把地区、期限和证据写进发布决定](https://context.tvcn.org/article/copyright/)，下游读 [柔光箱：尺寸决定柔度](https://tools.tvcn.org/article/softbox/)，横向读 [机位高度记录：先量眼高，再决定偏移](https://shoot.tvcn.org/article/camera-height/)。
+
 ## 参考与延伸阅读
 
 - [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-28 访问。仅作为摄影机与镜头系统术语背景；本页的轴线、桥接与剪辑判断来自通用制作方法整理，ARRI 页面不直接证明这些规则。

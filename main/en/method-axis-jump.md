@@ -107,6 +107,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>A wide or neutral shot sits between the two people.</li><li>The next setup stays on the same side; the line is not crossed.</li><li>Any crossing is bridged with an insert or a moving shot.</li></ul>
 
 <!-- SOURCES_START -->
+Read [Insert Shot: One Detail Beats One Line](https://story.tvcn.org/en/article/insert-shot/) upstream, [Lighting Style: Soft, Hard, Natural](https://shoot.tvcn.org/en/article/lighting-style/) downstream and [A Scene Has No Change](https://tvcn.org/en/article/method-scene-boring/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 4 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "You Crossed the Axis", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.

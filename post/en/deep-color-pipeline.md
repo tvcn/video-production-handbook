@@ -123,6 +123,8 @@ Failure contrast: if exposure breaks when the LUT is off in step 5, the LUT repl
 - Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
 
 <!-- SOURCES_START -->
+Read [Coverage board: shot sheet to animatic](https://story.tvcn.org/en/article/deep-coverage-board/) upstream, [The 3D Pipeline: Blockout to Render](https://animation.tvcn.org/en/article/3d-pipeline/) downstream and [Color Management: Put the LUT in the Right Place](https://post.tvcn.org/en/article/color-management/) sideways.
+
 ## References and further reading
 
 - [S24] [ACESCentral: ACES](https://acescentral.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against ACES color specification, not a grading tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

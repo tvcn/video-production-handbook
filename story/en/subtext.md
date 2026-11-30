@@ -119,6 +119,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [The Lines Sound Read](https://tvcn.org/en/article/method-line-flat/) upstream, [Infographic Animation: One Line, One Claim](https://animation.tvcn.org/en/article/mg-infographic/) downstream and [Rewrite: Delete the Explanation, Add the Action](https://story.tvcn.org/en/article/rewrite-pass/) sideways.
+
 ## References and further reading
 
 - [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

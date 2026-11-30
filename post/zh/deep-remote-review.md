@@ -116,6 +116,8 @@ sources:
 <p><strong>版本 → 标注 → 汇总 → 回批。</strong> 版本让所有人看同一条；标注让意见可定位；汇总让冲突有裁决；回批让修改可追踪。四段闭合，远程审片才不是“发链接—等语音—猜意见”。</p><p>每轮结束写一行记录：版本号、收到多少条、必须改多少、谁批准、下一次什么时候看。项目结束后这行记录就是交付证据，也是下一次报价的依据。</p>
 <!-- DEEP_DIVE_END -->
 <!-- SOURCES_START -->
+上游读 [交付风险：从母版到客户回执](https://tvcn.org/article/deep-delivery-risk/)，下游读 [资产交接：命名、版本、缓存](https://animation.tvcn.org/article/asset-handoff/)，横向读 [Conform / Online：套底、回批与母版](https://post.tvcn.org/article/conform-online/)。
+
 ## 参考与延伸阅读
 
 - [S35] [Avid 资源中心：Avid 资源中心](https://www.avid.com/resource-center) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。

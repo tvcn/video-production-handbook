@@ -107,6 +107,8 @@ source_kind: experience
 <ul><li>开场从人物已经在做事的地方开始。</li><li>前三十秒只有一个问题和一个动作。</li><li>背景信息拆成两三条，藏在后面的动作里。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [流媒体：观看从频道变成列表](https://context.tvcn.org/article/streaming/)，下游读 [访谈模板：人物、问题、场景](https://formats.tvcn.org/article/interview-template/)，横向读 [结尾没力](https://tvcn.org/article/method-ending-weak/)。
+
 ## 经验说明
 
 经验说明：本页来自 3 个单人或 2–3 人小组项目的现场复盘，预算与周期明确；只讨论「开头太慢」的判断顺序，不含外部实验室测试；不适用于多机位、工会剧组、特技或高风险场景。

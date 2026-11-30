@@ -117,6 +117,8 @@ source_kind: experience
 - 设备版本、平台规则和团队习惯会改变动作选择；最终以目标项目上的回放和交付标准验收。
 
 <!-- SOURCES_START -->
+上游读 [纪录片伦理：拍脆弱的人](https://context.tvcn.org/article/documentary-ethics/)，下游读 [3-2-1 备份：当天做完](https://tools.tvcn.org/article/backup-3-2-1/)，横向读 [无障碍检查](https://tvcn.org/article/tool-card-accessibility/)。
+
 ## 经验说明
 
 经验说明：本页来自 3 个单人或 2–3 人小组项目的现场复盘，预算与周期明确；只讨论「备份三件套」的判断顺序，不含外部实验室测试；不适用于多机位、工会剧组、特技或高风险场景。

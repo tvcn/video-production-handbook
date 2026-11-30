@@ -122,6 +122,8 @@ source_kind: sourced
 <ul><li>换人说话时有说话人标签。</li><li>至少三个关键音效用方括号写出。</li><li>语速不超过每秒 9 字，语气有文字标注。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [无障碍检查](https://tvcn.org/article/tool-card-accessibility/)，下游读 [听障字幕：不只写对白](https://post.tvcn.org/article/sdh/)，横向读 [纪录片伦理：拍脆弱的人](https://context.tvcn.org/article/documentary-ethics/)。
+
 ## 参考与延伸阅读
 
 - [S06] [W3C：字幕与说明指南](https://www.w3.org/WAI/media/av/captions/) — 2026-11-26 访问。用于核对「字幕先保“能读”，再谈好看」一节的术语/方法/规则（W3C 字幕/说明指南，不是平台审核规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

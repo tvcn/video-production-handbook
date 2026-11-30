@@ -133,6 +133,8 @@ Download the [Phone Resources and Delivery Record](../../assets/templates/method
 - This does not replace site safety, device instructions or privacy permission. Stop using equipment showing heat, battery or structural faults.
 
 <!-- SOURCES_START -->
+Read [Smartphone Video: Everyone Has a Camera](https://context.tvcn.org/en/article/smartphone-video/) upstream, [Subtitle delivery: SDH, multilingual, audio description](https://post.tvcn.org/en/article/deep-subtitle-delivery/) downstream and [You Only Have One Room](https://tvcn.org/en/article/method-one-location/) sideways.
+
 ## Experience note
 
 This is an experience method with no external sources. It draws on six project reviews with one lead and a two-to-three-person crew, fixed budgets and locked-off or limited-movement shots. It addresses phone resource planning and delivery checks only, excluding multicamera, union crews, stunts, extreme environments, model rankings and any approval guarantee.

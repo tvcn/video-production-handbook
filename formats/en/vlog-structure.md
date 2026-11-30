@@ -137,6 +137,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+Read [Edison's Kinetoscope: Cinema for One](https://context.tvcn.org/en/article/edison-kinetoscope/) upstream, [Asset management: structure, proxies, versions](https://post.tvcn.org/en/article/deep-asset-management/) downstream and [Vlog Breakdown: One Discovery in Ninety Seconds](https://formats.tvcn.org/en/article/vlog-breakdown/) sideways.
+
 ## References and further reading
 
 - [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Give the place a reason before the scenery" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

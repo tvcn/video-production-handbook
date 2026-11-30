@@ -151,6 +151,8 @@ Download and duplicate the [screen-size and UI crop worksheet](../../../assets/t
 - Final framing is accepted on the target device and app at actual distance with the delivery file, not ranked by inches or PPI.
 
 <!-- SOURCES_START -->
+Read [Shot Sheet: Number, Framing, Action, Duration](https://story.tvcn.org/en/article/shot-sheet/) upstream, [Shot-Size Record: Match Information, Frame Crop and Viewing Distance](https://shoot.tvcn.org/en/article/shot-size/) downstream and [Rights Check: Put Territory, Dates and Evidence into the Release Decision](https://context.tvcn.org/en/article/copyright/) sideways.
+
 ## Experience note
 
 Evidence base: 0 verified TVCN multi-device location comparisons. This page comes from reproducible plane geometry and UI-pixel measurement, not media-history claims. It applies to cross-screen composition, vertical re-edits, caption-safe areas and geometric-angle comparison. Example values can be independently recalculated. It excludes display-quality tests on real models, platform-performance effects, audience preference and viewing-health conclusions. The former BFI and Britannica links do not support this calculation model, so they are not listed as sources.

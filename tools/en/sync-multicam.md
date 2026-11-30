@@ -111,6 +111,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Sync timecode, then clap once more.". Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- SOURCES_START -->
+Read [There Is No Time](https://tvcn.org/en/article/method-deadline/) upstream, [Multicam Sync: Timecode and a Camera Map](https://shoot.tvcn.org/en/article/multicam-sync/) downstream and [Dual-System Sync: Clap and Timecode](https://tools.tvcn.org/en/article/dual-system-sync/) sideways.
+
 ## References and further reading
 
 - [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Multi-camera sync: timecode first, clap as backup" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

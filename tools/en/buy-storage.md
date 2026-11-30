@@ -109,6 +109,8 @@ The template has a condition sheet, item-by-item checks, a failure record and an
 <p>The working disk may fail; the backup must not fail with it. That is the whole point of three layers.</p>
 
 <!-- SOURCES_START -->
+Read [Backup Three-Piece Kit](https://tvcn.org/en/article/tool-card-storage-kit/) upstream, [Wireless Lav: Hide It, Back It Up](https://shoot.tvcn.org/en/article/wireless-lav/) downstream and [Buying Batteries: Capacity, Communication, and Safety](https://tools.tvcn.org/en/article/buy-batteries/) sideways.
+
 ## References and further reading
 
 - [S70] [FFmpeg: Documentation](https://ffmpeg.org/documentation.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Decision tree: working disk, backup, archive" section against FFmpeg codec/muxing documentation, not a delivery spec; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

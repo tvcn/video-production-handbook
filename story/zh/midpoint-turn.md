@@ -129,6 +129,8 @@ sources:
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+上游读 [第一部片：First Film、First Idea、Career](https://tvcn.org/article/deep-first-film/)，下游读 [教程模板：目标、步骤、验收](https://formats.tvcn.org/article/tutorial-template/)，横向读 [障碍升级：同一堵墙越收越紧](https://story.tvcn.org/article/obstacle-escalation/)。
+
 ## 参考与延伸阅读
 
 - [S41] [美国编剧工会：合同与署名资源](https://www.wga.org/) — 2026-11-26 访问。用于核对「换方法，不换目标」一节的术语/方法/规则（WGA 合同与署名资源，不是中国劳动法）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

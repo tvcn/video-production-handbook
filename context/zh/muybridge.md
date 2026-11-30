@@ -118,6 +118,8 @@ source_kind: sourced
 <ul><li>能说出 24 台相机沿跑道排列、每台只触发一次。</li><li>背景网格能用来对齐每帧的马腿位置。</li><li>按顺序播放时，能指出四蹄何时全部离地。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [纪录案例：不可重来的九十分钟](https://tvcn.org/article/case-documentary-composite/)，下游读 [走路循环：脚落地那一下](https://animation.tvcn.org/article/animation-walk/)，横向读 [卢米埃尔：火车进站吓到观众](https://context.tvcn.org/article/lumiere/)。
+
 ## 参考与延伸阅读
 
 - [S10] [BFI：电影史与动态影像研究](https://www.bfi.org.uk/) — 2026-11-26 访问。用于核对「连续运动被拆成帧」一节的术语/方法/规则（BFI 电影史与档案资料，不是设备评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

@@ -132,6 +132,8 @@ Download the [one-goal three-shot record (Markdown)](../../../assets/templates/m
 - Final acceptance uses target-device playback and project intent. Professional performance, complex effects or permissions require their own production processes.
 
 <!-- SOURCES_START -->
+Read [A Sequence: Three Scenes, One Change](https://story.tvcn.org/en/article/scene-sequence/) upstream, [Shutter Angle: The Amount of Blur](https://shoot.tvcn.org/en/article/shutter-angle/) downstream and [You Only Have One Room](https://tvcn.org/en/article/method-one-location/) sideways.
+
 ## Experience note
 
 This is an original fictional method example, with no real project, audience test, external research or source ID. The original project-count and three-listener claims are not evidence for this revision; people, values and outcomes are teaching assumptions. The method focuses a notion into filmable cause and does not replace full script development.

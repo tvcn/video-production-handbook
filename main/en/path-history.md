@@ -120,6 +120,8 @@ Download and duplicate the [image history comparison record](../../../assets/tem
 - Historical interpretation does not replace archive rights, restoration specifications or fact-checking. Acceptance depends on the cited work version and traceable material.
 
 <!-- SOURCES_START -->
+Read [Image history: 1839, 1895, photography](https://context.tvcn.org/en/article/deep-image-history/) upstream, [Audio Description: Say What Matters](https://post.tvcn.org/en/article/audio-description/) downstream and [Career & Clients](https://tvcn.org/en/article/path-career/) sideways.
+
 ## Sources / Experience note
 
 This is a TVCN Editorial framework for studying image history, not a claim based on a specific number of clients or teaching projects. Years are navigation cues; work details, production records and archive sources support particular conclusions. No historical material was tested or restored and no global sample was surveyed. Research use requires checking museum, archive and original-work records.

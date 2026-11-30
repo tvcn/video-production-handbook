@@ -114,6 +114,8 @@ Conditions: close.
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
 <!-- SOURCES_START -->
+Read [The Crew Is Fighting](https://tvcn.org/en/article/method-crew-conflict/) upstream, [Set Safety: Cables, Heights, Roads](https://shoot.tvcn.org/en/article/set-safety/) downstream and [Event Breakdown: Make a Live Event Clear in Ninety Seconds](https://formats.tvcn.org/en/article/event-breakdown/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 6 format breakdowns of finished films, 30 seconds to five minutes, delivered to one platform; it covers the structure and decision order of "Event Template: Open, Live, Close", not an external laboratory test, multi-camera live, cinema delivery or a long-form custom narrative.

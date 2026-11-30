@@ -147,6 +147,8 @@ The template covers budget boundaries, default formula checks, average and peak,
 - Final acceptance uses the target encoder's actual files, the recipient's written spec, independent-media verification and full uploaded playback.
 
 <!-- SOURCES_START -->
+Read [Animatic: Time the Scene Before You Draw It](https://story.tvcn.org/en/article/animatic-boarding/) upstream, [Live Encoding: Bitrate, Uplink, Backup](https://shoot.tvcn.org/en/article/live-encoding/) downstream and [Storage Calculator: Separate GB Before Scheduling Cards](https://tools.tvcn.org/en/article/storage-calculator/) sideways.
+
 ## Experience note
 
 This page provides a reproducible formula, a default-value check and a recording workflow; it does not present any real camera, encoder, card or platform test as evidence. Ten minutes, 4GB, a 10% allowance, a 90Mbps peak, two copies and 20GB free space are teaching assumptions. The 53.3Mbps, 48Mbps and 8.8GB values are calculations under those assumptions, not market quotes, platform limits or measured performance. Use the page for pre-delivery encoding and capacity planning, not sustained-write certification, network testing, color/container QC or a guarantee that every recipient applies the same rules.

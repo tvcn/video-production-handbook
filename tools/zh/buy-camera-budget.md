@@ -103,6 +103,8 @@ source_kind: sourced
 <p>下面三种买法最常见，也都是把预算花在错误的轴上。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>失败做法</th><th>后果</th><th>替换动作</th></tr></thead><tbody><tr><td>为了 4K120 买机身，灯和镜头没预算</td><td>高帧率拍出来没有光，片子仍不能用</td><td>先租机身，把钱留给灯和镜头</td></tr><tr><td>只看样片，不查固件/保修</td><td>量产机对焦或过热表现不同</td><td>带自己的卡试 30 分钟</td></tr><tr><td>先买冷门卡口</td><td>镜头群小，转接牺牲自动对焦</td><td>按已有镜头选卡口</td></tr></tbody></table></div>
 
 <!-- SOURCES_START -->
+上游读 [预算超了](https://tvcn.org/article/method-budget-overrun/)，下游读 [渲染预算：先算，再渲](https://animation.tvcn.org/article/deep-render-budget/)，横向读 [购买电影机：别把“能拍”当成“能交”](https://tools.tvcn.org/article/buy-camera-cine/)。
+
 ## 参考与延伸阅读
 
 - [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「继续读：相机与镜头中枢」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

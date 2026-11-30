@@ -134,6 +134,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+Read [News Video: Scene, Secondhand Source, Verification](https://context.tvcn.org/en/article/news-video/) upstream, [Set Safety: Cables, Heights, Roads](https://shoot.tvcn.org/en/article/set-safety/) downstream and [News Template: Scene, Context, Impact](https://formats.tvcn.org/en/article/news-template/) sideways.
+
 ## References and further reading
 
 - [S83] [AP: News Values and Principles](https://www.ap.org/about/news-values-and-principles/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Scene, verification, impact: one question per section" section against AP news values, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

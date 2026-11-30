@@ -110,6 +110,8 @@ sources:
 <p><strong>10 分钟练习：</strong>用 24 fps 画 3 个关键帧，只改“身体先往后 5 厘米，再往前”，导出 2 秒；如果重量仍读不出来，先加预备帧，不要加模糊。</p>
 
 <!-- SOURCES_START -->
+上游读 [镜头表：镜号、景别、动作、时长](https://story.tvcn.org/article/shot-sheet/)，下游读 [构图：先让观众知道看哪里](https://shoot.tvcn.org/article/composition/)，横向读 [十二原则：别一次全用](https://animation.tvcn.org/article/animation-principles/)。
+
 ## 参考与延伸阅读
 
 - [S12] [Britannica：动画](https://www.britannica.com/art/animation) — 2026-11-26 访问。用于核对「先反向，再正向」一节的术语/方法/规则（Britannica 动画史条目，不是软件手册）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

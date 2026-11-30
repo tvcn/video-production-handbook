@@ -115,6 +115,8 @@ Conditions: current China mainland statutes, platform rules and public cases; no
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
 <!-- SOURCES_START -->
+Read [Dialogue: Let Them Fight with Words, Not Explain](https://story.tvcn.org/en/article/dialogue/) upstream, [Secondary Correction: Change One Area](https://post.tvcn.org/en/article/secondary-correction/) downstream and [Music Licensing: Sync, Performance, and Platform Libraries](https://context.tvcn.org/en/article/music-license/) sideways.
+
 ## References and further reading
 
 - [S02] [WIPO: Copyright FAQ](https://www.wipo.int/en/web/copyright/faq-copyright) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Scope" section against WIPO copyright FAQ, not Chinese statute; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

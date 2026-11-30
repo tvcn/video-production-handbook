@@ -137,6 +137,8 @@ Download the three-choice arc record. Fill the default reaction and old benefit 
 <!-- INTENT_SCOPE -->
 <section><h2>Scope</h2><p>This page handles changing choices, cost and opening/closing states under repeated pressure. Start with <a href="https://story.tvcn.org/article/want-stakes/">Want and Stakes: What Does Losing Cost?</a> for the character's desire and whole-story stakes, then return here to design three choices. Subtext, directing children and composition belong to their own pages.</p></section>
 <!-- SOURCES_START -->
+Read [Edit Manipulation: Which Sentence Was Cut?](https://context.tvcn.org/en/article/edit-manipulation/) upstream, [Interview Template: Person, Question, Scene](https://formats.tvcn.org/en/article/interview-template/) downstream and [Three Acts: Put the Character Against a Wall](https://story.tvcn.org/en/article/three-act/) sideways.
+
 ## Sources and method note
 
 - [S42] [Khan Academy / Pixar: Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — Used to check story-teaching material related to character and choice. Limit: it does not prove a three-choice model, fixed growth curve or the effectiveness of this example, and it provides no audience test or client validation. Registry access date: 2026-11-26.

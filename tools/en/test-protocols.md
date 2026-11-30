@@ -132,6 +132,8 @@ These ten protocols are for people with gear, not a lab score sheet
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
 <!-- SOURCES_START -->
+Read [The Crew Is Fighting](https://tvcn.org/en/article/method-crew-conflict/) upstream, [Hard light on location: hard, mixed, practical](https://shoot.tvcn.org/en/article/deep-hard-light/) downstream and [Media Bay: Offload and Name on Set](https://tools.tvcn.org/en/article/set-mediabay/) sideways.
+
 ## References and further reading
 
 - [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "How to use: say "not measured" when it is not measured" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

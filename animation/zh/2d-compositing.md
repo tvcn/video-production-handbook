@@ -118,6 +118,8 @@ sources:
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
 
 <!-- SOURCES_START -->
+上游读 [开头太慢](https://tvcn.org/article/method-story-slow/)，下游读 [新闻模板：现场、背景、影响](https://formats.tvcn.org/article/news-template/)，横向读 [二维运镜：pan 与 multiplane](https://animation.tvcn.org/article/2d-camera/)。
+
 ## 参考与延伸阅读
 
 - [S63] [Toon Boom：官方文档](https://docs.toonboom.com/) — 2026-11-26 访问。用于核对「二维合成：先修边，再调色，最后加光」一节的术语/方法/规则（Toon Boom 官方文档，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

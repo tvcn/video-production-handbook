@@ -178,6 +178,8 @@ related: [story.screenplay.logline, story.story.midpoint-turn, shoot.camera.comp
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [采访双机](https://tvcn.org/article/tool-card-interview-kit/)，下游读 [访谈结构：问题比机位重要](https://formats.tvcn.org/article/interview-structure/)，横向读 [一句话故事：谁想要什么，被什么挡住](https://story.tvcn.org/article/logline/)。
+
 ## 参考与延伸阅读 / 经验说明
 
 - [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-28 访问。用于核对同意、公平、准确、隐私与伤害原则；不规定本页的问题句式、三秒停顿、30 分钟预算或具体采访结果。

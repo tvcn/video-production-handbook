@@ -122,6 +122,8 @@ Leave one blank page at the end for what you find on set. The unplanned shots ar
 - At wrap, you can point to the rows you did not get.
 
 <!-- SOURCES_START -->
+Read [Notes to Actors: One Executable Sentence](https://story.tvcn.org/en/article/notes-to-actor/) upstream, [Renting Lighting: List and Damage](https://tools.tvcn.org/en/article/rent-lighting/) downstream and [Permits: Parks, Transit, Shops](https://shoot.tvcn.org/en/article/permit/) sideways.
+
 ## References and further reading
 
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Order by camera and light" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

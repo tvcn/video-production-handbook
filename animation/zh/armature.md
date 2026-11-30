@@ -118,6 +118,8 @@ sources:
 <p><strong>10 分钟练习：</strong>用 24 fps 画 3 个关键帧，只改“再走 3 步不塌”，导出 2 秒；如果重量仍读不出来，先加预备帧，不要加模糊。</p>
 
 <!-- SOURCES_START -->
+上游读 [对白潜台词：一个人也能演](https://story.tvcn.org/article/deep-dialogue-subtext/)，下游读 [CG 合成：光、影、雾一起对](https://post.tvcn.org/article/cg-integration/)，横向读 [定格布景：尺度与透视线](https://animation.tvcn.org/article/stop-motion-set/)。
+
 ## 参考与延伸阅读
 
 - [S50] [Kodak：动态影像](https://www.kodak.com/en/motion/home) — 2026-11-26 访问。用于核对「骨架先保“能站稳”，再保“能表演”」一节的术语/方法/规则（Kodak 胶片与动态影像资料，不是数码参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

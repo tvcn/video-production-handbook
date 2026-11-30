@@ -105,6 +105,8 @@ sources:
 <p><strong>10 分钟练习：</strong>写一页 30 秒的场景，只保留“从真实事件里只取一个可拍的核心：一个人在一间屋里做一个决定”和“把时间压到 24 小时，删掉无法拍摄的几年背景”，删掉所有解释；请一个人读一遍，问他能不能复述人物想要什么。</p>
 
 <!-- SOURCES_START -->
+上游读 [不会写剧本](https://tvcn.org/article/method-no-script/)，下游读 [短剧：模板、拆解、剧本](https://formats.tvcn.org/article/deep-short-drama/)，横向读 [剧本格式：让全组读得懂](https://story.tvcn.org/article/script-format/)。
+
 ## 参考与延伸阅读
 
 - [S41] [美国编剧工会：合同与署名资源](https://www.wga.org/) — 2026-11-26 访问。用于核对「改编换的是媒介，不是把小说念一遍」一节的术语/方法/规则（WGA 合同与署名资源，不是中国劳动法）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

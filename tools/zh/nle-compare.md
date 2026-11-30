@@ -120,6 +120,8 @@ source_kind: experience
 - 团队习惯与项目规模会改变权重；最终以交付是否按时、是否返工来验收。
 
 <!-- SOURCES_START -->
+上游读 [动态分镜：先定时长，再补画](https://story.tvcn.org/article/animatic-boarding/)，下游读 [项目结构：文件夹比软件重要](https://post.tvcn.org/article/project-structure/)，横向读 [SSD RAID：剪辑阵列](https://tools.tvcn.org/article/ssd-raid/)。
+
 ## 经验说明
 
 经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列候选软件与同一段素材、室内外各一次；只讨论「剪辑软件怎么选：项目先定」的选型与使用边界，不含外部实验室测试；不适用于未列软件、版本兼容、授权条款与安全认证。文中四项对比与一分钟试剪是判据示例，不是测量结果。

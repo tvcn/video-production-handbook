@@ -146,6 +146,8 @@ known_failures: "软件版本、代理、色彩管理、监听环境和交付规
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [分镜评审：让摄影和剪辑先挑错](https://story.tvcn.org/article/board-review/)，下游读 [剪辑点：信息、动作、视线与声音的交接](https://post.tvcn.org/article/cutting-points/)，横向读 [影像史](https://tvcn.org/article/path-history/)。
+
 ## 经验说明
 
 本页是“剪辑、调色与声音”的编辑工作流模板，不是认证课程或软件操作手册。它不声称来源于特定数量的项目、客户或实测；例子仅演示如何填写阶段门、版本与 QC 记录。实际软件版本、色彩链路、监听条件、素材质量和交付规范都必须由项目重新确认。

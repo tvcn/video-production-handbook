@@ -134,6 +134,8 @@ sources:
 - 示例没有声称真实观众测试、阅读成功率、客户审核或平台通过；结果仅由给定文本、时长与规则演算。
 
 <!-- SOURCES_START -->
+上游读 [字幕难读](https://tvcn.org/article/method-subtitle-bad/)，下游读 [课程视频：让观众学会，而不是看完](https://formats.tvcn.org/article/deep-course-video/)，横向读 [节奏不是快，是观众什么时候想听下一句](https://post.tvcn.org/article/edit-pacing/)。
+
 ## 参考与延伸阅读
 
 - [S68] [W3C：WebVTT](https://www.w3.org/TR/webvtt1/) — 2026-11-28 访问。用于核对 WebVTT 的 cue 时间、文件结构与格式边界；不用于证明本例的字数、速度或平台审核结果。

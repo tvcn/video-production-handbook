@@ -120,6 +120,8 @@ source_kind: sourced
 <ul><li>纵轴是否从零开始看过。</li><li>分母、样本量和比较口径确认过。</li><li>自己重画过，数字对不上就标“无法核实”。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [中点转向：换方法，不换目标](https://story.tvcn.org/article/midpoint-turn/)，下游读 [课程视频：让观众学会，而不是看完](https://formats.tvcn.org/article/deep-course-video/)，横向读 [来源核查：这条视频最初是谁发的](https://context.tvcn.org/article/source-check/)。
+
 ## 参考与延伸阅读
 
 - [S01] [UNESCO：媒体与信息素养课程](https://www.unesco.org/mil4teachers/en/module1) — 2026-11-26 访问。用于核对「先看轴和样本，再看结论」一节的术语/方法/规则（媒体与信息素养框架，不是具体平台规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

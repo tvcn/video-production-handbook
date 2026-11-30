@@ -105,6 +105,8 @@ sources:
 <p><strong>10 分钟练习：</strong>拿一段 30 秒素材做 A/B，只改“先列必须保留的信息：人脸、文字、动作”；记下一个时间码和一处差异，再决定是否保留。</p>
 
 <!-- SOURCES_START -->
+上游读 [穿帮了](https://tvcn.org/article/method-continuity-break/)，下游读 [信息动画：一条线只讲一件事](https://animation.tvcn.org/article/mg-infographic/)，横向读 [遮罩：一笔一笔跟](https://post.tvcn.org/article/rotoscoping/)。
+
 ## 参考与延伸阅读
 
 - [S30] [DaVinci Resolve：官方文档](https://www.blackmagicdesign.com/products/davinciresolve) — 2026-11-26 访问。用于核对「擦除先问“背景有没有信息”」一节的术语/方法/规则（Resolve 官方产品/文档入口，不是第三方教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

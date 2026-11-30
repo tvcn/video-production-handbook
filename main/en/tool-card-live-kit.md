@@ -117,6 +117,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>The stream runs wired and the backup hotspot is speed-tested.</li><li>A complete local recording exists alongside the stream.</li><li>The disconnect drill logs switchover and recovers within ten seconds.</li></ul>
 
 <!-- SOURCES_START -->
+Read [Video Tape: Television Could Replay](https://context.tvcn.org/en/article/video-tape/) upstream, [Live Encoding: Bitrate, Uplink, Backup](https://shoot.tvcn.org/en/article/live-encoding/) downstream and [Audio Starter Kit](https://tvcn.org/en/article/tool-card-audio-kit/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 3 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "Live Streaming Kit", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.

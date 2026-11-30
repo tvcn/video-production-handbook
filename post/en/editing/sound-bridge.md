@@ -159,6 +159,8 @@ In dialogue, a J-cut can let a listener's reaction be heard first, while an L-cu
 If every transition leads by one second, viewers soon expect "hear first, see second" and the bridge becomes a template. Reuse this model: hard cut → locate the lost point → name one task → add one sound → verify with sound, muted and audio-only. If the task cannot be named, remove the bridge.
 
 <!-- SOURCES_START -->
+Read [Edit, Grade & Sound](https://tvcn.org/en/article/path-post/) upstream, [Sound rig: dual system, wireless, boom](https://shoot.tvcn.org/en/article/deep-sound-rig/) downstream and [Cut Points: Hand Off Information, Action, Eye Line and Sound](https://post.tvcn.org/en/article/cutting-points/) sideways.
+
 ## Sources and further reading
 
 - [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-28. Used to distinguish programme loudness measurement from edit bridging; not used to prove bridge length, fades or the creative effect of J/L cuts.

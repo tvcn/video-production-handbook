@@ -127,6 +127,8 @@ sources:
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+上游读 [1895：把电影史变成可执行的制作检查](https://context.tvcn.org/article/1895/)，下游读 [备份恢复：演一次恢复](https://post.tvcn.org/article/backup-recovery/)，横向读 [双系统录音：合板不靠猜](https://shoot.tvcn.org/article/dual-system-sound/)。
+
 ## 参考与延伸阅读
 
 - [S27] [ITU-R BS.1770：响度与真峰值测量](https://www.itu.int/rec/R-REC-BS.1770/en) — 2026-11-26 访问。用于核对「无线麦先扫频率，再谈距离」一节的术语/方法/规则（BS.1770 响度测量方法，不是话筒选购）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

@@ -114,6 +114,8 @@ This page only covers "Tutorial Breakdown: Teach in Five Minutes"; use the match
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
 <!-- SOURCES_START -->
+Read [Theme Through Action, Not Speeches](https://story.tvcn.org/en/article/theme-through-action/) upstream, [Camera Movement: Ask Why Before How](https://shoot.tvcn.org/en/article/camera-move/) downstream and [Tutorial Structure: One Problem, One Skill](https://formats.tvcn.org/en/article/tutorial-structure/) sideways.
+
 ## References and further reading
 
 - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Fix Three Variables First" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

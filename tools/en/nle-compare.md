@@ -122,6 +122,8 @@ The template carries a four-item comparison, the one-minute test log, the projec
 - Team habits and project scale change the weighting; accept against whether delivery stays on schedule and avoids rework.
 
 <!-- SOURCES_START -->
+Read [Animatic: Time the Scene Before You Draw It](https://story.tvcn.org/en/article/animatic-boarding/) upstream, [Project Structure: Folders Beat Software](https://post.tvcn.org/en/article/project-structure/) downstream and [SSD RAID: Edit Array, Not Archive](https://tools.tvcn.org/en/article/ssd-raid/) sideways.
+
 ## Experience note
 
 Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed candidate tools and one shared clip once indoors and once outdoors; it covers the selection and use limits of "Choosing an NLE: Start With the Project", not an external laboratory test, unlisted tools, version compatibility, licensing terms or safety certification. The four-item comparison and one-minute test in the text are judgement examples, not measurements.

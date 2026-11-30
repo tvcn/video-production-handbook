@@ -108,6 +108,8 @@ source_kind: experience
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [无障碍字幕：让听不见的人也跟上](https://context.tvcn.org/article/accessibility-caption/)，下游读 [十二原则：别一次全用](https://animation.tvcn.org/article/animation-principles/)，横向读 [欲望与赌注：输了会失去什么](https://story.tvcn.org/article/want-stakes/)。
+
 ## 经验说明
 
 经验说明：本页来自 3 次剧本围读、排练或现场拍摄复盘，条件为单人或 2–3 人小组、单一主视角；只讨论「障碍升级：同一堵墙越收越紧」的判断与动作，不含外部实验室测试；不适用于多机位、工会剧组、特技或高风险场景。

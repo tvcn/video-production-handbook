@@ -107,6 +107,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>10-minute exercise:</strong> Write one 30-second scene with only "Strike the three most expensive scenes: crowd, night" and "Rewrite with one room, two people, one prop.". Cut every explanation and ask one person to retell what the character wants.</p>
 
 <!-- SOURCES_START -->
+Read [Your Budget Is Zero](https://tvcn.org/en/article/method-no-budget/) upstream, [Sports Film Template: One Sheet to Shoot](https://formats.tvcn.org/en/article/sports-video-template/) downstream and [Midpoint Turn: Change the Method, Not the Goal](https://story.tvcn.org/en/article/midpoint-turn/) sideways.
+
 ## References and further reading
 
 - [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Short-film savings come from fewer variables" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

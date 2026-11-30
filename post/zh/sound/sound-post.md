@@ -142,6 +142,8 @@ known_failures: "需主动检查：预混未锁定即终混、总线增益重复
 - 本例只做文档与数值演算，没有客户文件、软件、编码器、平台处理或播放设备实测；最终以实际交付文件与接收链路回执为准。
 
 <!-- SOURCES_START -->
+上游读 [分镜表：把一句话拆成 8 个能拍的镜头](https://story.tvcn.org/article/storyboard/)，下游读 [声音吊杆：双系统、无线、杆操](https://shoot.tvcn.org/article/deep-sound-rig/)，横向读 [声音：先对白，再音乐](https://post.tvcn.org/article/sound/)。
+
 ## 参考与延伸阅读
 
 - [S27] [ITU-R BS.1770：响度与真峰值测量](https://www.itu.int/rec/R-REC-BS.1770/en) — 项目登记日期 2026-11-27。用于核对积分响度、节目响度与真峰值的测量术语；不用于给本例或接收方指定目标数字，也不证明任何文件已经通过测试。

@@ -113,6 +113,8 @@ source_kind: experience
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [单灯组合](https://tvcn.org/article/tool-card-lighting-kit/)，下游读 [访谈布光：窗光、单灯与混合光](https://shoot.tvcn.org/article/deep-interview-light/)，横向读 [H.264 导出：码率与兼容](https://tools.tvcn.org/article/export-h264/)。
+
 ## 经验说明
 
 经验说明：本页来自 7 个制作项目的操作复盘，条件为页面所列软件/机型版本与交付平台；只讨论「单灯人像：先有方向」的操作顺序，不含外部实验室测试；不适用于未列版本、影院母版、广播级安全认证或法律意见。

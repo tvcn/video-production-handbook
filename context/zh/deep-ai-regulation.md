@@ -120,6 +120,8 @@ source_kind: sourced
 - 设备版本、地区规则和团队习惯会改变动作选择；最终以目标项目上的回放和交付标准验收。
 
 <!-- SOURCES_START -->
+上游读 [覆盖与分镜：从 Shot Sheet 到 Animatic](https://story.tvcn.org/article/deep-coverage-board/)，下游读 [DIT 与数据交接：现场到后期的第一次交接](https://post.tvcn.org/article/dit-data-handoff/)，横向读 [媒介素养：素养、来源、算法](https://context.tvcn.org/article/deep-media-literacy/)。
+
 ## 参考与延伸阅读
 
 - [S04] [国家网信办：《生成式人工智能服务管理暂行办法》](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — 2026-11-26 访问。用于核对「问题」一节的术语/方法/规则（生成式 AI 服务管理规则，不是技术实现）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

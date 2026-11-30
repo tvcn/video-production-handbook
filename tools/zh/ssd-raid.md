@@ -107,6 +107,8 @@ source_kind: experience
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
 
 <!-- SOURCES_START -->
+上游读 [剪辑、调色与声音](https://tvcn.org/article/path-post/)，下游读 [对白剪辑：让停顿说话](https://post.tvcn.org/article/deep-dialogue-edit/)，横向读 [剪辑软件怎么选：项目先定](https://tools.tvcn.org/article/nle-compare/)。
+
 ## 经验说明
 
 经验说明：本页来自 5 次器材试用与现场回放，条件为页面所列型号/固件、室内外各一次；只讨论「SSD RAID：剪辑阵列」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。

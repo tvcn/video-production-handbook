@@ -117,6 +117,8 @@ source_kind: experience
 - 设备版本、平台规则和团队习惯会改变动作选择；最终以目标项目上的回放和交付标准验收。
 
 <!-- SOURCES_START -->
+上游读 [无障碍字幕：让听不见的人也跟上](https://context.tvcn.org/article/accessibility-caption/)，下游读 [技术检查：黑帧、静帧、断音](https://post.tvcn.org/article/qc/)，横向读 [AI 工作流](https://tvcn.org/article/tool-card-ai-kit/)。
+
 ## 经验说明
 
 经验说明：本页来自 7 个单人或 2–3 人小组项目的现场复盘，预算与周期明确；只讨论「无障碍检查」的判断顺序，不含外部实验室测试；不适用于多机位、工会剧组、特技或高风险场景。

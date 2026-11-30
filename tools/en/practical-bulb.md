@@ -126,6 +126,8 @@ The template has a dimming and colour log, flicker and rendering tests, failure 
 - Mains frequency and bulb type shift flicker behaviour; acceptance is always on the target set's playback.
 
 <!-- SOURCES_START -->
+Read [You Have No Lights](https://tvcn.org/en/article/method-no-light/) upstream, [Hard light on location: hard, mixed, practical](https://shoot.tvcn.org/en/article/deep-hard-light/) downstream and [Fluid Head: Pan and Tilt Need Drag](https://tools.tvcn.org/en/article/fluid-head/) sideways.
+
 ## Experience note
 
 Experience note: this page draws on anonymous composite gear trials and on-set playbacks under the listed bulb, dimmer and one indoor table-lamp scene; it covers the selection and use limits of "Practical Bulb: Color Temperature and Dimming", not an external laboratory test, unlisted brands, unit-level QC, warranty/rental contracts or safety certification. The 3200K, 30% and half-stop figures are example criteria, not measurements.

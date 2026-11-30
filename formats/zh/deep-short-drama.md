@@ -125,6 +125,8 @@ source_kind: sourced
 - 设备版本、地区规则和团队习惯会改变动作选择；最终以目标项目上的回放和交付标准验收。
 
 <!-- SOURCES_START -->
+上游读 [短剧剧本：30 秒一个钩子](https://story.tvcn.org/article/short-drama-script/)，下游读 [提案：先让人看见片子](https://tools.tvcn.org/article/treatment/)，横向读 [纪录片：模板、拆解、伦理](https://formats.tvcn.org/article/deep-documentary/)。
+
 ## 参考与延伸阅读
 
 - [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973) — 2026-11-26 访问。用于核对「问题」一节的术语/方法/规则（YouTube 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

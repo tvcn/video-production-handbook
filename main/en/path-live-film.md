@@ -109,6 +109,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>The film runs three to eight minutes and has one clear change.</li><li>Every shoot day has a safe master and a Plan B.</li><li>Dialogue is audible without subtitles and ambience is continuous.</li><li>Media has two copies and the project opens offline.</li><li>Permits, insurance, and contacts are on the call sheet.</li><li>The master matches the delivery sheet: frame, loudness, captions, filename.</li></ul>
 
 <!-- SOURCES_START -->
+Read [Short-Film Economy: Cut What You Cannot Shoot](https://story.tvcn.org/en/article/short-film-economy/) upstream, [Sports Film Structure: Six Beats](https://formats.tvcn.org/en/article/sports-video-structure/) downstream and [Producing & Management](https://tvcn.org/en/article/path-producing/) sideways.
+
 ## Experience note
 
 Experience note:This is an editorial path for "14-Day Live-Action Short", drawing on 5 comparable projects and teaching cases; it gives order, outputs and checks, not a certification, job guarantee, quote or platform approval.

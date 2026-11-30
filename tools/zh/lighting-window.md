@@ -113,6 +113,8 @@ source_kind: experience
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [没有灯怎么拍](https://tvcn.org/article/method-no-light/)，下游读 [色彩管理：把 LUT 放在正确的位置](https://post.tvcn.org/article/color-management/)，横向读 [灰卡白平衡：混合光怎么对](https://tools.tvcn.org/article/white-balance-gray/)。
+
 ## 经验说明
 
 经验说明：本页来自 3 个制作项目的操作复盘，条件为页面所列软件/机型版本与交付平台；只讨论「窗光补光：反光板位置」的操作顺序，不含外部实验室测试；不适用于未列版本、影院母版、广播级安全认证或法律意见。

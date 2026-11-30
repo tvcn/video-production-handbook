@@ -117,6 +117,8 @@ sources:
 <p><strong>10 分钟练习：</strong>用 24 fps 画 3 个关键帧，只改“再加补光和轮廓光”，导出 2 秒；如果重量仍读不出来，先加预备帧，不要加模糊。</p>
 
 <!-- SOURCES_START -->
+上游读 [产品案例：一句卖点与六个镜头](https://tvcn.org/article/case-brand-product-composite/)，下游读 [灯光风格：柔、硬、自然](https://shoot.tvcn.org/article/lighting-style/)，横向读 [建模：面数与轮廓](https://animation.tvcn.org/article/modeling/)。
+
 ## 参考与延伸阅读
 
 - [S62] [Blender：官方手册](https://docs.blender.org/manual/en/latest/) — 2026-11-26 访问。用于核对「3D 灯光先定“主光方向”，再谈材质」一节的术语/方法/规则（Blender 官方手册，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

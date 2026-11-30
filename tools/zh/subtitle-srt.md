@@ -107,6 +107,8 @@ sources:
 <p><strong>10 分钟练习：</strong>用现有器材做 60 秒测试，只测“存 UTF-8”；记下两个数字：一个是你需要的，一个是器材实际给出的。</p>
 
 <!-- SOURCES_START -->
+上游读 [字幕难读](https://tvcn.org/article/method-subtitle-bad/)，下游读 [MV 结构：歌是时间轴](https://formats.tvcn.org/article/music-video-structure/)，横向读 [多机位同步：时间码与手动](https://tools.tvcn.org/article/sync-multicam/)。
+
 ## 参考与延伸阅读
 
 - [S68] [W3C：WebVTT](https://www.w3.org/TR/webvtt1/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（WebVTT 字幕格式，不是平台审核规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

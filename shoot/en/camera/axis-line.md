@@ -147,6 +147,8 @@ It includes a blank top-view area, screen direction, camera side, bridge method,
 - Continuous playback is the final test. A top view prevents mistakes on set but does not replace acceptance of the edited scene.
 
 <!-- SOURCES_START -->
+Read [Rights Check: Put Territory, Dates and Evidence into the Release Decision](https://context.tvcn.org/en/article/copyright/) upstream, [Softbox: Size Decides Softness](https://tools.tvcn.org/en/article/softbox/) downstream and [The Camera-Height Record: Measure Eye Level Before Offsetting](https://shoot.tvcn.org/en/article/camera-height/) sideways.
+
 ## Sources / Further reading
 
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-28. Camera and lens-system terminology background only. The axis, bridge and editing guidance here is organised from general production methods; the ARRI page does not directly prove those rules.

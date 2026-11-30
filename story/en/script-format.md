@@ -129,6 +129,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+Read [You Cannot Write a Script](https://tvcn.org/en/article/method-no-script/) upstream, [Short drama: template, breakdown, script](https://formats.tvcn.org/en/article/deep-short-drama/) downstream and [Short Drama: A Hook Every Thirty Seconds](https://story.tvcn.org/en/article/short-drama-script/) sideways.
+
 ## References and further reading
 
 - [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A script is a working document" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

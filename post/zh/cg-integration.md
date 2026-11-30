@@ -108,6 +108,8 @@ source_kind: experience
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [特效史：从玻璃绘景到 CG](https://context.tvcn.org/article/vfx-history/)，下游读 [2D/3D 合成：深度、边缘与运动](https://animation.tvcn.org/article/deep-compositing-2d3d/)，横向读 [清理：去掉穿帮，不擦掉信息](https://post.tvcn.org/article/cleanup/)。
+
 ## 经验说明
 
 经验说明：本页来自 4 个后期项目的操作复盘，条件为页面所列软件版本、素材格式与交付平台；只讨论「CG 合成：光、影、雾一起对」的操作顺序，不含外部实验室测试；不适用于未列版本、影院母版、广播级安全认证或法律意见。

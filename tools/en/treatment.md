@@ -107,6 +107,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Use twelve pages: one sentence, three reference frames,". Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- SOURCES_START -->
+Read [Sponsorship Disclosure: Make the Ad Visible](https://context.tvcn.org/en/article/sponsorship-disclosure/) upstream, [The Rough Cut: Make the Film Work First](https://post.tvcn.org/en/article/rough-cut/) downstream and [Live chain: wireless, monitoring, timecode](https://tools.tvcn.org/en/article/deep-live-stream-chain/) sideways.
+
 ## References and further reading
 
 - [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A one-page treatment answers three questions" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

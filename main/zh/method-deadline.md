@@ -150,6 +150,8 @@ sources:
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+上游读 [场景缝合：转场、插入、看板](https://story.tvcn.org/article/deep-scene-stitch/)，下游读 [时间码：多机同步](https://tools.tvcn.org/article/timecode/)，横向读 [镜头不够剪](https://tvcn.org/article/method-no-coverage/)。
+
 ## 参考与延伸阅读
 
 - [S19] [GAN 原始论文（2014）](https://arxiv.org/abs/1406.2661) — 2026-11-26 访问。用于核对「从交付日倒排，不从开机日顺排」一节的术语/方法/规则（GAN 原始论文，不是产品评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

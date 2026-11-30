@@ -110,6 +110,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [Food case: colour, freshness and thirty seconds](https://tvcn.org/en/article/case-food-composite/) upstream, [Room Tone: Match the Recording, Hold the Cut, Shape the Transition](https://post.tvcn.org/en/article/room-tone/) downstream and [Color Checker: Shoot It Before the Scene](https://tools.tvcn.org/en/article/color-checker/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 7 production reviews under the listed software/camera versions and delivery platform; it covers the operating order for "Room Tone: Thirty Seconds per Location", not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.

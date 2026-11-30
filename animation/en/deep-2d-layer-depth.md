@@ -122,6 +122,8 @@ Failure contrast: if all 3 layers share 1 offset in step 2 and the edges move to
 - Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
 
 <!-- SOURCES_START -->
+Read [Adaptation: From Real Event to Shootable Scene](https://story.tvcn.org/en/article/adaptation/) upstream, [Depth of Field Calculator: Plan Blocking Before Aperture](https://tools.tvcn.org/en/article/dof-calculator/) downstream and [2D/3D compositing: depth, edge and motion](https://animation.tvcn.org/en/article/deep-compositing-2d3d/) sideways.
+
 ## References and further reading
 
 - [S63] [Toon Boom: Documentation](https://docs.toonboom.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against Toon Boom documentation, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

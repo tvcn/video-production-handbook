@@ -119,6 +119,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>Hierarchy → path → timing → pause.</strong> Hierarchy decides what the audience sees first; path makes motion believable; timing sets speed; pause lets information be read. Define all four before talking about style; style comes after the fourth layer.</p><p>Build a five-page motion spec: primary and secondary colours, stroke width, corner radius, three easings, two pause lengths. The next frame applies the spec instead of retuning. The simpler the spec, the more stable the system.</p>
 <!-- DEEP_DIVE_END -->
 <!-- SOURCES_START -->
+Read [Your First Film in 7 Days](https://tvcn.org/en/article/first-film/) upstream, [Sound rig: dual system, wireless, boom](https://shoot.tvcn.org/en/article/deep-sound-rig/) downstream and [Infographic Animation: One Line, One Claim](https://animation.tvcn.org/en/article/mg-infographic/) sideways.
+
 ## Further reading
 
 - [S59] [Adobe: After Effects User Guide](https://helpx.adobe.com/after-effects/user-guide.html) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.

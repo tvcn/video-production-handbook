@@ -108,6 +108,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only "Fill four boxes: who can be hurt, what". Compare highlights, skin and background; keep the one that is editable.</p>
 
 <!-- SOURCES_START -->
+Read [News Case: Verify Before You Roll](https://tvcn.org/en/article/case-news/) upstream, [Corporate Video Template: One Sheet to Shoot](https://formats.tvcn.org/en/article/corporate-video-template/) downstream and [Permits: Parks, Transit, Shops](https://shoot.tvcn.org/en/article/permit/) sideways.
+
 ## References and further reading
 
 - [S18] [CMSI: Dangerous Documentaries](https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Name the item that would stop the shoot" section against documentary risk and ethics handbook, not legal advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

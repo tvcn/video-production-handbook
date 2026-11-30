@@ -138,6 +138,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+Read [Object Storytelling: Let a Prop Carry the Line](https://story.tvcn.org/en/article/deep-scene-object/) upstream, [Handheld: Let Breathing Into the Frame](https://shoot.tvcn.org/en/article/handheld/) downstream and [Music Editing: Let the Music Follow the Action](https://post.tvcn.org/en/article/music-editing/) sideways.
+
 ## References and further reading
 
 - [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Sync to action before getting creative" section against BS.1770 loudness measurement, not microphone buying advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

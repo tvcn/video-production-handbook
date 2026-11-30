@@ -115,6 +115,8 @@ sources:
 <p><strong>10 分钟练习：</strong>拿一段 30 秒素材做 A/B，只改“按 3-2-1：三份、两种介质、一份异地”；记下一个时间码和一处差异，再决定是否保留。</p>
 
 <!-- SOURCES_START -->
+上游读 [第一次当导演：先保表演，再保机位](https://story.tvcn.org/article/directing-debut/)，下游读 [直播编码：码率、推流、备份](https://shoot.tvcn.org/article/live-encoding/)，横向读 [代理与缓存：别让硬盘先满](https://post.tvcn.org/article/proxy-cache/)。
+
 ## 参考与延伸阅读
 
 - [S70] [FFmpeg：文档](https://ffmpeg.org/documentation.html) — 2026-11-26 访问。用于核对「假备份」一节的术语/方法/规则（FFmpeg 编解码/封装文档，不是交付规范）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

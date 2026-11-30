@@ -121,6 +121,8 @@ Failure contrast: If step 3 calls the clip high risk with all 3 sources missing,
 </section>
 <!-- DEEP_DIVE_END -->
 <!-- SOURCES_START -->
+Read [Want and Stakes: What Does Losing Cost?](https://story.tvcn.org/en/article/want-stakes/) upstream, [Parallel Editing: When Do Two Lines Meet?](https://post.tvcn.org/en/article/parallel-editing/) downstream and [Platform Rules: What Gets Throttled](https://context.tvcn.org/en/article/platform-rules/) sideways.
+
 ## References and further reading
 
 - [S01] [UNESCO: Media and Information Literacy](https://www.unesco.org/mil4teachers/en/module1) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Check physics before the face" section against media and information literacy framework, not platform-specific rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

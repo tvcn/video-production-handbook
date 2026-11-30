@@ -116,6 +116,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [The Actor Is Stiff](https://tvcn.org/en/article/method-actor-stiff/) upstream, [Talking Head Template: One Claim, Three Proofs, One Action](https://formats.tvcn.org/en/article/talking-head-template/) downstream and [Adjusting Actors: Give Verbs, Not Adjectives](https://story.tvcn.org/en/article/actor-adjustment/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 7 table reads, rehearsals or on-set reviews with one lead and a two-to-three-person crew; it covers the decisions and actions for "Notes to Actors: One Executable Sentence", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.

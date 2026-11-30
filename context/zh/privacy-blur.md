@@ -121,6 +121,8 @@ source_kind: sourced
 <ul><li>住址、车牌、病历、未成年人四类都逐帧查过。</li><li>背景反光或倒影里的信息也被覆盖。</li><li>回放时没有任何可读的敏感信息。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [访谈案例：问题链、隐私与双机](https://tvcn.org/article/case-interview-composite/)，下游读 [平行剪辑：两条线什么时候交叉](https://post.tvcn.org/article/parallel-editing/)，横向读 [素材安全：客户隐私与泄露](https://context.tvcn.org/article/data-security/)。
+
 ## 参考与延伸阅读
 
 - [S02] [WIPO：版权常见问题](https://www.wipo.int/en/web/copyright/faq-copyright) — 2026-11-26 访问。用于核对「模糊要跟住脸，也要跟住影子」一节的术语/方法/规则（WIPO 版权常见问题，不是中国法条）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

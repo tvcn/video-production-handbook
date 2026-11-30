@@ -139,6 +139,8 @@ The template has a condition sheet, logs for the distance and area tests, failur
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [Screen Size and Viewing Distance: Calculate Before Framing](https://context.tvcn.org/en/article/screen-size/) upstream, [Sensor Size: What the Frame Really Changes](https://shoot.tvcn.org/en/article/sensor-size/) downstream and [COB Light: One Source, One Soft Box](https://tools.tvcn.org/en/article/cob-light/) sideways.
+
 ## Experience note
 
 Experience note: this page draws on anonymously composited gear trials and on-set playbacks under the listed box and distance combinations, once in backlight and once in soft light; it covers the selection and use limits of "Softbox: Size Decides Softness", not an external laboratory test, and does not apply to unlisted models, unit-level QC, warranty/rental contracts or safety certification. Distances and sizes are judgement examples, not measured results.

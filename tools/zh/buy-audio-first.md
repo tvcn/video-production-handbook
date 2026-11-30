@@ -105,6 +105,8 @@ source_kind: sourced
 <p>试录前按这四项打勾；缺一项，现场就会用运气补。</p><div class="table-scroll"><table class="data-table"><thead><tr><th>检查</th><th>通过线</th><th>记录</th></tr></thead><tbody><tr><td>手动增益</td><td>有，能锁定，不被自动增益改</td><td>拍表头</td></tr><tr><td>耳机监听</td><td>无延迟，能听到底噪</td><td>试录 30 秒</td></tr><tr><td>供电</td><td>48V/插件供电与麦克风匹配</td><td>说明书/实机</td></tr><tr><td>备份录音</td><td>机内参考音或第二台录音机</td><td>开双录</td></tr></tbody></table></div>
 
 <!-- SOURCES_START -->
+上游读 [底噪很大](https://tvcn.org/article/method-audio-hiss/)，下游读 [环境音：同条件录音、切点连续与场景转换](https://post.tvcn.org/article/room-tone/)，横向读 [先买镜头：焦段、光圈与呼吸](https://tools.tvcn.org/article/buy-lens-first/)。
+
 ## 参考与延伸阅读
 
 - [S27] [ITU-R BS.1770：响度与真峰值测量](https://www.itu.int/rec/R-REC-BS.1770/en) — 2026-11-26 访问。用于核对「先判断：你缺的是哪一环」一节的术语/方法/规则（BS.1770 响度测量方法，不是话筒选购）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

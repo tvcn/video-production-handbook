@@ -135,6 +135,8 @@ The template carries a condition sheet, logs for restore and cost, failure attri
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [Backup Three-Piece Kit](https://tvcn.org/en/article/tool-card-storage-kit/) upstream, [Archive: Open It in Three Years](https://post.tvcn.org/en/article/archive/) downstream and [Cloud Render: Cost and Transfer](https://tools.tvcn.org/en/article/cloud-render/) sideways.
+
 ## Experience note
 
 Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed LTO generations and capacities once indoors and once outdoors; it covers the selection and use limits of "LTO Archive: Cold, Cheap, Slow", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Capacities, durations and cost-per-TB figures in the text are judgement examples, not measurements.

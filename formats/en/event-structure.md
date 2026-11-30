@@ -136,6 +136,8 @@ Failure contrast: if the middle becomes a list of officials in step 4, return to
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+Read [Structure turn: midpoint, ending, format](https://story.tvcn.org/en/article/deep-structure-turn/) upstream, [Asset management: structure, proxies, versions](https://post.tvcn.org/en/article/deep-asset-management/) downstream and [Event Template: Open, Live, Close](https://formats.tvcn.org/en/article/event-template/) sideways.
+
 ## References and further reading
 
 - [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Result first, process second" section against BFI archive material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

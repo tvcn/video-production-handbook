@@ -105,6 +105,8 @@ sources:
 <p><strong>10 分钟练习：</strong>写一页 30 秒的场景，只保留“给给孩子一个具体任务和一个时限：30 秒内把三样东西装进袋子”和“不要喊“表现自然”，只说明任务和边界”，删掉所有解释；请一个人读一遍，问他能不能复述人物想要什么。</p>
 
 <!-- SOURCES_START -->
+上游读 [演员很僵](https://tvcn.org/article/method-actor-stiff/)，下游读 [Vlog 拉片：90 秒一个发现](https://formats.tvcn.org/article/vlog-breakdown/)，横向读 [给演员调整：只给动词，不给形容词](https://story.tvcn.org/article/actor-adjustment/)。
+
 ## 参考与延伸阅读
 
 - [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「先保作息和监护，再谈表演」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

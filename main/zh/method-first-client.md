@@ -138,6 +138,8 @@ known_failures: "客户口头需求可能不断变化；不同地区对合同、
 - 所有项目、金额、时长和结果均为教学设定；最终以双方签署的文件、实际付款和可播放交付物验收。
 
 <!-- SOURCES_START -->
+上游读 [素材安全：客户隐私与泄露](https://context.tvcn.org/article/data-security/)，下游读 [循环动作：首尾怎么接](https://animation.tvcn.org/article/loop-cycle/)，横向读 [一个人怎么拍](https://tvcn.org/article/method-shoot-alone/)。
+
 ## 经验说明
 
 本页是首单协作方法的教学示例，没有真实客户数据、收款记录或效果统计。人物、项目、金额、时长、修改轮数和结果均为教学设定；没有外部来源，因为技术论文或平台规则不能证明商务条款有效。范围、合同、付款、税务、隐私与权利问题须按实际项目和适用规则复核。

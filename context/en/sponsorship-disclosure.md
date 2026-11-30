@@ -122,6 +122,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>The first three seconds or first voice-over line discloses the sponsor.</li><li>An on-screen label and the first description line repeat it.</li><li>It states whether the sponsor reviewed or changed the content.</li></ul>
 
 <!-- SOURCES_START -->
+Read [Theme Through Action, Not Speeches](https://story.tvcn.org/en/article/theme-through-action/) upstream, [Treatment: Make the Film Visible on Paper](https://tools.tvcn.org/en/article/treatment/) downstream and [Source Check: Who Posted It First?](https://context.tvcn.org/en/article/source-check/) sideways.
+
 ## References and further reading
 
 - [S01] [UNESCO: Media and Information Literacy](https://www.unesco.org/mil4teachers/en/module1) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "The audience must know who paid" section against media and information literacy framework, not platform-specific rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

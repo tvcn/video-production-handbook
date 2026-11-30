@@ -121,6 +121,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "Balance exposure and white balance before the LUT.". Note one timecode and one difference before keeping it.</p>
 
 <!-- SOURCES_START -->
+Read [Character Arc: Not Better, Different Choices](https://story.tvcn.org/en/article/character-arc/) upstream, [DaVinci Nodes: Nodes Are Not Filters](https://tools.tvcn.org/en/article/davinci-node/) downstream and [HDR: You Need HDR on Set and in the Room](https://post.tvcn.org/en/article/hdr/) sideways.
+
 ## References and further reading
 
 - [S24] [ACESCentral: ACES](https://acescentral.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against ACES color specification, not a grading tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

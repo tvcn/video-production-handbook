@@ -115,6 +115,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [Travel Vlog Case: One Discovery Only](https://tvcn.org/en/article/case-vlog/) upstream, [Backup Recovery: Rehearse One Restore](https://post.tvcn.org/en/article/backup-recovery/) downstream and [ProRes Export: Archive and Delivery](https://tools.tvcn.org/en/article/export-prores/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 5 production reviews under the listed software/camera versions and delivery platform; it covers the operating order for "Restore Test: Pick One Random File", not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.

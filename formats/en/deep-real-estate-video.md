@@ -120,6 +120,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>Entry → route → function → decision.</strong> Entry tells the viewer where they are; route fixes the order; function shows life; decision asks whether they would live here. With all four, the film is not a room slideshow.</p><p>Before shooting, ask the agent to say in one sentence who this property suits. If they cannot, the film becomes generic. Define the person before the route; different buyers should get a different order in the same property.</p>
 <!-- DEEP_DIVE_END -->
 <!-- SOURCES_START -->
+Read [Stop Asking "How Did You Feel": Ask for an Action](https://story.tvcn.org/en/article/interview-questions/) upstream, [Scene-Space Record: Measure People, Furniture, Entrances and Sightlines](https://shoot.tvcn.org/en/article/scene-space/) downstream and [Real Estate & Space Structure: Six Beats](https://formats.tvcn.org/en/article/real-estate-video-structure/) sideways.
+
 ## Further reading
 
 - [S31] [ARRI Cine Systems: ARRI Cine Systems](https://www.arri.com/en/cine-systems) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.

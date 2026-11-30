@@ -108,6 +108,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>10-minute exercise:</strong> Write one 30-second scene with only "Rehearse the wide with larger actions so spatial" and "Before the close-up, ask the actor to halve". Cut every explanation and ask one person to retell what the character wants.</p>
 
 <!-- SOURCES_START -->
+Read [You Have No Coverage](https://tvcn.org/en/article/method-no-coverage/) upstream, [Talking Head Template: One Claim, Three Proofs, One Action](https://formats.tvcn.org/en/article/talking-head-template/) downstream and [Callback: Compare the Same Action](https://story.tvcn.org/en/article/casting-callback/) sideways.
+
 ## References and further reading
 
 - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Framing sets the size of performance" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

@@ -142,6 +142,8 @@ related: [shoot.camera.composition, shoot.coverage.coverage, post.color.color]
 
 <!-- INTENT_SCOPE -->
 <!-- SOURCES_START -->
+上游读 [算法推荐：为什么你总看到同一种](https://context.tvcn.org/article/algorithm-feed/)，下游读 [二维运镜：pan 与 multiplane](https://animation.tvcn.org/article/2d-camera/)，横向读 [运镜：手持、稳定器、覆盖](https://shoot.tvcn.org/article/deep-camera-move/)。
+
 ## 参考与延伸阅读 / 经验说明
 
 经验说明：本页提供可复用的运镜设计与记录流程，不声称来自具名客户、现场次数或实验室测试。示例中的时长、帧数、距离和速度均为演算条件；设备能力、人员安全、场地许可和最终画面必须在实际拍摄中重新确认。本文不使用外部器材评测证明叙事效果。

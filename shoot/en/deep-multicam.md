@@ -121,6 +121,8 @@ Failure contrast: if camera B and A are both wide in step 1, return to "each siz
 - Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
 
 <!-- SOURCES_START -->
+Read [Rehearsal: Block First, Lines Later](https://story.tvcn.org/en/article/rehearsal/) upstream, [Multicam Sync: Timecode and Clap](https://tools.tvcn.org/en/article/sync-multicam/) downstream and [Camera move: handheld, stabiliser, coverage](https://shoot.tvcn.org/en/article/deep-camera-move/) sideways.
+
 ## References and further reading
 
 - [S67] [IETF: RFC 8216 (HLS)](https://datatracker.ietf.org/doc/html/rfc8216) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against HLS protocol spec, not live-operations advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

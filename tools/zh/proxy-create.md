@@ -110,6 +110,8 @@ sources:
 <p><strong>10 分钟练习：</strong>用现有器材做 60 秒测试，只测“按按四分之一分辨率生成 ProRes Proxy，放独立 SSD”；记下两个数字：一个是你需要的，一个是器材实际给出的。</p>
 
 <!-- SOURCES_START -->
+上游读 [剪辑、调色与声音](https://tvcn.org/article/path-post/)，下游读 [代理流程：先能剪，再谈画质](https://post.tvcn.org/article/proxy-workflow/)，横向读 [多机位同步：时间码与手动](https://tools.tvcn.org/article/sync-multicam/)。
+
 ## 参考与延伸阅读
 
 - [S34] [Adobe：Premiere Pro 官方指南](https://helpx.adobe.com/premiere-pro/user-guide.html) — 2026-11-26 访问。用于核对「代理要保留原名、时间码和卷名」一节的术语/方法/规则（Premiere Pro 官方指南，不是工作流优劣结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

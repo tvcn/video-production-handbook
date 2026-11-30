@@ -115,6 +115,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [14-Day Live-Action Short](https://tvcn.org/en/article/path-live-film/) upstream, [Permits: Parks, Transit, Shops](https://shoot.tvcn.org/en/article/permit/) downstream and [Camera Black Balance: Do Not Bake Noise](https://tools.tvcn.org/en/article/camera-black-balance/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 3 production reviews under the listed software/camera versions and delivery platform; it covers the operating order for "Color Checker: Shoot It Before the Scene", not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.

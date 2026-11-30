@@ -149,6 +149,8 @@ Download and duplicate the [unrepeatable sports moment, telephoto and safety rec
 - Final acceptance uses on-site approval, actual picture and sound, official identity records and target devices. This page has no real client data, client quotations or effectiveness statistics.
 
 <!-- SOURCES_START -->
+Read [Data Security: Client Privacy and Leaks](https://context.tvcn.org/en/article/data-security/) upstream, [Buying Batteries: Capacity, Communication, and Safety](https://tools.tvcn.org/en/article/buy-batteries/) downstream and [Documentary case: ninety minutes that cannot be repeated](https://tvcn.org/en/article/case-documentary-composite/) sideways.
+
 ## Experience note
 
 This page is an anonymised composite teaching review that merges and rewrites multiple similar sports-following projects. People, places, clients and amounts do not correspond to one real project, and there are no real client data, client quotations or effectiveness statistics. Equipment, budget, crew size, duration, positions and delivery outcomes are teaching assumptions. It organises unrepeatable moments, fixed positions, telephoto coverage, sound and name verification only; it does not claim course-safety certification, weather-model validation or audience research. The original page has no external source that substantiates these specific methods, so it remains experience with source references removed. Event rules, venue requirements and weather stop lines require on-site project confirmation.

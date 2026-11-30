@@ -106,6 +106,8 @@ sources:
 <p><strong>10 分钟练习：</strong>用现有器材做 60 秒测试，只测“降分辨率或码率，关掉机身防抖和长时间监看”；记下两个数字：一个是你需要的，一个是器材实际给出的。</p>
 
 <!-- SOURCES_START -->
+上游读 [故事、编剧与分镜](https://tvcn.org/article/path-story/)，下游读 [定格动画：一张一张拍](https://animation.tvcn.org/article/stop-motion/)，横向读 [租相机：保险、押金、检查](https://tools.tvcn.org/article/rent-camera/)。
+
 ## 参考与延伸阅读
 
 - [S58] [Blackmagic：Pocket Cinema Camera 6K 规格](https://www.blackmagicdesign.com/products/blackmagicpocketcinemacamera/techspecs) — 2026-11-26 访问。用于核对「过热先降规格，不要等死机」一节的术语/方法/规则（Pocket Cinema Camera 6K 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

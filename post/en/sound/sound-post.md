@@ -143,6 +143,8 @@ Download the final-mix master and receiving-chain record. It keeps the written b
 - The example uses documentation and arithmetic only, with no client-file, software, encoder, platform or playback-device test; accept against actual delivery files and receiver-chain receipts.
 
 <!-- SOURCES_START -->
+Read [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://story.tvcn.org/en/article/storyboard/) upstream, [Sound rig: dual system, wireless, boom](https://shoot.tvcn.org/en/article/deep-sound-rig/) downstream and [Sound: Dialogue First, Music Later](https://post.tvcn.org/en/article/sound/) sideways.
+
 ## Sources and further reading
 
 - [S27] [ITU-R BS.1770: Loudness and true-peak measurement](https://www.itu.int/rec/R-REC-BS.1770/en) — Project registry date 2026-11-27. Used to verify terminology for integrated/program loudness and true peak; not used to set this example's or a recipient's target numbers, and not proof that any file has passed testing.

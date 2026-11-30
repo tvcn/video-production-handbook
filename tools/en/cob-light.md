@@ -138,6 +138,8 @@ The template has a condition sheet, a light-test log, failure attribution and a 
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [One-Light Kit](https://tvcn.org/en/article/tool-card-lighting-kit/) upstream, [Night Interior: One Practical Can Carry a Room](https://shoot.tvcn.org/en/article/night-interior/) downstream and [Softbox: Size Decides Softness](https://tools.tvcn.org/en/article/softbox/) sideways.
+
 ## Experience note
 
 Experience note: this page draws on anonymously composited gear trials and on-set playbacks under the listed box, distance and power combinations, once indoors and once outdoors; it covers the selection and use limits of "COB Light: One Source, One Soft Box", not an external laboratory test, and does not apply to unlisted models, unit-level QC, warranty/rental contracts or safety certification. Box sizes, distances and power levels are judgement examples, not measured results.

@@ -139,6 +139,8 @@ source_kind: sourced
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+上游读 [段落分镜：一场戏怎么排镜头](https://story.tvcn.org/article/sequence-board/)，下游读 [重量：落地的加速度](https://animation.tvcn.org/article/weight/)，横向读 [企业宣传拉片：六个段落怎么落地](https://formats.tvcn.org/article/corporate-video-breakdown/)。
+
 ## 参考与延伸阅读
 
 - [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「样本说明：先别把它当真实客户」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

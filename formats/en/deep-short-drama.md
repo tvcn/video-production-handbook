@@ -125,6 +125,8 @@ Failure contrast: if the closing question has no evidence in the first minute at
 - Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
 
 <!-- SOURCES_START -->
+Read [Short Drama: A Hook Every Thirty Seconds](https://story.tvcn.org/en/article/short-drama-script/) upstream, [Treatment: Make the Film Visible on Paper](https://tools.tvcn.org/en/article/treatment/) downstream and [Documentary: template, breakdown, ethics](https://formats.tvcn.org/en/article/deep-documentary/) sideways.
+
 ## References and further reading
 
 - [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

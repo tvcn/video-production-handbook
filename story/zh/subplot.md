@@ -105,6 +105,8 @@ sources:
 <p><strong>10 分钟练习：</strong>写一页 30 秒的场景，只保留“支线第一次出现就写它欠主线什么：一个人情、一条消息、一个把柄”和“每出现一次，主线就多一个不能忽略的压力”，删掉所有解释；请一个人读一遍，问他能不能复述人物想要什么。</p>
 
 <!-- SOURCES_START -->
+上游读 [7 天第一条片](https://tvcn.org/article/first-film/)，下游读 [动效系统：从一条线到一套语法](https://animation.tvcn.org/article/deep-motion-graphics/)，横向读 [短片经济：删掉拍不起的东西](https://story.tvcn.org/article/short-film-economy/)。
+
 ## 参考与延伸阅读
 
 - [S41] [美国编剧工会：合同与署名资源](https://www.wga.org/) — 2026-11-26 访问。用于核对「副线必须改变主线的一个选择」一节的术语/方法/规则（WGA 合同与署名资源，不是中国劳动法）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

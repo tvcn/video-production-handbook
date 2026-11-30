@@ -136,6 +136,8 @@ sources:
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+上游读 [覆盖与分镜：从 Shot Sheet 到 Animatic](https://story.tvcn.org/article/deep-coverage-board/)，下游读 [剪辑点：信息、动作、视线与声音的交接](https://post.tvcn.org/article/cutting-points/)，横向读 [从 Blockout 到 Animatic：一条可审的动画链](https://animation.tvcn.org/article/deep-blockout-to-animatic/)。
+
 ## 参考与延伸阅读
 
 - [S62] [Blender：官方手册](https://docs.blender.org/manual/en/latest/) — 2026-11-26 访问。用于核对「Animatic 先锁三样，再进动画」一节的术语/方法/规则（Blender 官方手册，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

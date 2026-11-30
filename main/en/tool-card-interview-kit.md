@@ -118,6 +118,8 @@ The template has a three-tier condition sheet, an A/B variable log, item-by-item
 - Equipment versions, platform rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
 
 <!-- SOURCES_START -->
+Read [Stop Asking "How Did You Feel": Ask for an Action](https://story.tvcn.org/en/article/interview-questions/) upstream, [Interview Breakdown: Make a Person Land in Three Minutes](https://formats.tvcn.org/en/article/interview-breakdown/) downstream and [Audio Starter Kit](https://tvcn.org/en/article/tool-card-audio-kit/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 5 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "Interview Two-Camera Kit", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.

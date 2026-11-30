@@ -133,6 +133,8 @@ Download the [Subtitle Reference and Proofreading Record](../../assets/templates
 - Automatic captions do not replace proofreading. Legal, medical or financial text needs appropriate professional verification.
 
 <!-- SOURCES_START -->
+Read [Scene Transitions: Carry an Action Across the Cut](https://story.tvcn.org/en/article/scene-transition-writing/) upstream, [SRT Subtitles: Encoding, Timing, Punctuation](https://tools.tvcn.org/en/article/subtitle-srt/) downstream and [You Only Have a Phone](https://tvcn.org/en/article/method-phone-only/) sideways.
+
 ## Experience note
 
 There are no external sources. The method draws on four anonymous subtitle revision reviews where scripts, source media and target players were available. It covers timing, line breaks, names and numbers, obstructions and reimport only, excluding software comparisons, recognition-accuracy tests, uniform platform rules and legal copy review.

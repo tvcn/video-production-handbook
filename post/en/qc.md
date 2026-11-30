@@ -121,6 +121,8 @@ Conditions: QC follows a list: black frames
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
 <!-- SOURCES_START -->
+Read [AI Content Labels: Technical Marks, Platform Disclosure and Regional Law](https://context.tvcn.org/en/article/ai-label-law/) upstream, [Tutorial Breakdown: Teach in Five Minutes](https://formats.tvcn.org/en/article/tutorial-breakdown/) downstream and [Archive: Open It in Three Years](https://post.tvcn.org/en/article/archive/) sideways.
+
 ## References and further reading
 
 - [S28] [Netflix: Partner Help](https://partnerhelp.netflixstudios.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Delivery log" section against Netflix delivery help, not general platform rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

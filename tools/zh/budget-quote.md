@@ -106,6 +106,8 @@ source_kind: sourced
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
 
 <!-- SOURCES_START -->
+上游读 [预算控制：报价、预留与超支](https://tvcn.org/article/deep-budget-control/)，下游读 [渲染预算：先算，再渲](https://animation.tvcn.org/article/deep-render-budget/)，横向读 [购买相机：先定预算，再定机身](https://tools.tvcn.org/article/buy-camera-budget/)。
+
 ## 参考与延伸阅读
 
 - [S41] [美国编剧工会：合同与署名资源](https://www.wga.org/) — 2026-11-26 访问。用于核对「先算“停拍线”，再算总价」一节的术语/方法/规则（WGA 合同与署名资源，不是中国劳动法）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

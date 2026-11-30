@@ -128,6 +128,8 @@ The template carries payload and centre-of-gravity notes, motor state before and
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [Travel Kit](https://tvcn.org/en/article/tool-card-travel-kit/) upstream, [Stabilizer: Walk Like You Mean It](https://shoot.tvcn.org/en/article/stabilizer/) downstream and [Field Monitor: Brightness, Scopes, LUT](https://tools.tvcn.org/en/article/field-monitor/) sideways.
+
 ## Experience note
 
 Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed gimbal and full rig once indoors and once outdoors; it covers the selection and use limits of "Gimbal: Balance Before Power", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The ten-metre walk and motor hum in the text are judgement examples, not measurements.

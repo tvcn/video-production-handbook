@@ -142,6 +142,8 @@ related: [shoot.lighting.lighting-style, shoot.live.live-encoding, post.color.co
 
 <!-- INTENT_SCOPE -->
 <!-- SOURCES_START -->
+上游读 [旁白：别替观众总结](https://story.tvcn.org/article/voice-over/)，下游读 [镜头视角计算器：焦距、画幅与水平视角](https://tools.tvcn.org/article/fov/)，横向读 [传感器尺寸：画幅决定什么](https://shoot.tvcn.org/article/sensor-size/)。
+
 ## 参考与延伸阅读 / 经验说明
 
 经验说明：本页把几何计算与现场判断分开，示例均由 TVCN 编写，不声称来自客户项目、镜头实测或观众研究。简化公式用于说明“同距离选焦距、同大小改距离”的操作顺序；真实镜头、传感器裁切、录制模式和画面用途必须分别核对并实拍验收。

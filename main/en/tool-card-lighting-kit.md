@@ -117,6 +117,8 @@ The template has a three-tier condition sheet, an A/B variable log, item-by-item
 - Equipment versions, platform rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
 
 <!-- SOURCES_START -->
+Read [Callback: Compare the Same Action](https://story.tvcn.org/en/article/casting-callback/) upstream, [One-Light Portrait: Direction First](https://tools.tvcn.org/en/article/lighting-one-light/) downstream and [Minimum Kit](https://tvcn.org/en/article/tool-card-basic-kit/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 5 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "One-Light Kit", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.

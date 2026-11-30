@@ -133,6 +133,8 @@ source_kind: experience
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [录音入门组合](https://tvcn.org/article/tool-card-audio-kit/)，下游读 [CG 合成：光、影、雾一起对](https://post.tvcn.org/article/cg-integration/)，横向读 [柔光箱：尺寸决定柔度](https://tools.tvcn.org/article/softbox/)。
+
 ## 经验说明
 
 经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列距离与房间类型、室内外各一次；只讨论「枪麦：指向性与离轴」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。文中距离均为判据示例，不是测量结果。

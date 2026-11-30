@@ -123,6 +123,8 @@ sources:
 - 收工前，素材在另一块盘上能打开。
 
 <!-- SOURCES_START -->
+上游读 [第一次当导演：先保表演，再保机位](https://story.tvcn.org/article/directing-debut/)，下游读 [风险评估：开机前填一张表](https://shoot.tvcn.org/article/risk-assessment/)，横向读 [灯架与沙袋：安全第一](https://tools.tvcn.org/article/light-stand/)。
+
 ## 参考与延伸阅读
 
 - [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对「一张只有一页的通告」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

@@ -113,6 +113,8 @@ Reproduce once with this page's object: Reuse value is defined before archiving
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
 <!-- SOURCES_START -->
+Read [Subplot: Only the One That Presses the Main Line](https://story.tvcn.org/en/article/subplot/) upstream, [Layout: Camera and Asset Handoff](https://animation.tvcn.org/en/article/layout/) downstream and [Asset management: structure, proxies, versions](https://post.tvcn.org/en/article/deep-asset-management/) sideways.
+
 ## References and further reading
 
 - [S70] [FFmpeg: Documentation](https://ffmpeg.org/documentation.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "First decision: what is worth archiving" section against FFmpeg codec/muxing documentation, not a delivery spec; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

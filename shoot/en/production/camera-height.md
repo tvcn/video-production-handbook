@@ -145,6 +145,8 @@ It includes posture eye height, optical-axis height, horizontal distance, height
 - Final acceptance uses the target frame, viewing size and continuous playback. Specialised supports and elevated positions require separate safety assessment.
 
 <!-- SOURCES_START -->
+Read [Directing Debut: Protect Performance Before Coverage](https://story.tvcn.org/en/article/directing-debut/) upstream, [Multicam Sync: Timecode and Clap](https://tools.tvcn.org/en/article/sync-multicam/) downstream and [The Axis Record: Lock Left and Right Before Crossing](https://shoot.tvcn.org/en/article/axis-line/) sideways.
+
 ## Sources / Further reading
 
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-28. Camera, lens and support terminology background only; it does not directly prove audience emotional responses to camera height.

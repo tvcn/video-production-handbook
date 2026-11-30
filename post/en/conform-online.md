@@ -113,6 +113,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>EDL/XML timecode, frame rate, and reel match.</li><li>Every cut has at least 12 frames of handles.</li><li>Shot check covers source, in/out, speed, and transform.</li><li>VFX versions are separate from the master.</li><li>One master; platform versions trace back.</li><li>Watch the master end to end before delivery.</li></ul>
 
 <!-- SOURCES_START -->
+Read [Source Check: Who Posted It First?](https://context.tvcn.org/en/article/source-check/) upstream, [Multicam and Live: Lock Timecode, Return, and Recording First](https://shoot.tvcn.org/en/article/multicam-live/) downstream and [Master delivery: master, QC, platform](https://post.tvcn.org/en/article/deep-master-delivery/) sideways.
+
 ## References and further reading
 
 - [S28] [Netflix: Partner Help](https://partnerhelp.netflixstudios.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Master and versions: naming beats software" section against Netflix delivery help, not general platform rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

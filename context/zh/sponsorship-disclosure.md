@@ -120,6 +120,8 @@ source_kind: sourced
 <ul><li>前三秒或口播第一句说了赞助。</li><li>画面角标和简介第一行重复了。</li><li>说明对方是否审稿或改稿，没有藏利益关系。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [主题：让人物做出来，不让他说出来](https://story.tvcn.org/article/theme-through-action/)，下游读 [提案：先让人看见片子](https://tools.tvcn.org/article/treatment/)，横向读 [来源核查：这条视频最初是谁发的](https://context.tvcn.org/article/source-check/)。
+
 ## 参考与延伸阅读
 
 - [S01] [UNESCO：媒体与信息素养课程](https://www.unesco.org/mil4teachers/en/module1) — 2026-11-26 访问。用于核对「观众要知道“谁付了钱”」一节的术语/方法/规则（媒体与信息素养框架，不是具体平台规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

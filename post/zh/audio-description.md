@@ -110,6 +110,8 @@ sources:
 <p><strong>10 分钟练习：</strong>拿一段 30 秒素材做 A/B，只改“每 20 到 30 秒留一个空，不要盖对白”；记下一个时间码和一处差异，再决定是否保留。</p>
 
 <!-- SOURCES_START -->
+上游读 [影像史](https://tvcn.org/article/path-history/)，下游读 [实验影像结构：规则先于效果](https://formats.tvcn.org/article/experimental-structure/)，横向读 [多语言字幕：别一行塞两种语言](https://post.tvcn.org/article/multilingual-subtitles/)。
+
 ## 参考与延伸阅读
 
 - [S68] [W3C：WebVTT](https://www.w3.org/TR/webvtt1/) — 2026-11-26 访问。用于核对「描述“看不见但必须知道”的信息」一节的术语/方法/规则（WebVTT 字幕格式，不是平台审核规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

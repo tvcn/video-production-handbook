@@ -105,6 +105,8 @@ sources:
 <p><strong>10 分钟练习：</strong>写一页 30 秒的场景，只保留“远景排练用大动作，让空间关系成立”和“近景前让演员把动作减半”，删掉所有解释；请一个人读一遍，问他能不能复述人物想要什么。</p>
 
 <!-- SOURCES_START -->
+上游读 [镜头不够剪](https://tvcn.org/article/method-no-coverage/)，下游读 [口播模板：一句话、三个例子、一个动作](https://formats.tvcn.org/article/talking-head-template/)，横向读 [复试：用同一段动作对比](https://story.tvcn.org/article/casting-callback/)。
+
 ## 参考与延伸阅读
 
 - [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「景别决定表演大小」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

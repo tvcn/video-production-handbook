@@ -126,6 +126,8 @@ source_kind: experience
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [剪辑、调色与声音](https://tvcn.org/article/path-post/)，下游读 [剪辑点：信息、动作、视线与声音的交接](https://post.tvcn.org/article/cutting-points/)，横向读 [液压云台：三脚架怎么跟](https://tools.tvcn.org/article/fluid-head/)。
+
 ## 经验说明
 
 经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列轨道与滑车、室内外各一次；只讨论「滑轨：起停与声音」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。文中杯水测试与耳机回放是判据示例，不是测量结果。

@@ -120,6 +120,8 @@ source_kind: sourced
 <ul><li>标题写成承诺句，正文写成证据句。</li><li>检查了两者是否同一件事、证据是否支撑。</li><li>能指出标题承诺 A、正文给 B 的地方。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [标题没信息](https://tvcn.org/article/method-title-boring/)，下游读 [平行剪辑：两条线什么时候交叉](https://post.tvcn.org/article/parallel-editing/)，横向读 [平台规则：什么会被限流](https://context.tvcn.org/article/platform-rules/)。
+
 ## 参考与延伸阅读
 
 - [S01] [UNESCO：媒体与信息素养课程](https://www.unesco.org/mil4teachers/en/module1) — 2026-11-26 访问。用于核对「钩子要指向片子里的具体一刻」一节的术语/方法/规则（媒体与信息素养框架，不是具体平台规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

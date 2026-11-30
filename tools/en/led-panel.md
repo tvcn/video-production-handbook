@@ -142,6 +142,8 @@ The template carries a condition sheet, logs for the colour and brightness tests
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [Edit, Grade & Sound](https://tvcn.org/en/article/path-post/) upstream, [LED Volume: Track First, Light Second](https://shoot.tvcn.org/en/article/led-volume/) downstream and [Field Monitor: Brightness, Scopes, LUT](https://tools.tvcn.org/en/article/field-monitor/) sideways.
+
 ## Experience note
 
 Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed light types and colour temperature once indoors and once outdoors; it covers the selection and use limits of "LED Panel: CRI and Brightness", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Illuminance, distances and colour temperatures in the text are judgement examples, not measurements.

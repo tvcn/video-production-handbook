@@ -127,6 +127,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+Read [Colour Cast and Adjacent-Shot Matching](https://tvcn.org/en/article/method-color-cast/) upstream, [Night Interior: One Practical Can Carry a Room](https://shoot.tvcn.org/en/article/night-interior/) downstream and [Exposure Check: Waveform, Zebra, False Color](https://tools.tvcn.org/en/article/exposure-check/) sideways.
+
 ## References and further reading
 
 - [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Protect highlights, then lift the shadows" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

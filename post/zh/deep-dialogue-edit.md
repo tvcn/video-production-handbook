@@ -116,6 +116,8 @@ sources:
 <p><strong>信息 → 反应 → 呼吸 → 重叠。</strong> 先确保每句给新信息，再确保听的人有反应，再决定呼吸放在哪，最后才允许抢话。四步顺序不能倒：先设计重叠，会盖住信息；先加音乐，会盖住反应。</p><p>粗剪完成后关掉声音看一遍：如果只看脸也能知道谁占上风，剪辑就成立了；如果必须听台词才知道，回去补反应镜头。</p>
 <!-- DEEP_DIVE_END -->
 <!-- SOURCES_START -->
+上游读 [对白潜台词：一个人也能演](https://story.tvcn.org/article/deep-dialogue-subtext/)，下游读 [走位：让人用身体说话](https://shoot.tvcn.org/article/blocking/)，横向读 [剪辑点：信息、动作、视线与声音的交接](https://post.tvcn.org/article/cutting-points/)。
+
 ## 参考与延伸阅读
 
 - [S35] [Avid 资源中心：Avid 资源中心](https://www.avid.com/resource-center) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。

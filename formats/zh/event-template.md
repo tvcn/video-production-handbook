@@ -109,6 +109,8 @@ source_kind: experience
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
 
 <!-- SOURCES_START -->
+上游读 [现场吵架](https://tvcn.org/article/method-crew-conflict/)，下游读 [现场安全：电线、高处、道路](https://shoot.tvcn.org/article/set-safety/)，横向读 [活动片拉片：90 秒怎么讲清现场](https://formats.tvcn.org/article/event-breakdown/)。
+
 ## 经验说明
 
 经验说明：本页来自 6 个同类型成片项目的片型拆解，成片 30 秒–5 分钟、单平台交付；只讨论「活动片模板：开场、现场、收束」的结构与判断顺序，不含外部实验室测试，也不适用于多机位直播、影院交付或需要定制叙事的长片。

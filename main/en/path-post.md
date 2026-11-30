@@ -147,6 +147,8 @@ After all seven gates pass, move to multi-destination delivery specifications an
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [Board Review: Let Camera and Edit Find the Gaps](https://story.tvcn.org/en/article/board-review/) upstream, [Cut Points: Hand Off Information, Action, Eye Line and Sound](https://post.tvcn.org/en/article/cutting-points/) downstream and [Image History](https://tvcn.org/en/article/path-history/) sideways.
+
 ## Experience note
 
 This is an editorial workflow template for edit, grade and sound, not a certification course or software manual. It claims no particular number of projects, clients or tests as its basis. The example demonstrates gate, version and QC records only. Confirm software versions, colour pipeline, listening conditions, source quality and delivery specifications for each project.

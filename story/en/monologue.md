@@ -111,6 +111,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [Sponsorship Disclosure: Make the Ad Visible](https://context.tvcn.org/en/article/sponsorship-disclosure/) upstream, [Interview Breakdown: Make a Person Land in Three Minutes](https://formats.tvcn.org/en/article/interview-breakdown/) downstream and [Table Read: Listen for Three Problems Only](https://story.tvcn.org/en/article/table-read/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 6 table reads, rehearsals or on-set reviews with one lead and a two-to-three-person crew; it covers the decisions and actions for "Monologue: Give It a Listener and a Block", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.

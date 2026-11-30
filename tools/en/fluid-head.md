@@ -127,6 +127,8 @@ The template carries payload and centre-of-gravity notes, a counterbalance check
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [You Have No Lights](https://tvcn.org/en/article/method-no-light/) upstream, [Loop Cycle: Match the First and Last Frame](https://animation.tvcn.org/en/article/loop-cycle/) downstream and [Tripod: Load and Head](https://tools.tvcn.org/en/article/tripod/) sideways.
+
 ## Experience note
 
 Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed head and full rig once indoors and once outdoors; it covers the selection and use limits of "Fluid Head: Pan and Tilt Need Drag", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The 3-5-3 seconds and drag settings in the text are judgement examples, not measurements.

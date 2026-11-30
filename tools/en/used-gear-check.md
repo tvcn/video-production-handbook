@@ -109,6 +109,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [Accessibility Check Kit](https://tvcn.org/en/article/tool-card-accessibility/) upstream, [Sensor Size: What the Frame Really Changes](https://shoot.tvcn.org/en/article/sensor-size/) downstream and [Buying Used Gear: Shutter, Sensor, and Service](https://tools.tvcn.org/en/article/buy-used-gear/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 5 production reviews under the listed software/camera versions and delivery platform; it covers the operating order for "Used Gear Check: Shutter, Mount, Sensor", not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.

@@ -116,6 +116,8 @@ sources:
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
 
 <!-- SOURCES_START -->
+上游读 [场景序列：三场戏推一个变化](https://story.tvcn.org/article/scene-sequence/)，下游读 [信息动画：一条线只讲一件事](https://animation.tvcn.org/article/mg-infographic/)，横向读 [纪录模板：一个人、一件事、一个变化](https://formats.tvcn.org/article/documentary-template/)。
+
 ## 参考与延伸阅读
 
 - [S43] [BFI：国家档案馆](https://www.bfi.org.uk/bfi-national-archive) — 2026-11-26 访问。用于核对「拉片前先定三个变量」一节的术语/方法/规则（BFI 档案资料，不是发行规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

@@ -113,6 +113,8 @@ Conditions: One claim
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
 <!-- SOURCES_START -->
+Read [Insert Shot: One Detail Beats One Line](https://story.tvcn.org/en/article/insert-shot/) upstream, [Frame Rate: Motion and Slow Motion](https://shoot.tvcn.org/en/article/frame-rate/) downstream and [Talking Head: Make One 60-Second Idea Verifiable](https://formats.tvcn.org/en/article/talking-head/) sideways.
+
 ## References and further reading
 
 - [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A usable 60-second segment table" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

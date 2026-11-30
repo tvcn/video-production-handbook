@@ -130,6 +130,8 @@ source_kind: experience
 - 最终以目标项目上的回放和交付标准验收。
 
 <!-- SOURCES_START -->
+上游读 [动画史：从赛璐珞到 3D](https://context.tvcn.org/article/animation-history/)，下游读 [3D 动画管线：从 blockout 到渲染](https://animation.tvcn.org/article/3d-pipeline/)，横向读 [剪辑软件怎么选：项目先定](https://tools.tvcn.org/article/nle-compare/)。
+
 ## 经验说明
 
 经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列三条流程与 5 秒样本、室内外各一次；只讨论「动画软件：2D、3D、定格」的选型与使用边界，不含外部实验室测试；不适用于未列软件、版本差异、插件兼容与机器性能上限。文中 5 秒等数值为判据示例，不是测量要求。

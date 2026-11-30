@@ -113,6 +113,8 @@ sources:
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
 
 <!-- SOURCES_START -->
+上游读 [版权核查：把地区、期限和证据写进发布决定](https://context.tvcn.org/article/copyright/)，下游读 [相机怎么选：先看约束，不看品牌](https://tools.tvcn.org/article/camera-choice/)，横向读 [品牌片拉片：90 秒怎么建立世界](https://formats.tvcn.org/article/brand-film-breakdown/)。
+
 ## 参考与延伸阅读
 
 - [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「可套用的 45 秒分段表」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

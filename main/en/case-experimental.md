@@ -148,6 +148,8 @@ Download and duplicate the [single-variable and failed-material record for exper
 - Final acceptance uses actual files, the rule card, log and retest records. This page contains no real client data, audience feedback, market average or success rate.
 
 <!-- SOURCES_START -->
+Read [Platform Rules: What Gets Throttled](https://context.tvcn.org/en/article/platform-rules/) upstream, [Experimental Breakdown: Rule, Repetition, Break](https://formats.tvcn.org/en/article/experimental-breakdown/) downstream and [Travel Vlog Case: One Discovery Only](https://tvcn.org/en/article/case-vlog/) sideways.
+
 ## Experience note
 
 This page is an anonymised composite teaching review that merges and rewrites multiple similar experimental-film projects. People, places, clients and amounts do not correspond to one real project, and there are no real client data or effectiveness statistics. It provides rule cards, single-variable records, failed-material classification and retesting only; it does not claim a scientific experiment, audience study or market sample. There are no external sources because general background cannot substantiate this page's variable design, failure categories or 240-second structure. These are teaching methods derived from editorial experience and require fresh verification in real work.

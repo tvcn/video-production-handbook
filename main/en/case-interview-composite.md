@@ -149,6 +149,8 @@ Download and duplicate the [interview question-chain, privacy and edit-permissio
 - Final acceptance uses actual files, permission versions, privacy logs, response records and target playback. This page has no real client data, client quotations, audience feedback or success rate.
 
 <!-- SOURCES_START -->
+Read [Data Security: Client Privacy and Leaks](https://context.tvcn.org/en/article/data-security/) upstream, [Interview Template: Person, Question, Scene](https://formats.tvcn.org/en/article/interview-template/) downstream and [Documentary case: ninety minutes that cannot be repeated](https://tvcn.org/en/article/case-documentary-composite/) sideways.
+
 ## Experience note
 
 This page is an anonymised composite teaching review that merges and rewrites multiple similar interview projects. People, places, clients and amounts do not correspond to one real project, and there are no real client data or effectiveness statistics. It organises question-chain, identity and privacy confirmation, continuous two-camera recording, sound backup and edit-permission experience only; it does not claim legal review, psychological research or audience experiments. There are no external sources because general background cannot substantiate the seven-block structure, two-working-day response window or specific acceptance lines. Real permission, withdrawal and release requirements must be confirmed by local professionals and the receiver.

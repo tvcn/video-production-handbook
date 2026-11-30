@@ -133,6 +133,8 @@ known_failures: "坐标不能自动产生戏剧张力，时间变化必须与人
 - 最终以目标画幅、镜头条、声音回放和交付要求为准；高风险动作、复杂群戏或特殊许可需另做安全与制作评估。
 
 <!-- SOURCES_START -->
+上游读 [场景序列：三场戏推一个变化](https://story.tvcn.org/article/scene-sequence/)，下游读 [底噪排查：从房间开始](https://tools.tvcn.org/article/audio-noise-fix/)，横向读 [只有一个模糊想法](https://tvcn.org/article/method-first-idea/)。
+
 ## 经验说明
 
 本页仅使用原创虚构教学场景说明单空间调度，没有真实项目、场地许可、观众测试、外部实验或来源 ID。原页的项目数量声明不再作为本次结论依据；人物、坐标和结果均为教学设定。方法不保证任何单场戏自动产生张力，也不覆盖高风险动作或复杂群戏。

@@ -102,6 +102,8 @@ source_kind: experience
 <ul><li>镜头长度没有连续三个一样。</li><li>信息点前短、反应点后长。</li><li>节拍来自动作和声音，不是每刀卡音乐。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [动态分镜：先定时长，再补画](https://story.tvcn.org/article/animatic-boarding/)，下游读 [剪辑节奏：精剪、并行、音乐](https://post.tvcn.org/article/deep-edit-rhythm/)，横向读 [AI 不自然感诊断](https://tvcn.org/article/method-ai-uncanny/)。
+
 ## 经验说明
 
 经验说明：本页来自 7 个单人或 2–3 人小组项目的现场复盘，预算与周期明确；只讨论「节奏平」的判断顺序，不含外部实验室测试；不适用于多机位、工会剧组、特技或高风险场景。

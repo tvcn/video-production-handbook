@@ -133,6 +133,8 @@ known_failures: "存储速度、系统温控、无线干扰、衣物摩擦、自
 - 本页不替代场地安全、设备说明和隐私授权；高温、电池异常或结构风险出现时立即停用设备。
 
 <!-- SOURCES_START -->
+上游读 [手机影像：人人都有摄影机](https://context.tvcn.org/article/smartphone-video/)，下游读 [字幕交付：SDH、多语、音频描述](https://post.tvcn.org/article/deep-subtitle-delivery/)，横向读 [只有一个房间](https://tvcn.org/article/method-one-location/)。
+
 ## 经验说明
 
 本页为经验方法，没有外部来源。依据是 6 个单人或 2–3 人小组项目的现场复盘，条件是固定预算、固定机位或少量移动镜头；只用于安排手机记录资源与交付检查。不含多机位、工会剧组、特技、极端环境、机型性能排行或平台过审保证。

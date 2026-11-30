@@ -136,6 +136,8 @@ COB 加柔光箱是通用方案，但不是万能。小空间、近距离，或�
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [单灯组合](https://tvcn.org/article/tool-card-lighting-kit/)，下游读 [夜景内景：一盏 practical 怎么撑](https://shoot.tvcn.org/article/night-interior/)，横向读 [柔光箱：尺寸决定柔度](https://tools.tvcn.org/article/softbox/)。
+
 ## 经验说明
 
 经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列箱体、距离与功率组合、室内外各一次；只讨论「COB 灯：一盏灯加柔光箱」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。文中箱体、距离与功率均为判据示例，不是测量结果。

@@ -123,6 +123,8 @@ source_kind: sourced
 - 设备版本、地区规则和团队习惯会改变动作选择；最终以目标项目上的回放和交付标准验收。
 
 <!-- SOURCES_START -->
+上游读 [场与场之间：用动作接，不用字幕](https://story.tvcn.org/article/scene-transition-writing/)，下游读 [声音混音：对白、响度、拟音](https://post.tvcn.org/article/deep-sound-mix/)，横向读 [多机位：同步、覆盖、走位](https://shoot.tvcn.org/article/deep-multicam/)。
+
 ## 参考与延伸阅读
 
 - [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「问题」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

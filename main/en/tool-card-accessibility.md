@@ -120,6 +120,8 @@ The template has a three-tier condition sheet, an A/B variable log, item-by-item
 <aside class="regional-note"><p><strong>Regional note for US / UK / EU readers</strong></p><p>This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Contracts, tax, insurance and consent rules differ by market; use the local currency and local counsel before signing or invoicing.</p></aside>
 
 <!-- SOURCES_START -->
+Read [Accessible Captions: Let People Who Cannot Hear Follow](https://context.tvcn.org/en/article/accessibility-caption/) upstream, [QC: Black Frames, Frozen Frames, Dead Audio](https://post.tvcn.org/en/article/qc/) downstream and [AI Workflow Kit](https://tvcn.org/en/article/tool-card-ai-kit/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 7 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "Accessibility Check Kit", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.

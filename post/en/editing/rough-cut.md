@@ -144,6 +144,8 @@ verified: 2026-11-28
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://story.tvcn.org/en/article/storyboard/) upstream, [Brand Film: Make Them Believe One Sentence](https://formats.tvcn.org/en/article/brand-film/) downstream and [Transitions: Mark Time, Do Not Hide It](https://post.tvcn.org/en/article/transitions/) sideways.
+
 <h2>Sources and further reading</h2>
 <ul>
 <li>[S34] <a href="https://helpx.adobe.com/premiere-pro/user-guide.html">Adobe: Premiere Pro user guide</a> — Accessed 2026-11-28. Used to check timeline, sequence, trimming and ripple-editing terminology; not used to prove the shot-removal rules or example runtime.</li>

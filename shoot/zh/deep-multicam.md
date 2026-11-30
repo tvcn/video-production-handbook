@@ -121,6 +121,8 @@ source_kind: sourced
 - 设备版本、地区规则和团队习惯会改变动作选择；最终以目标项目上的回放和交付标准验收。
 
 <!-- SOURCES_START -->
+上游读 [排练：先走位，再给台词](https://story.tvcn.org/article/rehearsal/)，下游读 [多机位同步：时间码与手动](https://tools.tvcn.org/article/sync-multicam/)，横向读 [运镜：手持、稳定器、覆盖](https://shoot.tvcn.org/article/deep-camera-move/)。
+
 ## 参考与延伸阅读
 
 - [S67] [IETF：RFC 8216（HLS）](https://datatracker.ietf.org/doc/html/rfc8216) — 2026-11-26 访问。用于核对「问题」一节的术语/方法/规则（HLS 协议规范，不是直播运营建议）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

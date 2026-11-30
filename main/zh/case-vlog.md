@@ -69,6 +69,8 @@ source_kind: experience
 <h2>验收</h2><ul><li>片子里有没有一个明确的“找”？</li><li>每个地点是不是只做一件事？</li><li>风景镜头有没有超过 2 秒而没有人物动作？</li><li>有没有保留一次失败？</li><li>环境声能不能独立撑住转场？</li><li>音乐有没有盖住地点？</li><li>一天排了几个地点，实际完成几个？</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [场景序列：三场戏推一个变化](https://story.tvcn.org/article/scene-sequence/)，下游读 [Vlog 拉片：90 秒一个发现](https://formats.tvcn.org/article/vlog-breakdown/)，横向读 [新闻现场案例：先核实，再开机](https://tvcn.org/article/case-news/)。
+
 ## 经验说明
 
 经验说明：本页来自 5 次客户需求梳理与项目复盘，条件为单人或 2–3 人小组、预算与周期明确；页面讨论的具体对象是「旅拍 Vlog 案例：只拍一个发现」；不含外部实验室测试，条件变化时结论可能失效。

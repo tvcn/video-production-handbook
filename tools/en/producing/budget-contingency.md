@@ -147,6 +147,8 @@ The template covers risk de-duplication, base and authorization, trigger approva
 - Final acceptance combines the authorized budget version, daily forecasts, settled accounts and signed release of unused funds.
 
 <!-- SOURCES_START -->
+Read [Budget Control: Quote, Reserve, Overrun](https://tvcn.org/en/article/deep-budget-control/) upstream, [Render budget: count before you render](https://animation.tvcn.org/en/article/deep-render-budget/) downstream and [Budget: Four Buckets, One Decision](https://tools.tvcn.org/en/article/budget-map/) sideways.
+
 ## Experience note
 
 The former sources concern contracts, credits or civil law and do not directly prove the contingency rate, de-duplication method, approval matrix or EAC formula used here, so this is now an experience handbook with those sources removed. All values are transparent teaching assumptions; no real project count, channel quote or legal conclusion is claimed. Use it for production risk identification, draw control and forecast to finish, not as a replacement for project authorization, accounting policy, insurance claims, contract interpretation or legal advice.

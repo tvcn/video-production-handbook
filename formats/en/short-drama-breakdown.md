@@ -117,6 +117,8 @@ This page only covers "Short Drama Breakdown: One Turn in Thirty Seconds"
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
 <!-- SOURCES_START -->
+Read [Short Drama: A Hook Every Thirty Seconds](https://story.tvcn.org/en/article/short-drama-script/) upstream, [Restore Test: Pick One Random File](https://tools.tvcn.org/en/article/restore-test/) downstream and [Short Drama Template: A Hook Every Thirty Seconds](https://formats.tvcn.org/en/article/short-drama-template/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 5 format breakdowns of finished films, 30 seconds to five minutes, delivered to one platform; it covers the structure and decision order of "Short Drama Breakdown: One Turn in Thirty Seconds", not an external laboratory test, multi-camera live, cinema delivery or a long-form custom narrative.

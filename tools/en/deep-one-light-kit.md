@@ -123,6 +123,8 @@ Failure contrast: if the gold frame leaves skin too warm to neutralise at step 4
 - Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
 
 <!-- SOURCES_START -->
+Read [One-Light Kit](https://tvcn.org/en/article/tool-card-lighting-kit/) upstream, [Mixed Light: Keep the Two Temperatures](https://shoot.tvcn.org/en/article/mixed-light/) downstream and [AI toolchain: generation, voice, render](https://tools.tvcn.org/en/article/deep-ai-toolchain/) sideways.
+
 ## References and further reading
 
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

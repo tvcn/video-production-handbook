@@ -129,6 +129,8 @@ source_kind: experience
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [录音入门组合](https://tvcn.org/article/tool-card-audio-kit/)，下游读 [双系统录音：合板不靠猜](https://shoot.tvcn.org/article/dual-system-sound/)，横向读 [时间码：多机同步](https://tools.tvcn.org/article/timecode/)。
+
 ## 经验说明
 
 经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列麦克风、录音机与小声/削波/风噪各一次；只讨论「录音机：32-bit 浮点」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。文中 −12 dB 与 0 dBFS 为判据示例，不是测量结果。

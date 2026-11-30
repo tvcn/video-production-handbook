@@ -117,6 +117,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [Short drama case: three days, one hook, one cost](https://tvcn.org/en/article/case-short-drama-composite/) upstream, [Short Drama Template: A Hook Every Thirty Seconds](https://formats.tvcn.org/en/article/short-drama-template/) downstream and [Script Format: Make the Whole Crew Read It the Same Way](https://story.tvcn.org/en/article/script-format/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 3 table reads, rehearsals or on-set reviews with one lead and a two-to-three-person crew; it covers the decisions and actions for "Short Drama: A Hook Every Thirty Seconds", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.

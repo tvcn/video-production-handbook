@@ -120,6 +120,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Shallow depth and low-light performance are visible.</li><li>Rolling shutter appears in a whip pan and is recorded.</li><li>Fine patterns show moiré, and audio is recorded separately.</li></ul>
 
 <!-- SOURCES_START -->
+Read [Performance Scale: Closer Camera, Smaller Action](https://story.tvcn.org/en/article/performance-scale/) upstream, [Sensor Size: What the Frame Really Changes](https://shoot.tvcn.org/en/article/sensor-size/) downstream and [Edison's Kinetoscope: Cinema for One](https://context.tvcn.org/en/article/edison-kinetoscope/) sideways.
+
 ## References and further reading
 
 - [S10] [BFI: Film History and Moving Image Research](https://www.bfi.org.uk/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "How to use it now" section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

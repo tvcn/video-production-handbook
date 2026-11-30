@@ -148,6 +148,8 @@ Download and duplicate the [three-action food, colour and sound record (Markdown
 - Final acceptance uses actual files, batch records, colour references and target playback. This page has no real client data, taste evaluation, distribution outcome or success rate.
 
 <!-- SOURCES_START -->
+Read [Short Drama: A Hook Every Thirty Seconds](https://story.tvcn.org/en/article/short-drama-script/) upstream, [Room Tone: Thirty Seconds per Location](https://tools.tvcn.org/en/article/room-tone-record/) downstream and [Corporate case: a factory and three departments](https://tvcn.org/en/article/case-corporate-composite/) sideways.
+
 ## Experience note
 
 This page is an anonymised composite teaching review that merges and rewrites multiple similar food-film projects. People, places, clients and amounts do not correspond to one real project, and there are no real client data or effectiveness statistics. It organises colour-reference, batch-timing, shared-composition and close-mic experience only; it does not claim a taste test, display-calibration experiment or audience study. There are no external sources because background articles cannot substantiate the three-batch plan, 20-minute teaching line or 30-second structure. Real recipes, locations, food rules and delivery specifications must be reconfirmed.

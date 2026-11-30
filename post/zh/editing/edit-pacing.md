@@ -156,6 +156,8 @@ verified: 2026-11-28
 取 30 秒素材，先按镜头自然结束点剪成基础版，再复制一版，只做一个动作切点或一个反应时长的修改。两版使用同一声音，连续播放并各写一句“观众何时知道下一步”。若无法指出信息差异，这次修改只是个人偏好，不应作为节奏结论。
 
 <!-- SOURCES_START -->
+上游读 [隐私与打码：什么时候必须处理](https://context.tvcn.org/article/privacy-blur/)，下游读 [Log 素材：拍的时候想后期](https://shoot.tvcn.org/article/log-footage/)，横向读 [平行剪辑：两条线什么时候交叉](https://post.tvcn.org/article/parallel-editing/)。
+
 ## 参考与延伸阅读
 
 - [S34] [Adobe：Premiere Pro 官方指南](https://helpx.adobe.com/premiere-pro/user-guide.html) — 2026-11-28 访问。用于核对时间线、序列、修剪和播放等操作术语；不用于证明删镜规则、反应时长或示例效果。

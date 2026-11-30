@@ -92,6 +92,8 @@ source_kind: sourced
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [录音入门组合](https://tvcn.org/article/tool-card-audio-kit/)，下游读 [现场安全：电线、高处、道路](https://shoot.tvcn.org/article/set-safety/)，横向读 [先买录音：麦克风、底噪与增益](https://tools.tvcn.org/article/buy-audio-first/)。
+
 ## 参考与延伸阅读
 
 - [S27] [ITU-R BS.1770：响度与真峰值测量](https://www.itu.int/rec/R-REC-BS.1770/en) — 2026-11-26 访问。用于核对「先判断：你缺的是哪一环」一节的术语/方法/规则（BS.1770 响度测量方法，不是话筒选购）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

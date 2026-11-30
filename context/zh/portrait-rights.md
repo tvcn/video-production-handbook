@@ -129,6 +129,8 @@ source_kind: sourced
 <ul><li>肖像使用媒介/地区/期限写清。</li><li>场地许可由产权/管理方签。</li><li>未成年人有监护人书面同意。</li><li>AI 合成单独授权。</li><li>付费媒体/二次剪辑单独勾选。</li><li>Release 存档到项目 legal 文件夹。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [欲望与赌注：输了会失去什么](https://story.tvcn.org/article/want-stakes/)，下游读 [AI 音频工具：授权与音质](https://tools.tvcn.org/article/ai-audio-tool/)，横向读 [音乐授权：同步权、表演权与平台曲库](https://context.tvcn.org/article/music-license/)。
+
 ## 参考与延伸阅读
 
 - [S02] [WIPO：版权常见问题](https://www.wipo.int/en/web/copyright/faq-copyright) — 2026-11-26 访问。用于核对「适用边界」一节的术语/方法/规则（WIPO 版权常见问题，不是中国法条）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

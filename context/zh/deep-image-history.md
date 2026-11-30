@@ -121,6 +121,8 @@ source_kind: sourced
 - 设备版本、地区规则和团队习惯会改变动作选择；最终以目标项目上的回放和交付标准验收。
 
 <!-- SOURCES_START -->
+上游读 [影像史](https://tvcn.org/article/path-history/)，下游读 [口述影像：把画面说给人听](https://post.tvcn.org/article/audio-description/)，横向读 [AI 合规：标识、深伪、数据](https://context.tvcn.org/article/deep-ai-regulation/)。
+
 ## 参考与延伸阅读
 
 - [S10] [BFI：电影史与动态影像研究](https://www.bfi.org.uk/) — 2026-11-26 访问。用于核对「问题」一节的术语/方法/规则（BFI 电影史与档案资料，不是设备评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

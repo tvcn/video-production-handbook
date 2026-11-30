@@ -119,6 +119,8 @@ source_kind: sourced
 <ul><li>找到未剪辑原片或完整采访，前后各看十秒。</li><li>标出被删的前提、反对意见和时间跨度。</li><li>能说出删掉那句后结论变了没有。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [短片经济：删掉拍不起的东西](https://story.tvcn.org/article/short-film-economy/)，下游读 [SSD RAID：剪辑阵列](https://tools.tvcn.org/article/ssd-raid/)，横向读 [标题党：标题承诺了什么，正文给了什么](https://context.tvcn.org/article/clickbait/)。
+
 ## 参考与延伸阅读
 
 - [S01] [UNESCO：媒体与信息素养课程](https://www.unesco.org/mil4teachers/en/module1) — 2026-11-26 访问。用于核对「先找“剪切点”，再判断删了什么」一节的术语/方法/规则（媒体与信息素养框架，不是具体平台规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

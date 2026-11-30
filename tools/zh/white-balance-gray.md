@@ -108,6 +108,8 @@ source_kind: experience
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [没有灯怎么拍](https://tvcn.org/article/method-no-light/)，下游读 [一级校正：曝光与白平衡](https://post.tvcn.org/article/primary-correction/)，横向读 [相机黑平衡：别把噪点当风格](https://tools.tvcn.org/article/camera-black-balance/)。
+
 ## 经验说明
 
 经验说明：本页来自 5 个制作项目的操作复盘，条件为页面所列软件/机型版本与交付平台；只讨论「灰卡白平衡：混合光怎么对」的操作顺序，不含外部实验室测试；不适用于未列版本、影院母版、广播级安全认证或法律意见。

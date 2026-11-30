@@ -107,6 +107,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only "Place the hard source to the side so". Compare highlights, skin and background; keep the one that is editable.</p>
 
 <!-- SOURCES_START -->
+Read [Ensemble Scene: Give Everyone a Task](https://story.tvcn.org/en/article/ensemble-scene/) upstream, [CG Integration: Match Light, Shadow, Atmosphere](https://post.tvcn.org/en/article/cg-integration/) downstream and [Interview Lighting: Window, Single Lamp, Mixed Light](https://shoot.tvcn.org/en/article/deep-interview-light/) sideways.
+
 ## References and further reading
 
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Hard light is read at the shadow edge" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

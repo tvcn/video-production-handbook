@@ -122,6 +122,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>The title is rewritten as a promise and the body as evidence.</li><li>They describe the same thing and the evidence supports the promise.</li><li>You can name where the title promises A and the body gives B.</li></ul>
 
 <!-- SOURCES_START -->
+Read [The Title Says Nothing](https://tvcn.org/en/article/method-title-boring/) upstream, [Parallel Editing: When Do Two Lines Meet?](https://post.tvcn.org/en/article/parallel-editing/) downstream and [Platform Rules: What Gets Throttled](https://context.tvcn.org/en/article/platform-rules/) sideways.
+
 ## References and further reading
 
 - [S01] [UNESCO: Media and Information Literacy](https://www.unesco.org/mil4teachers/en/module1) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A hook points to a real moment in the film" section against media and information literacy framework, not platform-specific rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

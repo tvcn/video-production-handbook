@@ -108,6 +108,8 @@ source_kind: experience
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [无障碍检查](https://tvcn.org/article/tool-card-accessibility/)，下游读 [传感器尺寸：画幅决定什么](https://shoot.tvcn.org/article/sensor-size/)，横向读 [购买二手器材：快门、传感器与维修](https://tools.tvcn.org/article/buy-used-gear/)。
+
 ## 经验说明
 
 经验说明：本页来自 5 个制作项目的操作复盘，条件为页面所列软件/机型版本与交付平台；只讨论「二手器材检查：快门、卡口、传感器」的操作顺序，不含外部实验室测试；不适用于未列版本、影院母版、广播级安全认证或法律意见。

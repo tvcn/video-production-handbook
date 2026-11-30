@@ -121,6 +121,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>Power → heat → fall → load.</strong> Power decides whether it can go on; heat decides how long; fall decides who it hits; load decides whether it holds. Do them in order: power first, then hang. Do not hang first and look for power after.</p><p>Walk the set for sixty seconds before call: strips, cables, stands, sandbags, people under arms. If any item is uncertain, stop; do not "finish the shot first". Safety is not the opposite of efficiency; it is the precondition.</p>
 <!-- DEEP_DIVE_END -->
 <!-- SOURCES_START -->
+Read [Data Security: Client Privacy and Leaks](https://context.tvcn.org/en/article/data-security/) upstream, [Lighting Style: Soft, Hard, Natural](https://shoot.tvcn.org/en/article/lighting-style/) downstream and [Tripod: Load and Head](https://tools.tvcn.org/en/article/tripod/) sideways.
+
 ## Further reading
 
 - [S31] [ARRI Cine Systems: ARRI Cine Systems](https://www.arri.com/en/cine-systems) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.

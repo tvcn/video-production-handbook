@@ -109,6 +109,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>10-minute exercise:</strong> Write one 30-second scene with only "Find a shared action: door closes in one" and "Or a shared object: cup picked up, then". Cut every explanation and ask one person to retell what the character wants.</p>
 
 <!-- SOURCES_START -->
+Read [The Subtitles Are Hard to Read](https://tvcn.org/en/article/method-subtitle-bad/) upstream, [Frame Rate: Motion and Slow Motion](https://shoot.tvcn.org/en/article/frame-rate/) downstream and [Rewrite: Delete the Explanation, Add the Action](https://story.tvcn.org/en/article/rewrite-pass/) sideways.
+
 ## References and further reading
 
 - [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Write the consequence of an action, not "then"" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

@@ -138,6 +138,8 @@ Download the sound-layering record. It keeps dialogue faults, ambience sources, 
 - Avid material confirms common timeline audio entry points; it is not an independent evaluation of a denoise algorithm or music balance.
 
 <!-- SOURCES_START -->
+Read [Copyright chain: copyright, contract, music](https://context.tvcn.org/en/article/deep-copyright-chain/) upstream, [Motion Rhythm: Music Beats and Frames](https://animation.tvcn.org/en/article/mg-rhythm/) downstream and [Dialogue Mixing: Clarity, Natural Dynamics and Masking](https://post.tvcn.org/en/article/mix-dialogue/) sideways.
+
 ## References and further reading
 
 - [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-28. Used to distinguish programme loudness and true peak from dialogue intelligibility; it does not validate music balance, denoise strength or the example's creative decisions.

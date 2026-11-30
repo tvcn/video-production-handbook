@@ -136,6 +136,8 @@ known_failures: "已知限制：没有观众理解数据；并非所有人物都
 <!-- INTENT_SCOPE -->
 <section><h2>意图边界</h2><p>本页负责同一压力下的选择变化、代价和首尾状态；同集群先读 <a href="https://story.tvcn.org/article/want-stakes/">欲望与赌注：输了会失去什么</a> 建立人物欲望与全片赌注，再回到本页设计三次选择。对白潜台词、儿童表演与构图分别到对应页面。</p></section>
 <!-- SOURCES_START -->
+上游读 [剪辑操控：删掉哪一句改变了意思](https://context.tvcn.org/article/edit-manipulation/)，下游读 [访谈模板：人物、问题、场景](https://formats.tvcn.org/article/interview-template/)，横向读 [三幕片的骨架：把人物往墙上逼](https://story.tvcn.org/article/three-act/)。
+
 ## 参考与经验说明
 
 - [S42] [Khan Academy / Pixar：Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — 用于核对角色、选择和故事问题相关的教学内容；限制：不证明三次选择模型、固定成长曲线或本文示例有效，不提供观众测试，也不验证真实客户结果。来源登记访问日期为 2026-11-26。

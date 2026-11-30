@@ -139,6 +139,8 @@ source_kind: experience
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [屏幕尺寸与观看距离：先算，再定景别](https://context.tvcn.org/article/screen-size/)，下游读 [传感器尺寸：画幅决定什么](https://shoot.tvcn.org/article/sensor-size/)，横向读 [COB 灯：一盏灯加柔光箱](https://tools.tvcn.org/article/cob-light/)。
+
 ## 经验说明
 
 经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列距离与箱体组合、逆光与柔光各一次；只讨论「柔光箱：尺寸决定柔度」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。文中距离、尺寸均为判据示例，不是测量结果。

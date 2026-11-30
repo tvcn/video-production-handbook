@@ -139,6 +139,8 @@ The template carries a condition sheet, logs for the three tests, failure attrib
 - Cameras, bitrates and team habits shift the thresholds; accept against playback and delivery standards on the target project.
 
 <!-- SOURCES_START -->
+Read [Career & Clients](https://tvcn.org/en/article/path-career/) upstream, [Weight: The Acceleration on Landing](https://animation.tvcn.org/en/article/weight/) downstream and [Tripod: Load and Head](https://tools.tvcn.org/en/article/tripod/) sideways.
+
 ## Experience note
 
 Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed camera/bitrate once indoors and once outdoors; it covers the selection and use limits of "CFexpress: Speed and Heat", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Bitrates, durations and card temperatures in the text are judgement examples, not measurements.

@@ -131,6 +131,8 @@ source_kind: experience
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [单反拍视频：电影感下沉](https://context.tvcn.org/article/dslr-video/)，下游读 [传感器尺寸：画幅决定什么](https://shoot.tvcn.org/article/sensor-size/)，横向读 [AI 视频工具：先看可控性](https://tools.tvcn.org/article/ai-video-tool/)。
+
 ## 经验说明
 
 经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列镜头、卡与 4K 60p 连续录制一次；只讨论「电影机：传感器、卡口、录制」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。文中时长、格式均为判据示例，不是测量结果。

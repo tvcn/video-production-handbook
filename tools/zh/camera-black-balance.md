@@ -108,6 +108,8 @@ source_kind: experience
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [偏色诊断与相邻镜头匹配](https://tvcn.org/article/method-color-cast/)，下游读 [灯光风格：柔、硬、自然](https://shoot.tvcn.org/article/lighting-style/)，横向读 [灰卡白平衡：混合光怎么对](https://tools.tvcn.org/article/white-balance-gray/)。
+
 ## 经验说明
 
 经验说明：本页来自 6 个制作项目的操作复盘，条件为页面所列软件/机型版本与交付平台；只讨论「相机黑平衡：别把噪点当风格」的操作顺序，不含外部实验室测试；不适用于未列版本、影院母版、广播级安全认证或法律意见。

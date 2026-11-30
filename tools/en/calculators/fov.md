@@ -142,6 +142,8 @@ On an APS-C camera with a 23.5mm sensor width, the same 35mm lens gives about 37
 - Final acceptance uses the target device, delivery frame and actual output. A calculator does not replace a test take.
 
 <!-- SOURCES_START -->
+Read [You Have No Coverage](https://tvcn.org/en/article/method-no-coverage/) upstream, [Focal Length: Decide How Close the Audience Stands](https://shoot.tvcn.org/en/article/lens-distance/) downstream and [Speed Booster: Wider Angle, Faster Aperture](https://tools.tvcn.org/en/article/speedbooster/) sideways.
+
 ## Experience note
 
 Experience note: Values on this page are calculated from standard geometry using nominal sensor widths; they are not measurements of a particular camera or lens. The example assumes no additional crop, a camera facing the target plane squarely and a horizontal target width. Distortion, focus breathing, stabilisation and recording modes can change the photographed result, so verify it on set. This page is not for unspecified formats, extreme close focus or cinema-master decisions.

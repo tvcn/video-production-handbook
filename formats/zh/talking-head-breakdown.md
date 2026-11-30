@@ -117,6 +117,8 @@ sources:
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
 
 <!-- SOURCES_START -->
+上游读 [没有灯怎么拍](https://tvcn.org/article/method-no-light/)，下游读 [运镜：先问为什么动，再问怎么动](https://shoot.tvcn.org/article/camera-move/)，横向读 [口播：把60秒做成可验收的单观点视频](https://formats.tvcn.org/article/talking-head/)。
+
 ## 参考与延伸阅读
 
 - [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973) — 2026-11-26 访问。用于核对「拉片前先定三个变量」一节的术语/方法/规则（YouTube 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

@@ -129,6 +129,8 @@ The template has a condition sheet, brightness/waveform/LUT calibration log, fai
 - Ambient light and delivery standards shift the thresholds; acceptance is always on the target project's playback and delivery standard.
 
 <!-- SOURCES_START -->
+Read [Colour Cast and Adjacent-Shot Matching](https://tvcn.org/en/article/method-color-cast/) upstream, [Waveform: Exposure You Can Measure](https://shoot.tvcn.org/en/article/waveform/) downstream and [LED Panel: CRI and Brightness](https://tools.tvcn.org/en/article/led-panel/) sideways.
+
 ## Experience note
 
 Experience note: this page draws on anonymous composite gear trials and on-set playbacks under the listed brightness, grey card and monitoring LUT, once outdoors; it covers the selection and use limits of "Field Monitor: Brightness, Scopes, LUT", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Brightness and nits values are example criteria, not measurements.

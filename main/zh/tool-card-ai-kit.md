@@ -115,6 +115,8 @@ source_kind: experience
 <ul><li>脚本和参考图在第一次生成前就存在。</li><li>生成、放大、合成三步各有版本号，可回退。</li><li>交付版本带 AI 标注，能指出版本链。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [AI 合规：标识、深伪、数据](https://context.tvcn.org/article/deep-ai-regulation/)，下游读 [AI 工具链：生成、配音、渲染](https://tools.tvcn.org/article/deep-ai-toolchain/)，横向读 [无障碍检查](https://tvcn.org/article/tool-card-accessibility/)。
+
 ## 经验说明
 
 经验说明：本页来自 3 个单人或 2–3 人小组项目的现场复盘，预算与周期明确；只讨论「AI 工作流」的判断顺序，不含外部实验室测试；不适用于多机位、工会剧组、特技或高风险场景。

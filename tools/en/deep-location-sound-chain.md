@@ -125,6 +125,8 @@ Failure contrast: if wind still covers the words with protection fitted at step 
 - Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
 
 <!-- SOURCES_START -->
+Read [The Crew Is Fighting](https://tvcn.org/en/article/method-crew-conflict/) upstream, [Sound rig: dual system, wireless, boom](https://shoot.tvcn.org/en/article/deep-sound-rig/) downstream and [3-2-1 backup: from card to off-site](https://tools.tvcn.org/en/article/deep-backup-321/) sideways.
+
 ## References and further reading
 
 - [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against BS.1770 loudness measurement, not microphone buying advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

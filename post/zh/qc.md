@@ -116,6 +116,8 @@ sources:
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
 
 <!-- SOURCES_START -->
+上游读 [AI 内容标识：技术标识、平台披露与地区法律](https://context.tvcn.org/article/ai-label-law/)，下游读 [教程拉片：5 分钟怎么让人学会](https://formats.tvcn.org/article/tutorial-breakdown/)，横向读 [归档：三年后还能打开](https://post.tvcn.org/article/archive/)。
+
 ## 参考与延伸阅读
 
 - [S28] [Netflix：合作伙伴帮助](https://partnerhelp.netflixstudios.com/) — 2026-11-26 访问。用于核对「交付记录」一节的术语/方法/规则（Netflix 交付帮助，不是通用平台规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

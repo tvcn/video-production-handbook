@@ -124,6 +124,8 @@ source_kind: experience
 - 最终以客户批准的证据文件、目标平台当前规格、实际交付画面和声音为准，不以分镜表替代验收。
 
 <!-- SOURCES_START -->
+上游读 [分镜表：把一句话拆成 8 个能拍的镜头](https://story.tvcn.org/article/storyboard/)，下游读 [口播模板：一句话、三个例子、一个动作](https://formats.tvcn.org/article/talking-head-template/)，横向读 [访谈案例：问题链、隐私与双机](https://tvcn.org/article/case-interview-composite/)。
+
 ## 经验说明
 
 本页沿用原页“8 个产品广告项目合并复盘”的经验来源，覆盖 15、30、60 秒版本；人物、地点与客户信息匿名化，不对应单一真实客户。本页新增的证据分级、六问分工、时长与预算演算用于解释原案例的决策顺序，不是新项目统计或产品测试。原记录未附外部实验室报告，因此本文不把 92℃、90 秒或客户反馈当作独立测量证据；不含投放转化、食品安全与广告合规结论。

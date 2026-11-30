@@ -130,6 +130,8 @@ The template has a condition sheet, clipping and wind test log, failure attribut
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [Audio Starter Kit](https://tvcn.org/en/article/tool-card-audio-kit/) upstream, [Dual-System Sound: Slate and Timecode](https://shoot.tvcn.org/en/article/dual-system-sound/) downstream and [Timecode: Sync Without Guessing](https://tools.tvcn.org/en/article/timecode/) sideways.
+
 ## Experience note
 
 Experience note: this page draws on anonymous composite gear trials and on-set playbacks under the listed mic and recorder, with quiet, clipped and wind takes once each; it covers the selection and use limits of "Field Recorder: 32-Bit Is Not Magic", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The −12 dB and 0 dBFS figures are example criteria, not measurements.

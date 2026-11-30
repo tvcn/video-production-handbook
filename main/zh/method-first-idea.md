@@ -131,6 +131,8 @@ known_failures: "一句目标和三镜测试只能证明基本因果可拍，不
 - 最终以目标设备回放和项目创作意图为准；需要专业表演、复杂特效或许可时，进入相应制作流程。
 
 <!-- SOURCES_START -->
+上游读 [场景序列：三场戏推一个变化](https://story.tvcn.org/article/scene-sequence/)，下游读 [快门角度：运动模糊](https://shoot.tvcn.org/article/shutter-angle/)，横向读 [只有一个房间](https://tvcn.org/article/method-one-location/)。
+
 ## 经验说明
 
 本页为原创虚构方法示例，没有真实项目、观众测试、外部研究或来源 ID。原页的项目数量与“三人复述”测试不作为本次结论依据；所有人物、参数与结果均为教学设定。此方法只用于把念头收束到可拍因果，不替代完整剧本开发。

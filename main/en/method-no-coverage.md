@@ -118,6 +118,8 @@ Failure contrast: if 5 angles all show the speaker in step 5, the missing shot i
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+Read [Shot Sheet: Number, Framing, Action, Duration](https://story.tvcn.org/en/article/shot-sheet/) upstream, [Zoom Lens: Convenience Has a Cost](https://tools.tvcn.org/en/article/zoom-lens/) downstream and [There Is No Time](https://tvcn.org/en/article/method-deadline/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 3 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "You Have No Coverage", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.

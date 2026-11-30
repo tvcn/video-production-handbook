@@ -109,6 +109,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>The line is repeatable and ends on an action.</li><li>Every scene changes; removing one breaks the story.</li><li>One main action per shot.</li><li>The table read found at least three places needing explanation.</li><li>The rewrite has less explanation and more action.</li><li>The eight to twelve shots can be shot with what you have.</li></ul>
 
 <!-- SOURCES_START -->
+Read [Coverage board: shot sheet to animatic](https://story.tvcn.org/en/article/deep-coverage-board/) upstream, [Animation Case: From Board to Final](https://animation.tvcn.org/en/article/animation-case/) downstream and [14-Day Live-Action Short](https://tvcn.org/en/article/path-live-film/) sideways.
+
 ## Experience note
 
 Experience note:This is an editorial path for "Story, Script & Storyboard", drawing on 6 comparable projects and teaching cases; it gives order, outputs and checks, not a certification, job guarantee, quote or platform approval.

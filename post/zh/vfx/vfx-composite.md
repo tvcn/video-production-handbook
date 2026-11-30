@@ -145,6 +145,8 @@ related: [post.delivery.archive, post.assets.archive-reuse, shoot.camera.composi
 
 <!-- INTENT_SCOPE -->
 <!-- SOURCES_START -->
+上游读 [AI 工作流](https://tvcn.org/article/tool-card-ai-kit/)，下游读 [二维合成：背景、前景、光](https://animation.tvcn.org/article/2d-compositing/)，横向读 [CG 合成：光、影、雾一起对](https://post.tvcn.org/article/cg-integration/)。
+
 ## 经验说明
 
 本页整理的是可复用的合成判断与记录方法，不声称来自客户项目、外部实验室测试或特定软件基准。文中没有提供样本测量值；所有数值与场景只用于演算示例。应在实际素材、实际显示链路和交付规范下复核。

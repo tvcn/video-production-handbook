@@ -111,6 +111,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>10-minute exercise:</strong> Run a 60-second test with the gear you already own, measuring only "Track the boom head to the chest.". Record two numbers: what you need and what the gear actually gives.</p>
 
 <!-- SOURCES_START -->
+Read [The Lines Sound Read](https://tvcn.org/en/article/method-line-flat/) upstream, [Boom Operator: Follow the Action, Not the Line](https://shoot.tvcn.org/en/article/boom-operator/) downstream and [Follow Focus Practice: Mark, Watch, Breathe](https://tools.tvcn.org/en/article/follow-focus-practice/) sideways.
+
 ## References and further reading
 
 - [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "The boom follows action without crossing frame" section against BS.1770 loudness measurement, not microphone buying advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

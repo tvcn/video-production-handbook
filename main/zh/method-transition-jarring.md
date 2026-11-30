@@ -100,6 +100,8 @@ source_kind: experience
 <ul><li>上一镜留了未完成动作，下一镜接后半段。</li><li>声音先到或后到，把两个空间连起来。</li><li>用了形状、颜色或构图匹配，不是白闪。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [场景缝合：转场、插入、看板](https://story.tvcn.org/article/deep-scene-stitch/)，下游读 [图形转场：形状接形状](https://animation.tvcn.org/article/mg-transition/)，横向读 [AI 不自然感诊断](https://tvcn.org/article/method-ai-uncanny/)。
+
 ## 经验说明
 
 经验说明：本页来自 6 个单人或 2–3 人小组项目的现场复盘，预算与周期明确；只讨论「转场很硬」的判断顺序，不含外部实验室测试；不适用于多机位、工会剧组、特技或高风险场景。

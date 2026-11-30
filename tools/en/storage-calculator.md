@@ -150,6 +150,8 @@ The template covers unit basis, formatted free space, bitrate source, reserve as
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [Shot Sheet: Number, Framing, Action, Duration](https://story.tvcn.org/en/article/shot-sheet/) upstream, [Experimental Breakdown: Rule, Repetition, Break](https://formats.tvcn.org/en/article/experimental-breakdown/) downstream and [Bitrate Calculator: Set the Average, Then Plan Capacity](https://tools.tvcn.org/en/article/bitrate-calculator/) sideways.
+
 ## Experience note
 
 Experience note: This page provides transparent formulas, unit comparisons, recalculable demonstrations and a record method. It does not use a real card, camera or backup-system run as evidence. 128GB, 200Mbps, 10% reserve, 70 minutes and three destinations are teaching assumptions; 76.8 minutes and 345.6GB are calculations from those assumptions, not measured capacity or market data. Use it for early card scheduling at constant or nearly constant average bitrate, not sustained-write certification, file-system design, platform upload rules or a replacement for backup verification. Final acceptance uses target-device long recordings, actual files and backup records.

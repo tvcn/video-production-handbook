@@ -150,6 +150,8 @@ Download and duplicate the [music-performance clearance, sync and sound record (
 - Final acceptance uses project permissions, actual exported picture and sound, target playback devices and on-site safety confirmation. This page has no real client data, client quotations or effectiveness statistics.
 
 <!-- SOURCES_START -->
+Read [Music Licensing: Sync, Performance, and Platform Libraries](https://context.tvcn.org/en/article/music-license/) upstream, [Sound: Dialogue First, Music Later](https://post.tvcn.org/en/article/sound/) downstream and [Event case: four segments in one night](https://tvcn.org/en/article/case-event-composite/) sideways.
+
 ## Experience note
 
 This page is an anonymised composite teaching review that merges and rewrites multiple similar music-performance projects. People, places, clients and amounts do not correspond to one real project, and there are no real client data, client quotations or effectiveness statistics. Equipment, budget, crew size, duration, offsets and delivery outcomes are teaching assumptions. It organises experience in rights separation, shared timebase, camera roles and independent sound recording only; it does not claim a copyright legal opinion, equipment performance test or audience study. The original page has no external source that substantiates these specific methods, so it remains experience with source references removed. Actual permissions, platform rules and device specifications must be reconfirmed per project.

@@ -126,6 +126,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>The thumbnail has a person, an action, and contrast; it is not empty scenery.</li><li>The subject fills at least a third and the background is darker.</li><li>At phone size, three seconds is enough to say who is doing what.</li></ul>
 
 <!-- SOURCES_START -->
+Read [Accessible Captions: Let People Who Cannot Hear Follow](https://context.tvcn.org/en/article/accessibility-caption/) upstream, [Does the Cover Still Read at 200 Pixels?](https://formats.tvcn.org/en/article/thumbnail/) downstream and [The Budget Is Over](https://tvcn.org/en/article/method-budget-overrun/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 6 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "The Thumbnail Gets No Clicks", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.

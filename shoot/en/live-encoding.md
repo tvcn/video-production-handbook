@@ -108,6 +108,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only "Measure upload speed; 1.5 times the target bitrate". Compare highlights, skin and background; keep the one that is editable.</p>
 
 <!-- SOURCES_START -->
+Read [Video Tape: Television Could Replay](https://context.tvcn.org/en/article/video-tape/) upstream, [Backup Recovery: Rehearse One Restore](https://post.tvcn.org/en/article/backup-recovery/) downstream and [Multicam and Live: Lock Timecode, Return, and Recording First](https://shoot.tvcn.org/en/article/multicam-live/) sideways.
+
 ## References and further reading
 
 - [S67] [IETF: RFC 8216 (HLS)](https://datatracker.ietf.org/doc/html/rfc8216) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Live starts with staying up, then looking good" section against HLS protocol spec, not live-operations advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

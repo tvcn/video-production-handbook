@@ -119,6 +119,8 @@ Conditions: In LED volume work
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
 <!-- SOURCES_START -->
+Read [Smartphone Video: Everyone Has a Camera](https://context.tvcn.org/en/article/smartphone-video/) upstream, [Buying LED Lights: Output, Flicker, and Power](https://tools.tvcn.org/en/article/buy-light-led/) downstream and [LED Virtual Production: Wall, Tracking, Sync, and Color](https://shoot.tvcn.org/en/article/led-virtual-production/) sideways.
+
 ## References and further reading
 
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Wall light and colour temperature" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

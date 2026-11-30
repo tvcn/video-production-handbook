@@ -125,6 +125,8 @@ source_kind: sourced
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+上游读 [人物弧光：不是变好，是选择变了](https://story.tvcn.org/article/character-arc/)，下游读 [动画软件：2D、3D、定格](https://tools.tvcn.org/article/animation-software/)，横向读 [Blockout：先定比例和机位](https://animation.tvcn.org/article/blockout/)。
+
 ## 参考与延伸阅读
 
 - [S62] [Blender：官方手册](https://docs.blender.org/manual/en/latest/) — 2026-11-26 访问。用于核对「关节能转，权重不撕」一节的术语/方法/规则（Blender 官方手册，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

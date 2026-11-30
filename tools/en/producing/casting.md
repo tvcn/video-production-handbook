@@ -151,6 +151,8 @@ The template covers role actions, stage-specific consent, privacy and minor chec
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [Budget Control: Quote, Reserve, Overrun](https://tvcn.org/en/article/deep-budget-control/) upstream, [Vertical Drama: Turn a 30-Second Two-Person Scene into One Relationship Turn](https://formats.tvcn.org/en/article/vertical-drama/) downstream and [Budget Contingency: Trigger, Approval and Forecast to Finish](https://tools.tvcn.org/en/article/budget-contingency/) sideways.
+
 ## Experience note
 
 This page turns casting into recordable production steps and claims no real court, recruitment-platform or legal-review evidence. Headcounts, ages, scores, shoot days and deletion periods are teaching assumptions, not compliance guarantees or market data. Use it for role breakdowns, informed consent, audition organization, privacy minimization and alternative design; it does not replace local minor, labor, performer-rights, privacy, image or contract review and is not legal advice. Pause the relevant stage and consult qualified professionals when requirements are uncertain.

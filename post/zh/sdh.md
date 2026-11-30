@@ -105,6 +105,8 @@ sources:
 <p><strong>10 分钟练习：</strong>拿一段 30 秒素材做 A/B，只改“字幕里标说话人：男声、女声、电话”；记下一个时间码和一处差异，再决定是否保留。</p>
 
 <!-- SOURCES_START -->
+上游读 [无障碍字幕：让听不见的人也跟上](https://context.tvcn.org/article/accessibility-caption/)，下游读 [短片复盘：从分镜到成片](https://animation.tvcn.org/article/animation-case/)，横向读 [口述影像：把画面说给人听](https://post.tvcn.org/article/audio-description/)。
+
 ## 参考与延伸阅读
 
 - [S68] [W3C：WebVTT](https://www.w3.org/TR/webvtt1/) — 2026-11-26 访问。用于核对「SDH 要写“听见了什么”」一节的术语/方法/规则（WebVTT 字幕格式，不是平台审核规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

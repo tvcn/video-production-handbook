@@ -120,6 +120,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>The timeline covers glass painting, miniatures, optical compositing, and CG.</li><li>One optical-printer artifact in Star Wars is identified.</li><li>Each era names a problem unsolved then and solved later.</li></ul>
 
 <!-- SOURCES_START -->
+Read [Scene stitch: transition, insert, board](https://story.tvcn.org/en/article/deep-scene-stitch/) upstream, [CG Integration: Match Light, Shadow, Atmosphere](https://post.tvcn.org/en/article/cg-integration/) downstream and [Lumière: The Train That Made People Flinch](https://context.tvcn.org/en/article/lumiere/) sideways.
+
 ## References and further reading
 
 - [S10] [BFI: Film History and Moving Image Research](https://www.bfi.org.uk/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "How to use it now" section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

@@ -119,6 +119,8 @@ source_kind: sourced
 <p><strong>10 分钟练习：</strong>用 24 fps 画 3 个关键帧，只改“再做 6 帧入场，只动位置和透明度”，导出 2 秒；如果重量仍读不出来，先加预备帧，不要加模糊。</p>
 
 <!-- SOURCES_START -->
+上游读 [媒介素养：一条视频的五个问题](https://context.tvcn.org/article/media-literacy/)，下游读 [片头字：先读清，再谈酷](https://post.tvcn.org/article/title-design/)，横向读 [动效节奏：音乐点与帧](https://animation.tvcn.org/article/mg-rhythm/)。
+
 ## 参考与延伸阅读
 
 - [S59] [Adobe：After Effects 官方指南](https://helpx.adobe.com/after-effects/user-guide.html) — 2026-11-26 访问。用于核对「MG 字体：先定网格，再做动画」一节的术语/方法/规则（After Effects 官方指南，不是合成美学结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

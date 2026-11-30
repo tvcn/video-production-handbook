@@ -139,6 +139,8 @@ known_failures: "“不自然”依赖镜头语境、播放尺寸和观看者，
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [AI 合规：标识、深伪、数据](https://context.tvcn.org/article/deep-ai-regulation/)，下游读 [灯光风格：柔、硬、自然](https://shoot.tvcn.org/article/lighting-style/)，横向读 [AI 角色与镜头一致性](https://tvcn.org/article/method-ai-consistency/)。
+
 ## 经验说明
 
 本页为原创虚构教学方法，没有外部观众研究、模型测试或真实客户反馈。五类观察区用于组织复核，不是诊断量表；镜头语境、播放条件与观看者会改变主观感受，最终必须依据项目实际片段验收。

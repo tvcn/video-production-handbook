@@ -127,6 +127,8 @@ source_kind: sourced
 <ul><li>镜头是固定机位，火车沿斜向纵深进入。</li><li>全片没有剪切，靠一个长镜头完成。</li><li>能说清恐惧来自朝向镜头的运动，而非立体技术。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [旁白：别替观众总结](https://story.tvcn.org/article/voice-over/)，下游读 [预备动作：让观众先知道](https://animation.tvcn.org/article/anticipation/)，横向读 [有声片：观众第一次听见对白](https://context.tvcn.org/article/sound-era/)。
+
 ## 参考与延伸阅读
 
 - [S09] [卢米埃尔研究院：电影机与博物馆](https://www.institut-lumiere.org/en/lumiere-museum) — 2026-11-26 访问。用于核对「卢米埃尔的价值不是“第一次放映”，是“把摄影机搬到街上”」一节的术语/方法/规则（卢米埃尔电影机史料，不是现代拍摄规范）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

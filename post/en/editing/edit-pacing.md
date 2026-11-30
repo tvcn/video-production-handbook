@@ -156,6 +156,8 @@ The first pass covers information: mark what each shot asks and answers. The sec
 Take thirty seconds of footage. Cut a baseline at natural shot endings, duplicate it, then change only one action cut or one reaction duration. Use identical sound in both versions and play them consecutively. Write one sentence for each version explaining when the viewer learns the next step. If no information difference can be identified, the change is preference rather than evidence for a pacing conclusion.
 
 <!-- SOURCES_START -->
+Read [Privacy and Blurring: When It Is Required](https://context.tvcn.org/en/article/privacy-blur/) upstream, [Log Footage: Shoot for the Grade](https://shoot.tvcn.org/en/article/log-footage/) downstream and [Parallel Editing: When Do Two Lines Meet?](https://post.tvcn.org/en/article/parallel-editing/) sideways.
+
 ## Sources and further reading
 
 - [S34] [Adobe: Premiere Pro user guide](https://helpx.adobe.com/premiere-pro/user-guide.html) — Accessed 2026-11-28. Used to check timeline, sequence, trimming and playback terminology; not used to prove shot-removal rules, reaction durations or example outcomes.

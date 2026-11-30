@@ -106,6 +106,8 @@ sources:
 <p><strong>10 分钟练习：</strong>用 24 fps 画 3 个关键帧，只改“脚掌从脚跟滚到脚尖”，导出 2 秒；如果重量仍读不出来，先加预备帧，不要加模糊。</p>
 
 <!-- SOURCES_START -->
+上游读 [分镜表：把一句话拆成 8 个能拍的镜头](https://story.tvcn.org/article/storyboard/)，下游读 [购买三脚架：承重、扭转与高度](https://tools.tvcn.org/article/buy-tripod/)，横向读 [循环动作：首尾怎么接](https://animation.tvcn.org/article/loop-cycle/)。
+
 ## 参考与延伸阅读
 
 - [S63] [Toon Boom：官方文档](https://docs.toonboom.com/) — 2026-11-26 访问。用于核对「跑步循环先定“接触帧”」一节的术语/方法/规则（Toon Boom 官方文档，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

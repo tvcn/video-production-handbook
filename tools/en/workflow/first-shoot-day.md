@@ -133,6 +133,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- V11_DEEPEN -->
 
 <!-- SOURCES_START -->
+Read [Directing Debut: Protect Performance Before Coverage](https://story.tvcn.org/en/article/directing-debut/) upstream, [Risk Assessment: Fill One Page Before You Roll](https://shoot.tvcn.org/en/article/risk-assessment/) downstream and [Light Stand: Sandbag Everything](https://tools.tvcn.org/en/article/light-stand/) sideways.
+
 ## References and further reading
 
 - [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A call sheet that fits on one page" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

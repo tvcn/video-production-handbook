@@ -118,6 +118,8 @@ source_kind: sourced
 <ul><li>模型有窥孔，观看方式是一人一次。</li><li>片长控制在约 20 秒并循环。</li><li>能说清它与投影放映的差别：没有银幕和集体观众。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [一个人怎么拍](https://tvcn.org/article/method-shoot-alone/)，下游读 [纪录模板：一个人、一件事、一个变化](https://formats.tvcn.org/article/documentary-template/)，横向读 [单反拍视频：电影感下沉](https://context.tvcn.org/article/dslr-video/)。
+
 ## 参考与延伸阅读
 
 - [S10] [BFI：电影史与动态影像研究](https://www.bfi.org.uk/) — 2026-11-26 访问。用于核对「今天怎么用」一节的术语/方法/规则（BFI 电影史与档案资料，不是设备评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

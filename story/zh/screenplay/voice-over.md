@@ -152,6 +152,8 @@ sources:
 
 <!-- INTENT_SCOPE -->
 <!-- SOURCES_START -->
+上游读 [卢米埃尔：火车进站吓到观众](https://context.tvcn.org/article/lumiere/)，下游读 [预备动作：让观众先知道](https://animation.tvcn.org/article/anticipation/)，横向读 [物件叙事：让道具替一句台词](https://story.tvcn.org/article/deep-scene-object/)。
+
 ## 参考与延伸阅读 / 经验说明
 
 - [S42] [Khan Academy / Pixar：Pixar in a Box 叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-28 访问。用于核对视觉叙事、角色和故事语境，作为判断画面能否承担信息的背景；它不是旁白写作规范，不验证本文例句、时长或录音效果。

@@ -116,6 +116,8 @@ sources:
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
 
 <!-- SOURCES_START -->
+上游读 [主题：让人物做出来，不让他说出来](https://story.tvcn.org/article/theme-through-action/)，下游读 [运镜：先问为什么动，再问怎么动](https://shoot.tvcn.org/article/camera-move/)，横向读 [教程结构：一个问题只教一件事](https://formats.tvcn.org/article/tutorial-structure/)。
+
 ## 参考与延伸阅读
 
 - [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「拉片前先定三个变量」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

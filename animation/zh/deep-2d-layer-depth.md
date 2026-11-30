@@ -122,6 +122,8 @@ source_kind: sourced
 - 设备版本、地区规则和团队习惯会改变动作选择；最终以目标项目上的回放和交付标准验收。
 
 <!-- SOURCES_START -->
+上游读 [改编：从真实事件到可拍剧本](https://story.tvcn.org/article/adaptation/)，下游读 [景深计算器：先定走位，再收光圈](https://tools.tvcn.org/article/dof-calculator/)，横向读 [2D/3D 合成：深度、边缘与运动](https://animation.tvcn.org/article/deep-compositing-2d3d/)。
+
 ## 参考与延伸阅读
 
 - [S63] [Toon Boom：官方文档](https://docs.toonboom.com/) — 2026-11-26 访问。用于核对「问题」一节的术语/方法/规则（Toon Boom 官方文档，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

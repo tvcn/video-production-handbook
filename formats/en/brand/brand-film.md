@@ -151,6 +151,8 @@ Final decision: keep the chain only when 6 beats sum to exactly 90 seconds, each
 <p>This heading preserves the legacy navigation label. The paragraph does not supply or repeat an anonymous client, cities, budget or outcomes; the 90-second repair exercise is explicitly fictional. Removing cities and spectacle unrelated to human evidence is reusable. The specific setting, brand promise and authorization conditions are not.</p>
 
 <!-- SOURCES_START -->
+Read [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://story.tvcn.org/en/article/storyboard/) upstream, [Treatment: Make the Film Visible on Paper](https://tools.tvcn.org/en/article/treatment/) downstream and [Brand Film Template: Stance, Evidence, Landing](https://formats.tvcn.org/en/article/brand-film-template/) sideways.
+
 <h2>References and further reading</h2>
 <ul>
 <li>[S16] <a href="https://www.bbc.co.uk/editorialguidelines/">BBC Editorial Guidelines</a> — Accessed 2026-11-28. Used to check accuracy, conflicts of interest and harm principles; not advertising legal advice or proof that the brand-film structure or example works.</li>

@@ -106,6 +106,8 @@ sources:
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
 
 <!-- SOURCES_START -->
+上游读 [MV 案例：三个母题撑一首歌](https://tvcn.org/article/case-music-video/)，下游读 [十二原则：别一次全用](https://animation.tvcn.org/article/animation-principles/)，横向读 [MV 结构：歌是时间轴](https://formats.tvcn.org/article/music-video-structure/)。
+
 ## 参考与延伸阅读
 
 - [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「可套用的 60 秒分段表」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

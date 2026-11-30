@@ -107,6 +107,8 @@ sources:
 <p><strong>10 分钟练习：</strong>写一页 30 秒的场景，只保留“先搜“因为、所以、感到”，每找到一个就删掉”和“把删掉的信息换成一个动作或物件”，删掉所有解释；请一个人读一遍，问他能不能复述人物想要什么。</p>
 
 <!-- SOURCES_START -->
+上游读 [台词像念稿](https://tvcn.org/article/method-line-flat/)，下游读 [帧率：动作与慢动作](https://shoot.tvcn.org/article/frame-rate/)，横向读 [场与场之间：用动作接，不用字幕](https://story.tvcn.org/article/scene-transition-writing/)。
+
 ## 参考与延伸阅读
 
 - [S41] [美国编剧工会：合同与署名资源](https://www.wga.org/) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（WGA 合同与署名资源，不是中国劳动法）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

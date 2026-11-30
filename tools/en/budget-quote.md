@@ -106,6 +106,8 @@ Reproduce once with this page's object: Four stop-shoot lines are written
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
 <!-- SOURCES_START -->
+Read [Budget Control: Quote, Reserve, Overrun](https://tvcn.org/en/article/deep-budget-control/) upstream, [Render budget: count before you render](https://animation.tvcn.org/en/article/deep-render-budget/) downstream and [Buying a Camera: Budget Before Body](https://tools.tvcn.org/en/article/buy-camera-budget/) sideways.
+
 ## References and further reading
 
 - [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Find the stop-shoot line before the total" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

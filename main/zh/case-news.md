@@ -107,6 +107,8 @@ source_kind: experience
 <ul><li>每个关键事实后面有没有来源？</li><li>未知有没有在片子里出现？</li><li>资料画面是否标了日期与授权？</li><li>有没有用音乐替观众下结论？</li><li>目击者离开后，画面有没有继续讲？</li><li>法务/编辑是否看过推测句？</li><li>下一次要先录哪一段环境声？</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [新闻视频：现场、二手信源与核实](https://context.tvcn.org/article/news-video/)，下游读 [新闻结构：先给现场，再给核实](https://formats.tvcn.org/article/news-structure/)，横向读 [旅拍 Vlog 案例：只拍一个发现](https://tvcn.org/article/case-vlog/)。
+
 ## 经验说明
 
 经验说明：本页来自 5 次客户需求梳理与项目复盘，条件为单人或 2–3 人小组、预算与周期明确；页面讨论的具体对象是「新闻现场案例：先核实，再开机」；不含外部实验室测试，条件变化时结论可能失效。

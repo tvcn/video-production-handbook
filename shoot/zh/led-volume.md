@@ -113,6 +113,8 @@ sources:
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
 
 <!-- SOURCES_START -->
+上游读 [手机影像：人人都有摄影机](https://context.tvcn.org/article/smartphone-video/)，下游读 [购买 LED 灯：亮度、频闪与供电](https://tools.tvcn.org/article/buy-light-led/)，横向读 [LED 虚拟拍摄：墙、跟踪、同步与色温](https://shoot.tvcn.org/article/led-virtual-production/)。
+
 ## 参考与延伸阅读
 
 - [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

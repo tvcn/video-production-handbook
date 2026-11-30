@@ -152,6 +152,8 @@ source_kind: sourced
 - 技术检查不能保证标识不可被移除，也不能鉴定内容真假；最终证据以原始文件、成片、平台记录和书面复核意见共同验收。
 
 <!-- SOURCES_START -->
+上游读 [平台不过审](https://tvcn.org/article/method-platform-reject/)，下游读 [母版交付：Master、QC、平台](https://post.tvcn.org/article/deep-master-delivery/)，横向读 [音乐授权：同步权、表演权与平台曲库](https://context.tvcn.org/article/music-license/)。
+
 ## 参考与延伸阅读
 
 - [S04] [国家网信办：《生成式人工智能服务管理暂行办法》](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — 2026-11-28 访问。用于核对“适用条件”和“怎么做”第 2–3 步中中国大陆生成式 AI 服务提供者与内容责任的角色背景；它不提供本页全部显式/隐式标识细节，不适用于欧盟，也不判断本项目是否需备案。

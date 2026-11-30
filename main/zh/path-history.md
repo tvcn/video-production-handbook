@@ -119,6 +119,8 @@ source_kind: experience
 - 历史解释不替代档案版权、修复规格或事实核查；最终以所引用作品版本和可追溯资料验收。
 
 <!-- SOURCES_START -->
+上游读 [影像史：1839、1895、摄影史](https://context.tvcn.org/article/deep-image-history/)，下游读 [口述影像：把画面说给人听](https://post.tvcn.org/article/audio-description/)，横向读 [职业与接单](https://tvcn.org/article/path-career/)。
+
 ## 经验说明
 
 本页是 TVCN 编辑部的影像史练习框架，不声称基于特定数量的客户或教学项目。年份仅作导航线索，作品细节、制作资料与档案来源才支撑具体结论。页面没有进行历史材料实测、原片修复或全球样本统计；用于研究时须回到资料馆、博物馆和作品原页复核。

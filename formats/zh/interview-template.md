@@ -111,6 +111,8 @@ source_kind: experience
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
 
 <!-- SOURCES_START -->
+上游读 [访谈案例：问题链、隐私与双机](https://tvcn.org/article/case-interview-composite/)，下游读 [场景空间记录：把人物、家具、入口和视线量出来](https://shoot.tvcn.org/article/scene-space/)，横向读 [采访拉片：3 分钟怎么让人物成立](https://formats.tvcn.org/article/interview-breakdown/)。
+
 ## 经验说明
 
 经验说明：本页来自 7 个同类型成片项目的片型拆解，成片 30 秒–5 分钟、单平台交付；只讨论「访谈模板：人物、问题、场景」的结构与判断顺序，不含外部实验室测试，也不适用于多机位直播、影院交付或需要定制叙事的长片。

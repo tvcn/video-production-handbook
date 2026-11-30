@@ -108,6 +108,8 @@ source_kind: experience
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [场景发动机：欲望、障碍、转折](https://story.tvcn.org/article/deep-scene-engine/)，下游读 [拍摄许可：公园、地铁、商铺](https://shoot.tvcn.org/article/permit/)，横向读 [抠像：先抠边缘，再调色](https://post.tvcn.org/article/keying/)。
+
 ## 经验说明
 
 经验说明：本页来自 6 个后期项目的操作复盘，条件为页面所列软件版本、素材格式与交付平台；只讨论「遮罩：一笔一笔跟」的操作顺序，不含外部实验室测试；不适用于未列版本、影院母版、广播级安全认证或法律意见。

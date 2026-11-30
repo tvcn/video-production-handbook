@@ -122,6 +122,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>The vertical axis start is checked.</li><li>Denominator, sample size, and definitions are confirmed.</li><li>The chart was redrawn; mismatches are labeled unverifiable.</li></ul>
 
 <!-- SOURCES_START -->
+Read [Midpoint Turn: Change the Method, Not the Goal](https://story.tvcn.org/en/article/midpoint-turn/) upstream, [Course Video: Make Them Learn, Not Just Finish](https://formats.tvcn.org/en/article/deep-course-video/) downstream and [Source Check: Who Posted It First?](https://context.tvcn.org/en/article/source-check/) sideways.
+
 ## References and further reading
 
 - [S01] [UNESCO: Media and Information Literacy](https://www.unesco.org/mil4teachers/en/module1) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Read the axis and sample before the conclusion" section against media and information literacy framework, not platform-specific rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

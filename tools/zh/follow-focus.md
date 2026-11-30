@@ -120,6 +120,8 @@ source_kind: experience
 - 镜头行程、机位与团队习惯会改变手法；最终以现场回放和交付标准验收。
 
 <!-- SOURCES_START -->
+上游读 [运动案例：不可重拍时刻、长焦与安全边界](https://tvcn.org/article/case-sports-composite/)，下游读 [快门角度：运动模糊](https://shoot.tvcn.org/article/shutter-angle/)，横向读 [无线图传：延迟与干扰](https://tools.tvcn.org/article/wireless-video/)。
+
 ## 经验说明
 
 经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列镜头与跟焦器、室内外各一次；只讨论「跟焦器：单手能跟」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。文中五厘米误差与距离标记是判据示例，不是测量结果。

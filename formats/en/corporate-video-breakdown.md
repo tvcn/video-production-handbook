@@ -119,6 +119,8 @@ This page only covers "Corporate Video Breakdown: Six Beats in Practice"
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
 <!-- SOURCES_START -->
+Read [Sequence Board: Shoot the Scene, Not the Script](https://story.tvcn.org/en/article/sequence-board/) upstream, [Weight: The Acceleration on Landing](https://animation.tvcn.org/en/article/weight/) downstream and [Fashion & Beauty Breakdown: Six Beats in Practice](https://formats.tvcn.org/en/article/fashion-beauty-video-breakdown/) sideways.
+
 ## References and further reading
 
 - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Sample note: not a real client" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

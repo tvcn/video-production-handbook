@@ -123,6 +123,8 @@ Failure contrast: if centre cropping leaves only half the product in step 3, ret
 - Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
 
 <!-- SOURCES_START -->
+Read [Platform Rules: What Gets Throttled](https://context.tvcn.org/en/article/platform-rules/) upstream, [Animation QC: from shot to asset](https://animation.tvcn.org/en/article/deep-animation-qc/) downstream and [Asset management: structure, proxies, versions](https://post.tvcn.org/en/article/deep-asset-management/) sideways.
+
 ## References and further reading
 
 - [S28] [Netflix: Partner Help](https://partnerhelp.netflixstudios.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against Netflix delivery help, not general platform rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

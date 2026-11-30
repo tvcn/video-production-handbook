@@ -110,6 +110,8 @@ source_kind: sourced
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
 
 <!-- SOURCES_START -->
+上游读 [影像史：1839、1895、摄影史](https://context.tvcn.org/article/deep-image-history/)，下游读 [Log 素材：拍的时候想后期](https://shoot.tvcn.org/article/log-footage/)，横向读 [LUT：起点不是终点](https://post.tvcn.org/article/lut/)。
+
 ## 参考与延伸阅读
 
 - [S24] [ACESCentral：ACES 色彩规范](https://acescentral.com/) — 2026-11-26 访问。用于核对「先分清四种空间」一节的术语/方法/规则（ACES 色彩规范，不是调色教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

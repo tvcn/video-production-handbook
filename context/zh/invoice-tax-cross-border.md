@@ -127,6 +127,8 @@ source_kind: sourced
 <ul><li>合同主体与服务地写清。</li><li>发票类型/税率已确认。</li><li>含税/不含税与代扣承担写明。</li><li>跨境收款与汇款费算进报价。</li><li>免税/零税率有证据链。</li><li>常设机构/签证/ATA 已评估。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [段落分镜：一场戏怎么排镜头](https://story.tvcn.org/article/sequence-board/)，下游读 [拍摄许可：公园、地铁、商铺](https://shoot.tvcn.org/article/permit/)，横向读 [器材与制作保险：按保单核对，不猜赔付](https://context.tvcn.org/article/insurance-equipment/)。
+
 ## 参考与延伸阅读
 
 - [S38] [国家税务总局：官网](https://www.chinatax.gov.cn/) — 2026-11-26 访问。用于核对「执行流程：报价前先问财税」一节的术语/方法/规则（税务官网，不是具体报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

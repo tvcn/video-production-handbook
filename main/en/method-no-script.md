@@ -112,6 +112,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Each of the eight panels has one action and no emotion adjectives.</li><li>Every panel has a location, prop, and time you can shoot.</li><li>Read in order, cause and effect are clear and repeats are gone.</li></ul>
 
 <!-- SOURCES_START -->
+Read [Short Drama: A Hook Every Thirty Seconds](https://story.tvcn.org/en/article/short-drama-script/) upstream, [Short drama: template, breakdown, script](https://formats.tvcn.org/en/article/deep-short-drama/) downstream and [You Cannot Find Actors](https://tvcn.org/en/article/method-no-actor/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 5 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "You Cannot Write a Script", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.

@@ -139,6 +139,8 @@ Download and duplicate the [documentary question-chain, consent and edit-permiss
 - This page gives no legal advice. Final acceptance uses actual consent documents, rights lists, privacy review and a playable film. Every result is a teaching assumption, not a distribution-performance promise.
 
 <!-- SOURCES_START -->
+Read [Documentary Ethics: Filming Vulnerable People](https://context.tvcn.org/en/article/documentary-ethics/) upstream, [Documentary: template, breakdown, ethics](https://formats.tvcn.org/en/article/deep-documentary/) downstream and [Sports case: unrepeatable moments, telephoto and safety](https://tvcn.org/en/article/case-sports-composite/) sideways.
+
 ## Experience note
 
 Anonymised composite teaching review: this page merges and rewrites multiple similar documentary projects. People, places, clients and amounts do not correspond to one real project; there are no real client data or effectiveness statistics. Every project, amount, duration and result is a teaching assumption used only to demonstrate how question chains, consent, privacy, unrepeatable events, sound and edit permission enter the record. There are no external sources because general material cannot prove a particular person's consent or a clip's release rights. Real projects must reconfirm permission, privacy and legal requirements.

@@ -110,6 +110,8 @@ source_kind: sourced
 <ul><li>每个段落一行，失败与结果不合并。</li><li>画面写起步、跑崩、喘息，不写「燃」。</li><li>声音写呼吸与步频，含独立备份。</li><li>通过线可判断，例如「喘息在同一镜头里可见」。</li><li>需要跟拍训练日的行先排。</li><li>收工前表、训练素材与声音备份一起归档。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [短片经济：删掉拍不起的东西](https://story.tvcn.org/article/short-film-economy/)，下游读 [风险评估：开机前填一张表](https://shoot.tvcn.org/article/risk-assessment/)，横向读 [企业宣传模板：一张表拍完](https://formats.tvcn.org/article/corporate-video-template/)。
+
 ## 参考与延伸阅读
 
 - [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「使用场景：什么时候填这张表」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

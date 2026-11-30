@@ -130,6 +130,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>The shoebox projects an inverted image with a 0.5 mm pinhole and 15 cm screen distance.</li><li>Image size is measured and related to hole distance.</li><li>Doubling the hole brightens but softens the image, and the trade is recorded.</li></ul>
 
 <!-- SOURCES_START -->
+Read [Career & Clients](https://tvcn.org/en/article/path-career/) upstream, [Course Video: Make Them Learn, Not Just Finish](https://formats.tvcn.org/en/article/deep-course-video/) downstream and [Technicolor: Color Became a Selling Point](https://context.tvcn.org/en/article/technicolor/) sideways.
+
 ## References and further reading
 
 - [S11] [Britannica: Photography](https://www.britannica.com/technology/photography) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "The camera obscura is not an ancient camera; it is projection geometry" section against Britannica photography entry, not a how-to manual; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

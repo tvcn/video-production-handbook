@@ -131,6 +131,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+Read [The Lines Sound Read](https://tvcn.org/en/article/method-line-flat/) upstream, [Multicam: sync, coverage, blocking](https://shoot.tvcn.org/en/article/deep-multicam/) downstream and [Ensemble Scene: Give Everyone a Task](https://story.tvcn.org/en/article/ensemble-scene/) sideways.
+
 ## References and further reading
 
 - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Rehearse blocking, not the whole performance" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

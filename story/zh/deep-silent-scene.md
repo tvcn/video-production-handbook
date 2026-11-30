@@ -117,6 +117,8 @@ sources:
 <p><strong>欲望 → 动作 → 障碍 → 代价。</strong> 四件事都必须在画面里发生过，不能只写在导演阐述里。写完后做一次“关声音测试”：如果观众只看画面说不出这四件事，就回去改动作，不要加旁白。</p><p>无对白不是“没有台词”，是“台词的功能被动作接走”。动作接不走的信息，才留给声音：脚步告诉观众谁来了，门铃告诉观众谁在外面，呼吸告诉观众谁在忍着。</p>
 <!-- DEEP_DIVE_END -->
 <!-- SOURCES_START -->
+上游读 [台词像念稿](https://tvcn.org/article/method-line-flat/)，下游读 [声音：先对白，再音乐](https://post.tvcn.org/article/sound/)，横向读 [物件叙事：让道具替一句台词](https://story.tvcn.org/article/deep-scene-object/)。
+
 ## 参考与延伸阅读
 
 - [S42] [Khan Academy：Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。

@@ -126,6 +126,8 @@ source_kind: sourced
 <ul><li>鞋盒暗箱能投出倒像，针孔约 0.5 毫米、屏距约 15 厘米。</li><li>能量出倒像的大小，并说清它与孔距的关系。</li><li>针孔扩大后画面变亮但变糊，这个交换被记录。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [职业与接单](https://tvcn.org/article/path-career/)，下游读 [课程视频：让观众学会，而不是看完](https://formats.tvcn.org/article/deep-course-video/)，横向读 [特艺彩色：颜色变成卖点](https://context.tvcn.org/article/technicolor/)。
+
 ## 参考与延伸阅读
 
 - [S11] [Britannica：摄影](https://www.britannica.com/technology/photography) — 2026-11-26 访问。用于核对「暗箱不是“古代相机”，是投影几何」一节的术语/方法/规则（Britannica 摄影史条目，不是操作手册）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

@@ -155,6 +155,8 @@ verified: 2026-11-28
 保留参考静帧、节点顺序、显示说明和每个例外镜头的理由。没有这些信息，下一个调色师只能看到结果，无法判断哪些差异是叙事选择，哪些是待修问题。
 
 <!-- SOURCES_START -->
+上游读 [剪辑、调色与声音](https://tvcn.org/article/path-post/)，下游读 [灯光风格：柔、硬、自然](https://shoot.tvcn.org/article/lighting-style/)，横向读 [一级校正：曝光与白平衡](https://post.tvcn.org/article/primary-correction/)。
+
 ## 经验说明
 
 本文是调色操作顺序与复盘方法的说明，不是外部来源汇编。文中不含项目数量、客户名称、性能统计或实验室测量；ROI、IRE 与控制参数均为虚构教学例子。适用范围限于已确认色彩管线的后期镜头匹配，不包含影院、HDR、广播认证或法律意见。

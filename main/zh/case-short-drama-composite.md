@@ -155,6 +155,8 @@ known_failures: "平台控件会变化，横屏素材裁切会损失人物；戏
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [短剧剧本：30 秒一个钩子](https://story.tvcn.org/article/short-drama-script/)，下游读 [短剧模板：30 秒一个钩子](https://formats.tvcn.org/article/short-drama-template/)，横向读 [竖屏系列案例：同一场景拍十二集](https://tvcn.org/article/case-vertical-series-composite/)。
+
 ## 经验说明
 
 本页是匿名复合教学复盘，由多个同类型竖屏短剧项目合并改写；人物、地点、客户和金额不对应单一真实项目，没有真实客户数据、客户引语或效果统计。设备、预算、人数、时长和交付结果均为教学设定。本页只整理原生竖屏构图、单一戏点、跨集连续性和局部雨效经验，不声称做过平台推荐测试、观众研究或设备性能实测。原页没有可支撑这些具体方法的外部来源，因此保留为 experience 并删除来源引用；竖屏总论仅用于意图分工，不作为本页 12 集排期或预算的证据。

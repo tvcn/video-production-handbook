@@ -108,6 +108,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "Label speakers: male, female, phone.". Note one timecode and one difference before keeping it.</p>
 
 <!-- SOURCES_START -->
+Read [Accessible Captions: Let People Who Cannot Hear Follow](https://context.tvcn.org/en/article/accessibility-caption/) upstream, [Animation Case: From Board to Final](https://animation.tvcn.org/en/article/animation-case/) downstream and [Audio Description: Say What Matters](https://post.tvcn.org/en/article/audio-description/) sideways.
+
 ## References and further reading
 
 - [S68] [W3C: WebVTT](https://www.w3.org/TR/webvtt1/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "SDH writes what is heard" section against WebVTT caption format, not platform review rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

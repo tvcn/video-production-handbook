@@ -126,6 +126,8 @@ The template has a gel inventory, colour and brightness samples, failure attribu
 - Lamp type and environment shift gel behaviour; acceptance is always on the target set's white balance and skin playback.
 
 <!-- SOURCES_START -->
+Read [Travel Kit](https://tvcn.org/en/article/tool-card-travel-kit/) upstream, [Lighting Style: Soft, Hard, Natural](https://shoot.tvcn.org/en/article/lighting-style/) downstream and [Field Monitor: Brightness, Scopes, LUT](https://tools.tvcn.org/en/article/field-monitor/) sideways.
+
 ## Experience note
 
 Experience note: this page draws on anonymous composite gear trials and on-set playbacks under the listed gels, lamps and one mixed window-and-lamp scene; it covers the selection and use limits of "Lighting Gel: CTO, CTB, ND", not an external laboratory test, unlisted brands, unit-level QC, warranty/rental contracts or safety certification. The quarter steps and two-layer figures are example criteria, not measurements.

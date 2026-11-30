@@ -105,6 +105,8 @@ sources:
 <p><strong>10 分钟练习：</strong>用同一扇窗拍三条 10 秒，只改“给每件道具写一句来历：谁买的、用了多久、为什么留着”；比较高光、肤色和背景，选一条能直接剪的。</p>
 
 <!-- SOURCES_START -->
+上游读 [物件叙事：让道具替一句台词](https://story.tvcn.org/article/deep-scene-object/)，下游读 [访谈模板：人物、问题、场景](https://formats.tvcn.org/article/interview-template/)，横向读 [道具连贯：杯子放在哪](https://shoot.tvcn.org/article/prop-continuity/)。
+
 ## 参考与延伸阅读
 
 - [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「陈设先服务“谁住在这里”」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

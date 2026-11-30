@@ -131,6 +131,8 @@ source_kind: experience
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [素材安全：客户隐私与泄露](https://context.tvcn.org/article/data-security/)，下游读 [项目结构：文件夹比软件重要](https://post.tvcn.org/article/project-structure/)，横向读 [剪辑软件怎么选：项目先定](https://tools.tvcn.org/article/nle-compare/)。
+
 ## 经验说明
 
 经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列 NAS 配置、用户组与一次恢复演练；只讨论「NAS：团队共享」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。文中 7–30 天与 2.5GbE 为判据示例，不是测量结果。

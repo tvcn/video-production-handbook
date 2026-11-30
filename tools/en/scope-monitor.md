@@ -171,6 +171,8 @@ Download and duplicate the [scope field record template](../../../assets/templat
 - Scope readings describe the current chain. They are not an artistic score and do not replace file, target-display or delivery checks.
 
 <!-- SOURCES_START -->
+Read [Food case: colour, freshness and thirty seconds](https://tvcn.org/en/article/case-food-composite/) upstream, [Scopes: Black, White, Skin](https://post.tvcn.org/en/article/scopes/) downstream and [Field Monitor: Brightness, Scopes, LUT](https://tools.tvcn.org/en/article/field-monitor/) sideways.
+
 ## Sources / Experience note
 
 - [Blackmagic Design: SmartScope features](https://www.blackmagicdesign.com/products/smartview/scopes) — Accessed 2026-11-28. Supports waveform level display, vector direction and magnitude, dual-screen combinations and histogram use; it is not a physical test by TVCN.

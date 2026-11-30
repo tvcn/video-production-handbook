@@ -127,6 +127,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Reposted or re-edited material now carries narration, original footage, or verifiable material.</li><li>Absolute and promise-based claims are replaced with testable statements.</li><li>Engagement bait is gone and sensitive images are masked or explained.</li></ul>
 
 <!-- SOURCES_START -->
+Read [Want and Stakes: What Does Losing Cost?](https://story.tvcn.org/en/article/want-stakes/) upstream, [Master delivery: master, QC, platform](https://post.tvcn.org/en/article/deep-master-delivery/) downstream and [Algorithm Feed: Why the Same Thing Again?](https://context.tvcn.org/en/article/algorithm-feed/) sideways.
+
 ## References and further reading
 
 - [S01] [UNESCO: Media and Information Literacy](https://www.unesco.org/mil4teachers/en/module1) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Read the community rules before the algorithm" section against media and information literacy framework, not platform-specific rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

@@ -133,6 +133,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+Read [The Platform Rejected It](https://tvcn.org/en/article/method-platform-reject/) upstream, [Tutorial Template: Goal, Steps, Check](https://formats.tvcn.org/en/article/tutorial-template/) downstream and [Foley: Steps, Cloth, Doors](https://post.tvcn.org/en/article/foley/) sideways.
+
 ## References and further reading
 
 - [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Dialogue first, platform target, true-peak headroom" section against BS.1770 loudness measurement, not microphone buying advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

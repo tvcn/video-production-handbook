@@ -140,6 +140,8 @@ known_failures: "需主动检查：为追动作而丢信息、视线方向误读
 - 示例为虚构时间线演算，未进行观众理解率、设备或软件实测；最终按参考画面、声音和目标交付版本验收。
 
 <!-- SOURCES_START -->
+上游读 [镜头表：镜号、景别、动作、时长](https://story.tvcn.org/article/shot-sheet/)，下游读 [帧率：动作与慢动作](https://shoot.tvcn.org/article/frame-rate/)，横向读 [声音先走：J-cut 与 L-cut](https://post.tvcn.org/article/sound-bridge/)。
+
 ## 经验说明
 
 本页是编辑方法说明，不列外部来源。用于本项目复核的是切点决策清单、帧数换算和前后播放方法；它没有证明某一切点适合所有素材，也不包含观众测试、软件版本实测或认证结论。

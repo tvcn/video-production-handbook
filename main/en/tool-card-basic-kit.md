@@ -103,6 +103,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Each of four items maps to one named capability.</li><li>Storage and batteries take about 20 percent of budget.</li><li>Every missing item has a workable substitute.</li></ul>
 
 <!-- SOURCES_START -->
+Read [The One-Line Story: Who Wants What, and What Stands in the Way](https://story.tvcn.org/en/article/logline/) upstream, [Camera and lens kit: one body, three lenses](https://tools.tvcn.org/en/article/deep-camera-lens-kit/) downstream and [One-Light Kit](https://tvcn.org/en/article/tool-card-lighting-kit/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 5 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "Minimum Kit", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.

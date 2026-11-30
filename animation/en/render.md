@@ -121,6 +121,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only "Adjust light samples and material samples separately.", and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
 
 <!-- SOURCES_START -->
+Read [Adjusting Actors: Give Verbs, Not Adjectives](https://story.tvcn.org/en/article/actor-adjustment/) upstream, [Low-Light Shooting: Noise, Shutter, Practicals](https://shoot.tvcn.org/en/article/deep-low-light/) downstream and [Blockout: Proportions and Camera First](https://animation.tvcn.org/en/article/blockout/) sideways.
+
 ## References and further reading
 
 - [S62] [Blender: Official Manual](https://docs.blender.org/manual/en/latest/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Rendering: lock samples before denoising" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

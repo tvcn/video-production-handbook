@@ -107,6 +107,8 @@ sources:
 <p><strong>10 分钟练习：</strong>用现有器材做 60 秒测试，只测“先定 1/50 和 f/2.8”；记下两个数字：一个是你需要的，一个是器材实际给出的。</p>
 
 <!-- SOURCES_START -->
+上游读 [没有灯怎么拍](https://tvcn.org/article/method-no-light/)，下游读 [ND 滤镜：白天大光圈怎么拍](https://shoot.tvcn.org/article/nd-filter/)，横向读 [开机曝光检查：波形、斑马、假色](https://tools.tvcn.org/article/exposure-check/)。
+
 ## 参考与延伸阅读
 
 - [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

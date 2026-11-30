@@ -127,6 +127,8 @@ A budget is not a column of numbers. It is four buckets. Keep the film shootable
 <!-- V11_DEEPEN -->
 
 <!-- SOURCES_START -->
+Read [Budget Control: Quote, Reserve, Overrun](https://tvcn.org/en/article/deep-budget-control/) upstream, [Render budget: count before you render](https://animation.tvcn.org/en/article/deep-render-budget/) downstream and [Budget Contingency: Trigger, Approval and Forecast to Finish](https://tools.tvcn.org/en/article/budget-contingency/) sideways.
+
 ## References and further reading
 
 - [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Four buckets: must-pay, on-screen, swappable, buffer" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

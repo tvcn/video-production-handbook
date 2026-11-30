@@ -159,6 +159,8 @@ verified: 2026-11-28
 如果每个转场都提前 1 秒，观众很快就会预期“先听见、后看见”，桥变成套路。可复用模型是：硬切 → 找迷路 → 写一个任务 → 加一种声音 → 有声、静音、仅声音三遍复验。写不出任务，就撤掉桥。
 
 <!-- SOURCES_START -->
+上游读 [剪辑、调色与声音](https://tvcn.org/article/path-post/)，下游读 [声音吊杆：双系统、无线、杆操](https://shoot.tvcn.org/article/deep-sound-rig/)，横向读 [剪辑点：信息、动作、视线与声音的交接](https://post.tvcn.org/article/cutting-points/)。
+
 ## 参考与延伸阅读
 
 - [S27] [ITU-R BS.1770：响度与真峰值测量](https://www.itu.int/rec/R-REC-BS.1770/en) — 2026-11-28 访问。用于区分节目响度测量与剪辑桥接；不用于证明桥长、淡入淡出或 J/L 的创意效果。

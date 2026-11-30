@@ -113,6 +113,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "Leave a gap every 20 to 30 seconds". Note one timecode and one difference before keeping it.</p>
 
 <!-- SOURCES_START -->
+Read [Image History](https://tvcn.org/en/article/path-history/) upstream, [Experimental Structure: Rules Before Effects](https://formats.tvcn.org/en/article/experimental-structure/) downstream and [Multilingual Subtitles: One Language at a Time](https://post.tvcn.org/en/article/multilingual-subtitles/) sideways.
+
 ## References and further reading
 
 - [S68] [W3C: WebVTT](https://www.w3.org/TR/webvtt1/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Describe what is unseen but necessary" section against WebVTT caption format, not platform review rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

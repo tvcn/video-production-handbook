@@ -133,6 +133,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+Read [Music Covers the Dialogue](https://tvcn.org/en/article/method-music-over/) upstream, [Boom Operator: Follow the Action, Not the Line](https://shoot.tvcn.org/en/article/boom-operator/) downstream and [Foley: Steps, Cloth, Doors](https://post.tvcn.org/en/article/foley/) sideways.
+
 ## References and further reading
 
 - [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Cut the story first, then the music" section against BS.1770 loudness measurement, not microphone buying advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

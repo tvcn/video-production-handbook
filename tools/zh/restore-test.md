@@ -112,6 +112,8 @@ source_kind: experience
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [旅拍 Vlog 案例：只拍一个发现](https://tvcn.org/article/case-vlog/)，下游读 [备份恢复：演一次恢复](https://post.tvcn.org/article/backup-recovery/)，横向读 [ProRes 导出：归档与交付](https://tools.tvcn.org/article/export-prores/)。
+
 ## 经验说明
 
 经验说明：本页来自 5 个制作项目的操作复盘，条件为页面所列软件/机型版本与交付平台；只讨论「恢复演练：随机抽一个文件」的操作顺序，不含外部实验室测试；不适用于未列版本、影院母版、广播级安全认证或法律意见。

@@ -114,6 +114,8 @@ sources:
 <ul><li>前 10 秒有一个可重复的母题。</li><li>主歌给空间，不是每句换地点。</li><li>预副歌用景别/空间收窄。</li><li>第一次副歌有动作升级。</li><li>桥段有一个长镜头/静止。</li><li>最终副歌三个母题同框。</li><li>尾奏回到第一个母题，变一点。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [MV 案例：三个母题撑一首歌](https://tvcn.org/article/case-music-video/)，下游读 [实用光：画面里的灯怎么用](https://shoot.tvcn.org/article/practical-light/)，横向读 [MV 结构：歌是时间轴](https://formats.tvcn.org/article/music-video-structure/)。
+
 ## 参考与延伸阅读
 
 - [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「拉片前先定三个变量」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

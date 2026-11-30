@@ -120,6 +120,8 @@ Failure contrast: if the final cut carries conflicting notes from 2 approvers in
 - Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
 
 <!-- SOURCES_START -->
+Read [Music Covers the Dialogue](https://tvcn.org/en/article/method-music-over/) upstream, [Edit rhythm: fine cut, parallel, music](https://post.tvcn.org/en/article/deep-edit-rhythm/) downstream and [AI compliance: labelling, deepfakes, data](https://context.tvcn.org/en/article/deep-ai-regulation/) sideways.
+
 ## References and further reading
 
 - [S02] [WIPO: Copyright FAQ](https://www.wipo.int/en/web/copyright/faq-copyright) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against WIPO copyright FAQ, not Chinese statute; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

@@ -113,6 +113,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>One master; every platform version traces back.</li><li>Each platform has frame, runtime, caption, and loudness specs.</li><li>Vertical is recomposed, not center-cropped.</li><li>All three caption types are played.</li><li>Full QC per platform.</li><li>Filename includes platform and version.</li></ul>
 
 <!-- SOURCES_START -->
+Read [Platform History: From Channels to Feeds](https://context.tvcn.org/en/article/deep-platform-history/) upstream, [Asset Handoff: Names, Versions, Cache](https://animation.tvcn.org/en/article/asset-handoff/) downstream and [Master delivery: master, QC, platform](https://post.tvcn.org/en/article/deep-master-delivery/) sideways.
+
 ## References and further reading
 
 - [S28] [Netflix: Partner Help](https://partnerhelp.netflixstudios.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Lock the master before the platforms" section against Netflix delivery help, not general platform rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

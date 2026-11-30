@@ -108,6 +108,8 @@ source_kind: experience
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [美食案例：色彩、时效与三十秒](https://tvcn.org/article/case-food-composite/)，下游读 [环境音：同条件录音、切点连续与场景转换](https://post.tvcn.org/article/room-tone/)，横向读 [色卡拍摄：后期对色](https://tools.tvcn.org/article/color-checker/)。
+
 ## 经验说明
 
 经验说明：本页来自 7 个制作项目的操作复盘，条件为页面所列软件/机型版本与交付平台；只讨论「环境音录制：三十秒规则」的操作顺序，不含外部实验室测试；不适用于未列版本、影院母版、广播级安全认证或法律意见。

@@ -108,6 +108,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Explanatory lines are gone; only want and obstacle remain.</li><li>Every line has an action or a person to play it to.</li><li>The actor speaks to a real person, not the air or the lens.</li></ul>
 
 <!-- SOURCES_START -->
+Read [Rehearsal: Block First, Lines Later](https://story.tvcn.org/en/article/rehearsal/) upstream, [Boom Swing: Follow the Chest](https://tools.tvcn.org/en/article/boom-swing/) downstream and [The Actor Is Stiff](https://tvcn.org/en/article/method-actor-stiff/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 5 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "The Lines Sound Read", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.

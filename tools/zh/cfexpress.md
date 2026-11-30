@@ -138,6 +138,8 @@ source_kind: experience
 - 机身、码率与团队习惯会改变临界值；最终以目标项目上的回放和交付标准验收。
 
 <!-- SOURCES_START -->
+上游读 [职业与接单](https://tvcn.org/article/path-career/)，下游读 [重量：落地的加速度](https://animation.tvcn.org/article/weight/)，横向读 [三脚架：云台与承重](https://tools.tvcn.org/article/tripod/)。
+
 ## 经验说明
 
 经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列机身/码率与室内外各一次；只讨论「CFexpress 卡：速度与发热」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。文中码率、时长与卡温均为判据示例，不是测量结果。

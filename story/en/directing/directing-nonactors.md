@@ -136,6 +136,8 @@ Download the non-actor consent, rehearsal and edit-check record. It places conse
 <!-- INTENT_SCOPE -->
 <section><h2>Scope</h2><p>This page handles consent, safety boundaries, action tasks, rehearsal and edit checks for non-actors. Start with <a href="https://story.tvcn.org/article/rehearsal/">Rehearsal: Block First, Lines Later</a> for the overall rehearsal process, then return here for non-actor boundaries. Endings, ensemble blocking and composition belong to their own pages; high-risk action is outside scope.</p></section>
 <!-- SOURCES_START -->
+Read [Documentary Ethics: Filming Vulnerable People](https://context.tvcn.org/en/article/documentary-ethics/) upstream, [Tutorial Structure: One Problem, One Skill](https://formats.tvcn.org/en/article/tutorial-structure/) downstream and [Ensemble Scene: Give Everyone a Task](https://story.tvcn.org/en/article/ensemble-scene/) sideways.
+
 ## Experience note
 
 This is an original editorial method note with no external project, client or audience data. The consent, stopping, safety and edit-check lists organize work; they are not legal, psychological or stunt-safety advice. People, dialogue, location and outcomes are fictional teaching examples. No location rerun or audience test was performed; permissions and risks require region- and project-specific confirmation.

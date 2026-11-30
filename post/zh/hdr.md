@@ -111,6 +111,8 @@ sources:
 <p><strong>10 分钟练习：</strong>拿一段 30 秒素材做 A/B，只改“确认监看支持 HDR，素材有 10-bit 和 Log”；记下一个时间码和一处差异，再决定是否保留。</p>
 
 <!-- SOURCES_START -->
+上游读 [素材安全：客户隐私与泄露](https://context.tvcn.org/article/data-security/)，下游读 [直播链：无线、监看、时码](https://tools.tvcn.org/article/deep-live-stream-chain/)，横向读 [LUT：起点不是终点](https://post.tvcn.org/article/lut/)。
+
 ## 参考与延伸阅读
 
 - [S24] [ACESCentral：ACES 色彩规范](https://acescentral.com/) — 2026-11-26 访问。用于核对「HDR 先保高光，再谈“亮”」一节的术语/方法/规则（ACES 色彩规范，不是调色教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

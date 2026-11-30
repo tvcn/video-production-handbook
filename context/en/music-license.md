@@ -124,6 +124,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Use, media, territory, term are written.</li><li>Composition and master cleared separately.</li><li>Platform library scope is confirmed.</li><li>Adaptation/paid/overseas checked separately.</li><li>Credit matches contract.</li><li>License archived with delivery.</li></ul>
 
 <!-- SOURCES_START -->
+Read [Performance direction: rehearsal, notes, scale](https://story.tvcn.org/en/article/deep-performance-direction/) upstream, [Multicam: sync, coverage, blocking](https://shoot.tvcn.org/en/article/deep-multicam/) downstream and [AI Content Labels: Technical Marks, Platform Disclosure and Regional Law](https://context.tvcn.org/en/article/ai-label-law/) sideways.
+
 ## References and further reading
 
 - [S02] [WIPO: Copyright FAQ](https://www.wipo.int/en/web/copyright/faq-copyright) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Scope" section against WIPO copyright FAQ, not Chinese statute; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

@@ -132,6 +132,8 @@ Download the [five-category flat-image comparison sheet (Markdown)](../../../ass
 - Final acceptance uses raw material, the target display and delivery size. Precise lighting, lens testing and calibration require specialist methods.
 
 <!-- SOURCES_START -->
+Read [Screen Size and Viewing Distance: Calculate Before Framing](https://context.tvcn.org/en/article/screen-size/) upstream, [Practical Light: Use the Lamp in the Frame](https://shoot.tvcn.org/en/article/practical-light/) downstream and [AI Character and Shot Consistency](https://tvcn.org/en/article/method-ai-consistency/) sideways.
+
 ## Experience note
 
 This page uses an original fictional teaching comparison to explain diagnosis order, with no real project, audience blind test, external experiment or source ID. The original project-count claim is removed; people, values and outcomes are teaching assumptions. Five tests cannot isolate every variable or prove that a focal length or angle suits every subject.

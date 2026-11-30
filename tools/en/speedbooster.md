@@ -137,6 +137,8 @@ The template has a condition sheet, a with/without comparison log, failure attri
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [Performance Scale: Closer Camera, Smaller Action](https://story.tvcn.org/en/article/performance-scale/) upstream, [ND Filter: Wide Open in Daylight](https://shoot.tvcn.org/en/article/nd-filter/) downstream and [Zoom Lens: Convenience Has a Cost](https://tools.tvcn.org/en/article/zoom-lens/) sideways.
+
 ## Experience note
 
 Experience note: this page draws on anonymously composited gear trials and on-set playbacks under the listed lens and body combinations, once indoors and once outdoors; it covers the selection and use limits of "Speed Booster: Wider Angle, Faster Aperture", not an external laboratory test, and does not apply to unlisted models, unit-level QC, warranty/rental contracts or safety certification. Ratios and stop counts are judgement examples, not measured results.

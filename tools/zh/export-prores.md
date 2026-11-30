@@ -107,6 +107,8 @@ sources:
 <p><strong>10 分钟练习：</strong>用现有器材做 60 秒测试，只测“归档用 ProRes 422 HQ”；记下两个数字：一个是你需要的，一个是器材实际给出的。</p>
 
 <!-- SOURCES_START -->
+上游读 [交付风险：从母版到客户回执](https://tvcn.org/article/deep-delivery-risk/)，下游读 [归档与资产复用：让下一条片子更快](https://post.tvcn.org/article/archive-reuse/)，横向读 [H.264 导出：码率与兼容](https://tools.tvcn.org/article/export-h264/)。
+
 ## 参考与延伸阅读
 
 - [S65] [ITU-T H.264](https://www.itu.int/rec/T-REC-H.264/en) — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（H.264 编码标准，不是平台上传规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

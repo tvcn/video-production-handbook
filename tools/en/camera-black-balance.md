@@ -110,6 +110,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [Colour Cast and Adjacent-Shot Matching](https://tvcn.org/en/article/method-color-cast/) upstream, [Lighting Style: Soft, Hard, Natural](https://shoot.tvcn.org/en/article/lighting-style/) downstream and [Gray Card White Balance: Mixed Light](https://tools.tvcn.org/en/article/white-balance-gray/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 6 production reviews under the listed software/camera versions and delivery platform; it covers the operating order for "Camera Black Balance: Do Not Bake Noise", not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.

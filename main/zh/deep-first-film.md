@@ -120,6 +120,8 @@ source_kind: sourced
 - 设备版本、地区规则和团队习惯会改变动作选择；最终以目标项目上的回放和交付标准验收。
 
 <!-- SOURCES_START -->
+上游读 [第一次当导演：先保表演，再保机位](https://story.tvcn.org/article/directing-debut/)，下游读 [第一次开机，先把这 6 件事写下来](https://tools.tvcn.org/article/first-shoot-day/)，横向读 [客户与职业：Career、First Client、Quote](https://tvcn.org/article/deep-client-career/)。
+
 ## 参考与延伸阅读
 
 - [S19] [GAN 原始论文（2014）](https://arxiv.org/abs/1406.2661) — 2026-11-26 访问。用于核对「问题」一节的术语/方法/规则（GAN 原始论文，不是产品评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

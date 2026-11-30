@@ -107,6 +107,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>An unfinished action ends one shot and continues in the next.</li><li>Sound arrives early or lingers to connect the spaces.</li><li>The cut uses a shape, color, or composition match, not a white flash.</li></ul>
 
 <!-- SOURCES_START -->
+Read [Scene stitch: transition, insert, board](https://story.tvcn.org/en/article/deep-scene-stitch/) upstream, [Motion Graphics Transition: Shape to Shape](https://animation.tvcn.org/en/article/mg-transition/) downstream and [Diagnosing Unnatural AI Shots](https://tvcn.org/en/article/method-ai-uncanny/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 6 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "The Transition Is Jarring", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.

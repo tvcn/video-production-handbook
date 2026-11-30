@@ -105,6 +105,8 @@ source_kind: experience
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
 
 <!-- SOURCES_START -->
+上游读 [版权核查：把地区、期限和证据写进发布决定](https://context.tvcn.org/article/copyright/)，下游读 [2D/3D 合成：深度、边缘与运动](https://animation.tvcn.org/article/deep-compositing-2d3d/)，横向读 [剪辑、调色与声音](https://tvcn.org/article/path-post/)。
+
 ## 经验说明
 
 经验说明：本页是「发布与运营」的编辑路径，参考 6 个同类项目与教学案例；只给顺序、产出和验收，不是认证课程，也不保证接单资格、报价或平台过审。

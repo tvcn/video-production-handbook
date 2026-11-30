@@ -110,6 +110,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Soloed dialogue is intelligible word for word.</li><li>Music under dialogue is down six to ten dB.</li><li>If it still masks words, the music is cut and room tone carries the scene.</li></ul>
 
 <!-- SOURCES_START -->
+Read [Copyright chain: copyright, contract, music](https://context.tvcn.org/en/article/deep-copyright-chain/) upstream, [Sound: Dialogue First, Music Later](https://post.tvcn.org/en/article/sound/) downstream and [Wind Noise Outside](https://tvcn.org/en/article/method-wind-noise/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 7 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "Music Covers the Dialogue", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.

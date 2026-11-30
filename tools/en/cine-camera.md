@@ -132,6 +132,8 @@ The template has a condition sheet, a log for the three tests, failure attributi
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [DSLR Video: The Cinematic Look Went Downmarket](https://context.tvcn.org/en/article/dslr-video/) upstream, [Sensor Size: What the Frame Really Changes](https://shoot.tvcn.org/en/article/sensor-size/) downstream and [AI Video Tool: Controllability First](https://tools.tvcn.org/en/article/ai-video-tool/) sideways.
+
 ## Experience note
 
 Experience note: this page draws on anonymous composite gear trials and on-set playbacks under the listed lens, card and one continuous 4K 60p recording; it covers the selection and use limits of "Cine Camera: Sensor, Mount, Codec", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Durations and formats are example criteria, not measurements.

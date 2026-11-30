@@ -136,6 +136,8 @@ known_failures: "已知限制：三幕不是唯一结构，也不规定分钟比
 <!-- INTENT_SCOPE -->
 <section><h2>意图边界</h2><p>本页负责三幕功能、转折与全片因果检验；同集群 owner 为 <a href="https://story.tvcn.org/article/midpoint-turn/">中点转向：换方法，不换目标</a>，先在那里判断中点是否真正改变方法，再回到本页搭三幕骨架。人物选择、旁白和构图分别到对应页面，不用分钟比例替代功能判断。</p></section>
 <!-- SOURCES_START -->
+上游读 [结尾没力](https://tvcn.org/article/method-ending-weak/)，下游读 [场景空间记录：把人物、家具、入口和视线量出来](https://shoot.tvcn.org/article/scene-space/)，横向读 [人物弧光：不是变好，是选择变了](https://story.tvcn.org/article/character-arc/)。
+
 ## 参考与经验说明
 
 - [S42] [Khan Academy / Pixar：Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — 用于核对故事教学中围绕目标、障碍与后果组织故事的思路；限制：不是三幕时长规范，不验证本文虚构案例、观众反应、分钟比例或制作可行性。来源登记访问日期为 2026-11-26。

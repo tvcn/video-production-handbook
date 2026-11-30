@@ -106,6 +106,8 @@ sources:
 <p><strong>10 分钟练习：</strong>拿一段 30 秒素材做 A/B，只改“两条线各写一个倒计时：A 还剩十分钟，B 还剩三分钟”；记下一个时间码和一处差异，再决定是否保留。</p>
 
 <!-- SOURCES_START -->
+上游读 [隐私与打码：什么时候必须处理](https://context.tvcn.org/article/privacy-blur/)，下游读 [SSD RAID：剪辑阵列](https://tools.tvcn.org/article/ssd-raid/)，横向读 [对白剪辑：让停顿说话](https://post.tvcn.org/article/deep-dialogue-edit/)。
+
 ## 参考与延伸阅读
 
 - [S34] [Adobe：Premiere Pro 官方指南](https://helpx.adobe.com/premiere-pro/user-guide.html) — 2026-11-26 访问。用于核对「平行剪辑靠“共同问题”，不靠来回切」一节的术语/方法/规则（Premiere Pro 官方指南，不是工作流优劣结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

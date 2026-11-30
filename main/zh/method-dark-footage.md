@@ -100,6 +100,8 @@ source_kind: experience
 <ul><li>ISO 在原生档，暗部没有彩色噪点。</li><li>暗部补过一点，仍保留黑位。</li><li>后期只轻提阴影，没把噪点拉出来。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [给演员调整：只给动词，不给形容词](https://story.tvcn.org/article/actor-adjustment/)，下游读 [相机黑平衡：别把噪点当风格](https://tools.tvcn.org/article/camera-black-balance/)，横向读 [高光爆了](https://tvcn.org/article/method-overexposed/)。
+
 ## 经验说明
 
 经验说明：本页来自 7 个单人或 2–3 人小组项目的现场复盘，预算与周期明确；只讨论「暗部很脏」的判断顺序，不含外部实验室测试；不适用于多机位、工会剧组、特技或高风险场景。

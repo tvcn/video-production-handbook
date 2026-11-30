@@ -121,6 +121,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "Place three points: a textured corner, a high-contrast". Note one timecode and one difference before keeping it.</p>
 
 <!-- SOURCES_START -->
+Read [Shot Sheet: Number, Framing, Action, Duration](https://story.tvcn.org/en/article/shot-sheet/) upstream, [LED Volume: Track First, Light Second](https://shoot.tvcn.org/en/article/led-volume/) downstream and [CG Integration: Match Light, Shadow, Atmosphere](https://post.tvcn.org/en/article/cg-integration/) sideways.
+
 ## References and further reading
 
 - [S30] [DaVinci Resolve: Official Documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against official Resolve product/documentation entry, not a third-party tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

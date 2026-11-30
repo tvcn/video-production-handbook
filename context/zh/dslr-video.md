@@ -118,6 +118,8 @@ source_kind: sourced
 <ul><li>画面有可辨认的浅景深和低照度表现。</li><li>快速摇镜时果冻效应可见并被记录。</li><li>细密纹理出现摩尔纹，音频另录而不是只用机内。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [表演尺度：镜头越近，动作越小](https://story.tvcn.org/article/performance-scale/)，下游读 [传感器尺寸：画幅决定什么](https://shoot.tvcn.org/article/sensor-size/)，横向读 [爱迪生 Kinetoscope：一个人看的电影](https://context.tvcn.org/article/edison-kinetoscope/)。
+
 ## 参考与延伸阅读
 
 - [S10] [BFI：电影史与动态影像研究](https://www.bfi.org.uk/) — 2026-11-26 访问。用于核对「今天怎么用」一节的术语/方法/规则（BFI 电影史与档案资料，不是设备评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

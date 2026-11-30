@@ -114,6 +114,8 @@ sources:
 <ul><li>前 20 秒能建立规则。</li><li>第一次重复完整，不切碎。</li><li>每次重复只改一个变量。</li><li>第三次重复让预期接近失效。</li><li>打破只发生一次。</li><li>打破后停在后果，至少 10 秒。</li><li>全片没有旁白解释。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [实验影像案例：一条规则，三次重复](https://tvcn.org/article/case-experimental/)，下游读 [口述影像：把画面说给人听](https://post.tvcn.org/article/audio-description/)，横向读 [实验影像结构：规则先于效果](https://formats.tvcn.org/article/experimental-structure/)。
+
 ## 参考与延伸阅读
 
 - [S49] [MoMA：电影收藏与放映](https://www.moma.org/visit/film) — 2026-11-26 访问。用于核对「拉片前先定三个变量」一节的术语/方法/规则（MoMA 电影收藏资料，不是创作教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

@@ -129,6 +129,8 @@ source_kind: sourced
 </section>
 <!-- DEEP_DIVE_END -->
 <!-- SOURCES_START -->
+上游读 [第一次当导演：先保表演，再保机位](https://story.tvcn.org/article/directing-debut/)，下游读 [第一次开机，先把这 6 件事写下来](https://tools.tvcn.org/article/first-shoot-day/)，横向读 [卢米埃尔：火车进站吓到观众](https://context.tvcn.org/article/lumiere/)。
+
 ## 参考与延伸阅读
 
 - [S10] [BFI：电影史与动态影像研究](https://www.bfi.org.uk/) — 2026-11-26 访问。用于核对「今天怎么用」一节的术语/方法/规则（BFI 电影史与档案资料，不是设备评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

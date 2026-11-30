@@ -167,6 +167,8 @@ source_kind: experience
 - 示波器读数是当前链路的信号结果，不是艺术质量评分，也不替代录制文件、目标显示器和最终交付检查。
 
 <!-- SOURCES_START -->
+上游读 [美食案例：色彩、时效与三十秒](https://tvcn.org/article/case-food-composite/)，下游读 [示波器：黑位、白位、肤色](https://post.tvcn.org/article/scopes/)，横向读 [监视器：亮度、波形、LUT](https://tools.tvcn.org/article/field-monitor/)。
+
 ## 参考与延伸阅读 / 经验说明
 
 - [Blackmagic Design：SmartScope 示波器功能](https://www.blackmagicdesign.com/products/smartview/scopes) — 2026-11-28 访问。用于支持波形显示亮度电平、矢量显示颜色方向与幅度、双屏组合以及直方图用途；不构成本页实测。

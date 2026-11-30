@@ -143,6 +143,8 @@ verified: 2026-11-28
 - 最终以原始素材文件、首尾回放、部门变更确认和剪辑试接验收；本页不替代备份校验与正式岗位规范。
 
 <!-- SOURCES_START -->
+上游读 [分镜评审：让摄影和剪辑先挑错](https://story.tvcn.org/article/board-review/)，下游读 [剪辑节奏：精剪、并行、音乐](https://post.tvcn.org/article/deep-edit-rhythm/)，横向读 [道具连贯：杯子放在哪](https://shoot.tvcn.org/article/prop-continuity/)。
+
 ## 经验说明
 
 本页把编号、参考、首尾核对与变更回写整理成交接流程，没有新增摄影机、剪辑软件或实际片场实测，也不声称可复核项目样本数。适用于编号规则统一、能够及时回放并完成交接的常规拍摄；不包含数据恢复、备份架构、劳动制度或高风险动作管理。

@@ -153,6 +153,8 @@ The template carries a condition sheet, logs for the noise and gain tests, failu
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [The Audio Has Hiss](https://tvcn.org/en/article/method-audio-hiss/) upstream, [Subtitle delivery: SDH, multilingual, audio description](https://post.tvcn.org/en/article/deep-subtitle-delivery/) downstream and [AI Audio Tool: Rights and Quality](https://tools.tvcn.org/en/article/ai-audio-tool/) sideways.
+
 ## References and further reading
 
 - [S23] [SMPTE: Standards](https://www.smpte.org/standards) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "What to compare first" section against SMPTE standards portal, not specific camera specs; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

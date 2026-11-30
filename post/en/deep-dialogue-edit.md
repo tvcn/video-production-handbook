@@ -120,6 +120,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>Information → reaction → breath → overlap.</strong> First make sure each line gives new information, then that the listener reacts, then decide where breath sits, and only then allow interruption. The order cannot reverse: designing overlap first hides information; adding music first hides reaction.</p><p>After the rough cut, watch with sound off: if the faces alone tell who has the upper hand, the cut works. If you need the lines to know, go back and shoot or find reactions.</p>
 <!-- DEEP_DIVE_END -->
 <!-- SOURCES_START -->
+Read [Dialogue subtext: one person can play](https://story.tvcn.org/en/article/deep-dialogue-subtext/) upstream, [Blocking: Let the Body Tell the Story](https://shoot.tvcn.org/en/article/blocking/) downstream and [Cut Points: Hand Off Information, Action, Eye Line and Sound](https://post.tvcn.org/en/article/cutting-points/) sideways.
+
 ## Further reading
 
 - [S35] [Avid Resource Center: Avid Resource Center](https://www.avid.com/resource-center) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.

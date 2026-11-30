@@ -120,6 +120,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>Version → note → consolidation → turnaround.</strong> Version makes everyone watch the same cut; notes make comments locatable; consolidation gives conflict a ruling; turnaround makes changes traceable. When the four close, remote review is not "send link, wait for voice, guess".</p><p>At the end of each round write one line: version, number of notes, number of must-fix, who approved, when the next review. At wrap that line is delivery evidence and the basis for the next quote.</p>
 <!-- DEEP_DIVE_END -->
 <!-- SOURCES_START -->
+Read [Delivery Risk: From Master to Client Sign-Off](https://tvcn.org/en/article/deep-delivery-risk/) upstream, [Asset Handoff: Names, Versions, Cache](https://animation.tvcn.org/en/article/asset-handoff/) downstream and [Conform and Online: Relink, Round-Trip, and Master](https://post.tvcn.org/en/article/conform-online/) sideways.
+
 ## Further reading
 
 - [S35] [Avid Resource Center: Avid Resource Center](https://www.avid.com/resource-center) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.

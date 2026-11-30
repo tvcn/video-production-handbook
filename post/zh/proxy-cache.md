@@ -106,6 +106,8 @@ sources:
 <p><strong>10 分钟练习：</strong>拿一段 30 秒素材做 A/B，只改“代理和缓存放第二块 SSD”；记下一个时间码和一处差异，再决定是否保留。</p>
 
 <!-- SOURCES_START -->
+上游读 [拍不演戏的人：别让他演，给他一件事做](https://story.tvcn.org/article/directing-nonactors/)，下游读 [后期工作站：NLE、代理、节点](https://tools.tvcn.org/article/deep-post-workstation/)，横向读 [备份恢复：演一次恢复](https://post.tvcn.org/article/backup-recovery/)。
+
 ## 参考与延伸阅读
 
 - [S70] [FFmpeg：文档](https://ffmpeg.org/documentation.html) — 2026-11-26 访问。用于核对「代理和缓存不是一回事」一节的术语/方法/规则（FFmpeg 编解码/封装文档，不是交付规范）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

@@ -126,6 +126,8 @@ Download and duplicate the [7-day production record template](../../../assets/te
 - Final acceptance is complete playback on the target device. A successful export does not prove audience understanding or permission to publish.
 
 <!-- SOURCES_START -->
+Read [Directing Debut: Protect Performance Before Coverage](https://story.tvcn.org/en/article/directing-debut/) upstream, [Archive and Asset Reuse: Make the Next Film Faster](https://post.tvcn.org/en/article/archive-reuse/) downstream and [First film: first film, first idea, career](https://tvcn.org/en/article/deep-first-film/) sideways.
+
 ## Sources / Experience note
 
 This is a TVCN Editorial practice workflow. It cites no client projects, test samples or third-party results. The seven-day schedule, eight-panel structure and acceptance gates define the exercise; characters, durations and outcomes in the example are hypothetical. Real production must be checked through location tests, permission files and the target delivery specification.

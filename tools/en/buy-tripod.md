@@ -93,6 +93,8 @@ The template has a condition sheet, item-by-item checks, a failure record and an
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [Minimum Kit](https://tvcn.org/en/article/tool-card-basic-kit/) upstream, [Materials: Roughness and Specular](https://animation.tvcn.org/en/article/materials/) downstream and [Your First Gimbal: Payload, Balance, and Follow](https://tools.tvcn.org/en/article/buy-gimbal-first/) sideways.
+
 ## References and further reading
 
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "First decision: which link is missing" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

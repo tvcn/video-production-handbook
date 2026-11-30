@@ -110,6 +110,8 @@ source_kind: experience
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [短剧案例：三天的钩子与代价](https://tvcn.org/article/case-short-drama-composite/)，下游读 [短剧模板：30 秒一个钩子](https://formats.tvcn.org/article/short-drama-template/)，横向读 [剧本格式：让全组读得懂](https://story.tvcn.org/article/script-format/)。
+
 ## 经验说明
 
 经验说明：本页来自 3 次剧本围读、排练或现场拍摄复盘，条件为单人或 2–3 人小组、单一主视角；只讨论「短剧剧本：30 秒一个钩子」的判断与动作，不含外部实验室测试；不适用于多机位、工会剧组、特技或高风险场景。

@@ -140,6 +140,8 @@ source_kind: experience
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [剪辑、调色与声音](https://tvcn.org/article/path-post/)，下游读 [LED 虚拟拍摄：先对跟踪，再对光](https://shoot.tvcn.org/article/led-volume/)，横向读 [监视器：亮度、波形、LUT](https://tools.tvcn.org/article/field-monitor/)。
+
 ## 经验说明
 
 经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列灯型与色温、室内外各一次；只讨论「LED 面板灯：显色与亮度」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。文中照度、距离与色温均为判据示例，不是测量结果。

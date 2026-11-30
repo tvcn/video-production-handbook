@@ -141,6 +141,8 @@ Download the dialogue premix and device-check record. It places the reference li
 - The example claims no audience comprehension rate, specific software rerun or loudness certification; accept against target devices, reference picture and the recipient's written specification.
 
 <!-- SOURCES_START -->
+Read [Music Covers the Dialogue](https://tvcn.org/en/article/method-music-over/) upstream, [Event Template: Open, Live, Close](https://formats.tvcn.org/en/article/event-template/) downstream and [Sound: Dialogue First, Music Later](https://post.tvcn.org/en/article/sound/) sideways.
+
 ## Experience note
 
 This is a project-workflow experience article and lists no external sources. Internal review uses line-level intelligibility, music on/off A/B, same-version device cross-checks and masking records. It does not prove that an attenuation value, automation time or listening volume suits all material, and it does not replace audience testing or final-mix measurement.

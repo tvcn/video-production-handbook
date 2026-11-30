@@ -127,6 +127,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>The edit proceeds linearly with no jump back.</li><li>Every hard cut has a logged position.</li><li>At least one tape artifact is named, such as wobble or color edging.</li></ul>
 
 <!-- SOURCES_START -->
+Read [Rehearsal: Block First, Lines Later](https://story.tvcn.org/en/article/rehearsal/) upstream, [Vlog Template: Go, Meet, Change](https://formats.tvcn.org/en/article/vlog-template/) downstream and [Camera Obscura: The Image Learned to Stand Upside Down](https://context.tvcn.org/en/article/camera-obscura/) sideways.
+
 ## References and further reading
 
 - [S10] [BFI: Film History and Moving Image Research](https://www.bfi.org.uk/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "How to use it now" section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

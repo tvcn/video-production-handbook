@@ -161,6 +161,8 @@ Download the [corporate composite spine and evidence record (Markdown)](../../..
 - Final acceptance requires an understandable spine, accurate and authorised actions, and compliant delivery files. Strong pictures cannot substitute for any of the three.
 
 <!-- SOURCES_START -->
+Read [Table Read: Listen for Three Problems Only](https://story.tvcn.org/en/article/table-read/) upstream, [Brand film: template, breakdown, corporate structure](https://formats.tvcn.org/en/article/deep-brand-film/) downstream and [Food case: colour, freshness and thirty seconds](https://tvcn.org/en/article/case-food-composite/) sideways.
+
 ## Experience note
 
 This page retains the former "anonymous composite corporate case" format but no longer treats its unverifiable client, budget, line-stoppage duration, revision count or outcome as fact. The workflow, order spine and three-minute structure are method synthesis and substitution calculations, not a completed TVCN client project. No external laboratory test, client feedback or communication-performance data is claimed. A new project must record its real object, permissions, location constraints and acceptance results.

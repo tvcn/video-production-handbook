@@ -128,6 +128,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- P5_EXTRA4_START -->
 
 <!-- SOURCES_START -->
+Read [Animatic: Time the Scene Before You Draw It](https://story.tvcn.org/en/article/animatic-boarding/) upstream, [HDR End to End: Do Not Just Brighten at the End](https://post.tvcn.org/en/article/hdr-workflow/) downstream and [Buying a Camera: Budget Before Body](https://tools.tvcn.org/en/article/buy-camera-budget/) sideways.
+
 ## References and further reading
 
 - [S34] [Adobe: Premiere Pro Guide](https://helpx.adobe.com/premiere-pro/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Test scope: use the same 4K timeline" section against official Premiere Pro guide, not a verdict on workflow quality; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

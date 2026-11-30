@@ -135,6 +135,8 @@ source_kind: sourced
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+上游读 [场与场之间：用动作接，不用字幕](https://story.tvcn.org/article/scene-transition-writing/)，下游读 [Log 与曝光：波形、假色、ND](https://shoot.tvcn.org/article/deep-log-exposure/)，横向读 [LUT：起点不是终点](https://post.tvcn.org/article/lut/)。
+
 ## 参考与延伸阅读
 
 - [S24] [ACESCentral：ACES 色彩规范](https://acescentral.com/) — 2026-11-26 访问。用于核对「先把所有镜头拉回同一条起跑线」一节的术语/方法/规则（ACES 色彩规范，不是调色教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

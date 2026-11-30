@@ -150,6 +150,8 @@ sources:
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+上游读 [素材安全：客户隐私与泄露](https://context.tvcn.org/article/data-security/)，下游读 [品牌片：先让人相信一句话](https://formats.tvcn.org/article/brand-film/)，横向读 [第一个客户怎么接](https://tvcn.org/article/method-first-client/)。
+
 ## 参考与延伸阅读
 
 - [S19] [GAN 原始论文（2014）](https://arxiv.org/abs/1406.2661) — 2026-11-26 访问。用于核对「把修改变成“选项”，不是“无限改”」一节的术语/方法/规则（GAN 原始论文，不是产品评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

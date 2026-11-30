@@ -123,6 +123,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>Introduce → use → change → remain.</strong> Introduce actively, use against resistance, change visibly, remain without explanation. Remove one beat and the prop falls back into background. Before writing the scene ask: if this object were taken away, what would the scene lose? If the answer is nothing, it should not be in frame.</p><p>The highest use of a prop is not symbolism but exchange: one person trades a cup for a true sentence, another trades keys for a way out. The audience remembers not what the cup stands for, but what he did with it.</p>
 <!-- DEEP_DIVE_END -->
 <!-- SOURCES_START -->
+Read [The Lines Sound Read](https://tvcn.org/en/article/method-line-flat/) upstream, [Set Dressing: Props Tell the Character](https://shoot.tvcn.org/en/article/set-dressing/) downstream and [The Silent Scene: Tell It Without Dialogue](https://story.tvcn.org/en/article/deep-silent-scene/) sideways.
+
 ## Further reading
 
 - [S42] [Pixar: Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.

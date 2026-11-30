@@ -144,6 +144,8 @@ source_kind: sourced
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [场与场之间：用动作接，不用字幕](https://story.tvcn.org/article/scene-transition-writing/)，下游读 [运镜：先问为什么动，再问怎么动](https://shoot.tvcn.org/article/camera-move/)，横向读 [声音混音：对白、响度、拟音](https://post.tvcn.org/article/deep-sound-mix/)。
+
 <h2>参考与延伸阅读</h2>
 <ul>
 <li>[S68] <a href="https://www.w3.org/TR/webvtt1/">W3C：WebVTT 规范</a> — 2026-11-28 访问。用于核对 WebVTT 的时间码、cue 与轨道文本结构；不用于证明某平台接受该格式，也不验证示例阅读速度。</li>

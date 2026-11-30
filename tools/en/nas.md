@@ -131,6 +131,8 @@ The template has a permission sheet, conflict and restore logs, failure attribut
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [Data Security: Client Privacy and Leaks](https://context.tvcn.org/en/article/data-security/) upstream, [Project Structure: Folders Beat Software](https://post.tvcn.org/en/article/project-structure/) downstream and [Choosing an NLE: Start With the Project](https://tools.tvcn.org/en/article/nle-compare/) sideways.
+
 ## Experience note
 
 Experience note: this page draws on anonymous composite gear trials and on-set playbacks under the listed NAS configuration, user groups and one restore drill; it covers the selection and use limits of "NAS: Shared Storage, Shared Rules", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The 7–30 days and 2.5GbE figures are example criteria, not measurements.

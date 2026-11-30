@@ -131,6 +131,8 @@ sources:
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+上游读 [音乐盖对白](https://tvcn.org/article/method-music-over/)，下游读 [吊杆操作：跟着动作走](https://shoot.tvcn.org/article/boom-operator/)，横向读 [Foley：脚步、衣服、门把手](https://post.tvcn.org/article/foley/)。
+
 ## 参考与延伸阅读
 
 - [S27] [ITU-R BS.1770：响度与真峰值测量](https://www.itu.int/rec/R-REC-BS.1770/en) — 2026-11-26 访问。用于核对「先剪故事，再对音乐」一节的术语/方法/规则（BS.1770 响度测量方法，不是话筒选购）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

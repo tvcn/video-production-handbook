@@ -111,6 +111,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [VFX History: From Glass Paintings to CG](https://context.tvcn.org/en/article/vfx-history/) upstream, [2D/3D compositing: depth, edge and motion](https://animation.tvcn.org/en/article/deep-compositing-2d3d/) downstream and [Cleanup: Remove the Mistake, Keep the Information](https://post.tvcn.org/en/article/cleanup/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 4 post-production reviews under the listed software versions, source formats and delivery platform; it covers the operating order for "CG Integration: Match Light, Shadow, Atmosphere", not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.

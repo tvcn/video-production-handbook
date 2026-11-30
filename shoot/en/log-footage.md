@@ -109,6 +109,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>10-minute exercise:</strong> Shoot three 10-second takes by the same window, changing only "Expose the face slightly above middle gray and". Compare highlights, skin and background; keep the one that is editable.</p>
 
 <!-- SOURCES_START -->
+Read [Data Security: Client Privacy and Leaks](https://context.tvcn.org/en/article/data-security/) upstream, [Pacing Is Not Speed; It Is When They Want the Next Line](https://post.tvcn.org/en/article/edit-pacing/) downstream and [Waveform: Exposure You Can Measure](https://shoot.tvcn.org/en/article/waveform/) sideways.
+
 ## References and further reading
 
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Log protects highlights, then midtones" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

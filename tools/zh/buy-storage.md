@@ -109,6 +109,8 @@ source_kind: sourced
 <p>工作盘可以坏，备份不能一起坏；这就是三层存储的全部意义。</p>
 
 <!-- SOURCES_START -->
+上游读 [备份三件套](https://tvcn.org/article/tool-card-storage-kit/)，下游读 [无线领夹：藏麦与备份](https://shoot.tvcn.org/article/wireless-lav/)，横向读 [购买电池：容量、通信与安全](https://tools.tvcn.org/article/buy-batteries/)。
+
 ## 参考与延伸阅读
 
 - [S70] [FFmpeg：文档](https://ffmpeg.org/documentation.html) — 2026-11-26 访问。用于核对「决策树：工作盘、备份、归档分开」一节的术语/方法/规则（FFmpeg 编解码/封装文档，不是交付规范）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

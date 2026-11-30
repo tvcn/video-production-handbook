@@ -106,6 +106,8 @@ sources:
 <p><strong>10 分钟练习：</strong>拿一段 30 秒素材做 A/B，只改“只选一个区域：脸或天空”；记下一个时间码和一处差异，再决定是否保留。</p>
 
 <!-- SOURCES_START -->
+上游读 [特艺彩色：颜色变成卖点](https://context.tvcn.org/article/technicolor/)，下游读 [3D 灯光与材质：一次只改一个变量](https://animation.tvcn.org/article/deep-3d-light-material/)，横向读 [一级校正：曝光与白平衡](https://post.tvcn.org/article/primary-correction/)。
+
 ## 参考与延伸阅读
 
 - [S24] [ACESCentral：ACES 色彩规范](https://acescentral.com/) — 2026-11-26 访问。用于核对「二级只改“选中的区域”」一节的术语/方法/规则（ACES 色彩规范，不是调色教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

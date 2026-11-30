@@ -140,6 +140,8 @@ source_kind: sourced
 - 最终采用以项目编辑规范、可复核证据和第二人审批为准；法律、医疗与安全指控需专业复核。
 
 <!-- SOURCES_START -->
+上游读 [媒介素养](https://tvcn.org/article/path-literacy/)，下游读 [教程结构：一个问题只教一件事](https://formats.tvcn.org/article/tutorial-structure/)，横向读 [媒介素养：素养、来源、算法](https://context.tvcn.org/article/deep-media-literacy/)。
+
 ## 参考与延伸阅读
 
 - [S01] [UNESCO：媒体与信息素养课程](https://www.unesco.org/mil4teachers/en/module1) — 2026-11-28 访问。用于核对“适用条件”和“怎么做”中区分来源、信息与批判性提问的素养框架；它不证明本页任何具体视频、账号或事件的真实性，也不要求本页固定的八步流程。

@@ -123,6 +123,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>The model has a peephole and admits one viewer at a time.</li><li>The film runs about twenty seconds and loops.</li><li>It differs from projection: no screen and no collective audience.</li></ul>
 
 <!-- SOURCES_START -->
+Read [You Are Shooting Alone](https://tvcn.org/en/article/method-shoot-alone/) upstream, [Documentary Template: One Person, One Thing, One Change](https://formats.tvcn.org/en/article/documentary-template/) downstream and [DSLR Video: The Cinematic Look Went Downmarket](https://context.tvcn.org/en/article/dslr-video/) sideways.
+
 ## References and further reading
 
 - [S10] [BFI: Film History and Moving Image Research](https://www.bfi.org.uk/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "What changed" section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

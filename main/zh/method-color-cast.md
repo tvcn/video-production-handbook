@@ -135,6 +135,8 @@ known_failures: "不同 Log、Gamut、LUT 和显示器不能直接互换比较�
 - 最终以实际导出文件、目标播放环境和相邻镜头连续播放验收，不以 LUT 预览或单帧数值代替。
 
 <!-- SOURCES_START -->
+上游读 [镜头表：镜号、景别、动作、时长](https://story.tvcn.org/article/shot-sheet/)，下游读 [变焦镜头：方便与画质](https://tools.tvcn.org/article/zoom-lens/)，横向读 [镜头不够剪](https://tvcn.org/article/method-no-coverage/)。
+
 ## 经验说明
 
 本页是原创虚构教学流程，没有真实客户素材、显示器校准、LUT 实测或观众色彩研究。排查顺序用于组织现场与后期记录；不同摄影机、Log、色彩空间、光源和显示设备会改变具体操作与结果。

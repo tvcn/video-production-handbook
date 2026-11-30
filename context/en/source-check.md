@@ -214,6 +214,8 @@ Download and duplicate the [source-check record template](../../../assets/templa
 This page covers provenance and specific factual checks for public material. It does not replace legal, safety, privacy or professional investigation. Two independent sources are not a mathematical guarantee, and one verifiable original file does not automatically prove its narration. Platform times, account states, search results and web archives change. Both examples are fictional teaching material, not real cases. Acceptance depends on a reviewable record, editorial standards and the actual publishing context.
 
 <!-- SOURCES_START -->
+Read [Dialogue subtext: one person can play](https://story.tvcn.org/en/article/deep-dialogue-subtext/) upstream, [Course Video: Make Them Learn, Not Just Finish](https://formats.tvcn.org/en/article/deep-course-video/) downstream and [Statistics Video: Did the Chart Lie?](https://context.tvcn.org/en/article/statistics-video/) sideways.
+
 ## References and further reading
 
 - [UNESCO: Evaluation of Academic and Scientific Information](https://www.unesco.org/mil4teachers/en/module3/unit3) — Accessed 2026-11-28. Supports assessing originality, reliability, relevance, author, publisher, date and cross-checking; it is not a platform rule.

@@ -133,6 +133,8 @@ Download the [Rejection Evidence and Classification Record](../../assets/templat
 - A release record does not replace local legal advice. Privacy, tax, advertising and sector permissions require separate review.
 
 <!-- SOURCES_START -->
+Read [Platform History: From Channels to Feeds](https://context.tvcn.org/en/article/deep-platform-history/) upstream, [Master delivery: master, QC, platform](https://post.tvcn.org/en/article/deep-master-delivery/) downstream and [AI Asset and Commercial-Rights Checks](https://tvcn.org/en/article/method-ai-rights/) sideways.
+
 ## Experience note
 
 There are no external sources for this page. It draws on four anonymous publication reviews where notices and rejected files could be retained. It covers evidence preservation and four-way classification only, excluding real platform terms, approval promises, approval-rate statistics, legal judgments and unified cross-region rules.

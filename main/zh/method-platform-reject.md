@@ -132,6 +132,8 @@ known_failures: "规则、地区、账号状态和审核队列会变化，原文
 - 授权记录不替代当地法律意见；隐私、税务、广告与行业许可需按项目另行确认。
 
 <!-- SOURCES_START -->
+上游读 [平台史：从频道到推荐流](https://context.tvcn.org/article/deep-platform-history/)，下游读 [母版交付：Master、QC、平台](https://post.tvcn.org/article/deep-master-delivery/)，横向读 [AI 素材与商用权利核对](https://tvcn.org/article/method-ai-rights/)。
+
 ## 经验说明
 
 本页没有外部来源。依据是 4 个匿名项目的发布复盘，条件是能够取得通知并保留被拒文件；只说明证据保存与四类分流方法。不含真实平台条款、审核承诺、通过率统计、法律判断或跨地区统一规则。

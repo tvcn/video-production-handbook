@@ -141,6 +141,8 @@ Download and duplicate the [media-literacy check record](../../../assets/templat
 - Final use follows project editorial standards, reviewable evidence and second approval; legal, medical and safety allegations need professional review.
 
 <!-- SOURCES_START -->
+Read [Media Literacy](https://tvcn.org/en/article/path-literacy/) upstream, [Tutorial Structure: One Problem, One Skill](https://formats.tvcn.org/en/article/tutorial-structure/) downstream and [Media literacy: literacy, sources, algorithms](https://context.tvcn.org/en/article/deep-media-literacy/) sideways.
+
 ## Sources and further reading
 
 - [S01] [UNESCO: Media and Information Literacy](https://www.unesco.org/mil4teachers/en/module1) — Accessed 2026-11-28. Used to check the literacy framework in "When to use it" and "How to do it" that separates sources, information and critical questions. It does not verify any video, account or event here and does not prescribe this fixed eight-step workflow.

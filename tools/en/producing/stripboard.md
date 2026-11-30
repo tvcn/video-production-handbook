@@ -139,6 +139,8 @@ Download and duplicate the [scene-strip and daily completion record](../../asset
 - Every project, amount, duration and result is a teaching assumption; final acceptance uses the locked call sheet, site actuals and delivery list.
 
 <!-- SOURCES_START -->
+Read [Budget Control: Quote, Reserve, Overrun](https://tvcn.org/en/article/deep-budget-control/) upstream, [Permits: Parks, Transit, Shops](https://shoot.tvcn.org/en/article/permit/) downstream and [Budget: Four Buckets, One Decision](https://tools.tvcn.org/en/article/budget-map/) sideways.
+
 ## Experience note
 
 This page turns scheduling methods into fillable strips and completion signals, not a real crew's records. Scenes, people, budget, hours and outcomes are teaching assumptions. There are no external sources because general material cannot decide a specific project's cast, light or move durations. Actual scheduling must reconfirm contracts, labour, venue, safety and weather.

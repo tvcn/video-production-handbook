@@ -126,6 +126,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Speaker labels appear when voices change.</li><li>At least three key sounds are bracketed.</li><li>Rate stays under nine characters per second and tone is written.</li></ul>
 
 <!-- SOURCES_START -->
+Read [Accessibility Check Kit](https://tvcn.org/en/article/tool-card-accessibility/) upstream, [SDH: More Than Dialogue](https://post.tvcn.org/en/article/sdh/) downstream and [Documentary Ethics: Filming Vulnerable People](https://context.tvcn.org/en/article/documentary-ethics/) sideways.
+
 ## References and further reading
 
 - [S06] [W3C: Captions and Subtitles](https://www.w3.org/WAI/media/av/captions/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Captions must be readable before pretty" section against W3C caption guidance, not platform review rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

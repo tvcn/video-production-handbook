@@ -120,6 +120,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>Goal → demonstrate → practice → check.</strong> The goal is one action; the demo shows the result first; practice does it now; the check lets the learner judge. When all four are in the video, it is a course, not a lecture.</p><p>Keep one action per lesson; move everything else to "next lesson" or an appendix. What you cut is not wasted; it lets the learner actually learn this one. Confidence from one action brings them back for the second.</p>
 <!-- DEEP_DIVE_END -->
 <!-- SOURCES_START -->
+Read [Statistics Video: Did the Chart Lie?](https://context.tvcn.org/en/article/statistics-video/) upstream, [Subtitles: Help Them Read, Not Just Transcribe](https://post.tvcn.org/en/article/subtitles/) downstream and [Live & Podcast Structure: Six Beats](https://formats.tvcn.org/en/article/live-podcast-structure/) sideways.
+
 ## Further reading
 
 - [S42] [Pixar: Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.

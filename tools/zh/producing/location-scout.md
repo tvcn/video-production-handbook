@@ -138,6 +138,8 @@ known_failures: "口头授权可能没有权限；标称电路容量不等于实
 - 本页不提供法律意见，不替代许可、保险或应急预案；所有项目、金额、时长和结果均为教学设定。
 
 <!-- SOURCES_START -->
+上游读 [特艺彩色：颜色变成卖点](https://context.tvcn.org/article/technicolor/)，下游读 [产品广告拉片：问题怎么变成证据](https://formats.tvcn.org/article/product-ad-breakdown/)，横向读 [交付规格：把平台要求变成可验收的文件](https://tools.tvcn.org/article/delivery-specs/)。
+
 ## 经验说明
 
 本页是制作协调与现场记录方法，不声称来自真实客户项目。所有场地、人员、金额、时长和测试结果均为教学设定；没有外部来源，因为通用背景材料不能证明某个具体场地可用。许可、电气、噪声、安全与隐私要求必须由实际项目和当地规则重新确认。

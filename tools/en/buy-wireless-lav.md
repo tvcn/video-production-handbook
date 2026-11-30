@@ -92,6 +92,8 @@ The template has a condition sheet, item-by-item checks, a failure record and an
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [Screen Size and Viewing Distance: Calculate Before Framing](https://context.tvcn.org/en/article/screen-size/) upstream, [Wireless Lav: Hide It, Back It Up](https://shoot.tvcn.org/en/article/wireless-lav/) downstream and [Buying a Monitor: Brightness, Gamut, and Latency](https://tools.tvcn.org/en/article/buy-monitor/) sideways.
+
 ## References and further reading
 
 - [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "First decision: which link is missing" section against BS.1770 loudness measurement, not microphone buying advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

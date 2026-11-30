@@ -113,6 +113,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only "Place one keyframe on each accent.", and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
 
 <!-- SOURCES_START -->
+Read [The Pacing Is Flat](https://tvcn.org/en/article/method-pacing-flat/) upstream, [Edit rhythm: fine cut, parallel, music](https://post.tvcn.org/en/article/deep-edit-rhythm/) downstream and [Motion Graphics Systems: From One Line to a Grammar](https://animation.tvcn.org/en/article/deep-motion-graphics/) sideways.
+
 ## References and further reading
 
 - [S59] [Adobe: After Effects Guide](https://helpx.adobe.com/after-effects/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Rhythm comes from grouping, not constant motion" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

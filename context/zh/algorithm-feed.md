@@ -120,6 +120,8 @@ source_kind: sourced
 <ul><li>两个账号同话题各刷十分钟，记录了前二十条。</li><li>标出重复账号、观点和情绪。</li><li>主动搜相反观点、清标签，观察了推荐变化。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [复试：用同一段动作对比](https://story.tvcn.org/article/casting-callback/)，下游读 [运镜：先问为什么动，再问怎么动](https://shoot.tvcn.org/article/camera-move/)，横向读 [平台规则：什么会被限流](https://context.tvcn.org/article/platform-rules/)。
+
 ## 参考与延伸阅读
 
 - [S01] [UNESCO：媒体与信息素养课程](https://www.unesco.org/mil4teachers/en/module1) — 2026-11-26 访问。用于核对「先看观众看完没有，再看平台推不推」一节的术语/方法/规则（媒体与信息素养框架，不是具体平台规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

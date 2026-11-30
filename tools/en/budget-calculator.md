@@ -161,6 +161,8 @@ The template covers the total basis, bucket limits, line items, completion forec
 - Final acceptance uses the signed quote or contract, real invoices and change orders. The calculator supports estimates and discussion only.
 
 <!-- SOURCES_START -->
+Read [The Budget Is Over](https://tvcn.org/en/article/method-budget-overrun/) upstream, [Render budget: count before you render](https://animation.tvcn.org/en/article/deep-render-budget/) downstream and [ND Calculator: Change Filters Without Guessing](https://tools.tvcn.org/en/article/nd-calculator/) sideways.
+
 ## Experience note
 
 Experience note: This page provides transparent allocation formulas, recalculable demonstrations and a record method. It does not use any client project, real quote or runtime result as evidence. The 50/25/15/10% split is a starting assumption; person-days, rates and figures in the 20,000 example are demonstration data, not market averages or measurements. Use it for early estimates on small commercial films, interviews, product shorts and event films, not features, large campaigns, complex financing, tax, legal or cash-flow decisions. Final acceptance uses signed contracts, real quotes and change records.

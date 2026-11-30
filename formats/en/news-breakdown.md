@@ -111,6 +111,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>The first five seconds are a verified fact.</li><li>The place has three geographic details, not staging.</li><li>Witness is in sync, not concluded for.</li><li>Every archive shot has date and source.</li><li>Context is a timeline, not long narration.</li><li>Known/unknown two-column card appears.</li><li>The end names what is unknown and the next step.</li></ul>
 
 <!-- SOURCES_START -->
+Read [News Case: Verify Before You Roll](https://tvcn.org/en/article/case-news/) upstream, [How to Use One Window as Your Key Light](https://shoot.tvcn.org/en/article/window-light/) downstream and [News Structure: Scene First, Verification Second](https://formats.tvcn.org/en/article/news-structure/) sideways.
+
 ## References and further reading
 
 - [S83] [AP: News Values and Principles](https://www.ap.org/about/news-values-and-principles/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Fix Three Variables First" section against AP news values, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

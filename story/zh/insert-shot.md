@@ -105,6 +105,8 @@ sources:
 <p><strong>10 分钟练习：</strong>写一页 30 秒的场景，只保留“给每场列三个可拍细节：手指、杯沿、门缝”和“选选一个在关键台词前切进去，时长 1 到 2 秒，别配解释”，删掉所有解释；请一个人读一遍，问他能不能复述人物想要什么。</p>
 
 <!-- SOURCES_START -->
+上游读 [台词像念稿](https://tvcn.org/article/method-line-flat/)，下游读 [口播模板：一句话、三个例子、一个动作](https://formats.tvcn.org/article/talking-head-template/)，横向读 [镜头表：镜号、景别、动作、时长](https://story.tvcn.org/article/shot-sheet/)。
+
 ## 参考与延伸阅读
 
 - [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「插入镜头是“剪辑的呼吸”，不是随手空镜」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

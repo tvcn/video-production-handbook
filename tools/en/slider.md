@@ -127,6 +127,8 @@ The template carries distance and payload notes, a cup test, a headphone-listeni
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [Edit, Grade & Sound](https://tvcn.org/en/article/path-post/) upstream, [Cut Points: Hand Off Information, Action, Eye Line and Sound](https://post.tvcn.org/en/article/cutting-points/) downstream and [Fluid Head: Pan and Tilt Need Drag](https://tools.tvcn.org/en/article/fluid-head/) sideways.
+
 ## Experience note
 
 Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed rail and carriage once indoors and once outdoors; it covers the selection and use limits of "Slider: Start and Stop Quietly", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The cup test and headphone playback in the text are judgement examples, not measurements.

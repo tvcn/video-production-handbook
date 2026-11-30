@@ -132,6 +132,8 @@ source_kind: sourced
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
 
 <!-- SOURCES_START -->
+上游读 [现场吵架](https://tvcn.org/article/method-crew-conflict/)，下游读 [现场硬光：硬、混、实用](https://shoot.tvcn.org/article/deep-hard-light/)，横向读 [素材车：现场拷卡与命名](https://tools.tvcn.org/article/set-mediabay/)。
+
 ## 参考与延伸阅读
 
 - [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对「使用说明：没有实测就写“未实测”」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

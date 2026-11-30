@@ -105,6 +105,8 @@ source_kind: experience
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
 
 <!-- SOURCES_START -->
+上游读 [合同范围：把“再改一版”写进价格之前](https://context.tvcn.org/article/contract-scope/)，下游读 [声音后期：终混、母版与接收链路测量](https://post.tvcn.org/article/sound-post/)，横向读 [14 天真人短片](https://tvcn.org/article/path-live-film/)。
+
 ## 经验说明
 
 经验说明：本页是「职业与接单」的编辑路径，参考 5 个同类项目与教学案例；只给顺序、产出和验收，不是认证课程，也不保证接单资格、报价或平台过审。

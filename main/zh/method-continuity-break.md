@@ -130,6 +130,8 @@ known_failures: "照片只能记录可见状态，不能替代录音和动作记
 - 最终以实际成片的切点、目标屏幕和耳机回放为准；涉及特技或高风险动作时，应交给现场安全与动作负责人。
 
 <!-- SOURCES_START -->
+上游读 [分镜表：把一句话拆成 8 个能拍的镜头](https://story.tvcn.org/article/storyboard/)，下游读 [清理：去掉穿帮，不擦掉信息](https://post.tvcn.org/article/cleanup/)，横向读 [AI 不自然感诊断](https://tvcn.org/article/method-ai-uncanny/)。
+
 ## 经验说明
 
 本页仅使用原创虚构教学示例说明连续性的核对顺序，没有真实项目复盘、观众测试、外部实验或来源 ID。原页的项目数量声明不再作为本次结论依据；人物、参数和结果均为教学设定。方法不覆盖多机位同步、武打、特技或高风险场景。

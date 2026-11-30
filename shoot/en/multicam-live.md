@@ -111,6 +111,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Every camera has one role, and at least one holds the wide.</li><li>All cameras share frame rate, shutter, and white balance.</li><li>Timecode or clap sync is proven in rehearsal.</li><li>Program and ISO record separately, with two cards or recorders.</li><li>Tally, return, and comms are rehearsed at least once.</li><li>Failure plan names people and replacement cables.</li></ul>
 
 <!-- SOURCES_START -->
+Read [Directing Debut: Protect Performance Before Coverage](https://story.tvcn.org/en/article/directing-debut/) upstream, [Blockout: Proportions and Camera First](https://animation.tvcn.org/en/article/blockout/) downstream and [Multicam: sync, coverage, blocking](https://shoot.tvcn.org/en/article/deep-multicam/) sideways.
+
 ## References and further reading
 
 - [S67] [IETF: RFC 8216 (HLS)](https://datatracker.ietf.org/doc/html/rfc8216) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "First decision: when multicam is worth it" section against HLS protocol spec, not live-operations advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

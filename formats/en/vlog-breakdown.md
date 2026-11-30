@@ -115,6 +115,8 @@ This page only covers "Vlog Breakdown: One Discovery in Ninety Seconds"
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
 <!-- SOURCES_START -->
+Read [Short Drama: A Hook Every Thirty Seconds](https://story.tvcn.org/en/article/short-drama-script/) upstream, [Animation Acting: Give the Character an Intention](https://animation.tvcn.org/en/article/deep-animation-acting/) downstream and [Event Breakdown: Make a Live Event Clear in Ninety Seconds](https://formats.tvcn.org/en/article/event-breakdown/) sideways.
+
 ## References and further reading
 
 - [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Fix Three Variables First" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

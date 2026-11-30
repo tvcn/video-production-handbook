@@ -59,6 +59,8 @@ source_kind: experience
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [给演员调整：只给动词，不给形容词](https://story.tvcn.org/article/actor-adjustment/)，下游读 [走位：让人用身体说话](https://shoot.tvcn.org/article/blocking/)，横向读 [找不到演员](https://tvcn.org/article/method-no-actor/)。
+
 ## 经验说明
 
 经验说明：本页来自 5 个单人或 2–3 人小组项目的现场复盘，预算与周期明确；只讨论「演员很僵」的判断顺序，不含外部实验室测试；不适用于多机位、工会剧组、特技或高风险场景。

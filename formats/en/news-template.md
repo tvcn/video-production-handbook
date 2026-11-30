@@ -110,6 +110,8 @@ Conditions: Scene
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
 <!-- SOURCES_START -->
+Read [News Video: Scene, Secondhand Source, Verification](https://context.tvcn.org/en/article/news-video/) upstream, [2D Compositing: Separate Background, Character, Light](https://animation.tvcn.org/en/article/2d-compositing/) downstream and [News Structure: Scene First, Verification Second](https://formats.tvcn.org/en/article/news-structure/) sideways.
+
 ## References and further reading
 
 - [S83] [AP: News Values and Principles](https://www.ap.org/about/news-values-and-principles/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A usable 60-second segment table" section against AP news values, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

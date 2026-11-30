@@ -106,6 +106,8 @@ sources:
 <p><strong>10 分钟练习：</strong>用 24 fps 画 3 个关键帧，只改“第二遍把可动部分挪 2 到 3 毫米”，导出 2 秒；如果重量仍读不出来，先加预备帧，不要加模糊。</p>
 
 <!-- SOURCES_START -->
+上游读 [只有一个模糊想法](https://tvcn.org/article/method-first-idea/)，下游读 [快门角度：运动模糊](https://shoot.tvcn.org/article/shutter-angle/)，横向读 [定格动画：一张一张拍](https://animation.tvcn.org/article/stop-motion/)。
+
 ## 参考与延伸阅读
 
 - [S50] [Kodak：动态影像](https://www.kodak.com/en/motion/home) — 2026-11-26 访问。用于核对「定格的运动模糊要“每帧决定”」一节的术语/方法/规则（Kodak 胶片与动态影像资料，不是数码参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

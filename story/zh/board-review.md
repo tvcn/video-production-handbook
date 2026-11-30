@@ -105,6 +105,8 @@ sources:
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
 
 <!-- SOURCES_START -->
+上游读 [影像史：1839、1895、摄影史](https://context.tvcn.org/article/deep-image-history/)，下游读 [SSD RAID：剪辑阵列](https://tools.tvcn.org/article/ssd-raid/)，横向读 [动态分镜：先定时长，再补画](https://story.tvcn.org/article/animatic-boarding/)。
+
 ## 参考与延伸阅读
 
 - [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「看板子先看“能不能拍”，不看“画得好不好”」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

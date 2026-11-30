@@ -140,6 +140,8 @@ known_failures: "需主动检查：换空间沿用同一底噪、麦克风或增
 - 示例没有现场录音、法律判断、观众测试或平台实测；许可按所在地与场所规则确认，最终按参考画面、声音和接收方规范验收。
 
 <!-- SOURCES_START -->
+上游读 [场景缝合：转场、插入、看板](https://story.tvcn.org/article/deep-scene-stitch/)，下游读 [访谈模板：人物、问题、场景](https://formats.tvcn.org/article/interview-template/)，横向读 [声音后期：从对白到终混的顺序](https://post.tvcn.org/article/sound-post-workflow/)。
+
 ## 经验说明
 
 本页是编辑方法说明，不列外部来源。用于本项目复核的是同条件录音清单、切点仅声音播放、转换任务表和来源追溯记录；它不证明固定录音时长、淡化长度或声音桥适合所有空间，也不构成法律意见或伦理审批替代。

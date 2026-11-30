@@ -179,6 +179,8 @@ Separate "recordable," "quotable" and "publishable." Permission to record does n
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [Interview Two-Camera Kit](https://tvcn.org/en/article/tool-card-interview-kit/) upstream, [Interview Structure: The Question Matters More](https://formats.tvcn.org/en/article/interview-structure/) downstream and [The One-Line Story: Who Wants What, and What Stands in the Way](https://story.tvcn.org/en/article/logline/) sideways.
+
 ## Sources / Experience note
 
 - [S16] [BBC Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-28. Supports consent, fairness, accuracy, privacy and harm principles; it does not prescribe this page's question formulas, three-second pause, 30-minute budget or interview results.

@@ -128,6 +128,8 @@ The template carries a condition sheet, logs for jam/re-check/wrap comparison, f
 - Devices, shoot length and battery rhythm shift the drift; accept against playback and frame offset on the target project.
 
 <!-- SOURCES_START -->
+Read [There Is No Time](https://tvcn.org/en/article/method-deadline/) upstream, [Multicam Sync: Timecode and a Camera Map](https://shoot.tvcn.org/en/article/multicam-sync/) downstream and [Multicam Sync: Timecode and Clap](https://tools.tvcn.org/en/article/sync-multicam/) sideways.
+
 ## Experience note
 
 Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed multicamera rigs and recording lengths once indoors and once outdoors; it covers the selection and use limits of "Timecode: Sync Without Guessing", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Durations and frame offsets in the text are judgement examples, not measurements.

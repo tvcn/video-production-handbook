@@ -141,6 +141,8 @@ The template has a condition sheet, logs for the quality and rights gates, failu
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [AI Workflow Kit](https://tvcn.org/en/article/tool-card-ai-kit/) upstream, [Subtitle delivery: SDH, multilingual, audio description](https://post.tvcn.org/en/article/deep-subtitle-delivery/) downstream and [AI Video Tool: Controllability First](https://tools.tvcn.org/en/article/ai-video-tool/) sideways.
+
 ## Experience note
 
 Experience note: this page draws on anonymously composited gear trials and on-set playbacks under the listed script types and license terms, once in Chinese and once in English; it covers the selection and use limits of "AI Audio Tool: Rights and Quality", not an external laboratory test, and does not apply to unlisted tools, individual result variation, service-term changes or legal judgement. Thirty seconds is a judgement example, not a measurement requirement.

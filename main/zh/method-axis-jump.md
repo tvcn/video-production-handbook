@@ -100,6 +100,8 @@ source_kind: experience
 <ul><li>两人之间有一条全景或中性镜头。</li><li>下一个镜头在同一侧，没有跨轴。</li><li>越轴处用插入或运动镜头过渡。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [插入镜头：一个细节顶一句台词](https://story.tvcn.org/article/insert-shot/)，下游读 [灯光风格：柔、硬、自然](https://shoot.tvcn.org/article/lighting-style/)，横向读 [一场戏没变化](https://tvcn.org/article/method-scene-boring/)。
+
 ## 经验说明
 
 经验说明：本页来自 4 个单人或 2–3 人小组项目的现场复盘，预算与周期明确；只讨论「越轴了」的判断顺序，不含外部实验室测试；不适用于多机位、工会剧组、特技或高风险场景。

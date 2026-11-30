@@ -116,6 +116,8 @@ sources:
 <p><strong>电 → 热 → 坠 → 承重。</strong> 电决定能不能开，热决定能开多久，坠决定倒了会砸谁，承重决定挂不挂得住。四算按顺序做，先算电，再挂灯；不要先挂灯再找电。</p><p>开机前用 60 秒走一圈：插排、线缆、灯架、沙袋、横臂下的人。看到任何一项不确定，先停，不要“拍完再说”。安全不是效率的反面，是效率的前提。</p>
 <!-- DEEP_DIVE_END -->
 <!-- SOURCES_START -->
+上游读 [素材安全：客户隐私与泄露](https://context.tvcn.org/article/data-security/)，下游读 [灯光风格：柔、硬、自然](https://shoot.tvcn.org/article/lighting-style/)，横向读 [三脚架：云台与承重](https://tools.tvcn.org/article/tripod/)。
+
 ## 参考与延伸阅读
 
 - [S31] [ARRI Cine Systems：ARRI Cine Systems](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。

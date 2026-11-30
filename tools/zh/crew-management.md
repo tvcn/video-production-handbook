@@ -111,6 +111,8 @@ source_kind: sourced
 <ul><li>通告单提前 24 小时，含地址/联系人/医院/天气备用。</li><li>每个风险有名字和备选。</li><li>关键岗位有备份。</li><li>签到表含保险状态。</li><li>变更表写影响镜头和批准人。</li><li>收工当天有两份备份和清点报告。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [制片与项目管理](https://tvcn.org/article/path-producing/)，下游读 [资产管理：结构、代理、版本](https://post.tvcn.org/article/deep-asset-management/)，横向读 [器材维护：开机前、收工后与存放](https://tools.tvcn.org/article/deep-camera-maintenance/)。
+
 ## 参考与延伸阅读
 
 - [S41] [美国编剧工会：合同与署名资源](https://www.wga.org/) — 2026-11-26 访问。用于核对「通告单：一张纸决定当天」一节的术语/方法/规则（WGA 合同与署名资源，不是中国劳动法）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

@@ -153,6 +153,8 @@ Download and duplicate the [AI label and regional review record](../../../assets
 - Technical checks cannot guarantee marks are irremovable or authenticate content. Accept evidence jointly from the original file, final deliverable, platform record and written review.
 
 <!-- SOURCES_START -->
+Read [The Platform Rejected It](https://tvcn.org/en/article/method-platform-reject/) upstream, [Master delivery: master, QC, platform](https://post.tvcn.org/en/article/deep-master-delivery/) downstream and [Music Licensing: Sync, Performance, and Platform Libraries](https://context.tvcn.org/en/article/music-license/) sideways.
+
 ## Sources and further reading
 
 - [S04] [CAC: Interim Measures for Generative AI Services](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — Accessed 2026-11-28. Used to check the China mainland provider and content-responsibility background in "When to use it" and steps 2–3. It does not supply all explicit/implicit label detail here, does not apply to the EU and does not determine whether this project requires filing.

@@ -146,6 +146,8 @@ sources:
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+上游读 [跨境制作发票与税务：合同、发票、代扣代缴](https://context.tvcn.org/article/invoice-tax-cross-border/)，下游读 [预算与报价：把风险写进数字](https://tools.tvcn.org/article/budget-quote/)，横向读 [客户反复改](https://tvcn.org/article/method-client-revision/)。
+
 ## 参考与延伸阅读
 
 - [S19] [GAN 原始论文（2014）](https://arxiv.org/abs/1406.2661) — 2026-11-26 访问。用于核对「低价报价通常漏了三项成本」一节的术语/方法/规则（GAN 原始论文，不是产品评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

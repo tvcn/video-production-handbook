@@ -150,6 +150,8 @@ Final decision: deliver only when the subject survives both crops and a 2-second
 <p>Do not ask which design feels more sophisticated. Ask who or what the viewer saw, what was happening and what they expected next. Record the nouns, actions and expectation words, then locate the issue in subject, crop or type. Aesthetic preference becomes useful only when the viewer's promise matches the film.</p>
 
 <!-- SOURCES_START -->
+Read [Screen Size and Viewing Distance: Calculate Before Framing](https://context.tvcn.org/en/article/screen-size/) upstream, [Platform Deliverables: One Master, Many Safe Areas](https://post.tvcn.org/en/article/platform-deliverables/) downstream and [Fashion & Beauty Structure: Six Beats](https://formats.tvcn.org/en/article/fashion-beauty-video-structure/) sideways.
+
 <h2>References and further reading</h2>
 <ul>
 <li>[S16] <a href="https://www.bbc.co.uk/editorialguidelines/">BBC Editorial Guidelines</a> — Accessed 2026-11-28. Used to check accuracy, harm and editorial judgement principles; not a source for thumbnail dimensions or proof that the composition and test method here improve clicks.</li>

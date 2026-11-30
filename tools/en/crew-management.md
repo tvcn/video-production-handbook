@@ -112,6 +112,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Call sheet 24 hours ahead with address, contact, hospital, weather backup.</li><li>Every risk has a name and backup.</li><li>Key roles have backups.</li><li>Sign-in records insurance status.</li><li>Change form names affected shots and approver.</li><li>Two backups and a gear count on wrap day.</li></ul>
 
 <!-- SOURCES_START -->
+Read [Producing & Management](https://tvcn.org/en/article/path-producing/) upstream, [Asset management: structure, proxies, versions](https://post.tvcn.org/en/article/deep-asset-management/) downstream and [Gear Maintenance: Before Call, After Wrap, In Storage](https://tools.tvcn.org/en/article/deep-camera-maintenance/) sideways.
+
 ## References and further reading
 
 - [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Call sheet: one page decides the day" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

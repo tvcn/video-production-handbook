@@ -111,6 +111,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [The Audio Has Hiss](https://tvcn.org/en/article/method-audio-hiss/) upstream, [Room Tone: Match the Recording, Hold the Cut, Shape the Transition](https://post.tvcn.org/en/article/room-tone/) downstream and [Export Failure Fix: Codec, Disk, Permission](https://tools.tvcn.org/en/article/export-fail-fix/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 6 production reviews under the listed software/camera versions and delivery platform; it covers the operating order for "Audio Noise Fix: Start With the Room", not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.

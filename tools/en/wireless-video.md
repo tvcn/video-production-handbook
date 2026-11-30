@@ -129,6 +129,8 @@ The template has a condition sheet, a walk-test log for the three measurements, 
 - Verify against the actual walk-test on the target set and the delivery standard.
 
 <!-- SOURCES_START -->
+Read [Location Release: What the Paper Says](https://context.tvcn.org/en/article/location-release/) upstream, [Sound rig: dual system, wireless, boom](https://shoot.tvcn.org/en/article/deep-sound-rig/) downstream and [Wireless Lav: Frequency and Backup](https://tools.tvcn.org/en/article/lav-system/) sideways.
+
 ## Experience note
 
 Experience note: this page draws on anonymously composited gear trials and on-set playbacks under the listed walk-test environments and equipment combinations, once indoors and once outdoors; it covers the selection and use limits of "Wireless Video: Latency and Interference", not an external laboratory test, and does not apply to unlisted models, unit-level QC, warranty/rental contracts or safety certification. Latency and dropouts are judgement examples, not measured results.

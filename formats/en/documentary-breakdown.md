@@ -114,6 +114,8 @@ This page only covers "Documentary Breakdown: One Person, One Event, One Change"
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
 <!-- SOURCES_START -->
+Read [A Sequence: Three Scenes, One Change](https://story.tvcn.org/en/article/scene-sequence/) upstream, [Infographic Animation: One Line, One Claim](https://animation.tvcn.org/en/article/mg-infographic/) downstream and [Documentary Template: One Person, One Thing, One Change](https://formats.tvcn.org/en/article/documentary-template/) sideways.
+
 ## References and further reading
 
 - [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Fix Three Variables First" section against BFI archive material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

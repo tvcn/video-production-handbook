@@ -93,6 +93,8 @@ The template has a condition sheet, item-by-item checks, a failure record and an
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [Data Security: Client Privacy and Leaks](https://context.tvcn.org/en/article/data-security/) upstream, [Render: Samples and Noise](https://animation.tvcn.org/en/article/render/) downstream and [Buying a Tripod: Payload, Torsion, and Height](https://tools.tvcn.org/en/article/buy-tripod/) sideways.
+
 ## References and further reading
 
 - [S70] [FFmpeg: Documentation](https://ffmpeg.org/documentation.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "First decision: which link is missing" section against FFmpeg codec/muxing documentation, not a delivery spec; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

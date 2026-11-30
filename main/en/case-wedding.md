@@ -109,6 +109,8 @@ Conditions: A six-minute wedding film with two cameras
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
 <!-- SOURCES_START -->
+Read [Directing Debut: Protect Performance Before Coverage](https://story.tvcn.org/en/article/directing-debut/) upstream, [Wedding Film Structure: Ceremony Before Style](https://formats.tvcn.org/en/article/wedding-structure/) downstream and [News Case: Verify Before You Roll](https://tvcn.org/en/article/case-news/) sideways.
+
 ## Experience note
 
 Experience note: this page draws on 3 client brief and project review reviews under a one- or two-to-three-person team with a fixed budget and schedule; it discusses "Wedding Case: Vows Cannot Be Reshot"; no external laboratory test was run, and the conclusion may not transfer when conditions change.

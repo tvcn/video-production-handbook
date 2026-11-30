@@ -143,6 +143,8 @@ verified: 2026-11-28
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [分镜表：把一句话拆成 8 个能拍的镜头](https://story.tvcn.org/article/storyboard/)，下游读 [品牌片：先让人相信一句话](https://formats.tvcn.org/article/brand-film/)，横向读 [转场：不是遮住时间，是交代时间](https://post.tvcn.org/article/transitions/)。
+
 <h2>参考与延伸阅读</h2>
 <ul>
 <li>[S34] <a href="https://helpx.adobe.com/premiere-pro/user-guide.html">Adobe：Premiere Pro 官方指南</a> — 2026-11-28 访问。用于核对时间线、序列、修剪和波纹编辑等操作术语；不用于证明本文删镜头规则或示例时长。</li>

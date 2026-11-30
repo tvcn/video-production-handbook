@@ -107,6 +107,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Thirty seconds of silence was recorded with AC, fridge, and lights off.</li><li>Outlets and cables were changed and gain sits on the recorder.</li><li>The subject is close to the mic, dialogue is clear, and room tone exists.</li></ul>
 
 <!-- SOURCES_START -->
+Read [Board Review: Let Camera and Edit Find the Gaps](https://story.tvcn.org/en/article/board-review/) upstream, [Audio Noise Fix: Start With the Room](https://tools.tvcn.org/en/article/audio-noise-fix/) downstream and [Wind Noise Outside](https://tvcn.org/en/article/method-wind-noise/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 7 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "The Audio Has Hiss", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.

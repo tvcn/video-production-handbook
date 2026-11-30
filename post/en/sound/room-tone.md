@@ -141,6 +141,8 @@ Download the ambience match and scene-transition record. It keeps matched record
 - The example includes no field recording, legal determination, audience test or platform measurement. Confirm permission under local and venue rules; accept against reference picture, sound and recipient specifications.
 
 <!-- SOURCES_START -->
+Read [Scene stitch: transition, insert, board](https://story.tvcn.org/en/article/deep-scene-stitch/) upstream, [Interview Template: Person, Question, Scene](https://formats.tvcn.org/en/article/interview-template/) downstream and [Sound Post: The Order from Dialogue to Final Mix](https://post.tvcn.org/en/article/sound-post-workflow/) sideways.
+
 ## Experience note
 
 This is a project-workflow experience article and lists no external sources. Internal review uses the matched-recording checklist, audio-only cut review, transition-task table and provenance record. It does not prove that a fixed duration, crossfade or bridge suits every space and is not legal advice or a substitute for ethical approval.

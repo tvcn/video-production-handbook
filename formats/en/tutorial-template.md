@@ -111,6 +111,8 @@ Conditions: steps
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
 <!-- SOURCES_START -->
+Read [Midpoint Turn: Change the Method, Not the Goal](https://story.tvcn.org/en/article/midpoint-turn/) upstream, [Loudness: Platform Target and True Peak](https://post.tvcn.org/en/article/loudness/) downstream and [Tutorial Breakdown: Teach in Five Minutes](https://formats.tvcn.org/en/article/tutorial-breakdown/) sideways.
+
 ## References and further reading
 
 - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A usable 60-second segment table" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

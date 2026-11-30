@@ -128,6 +128,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+Read [You Only Have a Vague Idea](https://tvcn.org/en/article/method-first-idea/) upstream, [Stop-Motion Motion Blur: Shoot It Twice](https://animation.tvcn.org/en/article/stop-motion-motion-blur/) downstream and [Sensor Size: What the Frame Really Changes](https://shoot.tvcn.org/en/article/sensor-size/) sideways.
+
 ## References and further reading
 
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "180 degrees is a start, not a law" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

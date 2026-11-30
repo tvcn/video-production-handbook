@@ -128,6 +128,8 @@ sources:
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+上游读 [只有一个模糊想法](https://tvcn.org/article/method-first-idea/)，下游读 [定格运动模糊：拍两遍](https://animation.tvcn.org/article/stop-motion-motion-blur/)，横向读 [传感器尺寸：画幅决定什么](https://shoot.tvcn.org/article/sensor-size/)。
+
 ## 参考与延伸阅读
 
 - [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「180 度是起点，不是法律」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

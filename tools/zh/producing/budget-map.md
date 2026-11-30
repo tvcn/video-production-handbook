@@ -126,6 +126,8 @@ sources:
 - 每天更新实际支出，超支前就能看见。
 
 <!-- SOURCES_START -->
+上游读 [预算控制：报价、预留与超支](https://tvcn.org/article/deep-budget-control/)，下游读 [渲染预算：先算，再渲](https://animation.tvcn.org/article/deep-render-budget/)，横向读 [预算预备金：先触发，再审批，每天预测完工](https://tools.tvcn.org/article/budget-contingency/)。
+
 ## 参考与延伸阅读
 
 - [S41] [美国编剧工会：合同与署名资源](https://www.wga.org/) — 2026-11-26 访问。用于核对「四块：必须花、上镜、可替换、缓冲」一节的术语/方法/规则（WGA 合同与署名资源，不是中国劳动法）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

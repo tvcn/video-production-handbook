@@ -112,6 +112,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>You have hands, back, profile, and shadow shots.</li><li>The non-actor performs a real task, not an emotion at the lens.</li><li>Breath, footsteps, and room tone carry the character.</li></ul>
 
 <!-- SOURCES_START -->
+Read [Adjusting Actors: Give Verbs, Not Adjectives](https://story.tvcn.org/en/article/actor-adjustment/) upstream, [Write a Shot List Someone Else Can Run](https://shoot.tvcn.org/en/article/shot-list/) downstream and [The Actor Is Stiff](https://tvcn.org/en/article/method-actor-stiff/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 6 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "You Cannot Find Actors", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.

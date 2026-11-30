@@ -147,6 +147,8 @@ Download and duplicate the [four-segment event coverage and backup record (Markd
 - Final acceptance uses actual exported files, the final agenda, name permissions and the target playback chain. This page provides no views, conversion or success-rate claims.
 
 <!-- SOURCES_START -->
+Read [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://story.tvcn.org/en/article/storyboard/) upstream, [Event Template: Open, Live, Close](https://formats.tvcn.org/en/article/event-template/) downstream and [Sports case: unrepeatable moments, telephoto and safety](https://tvcn.org/en/article/case-sports-composite/) sideways.
+
 ## Experience note
 
 This page is an anonymised composite teaching review that merges and rewrites multiple similar projects. People, places, clients and amounts do not correspond to one real project, and there are no real client data or effectiveness statistics. It converts agenda, camera, sound, unrepeatable-moment and backup experience into a fillable record; it does not claim an audited sample, market average or laboratory test. There are no external sources because background material cannot support these specific operations and acceptance lines. Venue permission, safety, labour, privacy and delivery requirements must be reconfirmed for each real project.

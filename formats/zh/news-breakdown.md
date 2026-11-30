@@ -114,6 +114,8 @@ sources:
 <ul><li>前 5 秒是一个已核实事实。</li><li>地点有三个地理细节，不是摆拍。</li><li>目击者原声，没有替他们下结论。</li><li>每条资料有日期与来源。</li><li>背景用时间线，不用长旁白。</li><li>已知/未知两列图出现。</li><li>结尾明确说不知道什么/下一步。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [新闻现场案例：先核实，再开机](https://tvcn.org/article/case-news/)，下游读 [一扇窗怎么当主光](https://shoot.tvcn.org/article/window-light/)，横向读 [新闻结构：先给现场，再给核实](https://formats.tvcn.org/article/news-structure/)。
+
 ## 参考与延伸阅读
 
 - [S83] [美联社：新闻价值观与原则](https://www.ap.org/about/news-values-and-principles/) — 2026-11-26 访问。用于核对「拉片前先定三个变量」一节的术语/方法/规则（AP 新闻价值观，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

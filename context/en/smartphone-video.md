@@ -126,6 +126,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Phone and large-format footage cover the same scene.</li><li>Specific HDR, stabilization, or night-mode artifacts are named.</li><li>Phone lighting stays within its contrast range instead of copying cinema.</li></ul>
 
 <!-- SOURCES_START -->
+Read [Ensemble Scene: Give Everyone a Task](https://story.tvcn.org/en/article/ensemble-scene/) upstream, [Audio Description: Say What Matters](https://post.tvcn.org/en/article/audio-description/) downstream and [AI Video Prehistory: From Automatic Processing to Traceable Generation](https://context.tvcn.org/en/article/ai-video-history/) sideways.
+
 ## References and further reading
 
 - [S10] [BFI: Film History and Moving Image Research](https://www.bfi.org.uk/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "How to use it now" section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

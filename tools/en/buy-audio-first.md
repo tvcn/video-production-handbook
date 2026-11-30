@@ -105,6 +105,8 @@ The template has a condition sheet, item-by-item checks, a failure record and an
 <p>Check these four before recording; if one is missing, the set will rely on luck.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Check</th><th>Pass line</th><th>Log</th></tr></thead><tbody><tr><td>Manual gain</td><td>Exists, locks, and is not changed by auto gain</td><td>Photograph the meter</td></tr><tr><td>Headphone monitoring</td><td>No latency; noise is audible</td><td>Thirty-second test</td></tr><tr><td>Power</td><td>48V/plug-in matches the mic</td><td>Manual/body</td></tr><tr><td>Backup recording</td><td>Camera reference or second recorder</td><td>Enable dual record</td></tr></tbody></table></div>
 
 <!-- SOURCES_START -->
+Read [The Audio Has Hiss](https://tvcn.org/en/article/method-audio-hiss/) upstream, [Room Tone: Match the Recording, Hold the Cut, Shape the Transition](https://post.tvcn.org/en/article/room-tone/) downstream and [Buy the Lens First: Focal Length, Aperture, Breathing](https://tools.tvcn.org/en/article/buy-lens-first/) sideways.
+
 ## References and further reading
 
 - [S27] [ITU-R BS.1770: Loudness and True Peak](https://www.itu.int/rec/R-REC-BS.1770/en) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Continue: audio hub" section against BS.1770 loudness measurement, not microphone buying advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

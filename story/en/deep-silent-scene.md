@@ -123,6 +123,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>Want → action → obstacle → cost.</strong> All four must happen in the image, not only in the director's statement. Run a sound-off test: if a viewer cannot name the four from the picture alone, change the action instead of adding voice-over.</p><p>Silence does not mean no lines; it means the function of lines has been taken over by action. Information that action cannot carry goes to sound: steps tell who is coming, a doorbell tells who is outside, breath tells who is holding something in.</p>
 <!-- DEEP_DIVE_END -->
 <!-- SOURCES_START -->
+Read [The Lines Sound Read](https://tvcn.org/en/article/method-line-flat/) upstream, [Sound: Dialogue First, Music Later](https://post.tvcn.org/en/article/sound/) downstream and [Object Storytelling: Let a Prop Carry the Line](https://story.tvcn.org/en/article/deep-scene-object/) sideways.
+
 ## Further reading
 
 - [S42] [Pixar: Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.

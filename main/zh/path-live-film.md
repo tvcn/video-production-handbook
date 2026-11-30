@@ -105,6 +105,8 @@ source_kind: experience
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
 
 <!-- SOURCES_START -->
+上游读 [短片经济：删掉拍不起的东西](https://story.tvcn.org/article/short-film-economy/)，下游读 [运动短片结构：六个拍点](https://formats.tvcn.org/article/sports-video-structure/)，横向读 [制片与项目管理](https://tvcn.org/article/path-producing/)。
+
 ## 经验说明
 
 经验说明：本页是「14 天真人短片」的编辑路径，参考 5 个同类项目与教学案例；只给顺序、产出和验收，不是认证课程，也不保证接单资格、报价或平台过审。

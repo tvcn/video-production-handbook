@@ -111,6 +111,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>The start and end states are written down and they differ.</li><li>An object, a door, or a line changes the relationship.</li><li>If the state did not change, the scene is cut or merged.</li></ul>
 
 <!-- SOURCES_START -->
+Read [A Sequence: Three Scenes, One Change](https://story.tvcn.org/en/article/scene-sequence/) upstream, [Documentary Template: One Person, One Thing, One Change](https://formats.tvcn.org/en/article/documentary-template/) downstream and [The Film Is Too Long](https://tvcn.org/en/article/method-too-long/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 5 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "A Scene Has No Change", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.

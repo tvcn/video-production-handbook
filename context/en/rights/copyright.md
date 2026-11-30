@@ -222,6 +222,8 @@ Download the [copyright and related-rights release checklist](../../../assets/te
 - Final acceptance rests on applicable law, written permission, project contract, target platform policy and evidence. Platform acceptance is only one input.
 
 <!-- SOURCES_START -->
+Read [Ensemble Scene: Give Everyone a Task](https://story.tvcn.org/en/article/ensemble-scene/) upstream, [Brand Film Template: Stance, Evidence, Landing](https://formats.tvcn.org/en/article/brand-film-template/) downstream and [Archive Ethics: Restoration, Alteration, Credit](https://context.tvcn.org/en/article/deep-archive-ethics/) sideways.
+
 ## Sources / Experience note
 
 - [S02] [WIPO: Copyright FAQ](https://www.wipo.int/en/web/copyright/faq-copyright) — Accessed 2026-11-28. Used for general concepts of protected subject matter, economic rights and moral rights. It is not Chinese statute and does not decide the example's exception.

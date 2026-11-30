@@ -106,6 +106,8 @@ sources:
 <p><strong>10 分钟练习：</strong>用同一扇窗拍三条 10 秒，只改“画画一张俯视机位图，标清 A、B、C 各拍什么景别”；比较高光、肤色和背景，选一条能直接剪的。</p>
 
 <!-- SOURCES_START -->
+上游读 [第一次当导演：先保表演，再保机位](https://story.tvcn.org/article/directing-debut/)，下游读 [Blockout：先定比例和机位](https://animation.tvcn.org/article/blockout/)，横向读 [多机位与直播：先把时间码、返送和录制锁死](https://shoot.tvcn.org/article/multicam-live/)。
+
 ## 参考与延伸阅读
 
 - [S67] [IETF：RFC 8216（HLS）](https://datatracker.ietf.org/doc/html/rfc8216) — 2026-11-26 访问。用于核对「多机位先统一“时间基准”」一节的术语/方法/规则（HLS 协议规范，不是直播运营建议）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

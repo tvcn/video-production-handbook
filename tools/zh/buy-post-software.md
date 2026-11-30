@@ -127,6 +127,8 @@ source_kind: sourced
 <!-- P5_EXTRA4_START -->
 
 <!-- SOURCES_START -->
+上游读 [动态分镜：先定时长，再补画](https://story.tvcn.org/article/animatic-boarding/)，下游读 [HDR 全流程：从监看到交付，不要只在最后加亮](https://post.tvcn.org/article/hdr-workflow/)，横向读 [购买相机：先定预算，再定机身](https://tools.tvcn.org/article/buy-camera-budget/)。
+
 ## 参考与延伸阅读
 
 - [S34] [Adobe：Premiere Pro 官方指南](https://helpx.adobe.com/premiere-pro/user-guide.html) — 2026-11-26 访问。用于核对「测试口径：用同一条 4K 时间线」一节的术语/方法/规则（Premiere Pro 官方指南，不是工作流优劣结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

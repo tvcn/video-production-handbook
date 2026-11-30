@@ -138,6 +138,8 @@ AI 权利核对要把“能生成”与“能按约定使用”分开。先查�
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [器材与制作保险：按保单核对，不猜赔付](https://context.tvcn.org/article/insurance-equipment/)，下游读 [AI 音频工具：授权与音质](https://tools.tvcn.org/article/ai-audio-tool/)，横向读 [AI 不自然感诊断](https://tvcn.org/article/method-ai-uncanny/)。
+
 ## 经验说明
 
 本页是原创虚构教学核对流程，没有引用法律结论，也没有真实客户审查或具体服务条款测试。它只帮助团队发现缺口；条款变化、地区差异与项目用途都可能改变结论，遇到不确定项应暂停交付并寻求专业确认。

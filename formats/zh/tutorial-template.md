@@ -106,6 +106,8 @@ sources:
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
 
 <!-- SOURCES_START -->
+上游读 [中点转向：换方法，不换目标](https://story.tvcn.org/article/midpoint-turn/)，下游读 [响度：平台目标与真峰值](https://post.tvcn.org/article/loudness/)，横向读 [教程拉片：5 分钟怎么让人学会](https://formats.tvcn.org/article/tutorial-breakdown/)。
+
 ## 参考与延伸阅读
 
 - [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对「可套用的 60 秒分段表」一节的术语/方法/规则（Pixar 叙事课程，不是项目报价）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

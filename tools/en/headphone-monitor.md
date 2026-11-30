@@ -130,6 +130,8 @@ The template has a condition sheet, a 30-second room-tone self-check log, failur
 - Verify against playback and the delivery standard on the target project.
 
 <!-- SOURCES_START -->
+Read [Audio Starter Kit](https://tvcn.org/en/article/tool-card-audio-kit/) upstream, [Dialogue Mixing: Clarity, Natural Dynamics and Masking](https://post.tvcn.org/en/article/mix-dialogue/) downstream and [Matte Box: Filters and Stray Light](https://tools.tvcn.org/en/article/matte-box/) sideways.
+
 ## Experience note
 
 Experience note: this page draws on anonymously composited gear trials and on-set playbacks under the listed room-tone samples and wearing conditions, once indoors and once outdoors; it covers the selection and use limits of "Monitoring Headphones: Closed, Sealed, Honest", not an external laboratory test, and does not apply to unlisted models, unit-level QC, warranty/rental contracts or safety certification. Figures such as 30 seconds are judgement examples, not measurement requirements.

@@ -131,6 +131,8 @@ The template has a weighing record, push and long-exposure tests, failure attrib
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [Minimum Kit](https://tvcn.org/en/article/tool-card-basic-kit/) upstream, [The Camera-Height Record: Measure Eye Level Before Offsetting](https://shoot.tvcn.org/en/article/camera-height/) downstream and [Fluid Head: Pan and Tilt Need Drag](https://tools.tvcn.org/en/article/fluid-head/) sideways.
+
 ## Experience note
 
 Experience note: this page draws on anonymous composite gear trials and on-set playbacks under the listed tripod, full-rig configuration and one long-exposure test; it covers the selection and use limits of "Tripod: Load and Head", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The 30% headroom and 2-second figures are example criteria, not measurements.

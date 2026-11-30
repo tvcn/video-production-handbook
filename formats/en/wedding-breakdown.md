@@ -114,6 +114,8 @@ This page only covers "Wedding Breakdown: Six Minutes Without a Checklist"
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
 <!-- SOURCES_START -->
+Read [Sequence Board: Shoot the Scene, Not the Script](https://story.tvcn.org/en/article/sequence-board/) upstream, [Camera Movement: Ask Why Before How](https://shoot.tvcn.org/en/article/camera-move/) downstream and [Wedding Template: Opening, Ceremony, Blessing](https://formats.tvcn.org/en/article/wedding-template/) sideways.
+
 ## References and further reading
 
 - [S43] [BFI: National Archive](https://www.bfi.org.uk/bfi-national-archive) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Fix Three Variables First" section against BFI archive material, not distribution rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

@@ -120,6 +120,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Twenty-four cameras line the track and each fires once.</li><li>The background grid aligns leg positions frame by frame.</li><li>Sequential playback identifies when all four hooves leave the ground.</li></ul>
 
 <!-- SOURCES_START -->
+Read [Documentary case: ninety minutes that cannot be repeated](https://tvcn.org/en/article/case-documentary-composite/) upstream, [The Walk Cycle: The Foot Plant](https://animation.tvcn.org/en/article/animation-walk/) downstream and [Lumière: The Train That Made People Flinch](https://context.tvcn.org/en/article/lumiere/) sideways.
+
 ## References and further reading
 
 - [S10] [BFI: Film History and Moving Image Research](https://www.bfi.org.uk/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Continuous motion broken into frames" section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

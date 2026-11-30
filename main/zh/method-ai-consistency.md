@@ -138,6 +138,8 @@ AI 一致性不是“多写几句像谁”，而是建立一份可复用的基�
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [镜头表：镜号、景别、动作、时长](https://story.tvcn.org/article/shot-sheet/)，下游读 [机身与镜头：一机三镜的现实组合](https://tools.tvcn.org/article/deep-camera-lens-kit/)，横向读 [镜头不够剪](https://tvcn.org/article/method-no-coverage/)。
+
 ## 经验说明
 
 本页为原创虚构教学方法，没有引用外部研究或产品测试，也没有真实客户项目。参考锁定、三镜回归和单变量记录是工作流程建议；不同模型、版本、参考图质量与人工修补流程会改变结果，必须以本项目的实际输出复核。

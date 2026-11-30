@@ -131,6 +131,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+Read [First film: first film, first idea, career](https://tvcn.org/en/article/deep-first-film/) upstream, [Tutorial Template: Goal, Steps, Check](https://formats.tvcn.org/en/article/tutorial-template/) downstream and [Escalation: Same Wall, Higher Cost](https://story.tvcn.org/en/article/obstacle-escalation/) sideways.
+
 ## References and further reading
 
 - [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Change the method, not the goal" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

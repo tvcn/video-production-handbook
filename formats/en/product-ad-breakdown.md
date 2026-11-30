@@ -114,6 +114,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>The first three seconds show a concrete problem, not a turntable.</li><li>Product enters no earlier than five seconds.</li><li>One same-setup, verifiable proof exists mid-section.</li><li>Price/spec reads only key numbers, not a manual.</li><li>Second proof is not an acted surprise.</li><li>One action at the end.</li><li>No narration concludes for the viewer.</li></ul>
 
 <!-- SOURCES_START -->
+Read [Table Read: Listen for Three Problems Only](https://story.tvcn.org/en/article/table-read/) upstream, [Camera Movement: Ask Why Before How](https://shoot.tvcn.org/en/article/camera-move/) downstream and [Product Ad: Build 15 Seconds from Problem, Proof and One Action](https://formats.tvcn.org/en/article/product-ad/) sideways.
+
 ## References and further reading
 
 - [S14] [YouTube: Community Guidelines](https://support.google.com/youtube/answer/2801973) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Fix Three Variables First" section against YouTube community rules, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

@@ -123,6 +123,8 @@ Failure contrast: if lips drift during full playback in step 5, return to "use c
 - Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
 
 <!-- SOURCES_START -->
+Read [Scene Transitions: Carry an Action Across the Cut](https://story.tvcn.org/en/article/scene-transition-writing/) upstream, [Sound mix: dialogue, loudness, foley](https://post.tvcn.org/en/article/deep-sound-mix/) downstream and [Multicam: sync, coverage, blocking](https://shoot.tvcn.org/en/article/deep-multicam/) sideways.
+
 ## References and further reading
 
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

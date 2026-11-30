@@ -146,6 +146,8 @@ known_failures: "已知失败：计算器只按十进制 GB 和总秒数求平�
 - 最终以目标编码器实际文件、接收方书面规格、独立媒体校验和完整上传回放验收。
 
 <!-- SOURCES_START -->
+上游读 [动态分镜：先定时长，再补画](https://story.tvcn.org/article/animatic-boarding/)，下游读 [直播编码：码率、推流、备份](https://shoot.tvcn.org/article/live-encoding/)，横向读 [存储时长计算器：先分清 GB，再排卡](https://tools.tvcn.org/article/storage-calculator/)。
+
 ## 经验说明
 
 本页提供可复算公式、默认值对照和记录流程，没有把任何真实相机、编码器、存储卡或平台测试当作证据。10 分钟、4GB、10% 余量、90Mbps 峰值、两份副本及 20GB 可用容量均为教学设定；53.3Mbps、48Mbps 和 8.8GB 是按所列假设计算的结果，不是市场报价、平台限额或实测性能。适用于交付前的编码与容量规划，不替代持续写入认证、网络测试、色彩与封装 QC，也不保证所有接收方采用相同规则。

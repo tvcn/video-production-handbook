@@ -140,6 +140,8 @@ Download and duplicate the [first-client scope, contract points and stop-conditi
 - Every project, amount, duration and result is a teaching assumption; final acceptance uses signed documents, actual payment and playable deliverables.
 
 <!-- SOURCES_START -->
+Read [Data Security: Client Privacy and Leaks](https://context.tvcn.org/en/article/data-security/) upstream, [Loop Cycle: Match the First and Last Frame](https://animation.tvcn.org/en/article/loop-cycle/) downstream and [You Are Shooting Alone](https://tvcn.org/en/article/method-shoot-alone/) sideways.
+
 ## Experience note
 
 This page is a teaching example of first-job collaboration, with no real client data, payment record or effectiveness statistics. People, projects, amounts, durations, revision rounds and outcomes are teaching assumptions. There are no external sources because technical papers or platform rules cannot prove that business terms are valid. Scope, contract, payment, tax, privacy and rights require project-specific review under applicable rules.

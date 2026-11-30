@@ -116,6 +116,8 @@ source_kind: experience
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [无对白场景：不靠台词讲完一段](https://story.tvcn.org/article/deep-silent-scene/)，下游读 [ND 滤镜：白天大光圈怎么拍](https://shoot.tvcn.org/article/nd-filter/)，横向读 [存储时长计算器：先分清 GB，再排卡](https://tools.tvcn.org/article/storage-calculator/)。
+
 ## 经验说明
 
 经验说明：本页是「ND 计算器：换滤镜不靠猜」的参数边界说明，参考 3 个制作项目的核算与现场回放；条件为页面所列机型/固件与拍摄距离；只用于估算，不适用于未列机型、极端温度、法律/平台合规或影院母版。

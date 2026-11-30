@@ -103,6 +103,8 @@ The template has a condition sheet, item-by-item checks, a failure record and an
 <p>These three buying moves are common and all spend the budget on the wrong axis.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Move</th><th>Result</th><th>Replace with</th></tr></thead><tbody><tr><td>Buy a body for 4K120 with no light/lens budget</td><td>High frame rate is unusable without light</td><td>Rent the body; keep money for light and lens</td></tr><tr><td>Judge a sample, not firmware/warranty</td><td>Retail units focus or overheat differently</td><td>Bring your own card and run 30 minutes</td></tr><tr><td>Buy a niche mount first</td><td>Small lens pool and adapters sacrifice autofocus</td><td>Choose the mount from existing lenses</td></tr></tbody></table></div>
 
 <!-- SOURCES_START -->
+Read [The Budget Is Over](https://tvcn.org/en/article/method-budget-overrun/) upstream, [Render budget: count before you render](https://animation.tvcn.org/en/article/deep-render-budget/) downstream and [Buying a Cinema Camera: "Can Shoot" Is Not "Can Deliver"](https://tools.tvcn.org/en/article/buy-camera-cine/) sideways.
+
 ## References and further reading
 
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Continue: camera and lens hub" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

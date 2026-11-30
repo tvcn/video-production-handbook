@@ -122,6 +122,8 @@ Final decision: 4 root folders, 5 sortable filenames, 3 same-day backups and 2 t
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+Read [Structure turn: midpoint, ending, format](https://story.tvcn.org/en/article/deep-structure-turn/) upstream, [Choosing an NLE: Start With the Project](https://tools.tvcn.org/en/article/nle-compare/) downstream and [Backup Recovery: Rehearse One Restore](https://post.tvcn.org/en/article/backup-recovery/) sideways.
+
 ## References and further reading
 
 - [S70] [FFmpeg: Documentation](https://ffmpeg.org/documentation.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Three folders before any naming debate" section against FFmpeg codec/muxing documentation, not a delivery spec; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

@@ -145,6 +145,8 @@ related: [tools.producing.budget-map, tools.producing.budget-quote, tools.produc
 - 最终以授权预算版本、每日预测、实结账目和未用额度释放签收共同验收。
 
 <!-- SOURCES_START -->
+上游读 [预算控制：报价、预留与超支](https://tvcn.org/article/deep-budget-control/)，下游读 [渲染预算：先算，再渲](https://animation.tvcn.org/article/deep-render-budget/)，横向读 [预算表：把钱分成四块](https://tools.tvcn.org/article/budget-map/)。
+
 ## 经验说明
 
 原来源涉及合同、署名或民法，不能直接证明本页的预备金比例、去重方法、审批矩阵或 EAC 公式，因此本页改为经验工作手册并删除无关来源。所有数值均为透明教学设定，没有引用真实项目数、渠道报价或法律结论。适用于制作预算的风险识别、动用控制与完工预测；不替代项目授权、会计政策、保险理赔、合同解释或法律意见。

@@ -125,6 +125,8 @@ source_kind: sourced
 <ul><li>剪辑按线性顺序完成，没有跳回前段。</li><li>每个硬切都有位置记录。</li><li>能指出至少一种录带痕迹，如抖动或色彩边缘。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [排练：先走位，再给台词](https://story.tvcn.org/article/rehearsal/)，下游读 [Vlog 模板：出发、遇到、改变](https://formats.tvcn.org/article/vlog-template/)，横向读 [暗箱：图像先学会倒过来](https://context.tvcn.org/article/camera-obscura/)。
+
 ## 参考与延伸阅读
 
 - [S10] [BFI：电影史与动态影像研究](https://www.bfi.org.uk/) — 2026-11-26 访问。用于核对「今天怎么用」一节的术语/方法/规则（BFI 电影史与档案资料，不是设备评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

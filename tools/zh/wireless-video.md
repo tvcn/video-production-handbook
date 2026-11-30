@@ -129,6 +129,8 @@ source_kind: experience
 - 最终以目标现场的实际走场和交付标准验收。
 
 <!-- SOURCES_START -->
+上游读 [场地许可：纸要写什么](https://context.tvcn.org/article/location-release/)，下游读 [声音吊杆：双系统、无线、杆操](https://shoot.tvcn.org/article/deep-sound-rig/)，横向读 [无线领夹系统：频段与备份](https://tools.tvcn.org/article/lav-system/)。
+
 ## 经验说明
 
 经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列走场环境与设备组合、室内外各一次；只讨论「无线图传：延迟与干扰」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。文中延迟、断点均为判据示例，不是测量结果。

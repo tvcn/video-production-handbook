@@ -126,6 +126,8 @@ source_kind: experience
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [旅拍轻装](https://tvcn.org/article/tool-card-travel-kit/)，下游读 [稳定器：走路的节奏](https://shoot.tvcn.org/article/stabilizer/)，横向读 [监视器：亮度、波形、LUT](https://tools.tvcn.org/article/field-monitor/)。
+
 ## 经验说明
 
 经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列稳定器与完整配置、室内外各一次；只讨论「稳定器：平衡与步伐」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。文中十米直线与电机嗡鸣是判据示例，不是测量结果。

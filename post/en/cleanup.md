@@ -107,6 +107,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "List what must stay: faces, text, action.". Note one timecode and one difference before keeping it.</p>
 
 <!-- SOURCES_START -->
+Read [Continuity Broke](https://tvcn.org/en/article/method-continuity-break/) upstream, [Infographic Animation: One Line, One Claim](https://animation.tvcn.org/en/article/mg-infographic/) downstream and [Rotoscoping: One Frame at a Time](https://post.tvcn.org/en/article/rotoscoping/) sideways.
+
 ## References and further reading
 
 - [S30] [DaVinci Resolve: Official Documentation](https://www.blackmagicdesign.com/products/davinciresolve) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Ask what the background contains before erasing" section against official Resolve product/documentation entry, not a third-party tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

@@ -138,6 +138,8 @@ The template has a condition sheet, a node-order and toggle-verification log, fa
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [Character Arc: Not Better, Different Choices](https://story.tvcn.org/en/article/character-arc/) upstream, [ND Filter: Wide Open in Daylight](https://shoot.tvcn.org/en/article/nd-filter/) downstream and [Matte Box: Filters and Stray Light](https://tools.tvcn.org/en/article/matte-box/) sideways.
+
 ## Experience note
 
 Experience note: this page draws on anonymously composited gear trials and on-set playbacks under the listed node workflows and footage types, once indoors and once outdoors; it covers the selection and use limits of "DaVinci Nodes: Nodes Are Not Filters", not an external laboratory test, and does not apply to specific software-version differences, plugin compatibility or machine performance ceilings. Node counts and order are judgement examples, not hard rules.

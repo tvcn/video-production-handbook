@@ -122,6 +122,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Portable drives are encrypted and cloud access is project-scoped.</li><li>Raw files are not forwarded in chat; controlled links are used.</li><li>Rushes and backups follow the same privacy rules as the final cut.</li></ul>
 
 <!-- SOURCES_START -->
+Read [Directing Non-Actors: Give Them a Task, Not a Performance](https://story.tvcn.org/en/article/directing-nonactors/) upstream, [Set Safety: Cables, Heights, Roads](https://shoot.tvcn.org/en/article/set-safety/) downstream and [Accessible Captions: Let People Who Cannot Hear Follow](https://context.tvcn.org/en/article/accessibility-caption/) sideways.
+
 ## References and further reading
 
 - [S02] [WIPO: Copyright FAQ](https://www.wipo.int/en/web/copyright/faq-copyright) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Classify project data before encrypting it" section against WIPO copyright FAQ, not Chinese statute; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

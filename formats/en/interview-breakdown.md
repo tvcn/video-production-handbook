@@ -117,6 +117,8 @@ This page only covers "Interview Breakdown: Make a Person Land in Three Minutes"
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
 <!-- SOURCES_START -->
+Read [Theme Through Action, Not Speeches](https://story.tvcn.org/en/article/theme-through-action/) upstream, [3-2-1 Backup: Finish It Today](https://tools.tvcn.org/en/article/backup-3-2-1/) downstream and [Interview Template: Person, Question, Scene](https://formats.tvcn.org/en/article/interview-template/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 4 format breakdowns of finished films, 30 seconds to five minutes, delivered to one platform; it covers the structure and decision order of "Interview Breakdown: Make a Person Land in Three Minutes", not an external laboratory test, multi-camera live, cinema delivery or a long-form custom narrative.

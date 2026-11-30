@@ -125,6 +125,8 @@ source_kind: experience
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [没有灯怎么拍](https://tvcn.org/article/method-no-light/)，下游读 [循环动作：首尾怎么接](https://animation.tvcn.org/article/loop-cycle/)，横向读 [三脚架：云台与承重](https://tools.tvcn.org/article/tripod/)。
+
 ## 经验说明
 
 经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列云台与完整配置、室内外各一次；只讨论「液压云台：三脚架怎么跟」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。文中 3-5-3 秒与阻尼设置是判据示例，不是测量结果。

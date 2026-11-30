@@ -106,6 +106,8 @@ sources:
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
 
 <!-- SOURCES_START -->
+上游读 [对白潜台词：一个人也能演](https://story.tvcn.org/article/deep-dialogue-subtext/)，下游读 [ProRes 导出：归档与交付](https://tools.tvcn.org/article/export-prores/)，横向读 [母版：交付前定一个唯一版本](https://post.tvcn.org/article/mastering/)。
+
 ## 参考与延伸阅读
 
 - [S28] [Netflix：合作伙伴帮助](https://partnerhelp.netflixstudios.com/) — 2026-11-26 访问。用于核对「归档不是“打包”，是“下次能打开”」一节的术语/方法/规则（Netflix 交付帮助，不是通用平台规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

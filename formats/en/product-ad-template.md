@@ -115,6 +115,8 @@ Conditions: Three seconds of problem
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
 <!-- SOURCES_START -->
+Read [Table Read: Listen for Three Problems Only](https://story.tvcn.org/en/article/table-read/) upstream, [The Twelve Principles: Use One at a Time](https://animation.tvcn.org/en/article/animation-principles/) downstream and [Product Ad: Build 15 Seconds from Problem, Proof and One Action](https://formats.tvcn.org/en/article/product-ad/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 6 format breakdowns of finished films, 30 seconds to five minutes, delivered to one platform; it covers the structure and decision order of "Product Ad Template: Three Seconds of Problem, Ten of Proof", not an external laboratory test, multi-camera live, cinema delivery or a long-form custom narrative.

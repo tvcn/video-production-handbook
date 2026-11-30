@@ -111,6 +111,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>The rule is established in the first twenty seconds.</li><li>The first repetition is complete, not fragmented.</li><li>One variable changes per repetition.</li><li>The third repetition brings expectation close to failure.</li><li>The break happens once.</li><li>The consequence holds for at least ten seconds.</li><li>No narration explains.</li></ul>
 
 <!-- SOURCES_START -->
+Read [Experimental Case: One Rule, Three Repetitions](https://tvcn.org/en/article/case-experimental/) upstream, [Audio Description: Say What Matters](https://post.tvcn.org/en/article/audio-description/) downstream and [Experimental Structure: Rules Before Effects](https://formats.tvcn.org/en/article/experimental-structure/) sideways.
+
 ## References and further reading
 
 - [S49] [MoMA: Film Collection](https://www.moma.org/visit/film) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Fix Three Variables First" section against MoMA film collection, not a filmmaking tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

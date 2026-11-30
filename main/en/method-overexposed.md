@@ -108,6 +108,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Highlights sit inside the waveform and the sky or window holds detail.</li><li>Unneeded bulbs or windows are off and the ratio is lower.</li><li>Face and sky are checked with zebras or false color.</li></ul>
 
 <!-- SOURCES_START -->
+Read [Want and Stakes: What Does Losing Cost?](https://story.tvcn.org/en/article/want-stakes/) upstream, [Materials: Roughness and Specular](https://animation.tvcn.org/en/article/materials/) downstream and [The Shadows Are Dirty](https://tvcn.org/en/article/method-dark-footage/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 7 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "The Highlights Are Gone", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.

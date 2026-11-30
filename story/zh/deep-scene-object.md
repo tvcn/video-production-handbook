@@ -117,6 +117,8 @@ sources:
 <p><strong>引入 → 使用 → 变化 → 余留。</strong> 引入要主动，使用要有阻力，变化要可见，余留不解释。四拍里少一拍，道具就退回背景。写场景时先问：如果把这个物件拿走，这场戏会失去什么？如果答案是“什么都没有”，它就不该在画面里。</p><p>道具的最高级用法不是象征，是交易：一个人用杯子换一句真话，另一个人用钥匙换一次离开。观众记住的不是“杯子代表什么”，而是“他用杯子做了什么”。</p>
 <!-- DEEP_DIVE_END -->
 <!-- SOURCES_START -->
+上游读 [台词像念稿](https://tvcn.org/article/method-line-flat/)，下游读 [陈设：用道具说人物](https://shoot.tvcn.org/article/set-dressing/)，横向读 [无对白场景：不靠台词讲完一段](https://story.tvcn.org/article/deep-silent-scene/)。
+
 ## 参考与延伸阅读
 
 - [S42] [Khan Academy：Pixar in a Box](https://www.khanacademy.org/partner-content/pixar) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。

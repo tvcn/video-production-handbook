@@ -100,6 +100,8 @@ source_kind: experience
 <ul><li>标题有“人物加动作加结果或代价”。</li><li>“震撼、高级、必看”这类空词已删。</li><li>标题和正文完全对得上，没有标题党。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [标题党：标题承诺了什么，正文给了什么](https://context.tvcn.org/article/clickbait/)，下游读 [信息动画：一条线只讲一件事](https://animation.tvcn.org/article/mg-infographic/)，横向读 [片子太长](https://tvcn.org/article/method-too-long/)。
+
 ## 经验说明
 
 经验说明：本页来自 5 个单人或 2–3 人小组项目的现场复盘，预算与周期明确；只讨论「标题没信息」的判断顺序，不含外部实验室测试；不适用于多机位、工会剧组、特技或高风险场景。

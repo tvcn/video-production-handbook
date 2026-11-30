@@ -123,6 +123,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>Baseline → practicals → fill → test.</strong> Baseline protects highlights, practicals make the scene believable, fill makes the subject readable, and the test keeps you honest. Do all four before the take, not halfway through.</p><p>Before a night shoot, write three lines: which blacks must be visible, which highlights must hold, and what action must be readable. If you cannot write the three, the night scene has not been designed; it is just dark.</p>
 <!-- DEEP_DIVE_END -->
 <!-- SOURCES_START -->
+Read [Sequence Board: Shoot the Scene, Not the Script](https://story.tvcn.org/en/article/sequence-board/) upstream, [Night Practical: Balance the Lamp](https://tools.tvcn.org/en/article/night-practical/) downstream and [Log Footage: Shoot for the Grade](https://shoot.tvcn.org/en/article/log-footage/) sideways.
+
 ## Further reading
 
 - [S52] [ARRI: ALEXA 35](https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35) — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.

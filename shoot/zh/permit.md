@@ -104,6 +104,8 @@ sources:
 <p><strong>10 分钟练习：</strong>用同一扇窗拍三条 10 秒，只改“问三个问题：能不能架灯、能不能挡住人行道、能不能拍到店面”；比较高光、肤色和背景，选一条能直接剪的。</p>
 
 <!-- SOURCES_START -->
+上游读 [场地许可：纸要写什么](https://context.tvcn.org/article/location-release/)，下游读 [色卡拍摄：后期对色](https://tools.tvcn.org/article/color-checker/)，横向读 [风险评估：开机前填一张表](https://shoot.tvcn.org/article/risk-assessment/)。
+
 ## 参考与延伸阅读
 
 - [S18] [CMSI：危险纪录片手册](https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf) — 2026-11-26 访问。用于核对「先判断“谁的地、谁的路、谁的空气”」一节的术语/方法/规则（纪录片风险与伦理手册，不是法律意见）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

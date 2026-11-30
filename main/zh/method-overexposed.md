@@ -102,6 +102,8 @@ source_kind: experience
 <ul><li>高光在示波器范围内，天空或窗户有细节。</li><li>不必要的灯泡或窗户已关掉，光比降下来。</li><li>脸和天空都用斑马纹或假色确认过。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [欲望与赌注：输了会失去什么](https://story.tvcn.org/article/want-stakes/)，下游读 [材质：粗糙度与高光](https://animation.tvcn.org/article/materials/)，横向读 [暗部很脏](https://tvcn.org/article/method-dark-footage/)。
+
 ## 经验说明
 
 经验说明：本页来自 7 个单人或 2–3 人小组项目的现场复盘，预算与周期明确；只讨论「高光爆了」的判断顺序，不含外部实验室测试；不适用于多机位、工会剧组、特技或高风险场景。

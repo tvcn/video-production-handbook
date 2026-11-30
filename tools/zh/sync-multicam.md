@@ -110,6 +110,8 @@ sources:
 <p><strong>10 分钟练习：</strong>用现有器材做 60 秒测试，只测“时间码同步后，再拍手一次”；记下两个数字：一个是你需要的，一个是器材实际给出的。</p>
 
 <!-- SOURCES_START -->
+上游读 [时间不够](https://tvcn.org/article/method-deadline/)，下游读 [多机位同步：时间码与机位图](https://shoot.tvcn.org/article/multicam-sync/)，横向读 [双系统合板：拍手与时间码](https://tools.tvcn.org/article/dual-system-sync/)。
+
 ## 参考与延伸阅读
 
 - [S23] [SMPTE：标准入口](https://www.smpte.org/standards) — 2026-11-26 访问。用于核对「多机同步：时间码优先，clap 兜底」一节的术语/方法/规则（SMPTE 标准入口，不是具体机型参数）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

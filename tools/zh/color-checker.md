@@ -113,6 +113,8 @@ source_kind: experience
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [14 天真人短片](https://tvcn.org/article/path-live-film/)，下游读 [拍摄许可：公园、地铁、商铺](https://shoot.tvcn.org/article/permit/)，横向读 [相机黑平衡：别把噪点当风格](https://tools.tvcn.org/article/camera-black-balance/)。
+
 ## 经验说明
 
 经验说明：本页来自 3 个制作项目的操作复盘，条件为页面所列软件/机型版本与交付平台；只讨论「色卡拍摄：后期对色」的操作顺序，不含外部实验室测试；不适用于未列版本、影院母版、广播级安全认证或法律意见。

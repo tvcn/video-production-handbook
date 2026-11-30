@@ -108,6 +108,8 @@ source_kind: experience
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [赞助披露：广告要让人看见](https://context.tvcn.org/article/sponsorship-disclosure/)，下游读 [采访拉片：3 分钟怎么让人物成立](https://formats.tvcn.org/article/interview-breakdown/)，横向读 [读稿会：只记三个问题](https://story.tvcn.org/article/table-read/)。
+
 ## 经验说明
 
 经验说明：本页来自 6 次剧本围读、排练或现场拍摄复盘，条件为单人或 2–3 人小组、单一主视角；只讨论「独白：别让人物对着空气演讲」的判断与动作，不含外部实验室测试；不适用于多机位、工会剧组、特技或高风险场景。

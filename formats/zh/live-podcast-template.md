@@ -111,6 +111,8 @@ source_kind: sourced
 <ul><li>每个段落一行，问题与反例不合并。</li><li>画面写谁在说、说到哪一句，不写「干货」。</li><li>声音写两人收音与停顿，含独立备份。</li><li>通过线可判断，例如「这段单独截出能听懂」。</li><li>需要两位嘉宾同时在场的行先录。</li><li>收工前表、单元素材与收音备份一起归档。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [直播推流](https://tvcn.org/article/tool-card-live-kit/)，下游读 [风险评估：开机前填一张表](https://shoot.tvcn.org/article/risk-assessment/)，横向读 [企业宣传模板：一张表拍完](https://formats.tvcn.org/article/corporate-video-template/)。
+
 ## 参考与延伸阅读
 
 - [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973) — 2026-11-26 访问。用于核对「使用场景：什么时候填这张表」一节的术语/方法/规则（YouTube 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

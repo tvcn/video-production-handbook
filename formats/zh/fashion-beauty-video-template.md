@@ -110,6 +110,8 @@ source_kind: sourced
 <ul><li>每个段落一行，材质与态度不合并。</li><li>画面写唇纹、布料、光源方向，不写「高级」。</li><li>声音写涂抹声与环境声，含独立备份。</li><li>通过线可判断，例如「近景能看见唇纹」。</li><li>受光线限制的「光线变化」行先拍。</li><li>收工前表、原始纹理素材一起归档。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [肖像、场地与未成年人授权：一张 Release 要写什么](https://context.tvcn.org/article/portrait-rights/)，下游读 [风险评估：开机前填一张表](https://shoot.tvcn.org/article/risk-assessment/)，横向读 [企业宣传模板：一张表拍完](https://formats.tvcn.org/article/corporate-video-template/)。
+
 ## 参考与延伸阅读
 
 - [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「使用场景：什么时候填这张表」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

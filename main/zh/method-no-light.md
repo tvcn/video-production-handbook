@@ -136,6 +136,8 @@ source_kind: experience
 - 最终以项目曝光意图、可接受的暗部与高光、现场声音和实际交付画面为准；需要精确测光或复杂布光时，换用相应方法与器材。
 
 <!-- SOURCES_START -->
+上游读 [数据视频：图表有没有骗人](https://context.tvcn.org/article/statistics-video/)，下游读 [ND 滤镜：白天大光圈怎么拍](https://shoot.tvcn.org/article/nd-filter/)，横向读 [一个人怎么拍](https://tvcn.org/article/method-shoot-alone/)。
+
 ## 经验说明
 
 本页沿用原页“5 个单人或 2–3 人小组项目现场复盘”的经验来源，预算与周期明确，只讨论无灯条件下的判断顺序。本文新增的三位置记录、单变量步骤和明暗比换算是方法演算，不是照度、色温或机型实测；不含外部实验室测试。经验不覆盖多机位、工会剧组、特技或高风险场景，也不能证明某一角度、距离或补光量适用于所有现场。

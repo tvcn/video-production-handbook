@@ -140,6 +140,8 @@ Download the [AI Naturalness Diagnostic Record (English)](../../../assets/templa
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [AI compliance: labelling, deepfakes, data](https://context.tvcn.org/en/article/deep-ai-regulation/) upstream, [Lighting Style: Soft, Hard, Natural](https://shoot.tvcn.org/en/article/lighting-style/) downstream and [AI Character and Shot Consistency](https://tvcn.org/en/article/method-ai-consistency/) sideways.
+
 ## Experience note
 
 This is an original fictional teaching method with no external audience research, model test or real-client feedback. The five observation areas organise review; they are not a diagnostic scale. Shot context, playback and viewers change perception, so each project must accept its actual clips.

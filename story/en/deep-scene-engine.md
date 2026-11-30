@@ -122,6 +122,8 @@ Failure contrast: if the plot still runs after deleting a scene in step 3, that 
 - Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
 
 <!-- SOURCES_START -->
+Read [Accessibility Check Kit](https://tvcn.org/en/article/tool-card-accessibility/) upstream, [Interview Template: Person, Question, Scene](https://formats.tvcn.org/en/article/interview-template/) downstream and [Scene stitch: transition, insert, board](https://story.tvcn.org/en/article/deep-scene-stitch/) sideways.
+
 ## References and further reading
 
 - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

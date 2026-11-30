@@ -109,6 +109,8 @@ source_kind: experience
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
 
 <!-- SOURCES_START -->
+上游读 [婚礼案例：誓言不能补拍](https://tvcn.org/article/case-wedding/)，下游读 [景别记录：让信息、画幅裁切和观看距离一起成立](https://shoot.tvcn.org/article/shot-size/)，横向读 [婚礼片结构：先保仪式，再谈风格](https://formats.tvcn.org/article/wedding-structure/)。
+
 ## 经验说明
 
 经验说明：本页来自 5 个同类型成片项目的片型拆解，成片 30 秒–5 分钟、单平台交付；只讨论「婚礼模板：开场、仪式、祝福」的结构与判断顺序，不含外部实验室测试，也不适用于多机位直播、影院交付或需要定制叙事的长片。

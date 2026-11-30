@@ -105,6 +105,8 @@ source_kind: sourced
 <p><strong>10 分钟练习：</strong>用 24 fps 画 3 个关键帧，只改“中间 8 到 12 帧”，导出 2 秒；如果重量仍读不出来，先加预备帧，不要加模糊。</p>
 
 <!-- SOURCES_START -->
+上游读 [第一个客户怎么接](https://tvcn.org/article/method-first-client/)，下游读 [帧率：动作与慢动作](https://shoot.tvcn.org/article/frame-rate/)，横向读 [跑步循环：脚与重心](https://animation.tvcn.org/article/run-cycle/)。
+
 ## 参考与延伸阅读
 
 - [S63] [Toon Boom：官方文档](https://docs.toonboom.com/) — 2026-11-26 访问。用于核对「循环先保“接点”，再保“变化”」一节的术语/方法/规则（Toon Boom 官方文档，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

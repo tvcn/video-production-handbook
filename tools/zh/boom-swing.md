@@ -110,6 +110,8 @@ sources:
 <p><strong>10 分钟练习：</strong>用现有器材做 60 秒测试，只测“让吊杆头跟着演员胸口”；记下两个数字：一个是你需要的，一个是器材实际给出的。</p>
 
 <!-- SOURCES_START -->
+上游读 [台词像念稿](https://tvcn.org/article/method-line-flat/)，下游读 [吊杆操作：跟着动作走](https://shoot.tvcn.org/article/boom-operator/)，横向读 [跟焦练习：三步走](https://tools.tvcn.org/article/follow-focus-practice/)。
+
 ## 参考与延伸阅读
 
 - [S27] [ITU-R BS.1770：响度与真峰值测量](https://www.itu.int/rec/R-REC-BS.1770/en) — 2026-11-26 访问。用于核对「话筒杆跟着动作走，不横穿画面」一节的术语/方法/规则（BS.1770 响度测量方法，不是话筒选购）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

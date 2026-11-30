@@ -118,6 +118,8 @@ The template has a three-tier condition sheet, an A/B variable log, item-by-item
 - Equipment versions, platform rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
 
 <!-- SOURCES_START -->
+Read [Documentary Ethics: Filming Vulnerable People](https://context.tvcn.org/en/article/documentary-ethics/) upstream, [3-2-1 Backup: Finish It Today](https://tools.tvcn.org/en/article/backup-3-2-1/) downstream and [Accessibility Check Kit](https://tvcn.org/en/article/tool-card-accessibility/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 3 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "Backup Three-Piece Kit", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.

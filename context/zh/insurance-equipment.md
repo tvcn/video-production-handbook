@@ -147,6 +147,8 @@ source_kind: experience
 - 最终以签发的保单版本、事故证据和保险公司书面核定为准；本页不保证赔付金额、时效或结果。
 
 <!-- SOURCES_START -->
+上游读 [采访别问“你有什么感受”：把问题换成动作](https://story.tvcn.org/article/interview-questions/)，下游读 [打板与连续性：让每条 take 都能回写到剪辑](https://shoot.tvcn.org/article/slate-continuity/)，横向读 [AI 内容标识：技术标识、平台披露与地区法律](https://context.tvcn.org/article/ai-label-law/)。
+
 ## 经验说明
 
 依据次数：0 个已核验的 TVCN 真实保险理赔项目。本页是虚构材料驱动的表单核对方法，用于发现字段、证据和口径缺口。适用对象为影视器材清单、租赁进场、投保前核对和事故归档。示例保单字段与金额均为教学设定，不是现行条款；不包含产品推荐、保费报价、法律结论、核保结果或赔付保证。原 WIPO、个人信息保护法和民法典链接不能支撑本页保险核对方法，故未列作来源。

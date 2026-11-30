@@ -117,6 +117,8 @@ source_kind: experience
 - 设备版本、平台规则和团队习惯会改变动作选择；最终以目标项目上的回放和交付标准验收。
 
 <!-- SOURCES_START -->
+上游读 [剧本格式：让全组读得懂](https://story.tvcn.org/article/script-format/)，下游读 [录音入门：话筒位置比设备贵更重要](https://tools.tvcn.org/article/audio-position/)，横向读 [单灯组合](https://tvcn.org/article/tool-card-lighting-kit/)。
+
 ## 经验说明
 
 经验说明：本页来自 6 个单人或 2–3 人小组项目的现场复盘，预算与周期明确；只讨论「录音入门组合」的判断顺序，不含外部实验室测试；不适用于多机位、工会剧组、特技或高风险场景。

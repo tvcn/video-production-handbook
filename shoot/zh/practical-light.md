@@ -105,6 +105,8 @@ sources:
 <p><strong>10 分钟练习：</strong>用同一扇窗拍三条 10 秒，只改“让画面里的灯真的亮着，但压到 20% 或 30%”；比较高光、肤色和背景，选一条能直接剪的。</p>
 
 <!-- SOURCES_START -->
+上游读 [段落分镜：一场戏怎么排镜头](https://story.tvcn.org/article/sequence-board/)，下游读 [MV 拉片：歌的结构怎么变成画面](https://formats.tvcn.org/article/music-video-breakdown/)，横向读 [灯比记录：把亮度差测清楚，再决定怎么拍](https://shoot.tvcn.org/article/ratio/)。
+
 ## 参考与延伸阅读
 
 - [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「实景灯要“可信”，也要“可控”」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

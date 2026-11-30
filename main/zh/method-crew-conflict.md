@@ -121,6 +121,8 @@ source_kind: experience
 <ul><li>双方各写了“我在等什么、我卡在哪”。</li><li>问题改成了任务和顺序。</li><li>有一个决策人，收工后复盘。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [新闻视频：现场、二手信源与核实](https://context.tvcn.org/article/news-video/)，下游读 [新闻模板：现场、背景、影响](https://formats.tvcn.org/article/news-template/)，横向读 [偏色诊断与相邻镜头匹配](https://tvcn.org/article/method-color-cast/)。
+
 ## 经验说明
 
 经验说明：本页来自 6 个单人或 2–3 人小组项目的现场复盘，预算与周期明确；只讨论「现场吵架」的判断顺序，不含外部实验室测试；不适用于多机位、工会剧组、特技或高风险场景。

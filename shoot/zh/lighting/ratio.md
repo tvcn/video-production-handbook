@@ -142,6 +142,8 @@ verified: 2026-11-28
 - 最终以录制素材在目标播放尺寸下的信息可读性、曝光与导演确认验收；光比不保证情绪、质感或审美结果。
 
 <!-- SOURCES_START -->
+上游读 [段落分镜：一场戏怎么排镜头](https://story.tvcn.org/article/sequence-board/)，下游读 [循环动作：首尾怎么接](https://animation.tvcn.org/article/loop-cycle/)，横向读 [实用光：画面里的灯怎么用](https://shoot.tvcn.org/article/practical-light/)。
+
 ## 经验说明
 
 本页将可重复的测光与记录流程整理为操作指南，没有新增设备实测或可复核的项目样本数。适用条件是能够单独控制光源、固定测点并回放素材的人物拍摄；不包含灯具安全认证、特定机型菜单、电力工程或高难度动作拍摄。

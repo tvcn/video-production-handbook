@@ -143,6 +143,8 @@ Download the [lighting-ratio record template](../../../assets/templates/ratio-re
 - Final acceptance uses recorded material at the intended display size, exposure requirements and director approval; ratio does not guarantee mood, texture or taste.
 
 <!-- SOURCES_START -->
+Read [Sequence Board: Shoot the Scene, Not the Script](https://story.tvcn.org/en/article/sequence-board/) upstream, [Loop Cycle: Match the First and Last Frame](https://animation.tvcn.org/en/article/loop-cycle/) downstream and [Practical Light: Use the Lamp in the Frame](https://shoot.tvcn.org/en/article/practical-light/) sideways.
+
 ## Experience note
 
 This page organises repeatable metering and logging into an operating guide. No new equipment test or auditable project sample count is claimed. It applies to portrait work where sources can be isolated, a point fixed and footage reviewed; it excludes fixture safety certification, model-specific menus, electrical work and difficult action photography.

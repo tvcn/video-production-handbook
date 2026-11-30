@@ -106,6 +106,8 @@ sources:
 <p><strong>10 分钟练习：</strong>用同一扇窗拍三条 10 秒，只改“让人脸曝光略高于中灰，用波形确认”；比较高光、肤色和背景，选一条能直接剪的。</p>
 
 <!-- SOURCES_START -->
+上游读 [素材安全：客户隐私与泄露](https://context.tvcn.org/article/data-security/)，下游读 [节奏不是快，是观众什么时候想听下一句](https://post.tvcn.org/article/edit-pacing/)，横向读 [波形图：看曝光，不靠感觉](https://shoot.tvcn.org/article/waveform/)。
+
 ## 参考与延伸阅读
 
 - [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「Log 先保高光，再保中间调」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

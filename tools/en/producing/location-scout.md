@@ -139,6 +139,8 @@ Download and duplicate the [location conditions and roll-gate record](../../asse
 - This page gives no legal advice and replaces no permit, insurance or emergency plan. Every project, amount, duration and result is a teaching assumption.
 
 <!-- SOURCES_START -->
+Read [Technicolor: Color Became a Selling Point](https://context.tvcn.org/en/article/technicolor/) upstream, [Product Ad Breakdown: Problem Becomes Proof](https://formats.tvcn.org/en/article/product-ad-breakdown/) downstream and [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/) sideways.
+
 ## Experience note
 
 This page presents production-coordination and record-keeping methods, not a real client project. Every location, person, amount, duration and test result is a teaching assumption. There are no external sources because general background cannot prove that a particular location is usable. Permission, electrical, noise, safety and privacy requirements must be reconfirmed for the actual project and local rules.

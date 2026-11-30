@@ -120,6 +120,8 @@ Failure contrast: if the quote is still pushed to cost in step 3, return to "rev
 - Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
 
 <!-- SOURCES_START -->
+Read [Data Security: Client Privacy and Leaks](https://context.tvcn.org/en/article/data-security/) upstream, [Budget and Quote: Put Risk into the Number](https://tools.tvcn.org/en/article/budget-quote/) downstream and [First film: first film, first idea, career](https://tvcn.org/en/article/deep-first-film/) sideways.
+
 ## References and further reading
 
 - [S19] [Generative Adversarial Nets (2014)](https://arxiv.org/abs/1406.2661) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against the original GAN paper, not a product review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

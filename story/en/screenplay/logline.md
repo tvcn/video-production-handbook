@@ -138,6 +138,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 - The sentence suggests at least three concrete images.
 
 <!-- SOURCES_START -->
+Read [Story, Script & Storyboard](https://tvcn.org/en/article/path-story/) upstream, [Talking Head Template: One Claim, Three Proofs, One Action](https://formats.tvcn.org/en/article/talking-head-template/) downstream and [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://story.tvcn.org/en/article/storyboard/) sideways.
+
 ## References and further reading
 
 - [S41] [WGA: Contract and Credit Resources](https://www.wga.org/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Why this sentence comes first" section against WGA contract and credit resources, not Chinese employment law; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

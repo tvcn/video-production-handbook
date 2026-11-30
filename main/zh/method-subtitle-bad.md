@@ -132,6 +132,8 @@ known_failures: "变帧率、起始时间偏移、代理、软件版本和播放
 - 自动字幕不能替代人工校对；涉及法律、医疗或财务文本时应另找专业人员核实。
 
 <!-- SOURCES_START -->
+上游读 [场与场之间：用动作接，不用字幕](https://story.tvcn.org/article/scene-transition-writing/)，下游读 [SRT 字幕：编码、时间轴、标点](https://tools.tvcn.org/article/subtitle-srt/)，横向读 [只有手机](https://tvcn.org/article/method-phone-only/)。
+
 ## 经验说明
 
 本页没有外部来源。依据是 4 个匿名字幕修订项目的复盘，条件是能取得台本、原素材和目标播放器；只用于时间基准、断行、专名数字、遮挡与重新导入。不含软件横评、识别准确率、平台统一规范或法律文本审校。

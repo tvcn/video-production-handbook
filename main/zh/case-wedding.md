@@ -107,6 +107,8 @@ source_kind: experience
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
 
 <!-- SOURCES_START -->
+上游读 [第一次当导演：先保表演，再保机位](https://story.tvcn.org/article/directing-debut/)，下游读 [婚礼片结构：先保仪式，再谈风格](https://formats.tvcn.org/article/wedding-structure/)，横向读 [新闻现场案例：先核实，再开机](https://tvcn.org/article/case-news/)。
+
 ## 经验说明
 
 经验说明：本页来自 3 次客户需求梳理与项目复盘，条件为单人或 2–3 人小组、预算与周期明确；页面讨论的具体对象是「婚礼案例：誓言不能补拍」；不含外部实验室测试，条件变化时结论可能失效。

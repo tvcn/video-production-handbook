@@ -111,6 +111,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>A repeatable motif in the first ten seconds.</li><li>Verse gives space, not a new location per line.</li><li>Pre-chorus narrows framing/space.</li><li>First chorus escalates through action.</li><li>Bridge holds one long take/still.</li><li>Final chorus puts three motifs in one frame.</li><li>Outro returns to the first motif, changed.</li></ul>
 
 <!-- SOURCES_START -->
+Read [Music Video Case: Three Motifs Hold the Song](https://tvcn.org/en/article/case-music-video/) upstream, [Practical Light: Use the Lamp in the Frame](https://shoot.tvcn.org/en/article/practical-light/) downstream and [Music Video Structure: The Song Is the Timeline](https://formats.tvcn.org/en/article/music-video-structure/) sideways.
+
 ## References and further reading
 
 - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Fix Three Variables First" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

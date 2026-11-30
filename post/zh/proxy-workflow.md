@@ -135,6 +135,8 @@ source_kind: sourced
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+上游读 [来源核查：这条视频最初是谁发的](https://context.tvcn.org/article/source-check/)，下游读 [代理生成：剪辑不卡](https://tools.tvcn.org/article/proxy-create/)，横向读 [对白剪辑：让停顿说话](https://post.tvcn.org/article/deep-dialogue-edit/)。
+
 ## 参考与延伸阅读
 
 - [S70] [FFmpeg：文档](https://ffmpeg.org/documentation.html) — 2026-11-26 访问。用于核对「代理是剪辑副本，不是交付文件」一节的术语/方法/规则（FFmpeg 编解码/封装文档，不是交付规范）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

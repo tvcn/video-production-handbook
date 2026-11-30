@@ -92,6 +92,8 @@ source_kind: sourced
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [屏幕尺寸与观看距离：先算，再定景别](https://context.tvcn.org/article/screen-size/)，下游读 [无线领夹：藏麦与备份](https://shoot.tvcn.org/article/wireless-lav/)，横向读 [购买监视器：亮度、色域与延迟](https://tools.tvcn.org/article/buy-monitor/)。
+
 ## 参考与延伸阅读
 
 - [S27] [ITU-R BS.1770：响度与真峰值测量](https://www.itu.int/rec/R-REC-BS.1770/en) — 2026-11-26 访问。用于核对「先判断：你缺的是哪一环」一节的术语/方法/规则（BS.1770 响度测量方法，不是话筒选购）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

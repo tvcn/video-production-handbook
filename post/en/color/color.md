@@ -156,6 +156,8 @@ A shared LUT or look improves consistency but cannot repair a wrong input transf
 Keep reference stills, node order, display notes and reasons for exception shots. Without them, the next colorist sees a result but cannot tell which differences are narrative choices and which remain unresolved.
 
 <!-- SOURCES_START -->
+Read [Edit, Grade & Sound](https://tvcn.org/en/article/path-post/) upstream, [Lighting Style: Soft, Hard, Natural](https://shoot.tvcn.org/en/article/lighting-style/) downstream and [Primary Correction: Exposure and White Balance](https://post.tvcn.org/en/article/primary-correction/) sideways.
+
 ## Experience note
 
 This article explains color-operation order and review methods rather than compiling external references. It contains no project count, client name, performance statistic or laboratory measurement; ROI, IRE and control values are fictional teaching examples. Scope is limited to post-production shot matching after the color pipeline is confirmed, excluding cinema, HDR, broadcast certification and legal advice.

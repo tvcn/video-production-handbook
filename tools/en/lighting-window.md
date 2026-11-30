@@ -115,6 +115,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [You Have No Lights](https://tvcn.org/en/article/method-no-light/) upstream, [Color Management: Put the LUT in the Right Place](https://post.tvcn.org/en/article/color-management/) downstream and [Gray Card White Balance: Mixed Light](https://tools.tvcn.org/en/article/white-balance-gray/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 3 production reviews under the listed software/camera versions and delivery platform; it covers the operating order for "Window Light Fill: Reflector Placement", not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.

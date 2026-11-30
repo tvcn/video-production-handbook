@@ -125,6 +125,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Projection resolution is identified as DCI 2K or 4K.</li><li>P3 gamut and key validity are recorded.</li><li>One new digital failure point is named, such as key or compression.</li></ul>
 
 <!-- SOURCES_START -->
+Read [Adjusting Actors: Give Verbs, Not Adjectives](https://story.tvcn.org/en/article/actor-adjustment/) upstream, [Corporate Video Breakdown: Six Beats in Practice](https://formats.tvcn.org/en/article/corporate-video-breakdown/) downstream and [Montage: Shots Learned to Mean](https://context.tvcn.org/en/article/montage/) sideways.
+
 ## References and further reading
 
 - [S13] [DCI: Digital Cinema System Specification](https://www.dcimovies.com/dci-specification/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Digital cinema is not "film replaced by a sensor"; delivery standards changed" section against DCI digital-cinema specification, not streaming upload rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

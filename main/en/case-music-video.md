@@ -70,6 +70,8 @@ The template has a task card, timeline, failure attribution and acceptance colum
 <h2>Check</h2><ul><li>Do all three motifs appear in each section?</li><li>Does the chorus escalate through action?</li><li>Do cuts land on the drum or the lyric?</li><li>Are performance shots synced to playback?</li><li>Does a story section fight the song?</li><li>Do empties overwhelm performance?</li><li>Is a close-up of hands/instrument/prop missing?</li></ul>
 
 <!-- SOURCES_START -->
+Read [Table Read: Listen for Three Problems Only](https://story.tvcn.org/en/article/table-read/) upstream, [Music Video Breakdown: Map Song Structure to Image](https://formats.tvcn.org/en/article/music-video-breakdown/) downstream and [Travel Vlog Case: One Discovery Only](https://tvcn.org/en/article/case-vlog/) sideways.
+
 ## Experience note
 
 Experience note: this page draws on 5 client brief and project review reviews under a one- or two-to-three-person team with a fixed budget and schedule; it discusses "Music Video Case: Three Motifs Hold the Song"; no external laboratory test was run, and the conclusion may not transfer when conditions change.

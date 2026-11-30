@@ -93,6 +93,8 @@ The template has a condition sheet, item-by-item checks, a failure record and an
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [Continuity Broke](https://tvcn.org/en/article/method-continuity-break/) upstream, [Primary Correction: Exposure and White Balance](https://post.tvcn.org/en/article/primary-correction/) downstream and [Buying a Tripod: Payload, Torsion, and Height](https://tools.tvcn.org/en/article/buy-tripod/) sideways.
+
 ## References and further reading
 
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "First decision: which link is missing" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

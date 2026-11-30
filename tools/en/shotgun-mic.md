@@ -135,6 +135,8 @@ The template has a condition sheet, a distance-series recording log, failure att
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [Audio Starter Kit](https://tvcn.org/en/article/tool-card-audio-kit/) upstream, [CG Integration: Match Light, Shadow, Atmosphere](https://post.tvcn.org/en/article/cg-integration/) downstream and [Softbox: Size Decides Softness](https://tools.tvcn.org/en/article/softbox/) sideways.
+
 ## Experience note
 
 Experience note: this page draws on anonymously composited gear trials and on-set playbacks under the listed distances and room types, once indoors and once outdoors; it covers the selection and use limits of "Shotgun Mic: Point It, Get Close", not an external laboratory test, and does not apply to unlisted models, unit-level QC, warranty/rental contracts or safety certification. Distances are judgement examples, not measured results.

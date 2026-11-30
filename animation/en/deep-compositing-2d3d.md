@@ -123,6 +123,8 @@ Failure contrast: if only 3 layers remain at step 2 because the shadow is baked 
 - Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
 
 <!-- SOURCES_START -->
+Read [Animation History: From Cels to 3D](https://context.tvcn.org/en/article/animation-history/) upstream, [CG Integration: Match Light, Shadow, Atmosphere](https://post.tvcn.org/en/article/cg-integration/) downstream and [Loop design: walk, run and breathing](https://animation.tvcn.org/en/article/deep-loop-cycle-design/) sideways.
+
 ## References and further reading
 
 - [S63] [Toon Boom: Documentation](https://docs.toonboom.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against Toon Boom documentation, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

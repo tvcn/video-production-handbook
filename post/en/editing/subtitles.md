@@ -135,6 +135,8 @@ Download the subtitle production and delivery record. It includes a master card,
 - The example claims no audience test, reading-success rate, client approval or platform acceptance. Its results come only from the stated text, duration and rules.
 
 <!-- SOURCES_START -->
+Read [The Subtitles Are Hard to Read](https://tvcn.org/en/article/method-subtitle-bad/) upstream, [Course Video: Make Them Learn, Not Just Finish](https://formats.tvcn.org/en/article/deep-course-video/) downstream and [Pacing Is Not Speed; It Is When They Want the Next Line](https://post.tvcn.org/en/article/edit-pacing/) sideways.
+
 ## References and further reading
 
 - [S68] [W3C: WebVTT](https://www.w3.org/TR/webvtt1/) — Accessed 2026-11-28. Used to check cue timing, file structure and format limits; it does not validate the example's character counts, reading speed or platform acceptance.

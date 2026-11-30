@@ -125,6 +125,8 @@ source_kind: sourced
 <ul><li>同一场景有手机和大画幅两条可比素材。</li><li>能指出 HDR、防抖或夜景的具体算法痕迹。</li><li>手机布光没有照搬大画幅，反差控制在它能力内。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [群戏：让每个人都有事做](https://story.tvcn.org/article/ensemble-scene/)，下游读 [口述影像：把画面说给人听](https://post.tvcn.org/article/audio-description/)，横向读 [AI 影像前史：从自动处理走到可追溯生成](https://context.tvcn.org/article/ai-video-history/)。
+
 ## 参考与延伸阅读
 
 - [S10] [BFI：电影史与动态影像研究](https://www.bfi.org.uk/) — 2026-11-26 访问。用于核对「今天怎么用」一节的术语/方法/规则（BFI 电影史与档案资料，不是设备评测）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

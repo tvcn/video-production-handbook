@@ -108,6 +108,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "Put proxies and cache on a second SSD.". Note one timecode and one difference before keeping it.</p>
 
 <!-- SOURCES_START -->
+Read [Directing Non-Actors: Give Them a Task, Not a Performance](https://story.tvcn.org/en/article/directing-nonactors/) upstream, [Post workstation: NLE, proxies, nodes](https://tools.tvcn.org/en/article/deep-post-workstation/) downstream and [Backup Recovery: Rehearse One Restore](https://post.tvcn.org/en/article/backup-recovery/) sideways.
+
 ## References and further reading
 
 - [S70] [FFmpeg: Documentation](https://ffmpeg.org/documentation.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Proxies and cache are different things" section against FFmpeg codec/muxing documentation, not a delivery spec; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

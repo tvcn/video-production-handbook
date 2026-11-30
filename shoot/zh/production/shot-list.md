@@ -121,6 +121,8 @@ sources:
 - 收工前能对照清单说清楚哪几行还没拿到。
 
 <!-- SOURCES_START -->
+上游读 [给演员的笔记：一句能执行的话](https://story.tvcn.org/article/notes-to-actor/)，下游读 [灯光租赁：清单与损坏](https://tools.tvcn.org/article/rent-lighting/)，横向读 [拍摄许可：公园、地铁、商铺](https://shoot.tvcn.org/article/permit/)。
+
 ## 参考与延伸阅读
 
 - [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「按机位和光线排」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

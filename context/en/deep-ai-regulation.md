@@ -120,6 +120,8 @@ Failure contrast: if 1 implicit label field disappears after export in step 2, r
 - Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
 
 <!-- SOURCES_START -->
+Read [Coverage board: shot sheet to animatic](https://story.tvcn.org/en/article/deep-coverage-board/) upstream, [DIT and Data Handoff: The First Handoff from Set to Post](https://post.tvcn.org/en/article/dit-data-handoff/) downstream and [Media literacy: literacy, sources, algorithms](https://context.tvcn.org/en/article/deep-media-literacy/) sideways.
+
 ## References and further reading
 
 - [S04] [CAC: Interim Measures for Generative AI Services](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Failure table" section against China's generative-AI service rules, not technical implementation; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

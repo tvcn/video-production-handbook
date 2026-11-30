@@ -139,6 +139,8 @@ Download the [AI Asset and Commercial-Rights Record (English)](../../../assets/t
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [Equipment and Production Insurance: Check the Policy, Do Not Guess Payout](https://context.tvcn.org/en/article/insurance-equipment/) upstream, [AI Audio Tool: Rights and Quality](https://tools.tvcn.org/en/article/ai-audio-tool/) downstream and [Diagnosing Unnatural AI Shots](https://tvcn.org/en/article/method-ai-uncanny/) sideways.
+
 ## Experience note
 
 This is an original fictional teaching workflow with no legal conclusion, real-client review or test of specific service terms. It helps teams find gaps. Changing terms, regional differences and project uses can change the result; pause uncertain items and seek professional confirmation.

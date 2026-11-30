@@ -119,6 +119,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [The Silent Scene: Tell It Without Dialogue](https://story.tvcn.org/en/article/deep-silent-scene/) upstream, [ND Filter: Wide Open in Daylight](https://shoot.tvcn.org/en/article/nd-filter/) downstream and [Storage Calculator: Separate GB Before Scheduling Cards](https://tools.tvcn.org/en/article/storage-calculator/) sideways.
+
 ## Experience note
 
 Experience note:This page documents the parameter limits of "ND Calculator: Change Filters Without Guessing", drawing on 3 production calculations and on-set playbacks under the listed camera/firmware and distances; it is for estimates only, not unlisted gear, extreme temperatures, legal/platform compliance or cinema masters.

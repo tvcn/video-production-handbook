@@ -105,6 +105,8 @@ sources:
 <p><strong>10 分钟练习：</strong>用现有器材做 60 秒测试，只测“拍横摇栏杆或窗框，回放看直线弯不弯”；记下两个数字：一个是你需要的，一个是器材实际给出的。</p>
 
 <!-- SOURCES_START -->
+上游读 [表演尺度：镜头越近，动作越小](https://story.tvcn.org/article/performance-scale/)，下游读 [快门角度：运动模糊](https://shoot.tvcn.org/article/shutter-angle/)，横向读 [二手器材检查：快门、卡口、传感器](https://tools.tvcn.org/article/used-gear-check/)。
+
 ## 参考与延伸阅读
 
 - [S53] [Sony：FX6](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — 2026-11-26 访问。用于核对「果冻先看“运动方向”」一节的术语/方法/规则（FX6 官方规格，不是独立测试）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

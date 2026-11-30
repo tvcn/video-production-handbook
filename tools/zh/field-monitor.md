@@ -128,6 +128,8 @@ source_kind: experience
 - 环境光与交付标准会改变临界值；最终以目标项目上的回放和交付标准验收。
 
 <!-- SOURCES_START -->
+上游读 [偏色诊断与相邻镜头匹配](https://tvcn.org/article/method-color-cast/)，下游读 [波形图：看曝光，不靠感觉](https://shoot.tvcn.org/article/waveform/)，横向读 [LED 面板灯：显色与亮度](https://tools.tvcn.org/article/led-panel/)。
+
 ## 经验说明
 
 经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列亮度、灰卡与监看 LUT、户外一次；只讨论「监视器：亮度、波形、LUT」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。文中亮度、nits 数值均为判据示例，不是测量结果。

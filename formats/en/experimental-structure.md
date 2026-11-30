@@ -145,6 +145,8 @@ Final decision: 6 segments totalling 60 seconds, 3 single-variable repeats, 1 na
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+Read [Experimental Case: One Rule, Three Repetitions](https://tvcn.org/en/article/case-experimental/) upstream, [Asset management: structure, proxies, versions](https://post.tvcn.org/en/article/deep-asset-management/) downstream and [Experimental Breakdown: Rule, Repetition, Break](https://formats.tvcn.org/en/article/experimental-breakdown/) sideways.
+
 ## References and further reading
 
 - [S49] [MoMA: Film Collection](https://www.moma.org/visit/film) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Experimental can be strange, but it needs a traceable rule" section against MoMA film collection, not a filmmaking tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

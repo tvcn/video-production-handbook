@@ -149,6 +149,8 @@ related: [story.directing.rehearsal, story.directing.directing-nonactors, tools.
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [预算控制：报价、预留与超支](https://tvcn.org/article/deep-budget-control/)，下游读 [竖屏短剧：把30秒双人戏做成一次关系翻转](https://formats.tvcn.org/article/vertical-drama/)，横向读 [预算预备金：先触发，再审批，每天预测完工](https://tools.tvcn.org/article/budget-contingency/)。
+
 ## 经验说明
 
 本页把选角拆为可记录的制作步骤，没有声称来自真实法院、招聘平台或法律审查。人数、年龄、评分、拍摄日与删除期限均为教学设定，不构成合规保证或市场数据。适用于角色分解、知情同意、试镜组织、隐私最小化和替代方案设计；不替代适用地区的未成年人、劳动、表演者权利、隐私、肖像与合同审查，也不提供法律意见。遇到不确定要求时暂停相关环节并咨询合格专业人员。

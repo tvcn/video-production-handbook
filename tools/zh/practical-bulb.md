@@ -126,6 +126,8 @@ source_kind: experience
 - 电网频率与灯型会改变频闪表现；最终以目标现场的回放验收。
 
 <!-- SOURCES_START -->
+上游读 [没有灯怎么拍](https://tvcn.org/article/method-no-light/)，下游读 [现场硬光：硬、混、实用](https://shoot.tvcn.org/article/deep-hard-light/)，横向读 [液压云台：三脚架怎么跟](https://tools.tvcn.org/article/fluid-head/)。
+
 ## 经验说明
 
 经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列灯泡、调光器与一次室内台灯场景；只讨论「实用灯泡：色温与调光」的选型与使用边界，不含外部实验室测试；不适用于未列品牌、个体品控、保修/租赁合同与安全认证。文中 3200K、30% 与半档为判据示例，不是测量结果。

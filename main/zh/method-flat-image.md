@@ -131,6 +131,8 @@ known_failures: "透视、光线和层次常同时影响空间感，单变量对
 - 最终以原始素材、目标设备和交付尺寸验收；精确灯光、镜头测试或显示校准需使用相应专业方法。
 
 <!-- SOURCES_START -->
+上游读 [屏幕尺寸与观看距离：先算，再定景别](https://context.tvcn.org/article/screen-size/)，下游读 [实用光：画面里的灯怎么用](https://shoot.tvcn.org/article/practical-light/)，横向读 [AI 角色与镜头一致性](https://tvcn.org/article/method-ai-consistency/)。
+
 ## 经验说明
 
 本页使用原创虚构教学对照说明诊断顺序，没有真实项目、观众盲测、外部实验或来源 ID。原页的项目数量声明已删除；人物、参数和结果均为教学设定。五类测试不能分离所有变量，也不能证明某焦距或角度适合所有题材。

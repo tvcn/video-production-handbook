@@ -128,6 +128,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Spending is split into incurred and pending; pending nonessentials are cut.</li><li>The scope change is named: locations, days, or revision rounds.</li><li>The addition is quoted to the client, not absorbed.</li></ul>
 
 <!-- SOURCES_START -->
+Read [Contract Scope: Price the "One More Revision" Before It Happens](https://context.tvcn.org/en/article/contract-scope/) upstream, [Render budget: count before you render](https://animation.tvcn.org/en/article/deep-render-budget/) downstream and [Your Budget Is Zero](https://tvcn.org/en/article/method-no-budget/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 3 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "The Budget Is Over", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.

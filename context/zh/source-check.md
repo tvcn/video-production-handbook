@@ -212,6 +212,8 @@ source_kind: sourced
 本页处理公开素材的来源与具体事实核查，不代替法律、安全、隐私或专业调查。两个独立来源不是数学保证，一个可核验原始文件也不能自动证明解说。平台时间、账号状态、搜索结果和网页存档都会变化。以下正反例均为虚构教学材料，不是真实案件；最终以可复核记录、编辑标准和实际发布场景验收。
 
 <!-- SOURCES_START -->
+上游读 [对白潜台词：一个人也能演](https://story.tvcn.org/article/deep-dialogue-subtext/)，下游读 [课程视频：让观众学会，而不是看完](https://formats.tvcn.org/article/deep-course-video/)，横向读 [数据视频：图表有没有骗人](https://context.tvcn.org/article/statistics-video/)。
+
 ## 参考与延伸阅读
 
 - [UNESCO：学术与科学信息评估](https://www.unesco.org/mil4teachers/en/module3/unit3) — 2026-11-28 访问。用于支持从原创性、可靠性、相关性、作者、发布者、日期和交叉核对评估信息；不是平台规则。

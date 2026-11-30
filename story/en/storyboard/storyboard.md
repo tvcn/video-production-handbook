@@ -188,6 +188,8 @@ Six panels can demonstrate a shorter, simpler sequence, but they do not change t
 "Drawable" does not mean "shootable." Any shot requiring movement, waiting, coordination or prop changes must be walked with the actual people and equipment on location.
 
 <!-- SOURCES_START -->
+Read [Product case: one claim, six shots](https://tvcn.org/en/article/case-brand-product-composite/) upstream, [Talking Head Template: One Claim, Three Proofs, One Action](https://formats.tvcn.org/en/article/talking-head-template/) downstream and [The One-Line Story: Who Wants What, and What Stands in the Way](https://story.tvcn.org/en/article/logline/) sideways.
+
 ## Sources / Experience note
 
 ### References and further reading

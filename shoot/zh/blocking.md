@@ -133,6 +133,8 @@ source_kind: sourced
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+上游读 [排练：先走位，再给台词](https://story.tvcn.org/article/rehearsal/)，下游读 [提案：先让人看见片子](https://tools.tvcn.org/article/treatment/)，横向读 [多机位：同步、覆盖、走位](https://shoot.tvcn.org/article/deep-multicam/)。
+
 ## 参考与延伸阅读
 
 - [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「让关系在空间里发生」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

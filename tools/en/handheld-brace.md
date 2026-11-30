@@ -116,6 +116,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [Music Video Case: Three Motifs Hold the Song](https://tvcn.org/en/article/case-music-video/) upstream, [Handheld: Let Breathing Into the Frame](https://shoot.tvcn.org/en/article/handheld/) downstream and [Exposure Check: Waveform, Zebra, False Color](https://tools.tvcn.org/en/article/exposure-check/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 3 production reviews under the listed software/camera versions and delivery platform; it covers the operating order for "Handheld Brace: Three Contact Points", not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.

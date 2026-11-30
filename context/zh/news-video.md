@@ -120,6 +120,8 @@ source_kind: sourced
 <ul><li>标清了记者现场和网友转载。</li><li>第二独立来源、原始上传者和时间地点找过。</li><li>无法核实的画面标了“未核实”，没配确定结论。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [新闻现场案例：先核实，再开机](https://tvcn.org/article/case-news/)，下游读 [新闻结构：先给现场，再给核实](https://formats.tvcn.org/article/news-structure/)，横向读 [数据视频：图表有没有骗人](https://context.tvcn.org/article/statistics-video/)。
+
 ## 参考与延伸阅读
 
 - [S01] [UNESCO：媒体与信息素养课程](https://www.unesco.org/mil4teachers/en/module1) — 2026-11-26 访问。用于核对「把“正在发生”放在第一帧」一节的术语/方法/规则（媒体与信息素养框架，不是具体平台规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

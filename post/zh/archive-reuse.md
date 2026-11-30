@@ -111,6 +111,8 @@ source_kind: sourced
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
 
 <!-- SOURCES_START -->
+上游读 [支线：只留能压主线的一条](https://story.tvcn.org/article/subplot/)，下游读 [Layout：镜头与资产交接](https://animation.tvcn.org/article/layout/)，横向读 [资产管理：结构、代理、版本](https://post.tvcn.org/article/deep-asset-management/)。
+
 ## 参考与延伸阅读
 
 - [S70] [FFmpeg：文档](https://ffmpeg.org/documentation.html) — 2026-11-26 访问。用于核对「先判断：什么值得归档」一节的术语/方法/规则（FFmpeg 编解码/封装文档，不是交付规范）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

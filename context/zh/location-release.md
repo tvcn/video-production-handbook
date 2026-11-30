@@ -120,6 +120,8 @@ source_kind: sourced
 <ul><li>许可写清日期、时段和具体区域。</li><li>干扰范围有数字，比如封几条通道。</li><li>损坏责任、成片使用权和现场联系人齐全。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [欲望与赌注：输了会失去什么](https://story.tvcn.org/article/want-stakes/)，下游读 [拍摄许可：公园、地铁、商铺](https://shoot.tvcn.org/article/permit/)，横向读 [隐私与打码：什么时候必须处理](https://context.tvcn.org/article/privacy-blur/)。
+
 ## 参考与延伸阅读
 
 - [S02] [WIPO：版权常见问题](https://www.wipo.int/en/web/copyright/faq-copyright) — 2026-11-26 访问。用于核对「场地许可要写清“拍什么、拍多久、谁能进”」一节的术语/方法/规则（WIPO 版权常见问题，不是中国法条）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

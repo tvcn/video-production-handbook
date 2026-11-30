@@ -132,6 +132,8 @@ The template has a condition sheet, a scan and placement log, failure attributio
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [Backup Three-Piece Kit](https://tvcn.org/en/article/tool-card-storage-kit/) upstream, [Wireless Lav: Hide It, Back It Up](https://shoot.tvcn.org/en/article/wireless-lav/) downstream and [Wireless Video: Latency and Interference](https://tools.tvcn.org/en/article/wireless-video/) sideways.
+
 ## Experience note
 
 Experience note: this page draws on anonymous composite gear trials and on-set playbacks under the listed wireless system, with one indoor scan and walkthrough; it covers the selection and use limits of "Wireless Lav: Frequency and Backup", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The two-minute scan and 32-bit backup are example criteria, not measurements.

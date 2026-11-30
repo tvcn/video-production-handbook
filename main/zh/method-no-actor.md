@@ -106,6 +106,8 @@ source_kind: experience
 <ul><li>手、背影、侧脸、影子四类镜头都拍到了。</li><li>素人在做具体任务，不是对着镜头演。</li><li>呼吸、脚步和环境声能补出人物。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [给演员调整：只给动词，不给形容词](https://story.tvcn.org/article/actor-adjustment/)，下游读 [拍摄清单写到别人能替你执行](https://shoot.tvcn.org/article/shot-list/)，横向读 [演员很僵](https://tvcn.org/article/method-actor-stiff/)。
+
 ## 经验说明
 
 经验说明：本页来自 6 个单人或 2–3 人小组项目的现场复盘，预算与周期明确；只讨论「找不到演员」的判断顺序，不含外部实验室测试；不适用于多机位、工会剧组、特技或高风险场景。

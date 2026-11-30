@@ -105,6 +105,8 @@ sources:
 <p><strong>10 分钟练习：</strong>拆一条 30 秒参考片，标出“用出发理由开场，交代为什么来”和“拍遇到的人或事，让意外进来”的时间点；再写一句：如果删掉其中一个，片子还成立吗？</p>
 
 <!-- SOURCES_START -->
+上游读 [旅拍 Vlog 案例：只拍一个发现](https://tvcn.org/article/case-vlog/)，下游读 [传感器尺寸：画幅决定什么](https://shoot.tvcn.org/article/sensor-size/)，横向读 [旅拍 Vlog 结构：先给一个地方的理由](https://formats.tvcn.org/article/vlog-structure/)。
+
 ## 参考与延伸阅读
 
 - [S14] [YouTube：社区准则](https://support.google.com/youtube/answer/2801973) — 2026-11-26 访问。用于核对「可套用的 60 秒分段表」一节的术语/方法/规则（YouTube 社区准则，不是内容创意标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

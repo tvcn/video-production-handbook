@@ -121,6 +121,8 @@ Failure contrast: if 1 cell still runs 9 seconds without action at step 3, set s
 - Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
 
 <!-- SOURCES_START -->
+Read [Story, Script & Storyboard](https://tvcn.org/en/article/path-story/) upstream, [Camera move: handheld, stabiliser, coverage](https://shoot.tvcn.org/en/article/deep-camera-move/) downstream and [Scene engine: want, obstacle, turn](https://story.tvcn.org/en/article/deep-scene-engine/) sideways.
+
 ## References and further reading
 
 - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

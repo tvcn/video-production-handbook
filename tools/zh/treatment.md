@@ -105,6 +105,8 @@ sources:
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
 
 <!-- SOURCES_START -->
+上游读 [赞助披露：广告要让人看见](https://context.tvcn.org/article/sponsorship-disclosure/)，下游读 [粗剪：先让片子成立](https://post.tvcn.org/article/rough-cut/)，横向读 [直播链：无线、监看、时码](https://tools.tvcn.org/article/deep-live-stream-chain/)。
+
 ## 参考与延伸阅读
 
 - [S41] [美国编剧工会：合同与署名资源](https://www.wga.org/) — 2026-11-26 访问。用于核对「一页 treatment 只回答三个问题」一节的术语/方法/规则（WGA 合同与署名资源，不是中国劳动法）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

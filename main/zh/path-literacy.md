@@ -125,6 +125,8 @@ source_kind: experience
 - 最终以可追溯证据、原片上下文和目标用途验收；结论只覆盖写明的主张，不自动覆盖整条视频。
 
 <!-- SOURCES_START -->
+上游读 [媒介素养：素养、来源、算法](https://context.tvcn.org/article/deep-media-literacy/)，下游读 [租相机：保险、押金、检查](https://tools.tvcn.org/article/rent-camera/)，横向读 [发布与运营](https://tvcn.org/article/path-distribution/)。
+
 ## 经验说明
 
 本页是 TVCN 编辑部的核查记录方法，没有引用真实客户、传播数据或鉴伪测试。示例中的视频、地点、时长和结论均为假设。核查只能降低误判风险，不能保证发现所有剪辑、生成或权利问题；未找到证据不等于不存在，发现异常也不等于事实已被否定。

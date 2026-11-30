@@ -127,6 +127,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Runtime differences between streaming and TV are named.</li><li>The first thirty seconds carry a hook, not credits.</li><li>One concrete effect of list recommendation on the opening is identified.</li></ul>
 
 <!-- SOURCES_START -->
+Read [Story, Script & Storyboard](https://tvcn.org/en/article/path-story/) upstream, [Music Video Breakdown: Map Song Structure to Image](https://formats.tvcn.org/en/article/music-video-breakdown/) downstream and [Technicolor: Color Became a Selling Point](https://context.tvcn.org/en/article/technicolor/) sideways.
+
 ## References and further reading
 
 - [S10] [BFI: Film History and Moving Image Research](https://www.bfi.org.uk/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Streaming is not "upload the film"; it redistributes bitrate, caching and rights" section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

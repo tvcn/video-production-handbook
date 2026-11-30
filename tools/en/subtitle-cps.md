@@ -146,6 +146,8 @@ The template covers the project workline, regional/platform source, counting rul
 - Final acceptance checks project readability and the recipient's current written delivery specification separately; missing either check prevents a compliance claim.
 
 <!-- SOURCES_START -->
+Read [Platform Rules: What Gets Throttled](https://context.tvcn.org/en/article/platform-rules/) upstream, [Subtitles: Help Them Read, Not Just Transcribe](https://post.tvcn.org/en/article/subtitles/) downstream and [ND Calculator: Change Filters Without Guessing](https://tools.tvcn.org/en/article/nd-calculator/) sideways.
+
 ## Experience note
 
 Experience note: This page provides transparent division and a record method that separates project readability from delivery requirements. It does not use an audience test, regional law or platform upload as evidence. 24 characters, 2 seconds, the 12 CPS project line and revision options are teaching assumptions; 12 CPS is recalculated from the stated formula and is not a reading measurement. Use it for subtitle density screening and revision checks, not to establish a universal industry maximum, replace translation review or sync checks, or certify regional/platform compliance. Final acceptance uses target-device playback and the recipient's current written specification.

@@ -144,6 +144,8 @@ Final decision: matching frame rate and start, 1 rate figure per SDH track and 0
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [Scene Transitions: Carry an Action Across the Cut](https://story.tvcn.org/en/article/scene-transition-writing/) upstream, [Camera Movement: Ask Why Before How](https://shoot.tvcn.org/en/article/camera-move/) downstream and [Sound mix: dialogue, loudness, foley](https://post.tvcn.org/en/article/deep-sound-mix/) sideways.
+
 <h2>Sources and further reading</h2>
 <ul>
 <li>[S68] <a href="https://www.w3.org/TR/webvtt1/">W3C: WebVTT specification</a> — Accessed 2026-11-28. Used to check WebVTT timecodes, cue structure and track text; not used to prove platform acceptance or validate the example reading rate.</li>

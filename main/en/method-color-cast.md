@@ -136,6 +136,8 @@ Download the [Colour Cast and Adjacent-Shot Matching Record (English)](../../../
 - Final acceptance uses the actual export, target playback environment and continuous adjacent-shot review, not a LUT preview or isolated scope value.
 
 <!-- SOURCES_START -->
+Read [Shot Sheet: Number, Framing, Action, Duration](https://story.tvcn.org/en/article/shot-sheet/) upstream, [Zoom Lens: Convenience Has a Cost](https://tools.tvcn.org/en/article/zoom-lens/) downstream and [You Have No Coverage](https://tvcn.org/en/article/method-no-coverage/) sideways.
+
 ## Experience note
 
 This is an original fictional teaching workflow with no real-client footage, display calibration, LUT test or audience colour research. The sequence organises capture and post records. Cameras, Logs, colour spaces, sources and displays change the required operation and result.

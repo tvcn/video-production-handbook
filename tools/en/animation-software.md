@@ -133,6 +133,8 @@ The template has a condition sheet, a same-sample three-pipeline test log, failu
 - Verify against playback and the delivery standard on the target project.
 
 <!-- SOURCES_START -->
+Read [Animation History: From Cels to 3D](https://context.tvcn.org/en/article/animation-history/) upstream, [The 3D Pipeline: Blockout to Render](https://animation.tvcn.org/en/article/3d-pipeline/) downstream and [Choosing an NLE: Start With the Project](https://tools.tvcn.org/en/article/nle-compare/) sideways.
+
 ## Experience note
 
 Experience note: this page draws on anonymously composited gear trials and on-set playbacks under the listed three pipelines and five-second sample, once indoors and once outdoors; it covers the selection and use limits of "Animation Software: 2D, 3D, Stop Motion", not an external laboratory test, and does not apply to unlisted apps, version differences, plugin compatibility or machine performance ceilings. Figures such as five seconds are judgement examples, not measurement requirements.

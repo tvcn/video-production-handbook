@@ -159,6 +159,8 @@ This method applies to narration that can be revised against a stable picture. L
 
 <!-- INTENT_SCOPE -->
 <!-- SOURCES_START -->
+Read [Lumière: The Train That Made People Flinch](https://context.tvcn.org/en/article/lumiere/) upstream, [Anticipation: Show the Next Move](https://animation.tvcn.org/en/article/anticipation/) downstream and [Object Storytelling: Let a Prop Carry the Line](https://story.tvcn.org/en/article/deep-scene-object/) sideways.
+
 ## Sources / Experience note
 
 - [S42] [Khan Academy / Pixar: Pixar in a Box storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-28. Used for context on visual storytelling, character and story when testing whether picture can carry information; it is not a voice-over writing standard and does not validate the example lines, durations or recording effect.

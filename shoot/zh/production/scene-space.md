@@ -141,6 +141,8 @@ verified: 2026-11-28
 - 建筑、电力、器材支撑和特殊效果安全不由本布局方法覆盖，必须由相应专业人员确认。
 
 <!-- SOURCES_START -->
+上游读 [主题：让人物做出来，不让他说出来](https://story.tvcn.org/article/theme-through-action/)，下游读 [访谈模板：人物、问题、场景](https://formats.tvcn.org/article/interview-template/)，横向读 [轴线记录表：先锁左右，再决定跨轴](https://shoot.tvcn.org/article/axis-line/)。
+
 ## 经验说明
 
 本页整理的是可复用的空间测量与走位方法，没有新增真实房间、家具或器材的实测，也不声称可复核项目样本数。适用于能够测量、调整并回放的普通室内拍摄；不包含建筑结构评估、电气设计、特殊效果或高风险动作。

@@ -61,6 +61,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [Adjusting Actors: Give Verbs, Not Adjectives](https://story.tvcn.org/en/article/actor-adjustment/) upstream, [Blocking: Let the Body Tell the Story](https://shoot.tvcn.org/en/article/blocking/) downstream and [You Cannot Find Actors](https://tvcn.org/en/article/method-no-actor/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 5 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "The Actor Is Stiff", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.

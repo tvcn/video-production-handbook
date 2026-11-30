@@ -70,6 +70,8 @@ The template has a task card, timeline, failure attribution and acceptance colum
 <h2>Check</h2><ul><li>Is there one clear "looking for"?</li><li>One action per location?</li><li>Does scenery run over two seconds without a person?</li><li>Is one failure kept?</li><li>Can ambience carry the transitions alone?</li><li>Does music cover the place?</li><li>How many locations were planned versus finished?</li></ul>
 
 <!-- SOURCES_START -->
+Read [A Sequence: Three Scenes, One Change](https://story.tvcn.org/en/article/scene-sequence/) upstream, [Vlog Breakdown: One Discovery in Ninety Seconds](https://formats.tvcn.org/en/article/vlog-breakdown/) downstream and [News Case: Verify Before You Roll](https://tvcn.org/en/article/case-news/) sideways.
+
 ## Experience note
 
 Experience note: this page draws on 5 client brief and project review reviews under a one- or two-to-three-person team with a fixed budget and schedule; it discusses "Travel Vlog Case: One Discovery Only"; no external laboratory test was run, and the conclusion may not transfer when conditions change.

@@ -117,6 +117,8 @@ sources:
 <p><strong>10 分钟练习：</strong>用 24 fps 画 3 个关键帧，只改“轮廓能认出角色再细分”，导出 2 秒；如果重量仍读不出来，先加预备帧，不要加模糊。</p>
 
 <!-- SOURCES_START -->
+上游读 [读稿会：只记三个问题](https://story.tvcn.org/article/table-read/)，下游读 [抠像：先抠边缘，再调色](https://post.tvcn.org/article/keying/)，横向读 [Blockout：先定比例和机位](https://animation.tvcn.org/article/blockout/)。
+
 ## 参考与延伸阅读
 
 - [S62] [Blender：官方手册](https://docs.blender.org/manual/en/latest/) — 2026-11-26 访问。用于核对「建模先保“剪影”和“厚度”」一节的术语/方法/规则（Blender 官方手册，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

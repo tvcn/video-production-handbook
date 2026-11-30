@@ -127,6 +127,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>The three-strip beam-splitter process is described.</li><li>Red garment and skin tone are sampled separately.</li><li>A shot shows whether color serves spectacle or realism.</li></ul>
 
 <!-- SOURCES_START -->
+Read [Product case: one claim, six shots](https://tvcn.org/en/article/case-brand-product-composite/) upstream, [Secondary Correction: Change One Area](https://post.tvcn.org/en/article/secondary-correction/) downstream and [Streaming: Watching Became a List](https://context.tvcn.org/en/article/streaming/) sideways.
+
 ## References and further reading
 
 - [S10] [BFI: Film History and Moving Image Research](https://www.bfi.org.uk/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "How to use it now" section against BFI film history and archive, not gear reviews; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

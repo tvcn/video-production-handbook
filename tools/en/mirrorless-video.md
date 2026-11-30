@@ -131,6 +131,8 @@ The template has a condition sheet, a log for the three tests, failure attributi
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [DSLR Video: The Cinematic Look Went Downmarket](https://context.tvcn.org/en/article/dslr-video/) upstream, [Shot-Size Record: Match Information, Frame Crop and Viewing Distance](https://shoot.tvcn.org/en/article/shot-size/) downstream and [Video Assist: Playback on Set](https://tools.tvcn.org/en/article/video-assist/) sideways.
+
 ## Experience note
 
 Experience note: this page draws on anonymous composite gear trials and on-set playbacks under the listed mirrorless body, 4K 25p/60p and one indoor and one outdoor session; it covers the selection and use limits of "Mirrorless for Video: Heat, Rolling Shutter, Crop", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The thirty minutes and minute twenty figures are example criteria, not measurements.

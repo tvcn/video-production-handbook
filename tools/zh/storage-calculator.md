@@ -149,6 +149,8 @@ known_failures: "已知失败：计算器按十进制 GB 估算，不模拟文�
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [镜头表：镜号、景别、动作、时长](https://story.tvcn.org/article/shot-sheet/)，下游读 [实验影像拉片：规则、重复、打破](https://formats.tvcn.org/article/experimental-breakdown/)，横向读 [码率体积计算器：先定平均码率，再排容量](https://tools.tvcn.org/article/bitrate-calculator/)。
+
 ## 经验说明
 
 经验说明：本页提供透明公式、单位对照、可复算演示和记录方法，没有把任何真实存储卡、相机或备份系统的运行结果当作证据。128GB、200Mbps、10% 预留、70 分钟和三份目的地均为教学设定；76.8 分钟与 345.6GB 是按所列假设复算，不是实测容量或市场数据。适用于恒定或近似恒定平均码率的早期录制排卡，不用于持续写入认证、文件系统设计、平台上传规则或替代备份校验。最终以目标设备长录、实际文件与备份记录验收。

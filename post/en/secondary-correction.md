@@ -109,6 +109,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "Choose one region: face or sky.". Note one timecode and one difference before keeping it.</p>
 
 <!-- SOURCES_START -->
+Read [Technicolor: Color Became a Selling Point](https://context.tvcn.org/en/article/technicolor/) upstream, [3D light and material: one variable at a time](https://animation.tvcn.org/en/article/deep-3d-light-material/) downstream and [Primary Correction: Exposure and White Balance](https://post.tvcn.org/en/article/primary-correction/) sideways.
+
 ## References and further reading
 
 - [S24] [ACESCentral: ACES](https://acescentral.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Secondary only changes the selected area" section against ACES color specification, not a grading tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

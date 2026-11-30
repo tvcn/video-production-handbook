@@ -135,6 +135,8 @@ source_kind: experience
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [表演尺度：镜头越近，动作越小](https://story.tvcn.org/article/performance-scale/)，下游读 [ND 滤镜：白天大光圈怎么拍](https://shoot.tvcn.org/article/nd-filter/)，横向读 [变焦镜头：方便与画质](https://tools.tvcn.org/article/zoom-lens/)。
+
 ## 经验说明
 
 经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列镜头与机身组合、室内外各一次；只讨论「增光减焦：画幅与光圈」的选型与使用边界，不含外部实验室测试；不适用于未列型号、个体品控、保修/租赁合同与安全认证。文中倍率、档位均为判据示例，不是测量结果。

@@ -102,6 +102,8 @@ source_kind: experience
 <ul><li>关掉空调、冰箱和灯后录过三十秒静音。</li><li>换过插座和线，增益放在录音机。</li><li>人物靠近麦，对白清楚，另有一条环境声。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [分镜评审：让摄影和剪辑先挑错](https://story.tvcn.org/article/board-review/)，下游读 [底噪排查：从房间开始](https://tools.tvcn.org/article/audio-noise-fix/)，横向读 [外景风噪](https://tvcn.org/article/method-wind-noise/)。
+
 ## 经验说明
 
 经验说明：本页来自 7 个单人或 2–3 人小组项目的现场复盘，预算与周期明确；只讨论「底噪很大」的判断顺序，不含外部实验室测试；不适用于多机位、工会剧组、特技或高风险场景。

@@ -120,6 +120,8 @@ source_kind: sourced
 <ul><li>移动硬盘加密，云盘按项目分级授权。</li><li>聊天里没有直接转发原片，只用受控链接。</li><li>废片和备份与正片执行同一套隐私规则。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [拍不演戏的人：别让他演，给他一件事做](https://story.tvcn.org/article/directing-nonactors/)，下游读 [现场安全：电线、高处、道路](https://shoot.tvcn.org/article/set-safety/)，横向读 [无障碍字幕：让听不见的人也跟上](https://context.tvcn.org/article/accessibility-caption/)。
+
 ## 参考与延伸阅读
 
 - [S02] [WIPO：版权常见问题](https://www.wipo.int/en/web/copyright/faq-copyright) — 2026-11-26 访问。用于核对「项目数据先分级，再谈加密」一节的术语/方法/规则（WIPO 版权常见问题，不是中国法条）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

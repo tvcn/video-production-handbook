@@ -117,6 +117,8 @@ sources:
 <p><strong>方向 → 比例 → 补光 → 背景。</strong> 方向决定人物有没有立体感；比例决定他和墙是不是分开；补光决定暗部有没有细节；背景决定观众会不会分心。四步按顺序做，不要先买灯。</p><p>每次布光只改一个变量，拍 10 秒回看。先改方向，再改比例，再改补光；一次改三个，回看时不知道是哪一个起了作用。访谈布光的终点不是“好看”，是“他愿意继续说”。</p>
 <!-- DEEP_DIVE_END -->
 <!-- SOURCES_START -->
+上游读 [对白潜台词：一个人也能演](https://story.tvcn.org/article/deep-dialogue-subtext/)，下游读 [访谈模板：人物、问题、场景](https://formats.tvcn.org/article/interview-template/)，横向读 [硬光：影子也是构图](https://shoot.tvcn.org/article/hard-light/)。
+
 ## 参考与延伸阅读
 
 - [S31] [ARRI Cine Systems：ARRI Cine Systems](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。

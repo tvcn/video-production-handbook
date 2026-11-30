@@ -112,6 +112,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>The film starts where the character is already doing something.</li><li>The first thirty seconds hold one question and one action.</li><li>Backstory is split into two or three beats inside later actions.</li></ul>
 
 <!-- SOURCES_START -->
+Read [Streaming: Watching Became a List](https://context.tvcn.org/en/article/streaming/) upstream, [Interview Template: Person, Question, Scene](https://formats.tvcn.org/en/article/interview-template/) downstream and [The Ending Has No Force](https://tvcn.org/en/article/method-ending-weak/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 3 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "The Opening Is Too Slow", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.

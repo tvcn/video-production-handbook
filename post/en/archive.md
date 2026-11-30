@@ -109,6 +109,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "Archive three things: media, project files, and documentation.". Note one timecode and one difference before keeping it.</p>
 
 <!-- SOURCES_START -->
+Read [Dialogue subtext: one person can play](https://story.tvcn.org/en/article/deep-dialogue-subtext/) upstream, [ProRes Export: Archive and Delivery](https://tools.tvcn.org/en/article/export-prores/) downstream and [Mastering: One File to Rule the Delivery](https://post.tvcn.org/en/article/mastering/) sideways.
+
 ## References and further reading
 
 - [S28] [Netflix: Partner Help](https://partnerhelp.netflixstudios.com/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Archiving is not zipping; it is opening next time" section against Netflix delivery help, not general platform rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

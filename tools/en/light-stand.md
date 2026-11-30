@@ -131,6 +131,8 @@ The template has a condition sheet, a weighting and push-test log, failure attri
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [Your First Film in 7 Days](https://tvcn.org/en/article/first-film/) upstream, [Set Safety: Cables, Heights, Roads](https://shoot.tvcn.org/en/article/set-safety/) downstream and [Timecode: Sync Without Guessing](https://tools.tvcn.org/en/article/timecode/) sideways.
+
 ## Experience note
 
 Experience note: this page draws on anonymous composite gear trials and on-set playbacks under the listed stand, lamp and sandbag configuration once each; it covers the selection and use limits of "Light Stand: Sandbag Everything", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Bag count and the twice-weight figure are example criteria, not measurements or load certification.

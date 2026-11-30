@@ -116,6 +116,8 @@ source_kind: experience
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+上游读 [镜头表：镜号、景别、动作、时长](https://story.tvcn.org/article/shot-sheet/)，下游读 [变焦镜头：方便与画质](https://tools.tvcn.org/article/zoom-lens/)，横向读 [时间不够](https://tvcn.org/article/method-deadline/)。
+
 ## 经验说明
 
 经验说明：本页来自 3 个单人或 2–3 人小组项目的现场复盘，预算与周期明确；只讨论「镜头不够剪」的判断顺序，不含外部实验室测试；不适用于多机位、工会剧组、特技或高风险场景。

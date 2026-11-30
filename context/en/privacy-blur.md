@@ -123,6 +123,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Addresses, plates, records, and minors are checked frame by frame.</li><li>Reflections and mirrored surfaces are covered too.</li><li>Playback reveals no readable sensitive information.</li></ul>
 
 <!-- SOURCES_START -->
+Read [Interview case: question chain, privacy and two cameras](https://tvcn.org/en/article/case-interview-composite/) upstream, [Parallel Editing: When Do Two Lines Meet?](https://post.tvcn.org/en/article/parallel-editing/) downstream and [Data Security: Client Privacy and Leaks](https://context.tvcn.org/en/article/data-security/) sideways.
+
 ## References and further reading
 
 - [S02] [WIPO: Copyright FAQ](https://www.wipo.int/en/web/copyright/faq-copyright) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "The blur must track the face and the shadow" section against WIPO copyright FAQ, not Chinese statute; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

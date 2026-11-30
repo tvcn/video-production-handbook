@@ -109,6 +109,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Does every key fact carry a source?</li><li>Does the unknown appear on screen?</li><li>Is every archive shot dated and cleared?</li><li>Does music conclude for the viewer?</li><li>Does the film keep telling after the witness leaves?</li><li>Have legal and editor seen the speculative line?</li><li>Which room tone do you record first next time?</li></ul>
 
 <!-- SOURCES_START -->
+Read [News Video: Scene, Secondhand Source, Verification](https://context.tvcn.org/en/article/news-video/) upstream, [News Structure: Scene First, Verification Second](https://formats.tvcn.org/en/article/news-structure/) downstream and [Travel Vlog Case: One Discovery Only](https://tvcn.org/en/article/case-vlog/) sideways.
+
 ## Experience note
 
 Experience note: this page draws on 5 client brief and project review reviews under a one- or two-to-three-person team with a fixed budget and schedule; it discusses "News Case: Verify Before You Roll"; no external laboratory test was run, and the conclusion may not transfer when conditions change.

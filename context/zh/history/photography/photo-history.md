@@ -141,6 +141,8 @@ iPhone 之后，相机不再是一个目的地，而是说话的一部分。计�
 - 知道手机改变的不只是器材，还有发布速度。
 
 <!-- SOURCES_START -->
+上游读 [只有手机](https://tvcn.org/article/method-phone-only/)，下游读 [手持：让呼吸进画面](https://shoot.tvcn.org/article/handheld/)，横向读 [1839：摄影第一次变成可复制的图像](https://context.tvcn.org/article/1839/)。
+
 ## 参考与延伸阅读
 
 - [S07] [美国国会图书馆：银版摄影资料](https://www.loc.gov/pictures/collection/dag/background.html) — 2026-11-26 访问。用于核对「1839：先让人相信照片」一节的术语/方法/规则（国会图书馆银版摄影史料，不是拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

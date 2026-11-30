@@ -114,6 +114,8 @@ Conditions: Opening
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
 <!-- SOURCES_START -->
+Read [Wedding Case: Vows Cannot Be Reshot](https://tvcn.org/en/article/case-wedding/) upstream, [Shot-Size Record: Match Information, Frame Crop and Viewing Distance](https://shoot.tvcn.org/en/article/shot-size/) downstream and [Wedding Film Structure: Ceremony Before Style](https://formats.tvcn.org/en/article/wedding-structure/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 5 format breakdowns of finished films, 30 seconds to five minutes, delivered to one platform; it covers the structure and decision order of "Wedding Template: Opening, Ceremony, Blessing", not an external laboratory test, multi-camera live, cinema delivery or a long-form custom narrative.

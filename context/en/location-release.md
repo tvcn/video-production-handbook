@@ -121,6 +121,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>The release states dates, hours, and exact areas.</li><li>Disruption has numbers, such as passages closed.</li><li>Damage liability, footage use, and an on-site contact are present.</li></ul>
 
 <!-- SOURCES_START -->
+Read [Want and Stakes: What Does Losing Cost?](https://story.tvcn.org/en/article/want-stakes/) upstream, [Permits: Parks, Transit, Shops](https://shoot.tvcn.org/en/article/permit/) downstream and [Privacy and Blurring: When It Is Required](https://context.tvcn.org/en/article/privacy-blur/) sideways.
+
 ## References and further reading
 
 - [S02] [WIPO: Copyright FAQ](https://www.wipo.int/en/web/copyright/faq-copyright) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A location release names what, how long and who enters" section against WIPO copyright FAQ, not Chinese statute; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

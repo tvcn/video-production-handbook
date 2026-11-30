@@ -110,6 +110,8 @@ source_kind: sourced
 <p><strong>10 分钟练习：</strong>用现有器材做 60 秒测试，只测“在 1 米、2 米、3 米贴标记”；记下两个数字：一个是你需要的，一个是器材实际给出的。</p>
 
 <!-- SOURCES_START -->
+上游读 [第一次当导演：先保表演，再保机位](https://story.tvcn.org/article/directing-debut/)，下游读 [教程拉片：5 分钟怎么让人学会](https://formats.tvcn.org/article/tutorial-breakdown/)，横向读 [吊杆移动：跟着台词走](https://tools.tvcn.org/article/boom-swing/)。
+
 ## 参考与延伸阅读
 
 - [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「先练“不丢”，再练“跟得漂亮”」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

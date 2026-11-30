@@ -110,6 +110,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [Accessible Captions: Let People Who Cannot Hear Follow](https://context.tvcn.org/en/article/accessibility-caption/) upstream, [The Twelve Principles: Use One at a Time](https://animation.tvcn.org/en/article/animation-principles/) downstream and [Want and Stakes: What Does Losing Cost?](https://story.tvcn.org/en/article/want-stakes/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 3 table reads, rehearsals or on-set reviews with one lead and a two-to-three-person crew; it covers the decisions and actions for "Escalation: Same Wall, Higher Cost", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.

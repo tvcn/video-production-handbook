@@ -139,6 +139,8 @@ Download the [AI Consistency and Regression Record (English)](../../../assets/te
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [Shot Sheet: Number, Framing, Action, Duration](https://story.tvcn.org/en/article/shot-sheet/) upstream, [Camera and lens kit: one body, three lenses](https://tools.tvcn.org/en/article/deep-camera-lens-kit/) downstream and [You Have No Coverage](https://tvcn.org/en/article/method-no-coverage/) sideways.
+
 ## Experience note
 
 This is an original fictional teaching method with no external research or product test and no real client project. Reference locking, three-shot regression and single-variable records are workflow recommendations. Models, versions, reference quality and manual repair change the result, so every project must verify its actual outputs.

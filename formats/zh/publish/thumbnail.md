@@ -150,6 +150,8 @@ verified: 2026-11-28
 <p>不要问“哪个更高级”，改问“你看到了谁或什么、正在发生什么、以为接下来会讲什么”。记录回答中的主语、动作和预期词，再定位到主体、裁切或文字。只有当测试者说出的承诺与成片一致，审美偏好才有参考意义。</p>
 
 <!-- SOURCES_START -->
+上游读 [屏幕尺寸与观看距离：先算，再定景别](https://context.tvcn.org/article/screen-size/)，下游读 [平台多版本交付：一版母版，多版安全区](https://post.tvcn.org/article/platform-deliverables/)，横向读 [时尚美妆结构：六个拍点](https://formats.tvcn.org/article/fashion-beauty-video-structure/)。
+
 <h2>参考与延伸阅读</h2>
 <ul>
 <li>[S16] <a href="https://www.bbc.co.uk/editorialguidelines/">BBC：编辑准则</a> — 2026-11-28 访问。用于核对准确性、伤害与内容判断原则；不用于规定封面尺寸，也不证明本文的构图规则或测试方法能提高点击。</li>

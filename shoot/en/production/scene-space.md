@@ -142,6 +142,8 @@ Download the [scene-space measurement record](../../../assets/templates/scene-sp
 - Structural, electrical, support and special-effects safety is outside this method and must be confirmed by the appropriate specialists.
 
 <!-- SOURCES_START -->
+Read [Theme Through Action, Not Speeches](https://story.tvcn.org/en/article/theme-through-action/) upstream, [Interview Template: Person, Question, Scene](https://formats.tvcn.org/en/article/interview-template/) downstream and [The Axis Record: Lock Left and Right Before Crossing](https://shoot.tvcn.org/en/article/axis-line/) sideways.
+
 ## Experience note
 
 This page organises repeatable spatial measurement and blocking into a field guide. No new real-room, furniture or equipment measurements or auditable project sample count are claimed. It applies to ordinary interiors that can be measured, adjusted and reviewed; it excludes structural assessment, electrical design, special effects and high-risk action.

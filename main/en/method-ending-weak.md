@@ -107,6 +107,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>The ending is a choice where both options cost something.</li><li>The character makes the choice; nobody solves it for them.</li><li>It ends on a concrete action, with no explanatory voice-over.</li></ul>
 
 <!-- SOURCES_START -->
+Read [Structure turn: midpoint, ending, format](https://story.tvcn.org/en/article/deep-structure-turn/) upstream, [Lighting Style: Soft, Hard, Natural](https://shoot.tvcn.org/en/article/lighting-style/) downstream and [You Have No Coverage](https://tvcn.org/en/article/method-no-coverage/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 6 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "The Ending Has No Force", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.

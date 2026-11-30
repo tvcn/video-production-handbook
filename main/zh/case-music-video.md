@@ -69,6 +69,8 @@ source_kind: experience
 <h2>验收</h2><ul><li>三个母题是否每个段落都在？</li><li>副歌有没有动作升级？</li><li>剪辑点跟鼓点还是跟歌词？</li><li>表演镜头有没有对回 playback？</li><li>有没有一段剧情在抢歌？</li><li>空镜有没有多到压过表演？</li><li>有没有漏掉手/乐器/道具的近景？</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [读稿会：只记三个问题](https://story.tvcn.org/article/table-read/)，下游读 [MV 拉片：歌的结构怎么变成画面](https://formats.tvcn.org/article/music-video-breakdown/)，横向读 [旅拍 Vlog 案例：只拍一个发现](https://tvcn.org/article/case-vlog/)。
+
 ## 经验说明
 
 经验说明：本页来自 5 次客户需求梳理与项目复盘，条件为单人或 2–3 人小组、预算与周期明确；页面讨论的具体对象是「MV 案例：三个母题撑一首歌」；不含外部实验室测试，条件变化时结论可能失效。

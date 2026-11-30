@@ -108,6 +108,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>ISO is at its native base and shadows show no chroma noise.</li><li>The shadow got a little fill but blacks remain black.</li><li>Post lifts shadows only slightly and does not excavate noise.</li></ul>
 
 <!-- SOURCES_START -->
+Read [Adjusting Actors: Give Verbs, Not Adjectives](https://story.tvcn.org/en/article/actor-adjustment/) upstream, [Camera Black Balance: Do Not Bake Noise](https://tools.tvcn.org/en/article/camera-black-balance/) downstream and [The Highlights Are Gone](https://tvcn.org/en/article/method-overexposed/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 7 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "The Shadows Are Dirty", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.

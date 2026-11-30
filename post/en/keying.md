@@ -118,6 +118,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [Edit, Grade & Sound](https://tvcn.org/en/article/path-post/) upstream, [2D/3D compositing: depth, edge and motion](https://animation.tvcn.org/en/article/deep-compositing-2d3d/) downstream and [Rotoscoping: One Frame at a Time](https://post.tvcn.org/en/article/rotoscoping/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 6 post-production reviews under the listed software versions, source formats and delivery platform; it covers the operating order for "Keying: Edge First, Color Second", not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.

@@ -125,6 +125,8 @@ Download the [six-shot product case record template (Markdown)](../../../assets/
 - Final acceptance uses approved evidence, current target-platform specifications and the actual picture and sound, not the shot list alone.
 
 <!-- SOURCES_START -->
+Read [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://story.tvcn.org/en/article/storyboard/) upstream, [Talking Head Template: One Claim, Three Proofs, One Action](https://formats.tvcn.org/en/article/talking-head-template/) downstream and [Interview case: question chain, privacy and two cameras](https://tvcn.org/en/article/case-interview-composite/) sideways.
+
 ## Sources / Experience note
 
 This page retains the original source basis: an anonymised composite of eight product-advertising projects covering 15-, 30- and 60-second versions, with people, places and clients withheld. The evidence classes, six-question structure, timing and budget calculations added here explain the original decision sequence; they are not new project statistics or product tests. The original records include no external laboratory report, so this page does not treat 92°C, 90 seconds or client feedback as independent measurement evidence. It makes no claims about conversion, food safety or advertising compliance.

@@ -140,6 +140,8 @@ known_failures: "需主动检查：逐句拉平造成表演失真、压限过重
 - 示例没有声称观众理解率、特定软件复跑或响度认证；最终按目标设备、参考画面和接收方书面规范验收。
 
 <!-- SOURCES_START -->
+上游读 [音乐盖对白](https://tvcn.org/article/method-music-over/)，下游读 [活动片模板：开场、现场、收束](https://formats.tvcn.org/article/event-template/)，横向读 [声音：先对白，再音乐](https://post.tvcn.org/article/sound/)。
+
 ## 经验说明
 
 本页是编辑方法说明，不列外部来源。用于本项目复核的是逐句可懂度、音乐开关 A/B、同版本设备交叉试听和掩蔽记录方法；它不证明某个衰减量、自动化时间或试听音量适用于所有素材，也不代替观众测试与终混测量。

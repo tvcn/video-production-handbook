@@ -148,6 +148,8 @@ Download and duplicate the [equipment insurance and claim record](../../../asset
 - The issued policy version, incident evidence and insurer's written determination govern; this page guarantees no amount, timing or outcome.
 
 <!-- SOURCES_START -->
+Read [Stop Asking "How Did You Feel": Ask for an Action](https://story.tvcn.org/en/article/interview-questions/) upstream, [Slate and Continuity: Make Every Take Traceable for the Edit](https://shoot.tvcn.org/en/article/slate-continuity/) downstream and [AI Content Labels: Technical Marks, Platform Disclosure and Regional Law](https://context.tvcn.org/en/article/ai-label-law/) sideways.
+
 ## Experience note
 
 Evidence base: 0 verified TVCN real insurance claims. This is a form-reconciliation method driven by fictional materials to identify field, evidence and wording gaps. It applies to production-equipment inventories, rental clearance, pre-placement review and incident archiving. Example policy fields and amounts are teaching assumptions, not current terms. It excludes product recommendations, premium quotes, legal conclusions, underwriting decisions and payout guarantees. The former WIPO, personal-information-law and Civil Code links do not support this insurance-review method, so they are not listed as sources.

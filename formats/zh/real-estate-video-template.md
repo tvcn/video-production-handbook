@@ -110,6 +110,8 @@ source_kind: sourced
 <ul><li>每个段落一行，动线与功能不合并。</li><li>画面写门口、走位、台面，不写「通透」。</li><li>声音写现场脚步与环境声，含独立备份。</li><li>通过线可判断，例如「走位在一个镜头里完成」。</li><li>受时段限制的「光线/时间」行先拍。</li><li>收工前表、走位素材与时段记录一起归档。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [肖像、场地与未成年人授权：一张 Release 要写什么](https://context.tvcn.org/article/portrait-rights/)，下游读 [风险评估：开机前填一张表](https://shoot.tvcn.org/article/risk-assessment/)，横向读 [企业宣传模板：一张表拍完](https://formats.tvcn.org/article/corporate-video-template/)。
+
 ## 参考与延伸阅读
 
 - [S16] [BBC：编辑准则](https://www.bbc.co.uk/editorialguidelines/) — 2026-11-26 访问。用于核对「使用场景：什么时候填这张表」一节的术语/方法/规则（BBC 编辑准则，不是平台流量规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

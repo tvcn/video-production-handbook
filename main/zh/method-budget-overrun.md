@@ -119,6 +119,8 @@ source_kind: experience
 <ul><li>支出分了已发生和待发生，非必要已砍。</li><li>找出范围变化：场景、天数或修改轮次。</li><li>增项已和客户谈，没有自己吞。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [合同范围：把“再改一版”写进价格之前](https://context.tvcn.org/article/contract-scope/)，下游读 [渲染预算：先算，再渲](https://animation.tvcn.org/article/deep-render-budget/)，横向读 [预算为零](https://tvcn.org/article/method-no-budget/)。
+
 ## 经验说明
 
 经验说明：本页来自 3 个单人或 2–3 人小组项目的现场复盘，预算与周期明确；只讨论「预算超了」的判断顺序，不含外部实验室测试；不适用于多机位、工会剧组、特技或高风险场景。

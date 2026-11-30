@@ -131,6 +131,8 @@ Download the [five-column continuity record (Markdown)](../../../assets/template
 - Final acceptance uses the actual cut, target display and headphones. Stunts and high-risk actions require the appropriate safety and action leads.
 
 <!-- SOURCES_START -->
+Read [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://story.tvcn.org/en/article/storyboard/) upstream, [Cleanup: Remove the Mistake, Keep the Information](https://post.tvcn.org/en/article/cleanup/) downstream and [Diagnosing Unnatural AI Shots](https://tvcn.org/en/article/method-ai-uncanny/) sideways.
+
 ## Experience note
 
 This page uses an original fictional teaching example to explain a continuity-checking order. It contains no real project review, audience test, external experiment or source ID. The original page’s project-count claim is not used as evidence here; people, values and outcomes are teaching assumptions. The method does not cover synchronised multi-camera work, fight choreography, stunts or high-risk sets.

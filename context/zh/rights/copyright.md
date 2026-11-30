@@ -221,6 +221,8 @@ source_kind: sourced
 - 最终验收以适用法律、书面许可、项目合同、目标平台政策和证据文件为准；平台是否放行只是其中一项。
 
 <!-- SOURCES_START -->
+上游读 [群戏：让每个人都有事做](https://story.tvcn.org/article/ensemble-scene/)，下游读 [品牌片模板：主张、证据、落点](https://formats.tvcn.org/article/brand-film-template/)，横向读 [档案伦理：修复、删改与署名](https://context.tvcn.org/article/deep-archive-ethics/)。
+
 ## 参考与延伸阅读 / 经验说明
 
 - [S02] [WIPO：版权常见问题](https://www.wipo.int/en/web/copyright/faq-copyright) — 2026-11-28 访问。用于核对版权保护对象、经济权利与精神权利的一般概念；它不是中国法条，也不判断本页示例是否构成例外。

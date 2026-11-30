@@ -54,6 +54,8 @@ source_kind: experience
 <h2>验收</h2><ul><li>解释性台词删了，只留欲望和阻力。</li><li>每句台词有动作或对象。</li><li>演员对着真人说，不对空气或镜头。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [排练：先走位，再给台词](https://story.tvcn.org/article/rehearsal/)，下游读 [吊杆移动：跟着台词走](https://tools.tvcn.org/article/boom-swing/)，横向读 [演员很僵](https://tvcn.org/article/method-actor-stiff/)。
+
 ## 经验说明
 
 经验说明：本页来自 5 个单人或 2–3 人小组项目的现场复盘，预算与周期明确；只讨论「台词像念稿」的判断顺序，不含外部实验室测试；不适用于多机位、工会剧组、特技或高风险场景。

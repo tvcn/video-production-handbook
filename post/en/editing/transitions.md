@@ -135,6 +135,8 @@ Download the transition decision record. It captures the hard-cut baseline, chan
 
 <!-- INTENT_SCOPE -->
 <!-- SOURCES_START -->
+Read [Scene stitch: transition, insert, board](https://story.tvcn.org/en/article/deep-scene-stitch/) upstream, [Motion Graphics Transition: Shape to Shape](https://animation.tvcn.org/en/article/mg-transition/) downstream and [Dialogue Editing: Let the Pause Speak](https://post.tvcn.org/en/article/deep-dialogue-edit/) sideways.
+
 ## Experience note
 
 This page is an editing-method note and cites no external experiment or client data. The worked example is a fictional teaching setup; frame counts demonstrate the relationship between a hard cut, dissolve and sound bridge. They include no audience test, success rate or measured claim about effect quality. Effect names, default lengths and handle behaviour vary by software version and must be checked in the current project.

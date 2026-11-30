@@ -134,6 +134,8 @@ related: [post.editing.versioning, post.vfx.vfx-composite, shoot.camera.composit
 
 <!-- INTENT_SCOPE -->
 <!-- SOURCES_START -->
+上游读 [场景缝合：转场、插入、看板](https://story.tvcn.org/article/deep-scene-stitch/)，下游读 [图形转场：形状接形状](https://animation.tvcn.org/article/mg-transition/)，横向读 [对白剪辑：让停顿说话](https://post.tvcn.org/article/deep-dialogue-edit/)。
+
 ## 经验说明
 
 本页是剪辑方法说明，不引用外部实验或客户数据。完整例子为虚构教学设定，帧数仅用于展示硬切、叠化和声音桥的核算关系；不包含观众测试、通过率或效果优劣的实测结论。软件效果名称、默认长度和句柄处理会随版本变化，使用前应在当前工程复核。

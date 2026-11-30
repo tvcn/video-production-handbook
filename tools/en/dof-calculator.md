@@ -146,6 +146,8 @@ The template covers parameter sources, distance reference, near/far limits, bloc
 - Final acceptance is recorded-image sharpness with the real lens, recording format and target viewing size; formula values only support blocking and option comparison.
 
 <!-- SOURCES_START -->
+Read [Rehearsal: Block First, Lines Later](https://story.tvcn.org/en/article/rehearsal/) upstream, [Multicam: sync, coverage, blocking](https://shoot.tvcn.org/en/article/deep-multicam/) downstream and [ND Calculator: Change Filters Without Guessing](https://tools.tvcn.org/en/article/nd-calculator/) sideways.
+
 ## Experience note
 
 Experience note: This page provides transparent formulas, unit conversion, a worked substitution and a fillable record method. It does not use a real production or equipment measurement as evidence. CoC 0.03mm, 35mm, f/2.8, 3m and the blocking range are teaching assumptions; the limits were recalculated from the stated formula and are not lens-performance tests. Use it for pre-shoot depth estimates and option comparison, not macro optical design, lens rankings, platform compliance or a substitute for on-set follow focus. Final acceptance uses the recorded image and the project's sharpness requirement.

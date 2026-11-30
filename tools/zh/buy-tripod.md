@@ -93,6 +93,8 @@ source_kind: sourced
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [最低设备组合](https://tvcn.org/article/tool-card-basic-kit/)，下游读 [材质：粗糙度与高光](https://animation.tvcn.org/article/materials/)，横向读 [第一台稳定器：承重、调平与跟随](https://tools.tvcn.org/article/buy-gimbal-first/)。
+
 ## 参考与延伸阅读
 
 - [S31] [ARRI：电影系统](https://www.arri.com/en/cine-systems) — 2026-11-26 访问。用于核对「先判断：你缺的是哪一环」一节的术语/方法/规则（ARRI 摄影机、镜头与灯光资料，不是通用拍摄教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

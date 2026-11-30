@@ -61,6 +61,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 <section><h2>Boundary</h2><p>This page only covers "Callback: Compare the Same Action"; it does not replace Character Arc: Not Better, Different Choices, Directing Children: Give a Task, Not a Line Reading, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section>
 <!-- SOURCES_START -->
+Read [The Lines Sound Read](https://tvcn.org/en/article/method-line-flat/) upstream, [Frame Rate: Motion and Slow Motion](https://shoot.tvcn.org/en/article/frame-rate/) downstream and [Performance Scale: Closer Camera, Smaller Action](https://story.tvcn.org/en/article/performance-scale/) sideways.
+
 ## References and further reading
 
 - [S42] [Pixar in a Box: Storytelling](https://www.khanacademy.org/partner-content/pixar) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against Pixar storytelling course, not project pricing; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

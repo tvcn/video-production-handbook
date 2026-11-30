@@ -109,6 +109,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "Keep two or three characters per line and". Note one timecode and one difference before keeping it.</p>
 
 <!-- SOURCES_START -->
+Read [Audio Starter Kit](https://tvcn.org/en/article/tool-card-audio-kit/) upstream, [Motion Typography: Read, Then Move](https://animation.tvcn.org/en/article/mg-typography/) downstream and [Proxy Workflow: Cut First, Quality Later](https://post.tvcn.org/en/article/proxy-workflow/) sideways.
+
 ## References and further reading
 
 - [S34] [Adobe: Premiere Pro Guide](https://helpx.adobe.com/premiere-pro/user-guide.html) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A title explains first, then attracts" section against official Premiere Pro guide, not a verdict on workflow quality; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

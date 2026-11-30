@@ -107,6 +107,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>The title contains person plus action plus result or cost.</li><li>Empty words such as "shocking," "premium," and "must-see" are gone.</li><li>The title matches the body exactly; there is no bait.</li></ul>
 
 <!-- SOURCES_START -->
+Read [Clickbait: What the Title Promises, What the Body Gives](https://context.tvcn.org/en/article/clickbait/) upstream, [Infographic Animation: One Line, One Claim](https://animation.tvcn.org/en/article/mg-infographic/) downstream and [The Film Is Too Long](https://tvcn.org/en/article/method-too-long/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 5 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "The Title Says Nothing", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.

@@ -121,6 +121,8 @@ The template carries a monitoring-delay log, mark sheet, backup verification col
 - Crew size and communication habits change whether the role is justified; accept against whether playback is genuinely faster on set.
 
 <!-- SOURCES_START -->
+Read [News Video: Scene, Secondhand Source, Verification](https://context.tvcn.org/en/article/news-video/) upstream, [Hard light on location: hard, mixed, practical](https://shoot.tvcn.org/en/article/deep-hard-light/) downstream and [Mirrorless for Video: Heat, Rolling Shutter, Crop](https://tools.tvcn.org/en/article/mirrorless-video/) sideways.
+
 ## Experience note
 
 Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed monitoring chain and backup flow once indoors and once outdoors; it covers the selection and use limits of "Video Assist: Playback on Set", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. Latency figures and retrieval times in the text are judgement examples, not measurements.

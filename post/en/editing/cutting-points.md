@@ -141,6 +141,8 @@ Download the cut-point decision record. Copy one row per seam to capture the inf
 - The example is a fictional timeline calculation with no audience, device or software testing; accept against the reference picture, sound and target delivery version.
 
 <!-- SOURCES_START -->
+Read [Shot Sheet: Number, Framing, Action, Duration](https://story.tvcn.org/en/article/shot-sheet/) upstream, [Frame Rate: Motion and Slow Motion](https://shoot.tvcn.org/en/article/frame-rate/) downstream and [Let Sound Cross the Cut: J-cuts and L-cuts](https://post.tvcn.org/en/article/sound-bridge/) sideways.
+
 ## Experience note
 
 This is a project-workflow experience article and lists no external sources. The project materials used for internal review are the cut-point decision record, frame arithmetic and through-cut playback method. They do not prove that a particular cut suits all footage and include no audience test, software-version trial or certification.

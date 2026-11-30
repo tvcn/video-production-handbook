@@ -109,6 +109,8 @@ Conditions: Release is a pipeline
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
 <!-- SOURCES_START -->
+Read [Rights Check: Put Territory, Dates and Evidence into the Release Decision](https://context.tvcn.org/en/article/copyright/) upstream, [2D/3D compositing: depth, edge and motion](https://animation.tvcn.org/en/article/deep-compositing-2d3d/) downstream and [Edit, Grade & Sound](https://tvcn.org/en/article/path-post/) sideways.
+
 ## Experience note
 
 Experience note:This is an editorial path for "Release & Distribution", drawing on 6 comparable projects and teaching cases; it gives order, outputs and checks, not a certification, job guarantee, quote or platform approval.

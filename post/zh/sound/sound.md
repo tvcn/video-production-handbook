@@ -137,6 +137,8 @@ verified: 2026-11-28
 - Avid 资料用于确认常见时间线音频操作入口，不构成对具体降噪算法或音乐平衡的独立评测。
 
 <!-- SOURCES_START -->
+上游读 [版权链：版权、合同、音乐](https://context.tvcn.org/article/deep-copyright-chain/)，下游读 [动效节奏：音乐点与帧](https://animation.tvcn.org/article/mg-rhythm/)，横向读 [对白混音：先清晰，再控制动态与掩蔽](https://post.tvcn.org/article/mix-dialogue/)。
+
 ## 参考与延伸阅读
 
 - [S27] [ITU-R BS.1770：响度与真峰值测量](https://www.itu.int/rec/R-REC-BS.1770/en) — 2026-11-28 访问。用于区分节目响度、真峰值与对白可懂度；不用于证明音乐平衡、降噪强度或本例的创意决定。

@@ -151,6 +151,8 @@ source_kind: experience
 - 最终构图以目标设备、目标 App、实际观看距离和交付文件验收，不以英寸或 PPI 排名。
 
 <!-- SOURCES_START -->
+上游读 [镜头表：镜号、景别、动作、时长](https://story.tvcn.org/article/shot-sheet/)，下游读 [景别记录：让信息、画幅裁切和观看距离一起成立](https://shoot.tvcn.org/article/shot-size/)，横向读 [版权核查：把地区、期限和证据写进发布决定](https://context.tvcn.org/article/copyright/)。
+
 ## 经验说明
 
 依据次数：0 个已核验的 TVCN 多设备实拍对照项目；本页来自可复算的平面几何与 UI 像素测量方法，不是传播史结论。适用对象为跨屏构图、竖屏重剪、字幕安全区和几何视角比较。示例数值可按本文公式独立复算。不包含真实机型显示质量、平台流量效果、观众偏好或观看健康结论。原 BFI 与 Britannica 链接不能支撑本页计算模型，故未列作来源。

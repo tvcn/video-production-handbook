@@ -137,6 +137,8 @@ Download the [no-light three-position record sheet (Markdown)](../../../assets/t
 - Final acceptance uses the project's exposure intention, acceptable highlight and shadow detail, location sound and the actual delivery image. Use appropriate metering or complex lighting methods when precision is required.
 
 <!-- SOURCES_START -->
+Read [Statistics Video: Did the Chart Lie?](https://context.tvcn.org/en/article/statistics-video/) upstream, [ND Filter: Wide Open in Daylight](https://shoot.tvcn.org/en/article/nd-filter/) downstream and [You Are Shooting Alone](https://tvcn.org/en/article/method-shoot-alone/) sideways.
+
 ## Sources / Experience note
 
 This page retains the original source basis: field reviews from five one-person or two-to-three-person projects with defined budgets and schedules, covering the decision order when no lighting kit is available. The three-position record, one-variable workflow and brightness-ratio conversion added here are method calculations, not illuminance, colour-temperature or camera-model measurements. No external laboratory test is claimed. The experience excludes multicamera, union crews, stunts and high-risk sets, and does not establish a universal angle, distance or fill level.

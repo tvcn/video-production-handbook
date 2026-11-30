@@ -116,6 +116,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Script and references exist before the first generation.</li><li>Generation, upscale, and comp each carry a rollback version.</li><li>The delivered version has an AI label and a traceable version chain.</li></ul>
 
 <!-- SOURCES_START -->
+Read [AI compliance: labelling, deepfakes, data](https://context.tvcn.org/en/article/deep-ai-regulation/) upstream, [AI toolchain: generation, voice, render](https://tools.tvcn.org/en/article/deep-ai-toolchain/) downstream and [Accessibility Check Kit](https://tvcn.org/en/article/tool-card-accessibility/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 3 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "AI Workflow Kit", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.

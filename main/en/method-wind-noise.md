@@ -133,6 +133,8 @@ Download the [Outdoor Wind Monitoring and Pickup Record](../../assets/templates/
 - Wind, lightning, traffic and structural hazards take priority over recording. This does not replace permission, device instructions or the safety lead.
 
 <!-- SOURCES_START -->
+Read [Voice-Over: Do Not Summarize What the Picture Already Says](https://story.tvcn.org/en/article/voice-over/) upstream, [Field Recorder: 32-Bit Is Not Magic](https://tools.tvcn.org/en/article/field-recorder/) downstream and [The Audio Has Hiss](https://tvcn.org/en/article/method-audio-hiss/) sideways.
+
 ## Experience note
 
 There are no external sources. The method draws on four anonymous exterior interview and talking-head reviews using lav or shotgun microphones with on-set monitoring. It covers microphones, wind protection, position, clothing and pickup decisions only, excluding wind-speed measurements, equipment comparisons, post-recovery guarantees and high-risk environment work.

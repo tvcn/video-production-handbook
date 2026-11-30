@@ -126,6 +126,8 @@ Failure contrast: if the recording stops around minute twenty at step 1, return 
 - Equipment versions, regional rules and team habits change the right action. Accept the result on the target project's playback and delivery standard.
 
 <!-- SOURCES_START -->
+Read [AI Character and Shot Consistency](https://tvcn.org/en/article/method-ai-consistency/) upstream, [Animation QC: from shot to asset](https://animation.tvcn.org/en/article/deep-animation-qc/) downstream and [AI toolchain: generation, voice, render](https://tools.tvcn.org/en/article/deep-ai-toolchain/) sideways.
+
 ## References and further reading
 
 - [S31] [ARRI: Cine Systems](https://www.arri.com/en/cine-systems) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against ARRI camera, lens and lighting documentation, not a general shooting tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

@@ -107,6 +107,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>No three consecutive shots share the same length.</li><li>Shots shorten before information and hold after a reaction.</li><li>Rhythm comes from action and sound, not a cut on every beat.</li></ul>
 
 <!-- SOURCES_START -->
+Read [Animatic: Time the Scene Before You Draw It](https://story.tvcn.org/en/article/animatic-boarding/) upstream, [Edit rhythm: fine cut, parallel, music](https://post.tvcn.org/en/article/deep-edit-rhythm/) downstream and [Diagnosing Unnatural AI Shots](https://tvcn.org/en/article/method-ai-uncanny/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 7 projects with one lead and a two-to-three-person crew, a fixed budget and schedule; it covers the decision order for "The Pacing Is Flat", not an external laboratory test, multi-camera, union crews, stunts or high-risk sets.

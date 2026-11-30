@@ -126,6 +126,8 @@ Download and duplicate the [video verification record](../../../assets/templates
 - Acceptance depends on traceable evidence, original context and intended use. A conclusion covers only the written claim, not automatically the entire video.
 
 <!-- SOURCES_START -->
+Read [Media literacy: literacy, sources, algorithms](https://context.tvcn.org/en/article/deep-media-literacy/) upstream, [Renting a Camera: Insurance, Deposit, Check](https://tools.tvcn.org/en/article/rent-camera/) downstream and [Release & Distribution](https://tvcn.org/en/article/path-distribution/) sideways.
+
 ## Sources / Experience note
 
 This is a TVCN Editorial verification-record method. It cites no real clients, distribution data or detection tests. The example video, place, durations and conclusions are hypothetical. Checking can reduce misinterpretation but cannot guarantee discovery of every edit, generation or rights issue. Not finding evidence does not mean something is absent, and finding an anomaly does not refute an event.

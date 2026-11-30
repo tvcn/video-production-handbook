@@ -136,6 +136,8 @@ source_kind: experience
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [AI 工作流](https://tvcn.org/article/tool-card-ai-kit/)，下游读 [字幕交付：SDH、多语、音频描述](https://post.tvcn.org/article/deep-subtitle-delivery/)，横向读 [AI 视频工具：先看可控性](https://tools.tvcn.org/article/ai-video-tool/)。
+
 ## 经验说明
 
 经验说明：本页来自匿名复合的器材试用与现场回放，条件为所列稿件类型与授权条款、中英各一次；只讨论「AI 音频工具：授权与音质」的选型与使用边界，不含外部实验室测试；不适用于未列工具、个体效果差异、服务条款变更与法律判断。文中 30 秒为判据示例，不是测量要求。

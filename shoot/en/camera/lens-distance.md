@@ -149,6 +149,8 @@ This method applies when the camera or performers can move and the same action c
 
 <!-- INTENT_SCOPE -->
 <!-- SOURCES_START -->
+Read [Voice-Over: Do Not Summarize What the Picture Already Says](https://story.tvcn.org/en/article/voice-over/) upstream, [Lens Field-of-View Calculator: Focal Length, Sensor, and Horizontal Angle](https://tools.tvcn.org/en/article/fov/) downstream and [Sensor Size: What the Frame Really Changes](https://shoot.tvcn.org/en/article/sensor-size/) sideways.
+
 ## Sources / Experience note
 
 Experience boundary: this page separates geometric calculation from on-set judgement. TVCN wrote every example; it claims no client project, lens measurement or audience study. The simplified formula explains the operating order of choosing focal length at one distance and changing distance at matched subject size. Verify real lenses, sensor crop, recording modes and picture purpose separately, then accept the result through an actual take.

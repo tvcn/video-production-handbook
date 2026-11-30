@@ -113,6 +113,8 @@ source_kind: experience
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [运动案例：不可重拍时刻、长焦与安全边界](https://tvcn.org/article/case-sports-composite/)，下游读 [快门角度：运动模糊](https://shoot.tvcn.org/article/shutter-angle/)，横向读 [H.264 导出：码率与兼容](https://tools.tvcn.org/article/export-h264/)。
+
 ## 经验说明
 
 经验说明：本页来自 4 个制作项目的操作复盘，条件为页面所列软件/机型版本与交付平台；只讨论「滑轨起停：让运动有头尾」的操作顺序，不含外部实验室测试；不适用于未列版本、影院母版、广播级安全认证或法律意见。

@@ -129,6 +129,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>The camera is locked and the train enters on a diagonal into depth.</li><li>No cut occurs; one long take carries the shot.</li><li>The fear comes from motion toward the lens, not stereoscopy.</li></ul>
 
 <!-- SOURCES_START -->
+Read [Voice-Over: Do Not Summarize What the Picture Already Says](https://story.tvcn.org/en/article/voice-over/) upstream, [Anticipation: Show the Next Move](https://animation.tvcn.org/en/article/anticipation/) downstream and [Sound Era: The Voice Arrived](https://context.tvcn.org/en/article/sound-era/) sideways.
+
 ## References and further reading
 
 - [S09] [Institut Lumière: Cinematograph and Museum](https://www.institut-lumiere.org/en/lumiere-museum) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "The Lumières' value is not "the first screening" but taking the camera into the street" section against Lumière cinematograph history, not modern shooting rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

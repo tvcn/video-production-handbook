@@ -125,6 +125,8 @@ related: [main.method.method-actor-stiff, main.method.method-ai-consistency, con
 - 最终以目标播放设备上的完整文件验收；导出成功不等于观众看懂，也不等于可公开发布。
 
 <!-- SOURCES_START -->
+上游读 [第一次当导演：先保表演，再保机位](https://story.tvcn.org/article/directing-debut/)，下游读 [归档与资产复用：让下一条片子更快](https://post.tvcn.org/article/archive-reuse/)，横向读 [第一部片：First Film、First Idea、Career](https://tvcn.org/article/deep-first-film/)。
+
 ## 经验说明
 
 本页是 TVCN 编辑部的练习流程，不引用客户项目、测试样本或第三方成绩。七天安排、八格结构和验收门槛用于约束练习范围；示例中的人物、时长与结果均为假设演算，不代表真实制作。正式制作须以现场试录、授权文件和目标交付规范复核。

@@ -115,6 +115,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [Accessibility Check Kit](https://tvcn.org/en/article/tool-card-accessibility/) upstream, [Log and exposure: waveform, false colour, ND](https://shoot.tvcn.org/en/article/deep-log-exposure/) downstream and [Gimbal Balance: Five Minutes Before Power](https://tools.tvcn.org/en/article/gimbal-balance/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 6 production reviews under the listed software/camera versions and delivery platform; it covers the operating order for "Exposure Check: Waveform, Zebra, False Color", not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.

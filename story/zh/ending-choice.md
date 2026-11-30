@@ -134,6 +134,8 @@ sources:
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+上游读 [结尾没力](https://tvcn.org/article/method-ending-weak/)，下游读 [对白剪辑：让停顿说话](https://post.tvcn.org/article/deep-dialogue-edit/)，横向读 [主题：让人物做出来，不让他说出来](https://story.tvcn.org/article/theme-through-action/)。
+
 ## 参考与延伸阅读
 
 - [S41] [美国编剧工会：合同与署名资源](https://www.wga.org/) — 2026-11-26 访问。用于核对「停在选择之后」一节的术语/方法/规则（WGA 合同与署名资源，不是中国劳动法）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

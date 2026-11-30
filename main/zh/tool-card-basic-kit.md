@@ -101,6 +101,8 @@ source_kind: experience
 模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。
 
 <!-- SOURCES_START -->
+上游读 [一句话故事：谁想要什么，被什么挡住](https://story.tvcn.org/article/logline/)，下游读 [机身与镜头：一机三镜的现实组合](https://tools.tvcn.org/article/deep-camera-lens-kit/)，横向读 [单灯组合](https://tvcn.org/article/tool-card-lighting-kit/)。
+
 ## 经验说明
 
 经验说明：本页来自 5 个单人或 2–3 人小组项目的现场复盘，预算与周期明确；只讨论「最低设备组合」的判断顺序，不含外部实验室测试；不适用于多机位、工会剧组、特技或高风险场景。

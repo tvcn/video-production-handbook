@@ -129,6 +129,8 @@ source_kind: sourced
 <ul><li>用途、媒介、地区、期限写清。</li><li>词曲与录音分别授权。</li><li>平台曲库范围已确认。</li><li>改编/投流/海外单独确认。</li><li>署名格式符合合同。</li><li>授权文件归档到交付包。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [表演指导：排练、给笔记、尺度](https://story.tvcn.org/article/deep-performance-direction/)，下游读 [多机位：同步、覆盖、走位](https://shoot.tvcn.org/article/deep-multicam/)，横向读 [AI 内容标识：技术标识、平台披露与地区法律](https://context.tvcn.org/article/ai-label-law/)。
+
 ## 参考与延伸阅读
 
 - [S02] [WIPO：版权常见问题](https://www.wipo.int/en/web/copyright/faq-copyright) — 2026-11-26 访问。用于核对「适用边界」一节的术语/方法/规则（WIPO 版权常见问题，不是中国法条）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。

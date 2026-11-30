@@ -172,6 +172,8 @@ The template includes the viewing chain, three metering points, scene settings, 
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [Directing Debut: Protect Performance Before Coverage](https://story.tvcn.org/en/article/directing-debut/) upstream, [Materials: Roughness and Specular](https://animation.tvcn.org/en/article/materials/) downstream and [False Color: Find the Clip at a Glance](https://shoot.tvcn.org/en/article/false-color/) sideways.
+
 ## References and further reading
 
 - [S53] [Sony: FX6 product specifications](https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v) — Reviewed 2026-11-28. Used to check public body controls, built-in ND and sensitivity specifications. Follow the supplied manual for firmware-specific menu paths. The page does not verify the assumed meter values, project threshold, noise behavior or arithmetic example on this page.

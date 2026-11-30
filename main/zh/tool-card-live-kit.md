@@ -115,6 +115,8 @@ source_kind: experience
 <ul><li>有线网络推流，备用热点已测速。</li><li>本地同时录制一份完整文件。</li><li>断网演练记录切换秒数，能在 10 秒内恢复。</li></ul>
 
 <!-- SOURCES_START -->
+上游读 [录像带：电视可以重播](https://context.tvcn.org/article/video-tape/)，下游读 [直播编码：码率、推流、备份](https://shoot.tvcn.org/article/live-encoding/)，横向读 [录音入门组合](https://tvcn.org/article/tool-card-audio-kit/)。
+
 ## 经验说明
 
 经验说明：本页来自 3 个单人或 2–3 人小组项目的现场复盘，预算与周期明确；只讨论「直播推流」的判断顺序，不含外部实验室测试；不适用于多机位、工会剧组、特技或高风险场景。

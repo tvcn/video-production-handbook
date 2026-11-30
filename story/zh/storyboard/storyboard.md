@@ -187,6 +187,8 @@ verified: 2026-11-22
 “能画出来”不等于“能拍出来”。任何需要移动、等待、配合或改道具的镜头，都要在现场用实际人和设备走一遍。
 
 <!-- SOURCES_START -->
+上游读 [产品案例：一句卖点与六个镜头](https://tvcn.org/article/case-brand-product-composite/)，下游读 [口播模板：一句话、三个例子、一个动作](https://formats.tvcn.org/article/talking-head-template/)，横向读 [一句话故事：谁想要什么，被什么挡住](https://story.tvcn.org/article/logline/)。
+
 ## 参考与延伸阅读 / 经验说明
 
 - [S42] [Pixar in a Box：叙事课程](https://www.khanacademy.org/partner-content/pixar) — 原页记录访问日期 2026-11-26；本次未重新访问。用于核对故事板与叙事术语，不把课程内容当作现场制作规范，也不验证本页的八镜结构和时长。

@@ -132,6 +132,8 @@ known_failures: "阵风、咪头方向、衣物摩擦、无线干扰和操作噪
 - 强风、雷电、交通和结构风险优先安全撤离；本页不替代场地许可、设备说明与现场安全负责人。
 
 <!-- SOURCES_START -->
+上游读 [旁白：别替观众总结](https://story.tvcn.org/article/voice-over/)，下游读 [录音机：32-bit 浮点](https://tools.tvcn.org/article/field-recorder/)，横向读 [底噪很大](https://tvcn.org/article/method-audio-hiss/)。
+
 ## 经验说明
 
 本页没有外部来源。依据是 4 个匿名字景访谈与口播项目复盘，条件是使用领夹或枪麦并可现场监听；只覆盖麦克风、防风、位置、衣物和补录判断。不含风速测量、设备横评、后期修复保证或高风险环境作业指导。

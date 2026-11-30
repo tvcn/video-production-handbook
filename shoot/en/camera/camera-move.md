@@ -149,6 +149,8 @@ This method applies when a path can be rehearsed and a complete action can be re
 
 <!-- INTENT_SCOPE -->
 <!-- SOURCES_START -->
+Read [Algorithm Feed: Why the Same Thing Again?](https://context.tvcn.org/en/article/algorithm-feed/) upstream, [2D Camera: Pan and Multiplane](https://animation.tvcn.org/en/article/2d-camera/) downstream and [Camera move: handheld, stabiliser, coverage](https://shoot.tvcn.org/en/article/deep-camera-move/) sideways.
+
 ## Sources / Experience note
 
 Experience boundary: this page offers a reusable movement design and recording process. It claims no named client, on-set count or laboratory test. Durations, frame counts, distances and speeds in the example are calculation conditions. Reconfirm equipment capability, personnel safety, location permission and the final image during the actual shoot. No external equipment review is used here as proof of narrative effect.

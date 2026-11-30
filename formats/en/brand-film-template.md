@@ -116,6 +116,8 @@ Conditions: Stance
 The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.
 
 <!-- SOURCES_START -->
+Read [Rights Check: Put Territory, Dates and Evidence into the Release Decision](https://context.tvcn.org/en/article/copyright/) upstream, [How to Choose a Camera: Constraints Before Brands](https://tools.tvcn.org/en/article/camera-choice/) downstream and [Brand Film Breakdown: Build a World in Ninety Seconds](https://formats.tvcn.org/en/article/brand-film-breakdown/) sideways.
+
 ## References and further reading
 
 - [S16] [BBC: Editorial Guidelines](https://www.bbc.co.uk/editorialguidelines/) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A usable 45-second segment table" section against BBC editorial guidelines, not platform growth rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

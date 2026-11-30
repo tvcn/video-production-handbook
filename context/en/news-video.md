@@ -122,6 +122,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <ul><li>Reporter footage and user reposts are labeled.</li><li>A second independent source, original uploader, time, and place were sought.</li><li>Unverified images are marked unverified with no definite conclusion.</li></ul>
 
 <!-- SOURCES_START -->
+Read [News Case: Verify Before You Roll](https://tvcn.org/en/article/case-news/) upstream, [News Structure: Scene First, Verification Second](https://formats.tvcn.org/en/article/news-structure/) downstream and [Statistics Video: Did the Chart Lie?](https://context.tvcn.org/en/article/statistics-video/) sideways.
+
 ## References and further reading
 
 - [S01] [UNESCO: Media and Information Literacy](https://www.unesco.org/mil4teachers/en/module1) — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Put "happening now" in the first frame" section against media and information literacy framework, not platform-specific rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.

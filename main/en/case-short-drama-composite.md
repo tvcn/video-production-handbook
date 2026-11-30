@@ -155,6 +155,8 @@ Download and duplicate the [vertical short-drama beat, continuity and low-cost s
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [Short Drama: A Hook Every Thirty Seconds](https://story.tvcn.org/en/article/short-drama-script/) upstream, [Short Drama Template: A Hook Every Thirty Seconds](https://formats.tvcn.org/en/article/short-drama-template/) downstream and [Vertical series case: twelve episodes in one room](https://tvcn.org/en/article/case-vertical-series-composite/) sideways.
+
 ## Experience note
 
 This page is an anonymised composite teaching review that merges and rewrites multiple similar vertical short-drama projects. People, places, clients and amounts do not correspond to one real project, and there are no real client data, client quotations or effectiveness statistics. Equipment, budget, crew size, duration and delivery outcomes are teaching assumptions. It organises native vertical composition, single-beat planning, cross-episode continuity and local rain-effect experience only; it does not claim a platform recommendation test, audience study or device performance test. The original page has no external source that substantiates these specific methods, so it remains experience with source references removed. The vertical-drama overview is linked only for intent division, not as evidence for this page's twelve-episode schedule or budget.

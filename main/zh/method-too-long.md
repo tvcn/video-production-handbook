@@ -125,6 +125,8 @@ source_kind: experience
 <!-- DEEP_DIVE_END -->
 
 <!-- SOURCES_START -->
+上游读 [纪录片伦理：拍脆弱的人](https://context.tvcn.org/article/documentary-ethics/)，下游读 [提案：先让人看见片子](https://tools.tvcn.org/article/treatment/)，横向读 [一场戏没变化](https://tvcn.org/article/method-scene-boring/)。
+
 ## 经验说明
 
 经验说明：本页来自 3 个单人或 2–3 人小组项目的现场复盘，预算与周期明确；只讨论「片子太长」的判断顺序，不含外部实验室测试；不适用于多机位、工会剧组、特技或高风险场景。

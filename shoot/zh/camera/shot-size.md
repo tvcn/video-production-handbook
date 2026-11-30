@@ -147,6 +147,8 @@ verified: 2026-11-28
 - 最终以交付画幅在目标屏幕与观看距离下的可读性、动作完整性和前后镜头衔接验收；名称不保证观众感受。
 
 <!-- SOURCES_START -->
+上游读 [屏幕尺寸与观看距离：先算，再定景别](https://context.tvcn.org/article/screen-size/)，下游读 [画幅比计算器：最大裁切不等于安全构图](https://tools.tvcn.org/article/aspect-calculator/)，横向读 [场景空间记录：把人物、家具、入口和视线量出来](https://shoot.tvcn.org/article/scene-space/)。
+
 ## 经验说明
 
 本页将信息任务、裁切记录与目标观看检查整理成现场方法，没有新增设备实测或可复核项目样本。适用于能够排练、拍基线并做最终画幅预览的常规拍摄；不包含特殊镜头安全、平台编码参数或未经确认的自动重裁切承诺。

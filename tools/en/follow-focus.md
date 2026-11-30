@@ -123,6 +123,8 @@ The template carries floor marks, ten pull landings, error counts and autofocus 
 - Lens throw, camera position and team habits change the technique; accept against playback and delivery standards on set.
 
 <!-- SOURCES_START -->
+Read [Sports case: unrepeatable moments, telephoto and safety](https://tvcn.org/en/article/case-sports-composite/) upstream, [Shutter Angle: The Amount of Blur](https://shoot.tvcn.org/en/article/shutter-angle/) downstream and [Wireless Video: Latency and Interference](https://tools.tvcn.org/en/article/wireless-video/) sideways.
+
 ## Experience note
 
 Experience note: this page draws on anonymised, composite gear trials and on-set playbacks, under the listed lens and follow focus once indoors and once outdoors; it covers the selection and use limits of "Follow Focus: One Hand Can Follow", not an external laboratory test, unlisted models, unit-level QC, warranty/rental contracts or safety certification. The five-centimetre error and floor marks in the text are judgement examples, not measurements.

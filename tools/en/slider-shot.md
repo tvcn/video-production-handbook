@@ -115,6 +115,8 @@ The template has a condition sheet, step log, failure attribution and acceptance
 <!-- INTENT_SCOPE -->
 
 <!-- SOURCES_START -->
+Read [Sports case: unrepeatable moments, telephoto and safety](https://tvcn.org/en/article/case-sports-composite/) upstream, [Shutter Angle: The Amount of Blur](https://shoot.tvcn.org/en/article/shutter-angle/) downstream and [H.264 Export: Bitrate and Compatibility](https://tools.tvcn.org/en/article/export-h264/) sideways.
+
 ## Experience note
 
 Experience note:This page draws on 4 production reviews under the listed software/camera versions and delivery platform; it covers the operating order for "Slider Shot: Head, Body, Tail", not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.
