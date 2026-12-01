@@ -22,7 +22,7 @@ format: handbook
 authors: [TVCN 编辑部]
 last_verified: '2026-12-01'
 review_due: '2027-06-01'
-related: []
+related: [main.method.delivery-gate, shoot.production.shot-list, main.playbook.spine-phone-75s]
 verified: 2026-12-01
 source_kind: experience
 sources: []
@@ -82,5 +82,10 @@ sources: []
 - [ ] 生成镜头逐镜标注
 - [ ] 下一个人不用问就能继续
 
+## 边界
+
+六次交接适合一人多岗或小型团队；不解决跨公司合同、付款与版权转让，也不能代替平台账号权限管理。团队已有正式制片流程时，把本页的文件名与回执字段并入现有表单，不要另起一套。
+
 <!-- SOURCES_START -->
+经验说明：八角色与六次交接是对站内镜头表、素材、剪辑、审片与交付方法的组合整理；交接次数、文件名与回执字段为教学设定，不对应单一团队或客户项目，也不声称行业标准。
 <!-- SOURCES_END -->

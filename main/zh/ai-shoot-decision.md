@@ -22,7 +22,7 @@ format: handbook
 authors: [TVCN 编辑部]
 last_verified: '2026-12-01'
 review_due: '2027-06-01'
-related: []
+related: [main.method.method-ai-rights, context.law.ai-label-law, main.method.delivery-gate]
 verified: 2026-12-01
 source_kind: experience
 sources: []
@@ -84,4 +84,5 @@ sources: []
 - [ ] 下一个人能按路线卡继续做
 
 <!-- SOURCES_START -->
+经验说明：路线由三问与可观察证据推导，组合自站内既有的授权、证据与交付判据；三问顺序、分支页面与「工具排在路线之后」为教学设定，不是平台规则或客户项目统计。本页不新增未经核实的生成内容披露要求。
 <!-- SOURCES_END -->

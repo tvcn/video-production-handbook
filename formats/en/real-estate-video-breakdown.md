@@ -58,7 +58,7 @@ Follow these six stages to take "Real Estate & Space Breakdown: Six Beats in Pra
 
 > Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page’s worked example and decision table.
 
-AI route：[AI route](https://ai.tvcn.org/en/travel/) — decide what can be generated and label generated shots.
+AI route:[AI route](https://ai.tvcn.org/en/travel/) — decide what can be generated and label generated shots.
 
 ## Start with the answer
 

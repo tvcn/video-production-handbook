@@ -68,7 +68,7 @@ Follow these six stages to take "Talking Head: Make One 60-Second Idea Verifiabl
 
 > Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page’s worked example and decision table.
 
-AI route：[AI route](https://ai.tvcn.org/en/short/talking-head/) — decide what can be generated and label generated shots.
+AI route:[AI route](https://ai.tvcn.org/en/short/talking-head/) — decide what can be generated and label generated shots.
 
 ## Start with the answer
 

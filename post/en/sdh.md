@@ -78,7 +78,7 @@ Conditions: SDH names speakers
 | 2 | Write ambience as [door], [rain], and music as [music] | Door, rain, music, and other key sounds appear in the captions |
 | 3 | Check placement and reading speed; captions never cover mouths or hands | Captions stay off mouths and hands, within two lines, and read at pace |
 
-Recompute: label 3 speaker types, write ambience in brackets, keep captions within 2 lines, and review 30 seconds of footage so mouths and hands stay visible.
+Recompute: label 3 speaker types, write ambience in brackets, keep captions within 2 lines, and check 3 caption clips for 10 seconds each so mouths and hands stay visible.
 
 ## Decision table
 

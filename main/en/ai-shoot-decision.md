@@ -22,7 +22,7 @@ format: handbook
 authors: [TVCN editors]
 last_verified: '2026-12-01'
 review_due: '2027-06-01'
-related: []
+related: [main.method.method-ai-rights, context.law.ai-label-law, main.method.delivery-gate]
 verified: 2026-12-01
 source_kind: experience
 sources: []
@@ -84,4 +84,5 @@ Recompute: answer 3 checks, film 2 clips, use 1 change, and keep 0 clips as evid
 - [ ] The next person can continue from the route card
 
 <!-- SOURCES_START -->
+Experience note: the route is derived from three questions and observable evidence, combining existing rights, evidence and delivery checks on this site. The order of questions, branch pages and the rule that tools follow the route are teaching conventions, not platform rules or client statistics. No unverified disclosure requirements are added.
 <!-- SOURCES_END -->

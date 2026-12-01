@@ -179,3 +179,7 @@ On day 3 the student could not complete the L1 exercise. Returning to the goal-d
 
 - The five minutes, four parts, eight shots, timecodes and filenames are exercise data, not measurements or a client project; they let artifacts line up.
 - Criteria come from existing pages such as [Course video](https://formats.tvcn.org/en/article/deep-course-video/), [3-2-1 backup](https://tools.tvcn.org/en/article/backup-3-2-1/) and [Subtitle CPS](https://tools.tvcn.org/en/article/subtitle-cps/); no unverified platform rules are added.
+
+<!-- SOURCES_START -->
+Experience note: the five minutes, four parts, eight shots and filenames are exercise data. Student review and subtitle-CPS criteria come from existing method pages on this site; they do not describe a real course or student result.
+<!-- SOURCES_END -->

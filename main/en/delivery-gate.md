@@ -22,7 +22,7 @@ format: handbook
 authors: [TVCN editors]
 last_verified: '2026-12-01'
 review_due: '2027-06-01'
-related: []
+related: [main.method.role-handoff, post.delivery.mastering, tools.delivery.delivery-specs]
 verified: 2026-12-01
 source_kind: experience
 sources: []
@@ -80,5 +80,10 @@ Recompute: derive 6 deliverables from 1 master, pass 3 replay points, verify 2 a
 - [ ] The receipt includes checksums and is archived
 - [ ] The next person can find each version by filename
 
+## Limits
+
+This six-file package helps one person or a small team hand off a single master. It does not replace a platform encoding spec and does not make rights decisions for you. When a platform changes its specs or a client supplies a delivery sheet, follow the written requirement and keep only the versioning and receipt practice from this page.
+
 <!-- SOURCES_START -->
+Experience note: the six deliverables and their checks combine existing delivery-risk, subtitle and accessibility methods on this site, turning a single export into an inspectable file package. Filenames, version fields and receipts are teaching conventions, not one client workflow or a claim about platform specs.
 <!-- SOURCES_END -->

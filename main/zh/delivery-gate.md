@@ -22,7 +22,7 @@ format: handbook
 authors: [TVCN 编辑部]
 last_verified: '2026-12-01'
 review_due: '2027-06-01'
-related: []
+related: [main.method.role-handoff, post.delivery.mastering, tools.delivery.delivery-specs]
 verified: 2026-12-01
 source_kind: experience
 sources: []
@@ -80,5 +80,10 @@ sources: []
 - [ ] 回执含校验值并归档
 - [ ] 下一个人能按文件名找到对应版本
 
+## 边界
+
+这套六件套适合一个人或小团队把一条母版交清楚；它不替代平台自身的编码规格，也不替你做版权与授权判断。平台规格变化或客户另有交付表时，以对方书面要求为准，只保留本页的版本号与回执做法。
+
 <!-- SOURCES_START -->
+经验说明：六种交付物与验收动作组合自站内交付风险、字幕与无障碍方法，用于把「导出一次」拆成可检查的文件包；文件名、版本号与回执字段是教学设定，不对应单一客户流程，也不声称平台规格。
 <!-- SOURCES_END -->

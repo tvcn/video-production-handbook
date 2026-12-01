@@ -56,7 +56,7 @@ Follow these six stages to take "News Breakdown: Keep the Unknown in Ninety Seco
 
 > Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page’s worked example and decision table.
 
-AI route：[AI route](https://ai.tvcn.org/en/short/15s/) — decide what can be generated and label generated shots.
+AI route:[AI route](https://ai.tvcn.org/en/short/15s/) — decide what can be generated and label generated shots.
 
 ## Start with the answer
 

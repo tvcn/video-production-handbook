@@ -22,7 +22,7 @@ format: handbook
 authors: [TVCN editors]
 last_verified: '2026-12-01'
 review_due: '2027-06-01'
-related: []
+related: [main.method.delivery-gate, shoot.production.shot-list, main.playbook.spine-phone-75s]
 verified: 2026-12-01
 source_kind: experience
 sources: []
@@ -82,5 +82,10 @@ Recompute: make 6 handoffs, fill 6 shot rows, generate 1 transition, and deliver
 - [ ] Generated shots are labelled one by one
 - [ ] The next person can continue without asking
 
+## Limits
+
+Six handoffs fit one person wearing several hats or a small team. They do not settle cross-company contracts, payment or rights transfers, and do not replace platform account permissions. If a team already runs a formal production workflow, fold these filenames and receipt fields into its existing forms instead of starting a second system.
+
 <!-- SOURCES_START -->
+Experience note: eight roles and six handoffs organise existing shot-list, media, edit, review and delivery methods on this site. The handoff count, filenames and receipt fields are teaching conventions, not one team or client project, and are not presented as an industry standard.
 <!-- SOURCES_END -->

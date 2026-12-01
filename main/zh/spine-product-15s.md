@@ -178,3 +178,7 @@ related: [main.spine.spine-phone-75s, formats.ad.product-ad, context.literacy.mu
 
 - 15 秒、6 镜、时间码与文件名是演练数据，不是实测或客户项目；数值让跨阶段产物可对齐。
 - 判据来自 [产品广告](https://formats.tvcn.org/article/product-ad/)、[3-2-1 备份](https://tools.tvcn.org/article/backup-3-2-1/) 与 [字幕 CPS](https://tools.tvcn.org/article/subtitle-cps/) 等既有页面；平台规则以原页登记为准。
+
+<!-- SOURCES_START -->
+经验说明：15 秒、6 镜、演示段 7 秒与文件名是演练数据，卖点证据与竖版安全区判据来自站内既有方法页；不对应真实产品或投放结果。
+<!-- SOURCES_END -->

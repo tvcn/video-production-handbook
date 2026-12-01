@@ -79,7 +79,7 @@ Conditions: The master is the single trusted source;
 | 2 | Derive platform, vertical, and subtitle versions from it; never edit backward | Every platform version traces back to the same master with no backward overwrite |
 | 3 | Confirm the master opens, plays, and relinks before delivery | The master opens, plays, and relinks on a clean machine. |
 
-Recompute: derive 3 versions from 1 master, keep 1 copy offline, and confirm that 30 seconds of footage relinks on a clean machine after only the filename changes.
+Recompute: keep 2 copies of the master with 1 offline, derive 3 versions from it, and pass 3 relink checks on a clean machine using only filenames.
 
 ## Decision table
 

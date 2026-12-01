@@ -78,7 +78,7 @@ Conditions: Scopes answer three things: dead blacks
 | 2 | Put the skin line inside the vector scope's skin zone | The skin line sits in the skin zone without a red or green shift |
 | 3 | If it skews red, lower saturation or adjust white balance; do not guess by eye | Before-and-after scope grabs show a change that maps to a specific parameter |
 
-Recompute: keep black above 0 and white below 100, take 2 screenshots before and after the change, and recheck 30 seconds of footage so the difference maps to a specific parameter.
+Recompute: keep black at or above 0 and white at or below 100, take 2 scope checks before and after the change, and make 1 parameter change at a time so the difference maps to a specific setting.
 
 ## Decision table
 

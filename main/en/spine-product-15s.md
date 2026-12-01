@@ -180,3 +180,7 @@ On day 1 the claim was written as "lasts ten years", but nothing on set could pr
 
 - The 15 seconds, six shots, timecodes and filenames are exercise data, not measurements or a client project; they let cross-stage artifacts line up.
 - Criteria come from existing pages such as [Product ad](https://formats.tvcn.org/en/article/product-ad/), [3-2-1 backup](https://tools.tvcn.org/en/article/backup-3-2-1/) and [Subtitle CPS](https://tools.tvcn.org/en/article/subtitle-cps/); platform rules follow the source pages.
+
+<!-- SOURCES_START -->
+Experience note: the 15 seconds, six shots, seven-second demo and filenames are exercise data. Proof-of-claim and vertical safe-area criteria come from existing method pages on this site; they do not describe a real product or campaign result.
+<!-- SOURCES_END -->

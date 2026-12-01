@@ -183,3 +183,7 @@ This page does not pass itself off as client footage. The figure below is an eig
 
 - The 75 seconds, eight shots, timecodes and filenames are fixed data for the exercise, not measurements or a client project; they let cross-stage artifacts line up.
 - Criteria come from existing method pages such as [One-line story](https://story.tvcn.org/en/article/logline/), [3-2-1 backup](https://tools.tvcn.org/en/article/backup-3-2-1/) and [Subtitle CPS](https://tools.tvcn.org/en/article/subtitle-cps/); this page adds no unverified platform rules.
+
+<!-- SOURCES_START -->
+Experience note: the 75 seconds, eight shots, timecodes and filenames are fixed data for a cross-stage exercise, not measurements or a client project. Criteria combine existing method pages on this site; platform specs follow the registered source pages.
+<!-- SOURCES_END -->

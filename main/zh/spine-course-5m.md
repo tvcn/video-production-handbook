@@ -178,3 +178,7 @@ related: [main.spine.spine-phone-75s, formats.deep-course-video, tools.calculato
 
 - 5 分钟、4 段、8 镜、时间码与文件名是演练数据，不是实测或客户项目；数值让跨阶段产物可对齐。
 - 判据来自 [课程视频](https://formats.tvcn.org/article/deep-course-video/)、[3-2-1 备份](https://tools.tvcn.org/article/backup-3-2-1/) 与 [字幕 CPS](https://tools.tvcn.org/article/subtitle-cps/) 等既有页面；不新增未经核实的平台规则。
+
+<!-- SOURCES_START -->
+经验说明：5 分钟、4 段、8 镜与文件名是演练数据；学生复核与字幕 CPS 判据来自站内既有方法页，不对应真实课程或学生成绩。
+<!-- SOURCES_END -->

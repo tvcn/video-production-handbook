@@ -182,3 +182,7 @@ related: [main.paths.first-film, story.story.logline, shoot.shot.shot-list, tool
 
 - 本页的 75 秒、8 镜、时间码与文件名是为演练设定的固定数据，不是实测或客户项目；数值用于让跨阶段产物可对齐。
 - 判据来自站内的 [一句话故事](https://story.tvcn.org/article/logline/)、[3-2-1 备份](https://tools.tvcn.org/article/backup-3-2-1/) 与 [字幕 CPS](https://tools.tvcn.org/article/subtitle-cps/) 等既有方法页；本页不新增未经核实的平台规则。
+
+<!-- SOURCES_START -->
+经验说明：75 秒、8 镜、时间码与文件名是为跨阶段演练设定的固定数据，不是实测或客户项目；判据组合自站内既有方法页，平台规格以原页登记为准。
+<!-- SOURCES_END -->
