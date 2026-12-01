@@ -1,7 +1,7 @@
 # TVCN 内容仓索引 / Content Index
 
-> 1014 个 Markdown，507 对中英内容，8 个内容站，1014 篇 published，1014 个图解引用（532 个 SVG）。
-> 1014 Markdown files, 507 bilingual pairs, 8 content sites, 1014 published, 1014 diagram references (532 SVG files).
+> 1020 个 Markdown，510 对中英内容，8 个内容站，1020 篇 published，1020 个图解引用（562 个 SVG）。
+> 1020 Markdown files, 510 bilingual pairs, 8 content sites, 1020 published, 1020 diagram references (562 SVG files).
 
 本页由 `build/make-content-index.py` 生成；不要手改。机器可读版本见 [`index.json`](index.json)，仓库说明见 [`README.md`](README.md)。
 
@@ -200,9 +200,9 @@
 | 影像史与素养 / History & Literacy | [有声片：观众第一次听见对白](context/zh/sound-era.md) | [Sound Era: The Voice Arrived](context/en/sound-era.md) | 8 | [sound-era.md](context/zh/sound-era.md) | [sound-era.md](context/en/sound-era.md) |
 | 影像史与素养 / History & Literacy | [深伪识别：看脸之外看什么](context/zh/deepfake.md) | [Deepfake Detection: Look Beyond the Face](context/en/deepfake.md) | 8 | [deepfake.md](context/zh/deepfake.md) | [deepfake.md](context/en/deepfake.md) |
 
-## 中文 / Chinese（507 篇）
+## 中文 / Chinese（510 篇）
 
-### 主站 · Main（77 篇）
+### 主站 · Main（80 篇）
 
 | 标题 / Title | 类型 / Type | 路径 / Path | 文件 / File |
 | --- | --- | --- | --- |
@@ -283,6 +283,9 @@
 | [竖屏系列案例：同一场景拍十二集](main/zh/case-vertical-series-composite.md) | 案例 / Case | /article/case-vertical-series-composite/ | [case-vertical-series-composite.md](main/zh/case-vertical-series-composite.md) |
 | [旅拍 Vlog 案例：只拍一个发现](main/zh/case-vlog.md) | 案例 / Case | /article/case-vlog/ | [case-vlog.md](main/zh/case-vlog.md) |
 | [婚礼案例：誓言不能补拍](main/zh/case-wedding.md) | 案例 / Case | /article/case-wedding/ | [case-wedding.md](main/zh/case-wedding.md) |
+| [贯通主干：5 分钟课程视频](main/zh/spine-course-5m.md) | playbook / playbook | /article/spine-course-5m/ | [spine-course-5m.md](main/zh/spine-course-5m.md) |
+| [贯通主干：7 天用手机做一条 75 秒短片](main/zh/spine-phone-75s.md) | playbook / playbook | /article/spine-phone-75s/ | [spine-phone-75s.md](main/zh/spine-phone-75s.md) |
+| [贯通主干：15 秒竖版产品广告](main/zh/spine-product-15s.md) | playbook / playbook | /article/spine-product-15s/ | [spine-product-15s.md](main/zh/spine-product-15s.md) |
 
 ### 故事与编剧 · Story & Screenwriting（48 篇）
 
@@ -749,9 +752,9 @@
 | [赞助披露：广告要让人看见](context/zh/sponsorship-disclosure.md) | 素养 / Literacy | /article/sponsorship-disclosure/ | [sponsorship-disclosure.md](context/zh/sponsorship-disclosure.md) |
 | [数据视频：图表有没有骗人](context/zh/statistics-video.md) | 素养 / Literacy | /article/statistics-video/ | [statistics-video.md](context/zh/statistics-video.md) |
 
-## English（507 篇）
+## English（510 篇）
 
-### 主站 · Main（77 篇）
+### 主站 · Main（80 篇）
 
 | 标题 / Title | 类型 / Type | 路径 / Path | 文件 / File |
 | --- | --- | --- | --- |
@@ -832,6 +835,9 @@
 | [Vertical series case: twelve episodes in one room](main/en/case-vertical-series-composite.md) | 案例 / Case | /en/article/case-vertical-series-composite/ | [case-vertical-series-composite.md](main/en/case-vertical-series-composite.md) |
 | [Travel Vlog Case: One Discovery Only](main/en/case-vlog.md) | 案例 / Case | /en/article/case-vlog/ | [case-vlog.md](main/en/case-vlog.md) |
 | [Wedding Case: Vows Cannot Be Reshot](main/en/case-wedding.md) | 案例 / Case | /en/article/case-wedding/ | [case-wedding.md](main/en/case-wedding.md) |
+| [Project spine: a 5-minute course video](main/en/spine-course-5m.md) | playbook / playbook | /article/spine-course-5m/ | [spine-course-5m.md](main/en/spine-course-5m.md) |
+| [Project spine: make a 75-second film on a phone in 7 days](main/en/spine-phone-75s.md) | playbook / playbook | /article/spine-phone-75s/ | [spine-phone-75s.md](main/en/spine-phone-75s.md) |
+| [Project spine: a 15-second vertical product ad](main/en/spine-product-15s.md) | playbook / playbook | /article/spine-product-15s/ | [spine-product-15s.md](main/en/spine-product-15s.md) |
 
 ### 故事与编剧 · Story & Screenwriting（48 篇）
 

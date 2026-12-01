@@ -1,0 +1,169 @@
+---
+id: main.playbook.spine-product-15s
+site: main
+type: playbook
+lang: zh
+route_role: core
+translation_key: main.playbook.spine-product-15s
+translation_status: source
+title: "贯通主干：15 秒竖版产品广告"
+summary: "从卖点证据到竖版交付用同一组产品、镜头号、时间码和文件名走完 6 阶段；主张没有可见证据就改写，不靠音乐和形容词。"
+slug: spine-product-15s
+aliases: [spine-product-15s]
+canonical_site: main
+canonical_path: /article/spine-product-15s/
+status: published
+difficulty: beginner
+stage: project-spine
+format: playbook
+cover: /images/diagrams/zh/wf-ad-route-overview-01-zh.svg
+diagram: /images/diagrams/zh/wf-ad-route-overview-01-zh.svg
+diagram_alt: "15 秒产品广告六阶段路线：定卖点、拆六镜、备证据与授权、拍演示、改字幕、交竖版，每阶段标出产物文件名。"
+diagram_caption: "看六个阶段的顺序，比每阶段下方产物文件名，据此把卖点证据与镜头号存进同一套文件。图中为 TVCN 制作示意，不是实拍。"
+authors: ["TVCN 编辑部"]
+last_verified: "2026-12-01"
+review_due: "2027-06-01"
+source_kind: experience
+related: [main.spine.spine-phone-75s, formats.ad.product-ad, context.literacy.music-license, tools.calculator.subtitle-cps]
+---
+
+<p>这是一条<strong>贯通演练主干</strong>，不是客户案例。全篇固定一组数据：一家小店、1–3 人、2 天、一件折叠桌、15 秒竖版、6 个镜头（3 秒问题、7 秒演示、3 秒结果、2 秒行动）。主张、镜头号、时间码、文件名在每阶段一致；每条主张都要有一个能拍到的证据。</p>
+
+<!-- DIAGRAM_START -->
+## 图解：先看清 6 阶段和产物
+
+<figure class="article-diagram" data-media-id="wf-ad-route-overview-01">
+  <img src="/images/diagrams/zh/wf-ad-route-overview-01-zh.svg" width="1280" height="720" alt="15 秒产品广告六阶段路线：定卖点、拆六镜、备证据与授权、拍演示、改字幕、交竖版，每阶段标出产物文件名。">
+  <figcaption>看六个阶段的顺序，比每阶段下方产物文件名，据此把卖点证据与镜头号存进同一套文件。图中为 TVCN 制作示意，不是实拍。</figcaption>
+</figure>
+<!-- DIAGRAM_END -->
+
+## 固定演练数据
+
+| 项 | 全篇固定值 | 为什么固定 |
+|---|---|---|
+| 主体 | 一家小店，1–3 人，2 天 | 约束决定只用一件产品和一个演示动作 |
+| 产品 | 折叠桌，1 件，能一秒展开 | 卖点必须是一个可见动作 |
+| 成片 | 15 秒，6 镜，竖版 | 3 秒问题 + 7 秒演示 + 3 秒结果 + 2 秒行动 |
+| 镜头号 | S01–S06，文件 `ad15_S01_t01.mp4` … | 分镜、场记、剪辑、交付用同一命名 |
+| 版本 | `ad15_v1-cut` → `ad15_v2-sub` → `ad15_master` | 粗剪、字幕、母版不覆盖 |
+| 主张 | 「一秒展开」1 条，配 1 个可见演示 | 无证据的主张先改写，不加形容词 |
+
+## 完整算例
+
+复算：6 个镜头分别 3 秒、5 秒、2 秒、3 秒、1 秒、1 秒相加为 15 秒，其中演示段 S02–S03 共 7 秒；每条主张配 1 个可见演示，6 个镜头各拍 2 条共 12 条素材，按 3 份、2 种介质、1 份异地做备份。
+
+## 6 阶段作业表
+
+### 阶段 1 · 任务边界（第 1 天上午）
+
+- 必读：[产品广告](https://formats.tvcn.org/article/product-ad/)、[来源核查](https://context.tvcn.org/article/source-check/)。
+- 动作：把卖点写成「一秒展开」，并指定 S02 的一个展开动作作为证据。
+- 产物：`brief.md`，写清 15 秒、6 镜、1 件产品、1 条主张。
+- 模板字段：`client-brief` 的卖点 / 证据 / 受众 / 限制四栏。
+- 验收：卖点能被一个镜头证明；证明不了就改写主张，不硬拍。
+
+<figure class="article-diagram" data-media-id="wf-ad-brief-stage-02">
+  <img src="/images/diagrams/zh/wf-ad-brief-stage-02-zh.svg" width="1280" height="720" alt="阶段 1 任务边界：一条卖点配一个可见证据，固定 15 秒 6 镜 1 件产品，交出 brief.md。">
+  <figcaption>看左侧卖点，比中间证据镜头，再按右侧验收写 brief.md。图为 TVCN 制作示意。</figcaption>
+</figure>
+
+### 阶段 2 · 结构设计（第 1 天上午）
+
+- 必读：[产品广告拆解](https://formats.tvcn.org/article/product-ad-breakdown/)、[分镜表](https://story.tvcn.org/article/storyboard/)。
+- 动作：拆成 S01–S06，按 3-7-3-2 分配秒数，每镜写一个动作。
+- 产物：`shot-sheet.csv`（6 行）+ `structure.md`。
+- 模板字段：`shot-list` 的镜号 / 景别 / 动作 / 秒数四栏。
+- 验收：6 镜秒数相加为 15；S02 与 S03 合起来正好 7 秒演示。
+
+<figure class="article-diagram" data-media-id="wf-ad-structure-stage-03">
+  <img src="/images/diagrams/zh/wf-ad-structure-stage-03-zh.svg" width="1280" height="720" alt="阶段 2 结构设计：六镜头 3 秒问题 7 秒演示 3 秒结果 2 秒行动，合计 15 秒。">
+  <figcaption>看六镜的时间分配，比演示段是否占 7 秒，据此核对自己的分镜。图为 TVCN 制作示意。</figcaption>
+</figure>
+
+### 阶段 3 · 开机准备（第 1 天下午）
+
+- 必读：[音乐授权](https://context.tvcn.org/article/music-license/)、[场地许可](https://context.tvcn.org/article/location-release/)。
+- 动作：确认产品状态、音乐授权、拍摄台面；锁定手机竖版画幅。
+- 产物：`prep-checklist.md` + 授权证据。
+- 模板字段：`music` 的曲目 / 授权范围 / 平台 / 证据栏。
+- 验收：演示动作能重复 3 次；音乐有可核对授权；画幅竖版。
+<figure class="article-diagram" data-media-id="wf-ad-prepare-stage-04">
+  <img src="/images/diagrams/zh/wf-ad-prepare-stage-04-zh.svg" width="1280" height="720" alt="阶段 3 开机准备：确认产品状态、音乐授权、拍摄台面，锁定竖版画幅，交出 prep-checklist.md。">
+  <figcaption>看三项准备与画幅，比清单是否打勾，据此决定是否开机。图为 TVCN 制作示意。</figcaption>
+</figure>
+
+<figure class="article-diagram" data-media-id="wf-ad-decision-branch-05">
+  <img src="/images/diagrams/zh/wf-ad-decision-branch-05-zh.svg" width="1280" height="720" alt="决策分支：卖点可拍就实拍演示，不可拍就改主张，生成画面只用于不声称实测的镜头。">
+  <figcaption>看左侧主张类型，比中间处理动作，据此决定实拍、改写还是生成。图为 TVCN 制作示意。</figcaption>
+</figure>
+
+### 阶段 4 · 拍摄（第 2 天上午）
+
+- 必读：[覆盖](https://shoot.tvcn.org/article/coverage/)、[3-2-1 备份](https://tools.tvcn.org/article/backup-3-2-1/)。
+- 动作：每镜拍 2 条，S02 展开动作连拍 3 次；报镜号，当天做备份。
+- 产物：`shoot-log.md` + `ad15_S01_t01.mp4` … `ad15_S06_t02.mp4`。
+- 模板字段：`call-sheet` 的镜号 / 条次 / 产品状态 / 备份位置。
+- 验收：每条主张都有可见演示；6 镜各有保底条；场记能对上文件名。
+
+<figure class="article-diagram" data-media-id="wf-ad-shoot-stage-06">
+  <img src="/images/diagrams/zh/wf-ad-shoot-stage-06-zh.svg" width="1280" height="720" alt="阶段 4 拍摄：每镜两条，S02 展开动作连拍三次，当天做 3-2-1 备份。">
+  <figcaption>看镜号与演示动作的对应，比场记单与文件名，据此确认每条主张都有画面证据。图为 TVCN 制作示意。</figcaption>
+</figure>
+
+### 阶段 5 · 后期（第 2 天下午）
+
+- 必读：[字幕](https://post.tvcn.org/article/subtitles/)、[母版](https://post.tvcn.org/article/mastering/)。
+- 动作：按 S01–S06 拼到 `ad15_v1-cut`；加竖版字幕；导出 `ad15_v2-sub`。
+- 产物：`edit-handoff.md` + 字幕文件。
+- 模板字段：`subtitle-cps` 的时间码 / 字数 / 读速栏。
+- 验收：字幕不挡产品；卖点字幕与画面演示同步；无错字。
+
+<figure class="article-diagram" data-media-id="wf-ad-timecode-sheet-07">
+  <img src="/images/diagrams/zh/wf-ad-timecode-sheet-07-zh.svg" width="1280" height="720" alt="15 秒广告六镜时间码接触表：S01 到 S06 各占一段，标出问题、演示、结果与行动。">
+  <figcaption>看时间码，比镜号与演示段，据此核对自己的字幕是否与画面同步。图为 TVCN 教学示意。</figcaption>
+</figure>
+
+## 一次失败与修复（主张没有证据）
+
+第 1 天写成「耐用十年」，但拍摄现场没有任何镜头能证明长期耐用。按[来源核查](https://context.tvcn.org/article/source-check/)与产品广告方法页，把主张改写为可拍的「一秒展开」，并用 S02 的展开动作作证据；改写记录进 `brief.md` 的新版本，不覆盖原稿。
+
+<figure class="article-diagram" data-media-id="wf-ad-failure-phenomenon-08">
+  <img src="/images/diagrams/zh/wf-ad-failure-phenomenon-08-zh.svg" width="1280" height="720" alt="失败现象：主张耐用十年却无可拍证据，改写为一秒展开并由 S02 演示证明。">
+  <figcaption>看左侧无证据的主张，比右侧改写后的主张与演示镜头，据此改文案而不是加形容词。图为 TVCN 制作示意。</figcaption>
+</figure>
+
+### 阶段 6 · 交付复盘（第 2 天下午）
+
+- 必读：[交付规格](https://tools.tvcn.org/article/delivery-specs/)、[封面](https://formats.tvcn.org/article/thumbnail/)。
+- 动作：导出唯一母版 `ad15_master`，派生竖版、封面、字幕版，写交付清单。
+- 产物：`delivery-manifest.md` + `review.md`。
+- 模板字段：`delivery-qc` 的母版 / 派生版本 / 校验值 / 回执栏。
+- 验收：字幕、授权、AI 披露、平台规格、母版与回执 7 道门全过。
+
+<figure class="article-diagram" data-media-id="wf-ad-deliver-stage-09">
+  <img src="/images/diagrams/zh/wf-ad-deliver-stage-09-zh.svg" width="1280" height="720" alt="阶段 6 交付：唯一母版派生竖版、封面、字幕版，七道门逐项打勾。">
+  <figcaption>看母版到下流的箭头，比七道门是否打勾，据此决定是否交付。图为 TVCN 制作示意。</figcaption>
+</figure>
+
+<figure class="article-diagram" data-media-id="wf-ad-version-chain-10">
+  <img src="/images/diagrams/zh/wf-ad-version-chain-10-zh.svg" width="1280" height="720" alt="文件版本链：ad15_v1-cut 到 v2-sub 再到唯一母版 master，平台版从母版派生可追溯。">
+  <figcaption>从左到右看版本递进，比不覆盖标注，据此给自己的文件命名。图为 TVCN 制作示意。</figcaption>
+</figure>
+
+## 交付门（缺一不可）
+
+| 门 | 本片的具体判据 | 证据文件 |
+|---|---|---|
+| 字幕 | 每行读速不过线、不挡产品、无错字 | `ad15_v2-sub` |
+| 无障碍 | 关键声音有文字说明 | SDH 版字幕 |
+| 授权 | 音乐、产品出镜与场地证据齐全 | `prep-checklist.md` |
+| AI 披露 | 若有生成镜头，逐条标注 | `brief.md` |
+| 平台规格 | 竖版尺寸、时长、码率逐项核对 | `delivery-manifest.md` |
+| 母版 | 只有一个 `ad15_master` | 母版文件 |
+| 回执 | 交付清单逐项打勾并留日期 | `review.md` |
+
+## 参考与延伸阅读 / 经验说明
+
+- 15 秒、6 镜、时间码与文件名是演练数据，不是实测或客户项目；数值让跨阶段产物可对齐。
+- 判据来自 [产品广告](https://formats.tvcn.org/article/product-ad/)、[3-2-1 备份](https://tools.tvcn.org/article/backup-3-2-1/) 与 [字幕 CPS](https://tools.tvcn.org/article/subtitle-cps/) 等既有页面；平台规则以原页登记为准。

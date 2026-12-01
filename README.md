@@ -7,29 +7,29 @@
 
 | 项目 | 数量 |
 | --- | ---: |
-| Markdown 文件 | 1014 |
-| 中英配对 | 507 |
+| Markdown 文件 | 1020 |
+| 中英配对 | 510 |
 | 内容站 | 8（主站 + 8 个二级分站） |
-| published | 1014 |
-| 带 `diagram` 字段 | 1014 |
-| 英文结构稿已审校 | 94 |
+| published | 1020 |
+| 带 `diagram` 字段 | 1020 |
+| 英文结构稿已审校 | 97 |
 | context 带来源配对 | 0 |
 | 公开来源条目 | 61 |
-| 经验型标记文件 | 320 |
+| 经验型标记文件 | 326 |
 | 带深读的配对 | 187 |
 | 深读 Markdown | 374 |
-| 模板正文逐篇重写 | 507 对 |
-| 主题专属验收 | 507 对 × 3 条 |
+| 模板正文逐篇重写 | 510 对 |
+| 主题专属验收 | 510 对 × 3 条 |
 
-当前 1014 / 1014 个文件为 `status: published`；`published` 不是“文件存在”的同义词，而是明确的发布信号。
+当前 1020 / 1020 个文件为 `status: published`；`published` 不是“文件存在”的同义词，而是明确的发布信号。
 `generator/qa-sites.mjs` 与 `generator/qa-links.mjs` 负责结构、归属、canonical、sitemap 与内链检查。
 
-94 个英文结构稿做过中英对照审校（结构、术语与无中文残留；不是第二次母语逐句润色）。
+97 个英文结构稿做过中英对照审校（结构、术语与无中文残留；不是第二次母语逐句润色）。
 context 站 0 对在文末列出延伸阅读，具体链接集中在 [`SOURCES.md`](SOURCES.md) 的 61 条来源里。
-另有 320 个文件用 `source_kind: experience` 明确标成经验型内容，不伪造外部引用。
+另有 326 个文件用 `source_kind: experience` 明确标成经验型内容，不伪造外部引用。
 187 对文章带 `depth: deep` 与 `<!-- DEEP_DIVE_START -->` 深读块，共 374 个中英文文件；深读与站点逐篇对应，不是另一套独立文章。
 
-2026-11-22 已把 507 对页面的“怎么做 / Do this”正文逐篇重写，并把每篇 3 条验收改为主题专属；中文与英文、站点与 Markdown 同步，共涉及 1014 个文件。
+2026-11-22 已把 510 对页面的“怎么做 / Do this”正文逐篇重写，并把每篇 3 条验收改为主题专属；中文与英文、站点与 Markdown 同步，共涉及 1020 个文件。
 
 ## 目录
 
@@ -43,7 +43,7 @@ formats/    片型：19 种片型的模板与拆解
 tools/      工具：器材、选购、排障、计算器
 context/    影像史与素养：历史、法律、平台、媒介素养
 images/
-  diagrams/en/   532 个 SVG，中文 532 / 英文 532；1014 个页面引用
+  diagrams/en/   562 个 SVG，中文 562 / 英文 562；1020 个页面引用
 ```
 
 每个站再按 `zh/`、`en/` 分目录；目录层级保留 `paths/`、`screenplay/`、`history/photography/`
@@ -97,11 +97,11 @@ review_due: 2027-05-20
 2. 在生成器里加一个 `media_base` 变量，发布时把 `/images/...` 重写为
    `https://content.tvcn.org/images/...` 或 `./images/...`。
 
-在未确认媒体托管方式前，不要手工改这 1014 个路径；`check-content` 会按当前约定检查前缀。
+在未确认媒体托管方式前，不要手工改这 1020 个路径；`check-content` 会按当前约定检查前缀。
 
 ## 两个非文章页
 
-`main/paths/first-film.md` 和 `tools/calculators/fov.md` 也在这 507 对里。它们的图解是编辑示意图，不是站点内联图的逐像素导出。
+`main/paths/first-film.md` 和 `tools/calculators/fov.md` 也在这 510 对里。它们的图解是编辑示意图，不是站点内联图的逐像素导出。
 
 ## 重新生成索引
 
@@ -129,7 +129,7 @@ node generator/qa-sites.mjs
 node generator/qa-links.mjs
 ```
 
-它们检查每站归属、canonical、sitemap、搜索索引、资源与内链，并核对 `index.json` 的 1014 条记录与磁盘文件一致。
+它们检查每站归属、canonical、sitemap、搜索索引、资源与内链，并核对 `index.json` 的 1020 条记录与磁盘文件一致。
 
 ## 许可
 
@@ -141,10 +141,10 @@ node generator/qa-links.mjs
 ## English
 
 This is the bilingual content repository for the TVCN video-knowledge site. It contains
-1014 Markdown files in 507 zh/en pairs, grouped into 8 content sites,
-plus 1014 diagram references backed by 532 SVG files. Every document carries a `diagram` field and a
+1020 Markdown files in 510 zh/en pairs, grouped into 8 content sites,
+plus 1020 diagram references backed by 562 SVG files. Every document carries a `diagram` field and a
 `<!-- DIAGRAM_START -->` figure block. `status` is an explicit publication signal; currently
-1014 of 1014 files are published. The machine-readable index is [`index.json`](index.json); the human-readable table of contents is
+1020 of 1020 files are published. The machine-readable index is [`index.json`](index.json); the human-readable table of contents is
 [`INDEX.md`](INDEX.md). 187 pairs carry `depth: deep` and a `<!-- DEEP_DIVE_START -->` block,
 374 files in both languages; the deep dives correspond one-to-one with site articles, not a separate set. Image paths use `/images/diagrams/<lang>/<slug>.<ext>` relative to the
 content-repo root. If the repository is deployed separately, either mount `images/` at the site root
