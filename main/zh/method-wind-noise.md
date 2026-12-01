@@ -3,6 +3,7 @@ id: main.method.method-wind-noise
 site: main
 type: template
 lang: zh
+route_role: core
 translation_key: main.method.method-wind-noise
 translation_status: source
 title: 外景风噪

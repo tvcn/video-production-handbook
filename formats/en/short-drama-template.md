@@ -3,6 +3,7 @@ id: formats.short-drama.short-drama-template.en
 site: formats
 type: article
 lang: en
+route_role: core
 translation_key: formats.short-drama.short-drama-template
 translation_status: reviewed
 title: 'Short Drama Template: A Hook Every Thirty Seconds'

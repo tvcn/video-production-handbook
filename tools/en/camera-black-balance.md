@@ -3,6 +3,7 @@ id: tools.tutorial.camera-black-balance.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.tutorial.camera-black-balance
 translation_status: reviewed
 title: 'Camera Black Balance: Do Not Bake Noise'

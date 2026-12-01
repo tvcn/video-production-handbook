@@ -3,6 +3,7 @@ id: animation.deep.deep-3d-light-material
 site: animation
 type: article
 lang: zh
+route_role: core
 translation_key: animation.deep.deep-3d-light-material
 translation_status: source
 title: 3D 灯光与材质：一次只改一个变量

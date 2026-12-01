@@ -3,6 +3,7 @@ id: main.method.method-no-coverage.en
 site: main
 type: template
 lang: en
+route_role: core
 translation_key: main.method.method-no-coverage
 translation_status: reviewed
 title: You Have No Coverage

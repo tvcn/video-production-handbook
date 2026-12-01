@@ -3,6 +3,7 @@ id: tools.capability.shotgun-mic.en
 site: tools
 type: tool
 lang: en
+route_role: core
 translation_key: tools.capability.shotgun-mic
 translation_status: reviewed
 title: 'Shotgun Mic: Point It, Get Close'

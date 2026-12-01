@@ -3,6 +3,7 @@ id: formats.interview.interview-structure
 site: formats
 type: article
 lang: zh
+route_role: support
 translation_key: formats.interview.interview-structure
 translation_status: source
 title: 访谈结构：问题比机位重要

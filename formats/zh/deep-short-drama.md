@@ -3,6 +3,7 @@ id: formats.deep.deep-short-drama
 site: formats
 type: article
 lang: zh
+route_role: core
 translation_key: formats.deep.deep-short-drama
 translation_status: source
 title: 短剧：模板、拆解、剧本

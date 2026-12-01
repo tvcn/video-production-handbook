@@ -3,6 +3,7 @@ id: main.method.method-dark-footage
 site: main
 type: template
 lang: zh
+route_role: core
 translation_key: main.method.method-dark-footage
 translation_status: source
 title: 暗部很脏

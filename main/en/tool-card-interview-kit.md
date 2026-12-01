@@ -3,6 +3,7 @@ id: main.tool.tool-card-interview-kit.en
 site: main
 type: tool
 lang: en
+route_role: core
 translation_key: main.tool.tool-card-interview-kit
 translation_status: reviewed
 title: Interview Two-Camera Kit

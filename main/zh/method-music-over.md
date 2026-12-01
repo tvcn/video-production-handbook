@@ -3,6 +3,7 @@ id: main.method.method-music-over
 site: main
 type: template
 lang: zh
+route_role: core
 translation_key: main.method.method-music-over
 translation_status: source
 title: 音乐盖对白

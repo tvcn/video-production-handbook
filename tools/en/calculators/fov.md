@@ -3,6 +3,7 @@ id: tools.calculators.fov.en
 site: tools
 type: calculator
 lang: en
+route_role: core
 translation_key: tools.calculators.fov
 translation_status: reviewed
 translation_reviewed: 2026-11-28

@@ -3,6 +3,7 @@ id: animation.stop-motion.stop-motion-set
 site: animation
 type: article
 lang: zh
+route_role: core
 translation_key: animation.stop-motion.stop-motion-set
 translation_status: source
 title: 定格布景：尺度与透视线

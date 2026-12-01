@@ -3,6 +3,7 @@ id: animation.3d.layout.en
 site: animation
 type: article
 lang: en
+route_role: core
 translation_key: animation.3d.layout
 translation_status: reviewed
 title: 'Layout: Camera and Asset Handoff'

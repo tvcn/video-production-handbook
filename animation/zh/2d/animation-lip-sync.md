@@ -3,6 +3,7 @@ id: animation.2d.animation-lip-sync
 site: animation
 type: article
 lang: zh
+route_role: core
 translation_key: animation.2d.animation-lip-sync
 translation_status: source
 title: "口型：先对辅音，再画表情"

@@ -3,6 +3,7 @@ id: main.method.method-color-cast
 site: main
 type: template
 lang: zh
+route_role: core
 translation_key: main.method.method-color-cast
 translation_status: source
 title: 偏色诊断与相邻镜头匹配

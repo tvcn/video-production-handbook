@@ -3,6 +3,7 @@ id: shoot.movement.stabilizer
 site: shoot
 type: article
 lang: zh
+route_role: core
 translation_key: shoot.movement.stabilizer
 translation_status: source
 title: 稳定器：走路的节奏

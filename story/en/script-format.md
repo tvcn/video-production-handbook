@@ -3,6 +3,7 @@ id: story.screenplay.script-format.en
 site: story
 type: article
 lang: en
+route_role: core
 translation_key: story.screenplay.script-format
 translation_status: reviewed
 title: 'Script Format: Make the Whole Crew Read It the Same Way'

@@ -3,6 +3,7 @@ id: tools.tutorial.color-checker
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.tutorial.color-checker
 translation_status: source
 title: 色卡拍摄：后期对色

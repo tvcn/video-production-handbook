@@ -3,6 +3,7 @@ id: post.deep-dialogue-edit
 site: post
 type: article
 lang: en
+route_role: core
 translation_key: post.deep-dialogue-edit
 translation_status: reviewed
 title: 'Dialogue Editing: Let the Pause Speak'

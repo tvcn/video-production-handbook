@@ -4,6 +4,7 @@ id: "main.method.method-wind-noise.en"
 site: "main"
 type: "template"
 lang: "en"
+route_role: core
 translation_key: "main.method.method-wind-noise"
 translation_status: "reviewed"
 title: "Wind Noise Outside"

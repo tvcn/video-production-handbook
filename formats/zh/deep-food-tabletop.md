@@ -3,6 +3,7 @@ id: formats.deep.deep-food-tabletop
 site: formats
 type: article
 lang: zh
+route_role: core
 translation_key: formats.deep.deep-food-tabletop
 translation_status: source
 title: 美食桌面：模板、结构、拆解

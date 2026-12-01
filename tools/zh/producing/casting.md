@@ -3,6 +3,7 @@ id: tools.producing.casting
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.producing.casting
 translation_status: source
 title: "选角工作手册：同意、试镜、关系与替代方案"

@@ -3,6 +3,7 @@ id: main.method.method-quote-low.en
 site: main
 type: template
 lang: en
+route_role: core
 translation_key: main.method.method-quote-low
 translation_status: reviewed
 title: Your Quote Is Too Low

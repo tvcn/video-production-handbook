@@ -3,6 +3,7 @@ id: main.case.case-music-performance-composite
 site: main
 type: case
 lang: en
+route_role: core
 translation_key: main.case.case-music-performance-composite
 translation_status: source
 title: 'Music performance case: clear rights, sync picture and sound'

@@ -3,6 +3,7 @@ id: shoot.virtual-production.led-virtual-production.en
 site: shoot
 type: article
 lang: en
+route_role: core
 translation_key: shoot.virtual-production.led-virtual-production
 translation_status: reviewed
 title: 'LED Virtual Production: Wall, Tracking, Sync, and Color'

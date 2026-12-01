@@ -3,6 +3,7 @@ id: story.directing.directing-debut
 site: story
 type: article
 lang: zh
+route_role: core
 translation_key: story.directing.directing-debut
 translation_status: source
 title: 第一次当导演：先保表演，再保机位

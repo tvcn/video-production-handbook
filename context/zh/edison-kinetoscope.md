@@ -3,6 +3,7 @@ id: context.history.edison-kinetoscope
 site: context
 type: history
 lang: zh
+route_role: reference
 translation_key: context.history.edison-kinetoscope
 translation_status: source
 title: 爱迪生 Kinetoscope：一个人看的电影

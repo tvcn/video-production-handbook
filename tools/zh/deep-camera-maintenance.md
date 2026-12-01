@@ -3,6 +3,7 @@ id: tools.deep-camera-maintenance
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.deep-camera-maintenance
 translation_status: source
 title: '器材维护：开机前、收工后与存放'

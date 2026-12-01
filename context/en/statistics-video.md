@@ -3,6 +3,7 @@ id: context.literacy.statistics-video.en
 site: context
 type: literacy
 lang: en
+route_role: core
 translation_key: context.literacy.statistics-video
 translation_status: reviewed
 title: 'Statistics Video: Did the Chart Lie?'

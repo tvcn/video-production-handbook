@@ -3,6 +3,7 @@ id: shoot.art.set-dressing.en
 site: shoot
 type: article
 lang: en
+route_role: core
 translation_key: shoot.art.set-dressing
 translation_status: reviewed
 title: 'Set Dressing: Props Tell the Character'

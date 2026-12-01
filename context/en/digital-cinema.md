@@ -3,6 +3,7 @@ id: context.history.digital-cinema.en
 site: context
 type: history
 lang: en
+route_role: reference
 translation_key: context.history.digital-cinema
 translation_status: reviewed
 title: 'Digital Cinema: Film Left the Projector'

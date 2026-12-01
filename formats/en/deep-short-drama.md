@@ -3,6 +3,7 @@ id: formats.deep.deep-short-drama
 site: formats
 type: article
 lang: en
+route_role: core
 translation_key: formats.deep.deep-short-drama
 translation_status: source
 title: 'Short drama: template, breakdown, script'

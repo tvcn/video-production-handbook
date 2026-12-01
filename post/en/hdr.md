@@ -3,6 +3,7 @@ id: post.color.hdr.en
 site: post
 type: article
 lang: en
+route_role: core
 translation_key: post.color.hdr
 translation_status: reviewed
 title: 'HDR: You Need HDR on Set and in the Room'

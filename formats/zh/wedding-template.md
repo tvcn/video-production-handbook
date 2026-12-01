@@ -3,6 +3,7 @@ id: formats.wedding.wedding-template
 site: formats
 type: article
 lang: zh
+route_role: core
 translation_key: formats.wedding.wedding-template
 translation_status: source
 title: 婚礼模板：开场、仪式、祝福

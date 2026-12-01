@@ -3,6 +3,7 @@ id: post.delivery.mastering.en
 site: post
 type: article
 lang: en
+route_role: core
 translation_key: post.delivery.mastering
 translation_status: reviewed
 title: 'Mastering: One File to Rule the Delivery'

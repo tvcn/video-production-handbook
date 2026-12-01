@@ -3,6 +3,7 @@ id: main.method.method-transition-jarring
 site: main
 type: template
 lang: zh
+route_role: core
 translation_key: main.method.method-transition-jarring
 translation_status: source
 title: 转场很硬

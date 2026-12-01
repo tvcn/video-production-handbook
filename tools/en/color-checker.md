@@ -3,6 +3,7 @@ id: tools.tutorial.color-checker.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.tutorial.color-checker
 translation_status: reviewed
 title: 'Color Checker: Shoot It Before the Scene'

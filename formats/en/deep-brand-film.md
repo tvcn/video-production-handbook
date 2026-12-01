@@ -3,6 +3,7 @@ id: formats.deep.deep-brand-film
 site: formats
 type: article
 lang: en
+route_role: core
 translation_key: formats.deep.deep-brand-film
 translation_status: source
 title: 'Brand film: template, breakdown, corporate structure'

@@ -3,6 +3,7 @@ id: formats.news.news-structure
 site: formats
 type: article
 lang: zh
+route_role: core
 translation_key: formats.news.news-structure
 translation_status: source
 title: 新闻结构：先给现场，再给核实

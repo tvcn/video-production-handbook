@@ -3,6 +3,7 @@ id: post.editing.cutting-points
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.editing.cutting-points
 translation_status: source
 title: "剪辑点：信息、动作、视线与声音的交接"

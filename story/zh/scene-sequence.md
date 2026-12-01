@@ -3,6 +3,7 @@ id: story.story.scene-sequence
 site: story
 type: article
 lang: zh
+route_role: core
 translation_key: story.story.scene-sequence
 translation_status: source
 title: 场景序列：三场戏推一个变化

@@ -3,6 +3,7 @@ id: post.sound.room-tone
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.sound.room-tone
 translation_status: source
 title: "环境音：同条件录音、切点连续与场景转换"

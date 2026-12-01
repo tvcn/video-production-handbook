@@ -3,6 +3,7 @@ id: tools.capability.video-assist.en
 site: tools
 type: tool
 lang: en
+route_role: core
 translation_key: tools.capability.video-assist
 translation_status: reviewed
 title: 'Video Assist: Playback on Set'

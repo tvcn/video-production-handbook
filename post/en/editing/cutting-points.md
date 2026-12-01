@@ -3,6 +3,7 @@ id: post.editing.cutting-points.en
 site: post
 type: article
 lang: en
+route_role: core
 translation_key: post.editing.cutting-points
 translation_status: reviewed
 translation_reviewed: 2026-11-28

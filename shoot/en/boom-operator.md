@@ -3,6 +3,7 @@ id: shoot.sound.boom-operator.en
 site: shoot
 type: article
 lang: en
+route_role: core
 translation_key: shoot.sound.boom-operator
 translation_status: reviewed
 title: 'Boom Operator: Follow the Action, Not the Line'

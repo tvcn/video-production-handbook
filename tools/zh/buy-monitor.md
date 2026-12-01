@@ -3,6 +3,7 @@ id: tools.guide.buy-monitor
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.guide.buy-monitor
 translation_status: source
 title: 购买监视器：亮度、色域与延迟

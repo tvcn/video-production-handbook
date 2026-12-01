@@ -3,6 +3,7 @@ id: shoot.camera.shutter-angle.en
 site: shoot
 type: article
 lang: en
+route_role: core
 translation_key: shoot.camera.shutter-angle
 translation_status: reviewed
 title: 'Shutter Angle: The Amount of Blur'

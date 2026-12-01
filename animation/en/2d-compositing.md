@@ -3,6 +3,7 @@ id: animation.2d.2d-compositing.en
 site: animation
 type: article
 lang: en
+route_role: core
 translation_key: animation.2d.2d-compositing
 translation_status: reviewed
 title: '2D Compositing: Separate Background, Character, Light'

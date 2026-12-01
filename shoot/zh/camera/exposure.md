@@ -3,6 +3,7 @@ id: shoot.camera.exposure
 site: shoot
 type: article
 lang: zh
+route_role: core
 translation_key: shoot.camera.exposure
 translation_status: source
 title: "曝光三角：先把高光保住"

@@ -3,6 +3,7 @@ id: context.history.dslr-video
 site: context
 type: history
 lang: zh
+route_role: reference
 translation_key: context.history.dslr-video
 translation_status: source
 title: 单反拍视频：电影感下沉

@@ -3,6 +3,7 @@ id: story.screenplay.three-act
 site: story
 type: article
 lang: zh
+route_role: core
 translation_key: story.screenplay.three-act
 translation_status: source
 title: "三幕片的骨架：把人物往墙上逼"

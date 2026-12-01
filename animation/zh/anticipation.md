@@ -3,6 +3,7 @@ id: animation.principles.anticipation
 site: animation
 type: article
 lang: zh
+route_role: core
 translation_key: animation.principles.anticipation
 translation_status: source
 title: 预备动作：让观众先知道

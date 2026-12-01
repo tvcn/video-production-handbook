@@ -3,6 +3,7 @@ id: story.deep-silent-scene
 site: story
 type: article
 lang: en
+route_role: core
 translation_key: story.deep-silent-scene
 translation_status: reviewed
 title: 'The Silent Scene: Tell It Without Dialogue'

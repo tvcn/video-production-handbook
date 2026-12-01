@@ -3,6 +3,7 @@ id: tools.capability.nle-compare.en
 site: tools
 type: tool
 lang: en
+route_role: core
 translation_key: tools.capability.nle-compare
 translation_status: reviewed
 title: 'Choosing an NLE: Start With the Project'

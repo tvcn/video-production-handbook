@@ -3,6 +3,7 @@ id: main.path.path-distribution
 site: main
 type: path
 lang: zh
+route_role: core
 translation_key: main.path.path-distribution
 translation_status: source
 title: 发布与运营

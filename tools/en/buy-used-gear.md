@@ -3,6 +3,7 @@ id: tools.guide.buy-used-gear.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.guide.buy-used-gear
 translation_status: reviewed
 title: 'Buying Used Gear: Shutter, Sensor, and Service'

@@ -3,6 +3,7 @@ id: tools.guide.rent-camera.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.guide.rent-camera
 translation_status: reviewed
 title: 'Renting a Camera: Insurance, Deposit, Check'

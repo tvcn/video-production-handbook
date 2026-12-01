@@ -3,6 +3,7 @@ id: animation.2d.2d-camera
 site: animation
 type: article
 lang: zh
+route_role: core
 translation_key: animation.2d.2d-camera
 translation_status: source
 title: 二维运镜：pan 与 multiplane

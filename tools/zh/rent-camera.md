@@ -3,6 +3,7 @@ id: tools.guide.rent-camera
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.guide.rent-camera
 translation_status: source
 title: 租相机：保险、押金、检查

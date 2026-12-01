@@ -3,6 +3,7 @@ id: tools.capability.nas
 site: tools
 type: tool
 lang: zh
+route_role: core
 translation_key: tools.capability.nas
 translation_status: source
 title: NAS：团队共享

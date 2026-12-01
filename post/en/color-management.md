@@ -3,6 +3,7 @@ id: post.color.color-management.en
 site: post
 type: article
 lang: en
+route_role: core
 translation_key: post.color.color-management
 translation_status: reviewed
 title: 'Color Management: Put the LUT in the Right Place'

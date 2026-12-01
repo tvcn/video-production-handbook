@@ -3,6 +3,7 @@ id: tools.capability.nas.en
 site: tools
 type: tool
 lang: en
+route_role: core
 translation_key: tools.capability.nas
 translation_status: reviewed
 title: 'NAS: Shared Storage, Shared Rules'

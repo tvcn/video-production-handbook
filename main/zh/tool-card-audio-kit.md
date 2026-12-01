@@ -3,6 +3,7 @@ id: main.tool.tool-card-audio-kit
 site: main
 type: tool
 lang: zh
+route_role: core
 translation_key: main.tool.tool-card-audio-kit
 translation_status: source
 title: 录音入门组合

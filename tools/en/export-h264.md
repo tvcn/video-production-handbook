@@ -3,6 +3,7 @@ id: tools.tutorial.export-h264.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.tutorial.export-h264
 translation_status: reviewed
 title: 'H.264 Export: Bitrate and Compatibility'

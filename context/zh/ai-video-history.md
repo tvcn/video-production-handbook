@@ -3,6 +3,7 @@ id: context.history.ai-video-history
 site: context
 type: history
 lang: zh
+route_role: reference
 translation_key: context.history.ai-video-history
 translation_status: source
 title: AI 影像前史：从自动处理走到可追溯生成

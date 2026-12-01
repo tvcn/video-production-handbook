@@ -3,6 +3,7 @@ id: animation.motion-graphics.mg-transition.en
 site: animation
 type: article
 lang: en
+route_role: core
 translation_key: animation.motion-graphics.mg-transition
 translation_status: reviewed
 title: 'Motion Graphics Transition: Shape to Shape'

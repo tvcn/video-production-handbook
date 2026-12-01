@@ -3,6 +3,7 @@ id: context.history.video-tape
 site: context
 type: history
 lang: zh
+route_role: reference
 translation_key: context.history.video-tape
 translation_status: source
 title: 录像带：电视可以重播

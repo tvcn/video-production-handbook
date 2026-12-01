@@ -3,6 +3,7 @@ id: story.screenplay.conflict.en
 site: story
 type: article
 lang: en
+route_role: core
 translation_key: story.screenplay.conflict
 translation_status: reviewed
 translation_reviewed: 2026-11-28

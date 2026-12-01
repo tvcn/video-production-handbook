@@ -3,6 +3,7 @@ id: shoot.exposure.waveform
 site: shoot
 type: article
 lang: zh
+route_role: core
 translation_key: shoot.exposure.waveform
 translation_status: source
 title: 波形图：看曝光，不靠感觉

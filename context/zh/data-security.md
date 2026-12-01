@@ -3,6 +3,7 @@ id: context.law.data-security
 site: context
 type: literacy
 lang: zh
+route_role: core
 translation_key: context.law.data-security
 translation_status: source
 title: 素材安全：客户隐私与泄露

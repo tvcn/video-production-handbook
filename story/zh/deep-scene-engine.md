@@ -3,6 +3,7 @@ id: story.deep.deep-scene-engine
 site: story
 type: article
 lang: zh
+route_role: core
 translation_key: story.deep.deep-scene-engine
 translation_status: source
 title: 场景发动机：欲望、障碍、转折

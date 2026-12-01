@@ -3,6 +3,7 @@ id: tools.guide.buy-audio-first
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.guide.buy-audio-first
 translation_status: source
 title: 先买录音：麦克风、底噪与增益

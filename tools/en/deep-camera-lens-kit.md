@@ -3,6 +3,7 @@ id: tools.deep.deep-camera-lens-kit
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.deep.deep-camera-lens-kit
 translation_status: source
 title: 'Camera and lens kit: one body, three lenses'

@@ -3,6 +3,7 @@ id: post.deep.deep-asset-management
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.deep.deep-asset-management
 translation_status: source
 title: 资产管理：结构、代理、版本

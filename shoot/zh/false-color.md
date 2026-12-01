@@ -3,6 +3,7 @@ id: shoot.exposure.false-color
 site: shoot
 type: article
 lang: zh
+route_role: core
 translation_key: shoot.exposure.false-color
 translation_status: source
 title: 伪色：一眼看高光

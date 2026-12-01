@@ -3,6 +3,7 @@ id: main.deep-delivery-risk
 site: main
 type: article
 lang: zh
+route_role: core
 translation_key: main.deep-delivery-risk
 translation_status: source
 title: '交付风险：从母版到客户回执'

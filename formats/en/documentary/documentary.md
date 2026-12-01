@@ -3,6 +3,7 @@ id: formats.documentary.documentary.en
 site: formats
 type: article
 lang: en
+route_role: support
 translation_key: formats.documentary.documentary
 translation_status: reviewed
 translation_reviewed: 2026-11-28
@@ -37,6 +38,23 @@ known_failures: "Check changing consent, subject withdrawal, an unrealized chang
 verified: 2026-11-28
 ---
 <!-- DIAGRAM_START -->
+
+
+## Production route
+
+Follow these six stages to take "Documentary Short: Capture a Change" from idea to a deliverable file. Open the required pages at each stage, save the listed artifact, and pass subtitle, rights, AI-disclosure, platform-spec and master-receipt gates before delivery.
+
+| Stage | Required reading | Artifact |
+|---|---|---|
+| Set the brief | [Documentary Short: Capture a Change](https://formats.tvcn.org/en/article/documentary/), [Source Check: Who Posted It First?](https://context.tvcn.org/en/article/source-check/) | `brief.md` |
+| Design structure | [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://story.tvcn.org/en/article/storyboard/), [Documentary Template: One Person, One Thing, One Change](https://formats.tvcn.org/en/article/documentary-template/) | `structure.md` |
+| Prepare to shoot | [Location Release: What the Paper Says](https://context.tvcn.org/en/article/location-release/), [Music Licensing: Sync, Performance, and Platform Libraries](https://context.tvcn.org/en/article/music-license/) | `prep-checklist.md` |
+| Shoot | [Write a Shot List Someone Else Can Run](https://shoot.tvcn.org/en/article/shot-list/) | `shoot-log.md` |
+| Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
+| Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
+
+> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page’s worked example and decision table.
+
 ## Diagram
 
 <figure class="article-diagram" data-media-id="documentary-core">

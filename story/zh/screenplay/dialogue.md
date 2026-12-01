@@ -3,6 +3,7 @@ id: story.screenplay.dialogue
 site: story
 type: article
 lang: zh
+route_role: core
 translation_key: story.screenplay.dialogue
 translation_status: source
 title: "对白：让人物用嘴争，不用嘴解释"

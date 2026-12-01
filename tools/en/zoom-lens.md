@@ -3,6 +3,7 @@ id: tools.capability.zoom-lens.en
 site: tools
 type: tool
 lang: en
+route_role: core
 translation_key: tools.capability.zoom-lens
 translation_status: reviewed
 title: 'Zoom Lens: Convenience Has a Cost'

@@ -3,6 +3,7 @@ id: tools.capability.matte-box.en
 site: tools
 type: tool
 lang: en
+route_role: core
 translation_key: tools.capability.matte-box
 translation_status: reviewed
 title: 'Matte Box: Filters and Stray Light'

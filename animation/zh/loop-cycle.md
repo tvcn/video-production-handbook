@@ -3,6 +3,7 @@ id: animation.2d.loop-cycle
 site: animation
 type: article
 lang: zh
+route_role: core
 translation_key: animation.2d.loop-cycle
 translation_status: source
 title: 循环动作：首尾怎么接

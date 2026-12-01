@@ -3,6 +3,7 @@ id: formats.corporate.corporate-video-template.en
 site: formats
 type: article
 lang: en
+route_role: core
 translation_key: formats.corporate.corporate-video-template
 translation_status: reviewed
 title: 'Corporate Video Template: One Sheet to Shoot'

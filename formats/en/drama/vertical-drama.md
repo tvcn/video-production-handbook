@@ -3,6 +3,7 @@ id: formats.drama.vertical-drama.en
 site: formats
 type: article
 lang: en
+route_role: core
 translation_key: formats.drama.vertical-drama
 translation_status: reviewed
 translation_reviewed: 2026-11-28

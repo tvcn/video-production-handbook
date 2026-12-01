@@ -3,6 +3,7 @@ id: story.directing.directing-nonactors
 site: story
 type: article
 lang: zh
+route_role: core
 translation_key: story.directing.directing-nonactors
 translation_status: source
 title: "拍不演戏的人：别让他演，给他一件事做"

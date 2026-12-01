@@ -3,6 +3,7 @@ id: formats.news.news-template
 site: formats
 type: article
 lang: zh
+route_role: core
 translation_key: formats.news.news-template
 translation_status: source
 title: 新闻模板：现场、背景、影响

@@ -3,6 +3,7 @@ id: context.history.montage.en
 site: context
 type: history
 lang: en
+route_role: reference
 translation_key: context.history.montage
 translation_status: reviewed
 title: 'Montage: Shots Learned to Mean'

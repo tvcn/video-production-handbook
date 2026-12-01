@@ -3,6 +3,7 @@ id: main.method.method-audio-hiss
 site: main
 type: template
 lang: zh
+route_role: core
 translation_key: main.method.method-audio-hiss
 translation_status: source
 title: 底噪很大

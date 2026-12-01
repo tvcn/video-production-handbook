@@ -3,6 +3,7 @@ id: story.directing.directing-nonactors.en
 site: story
 type: article
 lang: en
+route_role: core
 translation_key: story.directing.directing-nonactors
 translation_status: reviewed
 translation_reviewed: 2026-11-28

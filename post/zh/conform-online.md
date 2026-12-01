@@ -3,6 +3,7 @@ id: post.delivery.conform-online
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.delivery.conform-online
 translation_status: source
 title: Conform / Online：套底、回批与母版

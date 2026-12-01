@@ -3,6 +3,7 @@ id: main.path.path-career
 site: main
 type: path
 lang: zh
+route_role: core
 translation_key: main.path.path-career
 translation_status: source
 title: 职业与接单

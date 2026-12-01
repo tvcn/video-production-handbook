@@ -3,6 +3,7 @@ id: shoot.deep.deep-sound-rig
 site: shoot
 type: article
 lang: zh
+route_role: core
 translation_key: shoot.deep.deep-sound-rig
 translation_status: source
 title: 声音吊杆：双系统、无线、杆操

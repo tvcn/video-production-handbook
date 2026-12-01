@@ -3,6 +3,7 @@ id: post.vfx.tracking
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.vfx.tracking
 translation_status: source
 title: 跟踪：点要贴在实处

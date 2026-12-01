@@ -3,6 +3,7 @@ id: formats.vlog.vlog-structure
 site: formats
 type: article
 lang: zh
+route_role: core
 translation_key: formats.vlog.vlog-structure
 translation_status: source
 title: 旅拍 Vlog 结构：先给一个地方的理由

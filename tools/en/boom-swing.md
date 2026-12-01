@@ -3,6 +3,7 @@ id: tools.tutorial.boom-swing.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.tutorial.boom-swing
 translation_status: reviewed
 title: 'Boom Swing: Follow the Chest'

@@ -3,6 +3,7 @@ id: main.case.case-vertical-series-composite
 site: main
 type: case
 lang: zh
+route_role: core
 translation_key: main.case.case-vertical-series-composite
 translation_status: source
 title: 竖屏系列案例：同一场景拍十二集

@@ -3,6 +3,7 @@ id: story.deep.deep-performance-direction
 site: story
 type: article
 lang: zh
+route_role: core
 translation_key: story.deep.deep-performance-direction
 translation_status: source
 title: 表演指导：排练、给笔记、尺度

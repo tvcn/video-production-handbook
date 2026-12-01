@@ -3,6 +3,7 @@ id: shoot.virtual-production.led-virtual-production
 site: shoot
 type: article
 lang: zh
+route_role: core
 translation_key: shoot.virtual-production.led-virtual-production
 translation_status: source
 title: LED 虚拟拍摄：墙、跟踪、同步与色温

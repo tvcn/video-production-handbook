@@ -3,6 +3,7 @@ id: shoot.production.camera-height
 site: shoot
 type: article
 lang: zh
+route_role: core
 translation_key: shoot.production.camera-height
 translation_status: source
 title: "机位高度记录：先量眼高，再决定偏移"

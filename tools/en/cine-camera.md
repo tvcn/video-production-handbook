@@ -3,6 +3,7 @@ id: tools.capability.cine-camera.en
 site: tools
 type: tool
 lang: en
+route_role: core
 translation_key: tools.capability.cine-camera
 translation_status: reviewed
 title: 'Cine Camera: Sensor, Mount, Codec'

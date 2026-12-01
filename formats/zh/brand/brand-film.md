@@ -3,6 +3,7 @@ id: formats.brand.brand-film
 site: formats
 type: article
 lang: zh
+route_role: support
 translation_key: formats.brand.brand-film
 translation_status: source
 title: "品牌片：先让人相信一句话"
@@ -36,6 +37,23 @@ known_failures: "需主动检查：口号空泛、产品摆拍、结果无证据
 verified: 2026-11-28
 ---
 <!-- DIAGRAM_START -->
+
+
+## 制作路线
+
+按下面 6 个阶段走完，就能把「品牌片：先让人相信一句话」从想法做成可交付文件。每个阶段点开必读页，做完把产物存成表格里列出的文件；交付前必须过字幕、授权、AI 披露、平台规格与母版回执。
+
+| 阶段 | 必读页 | 本阶段交出 |
+|---|---|---|
+| 任务边界 | [品牌片：先让人相信一句话](https://formats.tvcn.org/article/brand-film/), [来源核查：这条视频最初是谁发的](https://context.tvcn.org/article/source-check/) | `brief.md` |
+| 结构设计 | [分镜表：把一句话拆成 8 个能拍的镜头](https://story.tvcn.org/article/storyboard/), [品牌片模板：主张、证据、落点](https://formats.tvcn.org/article/brand-film-template/) | `structure.md` |
+| 开机准备 | [场地许可：纸要写什么](https://context.tvcn.org/article/location-release/), [音乐授权：同步权、表演权与平台曲库](https://context.tvcn.org/article/music-license/) | `prep-checklist.md` |
+| 拍摄 | [拍摄清单写到别人能替你执行](https://shoot.tvcn.org/article/shot-list/) | `shoot-log.md` |
+| 后期 | [字幕 CPS 计算器：项目工作线不是平台规则](https://tools.tvcn.org/article/subtitle-cps/) | `edit-handoff.md` |
+| 交付复盘 | [交付规格：把平台要求变成可验收的文件](https://tools.tvcn.org/article/delivery-specs/), [发布与运营](https://tvcn.org/article/path-distribution/) | `delivery-manifest.md` |
+
+> 路线数据见 [outcome-routes.mjs](https://tvcn.org/)，这是全站统一的项目主干；具体数值与镜头以本页「完整例子」「决策表」为准。
+
 ## 图解
 
 <figure class="article-diagram" data-media-id="brand-film-core">

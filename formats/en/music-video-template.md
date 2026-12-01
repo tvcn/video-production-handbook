@@ -3,6 +3,7 @@ id: formats.music-video.music-video-template.en
 site: formats
 type: article
 lang: en
+route_role: core
 translation_key: formats.music-video.music-video-template
 translation_status: reviewed
 title: 'Music Video Template: Verse, Chorus, Memory'

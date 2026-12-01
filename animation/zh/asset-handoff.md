@@ -3,6 +3,7 @@ id: animation.pipeline.asset-handoff
 site: animation
 type: article
 lang: zh
+route_role: core
 translation_key: animation.pipeline.asset-handoff
 translation_status: source
 title: 资产交接：命名、版本、缓存

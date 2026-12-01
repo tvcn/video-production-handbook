@@ -3,6 +3,7 @@ id: shoot.movement.handheld.en
 site: shoot
 type: article
 lang: en
+route_role: core
 translation_key: shoot.movement.handheld
 translation_status: reviewed
 title: 'Handheld: Let Breathing Into the Frame'

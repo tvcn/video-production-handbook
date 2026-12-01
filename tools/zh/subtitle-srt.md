@@ -3,6 +3,7 @@ id: tools.tutorial.subtitle-srt
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.tutorial.subtitle-srt
 translation_status: source
 title: SRT 字幕：编码、时间轴、标点

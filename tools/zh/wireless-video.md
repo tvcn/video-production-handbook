@@ -3,6 +3,7 @@ id: tools.capability.wireless-video
 site: tools
 type: tool
 lang: zh
+route_role: core
 translation_key: tools.capability.wireless-video
 translation_status: source
 title: 无线图传：延迟与干扰

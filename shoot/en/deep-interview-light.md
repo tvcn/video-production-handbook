@@ -3,6 +3,7 @@ id: shoot.deep-interview-light
 site: shoot
 type: article
 lang: en
+route_role: core
 translation_key: shoot.deep-interview-light
 translation_status: reviewed
 title: 'Interview Lighting: Window, Single Lamp, Mixed Light'

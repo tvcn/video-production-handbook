@@ -3,6 +3,7 @@ id: tools.guide.rent-lighting
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.guide.rent-lighting
 translation_status: source
 title: 灯光租赁：清单与损坏

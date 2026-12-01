@@ -3,6 +3,7 @@ id: main.case.case-wedding.en
 site: main
 type: case
 lang: en
+route_role: core
 translation_key: main.case.case-wedding
 translation_status: reviewed
 title: 'Wedding Case: Vows Cannot Be Reshot'

@@ -3,6 +3,7 @@ id: tools.tutorial.handheld-brace
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.tutorial.handheld-brace
 translation_status: source
 title: 手持支撑：三个接触点

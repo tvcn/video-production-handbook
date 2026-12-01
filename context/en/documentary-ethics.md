@@ -3,6 +3,7 @@ id: context.law.documentary-ethics.en
 site: context
 type: literacy
 lang: en
+route_role: core
 translation_key: context.law.documentary-ethics
 translation_status: reviewed
 title: 'Documentary Ethics: Filming Vulnerable People'

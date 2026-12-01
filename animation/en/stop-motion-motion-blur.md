@@ -3,6 +3,7 @@ id: animation.stop-motion.stop-motion-motion-blur.en
 site: animation
 type: article
 lang: en
+route_role: core
 translation_key: animation.stop-motion.stop-motion-motion-blur
 translation_status: reviewed
 title: 'Stop-Motion Motion Blur: Shoot It Twice'

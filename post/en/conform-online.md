@@ -3,6 +3,7 @@ id: post.delivery.conform-online.en
 site: post
 type: article
 lang: en
+route_role: core
 translation_key: post.delivery.conform-online
 translation_status: reviewed
 title: 'Conform and Online: Relink, Round-Trip, and Master'

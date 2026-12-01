@@ -3,6 +3,7 @@ id: animation.2d.2d-animation
 site: animation
 type: article
 lang: zh
+route_role: core
 translation_key: animation.2d.2d-animation
 translation_status: source
 title: "2D 动画：关键帧、Breakdown、循环"

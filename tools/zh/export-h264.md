@@ -3,6 +3,7 @@ id: tools.tutorial.export-h264
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.tutorial.export-h264
 translation_status: source
 title: H.264 导出：码率与兼容

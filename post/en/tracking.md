@@ -3,6 +3,7 @@ id: post.vfx.tracking.en
 site: post
 type: article
 lang: en
+route_role: core
 translation_key: post.vfx.tracking
 translation_status: reviewed
 title: 'Tracking: Put the Point on Something Real'

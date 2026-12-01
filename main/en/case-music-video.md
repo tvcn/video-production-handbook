@@ -3,6 +3,7 @@ id: main.case.case-music-video.en
 site: main
 type: case
 lang: en
+route_role: core
 translation_key: main.case.case-music-video
 translation_status: reviewed
 title: 'Music Video Case: Three Motifs Hold the Song'

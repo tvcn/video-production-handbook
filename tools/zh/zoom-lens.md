@@ -3,6 +3,7 @@ id: tools.capability.zoom-lens
 site: tools
 type: tool
 lang: zh
+route_role: core
 translation_key: tools.capability.zoom-lens
 translation_status: source
 title: 变焦镜头：方便与画质

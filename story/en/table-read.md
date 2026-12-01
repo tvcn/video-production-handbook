@@ -3,6 +3,7 @@ id: story.screenplay.table-read.en
 site: story
 type: article
 lang: en
+route_role: core
 translation_key: story.screenplay.table-read
 translation_status: reviewed
 title: 'Table Read: Listen for Three Problems Only'

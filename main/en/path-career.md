@@ -3,6 +3,7 @@ id: main.path.path-career.en
 site: main
 type: path
 lang: en
+route_role: core
 translation_key: main.path.path-career
 translation_status: reviewed
 title: Career & Clients

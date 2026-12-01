@@ -3,6 +3,7 @@ id: story.story.short-film-economy
 site: story
 type: article
 lang: zh
+route_role: core
 translation_key: story.story.short-film-economy
 translation_status: source
 title: 短片经济：删掉拍不起的东西

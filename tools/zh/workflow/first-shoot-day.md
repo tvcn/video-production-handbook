@@ -3,6 +3,7 @@ id: tools.workflow.first-shoot-day
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.workflow.first-shoot-day
 translation_status: source
 title: "第一次开机，先把这 6 件事写下来"

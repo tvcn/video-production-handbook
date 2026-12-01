@@ -3,6 +3,7 @@ id: main.case.case-music-video
 site: main
 type: case
 lang: zh
+route_role: core
 translation_key: main.case.case-music-video
 translation_status: source
 title: MV 案例：三个母题撑一首歌

@@ -3,6 +3,7 @@ id: main.deep.deep-client-career
 site: main
 type: article
 lang: zh
+route_role: core
 translation_key: main.deep.deep-client-career
 translation_status: source
 title: 客户与职业：Career、First Client、Quote

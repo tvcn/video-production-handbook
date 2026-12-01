@@ -3,6 +3,7 @@ id: post.color.secondary-correction
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.color.secondary-correction
 translation_status: source
 title: 二级校正：只改一块颜色

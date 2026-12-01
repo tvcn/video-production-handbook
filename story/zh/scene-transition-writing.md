@@ -3,6 +3,7 @@ id: story.screenplay.scene-transition-writing
 site: story
 type: article
 lang: zh
+route_role: core
 translation_key: story.screenplay.scene-transition-writing
 translation_status: source
 title: 场与场之间：用动作接，不用字幕

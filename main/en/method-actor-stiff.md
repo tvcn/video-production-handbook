@@ -3,6 +3,7 @@ id: main.method.method-actor-stiff.en
 site: main
 type: template
 lang: en
+route_role: core
 translation_key: main.method.method-actor-stiff
 translation_status: reviewed
 title: The Actor Is Stiff

@@ -3,6 +3,7 @@ id: tools.capability.lav-system.en
 site: tools
 type: tool
 lang: en
+route_role: core
 translation_key: tools.capability.lav-system
 translation_status: reviewed
 title: 'Wireless Lav: Frequency and Backup'

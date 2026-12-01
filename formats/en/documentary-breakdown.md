@@ -3,6 +3,7 @@ id: formats.documentary.documentary-breakdown.en
 site: formats
 type: article
 lang: en
+route_role: core
 translation_key: formats.documentary.documentary-breakdown
 translation_status: reviewed
 title: 'Documentary Breakdown: One Person, One Event, One Change'

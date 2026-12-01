@@ -3,6 +3,7 @@ id: animation.stop-motion.stop-motion
 site: animation
 type: article
 lang: zh
+route_role: core
 translation_key: animation.stop-motion.stop-motion
 translation_status: source
 title: "定格动画：一张一张拍"

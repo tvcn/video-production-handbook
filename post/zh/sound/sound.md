@@ -3,6 +3,7 @@ id: post.sound.sound
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.sound.sound
 translation_status: source
 title: "声音：先对白，再音乐"

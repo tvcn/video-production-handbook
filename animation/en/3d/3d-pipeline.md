@@ -3,6 +3,7 @@ id: animation.3d.3d-pipeline.en
 site: animation
 type: article
 lang: en
+route_role: core
 translation_key: animation.3d.3d-pipeline
 translation_status: reviewed
 translation_reviewed: 2026-11-28

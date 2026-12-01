@@ -3,6 +3,7 @@ id: formats.deep-real-estate-video
 site: formats
 type: article
 lang: zh
+route_role: core
 translation_key: formats.deep-real-estate-video
 translation_status: source
 title: '房产空间：把户型拍成动线'

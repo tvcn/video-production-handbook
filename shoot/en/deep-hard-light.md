@@ -3,6 +3,7 @@ id: shoot.deep.deep-hard-light
 site: shoot
 type: article
 lang: en
+route_role: core
 translation_key: shoot.deep.deep-hard-light
 translation_status: source
 title: 'Hard light on location: hard, mixed, practical'

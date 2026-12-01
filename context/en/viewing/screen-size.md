@@ -3,6 +3,7 @@ id: context.viewing.screen-size.en
 site: context
 type: article
 lang: en
+route_role: core
 translation_key: context.viewing.screen-size
 translation_status: reviewed
 translation_reviewed: 2026-11-28

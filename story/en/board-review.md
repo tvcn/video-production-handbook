@@ -3,6 +3,7 @@ id: story.storyboard.board-review.en
 site: story
 type: article
 lang: en
+route_role: core
 translation_key: story.storyboard.board-review
 translation_status: reviewed
 title: 'Board Review: Let Camera and Edit Find the Gaps'

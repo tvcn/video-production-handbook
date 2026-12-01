@@ -3,6 +3,7 @@ id: shoot.sound.dual-system-sound
 site: shoot
 type: article
 lang: zh
+route_role: core
 translation_key: shoot.sound.dual-system-sound
 translation_status: source
 title: 双系统录音：合板不靠猜

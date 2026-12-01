@@ -3,6 +3,7 @@ id: animation.2d.animation-walk
 site: animation
 type: article
 lang: zh
+route_role: core
 translation_key: animation.2d.animation-walk
 translation_status: source
 title: 走路循环：脚落地那一下

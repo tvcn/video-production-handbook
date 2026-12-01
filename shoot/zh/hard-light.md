@@ -3,6 +3,7 @@ id: shoot.lighting.hard-light
 site: shoot
 type: article
 lang: zh
+route_role: core
 translation_key: shoot.lighting.hard-light
 translation_status: source
 title: 硬光：影子也是构图

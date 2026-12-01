@@ -3,6 +3,7 @@ id: post.color.hdr-workflow.en
 site: post
 type: article
 lang: en
+route_role: core
 translation_key: post.color.hdr-workflow
 translation_status: reviewed
 title: 'HDR End to End: Do Not Just Brighten at the End'

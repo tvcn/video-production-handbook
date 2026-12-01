@@ -3,6 +3,7 @@ id: tools.capability.fluid-head.en
 site: tools
 type: tool
 lang: en
+route_role: core
 translation_key: tools.capability.fluid-head
 translation_status: reviewed
 title: 'Fluid Head: Pan and Tilt Need Drag'

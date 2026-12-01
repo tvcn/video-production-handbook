@@ -3,6 +3,7 @@ id: context.history.technicolor.en
 site: context
 type: history
 lang: en
+route_role: reference
 translation_key: context.history.technicolor
 translation_status: reviewed
 title: 'Technicolor: Color Became a Selling Point'

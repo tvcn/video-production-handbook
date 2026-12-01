@@ -3,6 +3,7 @@ id: tools.tutorial.follow-focus-practice
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.tutorial.follow-focus-practice
 translation_status: source
 title: 跟焦练习：三步走

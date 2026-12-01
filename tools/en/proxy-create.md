@@ -3,6 +3,7 @@ id: tools.tutorial.proxy-create.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.tutorial.proxy-create
 translation_status: reviewed
 title: 'Proxy Creation: Match the Timeline'

@@ -3,6 +3,7 @@ id: formats.music-video.music-video-structure.en
 site: formats
 type: article
 lang: en
+route_role: core
 translation_key: formats.music-video.music-video-structure
 translation_status: reviewed
 title: 'Music Video Structure: The Song Is the Timeline'

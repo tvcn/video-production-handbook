@@ -3,6 +3,7 @@ id: animation.3d.rigging
 site: animation
 type: article
 lang: zh
+route_role: core
 translation_key: animation.3d.rigging
 translation_status: source
 title: 绑定：让关节能转

@@ -3,6 +3,7 @@ id: story.directing.actor-adjustment
 site: story
 type: article
 lang: zh
+route_role: core
 translation_key: story.directing.actor-adjustment
 translation_status: source
 title: 给演员调整：只给动词，不给形容词

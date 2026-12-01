@@ -3,6 +3,7 @@ id: formats.deep.deep-documentary
 site: formats
 type: article
 lang: en
+route_role: core
 translation_key: formats.deep.deep-documentary
 translation_status: source
 title: 'Documentary: template, breakdown, ethics'

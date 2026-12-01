@@ -3,6 +3,7 @@ id: main.method.method-phone-only
 site: main
 type: template
 lang: zh
+route_role: core
 translation_key: main.method.method-phone-only
 translation_status: source
 title: 只有手机

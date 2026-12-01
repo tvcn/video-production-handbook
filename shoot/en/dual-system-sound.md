@@ -3,6 +3,7 @@ id: shoot.sound.dual-system-sound.en
 site: shoot
 type: article
 lang: en
+route_role: core
 translation_key: shoot.sound.dual-system-sound
 translation_status: reviewed
 title: 'Dual-System Sound: Slate and Timecode'

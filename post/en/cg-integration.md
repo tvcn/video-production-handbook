@@ -3,6 +3,7 @@ id: post.vfx.cg-integration.en
 site: post
 type: article
 lang: en
+route_role: core
 translation_key: post.vfx.cg-integration
 translation_status: reviewed
 title: 'CG Integration: Match Light, Shadow, Atmosphere'

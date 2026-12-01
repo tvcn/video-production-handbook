@@ -3,6 +3,7 @@ id: main.method.method-first-client
 site: main
 type: template
 lang: zh
+route_role: core
 translation_key: main.method.method-first-client
 translation_status: source
 title: 第一个客户怎么接

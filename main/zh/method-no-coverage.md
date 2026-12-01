@@ -3,6 +3,7 @@ id: main.method.method-no-coverage
 site: main
 type: template
 lang: zh
+route_role: core
 translation_key: main.method.method-no-coverage
 translation_status: source
 title: 镜头不够剪

@@ -3,6 +3,7 @@ id: animation.pipeline.animatic-pipeline
 site: animation
 type: article
 lang: zh
+route_role: core
 translation_key: animation.pipeline.animatic-pipeline
 translation_status: source
 title: Animatic：配音、定时、改镜头

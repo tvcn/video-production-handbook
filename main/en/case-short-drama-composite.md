@@ -3,6 +3,7 @@ id: main.case.case-short-drama-composite
 site: main
 type: case
 lang: en
+route_role: core
 translation_key: main.case.case-short-drama-composite
 translation_status: source
 title: 'Short drama case: three days, one hook, one cost'

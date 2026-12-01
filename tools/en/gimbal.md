@@ -3,6 +3,7 @@ id: tools.capability.gimbal.en
 site: tools
 type: tool
 lang: en
+route_role: core
 translation_key: tools.capability.gimbal
 translation_status: reviewed
 title: 'Gimbal: Balance Before Power'

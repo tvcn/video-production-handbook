@@ -3,6 +3,7 @@ id: post.accessibility.multilingual-subtitles.en
 site: post
 type: article
 lang: en
+route_role: core
 translation_key: post.accessibility.multilingual-subtitles
 translation_status: reviewed
 title: 'Multilingual Subtitles: One Language at a Time'

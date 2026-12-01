@@ -3,6 +3,7 @@ id: formats.talking-head.talking-head-breakdown.en
 site: formats
 type: article
 lang: en
+route_role: core
 translation_key: formats.talking-head.talking-head-breakdown
 translation_status: reviewed
 title: 'Talking Head Breakdown: Hold Attention for Sixty Seconds'

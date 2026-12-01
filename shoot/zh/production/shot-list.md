@@ -3,6 +3,7 @@ id: shoot.production.shot-list
 site: shoot
 type: article
 lang: zh
+route_role: core
 translation_key: shoot.production.shot-list
 translation_status: source
 title: 拍摄清单写到别人能替你执行

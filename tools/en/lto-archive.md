@@ -3,6 +3,7 @@ id: tools.capability.lto-archive.en
 site: tools
 type: tool
 lang: en
+route_role: core
 translation_key: tools.capability.lto-archive
 translation_status: reviewed
 title: 'LTO Archive: Cold, Cheap, Slow'

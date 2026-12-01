@@ -3,6 +3,7 @@ id: main.path.path-distribution.en
 site: main
 type: path
 lang: en
+route_role: core
 translation_key: main.path.path-distribution
 translation_status: reviewed
 title: Release & Distribution

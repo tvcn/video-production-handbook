@@ -3,6 +3,7 @@ id: formats.documentary.documentary-template
 site: formats
 type: article
 lang: zh
+route_role: core
 translation_key: formats.documentary.documentary-template
 translation_status: source
 title: 纪录模板：一个人、一件事、一个变化

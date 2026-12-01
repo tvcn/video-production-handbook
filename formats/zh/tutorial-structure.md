@@ -3,6 +3,7 @@ id: formats.tutorial.tutorial-structure
 site: formats
 type: article
 lang: zh
+route_role: support
 translation_key: formats.tutorial.tutorial-structure
 translation_status: source
 title: 教程结构：一个问题只教一件事

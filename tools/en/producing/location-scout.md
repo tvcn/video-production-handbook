@@ -3,6 +3,7 @@ id: tools.producing.location-scout.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.producing.location-scout
 translation_status: reviewed
 translation_reviewed: 2026-11-21

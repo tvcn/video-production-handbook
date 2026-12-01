@@ -3,6 +3,7 @@ id: main.path.path-story
 site: main
 type: path
 lang: zh
+route_role: core
 translation_key: main.path.path-story
 translation_status: source
 title: 故事、编剧与分镜

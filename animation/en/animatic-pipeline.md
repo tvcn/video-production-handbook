@@ -3,6 +3,7 @@ id: animation.pipeline.animatic-pipeline.en
 site: animation
 type: article
 lang: en
+route_role: core
 translation_key: animation.pipeline.animatic-pipeline
 translation_status: reviewed
 title: 'Animatic Pipeline: Voice, Timing, Board'

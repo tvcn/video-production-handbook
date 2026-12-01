@@ -3,6 +3,7 @@ id: tools.capability.davinci-node
 site: tools
 type: tool
 lang: zh
+route_role: core
 translation_key: tools.capability.davinci-node
 translation_status: source
 title: 达芬奇节点：节点不是滤镜

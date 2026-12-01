@@ -3,6 +3,7 @@ id: tools.capability.tripod
 site: tools
 type: tool
 lang: zh
+route_role: core
 translation_key: tools.capability.tripod
 translation_status: source
 title: 三脚架：云台与承重

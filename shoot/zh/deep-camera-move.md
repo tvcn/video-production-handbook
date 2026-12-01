@@ -3,6 +3,7 @@ id: shoot.deep.deep-camera-move
 site: shoot
 type: article
 lang: zh
+route_role: core
 translation_key: shoot.deep.deep-camera-move
 translation_status: source
 title: 运镜：手持、稳定器、覆盖

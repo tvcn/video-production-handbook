@@ -3,6 +3,7 @@ id: tools.guide.audio-noise-fix.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.guide.audio-noise-fix
 translation_status: reviewed
 title: 'Audio Noise Fix: Start With the Room'

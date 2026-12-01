@@ -3,6 +3,7 @@ id: tools.guide.jelly-fix.en
 site: tools
 type: article
 lang: en
+route_role: support
 translation_key: tools.guide.jelly-fix
 translation_status: reviewed
 title: 'Jelly Effect Fix: Read Speed and Shutter'

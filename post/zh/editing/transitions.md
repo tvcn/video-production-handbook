@@ -3,6 +3,7 @@ id: post.editing.transitions
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.editing.transitions
 translation_status: source
 title: "转场：不是遮住时间，是交代时间"

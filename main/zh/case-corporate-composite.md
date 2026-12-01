@@ -3,6 +3,7 @@ id: main.case.case-corporate-composite
 site: main
 type: case
 lang: zh
+route_role: core
 translation_key: main.case.case-corporate-composite
 translation_status: source
 title: 企业案例：工厂与三个部门

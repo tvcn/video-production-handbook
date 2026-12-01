@@ -3,6 +3,7 @@ id: tools.calculators.fov
 site: tools
 type: calculator
 lang: zh
+route_role: core
 translation_key: tools.calculators.fov
 translation_status: source
 title: 镜头视角计算器：焦距、画幅与水平视角

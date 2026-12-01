@@ -3,6 +3,7 @@ id: formats.deep-real-estate-video
 site: formats
 type: article
 lang: en
+route_role: core
 translation_key: formats.deep-real-estate-video
 translation_status: reviewed
 title: 'Real Estate Video: Turn a Floor Plan into a Route'

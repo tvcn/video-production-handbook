@@ -3,6 +3,7 @@ id: post.color.secondary-correction.en
 site: post
 type: article
 lang: en
+route_role: core
 translation_key: post.color.secondary-correction
 translation_status: reviewed
 title: 'Secondary Correction: Change One Area'

@@ -4,6 +4,7 @@ id: "main.method.method-continuity-break.en"
 site: "main"
 type: "template"
 lang: "en"
+route_role: core
 translation_key: "main.method.method-continuity-break"
 translation_status: "reviewed"
 title: "Continuity Broke"

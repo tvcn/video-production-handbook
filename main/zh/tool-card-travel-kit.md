@@ -3,6 +3,7 @@ id: main.tool.tool-card-travel-kit
 site: main
 type: tool
 lang: zh
+route_role: core
 translation_key: main.tool.tool-card-travel-kit
 translation_status: source
 title: 旅拍轻装

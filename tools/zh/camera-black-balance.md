@@ -3,6 +3,7 @@ id: tools.tutorial.camera-black-balance
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.tutorial.camera-black-balance
 translation_status: source
 title: 相机黑平衡：别把噪点当风格

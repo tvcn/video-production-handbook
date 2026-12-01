@@ -3,6 +3,7 @@ id: formats.wedding.wedding-template.en
 site: formats
 type: article
 lang: en
+route_role: core
 translation_key: formats.wedding.wedding-template
 translation_status: reviewed
 title: 'Wedding Template: Opening, Ceremony, Blessing'

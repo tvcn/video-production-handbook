@@ -3,6 +3,7 @@ id: context.history.vfx-history.en
 site: context
 type: history
 lang: en
+route_role: reference
 translation_key: context.history.vfx-history
 translation_status: reviewed
 title: 'VFX History: From Glass Paintings to CG'

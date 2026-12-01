@@ -3,6 +3,7 @@ id: tools.guide.buy-camera-budget
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.guide.buy-camera-budget
 translation_status: source
 title: 购买相机：先定预算，再定机身

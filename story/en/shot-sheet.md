@@ -3,6 +3,7 @@ id: story.storyboard.shot-sheet.en
 site: story
 type: article
 lang: en
+route_role: core
 translation_key: story.storyboard.shot-sheet
 translation_status: reviewed
 title: 'Shot Sheet: Number, Framing, Action, Duration'

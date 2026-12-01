@@ -3,6 +3,7 @@ id: post.accessibility.audio-description
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.accessibility.audio-description
 translation_status: source
 title: 口述影像：把画面说给人听

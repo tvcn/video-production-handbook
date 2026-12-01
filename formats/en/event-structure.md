@@ -3,6 +3,7 @@ id: formats.event.event-structure.en
 site: formats
 type: article
 lang: en
+route_role: core
 translation_key: formats.event.event-structure
 translation_status: reviewed
 title: 'Event Film Structure: Result First, Process Second'

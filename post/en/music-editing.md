@@ -3,6 +3,7 @@ id: post.sound.music-editing.en
 site: post
 type: article
 lang: en
+route_role: core
 translation_key: post.sound.music-editing
 translation_status: reviewed
 title: 'Music Editing: Let the Music Follow the Action'

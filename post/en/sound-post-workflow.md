@@ -3,6 +3,7 @@ id: post.sound.sound-post-workflow.en
 site: post
 type: article
 lang: en
+route_role: core
 translation_key: post.sound.sound-post-workflow
 translation_status: reviewed
 title: 'Sound Post: The Order from Dialogue to Final Mix'

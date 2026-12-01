@@ -3,6 +3,7 @@ id: main.method.method-scene-boring.en
 site: main
 type: template
 lang: en
+route_role: core
 translation_key: main.method.method-scene-boring
 translation_status: reviewed
 title: A Scene Has No Change

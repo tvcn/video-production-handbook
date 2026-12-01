@@ -3,6 +3,7 @@ id: tools.capability.slider
 site: tools
 type: tool
 lang: zh
+route_role: core
 translation_key: tools.capability.slider
 translation_status: source
 title: 滑轨：起停与声音

@@ -3,6 +3,7 @@ id: formats.fashion.fashion-beauty-video-structure
 site: formats
 type: article
 lang: zh
+route_role: core
 translation_key: formats.fashion.fashion-beauty-video-structure
 translation_status: source
 title: 时尚美妆结构：六个拍点

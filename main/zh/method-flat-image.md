@@ -3,6 +3,7 @@ id: main.method.method-flat-image
 site: main
 type: template
 lang: zh
+route_role: core
 translation_key: main.method.method-flat-image
 translation_status: source
 title: 画面很平

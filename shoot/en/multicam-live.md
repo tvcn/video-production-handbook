@@ -3,6 +3,7 @@ id: shoot.multicam.multicam-live.en
 site: shoot
 type: article
 lang: en
+route_role: core
 translation_key: shoot.multicam.multicam-live
 translation_status: reviewed
 title: 'Multicam and Live: Lock Timecode, Return, and Recording First'

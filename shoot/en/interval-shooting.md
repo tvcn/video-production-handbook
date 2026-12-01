@@ -3,6 +3,7 @@ id: shoot.camera.interval-shooting
 site: shoot
 type: article
 lang: en
+route_role: core
 translation_key: shoot.camera.interval-shooting
 translation_status: source
 title: "Time-lapse: Set the Interval, Lock Exposure"

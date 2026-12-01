@@ -3,6 +3,7 @@ id: shoot.sound.wireless-lav.en
 site: shoot
 type: article
 lang: en
+route_role: core
 translation_key: shoot.sound.wireless-lav
 translation_status: reviewed
 title: 'Wireless Lav: Hide It, Back It Up'

@@ -3,6 +3,7 @@ id: main.case.case-news
 site: main
 type: case
 lang: zh
+route_role: core
 translation_key: main.case.case-news
 translation_status: source
 title: 新闻现场案例：先核实，再开机

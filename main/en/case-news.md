@@ -3,6 +3,7 @@ id: main.case.case-news.en
 site: main
 type: case
 lang: en
+route_role: core
 translation_key: main.case.case-news
 translation_status: reviewed
 title: 'News Case: Verify Before You Roll'

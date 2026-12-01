@@ -3,6 +3,7 @@ id: context.literacy.deepfake.en
 site: context
 type: literacy
 lang: en
+route_role: core
 translation_key: context.literacy.deepfake
 translation_status: reviewed
 title: 'Deepfake Detection: Look Beyond the Face'

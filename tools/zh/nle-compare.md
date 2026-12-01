@@ -3,6 +3,7 @@ id: tools.capability.nle-compare
 site: tools
 type: tool
 lang: zh
+route_role: core
 translation_key: tools.capability.nle-compare
 translation_status: source
 title: 剪辑软件怎么选：项目先定

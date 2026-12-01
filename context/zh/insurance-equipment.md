@@ -3,6 +3,7 @@ id: context.law.insurance-equipment
 site: context
 type: article
 lang: zh
+route_role: core
 translation_key: context.law.insurance-equipment
 translation_status: source
 title: 器材与制作保险：按保单核对，不猜赔付

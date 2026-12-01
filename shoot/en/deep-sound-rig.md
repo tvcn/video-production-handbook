@@ -3,6 +3,7 @@ id: shoot.deep.deep-sound-rig
 site: shoot
 type: article
 lang: en
+route_role: core
 translation_key: shoot.deep.deep-sound-rig
 translation_status: source
 title: 'Sound rig: dual system, wireless, boom'

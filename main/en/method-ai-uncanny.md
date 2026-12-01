@@ -3,6 +3,7 @@ id: main.method.method-ai-uncanny.en
 site: main
 type: template
 lang: en
+route_role: core
 translation_key: main.method.method-ai-uncanny
 translation_status: reviewed
 translation_reviewed: 2026-11-28

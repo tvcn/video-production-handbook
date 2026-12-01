@@ -3,6 +3,7 @@ id: animation.2d.animation-walk.en
 site: animation
 type: article
 lang: en
+route_role: core
 translation_key: animation.2d.animation-walk
 translation_status: reviewed
 translation_reviewed: 2026-11-28

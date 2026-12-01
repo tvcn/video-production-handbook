@@ -3,6 +3,7 @@ id: story.directing.notes-to-actor.en
 site: story
 type: article
 lang: en
+route_role: core
 translation_key: story.directing.notes-to-actor
 translation_status: reviewed
 title: 'Notes to Actors: One Executable Sentence'

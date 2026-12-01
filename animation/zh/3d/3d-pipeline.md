@@ -3,6 +3,7 @@ id: animation.3d.3d-pipeline
 site: animation
 type: article
 lang: zh
+route_role: core
 translation_key: animation.3d.3d-pipeline
 translation_status: source
 title: "3D 动画管线：从 blockout 到渲染"

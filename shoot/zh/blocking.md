@@ -3,6 +3,7 @@ id: shoot.blocking.blocking
 site: shoot
 type: article
 lang: zh
+route_role: core
 translation_key: shoot.blocking.blocking
 translation_status: source
 title: 走位：让人用身体说话

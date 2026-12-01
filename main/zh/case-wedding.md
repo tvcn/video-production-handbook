@@ -3,6 +3,7 @@ id: main.case.case-wedding
 site: main
 type: case
 lang: zh
+route_role: core
 translation_key: main.case.case-wedding
 translation_status: source
 title: 婚礼案例：誓言不能补拍

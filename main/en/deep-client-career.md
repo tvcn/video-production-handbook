@@ -3,6 +3,7 @@ id: main.deep.deep-client-career
 site: main
 type: article
 lang: en
+route_role: core
 translation_key: main.deep.deep-client-career
 translation_status: source
 title: 'Client career: career, first client, quote'

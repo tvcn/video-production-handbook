@@ -3,6 +3,7 @@ id: tools.capability.field-recorder.en
 site: tools
 type: tool
 lang: en
+route_role: core
 translation_key: tools.capability.field-recorder
 translation_status: reviewed
 title: 'Field Recorder: 32-Bit Is Not Magic'

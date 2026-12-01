@@ -3,6 +3,7 @@ id: context.history.edison-kinetoscope.en
 site: context
 type: history
 lang: en
+route_role: reference
 translation_key: context.history.edison-kinetoscope
 translation_status: reviewed
 title: 'Edison''s Kinetoscope: Cinema for One'

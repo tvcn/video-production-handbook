@@ -3,6 +3,7 @@ id: main.path.path-story.en
 site: main
 type: path
 lang: en
+route_role: core
 translation_key: main.path.path-story
 translation_status: reviewed
 title: Story, Script & Storyboard

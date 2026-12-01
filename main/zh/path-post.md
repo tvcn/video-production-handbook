@@ -3,6 +3,7 @@ id: main.path.path-post
 site: main
 type: path
 lang: zh
+route_role: core
 translation_key: main.path.path-post
 translation_status: source
 title: 剪辑、调色与声音

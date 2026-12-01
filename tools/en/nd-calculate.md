@@ -3,6 +3,7 @@ id: tools.tutorial.nd-calculate.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.tutorial.nd-calculate
 translation_status: reviewed
 title: 'ND Calculation: Wide Open in Daylight'

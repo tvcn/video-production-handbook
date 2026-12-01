@@ -3,6 +3,7 @@ id: shoot.deep-interview-light
 site: shoot
 type: article
 lang: zh
+route_role: core
 translation_key: shoot.deep-interview-light
 translation_status: source
 title: '访谈布光：窗光、单灯与混合光'

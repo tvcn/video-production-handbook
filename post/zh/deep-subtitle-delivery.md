@@ -3,6 +3,7 @@ id: post.deep.deep-subtitle-delivery
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.deep.deep-subtitle-delivery
 translation_status: source
 title: 字幕交付：SDH、多语、音频描述

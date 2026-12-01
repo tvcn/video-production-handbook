@@ -3,6 +3,7 @@ id: tools.audio.audio-position
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.audio.audio-position
 translation_status: source
 title: "录音入门：话筒位置比设备贵更重要"

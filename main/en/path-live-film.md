@@ -3,6 +3,7 @@ id: main.path.path-live-film.en
 site: main
 type: path
 lang: en
+route_role: core
 translation_key: main.path.path-live-film
 translation_status: reviewed
 title: 14-Day Live-Action Short

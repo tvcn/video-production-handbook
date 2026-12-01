@@ -3,6 +3,7 @@ id: animation.principles.animation-principles
 site: animation
 type: article
 lang: zh
+route_role: core
 translation_key: animation.principles.animation-principles
 translation_status: source
 title: 十二原则：别一次全用

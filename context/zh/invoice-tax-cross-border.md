@@ -3,6 +3,7 @@ id: context.law.invoice-tax-cross-border
 site: context
 type: article
 lang: zh
+route_role: core
 translation_key: context.law.invoice-tax-cross-border
 translation_status: source
 title: 跨境制作发票与税务：合同、发票、代扣代缴

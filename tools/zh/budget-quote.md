@@ -3,6 +3,7 @@ id: tools.guide.budget-quote
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.guide.budget-quote
 translation_status: source
 title: 预算与报价：把风险写进数字

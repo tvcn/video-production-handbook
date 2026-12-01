@@ -3,6 +3,7 @@ id: animation.deep.deep-rig-handoff
 site: animation
 type: article
 lang: zh
+route_role: core
 translation_key: animation.deep.deep-rig-handoff
 translation_status: source
 title: 绑定交接：把“能拉”做成“能交”

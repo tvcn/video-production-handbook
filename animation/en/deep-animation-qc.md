@@ -3,6 +3,7 @@ id: animation.deep.deep-animation-qc
 site: animation
 type: article
 lang: en
+route_role: core
 translation_key: animation.deep.deep-animation-qc
 translation_status: reviewed
 title: 'Animation QC: from shot to asset'

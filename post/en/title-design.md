@@ -3,6 +3,7 @@ id: post.titles.title-design.en
 site: post
 type: article
 lang: en
+route_role: core
 translation_key: post.titles.title-design
 translation_status: reviewed
 title: 'Title Design: Readable Before Cool'

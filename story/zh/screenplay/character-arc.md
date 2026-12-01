@@ -3,6 +3,7 @@ id: story.screenplay.character-arc
 site: story
 type: article
 lang: zh
+route_role: core
 translation_key: story.screenplay.character-arc
 translation_status: source
 title: "人物弧光：不是变好，是选择变了"

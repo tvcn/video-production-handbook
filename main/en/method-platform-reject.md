@@ -4,6 +4,7 @@ id: "main.method.method-platform-reject.en"
 site: "main"
 type: "template"
 lang: "en"
+route_role: core
 translation_key: "main.method.method-platform-reject"
 translation_status: "reviewed"
 title: "The Platform Rejected It"

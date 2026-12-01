@@ -3,6 +3,7 @@ id: tools.guide.crew-management.en
 site: tools
 type: article
 lang: en
+route_role: support
 translation_key: tools.guide.crew-management
 translation_status: reviewed
 title: 'Crew Management: Call Sheet, Sign-In, Wrap, and Ownership'

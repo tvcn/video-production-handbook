@@ -3,6 +3,7 @@ id: story.directing.performance-scale
 site: story
 type: article
 lang: zh
+route_role: core
 translation_key: story.directing.performance-scale
 translation_status: source
 title: 表演尺度：镜头越近，动作越小

@@ -3,6 +3,7 @@ id: tools.guide.buy-tripod-fluid
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.guide.buy-tripod-fluid
 translation_status: source
 title: 购买液压云台：阻尼、平衡与回弹

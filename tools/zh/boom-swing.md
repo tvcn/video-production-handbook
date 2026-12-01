@@ -3,6 +3,7 @@ id: tools.tutorial.boom-swing
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.tutorial.boom-swing
 translation_status: source
 title: 吊杆移动：跟着台词走

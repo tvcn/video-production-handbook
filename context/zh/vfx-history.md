@@ -3,6 +3,7 @@ id: context.history.vfx-history
 site: context
 type: history
 lang: zh
+route_role: reference
 translation_key: context.history.vfx-history
 translation_status: source
 title: 特效史：从玻璃绘景到 CG

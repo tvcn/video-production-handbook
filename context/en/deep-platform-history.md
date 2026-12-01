@@ -3,6 +3,7 @@ id: context.deep-platform-history
 site: context
 type: article
 lang: en
+route_role: core
 translation_key: context.deep-platform-history
 translation_status: reviewed
 title: 'Platform History: From Channels to Feeds'

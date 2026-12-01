@@ -3,6 +3,7 @@ id: post.delivery.qc.en
 site: post
 type: article
 lang: en
+route_role: core
 translation_key: post.delivery.qc
 translation_status: reviewed
 title: 'QC: Black Frames, Frozen Frames, Dead Audio'

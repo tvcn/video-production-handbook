@@ -3,6 +3,7 @@ id: shoot.multicam.multicam-sync.en
 site: shoot
 type: article
 lang: en
+route_role: core
 translation_key: shoot.multicam.multicam-sync
 translation_status: reviewed
 title: 'Multicam Sync: Timecode and a Camera Map'

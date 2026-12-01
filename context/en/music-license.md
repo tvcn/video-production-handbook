@@ -3,6 +3,7 @@ id: context.law.music-license.en
 site: context
 type: article
 lang: en
+route_role: core
 translation_key: context.law.music-license
 translation_status: reviewed
 title: 'Music Licensing: Sync, Performance, and Platform Libraries'

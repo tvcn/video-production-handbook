@@ -3,6 +3,7 @@ id: tools.capability.field-monitor
 site: tools
 type: tool
 lang: zh
+route_role: core
 translation_key: tools.capability.field-monitor
 translation_status: source
 title: 监视器：亮度、波形、LUT

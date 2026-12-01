@@ -3,6 +3,7 @@ id: post.vfx.cleanup.en
 site: post
 type: article
 lang: en
+route_role: core
 translation_key: post.vfx.cleanup
 translation_status: reviewed
 title: 'Cleanup: Remove the Mistake, Keep the Information'

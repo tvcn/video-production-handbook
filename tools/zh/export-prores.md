@@ -3,6 +3,7 @@ id: tools.tutorial.export-prores
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.tutorial.export-prores
 translation_status: source
 title: ProRes 导出：归档与交付

@@ -3,6 +3,7 @@ id: tools.guide.buy-wireless-lav.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.guide.buy-wireless-lav
 translation_status: reviewed
 title: 'Buying Wireless Lavs: Range, Dropouts, and Latency'

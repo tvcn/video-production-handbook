@@ -3,6 +3,7 @@ id: animation.deep-motion-graphics
 site: animation
 type: article
 lang: zh
+route_role: core
 translation_key: animation.deep-motion-graphics
 translation_status: source
 title: '动效系统：从一条线到一套语法'

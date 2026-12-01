@@ -3,6 +3,7 @@ id: animation.deep.deep-rig-handoff
 site: animation
 type: article
 lang: en
+route_role: core
 translation_key: animation.deep.deep-rig-handoff
 translation_status: source
 title: 'Rig handoff: from movable to deliverable'

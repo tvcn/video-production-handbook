@@ -3,6 +3,7 @@ id: context.literacy.deepfake
 site: context
 type: literacy
 lang: zh
+route_role: core
 translation_key: context.literacy.deepfake
 translation_status: source
 title: 深伪识别：看脸之外看什么

@@ -3,6 +3,7 @@ id: shoot.virtual-production.led-volume.en
 site: shoot
 type: article
 lang: en
+route_role: core
 translation_key: shoot.virtual-production.led-volume
 translation_status: reviewed
 title: 'LED Volume: Track First, Light Second'

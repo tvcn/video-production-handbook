@@ -3,6 +3,7 @@ id: main.case.case-vlog
 site: main
 type: case
 lang: zh
+route_role: core
 translation_key: main.case.case-vlog
 translation_status: source
 title: 旅拍 Vlog 案例：只拍一个发现

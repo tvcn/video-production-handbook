@@ -3,6 +3,7 @@ id: tools.capability.headphone-monitor
 site: tools
 type: tool
 lang: zh
+route_role: core
 translation_key: tools.capability.headphone-monitor
 translation_status: source
 title: 监听耳机：闭耳与漏音

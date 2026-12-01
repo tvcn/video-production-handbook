@@ -3,6 +3,7 @@ id: shoot.deep.deep-log-exposure
 site: shoot
 type: article
 lang: zh
+route_role: core
 translation_key: shoot.deep.deep-log-exposure
 translation_status: source
 title: Log 与曝光：波形、假色、ND

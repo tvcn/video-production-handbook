@@ -3,6 +3,7 @@ id: shoot.exposure.waveform.en
 site: shoot
 type: article
 lang: en
+route_role: core
 translation_key: shoot.exposure.waveform
 translation_status: reviewed
 title: 'Waveform: Exposure You Can Measure'

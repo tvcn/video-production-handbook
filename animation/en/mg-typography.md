@@ -3,6 +3,7 @@ id: animation.motion-graphics.mg-typography.en
 site: animation
 type: article
 lang: en
+route_role: core
 translation_key: animation.motion-graphics.mg-typography
 translation_status: reviewed
 title: 'Motion Typography: Read, Then Move'

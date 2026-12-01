@@ -3,6 +3,7 @@ id: animation.deep-animation-acting
 site: animation
 type: article
 lang: en
+route_role: core
 translation_key: animation.deep-animation-acting
 translation_status: reviewed
 title: 'Animation Acting: Give the Character an Intention'

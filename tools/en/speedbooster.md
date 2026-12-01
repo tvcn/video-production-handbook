@@ -3,6 +3,7 @@ id: tools.capability.speedbooster.en
 site: tools
 type: tool
 lang: en
+route_role: core
 translation_key: tools.capability.speedbooster
 translation_status: reviewed
 title: 'Speed Booster: Wider Angle, Faster Aperture'

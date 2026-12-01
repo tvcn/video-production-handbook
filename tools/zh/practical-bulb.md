@@ -3,6 +3,7 @@ id: tools.capability.practical-bulb
 site: tools
 type: tool
 lang: zh
+route_role: core
 translation_key: tools.capability.practical-bulb
 translation_status: source
 title: 实用灯泡：色温与调光

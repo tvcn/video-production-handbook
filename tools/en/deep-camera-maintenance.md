@@ -3,6 +3,7 @@ id: tools.deep-camera-maintenance
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.deep-camera-maintenance
 translation_status: reviewed
 title: 'Gear Maintenance: Before Call, After Wrap, In Storage'

@@ -3,6 +3,7 @@ id: post.editing.fine-cut
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.editing.fine-cut
 translation_status: source
 title: 细剪：把粗剪的毛边修掉

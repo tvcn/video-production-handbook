@@ -3,6 +3,7 @@ id: context.literacy.news-video
 site: context
 type: literacy
 lang: zh
+route_role: core
 translation_key: context.literacy.news-video
 translation_status: source
 title: 新闻视频：现场、二手信源与核实

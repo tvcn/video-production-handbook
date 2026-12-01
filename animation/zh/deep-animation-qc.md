@@ -3,6 +3,7 @@ id: animation.deep.deep-animation-qc
 site: animation
 type: article
 lang: zh
+route_role: core
 translation_key: animation.deep.deep-animation-qc
 translation_status: source
 title: 动画 QC：从镜头到资产

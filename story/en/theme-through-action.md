@@ -3,6 +3,7 @@ id: story.story.theme-through-action.en
 site: story
 type: article
 lang: en
+route_role: core
 translation_key: story.story.theme-through-action
 translation_status: reviewed
 title: Theme Through Action, Not Speeches

@@ -3,6 +3,7 @@ id: tools.capability.wireless-video.en
 site: tools
 type: tool
 lang: en
+route_role: core
 translation_key: tools.capability.wireless-video
 translation_status: reviewed
 title: 'Wireless Video: Latency and Interference'

@@ -3,6 +3,7 @@ id: post.editing.proxy-workflow
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.editing.proxy-workflow
 translation_status: source
 title: 代理流程：先能剪，再谈画质

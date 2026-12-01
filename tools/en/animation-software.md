@@ -3,6 +3,7 @@ id: tools.capability.animation-software.en
 site: tools
 type: tool
 lang: en
+route_role: core
 translation_key: tools.capability.animation-software
 translation_status: reviewed
 title: 'Animation Software: 2D, 3D, Stop Motion'

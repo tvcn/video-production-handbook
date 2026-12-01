@@ -3,6 +3,7 @@ id: tools.deep.deep-storage-chain
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.deep.deep-storage-chain
 translation_status: source
 title: 'Storage chain: card, SSD, NAS and LTO'

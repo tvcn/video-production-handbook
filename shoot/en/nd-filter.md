@@ -3,6 +3,7 @@ id: shoot.camera.nd-filter.en
 site: shoot
 type: article
 lang: en
+route_role: core
 translation_key: shoot.camera.nd-filter
 translation_status: reviewed
 title: 'ND Filter: Wide Open in Daylight'

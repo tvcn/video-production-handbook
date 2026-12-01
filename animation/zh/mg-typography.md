@@ -3,6 +3,7 @@ id: animation.motion-graphics.mg-typography
 site: animation
 type: article
 lang: zh
+route_role: core
 translation_key: animation.motion-graphics.mg-typography
 translation_status: source
 title: 字效：先读清再动

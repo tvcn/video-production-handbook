@@ -3,6 +3,7 @@ id: tools.tutorial.export-prores.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.tutorial.export-prores
 translation_status: reviewed
 title: 'ProRes Export: Archive and Delivery'

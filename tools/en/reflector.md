@@ -3,6 +3,7 @@ id: tools.capability.reflector.en
 site: tools
 type: tool
 lang: en
+route_role: core
 translation_key: tools.capability.reflector
 translation_status: reviewed
 title: 'Reflector: Five Surfaces, One Job'

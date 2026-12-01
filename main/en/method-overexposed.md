@@ -3,6 +3,7 @@ id: main.method.method-overexposed.en
 site: main
 type: template
 lang: en
+route_role: core
 translation_key: main.method.method-overexposed
 translation_status: reviewed
 title: The Highlights Are Gone

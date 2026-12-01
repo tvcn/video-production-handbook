@@ -3,6 +3,7 @@ id: story.storyboard.animatic-boarding
 site: story
 type: article
 lang: zh
+route_role: core
 translation_key: story.storyboard.animatic-boarding
 translation_status: source
 title: 动态分镜：先定时长，再补画

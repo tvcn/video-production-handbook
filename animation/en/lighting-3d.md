@@ -3,6 +3,7 @@ id: animation.3d.lighting-3d.en
 site: animation
 type: article
 lang: en
+route_role: core
 translation_key: animation.3d.lighting-3d
 translation_status: reviewed
 title: '3D Lighting: Three Points and HDRI'

@@ -3,6 +3,7 @@ id: context.literacy.algorithm-feed
 site: context
 type: literacy
 lang: zh
+route_role: core
 translation_key: context.literacy.algorithm-feed
 translation_status: source
 title: 算法推荐：为什么你总看到同一种

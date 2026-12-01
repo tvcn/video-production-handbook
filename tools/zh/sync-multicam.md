@@ -3,6 +3,7 @@ id: tools.tutorial.sync-multicam
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.tutorial.sync-multicam
 translation_status: source
 title: 多机位同步：时间码与手动

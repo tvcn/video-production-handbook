@@ -3,6 +3,7 @@ id: tools.deep.deep-location-sound-chain
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.deep.deep-location-sound-chain
 translation_status: source
 title: 'Location sound chain: mic to backup'

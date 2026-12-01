@@ -3,6 +3,7 @@ id: animation.deep.deep-2d-layer-depth
 site: animation
 type: article
 lang: zh
+route_role: core
 translation_key: animation.deep.deep-2d-layer-depth
 translation_status: source
 title: 二维分层景深：从分层到成片

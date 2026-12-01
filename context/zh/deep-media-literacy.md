@@ -3,6 +3,7 @@ id: context.deep.deep-media-literacy
 site: context
 type: article
 lang: zh
+route_role: core
 translation_key: context.deep.deep-media-literacy
 translation_status: source
 title: 媒介素养：素养、来源、算法

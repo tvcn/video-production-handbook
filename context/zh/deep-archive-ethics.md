@@ -3,6 +3,7 @@ id: context.deep-archive-ethics
 site: context
 type: article
 lang: zh
+route_role: core
 translation_key: context.deep-archive-ethics
 translation_status: source
 title: '档案伦理：修复、删改与署名'

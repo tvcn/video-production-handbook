@@ -3,6 +3,7 @@ id: shoot.lighting.practical-light
 site: shoot
 type: article
 lang: zh
+route_role: core
 translation_key: shoot.lighting.practical-light
 translation_status: source
 title: 实用光：画面里的灯怎么用

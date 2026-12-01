@@ -3,6 +3,7 @@ id: tools.guide.buy-batteries.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.guide.buy-batteries
 translation_status: reviewed
 title: 'Buying Batteries: Capacity, Communication, and Safety'

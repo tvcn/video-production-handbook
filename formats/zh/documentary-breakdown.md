@@ -3,6 +3,7 @@ id: formats.documentary.documentary-breakdown
 site: formats
 type: article
 lang: zh
+route_role: core
 translation_key: formats.documentary.documentary-breakdown
 translation_status: source
 title: 纪录短片拉片：一个人、一件事、一个变化

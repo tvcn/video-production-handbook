@@ -3,6 +3,7 @@ id: post.sound.loudness
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.sound.loudness
 translation_status: source
 title: 响度：平台目标与真峰值

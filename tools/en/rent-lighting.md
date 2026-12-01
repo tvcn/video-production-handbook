@@ -3,6 +3,7 @@ id: tools.guide.rent-lighting.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.guide.rent-lighting
 translation_status: reviewed
 title: 'Renting Lighting: List and Damage'

@@ -3,6 +3,7 @@ id: main.method.method-ai-uncanny
 site: main
 type: template
 lang: zh
+route_role: core
 translation_key: main.method.method-ai-uncanny
 translation_status: source
 title: AI 不自然感诊断

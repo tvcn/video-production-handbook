@@ -3,6 +3,7 @@ id: tools.tutorial.restore-test.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.tutorial.restore-test
 translation_status: reviewed
 title: 'Restore Test: Pick One Random File'

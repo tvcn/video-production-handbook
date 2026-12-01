@@ -3,6 +3,7 @@ id: story.storyboard.sequence-board
 site: story
 type: article
 lang: zh
+route_role: core
 translation_key: story.storyboard.sequence-board
 translation_status: source
 title: 段落分镜：一场戏怎么排镜头

@@ -3,6 +3,7 @@ id: tools.tutorial.white-balance-gray.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.tutorial.white-balance-gray
 translation_status: reviewed
 title: 'Gray Card White Balance: Mixed Light'

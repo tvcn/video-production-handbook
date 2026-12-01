@@ -3,6 +3,7 @@ id: tools.guide.export-fail-fix
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.guide.export-fail-fix
 translation_status: source
 title: 导出失败排查：编码、磁盘、权限

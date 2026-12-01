@@ -3,6 +3,7 @@ id: tools.guide.buy-monitor.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.guide.buy-monitor
 translation_status: reviewed
 title: 'Buying a Monitor: Brightness, Gamut, and Latency'

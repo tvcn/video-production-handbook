@@ -3,6 +3,7 @@ id: tools.capability.prime-lens.en
 site: tools
 type: tool
 lang: en
+route_role: core
 translation_key: tools.capability.prime-lens
 translation_status: reviewed
 title: 'Prime Lens: Move Your Feet'

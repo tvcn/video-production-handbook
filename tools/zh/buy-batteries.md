@@ -3,6 +3,7 @@ id: tools.guide.buy-batteries
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.guide.buy-batteries
 translation_status: source
 title: 购买电池：容量、通信与安全

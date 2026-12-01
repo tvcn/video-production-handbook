@@ -3,6 +3,7 @@ id: main.method.method-shoot-alone.en
 site: main
 type: template
 lang: en
+route_role: core
 translation_key: main.method.method-shoot-alone
 translation_status: reviewed
 translation_reviewed: 2026-11-28

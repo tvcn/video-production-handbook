@@ -3,6 +3,7 @@ id: tools.tutorial.backup-3-2-1
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.tutorial.backup-3-2-1
 translation_status: source
 title: 3-2-1 备份：当天做完

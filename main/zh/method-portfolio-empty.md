@@ -3,6 +3,7 @@ id: main.method.method-portfolio-empty
 site: main
 type: template
 lang: zh
+route_role: core
 translation_key: main.method.method-portfolio-empty
 translation_status: source
 title: 没有作品集

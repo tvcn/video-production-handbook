@@ -3,6 +3,7 @@ id: tools.producing.budget-contingency
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.producing.budget-contingency
 translation_status: source
 title: "预算预备金：先触发，再审批，每天预测完工"

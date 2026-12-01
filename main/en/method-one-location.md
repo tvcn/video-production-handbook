@@ -4,6 +4,7 @@ id: "main.method.method-one-location.en"
 site: "main"
 type: "template"
 lang: "en"
+route_role: core
 translation_key: "main.method.method-one-location"
 translation_status: "reviewed"
 title: "You Only Have One Room"

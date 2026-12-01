@@ -3,6 +3,7 @@ id: post.accessibility.multilingual-subtitles
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.accessibility.multilingual-subtitles
 translation_status: source
 title: 多语言字幕：别一行塞两种语言

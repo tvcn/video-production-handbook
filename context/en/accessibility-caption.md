@@ -3,6 +3,7 @@ id: context.law.accessibility-caption.en
 site: context
 type: literacy
 lang: en
+route_role: core
 translation_key: context.law.accessibility-caption
 translation_status: reviewed
 title: 'Accessible Captions: Let People Who Cannot Hear Follow'

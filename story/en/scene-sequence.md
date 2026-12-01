@@ -3,6 +3,7 @@ id: story.story.scene-sequence.en
 site: story
 type: article
 lang: en
+route_role: core
 translation_key: story.story.scene-sequence
 translation_status: reviewed
 title: 'A Sequence: Three Scenes, One Change'

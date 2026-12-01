@@ -3,6 +3,7 @@ id: tools.capability.softbox.en
 site: tools
 type: tool
 lang: en
+route_role: core
 translation_key: tools.capability.softbox
 translation_status: reviewed
 title: 'Softbox: Size Decides Softness'

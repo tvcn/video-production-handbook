@@ -3,6 +3,7 @@ id: tools.guide.buy-storage-cards.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.guide.buy-storage-cards
 translation_status: reviewed
 title: 'Buying Camera Cards: VPG, Sustained Write, and Heat'

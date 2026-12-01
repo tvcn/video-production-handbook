@@ -3,6 +3,7 @@ id: post.editing.parallel-editing
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.editing.parallel-editing
 translation_status: source
 title: 平行剪辑：两条线什么时候交叉

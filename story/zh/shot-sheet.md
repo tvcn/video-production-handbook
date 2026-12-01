@@ -3,6 +3,7 @@ id: story.storyboard.shot-sheet
 site: story
 type: article
 lang: zh
+route_role: core
 translation_key: story.storyboard.shot-sheet
 translation_status: source
 title: 镜头表：镜号、景别、动作、时长

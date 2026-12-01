@@ -3,6 +3,7 @@ id: tools.capability.tripod.en
 site: tools
 type: tool
 lang: en
+route_role: core
 translation_key: tools.capability.tripod
 translation_status: reviewed
 title: 'Tripod: Load and Head'

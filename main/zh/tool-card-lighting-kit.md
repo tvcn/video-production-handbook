@@ -3,6 +3,7 @@ id: main.tool.tool-card-lighting-kit
 site: main
 type: tool
 lang: zh
+route_role: core
 translation_key: main.tool.tool-card-lighting-kit
 translation_status: source
 title: 单灯组合

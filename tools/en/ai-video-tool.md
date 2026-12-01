@@ -3,6 +3,7 @@ id: tools.capability.ai-video-tool.en
 site: tools
 type: tool
 lang: en
+route_role: core
 translation_key: tools.capability.ai-video-tool
 translation_status: reviewed
 title: 'AI Video Tool: Controllability First'

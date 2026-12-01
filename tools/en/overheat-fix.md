@@ -3,6 +3,7 @@ id: tools.guide.overheat-fix.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.guide.overheat-fix
 translation_status: reviewed
 title: 'Overheating Fix: Cool, Segment, Lower Bitrate'

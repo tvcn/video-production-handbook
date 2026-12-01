@@ -3,6 +3,7 @@ id: tools.capability.animation-software
 site: tools
 type: tool
 lang: zh
+route_role: core
 translation_key: tools.capability.animation-software
 translation_status: source
 title: 动画软件：2D、3D、定格

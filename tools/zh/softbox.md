@@ -3,6 +3,7 @@ id: tools.capability.softbox
 site: tools
 type: tool
 lang: zh
+route_role: core
 translation_key: tools.capability.softbox
 translation_status: source
 title: 柔光箱：尺寸决定柔度

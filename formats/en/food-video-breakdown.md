@@ -3,6 +3,7 @@ id: formats.food.food-video-breakdown.en
 site: formats
 type: article
 lang: en
+route_role: core
 translation_key: formats.food.food-video-breakdown
 translation_status: reviewed
 title: 'Food & Table Breakdown: Six Beats in Practice'
@@ -46,6 +47,23 @@ source_kind: sourced
   <figcaption>Compare <a href="https://formats.tvcn.org/en/article/food-video-structure/">Food & Table Structure: Six Beats</a>: see how picture, sound and the pass line land in each of the six beats, then verify here that every segment of your own breakdown has a checkable action; listing dishes is not enough.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+
+
+## Production route
+
+Follow these six stages to take "Food & Table Breakdown: Six Beats in Practice" from idea to a deliverable file. Open the required pages at each stage, save the listed artifact, and pass subtitle, rights, AI-disclosure, platform-spec and master-receipt gates before delivery.
+
+| Stage | Required reading | Artifact |
+|---|---|---|
+| Set the brief | [Food & Table Breakdown: Six Beats in Practice](https://formats.tvcn.org/en/article/food-video-breakdown/), [Source Check: Who Posted It First?](https://context.tvcn.org/en/article/source-check/) | `brief.md` |
+| Design structure | [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://story.tvcn.org/en/article/storyboard/), [Food & Table Template: One Sheet to Shoot](https://formats.tvcn.org/en/article/food-video-template/) | `structure.md` |
+| Prepare to shoot | [Location Release: What the Paper Says](https://context.tvcn.org/en/article/location-release/), [Music Licensing: Sync, Performance, and Platform Libraries](https://context.tvcn.org/en/article/music-license/) | `prep-checklist.md` |
+| Shoot | [Write a Shot List Someone Else Can Run](https://shoot.tvcn.org/en/article/shot-list/) | `shoot-log.md` |
+| Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
+| Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
+
+> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page’s worked example and decision table.
 
 ## Start with the answer
 

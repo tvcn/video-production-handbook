@@ -3,6 +3,7 @@ id: formats.food.food-video-template.en
 site: formats
 type: article
 lang: en
+route_role: core
 translation_key: formats.food.food-video-template
 translation_status: reviewed
 title: 'Food & Table Template: One Sheet to Shoot'

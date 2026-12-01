@@ -3,6 +3,7 @@ id: formats.documentary.documentary-template.en
 site: formats
 type: article
 lang: en
+route_role: core
 translation_key: formats.documentary.documentary-template
 translation_status: reviewed
 title: 'Documentary Template: One Person, One Thing, One Change'

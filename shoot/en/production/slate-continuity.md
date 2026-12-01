@@ -3,6 +3,7 @@ id: shoot.production.slate-continuity.en
 site: shoot
 type: article
 lang: en
+route_role: core
 translation_key: shoot.production.slate-continuity
 translation_status: reviewed
 translation_reviewed: 2026-11-28

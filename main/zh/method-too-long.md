@@ -3,6 +3,7 @@ id: main.method.method-too-long
 site: main
 type: template
 lang: zh
+route_role: core
 translation_key: main.method.method-too-long
 translation_status: source
 title: 片子太长

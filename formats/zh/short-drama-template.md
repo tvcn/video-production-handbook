@@ -3,6 +3,7 @@ id: formats.short-drama.short-drama-template
 site: formats
 type: article
 lang: zh
+route_role: core
 translation_key: formats.short-drama.short-drama-template
 translation_status: source
 title: 短剧模板：30 秒一个钩子

@@ -3,6 +3,7 @@ id: formats.wedding.wedding-structure
 site: formats
 type: article
 lang: zh
+route_role: core
 translation_key: formats.wedding.wedding-structure
 translation_status: source
 title: 婚礼片结构：先保仪式，再谈风格

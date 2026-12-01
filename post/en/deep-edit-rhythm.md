@@ -3,6 +3,7 @@ id: post.deep.deep-edit-rhythm
 site: post
 type: article
 lang: en
+route_role: core
 translation_key: post.deep.deep-edit-rhythm
 translation_status: source
 title: 'Edit rhythm: fine cut, parallel, music'

@@ -3,6 +3,7 @@ id: story.directing.child-actors
 site: story
 type: article
 lang: zh
+route_role: core
 translation_key: story.directing.child-actors
 translation_status: source
 title: 拍孩子：给任务，不给指令

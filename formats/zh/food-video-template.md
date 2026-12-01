@@ -3,6 +3,7 @@ id: formats.food.food-video-template
 site: formats
 type: article
 lang: zh
+route_role: core
 translation_key: formats.food.food-video-template
 translation_status: source
 title: 美食桌面模板：一张表拍完

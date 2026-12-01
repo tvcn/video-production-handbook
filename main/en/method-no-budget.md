@@ -3,6 +3,7 @@ id: main.method.method-no-budget.en
 site: main
 type: template
 lang: en
+route_role: core
 translation_key: main.method.method-no-budget
 translation_status: reviewed
 title: Your Budget Is Zero

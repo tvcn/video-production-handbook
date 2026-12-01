@@ -3,6 +3,7 @@ id: main.method.method-ai-rights
 site: main
 type: template
 lang: zh
+route_role: core
 translation_key: main.method.method-ai-rights
 translation_status: source
 title: AI 素材与商用权利核对

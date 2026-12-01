@@ -3,6 +3,7 @@ id: context.deep.deep-copyright-chain
 site: context
 type: article
 lang: en
+route_role: core
 translation_key: context.deep.deep-copyright-chain
 translation_status: source
 title: 'Copyright chain: copyright, contract, music'

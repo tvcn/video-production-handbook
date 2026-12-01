@@ -3,6 +3,7 @@ id: context.literacy.algorithm-feed.en
 site: context
 type: literacy
 lang: en
+route_role: core
 translation_key: context.literacy.algorithm-feed
 translation_status: reviewed
 title: 'Algorithm Feed: Why the Same Thing Again?'

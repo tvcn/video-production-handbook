@@ -3,6 +3,7 @@ id: tools.tutorial.handheld-brace.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.tutorial.handheld-brace
 translation_status: reviewed
 title: 'Handheld Brace: Three Contact Points'

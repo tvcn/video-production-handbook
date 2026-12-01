@@ -3,6 +3,7 @@ id: tools.calculator.budget-calculator
 site: tools
 type: calculator
 lang: zh
+route_role: core
 translation_key: tools.calculator.budget-calculator
 translation_status: source
 title: 预算计算器：四块怎么分

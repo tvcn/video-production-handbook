@@ -3,6 +3,7 @@ id: story.screenplay.table-read
 site: story
 type: article
 lang: zh
+route_role: core
 translation_key: story.screenplay.table-read
 translation_status: source
 title: 读稿会：只记三个问题

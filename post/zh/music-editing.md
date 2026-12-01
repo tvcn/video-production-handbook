@@ -3,6 +3,7 @@ id: post.sound.music-editing
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.sound.music-editing
 translation_status: source
 title: 配乐剪辑：让音乐跟着动作

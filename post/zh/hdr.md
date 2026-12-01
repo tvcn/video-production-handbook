@@ -3,6 +3,7 @@ id: post.color.hdr
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.color.hdr
 translation_status: source
 title: HDR：先有 HDR 的素材和监看

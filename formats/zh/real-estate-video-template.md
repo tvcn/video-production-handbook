@@ -3,6 +3,7 @@ id: formats.real-estate.real-estate-video-template
 site: formats
 type: article
 lang: zh
+route_role: core
 translation_key: formats.real-estate.real-estate-video-template
 translation_status: source
 title: 房产空间模板：一张表拍完

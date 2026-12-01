@@ -3,6 +3,7 @@ id: post.sound.foley
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.sound.foley
 translation_status: source
 title: Foley：脚步、衣服、门把手

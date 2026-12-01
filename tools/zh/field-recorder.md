@@ -3,6 +3,7 @@ id: tools.capability.field-recorder
 site: tools
 type: tool
 lang: zh
+route_role: core
 translation_key: tools.capability.field-recorder
 translation_status: source
 title: 录音机：32-bit 浮点

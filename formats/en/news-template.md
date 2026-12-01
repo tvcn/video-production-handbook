@@ -3,6 +3,7 @@ id: formats.news.news-template.en
 site: formats
 type: article
 lang: en
+route_role: core
 translation_key: formats.news.news-template
 translation_status: reviewed
 title: 'News Template: Scene, Context, Impact'

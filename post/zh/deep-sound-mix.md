@@ -3,6 +3,7 @@ id: post.deep.deep-sound-mix
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.deep.deep-sound-mix
 translation_status: source
 title: 声音混音：对白、响度、拟音

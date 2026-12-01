@@ -3,6 +3,7 @@ id: tools.calculator.storage-calculator
 site: tools
 type: calculator
 lang: zh
+route_role: core
 translation_key: tools.calculator.storage-calculator
 translation_status: source
 title: 存储时长计算器：先分清 GB，再排卡

@@ -3,6 +3,7 @@ id: animation.stop-motion.armature
 site: animation
 type: article
 lang: zh
+route_role: core
 translation_key: animation.stop-motion.armature
 translation_status: source
 title: 人偶骨架：能站住才能演

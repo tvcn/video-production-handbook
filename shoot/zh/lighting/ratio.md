@@ -3,6 +3,7 @@ id: shoot.lighting.ratio
 site: shoot
 type: article
 lang: zh
+route_role: core
 translation_key: shoot.lighting.ratio
 translation_status: source
 title: "灯比记录：把亮度差测清楚，再决定怎么拍"

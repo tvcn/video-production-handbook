@@ -3,6 +3,7 @@ id: tools.deep.deep-live-stream-chain
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.deep.deep-live-stream-chain
 translation_status: source
 title: 'Live chain: wireless, monitoring, timecode'

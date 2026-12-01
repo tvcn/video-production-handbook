@@ -3,6 +3,7 @@ id: shoot.lighting.window-light
 site: shoot
 type: article
 lang: zh
+route_role: core
 translation_key: shoot.lighting.window-light
 translation_status: source
 title: "一扇窗怎么当主光"

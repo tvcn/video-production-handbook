@@ -3,6 +3,7 @@ id: formats.live-podcast.live-podcast-structure
 site: formats
 type: article
 lang: zh
+route_role: core
 translation_key: formats.live-podcast.live-podcast-structure
 translation_status: source
 title: 直播播客结构：六个拍点

@@ -3,6 +3,7 @@ id: shoot.deep.deep-multicam
 site: shoot
 type: article
 lang: en
+route_role: core
 translation_key: shoot.deep.deep-multicam
 translation_status: source
 title: 'Multicam: sync, coverage, blocking'

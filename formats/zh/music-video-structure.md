@@ -3,6 +3,7 @@ id: formats.music-video.music-video-structure
 site: formats
 type: article
 lang: zh
+route_role: core
 translation_key: formats.music-video.music-video-structure
 translation_status: source
 title: MV 结构：歌是时间轴

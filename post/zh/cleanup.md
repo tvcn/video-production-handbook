@@ -3,6 +3,7 @@ id: post.vfx.cleanup
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.vfx.cleanup
 translation_status: source
 title: 清理：去掉穿帮，不擦掉信息

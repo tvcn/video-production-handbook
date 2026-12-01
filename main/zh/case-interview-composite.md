@@ -3,6 +3,7 @@ id: main.case.case-interview-composite
 site: main
 type: case
 lang: zh
+route_role: core
 translation_key: main.case.case-interview-composite
 translation_status: source
 title: 访谈案例：问题链、隐私与双机

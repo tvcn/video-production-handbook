@@ -3,6 +3,7 @@ id: shoot.safety.permit.en
 site: shoot
 type: article
 lang: en
+route_role: core
 translation_key: shoot.safety.permit
 translation_status: reviewed
 title: 'Permits: Parks, Transit, Shops'

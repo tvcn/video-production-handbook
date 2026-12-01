@@ -3,6 +3,7 @@ id: tools.guide.buy-monitor-hdr
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.guide.buy-monitor-hdr
 translation_status: source
 title: 购买 HDR 监视器：把五种用途分开验收

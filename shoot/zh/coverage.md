@@ -3,6 +3,7 @@ id: shoot.coverage.coverage
 site: shoot
 type: article
 lang: zh
+route_role: core
 translation_key: shoot.coverage.coverage
 translation_status: source
 title: 覆盖：别只拍一个角度

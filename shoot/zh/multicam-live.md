@@ -3,6 +3,7 @@ id: shoot.multicam.multicam-live
 site: shoot
 type: article
 lang: zh
+route_role: core
 translation_key: shoot.multicam.multicam-live
 translation_status: source
 title: 多机位与直播：先把时间码、返送和录制锁死

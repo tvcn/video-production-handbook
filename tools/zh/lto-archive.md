@@ -3,6 +3,7 @@ id: tools.capability.lto-archive
 site: tools
 type: tool
 lang: zh
+route_role: core
 translation_key: tools.capability.lto-archive
 translation_status: source
 title: LTO 归档：长期冷备

@@ -3,6 +3,7 @@ id: tools.deep.deep-one-light-kit
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.deep.deep-one-light-kit
 translation_status: source
 title: 'One-light kit: softbox, reflector, colour'

@@ -3,6 +3,7 @@ id: tools.tutorial.dual-system-sync
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.tutorial.dual-system-sync
 translation_status: source
 title: 双系统合板：拍手与时间码

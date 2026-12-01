@@ -3,6 +3,7 @@ id: tools.capability.video-assist
 site: tools
 type: tool
 lang: zh
+route_role: core
 translation_key: tools.capability.video-assist
 translation_status: source
 title: 视频助理：现场回放

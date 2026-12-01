@@ -3,6 +3,7 @@ id: main.case.case-sports-composite
 site: main
 type: case
 lang: zh
+route_role: core
 translation_key: main.case.case-sports-composite
 translation_status: source
 title: 运动案例：不可重拍时刻、长焦与安全边界

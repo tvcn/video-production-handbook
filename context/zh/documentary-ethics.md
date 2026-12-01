@@ -3,6 +3,7 @@ id: context.law.documentary-ethics
 site: context
 type: literacy
 lang: zh
+route_role: core
 translation_key: context.law.documentary-ethics
 translation_status: source
 title: 纪录片伦理：拍脆弱的人

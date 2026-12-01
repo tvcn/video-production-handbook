@@ -3,6 +3,7 @@ id: tools.guide.buy-audio-field.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.guide.buy-audio-field
 translation_status: reviewed
 title: 'Field Recorder: Channels, 32-bit Float, and Timecode'

@@ -3,6 +3,7 @@ id: story.interview.interview-questions
 site: story
 type: article
 lang: zh
+route_role: core
 translation_key: story.interview.interview-questions
 translation_status: source
 title: "采访别问“你有什么感受”：把问题换成动作"

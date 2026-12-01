@@ -3,6 +3,7 @@ id: tools.guide.buy-tripod.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.guide.buy-tripod
 translation_status: reviewed
 title: 'Buying a Tripod: Payload, Torsion, and Height'

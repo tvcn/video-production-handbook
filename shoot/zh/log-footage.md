@@ -3,6 +3,7 @@ id: shoot.exposure.log-footage
 site: shoot
 type: article
 lang: zh
+route_role: core
 translation_key: shoot.exposure.log-footage
 translation_status: source
 title: Log 素材：拍的时候想后期

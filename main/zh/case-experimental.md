@@ -3,6 +3,7 @@ id: main.case.case-experimental
 site: main
 type: case
 lang: zh
+route_role: core
 translation_key: main.case.case-experimental
 translation_status: source
 title: 实验影像案例：一条规则，三次重复

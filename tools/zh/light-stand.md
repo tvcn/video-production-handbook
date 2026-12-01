@@ -3,6 +3,7 @@ id: tools.capability.light-stand
 site: tools
 type: tool
 lang: zh
+route_role: core
 translation_key: tools.capability.light-stand
 translation_status: source
 title: 灯架与沙袋：安全第一

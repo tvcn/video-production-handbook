@@ -3,6 +3,7 @@ id: story.screenplay.adaptation
 site: story
 type: article
 lang: zh
+route_role: core
 translation_key: story.screenplay.adaptation
 translation_status: source
 title: 改编：从真实事件到可拍剧本

@@ -3,6 +3,7 @@ id: animation.2d.2d-camera.en
 site: animation
 type: article
 lang: en
+route_role: core
 translation_key: animation.2d.2d-camera
 translation_status: reviewed
 title: '2D Camera: Pan and Multiplane'

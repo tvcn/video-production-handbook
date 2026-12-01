@@ -3,6 +3,7 @@ id: tools.guide.buy-lens-first.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.guide.buy-lens-first
 translation_status: reviewed
 title: 'Buy the Lens First: Focal Length, Aperture, Breathing'

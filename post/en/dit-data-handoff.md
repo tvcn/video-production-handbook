@@ -3,6 +3,7 @@ id: post.assets.dit-data-handoff.en
 site: post
 type: article
 lang: en
+route_role: core
 translation_key: post.assets.dit-data-handoff
 translation_status: reviewed
 title: 'DIT and Data Handoff: The First Handoff from Set to Post'

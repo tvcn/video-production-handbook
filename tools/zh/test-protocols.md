@@ -3,6 +3,7 @@ id: tools.test.test-protocols
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.test.test-protocols
 translation_status: source
 title: 测试协议库：十项现场可复现测试

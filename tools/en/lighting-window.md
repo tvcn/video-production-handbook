@@ -3,6 +3,7 @@ id: tools.tutorial.lighting-window.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.tutorial.lighting-window
 translation_status: reviewed
 title: 'Window Light Fill: Reflector Placement'

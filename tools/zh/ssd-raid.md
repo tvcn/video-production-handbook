@@ -3,6 +3,7 @@ id: tools.capability.ssd-raid
 site: tools
 type: tool
 lang: zh
+route_role: core
 translation_key: tools.capability.ssd-raid
 translation_status: source
 title: SSD RAID：剪辑阵列

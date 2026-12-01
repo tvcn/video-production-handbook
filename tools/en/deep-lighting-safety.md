@@ -3,6 +3,7 @@ id: tools.deep-lighting-safety
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.deep-lighting-safety
 translation_status: reviewed
 title: 'Lighting Safety: Power, Heat, Falls, Load'

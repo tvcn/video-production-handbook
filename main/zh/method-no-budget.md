@@ -3,6 +3,7 @@ id: main.method.method-no-budget
 site: main
 type: template
 lang: zh
+route_role: core
 translation_key: main.method.method-no-budget
 translation_status: source
 title: 预算为零

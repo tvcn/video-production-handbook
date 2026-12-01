@@ -3,6 +3,7 @@ id: tools.guide.buy-post-software
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.guide.buy-post-software
 translation_status: source
 title: 后期软件与交付：先定流程，再买工具

@@ -3,6 +3,7 @@ id: tools.guide.buy-wireless-lav
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.guide.buy-wireless-lav
 translation_status: source
 title: 购买无线领夹：距离、断点与延迟

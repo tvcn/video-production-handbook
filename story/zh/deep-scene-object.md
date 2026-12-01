@@ -3,6 +3,7 @@ id: story.deep-scene-object
 site: story
 type: article
 lang: zh
+route_role: core
 translation_key: story.deep-scene-object
 translation_status: source
 title: '物件叙事：让道具替一句台词'

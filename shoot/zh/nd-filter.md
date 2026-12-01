@@ -3,6 +3,7 @@ id: shoot.camera.nd-filter
 site: shoot
 type: article
 lang: zh
+route_role: core
 translation_key: shoot.camera.nd-filter
 translation_status: source
 title: ND 滤镜：白天大光圈怎么拍

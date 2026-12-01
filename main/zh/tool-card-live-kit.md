@@ -3,6 +3,7 @@ id: main.tool.tool-card-live-kit
 site: main
 type: tool
 lang: zh
+route_role: core
 translation_key: main.tool.tool-card-live-kit
 translation_status: source
 title: 直播推流

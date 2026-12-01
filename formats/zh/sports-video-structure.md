@@ -3,6 +3,7 @@ id: formats.sports.sports-video-structure
 site: formats
 type: article
 lang: zh
+route_role: core
 translation_key: formats.sports.sports-video-structure
 translation_status: source
 title: 运动短片结构：六个拍点

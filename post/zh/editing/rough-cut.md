@@ -3,6 +3,7 @@ id: post.editing.rough-cut
 site: post
 type: article
 lang: zh
+route_role: support
 translation_key: post.editing.rough-cut
 translation_status: source
 title: "粗剪：先让片子成立"

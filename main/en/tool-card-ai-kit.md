@@ -3,6 +3,7 @@ id: main.tool.tool-card-ai-kit.en
 site: main
 type: tool
 lang: en
+route_role: core
 translation_key: main.tool.tool-card-ai-kit
 translation_status: reviewed
 title: AI Workflow Kit

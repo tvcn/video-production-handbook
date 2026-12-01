@@ -3,6 +3,7 @@ id: formats.brand-film.brand-film-breakdown
 site: formats
 type: article
 lang: zh
+route_role: core
 translation_key: formats.brand-film.brand-film-breakdown
 translation_status: source
 title: 品牌片拉片：90 秒怎么建立世界

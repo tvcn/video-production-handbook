@@ -3,6 +3,7 @@ id: formats.vlog.vlog-template
 site: formats
 type: article
 lang: zh
+route_role: core
 translation_key: formats.vlog.vlog-template
 translation_status: source
 title: Vlog 模板：出发、遇到、改变

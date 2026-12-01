@@ -3,6 +3,7 @@ id: main.case.case-event-composite
 site: main
 type: case
 lang: zh
+route_role: core
 translation_key: main.case.case-event-composite
 translation_status: source
 title: 活动案例：一晚四个环节

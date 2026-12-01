@@ -3,6 +3,7 @@ id: formats.event.event-template.en
 site: formats
 type: article
 lang: en
+route_role: core
 translation_key: formats.event.event-template
 translation_status: reviewed
 title: 'Event Template: Open, Live, Close'

@@ -3,6 +3,7 @@ id: tools.guide.buy-light-kit
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.guide.buy-light-kit
 translation_status: source
 title: 购买灯光套装：先买柔，再买亮

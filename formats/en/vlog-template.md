@@ -3,6 +3,7 @@ id: formats.vlog.vlog-template.en
 site: formats
 type: article
 lang: en
+route_role: core
 translation_key: formats.vlog.vlog-template
 translation_status: reviewed
 title: 'Vlog Template: Go, Meet, Change'

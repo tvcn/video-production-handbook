@@ -3,6 +3,7 @@ id: tools.guide.buy-nas-raid
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.guide.buy-nas-raid
 translation_status: source
 title: 购买 NAS/RAID：吞吐、重建与噪声

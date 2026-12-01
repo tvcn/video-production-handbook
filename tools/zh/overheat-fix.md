@@ -3,6 +3,7 @@ id: tools.guide.overheat-fix
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.guide.overheat-fix
 translation_status: source
 title: 相机过热：降温与分段拍

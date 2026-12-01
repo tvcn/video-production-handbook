@@ -3,6 +3,7 @@ id: formats.fashion.fashion-beauty-video-breakdown
 site: formats
 type: article
 lang: zh
+route_role: core
 translation_key: formats.fashion.fashion-beauty-video-breakdown
 translation_status: source
 title: 时尚美妆拉片：六个段落怎么落地
@@ -46,6 +47,23 @@ source_kind: sourced
   <figcaption>对照<a href="https://formats.tvcn.org/article/fashion-beauty-video-structure/">时尚美妆结构：六个拍点</a>：看六段各自的画面与声音怎么分工；再回本页核自己的拆解有没有逐段通过线，只说风格不算。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+
+
+## 制作路线
+
+按下面 6 个阶段走完，就能把「时尚美妆拉片：六个段落怎么落地」从想法做成可交付文件。每个阶段点开必读页，做完把产物存成表格里列出的文件；交付前必须过字幕、授权、AI 披露、平台规格与母版回执。
+
+| 阶段 | 必读页 | 本阶段交出 |
+|---|---|---|
+| 任务边界 | [时尚美妆拉片：六个段落怎么落地](https://formats.tvcn.org/article/fashion-beauty-video-breakdown/), [来源核查：这条视频最初是谁发的](https://context.tvcn.org/article/source-check/) | `brief.md` |
+| 结构设计 | [分镜表：把一句话拆成 8 个能拍的镜头](https://story.tvcn.org/article/storyboard/), [时尚美妆模板：一张表拍完](https://formats.tvcn.org/article/fashion-beauty-video-template/) | `structure.md` |
+| 开机准备 | [场地许可：纸要写什么](https://context.tvcn.org/article/location-release/), [音乐授权：同步权、表演权与平台曲库](https://context.tvcn.org/article/music-license/) | `prep-checklist.md` |
+| 拍摄 | [拍摄清单写到别人能替你执行](https://shoot.tvcn.org/article/shot-list/) | `shoot-log.md` |
+| 后期 | [字幕 CPS 计算器：项目工作线不是平台规则](https://tools.tvcn.org/article/subtitle-cps/) | `edit-handoff.md` |
+| 交付复盘 | [交付规格：把平台要求变成可验收的文件](https://tools.tvcn.org/article/delivery-specs/), [发布与运营](https://tvcn.org/article/path-distribution/) | `delivery-manifest.md` |
+
+> 路线数据见 [outcome-routes.mjs](https://tvcn.org/)，这是全站统一的项目主干；具体数值与镜头以本页「完整例子」「决策表」为准。
 
 ## 先看结论
 

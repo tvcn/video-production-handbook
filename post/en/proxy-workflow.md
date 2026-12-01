@@ -3,6 +3,7 @@ id: post.editing.proxy-workflow.en
 site: post
 type: article
 lang: en
+route_role: core
 translation_key: post.editing.proxy-workflow
 translation_status: reviewed
 title: 'Proxy Workflow: Cut First, Quality Later'

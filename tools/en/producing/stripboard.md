@@ -3,6 +3,7 @@ id: tools.producing.stripboard.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.producing.stripboard
 translation_status: reviewed
 translation_reviewed: 2026-11-21

@@ -3,6 +3,7 @@ id: formats.interview.interview-template
 site: formats
 type: article
 lang: zh
+route_role: core
 translation_key: formats.interview.interview-template
 translation_status: source
 title: 访谈模板：人物、问题、场景

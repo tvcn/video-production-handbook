@@ -3,6 +3,7 @@ id: tools.guide.audio-noise-fix
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.guide.audio-noise-fix
 translation_status: source
 title: 底噪排查：从房间开始

@@ -3,6 +3,7 @@ id: tools.guide.buy-light-kit.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.guide.buy-light-kit
 translation_status: reviewed
 title: 'Buying a Light Kit: Soft Before Bright'

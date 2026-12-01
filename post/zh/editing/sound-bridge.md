@@ -3,6 +3,7 @@ id: post.editing.sound-bridge
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.editing.sound-bridge
 translation_status: source
 title: 声音先走：J-cut 与 L-cut

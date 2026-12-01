@@ -3,6 +3,7 @@ id: formats.talking-head.talking-head-template.en
 site: formats
 type: article
 lang: en
+route_role: core
 translation_key: formats.talking-head.talking-head-template
 translation_status: reviewed
 title: 'Talking Head Template: One Claim, Three Proofs, One Action'

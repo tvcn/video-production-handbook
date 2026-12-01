@@ -3,6 +3,7 @@ id: animation.deep.deep-loop-cycle-design
 site: animation
 type: article
 lang: en
+route_role: core
 translation_key: animation.deep.deep-loop-cycle-design
 translation_status: source
 title: 'Loop design: walk, run and breathing'

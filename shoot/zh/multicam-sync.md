@@ -3,6 +3,7 @@ id: shoot.multicam.multicam-sync
 site: shoot
 type: article
 lang: zh
+route_role: core
 translation_key: shoot.multicam.multicam-sync
 translation_status: source
 title: 多机位同步：时间码与机位图

@@ -3,6 +3,7 @@ id: tools.capability.follow-focus.en
 site: tools
 type: tool
 lang: en
+route_role: core
 translation_key: tools.capability.follow-focus
 translation_status: reviewed
 title: 'Follow Focus: One Hand Can Follow'

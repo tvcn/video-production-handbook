@@ -3,6 +3,7 @@ id: post.color.scopes.en
 site: post
 type: article
 lang: en
+route_role: core
 translation_key: post.color.scopes
 translation_status: reviewed
 title: 'Scopes: Black, White, Skin'

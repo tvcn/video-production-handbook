@@ -3,6 +3,7 @@ id: formats.talking-head.talking-head-template
 site: formats
 type: article
 lang: zh
+route_role: core
 translation_key: formats.talking-head.talking-head-template
 translation_status: source
 title: 口播模板：一句话、三个例子、一个动作

@@ -3,6 +3,7 @@ id: shoot.camera.axis-line
 site: shoot
 type: article
 lang: zh
+route_role: core
 translation_key: shoot.camera.axis-line
 translation_status: source
 title: "轴线记录表：先锁左右，再决定跨轴"

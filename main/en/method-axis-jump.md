@@ -3,6 +3,7 @@ id: main.method.method-axis-jump.en
 site: main
 type: template
 lang: en
+route_role: core
 translation_key: main.method.method-axis-jump
 translation_status: reviewed
 title: You Crossed the Axis

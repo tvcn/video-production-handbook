@@ -3,6 +3,7 @@ id: main.path.path-post.en
 site: main
 type: path
 lang: en
+route_role: core
 translation_key: main.path.path-post
 translation_status: reviewed
 translation_reviewed: 2026-11-28

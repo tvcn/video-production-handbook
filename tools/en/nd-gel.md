@@ -3,6 +3,7 @@ id: tools.capability.nd-gel.en
 site: tools
 type: tool
 lang: en
+route_role: core
 translation_key: tools.capability.nd-gel
 translation_status: reviewed
 title: 'Lighting Gel: CTO, CTB, ND'

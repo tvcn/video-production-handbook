@@ -3,6 +3,7 @@ id: formats.brand-film.brand-film-template
 site: formats
 type: article
 lang: zh
+route_role: core
 translation_key: formats.brand-film.brand-film-template
 translation_status: source
 title: 品牌片模板：主张、证据、落点

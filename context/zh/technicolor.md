@@ -3,6 +3,7 @@ id: context.history.technicolor
 site: context
 type: history
 lang: zh
+route_role: reference
 translation_key: context.history.technicolor
 translation_status: source
 title: 特艺彩色：颜色变成卖点

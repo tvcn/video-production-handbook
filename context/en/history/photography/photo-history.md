@@ -3,6 +3,7 @@ id: context.history.photography.photo-history.en
 site: context
 type: article
 lang: en
+route_role: core
 translation_key: context.history.photography.photo-history
 translation_status: reviewed
 translation_reviewed: 2026-11-21

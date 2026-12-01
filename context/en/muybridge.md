@@ -3,6 +3,7 @@ id: context.history.muybridge.en
 site: context
 type: history
 lang: en
+route_role: reference
 translation_key: context.history.muybridge
 translation_status: reviewed
 title: 'Muybridge: The Second a Horse Ran'

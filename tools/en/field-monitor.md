@@ -3,6 +3,7 @@ id: tools.capability.field-monitor.en
 site: tools
 type: tool
 lang: en
+route_role: core
 translation_key: tools.capability.field-monitor
 translation_status: reviewed
 title: 'Field Monitor: Brightness, Scopes, LUT'

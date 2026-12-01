@@ -3,6 +3,7 @@ id: main.method.method-subtitle-bad
 site: main
 type: template
 lang: zh
+route_role: core
 translation_key: main.method.method-subtitle-bad
 translation_status: source
 title: 字幕难读

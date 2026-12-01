@@ -3,6 +3,7 @@ id: main.method.method-pacing-flat
 site: main
 type: template
 lang: zh
+route_role: core
 translation_key: main.method.method-pacing-flat
 translation_status: source
 title: 节奏平

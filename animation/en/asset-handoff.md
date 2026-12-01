@@ -3,6 +3,7 @@ id: animation.pipeline.asset-handoff.en
 site: animation
 type: article
 lang: en
+route_role: core
 translation_key: animation.pipeline.asset-handoff
 translation_status: reviewed
 title: 'Asset Handoff: Names, Versions, Cache'

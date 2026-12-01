@@ -3,6 +3,7 @@ id: main.method.method-ending-weak.en
 site: main
 type: template
 lang: en
+route_role: core
 translation_key: main.method.method-ending-weak
 translation_status: reviewed
 title: The Ending Has No Force

@@ -3,6 +3,7 @@ id: animation.deep-animation-acting
 site: animation
 type: article
 lang: zh
+route_role: core
 translation_key: animation.deep-animation-acting
 translation_status: source
 title: '动画表演：给角色一个意图'

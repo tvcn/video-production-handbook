@@ -3,6 +3,7 @@ id: story.screenplay.voice-over
 site: story
 type: article
 lang: zh
+route_role: core
 translation_key: story.screenplay.voice-over
 translation_status: source
 title: "旁白：别替观众总结"

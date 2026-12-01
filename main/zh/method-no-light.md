@@ -3,6 +3,7 @@ id: main.method.method-no-light
 site: main
 type: template
 lang: zh
+route_role: core
 translation_key: main.method.method-no-light
 translation_status: source
 title: 没有灯怎么拍

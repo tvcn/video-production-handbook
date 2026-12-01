@@ -3,6 +3,7 @@ id: main.method.method-deadline.en
 site: main
 type: template
 lang: en
+route_role: core
 translation_key: main.method.method-deadline
 translation_status: reviewed
 title: There Is No Time

@@ -3,6 +3,7 @@ id: shoot.production.scene-space
 site: shoot
 type: article
 lang: zh
+route_role: core
 translation_key: shoot.production.scene-space
 translation_status: source
 title: "场景空间记录：把人物、家具、入口和视线量出来"

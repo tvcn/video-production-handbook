@@ -3,6 +3,7 @@ id: main.path.path-history.en
 site: main
 type: path
 lang: en
+route_role: core
 translation_key: main.path.path-history
 translation_status: reviewed
 translation_reviewed: 2026-11-28

@@ -3,6 +3,7 @@ id: animation.3d.modeling.en
 site: animation
 type: article
 lang: en
+route_role: core
 translation_key: animation.3d.modeling
 translation_status: reviewed
 title: 'Modeling: Silhouette Before Polygons'

@@ -3,6 +3,7 @@ id: context.history.streaming.en
 site: context
 type: history
 lang: en
+route_role: reference
 translation_key: context.history.streaming
 translation_status: reviewed
 title: 'Streaming: Watching Became a List'

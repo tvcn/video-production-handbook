@@ -3,6 +3,7 @@ id: formats.vlog.vlog-structure.en
 site: formats
 type: article
 lang: en
+route_role: core
 translation_key: formats.vlog.vlog-structure
 translation_status: reviewed
 title: 'Vlog Structure: Give the Place a Reason'

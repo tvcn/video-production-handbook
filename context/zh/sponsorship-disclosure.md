@@ -3,6 +3,7 @@ id: context.literacy.sponsorship-disclosure
 site: context
 type: literacy
 lang: zh
+route_role: core
 translation_key: context.literacy.sponsorship-disclosure
 translation_status: source
 title: 赞助披露：广告要让人看见

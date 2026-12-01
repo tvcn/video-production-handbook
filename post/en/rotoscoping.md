@@ -3,6 +3,7 @@ id: post.vfx.rotoscoping.en
 site: post
 type: article
 lang: en
+route_role: core
 translation_key: post.vfx.rotoscoping
 translation_status: reviewed
 title: 'Rotoscoping: One Frame at a Time'

@@ -3,6 +3,7 @@ id: tools.producing.budget-map
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.producing.budget-map
 translation_status: source
 title: "预算表：把钱分成四块"

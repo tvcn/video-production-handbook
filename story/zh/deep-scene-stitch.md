@@ -3,6 +3,7 @@ id: story.deep.deep-scene-stitch
 site: story
 type: article
 lang: zh
+route_role: core
 translation_key: story.deep.deep-scene-stitch
 translation_status: source
 title: 场景缝合：转场、插入、看板

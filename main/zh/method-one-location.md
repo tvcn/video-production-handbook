@@ -3,6 +3,7 @@ id: main.method.method-one-location
 site: main
 type: template
 lang: zh
+route_role: core
 translation_key: main.method.method-one-location
 translation_status: source
 title: 只有一个房间

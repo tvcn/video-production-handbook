@@ -3,6 +3,7 @@ id: story.deep.deep-dialogue-subtext
 site: story
 type: article
 lang: zh
+route_role: core
 translation_key: story.deep.deep-dialogue-subtext
 translation_status: source
 title: 对白潜台词：一个人也能演

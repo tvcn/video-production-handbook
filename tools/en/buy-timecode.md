@@ -3,6 +3,7 @@ id: tools.guide.buy-timecode.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.guide.buy-timecode
 translation_status: reviewed
 title: 'Buying Timecode: Drift, Sync, and Battery'

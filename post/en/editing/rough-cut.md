@@ -3,6 +3,7 @@ id: post.editing.rough-cut.en
 site: post
 type: article
 lang: en
+route_role: support
 translation_key: post.editing.rough-cut
 translation_status: reviewed
 translation_reviewed: 2026-11-28

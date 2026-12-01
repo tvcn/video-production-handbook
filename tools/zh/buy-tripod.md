@@ -3,6 +3,7 @@ id: tools.guide.buy-tripod
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.guide.buy-tripod
 translation_status: source
 title: 购买三脚架：承重、扭转与高度

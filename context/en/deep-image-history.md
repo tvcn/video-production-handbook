@@ -3,6 +3,7 @@ id: context.deep.deep-image-history
 site: context
 type: article
 lang: en
+route_role: core
 translation_key: context.deep.deep-image-history
 translation_status: source
 title: 'Image history: 1839, 1895, photography'

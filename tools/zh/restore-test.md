@@ -3,6 +3,7 @@ id: tools.tutorial.restore-test
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.tutorial.restore-test
 translation_status: source
 title: 恢复演练：随机抽一个文件

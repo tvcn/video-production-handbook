@@ -3,6 +3,7 @@ id: formats.experimental.experimental-structure
 site: formats
 type: article
 lang: zh
+route_role: core
 translation_key: formats.experimental.experimental-structure
 translation_status: source
 title: 实验影像结构：规则先于效果

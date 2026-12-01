@@ -3,6 +3,7 @@ id: post.sound.sound-post
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.sound.sound-post
 translation_status: source
 title: "声音后期：终混、母版与接收链路测量"

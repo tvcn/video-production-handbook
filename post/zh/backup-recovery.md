@@ -3,6 +3,7 @@ id: post.assets.backup-recovery
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.assets.backup-recovery
 translation_status: source
 title: 备份恢复：演一次恢复

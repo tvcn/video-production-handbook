@@ -3,6 +3,7 @@ id: tools.guide.buy-storage-cards
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.guide.buy-storage-cards
 translation_status: source
 title: 购买存储卡：VPG、持续写入与发热

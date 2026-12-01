@@ -3,6 +3,7 @@ id: formats.corporate.corporate-video-structure.en
 site: formats
 type: article
 lang: en
+route_role: core
 translation_key: formats.corporate.corporate-video-structure
 translation_status: reviewed
 title: 'Corporate Video Structure: Six Beats'

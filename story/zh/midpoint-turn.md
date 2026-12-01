@@ -3,6 +3,7 @@ id: story.story.midpoint-turn
 site: story
 type: article
 lang: zh
+route_role: core
 translation_key: story.story.midpoint-turn
 translation_status: source
 title: 中点转向：换方法，不换目标

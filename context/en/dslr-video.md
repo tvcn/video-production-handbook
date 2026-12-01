@@ -3,6 +3,7 @@ id: context.history.dslr-video.en
 site: context
 type: history
 lang: en
+route_role: reference
 translation_key: context.history.dslr-video
 translation_status: reviewed
 title: 'DSLR Video: The Cinematic Look Went Downmarket'

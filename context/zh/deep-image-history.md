@@ -3,6 +3,7 @@ id: context.deep.deep-image-history
 site: context
 type: article
 lang: zh
+route_role: core
 translation_key: context.deep.deep-image-history
 translation_status: source
 title: 影像史：1839、1895、摄影史

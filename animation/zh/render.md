@@ -3,6 +3,7 @@ id: animation.3d.render
 site: animation
 type: article
 lang: zh
+route_role: core
 translation_key: animation.3d.render
 translation_status: source
 title: 渲染：采样与噪点

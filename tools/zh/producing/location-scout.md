@@ -3,6 +3,7 @@ id: tools.producing.location-scout
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.producing.location-scout
 translation_status: source
 title: "勘景：把六项开工条件变成证据"

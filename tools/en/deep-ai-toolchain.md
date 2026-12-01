@@ -3,6 +3,7 @@ id: tools.deep.deep-ai-toolchain
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.deep.deep-ai-toolchain
 translation_status: source
 title: 'AI toolchain: generation, voice, render'

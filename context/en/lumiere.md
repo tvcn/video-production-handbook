@@ -3,6 +3,7 @@ id: context.history.lumiere.en
 site: context
 type: history
 lang: en
+route_role: reference
 translation_key: context.history.lumiere
 translation_status: reviewed
 title: 'Lumière: The Train That Made People Flinch'

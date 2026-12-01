@@ -3,6 +3,7 @@ id: tools.guide.crew-management
 site: tools
 type: article
 lang: zh
+route_role: support
 translation_key: tools.guide.crew-management
 translation_status: source
 title: 剧组管理：通告、签到、收工与责任

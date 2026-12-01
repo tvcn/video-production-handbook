@@ -3,6 +3,7 @@ id: context.deep.deep-ai-regulation
 site: context
 type: article
 lang: en
+route_role: core
 translation_key: context.deep.deep-ai-regulation
 translation_status: source
 title: 'AI compliance: labelling, deepfakes, data'

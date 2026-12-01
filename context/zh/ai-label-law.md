@@ -3,6 +3,7 @@ id: context.law.ai-label-law
 site: context
 type: article
 lang: zh
+route_role: core
 translation_key: context.law.ai-label-law
 translation_status: source
 title: AI 内容标识：技术标识、平台披露与地区法律

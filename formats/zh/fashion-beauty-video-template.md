@@ -3,6 +3,7 @@ id: formats.fashion.fashion-beauty-video-template
 site: formats
 type: article
 lang: zh
+route_role: core
 translation_key: formats.fashion.fashion-beauty-video-template
 translation_status: source
 title: 时尚美妆模板：一张表拍完

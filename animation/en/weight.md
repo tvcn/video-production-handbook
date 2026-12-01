@@ -3,6 +3,7 @@ id: animation.principles.weight.en
 site: animation
 type: article
 lang: en
+route_role: core
 translation_key: animation.principles.weight
 translation_status: reviewed
 title: 'Weight: The Acceleration on Landing'

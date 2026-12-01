@@ -3,6 +3,7 @@ id: story.directing.actor-adjustment.en
 site: story
 type: article
 lang: en
+route_role: core
 translation_key: story.directing.actor-adjustment
 translation_status: reviewed
 title: 'Adjusting Actors: Give Verbs, Not Adjectives'

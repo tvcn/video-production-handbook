@@ -3,6 +3,7 @@ id: animation.deep-motion-graphics
 site: animation
 type: article
 lang: en
+route_role: core
 translation_key: animation.deep-motion-graphics
 translation_status: reviewed
 title: 'Motion Graphics Systems: From One Line to a Grammar'

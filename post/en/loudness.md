@@ -3,6 +3,7 @@ id: post.sound.loudness.en
 site: post
 type: article
 lang: en
+route_role: core
 translation_key: post.sound.loudness
 translation_status: reviewed
 title: 'Loudness: Platform Target and True Peak'

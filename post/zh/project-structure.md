@@ -3,6 +3,7 @@ id: post.assets.project-structure
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.assets.project-structure
 translation_status: source
 title: 项目结构：文件夹比软件重要

@@ -3,6 +3,7 @@ id: main.method.method-actor-stiff
 site: main
 type: template
 lang: zh
+route_role: core
 translation_key: main.method.method-actor-stiff
 translation_status: source
 title: 演员很僵

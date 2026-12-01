@@ -3,6 +3,7 @@ id: story.storyboard.board-review
 site: story
 type: article
 lang: zh
+route_role: core
 translation_key: story.storyboard.board-review
 translation_status: source
 title: 分镜评审：让摄影和剪辑先挑错

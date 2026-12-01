@@ -3,6 +3,7 @@ id: post.delivery.mastering
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.delivery.mastering
 translation_status: source
 title: 母版：交付前定一个唯一版本

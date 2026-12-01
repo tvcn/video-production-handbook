@@ -3,6 +3,7 @@ id: main.method.method-budget-overrun
 site: main
 type: template
 lang: zh
+route_role: core
 translation_key: main.method.method-budget-overrun
 translation_status: source
 title: 预算超了

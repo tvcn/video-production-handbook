@@ -3,6 +3,7 @@ id: main.tool.tool-card-storage-kit.en
 site: main
 type: tool
 lang: en
+route_role: core
 translation_key: main.tool.tool-card-storage-kit
 translation_status: reviewed
 title: Backup Three-Piece Kit

@@ -3,6 +3,7 @@ id: tools.capability.ssd-raid.en
 site: tools
 type: tool
 lang: en
+route_role: core
 translation_key: tools.capability.ssd-raid
 translation_status: reviewed
 title: 'SSD RAID: Edit Array, Not Archive'

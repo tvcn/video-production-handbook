@@ -3,6 +3,7 @@ id: formats.deep.deep-documentary
 site: formats
 type: article
 lang: zh
+route_role: core
 translation_key: formats.deep.deep-documentary
 translation_status: source
 title: 纪录片：模板、拆解、伦理

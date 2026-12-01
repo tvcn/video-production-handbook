@@ -3,6 +3,7 @@ id: tools.tutorial.lav-hidden.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.tutorial.lav-hidden
 translation_status: reviewed
 title: 'Lav Hiding: Collar, Hair, Tape'

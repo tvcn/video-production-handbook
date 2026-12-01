@@ -3,6 +3,7 @@ id: main.case.case-interview-composite
 site: main
 type: case
 lang: en
+route_role: core
 translation_key: main.case.case-interview-composite
 translation_status: source
 title: 'Interview case: question chain, privacy and two cameras'

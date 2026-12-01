@@ -3,6 +3,7 @@ id: formats.live-podcast.live-podcast-structure.en
 site: formats
 type: article
 lang: en
+route_role: core
 translation_key: formats.live-podcast.live-podcast-structure
 translation_status: reviewed
 title: 'Live & Podcast Structure: Six Beats'

@@ -3,6 +3,7 @@ id: main.method.method-overexposed
 site: main
 type: template
 lang: zh
+route_role: core
 translation_key: main.method.method-overexposed
 translation_status: source
 title: 高光爆了

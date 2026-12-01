@@ -3,6 +3,7 @@ id: context.history.smartphone-video.en
 site: context
 type: history
 lang: en
+route_role: reference
 translation_key: context.history.smartphone-video
 translation_status: reviewed
 title: 'Smartphone Video: Everyone Has a Camera'

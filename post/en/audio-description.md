@@ -3,6 +3,7 @@ id: post.accessibility.audio-description.en
 site: post
 type: article
 lang: en
+route_role: core
 translation_key: post.accessibility.audio-description
 translation_status: reviewed
 title: 'Audio Description: Say What Matters'

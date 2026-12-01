@@ -3,6 +3,7 @@ id: main.method.method-too-long.en
 site: main
 type: template
 lang: en
+route_role: core
 translation_key: main.method.method-too-long
 translation_status: reviewed
 title: The Film Is Too Long

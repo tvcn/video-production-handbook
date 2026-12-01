@@ -3,6 +3,7 @@ id: main.deep-budget-control
 site: main
 type: article
 lang: en
+route_role: core
 translation_key: main.deep-budget-control
 translation_status: reviewed
 title: 'Budget Control: Quote, Reserve, Overrun'

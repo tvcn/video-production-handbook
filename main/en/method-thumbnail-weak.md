@@ -3,6 +3,7 @@ id: main.method.method-thumbnail-weak.en
 site: main
 type: template
 lang: en
+route_role: core
 translation_key: main.method.method-thumbnail-weak
 translation_status: reviewed
 title: The Thumbnail Gets No Clicks

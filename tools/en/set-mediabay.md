@@ -3,6 +3,7 @@ id: tools.tutorial.set-mediabay.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.tutorial.set-mediabay
 translation_status: reviewed
 title: 'Media Bay: Offload and Name on Set'

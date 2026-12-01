@@ -3,6 +3,7 @@ id: formats.deep-course-video
 site: formats
 type: article
 lang: zh
+route_role: core
 translation_key: formats.deep-course-video
 translation_status: source
 title: '课程视频：让观众学会，而不是看完'

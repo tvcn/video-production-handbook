@@ -3,6 +3,7 @@ id: main.method.method-continuity-break
 site: main
 type: template
 lang: zh
+route_role: core
 translation_key: main.method.method-continuity-break
 translation_status: source
 title: 穿帮了

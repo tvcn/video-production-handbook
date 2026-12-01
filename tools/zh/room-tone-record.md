@@ -3,6 +3,7 @@ id: tools.tutorial.room-tone-record
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.tutorial.room-tone-record
 translation_status: source
 title: 环境音录制：三十秒规则

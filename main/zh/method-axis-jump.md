@@ -3,6 +3,7 @@ id: main.method.method-axis-jump
 site: main
 type: template
 lang: zh
+route_role: core
 translation_key: main.method.method-axis-jump
 translation_status: source
 title: 越轴了

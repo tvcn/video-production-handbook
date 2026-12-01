@@ -3,6 +3,7 @@ id: post.assets.project-structure.en
 site: post
 type: article
 lang: en
+route_role: core
 translation_key: post.assets.project-structure
 translation_status: reviewed
 title: 'Project Structure: Folders Beat Software'

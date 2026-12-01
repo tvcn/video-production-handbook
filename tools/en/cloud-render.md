@@ -3,6 +3,7 @@ id: tools.capability.cloud-render.en
 site: tools
 type: tool
 lang: en
+route_role: core
 translation_key: tools.capability.cloud-render
 translation_status: reviewed
 title: 'Cloud Render: Cost and Transfer'

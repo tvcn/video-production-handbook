@@ -3,6 +3,7 @@ id: tools.capability.scope-monitor
 site: tools
 type: tool
 lang: zh
+route_role: core
 translation_key: tools.capability.scope-monitor
 translation_status: source
 title: 示波器监视：曝光与色彩

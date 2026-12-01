@@ -3,6 +3,7 @@ id: context.literacy.source-check.en
 site: context
 type: literacy
 lang: en
+route_role: core
 translation_key: context.literacy.source-check
 translation_status: reviewed
 translation_reviewed: 2026-11-28

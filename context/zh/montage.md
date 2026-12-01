@@ -3,6 +3,7 @@ id: context.history.montage
 site: context
 type: history
 lang: zh
+route_role: reference
 translation_key: context.history.montage
 translation_status: source
 title: 蒙太奇：镜头开始有因果

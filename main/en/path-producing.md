@@ -3,6 +3,7 @@ id: main.path.path-producing.en
 site: main
 type: path
 lang: en
+route_role: core
 translation_key: main.path.path-producing
 translation_status: reviewed
 translation_reviewed: 2026-11-28

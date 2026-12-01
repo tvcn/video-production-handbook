@@ -3,6 +3,7 @@ id: formats.sports.sports-video-template
 site: formats
 type: article
 lang: zh
+route_role: core
 translation_key: formats.sports.sports-video-template
 translation_status: source
 title: 运动短片模板：一张表拍完

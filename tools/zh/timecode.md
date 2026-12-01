@@ -3,6 +3,7 @@ id: tools.capability.timecode
 site: tools
 type: tool
 lang: zh
+route_role: core
 translation_key: tools.capability.timecode
 translation_status: source
 title: 时间码：多机同步

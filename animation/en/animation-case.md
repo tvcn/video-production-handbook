@@ -3,6 +3,7 @@ id: animation.case.animation-case.en
 site: animation
 type: article
 lang: en
+route_role: core
 translation_key: animation.case.animation-case
 translation_status: reviewed
 title: 'Animation Case: From Board to Final'

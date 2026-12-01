@@ -3,6 +3,7 @@ id: story.screenplay.conflict
 site: story
 type: article
 lang: zh
+route_role: core
 translation_key: story.screenplay.conflict
 translation_status: source
 title: "冲突：两个人都得有道理"

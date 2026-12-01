@@ -3,6 +3,7 @@ id: shoot.camera.lens-distance
 site: shoot
 type: article
 lang: zh
+route_role: core
 translation_key: shoot.camera.lens-distance
 translation_status: source
 title: "焦距：先决定观众站多远"

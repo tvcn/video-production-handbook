@@ -3,6 +3,7 @@ id: main.method.method-line-flat.en
 site: main
 type: template
 lang: en
+route_role: core
 translation_key: main.method.method-line-flat
 translation_status: reviewed
 title: The Lines Sound Read

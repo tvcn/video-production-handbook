@@ -3,6 +3,7 @@ id: context.viewing.screen-size
 site: context
 type: article
 lang: zh
+route_role: core
 translation_key: context.viewing.screen-size
 translation_status: source
 title: 屏幕尺寸与观看距离：先算，再定景别

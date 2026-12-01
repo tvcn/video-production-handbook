@@ -3,6 +3,7 @@ id: story.screenplay.scene-description
 site: story
 type: article
 lang: zh
+route_role: core
 translation_key: story.screenplay.scene-description
 translation_status: source
 title: 场景描述：只写镜头拍得到的

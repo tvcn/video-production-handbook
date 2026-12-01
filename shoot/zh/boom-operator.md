@@ -3,6 +3,7 @@ id: shoot.sound.boom-operator
 site: shoot
 type: article
 lang: zh
+route_role: core
 translation_key: shoot.sound.boom-operator
 translation_status: source
 title: 吊杆操作：跟着动作走

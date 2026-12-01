@@ -3,6 +3,7 @@ id: animation.deep.deep-blockout-to-animatic
 site: animation
 type: article
 lang: en
+route_role: core
 translation_key: animation.deep.deep-blockout-to-animatic
 translation_status: source
 title: 'From blockout to animatic: a reviewable animation chain'

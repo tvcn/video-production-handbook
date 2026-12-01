@@ -3,6 +3,7 @@ id: main.method.method-no-script
 site: main
 type: template
 lang: zh
+route_role: core
 translation_key: main.method.method-no-script
 translation_status: source
 title: 不会写剧本

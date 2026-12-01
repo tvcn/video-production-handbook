@@ -3,6 +3,7 @@ id: tools.test.test-protocols.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.test.test-protocols
 translation_status: reviewed
 title: 'Test Protocol Library: Ten Reproducible On-Set Tests'

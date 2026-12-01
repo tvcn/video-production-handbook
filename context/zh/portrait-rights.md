@@ -3,6 +3,7 @@ id: context.law.portrait-rights
 site: context
 type: article
 lang: zh
+route_role: core
 translation_key: context.law.portrait-rights
 translation_status: source
 title: 肖像、场地与未成年人授权：一张 Release 要写什么

@@ -3,6 +3,7 @@ id: tools.capability.cfexpress.en
 site: tools
 type: tool
 lang: en
+route_role: core
 translation_key: tools.capability.cfexpress
 translation_status: reviewed
 title: 'CFexpress: Speed and Heat'

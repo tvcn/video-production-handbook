@@ -3,6 +3,7 @@ id: main.tool.tool-card-accessibility
 site: main
 type: tool
 lang: zh
+route_role: core
 translation_key: main.tool.tool-card-accessibility
 translation_status: source
 title: 无障碍检查

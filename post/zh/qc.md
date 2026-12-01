@@ -3,6 +3,7 @@ id: post.delivery.qc
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.delivery.qc
 translation_status: source
 title: 技术检查：黑帧、静帧、断音

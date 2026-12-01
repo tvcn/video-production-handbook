@@ -3,6 +3,7 @@ id: context.law.location-release
 site: context
 type: literacy
 lang: zh
+route_role: core
 translation_key: context.law.location-release
 translation_status: source
 title: 场地许可：纸要写什么

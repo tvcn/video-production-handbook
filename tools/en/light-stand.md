@@ -3,6 +3,7 @@ id: tools.capability.light-stand.en
 site: tools
 type: tool
 lang: en
+route_role: core
 translation_key: tools.capability.light-stand
 translation_status: reviewed
 title: 'Light Stand: Sandbag Everything'

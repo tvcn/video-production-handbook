@@ -3,6 +3,7 @@ id: tools.guide.buy-camera-cine
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.guide.buy-camera-cine
 translation_status: source
 title: 购买电影机：别把“能拍”当成“能交”

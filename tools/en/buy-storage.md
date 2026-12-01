@@ -3,6 +3,7 @@ id: tools.guide.buy-storage.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.guide.buy-storage
 translation_status: reviewed
 title: 'Buying Project Storage: Speed, Capacity, and Backup'

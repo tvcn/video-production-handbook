@@ -3,6 +3,7 @@ id: tools.tutorial.sync-multicam.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.tutorial.sync-multicam
 translation_status: reviewed
 title: 'Multicam Sync: Timecode and Clap'

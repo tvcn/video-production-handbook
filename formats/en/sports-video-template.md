@@ -3,6 +3,7 @@ id: formats.sports.sports-video-template.en
 site: formats
 type: article
 lang: en
+route_role: core
 translation_key: formats.sports.sports-video-template
 translation_status: reviewed
 title: 'Sports Film Template: One Sheet to Shoot'

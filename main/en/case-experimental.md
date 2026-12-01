@@ -3,6 +3,7 @@ id: main.case.case-experimental.en
 site: main
 type: case
 lang: en
+route_role: core
 translation_key: main.case.case-experimental
 translation_status: reviewed
 title: 'Experimental Case: One Rule, Three Repetitions'

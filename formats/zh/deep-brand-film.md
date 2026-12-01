@@ -3,6 +3,7 @@ id: formats.deep.deep-brand-film
 site: formats
 type: article
 lang: zh
+route_role: core
 translation_key: formats.deep.deep-brand-film
 translation_status: source
 title: 品牌片：模板、拆解、企业结构

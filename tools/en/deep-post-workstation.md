@@ -3,6 +3,7 @@ id: tools.deep.deep-post-workstation
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.deep.deep-post-workstation
 translation_status: source
 title: 'Post workstation: NLE, proxies, nodes'

@@ -3,6 +3,7 @@ id: shoot.camera.frame-rate
 site: shoot
 type: article
 lang: zh
+route_role: core
 translation_key: shoot.camera.frame-rate
 translation_status: source
 title: 帧率：动作与慢动作

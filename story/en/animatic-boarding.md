@@ -3,6 +3,7 @@ id: story.storyboard.animatic-boarding.en
 site: story
 type: article
 lang: en
+route_role: core
 translation_key: story.storyboard.animatic-boarding
 translation_status: reviewed
 title: 'Animatic: Time the Scene Before You Draw It'

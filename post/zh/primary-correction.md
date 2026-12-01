@@ -3,6 +3,7 @@ id: post.color.primary-correction
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.color.primary-correction
 translation_status: source
 title: 一级校正：曝光与白平衡

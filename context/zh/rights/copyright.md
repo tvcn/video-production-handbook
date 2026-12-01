@@ -3,6 +3,7 @@ id: context.rights.copyright
 site: context
 type: article
 lang: zh
+route_role: core
 translation_key: context.rights.copyright
 translation_status: source
 title: 版权核查：把地区、期限和证据写进发布决定

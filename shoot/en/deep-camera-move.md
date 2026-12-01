@@ -3,6 +3,7 @@ id: shoot.deep.deep-camera-move
 site: shoot
 type: article
 lang: en
+route_role: core
 translation_key: shoot.deep.deep-camera-move
 translation_status: source
 title: 'Camera move: handheld, stabiliser, coverage'

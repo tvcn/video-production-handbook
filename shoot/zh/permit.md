@@ -3,6 +3,7 @@ id: shoot.safety.permit
 site: shoot
 type: article
 lang: zh
+route_role: core
 translation_key: shoot.safety.permit
 translation_status: source
 title: 拍摄许可：公园、地铁、商铺

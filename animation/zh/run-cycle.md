@@ -3,6 +3,7 @@ id: animation.2d.run-cycle
 site: animation
 type: article
 lang: zh
+route_role: core
 translation_key: animation.2d.run-cycle
 translation_status: source
 title: 跑步循环：脚与重心

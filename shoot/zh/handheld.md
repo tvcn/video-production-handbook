@@ -3,6 +3,7 @@ id: shoot.movement.handheld
 site: shoot
 type: article
 lang: zh
+route_role: core
 translation_key: shoot.movement.handheld
 translation_status: source
 title: 手持：让呼吸进画面

@@ -3,6 +3,7 @@ id: post.color.hdr-workflow
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.color.hdr-workflow
 translation_status: source
 title: HDR 全流程：从监看到交付，不要只在最后加亮

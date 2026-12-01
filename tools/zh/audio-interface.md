@@ -3,6 +3,7 @@ id: tools.capability.audio-interface
 site: tools
 type: tool
 lang: zh
+route_role: core
 translation_key: tools.capability.audio-interface
 translation_status: source
 title: 音频接口：输入与增益

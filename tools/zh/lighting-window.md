@@ -3,6 +3,7 @@ id: tools.tutorial.lighting-window
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.tutorial.lighting-window
 translation_status: source
 title: 窗光补光：反光板位置

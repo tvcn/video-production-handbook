@@ -3,6 +3,7 @@ id: post.deep.deep-master-delivery
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.deep.deep-master-delivery
 translation_status: source
 title: 母版交付：Master、QC、平台

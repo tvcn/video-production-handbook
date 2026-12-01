@@ -3,6 +3,7 @@ id: post.color.lut
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.color.lut
 translation_status: source
 title: LUT：起点不是终点

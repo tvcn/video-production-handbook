@@ -3,6 +3,7 @@ id: tools.guide.buy-post-software.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.guide.buy-post-software
 translation_status: reviewed
 title: 'Post Software and Delivery: Workflow Before Tools'

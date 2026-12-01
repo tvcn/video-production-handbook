@@ -3,6 +3,7 @@ id: main.case.case-food-composite
 site: main
 type: case
 lang: zh
+route_role: core
 translation_key: main.case.case-food-composite
 translation_status: source
 title: 美食案例：色彩、时效与三十秒

@@ -3,6 +3,7 @@ id: shoot.deep.deep-set-safety
 site: shoot
 type: article
 lang: en
+route_role: core
 translation_key: shoot.deep.deep-set-safety
 translation_status: source
 title: 'Set safety: risk, permit, wrap'

@@ -3,6 +3,7 @@ id: tools.capability.prime-lens
 site: tools
 type: tool
 lang: zh
+route_role: core
 translation_key: tools.capability.prime-lens
 translation_status: source
 title: 定焦镜头：先走动，再变焦

@@ -3,6 +3,7 @@ id: main.method.method-no-actor
 site: main
 type: template
 lang: zh
+route_role: core
 translation_key: main.method.method-no-actor
 translation_status: source
 title: 找不到演员

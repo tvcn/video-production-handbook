@@ -3,6 +3,7 @@ id: shoot.camera.exposure.en
 site: shoot
 type: article
 lang: en
+route_role: core
 translation_key: shoot.camera.exposure
 translation_status: reviewed
 translation_reviewed: 2026-11-28

@@ -3,6 +3,7 @@ id: story.directing.casting-callback.en
 site: story
 type: article
 lang: en
+route_role: core
 translation_key: story.directing.casting-callback
 translation_status: reviewed
 title: 'Callback: Compare the Same Action'

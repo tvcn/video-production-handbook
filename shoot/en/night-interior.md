@@ -3,6 +3,7 @@ id: shoot.lighting.night-interior.en
 site: shoot
 type: article
 lang: en
+route_role: core
 translation_key: shoot.lighting.night-interior
 translation_status: reviewed
 title: 'Night Interior: One Practical Can Carry a Room'

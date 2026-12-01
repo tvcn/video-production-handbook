@@ -3,6 +3,7 @@ id: tools.capability.reflector
 site: tools
 type: tool
 lang: zh
+route_role: core
 translation_key: tools.capability.reflector
 translation_status: source
 title: 反光板：五合一怎么用

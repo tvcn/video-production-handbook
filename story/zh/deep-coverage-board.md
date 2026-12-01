@@ -3,6 +3,7 @@ id: story.deep.deep-coverage-board
 site: story
 type: article
 lang: zh
+route_role: core
 translation_key: story.deep.deep-coverage-board
 translation_status: source
 title: 覆盖与分镜：从 Shot Sheet 到 Animatic

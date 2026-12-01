@@ -3,6 +3,7 @@ id: shoot.sound.wireless-lav
 site: shoot
 type: article
 lang: zh
+route_role: core
 translation_key: shoot.sound.wireless-lav
 translation_status: source
 title: 无线领夹：藏麦与备份

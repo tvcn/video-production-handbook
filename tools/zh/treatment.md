@@ -3,6 +3,7 @@ id: tools.proposal.treatment
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.proposal.treatment
 translation_status: source
 title: 提案：先让人看见片子

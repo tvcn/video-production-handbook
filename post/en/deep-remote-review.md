@@ -3,6 +3,7 @@ id: post.deep-remote-review
 site: post
 type: article
 lang: en
+route_role: core
 translation_key: post.deep-remote-review
 translation_status: reviewed
 title: 'Remote Review: Versions, Notes, Turnaround'

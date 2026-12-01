@@ -3,6 +3,7 @@ id: story.storyboard.storyboard
 site: story
 type: article
 lang: zh
+route_role: core
 translation_key: story.storyboard.storyboard
 translation_status: source
 title: "分镜表：把一句话拆成 8 个能拍的镜头"

@@ -3,6 +3,7 @@ id: tools.tutorial.dual-system-sync.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.tutorial.dual-system-sync
 translation_status: reviewed
 title: 'Dual-System Sync: Clap and Timecode'

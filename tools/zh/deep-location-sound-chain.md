@@ -3,6 +3,7 @@ id: tools.deep.deep-location-sound-chain
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.deep.deep-location-sound-chain
 translation_status: source
 title: 现场声音链：从麦克风到备份

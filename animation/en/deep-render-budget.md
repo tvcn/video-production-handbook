@@ -3,6 +3,7 @@ id: animation.deep.deep-render-budget
 site: animation
 type: article
 lang: en
+route_role: core
 translation_key: animation.deep.deep-render-budget
 translation_status: source
 title: 'Render budget: count before you render'

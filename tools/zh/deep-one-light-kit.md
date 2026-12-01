@@ -3,6 +3,7 @@ id: tools.deep.deep-one-light-kit
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.deep.deep-one-light-kit
 translation_status: source
 title: 单灯套装：柔光、反光、色温

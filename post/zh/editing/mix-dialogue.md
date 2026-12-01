@@ -3,6 +3,7 @@ id: post.editing.mix-dialogue
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.editing.mix-dialogue
 translation_status: source
 title: "对白混音：先清晰，再控制动态与掩蔽"

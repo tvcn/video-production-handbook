@@ -3,6 +3,7 @@ id: story.storyboard.sequence-board.en
 site: story
 type: article
 lang: en
+route_role: core
 translation_key: story.storyboard.sequence-board
 translation_status: reviewed
 title: 'Sequence Board: Shoot the Scene, Not the Script'

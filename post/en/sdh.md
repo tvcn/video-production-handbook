@@ -3,6 +3,7 @@ id: post.accessibility.sdh.en
 site: post
 type: article
 lang: en
+route_role: core
 translation_key: post.accessibility.sdh
 translation_status: reviewed
 title: 'SDH: More Than Dialogue'

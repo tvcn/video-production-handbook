@@ -3,6 +3,7 @@ id: context.literacy.source-check
 site: context
 type: literacy
 lang: zh
+route_role: core
 translation_key: context.literacy.source-check
 translation_status: source
 title: 来源核查：这条视频最初是谁发的

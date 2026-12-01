@@ -3,6 +3,7 @@ id: tools.tutorial.gimbal-balance.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.tutorial.gimbal-balance
 translation_status: reviewed
 title: 'Gimbal Balance: Five Minutes Before Power'

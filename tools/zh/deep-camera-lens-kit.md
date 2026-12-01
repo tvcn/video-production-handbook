@@ -3,6 +3,7 @@ id: tools.deep.deep-camera-lens-kit
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.deep.deep-camera-lens-kit
 translation_status: source
 title: 机身与镜头：一机三镜的现实组合

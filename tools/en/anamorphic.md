@@ -3,6 +3,7 @@ id: tools.capability.anamorphic.en
 site: tools
 type: tool
 lang: en
+route_role: core
 translation_key: tools.capability.anamorphic
 translation_status: reviewed
 title: 'Anamorphic: Wide Screen, Not a Crop'

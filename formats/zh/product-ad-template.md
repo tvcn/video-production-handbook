@@ -3,6 +3,7 @@ id: formats.product-ad.product-ad-template
 site: formats
 type: article
 lang: zh
+route_role: core
 translation_key: formats.product-ad.product-ad-template
 translation_status: source
 title: 产品广告模板：三秒问题、十秒证明

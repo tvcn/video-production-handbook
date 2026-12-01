@@ -3,6 +3,7 @@ id: context.history.smartphone-video
 site: context
 type: history
 lang: zh
+route_role: reference
 translation_key: context.history.smartphone-video
 translation_status: source
 title: 手机影像：人人都有摄影机

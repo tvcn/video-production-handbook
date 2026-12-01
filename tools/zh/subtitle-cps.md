@@ -3,6 +3,7 @@ id: tools.calculator.subtitle-cps
 site: tools
 type: calculator
 lang: zh
+route_role: core
 translation_key: tools.calculator.subtitle-cps
 translation_status: source
 title: 字幕 CPS 计算器：项目工作线不是平台规则

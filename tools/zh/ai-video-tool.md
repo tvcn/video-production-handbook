@@ -3,6 +3,7 @@ id: tools.capability.ai-video-tool
 site: tools
 type: tool
 lang: zh
+route_role: core
 translation_key: tools.capability.ai-video-tool
 translation_status: source
 title: AI 视频工具：先看可控性

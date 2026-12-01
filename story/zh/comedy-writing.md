@@ -3,6 +3,7 @@ id: story.screenplay.comedy-writing
 site: story
 type: article
 lang: zh
+route_role: core
 translation_key: story.screenplay.comedy-writing
 translation_status: source
 title: 喜剧：先搭预期，再拆

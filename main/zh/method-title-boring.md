@@ -3,6 +3,7 @@ id: main.method.method-title-boring
 site: main
 type: template
 lang: zh
+route_role: core
 translation_key: main.method.method-title-boring
 translation_status: source
 title: 标题没信息

@@ -3,6 +3,7 @@ id: formats.sports.sports-video-structure.en
 site: formats
 type: article
 lang: en
+route_role: core
 translation_key: formats.sports.sports-video-structure
 translation_status: reviewed
 title: 'Sports Film Structure: Six Beats'

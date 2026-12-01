@@ -3,6 +3,7 @@ id: story.directing.ensemble-scene
 site: story
 type: article
 lang: zh
+route_role: core
 translation_key: story.directing.ensemble-scene
 translation_status: source
 title: 群戏：让每个人都有事做

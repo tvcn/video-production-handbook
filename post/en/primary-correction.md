@@ -3,6 +3,7 @@ id: post.color.primary-correction.en
 site: post
 type: article
 lang: en
+route_role: core
 translation_key: post.color.primary-correction
 translation_status: reviewed
 title: 'Primary Correction: Exposure and White Balance'

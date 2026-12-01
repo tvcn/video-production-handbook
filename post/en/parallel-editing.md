@@ -3,6 +3,7 @@ id: post.editing.parallel-editing.en
 site: post
 type: article
 lang: en
+route_role: core
 translation_key: post.editing.parallel-editing
 translation_status: reviewed
 title: 'Parallel Editing: When Do Two Lines Meet?'

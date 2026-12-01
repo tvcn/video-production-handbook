@@ -3,6 +3,7 @@ id: tools.guide.budget-quote.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.guide.budget-quote
 translation_status: reviewed
 title: 'Budget and Quote: Put Risk into the Number'

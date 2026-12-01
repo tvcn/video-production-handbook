@@ -3,6 +3,7 @@ id: post.accessibility.sdh
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.accessibility.sdh
 translation_status: source
 title: 听障字幕：不只写对白

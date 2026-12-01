@@ -4,6 +4,7 @@ id: "tools.calculator.bitrate-calculator.en"
 site: "tools"
 type: "calculator"
 lang: "en"
+route_role: core
 translation_key: "tools.calculator.bitrate-calculator"
 translation_status: "reviewed"
 title: 'Bitrate Calculator: Set the Average, Then Plan Capacity'

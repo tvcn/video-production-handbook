@@ -3,6 +3,7 @@ id: post.editing.mix-dialogue.en
 site: post
 type: article
 lang: en
+route_role: core
 translation_key: post.editing.mix-dialogue
 translation_status: reviewed
 translation_reviewed: 2026-11-28

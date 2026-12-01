@@ -3,6 +3,7 @@ id: animation.3d.materials.en
 site: animation
 type: article
 lang: en
+route_role: core
 translation_key: animation.3d.materials
 translation_status: reviewed
 title: 'Materials: Roughness and Specular'

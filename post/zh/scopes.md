@@ -3,6 +3,7 @@ id: post.color.scopes
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.color.scopes
 translation_status: source
 title: 示波器：黑位、白位、肤色

@@ -3,6 +3,7 @@ id: formats.deep.deep-music-video
 site: formats
 type: article
 lang: en
+route_role: core
 translation_key: formats.deep.deep-music-video
 translation_status: source
 title: 'Music video: template, structure, breakdown'

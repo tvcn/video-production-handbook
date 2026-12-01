@@ -3,6 +3,7 @@ id: main.case.case-vlog.en
 site: main
 type: case
 lang: en
+route_role: core
 translation_key: main.case.case-vlog
 translation_status: reviewed
 title: 'Travel Vlog Case: One Discovery Only'

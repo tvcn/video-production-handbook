@@ -3,6 +3,7 @@ id: context.deep.deep-copyright-chain
 site: context
 type: article
 lang: zh
+route_role: core
 translation_key: context.deep.deep-copyright-chain
 translation_status: source
 title: 版权链：版权、合同、音乐

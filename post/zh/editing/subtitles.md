@@ -3,6 +3,7 @@ id: post.editing.subtitles
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.editing.subtitles
 translation_status: source
 title: "字幕：让观众读完，不是逐字抄"

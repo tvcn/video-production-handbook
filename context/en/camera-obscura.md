@@ -3,6 +3,7 @@ id: context.history.camera-obscura.en
 site: context
 type: history
 lang: en
+route_role: reference
 translation_key: context.history.camera-obscura
 translation_status: reviewed
 title: 'Camera Obscura: The Image Learned to Stand Upside Down'

@@ -3,6 +3,7 @@ id: tools.capability.mirrorless-video
 site: tools
 type: tool
 lang: zh
+route_role: core
 translation_key: tools.capability.mirrorless-video
 translation_status: source
 title: 微单拍视频：过热、果冻、裁切

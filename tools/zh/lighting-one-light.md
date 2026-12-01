@@ -3,6 +3,7 @@ id: tools.tutorial.lighting-one-light
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.tutorial.lighting-one-light
 translation_status: source
 title: 单灯人像：先有方向

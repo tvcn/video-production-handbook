@@ -3,6 +3,7 @@ id: animation.deep.deep-loop-cycle-design
 site: animation
 type: article
 lang: zh
+route_role: core
 translation_key: animation.deep.deep-loop-cycle-design
 translation_status: source
 title: 循环动作：走、跑、呼吸的一次设计

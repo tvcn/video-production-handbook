@@ -3,6 +3,7 @@ id: tools.delivery.delivery-specs.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.delivery.delivery-specs
 translation_status: reviewed
 translation_reviewed: 2026-11-28

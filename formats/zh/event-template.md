@@ -3,6 +3,7 @@ id: formats.event.event-template
 site: formats
 type: article
 lang: zh
+route_role: core
 translation_key: formats.event.event-template
 translation_status: source
 title: 活动片模板：开场、现场、收束

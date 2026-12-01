@@ -3,6 +3,7 @@ id: formats.real-estate.real-estate-video-structure.en
 site: formats
 type: article
 lang: en
+route_role: core
 translation_key: formats.real-estate.real-estate-video-structure
 translation_status: reviewed
 title: 'Real Estate & Space Structure: Six Beats'

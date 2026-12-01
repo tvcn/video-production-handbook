@@ -3,6 +3,7 @@ id: context.literacy.edit-manipulation
 site: context
 type: literacy
 lang: zh
+route_role: core
 translation_key: context.literacy.edit-manipulation
 translation_status: source
 title: 剪辑操控：删掉哪一句改变了意思

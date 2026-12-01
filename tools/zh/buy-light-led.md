@@ -3,6 +3,7 @@ id: tools.guide.buy-light-led
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.guide.buy-light-led
 translation_status: source
 title: 购买 LED 灯：亮度、频闪与供电

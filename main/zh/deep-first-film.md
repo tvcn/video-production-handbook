@@ -3,6 +3,7 @@ id: main.deep.deep-first-film
 site: main
 type: article
 lang: zh
+route_role: core
 translation_key: main.deep.deep-first-film
 translation_status: source
 title: 第一部片：First Film、First Idea、Career

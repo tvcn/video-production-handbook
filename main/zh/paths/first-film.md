@@ -3,6 +3,7 @@ id: main.paths.first-film
 site: main
 type: path
 lang: zh
+route_role: core
 translation_key: main.paths.first-film
 translation_status: source
 title: "7 天第一条片"

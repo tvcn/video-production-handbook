@@ -3,6 +3,7 @@ id: story.storyboard.insert-shot
 site: story
 type: article
 lang: zh
+route_role: core
 translation_key: story.storyboard.insert-shot
 translation_status: source
 title: 插入镜头：一个细节顶一句台词

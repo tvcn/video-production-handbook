@@ -3,6 +3,7 @@ id: formats.product-ad.product-ad-breakdown.en
 site: formats
 type: article
 lang: en
+route_role: core
 translation_key: formats.product-ad.product-ad-breakdown
 translation_status: reviewed
 title: 'Product Ad Breakdown: Problem Becomes Proof'

@@ -3,6 +3,7 @@ id: animation.stop-motion.stop-motion-set.en
 site: animation
 type: article
 lang: en
+route_role: core
 translation_key: animation.stop-motion.stop-motion-set
 translation_status: reviewed
 title: 'Stop-Motion Set: Scale and Perspective'

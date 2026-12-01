@@ -3,6 +3,7 @@ id: context.history.sound-era.en
 site: context
 type: history
 lang: en
+route_role: reference
 translation_key: context.history.sound-era
 translation_status: reviewed
 title: 'Sound Era: The Voice Arrived'

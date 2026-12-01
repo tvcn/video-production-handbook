@@ -3,6 +3,7 @@ id: post.deep.deep-color-pipeline
 site: post
 type: article
 lang: en
+route_role: core
 translation_key: post.deep.deep-color-pipeline
 translation_status: source
 title: 'Colour pipeline: management, primary, LUT'

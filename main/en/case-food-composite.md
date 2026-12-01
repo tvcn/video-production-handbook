@@ -3,6 +3,7 @@ id: main.case.case-food-composite
 site: main
 type: case
 lang: en
+route_role: core
 translation_key: main.case.case-food-composite
 translation_status: source
 title: 'Food case: colour, freshness and thirty seconds'

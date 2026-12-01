@@ -3,6 +3,7 @@ id: context.law.invoice-tax-cross-border.en
 site: context
 type: article
 lang: en
+route_role: core
 translation_key: context.law.invoice-tax-cross-border
 translation_status: reviewed
 title: 'Cross-border Production Invoices and Tax: Contract, Invoice, Withholding'

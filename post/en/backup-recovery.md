@@ -3,6 +3,7 @@ id: post.assets.backup-recovery.en
 site: post
 type: article
 lang: en
+route_role: core
 translation_key: post.assets.backup-recovery
 translation_status: reviewed
 title: 'Backup Recovery: Rehearse One Restore'

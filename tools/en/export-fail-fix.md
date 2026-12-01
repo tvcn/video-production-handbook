@@ -3,6 +3,7 @@ id: tools.guide.export-fail-fix.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.guide.export-fail-fix
 translation_status: reviewed
 title: 'Export Failure Fix: Codec, Disk, Permission'

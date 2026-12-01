@@ -3,6 +3,7 @@ id: main.method.method-shoot-alone
 site: main
 type: template
 lang: zh
+route_role: core
 translation_key: main.method.method-shoot-alone
 translation_status: source
 title: 一个人怎么拍

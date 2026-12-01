@@ -4,6 +4,7 @@ id: "main.method.method-first-client.en"
 site: "main"
 type: "template"
 lang: "en"
+route_role: core
 translation_key: "main.method.method-first-client"
 translation_status: "reviewed"
 translation_reviewed: "2026-11-21"

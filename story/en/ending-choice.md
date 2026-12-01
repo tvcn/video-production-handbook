@@ -3,6 +3,7 @@ id: story.story.ending-choice.en
 site: story
 type: article
 lang: en
+route_role: core
 translation_key: story.story.ending-choice
 translation_status: reviewed
 title: 'Ending: Stop After the Choice'

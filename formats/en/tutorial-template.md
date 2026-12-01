@@ -3,6 +3,7 @@ id: formats.tutorial.tutorial-template.en
 site: formats
 type: article
 lang: en
+route_role: core
 translation_key: formats.tutorial.tutorial-template
 translation_status: reviewed
 title: 'Tutorial Template: Goal, Steps, Check'

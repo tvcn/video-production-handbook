@@ -3,6 +3,7 @@ id: context.history.photography.photo-history
 site: context
 type: article
 lang: zh
+route_role: core
 translation_key: context.history.photography.photo-history
 translation_status: source
 title: 从银版到手机：摄影的五次转身

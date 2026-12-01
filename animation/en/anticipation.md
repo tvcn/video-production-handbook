@@ -3,6 +3,7 @@ id: animation.principles.anticipation.en
 site: animation
 type: article
 lang: en
+route_role: core
 translation_key: animation.principles.anticipation
 translation_status: reviewed
 title: 'Anticipation: Show the Next Move'

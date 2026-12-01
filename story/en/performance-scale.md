@@ -3,6 +3,7 @@ id: story.directing.performance-scale.en
 site: story
 type: article
 lang: en
+route_role: core
 translation_key: story.directing.performance-scale
 translation_status: reviewed
 title: 'Performance Scale: Closer Camera, Smaller Action'

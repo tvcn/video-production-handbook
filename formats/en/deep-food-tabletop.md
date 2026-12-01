@@ -3,6 +3,7 @@ id: formats.deep.deep-food-tabletop
 site: formats
 type: article
 lang: en
+route_role: core
 translation_key: formats.deep.deep-food-tabletop
 translation_status: source
 title: 'Food tabletop: template, structure, breakdown'

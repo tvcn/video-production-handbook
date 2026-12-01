@@ -3,6 +3,7 @@ id: context.history.camera-obscura
 site: context
 type: history
 lang: zh
+route_role: reference
 translation_key: context.history.camera-obscura
 translation_status: source
 title: 暗箱：图像先学会倒过来

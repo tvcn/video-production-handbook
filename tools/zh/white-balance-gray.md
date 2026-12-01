@@ -3,6 +3,7 @@ id: tools.tutorial.white-balance-gray
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.tutorial.white-balance-gray
 translation_status: source
 title: 灰卡白平衡：混合光怎么对

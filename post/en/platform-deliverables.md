@@ -3,6 +3,7 @@ id: post.delivery.platform-deliverables.en
 site: post
 type: article
 lang: en
+route_role: core
 translation_key: post.delivery.platform-deliverables
 translation_status: reviewed
 title: 'Platform Deliverables: One Master, Many Safe Areas'

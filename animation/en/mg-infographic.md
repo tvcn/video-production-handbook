@@ -3,6 +3,7 @@ id: animation.motion-graphics.mg-infographic.en
 site: animation
 type: article
 lang: en
+route_role: core
 translation_key: animation.motion-graphics.mg-infographic
 translation_status: reviewed
 title: 'Infographic Animation: One Line, One Claim'

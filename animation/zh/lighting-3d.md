@@ -3,6 +3,7 @@ id: animation.3d.lighting-3d
 site: animation
 type: article
 lang: zh
+route_role: core
 translation_key: animation.3d.lighting-3d
 translation_status: source
 title: 三维灯光：三点与 HDRI

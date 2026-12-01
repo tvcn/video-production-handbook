@@ -3,6 +3,7 @@ id: animation.3d.blockout
 site: animation
 type: article
 lang: zh
+route_role: core
 translation_key: animation.3d.blockout
 translation_status: source
 title: Blockout：先定比例和机位

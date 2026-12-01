@@ -3,6 +3,7 @@ id: shoot.camera.shutter-angle
 site: shoot
 type: article
 lang: zh
+route_role: core
 translation_key: shoot.camera.shutter-angle
 translation_status: source
 title: 快门角度：运动模糊

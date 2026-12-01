@@ -3,6 +3,7 @@ id: tools.deep.deep-live-stream-chain
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.deep.deep-live-stream-chain
 translation_status: source
 title: 直播链：无线、监看、时码

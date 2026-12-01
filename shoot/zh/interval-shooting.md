@@ -3,6 +3,7 @@ id: shoot.camera.interval-shooting
 site: shoot
 type: article
 lang: zh
+route_role: core
 translation_key: shoot.camera.interval-shooting
 translation_status: source
 title: 延时摄影：定间隔，锁曝光

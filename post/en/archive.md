@@ -3,6 +3,7 @@ id: post.delivery.archive.en
 site: post
 type: article
 lang: en
+route_role: core
 translation_key: post.delivery.archive
 translation_status: reviewed
 title: 'Archive: Open It in Three Years'

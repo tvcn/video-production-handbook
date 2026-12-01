@@ -3,6 +3,7 @@ id: main.case.case-vertical-series-composite
 site: main
 type: case
 lang: en
+route_role: core
 translation_key: main.case.case-vertical-series-composite
 translation_status: source
 title: 'Vertical series case: twelve episodes in one room'

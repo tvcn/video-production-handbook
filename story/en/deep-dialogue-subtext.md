@@ -3,6 +3,7 @@ id: story.deep.deep-dialogue-subtext
 site: story
 type: article
 lang: en
+route_role: core
 translation_key: story.deep.deep-dialogue-subtext
 translation_status: source
 title: 'Dialogue subtext: one person can play'

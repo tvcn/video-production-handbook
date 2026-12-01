@@ -3,6 +3,7 @@ id: shoot.art.set-dressing
 site: shoot
 type: article
 lang: zh
+route_role: core
 translation_key: shoot.art.set-dressing
 translation_status: source
 title: 陈设：用道具说人物

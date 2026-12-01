@@ -3,6 +3,7 @@ id: shoot.safety.risk-assessment
 site: shoot
 type: article
 lang: zh
+route_role: core
 translation_key: shoot.safety.risk-assessment
 translation_status: source
 title: 风险评估：开机前填一张表

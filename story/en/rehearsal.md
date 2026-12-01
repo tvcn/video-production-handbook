@@ -3,6 +3,7 @@ id: story.directing.rehearsal.en
 site: story
 type: article
 lang: en
+route_role: core
 translation_key: story.directing.rehearsal
 translation_status: reviewed
 title: 'Rehearsal: Block First, Lines Later'

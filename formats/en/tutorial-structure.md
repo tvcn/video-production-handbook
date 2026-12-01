@@ -3,6 +3,7 @@ id: formats.tutorial.tutorial-structure.en
 site: formats
 type: article
 lang: en
+route_role: support
 translation_key: formats.tutorial.tutorial-structure
 translation_status: reviewed
 title: 'Tutorial Structure: One Problem, One Skill'

@@ -3,6 +3,7 @@ id: tools.capability.gimbal
 site: tools
 type: tool
 lang: zh
+route_role: core
 translation_key: tools.capability.gimbal
 translation_status: source
 title: 稳定器：平衡与步伐

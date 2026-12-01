@@ -3,6 +3,7 @@ id: post.assets.dit-data-handoff
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.assets.dit-data-handoff
 translation_status: source
 title: DIT 与数据交接：现场到后期的第一次交接

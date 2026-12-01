@@ -3,6 +3,7 @@ id: tools.tutorial.lighting-one-light.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.tutorial.lighting-one-light
 translation_status: reviewed
 title: 'One-Light Portrait: Direction First'

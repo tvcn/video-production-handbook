@@ -3,6 +3,7 @@ id: main.method.method-scene-boring
 site: main
 type: template
 lang: zh
+route_role: core
 translation_key: main.method.method-scene-boring
 translation_status: source
 title: 一场戏没变化

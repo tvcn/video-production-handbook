@@ -3,6 +3,7 @@ id: story.story.subplot
 site: story
 type: article
 lang: zh
+route_role: core
 translation_key: story.story.subplot
 translation_status: source
 title: 支线：只留能压主线的一条

@@ -3,6 +3,7 @@ id: formats.ad.product-ad
 site: formats
 type: article
 lang: zh
+route_role: core
 translation_key: formats.ad.product-ad
 translation_status: source
 title: "产品广告：把15秒做成问题、证据和一个动作"
@@ -49,6 +50,23 @@ verified: 2026-11-28
   <figcaption>对照<a href="https://tvcn.org/article/case-brand-product-composite/">品牌产品案例</a>的一项主张六镜头：看 15 秒里问题、证据、动作是否各有可见凭据，再回本页核“形容词能不能换成一个动作”；没有证据的主张先改写，不靠音乐和字幕补足。</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+
+
+## 制作路线
+
+按下面 6 个阶段走完，就能把「产品广告：把15秒做成问题、证据和一个动作」从想法做成可交付文件。每个阶段点开必读页，做完把产物存成表格里列出的文件；交付前必须过字幕、授权、AI 披露、平台规格与母版回执。
+
+| 阶段 | 必读页 | 本阶段交出 |
+|---|---|---|
+| 任务边界 | [产品广告：把15秒做成问题、证据和一个动作](https://formats.tvcn.org/article/product-ad/), [来源核查：这条视频最初是谁发的](https://context.tvcn.org/article/source-check/) | `brief.md` |
+| 结构设计 | [分镜表：把一句话拆成 8 个能拍的镜头](https://story.tvcn.org/article/storyboard/), [产品广告模板：三秒问题、十秒证明](https://formats.tvcn.org/article/product-ad-template/) | `structure.md` |
+| 开机准备 | [场地许可：纸要写什么](https://context.tvcn.org/article/location-release/), [音乐授权：同步权、表演权与平台曲库](https://context.tvcn.org/article/music-license/) | `prep-checklist.md` |
+| 拍摄 | [拍摄清单写到别人能替你执行](https://shoot.tvcn.org/article/shot-list/) | `shoot-log.md` |
+| 后期 | [字幕 CPS 计算器：项目工作线不是平台规则](https://tools.tvcn.org/article/subtitle-cps/) | `edit-handoff.md` |
+| 交付复盘 | [交付规格：把平台要求变成可验收的文件](https://tools.tvcn.org/article/delivery-specs/), [发布与运营](https://tvcn.org/article/path-distribution/) | `delivery-manifest.md` |
+
+> 路线数据见 [outcome-routes.mjs](https://tvcn.org/)，这是全站统一的项目主干；具体数值与镜头以本页「完整例子」「决策表」为准。
 
 ## 先看结论
 

@@ -4,6 +4,7 @@ id: "main.method.method-subtitle-bad.en"
 site: "main"
 type: "template"
 lang: "en"
+route_role: core
 translation_key: "main.method.method-subtitle-bad"
 translation_status: "reviewed"
 title: "The Subtitles Are Hard to Read"

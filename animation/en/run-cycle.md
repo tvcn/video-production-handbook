@@ -3,6 +3,7 @@ id: animation.2d.run-cycle.en
 site: animation
 type: article
 lang: en
+route_role: core
 translation_key: animation.2d.run-cycle
 translation_status: reviewed
 title: 'Run Cycle: Feet and Center of Gravity'

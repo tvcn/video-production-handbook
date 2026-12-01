@@ -3,6 +3,7 @@ id: story.deep.deep-structure-turn
 site: story
 type: article
 lang: zh
+route_role: core
 translation_key: story.deep.deep-structure-turn
 translation_status: source
 title: 结构转折：中点、结尾、格式

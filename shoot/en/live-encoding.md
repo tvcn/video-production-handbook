@@ -3,6 +3,7 @@ id: shoot.live.live-encoding.en
 site: shoot
 type: article
 lang: en
+route_role: core
 translation_key: shoot.live.live-encoding
 translation_status: reviewed
 title: 'Live Encoding: Bitrate, Uplink, Backup'

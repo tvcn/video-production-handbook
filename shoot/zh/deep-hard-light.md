@@ -3,6 +3,7 @@ id: shoot.deep.deep-hard-light
 site: shoot
 type: article
 lang: zh
+route_role: core
 translation_key: shoot.deep.deep-hard-light
 translation_status: source
 title: 现场硬光：硬、混、实用

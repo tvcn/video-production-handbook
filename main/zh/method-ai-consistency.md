@@ -3,6 +3,7 @@ id: main.method.method-ai-consistency
 site: main
 type: template
 lang: zh
+route_role: core
 translation_key: main.method.method-ai-consistency
 translation_status: source
 title: AI 角色与镜头一致性

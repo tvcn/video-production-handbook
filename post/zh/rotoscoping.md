@@ -3,6 +3,7 @@ id: post.vfx.rotoscoping
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.vfx.rotoscoping
 translation_status: source
 title: 遮罩：一笔一笔跟

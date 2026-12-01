@@ -3,6 +3,7 @@ id: animation.stop-motion.armature.en
 site: animation
 type: article
 lang: en
+route_role: core
 translation_key: animation.stop-motion.armature
 translation_status: reviewed
 title: 'Armature: It Must Stand Before It Acts'

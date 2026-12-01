@@ -3,6 +3,7 @@ id: tools.calculator.nd-calculator
 site: tools
 type: calculator
 lang: zh
+route_role: core
 translation_key: tools.calculator.nd-calculator
 translation_status: source
 title: ND 计算器：换滤镜不靠猜

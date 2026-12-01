@@ -3,6 +3,7 @@ id: story.story.midpoint-turn.en
 site: story
 type: article
 lang: en
+route_role: core
 translation_key: story.story.midpoint-turn
 translation_status: reviewed
 title: 'Midpoint Turn: Change the Method, Not the Goal'

@@ -3,6 +3,7 @@ id: main.case.case-documentary-composite
 site: main
 type: case
 lang: zh
+route_role: core
 translation_key: main.case.case-documentary-composite
 translation_status: source
 title: "纪录案例：不可重来的九十分钟"

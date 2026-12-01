@@ -3,6 +3,7 @@ id: tools.tutorial.slider-shot
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.tutorial.slider-shot
 translation_status: source
 title: 滑轨起停：让运动有头尾

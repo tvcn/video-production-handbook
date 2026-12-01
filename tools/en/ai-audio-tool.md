@@ -3,6 +3,7 @@ id: tools.capability.ai-audio-tool.en
 site: tools
 type: tool
 lang: en
+route_role: core
 translation_key: tools.capability.ai-audio-tool
 translation_status: reviewed
 title: 'AI Audio Tool: Rights and Quality'

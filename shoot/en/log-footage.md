@@ -3,6 +3,7 @@ id: shoot.exposure.log-footage.en
 site: shoot
 type: article
 lang: en
+route_role: core
 translation_key: shoot.exposure.log-footage
 translation_status: reviewed
 title: 'Log Footage: Shoot for the Grade'

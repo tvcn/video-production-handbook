@@ -3,6 +3,7 @@ id: tools.guide.jelly-fix
 site: tools
 type: article
 lang: zh
+route_role: support
 translation_key: tools.guide.jelly-fix
 translation_status: source
 title: 果冻效应：读速与快门

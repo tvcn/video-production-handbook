@@ -3,6 +3,7 @@ id: post.titles.title-design
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.titles.title-design
 translation_status: source
 title: 片头字：先读清，再谈酷

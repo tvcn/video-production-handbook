@@ -3,6 +3,7 @@ id: formats.drama.vertical-drama
 site: formats
 type: article
 lang: zh
+route_role: core
 translation_key: formats.drama.vertical-drama
 translation_status: source
 title: "竖屏短剧：把30秒双人戏做成一次关系翻转"

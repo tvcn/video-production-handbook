@@ -3,6 +3,7 @@ id: story.deep.deep-structure-turn
 site: story
 type: article
 lang: en
+route_role: core
 translation_key: story.deep.deep-structure-turn
 translation_status: source
 title: 'Structure turn: midpoint, ending, format'

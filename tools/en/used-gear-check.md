@@ -3,6 +3,7 @@ id: tools.guide.used-gear-check.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.guide.used-gear-check
 translation_status: reviewed
 title: 'Used Gear Check: Shutter, Mount, Sensor'

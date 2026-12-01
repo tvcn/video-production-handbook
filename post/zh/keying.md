@@ -3,6 +3,7 @@ id: post.vfx.keying
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.vfx.keying
 translation_status: source
 title: 抠像：先抠边缘，再调色

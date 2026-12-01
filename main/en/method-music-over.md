@@ -3,6 +3,7 @@ id: main.method.method-music-over.en
 site: main
 type: template
 lang: en
+route_role: core
 translation_key: main.method.method-music-over
 translation_status: reviewed
 title: Music Covers the Dialogue

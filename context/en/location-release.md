@@ -3,6 +3,7 @@ id: context.law.location-release.en
 site: context
 type: literacy
 lang: en
+route_role: core
 translation_key: context.law.location-release
 translation_status: reviewed
 title: 'Location Release: What the Paper Says'

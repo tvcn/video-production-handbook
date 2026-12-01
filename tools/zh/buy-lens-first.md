@@ -3,6 +3,7 @@ id: tools.guide.buy-lens-first
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.guide.buy-lens-first
 translation_status: source
 title: 先买镜头：焦段、光圈与呼吸

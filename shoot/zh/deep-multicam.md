@@ -3,6 +3,7 @@ id: shoot.deep.deep-multicam
 site: shoot
 type: article
 lang: zh
+route_role: core
 translation_key: shoot.deep.deep-multicam
 translation_status: source
 title: 多机位：同步、覆盖、走位

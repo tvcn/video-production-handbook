@@ -3,6 +3,7 @@ id: post.editing.versioning.en
 site: post
 type: article
 lang: en
+route_role: core
 translation_key: post.editing.versioning
 translation_status: reviewed
 title: 'Versioning: Never Name It Final'

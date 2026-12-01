@@ -3,6 +3,7 @@ id: shoot.production.b-roll
 site: shoot
 type: article
 lang: zh
+route_role: core
 translation_key: shoot.production.b-roll
 translation_status: source
 title: B-roll：让那句话有画面

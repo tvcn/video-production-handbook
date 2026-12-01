@@ -3,6 +3,7 @@ id: main.case.case-sports-composite
 site: main
 type: case
 lang: en
+route_role: core
 translation_key: main.case.case-sports-composite
 translation_status: source
 title: 'Sports case: unrepeatable moments, telephoto and safety'

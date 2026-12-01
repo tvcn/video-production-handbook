@@ -3,6 +3,7 @@ id: context.history.lumiere
 site: context
 type: history
 lang: zh
+route_role: reference
 translation_key: context.history.lumiere
 translation_status: source
 title: 卢米埃尔：火车进站吓到观众

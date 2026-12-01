@@ -3,6 +3,7 @@ id: story.deep-scene-object
 site: story
 type: article
 lang: en
+route_role: core
 translation_key: story.deep-scene-object
 translation_status: reviewed
 title: 'Object Storytelling: Let a Prop Carry the Line'

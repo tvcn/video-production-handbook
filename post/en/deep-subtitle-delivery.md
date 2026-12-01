@@ -3,6 +3,7 @@ id: post.deep.deep-subtitle-delivery
 site: post
 type: article
 lang: en
+route_role: core
 translation_key: post.deep.deep-subtitle-delivery
 translation_status: reviewed
 translation_reviewed: 2026-11-28

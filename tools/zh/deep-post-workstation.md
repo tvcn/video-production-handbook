@@ -3,6 +3,7 @@ id: tools.deep.deep-post-workstation
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.deep.deep-post-workstation
 translation_status: source
 title: 后期工作站：NLE、代理、节点

@@ -3,6 +3,7 @@ id: animation.principles.animation-principles.en
 site: animation
 type: article
 lang: en
+route_role: core
 translation_key: animation.principles.animation-principles
 translation_status: reviewed
 title: 'The Twelve Principles: Use One at a Time'

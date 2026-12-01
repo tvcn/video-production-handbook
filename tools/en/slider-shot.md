@@ -3,6 +3,7 @@ id: tools.tutorial.slider-shot.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.tutorial.slider-shot
 translation_status: reviewed
 title: 'Slider Shot: Head, Body, Tail'

@@ -3,6 +3,7 @@ id: tools.capability.davinci-node.en
 site: tools
 type: tool
 lang: en
+route_role: core
 translation_key: tools.capability.davinci-node
 translation_status: reviewed
 title: 'DaVinci Nodes: Nodes Are Not Filters'

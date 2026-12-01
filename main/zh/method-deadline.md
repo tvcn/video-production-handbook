@@ -3,6 +3,7 @@ id: main.method.method-deadline
 site: main
 type: template
 lang: zh
+route_role: core
 translation_key: main.method.method-deadline
 translation_status: source
 title: 时间不够

@@ -3,6 +3,7 @@ id: tools.guide.used-gear-check
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.guide.used-gear-check
 translation_status: source
 title: 二手器材检查：快门、卡口、传感器

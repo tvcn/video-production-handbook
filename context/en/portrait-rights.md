@@ -3,6 +3,7 @@ id: context.law.portrait-rights.en
 site: context
 type: article
 lang: en
+route_role: core
 translation_key: context.law.portrait-rights
 translation_status: reviewed
 title: 'Likeness, Location, and Minors: What a Release Must Say'

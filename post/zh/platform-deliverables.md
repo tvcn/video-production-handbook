@@ -3,6 +3,7 @@ id: post.delivery.platform-deliverables
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.delivery.platform-deliverables
 translation_status: source
 title: 平台多版本交付：一版母版，多版安全区

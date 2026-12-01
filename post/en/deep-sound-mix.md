@@ -3,6 +3,7 @@ id: post.deep.deep-sound-mix
 site: post
 type: article
 lang: en
+route_role: core
 translation_key: post.deep.deep-sound-mix
 translation_status: source
 title: 'Sound mix: dialogue, loudness, foley'

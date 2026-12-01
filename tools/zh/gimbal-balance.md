@@ -3,6 +3,7 @@ id: tools.tutorial.gimbal-balance
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.tutorial.gimbal-balance
 translation_status: source
 title: 稳定器调平：开机前五分钟

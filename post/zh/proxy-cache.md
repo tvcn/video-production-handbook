@@ -3,6 +3,7 @@ id: post.assets.proxy-cache
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.assets.proxy-cache
 translation_status: source
 title: 代理与缓存：别让硬盘先满

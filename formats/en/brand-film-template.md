@@ -3,6 +3,7 @@ id: formats.brand-film.brand-film-template.en
 site: formats
 type: article
 lang: en
+route_role: core
 translation_key: formats.brand-film.brand-film-template
 translation_status: reviewed
 title: 'Brand Film Template: Stance, Evidence, Landing'

@@ -3,6 +3,7 @@ id: shoot.deep-low-light
 site: shoot
 type: article
 lang: en
+route_role: core
 translation_key: shoot.deep-low-light
 translation_status: reviewed
 title: 'Low-Light Shooting: Noise, Shutter, Practicals'

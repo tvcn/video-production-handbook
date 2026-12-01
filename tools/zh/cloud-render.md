@@ -3,6 +3,7 @@ id: tools.capability.cloud-render
 site: tools
 type: tool
 lang: zh
+route_role: core
 translation_key: tools.capability.cloud-render
 translation_status: source
 title: 云渲染：成本与传输

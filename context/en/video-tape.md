@@ -3,6 +3,7 @@ id: context.history.video-tape.en
 site: context
 type: history
 lang: en
+route_role: reference
 translation_key: context.history.video-tape
 translation_status: reviewed
 title: 'Video Tape: Television Could Replay'

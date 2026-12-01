@@ -3,6 +3,7 @@ id: context.literacy.statistics-video
 site: context
 type: literacy
 lang: zh
+route_role: core
 translation_key: context.literacy.statistics-video
 translation_status: source
 title: 数据视频：图表有没有骗人

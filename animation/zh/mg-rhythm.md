@@ -3,6 +3,7 @@ id: animation.motion-graphics.mg-rhythm
 site: animation
 type: article
 lang: zh
+route_role: core
 translation_key: animation.motion-graphics.mg-rhythm
 translation_status: source
 title: 动效节奏：音乐点与帧

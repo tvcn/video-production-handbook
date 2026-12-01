@@ -3,6 +3,7 @@ id: formats.fashion.fashion-beauty-video-template.en
 site: formats
 type: article
 lang: en
+route_role: core
 translation_key: formats.fashion.fashion-beauty-video-template
 translation_status: reviewed
 title: 'Fashion & Beauty Template: One Sheet to Shoot'

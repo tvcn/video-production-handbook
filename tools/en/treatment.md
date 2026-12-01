@@ -3,6 +3,7 @@ id: tools.proposal.treatment.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.proposal.treatment
 translation_status: reviewed
 title: 'Treatment: Make the Film Visible on Paper'

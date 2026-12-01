@@ -3,6 +3,7 @@ id: formats.fashion.fashion-beauty-video-structure.en
 site: formats
 type: article
 lang: en
+route_role: core
 translation_key: formats.fashion.fashion-beauty-video-structure
 translation_status: reviewed
 title: 'Fashion & Beauty Structure: Six Beats'

@@ -3,6 +3,7 @@ id: tools.capability.lav-system
 site: tools
 type: tool
 lang: zh
+route_role: core
 translation_key: tools.capability.lav-system
 translation_status: source
 title: 无线领夹系统：频段与备份

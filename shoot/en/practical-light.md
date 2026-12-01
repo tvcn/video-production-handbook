@@ -3,6 +3,7 @@ id: shoot.lighting.practical-light.en
 site: shoot
 type: article
 lang: en
+route_role: core
 translation_key: shoot.lighting.practical-light
 translation_status: reviewed
 title: 'Practical Light: Use the Lamp in the Frame'

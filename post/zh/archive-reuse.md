@@ -3,6 +3,7 @@ id: post.assets.archive-reuse
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.assets.archive-reuse
 translation_status: source
 title: 归档与资产复用：让下一条片子更快

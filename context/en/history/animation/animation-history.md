@@ -3,6 +3,7 @@ id: context.history.animation.animation-history.en
 site: context
 type: article
 lang: en
+route_role: core
 translation_key: context.history.animation.animation-history
 translation_status: reviewed
 translation_reviewed: 2026-11-28

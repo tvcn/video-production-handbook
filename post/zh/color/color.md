@@ -3,6 +3,7 @@ id: post.color.color
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.color.color
 translation_status: source
 title: "调色：先统一，再风格"

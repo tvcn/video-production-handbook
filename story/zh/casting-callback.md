@@ -3,6 +3,7 @@ id: story.directing.casting-callback
 site: story
 type: article
 lang: zh
+route_role: core
 translation_key: story.directing.casting-callback
 translation_status: source
 title: 复试：用同一段动作对比

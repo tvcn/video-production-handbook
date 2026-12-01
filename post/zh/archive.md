@@ -3,6 +3,7 @@ id: post.delivery.archive
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.delivery.archive
 translation_status: source
 title: 归档：三年后还能打开

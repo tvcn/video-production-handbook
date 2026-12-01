@@ -3,6 +3,7 @@ id: animation.3d.materials
 site: animation
 type: article
 lang: zh
+route_role: core
 translation_key: animation.3d.materials
 translation_status: source
 title: 材质：粗糙度与高光

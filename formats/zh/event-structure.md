@@ -3,6 +3,7 @@ id: formats.event.event-structure
 site: formats
 type: article
 lang: zh
+route_role: core
 translation_key: formats.event.event-structure
 translation_status: source
 title: 活动片结构：先给结果，再给过程

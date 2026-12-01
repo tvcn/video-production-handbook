@@ -3,6 +3,7 @@ id: formats.product-ad.product-ad-template.en
 site: formats
 type: article
 lang: en
+route_role: core
 translation_key: formats.product-ad.product-ad-template
 translation_status: reviewed
 title: 'Product Ad Template: Three Seconds of Problem, Ten of Proof'

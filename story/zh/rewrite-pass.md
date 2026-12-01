@@ -3,6 +3,7 @@ id: story.screenplay.rewrite-pass
 site: story
 type: article
 lang: zh
+route_role: core
 translation_key: story.screenplay.rewrite-pass
 translation_status: source
 title: 改稿：先删解释，再补动作

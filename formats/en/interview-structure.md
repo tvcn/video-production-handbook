@@ -3,6 +3,7 @@ id: formats.interview.interview-structure.en
 site: formats
 type: article
 lang: en
+route_role: support
 translation_key: formats.interview.interview-structure
 translation_status: reviewed
 title: 'Interview Structure: The Question Matters More'

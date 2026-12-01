@@ -3,6 +3,7 @@ id: main.method.method-platform-reject
 site: main
 type: template
 lang: zh
+route_role: core
 translation_key: main.method.method-platform-reject
 translation_status: source
 title: 平台不过审

@@ -3,6 +3,7 @@ id: animation.deep.deep-render-budget
 site: animation
 type: article
 lang: zh
+route_role: core
 translation_key: animation.deep.deep-render-budget
 translation_status: source
 title: 渲染预算：先算，再渲

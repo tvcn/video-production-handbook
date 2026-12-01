@@ -3,6 +3,7 @@ id: tools.capability.nd-gel
 site: tools
 type: tool
 lang: zh
+route_role: core
 translation_key: tools.capability.nd-gel
 translation_status: source
 title: 灯光色纸：CTO、CTB、ND

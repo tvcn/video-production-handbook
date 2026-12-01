@@ -3,6 +3,7 @@ id: formats.talking-head.talking-head-breakdown
 site: formats
 type: article
 lang: zh
+route_role: core
 translation_key: formats.talking-head.talking-head-breakdown
 translation_status: source
 title: 口播拉片：60 秒怎么留住人

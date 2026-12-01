@@ -3,6 +3,7 @@ id: post.vfx.cg-integration
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.vfx.cg-integration
 translation_status: source
 title: CG 合成：光、影、雾一起对

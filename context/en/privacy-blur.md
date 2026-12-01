@@ -3,6 +3,7 @@ id: context.law.privacy-blur.en
 site: context
 type: literacy
 lang: en
+route_role: core
 translation_key: context.law.privacy-blur
 translation_status: reviewed
 title: 'Privacy and Blurring: When It Is Required'

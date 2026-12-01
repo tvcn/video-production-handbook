@@ -3,6 +3,7 @@ id: tools.capability.cob-light.en
 site: tools
 type: tool
 lang: en
+route_role: core
 translation_key: tools.capability.cob-light
 translation_status: reviewed
 title: 'COB Light: One Source, One Soft Box'

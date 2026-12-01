@@ -3,6 +3,7 @@ id: tools.camera.camera-choice
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.camera.camera-choice
 translation_status: source
 title: "相机怎么选：先看约束，不看品牌"

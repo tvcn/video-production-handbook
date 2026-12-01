@@ -3,6 +3,7 @@ id: formats.tutorial.tutorial-template
 site: formats
 type: article
 lang: zh
+route_role: core
 translation_key: formats.tutorial.tutorial-template
 translation_status: source
 title: 教程模板：目标、步骤、验收

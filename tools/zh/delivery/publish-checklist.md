@@ -3,6 +3,7 @@ id: tools.delivery.publish-checklist
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.delivery.publish-checklist
 translation_status: source
 title: "发布前 12 项检查：别在最后一小时翻车"

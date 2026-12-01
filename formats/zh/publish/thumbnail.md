@@ -3,6 +3,7 @@ id: formats.publish.thumbnail
 site: formats
 type: article
 lang: zh
+route_role: support
 translation_key: formats.publish.thumbnail
 translation_status: source
 title: 封面缩到 200 像素，还认得出吗

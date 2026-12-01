@@ -3,6 +3,7 @@ id: context.literacy.sponsorship-disclosure.en
 site: context
 type: literacy
 lang: en
+route_role: core
 translation_key: context.literacy.sponsorship-disclosure
 translation_status: reviewed
 title: 'Sponsorship Disclosure: Make the Ad Visible'

@@ -3,6 +3,7 @@ id: animation.motion-graphics.mg-infographic
 site: animation
 type: article
 lang: zh
+route_role: core
 translation_key: animation.motion-graphics.mg-infographic
 translation_status: source
 title: 信息动画：一条线只讲一件事

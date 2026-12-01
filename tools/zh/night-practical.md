@@ -3,6 +3,7 @@ id: tools.tutorial.night-practical
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.tutorial.night-practical
 translation_status: source
 title: 夜景实用光：曝光平衡

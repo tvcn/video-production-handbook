@@ -3,6 +3,7 @@ id: tools.calculator.bitrate-calculator
 site: tools
 type: calculator
 lang: zh
+route_role: core
 translation_key: tools.calculator.bitrate-calculator
 translation_status: source
 title: 码率体积计算器：先定平均码率，再排容量

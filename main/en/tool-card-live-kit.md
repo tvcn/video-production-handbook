@@ -3,6 +3,7 @@ id: main.tool.tool-card-live-kit.en
 site: main
 type: tool
 lang: en
+route_role: core
 translation_key: main.tool.tool-card-live-kit
 translation_status: reviewed
 title: Live Streaming Kit

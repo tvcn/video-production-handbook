@@ -3,6 +3,7 @@ id: story.deep-silent-scene
 site: story
 type: article
 lang: zh
+route_role: core
 translation_key: story.deep-silent-scene
 translation_status: source
 title: '无对白场景：不靠台词讲完一段'

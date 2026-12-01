@@ -3,6 +3,7 @@ id: formats.food.food-video-structure
 site: formats
 type: article
 lang: zh
+route_role: core
 translation_key: formats.food.food-video-structure
 translation_status: source
 title: 美食桌面结构：六个拍点

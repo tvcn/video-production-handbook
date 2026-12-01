@@ -3,6 +3,7 @@ id: formats.publish.thumbnail.en
 site: formats
 type: article
 lang: en
+route_role: support
 translation_key: formats.publish.thumbnail
 translation_status: reviewed
 translation_reviewed: 2026-11-28

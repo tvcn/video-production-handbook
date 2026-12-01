@@ -3,6 +3,7 @@ id: post.deep.deep-asset-management
 site: post
 type: article
 lang: en
+route_role: core
 translation_key: post.deep.deep-asset-management
 translation_status: source
 title: 'Asset management: structure, proxies, versions'

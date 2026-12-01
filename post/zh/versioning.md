@@ -3,6 +3,7 @@ id: post.editing.versioning
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.editing.versioning
 translation_status: source
 title: 版本管理：别用“final 真的 final”

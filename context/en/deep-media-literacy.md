@@ -3,6 +3,7 @@ id: context.deep.deep-media-literacy
 site: context
 type: article
 lang: en
+route_role: core
 translation_key: context.deep.deep-media-literacy
 translation_status: source
 title: 'Media literacy: literacy, sources, algorithms'

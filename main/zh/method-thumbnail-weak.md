@@ -3,6 +3,7 @@ id: main.method.method-thumbnail-weak
 site: main
 type: template
 lang: zh
+route_role: core
 translation_key: main.method.method-thumbnail-weak
 translation_status: source
 title: 封面没人点

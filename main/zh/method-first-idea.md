@@ -3,6 +3,7 @@ id: main.method.method-first-idea
 site: main
 type: template
 lang: zh
+route_role: core
 translation_key: main.method.method-first-idea
 translation_status: source
 title: 只有一个模糊想法

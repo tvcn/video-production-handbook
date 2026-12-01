@@ -3,6 +3,7 @@ id: tools.tutorial.proxy-create
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.tutorial.proxy-create
 translation_status: source
 title: 代理生成：剪辑不卡

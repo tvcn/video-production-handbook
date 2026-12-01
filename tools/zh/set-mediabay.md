@@ -3,6 +3,7 @@ id: tools.tutorial.set-mediabay
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.tutorial.set-mediabay
 translation_status: source
 title: 素材车：现场拷卡与命名

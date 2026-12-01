@@ -3,6 +3,7 @@ id: context.law.data-security.en
 site: context
 type: literacy
 lang: en
+route_role: core
 translation_key: context.law.data-security
 translation_status: reviewed
 title: 'Data Security: Client Privacy and Leaks'

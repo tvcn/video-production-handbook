@@ -3,6 +3,7 @@ id: tools.calculator.aspect-calculator
 site: tools
 type: calculator
 lang: zh
+route_role: core
 translation_key: tools.calculator.aspect-calculator
 translation_status: source
 title: 画幅比计算器：最大裁切不等于安全构图

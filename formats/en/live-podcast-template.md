@@ -3,6 +3,7 @@ id: formats.live-podcast.live-podcast-template.en
 site: formats
 type: article
 lang: en
+route_role: core
 translation_key: formats.live-podcast.live-podcast-template
 translation_status: reviewed
 title: 'Live & Podcast Template: One Sheet to Shoot'

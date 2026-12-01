@@ -3,6 +3,7 @@ id: main.case.case-brand-product-composite
 site: main
 type: case
 lang: zh
+route_role: core
 translation_key: main.case.case-brand-product-composite
 translation_status: source
 title: 产品案例：一句卖点与六个镜头

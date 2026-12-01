@@ -3,6 +3,7 @@ id: shoot.production.slate-continuity
 site: shoot
 type: article
 lang: zh
+route_role: core
 translation_key: shoot.production.slate-continuity
 translation_status: source
 title: "打板与连续性：让每条 take 都能回写到剪辑"

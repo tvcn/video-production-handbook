@@ -3,6 +3,7 @@ id: tools.tutorial.follow-focus-practice.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.tutorial.follow-focus-practice
 translation_status: reviewed
 title: 'Follow Focus Practice: Mark, Watch, Breathe'

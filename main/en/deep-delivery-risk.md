@@ -3,6 +3,7 @@ id: main.deep-delivery-risk
 site: main
 type: article
 lang: en
+route_role: core
 translation_key: main.deep-delivery-risk
 translation_status: reviewed
 title: 'Delivery Risk: From Master to Client Sign-Off'

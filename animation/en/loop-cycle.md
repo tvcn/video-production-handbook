@@ -3,6 +3,7 @@ id: animation.2d.loop-cycle.en
 site: animation
 type: article
 lang: en
+route_role: core
 translation_key: animation.2d.loop-cycle
 translation_status: reviewed
 title: 'Loop Cycle: Match the First and Last Frame'

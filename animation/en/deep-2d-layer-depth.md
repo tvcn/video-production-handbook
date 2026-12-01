@@ -3,6 +3,7 @@ id: animation.deep.deep-2d-layer-depth
 site: animation
 type: article
 lang: en
+route_role: core
 translation_key: animation.deep.deep-2d-layer-depth
 translation_status: source
 title: '2D layer depth: from layers to final'

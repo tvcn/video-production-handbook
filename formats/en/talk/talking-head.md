@@ -3,6 +3,7 @@ id: formats.talk.talking-head.en
 site: formats
 type: article
 lang: en
+route_role: core
 translation_key: formats.talk.talking-head
 translation_status: reviewed
 translation_reviewed: 2026-11-28
@@ -37,6 +38,7 @@ test_context: "Editorial review covered structure, bilingual correspondence, dow
 known_failures: "Known risks: treating paper timing as real speech rate, using subtitles as the script, and substituting old platform rules for current publishing specifications."
 ---
 <!-- DIAGRAM_START -->
+
 ## Diagram
 
 <figure class="article-diagram" data-media-id="talking-head-core">
@@ -49,6 +51,22 @@ known_failures: "Known risks: treating paper timing as real speech rate, using s
   <figcaption>Compare the third-object strategy in <a href="https://story.tvcn.org/en/article/dialogue/">Dialogue</a>: check whether the single viewpoint can be carried by one visible action rather than adjectives, then remove the sentence here and see whether the information survives; if meaning disappears, add evidence instead of forcing the line.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
+
+
+## Production route
+
+Follow these six stages to take "Talking Head: Make One 60-Second Idea Verifiable" from idea to a deliverable file. Open the required pages at each stage, save the listed artifact, and pass subtitle, rights, AI-disclosure, platform-spec and master-receipt gates before delivery.
+
+| Stage | Required reading | Artifact |
+|---|---|---|
+| Set the brief | [Talking Head: Make One 60-Second Idea Verifiable](https://formats.tvcn.org/en/article/talking-head/), [Source Check: Who Posted It First?](https://context.tvcn.org/en/article/source-check/) | `brief.md` |
+| Design structure | [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://story.tvcn.org/en/article/storyboard/), [Talking Head Template: One Claim, Three Proofs, One Action](https://formats.tvcn.org/en/article/talking-head-template/) | `structure.md` |
+| Prepare to shoot | [Location Release: What the Paper Says](https://context.tvcn.org/en/article/location-release/), [Music Licensing: Sync, Performance, and Platform Libraries](https://context.tvcn.org/en/article/music-license/) | `prep-checklist.md` |
+| Shoot | [Write a Shot List Someone Else Can Run](https://shoot.tvcn.org/en/article/shot-list/) | `shoot-log.md` |
+| Post | [Subtitle CPS: A Project Workline Is Not a Platform Rule](https://tools.tvcn.org/en/article/subtitle-cps/) | `edit-handoff.md` |
+| Deliver & review | [Delivery Specifications: Turn Requirements into Acceptable Files](https://tools.tvcn.org/en/article/delivery-specs/), [Release & Distribution](https://tvcn.org/en/article/path-distribution/) | `delivery-manifest.md` |
+
+> Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page’s worked example and decision table.
 
 ## Start with the answer
 

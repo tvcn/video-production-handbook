@@ -3,6 +3,7 @@ id: formats.corporate.corporate-video-structure
 site: formats
 type: article
 lang: zh
+route_role: core
 translation_key: formats.corporate.corporate-video-structure
 translation_status: source
 title: 企业宣传结构：六个拍点

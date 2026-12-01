@@ -3,6 +3,7 @@ id: animation.deep.deep-compositing-2d3d
 site: animation
 type: article
 lang: zh
+route_role: core
 translation_key: animation.deep.deep-compositing-2d3d
 translation_status: source
 title: 2D/3D 合成：深度、边缘与运动

@@ -3,6 +3,7 @@ id: tools.guide.buy-audio-first.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.guide.buy-audio-first
 translation_status: reviewed
 title: 'Buy Audio First: Mic, Noise Floor, and Gain'

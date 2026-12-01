@@ -3,6 +3,7 @@ id: story.screenplay.script-format
 site: story
 type: article
 lang: zh
+route_role: core
 translation_key: story.screenplay.script-format
 translation_status: source
 title: 剧本格式：让全组读得懂

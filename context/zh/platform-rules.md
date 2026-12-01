@@ -3,6 +3,7 @@ id: context.literacy.platform-rules
 site: context
 type: literacy
 lang: zh
+route_role: core
 translation_key: context.literacy.platform-rules
 translation_status: source
 title: 平台规则：什么会被限流

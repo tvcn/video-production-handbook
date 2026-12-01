@@ -3,6 +3,7 @@ id: main.method.method-transition-jarring.en
 site: main
 type: template
 lang: en
+route_role: core
 translation_key: main.method.method-transition-jarring
 translation_status: reviewed
 title: The Transition Is Jarring

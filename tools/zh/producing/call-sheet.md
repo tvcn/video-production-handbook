@@ -3,6 +3,7 @@ id: tools.producing.call-sheet
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.producing.call-sheet
 translation_status: source
 title: "通告单：一张纸，把今天说清"

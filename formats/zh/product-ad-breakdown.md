@@ -3,6 +3,7 @@ id: formats.product-ad.product-ad-breakdown
 site: formats
 type: article
 lang: zh
+route_role: core
 translation_key: formats.product-ad.product-ad-breakdown
 translation_status: source
 title: 产品广告拉片：问题怎么变成证据

@@ -3,6 +3,7 @@ id: tools.tutorial.night-practical.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.tutorial.night-practical
 translation_status: reviewed
 title: 'Night Practical: Balance the Lamp'

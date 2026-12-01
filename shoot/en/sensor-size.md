@@ -3,6 +3,7 @@ id: shoot.camera.sensor-size.en
 site: shoot
 type: article
 lang: en
+route_role: core
 translation_key: shoot.camera.sensor-size
 translation_status: reviewed
 title: 'Sensor Size: What the Frame Really Changes'

@@ -3,6 +3,7 @@ id: tools.capability.matte-box
 site: tools
 type: tool
 lang: zh
+route_role: core
 translation_key: tools.capability.matte-box
 translation_status: source
 title: 遮光斗：滤镜与漏光

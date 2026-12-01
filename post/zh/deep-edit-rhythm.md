@@ -3,6 +3,7 @@ id: post.deep.deep-edit-rhythm
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.deep.deep-edit-rhythm
 translation_status: source
 title: 剪辑节奏：精剪、并行、音乐

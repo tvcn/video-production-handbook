@@ -3,6 +3,7 @@ id: story.screenplay.monologue
 site: story
 type: article
 lang: zh
+route_role: core
 translation_key: story.screenplay.monologue
 translation_status: source
 title: 独白：别让人物对着空气演讲

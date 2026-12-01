@@ -3,6 +3,7 @@ id: post.assets.archive-reuse.en
 site: post
 type: article
 lang: en
+route_role: core
 translation_key: post.assets.archive-reuse
 translation_status: reviewed
 title: 'Archive and Asset Reuse: Make the Next Film Faster'

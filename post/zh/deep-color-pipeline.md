@@ -3,6 +3,7 @@ id: post.deep.deep-color-pipeline
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.deep.deep-color-pipeline
 translation_status: source
 title: 色彩管线：管理、一级、LUT

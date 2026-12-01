@@ -3,6 +3,7 @@ id: main.method.method-ending-weak
 site: main
 type: template
 lang: zh
+route_role: core
 translation_key: main.method.method-ending-weak
 translation_status: source
 title: 结尾没力

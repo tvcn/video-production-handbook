@@ -3,6 +3,7 @@ id: context.law.privacy-blur
 site: context
 type: literacy
 lang: zh
+route_role: core
 translation_key: context.law.privacy-blur
 translation_status: source
 title: 隐私与打码：什么时候必须处理

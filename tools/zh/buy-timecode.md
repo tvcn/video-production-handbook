@@ -3,6 +3,7 @@ id: tools.guide.buy-timecode
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.guide.buy-timecode
 translation_status: source
 title: 购买时码器：漂移、同步与电池

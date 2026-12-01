@@ -3,6 +3,7 @@ id: story.storyboard.insert-shot.en
 site: story
 type: article
 lang: en
+route_role: core
 translation_key: story.storyboard.insert-shot
 translation_status: reviewed
 title: 'Insert Shot: One Detail Beats One Line'

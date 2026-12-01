@@ -3,6 +3,7 @@ id: tools.capability.cine-camera
 site: tools
 type: tool
 lang: zh
+route_role: core
 translation_key: tools.capability.cine-camera
 translation_status: source
 title: 电影机：传感器、卡口、录制

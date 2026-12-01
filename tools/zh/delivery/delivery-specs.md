@@ -3,6 +3,7 @@ id: tools.delivery.delivery-specs
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.delivery.delivery-specs
 translation_status: source
 title: "交付规格：把平台要求变成可验收的文件"

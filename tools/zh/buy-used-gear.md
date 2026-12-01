@@ -3,6 +3,7 @@ id: tools.guide.buy-used-gear
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.guide.buy-used-gear
 translation_status: source
 title: 购买二手器材：快门、传感器与维修

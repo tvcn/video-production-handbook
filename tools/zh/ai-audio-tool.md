@@ -3,6 +3,7 @@ id: tools.capability.ai-audio-tool
 site: tools
 type: tool
 lang: zh
+route_role: core
 translation_key: tools.capability.ai-audio-tool
 translation_status: source
 title: AI 音频工具：授权与音质

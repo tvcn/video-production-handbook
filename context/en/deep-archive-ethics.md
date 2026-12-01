@@ -3,6 +3,7 @@ id: context.deep-archive-ethics
 site: context
 type: article
 lang: en
+route_role: core
 translation_key: context.deep-archive-ethics
 translation_status: reviewed
 title: 'Archive Ethics: Restoration, Alteration, Credit'

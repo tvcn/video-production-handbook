@@ -3,6 +3,7 @@ id: context.literacy.platform-rules.en
 site: context
 type: literacy
 lang: en
+route_role: core
 translation_key: context.literacy.platform-rules
 translation_status: reviewed
 title: 'Platform Rules: What Gets Throttled'

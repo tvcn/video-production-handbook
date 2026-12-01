@@ -3,6 +3,7 @@ id: formats.news.news-structure.en
 site: formats
 type: article
 lang: en
+route_role: core
 translation_key: formats.news.news-structure
 translation_status: reviewed
 title: 'News Structure: Scene First, Verification Second'

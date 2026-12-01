@@ -3,6 +3,7 @@ id: shoot.lighting.mixed-light.en
 site: shoot
 type: article
 lang: en
+route_role: core
 translation_key: shoot.lighting.mixed-light
 translation_status: reviewed
 title: 'Mixed Light: Keep the Two Temperatures'

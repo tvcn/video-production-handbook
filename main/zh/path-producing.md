@@ -3,6 +3,7 @@ id: main.path.path-producing
 site: main
 type: path
 lang: zh
+route_role: core
 translation_key: main.path.path-producing
 translation_status: source
 title: 制片与项目管理

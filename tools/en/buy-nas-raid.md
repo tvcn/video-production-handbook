@@ -3,6 +3,7 @@ id: tools.guide.buy-nas-raid.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.guide.buy-nas-raid
 translation_status: reviewed
 title: 'Buying NAS/RAID: Throughput, Rebuild, and Noise'

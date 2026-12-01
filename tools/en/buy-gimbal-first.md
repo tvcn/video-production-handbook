@@ -3,6 +3,7 @@ id: tools.guide.buy-gimbal-first.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.guide.buy-gimbal-first
 translation_status: reviewed
 title: 'Your First Gimbal: Payload, Balance, and Follow'

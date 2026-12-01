@@ -3,6 +3,7 @@ id: animation.motion-graphics.mg-transition
 site: animation
 type: article
 lang: zh
+route_role: core
 translation_key: animation.motion-graphics.mg-transition
 translation_status: source
 title: 图形转场：形状接形状

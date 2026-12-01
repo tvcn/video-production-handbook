@@ -3,6 +3,7 @@ id: animation.deep.deep-blockout-to-animatic
 site: animation
 type: article
 lang: zh
+route_role: core
 translation_key: animation.deep.deep-blockout-to-animatic
 translation_status: source
 title: 从 Blockout 到 Animatic：一条可审的动画链

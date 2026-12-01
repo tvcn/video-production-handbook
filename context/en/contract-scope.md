@@ -3,6 +3,7 @@ id: context.law.contract-scope.en
 site: context
 type: article
 lang: en
+route_role: core
 translation_key: context.law.contract-scope
 translation_status: reviewed
 title: 'Contract Scope: Price the "One More Revision" Before It Happens'

@@ -3,6 +3,7 @@ id: context.literacy.news-video.en
 site: context
 type: literacy
 lang: en
+route_role: core
 translation_key: context.literacy.news-video
 translation_status: reviewed
 title: 'News Video: Scene, Secondhand Source, Verification'

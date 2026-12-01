@@ -3,6 +3,7 @@ id: context.history.ai-video-history.en
 site: context
 type: history
 lang: en
+route_role: reference
 translation_key: context.history.ai-video-history
 translation_status: reviewed
 translation_reviewed: 2026-11-28

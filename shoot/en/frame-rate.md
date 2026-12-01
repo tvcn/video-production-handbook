@@ -3,6 +3,7 @@ id: shoot.camera.frame-rate.en
 site: shoot
 type: article
 lang: en
+route_role: core
 translation_key: shoot.camera.frame-rate
 translation_status: reviewed
 title: 'Frame Rate: Motion and Slow Motion'

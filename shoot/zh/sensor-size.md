@@ -3,6 +3,7 @@ id: shoot.camera.sensor-size
 site: shoot
 type: article
 lang: zh
+route_role: core
 translation_key: shoot.camera.sensor-size
 translation_status: source
 title: 传感器尺寸：画幅决定什么

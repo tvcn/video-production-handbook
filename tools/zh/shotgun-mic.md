@@ -3,6 +3,7 @@ id: tools.capability.shotgun-mic
 site: tools
 type: tool
 lang: zh
+route_role: core
 translation_key: tools.capability.shotgun-mic
 translation_status: source
 title: 枪麦：指向性与离轴

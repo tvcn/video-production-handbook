@@ -3,6 +3,7 @@ id: story.story.want-stakes
 site: story
 type: article
 lang: zh
+route_role: core
 translation_key: story.story.want-stakes
 translation_status: source
 title: 欲望与赌注：输了会失去什么

@@ -3,6 +3,7 @@ id: tools.workflow.storage.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.workflow.storage
 translation_status: reviewed
 translation_reviewed: 2026-11-28

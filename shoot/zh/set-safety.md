@@ -3,6 +3,7 @@ id: shoot.safety.set-safety
 site: shoot
 type: article
 lang: zh
+route_role: core
 translation_key: shoot.safety.set-safety
 translation_status: source
 title: 现场安全：电线、高处、道路

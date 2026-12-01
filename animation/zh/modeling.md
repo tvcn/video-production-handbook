@@ -3,6 +3,7 @@ id: animation.3d.modeling
 site: animation
 type: article
 lang: zh
+route_role: core
 translation_key: animation.3d.modeling
 translation_status: source
 title: 建模：面数与轮廓

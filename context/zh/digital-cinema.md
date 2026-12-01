@@ -3,6 +3,7 @@ id: context.history.digital-cinema
 site: context
 type: history
 lang: zh
+route_role: reference
 translation_key: context.history.digital-cinema
 translation_status: source
 title: 数字影院：胶片退场

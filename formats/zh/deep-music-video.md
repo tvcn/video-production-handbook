@@ -3,6 +3,7 @@ id: formats.deep.deep-music-video
 site: formats
 type: article
 lang: zh
+route_role: core
 translation_key: formats.deep.deep-music-video
 translation_status: source
 title: MV：模板、结构、拆解

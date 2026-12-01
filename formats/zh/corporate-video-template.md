@@ -3,6 +3,7 @@ id: formats.corporate.corporate-video-template
 site: formats
 type: article
 lang: zh
+route_role: core
 translation_key: formats.corporate.corporate-video-template
 translation_status: source
 title: 企业宣传模板：一张表拍完

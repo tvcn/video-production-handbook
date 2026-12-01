@@ -3,6 +3,7 @@ id: tools.calculator.dof-calculator
 site: tools
 type: calculator
 lang: zh
+route_role: core
 translation_key: tools.calculator.dof-calculator
 translation_status: source
 title: 景深计算器：先定走位，再收光圈

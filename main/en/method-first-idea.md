@@ -4,6 +4,7 @@ id: "main.method.method-first-idea.en"
 site: "main"
 type: "template"
 lang: "en"
+route_role: core
 translation_key: "main.method.method-first-idea"
 translation_status: "reviewed"
 title: "You Only Have a Vague Idea"

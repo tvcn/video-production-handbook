@@ -3,6 +3,7 @@ id: formats.real-estate.real-estate-video-structure
 site: formats
 type: article
 lang: zh
+route_role: core
 translation_key: formats.real-estate.real-estate-video-structure
 translation_status: source
 title: 房产空间结构：六个拍点

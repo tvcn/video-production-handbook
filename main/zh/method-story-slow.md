@@ -3,6 +3,7 @@ id: main.method.method-story-slow
 site: main
 type: template
 lang: zh
+route_role: core
 translation_key: main.method.method-story-slow
 translation_status: source
 title: 开头太慢

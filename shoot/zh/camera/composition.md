@@ -3,6 +3,7 @@ id: shoot.camera.composition
 site: shoot
 type: article
 lang: zh
+route_role: core
 translation_key: shoot.camera.composition
 translation_status: source
 title: "构图：先让观众知道看哪里"

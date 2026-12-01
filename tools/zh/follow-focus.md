@@ -3,6 +3,7 @@ id: tools.capability.follow-focus
 site: tools
 type: tool
 lang: zh
+route_role: core
 translation_key: tools.capability.follow-focus
 translation_status: source
 title: 跟焦器：单手能跟

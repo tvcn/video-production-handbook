@@ -3,6 +3,7 @@ id: post.color.color-management
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.color.color-management
 translation_status: source
 title: 色彩管理：把 LUT 放在正确的位置

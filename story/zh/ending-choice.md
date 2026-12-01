@@ -3,6 +3,7 @@ id: story.story.ending-choice
 site: story
 type: article
 lang: zh
+route_role: core
 translation_key: story.story.ending-choice
 translation_status: source
 title: 结尾：停在选择之后

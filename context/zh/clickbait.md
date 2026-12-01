@@ -3,6 +3,7 @@ id: context.literacy.clickbait
 site: context
 type: literacy
 lang: zh
+route_role: core
 translation_key: context.literacy.clickbait
 translation_status: source
 title: 标题党：标题承诺了什么，正文给了什么

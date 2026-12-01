@@ -3,6 +3,7 @@ id: context.law.contract-scope
 site: context
 type: article
 lang: zh
+route_role: core
 translation_key: context.law.contract-scope
 translation_status: source
 title: 合同范围：把“再改一版”写进价格之前

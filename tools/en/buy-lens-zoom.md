@@ -3,6 +3,7 @@ id: tools.guide.buy-lens-zoom.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.guide.buy-lens-zoom
 translation_status: reviewed
 title: 'Buying a Zoom: Parfocal, Breathing, and Servo'

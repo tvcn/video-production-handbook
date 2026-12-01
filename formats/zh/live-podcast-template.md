@@ -3,6 +3,7 @@ id: formats.live-podcast.live-podcast-template
 site: formats
 type: article
 lang: zh
+route_role: core
 translation_key: formats.live-podcast.live-podcast-template
 translation_status: source
 title: 直播播客模板：一张表拍完

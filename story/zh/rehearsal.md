@@ -3,6 +3,7 @@ id: story.directing.rehearsal
 site: story
 type: article
 lang: zh
+route_role: core
 translation_key: story.directing.rehearsal
 translation_status: source
 title: 排练：先走位，再给台词

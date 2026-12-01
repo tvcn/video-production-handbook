@@ -3,6 +3,7 @@ id: main.case.case-brand-product-composite
 site: main
 type: case
 lang: en
+route_role: core
 translation_key: main.case.case-brand-product-composite
 translation_status: reviewed
 translation_reviewed: 2026-11-28

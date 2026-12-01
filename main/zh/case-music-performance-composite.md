@@ -3,6 +3,7 @@ id: main.case.case-music-performance-composite
 site: main
 type: case
 lang: zh
+route_role: core
 translation_key: main.case.case-music-performance-composite
 translation_status: source
 title: 音乐表演案例：先过授权门，再同步声音与画面

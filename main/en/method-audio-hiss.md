@@ -3,6 +3,7 @@ id: main.method.method-audio-hiss.en
 site: main
 type: template
 lang: en
+route_role: core
 translation_key: main.method.method-audio-hiss
 translation_status: reviewed
 title: The Audio Has Hiss

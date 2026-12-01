@@ -3,6 +3,7 @@ id: tools.deep.deep-storage-chain
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.deep.deep-storage-chain
 translation_status: source
 title: 存储链：卡、SSD、NAS 与 LTO

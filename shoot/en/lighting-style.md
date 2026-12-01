@@ -3,6 +3,7 @@ id: shoot.lighting.lighting-style.en
 site: shoot
 type: article
 lang: en
+route_role: core
 translation_key: shoot.lighting.lighting-style
 translation_status: reviewed
 title: 'Lighting Style: Soft, Hard, Natural'

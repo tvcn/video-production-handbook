@@ -3,6 +3,7 @@ id: main.deep-budget-control
 site: main
 type: article
 lang: zh
+route_role: core
 translation_key: main.deep-budget-control
 translation_status: source
 title: '预算控制：报价、预留与超支'

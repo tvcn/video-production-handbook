@@ -3,6 +3,7 @@ id: tools.guide.buy-lens-zoom
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.guide.buy-lens-zoom
 translation_status: source
 title: 购买变焦：齐焦、呼吸与伺服

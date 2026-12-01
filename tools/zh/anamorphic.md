@@ -3,6 +3,7 @@ id: tools.capability.anamorphic
 site: tools
 type: tool
 lang: zh
+route_role: core
 translation_key: tools.capability.anamorphic
 translation_status: source
 title: 变形宽银幕：炫光与畸变

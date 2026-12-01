@@ -3,6 +3,7 @@ id: main.method.method-no-script.en
 site: main
 type: template
 lang: en
+route_role: core
 translation_key: main.method.method-no-script
 translation_status: reviewed
 title: You Cannot Write a Script

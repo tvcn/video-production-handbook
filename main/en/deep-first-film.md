@@ -3,6 +3,7 @@ id: main.deep.deep-first-film
 site: main
 type: article
 lang: en
+route_role: core
 translation_key: main.deep.deep-first-film
 translation_status: source
 title: 'First film: first film, first idea, career'

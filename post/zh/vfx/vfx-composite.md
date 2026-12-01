@@ -3,6 +3,7 @@ id: post.vfx.vfx-composite
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.vfx.vfx-composite
 translation_status: source
 title: 合成验收卡：先同光，再修边

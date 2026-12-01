@@ -3,6 +3,7 @@ id: shoot.safety.risk-assessment.en
 site: shoot
 type: article
 lang: en
+route_role: core
 translation_key: shoot.safety.risk-assessment
 translation_status: reviewed
 title: 'Risk Assessment: Fill One Page Before You Roll'

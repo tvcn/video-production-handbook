@@ -3,6 +3,7 @@ id: shoot.safety.set-safety.en
 site: shoot
 type: article
 lang: en
+route_role: core
 translation_key: shoot.safety.set-safety
 translation_status: reviewed
 title: 'Set Safety: Cables, Heights, Roads'

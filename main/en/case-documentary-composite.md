@@ -3,6 +3,7 @@ id: main.case.case-documentary-composite
 site: main
 type: case
 lang: en
+route_role: core
 translation_key: main.case.case-documentary-composite
 translation_status: source
 title: 'Documentary case: ninety minutes that cannot be repeated'

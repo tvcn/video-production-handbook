@@ -3,6 +3,7 @@ id: tools.guide.buy-storage
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.guide.buy-storage
 translation_status: source
 title: 购买项目存储：速度、容量与备份

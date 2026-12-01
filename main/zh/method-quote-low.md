@@ -3,6 +3,7 @@ id: main.method.method-quote-low
 site: main
 type: template
 lang: zh
+route_role: core
 translation_key: main.method.method-quote-low
 translation_status: source
 title: 报价太低

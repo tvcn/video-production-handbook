@@ -3,6 +3,7 @@ id: main.method.method-crew-conflict
 site: main
 type: template
 lang: zh
+route_role: core
 translation_key: main.method.method-crew-conflict
 translation_status: source
 title: 现场吵架

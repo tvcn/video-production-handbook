@@ -3,6 +3,7 @@ id: context.history.sound-era
 site: context
 type: history
 lang: zh
+route_role: reference
 translation_key: context.history.sound-era
 translation_status: source
 title: 有声片：观众第一次听见对白

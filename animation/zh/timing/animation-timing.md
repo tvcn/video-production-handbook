@@ -3,6 +3,7 @@ id: animation.timing.animation-timing
 site: animation
 type: article
 lang: zh
+route_role: core
 translation_key: animation.timing.animation-timing
 translation_status: source
 title: "动画的时间感：两张原画之间，决定重量"

@@ -3,6 +3,7 @@ id: main.tool.tool-card-audio-kit.en
 site: main
 type: tool
 lang: en
+route_role: core
 translation_key: main.tool.tool-card-audio-kit
 translation_status: reviewed
 title: Audio Starter Kit

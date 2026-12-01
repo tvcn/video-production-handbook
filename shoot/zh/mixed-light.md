@@ -3,6 +3,7 @@ id: shoot.lighting.mixed-light
 site: shoot
 type: article
 lang: zh
+route_role: core
 translation_key: shoot.lighting.mixed-light
 translation_status: source
 title: 混合光：两种色温别打平

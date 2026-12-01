@@ -3,6 +3,7 @@ id: story.screenplay.short-drama-script
 site: story
 type: article
 lang: zh
+route_role: core
 translation_key: story.screenplay.short-drama-script
 translation_status: source
 title: 短剧剧本：30 秒一个钩子

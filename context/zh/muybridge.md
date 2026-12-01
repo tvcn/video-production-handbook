@@ -3,6 +3,7 @@ id: context.history.muybridge
 site: context
 type: history
 lang: zh
+route_role: reference
 translation_key: context.history.muybridge
 translation_status: source
 title: 迈布里奇：马跑起来的那一秒

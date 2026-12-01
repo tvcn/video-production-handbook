@@ -3,6 +3,7 @@ id: main.method.method-client-revision
 site: main
 type: template
 lang: zh
+route_role: core
 translation_key: main.method.method-client-revision
 translation_status: source
 title: 客户反复改

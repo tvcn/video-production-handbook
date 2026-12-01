@@ -3,6 +3,7 @@ id: tools.producing.stripboard
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.producing.stripboard
 translation_status: source
 title: "拍摄顺序：拆条、分组与每日完成信号"

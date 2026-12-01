@@ -3,6 +3,7 @@ id: tools.capability.cfexpress
 site: tools
 type: tool
 lang: zh
+route_role: core
 translation_key: tools.capability.cfexpress
 translation_status: source
 title: CFexpress 卡：速度与发热

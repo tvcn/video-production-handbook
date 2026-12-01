@@ -3,6 +3,7 @@ id: animation.2d.2d-compositing
 site: animation
 type: article
 lang: zh
+route_role: core
 translation_key: animation.2d.2d-compositing
 translation_status: source
 title: 二维合成：背景、前景、光

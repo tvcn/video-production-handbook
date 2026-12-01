@@ -3,6 +3,7 @@ id: shoot.lighting.hard-light.en
 site: shoot
 type: article
 lang: en
+route_role: core
 translation_key: shoot.lighting.hard-light
 translation_status: reviewed
 title: 'Hard Light: The Shadow Is the Shape'

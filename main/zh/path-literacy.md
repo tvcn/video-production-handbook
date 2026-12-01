@@ -3,6 +3,7 @@ id: main.path.path-literacy
 site: main
 type: path
 lang: zh
+route_role: core
 translation_key: main.path.path-literacy
 translation_status: source
 title: 媒介素养

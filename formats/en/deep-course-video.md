@@ -3,6 +3,7 @@ id: formats.deep-course-video
 site: formats
 type: article
 lang: en
+route_role: core
 translation_key: formats.deep-course-video
 translation_status: reviewed
 title: 'Course Video: Make Them Learn, Not Just Finish'

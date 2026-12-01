@@ -3,6 +3,7 @@ id: tools.tutorial.backup-3-2-1.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.tutorial.backup-3-2-1
 translation_status: reviewed
 title: '3-2-1 Backup: Finish It Today'

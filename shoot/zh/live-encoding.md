@@ -3,6 +3,7 @@ id: shoot.live.live-encoding
 site: shoot
 type: article
 lang: zh
+route_role: core
 translation_key: shoot.live.live-encoding
 translation_status: source
 title: 直播编码：码率、推流、备份

@@ -3,6 +3,7 @@ id: tools.tutorial.subtitle-srt.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.tutorial.subtitle-srt
 translation_status: reviewed
 title: 'SRT Subtitles: Encoding, Timing, Punctuation'

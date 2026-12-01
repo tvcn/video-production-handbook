@@ -3,6 +3,7 @@ id: tools.tutorial.nd-calculate
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.tutorial.nd-calculate
 translation_status: source
 title: ND 计算：大光圈白天怎么曝光

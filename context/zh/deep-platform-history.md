@@ -3,6 +3,7 @@ id: context.deep-platform-history
 site: context
 type: article
 lang: zh
+route_role: core
 translation_key: context.deep-platform-history
 translation_status: source
 title: '平台史：从频道到推荐流'

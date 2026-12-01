@@ -3,6 +3,7 @@ id: story.screenplay.logline
 site: story
 type: article
 lang: zh
+route_role: core
 translation_key: story.screenplay.logline
 translation_status: source
 title: "一句话故事：谁想要什么，被什么挡住"

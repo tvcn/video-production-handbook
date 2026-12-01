@@ -3,6 +3,7 @@ id: animation.3d.layout
 site: animation
 type: article
 lang: zh
+route_role: core
 translation_key: animation.3d.layout
 translation_status: source
 title: Layout：镜头与资产交接

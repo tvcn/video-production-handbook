@@ -3,6 +3,7 @@ id: shoot.blocking.blocking.en
 site: shoot
 type: article
 lang: en
+route_role: core
 translation_key: shoot.blocking.blocking
 translation_status: reviewed
 title: 'Blocking: Let the Body Tell the Story'

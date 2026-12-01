@@ -3,6 +3,7 @@ id: formats.music-video.music-video-template
 site: formats
 type: article
 lang: zh
+route_role: core
 translation_key: formats.music-video.music-video-template
 translation_status: source
 title: MV 模板：主歌、副歌、记忆点

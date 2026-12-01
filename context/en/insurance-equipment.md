@@ -3,6 +3,7 @@ id: context.law.insurance-equipment.en
 site: context
 type: article
 lang: en
+route_role: core
 translation_key: context.law.insurance-equipment
 translation_status: reviewed
 translation_reviewed: 2026-11-28

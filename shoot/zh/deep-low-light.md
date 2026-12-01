@@ -3,6 +3,7 @@ id: shoot.deep-low-light
 site: shoot
 type: article
 lang: zh
+route_role: core
 translation_key: shoot.deep-low-light
 translation_status: source
 title: '低照度拍摄：噪点、快门与实用光'

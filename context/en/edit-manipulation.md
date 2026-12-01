@@ -3,6 +3,7 @@ id: context.literacy.edit-manipulation.en
 site: context
 type: literacy
 lang: en
+route_role: core
 translation_key: context.literacy.edit-manipulation
 translation_status: reviewed
 title: 'Edit Manipulation: Which Sentence Was Cut?'

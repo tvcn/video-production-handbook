@@ -3,6 +3,7 @@ id: story.directing.notes-to-actor
 site: story
 type: article
 lang: zh
+route_role: core
 translation_key: story.directing.notes-to-actor
 translation_status: source
 title: 给演员的笔记：一句能执行的话

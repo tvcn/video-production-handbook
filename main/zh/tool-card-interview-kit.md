@@ -3,6 +3,7 @@ id: main.tool.tool-card-interview-kit
 site: main
 type: tool
 lang: zh
+route_role: core
 translation_key: main.tool.tool-card-interview-kit
 translation_status: source
 title: 采访双机

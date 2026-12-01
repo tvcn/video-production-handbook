@@ -3,6 +3,7 @@ id: animation.stop-motion.stop-motion-motion-blur
 site: animation
 type: article
 lang: zh
+route_role: core
 translation_key: animation.stop-motion.stop-motion-motion-blur
 translation_status: source
 title: 定格运动模糊：拍两遍

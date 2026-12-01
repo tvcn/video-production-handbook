@@ -3,6 +3,7 @@ id: tools.capability.speedbooster
 site: tools
 type: tool
 lang: zh
+route_role: core
 translation_key: tools.capability.speedbooster
 translation_status: source
 title: 增光减焦：画幅与光圈

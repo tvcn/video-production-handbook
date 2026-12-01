@@ -3,6 +3,7 @@ id: main.method.method-pacing-flat.en
 site: main
 type: template
 lang: en
+route_role: core
 translation_key: main.method.method-pacing-flat
 translation_status: reviewed
 title: The Pacing Is Flat

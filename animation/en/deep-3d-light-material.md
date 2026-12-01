@@ -3,6 +3,7 @@ id: animation.deep.deep-3d-light-material
 site: animation
 type: article
 lang: en
+route_role: core
 translation_key: animation.deep.deep-3d-light-material
 translation_status: source
 title: '3D light and material: one variable at a time'

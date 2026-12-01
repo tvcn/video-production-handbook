@@ -3,6 +3,7 @@ id: tools.guide.buy-audio-field
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.guide.buy-audio-field
 translation_status: source
 title: 现场录音机：通道、32 位浮点与时码

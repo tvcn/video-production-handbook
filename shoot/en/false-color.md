@@ -3,6 +3,7 @@ id: shoot.exposure.false-color.en
 site: shoot
 type: article
 lang: en
+route_role: core
 translation_key: shoot.exposure.false-color
 translation_status: reviewed
 title: 'False Color: Find the Clip at a Glance'

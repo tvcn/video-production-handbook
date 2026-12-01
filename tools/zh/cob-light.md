@@ -3,6 +3,7 @@ id: tools.capability.cob-light
 site: tools
 type: tool
 lang: zh
+route_role: core
 translation_key: tools.capability.cob-light
 translation_status: source
 title: COB 灯：一盏灯加柔光箱

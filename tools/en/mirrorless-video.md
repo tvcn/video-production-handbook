@@ -3,6 +3,7 @@ id: tools.capability.mirrorless-video.en
 site: tools
 type: tool
 lang: en
+route_role: core
 translation_key: tools.capability.mirrorless-video
 translation_status: reviewed
 title: 'Mirrorless for Video: Heat, Rolling Shutter, Crop'

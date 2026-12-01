@@ -3,6 +3,7 @@ id: post.editing.fine-cut.en
 site: post
 type: article
 lang: en
+route_role: core
 translation_key: post.editing.fine-cut
 translation_status: reviewed
 title: 'Fine Cut: Remove the Rough Edges'

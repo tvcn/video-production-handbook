@@ -3,6 +3,7 @@ id: tools.guide.buy-tripod-fluid.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.guide.buy-tripod-fluid
 translation_status: reviewed
 title: 'Buying a Fluid Head: Drag, Counterbalance, and Return'

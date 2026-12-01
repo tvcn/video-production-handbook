@@ -3,6 +3,7 @@ id: story.directing.child-actors.en
 site: story
 type: article
 lang: en
+route_role: core
 translation_key: story.directing.child-actors
 translation_status: reviewed
 title: 'Directing Children: Give a Task, Not a Line Reading'

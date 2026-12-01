@@ -3,6 +3,7 @@ id: tools.calculator.nd-calculator.en
 site: tools
 type: calculator
 lang: en
+route_role: core
 translation_key: tools.calculator.nd-calculator
 translation_status: reviewed
 title: 'ND Calculator: Change Filters Without Guessing'

@@ -3,6 +3,7 @@ id: tools.tutorial.room-tone-record.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.tutorial.room-tone-record
 translation_status: reviewed
 title: 'Room Tone: Thirty Seconds per Location'

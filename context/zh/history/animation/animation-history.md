@@ -3,6 +3,7 @@ id: context.history.animation.animation-history
 site: context
 type: article
 lang: zh
+route_role: core
 translation_key: context.history.animation.animation-history
 translation_status: source
 title: 动画史：从赛璐珞到 3D

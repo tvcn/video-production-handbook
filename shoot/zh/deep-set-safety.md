@@ -3,6 +3,7 @@ id: shoot.deep.deep-set-safety
 site: shoot
 type: article
 lang: zh
+route_role: core
 translation_key: shoot.deep.deep-set-safety
 translation_status: source
 title: 现场安全：风险评估、许可、收工

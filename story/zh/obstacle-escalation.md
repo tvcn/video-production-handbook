@@ -3,6 +3,7 @@ id: story.story.obstacle-escalation
 site: story
 type: article
 lang: zh
+route_role: core
 translation_key: story.story.obstacle-escalation
 translation_status: source
 title: 障碍升级：同一堵墙越收越紧

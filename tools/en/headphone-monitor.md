@@ -3,6 +3,7 @@ id: tools.capability.headphone-monitor.en
 site: tools
 type: tool
 lang: en
+route_role: core
 translation_key: tools.capability.headphone-monitor
 translation_status: reviewed
 title: 'Monitoring Headphones: Closed, Sealed, Honest'

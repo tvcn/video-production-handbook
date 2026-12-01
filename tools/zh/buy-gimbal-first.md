@@ -3,6 +3,7 @@ id: tools.guide.buy-gimbal-first
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.guide.buy-gimbal-first
 translation_status: source
 title: 第一台稳定器：承重、调平与跟随

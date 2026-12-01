@@ -3,6 +3,7 @@ id: shoot.lighting.night-interior
 site: shoot
 type: article
 lang: zh
+route_role: core
 translation_key: shoot.lighting.night-interior
 translation_status: source
 title: 夜景内景：一盏 practical 怎么撑

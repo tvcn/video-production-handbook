@@ -3,6 +3,7 @@ id: tools.guide.buy-light-led.en
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.guide.buy-light-led
 translation_status: reviewed
 title: 'Buying LED Lights: Output, Flicker, and Power'

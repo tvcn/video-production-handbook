@@ -3,6 +3,7 @@ id: shoot.camera.shot-size
 site: shoot
 type: article
 lang: zh
+route_role: core
 translation_key: shoot.camera.shot-size
 translation_status: source
 title: "景别记录：让信息、画幅裁切和观看距离一起成立"

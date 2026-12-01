@@ -4,6 +4,7 @@ id: "main.method.method-flat-image.en"
 site: "main"
 type: "template"
 lang: "en"
+route_role: core
 translation_key: "main.method.method-flat-image"
 translation_status: "reviewed"
 title: "The Image Looks Flat"

@@ -3,6 +3,7 @@ id: context.law.accessibility-caption
 site: context
 type: literacy
 lang: zh
+route_role: core
 translation_key: context.law.accessibility-caption
 translation_status: source
 title: 无障碍字幕：让听不见的人也跟上

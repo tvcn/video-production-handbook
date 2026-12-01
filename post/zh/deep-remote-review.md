@@ -3,6 +3,7 @@ id: post.deep-remote-review
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.deep-remote-review
 translation_status: source
 title: '远程审片：版本、标注与回批'

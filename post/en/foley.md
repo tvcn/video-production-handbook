@@ -3,6 +3,7 @@ id: post.sound.foley.en
 site: post
 type: article
 lang: en
+route_role: core
 translation_key: post.sound.foley
 translation_status: reviewed
 title: 'Foley: Steps, Cloth, Doors'

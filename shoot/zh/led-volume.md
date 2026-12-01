@@ -3,6 +3,7 @@ id: shoot.virtual-production.led-volume
 site: shoot
 type: article
 lang: zh
+route_role: core
 translation_key: shoot.virtual-production.led-volume
 translation_status: source
 title: LED 虚拟拍摄：先对跟踪，再对光

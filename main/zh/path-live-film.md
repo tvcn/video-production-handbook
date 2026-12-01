@@ -3,6 +3,7 @@ id: main.path.path-live-film
 site: main
 type: path
 lang: zh
+route_role: core
 translation_key: main.path.path-live-film
 translation_status: source
 title: 14 天真人短片

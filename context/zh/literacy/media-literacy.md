@@ -3,6 +3,7 @@ id: context.literacy.media-literacy
 site: context
 type: article
 lang: zh
+route_role: core
 translation_key: context.literacy.media-literacy
 translation_status: source
 title: 媒介素养：一条视频的五个问题

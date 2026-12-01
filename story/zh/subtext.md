@@ -3,6 +3,7 @@ id: story.screenplay.subtext
 site: story
 type: article
 lang: zh
+route_role: core
 translation_key: story.screenplay.subtext
 translation_status: source
 title: 潜台词：台词下面那件事

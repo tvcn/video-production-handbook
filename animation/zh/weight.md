@@ -3,6 +3,7 @@ id: animation.principles.weight
 site: animation
 type: article
 lang: zh
+route_role: core
 translation_key: animation.principles.weight
 translation_status: source
 title: 重量：落地的加速度

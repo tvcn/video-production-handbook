@@ -3,6 +3,7 @@ id: tools.capability.led-panel
 site: tools
 type: tool
 lang: zh
+route_role: core
 translation_key: tools.capability.led-panel
 translation_status: source
 title: LED 面板灯：显色与亮度

@@ -3,6 +3,7 @@ id: post.editing.edit-pacing
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.editing.edit-pacing
 translation_status: source
 title: "节奏不是快，是观众什么时候想听下一句"

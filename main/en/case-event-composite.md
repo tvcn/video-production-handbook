@@ -3,6 +3,7 @@ id: main.case.case-event-composite
 site: main
 type: case
 lang: en
+route_role: core
 translation_key: main.case.case-event-composite
 translation_status: source
 title: 'Event case: four segments in one night'

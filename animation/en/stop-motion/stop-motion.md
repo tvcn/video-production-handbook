@@ -3,6 +3,7 @@ id: animation.stop-motion.stop-motion.en
 site: animation
 type: article
 lang: en
+route_role: core
 translation_key: animation.stop-motion.stop-motion
 translation_status: reviewed
 translation_reviewed: 2026-11-28

@@ -3,6 +3,7 @@ id: tools.tutorial.exposure-check
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.tutorial.exposure-check
 translation_status: source
 title: 开机曝光检查：波形、斑马、假色

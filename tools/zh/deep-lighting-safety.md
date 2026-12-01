@@ -3,6 +3,7 @@ id: tools.deep-lighting-safety
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.deep-lighting-safety
 translation_status: source
 title: '灯光安全：电、热、坠与承重'

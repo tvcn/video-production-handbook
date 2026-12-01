@@ -3,6 +3,7 @@ id: tools.capability.timecode.en
 site: tools
 type: tool
 lang: en
+route_role: core
 translation_key: tools.capability.timecode
 translation_status: reviewed
 title: 'Timecode: Sync Without Guessing'

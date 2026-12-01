@@ -3,6 +3,7 @@ id: main.method.method-dark-footage.en
 site: main
 type: template
 lang: en
+route_role: core
 translation_key: main.method.method-dark-footage
 translation_status: reviewed
 title: The Shadows Are Dirty

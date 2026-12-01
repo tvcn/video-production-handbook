@@ -3,6 +3,7 @@ id: animation.case.animation-case
 site: animation
 type: article
 lang: zh
+route_role: core
 translation_key: animation.case.animation-case
 translation_status: source
 title: 短片复盘：从分镜到成片

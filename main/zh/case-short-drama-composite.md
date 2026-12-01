@@ -3,6 +3,7 @@ id: main.case.case-short-drama-composite
 site: main
 type: case
 lang: zh
+route_role: core
 translation_key: main.case.case-short-drama-composite
 translation_status: source
 title: 短剧案例：三天的钩子与代价

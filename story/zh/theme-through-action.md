@@ -3,6 +3,7 @@ id: story.story.theme-through-action
 site: story
 type: article
 lang: zh
+route_role: core
 translation_key: story.story.theme-through-action
 translation_status: source
 title: 主题：让人物做出来，不让他说出来

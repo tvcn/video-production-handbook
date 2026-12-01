@@ -3,6 +3,7 @@ id: post.sound.sound-post-workflow
 site: post
 type: article
 lang: zh
+route_role: core
 translation_key: post.sound.sound-post-workflow
 translation_status: source
 title: 声音后期：从对白到终混的顺序

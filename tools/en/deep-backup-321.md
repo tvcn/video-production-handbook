@@ -3,6 +3,7 @@ id: tools.deep.deep-backup-321
 site: tools
 type: article
 lang: en
+route_role: core
 translation_key: tools.deep.deep-backup-321
 translation_status: source
 title: '3-2-1 backup: from card to off-site'

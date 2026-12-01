@@ -3,6 +3,7 @@ id: tools.capability.fluid-head
 site: tools
 type: tool
 lang: zh
+route_role: core
 translation_key: tools.capability.fluid-head
 translation_status: source
 title: 液压云台：三脚架怎么跟

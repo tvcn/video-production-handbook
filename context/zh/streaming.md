@@ -3,6 +3,7 @@ id: context.history.streaming
 site: context
 type: history
 lang: zh
+route_role: reference
 translation_key: context.history.streaming
 translation_status: source
 title: 流媒体：观看从频道变成列表

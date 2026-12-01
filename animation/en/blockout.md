@@ -3,6 +3,7 @@ id: animation.3d.blockout.en
 site: animation
 type: article
 lang: en
+route_role: core
 translation_key: animation.3d.blockout
 translation_status: reviewed
 title: 'Blockout: Proportions and Camera First'

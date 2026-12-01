@@ -3,6 +3,7 @@ id: tools.tutorial.lav-hidden
 site: tools
 type: article
 lang: zh
+route_role: core
 translation_key: tools.tutorial.lav-hidden
 translation_status: source
 title: 领夹藏麦：衣领、头发、胶带

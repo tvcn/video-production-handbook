@@ -3,6 +3,7 @@ id: context.law.music-license
 site: context
 type: article
 lang: zh
+route_role: core
 translation_key: context.law.music-license
 translation_status: source
 title: 音乐授权：同步权、表演权与平台曲库

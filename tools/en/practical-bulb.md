@@ -3,6 +3,7 @@ id: tools.capability.practical-bulb.en
 site: tools
 type: tool
 lang: en
+route_role: core
 translation_key: tools.capability.practical-bulb
 translation_status: reviewed
 title: 'Practical Bulb: Color Temperature and Dimming'

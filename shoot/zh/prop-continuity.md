@@ -3,6 +3,7 @@ id: shoot.art.prop-continuity
 site: shoot
 type: article
 lang: zh
+route_role: core
 translation_key: shoot.art.prop-continuity
 translation_status: source
 title: 道具连贯：杯子放在哪
