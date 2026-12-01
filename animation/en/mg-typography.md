@@ -125,7 +125,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only "Animate a six-frame entrance using only position and", and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
+<p><strong>10-minute exercise:</strong>Condition: one line of eight characters. Action: use exactly one motion: fade, rise or wipe. Pass signal: the still frame reads clearly at a glance. Failure: three motions together cut reading speed in half. Next: strip down to one motion and replay two seconds to confirm readability.</p>
 
 <!-- SOURCES_START -->
 Read [Media Literacy: Five Questions for Any Video](https://context.tvcn.org/en/article/media-literacy/) upstream, [Title Design: Readable Before Cool](https://post.tvcn.org/en/article/title-design/) downstream and [Motion Rhythm: Music Beats and Frames](https://animation.tvcn.org/en/article/mg-rhythm/) sideways.

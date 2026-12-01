@@ -116,7 +116,7 @@ source_kind: sourced
 
 ## 延伸
 
-<p><strong>10 分钟练习：</strong>用 24 fps 画 3 个关键帧，只改“pan 时速度按 1 比 2 比 4”，导出 2 秒；如果重量仍读不出来，先加预备帧，不要加模糊。</p>
+<p><strong>10 分钟练习：</strong>条件：三层图层做 2 秒推近，前景树叶、人物、背景墙。动作：A 版移动摄影机推近，B 版直接放大图层。通过信号：A 版三层以不同速度移动，边缘始终清晰。失败现象：B 版放大后边缘发软，看不出纵深。下一步：删掉 B 版，按 A 版重做 2 秒。</p>
 
 <!-- SOURCES_START -->
 上游读 [段落分镜：一场戏怎么排镜头](https://story.tvcn.org/article/sequence-board/)，下游读 [运镜：手持、稳定器、覆盖](https://shoot.tvcn.org/article/deep-camera-move/)，横向读 [二维合成：背景、前景、光](https://animation.tvcn.org/article/2d-compositing/)。

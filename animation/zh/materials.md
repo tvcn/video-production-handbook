@@ -117,7 +117,7 @@ sources:
 
 ## 延伸
 
-<p><strong>10 分钟练习：</strong>用 24 fps 画 3 个关键帧，只改“看高光大小和边缘软硬”，导出 2 秒；如果重量仍读不出来，先加预备帧，不要加模糊。</p>
+<p><strong>10 分钟练习：</strong>条件：一张灰球和一张方格图。动作：把粗糙度从 0.2 调到 0.8，只看高光大小变化。通过信号：能说出 0.2 与 0.8 两球分别像塑料还是哑光。失败现象：先贴纹理再调粗糙度，纹理会盖住材质的差别。下一步：删掉纹理，回灰球定完粗糙度再贴图。</p>
 
 <!-- SOURCES_START -->
 上游读 [媒介素养：一条视频的五个问题](https://context.tvcn.org/article/media-literacy/)，下游读 [伪色：一眼看高光](https://shoot.tvcn.org/article/false-color/)，横向读 [Layout：镜头与资产交接](https://animation.tvcn.org/article/layout/)。

@@ -109,7 +109,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only "Roll the foot from heel to toe.", and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
+<p><strong>10-minute exercise:</strong>Condition: a side view. Action: set contact frames first, then check head bob, hip sway and arm-leg opposition. Pass signal: all three pass and the cycle stays grounded. Failure: a wrong foot-strike order makes the whole body float. Next: return to contact frames and reset foot order before fixing arms.</p>
 
 <!-- SOURCES_START -->
 Read [The Shot Sheet: Turn One Line into Eight Shootable Shots](https://story.tvcn.org/en/article/storyboard/) upstream, [Buying a Tripod: Payload, Torsion, and Height](https://tools.tvcn.org/en/article/buy-tripod/) downstream and [Loop Cycle: Match the First and Last Frame](https://animation.tvcn.org/en/article/loop-cycle/) sideways.

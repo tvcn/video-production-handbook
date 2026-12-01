@@ -152,6 +152,17 @@ On day 3 the student could not complete the L1 exercise. Returning to the goal-d
   <figcaption>Follow versions left to right, compare never-overwrite labels, and name files the same way. TVCN diagram.</figcaption>
 </figure>
 
+## Tiered exercises (the same teacher and student reviewer)
+
+### L1 Follow it exactly (10 minutes)
+<p><strong>10-minute exercise:</strong>Condition: the fixed teacher, student and four-part structure. Action: set the four parts at 30+150+90+30 seconds and export a 2-second sample. Pass signal: four parts sum to 300 seconds (5 minutes) and the goal appears at the start. Failure: the student fails L1 and stalls at the demo. Next: return to the demo, add one observable step and rerecord 150 seconds.</p>
+
+### L2 Change one variable (20 minutes)
+<p><strong>10-minute exercise:</strong>Condition: keep the teacher, student and 300-second total; swap only the demo from whiteboard to a physical object. Action: rerecord the 150-second demo and leave the other three parts unchanged. Pass signal: the student can retell the key steps from the object. Failure: the object is too small for the back row to see. Next: move to a closer camera and rerecord the 150-second demo.</p>
+
+### L3 Move it to your own material (45 minutes)
+<p><strong>10-minute exercise:</strong>Condition: use one of your own lessons and eight shots. Action: fill lesson-sheet.csv and write the goal as one measurable sentence. Pass signal: eight durations sum to 300 seconds and the goal contains an observable verb. Failure: the goal says "understand" and cannot be measured. Next: change it to "can state" or "can do", recalculate the eight shots and record.</p>
+
 ## Delivery gates, none optional
 
 | Gate | Concrete criterion for this lesson | Evidence file |

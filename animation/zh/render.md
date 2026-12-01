@@ -115,7 +115,7 @@ sources:
 
 ## 延伸
 
-<p><strong>10 分钟练习：</strong>用 24 fps 画 3 个关键帧，只改“把灯光采样和材质采样分开调”，导出 2 秒；如果重量仍读不出来，先加预备帧，不要加模糊。</p>
+<p><strong>10 分钟练习：</strong>条件：一条已锁定的时间线。动作：先锁采样压噪点，再定分辨率，渲染后抽开头、中间动作、结尾字幕三点回放。通过信号：三点回放噪点一致、字幕清晰。失败现象：噪点没压住，4K 只是更大的脏画面。下一步：回到采样设置，先降噪再重渲染。</p>
 
 <!-- SOURCES_START -->
 上游读 [给演员调整：只给动词，不给形容词](https://story.tvcn.org/article/actor-adjustment/)，下游读 [低照度拍摄：噪点、快门与实用光](https://shoot.tvcn.org/article/deep-low-light/)，横向读 [Blockout：先定比例和机位](https://animation.tvcn.org/article/blockout/)。

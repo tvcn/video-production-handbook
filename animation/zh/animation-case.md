@@ -97,7 +97,7 @@ sources:
 
 ## 延伸
 
-<p><strong>10 分钟练习：</strong>用 24 fps 画 3 个关键帧，只改“每段记一个改动和一处返工”，导出 2 秒；如果重量仍读不出来，先加预备帧，不要加模糊。</p>
+<p><strong>10 分钟练习：</strong>条件：一条 30 秒参考动画。动作：按分镜、animatic、layout、动画、灯光、合成六段逐段抓一帧。通过信号：每帧能对应到该段的一个具体决定。失败现象：只能夸成片好看，说不出决定落在哪一段。下一步：回到分镜段重看，给每段补一行决定记录。</p>
 
 <!-- SOURCES_START -->
 上游读 [覆盖与分镜：从 Shot Sheet 到 Animatic](https://story.tvcn.org/article/deep-coverage-board/)，下游读 [运动短片结构：六个拍点](https://formats.tvcn.org/article/sports-video-structure/)，横向读 [二维分层景深：从分层到成片](https://animation.tvcn.org/article/deep-2d-layer-depth/)。

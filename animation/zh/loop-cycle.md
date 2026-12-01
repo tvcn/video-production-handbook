@@ -103,7 +103,7 @@ source_kind: sourced
 
 ## 延伸
 
-<p><strong>10 分钟练习：</strong>用 24 fps 画 3 个关键帧，只改“中间 8 到 12 帧”，导出 2 秒；如果重量仍读不出来，先加预备帧，不要加模糊。</p>
+<p><strong>10 分钟练习：</strong>条件：一个 1 秒行走循环。动作：把首尾帧对齐，再在第 2 圈加一点手部变化。通过信号：连播 3 圈接缝不抖，第 2 圈有可辨识的小差异。失败现象：首尾帧对不上，每转一圈抖一下；完全重复又三秒看腻。下一步：先对齐首尾帧，再加小变化。</p>
 
 <!-- SOURCES_START -->
 上游读 [第一个客户怎么接](https://tvcn.org/article/method-first-client/)，下游读 [帧率：动作与慢动作](https://shoot.tvcn.org/article/frame-rate/)，横向读 [跑步循环：脚与重心](https://animation.tvcn.org/article/run-cycle/)。

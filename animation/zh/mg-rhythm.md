@@ -108,7 +108,7 @@ sources:
 
 ## 延伸
 
-<p><strong>10 分钟练习：</strong>用 24 fps 画 3 个关键帧，只改“每个重拍对应一个关键帧”，导出 2 秒；如果重量仍读不出来，先加预备帧，不要加模糊。</p>
+<p><strong>10 分钟练习：</strong>条件：一段带鼓点的音乐。动作：把 2 秒、4 秒、6 秒三个节拍各自对到帧。通过信号：元素在同一拍入场，缓入缓出跟得上点。失败现象：点没对上，曲线再顺观众也觉得乱。下一步：关掉缓动，先把三拍点对，再加缓入缓出。</p>
 
 <!-- SOURCES_START -->
 上游读 [节奏平](https://tvcn.org/article/method-pacing-flat/)，下游读 [剪辑节奏：精剪、并行、音乐](https://post.tvcn.org/article/deep-edit-rhythm/)，横向读 [动效系统：从一条线到一套语法](https://animation.tvcn.org/article/deep-motion-graphics/)。

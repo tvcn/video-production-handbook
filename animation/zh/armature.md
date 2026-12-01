@@ -116,7 +116,7 @@ sources:
 
 ## 延伸
 
-<p><strong>10 分钟练习：</strong>用 24 fps 画 3 个关键帧，只改“再走 3 步不塌”，导出 2 秒；如果重量仍读不出来，先加预备帧，不要加模糊。</p>
+<p><strong>10 分钟练习：</strong>条件：一个定格人偶和 10 帧测试段。动作：不用手扶连拍 10 帧行走。通过信号：人偶自己站住，重心不塌。失败现象：骨架软，拍到第六帧就倒，表演无从谈起。下一步：先加固骨架，重拍 10 帧站立测试。</p>
 
 <!-- SOURCES_START -->
 上游读 [对白潜台词：一个人也能演](https://story.tvcn.org/article/deep-dialogue-subtext/)，下游读 [CG 合成：光、影、雾一起对](https://post.tvcn.org/article/cg-integration/)，横向读 [定格布景：尺度与透视线](https://animation.tvcn.org/article/stop-motion-set/)。

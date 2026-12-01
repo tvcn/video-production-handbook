@@ -116,7 +116,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only "Hold two frames after contact, then rebound for", and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
+<p><strong>10-minute exercise:</strong>Condition: one person lifting an empty box and a full box. Action: change only the acceleration in the landing frames, watching lean, breath and step rate. Pass signal: the full box decelerates visibly slower than the empty one. Failure: without acceleration both boxes feel like balloons. Next: delete the in-between poses and redraw the full box landing deceleration.</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

@@ -106,7 +106,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only "Complete the morph in eight to twelve frames.", and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
+<p><strong>10-minute exercise:</strong>Condition: a circle and a square. Action: write one line about what changes into what, then build a single shape morph. Pass signal: the transition shows how the circle becomes the square and carries information. Failure: a white flash or preset push hides the change and carries no meaning. Next: delete the flash, rewrite the from-to statement, then morph.</p>
 
 <!-- SOURCES_START -->
 Read [The Transition Is Jarring](https://tvcn.org/en/article/method-transition-jarring/) upstream, [Transitions: Mark Time, Do Not Hide It](https://post.tvcn.org/en/article/transitions/) downstream and [Motion Graphics Systems: From One Line to a Grammar](https://animation.tvcn.org/en/article/deep-motion-graphics/) sideways.

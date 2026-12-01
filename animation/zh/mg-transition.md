@@ -103,7 +103,7 @@ sources:
 
 ## 延伸
 
-<p><strong>10 分钟练习：</strong>用 24 fps 画 3 个关键帧，只改“用 8 到 12 帧完成变形”，导出 2 秒；如果重量仍读不出来，先加预备帧，不要加模糊。</p>
+<p><strong>10 分钟练习：</strong>条件：一个圆和一个方块。动作：先写一句从圆变到方，再用一个形状补间实现。通过信号：转场过程能看出圆如何变成方，带出信息。失败现象：用白闪或预设推拉遮过去，转场不说明任何关系。下一步：删掉白闪，重写从什么变到什么，再做补间。</p>
 
 <!-- SOURCES_START -->
 上游读 [转场很硬](https://tvcn.org/article/method-transition-jarring/)，下游读 [转场：不是遮住时间，是交代时间](https://post.tvcn.org/article/transitions/)，横向读 [动效系统：从一条线到一套语法](https://animation.tvcn.org/article/deep-motion-graphics/)。

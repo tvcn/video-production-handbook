@@ -108,7 +108,7 @@ sources:
 
 ## 延伸
 
-<p><strong>10 分钟练习：</strong>用 24 fps 画 3 个关键帧，只改“身体先往后 5 厘米，再往前”，导出 2 秒；如果重量仍读不出来，先加预备帧，不要加模糊。</p>
+<p><strong>10 分钟练习：</strong>条件：一个向前冲的动作。动作：画 2 帧预备接 3 帧前冲。通过信号：观众在冲出前能预见方向。失败现象：预备 8 帧像犹豫，1 帧又看不见。下一步：把预备帧数改到 2 到 4 帧，再导出 2 秒。</p>
 
 <!-- SOURCES_START -->
 上游读 [镜头表：镜号、景别、动作、时长](https://story.tvcn.org/article/shot-sheet/)，下游读 [构图：先让观众知道看哪里](https://shoot.tvcn.org/article/composition/)，横向读 [十二原则：别一次全用](https://animation.tvcn.org/article/animation-principles/)。

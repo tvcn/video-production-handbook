@@ -115,7 +115,7 @@ sources:
 
 ## 延伸
 
-<p><strong>10 分钟练习：</strong>用 24 fps 画 3 个关键帧，只改“再加补光和轮廓光”，导出 2 秒；如果重量仍读不出来，先加预备帧，不要加模糊。</p>
+<p><strong>10 分钟练习：</strong>条件：一个球和一间空场景。动作：依次加主光、补光、轮廓光，每加一盏问它替代现实里的什么光源。通过信号：三步后球体有明确主光方向和轮廓。失败现象：顺序反了，先铺 HDRI 再补灯，空间会平。下一步：关掉环境光，先定主光方向再加补光。</p>
 
 <!-- SOURCES_START -->
 上游读 [产品案例：一句卖点与六个镜头](https://tvcn.org/article/case-brand-product-composite/)，下游读 [灯光风格：柔、硬、自然](https://shoot.tvcn.org/article/lighting-style/)，横向读 [建模：面数与轮廓](https://animation.tvcn.org/article/modeling/)。

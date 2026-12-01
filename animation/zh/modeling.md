@@ -117,7 +117,7 @@ sources:
 
 ## 延伸
 
-<p><strong>10 分钟练习：</strong>用 24 fps 画 3 个关键帧，只改“轮廓能认出角色再细分”，导出 2 秒；如果重量仍读不出来，先加预备帧，不要加模糊。</p>
+<p><strong>10 分钟练习：</strong>条件：一个角色模型。动作：从大块面起，每加一层边就退回剪影视图检查一次。通过信号：只看剪影能认出角色和厚度。失败现象：一上来做毛孔，细分再多轮廓也不像。下一步：删掉细节层，回大块面重做剪影。</p>
 
 <!-- SOURCES_START -->
 上游读 [读稿会：只记三个问题](https://story.tvcn.org/article/table-read/)，下游读 [抠像：先抠边缘，再调色](https://post.tvcn.org/article/keying/)，横向读 [Blockout：先定比例和机位](https://animation.tvcn.org/article/blockout/)。

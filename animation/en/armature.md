@@ -120,7 +120,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only "Walk three steps without collapse.", and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
+<p><strong>10-minute exercise:</strong>Condition: a stop-motion puppet and a 10-frame test. Action: shoot ten walking frames without holding the puppet. Pass signal: the puppet stands on its own and the centre of mass does not collapse. Failure: a soft armature falls by frame six, so no performance is possible. Next: reinforce the armature and reshoot ten standing frames.</p>
 
 <!-- SOURCES_START -->
 Read [Dialogue subtext: one person can play](https://story.tvcn.org/en/article/deep-dialogue-subtext/) upstream, [CG Integration: Match Light, Shadow, Atmosphere](https://post.tvcn.org/en/article/cg-integration/) downstream and [Stop-Motion Set: Scale and Perspective](https://animation.tvcn.org/en/article/stop-motion-set/) sideways.

@@ -120,7 +120,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only "Compare highlight size and edge softness.", and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
+<p><strong>10-minute exercise:</strong>Condition: a grey sphere and a checker grid. Action: move roughness from 0.2 to 0.8 and watch only the highlight size. Pass signal: you can say which sphere reads as plastic and which as matte. Failure: applying texture first hides the material difference. Next: remove the texture, settle roughness on the grey sphere, then map it.</p>
 
 <!-- SOURCES_START -->
 Read [Media Literacy: Five Questions for Any Video](https://context.tvcn.org/en/article/media-literacy/) upstream, [False Color: Find the Clip at a Glance](https://shoot.tvcn.org/en/article/false-color/) downstream and [Layout: Camera and Asset Handoff](https://animation.tvcn.org/en/article/layout/) sideways.

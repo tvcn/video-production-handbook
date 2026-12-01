@@ -107,7 +107,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only "Deliver to a shared drive with a dependency", and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
+<p><strong>10-minute exercise:</strong>Condition: an asset folder to hand to the next person. Action: write one line stating author, purpose, dependencies and current version. Pass signal: the next person can open it alone and name the current version. Failure: a missing dependency or version forces a full rebuild. Next: fill in the dependency and version fields before handoff.</p>
 
 <!-- SOURCES_START -->
 Read [A Scene Has No Change](https://tvcn.org/en/article/method-scene-boring/) upstream, [Asset management: structure, proxies, versions](https://post.tvcn.org/en/article/deep-asset-management/) downstream and [Layout: Camera and Asset Handoff](https://animation.tvcn.org/en/article/layout/) sideways.

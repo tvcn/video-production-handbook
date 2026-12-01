@@ -119,7 +119,7 @@ source_kind: sourced
 
 ## 延伸
 
-<p><strong>10 分钟练习：</strong>用 24 fps 画 3 个关键帧，只改“再做 6 帧入场，只动位置和透明度”，导出 2 秒；如果重量仍读不出来，先加预备帧，不要加模糊。</p>
+<p><strong>10 分钟练习：</strong>条件：一行 8 个字。动作：只用一个动作，淡入、上移或遮罩三选一。通过信号：静止帧能一眼读清整行。失败现象：三种动作一起加，边动边读速度掉一半。下一步：删到只剩一个动作，回放 2 秒确认可读。</p>
 
 <!-- SOURCES_START -->
 上游读 [媒介素养：一条视频的五个问题](https://context.tvcn.org/article/media-literacy/)，下游读 [片头字：先读清，再谈酷](https://post.tvcn.org/article/title-design/)，横向读 [动效节奏：音乐点与帧](https://animation.tvcn.org/article/mg-rhythm/)。

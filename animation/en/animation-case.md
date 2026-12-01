@@ -95,7 +95,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only "Log one decision and one rework per stage.", and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
+<p><strong>10-minute exercise:</strong>Condition: a 30-second reference animation. Action: grab one frame from each of the six stages: boards, animatic, layout, animation, lighting, compositing. Pass signal: each frame maps to one concrete decision at that stage. Failure: you can only praise the final film and cannot place any decision. Next: go back to the board stage and add one decision note per stage.</p>
 
 <!-- SOURCES_START -->
 Read [Coverage board: shot sheet to animatic](https://story.tvcn.org/en/article/deep-coverage-board/) upstream, [Sports Film Structure: Six Beats](https://formats.tvcn.org/en/article/sports-video-structure/) downstream and [2D layer depth: from layers to final](https://animation.tvcn.org/en/article/deep-2d-layer-depth/) sideways.

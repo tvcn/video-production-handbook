@@ -115,7 +115,7 @@ Failure contrast: If step 3 adds 4 principles at once, the 12 frames turn into a
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only "Use only anticipation and ease in/out: five frames", and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
+<p><strong>10-minute exercise:</strong>Condition: one jump. Action: draw three key poses using only anticipation and follow-through. Pass signal: the poses alone show where the character will jump. Failure: with wrong poses, all twelve principles only smooth out the error. Next: erase the follow-through frames and redraw the key poses first.</p>
 
 ## Reusable output
 

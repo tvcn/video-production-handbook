@@ -120,7 +120,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only "Calculate set size from the shot perspective.", and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
+<p><strong>10-minute exercise:</strong>Condition: a 1:6 paper mock-up set. Action: confirm camera, lights and a hand all fit before building the full set. Pass signal: you can reach in and adjust the puppet without moving the set. Failure: a wrong proportion makes any lighting look fake. Next: dismantle the full set and re-derive proportions from the paper model.</p>
 
 <!-- SOURCES_START -->
 Read [Performance direction: rehearsal, notes, scale](https://story.tvcn.org/en/article/deep-performance-direction/) upstream, [Animation Software: 2D, 3D, Stop Motion](https://tools.tvcn.org/en/article/animation-software/) downstream and [Stop-Motion Motion Blur: Shoot It Twice](https://animation.tvcn.org/en/article/stop-motion-motion-blur/) sideways.

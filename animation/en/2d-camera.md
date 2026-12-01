@@ -120,7 +120,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only "Pan at speeds of 1:2:4.", and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
+<p><strong>10-minute exercise:</strong>Condition: three layers (leaves, character, wall) in a 2-second push-in. Action: version A moves the 2D camera, version B scales the layer. Pass signal: in A the layers move at different speeds and edges stay sharp. Failure: B looks soft and flat. Next: delete B and redo the 2 seconds with camera movement.</p>
 
 <!-- SOURCES_START -->
 Read [Sequence Board: Shoot the Scene, Not the Script](https://story.tvcn.org/en/article/sequence-board/) upstream, [Camera move: handheld, stabiliser, coverage](https://shoot.tvcn.org/en/article/deep-camera-move/) downstream and [2D Compositing: Separate Background, Character, Light](https://animation.tvcn.org/en/article/2d-compositing/) sideways.

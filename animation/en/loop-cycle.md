@@ -105,7 +105,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only "Fill eight to twelve frames between them.", and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
+<p><strong>10-minute exercise:</strong>Condition: a one-second walk cycle. Action: match the first and last frames, then add a small hand change on the second loop. Pass signal: three loops play without a seam jump and the second loop shows a readable variation. Failure: mismatched end frames cause a jump each loop and an exact repeat gets boring in three seconds. Next: align the end frames first, then layer in the small variation.</p>
 
 <!-- SOURCES_START -->
 Read [How to Get the First Client](https://tvcn.org/en/article/method-first-client/) upstream, [Frame Rate: Motion and Slow Motion](https://shoot.tvcn.org/en/article/frame-rate/) downstream and [Run Cycle: Feet and Center of Gravity](https://animation.tvcn.org/en/article/run-cycle/) sideways.

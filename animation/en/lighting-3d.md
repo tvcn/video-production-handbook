@@ -119,7 +119,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only "Add fill and rim.", and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
+<p><strong>10-minute exercise:</strong>Condition: a sphere in an empty scene. Action: add key, fill and rim light in order, asking which real source each one replaces. Pass signal: after three steps the sphere has a clear key direction and rim. Failure: starting with HDRI and adding lamps later flattens the space. Next: turn off ambient light, set the key direction first, then add fill.</p>
 
 <!-- SOURCES_START -->
 Read [Product case: one claim, six shots](https://tvcn.org/en/article/case-brand-product-composite/) upstream, [Lighting Style: Soft, Hard, Natural](https://shoot.tvcn.org/en/article/lighting-style/) downstream and [Modeling: Silhouette Before Polygons](https://animation.tvcn.org/en/article/modeling/) sideways.

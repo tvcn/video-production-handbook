@@ -118,7 +118,7 @@ sources:
 
 ## 延伸
 
-<p><strong>10 分钟练习：</strong>用 24 fps 画 3 个关键帧，只改“按镜头透视算布景尺寸”，导出 2 秒；如果重量仍读不出来，先加预备帧，不要加模糊。</p>
+<p><strong>10 分钟练习：</strong>条件：一个 1:6 的纸模布景。动作：先确认摄影机、灯和手都能进去，再放大到正式布景。通过信号：手能伸进去调整人偶而不碰动布景。失败现象：比例错了，怎么打光都假。下一步：拆掉正式布景，回纸模重定比例再做。</p>
 
 <!-- SOURCES_START -->
 上游读 [表演指导：排练、给笔记、尺度](https://story.tvcn.org/article/deep-performance-direction/)，下游读 [动画软件：2D、3D、定格](https://tools.tvcn.org/article/animation-software/)，横向读 [定格运动模糊：拍两遍](https://animation.tvcn.org/article/stop-motion-motion-blur/)。

@@ -104,7 +104,7 @@ sources:
 
 ## 延伸
 
-<p><strong>10 分钟练习：</strong>用 24 fps 画 3 个关键帧，只改“第二遍把可动部分挪 2 到 3 毫米”，导出 2 秒；如果重量仍读不出来，先加预备帧，不要加模糊。</p>
+<p><strong>10 分钟练习：</strong>条件：一段快速横摇的定格素材。动作：逐帧决定模糊，让方向沿运动方向、长度匹配速度。通过信号：模糊方向与摇镜一致，主体仍可辨。失败现象：全画面统一加模糊，看起来像起雾。下一步：删掉统一模糊，按每帧速度重加方向模糊。</p>
 
 <!-- SOURCES_START -->
 上游读 [只有一个模糊想法](https://tvcn.org/article/method-first-idea/)，下游读 [快门角度：运动模糊](https://shoot.tvcn.org/article/shutter-angle/)，横向读 [定格动画：一张一张拍](https://animation.tvcn.org/article/stop-motion/)。

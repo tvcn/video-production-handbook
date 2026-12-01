@@ -107,7 +107,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only "Move the moving part two to three millimeters", and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
+<p><strong>10-minute exercise:</strong>Condition: a fast stop-motion pan. Action: decide blur frame by frame, aligned to the motion direction with length matching speed. Pass signal: blur follows the pan and the subject stays readable. Failure: a uniform blur across the frame looks like fog. Next: remove the uniform blur and reapply directional blur per frame.</p>
 
 <!-- SOURCES_START -->
 Read [You Only Have a Vague Idea](https://tvcn.org/en/article/method-first-idea/) upstream, [Shutter Angle: The Amount of Blur](https://shoot.tvcn.org/en/article/shutter-angle/) downstream and [Stop Motion: One Frame at a Time](https://animation.tvcn.org/en/article/stop-motion/) sideways.

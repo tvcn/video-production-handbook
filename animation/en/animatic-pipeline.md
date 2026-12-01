@@ -123,7 +123,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only "Write seconds per shot and keep total within", and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
+<p><strong>10-minute exercise:</strong>Condition: 30 seconds of voice-over and six storyboard panels. Action: lay the voice-over first, then mark seconds per panel. Pass signal: the story reads in order with sound muted. Failure: timing is false without audio and no amount of clean-up fixes it. Next: return to the boards and re-time each panel before adding detail.</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

@@ -119,7 +119,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only "Write the version number in the file header.", and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
+<p><strong>10-minute exercise:</strong>Condition: simple blocks and a playblast. Action: lock camera, proportions and asset version, then check occlusion and silhouette. Pass signal: silhouettes read clearly and occlusion is decidable at block stage. Failure: an unclear handoff leaves the animator guessing camera and version. Next: write the camera number, proportions and asset version into the handoff sheet.</p>
 
 <!-- SOURCES_START -->
 Read [You Have No Coverage](https://tvcn.org/en/article/method-no-coverage/) upstream, [Archive and Asset Reuse: Make the Next Film Faster](https://post.tvcn.org/en/article/archive-reuse/) downstream and [Asset Handoff: Names, Versions, Cache](https://animation.tvcn.org/en/article/asset-handoff/) sideways.

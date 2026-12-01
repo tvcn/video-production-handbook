@@ -122,7 +122,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only "Lock the camera and a ten-second duration.", and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
+<p><strong>10-minute exercise:</strong>Condition: a scene before modelling. Action: block only proportions and camera, then output a playblast with no materials. Pass signal: proportions, camera and duration are all readable in one pass. Failure: adding materials early means a full redo when proportions change. Next: strip the detail and regenerate the blockout playblast.</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

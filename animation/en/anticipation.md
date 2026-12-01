@@ -111,7 +111,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only "Move the body back five centimeters, then forward.", and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
+<p><strong>10-minute exercise:</strong>Condition: a forward dash. Action: draw two anticipation frames then three dash frames. Pass signal: viewers can predict the direction before the dash. Failure: eight anticipation frames look like hesitation and one frame is invisible. Next: set anticipation to two to four frames and export the 2 seconds again.</p>
 
 <!-- SOURCES_START -->
 Read [Shot Sheet: Number, Framing, Action, Duration](https://story.tvcn.org/en/article/shot-sheet/) upstream, [Composition: Tell the Eye Where to Look](https://shoot.tvcn.org/en/article/composition/) downstream and [The Twelve Principles: Use One at a Time](https://animation.tvcn.org/en/article/animation-principles/) sideways.

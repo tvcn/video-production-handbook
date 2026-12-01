@@ -119,7 +119,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only "Adjust light samples and material samples separately.", and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
+<p><strong>10-minute exercise:</strong>Condition: a locked timeline. Action: lock sampling and reduce noise before setting resolution, then replay three points: start, mid-action and end caption. Pass signal: noise is consistent across the three points and captions stay legible. Failure: unresolved noise makes 4K just a bigger dirty image. Next: return to sampling, bring noise down, then rerender.</p>
 
 <!-- SOURCES_START -->
 Read [Adjusting Actors: Give Verbs, Not Adjectives](https://story.tvcn.org/en/article/actor-adjustment/) upstream, [Low-Light Shooting: Noise, Shutter, Practicals](https://shoot.tvcn.org/en/article/deep-low-light/) downstream and [Blockout: Proportions and Camera First](https://animation.tvcn.org/en/article/blockout/) sideways.

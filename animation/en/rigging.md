@@ -120,7 +120,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only "If the mesh collapses, fix weights before adding", and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
+<p><strong>10-minute exercise:</strong>Condition: a rigged character. Action: test three extreme poses: arms overhead, deep squat and torso twist. Pass signal: armpits, knees and hips show no tearing. Failure: a joint that cannot rotate makes fine weights useless. Next: fix the joint rotation axis first, then revisit torn weights.</p>
 
 <!-- DEEP_DIVE_START -->
 ## Deep dive

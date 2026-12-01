@@ -153,6 +153,17 @@ On day 1 the claim was written as "lasts ten years", but nothing on set could pr
   <figcaption>Follow versions left to right, compare never-overwrite labels, and name your files the same way. TVCN diagram.</figcaption>
 </figure>
 
+## Tiered exercises (the same product and S01–S06)
+
+### L1 Follow it exactly (10 minutes)
+<p><strong>10-minute exercise:</strong>Condition: the fixed small-shop product and vertical camera. Action: set six shots at 3+5+2+3+1+1 seconds and export a 2-second sample. Pass signal: six shots sum to 15 seconds and the claim is visible in frame. Failure: the claim says waterproof but no water appears, so the claim is unproven. Next: rewrite the claim into a shootable checkable statement and reshoot that shot.</p>
+
+### L2 Change one variable (20 minutes)
+<p><strong>10-minute exercise:</strong>Condition: keep the product and 15-second total; swap only the demo action from pouring to wiping. Action: reshoot the 7-second demo with other timecodes unchanged. Pass signal: the wipe is visible three times inside the seven seconds. Failure: the hand covers the product mark so the claim cannot be read. Next: change the hand angle so the mark stays visible and reshoot seven seconds.</p>
+
+### L3 Move it to your own material (45 minutes)
+<p><strong>10-minute exercise:</strong>Condition: use one of your own products and six shots. Action: fill claim-sheet.csv, one claim and one evidence shot per row. Pass signal: all six rows carry a claim and an evidence shot number, totalling 15 seconds. Failure: a row states a claim with no evidence shot. Next: delete that claim or shoot the evidence, then export.</p>
+
 ## Delivery gates, none optional
 
 | Gate | Concrete criterion for this ad | Evidence file |

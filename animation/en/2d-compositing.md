@@ -119,7 +119,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only "Grade each layer separately and keep shadows off", and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
+<p><strong>10-minute exercise:</strong>Condition: one character layer with a shadow and one background layer. Action: align line and colour, move the shadow from the character layer to the background. Pass signal: blacks match across layers and the seam shows no colour jump. Failure: the shadow stays on the character layer and one action change forces a full redraw. Next: grade each layer separately and re-check the black level.</p>
 
 <!-- SOURCES_START -->
 Read [The Opening Is Too Slow](https://tvcn.org/en/article/method-story-slow/) upstream, [News Template: Scene, Context, Impact](https://formats.tvcn.org/en/article/news-template/) downstream and [2D Camera: Pan and Multiplane](https://animation.tvcn.org/en/article/2d-camera/) sideways.

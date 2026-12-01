@@ -105,7 +105,7 @@ sources:
 
 ## 延伸
 
-<p><strong>10 分钟练习：</strong>用 24 fps 画 3 个关键帧，只改“先把线画成静态，再让它随数据长出来”，导出 2 秒；如果重量仍读不出来，先加预备帧，不要加模糊。</p>
+<p><strong>10 分钟练习：</strong>条件：一张有三条线的信息图。动作：先做静态版，让同事在 5 秒内说出结论。通过信号：同事说出的结论与图要讲的一致。失败现象：5 秒说不出来，加动效也只会让人更记不住。下一步：减到一条线，重做静态版再请人复述。</p>
 
 <!-- SOURCES_START -->
 上游读 [标题没信息](https://tvcn.org/article/method-title-boring/)，下游读 [教程结构：一个问题只教一件事](https://formats.tvcn.org/article/tutorial-structure/)，横向读 [动效系统：从一条线到一套语法](https://animation.tvcn.org/article/deep-motion-graphics/)。

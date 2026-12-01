@@ -115,7 +115,7 @@ sources:
 
 ## 延伸
 
-<p><strong>10 分钟练习：</strong>用 24 fps 画 3 个关键帧，只改“在文件头写版本号”，导出 2 秒；如果重量仍读不出来，先加预备帧，不要加模糊。</p>
+<p><strong>10 分钟练习：</strong>条件：简单方块和一版 playblast。动作：锁机位、比例、资产版本，检查遮挡与剪影。通过信号：剪影清楚，遮挡关系在方块阶段就能判断。失败现象：交接不清，动画师只能猜机位和版本。下一步：在交接表写死机位号、比例和资产版本。</p>
 
 <!-- SOURCES_START -->
 上游读 [镜头不够剪](https://tvcn.org/article/method-no-coverage/)，下游读 [归档与资产复用：让下一条片子更快](https://post.tvcn.org/article/archive-reuse/)，横向读 [资产交接：命名、版本、缓存](https://animation.tvcn.org/article/asset-handoff/)。

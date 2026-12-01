@@ -107,7 +107,7 @@ The template has a condition sheet, step log, failure attribution and acceptance
 
 ## Extend
 
-<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only "Draw the line static first, then grow it", and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
+<p><strong>10-minute exercise:</strong>Condition: an infographic with three lines. Action: make a static version and ask a colleague to state the takeaway within five seconds. Pass signal: the stated takeaway matches the intended one. Failure: if five seconds is not enough, motion only makes it harder to remember. Next: cut to one line and redo the static test.</p>
 
 <!-- SOURCES_START -->
 Read [The Title Says Nothing](https://tvcn.org/en/article/method-title-boring/) upstream, [Tutorial Structure: One Problem, One Skill](https://formats.tvcn.org/en/article/tutorial-structure/) downstream and [Motion Graphics Systems: From One Line to a Grammar](https://animation.tvcn.org/en/article/deep-motion-graphics/) sideways.

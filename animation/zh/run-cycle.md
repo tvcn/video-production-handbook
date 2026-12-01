@@ -106,7 +106,7 @@ sources:
 
 ## 延伸
 
-<p><strong>10 分钟练习：</strong>用 24 fps 画 3 个关键帧，只改“脚掌从脚跟滚到脚尖”，导出 2 秒；如果重量仍读不出来，先加预备帧，不要加模糊。</p>
+<p><strong>10 分钟练习：</strong>条件：一张侧视图。动作：先定接触帧，再看头是否上下跳、胯是否左右摆、手臂是否和腿反向。通过信号：三项都成立，循环贴地。失败现象：脚掌着地顺序不对，全身都飘。下一步：回接触帧重定脚掌顺序，再修手臂。</p>
 
 <!-- SOURCES_START -->
 上游读 [分镜表：把一句话拆成 8 个能拍的镜头](https://story.tvcn.org/article/storyboard/)，下游读 [购买三脚架：承重、扭转与高度](https://tools.tvcn.org/article/buy-tripod/)，横向读 [循环动作：首尾怎么接](https://animation.tvcn.org/article/loop-cycle/)。

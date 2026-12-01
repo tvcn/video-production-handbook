@@ -151,6 +151,17 @@ This page does not pass itself off as client footage. The figure below is an eig
   <figcaption>Look at the timecode on the left, compare it with the shot number and viewing point, then check your own clips cover that action in the same range. The figure is a TVCN teaching diagram, not real camera footage.</figcaption>
 </figure>
 
+## Tiered exercises (the same Xiaolin and S01–S08)
+
+### L1 Follow it exactly (10 minutes)
+<p><strong>10-minute exercise:</strong>Condition: use the two fixed positions, the window and the desk. Action: place S01–S08 on the timecodes and export a 2-second sample. Pass signal: shot numbers run continuously and exposure stays locked. Failure: S05 has no backup take and the cut breaks at 00:49. Next: find the S05 backup from the 3 copies on 2 media with 1 off-site and restore the segment.</p>
+
+### L2 Change one variable (20 minutes)
+<p><strong>10-minute exercise:</strong>Condition: keep Xiaolin, the desk and the 75-second total; swap only window light for a desk lamp. Action: reshoot S01 and S08 with the same timecodes. Pass signal: exposure matches across both shots and the lamp action reads clearly. Failure: the lamp lights only the desk and leaves the face dark. Next: move the lamp out of frame as ambient light and reshoot S01 and S08.</p>
+
+### L3 Move it to your own material (45 minutes)
+<p><strong>10-minute exercise:</strong>Condition: use your own room and one old object, still eight shots. Action: fill the eight rows of shot-sheet.csv and set your own durations that add to 75 seconds. Pass signal: the eight durations sum to 75 and timecodes run 00:00 to 01:15. Failure: the row sums reach 85 seconds and miss the target. Next: trim one or two seconds per shot and recalculate to 75 before you shoot.</p>
+
 ## Delivery gates, none optional
 
 | Gate | Concrete criterion for this film | Evidence file |
