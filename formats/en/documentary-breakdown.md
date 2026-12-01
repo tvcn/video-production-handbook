@@ -82,6 +82,16 @@ Conclusion:An eight-beat breakdown of a three-minute documentary: action, person
 0:00–0:10
 
 ## Worked example
+<figure class="article-diagram" data-media-id="clip-lab-documentary-breakdown">
+  <img src="/images/diagrams/en/clip-lab-documentary-breakdown-en.svg" width="1280" height="760" alt="documentary-breakdown contact sheet: four timecodes and a wrong-version strip.">
+  <figcaption>See the frames at four timecodes and compare with the wrong-version strip to find the missing observable action. TVCN teaching diagram, not footage.</figcaption>
+</figure>
+<figure class="article-diagram" data-media-id="ab-documentary-breakdown">
+  <img src="/images/diagrams/en/ab-documentary-breakdown-en.svg" width="1280" height="720" alt="documentary-breakdown A/B comparison.">
+  <figcaption>See the wrong version in A, compare the fix in B with this page criteria, then change your own cut. TVCN teaching diagram, not footage.</figcaption>
+</figure>
+
+
 
 Conditions: An eight-beat breakdown of a three-minute documentary: action
 

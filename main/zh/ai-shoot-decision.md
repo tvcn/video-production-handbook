@@ -1,0 +1,87 @@
+---
+id: main.method.ai-shoot-decision
+site: main
+type: article
+lang: zh
+route_role: core
+translation_key: main.method.ai-shoot-decision
+translation_status: source
+title: 实拍、生成还是混合：先做这道判断门
+summary: 不是所有镜头都该生成；先看有没有可拍对象、要不要证据、能不能授权。三问决定路线，路线决定下一步页面。
+slug: ai-shoot-decision
+aliases: [ai-shoot-decision]
+canonical_site: main
+canonical_path: /article/ai-shoot-decision/
+status: published
+diagram: /images/diagrams/zh/ai-shoot-decision.svg
+diagram_alt: 实拍、生成、混合三分支决策图。
+diagram_caption: 看“有没有可拍对象”“要不要证据”“能不能授权”三问，比各分支的下一步页面，据此选路线而不是选工具。
+difficulty: beginner
+stage: field-note
+format: handbook
+authors: [TVCN 编辑部]
+last_verified: '2026-12-01'
+review_due: '2027-06-01'
+related: []
+verified: 2026-12-01
+source_kind: experience
+sources: []
+---
+
+## 先看结论
+
+任务：先判断这条片子该实拍、生成还是混合。结论：路线由三个问题决定——有没有可拍对象、要不要可核对证据、能不能拿到授权。工具排在路线之后。
+
+<!-- DIAGRAM_START -->
+<figure data-media-id="ai-shoot-decision-core">
+  <img src="/images/diagrams/zh/ai-shoot-decision.svg" alt="实拍、生成、混合三分支决策图。">
+  <figcaption>看“有没有可拍对象”“要不要证据”“能不能授权”三问，比各分支的下一步页面，据此选路线而不是选工具。</figcaption>
+</figure>
+<!-- DIAGRAM_END -->
+
+## 三问决策表
+
+| 问 | 答“是”走 | 答“否”走 | 验证方法 |
+|---|---|---|---|
+| 有可拍的真实对象或现场吗 | 实拍为主，需要人证/物证/时间地点证据的镜头必须实拍 | 没有对象，或对象无法接近、无法安全拍摄时，进入第二问 | 在纸上写出对象名和能拍到的时间地点；写不出来就不是实拍候选 |
+| 这条片子要可核对的证据吗 | 证据镜头实拍，转场、空镜、示意可用生成 | 不需要证据，只要视觉表达时，进入第三问 | 逐镜标“可核对/仅示意”，标成可核对却用生成就退回实拍 |
+| 能拿到人物、音乐、素材与 AI 披露授权吗 | 混合可行：实拍证据 + 生成补充 | 任一授权缺失先停，补授权或换可替代素材 | 逐项填授权清单；有一项“待确认”就不进入交付 |
+
+## 三条路线的下一步
+
+| 路线 | 现在读 | 现在填 | 交付硬门 |
+|---|---|---|---|
+| 实拍为主 | [拍摄路线](https://shoot.tvcn.org/article/shot-list/)、[备份 3-2-1](https://context.tvcn.org/article/backup-3-2-1/) | shot-list.csv、通告单 | 场地/音乐授权、母版回执 |
+| 生成补充 | [AI 四问诊断](https://ai.tvcn.org/start/route/)、[按镜头选模型](https://ai.tvcn.org/models/)、[AI 修复](https://ai.tvcn.org/fix/) | AI 提示表、AI 标注检查表 | AI 披露、不可冒充实拍 |
+| 混合 | [资产交接](https://shoot.tvcn.org/article/asset-handoff/)、[交付规格](https://post.tvcn.org/article/delivery-specs/) | 授权清单、交付检查表 | 实拍/生成边界逐镜标注 |
+
+## 完整例子
+
+条件：一条 15 秒产品广告，产品在手，卖点是“杯盖单手可开”；没有代言人，音乐来自授权库。
+
+| 步骤 | 操作 | 可观察结果 |
+|---|---|---|
+| 1 | 问“有可拍对象吗”：产品在手、桌面可拍 | 写出对象与场地，实拍候选成立 |
+| 2 | 问“要可核对证据吗”：卖点必须看见单手开盖 | 证据镜标实拍，不开盖的镜头不进片 |
+| 3 | 问“能授权吗”：产品自拍、音乐有授权、无人物出镜 | 三项授权齐全，无 AI 人物披露问题 |
+| 4 | 决定混合：实拍开盖证据 + 生成一张材质空镜作转场 | 逐镜标实拍/生成，空镜不作为卖点证据 |
+
+复算：3 个问题逐项回答，2 个证据镜实拍，1 个生成空镜只做转场，0 个生成镜冒充证据，路线成立。
+
+## 失败与修复
+
+| 现象 | 真正原因 | 修复动作 |
+|---|---|---|
+| 用生成的“开盖”画面证明卖点 | 把视觉可信当成证据 | 改实拍证据镜，生成只做转场 |
+| AI 人物没有披露 | 先做脸后补授权 | 停在授权门，补授权或换非人物镜头 |
+| 实拍与生成色调接不上 | 混合前没定统一调色 | 先定 LUT，再分别拍/生成 |
+
+## 验收
+
+- [ ] 三问逐项回答并有纸面记录
+- [ ] 每个证据镜都标了实拍或生成
+- [ ] 授权清单无“待确认”
+- [ ] 下一个人能按路线卡继续做
+
+<!-- SOURCES_START -->
+<!-- SOURCES_END -->

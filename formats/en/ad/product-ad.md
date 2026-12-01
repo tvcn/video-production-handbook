@@ -69,6 +69,8 @@ Follow these six stages to take "Product Ad: Build 15 Seconds from Problem, Proo
 
 > Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page’s worked example and decision table.
 
+AI route：[AI route](https://ai.tvcn.org/en/short/product/) — decide what can be generated and label generated shots.
+
 ## Start with the answer
 
 The task is a 15-second product ad: the target viewer recognises a problem in three seconds, one complete action proves one benefit, and the close keeps one action. Pair every claim with checkable evidence before writing shots. If the picture cannot prove the claim, pause or reduce its scope; do not use words such as premium, faster or steadier to cover the gap.

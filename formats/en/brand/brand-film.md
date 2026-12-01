@@ -55,6 +55,8 @@ Follow these six stages to take "Brand Film: Make Them Believe One Sentence" fro
 
 > Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page’s worked example and decision table.
 
+AI route：[AI route](https://ai.tvcn.org/en/brand/) — decide what can be generated and label generated shots.
+
 ## Diagram
 
 <figure class="article-diagram" data-media-id="brand-film-core">

@@ -56,6 +56,8 @@ Follow these six stages to take "Experimental Breakdown: Rule, Repetition, Break
 
 > Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page’s worked example and decision table.
 
+AI route：[AI route](https://ai.tvcn.org/en/music-video/) — decide what can be generated and label generated shots.
+
 ## Start with the answer
 
 Task:Fix three variables: four minutes, festival/art platform, and the goal is "the viewer can name the rule and the break

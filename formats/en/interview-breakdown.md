@@ -52,6 +52,8 @@ Follow these six stages to take "Interview Breakdown: Make a Person Land in Thre
 
 > Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page’s worked example and decision table.
 
+AI route：[AI route](https://ai.tvcn.org/en/short/talking-head/) — decide what can be generated and label generated shots.
+
 ## Start with the answer
 
 Task:Fix three variables: three minutes, Bilibili/Channels, and the goal is the person stands on their own, not the host finishing questions
@@ -95,6 +97,16 @@ Conclusion:A nine-beat breakdown of a three-minute interview: answer hook, perso
 0:00–0:08
 
 ## Worked example
+<figure class="article-diagram" data-media-id="clip-lab-interview-breakdown">
+  <img src="/images/diagrams/en/clip-lab-interview-breakdown-en.svg" width="1280" height="760" alt="interview-breakdown contact sheet: four timecodes and a wrong-version strip.">
+  <figcaption>See the frames at four timecodes and compare with the wrong-version strip to find the missing observable action. TVCN teaching diagram, not footage.</figcaption>
+</figure>
+<figure class="article-diagram" data-media-id="ab-interview-breakdown">
+  <img src="/images/diagrams/en/ab-interview-breakdown-en.svg" width="1280" height="720" alt="interview-breakdown A/B comparison.">
+  <figcaption>See the wrong version in A, compare the fix in B with this page criteria, then change your own cut. TVCN teaching diagram, not footage.</figcaption>
+</figure>
+
+
 
 Conditions: A nine-beat breakdown of a three-minute interview: answer hook
 

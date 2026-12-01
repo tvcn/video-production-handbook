@@ -56,6 +56,8 @@ Follow these six stages to take "Music Video Breakdown: Map Song Structure to Im
 
 > Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page’s worked example and decision table.
 
+AI route：[AI route](https://ai.tvcn.org/en/music-video/) — decide what can be generated and label generated shots.
+
 ## Start with the answer
 
 Task:Fix three variables: three and a half minutes, music platform/Channels, and the goal is image escalating with the song
@@ -96,6 +98,16 @@ Conclusion:A nine-beat breakdown of a three-and-a-half-minute music video: intro
 0:00–0:10
 
 ## Worked example
+<figure class="article-diagram" data-media-id="clip-lab-music-video-breakdown">
+  <img src="/images/diagrams/en/clip-lab-music-video-breakdown-en.svg" width="1280" height="760" alt="music-video-breakdown contact sheet: four timecodes and a wrong-version strip.">
+  <figcaption>See the frames at four timecodes and compare with the wrong-version strip to find the missing observable action. TVCN teaching diagram, not footage.</figcaption>
+</figure>
+<figure class="article-diagram" data-media-id="ab-music-video-breakdown">
+  <img src="/images/diagrams/en/ab-music-video-breakdown-en.svg" width="1280" height="720" alt="music-video-breakdown A/B comparison.">
+  <figcaption>See the wrong version in A, compare the fix in B with this page criteria, then change your own cut. TVCN teaching diagram, not footage.</figcaption>
+</figure>
+
+
 
 Conditions: A nine-beat breakdown of a three-and-a-half-minute music video: intro motif
 

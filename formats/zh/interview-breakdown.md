@@ -52,6 +52,8 @@ source_kind: experience
 
 > 路线数据见 [outcome-routes.mjs](https://tvcn.org/)，这是全站统一的项目主干；具体数值与镜头以本页「完整例子」「决策表」为准。
 
+AI 对应路线：[AI 对应路线](https://ai.tvcn.org/short/talking-head/)——判断是否可生成，生成镜头逐镜标注。
+
 ## 先看结论
 
 任务：先定三个变量：3 分钟
@@ -91,6 +93,16 @@ source_kind: experience
 0:00–0:08 ｜画面：人物已经在说
 
 ## 完整例子
+<figure class="article-diagram" data-media-id="clip-lab-interview-breakdown">
+  <img src="/images/diagrams/zh/clip-lab-interview-breakdown-zh.svg" width="1280" height="760" alt="interview-breakdown 拉片接触表：四个时间码与错误对照。">
+  <figcaption>看四个时间码下的画面与"看"栏，比错误对照缺少的可观察动作，据此改自己素材的开场。图为 TVCN 教学示意，不是实拍。</figcaption>
+</figure>
+<figure class="article-diagram" data-media-id="ab-interview-breakdown">
+  <img src="/images/diagrams/zh/ab-interview-breakdown-zh.svg" width="1280" height="720" alt="interview-breakdown A/B 对照。">
+  <figcaption>看 A 的错误现象，比 B 的修复动作和本页判据，据此改自己的剪法。图为 TVCN 教学示意，不是实拍。</figcaption>
+</figure>
+
+
 
 条件：按 3 分钟采访片的通用结构
 

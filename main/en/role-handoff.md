@@ -1,0 +1,86 @@
+---
+id: main.method.role-handoff
+site: main
+type: article
+lang: en
+route_role: core
+translation_key: main.method.role-handoff
+translation_status: translation
+title: "Role handoff: who gives whom what, and how it is checked"
+summary: "One person making the whole film is the exception. Eight roles hand over six things: brief, shot list, media, edit decisions, review copy and master; each has a filename and a receipt."
+slug: role-handoff
+aliases: [role-handoff]
+canonical_site: main
+canonical_path: /article/role-handoff/
+status: published
+diagram: /images/diagrams/en/role-handoff.svg
+diagram_alt: Six handoffs between eight roles.
+diagram_caption: See the deliverable and the check at each handoff, compare the filename rule, and build your own receipt.
+difficulty: intermediate
+stage: field-note
+format: handbook
+authors: [TVCN editors]
+last_verified: '2026-12-01'
+review_due: '2027-06-01'
+related: []
+verified: 2026-12-01
+source_kind: experience
+sources: []
+---
+
+## At a glance
+
+Task: split one job across people without losing information. Conclusion: hand over only six things — brief, shot list, media, edit decisions, review copy and master; each states its filename, source version and checker.
+
+<!-- DIAGRAM_START -->
+<figure data-media-id="role-handoff-core">
+  <img src="/images/diagrams/en/role-handoff.svg" alt="Six handoffs between eight roles.">
+  <figcaption>See the deliverable and the check at each handoff, compare the filename rule, and build your own receipt.</figcaption>
+</figure>
+<!-- DIAGRAM_END -->
+
+## Eight roles, six handoffs
+
+| Role | Gives | To | Check |
+|---|---|---|---|
+| R1 beginner | one-line brief and a filmable subject | self or peer | The line names a goal and a duration |
+| R2 independent creator | topic and structure sheet | R3 camera | Each scene has seconds |
+| R3 camera | shot list, media and rights | R4 editor | Shot numbers run, media backed up 3-2-1 |
+| R4 editor | EDL/project and edit-decision sheet | R5 sound/grade | Every decision has a timecode |
+| R5 post | review copy, captions and version date | R6 client/teacher | Readable muted, filename carries v1/v2 |
+| R6 client/teacher | dated change notes | R4 editor | Each note points to a timecode |
+| R7 animation/AI creator | generation log, rights and disclosure | R5 post | Every shot labelled shoot or generate |
+| R8 live/podcast ops | clip list and publishing receipt | R2/R6 | Each clip has a source timecode and platform |
+
+## Worked example
+
+Condition: a shop owner R2 asks camera R3 for a 15-second ad, and student R7 generates one transition.
+
+| Step | Action | Observable result |
+|---|---|---|
+| 1 | R2 gives the brief: one-hand open, 15 seconds, vertical | One line carries claim, duration and aspect |
+| 2 | R3 gives a six-row shot list, media and music rights | S01–S06 run, rights source written |
+| 3 | R4 gives an edit-decision sheet with timecodes | Six decisions each map to a frame |
+| 4 | R7 gives a generation log marking one non-evidence transition | Every shot labelled, disclosure complete |
+| 5 | R5 gives review copy v1 and captions | Readable muted, filename carries a date |
+| 6 | R6 returns a change note pointing to 00:07 | The note lands on a timecode and is reproducible |
+
+Recompute: make 6 handoffs, fill 6 shot rows, generate 1 transition, and deliver 0 items without a version, so the next person can continue.
+
+## Failure and fix
+
+| Symptom | Real cause | Fix |
+|---|---|---|
+| The editor cannot find the original media | Only the final cut was handed over | Package media and rights with the shot list |
+| A note says "feels wrong" | The note has no timecode | Require each note to point to a timecode |
+| A generated frame is used as evidence | The handoff sheet did not mark the route | Label shoot or generate on every shot with disclosure |
+
+## Acceptance
+
+- [ ] All six handoffs have a filename and a receipt
+- [ ] Each check is observable
+- [ ] Generated shots are labelled one by one
+- [ ] The next person can continue without asking
+
+<!-- SOURCES_START -->
+<!-- SOURCES_END -->

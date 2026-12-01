@@ -52,6 +52,8 @@ Follow these six stages to take "Short Drama Breakdown: One Turn in Thirty Secon
 
 > Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page’s worked example and decision table.
 
+AI route：[AI route](https://ai.tvcn.org/en/drama/) — decide what can be generated and label generated shots.
+
 ## Start with the answer
 
 Task:Fix three variables: thirty seconds, Douyin/Kuaishou, and the goal is believe A for twenty-five seconds, accept B in five

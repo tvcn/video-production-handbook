@@ -79,6 +79,16 @@ source_kind: sourced
 0:00–0:03 ｜画面：问题正在发生
 
 ## 完整例子
+<figure class="article-diagram" data-media-id="clip-lab-product-ad-breakdown">
+  <img src="/images/diagrams/zh/clip-lab-product-ad-breakdown-zh.svg" width="1280" height="760" alt="product-ad-breakdown 拉片接触表：四个时间码与错误对照。">
+  <figcaption>看四个时间码下的画面与"看"栏，比错误对照缺少的可观察动作，据此改自己素材的开场。图为 TVCN 教学示意，不是实拍。</figcaption>
+</figure>
+<figure class="article-diagram" data-media-id="ab-product-ad-breakdown">
+  <img src="/images/diagrams/zh/ab-product-ad-breakdown-zh.svg" width="1280" height="720" alt="product-ad-breakdown A/B 对照。">
+  <figcaption>看 A 的错误现象，比 B 的修复动作和本页判据，据此改自己的剪法。图为 TVCN 教学示意，不是实拍。</figcaption>
+</figure>
+
+
 
 条件：综合样片与公开案例；MacBook Pro M1 / iPhone 13 预览；不声称是单一真实客户项目。
 

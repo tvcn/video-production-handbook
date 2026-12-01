@@ -79,6 +79,16 @@ sources:
 0:00–0:03 ｜画面：人物已经在说，第一句就是结论
 
 ## 完整例子
+<figure class="article-diagram" data-media-id="clip-lab-talking-head-breakdown">
+  <img src="/images/diagrams/zh/clip-lab-talking-head-breakdown-zh.svg" width="1280" height="760" alt="talking-head-breakdown 拉片接触表：四个时间码与错误对照。">
+  <figcaption>看四个时间码下的画面与"看"栏，比错误对照缺少的可观察动作，据此改自己素材的开场。图为 TVCN 教学示意，不是实拍。</figcaption>
+</figure>
+<figure class="article-diagram" data-media-id="ab-talking-head-breakdown">
+  <img src="/images/diagrams/zh/ab-talking-head-breakdown-zh.svg" width="1280" height="720" alt="talking-head-breakdown A/B 对照。">
+  <figcaption>看 A 的错误现象，比 B 的修复动作和本页判据，据此改自己的剪法。图为 TVCN 教学示意，不是实拍。</figcaption>
+</figure>
+
+
 
 条件：按 60 秒口播的通用结构
 

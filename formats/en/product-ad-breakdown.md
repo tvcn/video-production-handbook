@@ -82,6 +82,16 @@ Conclusion:A nine-beat breakdown of a sixty-second product ad: problem, failed f
 0:00–0:03
 
 ## Worked example
+<figure class="article-diagram" data-media-id="clip-lab-product-ad-breakdown">
+  <img src="/images/diagrams/en/clip-lab-product-ad-breakdown-en.svg" width="1280" height="760" alt="product-ad-breakdown contact sheet: four timecodes and a wrong-version strip.">
+  <figcaption>See the frames at four timecodes and compare with the wrong-version strip to find the missing observable action. TVCN teaching diagram, not footage.</figcaption>
+</figure>
+<figure class="article-diagram" data-media-id="ab-product-ad-breakdown">
+  <img src="/images/diagrams/en/ab-product-ad-breakdown-en.svg" width="1280" height="720" alt="product-ad-breakdown A/B comparison.">
+  <figcaption>See the wrong version in A, compare the fix in B with this page criteria, then change your own cut. TVCN teaching diagram, not footage.</figcaption>
+</figure>
+
+
 
 Conditions: composite samples and public cases; previewed on MacBook Pro M1 / iPhone 13; not one real client project.
 

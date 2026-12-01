@@ -56,6 +56,8 @@ Follow these six stages to take "Wedding Breakdown: Six Minutes Without a Checkl
 
 > Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page’s worked example and decision table.
 
+AI route：[AI route](https://ai.tvcn.org/en/travel/) — decide what can be generated and label generated shots.
+
 ## Start with the answer
 
 Task:Fix three variables: six minutes, private/RED, and the goal is see two people, not a schedule

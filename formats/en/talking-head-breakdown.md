@@ -83,6 +83,16 @@ Conclusion:An eight-beat breakdown of a sixty-second talking head: claim, reason
 0:00–0:03
 
 ## Worked example
+<figure class="article-diagram" data-media-id="clip-lab-talking-head-breakdown">
+  <img src="/images/diagrams/en/clip-lab-talking-head-breakdown-en.svg" width="1280" height="760" alt="talking-head-breakdown contact sheet: four timecodes and a wrong-version strip.">
+  <figcaption>See the frames at four timecodes and compare with the wrong-version strip to find the missing observable action. TVCN teaching diagram, not footage.</figcaption>
+</figure>
+<figure class="article-diagram" data-media-id="ab-talking-head-breakdown">
+  <img src="/images/diagrams/en/ab-talking-head-breakdown-en.svg" width="1280" height="720" alt="talking-head-breakdown A/B comparison.">
+  <figcaption>See the wrong version in A, compare the fix in B with this page criteria, then change your own cut. TVCN teaching diagram, not footage.</figcaption>
+</figure>
+
+
 
 Conditions: An eight-beat breakdown of a sixty-second talking head: claim
 

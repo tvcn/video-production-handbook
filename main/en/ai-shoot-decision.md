@@ -1,0 +1,87 @@
+---
+id: main.method.ai-shoot-decision
+site: main
+type: article
+lang: en
+route_role: core
+translation_key: main.method.ai-shoot-decision
+translation_status: translation
+title: "Shoot, generate or mix: pass this gate first"
+summary: "Not every shot should be generated. Ask three questions: is there something real to film, is verifiable evidence needed, can rights be cleared? The route comes before the tool."
+slug: ai-shoot-decision
+aliases: [ai-shoot-decision]
+canonical_site: main
+canonical_path: /article/ai-shoot-decision/
+status: published
+diagram: /images/diagrams/en/ai-shoot-decision.svg
+diagram_alt: Three-branch decision diagram for shoot, generate or mix.
+diagram_caption: See the three questions, compare the next page on each branch, and choose a route rather than a tool.
+difficulty: beginner
+stage: field-note
+format: handbook
+authors: [TVCN editors]
+last_verified: '2026-12-01'
+review_due: '2027-06-01'
+related: []
+verified: 2026-12-01
+source_kind: experience
+sources: []
+---
+
+## At a glance
+
+Task: decide whether this film should be shot, generated or mixed. Conclusion: three questions decide the route — is there a real subject to film, is verifiable evidence needed, can rights be cleared? Tools come after the route.
+
+<!-- DIAGRAM_START -->
+<figure data-media-id="ai-shoot-decision-core">
+  <img src="/images/diagrams/en/ai-shoot-decision.svg" alt="Three-branch decision diagram for shoot, generate or mix.">
+  <figcaption>See the three questions, compare the next page on each branch, and choose a route rather than a tool.</figcaption>
+</figure>
+<!-- DIAGRAM_END -->
+
+## Three-question decision table
+
+| Question | Yes goes to | No goes to | Check |
+|---|---|---|---|
+| Is there a real subject or location you can film | Shoot-led; shots needing human or physical evidence must be filmed | No subject, or unsafe/inaccessible — go to question two | Write the subject and a time and place you can film; if you cannot, it is not a shoot candidate |
+| Does the film need verifiable evidence | Film evidence shots; transitions, empty frames and diagrams may be generated | No evidence needed, only visual expression — go to question three | Mark each shot checkable or illustrative; a checkable shot made by generation goes back to filming |
+| Can you clear rights for people, music, material and AI disclosure | Mixing works: filmed evidence plus generated support | Any missing right stops the job — clear it or use a substitute | Fill the rights list; one pending item means no delivery |
+
+## Next page for each route
+
+| Route | Read now | Fill now | Delivery gate |
+|---|---|---|---|
+| Shoot-led | [Shot list](https://shoot.tvcn.org/en/article/shot-list/), [3-2-1 backup](https://context.tvcn.org/en/article/backup-3-2-1/) | shot-list.csv, call sheet | location and music rights, master receipt |
+| Generated support | [AI four-question diagnosis](https://ai.tvcn.org/en/start/route/), [choose a model per shot](https://ai.tvcn.org/en/models/), [AI fixes](https://ai.tvcn.org/en/fix/) | AI prompt sheet, AI disclosure sheet | AI disclosure, never pass as footage |
+| Mixed | [Asset handoff](https://shoot.tvcn.org/en/article/asset-handoff/), [delivery specs](https://post.tvcn.org/en/article/delivery-specs/) | rights list, delivery checklist | shot-by-shot shoot/generate label |
+
+## Worked example
+
+Condition: a 15-second product ad. The product is in hand, the claim is "the lid opens with one hand"; no presenter, music comes from a licensed library.
+
+| Step | Action | Observable result |
+|---|---|---|
+| 1 | Question one: is there a filmable subject? The product and table are available | Subject and place written down; shoot candidate holds |
+| 2 | Question two: is verifiable evidence needed? The claim needs a visible one-hand open | Evidence shot marked for filming; non-opening shots stay out |
+| 3 | Question three: can rights be cleared? Self-shot product, licensed music, no people | All three rights clear; no AI person disclosure issue |
+| 4 | Decide mixed: filmed opening proof plus one generated material transition | Each shot labelled shoot or generate; the generated frame is not evidence |
+
+Recompute: answer 3 checks, film 2 clips, use 1 change, and keep 0 clips as evidence so the route holds.
+
+## Failure and fix
+
+| Symptom | Real cause | Fix |
+|---|---|---|
+| A generated opening is used to prove the claim | Visual plausibility was mistaken for evidence | Film the proof; keep generation for transitions only |
+| An AI person has no disclosure | The face was made before rights were cleared | Stop at the rights gate; clear it or use a non-person shot |
+| Filmed and generated colours do not match | No shared grade was set before mixing | Lock the LUT first, then shoot and generate to it |
+
+## Acceptance
+
+- [ ] Three questions answered with a written record
+- [ ] Every evidence shot labelled shoot or generate
+- [ ] No pending item on the rights list
+- [ ] The next person can continue from the route card
+
+<!-- SOURCES_START -->
+<!-- SOURCES_END -->

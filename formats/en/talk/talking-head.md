@@ -68,6 +68,8 @@ Follow these six stages to take "Talking Head: Make One 60-Second Idea Verifiabl
 
 > Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page’s worked example and decision table.
 
+AI route：[AI route](https://ai.tvcn.org/en/short/talking-head/) — decide what can be generated and label generated shots.
+
 ## Start with the answer
 
 The task is a 60-second talking head with one core claim, at least one visible proof and one clear action. Write the claim card first, then allocate time from the speaker's real read-through; a universal word count is not a speaking rate. If the piece runs long, cut the second example, repeated explanation and brand introduction. If meaning is unclear, repair the sentence and proof order rather than making subtitles carry the argument.

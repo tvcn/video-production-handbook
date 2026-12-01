@@ -56,6 +56,8 @@ sources:
 
 > 路线数据见 [outcome-routes.mjs](https://tvcn.org/)，这是全站统一的项目主干；具体数值与镜头以本页「完整例子」「决策表」为准。
 
+AI 对应路线：[AI 对应路线](https://ai.tvcn.org/explainer/)——判断是否可生成，生成镜头逐镜标注。
+
 ## 先看结论
 
 任务：先定三个变量：5 分钟

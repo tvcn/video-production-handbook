@@ -1,7 +1,7 @@
 # TVCN 内容仓索引 / Content Index
 
-> 1020 个 Markdown，510 对中英内容，8 个内容站，1020 篇 published，1020 个图解引用（562 个 SVG）。
-> 1020 Markdown files, 510 bilingual pairs, 8 content sites, 1020 published, 1020 diagram references (562 SVG files).
+> 1026 个 Markdown，513 对中英内容，8 个内容站，1026 篇 published，1026 个图解引用（580 个 SVG）。
+> 1026 Markdown files, 513 bilingual pairs, 8 content sites, 1026 published, 1026 diagram references (580 SVG files).
 
 本页由 `build/make-content-index.py` 生成；不要手改。机器可读版本见 [`index.json`](index.json)，仓库说明见 [`README.md`](README.md)。
 
@@ -200,9 +200,9 @@
 | 影像史与素养 / History & Literacy | [有声片：观众第一次听见对白](context/zh/sound-era.md) | [Sound Era: The Voice Arrived](context/en/sound-era.md) | 8 | [sound-era.md](context/zh/sound-era.md) | [sound-era.md](context/en/sound-era.md) |
 | 影像史与素养 / History & Literacy | [深伪识别：看脸之外看什么](context/zh/deepfake.md) | [Deepfake Detection: Look Beyond the Face](context/en/deepfake.md) | 8 | [deepfake.md](context/zh/deepfake.md) | [deepfake.md](context/en/deepfake.md) |
 
-## 中文 / Chinese（510 篇）
+## 中文 / Chinese（513 篇）
 
-### 主站 · Main（80 篇）
+### 主站 · Main（83 篇）
 
 | 标题 / Title | 类型 / Type | 路径 / Path | 文件 / File |
 | --- | --- | --- | --- |
@@ -219,6 +219,9 @@
 | [交付风险：从母版到客户回执](main/zh/deep-delivery-risk.md) | 文章 / Article | /article/deep-delivery-risk/ | [deep-delivery-risk.md](main/zh/deep-delivery-risk.md) |
 | [客户与职业：Career、First Client、Quote](main/zh/deep-client-career.md) | 文章 / Article | /article/deep-client-career/ | [deep-client-career.md](main/zh/deep-client-career.md) |
 | [第一部片：First Film、First Idea、Career](main/zh/deep-first-film.md) | 文章 / Article | /article/deep-first-film/ | [deep-first-film.md](main/zh/deep-first-film.md) |
+| [实拍、生成还是混合：先做这道判断门](main/zh/ai-shoot-decision.md) | 文章 / Article | /article/ai-shoot-decision/ | [ai-shoot-decision.md](main/zh/ai-shoot-decision.md) |
+| [交付工厂：一条素材交出六种文件](main/zh/delivery-gate.md) | 文章 / Article | /article/delivery-gate/ | [delivery-gate.md](main/zh/delivery-gate.md) |
+| [角色交接包：谁交给谁，交什么，怎么验收](main/zh/role-handoff.md) | 文章 / Article | /article/role-handoff/ | [role-handoff.md](main/zh/role-handoff.md) |
 | [演员很僵](main/zh/method-actor-stiff.md) | 模板 / Template | /article/method-actor-stiff/ | [method-actor-stiff.md](main/zh/method-actor-stiff.md) |
 | [AI 角色与镜头一致性](main/zh/method-ai-consistency.md) | 模板 / Template | /article/method-ai-consistency/ | [method-ai-consistency.md](main/zh/method-ai-consistency.md) |
 | [AI 素材与商用权利核对](main/zh/method-ai-rights.md) | 模板 / Template | /article/method-ai-rights/ | [method-ai-rights.md](main/zh/method-ai-rights.md) |
@@ -752,9 +755,9 @@
 | [赞助披露：广告要让人看见](context/zh/sponsorship-disclosure.md) | 素养 / Literacy | /article/sponsorship-disclosure/ | [sponsorship-disclosure.md](context/zh/sponsorship-disclosure.md) |
 | [数据视频：图表有没有骗人](context/zh/statistics-video.md) | 素养 / Literacy | /article/statistics-video/ | [statistics-video.md](context/zh/statistics-video.md) |
 
-## English（510 篇）
+## English（513 篇）
 
-### 主站 · Main（80 篇）
+### 主站 · Main（83 篇）
 
 | 标题 / Title | 类型 / Type | 路径 / Path | 文件 / File |
 | --- | --- | --- | --- |
@@ -771,6 +774,9 @@
 | [Delivery Risk: From Master to Client Sign-Off](main/en/deep-delivery-risk.md) | 文章 / Article | /en/article/deep-delivery-risk/ | [deep-delivery-risk.md](main/en/deep-delivery-risk.md) |
 | [Client career: career, first client, quote](main/en/deep-client-career.md) | 文章 / Article | /en/article/deep-client-career/ | [deep-client-career.md](main/en/deep-client-career.md) |
 | [First film: first film, first idea, career](main/en/deep-first-film.md) | 文章 / Article | /en/article/deep-first-film/ | [deep-first-film.md](main/en/deep-first-film.md) |
+| [Shoot, generate or mix: pass this gate first](main/en/ai-shoot-decision.md) | 文章 / Article | /article/ai-shoot-decision/ | [ai-shoot-decision.md](main/en/ai-shoot-decision.md) |
+| [Delivery factory: one master, six files](main/en/delivery-gate.md) | 文章 / Article | /article/delivery-gate/ | [delivery-gate.md](main/en/delivery-gate.md) |
+| [Role handoff: who gives whom what, and how it is checked](main/en/role-handoff.md) | 文章 / Article | /article/role-handoff/ | [role-handoff.md](main/en/role-handoff.md) |
 | [The Actor Is Stiff](main/en/method-actor-stiff.md) | 模板 / Template | /en/article/method-actor-stiff/ | [method-actor-stiff.md](main/en/method-actor-stiff.md) |
 | [AI Character and Shot Consistency](main/en/method-ai-consistency.md) | 模板 / Template | /en/article/method-ai-consistency/ | [method-ai-consistency.md](main/en/method-ai-consistency.md) |
 | [AI Asset and Commercial-Rights Checks](main/en/method-ai-rights.md) | 模板 / Template | /en/article/method-ai-rights/ | [method-ai-rights.md](main/en/method-ai-rights.md) |

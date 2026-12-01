@@ -57,6 +57,8 @@ Follow these six stages to take "Vlog Breakdown: One Discovery in Ninety Seconds
 
 > Route data lives in [outcome-routes.mjs](https://tvcn.org/); the shared project backbone. Concrete numbers and shots follow this page’s worked example and decision table.
 
+AI route：[AI route](https://ai.tvcn.org/en/short/) — decide what can be generated and label generated shots.
+
 ## Start with the answer
 
 Task:Fix three variables: ninety seconds, RED/Douyin, and the goal is one discovery
@@ -100,6 +102,16 @@ Conclusion:An eight-beat breakdown of a ninety-second travel vlog: action, place
 0:00–0:03
 
 ## Worked example
+<figure class="article-diagram" data-media-id="clip-lab-vlog-breakdown">
+  <img src="/images/diagrams/en/clip-lab-vlog-breakdown-en.svg" width="1280" height="760" alt="vlog-breakdown contact sheet: four timecodes and a wrong-version strip.">
+  <figcaption>See the frames at four timecodes and compare with the wrong-version strip to find the missing observable action. TVCN teaching diagram, not footage.</figcaption>
+</figure>
+<figure class="article-diagram" data-media-id="ab-vlog-breakdown">
+  <img src="/images/diagrams/en/ab-vlog-breakdown-en.svg" width="1280" height="720" alt="vlog-breakdown A/B comparison.">
+  <figcaption>See the wrong version in A, compare the fix in B with this page criteria, then change your own cut. TVCN teaching diagram, not footage.</figcaption>
+</figure>
+
+
 
 Conditions: An eight-beat breakdown of a ninety-second travel vlog: action
 
