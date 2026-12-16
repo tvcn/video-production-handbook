@@ -1,7 +1,7 @@
 # TVCN 内容仓索引 / Content Index
 
-> 1026 个 Markdown，513 对中英内容，8 个内容站，1026 篇 published，1026 个图解引用（595 个 SVG）。
-> 1026 Markdown files, 513 bilingual pairs, 8 content sites, 1026 published, 1026 diagram references (595 SVG files).
+> 1036 个 Markdown，518 对中英内容，8 个内容站，1036 篇 published，1036 个图解引用（645 个 SVG）。
+> 1036 Markdown files, 518 bilingual pairs, 8 content sites, 1036 published, 1036 diagram references (645 SVG files).
 
 本页由 `build/make-content-index.py` 生成；不要手改。机器可读版本见 [`index.json`](index.json)，仓库说明见 [`README.md`](README.md)。
 
@@ -200,9 +200,9 @@
 | 影像史与素养 / History & Literacy | [有声片：观众第一次听见对白](context/zh/sound-era.md) | [Sound Era: The Voice Arrived](context/en/sound-era.md) | 8 | [sound-era.md](context/zh/sound-era.md) | [sound-era.md](context/en/sound-era.md) |
 | 影像史与素养 / History & Literacy | [深伪识别：看脸之外看什么](context/zh/deepfake.md) | [Deepfake Detection: Look Beyond the Face](context/en/deepfake.md) | 8 | [deepfake.md](context/zh/deepfake.md) | [deepfake.md](context/en/deepfake.md) |
 
-## 中文 / Chinese（513 篇）
+## 中文 / Chinese（518 篇）
 
-### 主站 · Main（83 篇）
+### 主站 · Main（88 篇）
 
 | 标题 / Title | 类型 / Type | 路径 / Path | 文件 / File |
 | --- | --- | --- | --- |
@@ -287,8 +287,13 @@
 | [旅拍 Vlog 案例：只拍一个发现](main/zh/case-vlog.md) | 案例 / Case | /article/case-vlog/ | [case-vlog.md](main/zh/case-vlog.md) |
 | [婚礼案例：誓言不能补拍](main/zh/case-wedding.md) | 案例 / Case | /article/case-wedding/ | [case-wedding.md](main/zh/case-wedding.md) |
 | [贯通主干：5 分钟课程视频](main/zh/spine-course-5m.md) | playbook / playbook | /article/spine-course-5m/ | [spine-course-5m.md](main/zh/spine-course-5m.md) |
+| [贯通主干：90 秒活动快剪](main/zh/spine-event-90s.md) | playbook / playbook | /article/spine-event-90s/ | [spine-event-90s.md](main/zh/spine-event-90s.md) |
+| [贯通主干：5 分钟双机访谈](main/zh/spine-interview-5m.md) | playbook / playbook | /article/spine-interview-5m/ | [spine-interview-5m.md](main/zh/spine-interview-5m.md) |
 | [贯通主干：7 天用手机做一条 75 秒短片](main/zh/spine-phone-75s.md) | playbook / playbook | /article/spine-phone-75s/ | [spine-phone-75s.md](main/zh/spine-phone-75s.md) |
 | [贯通主干：15 秒竖版产品广告](main/zh/spine-product-15s.md) | playbook / playbook | /article/spine-product-15s/ | [spine-product-15s.md](main/zh/spine-product-15s.md) |
+| [贯通主干：60 秒直播切片带货短片](main/zh/spine-sales-60s.md) | playbook / playbook | /article/spine-sales-60s/ | [spine-sales-60s.md](main/zh/spine-sales-60s.md) |
+| [贯通主干：60 秒口播知识短视频](main/zh/spine-talk-60s.md) | playbook / playbook | /article/spine-talk-60s/ | [spine-talk-60s.md](main/zh/spine-talk-60s.md) |
+| [贯通主干：3 分钟旅行 Vlog](main/zh/spine-vlog-3m.md) | playbook / playbook | /article/spine-vlog-3m/ | [spine-vlog-3m.md](main/zh/spine-vlog-3m.md) |
 
 ### 故事与编剧 · Story & Screenwriting（48 篇）
 
@@ -755,9 +760,9 @@
 | [赞助披露：广告要让人看见](context/zh/sponsorship-disclosure.md) | 素养 / Literacy | /article/sponsorship-disclosure/ | [sponsorship-disclosure.md](context/zh/sponsorship-disclosure.md) |
 | [数据视频：图表有没有骗人](context/zh/statistics-video.md) | 素养 / Literacy | /article/statistics-video/ | [statistics-video.md](context/zh/statistics-video.md) |
 
-## English（513 篇）
+## English（518 篇）
 
-### 主站 · Main（83 篇）
+### 主站 · Main（88 篇）
 
 | 标题 / Title | 类型 / Type | 路径 / Path | 文件 / File |
 | --- | --- | --- | --- |
@@ -842,8 +847,13 @@
 | [Travel Vlog Case: One Discovery Only](main/en/case-vlog.md) | 案例 / Case | /en/article/case-vlog/ | [case-vlog.md](main/en/case-vlog.md) |
 | [Wedding Case: Vows Cannot Be Reshot](main/en/case-wedding.md) | 案例 / Case | /en/article/case-wedding/ | [case-wedding.md](main/en/case-wedding.md) |
 | [Project spine: a 5-minute course video](main/en/spine-course-5m.md) | playbook / playbook | /en/article/spine-course-5m/ | [spine-course-5m.md](main/en/spine-course-5m.md) |
+| [Project spine: a 90-second event highlight cut](main/en/spine-event-90s.md) | playbook / playbook | /en/article/spine-event-90s/ | [spine-event-90s.md](main/en/spine-event-90s.md) |
+| [Project spine: a 5-minute two-camera interview](main/en/spine-interview-5m.md) | playbook / playbook | /en/article/spine-interview-5m/ | [spine-interview-5m.md](main/en/spine-interview-5m.md) |
 | [Project spine: make a 75-second film on a phone in 7 days](main/en/spine-phone-75s.md) | playbook / playbook | /en/article/spine-phone-75s/ | [spine-phone-75s.md](main/en/spine-phone-75s.md) |
 | [Project spine: a 15-second vertical product ad](main/en/spine-product-15s.md) | playbook / playbook | /en/article/spine-product-15s/ | [spine-product-15s.md](main/en/spine-product-15s.md) |
+| [Project spine: a 60-second live-clip sales short](main/en/spine-sales-60s.md) | playbook / playbook | /en/article/spine-sales-60s/ | [spine-sales-60s.md](main/en/spine-sales-60s.md) |
+| [Project spine: a 60-second talking-head explainer](main/en/spine-talk-60s.md) | playbook / playbook | /en/article/spine-talk-60s/ | [spine-talk-60s.md](main/en/spine-talk-60s.md) |
+| [Project spine: a 3-minute travel vlog](main/en/spine-vlog-3m.md) | playbook / playbook | /en/article/spine-vlog-3m/ | [spine-vlog-3m.md](main/en/spine-vlog-3m.md) |
 
 ### 故事与编剧 · Story & Screenwriting（48 篇）
 
