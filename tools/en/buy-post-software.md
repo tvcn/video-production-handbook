@@ -28,8 +28,8 @@ sources:
 - S34
 - S60
 - S35
-test_context: 复核环境：Windows 11 + Chrome 131；按公开软件页面与短时 4K 时间线核对，不做跑分。
-known_failures: 已知失败：订阅价格/功能变化；不同机器性能差异；插件兼容性。
+test_context: "Review environment: Windows 11 + Chrome 131; checked against public software pages and a short 4K timeline; no benchmark run."
+known_failures: "Known failure modes: subscription price or feature changes; machine performance variance; plug-in compatibility."
 verified: 2026-11-23
 related: [tools.guide.buy-storage, tools.guide.buy-storage-cards, shoot.camera.axis-line]
 source_kind: sourced

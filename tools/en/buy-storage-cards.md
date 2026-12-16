@@ -7,7 +7,7 @@ route_role: core
 translation_key: tools.guide.buy-storage-cards
 translation_status: reviewed
 title: 'Buying Camera Cards: VPG, Sustained Write, and Heat'
-summary: A card’s peak read speed is irrelevant; sustained write decides whether frames drop. Match the camera’s minimum sustained write, buy one step above, and rotate at least two cards.
+summary: "A card’s peak read speed is irrelevant; sustained write decides whether frames drop. Match the camera’s minimum sustained write, buy one step above, and rotate at least two cards."
 slug: buy-storage-cards
 aliases:
 - buy-storage-cards

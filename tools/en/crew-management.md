@@ -37,7 +37,7 @@ source_kind: sourced
 <h2>Diagram</h2>
 <figure data-media-id="crew-management-core">
   <img src="/images/diagrams/en/crew-management.svg" alt="Crew-management three-sheet diagram">
-  <figcaption>Diagram: each sheet has one owner. The call sheet is the day's only version, not a notification.</figcaption>
+  <figcaption>Diagram: each sheet has one owner. The call sheet is the day’s only version, not a notification.</figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 

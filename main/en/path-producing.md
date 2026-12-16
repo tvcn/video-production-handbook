@@ -8,7 +8,7 @@ translation_key: main.path.path-producing
 translation_status: reviewed
 translation_reviewed: 2026-11-28
 title: Producing & Management
-summary: "Put scope, budget, schedule, people, permissions and risk in one record before working backward from delivery. When a stop line is reached, pause, reduce scope or change resources instead of borrowing against the project with ‘we will sort it out later.’"
+summary: "Put scope, budget, schedule, people, permissions and risk in one record before working backward from delivery. When a stop line is reached, pause, reduce scope or change resources instead of borrowing against the project with 'we will sort it out later.'"
 slug: path-producing
 aliases:
 - path-producing

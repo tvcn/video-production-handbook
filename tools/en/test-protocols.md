@@ -27,8 +27,8 @@ review_due: '2027-05-29'
 sources:
 - S23
 - S31
-test_context: 复核环境：Windows 11 + Chrome 131；本页只定义协议和记录字段，未做实验室测量。
-known_failures: 已知失败：不同机器/固件/镜头结果不可直接比较；环境温度与卡型会影响写入。
+test_context: "Review environment: Windows 11 + Chrome 131; this page defines the protocol and record fields only; no lab measurement was run."
+known_failures: "Known failure modes: results across machines, firmware or lenses are not directly comparable; ambient temperature and card model affect writes."
 verified: 2026-11-23
 related: [tools.capability.timecode, tools.proposal.treatment, shoot.camera.composition]
 source_kind: sourced

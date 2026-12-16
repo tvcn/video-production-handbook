@@ -7,7 +7,7 @@ route_role: core
 translation_key: tools.guide.buy-tripod
 translation_status: reviewed
 title: 'Buying a Tripod: Payload, Torsion, and Height'
-summary: A tripod’s payload rating is not a safety line. Leg stiffness, head lock, torsional rigidity, and centre of gravity decide stability; a flexy tripod rated 20kg still shakes in wind.
+summary: "A tripod’s payload rating is not a safety line. Leg stiffness, head lock, torsional rigidity, and centre of gravity decide stability; a flexy tripod rated 20kg still shakes in wind."
 slug: buy-tripod
 aliases:
 - buy-tripod
